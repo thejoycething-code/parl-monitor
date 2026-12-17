@@ -28,11 +28,11 @@ Group spells, as the source dates them: VVD (25 August 1998 to 22 May 2002); VVD
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1553)
+## Votes on our ground (1556)
 
 Recorded positions (37): “Tegen” 18, “Voor” 18, “Niet deelgenomen” 1.
-DERIVED positions (1516, from the group's vote, X5; not recorded per member): “Voor” 797, “Tegen” 719.
-By area (every vote): abortion: “Tegen” 75, “Voor” 73, “Niet deelgenomen” 1; assisted dying: “Voor” 70, “Tegen” 30; gender medicine and children: “Tegen” 19, “Voor” 18; conversion practices: “Voor” 5, “Tegen” 3; sex-based rights: “Tegen” 92, “Voor” 65; parental rights and education: “Voor” 90, “Tegen” 85; free speech and civil liberties: “Tegen” 114, “Voor” 109; religious freedom: “Tegen” 108, “Voor” 98; marriage and family: “Voor” 132, “Tegen” 102; surrogacy and embryology: “Voor” 44, “Tegen” 21; prostitution and trafficking: “Voor” 139, “Tegen” 116; organ donation: “Voor” 15, “Tegen” 12.
+DERIVED positions (1519, from the group's vote, X5; not recorded per member): “Voor” 798, “Tegen” 721.
+By area (every vote): abortion: “Tegen” 75, “Voor” 73, “Niet deelgenomen” 1; assisted dying: “Voor” 70, “Tegen” 30; gender medicine and children: “Tegen” 19, “Voor” 18; conversion practices: “Voor” 5, “Tegen” 3; sex-based rights: “Tegen” 92, “Voor” 65; parental rights and education: “Voor” 91, “Tegen” 86; free speech and civil liberties: “Tegen” 114, “Voor” 109; religious freedom: “Tegen” 108, “Voor” 98; marriage and family: “Voor” 132, “Tegen” 102; surrogacy and embryology: “Voor” 44, “Tegen” 22; prostitution and trafficking: “Voor” 139, “Tegen” 117; organ donation: “Voor” 15, “Tegen” 12.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 35, against it 1.
 With us or against us, on the 27 recorded vote(s) with a verdict: with us 17, against us 10 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -61,7 +61,7 @@ The latest 20:
 | 8 Dec 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Dec 2026 | Voor (DERIVED) | PVV (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1533 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1536 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (8)
 
@@ -73,7 +73,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 18 debate(s), 2025-12-09 to 2026-12-07.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 8 debate(s), 2026-02-12 to 2026-12-16.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

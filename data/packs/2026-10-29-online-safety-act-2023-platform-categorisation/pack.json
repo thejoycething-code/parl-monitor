@@ -1,0 +1,173 @@
+{
+ "event_start": "2026-10-29T11:00:00+00:00",
+ "title": "Online Safety Act 2023: Platform Categorisation",
+ "house": "Lords",
+ "date": "2026-10-29",
+ "ext_id": "7259839A-8C4B-4306-97CE-35B4267DBC13",
+ "event": "dd0d1e8c-7ae2-4527-8c89-61b016d471d0",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2f0f8fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/dd0d1e8c-7ae2-4527-8c89-61b016d471d0_0D62A9b/materials/H0ZNjXZ25t_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {},
+ "areas": [
+  2,
+  5,
+  6,
+  7
+ ],
+ "speakers": [
+  {
+   "key": "5414",
+   "name": "The Parliamentary Under-Secretary of State, Department for Business, Innovation, Science and Trade and Department for Digital, Culture, Media and Sport",
+   "party": "Lab",
+   "seat": "Baroness Lloyd of Effra",
+   "spans": [
+    [
+     "2026-10-29T11:32:24+00:00",
+     "2026-10-29T11:33:01+00:00"
+    ],
+    [
+     "2026-10-29T11:33:53+00:00",
+     "2026-10-29T11:35:03+00:00"
+    ],
+    [
+     "2026-10-29T11:35:28+00:00",
+     "2026-10-29T11:36:09+00:00"
+    ],
+    [
+     "2026-10-29T11:36:43+00:00",
+     "2026-10-29T11:37:34+00:00"
+    ],
+    [
+     "2026-10-29T11:38:00+00:00",
+     "2026-10-29T11:38:45+00:00"
+    ],
+    [
+     "2026-10-29T11:39:14+00:00",
+     "2026-10-29T11:39:47+00:00"
+    ],
+    [
+     "2026-10-29T11:40:12+00:00",
+     "2026-10-29T11:40:46+00:00"
+    ],
+    [
+     "2026-10-29T11:41:28+00:00",
+     "2026-10-29T11:41:58+00:00"
+    ],
+    [
+     "2026-10-29T11:42:26+00:00",
+     "2026-10-29T11:42:55+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:32:24+00:00"
+  },
+  {
+   "key": "4027",
+   "name": "Baroness Morgan of Cotes",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:32:00+00:00",
+     "2026-10-29T11:32:24+00:00"
+    ],
+    [
+     "2026-10-29T11:33:01+00:00",
+     "2026-10-29T11:33:53+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:32:00+00:00"
+  },
+  {
+   "key": "3396",
+   "name": "Lord Clement-Jones",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:40:46+00:00",
+     "2026-10-29T11:41:28+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:40:46+00:00"
+  },
+  {
+   "key": "4178",
+   "name": "Baroness Parminter",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:36:09+00:00",
+     "2026-10-29T11:36:43+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:36:09+00:00"
+  },
+  {
+   "key": "4958",
+   "name": "The Earl of Effingham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:38:45+00:00",
+     "2026-10-29T11:39:14+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:38:45+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:41:58+00:00",
+     "2026-10-29T11:42:26+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:41:58+00:00"
+  },
+  {
+   "key": "489",
+   "name": "Lord Watts",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:37:34+00:00",
+     "2026-10-29T11:38:00+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:37:34+00:00"
+  },
+  {
+   "key": "4540",
+   "name": "The Lord Bishop of Gloucester",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:39:47+00:00",
+     "2026-10-29T11:40:12+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:39:47+00:00"
+  },
+  {
+   "key": "4248",
+   "name": "Viscount Colville of Culross",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-29T11:35:03+00:00",
+     "2026-10-29T11:35:28+00:00"
+    ]
+   ],
+   "first": "2026-10-29T11:35:03+00:00"
+  }
+ ]
+}

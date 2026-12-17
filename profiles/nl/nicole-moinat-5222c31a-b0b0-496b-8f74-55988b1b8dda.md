@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 4 of 19 debate(s), 2026-03-09 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 2 of 11 debate(s), 2026-09-09 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 2 of 12 debate(s), 2026-09-09 to 2026-12-16.
 - **vaste commissie voor Justitie en Veiligheid**: took part in 2 debate(s) (not a member), 2026-04-23 to 2026-10-08.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

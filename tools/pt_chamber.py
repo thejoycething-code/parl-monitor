@@ -91,6 +91,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from src import chamber_store as cs  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError  # noqa: E402
 import pt_rollcalls as pt  # noqa: E402
 
@@ -295,7 +296,7 @@ def dar_since(run, roman, until):
         return run.since
     import datetime
     back = (datetime.date.fromisoformat(run.today)
-            - datetime.timedelta(days=DAR_LOOKBACK_DAYS)).isoformat()
+            - datetime.timedelta(days=sweep.days(DAR_LOOKBACK_DAYS, run.conn))).isoformat()
     return min(run.since, back)
 
 

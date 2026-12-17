@@ -25,11 +25,11 @@ Group spells, as the source dates them: ChristenUnie (18 May 2011 to 25 October 
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (474)
+## Votes on our ground (477)
 
 Recorded positions (9): “Tegen” 5, “Niet deelgenomen” 2, “Voor” 2.
-DERIVED positions (465, from the group's vote, X5; not recorded per member): “Voor” 298, “Tegen” 167.
-By area (every vote): abortion: “Voor” 20, “Tegen” 11; assisted dying: “Voor” 41, “Tegen” 7; gender medicine and children: “Tegen” 9, “Voor” 2; sex-based rights: “Tegen” 24, “Voor” 9; parental rights and education: “Voor” 16, “Tegen” 15; free speech and civil liberties: “Voor” 47, “Tegen” 18; religious freedom: “Tegen” 40, “Voor” 34, “Niet deelgenomen” 1; marriage and family: “Voor” 69, “Tegen” 41, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 4, “Tegen” 2; prostitution and trafficking: “Voor” 57, “Tegen” 16; organ donation: “Voor” 8, “Tegen” 5.
+DERIVED positions (468, from the group's vote, X5; not recorded per member): “Voor” 301, “Tegen” 167.
+By area (every vote): abortion: “Voor” 20, “Tegen” 11; assisted dying: “Voor” 41, “Tegen” 7; gender medicine and children: “Tegen” 9, “Voor” 2; sex-based rights: “Tegen” 24, “Voor” 9; parental rights and education: “Voor” 18, “Tegen” 15; free speech and civil liberties: “Voor” 47, “Tegen” 18; religious freedom: “Tegen” 40, “Voor” 34, “Niet deelgenomen” 1; marriage and family: “Voor” 69, “Tegen” 41, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 5, “Tegen” 2; prostitution and trafficking: “Voor” 58, “Tegen” 16; organ donation: “Voor” 8, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 30 Nov 2021 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van de leden Van Nispen en Van der Staaij over geen beroep doen op verjaringstermijnen bij rechtszaken rond binnenlandse adopties](https://www.tweedekamer.nl/zoeken?qry=2021Z21620) | marriage and family, tier 2 |
 | 30 Nov 2021 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Gewijzigde motie van het lid Ceder over een gezamenlijke bestrijding van mensenhandel in het Caribisch deel van het Koninkrijk (t.v.v. 3592…](https://www.tweedekamer.nl/zoeken?qry=2021Z21560) · their vote meant: voting yes supported an amended motion asking for joint action against human trafficking in the Caribbean part of the Kingdom, in the 2022 budget debate (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-454 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

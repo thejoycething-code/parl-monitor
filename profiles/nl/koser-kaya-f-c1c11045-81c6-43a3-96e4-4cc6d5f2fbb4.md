@@ -30,7 +30,7 @@ Group spells, as the source dates them: D66 (8 September 2004 to 19 September 20
 
 Recorded positions (7): “Voor” 4, “Tegen” 3.
 DERIVED positions (283, from the group's vote, X5; not recorded per member): “Voor” 191, “Tegen” 92.
-By area (every vote): abortion: “Voor” 11, “Tegen” 6; assisted dying: “Voor” 18, “Tegen” 17; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 8, “Tegen” 1; parental rights and education: “Voor” 21, “Tegen” 8; free speech and civil liberties: “Voor” 44, “Tegen” 9; religious freedom: “Voor” 22, “Tegen” 14; marriage and family: “Voor” 21, “Tegen” 11; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 44, “Tegen” 29; organ donation: “Voor” 10, “Tegen” 2.
+By area (every vote): abortion: “Voor” 11, “Tegen” 6; assisted dying: “Voor” 18, “Tegen” 17; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 8, “Tegen” 1; parental rights and education: “Voor” 21, “Tegen” 8; free speech and civil liberties: “Voor” 44, “Tegen” 9; religious freedom: “Voor” 22, “Tegen” 14; marriage and family: “Voor” 21, “Tegen” 11; surrogacy and embryology: “Voor” 2; prostitution and trafficking: “Voor” 44, “Tegen” 29; organ donation: “Voor” 10, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

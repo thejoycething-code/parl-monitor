@@ -1,0 +1,109 @@
+{
+ "kind": "evidence",
+ "title": "Draft Conversion Practices Bill (Joint Committee): oral evidence from Igi Moon, Anna Hutchinson, Alison Berner and others",
+ "house": "Joint",
+ "date": "2026-11-12",
+ "location": "Draft Conversion Practices Bill (Joint Committee)",
+ "committee": "Draft Conversion Practices Bill (Joint Committee)",
+ "session": 18286,
+ "record_url": "https://committees.parliament.uk/oralevidence/18286/html/",
+ "record_label": "Transcript",
+ "event": "17ffbee0-28a5-44c0-aed2-767cbf43f2e2",
+ "event_start": "2026-11-12T11:30:31+00:00",
+ "areas": [
+  4
+ ],
+ "speakers": [
+  {
+   "key": "5175",
+   "name": "Alex Barros-Curtis",
+   "party": "Lab",
+   "seat": "Cardiff West",
+   "role": "chair"
+  },
+  {
+   "key": "Igi Moon",
+   "name": "Igi Moon",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Alison Berner",
+   "name": "Alison Berner",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "2004",
+   "name": "Lord Hope of Craighead",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4409",
+   "name": "Naz Shah",
+   "party": "Labour",
+   "seat": "Bradford West",
+   "role": "member"
+  },
+  {
+   "key": "1560",
+   "name": "Jeremy Wright",
+   "party": "Con",
+   "seat": "Kenilworth and Southam",
+   "role": "member"
+  },
+  {
+   "key": "236",
+   "name": "Baroness Browning",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5434",
+   "name": "Lord Isaac",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "Lisa Morrison",
+   "name": "Lisa Morrison",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Anna Hutchinson",
+   "name": "Anna Hutchinson",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "5337",
+   "name": "Olivia Bailey",
+   "party": "Labour",
+   "seat": "Reading West and Mid Berkshire",
+   "role": "member"
+  },
+  {
+   "key": "5339",
+   "name": "Danny Beales",
+   "party": "Labour",
+   "seat": "Uxbridge and South Ruislip",
+   "role": "member"
+  },
+  {
+   "key": "5073",
+   "name": "Marie Goldman",
+   "party": "Liberal Democrat",
+   "seat": "Chelmsford",
+   "role": "member"
+  }
+ ]
+}

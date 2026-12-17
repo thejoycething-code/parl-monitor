@@ -52,6 +52,7 @@ CLEAR = 0.12                    # how much nearer another member must be before 
 def sound(word):
     """A word by its Spanish sound: "Yamashiro" and "Yamalliro" near, "Vial" and "Bial" the same."""
     w = re.sub(r"[^a-z]", "", ev.fold(word))
+    w = re.sub(r"eaux?$", "o", w)               # a French surname as Spanish captions hear it: "Moreau", "Moró"
     for a, b in (("ll", "y"), ("sh", "s"), ("ph", "f"), ("qu", "k"), ("ck", "k"), ("ch", "x"), ("gue", "ge"),
                  ("gui", "gi"), ("h", ""), ("v", "b"), ("w", "gu"), ("z", "s"), ("ce", "se"), ("ci", "si"), ("c", "k"),
                  ("j", "y")):
@@ -126,7 +127,8 @@ def called(words, roster=()):
     out = []
     for i in range(1, len(words) - 3):
         titled = _f(words, i) in MEMBER
-        if not _ends(words, i - 1) or not titled and (not roster or not words[i][1][:1].isupper()) \
+        start = i - 1 if titled and _f(words, i - 1) in ("si", "bien", "adelante") else i     # "Sí, diputada Moroa."
+        if not _ends(words, start - 1) or not titled and (not roster or not words[i][1][:1].isupper()) \
                 or titled and _ends(words, i):
             continue
         k, name = i + 1 if titled else i, []
@@ -143,7 +145,7 @@ def called(words, roster=()):
                 break
         if not name or not _ends(words, k - 1):
             continue
-        reply = [_f(words, j) for j in range(k, k + 5)]
+        reply = [_f(words, j) for j in range(k, k + 7)]     # "Sí, comenzamos. Sí. Muy breve, presidente."
         if set(reply) & {"presidente", "presidenta"} and reply[0] in (
                 "gracias", "muchas", "muchisimas", "obrigado", "obrigada", "muito", "senhor", "senhora", "presidente", "presidenta", "si", "senor", "senora", "buenos", "buenas",
                 "eh", "bueno") and (titled or len(name) > 1 and max(score(name, n) for n in roster) >= 0.9):
@@ -440,3 +442,38 @@ def misheard(heard, name, members):
     """Whether the name heard is one that only resembles the member's."""
     own = tokens(name) + [w for n in members if same(name, n) for w in tokens(n)]
     return any(max([near(h, o) for o in own] or [0]) < 0.9 for h in heard.split() if len(h) > 2)
+
+
+# 17 December 2026: James Bot told a campaigner Cecilia Moreau hadn't been given the floor in Argentina's Diputados when
+# she had ("Sí, diputada Moroa."). A search that finds no turn now says where the name WAS heard, so a reply is never a
+# flat "she didn't speak": the near misses, each marked when it is a vote in a roll call rather than a speech.
+VOTE_WORDS = {"afirmativo", "afirmativa", "negativo", "negativa", "abstencion", "abstenciones", "presente", "ausente",
+              "sim", "nao", "abstencao", "si", "no", "favor", "contra", "vota", "voto"}
+
+
+def heard_at(words, name, limit=6):
+    """Where the member's surname (or whole name) is heard anywhere in a sitting's words, by sound -> [{"at", "heard",
+    "context", "vote"}], at most `limit`, a minute apart. `vote`: said in a roll call ("Afirmativo, diputada Cecilia
+    Moró."), not a turn."""
+    own = tokens(name)
+    if not own:
+        return []
+    last = own[-1]
+    words = [w for w in words if re.search(r"\w", w[1]) and not w[1].startswith("[")]
+    out = []
+    for k in range(len(words)):
+        w = _f(words, k)
+        if len(w) < 3 or not words[k][1][:1].isupper() or near(w, last) < NEAR:
+            continue
+        before = _f(words, k - 1)                # "diputada Moroa", "Cecilia Moró": a name, not "el oro"
+        if near(w, last) < 0.95 and before not in MEMBER and not (len(own) > 1 and near(before, own[0]) >= NEAR):
+            continue
+        if out and words[k][0] - out[-1]["at"] < 60:
+            continue
+        around = {_f(words, j) for j in range(max(0, k - 5), min(len(words), k + 4))}
+        out.append({"at": float(words[k][0]), "heard": words[k][1].strip(".,;:?!"),
+                    "context": " ".join(x for _t, x in words[max(0, k - 6):k + 8]),
+                    "vote": len(around & VOTE_WORDS - {"si", "no", "favor", "contra"}) > 0})
+        if len(out) >= limit:
+            break
+    return out

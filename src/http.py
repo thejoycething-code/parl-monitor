@@ -595,6 +595,45 @@ def refusal_status(exc):
     return code if code in REFUSAL_STATUS else None
 
 
+# UNREACHABLE HOSTS IN A DAILY SWEEP (17 December 2026). In the first Europe
+# sweep, edziennik.gdansk.uw.gov.pl and ogd.parl.apps.be.ch never answered:
+# each request waited out its timeout on every rung of the retry ladder, about
+# 6 and 7 minutes of a 20-minute job. In a daily sweep (SWEEP_MODE=daily) a
+# host that leaves DOWN_TO_CLOSE requests in a row unanswered (timeouts and
+# connection errors after their retries, no HTTP status) is closed for the run
+# like a refusing host; tomorrow's sweep, and the weekly, ask it again. Any
+# answer resets the count. PM_DOWN_TO_CLOSE=N sets the count (0: off); a
+# weekly (no SWEEP_MODE) keeps waiting as before.
+DOWN_TO_CLOSE_DAILY = 2
+DOWN_ENV = "PM_DOWN_TO_CLOSE"
+
+
+def down_to_close(env=None):
+    env = os.environ if env is None else env
+    raw = (env.get(DOWN_ENV) or "").strip()
+    if raw:
+        try:
+            return max(0, int(raw))
+        except ValueError:
+            return 0
+    return DOWN_TO_CLOSE_DAILY if (env.get("SWEEP_MODE") or "").strip() == "daily" else 0
+
+
+def unreachable(exc):
+    """True when a FetchError ended with no answer from the host at all: a
+    timeout or connection error, not an HTTP status."""
+    if exc is None or isinstance(exc, (RobotsRefused, HostClosed)):
+        return False
+    if getattr(exc, "host_skipped", False) or not getattr(exc, "attempts", 0):
+        return False
+    cause = getattr(exc, "cause", None)
+    if isinstance(cause, urllib.error.HTTPError) or getattr(cause, "code", None):
+        return False
+    if not isinstance(cause, (urllib.error.URLError, socket.timeout, TimeoutError, OSError)):
+        return False
+    return not re.search(r"HTTP(?: Error)? \d{3}\b", str(cause))
+
+
 def _read_shared(path):
     """A job's shared breaker file: {host: {"reason": ..., "at": ...}} for a
     closed host, {host: {"in_a_row": n}} for refusals counted so far. {}
@@ -767,6 +806,7 @@ class _Breaker:
 
     def __init__(self):
         self.in_a_row = 0
+        self.down_in_a_row = 0      # requests in a row the host never answered
         self.closed = None          # the reason, once closed
         self.skipped = 0            # requests not sent since
 
@@ -922,6 +962,108 @@ def shared_gap(host, gap, sleep=time.sleep, wall=time.time, env=None):
     except OSError:
         return waited
     return waited
+
+
+# Fetch timing per host (16 December 2026, daily sweeps of every parliament):
+# how long each job spent on the wire against how long it waited on purpose
+# (its own throttle, the Mini's shared per-host gap, retry backoff). Printed
+# at exit as "[fetch]" lines and, with PM_FETCH_STATS naming a file, one JSON
+# line per process appended to it (tools/fetch_stats.py sums them). Off (no
+# lines) without PM_FETCH_STATS. Never fails a request.
+FETCH_STATS_ENV = "PM_FETCH_STATS"
+FETCH_STATS_LINES = 8
+_FETCH = {}
+_FETCH_GUARD = threading.Lock()
+_FETCH_TOLD = []
+
+
+def fetch_note(host, requests=0, nbytes=0, net=0.0, wait=0.0, retries=0, errors=0,
+               not_modified=0, repeats=0, repeat_bytes=0, offers=0):
+    """Add to `host`'s totals for this process. repeats: bodies byte-identical
+    to the URL's last (src/http_validators.py); offers: replies carrying an
+    ETag or Last-Modified."""
+    if not host:
+        return
+    with _FETCH_GUARD:
+        row = _FETCH.setdefault(host, [0, 0, 0.0, 0.0, 0, 0, 0, 0, 0, 0])
+        row[0] += requests
+        row[1] += nbytes
+        row[2] += net
+        row[3] += wait
+        row[4] += retries
+        row[5] += errors
+        row[6] += not_modified
+        row[7] += repeats
+        row[8] += repeat_bytes
+        row[9] += offers
+    if not _FETCH_TOLD:
+        _FETCH_TOLD.append(True)
+        import atexit
+        atexit.register(fetch_report)
+
+
+def fetch_totals():
+    """{host: {requests, bytes, net_s, wait_s, retries, errors, not_modified}}."""
+    with _FETCH_GUARD:
+        return {h: {"requests": r[0], "bytes": r[1], "net_s": round(r[2], 2),
+                    "wait_s": round(r[3], 2), "retries": r[4], "errors": r[5],
+                    "not_modified": r[6], "repeats": r[7], "repeat_bytes": r[8],
+                    "offers": r[9]} for h, r in _FETCH.items()}
+
+
+def fetch_lines(totals=None, limit=FETCH_STATS_LINES):
+    """The "[fetch]" summary: the whole process, then its busiest hosts."""
+    totals = fetch_totals() if totals is None else totals
+    if not totals:
+        return []
+    req = sum(t["requests"] for t in totals.values())
+    net = sum(t["net_s"] for t in totals.values())
+    wait = sum(t["wait_s"] for t in totals.values())
+    mb = sum(t["bytes"] for t in totals.values()) / 1e6
+    out = ["[fetch] {0} request(s) to {1} host(s), {2:.1f} MB: {3:.0f}s on the wire, "
+           "{4:.0f}s waiting (throttle, shared gap, retries)".format(
+               req, len(totals), mb, net, wait)]
+    busiest = sorted(totals.items(), key=lambda kv: -(kv[1]["net_s"] + kv[1]["wait_s"]))
+    for host, t in busiest[:limit]:
+        extra = []
+        if t["not_modified"]:
+            extra.append("{0} unchanged (304)".format(t["not_modified"]))
+        if t.get("repeats"):
+            extra.append("{0} same as last time".format(t["repeats"]))
+        if t["retries"]:
+            extra.append("{0} retr{1}".format(t["retries"], "y" if t["retries"] == 1 else "ies"))
+        if t["errors"]:
+            extra.append("{0} failed".format(t["errors"]))
+        out.append("[fetch]   {0}: {1} req, {2:.1f} MB, {3:.0f}s wire, {4:.0f}s waiting{5}".format(
+            host, t["requests"], t["bytes"] / 1e6, t["net_s"], t["wait_s"],
+            "; " + ", ".join(extra) if extra else ""))
+    return out
+
+
+def fetch_report(env=None, out=None):
+    """At exit: print the summary and append the JSON line (PM_FETCH_STATS)."""
+    env = os.environ if env is None else env
+    path = env.get(FETCH_STATS_ENV)
+    totals = fetch_totals()
+    if not totals or not path:
+        return                      # off unless asked (the Mini's mini_run.sh asks)
+    try:
+        for line in fetch_lines(totals):
+            print(line, file=out or sys.stdout, flush=True)
+    except (OSError, ValueError):
+        pass
+    record = {"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+              "job": env.get("MINI_JOB") or env.get("GITHUB_WORKFLOW") or "",
+              "argv": " ".join(os.path.basename(a) for a in sys.argv[:2]),
+              "hosts": totals}
+    try:
+        folder = os.path.dirname(path)
+        if folder:
+            os.makedirs(folder, exist_ok=True)
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write(json.dumps(record, sort_keys=True) + "\n")
+    except OSError:
+        pass
 
 
 class _HostState:
@@ -1466,9 +1608,19 @@ class HttpClient:
             if b.in_a_row and shared:
                 _write_shared(shared, host, {"in_a_row": 0})
             b.in_a_row = 0
+            if exc is not None and unreachable(exc):
+                b.down_in_a_row += 1
+                limit = down_to_close()
+                if limit and b.down_in_a_row >= limit and not b.closed:
+                    self.close_host(host, "no answer to {0} request(s) in a row ({1}); "
+                                    "daily sweep".format(b.down_in_a_row,
+                                                         getattr(exc, "cause", exc)))
+            else:
+                b.down_in_a_row = 0
             return
         # In a Mini job the count is the job's, not the step's: three
         # refusals across three steps close the host as three in one would.
+        b.down_in_a_row = 0
         b.in_a_row = max(b.in_a_row, _shared_count(shared, host) if shared else 0) + 1
         if shared:
             _write_shared(shared, host, {"in_a_row": b.in_a_row})
@@ -1513,6 +1665,7 @@ class HttpClient:
         except RobotsRefused:
             raise
         except FetchError as exc:
+            fetch_note(urlsplit(url).netloc, errors=1)
             self._breaker_count(url, exc)
             raise
         if rejection_page(out):
@@ -1545,7 +1698,9 @@ class HttpClient:
             last = pacing.last.get(host)
             now = self._clock()
             if last is not None and now - last < gap:
+                started = time.monotonic()
                 self._sleep(gap - (now - last))
+                fetch_note(host, wait=time.monotonic() - started)
             pacing.last[host] = self._clock()
         pacing.add(host)
 
@@ -1570,6 +1725,21 @@ class HttpClient:
 
         # Per-host concurrency cap (handoff section 3). Sequential Phase 1
         # callers never contend; the cap is enforced here for when they don't.
+        # Conditional requests (src/http_validators.py, 16 December 2026):
+        # only for hosts in config/conditional-hosts.txt, never over a
+        # caller's own conditional or ranged headers.
+        validators = cond_body = None
+        try:
+            from src import http_validators
+            validators = http_validators.get()
+            own = {k.lower() for k in (extra_headers or {})}
+            if validators is not None and not own & {"if-none-match", "if-modified-since", "range"}:
+                cond, cond_body = validators.request_headers(url, host)
+                if cond:
+                    extra_headers = dict(extra_headers or {}, **cond)
+        except Exception:                                    # noqa: BLE001
+            validators = cond_body = None
+        self._cond_local().body = cond_body
         with state.semaphore:
             try:
                 # A closed host is refused before the throttle: a request
@@ -1593,9 +1763,28 @@ class HttpClient:
                 print("  [archive] {0}/{1}: host refused; served from today's archive".format(feed, slug))
                 return cached
 
+            finally:
+                self._cond_local().body = None
+        if validators is not None:
+            try:
+                served_304 = self.__dict__.get("_last_304")
+                headers = self.__dict__.get("last_headers") or {}
+                hk = {k.lower() for k in headers}
+                same = validators.record(url, host, headers, raw)
+                fetch_note(host, offers=1 if hk & {"etag", "last-modified"} else 0,
+                           repeats=1 if same and not served_304 else 0,
+                           repeat_bytes=len(raw) if same and not served_304 and raw else 0)
+            except Exception:                                # noqa: BLE001
+                pass
         if archive:
             self._archive(raw, feed, slug)
         return raw
+
+    def _cond_local(self):
+        local = self.__dict__.get("_cond_tls")
+        if local is None:
+            local = self.__dict__.setdefault("_cond_tls", threading.local())
+        return local
 
     def _from_todays_archive(self, feed, slug):
         date = self.archive_date or time.strftime("%Y-%m-%d")
@@ -1630,6 +1819,14 @@ class HttpClient:
         this host's last request -- this process's, and since 14 November
         2026 any job's on the Mini (shared_gap)."""
         _release_store_writes()      # before the wait, not only before the send
+        started = time.monotonic()
+        try:
+            self._throttle_wait(state, host)
+        finally:
+            if host:
+                fetch_note(host, wait=time.monotonic() - started)
+
+    def _throttle_wait(self, state, host=None):
         with state.lock:
             now = self._clock()
             gap = max(self.throttle, state.min_interval or 0.0)
@@ -1688,7 +1885,10 @@ class HttpClient:
                 last_error = exc
 
             if attempt < self.max_retries:
+                host = urlsplit(url).netloc
+                started = time.monotonic()
                 self._sleep(max(self._backoff_delay(attempt), wait_at_least))
+                fetch_note(host, wait=time.monotonic() - started, retries=1)
 
         raise FetchError(url, feed, slug, attempts, last_error)
 
@@ -1716,8 +1916,28 @@ class HttpClient:
             headers["Accept-Encoding"] = "gzip"
         headers.update(extra_headers or {})
         request = urllib.request.Request(url, headers=headers)
+        started = time.monotonic()
+        try:
+            body = self._request_open_read(request, url, timeout)
+        finally:
+            fetch_note(urlsplit(url).netloc, requests=1, net=time.monotonic() - started)
+        fetch_note(urlsplit(url).netloc, nbytes=len(body) if body else 0)
+        return body
+
+    def _request_open_read(self, request, url, timeout):
+        self._last_304 = False
         try:
             response = self._open(request, timeout)
+        except urllib.error.HTTPError as exc:
+            kept = getattr(self._cond_local(), "body", None)
+            if exc.code == 304 and kept is not None:
+                # Unchanged since the body we kept (src/http_validators.py):
+                # served from it, archived and parsed as a 200 would be.
+                self.last_headers = dict(exc.headers.items()) if exc.headers else {}
+                self._last_304 = True
+                fetch_note(urlsplit(url).netloc, not_modified=1)
+                return kept
+            raise
         except (ssl.SSLError, urllib.error.URLError) as exc:
             # urllib wraps the SSLError in a URLError, so the handshake
             # failure arrives as a URLError whose reason is the SSL one.

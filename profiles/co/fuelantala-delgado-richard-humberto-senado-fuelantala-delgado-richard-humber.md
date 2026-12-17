@@ -5,10 +5,10 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/fuelantala delgado richard humberto`
 
-## Votes on our ground (5)
+## Votes on our ground (17)
 
-Recorded positions (5): “yes” 4, “no” 1.
-By area (every vote): assisted dying: “no” 1, “yes” 1; sex-based rights: “yes” 2; marriage and family: “yes” 1; prostitution and trafficking: “yes” 1.
+Recorded positions (17): “yes” 15, “no” 2.
+By area (every vote): abortion: “yes” 3; assisted dying: “no” 1, “yes” 1; sex-based rights: “yes” 5; parental rights and education: “yes” 2; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 6; prostitution and trafficking: “yes” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -17,6 +17,18 @@ Every vote:
 |---|---|---|---|---|
 | 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
 | 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes approved the conciliation report on the bill allowing divorce by the sole will of either spouse (read by the free session judge) | marriage and family, tier 1 |
+| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… | abortion, marriage and family, tier 2 |
+| 4 Sep 2024 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones 2º, 5º, 6º, 10 y 15 avaladas, el título y que hag… | parental rights and education, tier 1 |
+| 6 Jun 2024 | yes | not known (as listed, not at the vote) | A LA OMISIÓN DE LA LECTURA DEL BLOQUE DEL ARTICULADO, BLOQUE DEL ARTICULADO CON PROPOSICIÓN MODIFICATIV A AL ARTÍCULO 2 TÍTULO Y QUE SEA LE… | religious freedom, tier 1 |
+| 30 May 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 221 de 2024 Senado por la cual se reconoce la i… | religious freedom, tier 2 |
+| 30 May 2024 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado, las proposiciones modificatorias radicadas a los artículos 2º, 3º, 4º,… | religious freedom, tier 2 |
+| 30 May 2024 | yes | not known (as listed, not at the vote) | A la proposición modificativa al artículo 2º presentada por la honorable Senadora Ana Carolina Espitia Jerez al Proyecto de Ley número 345… | parental rights and education, tier 2 |
+| 30 May 2024 | no | not known (as listed, not at the vote) | A la proposición de aplazamiento de la discusión del Proyecto de Ley número 221 de 2024 Senado, presentada por los honorables Senadores Hum… | religious freedom, tier 2 |
+| 21 May 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 62 de 2023 Senado por medio del cual se dictan… | sex-based rights, marriage and family, tier 2 |
+| 21 May 2024 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 1º, 2º, 4º, 5º, 6º,… | sex-based rights, marriage and family, tier 2 |
+| 4 Apr 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 46 de 2023 Senado por medio de la cual se crea… | sex-based rights, tier 2 |
+| 4 Apr 2024 | yes | not known (as listed, not at the vote) | A los impedimentos presentados por las honorables Senadoras Soledad Tamayo Tamayo y Laura Ester Fortich Sánchez al Proyecto de Ley número 1… | abortion, marriage and family, tier 2 |
+| 4 Apr 2024 | yes | not known (as listed, not at the vote) | A los impedimentos presentados por las honorables Senadoras Sandra Janeth Jaimes Cruz y Sor Berenice Bedoya Pérez al Proyecto de Ley número… | abortion, marriage and family, tier 2 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 29 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 173 de 2020 Senado, 618 de 2021 Cámara: PROTECCIÓN Y CUIDADO NIÑEZ POR MEDIO DE LA CUAL SE ESTABLECEN PARÁMETROS PAR… | assisted dying, tier 2 |
 | 9 Jul 2019 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 231 de 2018 Senado, 025 de 2017 Cámara: COMISIÓN DE LA MUJER “POR MEDIO DEL CUAL SE MODIFICA LA LEY 136 DE 1994, EL… | sex-based rights, tier 2 |

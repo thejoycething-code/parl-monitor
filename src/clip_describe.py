@@ -39,7 +39,9 @@ _ASK = re.compile(r"\b(clip|clips|cut|video|footage|reel|super\s*-?\s*cut|montag
                   r"round\s*-?\s*up)\b", re.I)
 _SITTING = re.compile(r"\b(speech|speaking|spoke|said|says|saying|question|questions|answer|debate|pmqs|"
                       r"intervention|remarks|statement|commons|lords|westminster hall|d[aá]il|seanad|"
-                      r"minister|deputy|senator|mp\b|peer|taoiseach|t[aá]naiste|leaders'? questions)", re.I)
+                      r"minister|deputy|senator|mp\b|peer|taoiseach|t[aá]naiste|leaders'? questions|"
+                      r"committee|session|hearing|evidence|exchange)", re.I)
+SPOKEN = re.compile(r"(\b(committee|session|hearing|evidence|exchange|debate|pmqs)\b|['\u2019]s (speech|question|answer|statement)\b)", re.I)
 
 FILLER = set("""a an the of on in at to for from and or but with by about into his her their its my our your
 please pls can could would you me us we i it this that these those make made get give cut clip clips video

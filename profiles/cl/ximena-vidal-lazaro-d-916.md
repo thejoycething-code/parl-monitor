@@ -2,43 +2,52 @@
 
 Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
-- **Party:** not given by the source
+- **Party:** PPD; latest seen in the member list
 - **Source id:** `D-916`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- **Last period ended:** 10 March 2014
+- **Periods:** 11 March 2002 to 10 March 2014 (Cámara de Diputadas y Diputados; PPD)
+- **What the source covers:** the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Party history
+
+- PPD (Partido Por la Democracia): 11 March 2002 to 10 March 2006 (the Cámara's militancias)
+- PPD (Partido Por la Democracia): 11 March 2006 to 10 March 2010 (the Cámara's militancias)
+- PPD (Partido Por la Democracia): 11 March 2010 to 10 March 2014 (the Cámara's militancias)
 
 ## Votes on our ground (103)
 
 Recorded positions (103): “Afirmativo” 84, “En Contra” 13, “Abstención” 6.
 By area (every vote): abortion: “Afirmativo” 11, “En Contra” 3; sex-based rights: “En Contra” 3, “Afirmativo” 1; parental rights and education: “Afirmativo” 19, “En Contra” 2, “Abstención” 1; free speech and civil liberties: “Afirmativo” 2, “En Contra” 1; religious freedom: “Afirmativo” 19, “En Contra” 3; marriage and family: “Afirmativo” 31, “Abstención” 5, “En Contra” 3; prostitution and trafficking: “Afirmativo” 20, “En Contra” 2; organ donation: “Afirmativo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 97, against it 0.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 9, against us 6 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Mar 2014 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 | parental rights and education |
-| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Cierre del debate | parental rights and education |
-| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo único | parental rights and education |
-| 9 Sep 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 5579-03 Artículo segundo nuevo | parental rights and education |
-| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
-| 9 Sep 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 Texto propuesto por el Senado · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
-| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 | prostitution and trafficking |
-| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 1° | prostitution and trafficking |
-| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
-| 10 Jul 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
-| 14 May 2013 | En Contra | not known (no militancia covers the day) | Boletín N° 7254-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
-| 9 May 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7849-11 | organ donation |
-| 5 Mar 2013 | Afirmativo | not known (no militancia covers the day) | Boletín N° 7567-07 | marriage and family |
-| 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
-| 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 5 Mar 2013 | Abstención | not known (no militancia covers the day) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
-| 12 Jul 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 8443-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 17 May 2012 | Afirmativo | not known (no militancia covers the day) | Boletín N° 6952-07 Modificación referida al literal a) del numeral 2 del artículo 1°. | prostitution and trafficking |
+| 4 Mar 2014 | Afirmativo | PPD (on the day, militancias) | Boletín N° 5579-03 | parental rights and education |
+| 9 Sep 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 5579-03 Cierre del debate | parental rights and education |
+| 9 Sep 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 5579-03 Artículo único | parental rights and education |
+| 9 Sep 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 5579-03 Artículo segundo nuevo | parental rights and education |
+| 9 Sep 2013 | En Contra | PPD (on the day, militancias) | Boletín N° 7254-07 Inadmisibilidad indicación propuesta por Comisión de Derechos Humanos | abortion |
+| 9 Sep 2013 | En Contra | PPD (on the day, militancias) | Boletín N° 7254-07 Texto propuesto por el Senado · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 10 Jul 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 8677-07 | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 8677-07 Artículo 1° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 8677-07 Artículo 2° | prostitution and trafficking |
+| 10 Jul 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 8677-07 Artículo 3° | prostitution and trafficking |
+| 14 May 2013 | En Contra | PPD (on the day, militancias) | Boletín N° 7254-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 9 May 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 7849-11 | organ donation |
+| 5 Mar 2013 | Afirmativo | PPD (on the day, militancias) | Boletín N° 7567-07 | marriage and family |
+| 5 Mar 2013 | Abstención | PPD (on the day, militancias) | Boletín N° 7567-07 Texto de la Comisión de Familia con las modificaciones o enmiendas introducidas por la Comisión de Constitución, con la… | marriage and family |
+| 5 Mar 2013 | Abstención | PPD (on the day, militancias) | Boletín N° 7567-07 artículo 134 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Abstención | PPD (on the day, militancias) | Boletín N° 7567-07 artículo 1728 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Abstención | PPD (on the day, militancias) | Boletín N° 7567-07 eliminación del inciso final del artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 5 Mar 2013 | Abstención | PPD (on the day, militancias) | Boletín N° 7567-07 otras modificaciones al artículo 1733 en la forma propuesta por la Comisión de Familia | marriage and family |
+| 12 Jul 2012 | Afirmativo | PPD (on the day, militancias) | Boletín N° 8443-05 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 17 May 2012 | Afirmativo | PPD (on the day, militancias) | Boletín N° 6952-07 Modificación referida al literal a) del numeral 2 del artículo 1°. | prostitution and trafficking |
 
 83 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

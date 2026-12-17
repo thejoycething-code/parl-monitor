@@ -72,11 +72,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Nevenfunctie | Lid fractiebestuur Tweede Kamerfractie D66 |  |  | 2026-02 to now |
-| Nevenfunctie | Lid talentencommissie D66 |  |  | 2023-06 to now |
+| Nevenfunctie | Lid talentencommissie D66 |  |  | 2023-06 to 2026-02-09 |
 | Nevenfunctie | Vice-President Alde |  |  | 2026-07-04 to now |
 | Nevenfunctie | Vice-President First Standing Committee Peace and International Security van de Inter-Parlementaire Unie |  |  | 2025-11-01 to now |
 | Nevenfunctie | Vice-voorzitter Raad van toezicht Cito |  |  | 2023-01 to 2025-11 |
-| Nevenfunctie | Voorzitter adviescommissie Asiel van Vluchtelingenwerk Nederland |  |  | 2022-10 to now |
+| Nevenfunctie | Voorzitter adviescommissie Asiel van Vluchtelingenwerk Nederland |  |  | 2022-10 to 2026-03-23 |
 | Nevenfunctie | Voorzitter lijst adviescommissie (LAC) gemeenteraadkandidaten Rotterdam 2026 |  |  | 2025-03 to 2025-10-20 |
 
 The register's own words; nothing here is a judgement of the interest.

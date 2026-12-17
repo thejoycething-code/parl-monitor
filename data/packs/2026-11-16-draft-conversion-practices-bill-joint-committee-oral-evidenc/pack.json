@@ -1,0 +1,123 @@
+{
+ "kind": "evidence",
+ "title": "Draft Conversion Practices Bill (Joint Committee): oral evidence from Baroness Cass, Mark Swindells, Chopra and others",
+ "house": "Joint",
+ "date": "2026-11-16",
+ "location": "Draft Conversion Practices Bill (Joint Committee)",
+ "committee": "Draft Conversion Practices Bill (Joint Committee)",
+ "session": 18309,
+ "record_url": "https://committees.parliament.uk/oralevidence/18309/html/",
+ "record_label": "Transcript",
+ "event": "639bab90-c676-40d1-b822-8590848568e3",
+ "event_start": "2026-11-16T16:18:08+00:00",
+ "areas": [
+  4
+ ],
+ "speakers": [
+  {
+   "key": "Chair",
+   "name": "Chair",
+   "party": "",
+   "seat": "",
+   "role": "chair"
+  },
+  {
+   "key": "5369",
+   "name": "Baroness Cass",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "witness"
+  },
+  {
+   "key": "Leng",
+   "name": "Leng",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "5434",
+   "name": "Lord Isaac",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "1583",
+   "name": "Baroness Brown of Silvertown",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "236",
+   "name": "Baroness Browning",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5337",
+   "name": "Olivia Bailey",
+   "party": "Labour",
+   "seat": "Reading West and Mid Berkshire",
+   "role": "member"
+  },
+  {
+   "key": "4401",
+   "name": "Baroness Prentis of Banbury",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5339",
+   "name": "Danny Beales",
+   "party": "Labour",
+   "seat": "Uxbridge and South Ruislip",
+   "role": "member"
+  },
+  {
+   "key": "4409",
+   "name": "Naz Shah",
+   "party": "Labour",
+   "seat": "Bradford West",
+   "role": "member"
+  },
+  {
+   "key": "1560",
+   "name": "Jeremy Wright",
+   "party": "Con",
+   "seat": "Kenilworth and Southam",
+   "role": "member"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "Mark Swindells",
+   "name": "Mark Swindells",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Chopra",
+   "name": "Chopra",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "95",
+   "name": "Andrew Smith",
+   "party": "Lab",
+   "seat": "Oxford East",
+   "role": "witness"
+  }
+ ]
+}

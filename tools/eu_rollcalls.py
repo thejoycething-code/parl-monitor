@@ -35,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, eulabel, filter as filt
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient
 
 MEETINGS = ("https://data.europarl.europa.eu/api/v2/meetings"
@@ -85,7 +86,7 @@ def refresh_roster(conn, client, today, log=print, term=TERM):
 
 def past_sittings(client, today, days=None):
     t = datetime.date.fromisoformat(today)
-    start = t - datetime.timedelta(days=days or LOOKBACK_DAYS)
+    start = t - datetime.timedelta(days=days or sweep.days(LOOKBACK_DAYS, today=today))
     years = sorted({start.year, t.year})
     out = []
     for y in years:

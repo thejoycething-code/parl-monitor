@@ -71,6 +71,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, filter as filt, fr_store  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "fr-rollcalls"
@@ -630,7 +631,7 @@ def store_scrutins(conn, zf, today, dossiers, legislature, tax, wl, log=print):
         "SELECT number, date FROM fr_divisions WHERE chamber=? AND legislature=?",
         (CHAMBER, legislature))}
     cutoff = (datetime.date.fromisoformat(today)
-              - datetime.timedelta(days=REFRESH_DAYS)).isoformat()
+              - datetime.timedelta(days=sweep.days(REFRESH_DAYS, conn, today=today))).isoformat()
     index = title_index(dossiers)
     stored = ours = gaps = 0
     for name, obj in members_of(zf, "json/"):

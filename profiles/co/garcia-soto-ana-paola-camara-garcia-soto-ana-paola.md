@@ -5,16 +5,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Party:** not given by the source
 - **Source id:** `camara/garcia soto ana paola`
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “yes” 1.
-By area (every vote): sex-based rights: “yes” 1.
+Recorded positions (2): “yes” 2.
+By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2025 | yes | not known (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… · their vote meant: voting Sí approved adding a new article to the bill on women's care without re-victimisation, which makes gender-violence training compulsory for public servants and contractors (read by the free session judge) | sex-based rights, tier 1 |
+| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
 
 ## Notes
 

@@ -69,6 +69,11 @@ PIPELINES = {
     # because it runs on sitting weekdays only: Friday evening to Monday
     # morning is the longest legitimate gap.
     "Day sweep": (1, 3, "the day's speeches on our issues, and the radar"),
+    # The regional daily sweeps (16 December 2026, jobs/sweep-*.sh): every
+    # day; grace 2, so one missed night is not yet an alarm.
+    "Daily sweep Europe": (1, 2, "European parliaments' new votes, speeches and agendas, daily"),
+    "Daily sweep Americas": (1, 2, "the Americas' new votes, speeches and agendas, daily"),
+    "Daily sweep Asia-Pacific": (1, 2, "Australia's new votes, speeches and agendas, daily"),
     # Scheduled 26 September 2026, Tuesdays. Grace 4 as for the other weeklies.
     # 16 October 2026 (branch ca-gaps): also the week ahead (country_agenda,
     # cc='ca'), member profiles (profiles/ca/) and the vote briefs after the
@@ -1881,6 +1886,21 @@ ON_DEMAND = {
     "EU HUDOC backfill": "run by hand on the Mac Mini (jobs/eu-hudoc-backfill.sh, "
                          "16 December 2026): Strasbourg judgments 2010 on from HUDOC's RSS "
                          "feed; no cadence is expected.",
+    "EU Parltrack speeches backfill": "run by hand on the Mac Mini "
+                                      "(jobs/eu-parltrack-speeches-backfill.sh, 17 December 2026): "
+                                      "who spoke in EU debates 2010 to June 2021; no cadence is expected.",
+    "EU Council votes backfill": "run by hand on the Mac Mini (jobs/eu-council-votes-backfill.sh, "
+                                 "17 December 2026): Council of the EU votes 2009 to May 2023 from the "
+                                 "archived open dataset; no cadence is expected.",
+    "EU Parltrack backfill": "run by hand on the Mac Mini (jobs/eu-parltrack-backfill.sh, "
+                             "17 December 2026): EU roll calls 2010 to June 2019 from "
+                             "Parltrack's dumps; no cadence is expected.",
+    "UN HRC votes backfill": "run by hand on the Mac Mini (jobs/un-hrc-votes-backfill.sh, "
+                             "17 December 2026): Human Rights Council votes from session "
+                             "reports 2011 on; no cadence is expected.",
+    "UN votes backfill": "run by hand on the Mac Mini (jobs/un-dl-votes-backfill.sh, "
+                         "17 December 2026): General Assembly and Security Council votes "
+                         "2010 on from the UN Digital Library; no cadence is expected.",
     "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
                         "16 December 2026): Court of Justice judgments 2010 on from "
                         "the Publications Office's open data; no cadence is expected.",
@@ -2099,6 +2119,12 @@ ONCE_EVER = {
                      "authors are fixed once a Drucksache is printed, so "
                      "rows are re-stamped only when a run happens",
     "un_votes": "UN pipeline is paused",
+    "eu_council_acts": "a backfill run by hand (jobs/eu-council-votes-backfill.sh, 17 "
+                       "December 2026) of a discontinued dataset: last_seen moves only when re-run",
+    "eu_debate_turns": "a backfill run by hand (jobs/eu-parltrack-speeches-backfill.sh, 17 "
+                       "December 2026), not a feed: last_seen moves only when it is re-run",
+    "un_resolutions": "a backfill run by hand (jobs/un-dl-votes-backfill.sh, 17 December "
+                      "2026), not a feed: last_seen moves only when it is re-run",
     "un_documents": "UN pipeline is paused",
     "un_calendar": "UN pipeline is paused",
 }

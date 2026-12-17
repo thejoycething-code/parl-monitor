@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 44 debate(s), 2025-11-24 to 2026-12-09.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 2 of 38 debate(s), 2025-12-18 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 12 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 13 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 28 debate(s), 2025-11-27 to 2026-12-08.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 28 debate(s), 2025-12-15 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 4 of 25 debate(s), 2025-11-19 to 2026-12-03.

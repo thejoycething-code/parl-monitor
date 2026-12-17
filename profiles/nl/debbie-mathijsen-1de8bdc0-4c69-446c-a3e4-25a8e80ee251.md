@@ -60,11 +60,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 3 debate(s), 2026-12-02 to 2026-12-14.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 3 debate(s), 2026-11-24 to 2026-12-16.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 3 debate(s), 2026-11-25 to 2026-12-08.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 2 debate(s), 2026-11-24 to 2026-12-10.
 - **vaste commissie voor Financiën**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-12-03.
 - **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-12-09.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 1 debate(s), 2026-12-07 to 2026-12-07.
+- **vaste commissie voor Economische Zaken**: took part in 0 of 1 debate(s), 2026-12-16 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 1 debate(s), 2026-11-26 to 2026-11-26.
 

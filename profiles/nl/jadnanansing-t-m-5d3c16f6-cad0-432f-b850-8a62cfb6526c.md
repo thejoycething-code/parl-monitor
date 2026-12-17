@@ -25,11 +25,11 @@ Group spells, as the source dates them: PvdA (17 June 2010 to 6 September 2016).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (319)
+## Votes on our ground (322)
 
 Recorded positions (6): “Tegen” 3, “Voor” 3.
-DERIVED positions (313, from the group's vote, X5; not recorded per member): “Voor” 189, “Tegen” 124.
-By area (every vote): abortion: “Voor” 8, “Tegen” 6; assisted dying: “Voor” 20, “Tegen” 12; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Voor” 13, “Tegen” 5; parental rights and education: “Voor” 23, “Tegen” 9; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 24, “Voor” 23; marriage and family: “Tegen” 48, “Voor” 42; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 57, “Tegen” 21; organ donation: “Voor” 2.
+DERIVED positions (316, from the group's vote, X5; not recorded per member): “Voor” 190, “Tegen” 126.
+By area (every vote): abortion: “Voor” 8, “Tegen” 6; assisted dying: “Voor” 20, “Tegen” 12; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Voor” 13, “Tegen” 5; parental rights and education: “Voor” 24, “Tegen” 10; free speech and civil liberties: “Voor” 7, “Tegen” 3; religious freedom: “Tegen” 24, “Voor” 23; marriage and family: “Tegen” 48, “Voor” 42; surrogacy and embryology: “Voor” 4, “Tegen” 1; prostitution and trafficking: “Voor” 57, “Tegen” 22; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 5, against it 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 31 May 2016 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Swinkels en Van Tongeren over verbeteren van de omgang van instanties met sekswerkers uit de legale sector](https://www.tweedekamer.nl/zoeken?qry=2016Z10260) · their vote meant: voting No opposed that motion on how agencies deal with sex workers in the legal sector (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 31 May 2016 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van Tongeren en Swinkels over versterking van de maatschappelijke positie van sekswerkers](https://www.tweedekamer.nl/zoeken?qry=2016Z10259) · their vote meant: voting Yes backed a motion asking for a stronger social position for sex workers (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-299 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+302 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

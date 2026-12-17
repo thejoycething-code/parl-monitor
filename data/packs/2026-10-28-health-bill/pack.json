@@ -1,0 +1,193 @@
+{
+ "event_start": "2026-10-28T15:04:47+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-10-28",
+ "ext_id": "D7DE972D-8F4E-4403-8ADB-0331C30F2731",
+ "event": "2e30386f-6c57-474e-b049-d5fe6eb431b3",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2f0f8fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/2e30386f-6c57-474e-b049-d5fe6eb431b3_0D62A9b/materials/nogOSJFw60_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {},
+ "areas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "speakers": [
+  {
+   "key": "2484",
+   "name": "Lord Rennard",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:18:00+00:00",
+     "2026-10-28T21:25:17+00:00"
+    ],
+    [
+     "2026-10-28T21:38:50+00:00",
+     "2026-10-28T21:40:10+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:18:00+00:00"
+  },
+  {
+   "key": "4231",
+   "name": "Baroness Tyler of Enfield",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:48:28+00:00",
+     "2026-10-28T21:55:00+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:48:28+00:00"
+  },
+  {
+   "key": "57",
+   "name": "Lord Young of Cookham",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T22:04:58+00:00",
+     "2026-10-28T22:09:30+00:00"
+    ]
+   ],
+   "first": "2026-10-28T22:04:58+00:00"
+  },
+  {
+   "key": "2000",
+   "name": "Earl Howe",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:32:35+00:00",
+     "2026-10-28T21:36:05+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:32:35+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:45:00+00:00",
+     "2026-10-28T21:48:28+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:45:00+00:00"
+  },
+  {
+   "key": "2024",
+   "name": "Lord Hunt of Kings Heath",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:25:17+00:00",
+     "2026-10-28T21:26:03+00:00"
+    ],
+    [
+     "2026-10-28T21:40:10+00:00",
+     "2026-10-28T21:42:25+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:25:17+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-10-28T21:36:05+00:00",
+     "2026-10-28T21:38:50+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:36:05+00:00"
+  },
+  {
+   "key": "3862",
+   "name": "Baroness Grey-Thompson",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T22:09:30+00:00",
+     "2026-10-28T22:12:09+00:00"
+    ]
+   ],
+   "first": "2026-10-28T22:09:30+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T21:30:00+00:00",
+     "2026-10-28T21:32:35+00:00"
+    ]
+   ],
+   "first": "2026-10-28T21:30:00+00:00"
+  },
+  {
+   "key": "3179",
+   "name": "Baroness Pitkeathley",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T22:00:00+00:00",
+     "2026-10-28T22:02:32+00:00"
+    ]
+   ],
+   "first": "2026-10-28T22:00:00+00:00"
+  },
+  {
+   "key": "4566",
+   "name": "Baroness Watkins of Tavistock",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-10-28T22:02:32+00:00",
+     "2026-10-28T22:04:58+00:00"
+    ]
+   ],
+   "first": "2026-10-28T22:02:32+00:00"
+  },
+  {
+   "key": "5425",
+   "name": "Baroness in Waiting/Government Whip",
+   "party": "Lab",
+   "seat": "Baroness Hyde of Bemerton",
+   "spans": [
+    [
+     "2026-10-28T22:12:09+00:00",
+     "2026-10-28T22:12:21+00:00"
+    ]
+   ],
+   "first": "2026-10-28T22:12:09+00:00"
+  }
+ ]
+}

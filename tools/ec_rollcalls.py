@@ -52,6 +52,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import db, drain, ec_store, filter as filt  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -352,7 +353,8 @@ def pull_votes(conn, client, today, period, tax=None, log=print, budget=None,
                         (pid,)).fetchone()[0]
     window_start = start
     if last and not full:
-        back = (datetime.date.fromisoformat(last) - datetime.timedelta(days=REREAD_DAYS)).isoformat()
+        back = (datetime.date.fromisoformat(last)
+                - datetime.timedelta(days=sweep.days(REREAD_DAYS, conn))).isoformat()
         window_start = max(start, back)
     window_end = min(end or today, today)
     listed = stored = 0

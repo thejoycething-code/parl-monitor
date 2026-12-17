@@ -17,11 +17,11 @@ Group spells, as the source dates them: PvdA (20 September 2012 to 22 March 2017
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (296)
+## Votes on our ground (299)
 
 Recorded positions (4): “Tegen” 2, “Voor” 2.
-DERIVED positions (292, from the group's vote, X5; not recorded per member): “Tegen” 158, “Voor” 134.
-By area (every vote): abortion: “Tegen” 9, “Voor” 7; assisted dying: “Tegen” 14, “Voor” 9; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Voor” 7, “Tegen” 5; parental rights and education: “Voor” 12, “Tegen” 9; free speech and civil liberties: “Tegen” 34, “Voor” 18; religious freedom: “Tegen” 29, “Voor” 18; marriage and family: “Tegen” 42, “Voor” 31; surrogacy and embryology: “Voor” 2, “Tegen” 1; prostitution and trafficking: “Voor” 28, “Tegen” 16; organ donation: “Voor” 10, “Tegen” 2.
+DERIVED positions (295, from the group's vote, X5; not recorded per member): “Tegen” 160, “Voor” 135.
+By area (every vote): abortion: “Tegen” 9, “Voor” 7; assisted dying: “Tegen” 14, “Voor” 9; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Voor” 7, “Tegen” 5; parental rights and education: “Voor” 13, “Tegen” 10; free speech and civil liberties: “Tegen” 34, “Voor” 18; religious freedom: “Tegen” 29, “Voor” 18; marriage and family: “Tegen” 42, “Voor” 31; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 28, “Tegen” 17; organ donation: “Voor” 10, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 14 Feb 2017 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigde motie van het lid Recourt over een zo gericht mogelijke inzet van bevoegdheden (t.v.v. 34588-55)](https://www.tweedekamer.nl/zoeken?qry=2017Z02202) · bill's areas | free speech and civil liberties, tier 2 |
 | 14 Feb 2017 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Schouten over internationaal vergelijkend onderzoek naar de vormgeving van de parlementaire controle](https://www.tweedekamer.nl/zoeken?qry=2017Z02102) · bill's areas | free speech and civil liberties, tier 2 |
 
-276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (2)
 

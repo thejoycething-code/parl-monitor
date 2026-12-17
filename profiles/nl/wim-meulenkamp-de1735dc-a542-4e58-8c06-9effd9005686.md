@@ -77,7 +77,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 1 of 14 debate(s), 2026-03-25 to 2026-12-09.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 1 of 14 debate(s), 2026-03-25 to 2026-11-26.
-- **vaste commissie voor Digitale Zaken**: took part in 1 of 10 debate(s), 2026-04-08 to 2026-12-10.
+- **vaste commissie voor Digitale Zaken**: took part in 1 of 11 debate(s), 2026-04-08 to 2026-12-16.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -1,0 +1,191 @@
+{
+ "event_start": "2026-11-03T14:38:00+00:00",
+ "title": "Health Bill",
+ "house": "Lords",
+ "date": "2026-11-03",
+ "ext_id": "FD01CB92-99B7-4107-BF1B-963F370C66B5",
+ "event": "d73fa547-d83f-4f20-abf5-3335a27e365b",
+ "divisions": [],
+ "location": "Lords Chamber",
+ "manifest": "https://2f0f8fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/d73fa547-d83f-4f20-abf5-3335a27e365b_0D62A9b/materials/dm3tgbH5ML_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {},
+ "areas": [
+  6,
+  7,
+  8
+ ],
+ "speakers": [
+  {
+   "key": "5387",
+   "name": "Baroness Cash",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:33:58+00:00",
+     "2026-11-03T21:40:30+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:33:58+00:00"
+  },
+  {
+   "key": "347",
+   "name": "The Parliamentary Under-Secretary of State, Department of Health and Social Care",
+   "party": "Lab",
+   "seat": "Baroness Merron",
+   "spans": [
+    [
+     "2026-11-03T21:40:30+00:00",
+     "2026-11-03T21:42:34+00:00"
+    ],
+    [
+     "2026-11-03T21:45:50+00:00",
+     "2026-11-03T21:49:17+00:00"
+    ],
+    [
+     "2026-11-03T21:49:46+00:00",
+     "2026-11-03T21:50:01+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:40:30+00:00"
+  },
+  {
+   "key": "4557",
+   "name": "Lord Shinkwin (Con) [R]",
+   "party": null,
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:00:12+00:00",
+     "2026-11-03T21:05:12+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:00:12+00:00"
+  },
+  {
+   "key": "5415",
+   "name": "Baroness Gerada",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T20:56:30+00:00",
+     "2026-11-03T20:59:06+00:00"
+    ],
+    [
+     "2026-11-03T21:50:01+00:00",
+     "2026-11-03T21:51:59+00:00"
+    ]
+   ],
+   "first": "2026-11-03T20:56:30+00:00"
+  },
+  {
+   "key": "2024",
+   "name": "Lord Hunt of Kings Heath",
+   "party": "Lab",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:15:00+00:00",
+     "2026-11-03T21:18:26+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:15:00+00:00"
+  },
+  {
+   "key": "4289",
+   "name": "Baroness Manzoor",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:18:26+00:00",
+     "2026-11-03T21:20:35+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:18:26+00:00"
+  },
+  {
+   "key": "5366",
+   "name": "Baroness Pidgeon",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:31:55+00:00",
+     "2026-11-03T21:33:58+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:31:55+00:00"
+  },
+  {
+   "key": "4333",
+   "name": "Lord Scriven",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:30:00+00:00",
+     "2026-11-03T21:30:46+00:00"
+    ],
+    [
+     "2026-11-03T21:45:00+00:00",
+     "2026-11-03T21:45:50+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:30:00+00:00"
+  },
+  {
+   "key": "497",
+   "name": "Lord Blencathra",
+   "party": "Con",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:05:12+00:00",
+     "2026-11-03T21:06:39+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:05:12+00:00"
+  },
+  {
+   "key": "3798",
+   "name": "Lord Patel of Bradford",
+   "party": "Non-Afl",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:20:35+00:00",
+     "2026-11-03T21:21:59+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:20:35+00:00"
+  },
+  {
+   "key": "3609",
+   "name": "Baroness Finlay of Llandaff",
+   "party": "CB",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:30:46+00:00",
+     "2026-11-03T21:31:55+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:30:46+00:00"
+  },
+  {
+   "key": "2501",
+   "name": "Baroness Barker",
+   "party": "LD",
+   "seat": null,
+   "spans": [
+    [
+     "2026-11-03T21:49:17+00:00",
+     "2026-11-03T21:49:46+00:00"
+    ]
+   ],
+   "first": "2026-11-03T21:49:17+00:00"
+  }
+ ]
+}

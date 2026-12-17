@@ -57,6 +57,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import yaml  # noqa: E402
 
 from src import chamber_store as cs  # noqa: E402
+from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
 from src.http import FetchError  # noqa: E402
 
 import pa_tallies as legispan  # noqa: E402
@@ -381,7 +382,8 @@ def read_kind(run, kind, members):
     if not run.until:
         newest = run.conn.execute("SELECT MAX(date) FROM pa_record_reads WHERE feed=?", (label,)).fetchone()[0]
         if newest:
-            stop = (datetime.date.fromisoformat(newest) - datetime.timedelta(days=OVERLAP_DAYS)).isoformat()
+            stop = (datetime.date.fromisoformat(newest)
+                    - datetime.timedelta(days=sweep.days(OVERLAP_DAYS, run.conn))).isoformat()
     try:
         page = first_page(run, kind, run.until)
         first, blank = page, 0

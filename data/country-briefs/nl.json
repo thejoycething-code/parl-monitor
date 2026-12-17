@@ -47,13 +47,14 @@
   "changelog": [
    "2026-11-26 tools/country_briefs.py drafted every cell",
    "2026-12-03 tools/country_briefs.py refreshed by the builder",
-   "2026-12-14 tools/country_briefs.py refreshed by the builder"
+   "2026-12-14 tools/country_briefs.py refreshed by the builder",
+   "2026-12-17 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c3d92e137292da0c0cc1312a29c186fda4058e42ce3ac6d1f845dce893c80c3b",
+  "content": "d0bfdd0c51f196760a81d5121dbf5206931c735f35643e0cd568832ca80db4d0",
   "generated": "2026-11-26",
   "key": "2026P19645",
   "ready": false,
-  "sha": "b79c3274c326ec5b96215e6ecfbc15ec6d6712b8987a971f06f928f2580258b9",
+  "sha": "2534d92646e98b57a218f31ae461e5c8347217203f4e5952d9f71ac0acd2aec7",
   "title": "Antwoorden op vragen commissie over o.a. kabinetsreactie op onderzoeksresultaten RISE-onderzoek naar de oorzaken en achtergronden van de stijging van euthanasie (Kamerstuk 32647-115)"
  },
  "nl-appreciatie-van-het-amendement-van-de-leden-fabe-2026p16137": {
@@ -325,13 +326,14 @@
   "changelog": [
    "2026-11-26 tools/country_briefs.py drafted every cell",
    "2026-12-03 tools/country_briefs.py refreshed by the builder",
-   "2026-12-14 tools/country_briefs.py refreshed by the builder"
+   "2026-12-14 tools/country_briefs.py refreshed by the builder",
+   "2026-12-17 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0859295a99bc8c755ec330413db9f426cd961260a70cefc89a46e9404e66f438",
+  "content": "a3e5a54769c6589f6cbae1c2c315244bff3a23a9b142039186aafc80a2b51e6c",
   "generated": "2026-11-26",
   "key": "2026P19751",
   "ready": false,
-  "sha": "903fe56b037f28e12295846f4a0a9338a9655256cc4482391d9d3aa17f963142",
+  "sha": "ff1cf8577929df50daf9e7c5dc1712b3cbaab003a26ccebc78c5eeefaa86e793",
   "title": "Reactie op verzoek commissie over de brief van Genspect mede namens ouders Oudergroep Gendervisie en oudergroep Troost met betrekking tot afzegging van rondetafelgesprek Transgenderzorg van 5 november 2026"
  },
  "nl-stand-van-zaken-uitvoering-moties-en-toezegging-2025p19414": {
@@ -371,13 +373,14 @@
  "nl-wijziging-van-de-wet-veiligheid-en-kwaliteit-lic-2026p20256": {
   "changelog": [
    "2026-12-03 tools/country_briefs.py drafted every cell",
-   "2026-12-14 tools/country_briefs.py refreshed by the builder"
+   "2026-12-14 tools/country_briefs.py refreshed by the builder",
+   "2026-12-17 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "cbdbd7737f54d5ca46480e699e551d654b1ad7c5f9e8a3929ad09da1ae9ab95c",
+  "content": "aced3c173107823716799c537365e27355a743b5d4c565fbaee7399e73fa233f",
   "generated": "2026-12-03",
   "key": "2026P20256",
   "ready": false,
-  "sha": "25f776c331889c5da175584c502529e479646fa9f6ee5e56f2b0e6b3522a4c62",
+  "sha": "70a68b7dbfb36789765d901d8fcf9659b714ba2b98443c8c5f89cdbaf2fc0e71",
   "title": "Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal, de Wet op de orgaandonatie en enkele andere wetten in verband met uitvoering van Verordening (EU) 2024/1938 betreffende kwaliteits-en veiligheidsnormen voor lichaamsmaterialen bedoeld voor toepassing op de mens (Uitvoeringswet SoHO-verordening)"
  }
 }

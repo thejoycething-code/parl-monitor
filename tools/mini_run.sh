@@ -102,7 +102,10 @@ fi
 REF="${RUNNER_REF:-main}"
 UPPER=$(echo "$JOB" | tr 'a-z-' 'A-Z_')
 STARTED=$(date -u +%Y-%m-%dT%H:%M:%SZ)
-echo "$STARTED mini_run $JOB (ref $REF)"
+# The limit goes in the start line (17 December 2026): a hand-run backfill's
+# JOB_TIMEOUT is set on its command line and recorded nowhere else, so
+# tools/stall_check.py called uk-courts-backfill (six hours) hung at four.
+echo "$STARTED mini_run $JOB (ref $REF, timeout ${JOB_TIMEOUT}s)"
 
 STAGE=start
 TICKET=
@@ -292,7 +295,18 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         # each queued behind one and gave up at LOCK_WAIT with nothing done.
         case "$JOB" in
           *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-4}" ;;
-          *) pool=collect; lanes="${MINI_COLLECT_LANES:-2}" ;;
+          *) pool=collect; lanes="${MINI_COLLECT_LANES:-}"
+             # Four collect lanes once the backfills are done (16 December
+             # 2026, Chris: "Four collection lanes instead of two once the
+             # backfills finish"): two while any backfill lane is busy, so
+             # the Mini and the sites it reads are not asked twice as hard.
+             if [ -z "$lanes" ]; then
+               lanes=4
+               for bl in "$RUNNER"/locks/state-backfill-*/pid; do
+                 bpid=$(cat "$bl" 2>/dev/null)
+                 if [ -n "$bpid" ] && kill -0 "$bpid" 2>/dev/null; then lanes=2; break; fi
+               done
+             fi ;;
         esac
         # A lane of its own (13 December 2026): a short, frequent backfill
         # whose source sets the pace, not our lanes. mx-senate-backfill reads
@@ -862,6 +876,14 @@ rm -f "$PM_HOST_BREAKER"
 # 14 November 2026): collectors now run side by side (step 0c), and two
 # jobs reading one parliament must not ask it twice as often.
 export PM_HOST_PACE_DIR="$RUNNER/hostpace"
+# Time on the wire against time waiting, per host, for every collector
+# process (src/http.py fetch_report; 16 December 2026): one JSON line each,
+# summed by tools/fetch_stats.py to plan daily sweeps of every parliament.
+export PM_FETCH_STATS="${PM_FETCH_STATS:-$RUNNER/logs/fetch-stats.jsonl}"
+# What each URL answered last time (src/http_validators.py, 16 December
+# 2026): measures byte-identical re-downloads per host, and sends conditional
+# requests to the hosts in config/conditional-hosts.txt. On the SSD.
+export PM_HTTP_VALIDATORS="${PM_HTTP_VALIDATORS:-$RUNNER/cache/http-validators.db}"
 
 # 2b. A backfill YIELDS the lock (12 November 2026, Chris: "Do that fix
 # now"): a hand-run backfill with a four-hour clock held the lock from 10:37

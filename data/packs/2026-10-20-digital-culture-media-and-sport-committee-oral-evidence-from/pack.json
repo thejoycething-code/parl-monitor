@@ -1,0 +1,53 @@
+{
+ "kind": "evidence",
+ "title": "Digital, Culture, Media and Sport Committee: oral evidence from Melanie Dawes, Ian Cheshire and Chi Onwurah",
+ "house": "Commons",
+ "date": "2026-10-20",
+ "location": "Digital, Culture, Media and Sport Committee",
+ "committee": "Digital, Culture, Media and Sport Committee",
+ "session": 18155,
+ "record_url": "https://committees.parliament.uk/oralevidence/18155/html/",
+ "record_label": "Transcript",
+ "event": "a7992d24-0e25-4ac6-8501-0cd67eaf046d",
+ "event_start": "2026-10-20T09:00:47+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "Ian Cheshire",
+   "name": "Ian Cheshire",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Melanie Dawes",
+   "name": "Melanie Dawes",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "4008",
+   "name": "Caroline Dinenage",
+   "party": "Con",
+   "seat": "Gosport",
+   "role": "chair"
+  },
+  {
+   "key": "4124",
+   "name": "Chi Onwurah",
+   "party": "Lab",
+   "seat": "Newcastle upon Tyne Central and West",
+   "role": "witness"
+  },
+  {
+   "key": "4407",
+   "name": "Nigel Huddleston",
+   "party": "Conservative",
+   "seat": "Droitwich and Evesham",
+   "role": "member"
+  }
+ ]
+}

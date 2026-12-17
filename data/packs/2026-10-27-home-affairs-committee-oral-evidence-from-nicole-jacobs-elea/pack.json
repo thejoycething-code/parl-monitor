@@ -1,0 +1,88 @@
+{
+ "kind": "evidence",
+ "title": "Home Affairs Committee: oral evidence from Nicole Jacobs, Eleanor Lyons, Anna Dixon and others",
+ "house": "Commons",
+ "date": "2026-10-27",
+ "location": "Home Affairs Committee",
+ "committee": "Home Affairs Committee",
+ "session": 18192,
+ "record_url": "https://committees.parliament.uk/oralevidence/18192/html/",
+ "record_label": "Transcript",
+ "event": "ef8024f7-5409-480a-a919-9198d52d94e4",
+ "event_start": "2026-10-27T14:20:58+00:00",
+ "areas": [
+  5
+ ],
+ "speakers": [
+  {
+   "key": "Nicole Jacobs",
+   "name": "Nicole Jacobs",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Eleanor Lyons",
+   "name": "Eleanor Lyons",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Prinsley",
+   "name": "Prinsley",
+   "party": "",
+   "seat": "",
+   "role": "member"
+  },
+  {
+   "key": "4110",
+   "name": "Karen Bradley",
+   "party": "Con",
+   "seat": "Staffordshire Moorlands",
+   "role": "chair"
+  },
+  {
+   "key": "5263",
+   "name": "Alex Brewer",
+   "party": "Liberal Democrat",
+   "seat": "North East Hampshire",
+   "role": "witness"
+  },
+  {
+   "key": "5281",
+   "name": "Anna Dixon",
+   "party": "Labour",
+   "seat": "Shipley",
+   "role": "witness"
+  },
+  {
+   "key": "4764",
+   "name": "Bell Ribeiro-Addy",
+   "party": "Labour",
+   "seat": "Clapham and Brixton Hill",
+   "role": "member"
+  },
+  {
+   "key": "5323",
+   "name": "Matt Bishop",
+   "party": "Labour",
+   "seat": "Forest of Dean",
+   "role": "member"
+  },
+  {
+   "key": "4603",
+   "name": "Preet Kaur Gill",
+   "party": "Labour (Co-op)",
+   "seat": "Birmingham Edgbaston",
+   "role": "member"
+  },
+  {
+   "key": "4861",
+   "name": "Robbie Moore",
+   "party": "Conservative",
+   "seat": "Keighley and Ilkley",
+   "role": "member"
+  }
+ ]
+}

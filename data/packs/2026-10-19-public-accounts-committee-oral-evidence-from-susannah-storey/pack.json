@@ -1,0 +1,109 @@
+{
+ "kind": "evidence",
+ "title": "Public Accounts Committee: oral evidence from Susannah Storey, Natalie Jones, Christine Bellamy and others",
+ "house": "Commons",
+ "date": "2026-10-19",
+ "location": "Public Accounts Committee",
+ "committee": "Public Accounts Committee",
+ "session": 18142,
+ "record_url": "https://committees.parliament.uk/oralevidence/18142/html/",
+ "record_label": "Transcript",
+ "event": "a8dcac46-df8d-4e76-8205-de918b63a94a",
+ "event_start": "2026-10-19T14:44:42+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "Susannah Storey",
+   "name": "Susannah Storey",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Christine Bellamy",
+   "name": "Christine Bellamy",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Rod Latham",
+   "name": "Rod Latham",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Philippa Rouse",
+   "name": "Philippa Rouse",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Natalie Jones",
+   "name": "Natalie Jones",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "249",
+   "name": "Geoffrey Clifton-Brown",
+   "party": "Con",
+   "seat": "North Cotswolds",
+   "role": "chair"
+  },
+  {
+   "key": "4124",
+   "name": "Chi Onwurah",
+   "party": "Lab",
+   "seat": "Newcastle upon Tyne Central and West",
+   "role": "witness"
+  },
+  {
+   "key": "4591",
+   "name": "Sarah Olney",
+   "party": "Liberal Democrat",
+   "seat": "Richmond Park",
+   "role": "member"
+  },
+  {
+   "key": "5130",
+   "name": "Matt Turmaine",
+   "party": "Labour",
+   "seat": "Watford",
+   "role": "member"
+  },
+  {
+   "key": "4918",
+   "name": "Sarah Green",
+   "party": "Liberal Democrat",
+   "seat": "Chesham and Amersham",
+   "role": "member"
+  },
+  {
+   "key": "5158",
+   "name": "Rupert Lowe",
+   "party": "Restore Britain",
+   "seat": "Great Yarmouth",
+   "role": "member"
+  },
+  {
+   "key": "Betts",
+   "name": "Betts",
+   "party": "",
+   "seat": "",
+   "role": "member"
+  },
+  {
+   "key": "5220",
+   "name": "Tristan Osborne",
+   "party": "Labour",
+   "seat": "Chatham and Aylesford",
+   "role": "member"
+  }
+ ]
+}

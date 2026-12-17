@@ -221,7 +221,7 @@ def head(client, symbol, lang="en"):
     return Document(symbol=symbol, url=url, size=len(raw), content_type=kind)
 
 
-def document_text(client, symbol, lang="en", pages=None):
+def document_text(client, symbol, lang="en", pages=None, layout=False):
     """Full text of a document, via pypdf.
 
     Fetches the whole PDF, so it is not the existence check -- use head() for
@@ -236,6 +236,11 @@ def document_text(client, symbol, lang="en", pages=None):
         return ""
     reader = pypdf.PdfReader(io.BytesIO(raw))
     wanted = reader.pages if pages is None else reader.pages[:pages]
+    if layout:
+        # 17 December 2026: the plain extraction splits words inside older
+        # HRC session reports ("Russ ian Federation", "State o f"), which cut
+        # state names short; the layout mode keeps them whole.
+        return "\n".join((p.extract_text(extraction_mode="layout") or "") for p in wanted)
     return "\n".join((p.extract_text() or "") for p in wanted)
 
 

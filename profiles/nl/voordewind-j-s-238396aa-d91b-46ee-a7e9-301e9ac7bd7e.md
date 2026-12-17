@@ -26,11 +26,11 @@ Group spells, as the source dates them: ChristenUnie (30 November 2006 to 30 Mar
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (788)
+## Votes on our ground (791)
 
 Recorded positions (10): “Tegen” 7, “Voor” 3.
-DERIVED positions (778, from the group's vote, X5; not recorded per member): “Voor” 458, “Tegen” 320.
-By area (every vote): abortion: “Tegen” 40, “Voor” 38; assisted dying: “Voor” 47, “Tegen” 12; gender medicine and children: “Voor” 10, “Tegen” 8; conversion practices: “Tegen” 3; sex-based rights: “Tegen” 34, “Voor” 30; parental rights and education: “Tegen” 45, “Voor” 45; free speech and civil liberties: “Voor” 52, “Tegen” 34; religious freedom: “Tegen” 67, “Voor” 53; marriage and family: “Voor” 89, “Tegen” 64; surrogacy and embryology: “Tegen” 7, “Voor” 5; prostitution and trafficking: “Voor” 99, “Tegen” 24; organ donation: “Voor” 13, “Tegen” 6.
+DERIVED positions (781, from the group's vote, X5; not recorded per member): “Voor” 461, “Tegen” 320.
+By area (every vote): abortion: “Tegen” 40, “Voor” 38; assisted dying: “Voor” 47, “Tegen” 12; gender medicine and children: “Voor” 10, “Tegen” 8; conversion practices: “Tegen” 3; sex-based rights: “Tegen” 34, “Voor” 30; parental rights and education: “Voor” 47, “Tegen” 45; free speech and civil liberties: “Voor” 52, “Tegen” 34; religious freedom: “Tegen” 67, “Voor” 53; marriage and family: “Voor” 89, “Tegen” 64; surrogacy and embryology: “Tegen” 7, “Voor” 6; prostitution and trafficking: “Voor” 100, “Tegen” 24; organ donation: “Voor” 13, “Tegen” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -59,7 +59,7 @@ The latest 20:
 | 25 Feb 2021 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Voor (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-768 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+771 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (8)
 

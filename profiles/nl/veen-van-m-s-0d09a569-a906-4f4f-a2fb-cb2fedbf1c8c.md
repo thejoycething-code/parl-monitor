@@ -24,11 +24,11 @@ Group spells, as the source dates them: VVD (20 September 2012 to 29 November 20
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (230)
+## Votes on our ground (233)
 
 Recorded positions (3): “Tegen” 3.
-DERIVED positions (227, from the group's vote, X5; not recorded per member): “Tegen” 137, “Voor” 90.
-By area (every vote): abortion: “Tegen” 5, “Voor” 5; assisted dying: “Tegen” 15, “Voor” 6; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Tegen” 6, “Voor” 5; parental rights and education: “Voor” 10, “Tegen” 7; free speech and civil liberties: “Voor” 5, “Tegen” 4; religious freedom: “Tegen” 28, “Voor” 13; marriage and family: “Tegen” 46, “Voor” 26; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Tegen” 23, “Voor” 16; organ donation: “Voor” 7, “Tegen” 5.
+DERIVED positions (230, from the group's vote, X5; not recorded per member): “Tegen” 140, “Voor” 90.
+By area (every vote): abortion: “Tegen” 5, “Voor” 5; assisted dying: “Tegen” 15, “Voor” 6; gender medicine and children: “Tegen” 3, “Voor” 2; sex-based rights: “Tegen” 6, “Voor” 5; parental rights and education: “Voor” 10, “Tegen” 9; free speech and civil liberties: “Voor” 5, “Tegen” 4; religious freedom: “Tegen” 28, “Voor” 13; marriage and family: “Tegen” 46, “Voor” 26; surrogacy and embryology: “Tegen” 2, “Voor” 2; prostitution and trafficking: “Tegen” 24, “Voor” 16; organ donation: “Voor” 7, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,7 +57,7 @@ The latest 20:
 | 25 Oct 2016 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Laar c.s. over het invoeren van een kindgebonden budget in Caribisch Nederland](https://www.tweedekamer.nl/zoeken?qry=2016Z18982) | marriage and family, tier 2 |
 | 13 Oct 2016 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Van Toorenburg en Tellegen over haast maken met de Wet computercriminaliteit III en de wijziging van de Wet op de inlich…](https://www.tweedekamer.nl/zoeken?qry=2016Z18844) | free speech and civil liberties, tier 2 |
 
-210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

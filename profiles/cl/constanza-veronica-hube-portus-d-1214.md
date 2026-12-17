@@ -14,17 +14,22 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - UDI (Unión Demócrata Independiente): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (38)
+## Votes on our ground (43)
 
-Recorded positions (38): “En Contra” 16, “No Vota” 10, “Afirmativo” 9, “Abstención” 3.
-By area (every vote): assisted dying: “No Vota” 1; gender medicine and children: “No Vota” 5; sex-based rights: “No Vota” 3, “Abstención” 1, “En Contra” 1; parental rights and education: “En Contra” 4, “Afirmativo” 2; free speech and civil liberties: “Afirmativo” 5, “En Contra” 3; marriage and family: “En Contra” 4; surrogacy and embryology: “Afirmativo” 1, “No Vota” 1; prostitution and trafficking: “En Contra” 5, “Afirmativo” 3, “Abstención” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (43): “En Contra” 17, “Afirmativo” 13, “No Vota” 10, “Abstención” 3.
+By area (every vote): assisted dying: “No Vota” 1; gender medicine and children: “No Vota” 5; sex-based rights: “No Vota” 3, “Abstención” 1, “En Contra” 1; parental rights and education: “Afirmativo” 5, “En Contra” 4; free speech and civil liberties: “Afirmativo” 5, “En Contra” 3; marriage and family: “En Contra” 4; surrogacy and embryology: “Afirmativo” 5, “En Contra” 1, “No Vota” 1; prostitution and trafficking: “En Contra” 5, “Afirmativo” 3, “Abstención” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 29, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | Afirmativo | UDI (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 3 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | Afirmativo | UDI (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 2 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | Afirmativo | UDI (on the day, militancias) | Boletín N° 16709-11 En votación particular el numeral 1 del artículo único del proyecto, en los términos propuestos por la Comisión de Salu… | parental rights and education, surrogacy and embryology |
+| 15 Dec 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 16708-11 En votación particular el literal a) del numeral 1 del artículo único del proyecto, que consta en la página 1 del compa… | surrogacy and embryology |
+| 15 Dec 2026 | Afirmativo | UDI (on the day, militancias) | Boletín N° 16708-11 En votación particular el artículo único del proyecto y su disposición transitoria, en los términos propuestos por la C… | surrogacy and embryology |
 | 24 Nov 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 18224-18 Inciso final del artículo 4 del proyecto, cuya votación separada ha sido solicitada por el diputado Felipe Ross, y que… | parental rights and education, free speech and civil liberties |
 | 24 Nov 2026 | Afirmativo | UDI (on the day, militancias) | Boletín N° 18224-18 | parental rights and education, free speech and civil liberties |
 | 23 Nov 2026 | No Vota | UDI (on the day, militancias) | Boletín N° 18702-05 Enmienda del Senado que reemplaza la Partida 27, Ministerio de la Mujer y la Equidad de Género, con las modificaciones… | sex-based rights, tier 2 |
@@ -40,17 +45,12 @@ The latest 20:
 | 12 Nov 2026 | No Vota | UDI (on the day, militancias) | Boletín N° 18702-05 del diputado Irarrázaval Juan Part 16 - Cap 00 En la Partida 16, Ministerio de Salud, para sustituir la glosa 33, por u… | gender medicine and children, tier 1 |
 | 12 Nov 2026 | No Vota | UDI (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | No Vota | UDI (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… | gender medicine and children, tier 2 |
-| 11 Nov 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 18702-05 de la diputada Schneider Emilia Part 10 - Cap 06 - Prog 01 "Trimestralmente, dentro de los treinta días siguientes al t… · their vote meant: a No vote rejected that proposed note, so no quarterly reports on fee-contracted staff under this item were added (read by the free session judge) | marriage and family, tier 1 |
-| 10 Nov 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 07 - Cap 02 - Prog 01 Indicación Para incorporar una glosa X nueva a la Partida 0… | sex-based rights, tier 2 |
-| 10 Nov 2026 | Abstención | UDI (on the day, militancias) | Boletín N° 18702-05 de la diputada Gazmuri Ana María Part 03 - Cap 01 - Prog 01 - Sub 21 Para incorporar una glosa X nueva a la Partida 03,… | sex-based rights, tier 2 |
-| 27 Oct 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 18643-05 Votación de la indicación renovada de las diputadas Hassler y Serrano, para intercalar un nuevo numeral al artículo déc… | free speech and civil liberties, tier 2 |
-| 20 Oct 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 17535-25 Artículo 46 quinquies contenido en el numeral 8 del artículo 2 del proyecto con la indicación parlamentaria que agrega… | marriage and family, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 103 of 104 sitting(s) (1 excused or with a reason given), 2026-03-11 to 2026-12-02.
+- **Plenary**: present at 106 of 107 sitting(s) (1 excused or with a reason given), 2026-03-11 to 2026-12-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

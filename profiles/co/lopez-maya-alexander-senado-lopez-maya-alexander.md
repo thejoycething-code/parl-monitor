@@ -5,10 +5,10 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 - **Party:** not given by the source
 - **Source id:** `senado/lopez maya alexander`
 
-## Votes on our ground (7)
+## Votes on our ground (10)
 
-Recorded positions (7): “yes” 7.
-By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 2; free speech and civil liberties: “yes” 1; marriage and family: “yes” 2; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 1; organ donation: “yes” 1.
+Recorded positions (10): “yes” 9, “no” 1.
+By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 3; free speech and civil liberties: “yes” 1; marriage and family: “yes” 3, “no” 1; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 1; organ donation: “yes” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
@@ -16,6 +16,9 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 22 Nov 2023 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 064 de 2023 Senado: DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS D… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to pass the bill allowing divorce by the sole will of either spouse in the Senate (read by the free session judge) | marriage and family, tier 1 |
+| 21 Nov 2023 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones avalas al artículo 1º presentada por el Senador Ó… | sex-based rights, tier 2 |
+| 15 Nov 2023 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023 Senado por medio de la cual se perm… · **watched** | marriage and family, tier 1 |
+| 8 Nov 2023 | no | not known (as listed, not at the vote) | A la proposición de archivo presentada por el honorable Senador Óscar Mauricio Giraldo Hernández, al Proyecto de Ley número 64 de 2023 Sena… · **watched** | marriage and family, tier 1 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 129 de 2019 Senado: LACTANCIA MATERNA Por medio de la cual se protege y se incentiva la lactancia materna y las prác… | abortion, marriage and family, tier 2 |
 | 14 Apr 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 012 de 2020 Senado, 587 de 2021 Cámara: ACCESO PRIORITARIO VIVIENDA Por medio de la cual se dictan disposiciones de… | sex-based rights, tier 2 |

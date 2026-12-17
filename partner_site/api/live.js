@@ -17,6 +17,7 @@
 //   live/<date>/requests.json          how the clips staff asked for are getting on
 //
 //   GET /api/live?date=2026-12-01            -> { sittings: [state, ...], requests }
+//   GET /api/live?clips=1                    -> { clips: [...] } the catalogue of every clip (live/clips.json)
 //   GET /api/live?file=live/...mp4[&dl=1]    -> 302 to a one-hour signed address
 //                                               for that file (dl: as a download)
 //   GET /api/live?file=live/.../p-000123.ts  -> the player segment itself
@@ -165,6 +166,12 @@ export default async function handler(req, res) {
     } catch {
       return res.status(502).json({ error: "Couldn't open the clip just now." });
     }
+  }
+  if (q.clips) {
+    // The clips catalogue (src/livewatch.py, 17 December 2026): every clip cut, newest first, for the Clips page.
+    res.setHeader("Cache-Control", "s-maxage=30, stale-while-revalidate=60");
+    const cat = await readJson("live/clips.json");
+    return res.status(200).json({ clips: (cat && Array.isArray(cat.clips)) ? cat.clips : [] });
   }
   const date = String(q.date || "");
   if (!DATE.test(date)) return res.status(400).json({ error: "Give a date." });

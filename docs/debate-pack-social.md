@@ -97,7 +97,24 @@ the note on each watch says which (`source: hand | auto | bill | same-day`):
    at 18:30. It costs one Hansard sections read a day plus one fetch per
    candidate; it commits the watch file and DMs one line only when it flags.
 
-A hand `add` outranks all three: an automatic pass never rewrites a hand
+**Every flagged sitting gets a pack on the Mini** (17 December 2026, Chris's Asana task "Extend debate packs and
+clips to committee sessions, Westminster Hall and other non-chamber business"). `tools/pack_watches.py`
+(`src/packwatch.py`) runs inside `jobs/day-sweep.sh`, morning and evening, over the last three weeks of
+watches, with no paid AI (`--no-read`):
+
+- a committee's **oral evidence** (house Joint, or a note naming "Oral evidence") gets an evidence pack
+  (`src/evidencepack.py`; by hand: `tools/evidence_pack.py --date D --committee "<name>"`) once its transcript
+  is out on committees-api.parliament.uk, a day to three weeks later. Sessions sharing one transcript make one
+  pack; each speaker's turns are placed on the Parliament TV recording by words, so times are approximate;
+  quotes come from both sides; only parliamentarians get ONSIDE lines;
+- anything else is looked up in Hansard's sections for its House and built by `tools/debate_pack.py` once it
+  has the watch's floor of speakers: `min_speakers` if set, 4 for Westminster Hall, statements and urgent
+  questions, else 6. A pack from the last two days is built again so Hansard's later tranches fill it in.
+
+Monday's pass now flags statements, ministerial statements, urgent questions and Lords questions for short
+debate on our ground too. Coming up shows committee evidence sessions (not private meetings).
+
+ an automatic pass never rewrites a hand
 watch's note or area, and a hand `add` over an automatic watch does.
 
 The lunchtime wobble read is a hand step on a flagged day: `python3

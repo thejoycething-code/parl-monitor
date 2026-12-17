@@ -77,13 +77,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 17 of 28 debate(s), 2025-12-15 to 2026-12-09.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s), 2026-01-14 to 2026-12-09.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 12 debate(s), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 3 of 8 debate(s), 2026-03-19 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 13 debate(s), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 3 of 9 debate(s), 2026-03-19 to 2026-12-16.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

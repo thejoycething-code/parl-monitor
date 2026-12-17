@@ -24,11 +24,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1530)
+## Votes on our ground (1533)
 
 Recorded positions (14): “Tegen” 9, “Voor” 5.
-DERIVED positions (1516, from the group's vote, X5; not recorded per member): “Tegen” 786, “Voor” 730.
-By area (every vote): abortion: “Tegen” 85, “Voor” 56; assisted dying: “Tegen” 59, “Voor” 41; gender medicine and children: “Voor” 20, “Tegen” 16; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 94, “Tegen” 63; parental rights and education: “Voor” 93, “Tegen” 82; free speech and civil liberties: “Tegen” 126, “Voor” 95; religious freedom: “Tegen” 119, “Voor” 81; marriage and family: “Tegen” 124, “Voor” 108; surrogacy and embryology: “Tegen” 38, “Voor” 27; prostitution and trafficking: “Voor” 143, “Tegen” 109; organ donation: “Voor” 16, “Tegen” 10.
+DERIVED positions (1519, from the group's vote, X5; not recorded per member): “Tegen” 789, “Voor” 730.
+By area (every vote): abortion: “Tegen” 85, “Voor” 56; assisted dying: “Tegen” 59, “Voor” 41; gender medicine and children: “Voor” 20, “Tegen” 16; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 94, “Tegen” 63; parental rights and education: “Voor” 93, “Tegen” 84; free speech and civil liberties: “Tegen” 126, “Voor” 95; religious freedom: “Tegen” 119, “Voor” 81; marriage and family: “Tegen” 124, “Voor” 108; surrogacy and embryology: “Tegen” 38, “Voor” 28; prostitution and trafficking: “Voor” 143, “Tegen” 110; organ donation: “Voor” 16, “Tegen” 10.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 0, against us 12 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -57,7 +57,7 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | VVD (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Dec 2026 | Tegen (DERIVED) | VVD (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1510 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1513 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

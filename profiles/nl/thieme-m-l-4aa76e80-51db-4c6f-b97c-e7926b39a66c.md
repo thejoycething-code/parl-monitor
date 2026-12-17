@@ -25,11 +25,11 @@ Group spells, as the source dates them: PvdD (30 November 2006 to 22 January 201
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (578)
+## Votes on our ground (581)
 
 Recorded positions (9): “Tegen” 4, “Voor” 4, “Niet deelgenomen” 1.
-DERIVED positions (569, from the group's vote, X5; not recorded per member): “Voor” 440, “Tegen” 129.
-By area (every vote): abortion: “Voor” 31, “Tegen” 8; assisted dying: “Voor” 37, “Tegen” 4; gender medicine and children: “Voor” 13, “Tegen” 1; conversion practices: “Voor” 2; sex-based rights: “Voor” 37, “Tegen” 6; parental rights and education: “Voor” 38, “Tegen” 14; free speech and civil liberties: “Voor” 60, “Tegen” 9; religious freedom: “Voor” 51, “Tegen” 42; marriage and family: “Voor” 92, “Tegen” 30; surrogacy and embryology: “Voor” 4, “Tegen” 1; prostitution and trafficking: “Voor” 93, “Tegen” 17, “Niet deelgenomen” 1; organ donation: “Voor” 10, “Tegen” 4.
+DERIVED positions (572, from the group's vote, X5; not recorded per member): “Voor” 443, “Tegen” 129.
+By area (every vote): abortion: “Voor” 31, “Tegen” 8; assisted dying: “Voor” 37, “Tegen” 4; gender medicine and children: “Voor” 13, “Tegen” 1; conversion practices: “Voor” 2; sex-based rights: “Voor” 37, “Tegen” 6; parental rights and education: “Voor” 40, “Tegen” 14; free speech and civil liberties: “Voor” 60, “Tegen” 9; religious freedom: “Voor” 51, “Tegen” 42; marriage and family: “Voor” 92, “Tegen” 30; surrogacy and embryology: “Voor” 5, “Tegen” 1; prostitution and trafficking: “Voor” 94, “Tegen” 17, “Niet deelgenomen” 1; organ donation: “Voor” 10, “Tegen” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 4 Jul 2019 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van de leden Segers en Buitenweg over een verkenning naar de toedracht van de recente stijging in aangiften mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2019Z14640) · their vote meant: a Yes vote backed the Segers and Buitenweg motion calling for an exploration of the causes of the recent rise in reported human trafficking (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Jul 2019 | Voor (DERIVED) | PvdD (group's vote on the day, X5) | [Motie van het lid Segers c.s. over mogelijke negatieve herverdeeleffecten in de nieuwe regeling](https://www.tweedekamer.nl/zoeken?qry=2019Z14638) · bill's areas · their vote meant: a Yes vote backed Segers's motion on possible negative redistribution effects of the new scheme (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-558 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+561 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

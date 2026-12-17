@@ -33,8 +33,13 @@ WHAT IT CATCHES. Two things, merged per job:
 JOB_TIMEOUT is read from each job's plist in ops/launchd (EnvironmentVariables,
 the job named by the argument after mini_run.sh), 3600 when it sets none, as
 mini_run.sh defaults. A job with no plist is a hand-run backfill or one-off
-whose JOB_TIMEOUT was given on its command line and is recorded nowhere, so
-it gets four hours (HAND_RUN_TIMEOUT); the lock does not record it either.
+whose JOB_TIMEOUT was given on its command line: since 17 December 2026
+mini_run.sh writes it in the start line ("(ref main, timeout 21600s)"), and
+that logged value wins over the plist's. Only a run whose start line has no
+limit (logged before then) still gets four hours (HAND_RUN_TIMEOUT); the
+lock does not record it either. uk-courts-backfill (JOB_TIMEOUT 21600, a
+five-hour reader clock) was DMed as hung at 4h30 twice on 14-15 December
+while it was reading as designed; both runs published.
 The margin (default 30 minutes, STALL_MARGIN or --margin) covers the
 unbounded stages around the job: the clone update, the 1.8 GB store pull and
 the push loop. Each finding says whether the process is
@@ -66,6 +71,7 @@ import glob
 import json
 import os
 import plistlib
+import re
 import subprocess
 import sys
 
@@ -151,6 +157,29 @@ def latest_runs(lines_by_file, until=None):
             elif hs.FAILED.match(line):
                 cur[2], cur = "FAILED", None
     return {job: (r[1], r[2], r[3]) for job, r in latest.items()}
+
+
+LOGGED_TIMEOUT = re.compile(r", timeout (\d+)s\)")
+
+
+def logged_timeouts(lines_by_file, until=None):
+    """{job: JOB_TIMEOUT} from each job's LATEST start line that states one
+    (mini_run.sh since 17 December 2026); until as for latest_runs."""
+    latest = {}
+    for lines in lines_by_file:
+        for line in lines:
+            m = hs.START.match(line)
+            if not m:
+                continue
+            started = hs._ts(m.group(1))
+            if until is not None and started > until:
+                continue
+            job = m.group(2)
+            if job in latest and latest[job][0] > started:
+                continue
+            t = LOGGED_TIMEOUT.search(line)
+            latest[job] = (started, int(t.group(1)) if t else None)
+    return {job: t for job, (_, t) in latest.items() if t}
 
 
 def _keep(latest, run):
@@ -324,10 +353,13 @@ def check(now=None, logs=LOGS, lock=LOCK, plists=PLISTS, margin=None, lock_wait=
     margin = int(margin if margin is not None else os.environ.get("STALL_MARGIN") or DEFAULT_MARGIN)
     lock_wait = int(lock_wait if lock_wait is not None
                     else os.environ.get("LOCK_WAIT") or DEFAULT_LOCK_WAIT)
+    lines = read_logs(logs)
+    until = now if replay else None
+    timeouts = dict(job_timeouts(plists), **logged_timeouts(lines, until=until))
     if replay:
-        return find(now, latest_runs(read_logs(logs), until=now), None, job_timeouts(plists),
+        return find(now, latest_runs(lines, until=now), None, timeouts,
                     margin=margin, lock_wait=lock_wait)
-    return find(now, latest_runs(read_logs(logs)), read_lock(lock), job_timeouts(plists),
+    return find(now, latest_runs(lines), read_lock(lock), timeouts,
                 margin=margin, lock_wait=lock_wait, live=live_jobs())
 
 

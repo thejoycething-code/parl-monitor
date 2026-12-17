@@ -168,6 +168,33 @@ class NoKeyTests(Base):
         self.assertEqual(self.rows("SELECT count(*) FROM log_lines"), [(3,)])
 
 
+class NoKeyCountryTests(Base):
+    """A keyless table every country shares (mi_groups, ms_party): its
+    changes are named by country, as a keyed one's are (16 December 2026)."""
+
+    def schema(self, conn):
+        super().schema(conn)
+        conn.executescript("""
+            CREATE TABLE groups_all (cc TEXT NOT NULL, member TEXT, grp TEXT);
+            INSERT INTO groups_all VALUES ('nl', 'a', 'x'), ('at', 'b', 'y'), ('de', 'c', 'z');
+        """)
+
+    def test_rows_and_deletes_name_their_countries(self):
+        self.mine.execute("DELETE FROM groups_all WHERE cc='at'")
+        self.mine.execute("INSERT INTO groups_all VALUES ('nl', 'd', 'w')")
+        out, stage = self.merge()
+        self.assertEqual([n for n in out["names"] if n.startswith("groups_all")],
+                         ["groups_all#at", "groups_all#nl"])
+        self.assertEqual(sorted(self.rows("SELECT cc, member FROM groups_all")),
+                         [("de", "c"), ("nl", "a"), ("nl", "d")])
+        self.assertIn("groups_all", sd.touched(stage))
+
+    def test_a_keyless_table_without_cc_is_named_whole(self):
+        self.mine.execute("INSERT INTO log_lines VALUES ('d2', 'new')")
+        out, _ = self.merge()
+        self.assertIn("log_lines", out["names"])
+
+
 class SchemaTests(Base):
     def test_new_table_with_indexes_and_a_view(self):
         self.mine.executescript("""

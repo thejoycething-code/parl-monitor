@@ -1,0 +1,102 @@
+{
+ "kind": "evidence",
+ "title": "Justice and Home Affairs Committee: oral evidence from Sarah Sackman and Daniel Flury",
+ "house": "Lords",
+ "date": "2026-10-27",
+ "location": "Justice and Home Affairs Committee",
+ "committee": "Justice and Home Affairs Committee",
+ "session": 18211,
+ "record_url": "https://committees.parliament.uk/oralevidence/18211/html/",
+ "record_label": "Transcript",
+ "event": "7a257561-ddf2-4235-acc6-dd7b1ad10e0b",
+ "event_start": "2026-10-27T10:36:55+00:00",
+ "areas": [
+  5
+ ],
+ "speakers": [
+  {
+   "key": "214",
+   "name": "Lord Foster of Bath",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "5204",
+   "name": "Sarah Sackman",
+   "party": "Labour",
+   "seat": "Finchley and Golders Green",
+   "role": "witness"
+  },
+  {
+   "key": "Daniel Flury",
+   "name": "Daniel Flury",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "3349",
+   "name": "Baroness Buscombe",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4705",
+   "name": "Lord Anderson of Ipswich",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5374",
+   "name": "Lord Moraes",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4218",
+   "name": "Baroness Berridge",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "1703",
+   "name": "Lord Tope",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "3451",
+   "name": "Lord Bach",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "805",
+   "name": "Lord Dubs",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "459",
+   "name": "Baroness Hughes of Stretford",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4216",
+   "name": "Lord Empey",
+   "party": "Ulster Unionist Party",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

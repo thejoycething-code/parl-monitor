@@ -27,11 +27,11 @@ Group spells, as the source dates them: VVD (20 September 2012 to 17 March 2022)
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (770)
+## Votes on our ground (773)
 
 Recorded positions (11): “Niet deelgenomen” 5, “Tegen” 5, “Voor” 1.
-DERIVED positions (759, from the group's vote, X5; not recorded per member): “Tegen” 407, “Voor” 352.
-By area (every vote): abortion: “Tegen” 50, “Voor” 41, “Niet deelgenomen” 5; assisted dying: “Voor” 23, “Tegen” 21; gender medicine and children: “Voor” 14, “Tegen” 10; conversion practices: “Voor” 3; sex-based rights: “Voor” 39, “Tegen” 31; parental rights and education: “Voor” 39, “Tegen” 38; free speech and civil liberties: “Tegen” 58, “Voor” 35; religious freedom: “Tegen” 76, “Voor” 44; marriage and family: “Tegen” 87, “Voor” 71; surrogacy and embryology: “Tegen” 10, “Voor” 4; prostitution and trafficking: “Voor” 54, “Tegen” 42; organ donation: “Voor” 12, “Tegen” 6.
+DERIVED positions (762, from the group's vote, X5; not recorded per member): “Tegen” 410, “Voor” 352.
+By area (every vote): abortion: “Tegen” 50, “Voor” 41, “Niet deelgenomen” 5; assisted dying: “Voor” 23, “Tegen” 21; gender medicine and children: “Voor” 14, “Tegen” 10; conversion practices: “Voor” 3; sex-based rights: “Voor” 39, “Tegen” 31; parental rights and education: “Tegen” 40, “Voor” 39; free speech and civil liberties: “Tegen” 58, “Voor” 35; religious freedom: “Tegen” 76, “Voor” 44; marriage and family: “Tegen” 87, “Voor” 71; surrogacy and embryology: “Tegen” 10, “Voor” 5; prostitution and trafficking: “Voor” 54, “Tegen” 43; organ donation: “Voor” 12, “Tegen” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -60,7 +60,7 @@ The latest 20:
 | 10 Feb 2022 | Niet deelgenomen | VVD (at the vote) | [Gewijzigd amendement van het lid Palland c.s. ter vervanging van nr. 15 over een bedenktermijn van vijf dagen als uitgangspunt met de mogel…](https://www.tweedekamer.nl/zoeken?qry=2022Z01720) · **watched** · bill's areas | abortion, tier 1 |
 | 10 Feb 2022 | Niet deelgenomen | VVD (at the vote) | [Gewijzigd amendement van het lid Van Houwelingen ter vervanging van nr. 11 over het door de ouders moeten bekijken van de echo voorafgaand…](https://www.tweedekamer.nl/zoeken?qry=2022Z01701) · **watched** · bill's areas | abortion, tier 1 |
 
-750 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+753 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (4)
 

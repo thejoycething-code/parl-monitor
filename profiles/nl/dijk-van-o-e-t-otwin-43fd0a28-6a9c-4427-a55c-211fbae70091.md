@@ -17,11 +17,11 @@ Group spells, as the source dates them: PvdA (20 September 2012 to 5 July 2016).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (193)
+## Votes on our ground (196)
 
 Recorded positions (2): “Tegen” 1, “Voor” 1.
-DERIVED positions (191, from the group's vote, X5; not recorded per member): “Tegen” 96, “Voor” 95.
-By area (every vote): abortion: “Tegen” 4, “Voor” 4; assisted dying: “Voor” 8, “Tegen” 5; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Voor” 6, “Tegen” 4; parental rights and education: “Voor” 9, “Tegen” 5; free speech and civil liberties: “Tegen” 3, “Voor” 3; religious freedom: “Tegen” 20, “Voor” 13; marriage and family: “Tegen” 41, “Voor” 30; surrogacy and embryology: “Voor” 2, “Tegen” 1; prostitution and trafficking: “Voor” 22, “Tegen” 15; organ donation: “Voor” 2.
+DERIVED positions (194, from the group's vote, X5; not recorded per member): “Tegen” 98, “Voor” 96.
+By area (every vote): abortion: “Tegen” 4, “Voor” 4; assisted dying: “Voor” 8, “Tegen” 5; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Voor” 6, “Tegen” 4; parental rights and education: “Voor” 10, “Tegen” 6; free speech and civil liberties: “Tegen” 3, “Voor” 3; religious freedom: “Tegen” 20, “Voor” 13; marriage and family: “Tegen” 41, “Voor” 30; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 22, “Tegen” 16; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 31 May 2016 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Marcouch en Sjoerdsma over voorstellen om de vrijheid van godsdienst te beschermen](https://www.tweedekamer.nl/zoeken?qry=2016Z10195) · their vote meant: voting Yes backed a motion asking for proposals to protect freedom of religion, during the debate on fundamental rights in a diverse society (read by the free session judge) | religious freedom, tier 1 |
 | 31 May 2016 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Klaveren over sluiten van moskeeën die geweldspredikers uitnodigen](https://www.tweedekamer.nl/zoeken?qry=2016Z10192) | religious freedom, tier 2 |
 
-173 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

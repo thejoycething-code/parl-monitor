@@ -5,6 +5,20 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Party:** not given by the source
 - **Source id:** `camara/robayo bechara saray elena`
 
+## Votes on our ground (4)
+
+Recorded positions (4): “no” 3, “yes” 1.
+By area (every vote): abortion: “no” 1, “yes” 1; conversion practices: “no” 2; sex-based rights: “no” 2.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Mar 2024 | no | not known (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | no | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
+| 29 Mar 2023 | no | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
+| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+
 ## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |

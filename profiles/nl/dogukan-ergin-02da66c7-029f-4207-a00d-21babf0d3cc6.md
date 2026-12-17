@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 0 of 38 debate(s) as a substitute (Plv. lid), 2025-12-18 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 31 debate(s) as a substitute (Plv. lid), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 32 debate(s) as a substitute (Plv. lid), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 28 debate(s), 2025-11-27 to 2026-12-08.
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 9 of 28 debate(s), 2025-12-15 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 2 of 26 debate(s), 2025-11-17 to 2026-12-03.

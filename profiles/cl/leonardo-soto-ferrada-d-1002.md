@@ -2,43 +2,52 @@
 
 Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Chile members](index.md).
 
-- **Party:** not given by the source
+- **Party:** PS; latest seen in the member list
 - **Source id:** `D-1002`
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 10 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- **Last period ended:** 10 March 2026
+- **Periods:** 11 March 2014 to 10 March 2026 (Cámara de Diputadas y Diputados; PS)
+- **What the source covers:** the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read. Service outside it is not in it, and nothing here says whether this is a first term.
+
+## Party history
+
+- PS (Partido Socialista): 11 March 2014 to 10 March 2018 (the Cámara's militancias)
+- PS (Partido Socialista): 11 March 2018 to 10 March 2022 (the Cámara's militancias)
+- PS (Partido Socialista): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 
 ## Votes on our ground (454)
 
 Recorded positions (454): “Afirmativo” 379, “En Contra” 61, “Abstención” 8, “No Vota” 6.
 By area (every vote): abortion: “Afirmativo” 50, “En Contra” 9; assisted dying: “Afirmativo” 41, “En Contra” 16; gender medicine and children: “Afirmativo” 3, “No Vota” 3, “Abstención” 1; sex-based rights: “Afirmativo” 110, “En Contra” 15, “Abstención” 4, “No Vota” 4; parental rights and education: “Afirmativo” 77, “En Contra” 3, “No Vota” 1; free speech and civil liberties: “Afirmativo” 32; religious freedom: “Afirmativo” 6, “Abstención” 1, “En Contra” 1, “No Vota” 1; marriage and family: “Afirmativo” 31, “En Contra” 21, “Abstención” 2; prostitution and trafficking: “Afirmativo” 51, “En Contra” 6, “Abstención” 1; organ donation: “Afirmativo” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 440 vote(s): with their party's majority 435, against it 5.
 With us or against us, on the 82 recorded vote(s) with a verdict: with us 31, against us 51 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 16 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 15 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 14 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 13 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 12 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 11 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 10 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 9 del proyecto, cuya votación separada ha sido solicitada por el diput… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 2 del artículo 6 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 1 del artículo 6 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 2 del artículo 5 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 1 del artículo 5 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmiendas del Senado respecto del número que ha pasado a ser 11 del artículo 4 del proyecto, cuya votación separada ha… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 4 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que sustituye el número que ha pasado a ser 2 del artículo 4 del proyecto, cuya votación separada h… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 1 al artículo 4 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
-| 20 Jan 2026 | Afirmativo | not known (no militancia covers the day) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
+| 26 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mociones y mensaje, “Sobre convivencia, bu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 17 del proyecto, junto con las disposiciones transitorias decima a déc… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 16 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 15 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 14 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 13 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 12 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 11 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 10 del proyecto, cuya votación separada ha sido solicitada por el dipu… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo artículo 9 del proyecto, cuya votación separada ha sido solicitada por el diput… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 2 del artículo 6 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 1 del artículo 6 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 2 del artículo 5 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmiendas del Senado respecto del número 1 del artículo 5 del proyecto, cuya votación separada ha sido solicitada por e… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmiendas del Senado respecto del número que ha pasado a ser 11 del artículo 4 del proyecto, cuya votación separada ha… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 4 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que sustituye el número que ha pasado a ser 2 del artículo 4 del proyecto, cuya votación separada h… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 1 al artículo 4 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
+| 20 Jan 2026 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
 434 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

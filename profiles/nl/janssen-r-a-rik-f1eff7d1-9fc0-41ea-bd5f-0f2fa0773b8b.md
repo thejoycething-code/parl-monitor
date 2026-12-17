@@ -13,11 +13,11 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1517)
+## Votes on our ground (1520)
 
 Recorded positions (1): “Voor” 1.
-DERIVED positions (1516, from the group's vote, X5; not recorded per member): “Voor” 1103, “Tegen” 413.
-By area (every vote): abortion: “Voor” 102, “Tegen” 35; assisted dying: “Voor” 82, “Tegen” 17; gender medicine and children: “Voor” 26, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 117, “Tegen” 39; parental rights and education: “Voor” 128, “Tegen” 47; free speech and civil liberties: “Voor” 154, “Tegen” 66; religious freedom: “Voor” 113, “Tegen” 87; marriage and family: “Voor” 182, “Tegen” 50; surrogacy and embryology: “Voor” 35, “Tegen” 22; prostitution and trafficking: “Voor” 196, “Tegen” 57; organ donation: “Voor” 23, “Tegen” 3.
+DERIVED positions (1519, from the group's vote, X5; not recorded per member): “Voor” 1105, “Tegen” 414.
+By area (every vote): abortion: “Voor” 102, “Tegen” 35; assisted dying: “Voor” 82, “Tegen” 17; gender medicine and children: “Voor” 26, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 117, “Tegen” 39; parental rights and education: “Voor” 129, “Tegen” 48; free speech and civil liberties: “Voor” 154, “Tegen” 66; religious freedom: “Voor” 113, “Tegen” 87; marriage and family: “Voor” 182, “Tegen” 50; surrogacy and embryology: “Voor” 36, “Tegen” 22; prostitution and trafficking: “Voor” 197, “Tegen” 57; organ donation: “Voor” 23, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -46,7 +46,7 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
 | 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1500 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

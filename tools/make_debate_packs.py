@@ -27,6 +27,7 @@ def main(argv=None):
     pages = debate_packs.write_pages(site)
     debate_packs.write_today(site)                 # /debate-today.json: the "today" box and badge (8A, 8C)
     debate_packs.write_today_page(site)            # the debate-day screen (8B)
+    debate_packs.write_clips_page(site)            # every clip, for good (17 December 2026)
     print("debate-packs: {0} UK pack(s) -> {1} and {2} pack page(s)".format(len(debate_packs.packs()), path, len(pages)))
     return 0
 

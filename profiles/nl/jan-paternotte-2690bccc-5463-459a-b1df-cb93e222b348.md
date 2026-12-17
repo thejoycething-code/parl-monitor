@@ -86,11 +86,11 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **vaste commissie voor Justitie en Veiligheid**: took part in 0 of 44 debate(s), 2025-11-24 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 18 debate(s), 2025-12-09 to 2026-12-07.
 - **vaste commissie voor Asiel en Migratie**: took part in 2 of 17 debate(s), 2025-12-09 to 2026-12-14.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 8 debate(s), 2026-02-12 to 2026-12-16.
 - **vaste commissie voor Europese Zaken**: took part in 0 of 4 debate(s), 2026-03-31 to 2026-11-26.
 - **vaste commissie voor Defensie**: took part in 2 debate(s) (not a member), 2025-11-26 to 2026-04-15.
 

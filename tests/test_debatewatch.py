@@ -65,7 +65,7 @@ class WatchTests(unittest.TestCase):
         rows = dw.suggest(events, tax, wl, {}, today)
         self.assertEqual([(r[0], r[2], r[3], r[5]) for r in rows], [("2026-10-13", "Immigration and Asylum Bill", [11], "Debate")])
 
-    def test_auto_flag_takes_debates_and_leaves_statements(self):
+    def test_auto_flag_takes_debates_and_statements(self):
         today = datetime.date(2026, 9, 17)
         rows = [("2026-09-21", "Commons", "Health Bill: remaining stages", [3], ["Health Bill"], "Legislation"),
                 ("2026-09-21", "Commons", "Abortion services", [1], ["abortion"], "Ministerial statement"),
@@ -73,12 +73,14 @@ class WatchTests(unittest.TestCase):
                 ("2026-09-10", "Commons", "Old debate", [2], ["x"], "Debate")]           # past
         watches, new = dw.add([], "2026-09-21", "Health Bill", "Commons", 3, "Christopher's note")
         watches, written = dw.auto_flag(watches, rows, today)
-        # the hand watch already covers the Health Bill row; the statement is not debate-shaped;
-        # the pothole debate earns nothing but IS a debate, and auto_flag trusts suggest's gate
-        self.assertEqual(written, [("2026-09-22", "Lords", "Roads: Potholes")])
-        self.assertEqual(watches[0]["note"], "Christopher's note")            # a person's watch is untouched
-        self.assertEqual(watches[1]["source"], "auto")
-        self.assertTrue(watches[1]["note"].startswith("auto: Debate"))
+        # the hand watch already covers the Health Bill row; a statement on our issues is flagged too since
+        # 17 December 2026 (Chris's Asana task: packs for statements and urgent questions); the pothole debate
+        # earns nothing but IS a debate, and auto_flag trusts suggest's gate
+        self.assertEqual(written, [("2026-09-21", "Commons", "Abortion services"), ("2026-09-22", "Lords", "Roads: Potholes")])
+        hand = [w for w in watches if w["term"] == "Health Bill"][0]
+        self.assertEqual(hand["note"], "Christopher's note")                  # a person's watch is untouched
+        self.assertEqual({w["source"] for w in watches if w is not hand}, {"auto"})
+        self.assertTrue([w for w in watches if w["term"] == "Roads: Potholes"][0]["note"].startswith("auto: Debate"))
 
     def test_bill_watches_take_future_sittings_with_a_committee_floor(self):
         detail = {"billId": 4254, "shortTitle": "Immigration and Asylum Bill"}

@@ -24,7 +24,12 @@ FIELDS = ("date", "house", "term", "area", "note", "source", "bill", "min_speake
 # small" and stop, which is noise, not coverage).
 AUTO_CATEGORIES = {"Debate", "General debate", "Westminster Hall debate", "Legislation",
                    "Private Members' Bills", "Backbench Business", "Motion", "Short debate",
-                   "Orders and regulations", "Ten Minute Rule Motion", "Oral evidence"}
+                   "Orders and regulations", "Ten Minute Rule Motion", "Oral evidence",
+                   # Chris's Asana task, 17 December 2026: packs for "ministerial statements and urgent
+                   # questions on our issues" too. The Mini's pack sweep (src/packwatch.py) builds them at a
+                   # four-speaker floor, so a statement no longer means a "looks small" DM.
+                   "Statement", "Ministerial statement", "Urgent question", "Question for short debate"}
+_AUTO = {c.lower() for c in AUTO_CATEGORIES}
 COMMITTEE_MIN_SPEAKERS = 8      # a bill committee seats about 17; 12-13 spoke on 15 Sept 2026
 SAME_DAY_MIN_SPEAKERS = 8       # at 16:45 Hansard has the morning and early afternoon; counts still grow
 
@@ -133,7 +138,7 @@ def auto_flag(watches, rows, today=None):
     for row in rows:
         date, house, title, areas, reasons = row[:5]
         category = row[5] if len(row) > 5 else ""
-        if date < today or category not in AUTO_CATEGORIES:
+        if date < today or (category or "").lower() not in _AUTO:
             continue
         if any(w["date"] == date and (w.get("house") or "Commons") == house and w["term"].lower() in title.lower()
                for w in watches):

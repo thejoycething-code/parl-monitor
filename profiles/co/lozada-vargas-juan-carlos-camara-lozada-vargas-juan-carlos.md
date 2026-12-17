@@ -5,6 +5,25 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Party:** not given by the source
 - **Source id:** `camara/lozada vargas juan carlos`
 
+## Votes on our ground (9)
+
+Recorded positions (9): “yes” 6, “no” 3.
+By area (every vote): abortion: “no” 1, “yes” 1; conversion practices: “no” 2, “yes” 2; sex-based rights: “yes” 5, “no” 2.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAM… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | no | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
+| 19 Mar 2024 | no | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… | conversion practices, sex-based rights, tier 1 |
+| 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Bloque de artículos con proposiciones avaladas 1,2,3,5,6: VIOLENCIA CONTRA LA MUJER… | sex-based rights, tier 2 |
+| 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
+| 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Título y Pregunta: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio de la cual se… | sex-based rights, tier 2 |
+| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
+| 29 Mar 2023 | no | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+
 ## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |

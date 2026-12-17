@@ -25,11 +25,11 @@ Group spells, as the source dates them: 50PLUS (20 September 2012 to 2 June 2014
 - sex-based rights (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-02-14; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (296)
+## Votes on our ground (299)
 
 Recorded positions (4): “Tegen” 3, “Niet deelgenomen” 1.
-DERIVED positions (292, from the group's vote, X5; not recorded per member): “Voor” 196, “Tegen” 90, “Niet deelgenomen” 6.
-By area (every vote): abortion: “Tegen” 8, “Voor” 8; assisted dying: “Voor” 13, “Tegen” 10; gender medicine and children: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 4; parental rights and education: “Voor” 13, “Tegen” 7, “Niet deelgenomen” 1; free speech and civil liberties: “Voor” 46, “Tegen” 5, “Niet deelgenomen” 1; religious freedom: “Tegen” 25, “Voor” 21, “Niet deelgenomen” 1; marriage and family: “Voor” 46, “Tegen” 22, “Niet deelgenomen” 5; surrogacy and embryology: “Voor” 2, “Tegen” 1; prostitution and trafficking: “Voor” 35, “Tegen” 9; organ donation: “Voor” 9, “Tegen” 3.
+DERIVED positions (295, from the group's vote, X5; not recorded per member): “Voor” 197, “Tegen” 92, “Niet deelgenomen” 6.
+By area (every vote): abortion: “Tegen” 8, “Voor” 8; assisted dying: “Voor” 13, “Tegen” 10; gender medicine and children: “Voor” 3, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 4; parental rights and education: “Voor” 14, “Tegen” 8, “Niet deelgenomen” 1; free speech and civil liberties: “Voor” 46, “Tegen” 5, “Niet deelgenomen” 1; religious freedom: “Tegen” 25, “Voor” 21, “Niet deelgenomen” 1; marriage and family: “Voor” 46, “Tegen” 22, “Niet deelgenomen” 5; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 35, “Tegen” 10; organ donation: “Voor” 9, “Tegen” 3.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -57,7 +57,7 @@ The latest 20:
 | 14 Feb 2017 | Tegen (DERIVED) | Klein (group's vote on the day, X5) | [Gewijzigde motie van het lid Recourt over een zo gericht mogelijke inzet van bevoegdheden (t.v.v. 34588-55)](https://www.tweedekamer.nl/zoeken?qry=2017Z02202) · bill's areas | free speech and civil liberties, tier 2 |
 | 14 Feb 2017 | Voor (DERIVED) | Klein (group's vote on the day, X5) | [Motie van het lid Schouten over internationaal vergelijkend onderzoek naar de vormgeving van de parlementaire controle](https://www.tweedekamer.nl/zoeken?qry=2017Z02102) · bill's areas | free speech and civil liberties, tier 2 |
 
-276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

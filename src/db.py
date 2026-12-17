@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import os
 import sqlite3
+import threading
 
 # Brief follow-through and member posts (22 November 2026, Chris: "Build 1",
 # "Build 2", "Do A and B"). Declared here, the single source; the tools that
@@ -639,6 +640,32 @@ CREATE TABLE IF NOT EXISTS un_votes (
   captured_at TEXT NOT NULL,
   PRIMARY KEY (report, draft, state)
 );
+-- UN General Assembly and Security Council votes, 2010 on, from the UN
+-- Digital Library's voting data (tools/un_dl_votes.py, 17 December 2026).
+CREATE TABLE IF NOT EXISTS un_resolutions (
+  record_id TEXT PRIMARY KEY,     -- the Digital Library's record number
+  symbol TEXT,                    -- 'A/RES/78/123', 'S/RES/2712(2023)'
+  body TEXT,                      -- 'General Assembly' | 'Security Council'
+  meeting TEXT,                   -- 'A/78/PV.45'
+  date TEXT,
+  title TEXT,
+  agenda_item TEXT,
+  agenda_title TEXT,
+  subject TEXT,
+  vote_note TEXT,                 -- 'RECORDED ...' | 'ADOPTED WITHOUT VOTE'
+  yes INTEGER, no INTEGER, abstain INTEGER, non_voting INTEGER, members INTEGER,
+  areas TEXT, matched_terms TEXT, tier TEXT,
+  url TEXT,
+  first_seen TEXT, last_seen TEXT
+);
+CREATE INDEX IF NOT EXISTS un_resolutions_date ON un_resolutions(date);
+CREATE TABLE IF NOT EXISTS un_state_votes (
+  record_id TEXT NOT NULL,
+  state_code TEXT NOT NULL,       -- ISO 3166 alpha-3 as the Library prints it
+  state TEXT,
+  position TEXT NOT NULL,         -- for | against | abstain | not voting
+  PRIMARY KEY (record_id, state_code)
+) WITHOUT ROWID;
 -- Northern Ireland Assembly. A SEPARATE table from `items` on purpose: the
 -- published edition is built by "SELECT ... FROM items", so anything stored
 -- there can reach the Slack digest. NI is a watching brief (Christopher,
@@ -1708,6 +1735,34 @@ CREATE TABLE IF NOT EXISTS eu_cmte_docs (
   areas TEXT, matched_terms TEXT, tier INTEGER,
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
+-- How each EU government voted in the Council on acts on our ground, 2009 to
+-- May 2023, from the Council's discontinued open dataset via the Wayback
+-- Machine (tools/eu_council_votes.py, 17 December 2026). Governments, not
+-- people: nothing here feeds a member's score.
+CREATE TABLE IF NOT EXISTS eu_council_acts (
+  act_id TEXT PRIMARY KEY,        -- 'CV1-30431' (2009-16 cube), 'CV2-4133' (2016-23)
+  date TEXT, title TEXT, procedure_ref TEXT, policy_area TEXT,
+  council_action TEXT, voting_rule TEXT, configuration TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, inherited_from TEXT, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS eu_council_positions (
+  act_id TEXT NOT NULL, country TEXT NOT NULL,   -- 'AT', 'EL'
+  position TEXT NOT NULL,         -- favor, against, abstention, not participating
+  PRIMARY KEY (act_id, country)
+) WITHOUT ROWID;
+-- Who spoke in which plenary debate on our ground, 2010 to June 2021, from
+-- Parltrack's MEP activities (tools/eu_parltrack_speeches.py, 17 December
+-- 2026). No words: participation only, so never in eu_speeches (whose rows
+-- feed the stance pass).
+CREATE TABLE IF NOT EXISTS eu_debate_turns (
+  reference TEXT NOT NULL,        -- 'P8_CRE-REV(2018)06-12(2-367-0000)'
+  person_id TEXT NOT NULL,
+  date TEXT, debate TEXT, url TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (reference, person_id)
+);
 CREATE TABLE IF NOT EXISTS eu_speeches (
   speech_id TEXT PRIMARY KEY,     -- 'MTG-PL-...-OTH-...'
   person_id TEXT, date TEXT,
@@ -2667,6 +2722,11 @@ TABLES = (
     "un_calendar",
     "un_documents",
     "un_votes",
+    "un_resolutions",
+    "eu_debate_turns",
+    "eu_council_acts",
+    "eu_council_positions",
+    "un_state_votes",
     "sp_items",
     "sp_members",
     "sp_affiliations",
@@ -3712,8 +3772,47 @@ def _migrate_campaign_names(conn):
         conn.execute('DROP TABLE "{0}"'.format(old))
 
 
+_SCHEMA_TEMPLATES = {}
+_SCHEMA_TEMPLATE_LOCK = threading.Lock()
+
+
+def _schema_template_wanted(conn):
+    """True when init_db may copy a ready-made schema into conn: the switch
+    PM_SCHEMA_TEMPLATE=1 is on (tests/conftest.py sets it), the connection
+    holds nothing at all and has no transaction open."""
+    if os.environ.get("PM_SCHEMA_TEMPLATE") != "1" or conn.in_transaction:
+        return False
+    if conn.execute("SELECT 1 FROM sqlite_master LIMIT 1").fetchone():
+        return False
+    return [r[1] for r in conn.execute("PRAGMA database_list")] == ["main"]
+
+
 def init_db(conn):
-    """Create all tables if absent, and apply column migrations. Idempotent."""
+    """Create all tables if absent, and apply column migrations. Idempotent.
+
+    THE SCHEMA TEMPLATE (16 December 2026, Chris: "many efficiency savings"
+    in the test suite): building the ~1,500 tables, indexes, views and
+    triggers takes 0.4 s, and the suite does it for most of its 14,000
+    tests. With PM_SCHEMA_TEMPLATE=1 an EMPTY connection gets a copy of a
+    store built once per process (sqlite3 backup, ~5 ms) instead; the copy
+    is the same schema, byte for byte (tests/test_schema_template.py). A
+    store that holds anything takes the full path below as always."""
+    if _schema_template_wanted(conn):
+        from src import vote_intern
+        # what decides the schema: the text, and which vote tables are interned
+        key = (SCHEMA, tuple(sorted((n, id(s)) for n, s in vote_intern.SPECS.items())))
+        with _SCHEMA_TEMPLATE_LOCK:
+            tpl = _SCHEMA_TEMPLATES.get(key)
+            if tpl is None:
+                tpl = sqlite3.connect(":memory:", check_same_thread=False)
+                _init_db(tpl)
+                _SCHEMA_TEMPLATES[key] = tpl
+            tpl.backup(conn)
+        return conn
+    return _init_db(conn)
+
+
+def _init_db(conn):
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)

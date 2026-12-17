@@ -149,6 +149,36 @@ class RoundTripTests(unittest.TestCase):
         self.assertEqual(writers.pending(self.stage_dir), [])
         self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 4)
 
+    def heartbeat(self, day):
+        conn = sqlite3.connect(self.writers.db)
+        conn.execute("INSERT OR REPLACE INTO source_runs VALUES ('Brazil weekly', ?, NULL)", (day,))
+        conn.commit()
+        conn.close()
+
+    def test_bookkeeping_only_is_not_merged_or_published(self):
+        """16 December 2026: no publish when a sweep finds nothing new."""
+        import datetime
+        self.heartbeat(datetime.date.today().isoformat())
+        self.assertEqual(self.collect(rows=()), 0)          # only the heartbeat moved
+        writers = self.tool(self.writers)
+        before = open(self.writers.db, "rb").read()
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertEqual(open(self.writers.db, "rb").read(), before)
+        self.assertTrue(os.path.exists(os.path.join(self.stage_dir, ".noop")))
+        self.assertTrue(any("nothing new since the last publish" in l for l in self.out))
+        # its raw file is in place for the next publish of that folder
+        self.assertTrue(os.path.exists(os.path.join(self.writers.raw, "2026-11-14", "br", "list.xml")))
+
+    def test_new_rows_or_a_stale_heartbeat_are_merged(self):
+        self.heartbeat("2026-01-01")                         # stale: publish to refresh it
+        self.assertEqual(self.collect(rows=()), 0)
+        writers = self.tool(self.writers)
+        self.assertEqual(writers.save(self.stage_dir, log=self.out.append), 0)
+        self.assertFalse(os.path.exists(os.path.join(self.stage_dir, ".noop")))
+        self.assertEqual(writers.news(["source_runs", "gaps", "br_agenda_runs#br", "_delta_applied",
+                                       "amendment_text_tries#br"]), [])
+        self.assertEqual(writers.news(["br_speeches", "source_runs"]), ["br_speeches"])
+
     def test_a_raw_file_already_placed_is_not_copied_again(self):
         self.assertEqual(self.collect(), 0)
         writers = self.tool(self.writers)

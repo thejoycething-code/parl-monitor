@@ -17,11 +17,11 @@ Group spells, as the source dates them: VVD (8 November 2012 to 9 January 2022);
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (966)
+## Votes on our ground (969)
 
 Recorded positions (12): “Tegen” 9, “Voor” 3.
-DERIVED positions (954, from the group's vote, X5; not recorded per member): “Tegen” 503, “Voor” 451.
-By area (every vote): abortion: “Tegen” 58, “Voor” 36; assisted dying: “Tegen” 39, “Voor” 32; gender medicine and children: “Voor” 17, “Tegen” 15; conversion practices: “Voor” 3; sex-based rights: “Voor” 52, “Tegen” 44; parental rights and education: “Voor” 50, “Tegen” 47; free speech and civil liberties: “Tegen” 76, “Voor” 51; religious freedom: “Tegen” 82, “Voor” 58; marriage and family: “Tegen” 84, “Voor” 74; surrogacy and embryology: “Tegen” 14, “Voor” 6; prostitution and trafficking: “Voor” 90, “Tegen” 69; organ donation: “Voor” 16, “Tegen” 9.
+DERIVED positions (957, from the group's vote, X5; not recorded per member): “Tegen” 506, “Voor” 451.
+By area (every vote): abortion: “Tegen” 58, “Voor” 36; assisted dying: “Tegen” 39, “Voor” 32; gender medicine and children: “Voor” 17, “Tegen” 15; conversion practices: “Voor” 3; sex-based rights: “Voor” 52, “Tegen” 44; parental rights and education: “Voor” 50, “Tegen” 49; free speech and civil liberties: “Tegen” 76, “Voor” 51; religious freedom: “Tegen” 82, “Voor” 58; marriage and family: “Tegen” 84, “Voor” 74; surrogacy and embryology: “Tegen” 14, “Voor” 7; prostitution and trafficking: “Voor” 90, “Tegen” 70; organ donation: “Voor” 16, “Tegen” 9.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 19 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ceder c.s. over pleiten voor een gezamenlijke en duidelijke veroordeling van het aanhoudende geweld in Nigeria](https://www.tweedekamer.nl/zoeken?qry=2025Z12657) · bill's areas · their vote meant: yes backed a motion urging a joint and clear condemnation of ongoing violence in Nigeria, in the European Council debate (read by the free session judge) | religious freedom, tier 1 |
 | 17 Jun 2025 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diederik van Dijk over een spoedige benoeming van een nieuwe EU-gezant voor de godsdienstvrijheid](https://www.tweedekamer.nl/zoeken?qry=2025Z12098) · their vote meant: voting yes backed a motion calling for a swift appointment of a new EU envoy for freedom of religion (read by the free session judge) | religious freedom, tier 1 |
 
-946 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+949 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

@@ -206,7 +206,13 @@ On the Mini, `jobs/live-clip.sh` runs on weekdays at 09:15 London, in its own la
   has been silent for 12 minutes.
 
 What it keeps:
-* Clips and the player copy on the site are deleted after 3 days (`site_days`).
+* The player copy and each clip's raw, 9:16 and 1:1 shapes on the site are deleted after 3 days (`site_days`).
+  Each clip's 4:5, 16:9 and captions, and the day's page files, are kept for good (17 December 2026, Chris's
+  Asana task: every clip gets a permanent link), and every clip is listed in `live/clips.json`, the catalogue the
+  Clips page (`/debate-packs/clips.html`) reads. James Bot links a clip as `clips.html?date=<day>#<clip>`, never
+  `debate-packs/today.html`. `tools/live_clip.py catalogue [--root <backup>] [--republish]` seeds or repairs the
+  catalogue from the sittings kept on the Mini (and puts kept shapes back on the site);
+  `node tools/live_publish.mjs list <date>` shows what the site holds for a day.
 * The recording, the fetched spans and the finished clips on the Mini are
   deleted after 30 days (`keep_days`). There is no permanent copy (Chris,
   29 November 2026): after that, cut from Parliament TV's archive.
@@ -305,7 +311,14 @@ new message (not a thread reply) that tags James Bot with the speech:
 
 Parliament TV times are times into the recording, as the page's form takes
 them (`2:10` is two minutes ten); Oireachtas TV times are Irish clock times,
-as its day page lists them. A name is optional and only labels the clip.
+as its day page lists them. A name is optional, and is used only when it is a
+member's in the store or a speaker's in the committee's transcript (16 December
+2026: "Live demo here" had made "Live" the speaker). Without one, the words
+heard are matched to the committee's published transcript (src/clip_speaker.py):
+whoever speaks most of the clip is named in the answer and quoted for X, by
+their yes or no where they give one; the name plate is added only when they
+speak all of it. On the floor, the Chair's "I call ..." just before the clip
+names the speaker. Otherwise no name is given.
 James Bot answers in the thread that it is cutting, then with the clip's
 length, the page to download every shape from, the source link and the text
 for X. A message it can't read gets an answer saying what to send.
@@ -321,7 +334,9 @@ not answer it itself. `serve` (the clip-requests lane, 07:30 to 23:30) reads
 and removes those files once a minute and cuts each one exactly as a request
 from the page (src/slack_clips.py `inbox`), answering in the tag's thread as
 James Bot through the CoS's sender (slack_bot.py). Tags made overnight wait in
-the folder and are cut at 07:30. To use James Bot in a new channel, invite him
+the folder and are cut at 07:30. Slack sends a tag again when its message is
+edited, so each tag is taken once (data/live/slack-seen.json, kept across
+restarts): to change a clip, reply in its thread or tag him again. To use James Bot in a new channel, invite him
 to it (`/invite @James Bot`).
 
 The older way, polling channels with the Monitor's own Slack app, stays in the
@@ -368,6 +383,22 @@ question, debate, Commons, Dáil, Leaders' Questions...). The clip lane
   files:write scope), with the page for the rest. If the upload fails the
   answer links the page instead.
 
+**No one named: James Bot's judgment (16 December 2026).** Chris, after "@James
+Bot please clip the strongest exchange from Monday's Joint Committee session on
+the Draft Conversion Practices Bill ... <link>" got "I couldn't tell whose speech
+you mean": "so he can use judgment on requests like the one I have in the
+future". A tag that names no one but carries a UK committee's Parliament TV link
+(or names the committee) reads that session's published transcript, takes every
+question with the answers it drew (src/committee_clips.all_exchanges) and picks
+the sharpest (`judge`): the most of the topic's words, then a question that
+presses ("Do you accept ..."), then an answer that says yes or no, then the
+fuller answer. The reply names the questioner and the witness and says a name
+changes it. Before the transcript is published (a few days) he says so and asks
+for a name or times. A second panel in the same recording is now counted from
+its own "Witness(es)" line in Parliament TV's log, at the pace of the words
+before it (`place(..., said=)`): counted from the opening, the minister's answer
+that day was placed about six minutes early, outside the stretch heard.
+
 Two fixes the first tests found (3 December 2026): an archive recording
 ignores the manifest's start/end and returns the whole sitting, so
 `fetch_span` cuts it by offset (yt-dlp --download-sections) when the window is
@@ -409,6 +440,34 @@ answered in one plain line; the detail stays in the clip log.
    A new request ("clip Danny Kruger's speech yesterday") in the thread is
    read as a new one. Anything else gets a one-line list of what can be
    changed. All rules, no model.
+
+   *One case uses a model* (Chris, 16 December 2026: "adapt so he can use
+   judgment on requests like the one I have in the future"): a **Parliament
+   TV link with no speaker, when no transcript is out yet** (above), or a
+   speaker the record doesn't show yet. (An exchange picked from a transcript
+   is found by its words in the heard sitting too, because the transcript has
+   no times.) The sitting is heard whole on the Mini (src/heard.py, about
+   10 to 25 minutes the first time, kept 30 days), then Claude Code on the
+   Mini's plan allowance (no API key, no tools) chooses from its numbered
+   sentences (src/clip_judge.py). The code refuses any stretch that isn't in
+   the recording or isn't 20 to 150 seconds. The reply says it was his choice,
+   why, and who he thinks is speaking, and gives up to two others with
+   their times: reply with those times to cut one. No name plate and no X
+   text, because the record hasn't said who is speaking. A sitting still live
+   is refused until the full recording is up. Westminster only for now.
+   A committee and a day ("the Joint Committee on Monday") do instead of the
+   link. A named speaker with a link is looked for in Hansard, then in the
+   committee's transcript, then in the heard sitting.
+
+   *The face check* (Chris, 16 December 2026: "Ensure faces are centred too",
+   "Work that face check into all video editing across all projects";
+   src/speakercrop.py). Every cropped shape from every cutter is checked after
+   the cut: the speaker's face near the centre at the start, middle and end of
+   each shot. A shot that fails is looked at closer and cut again; one that
+   still fails, or a shot of the room with no clear speaker, shows the whole
+   picture over a blur. The reply, page data, pack report or engine request
+   then says "Framing unchecked" with the times. `python3 tools/face_check.py
+   CUT.mp4` checks any other finished video on the Mac. No AI.
 
 6. **Supercuts of a debate on our issues** (Chris, 3 December 2026: "Also
    make it so it can do supercuts of debates on our issues"): "a supercut of

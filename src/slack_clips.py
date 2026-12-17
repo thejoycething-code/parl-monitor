@@ -55,6 +55,8 @@ HELP = ("Say whose speech, and if you like the day, the subject and the shapes: 
         "`Danny Kruger's speech on assisted dying yesterday`, `Mary Lou McDonald at Leaders' Questions on "
         "Tuesday, 9:16`, `the whole of Jas Athwal's speech on 2 December, all shapes`. I cut about a minute "
         "of the best part unless you ask for the whole speech; 4:5 unless you ask for 16:9, square or 9:16. "
+        "With a Parliament TV link and no name I listen to the sitting and choose: `the strongest exchange on "
+        "parents' rights` and the link. "
         "For an exact stretch, send the Parliament TV or Oireachtas TV link and the start and end times.")
 
 _URL = re.compile(r"<(https?://[^>|\s]+)(?:\|[^>]*)?>|(https?://\S+)")
@@ -104,6 +106,13 @@ def parse(text):
             "shapes": cd.shapes(text), "clean": cd.clean(text)}, None
 
 
+def speaker_named(words, people):
+    """The member `parse`'s capitalised words name, or "". A name is never a guess: "Live demo here: <link> 1:55:02 to
+    1:56:07" made "Live" the speaker, on the clip's answer and its text for X (16 December 2026)."""
+    member = cd.find_member(words, people) if words else None
+    return member["name"] if member else ""
+
+
 # -- Slack ---------------------------------------------------------------------
 
 def _get(method, params, token, opener=None):  # pragma: no cover - network
@@ -150,7 +159,8 @@ def mentions(token, channels, mention_ids, state, get=_get, log=print):
 
 def inbox(folder, log=print):
     """The tags James Bot's listener dropped in `folder`, oldest first; each file
-    is removed once read, so a tag is cut once."""
+    is removed once read. `back`: handed back by the hearer (src/heard.py), so a
+    tag seen before that is still owed its clip."""
     out = []
     try:
         names = sorted(n for n in os.listdir(folder) if n.endswith(".json"))
@@ -172,11 +182,31 @@ def inbox(folder, log=print):
             item = {"channel": tag["channel"], "ts": str(tag["ts"]),
                     "thread_ts": str(tag.get("thread_ts") or tag["ts"]),
                     "text": tag.get("text") or "", "user": tag.get("user")}
+            if name.startswith("heard-"):
+                item["back"] = True
             if tag.get("files") or tag.get("file_error"):  # a video attached (src/file_clips.py)
                 item["files"] = list(tag.get("files") or [])
                 item["file_error"] = tag.get("file_error") or ""
             out.append(item)
     return sorted(out, key=lambda t: float(t["ts"]))
+
+
+def once(tags, seen, keep=1000, log=print):
+    """The tags not taken before. `seen` (["channel/ts"], the newest `keep`) is updated in place.
+
+    Slack sends a mention again each time its message is edited, with the same ts, so an edited tag was cut and
+    answered twice (16 December 2026). A tag the hearer hands back is let through: it has had no clip yet."""
+    out = []
+    for tag in tags:
+        key = "%s/%s" % (tag["channel"], tag["ts"])
+        if key in seen and not tag.get("back"):
+            log("  slack: %s was taken already (its message was edited): not answered again" % key)
+            continue
+        if key not in seen:
+            seen.append(key)
+        out.append(tag)
+    del seen[:-keep]
+    return out
 
 
 def reply(channel, thread_ts, text, token=None, runner=subprocess.run, sender=None):
@@ -212,7 +242,7 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
     """The thread's answer once the clip is cut: what was found, the shapes
     attached (4:5 unless others were asked for), and where the rest are."""
     shapes = shapes or [cd.DEFAULT_SHAPE]
-    who = lw.who_of(clip.get("member")) if clip.get("member") and clip["member"].get("name") else ""
+    who = lw.who_of(clip.get("member")) or lw.who_of(clip.get("speaker"))
     secs = clip.get("seconds") or (clip.get("end", 0) - clip.get("start", 0))
     names = ", ".join(cd.SHAPE_NAMES[k] for k in shapes)
     style = ("clean: no logo, name or captions" if clip.get("clean")
@@ -230,6 +260,8 @@ def answer(clip, page_url, shapes=None, found="", attached=False):
                      % (cd.length(secs), cd.length(whole)))
     if clip.get("note"):
         lines.append("(%s%s.)" % (clip["note"][0].upper(), clip["note"][1:]))
+    if clip.get("framing"):                                 # the face check (src/speakercrop.py): never silently
+        lines.append(clip["framing"] + ".")
     others = [cd.SHAPE_NAMES[k] for k in cd.ALL_SHAPES if k not in shapes]
     if clip.get("local_only"):
         # cut from a file someone sent (src/file_clips.py): nothing goes on the page
@@ -298,7 +330,8 @@ def follow_up(text, prev):
     if cd.is_request(text) and not (again or longer or shorter or times or clean or branded):   # "clip Danny Kruger's speech": new
         return None, None
     if not (shaped or longer or shorter or times or again or clean or branded):
-        return None, FOLLOW_HELP
+        # "Bridget Phillipson at the Joint Committee on Monday" in a clip thread asks for another clip
+        return None, (None if cd.SPOKEN.search(text) else FOLLOW_HELP)
     req = {k: v for k, v in prev.items() if k not in ("id", "from")}
     said = []
     if clean:
@@ -321,6 +354,9 @@ def follow_up(text, prev):
         start = _hms(times[0]) if irish else times[0]
         end = (_hms(times[1]) if irish else times[1]) if len(times) >= 2 else _shift(start, PART_S)
         req.update(start_in=start, end_in=end)
+        if req.pop("judged", None):                         # the person's choice now, not James Bot's
+            req.pop("note", None)
+            req.pop("found", None)
         for k in ("speech_text", "whole"):                  # exact times: cut just that stretch
             req.pop(k, None)
         said.append("%s to %s" % (start, end))

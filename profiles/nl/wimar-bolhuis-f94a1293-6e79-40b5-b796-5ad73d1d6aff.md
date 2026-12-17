@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **vaste commissie voor Onderwijs, Cultuur en Wetenschap**: took part in 0 of 14 debate(s), 2026-06-24 to 2026-12-09.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 5 of 12 debate(s), 2026-06-24 to 2026-12-09.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 7 debate(s), 2026-06-24 to 2026-12-10.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 8 debate(s), 2026-06-24 to 2026-12-16.
 - **vaste commissie voor Defensie**: took part in 5 of 6 debate(s), 2026-06-22 to 2026-10-29.
 - **vaste commissie voor Buitenlandse Zaken**: took part in 1 debate(s) (not a member), 2026-07-01 to 2026-07-01.
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 1 debate(s) (not a member), 2026-10-07 to 2026-10-07.

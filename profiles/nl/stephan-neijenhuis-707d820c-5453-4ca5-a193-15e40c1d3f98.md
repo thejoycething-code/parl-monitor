@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Justitie en Veiligheid**: took part in 1 of 44 debate(s), 2025-11-24 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 0 of 25 debate(s), 2025-11-19 to 2026-12-03.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 14 of 24 debate(s), 2025-12-17 to 2026-12-09.
-- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 7 debate(s), 2026-02-12 to 2026-09-03.
+- **vaste commissie voor Koninkrijksrelaties**: took part in 0 of 8 debate(s), 2026-02-12 to 2026-12-16.
 - **vaste commissie voor Asiel en Migratie**: took part in 1 debate(s) (not a member), 2026-12-14 to 2026-12-14.
 
 Basis: sittings: the parliament's list of who took part; not a roll call (usually one member per party takes part in a committee debate). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

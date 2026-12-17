@@ -469,7 +469,7 @@ def recaption(pack_dir, ff, log=print, only=None, provisional=True, aspect="16:9
     hd, final = os.path.join(clips, "speech-hd"), os.path.join(clips, "final")
     fontsdir = os.path.join(hd, "fonts"); sc.copy_fonts(fontsdir)
     logo = sc.LOGO if os.path.exists(sc.LOGO) else None
-    done = []
+    done, unchecked = [], []
     n = 0
     for s, c, span in plan(state, speeches, onside, only=only):
         n += 1
@@ -506,17 +506,16 @@ def recaption(pack_dir, ff, log=print, only=None, provisional=True, aspect="16:9
             # A named position stands; otherwise the speaker in the centre, shot by shot (src/speakercrop.py;
             # Chris, 5 December 2026: "We should always ensure the speaker is centre"), checked after the cut.
             from src import speakercrop
-            x = speakercrop.crop_x_for(ff, part, crop or crops.get(_bare(s["name"])), crop_w, log=log)
-            geometry = "crop=%d:1080:%s:0,scale=%d:%d:flags=lanczos,format=yuv420p" % (crop_w, x, play[0], play[1])
             clean = os.path.join(final, "speech-" + tag + suffix + "-clean.mp4")
 
             def cut_clean(vf, clean=clean):
                 sc._run([ff, "-y", "-loglevel", "error", "-i", part, "-vf", vf, "-c:v", "libx264", "-crf", "18",
                          "-preset", "medium", "-c:a", "copy", "-movflags", "+faststart", clean])
-            cut_clean(geometry)
-            if speakercrop.recheck(ff, clean, lambda: cut_clean(speakercrop.wide_fill(play[0], play[1])
-                                                                + ",format=yuv420p"), log=log):
-                geometry = speakercrop.wide_fill(play[0], play[1], "wc") + ",format=yuv420p"
+            geometry, framing = speakercrop.framed(ff, part, clean, lambda g: cut_clean(g + ",format=yuv420p"), crop_w,
+                                                   play, crop or crops.get(_bare(s["name"])), log=log)
+            geometry += ",format=yuv420p"
+            if framing:
+                unchecked.append("* **%s** (%s): %s." % (s["name"], os.path.basename(clean), framing))
             chain.append("[0:v]" + geometry + "[c]"); src = "[c]"
         if logo:
             lx, ly = ((play[0] - sc.LOGO_W - 70), 70) if aspect == "16:9" else (60, 60)
@@ -531,4 +530,7 @@ def recaption(pack_dir, ff, log=print, only=None, provisional=True, aspect="16:9
         gaps = sum(b[1] - a[2] for a, b in zip(item["cards"], item["cards"][1:]) if b[1] - a[2] > 3)
         log("  %-28s %s  %6.1fs  %3d cards, %.0fs uncaptioned  -> %s" % (s["name"], c.get("at"), dur, len(cards), gaps, os.path.basename(out)))
         done.append(out)
+    if aspect != "16:9":                                    # the face check's list, for whoever posts these
+        with open(os.path.join(final, "framing%s.md" % suffix), "w", encoding="utf-8") as fh:
+            fh.write("# Framing, %s\n\n%s\n" % (aspect, "\n".join(unchecked) or "Every speaker checked and centred."))
     return done

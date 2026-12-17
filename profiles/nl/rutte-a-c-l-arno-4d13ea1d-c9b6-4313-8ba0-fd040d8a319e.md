@@ -17,11 +17,11 @@ Group spells, as the source dates them: VVD (20 September 2012 to 12 October 201
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (485)
+## Votes on our ground (488)
 
 Recorded positions (6): “Tegen” 6.
-DERIVED positions (479, from the group's vote, X5; not recorded per member): “Tegen” 282, “Voor” 197.
-By area (every vote): abortion: “Tegen” 25, “Voor” 17; assisted dying: “Tegen” 17, “Voor” 12; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 2; sex-based rights: “Voor” 19, “Tegen” 17; parental rights and education: “Tegen” 22, “Voor” 15; free speech and civil liberties: “Tegen” 47, “Voor” 22; religious freedom: “Tegen” 54, “Voor” 28; marriage and family: “Tegen” 65, “Voor” 41; surrogacy and embryology: “Tegen” 4, “Voor” 1; prostitution and trafficking: “Tegen” 36, “Voor” 36; organ donation: “Voor” 10, “Tegen” 5.
+DERIVED positions (482, from the group's vote, X5; not recorded per member): “Tegen” 285, “Voor” 197.
+By area (every vote): abortion: “Tegen” 25, “Voor” 17; assisted dying: “Tegen” 17, “Voor” 12; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 2; sex-based rights: “Voor” 19, “Tegen” 17; parental rights and education: “Tegen” 24, “Voor” 15; free speech and civil liberties: “Tegen” 47, “Voor” 22; religious freedom: “Tegen” 54, “Voor” 28; marriage and family: “Tegen” 65, “Voor” 41; surrogacy and embryology: “Tegen” 4, “Voor” 2; prostitution and trafficking: “Tegen” 37, “Voor” 36; organ donation: “Voor” 10, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 4 Jul 2019 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Segers en Buitenweg over een verkenning naar de toedracht van de recente stijging in aangiften mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2019Z14640) · their vote meant: a Yes vote backed the Segers and Buitenweg motion calling for an exploration of the causes of the recent rise in reported human trafficking (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Jul 2019 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Segers c.s. over mogelijke negatieve herverdeeleffecten in de nieuwe regeling](https://www.tweedekamer.nl/zoeken?qry=2019Z14638) · bill's areas · their vote meant: a No vote opposed Segers's motion on possible negative redistribution effects of the new scheme (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-465 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+468 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

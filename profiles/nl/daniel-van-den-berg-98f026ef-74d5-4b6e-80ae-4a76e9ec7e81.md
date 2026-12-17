@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 17 debate(s), 2025-12-09 to 2026-12-14.
 - **vaste commissie voor Defensie**: took part in 1 of 13 debate(s), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 11 of 12 debate(s), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 2 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 12 of 13 debate(s), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 2 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 1 debate(s) (not a member), 2026-03-12 to 2026-03-12.
 - **vaste commissie voor Justitie en Veiligheid**: took part in 1 debate(s) (not a member), 2026-03-23 to 2026-03-23.
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 1 debate(s) (not a member), 2026-06-24 to 2026-06-24.

@@ -25,11 +25,11 @@ Group spells, as the source dates them: D66 (17 June 2010 to 25 October 2017).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (437)
+## Votes on our ground (440)
 
 Recorded positions (9): “Voor” 5, “Tegen” 4.
-DERIVED positions (428, from the group's vote, X5; not recorded per member): “Voor” 274, “Tegen” 154.
-By area (every vote): abortion: “Voor” 17, “Tegen” 10; assisted dying: “Voor” 27, “Tegen” 18; gender medicine and children: “Voor” 5; sex-based rights: “Voor” 19, “Tegen” 2; parental rights and education: “Voor” 26, “Tegen” 13; free speech and civil liberties: “Voor” 48, “Tegen” 9; religious freedom: “Voor” 33, “Tegen” 32; marriage and family: “Voor” 50, “Tegen” 43; surrogacy and embryology: “Tegen” 2, “Voor” 2; prostitution and trafficking: “Voor” 55, “Tegen” 30; organ donation: “Voor” 10, “Tegen” 2.
+DERIVED positions (431, from the group's vote, X5; not recorded per member): “Voor” 276, “Tegen” 155.
+By area (every vote): abortion: “Voor” 17, “Tegen” 10; assisted dying: “Voor” 27, “Tegen” 18; gender medicine and children: “Voor” 5; sex-based rights: “Voor” 19, “Tegen” 2; parental rights and education: “Voor” 27, “Tegen” 14; free speech and civil liberties: “Voor” 48, “Tegen” 9; religious freedom: “Voor” 33, “Tegen” 32; marriage and family: “Voor” 50, “Tegen” 43; surrogacy and embryology: “Voor” 3, “Tegen” 2; prostitution and trafficking: “Voor” 56, “Tegen” 30; organ donation: “Voor” 10, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 23 Feb 2017 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Gewijzigde motie van de leden Dijkgraaf en Dik-Faber (t.v.v. 29323, nr. 115) over verbeteren van de registratie van het aantal zwangerschap…](https://www.tweedekamer.nl/zoeken?qry=2017Z03158) · their vote meant: no meant opposing that amended motion, so it would not be adopted (read by the free session judge) | abortion, tier 1 |
 | 23 Feb 2017 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Recourt over beveiliging van moskeeën op basis van het dreigingsbeeld](https://www.tweedekamer.nl/zoeken?qry=2017Z03141) | religious freedom, tier 2 |
 
-417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+420 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

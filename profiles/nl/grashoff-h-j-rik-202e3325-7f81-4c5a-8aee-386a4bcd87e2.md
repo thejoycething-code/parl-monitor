@@ -17,11 +17,11 @@ Group spells, as the source dates them: GL (23 November 2010 to 19 September 201
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (364)
+## Votes on our ground (366)
 
 Recorded positions (8): “Voor” 5, “Tegen” 3.
-DERIVED positions (356, from the group's vote, X5; not recorded per member): “Voor” 261, “Tegen” 95.
-By area (every vote): abortion: “Voor” 16, “Tegen” 6; assisted dying: “Voor” 26, “Tegen” 11; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 14; parental rights and education: “Voor” 23, “Tegen” 12; free speech and civil liberties: “Voor” 54, “Tegen” 9; religious freedom: “Voor” 33, “Tegen” 26; marriage and family: “Voor” 31, “Tegen” 11; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Voor” 66, “Tegen” 22; organ donation: “Voor” 8, “Tegen” 2.
+DERIVED positions (358, from the group's vote, X5; not recorded per member): “Voor” 262, “Tegen” 96.
+By area (every vote): abortion: “Voor” 16, “Tegen” 6; assisted dying: “Voor” 26, “Tegen” 11; gender medicine and children: “Voor” 1; sex-based rights: “Voor” 14; parental rights and education: “Voor” 24, “Tegen” 13; free speech and civil liberties: “Voor” 54, “Tegen” 9; religious freedom: “Voor” 33, “Tegen” 26; marriage and family: “Voor” 31, “Tegen” 11; surrogacy and embryology: “Tegen” 2; prostitution and trafficking: “Voor” 66, “Tegen” 22; organ donation: “Voor” 8, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over sluiting van moskeeën en culturele centra](https://www.tweedekamer.nl/zoeken?qry=2018Z06063) | religious freedom, tier 2 |
 | 10 Apr 2018 | Tegen (DERIVED) | GroenLinks (group's vote on the day, X5) | [Motie van het lid De Graaf over vervolging van de in België als staatsgevaarlijk aangemerkte imam](https://www.tweedekamer.nl/zoeken?qry=2018Z06062) | religious freedom, tier 2 |
 
-344 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+346 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

@@ -6,6 +6,19 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CUNDINAMARCA
 - **Source id:** `camara/salazar perdomo julio roberto`
 
+## Votes on our ground (3)
+
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “no” 1, “yes” 1; marriage and family: “yes” 1.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 14 May 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.190-2023C PROGRAMA NACIONAL DE ESTERILIZACIÓN DE GATOS Y PERROS - ART. 5,6,8,11,12,13,14,15,16 PONENCIA: PROGRAMA NACIONAL DE ESTERILIZA… | marriage and family, tier 2 |
+| 29 Mar 2023 | no | CONSERVADOR (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
+| 29 Mar 2023 | yes | CONSERVADOR (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+
 ## Bills and items on our ground they authored or introduced (4)
 
 | Date | Title | Key | Role | Areas |

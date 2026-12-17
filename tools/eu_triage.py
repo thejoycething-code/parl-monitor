@@ -79,6 +79,13 @@ SOURCES = {
 # new table cannot slip through unjudged AND unexplained -- which is how
 # eu_dossiers surfaced: the guard caught it on its first run.
 EXEMPT = {
+    # 17 December 2026 (thread "Close EU and UN data gaps")
+    "eu_council_acts": "governments' votes in the Council 2009 to May 2023 (a closed archive): "
+                       "states, not members, so no stance to judge; the act's title is shown "
+                       "with its taxonomy areas",
+    "eu_debate_turns": "participation only, 2010 to June 2021 (who spoke in a debate, from "
+                       "Parltrack): no words to judge, and the debate's own votes and texts "
+                       "are judged where they are stored",
     # 20 October 2026 (branch gaps-europe)
     "eu_cmte_agenda": "committee agenda points are forward dates, shown with the taxonomy's "
                       "areas only (no why-line to write); the points that matter are judged "

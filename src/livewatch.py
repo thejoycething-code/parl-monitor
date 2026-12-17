@@ -925,3 +925,48 @@ def save_state(path, state):
     with open(tmp, "w", encoding="utf-8") as fh:
         json.dump(state, fh, indent=1, sort_keys=True)
     os.replace(tmp, path)
+
+
+# -- the clips catalogue (17 December 2026) ----------------------------------------
+#
+# Chris's Asana task, 17 December 2026: every clip James Bot or the page cuts gets a permanent link and is listed
+# on the Monitor, never only on debate-packs/today.html, which rolls over at midnight. The Mini keeps
+# live/clips.json in the site's Blob store: one entry per clip, newest first, read by the Clips page
+# (debate-packs/clips.html, /api/live?clips=1). The Blob purge (tools/live_publish.mjs) deletes a day's player
+# segments and its other shapes after site_days, but keeps the shapes below and the day's page files for good,
+# so the catalogue's links never break: a 45-second clip's 4:5, 16:9 and captions are about 60 MB.
+
+KEEP_SHAPES = ("portrait", "landscape", "srt")
+
+
+def catalogue_entry(day, sitting, clip, title="", house="", venue=""):
+    """One clip -> its catalogue entry, or None when nothing of it is on the site."""
+    site = clip.get("site") or clip.get("files_site") or {}
+    if isinstance(clip.get("files"), dict) and all(str(v).startswith("live/") for v in clip["files"].values()):
+        site = site or clip["files"]                       # a page view's clip: its files are site paths
+    if not site:
+        return None
+    who = clip.get("member") or clip.get("speaker") or {}
+    if isinstance(who, str):
+        who = {"name": who}
+    start = clip.get("start")
+    at = iso(start) if isinstance(start, (int, float)) else (clip.get("at") or "")
+    return {"id": clip["id"], "date": day, "sitting": sitting, "title": title or "", "house": house or "",
+            "venue": venue or "", "name": who.get("name") or clip.get("name") or "", "party": who.get("party") or clip.get("party") or "",
+            "at": at, "seconds": clip.get("seconds"), "quote": clip.get("quote") or "",
+            "passage": " ".join((clip.get("passage") or "").split()[:80]), "link": clip.get("link") or "",
+            "files": {k: v for k, v in site.items() if k in KEEP_SHAPES},
+            "page": "/debate-packs/clips.html?date=%s#%s" % (day, clip["id"])}
+
+
+def catalogue_add(entries, entry):
+    """The catalogue with `entry` in (replacing its old self), newest first."""
+    if not entry:
+        return entries
+    out = [e for e in entries if e.get("id") != entry["id"]] + [entry]
+    return sorted(out, key=lambda e: (e.get("date") or "", e.get("at") or ""), reverse=True)
+
+
+def clip_page(base, day, cid=None):
+    """The clip's permanent address on the staff site: the Clips page at its day."""
+    return "%s/debate-packs/clips.html?date=%s%s" % ((base or "").rstrip("/"), day, "#" + cid if cid else "")

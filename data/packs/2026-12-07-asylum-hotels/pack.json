@@ -1,0 +1,77 @@
+{
+ "event_start": "2026-12-07T14:33:44+00:00",
+ "title": "Asylum Hotels",
+ "house": "Commons",
+ "date": "2026-12-07",
+ "ext_id": "3DADFA47-8B67-4A62-9C26-A893DD4910EB",
+ "event": "4cc6b5ab-671f-45e7-9323-a9a1a323a5e2",
+ "divisions": [],
+ "location": "Commons Chamber",
+ "manifest": "https://2f0f8fc-az-westeurope-fsly.cdn.redbee.live/ukparliament/parliamentlive/assets/4cc6b5ab-671f-45e7-9323-a9a1a323a5e2_0D62A9b/materials/BNuQM73KYC_0D62A9b/vod-idx-2.ism/.m3u8",
+ "directions": {},
+ "areas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "speakers": [
+  {
+   "key": "4449",
+   "name": "Anna Turley",
+   "party": null,
+   "seat": null,
+   "spans": [],
+   "first": null
+  },
+  {
+   "key": "5055",
+   "name": "Max Wilkinson",
+   "party": "LD",
+   "seat": "Cheltenham",
+   "spans": [],
+   "first": null
+  },
+  {
+   "key": "5346",
+   "name": "Calum Miller",
+   "party": "LD",
+   "seat": "Bicester and Woodstock",
+   "spans": [],
+   "first": null
+  },
+  {
+   "key": "206",
+   "name": "Mr David Lammy",
+   "party": "Lab",
+   "seat": "Tottenham",
+   "spans": [],
+   "first": null
+  },
+  {
+   "key": "5110",
+   "name": "Euan Stainbank",
+   "party": "Lab",
+   "seat": "Falkirk",
+   "spans": [],
+   "first": null
+  },
+  {
+   "key": "345",
+   "name": "Sir Edward Leigh",
+   "party": "Con",
+   "seat": "Gainsborough",
+   "spans": [],
+   "first": null
+  }
+ ]
+}

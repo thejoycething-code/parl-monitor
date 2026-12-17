@@ -45,6 +45,12 @@ if [ "$SLOT" = morning ]; then
   python3 tools/petition_watch.py || echo "  [gap] the petition watch failed"
 fi
 
+# A pack for every flagged sitting, chamber or not (tools/pack_watches.py; 17
+# December 2026, Chris's Asana task): committee evidence sessions once their
+# transcript is out, Westminster Hall, statements, urgent questions, Grand
+# Committee and bill committees from Hansard. Writes data/packs/ only.
+python3 tools/pack_watches.py 2>&1 | tee "$LOGS/packs.log" || echo "  [gap] the pack sweep failed"
+
 # Supreme Court backfill, a daily drip on the morning slot until it is done.
 if [ "$SLOT" = morning ] && [ ! -f data/ca-courts-backfill.done ]; then
   python3 tools/ca_courts.py --backfill --since 2010 --limit 150 --budget-seconds 900 2>&1 \

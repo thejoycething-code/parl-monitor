@@ -299,7 +299,10 @@ def speech_since(run):
     and to 1 January of the year before (SPEECH_YEARS_BACK); an explicit earlier
     --since (the history backfill) stands."""
     today = datetime.date.fromisoformat(run.today)
-    back = (today - datetime.timedelta(days=SPEECH_LOOKBACK_DAYS)).isoformat()
+    from src import sweep
+    back = (today - datetime.timedelta(days=sweep.days(SPEECH_LOOKBACK_DAYS, run.conn))).isoformat()
+    if sweep.daily():
+        return min(run.since, back)          # the weekly reads back to the floor
     floor = "{0}-01-01".format(today.year - SPEECH_YEARS_BACK)
     return min(run.since, back, floor)
 

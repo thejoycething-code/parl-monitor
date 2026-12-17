@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **vaste commissie voor Infrastructuur en Waterstaat**: took part in 6 of 34 debate(s), 2026-01-29 to 2026-12-09.
-- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 31 debate(s), 2026-02-02 to 2026-12-02.
+- **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 0 of 32 debate(s), 2026-02-02 to 2026-12-16.
 - **vaste commissie voor Klimaat en Groene Groei**: took part in 0 of 28 debate(s), 2025-11-27 to 2026-12-08.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 20 debate(s), 2026-01-29 to 2026-12-09.

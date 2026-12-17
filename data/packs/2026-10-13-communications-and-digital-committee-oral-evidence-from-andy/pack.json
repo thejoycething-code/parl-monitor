@@ -1,0 +1,88 @@
+{
+ "kind": "evidence",
+ "title": "Communications and Digital Committee: oral evidence from Andy Burrows, Sonia Livingstone and Katie Freeman-Tayler",
+ "house": "Lords",
+ "date": "2026-10-13",
+ "location": "Communications and Digital Committee",
+ "committee": "Communications and Digital Committee",
+ "session": 18132,
+ "record_url": "https://committees.parliament.uk/oralevidence/18132/html/",
+ "record_label": "Transcript",
+ "event": "6ca9e07c-8c7c-4b12-91ff-d3e9ed13654c",
+ "event_start": "2026-10-13T13:25:07+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "1588",
+   "name": "Baroness Keeley",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "Sonia Livingstone",
+   "name": "Sonia Livingstone",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Andy Burrows",
+   "name": "Andy Burrows",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Katie Freeman-Tayler",
+   "name": "Katie Freeman-Tayler",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "4238",
+   "name": "Lord Storey",
+   "party": "Liberal Democrat",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "891",
+   "name": "Lord Kirkhope of Harrogate",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4127",
+   "name": "Baroness Elliott of Whitburn Bay",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4990",
+   "name": "Baroness Owen of Alderley Edge",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5391",
+   "name": "Baroness Caine of Kentish Town",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

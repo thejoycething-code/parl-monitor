@@ -74,8 +74,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 - **vaste commissie voor Financiën**: took part in 19 of 26 debate(s), 2025-11-17 to 2026-12-03.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
 - **vaste commissie voor Landbouw, Visserij, Voedselzekerheid en Natuur**: took part in 0 of 15 debate(s) as a substitute (Plv. lid), 2026-01-14 to 2026-12-09.
-- **vaste commissie voor Digitale Zaken**: took part in 0 of 12 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 5 of 8 debate(s), 2026-03-19 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 0 of 13 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 6 of 9 debate(s), 2026-03-19 to 2026-12-16.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 0 of 5 debate(s), 2026-11-26 to 2026-12-14.
 - **vaste commissie voor Europese Zaken**: took part in 1 of 4 debate(s), 2026-03-31 to 2026-11-26.
 

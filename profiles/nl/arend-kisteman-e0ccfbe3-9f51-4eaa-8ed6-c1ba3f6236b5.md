@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 7 of 20 debate(s), 2026-03-25 to 2026-12-14.
 - **vaste commissie voor Volkshuisvesting en Ruimtelijke Ordening**: took part in 0 of 17 debate(s), 2026-03-09 to 2026-11-26.
 - **vaste commissie voor Defensie**: took part in 0 of 13 debate(s) as a substitute (Plv. lid), 2025-11-26 to 2026-10-29.
-- **vaste commissie voor Digitale Zaken**: took part in 1 of 12 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-10.
-- **vaste commissie voor Economische Zaken**: took part in 5 of 10 debate(s), 2025-12-18 to 2026-11-18.
+- **vaste commissie voor Digitale Zaken**: took part in 1 of 13 debate(s) as a substitute (Plv. lid), 2026-01-29 to 2026-12-16.
+- **vaste commissie voor Economische Zaken**: took part in 5 of 11 debate(s), 2025-12-18 to 2026-12-16.
 - **vaste commissie voor Sociale Zaken en Werkgelegenheid**: took part in 0 of 3 debate(s), 2026-11-24 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 0 of 2 debate(s), 2026-11-26 to 2026-12-03.
 - **vaste commissie voor Volksgezondheid, Welzijn en Sport**: took part in 1 debate(s) (not a member), 2026-02-09 to 2026-02-09.

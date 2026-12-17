@@ -17,11 +17,11 @@ Group spells, as the source dates them: VVD (17 June 2010 to 17 September 2020).
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (687)
+## Votes on our ground (690)
 
 Recorded positions (10): “Tegen” 8, “Voor” 2.
-DERIVED positions (677, from the group's vote, X5; not recorded per member): “Tegen” 399, “Voor” 278.
-By area (every vote): abortion: “Tegen” 40, “Voor” 23; assisted dying: “Tegen” 35, “Voor” 17; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 2; sex-based rights: “Tegen” 29, “Voor” 25; parental rights and education: “Tegen” 33, “Voor” 33; free speech and civil liberties: “Tegen” 56, “Voor” 28; religious freedom: “Tegen” 66, “Voor” 39; marriage and family: “Tegen” 81, “Voor” 50; surrogacy and embryology: “Tegen” 9, “Voor” 3; prostitution and trafficking: “Tegen” 60, “Voor” 58; organ donation: “Voor” 11, “Tegen” 5.
+DERIVED positions (680, from the group's vote, X5; not recorded per member): “Tegen” 402, “Voor” 278.
+By area (every vote): abortion: “Tegen” 40, “Voor” 23; assisted dying: “Tegen” 35, “Voor” 17; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 2; sex-based rights: “Tegen” 29, “Voor” 25; parental rights and education: “Tegen” 35, “Voor” 33; free speech and civil liberties: “Tegen” 56, “Voor” 28; religious freedom: “Tegen” 66, “Voor” 39; marriage and family: “Tegen” 81, “Voor” 50; surrogacy and embryology: “Tegen” 9, “Voor” 4; prostitution and trafficking: “Tegen” 61, “Voor” 58; organ donation: “Voor” 11, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 30 Jun 2020 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ploumen over anticonceptie opnemen in het basispakket](https://www.tweedekamer.nl/zoeken?qry=2020Z12088) | abortion, tier 2 |
 | 30 Jun 2020 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Bisschop over een algemene formulering van artikel 1; on: Voorstel van wet van de leden Bergkamp, Özütok en Van den…](https://www.tweedekamer.nl/zoeken?qry=2019Z24281) · bill's areas | sex-based rights, tier 2 |
 
-667 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+670 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (8)
 

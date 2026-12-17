@@ -1,0 +1,74 @@
+{
+ "kind": "evidence",
+ "title": "Communications and Digital Committee: oral evidence from Ricki-Lee Gerbrandt and Maya Thomas",
+ "house": "Lords",
+ "date": "2026-11-10",
+ "location": "Communications and Digital Committee",
+ "committee": "Communications and Digital Committee",
+ "session": 18293,
+ "record_url": "https://committees.parliament.uk/oralevidence/18293/html/",
+ "record_label": "Transcript",
+ "event": "0a34445f-8eed-4b83-bb45-2bc9fedbd427",
+ "event_start": "2026-11-10T14:30:41+00:00",
+ "areas": [
+  7
+ ],
+ "speakers": [
+  {
+   "key": "1588",
+   "name": "Baroness Keeley",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "chair"
+  },
+  {
+   "key": "Maya Thomas",
+   "name": "Maya Thomas",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "Ricki-Lee Gerbrandt",
+   "name": "Ricki-Lee Gerbrandt",
+   "party": "",
+   "seat": "",
+   "role": "witness"
+  },
+  {
+   "key": "4248",
+   "name": "Viscount Colville of Culross",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4127",
+   "name": "Baroness Elliott of Whitburn Bay",
+   "party": "Labour",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "5027",
+   "name": "Lord Tarassenko",
+   "party": "Crossbench",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4294",
+   "name": "Lord Holmes of Richmond",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  },
+  {
+   "key": "4889",
+   "name": "Baroness Fleet",
+   "party": "Conservative",
+   "seat": "Life peer",
+   "role": "member"
+  }
+ ]
+}

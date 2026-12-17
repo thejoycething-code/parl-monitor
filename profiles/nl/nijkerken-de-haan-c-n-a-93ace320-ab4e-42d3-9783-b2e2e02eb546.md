@@ -25,11 +25,11 @@ Group spells, as the source dates them: VVD (31 March 2015 to 30 March 2021).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (540)
+## Votes on our ground (543)
 
 Recorded positions (5): “Tegen” 5.
-DERIVED positions (535, from the group's vote, X5; not recorded per member): “Tegen” 294, “Voor” 241.
-By area (every vote): abortion: “Tegen” 37, “Voor” 28; assisted dying: “Tegen” 17, “Voor” 15; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 3; sex-based rights: “Voor” 26, “Tegen” 21; parental rights and education: “Tegen” 35, “Voor” 31; free speech and civil liberties: “Tegen” 53, “Voor” 26; religious freedom: “Tegen” 57, “Voor” 32; marriage and family: “Voor” 39, “Tegen” 37; surrogacy and embryology: “Tegen” 6, “Voor” 2; prostitution and trafficking: “Voor” 36, “Tegen” 35; organ donation: “Voor” 10, “Tegen” 5.
+DERIVED positions (538, from the group's vote, X5; not recorded per member): “Tegen” 297, “Voor” 241.
+By area (every vote): abortion: “Tegen” 37, “Voor” 28; assisted dying: “Tegen” 17, “Voor” 15; gender medicine and children: “Voor” 8, “Tegen” 6; conversion practices: “Voor” 3; sex-based rights: “Voor” 26, “Tegen” 21; parental rights and education: “Tegen” 37, “Voor” 31; free speech and civil liberties: “Tegen” 53, “Voor” 26; religious freedom: “Tegen” 57, “Voor” 32; marriage and family: “Voor” 39, “Tegen” 37; surrogacy and embryology: “Tegen” 6, “Voor” 3; prostitution and trafficking: “Tegen” 36, “Voor” 36; organ donation: “Voor” 10, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-520 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+523 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (3)
 

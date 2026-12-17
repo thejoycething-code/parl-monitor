@@ -25,11 +25,11 @@ Group spells, as the source dates them: SP (30 November 2006 to 17 January 2018)
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (460)
+## Votes on our ground (463)
 
 Recorded positions (9): “Voor” 6, “Tegen” 3.
-DERIVED positions (451, from the group's vote, X5; not recorded per member): “Voor” 325, “Tegen” 126.
-By area (every vote): abortion: “Voor” 22, “Tegen” 8; assisted dying: “Voor” 38, “Tegen” 9; gender medicine and children: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 12, “Tegen” 10; parental rights and education: “Voor” 25, “Tegen” 15; free speech and civil liberties: “Voor” 49, “Tegen” 12; religious freedom: “Voor” 40, “Tegen” 28; marriage and family: “Voor” 70, “Tegen” 28; surrogacy and embryology: “Voor” 4, “Tegen” 1; prostitution and trafficking: “Voor” 68, “Tegen” 18; organ donation: “Voor” 12, “Tegen” 2.
+DERIVED positions (454, from the group's vote, X5; not recorded per member): “Voor” 327, “Tegen” 127.
+By area (every vote): abortion: “Voor” 22, “Tegen” 8; assisted dying: “Voor” 38, “Tegen” 9; gender medicine and children: “Voor” 4, “Tegen” 1; sex-based rights: “Voor” 12, “Tegen” 10; parental rights and education: “Voor” 26, “Tegen” 16; free speech and civil liberties: “Voor” 49, “Tegen” 12; religious freedom: “Voor” 40, “Tegen” 28; marriage and family: “Voor” 70, “Tegen” 28; surrogacy and embryology: “Voor” 5, “Tegen” 1; prostitution and trafficking: “Voor” 69, “Tegen” 18; organ donation: “Voor” 12, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
 With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -58,7 +58,7 @@ The latest 20:
 | 10 Oct 2017 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Motie van de leden De Graaf en Wilders over het sluiten van alle moskeeën in Nederland](https://www.tweedekamer.nl/zoeken?qry=2017Z13352) | religious freedom, tier 2 |
 | 3 Oct 2017 | Voor (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Graus over irreversibel verdoven van dieren](https://www.tweedekamer.nl/zoeken?qry=2017Z12918) · bill's areas | religious freedom, tier 2 |
 
-440 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+443 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 
