@@ -10,7 +10,8 @@
 // with the Vercel token the deploy already uses (jobs/live-clip.sh).
 //
 //   node live_publish.mjs put <local file> <live/... pathname> <content type>
-//   node live_publish.mjs purge <days>      delete live/<date>/ older than <days>
+//   node live_publish.mjs purge <days>      delete live/<date>/ older than <days>, but the kept clip shapes
+//   node live_publish.mjs list <date>       the files kept for that day (a check)
 //   node live_publish.mjs peek live/requests/latest.json   the page's request stamp
 //   node live_publish.mjs queue live/requests/             the clips asked for, as JSON
 //   node live_publish.mjs del live/requests/<id>.json      one answered request
@@ -18,10 +19,16 @@ import { put, list, del, get } from "@vercel/blob";
 import { readFile } from "node:fs/promises";
 
 const PATH = /^live\/\d{4}-\d{2}-\d{2}\/[A-Za-z0-9._-]{1,120}(\/[A-Za-z0-9._-]{1,120})?$/;
+// The clips catalogue (src/livewatch.py; 17 December 2026): one file, kept for good.
+const CATALOGUE = "live/clips.json";
+// What a purge keeps of a past day, for good (Chris's Asana task, 17 December 2026: every clip gets a permanent
+// link): the day's page files and each clip's 4:5, 16:9 and captions. The player's segments and the other shapes
+// (raw, 9:16, 1:1) go after <days>, as before.
+const KEEP = /(\/(index|archive|requests)\.json|\/(state|own)\.json|-(portrait|landscape)\.mp4|\.srt)$/;
 const [cmd, a, b, c] = process.argv.slice(2);
 
 if (cmd === "put") {
-  if (!PATH.test(b || "")) { console.error("bad pathname: " + b); process.exit(2); }
+  if (!PATH.test(b || "") && b !== CATALOGUE) { console.error("bad pathname: " + b); process.exit(2); }
   const body = await readFile(a);
   await put(b, body, { access: "private", addRandomSuffix: false, allowOverwrite: true,
                        contentType: c || "application/octet-stream" });
@@ -31,11 +38,15 @@ if (cmd === "put") {
   let cursor, gone = 0;
   do {
     const page = await list({ prefix: "live/", cursor, limit: 1000 });
-    const old = page.blobs.filter((x) => (x.pathname.split("/")[1] || "9") < cutoff).map((x) => x.url);
+    const old = page.blobs.filter((x) => (x.pathname.split("/")[1] || "9") < cutoff && !KEEP.test(x.pathname)).map((x) => x.url);
     if (old.length) { await del(old); gone += old.length; }
     cursor = page.hasMore ? page.cursor : undefined;
   } while (cursor);
-  console.log("live clips: removed " + gone + " file(s) from before " + cutoff);
+  console.log("live clips: removed " + gone + " file(s) from before " + cutoff + " (clips' 4:5, 16:9, captions and page files kept)");
+} else if (cmd === "list") {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(a || "")) { console.error("list <date>"); process.exit(2); }
+  const page = await list({ prefix: `live/${a}/`, limit: 1000 });
+  for (const x of page.blobs) if (!/\/p-\d{6}\.ts$/.test(x.pathname)) console.log(x.pathname + "\t" + x.size);
 } else if (cmd === "peek") {
   // one cheap read: the stamp the page writes with every request
   if (a !== "live/requests/latest.json") { console.error("bad path"); process.exit(2); }
@@ -63,6 +74,6 @@ if (cmd === "put") {
   const page = await list({ prefix: a, limit: 1 });
   if (page.blobs.length) await del(page.blobs.map((x) => x.url));
 } else {
-  console.error("usage: put <file> <pathname> <type> | purge <days> | peek | queue | del <path>");
+  console.error("usage: put <file> <pathname> <type> | purge <days> | list <date> | peek | queue | del <path>");
   process.exit(2);
 }

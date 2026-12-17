@@ -33,7 +33,10 @@ uk:
   keep_days: 30
   # Clips on the staff site (its Blob store) are deleted after this many days:
   # all five shapes of a 45-second clip are about 150 MB. The Mini keeps its copies
-  # for keep_days.
+  # for keep_days. Since 17 December 2026 (Chris's Asana task: every clip gets a
+  # permanent link) each clip's 4:5, 16:9 and captions, and the day's page files,
+  # are kept for good (tools/live_publish.mjs KEEP), about 60 MB a clip; the
+  # player's segments and the raw, 9:16 and 1:1 shapes still go.
   site_days: 3
 
 # Ireland: the Dáil and Seanad on Oireachtas TV (src/oireachtas_tv.py;
