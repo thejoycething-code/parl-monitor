@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 129983577,
+      "bytes": 130498823,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -7018,13 +7018,16 @@
         "sk-agenda",
         "sk-parlamentsr-export",
         "sk-rollcalls",
-        "sk-slovlex"
+        "sk-slovlex",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 2768,
-      "parts": 2,
+      "files": 2794,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-17T01:08:33Z",
-      "sha256": "eface760c5aaea14b327eb1de2949c459197303db46d5773257671d7209d6a8b"
+      "published_utc": "2026-12-17T01:35:37Z",
+      "sha256": "342cfb00f458dca867b9a36215f81ec2dfefb4c8fcc05ffdec7034d83302cb07"
     },
     "captions": {
       "bytes": 2035476,
