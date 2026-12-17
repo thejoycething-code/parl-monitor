@@ -364,7 +364,7 @@ class StanceFileTests(unittest.TestCase):
                 if s in e:
                     self.assertTrue(e.get("why_" + s), k)
         unplaceable = [e for e in new.values() if c5.status(e) == "unplaceable"]
-        self.assertEqual(len(unplaceable), 205)
+        self.assertEqual(len(unplaceable), 206)            # + C-41 time allocation (17 December 2026)
         self.assertTrue(all(e.get("reason") for e in unplaceable))
         self.assertEqual(sum(1 for e in unplaceable if "excluded_from_5ca" in e["reason"]), 143)
         # C-16 (2026) is not our ground (Christopher, 2 October 2026).

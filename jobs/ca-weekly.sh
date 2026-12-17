@@ -148,6 +148,10 @@ collect python3 tools/pull_ca_ministers.py
 # (src/country_sittings_page.py): two requests, robots.txt asked at run time;
 # a refused year is a [gap] that keeps its stored days.
 collect python3 tools/pull_ca_house_calendar.py
+# The Senate's sitting calendar PDFs for this year and next (tools/
+# pull_ca_senate_calendar.py, 17 December 2026): fixed and possible sitting
+# days for the same page; a year whose PDF is unreadable keeps its stored days.
+collect python3 tools/pull_ca_senate_calendar.py
 # Elections (tools/ca_elections.py, 28 October 2026; the edition's Elections
 # page): Elections Canada's vacancy and by-election releases, its elections
 # index and official results (each release and results table read once), and
@@ -253,6 +257,9 @@ TODAY=$(date +%Y-%m-%d)
 # gov_docs, before the edition, so the countdown's deadline rows are this
 # week's. Never fatal: a source that failed is a [gap] line and a gaps row.
 bash tools/gov_docs_step.sh ca
+# Reviewed single-item area corrections (config/ca_area_corrections.yaml
+# `items:`, 17 December 2026), after every collector that could re-tag them.
+python3 tools/ca_item_corrections.py || echo "  [gap] ca item corrections failed; the next run retries"
 # Secondary legislation (tools/secondary_leg_step.sh, src/secondary_leg.py,
 # 19 October 2026): regulations on our ground and their stages, after
 # gov docs (which it mirrors), so comment and disallowance deadlines are

@@ -234,7 +234,15 @@ def country_name(cc):
     return ce.adapter(cc).name
 
 
-def chamber(cc):
+def chamber(cc, votes=None):
+    """The chamber the brief's votes were held in, where each vote names its
+    own (Canada: a Commons-only brief said "House of Commons and Senate",
+    Chris's "Known problems" list, 17 December 2026); else the country's."""
+    named = {ce.clean(v.get("chamber")) for v in votes or ()} - {None, ""}
+    if len(named) == 1 and all(v.get("chamber") for v in votes):
+        return named.pop()
+    if named:
+        return " and ".join(sorted(named))
     if cc in LATAM:
         return LATAM_CHAMBER.get(cc, "")
     return ce.adapter(cc).chamber
@@ -529,7 +537,7 @@ def brief_markdown(cc, votes, reasons, generated=None, sample=False, review=None
                "record only: which side is CitizenGO's is a signed human reading "
                "({5}), never this brief's; the meaning lines say only what "
                "each lobby voted for.*".format(
-                   chamber(cc), ce.long_date(head["date"]), len(votes),
+                   chamber(cc, votes), ce.long_date(head["date"]), len(votes),
                    "" if len(votes) == 1 else "s",
                    generated or datetime.datetime.now().isoformat(timespec="minutes"),
                    STANCE_FILE.get(cc) or "config/{0}_stance.yaml".format(cc)))

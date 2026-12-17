@@ -222,6 +222,47 @@ class VotePages(Base):
         self.assertEqual(kinds, ["introduced", "stage", "vote"])
         self.assertIn("Yea 3, Nay 3", tl[0]["events"][-1][2])
 
+    def test_bills_on_our_ground_status_and_ends(self):
+        # Chris's "Known problems" list (17 December 2026): a current bill on
+        # our ground off the watchlist is listed, LEGISinfo's status is the
+        # stage, a defeated bill ends on its vote, and an earlier session's
+        # bill without Royal Assent died on the Order Paper.
+        ins = ("INSERT INTO ca_bills (bill_key, parliament, session, number, long_title, short_title, "
+               "status, areas, tier, introduced_at, last_stage, last_stage_at, first_seen, last_seen) "
+               "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)")
+        self.conn.execute(ins, ("45-1/C-41", 45, 1, "C-41", "An Act to amend the Criminal Code (MAID)",
+                                "Medical Assistance in Dying Safeguards Act",
+                                "At consideration in committee in the House of Commons", "[2]", 1,
+                                "2026-10-20", "Second reading in the House of Commons", "2026-10-15",
+                                TODAY, TODAY))
+        self.conn.execute(ins, ("44-1/C-311", 44, 1, "C-311", "Violence Against Pregnant Women", None,
+                                "Bill defeated", "[1]", 1, "2023-02-01",
+                                "First reading in the House of Commons", "2023-02-01", TODAY, TODAY))
+        self.conn.execute(ins, ("44-1/S-210", 44, 1, "S-210", "Young persons online", None,
+                                "At report stage in the House of Commons", "[6]", 2, "2022-01-01",
+                                "Second reading in the House of Commons", "2023-12-13", TODAY, TODAY))
+        self.conn.execute("UPDATE ca_bills SET status = 'Bill defeated' WHERE bill_key = '45-1/C-218'")
+        for p, s_, d in ((44, 1, "2024-12-17"), (45, 1, "2026-10-08")):
+            self.conn.execute("INSERT INTO ca_sittings (sitting_key, parliament, session, number, date) "
+                              "VALUES (?,?,?,1,?)", ("{0}-{1}-1".format(p, s_), p, s_, d))
+        tl = {b["key"]: b for b in cv.timelines(self.conn, "ca", TODAY, self.cfg)}
+        self.assertEqual(tl["45-1/C-41"]["stage"], "At consideration in committee in the House of Commons")
+        self.assertEqual(tl["45-1/C-218"]["stage"], "Defeated")
+        self.assertIn(("2026-10-07", "end", "Defeated", None), tl["45-1/C-218"]["events"])
+        from src import country_bills_page as cbp
+        live = {b["key"] for b in (cbp.shape("ca", "Canada", b, {}, TODAY) for b in tl.values()) if b["live"]}
+        self.assertEqual(live, {"45-1/C-41"})
+        self.assertNotIn("44-1/S-210", tl)              # an earlier session: not on today's ground
+        dead = [{"key": "44-1/S-210", "stage": None, "last": "2023-12-13",
+                 "events": [("2023-12-13", "vote", "Second reading. Yea 1, Nay 2", None)]},
+                {"key": "44-1/C-311", "stage": None, "last": "2023-06-14",
+                 "events": [("2023-06-14", "vote", "Second reading. Yea 1, Nay 2", None)]}]
+        cv.ca_status(self.conn, dead)
+        self.assertEqual(dead[0]["events"][-1][1:3], ("end", "Died on the Order Paper when the session ended"))
+        self.assertEqual(dead[0]["events"][-1][0], "2024-12-17")
+        self.assertEqual(dead[0]["stage"], "At report stage in the House of Commons")
+        self.assertIn(("2023-06-14", "end", "Defeated", None), dead[1]["events"])
+
     def test_every_other_country_reads_as_before(self):
         self.assertIsNone(cv.own_readings("pl"))
         self.assertIn("ca", cv.COUNTRIES)

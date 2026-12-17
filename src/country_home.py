@@ -998,9 +998,15 @@ def ministers_section(conn, code, today, labels):
     # Only questions with an answer to show (Christopher, 23 October 2026):
     # a tabled one, or one recorded as answered with no words stored, is left
     # to the country's questions page.
-    qs = [q for q in question_rows(conn, code, today, days) if q["answer"]]
+    every = question_rows(conn, code, today, days)
+    qs = [q for q in every if q["answer"]]
     if not qs:
-        return None, "no answered question on our ground stored in the last {0} days".format(days)
+        # The asked-but-unanswered count rides on the note, so the empty
+        # card says so rather than "no question" (Chris's Canada "Known
+        # problems" list, 17 December 2026: 14 questions were dated in the
+        # window, none answered yet).
+        return None, "no answered question on our ground stored in the last {0} days; asked: {1}".format(
+            days, len(every))
     shown = qs[:QUESTIONS_MAX]
     groups = {}
     for q in shown:
@@ -1440,8 +1446,12 @@ def gap_lines(code, report, prev_date=None):
         out["statements"] = "No government publication on our issues in the last %d weeks." % (PUBLICATIONS_DAYS // 7)
     if not (report.get("ministers") or (None,))[0]:
         days = QUESTIONS_DAYS_MONTHLY if code == "latam" else QUESTIONS_DAYS
-        out["ministers"] = "No question to the government on our issues in the last {0}.".format(
-            "three weeks" if days == 21 else "{0} days".format(days))
+        span = "three weeks" if days == 21 else "{0} days".format(days)
+        asked = re.search(r"asked: (\d+)", (report.get("ministers") or (None, ""))[1] or "")
+        n = int(asked.group(1)) if asked else 0
+        out["ministers"] = ("{0} question{1} to the government on our issues in the last {2}, none answered yet; "
+                            "they are on the Questions page.".format(n, "" if n == 1 else "s", span) if n else
+                            "No question to the government on our issues in the last {0}.".format(span))
     if not (report.get("what changed") or (None,))[0]:
         out["what-changed"] = ("Nothing on the tracker moved since its snapshot of {0}.".format(_day(prev_date))
                                if prev_date else "Nothing on the tracker is dated in the last 30 days.")

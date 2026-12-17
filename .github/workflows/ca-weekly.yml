@@ -278,6 +278,11 @@ jobs:
         # refused year is a gap that keeps its stored days.
         if: always() && steps.fetch.outcome == 'success'
         run: python3 tools/pull_ca_house_calendar.py | tee /tmp/ca-house-calendar.log
+      - name: The Senate's sitting calendar (this year and next)
+        # 17 December 2026 (tools/pull_ca_senate_calendar.py): the year PDFs;
+        # an unreadable year is a gap that keeps its stored days.
+        if: always() && steps.fetch.outcome == 'success'
+        run: python3 tools/pull_ca_senate_calendar.py | tee /tmp/ca-senate-calendar.log
       - name: Elections (federal vacancies and by-elections, provincial fixed dates)
         # 28 October 2026 (tools/ca_elections.py): the Canada edition's
         # Elections page. Each release and results table is read once.
@@ -498,6 +503,12 @@ jobs:
         run: |
           python3 tools/country_vote_briefs.py --country ca --send | tee /tmp/ca-vote-briefs.log \
             || echo "  [gap] vote briefs failed for ca; the next run retries" | tee -a /tmp/ca-vote-briefs.log
+      - name: Reviewed item area corrections
+        # 17 December 2026 (tools/ca_item_corrections.py,
+        # config/ca_area_corrections.yaml items:), after every collector.
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          python3 tools/ca_item_corrections.py || echo "  [gap] ca item corrections failed; the next run retries"
       - name: The edition, and its DM to Christopher
         # AFTER the collectors and the judge (tools/ca_monitor.py, 9 October
         # 2026). SPEAKS ONCE A DAY, as jobs/ca-weekly.sh does: an edition

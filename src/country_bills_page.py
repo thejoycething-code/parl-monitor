@@ -129,6 +129,12 @@ def shape(cc, country, b, labels, today):
         else:
             track.append(("c", "todo"))
     votes = [ev for ev in events if ev[1] == "vote"]
+    # Nothing ahead: say when the bill was last on an agenda, so a bill a
+    # committee met on last week does not read as idle (Chris's Canada
+    # "Known problems" list, 17 December 2026: C-34 and S-209).
+    past = [ev for ev in events if ev[1] == "agenda" and ev[0] and ev[0] < today]
+    none_text = "Nothing scheduled" + (" · last listed {0}: {1}".format(
+        bp._day(past[-1][0]), (past[-1][2] or "")[:80]) if past else "")
     amends = [ev for ev in votes if is_amendment(ev[2])]
     end_note = ""
     if closed:
@@ -139,7 +145,7 @@ def shape(cc, country, b, labels, today):
         "title": b.get("title") or key, "url": b.get("url") or "", "areas": _areas(b.get("areas"), labels),
         "stage": stage, "stage_date": b.get("stage_date") or "", "introduced": b.get("introduced") or "",
         "last": b.get("last") or (events[-1][0] if events else ""), "events": events, "upcoming": upcoming,
-        "track": track, "live": not closed, "law": law, "end_note": end_note,
+        "track": track, "none_text": none_text, "live": not closed, "law": law, "end_note": end_note,
         "votes": votes, "amends": amends,
     }
 
@@ -176,7 +182,7 @@ INDEX_JS = r"""
       (b.law ? '<span class="bl-tag ACT">LAW</span>' : '') + '<a href="' + esc(D.base) + 'bills/' + esc(b.s) + '.html">' + esc(b.t) + '</a></h3>' +
       (b.ar.length ? '<span class="bl-ar">' + esc(b.ar.join(' · ')) + '</span>' : '') + b.tr +
       '<span class="bl-st">' + esc(b.st || 'Stage not recorded') + (b.sd ? ' · ' + esc(b.sd) : '') + (b.live ? '' : ' · ' + esc(b.cn)) + '</span>' +
-      (b.live ? '<div class="bl-nx"><span class="bl-cd" data-d="' + esc(JSON.stringify(b.d)) + '" data-none="Nothing scheduled"></span></div>' : '') +
+      (b.live ? '<div class="bl-nx"><span class="bl-cd" data-d="' + esc(JSON.stringify(b.d)) + '" data-none="' + esc(b.nt || 'Nothing scheduled') + '"></span></div>' : '') +
       (b.am ? '<div class="bl-am">' + esc(b.am) + '</div>' : '') + '</div>';
   }
   function siRow(s){
@@ -270,7 +276,7 @@ def index_html(code, name, bills, built=None, sis=()):
     many = len({b["cc"] for b in bills} | {s["cc"] for s in sis}) > 1
     data = [{"cc": b["cc"], "s": b["slug"], "t": b["title"], "ar": b["areas"], "tr": _track_html(b), "st": b["stage"],
              "sd": bp._day(b["stage_date"]) if b["stage_date"] else "", "live": b["live"], "law": b["law"], "cn": b["end_note"],
-             "d": [[d, t[:90]] for d, t in b["upcoming"]], "am": _amend_line(b)} for b in bills]
+             "d": [[d, t[:90]] for d, t in b["upcoming"]], "nt": b.get("none_text") or "", "am": _amend_line(b)} for b in bills]
     issues = sorted({a for b in bills for a in b["areas"]} | {a for r in sis for a in r["ar"]})
     from src import country_site
     ccs = sorted({(b["cc"], b["country"]) for b in bills} | {(r["cc"], country_site._cc_name(r["cc"])) for r in sis})
@@ -346,7 +352,7 @@ def bill_html(code, name, b, today):
         e(bp._day(b["introduced"])) if b["introduced"] else "not recorded",
         e(bp._day(b["last"])) if b["last"] else "not recorded",
         "{0} recorded ({1} on amendments)".format(len(b["votes"]), len(b["amends"])) if b["votes"] else "none recorded",
-        '<span class="bl-cd" data-d="{0}" data-none="Nothing scheduled"></span>'.format(e(json.dumps([[d, t[:60]] for d, t in b["upcoming"]]))) if b["live"] else "concluded",
+        '<span class="bl-cd" data-d="{0}" data-none="{1}"></span>'.format(e(json.dumps([[d, t[:60]] for d, t in b["upcoming"]])), e(b.get("none_text") or "Nothing scheduled")) if b["live"] else "concluded",
         _link(b["url"], "The legislature's page") if b["url"] else "not recorded")
     body = (bp._header("Bills · {0}".format(e(name)), b["title"]) +
             '<p class="bl-s" style="margin:-.4rem 0 .8rem"><a href="/{0}/bills.html">← All bills</a></p>'.format(e(code)) + hero +

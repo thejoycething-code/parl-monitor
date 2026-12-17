@@ -179,6 +179,7 @@ def _votes(conn, since, until, wl):
                            watch_key=bkey if watched else None,
                            refs=[r["long_title"]] if r["long_title"] else None,
                            positions=pairs or None, rebels=reb))
+        out[-1]["chamber"] = chamber
     return out
 
 
