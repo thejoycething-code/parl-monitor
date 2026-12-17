@@ -640,6 +640,32 @@ CREATE TABLE IF NOT EXISTS un_votes (
   captured_at TEXT NOT NULL,
   PRIMARY KEY (report, draft, state)
 );
+-- UN General Assembly and Security Council votes, 2010 on, from the UN
+-- Digital Library's voting data (tools/un_dl_votes.py, 17 December 2026).
+CREATE TABLE IF NOT EXISTS un_resolutions (
+  record_id TEXT PRIMARY KEY,     -- the Digital Library's record number
+  symbol TEXT,                    -- 'A/RES/78/123', 'S/RES/2712(2023)'
+  body TEXT,                      -- 'General Assembly' | 'Security Council'
+  meeting TEXT,                   -- 'A/78/PV.45'
+  date TEXT,
+  title TEXT,
+  agenda_item TEXT,
+  agenda_title TEXT,
+  subject TEXT,
+  vote_note TEXT,                 -- 'RECORDED ...' | 'ADOPTED WITHOUT VOTE'
+  yes INTEGER, no INTEGER, abstain INTEGER, non_voting INTEGER, members INTEGER,
+  areas TEXT, matched_terms TEXT, tier TEXT,
+  url TEXT,
+  first_seen TEXT, last_seen TEXT
+);
+CREATE INDEX IF NOT EXISTS un_resolutions_date ON un_resolutions(date);
+CREATE TABLE IF NOT EXISTS un_state_votes (
+  record_id TEXT NOT NULL,
+  state_code TEXT NOT NULL,       -- ISO 3166 alpha-3 as the Library prints it
+  state TEXT,
+  position TEXT NOT NULL,         -- for | against | abstain | not voting
+  PRIMARY KEY (record_id, state_code)
+) WITHOUT ROWID;
 -- Northern Ireland Assembly. A SEPARATE table from `items` on purpose: the
 -- published edition is built by "SELECT ... FROM items", so anything stored
 -- there can reach the Slack digest. NI is a watching brief (Christopher,
@@ -2668,6 +2694,8 @@ TABLES = (
     "un_calendar",
     "un_documents",
     "un_votes",
+    "un_resolutions",
+    "un_state_votes",
     "sp_items",
     "sp_members",
     "sp_affiliations",

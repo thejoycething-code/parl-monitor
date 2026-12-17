@@ -1883,6 +1883,9 @@ ON_DEMAND = {
     "EU HUDOC backfill": "run by hand on the Mac Mini (jobs/eu-hudoc-backfill.sh, "
                          "16 December 2026): Strasbourg judgments 2010 on from HUDOC's RSS "
                          "feed; no cadence is expected.",
+    "UN votes backfill": "run by hand on the Mac Mini (jobs/un-dl-votes-backfill.sh, "
+                         "17 December 2026): General Assembly and Security Council votes "
+                         "2010 on from the UN Digital Library; no cadence is expected.",
     "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
                         "16 December 2026): Court of Justice judgments 2010 on from "
                         "the Publications Office's open data; no cadence is expected.",
@@ -2101,6 +2104,8 @@ ONCE_EVER = {
                      "authors are fixed once a Drucksache is printed, so "
                      "rows are re-stamped only when a run happens",
     "un_votes": "UN pipeline is paused",
+    "un_resolutions": "a backfill run by hand (jobs/un-dl-votes-backfill.sh, 17 December "
+                      "2026), not a feed: last_seen moves only when it is re-run",
     "un_documents": "UN pipeline is paused",
     "un_calendar": "UN pipeline is paused",
 }
