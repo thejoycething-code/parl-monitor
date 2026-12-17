@@ -6965,7 +6965,7 @@
       "sha256": "25f236d5e75391013ec28ba9468fd632406e8712309727fb83451377d07229b1"
     },
     "2026-12-17": {
-      "bytes": 156563943,
+      "bytes": 156740329,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -7037,11 +7037,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 10992,
-      "parts": 8,
+      "files": 11018,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-17T05:39:08Z",
-      "sha256": "f4dfad3c1fad88810e294162b6a85a354eafda0d1b2ff6068bf34140660462ee"
+      "published_utc": "2026-12-17T06:16:20Z",
+      "sha256": "8eabfec1652c069ec993d75f5eb6fb75de25586ea16a63c9196aef41b71620f5"
     },
     "captions": {
       "bytes": 2035476,
