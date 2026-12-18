@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 1026072782,
+      "bytes": 1026073292,
       "feeds": [
         "ar-amendment-text",
         "ar-jgm-informes",
@@ -7164,6 +7164,7 @@
         "au-seat-results",
         "au-secleg",
         "au-states",
+        "be-chamber",
         "esr-chamber",
         "esr-questions",
         "eu-cre-wayback",
@@ -7185,11 +7186,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 16229,
-      "parts": 23,
+      "files": 16231,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-12-18T04:49:11Z",
-      "sha256": "6f63a659a664e437fa39056dbb12181e1c1327f4b61c3346e731cb7377cae531"
+      "published_utc": "2026-12-18T04:53:04Z",
+      "sha256": "d6311a997d162fbcff7b6c20db92aea7aa79db3ad7907c9302224c2bae362e90"
     },
     "captions": {
       "bytes": 2035476,
