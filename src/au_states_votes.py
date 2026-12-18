@@ -45,6 +45,7 @@ from __future__ import annotations
 import html
 import io
 import os
+import itertools
 import re
 import shutil
 import subprocess
@@ -762,6 +763,66 @@ def _act_cut(placed, threshold, ayes):
     return threshold
 
 
+def _act_surname(name):
+    """'Ms Le Couteur' -> 'le couteur' (a title and a surname, before 2024);
+    'Andrew Barr' -> 'barr'."""
+    m = re.match(r"^(?:Mrs|Mr|Ms|Miss|Dr)\s+(.+)$", name)
+    if m:
+        return m.group(1).lower().replace("’", "'")
+    return name.split()[-1].lower() if name.split() else ""
+
+
+def _act_rank_split(ranks, ayes, noes=None, names=None):
+    """Where the columns are drawn as one fragment ('Mr Coe Mr Barr Ms
+    Hunter', 2010) x says nothing. Columns are top-aligned, each side's
+    columns in alphabetical order, ayes before noes: try each order of the
+    column lengths the rows allow, and keep the one reading (a side per name)
+    that fits the counts and the alphabet. None unless exactly one fits."""
+    if ayes is None or not ranks:
+        return None
+    rows, cur = [], []
+    for k, r in enumerate(ranks):
+        if r == 0 and cur:
+            rows.append(cur)
+            cur = []
+        cur.append(k)
+    rows.append(cur)
+    ncol = max(len(r) for r in rows)
+    if ncol > 5:
+        return None
+    lengths = [sum(len(r) > c for r in rows) for c in range(ncol)]
+    found = set()
+    for perm in set(itertools.permutations(lengths)):
+        cols = [[] for _ in perm]
+        ok = True
+        for i, row in enumerate(rows):
+            have = [c for c in range(ncol) if perm[c] > i]
+            if len(have) != len(row):
+                ok = False
+                break
+            for c, k in zip(have, row):
+                cols[c].append(k)
+        if not ok:
+            continue
+        for split in range(1, ncol):
+            if sum(perm[:split]) != ayes or (noes is not None and sum(perm[split:]) != noes):
+                continue
+            if names:
+                good = True
+                for side in (cols[:split], cols[split:]):
+                    order = [_act_surname(names[k]) for col in side for k in col]
+                    if order != sorted(order):
+                        good = False
+                if not good:
+                    continue
+            side_of = [None] * len(ranks)
+            for c, col in enumerate(cols):
+                for k in col:
+                    side_of[k] = "aye" if c < split else "no"
+            found.add(tuple(side_of))
+    return list(found)[0] if len(found) == 1 else None
+
+
 def parse_act(rows, pages=None):
     """Divisions from the ACT Hansard pages read with positions
     (src/prov_fetch.pdf_rows on act_vote_pages; `pages` their numbers, so a
@@ -797,28 +858,42 @@ def parse_act(rows, pages=None):
                 xn = next((x0 for x0, _x1, s in frags if "Noes" in s), None)
                 if xa is not None and xn is not None and xn > xa:
                     threshold = (xa + xn) / 2.0
+                else:
+                    # 'Ayes 11 Noes 6' drawn as one fragment (2010): no x to
+                    # cut by; the names' places in their rows decide.
+                    threshold = float("inf")
                 j += 1
                 break
             j += 1
             if d["ayes"] is not None and d["noes"] is not None:
                 break
         if threshold is not None:
-            placed = []
+            placed, ranks = [], []
             while j < len(lines) and j < i + 60:
                 t, frags = lines[j]
                 if ACT_RESULT.match(t) or t.startswith("Question") or "Assembly voted" in t:
                     break
+                rank = 0
                 for x0, name in _act_names(frags):
                     got = clean_name(name)
                     if got and act_is_name(got[0]):
                         placed.append((x0, got[0], got[1]))
+                        ranks.append(rank)
+                        rank += 1
                 j += 1
                 # The lists end once both sides are full; what follows is debate.
                 if d["ayes"] is not None and d["noes"] is not None and len(placed) >= d["ayes"] + d["noes"] \
                         and sum(x < threshold for x, _n, _t in placed) >= d["ayes"]:
                     break
             cut = _act_cut(placed, threshold, d["ayes"])
-            d["votes"] = [(n, "aye" if x < cut else "no", tl) for x, n, tl in placed]
+            sides = ["aye" if x < cut else "no" for x, _n, _t in placed]
+            if sides.count("aye") != d["ayes"]:
+                by_rows = _act_rank_split(ranks, d["ayes"], d["noes"], [n for _x, n, _t in placed])
+                if by_rows:
+                    sides = list(by_rows)
+                elif threshold == float("inf"):
+                    sides = []   # no way to tell the sides: keep the counts only
+            d["votes"] = [(n, side, tl) for (x, n, tl), side in zip(placed, sides)]
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
                 d["result"] = t.strip()
