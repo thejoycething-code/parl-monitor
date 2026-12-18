@@ -53,6 +53,7 @@ Five more, read by eye on 16 December 2026: 4, 11 and 25 August 2011 (confidence
 One more, read by eye on 16 December 2026: 15 June 2017 (inviting the economy minister, Alfredo Thorne, over the leaked audios).
 Four more, read by eye on 18 December 2026: 8 May 2019 (the Patients' Ombudsman law, insistence), 4 April 2024 (admitting the motion to declare President Boluarte's office vacant), 22 August 2024 and 11 June 2025 (the telecommunications law).
 Three more, read by eye on 18 December 2026: 12 May 2016 at 11:23 (the private pension funds law), 12:28 (the Legal Deposit law, second vote waived) and 18:04 (the Nursing Work law, accepting the President's observations).
+Three more, read by eye on 18 December 2026: 9 May 2013 (clarifying the healthy eating law for children), 20 October 2020 (the Peruvian coffee law) and 21 January 2021 (insisting on the law that repeals Emergency Decree 014-2020).
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -320,7 +321,12 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/00018-00183-00145": ({"SI": 72, "NO": 0, "ABST": 0, "SR": 2, "AUS": 39, "LO": 4, "LE": 3,
                                    "REP": 9, "SUS": 1, "COM": 0, "JP": 0, "BAN": 0, "F": 0}, "12:28", 130),
     "congreso/00018-00198-00159": ({"SI": 65, "NO": 0, "ABST": 0, "SR": 7, "AUS": 34, "LO": 4, "LE": 3,
-                                   "REP": 16, "SUS": 1, "COM": 0, "JP": 0, "BAN": 0, "F": 0}, "18:04", 130)}
+                                   "REP": 16, "SUS": 1, "COM": 0, "JP": 0, "BAN": 0, "F": 0}, "18:04", 130),
+    "congreso/sicr-2021-01-21-1314-p2": ({"SI": 104, "NO": 0, "ABST": 10, "SR": 0, "AUS": 12, "LO": 1,
+                                         "LE": 2}, "13:14", 130),
+    "congreso/sicr-2020-10-20-1530-p2": ({"SI": 115, "NO": 0, "ABST": 0, "SR": 0, "AUS": 9, "LO": 4, "LE": 1}, "15:30", 130),
+    "congreso/sicr-2013-05-09-1947-p17": ({"SI": 48, "NO": 31, "ABST": 5, "SR": 2, "AUS": 34, "LO": 7, "LE": 1,
+                                          "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "19:47", 129)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
