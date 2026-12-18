@@ -90,3 +90,43 @@ def test_a_damaged_pdf_is_a_gap_and_the_run_goes_on():
                                    text_of=text_of)
     assert reviews == 1
     assert gaps == ["A/HRC/25/1: startxref not found"]
+
+
+GROUPED = """ II. Recommendations accepted: 3
+125.5, 125.8, 125.9.
+ III. Recommendations not accepted: 2
+125.1, 125. 2.
+ V. Rationale for accepting recommendations
+3. The Government will continue. (125.5, 125.1)
+"""
+
+PROSE = """1. Kazakhstan noted the following recommendations:
+ I. Recommendations Nos. 140.1\u2013140.3 relating to international obligations
+4. However, acceptance of these recommendations would provoke a negative public response.
+ X. Recommendations Nos. 140.14 and 140.15 relating to cooperation
+"""
+
+SECTIONS = """4. Fifty recommendations were noted.
+ III. International cooperation (140.17, 140.18 and 140.19)
+21. All recommendations in this section were accepted.
+ X. Violence against women (140.69, 140.92 and 140.227)
+36. All recommendations in this section were accepted with the exception of
+recommendation No. 140.227.
+38. Recommendations 140.71 and 140.89 were accepted.
+39. Recommendations 140.72 and 140.73 were noted.
+\u2022 Rec. 140.110: the State accepts the segment of the recommendation on health.
+40.1: Noted.
+"""
+
+
+def test_addendum_shapes_beyond_the_table():
+    from src.ingest import un_upr
+    g = un_upr.answers(GROUPED)
+    assert g == {"125.5": "supported", "125.8": "supported", "125.9": "supported",
+                 "125.1": "noted", "125.2": "noted"}
+    p = un_upr.answers(PROSE, prefix="140")
+    assert set(p.values()) == {"noted"} and set(p) == {"140.1", "140.2", "140.3", "140.14", "140.15"}
+    s = un_upr.answers(SECTIONS, prefix="140")
+    assert s["140.17"] == s["140.69"] == s["140.71"] == "supported"
+    assert s["140.72"] == "noted" and s["140.110"] == "partly supported"
+    assert "140.227" not in s                     # excepted, its answer not given
