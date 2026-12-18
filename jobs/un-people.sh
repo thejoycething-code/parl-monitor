@@ -14,7 +14,7 @@
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c).
 # mini_run: collect-outside-lock
-# mini_run: lane-pool undl
+# mini_run: lane-pool unpeople
 set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UN people weekly}"
