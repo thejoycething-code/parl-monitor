@@ -97,7 +97,7 @@ REC_NUM = re.compile(r"(?<![\d.])(\d{2,3}) ?\. ?(\d{1,3})(?![\d])")
 REC_RANGE = re.compile(r"(?<![\d.])(\d{2,3})\.(\d{1,3})\s*(?:to|-|\u2013|\u2014)\s*(?:\1\.)?(\d{1,3})(?![\d.])")
 NEGATIVE = re.compile(r"\bnot\s+(?:be\s+)?(?:accepted|supported|accept|support)\w*|\breject\w*|"
                       r"\b(?:does|do|did|can|could|will)\s*not\s+(?:accept|support)\w*|\bcannot\s+(?:accept|support)\w*|"
-                      r"\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have)\s+the\s+support\w*", re.I)
+                      r"\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
 PARTIAL = re.compile(r"\bpartial(?:ly)?\b|\bin\s+part\b|\baccepts?\s+(?:only\s+)?(?:the|a)\s+"
                      r"(?:segment|part|parts|element|elements|portion)\b", re.I)
 THIS_SECTION = re.compile(r"\b(?:all|the|these)\s+(?:\w+\s+)?recommendations\s+(?:in|of|under|from)\s+"
@@ -132,10 +132,23 @@ def _numbers(unit, prefix):
     return out
 
 
+def _split_forms(word):
+    return "|".join(word[:i] + " " + word[i:] for i in range(1, len(word)))
+
+
+# PDF text breaks words at odd places ("do not enjoy our sup port", "accep ts").
+SPLIT_WORD = re.compile(r"\b(?:(" + _split_forms("support") + r")|(" + _split_forms("accept") + r"))|\b("
+                        + _split_forms("noted") + r")\b", re.I)
+
+
+def _mend(text):
+    return SPLIT_WORD.sub(lambda m: m.group(0).replace(" ", ""), text)
+
+
 def answers(text, prefix=None):
     """{'140.1': 'supported', ...} from an addendum (see above). `prefix`
     is the report's recommendations paragraph ('140'); found when left out."""
-    text = text or ""
+    text = _mend(text or "")
     found = {m.group(1): ANSWER_STATUS[m.group(2).lower()] for m in ANSWER.finditer(text)}
     if prefix is None:
         counts = collections.Counter(m.group(1) for m in REC_NUM.finditer(text))

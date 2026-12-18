@@ -130,3 +130,11 @@ def test_addendum_shapes_beyond_the_table():
     assert s["140.17"] == s["140.69"] == s["140.71"] == "supported"
     assert s["140.72"] == "noted" and s["140.110"] == "partly supported"
     assert "140.227" not in s                     # excepted, its answer not given
+
+
+def test_words_broken_by_the_pdf_are_mended():
+    from src.ingest import un_upr
+    got = un_upr.answers("4. Recommendations 115.1 and 115.2 do not enjoy our sup port.\n"
+                         "5. Bahrain accep ts recommendation 115.3.\n"
+                         "* The present document was not edited.\n", prefix="115")
+    assert got == {"115.1": "noted", "115.2": "noted", "115.3": "supported"}
