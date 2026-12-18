@@ -131,3 +131,35 @@ class NameQuirksTests(unittest.TestCase):
         self.assertEqual(wd.resolve("Sr. Del Caño", roster)[0], "n")
         self.assertEqual(wd.resolve("Sr. Martínez (G.P)", roster)[0], "g1")
         self.assertIsNone(wd.resolve("Sr. Martínez", roster))
+
+
+class LiveFallbackTest(unittest.TestCase):
+    """18 December 2026: a sitting whose archived copies are all cut short is
+    asked of the Chamber's own server (the Mini only)."""
+
+    def test_cut_short_archive_then_the_chambers_copy(self):
+        import io as _io
+        import pypdf
+        w = pypdf.PdfWriter()
+        w.add_blank_page(width=100, height=100)
+        buf = _io.BytesIO()
+        w.write(buf)
+        whole = buf.getvalue()
+        asked = []
+
+        class Archive:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                return b"%PDF-1.4 cut"
+
+        class Live:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                return whole
+
+        caps = [(900, "20200101000000", "www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-137/137-12-19.pdf")]
+        with self.assertRaises(ValueError):
+            wd.fetch(Archive(), ("2019-12-19", 12), caps)
+        capture, data = wd.fetch_live(Live(), ("2019-12-19", 12), caps)
+        self.assertEqual(capture, (None, "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-137/137-12-19.pdf"))
+        self.assertEqual(data, whole)

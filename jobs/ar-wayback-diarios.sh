@@ -20,7 +20,7 @@ export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 r=0
-python3 tools/ar_wayback_diarios.py --max-docs "${AR_DIARIOS_MAX:-400}" \
+python3 tools/ar_wayback_diarios.py --live-fallback --max-docs "${AR_DIARIOS_MAX:-400}" \
   --budget-seconds "${AR_DIARIOS_BUDGET:-12000}" || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] ar-wayback-diarios recorded gaps; what it read is saved"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
