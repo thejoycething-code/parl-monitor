@@ -515,7 +515,8 @@ def _surname_given(name):
 
 
 def resolve_member(members, name_raw, bancada_name=None):
-    """members: [(member_key, folded upper surname, folded upper given, bancada slug)].
+    """members: [(member_key, folded upper surname, folded upper given, bancada slug,
+    address slug)], as member_index gives them.
     Exactly one match or None. The record cuts names to its column, so both
     halves are prefixes; the bancada breaks a tie between two Velasquezes."""
     s, g = _surname_given(name_raw)
@@ -524,6 +525,14 @@ def resolve_member(members, name_raw, bancada_name=None):
     hits = [m for m in members if m[1].startswith(s) and (not g or m[2].startswith(g))]
     if len(hits) > 1 and slug:
         hits = [m for m in hits if m[3] == slug] or hits
+    if not hits and members and len(members[0]) > 4:
+        # The site's own title can be misspelt while its address is not
+        # ('Abensuro Pinasco, Jaimesss Américo' at diputado/abensur-pinasco-
+        # jaime-americo, 15 December 2026): the printed name, as an address,
+        # is that address or its start, for one member only.
+        said = re.sub(r"[^a-z0-9]+", "-", fold(name_raw).lower()).strip("-")
+        if said.count("-") >= 2:
+            hits = [m for m in members if m[4] == said or m[4].startswith(said + "-")]
     if not hits and slug and s:
         # The site and the record do not always print the same surnames
         # ('Duarte, Georgina' on the site, 'DUARTE PATINO DE PEZET' on the
@@ -538,8 +547,31 @@ def member_index(conn, chamber):
     for key, name, bancada in conn.execute(
             "SELECT member_key, name, bancada FROM pe_members WHERE chamber=?", (chamber,)):
         s, g = _surname_given(name or "")
-        out.append((key, s, g, bancada))
+        out.append((key, s, g, bancada, key.split("/", 1)[-1]))
     return out
+
+
+def relink(conn, chambers=("senado", "diputados")):
+    """Link the chambers' stored votes that hold no member, by the same rule
+    (one match only), never a second row of one vote to the same member.
+    Returns how many were linked."""
+    linked = 0
+    for chamber in chambers:
+        members = member_index(conn, chamber)
+        if not members:
+            continue
+        rows = conn.execute(
+            "SELECT v.division_key, v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
+            "WHERE v.member_key IS NULL AND d.chamber=?", (chamber,)).fetchall()
+        for key, name in rows:
+            mkey = resolve_member(members, name or "")
+            if mkey and not conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? AND member_key=?",
+                                         (key, mkey)).fetchone():
+                conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? "
+                             "AND member_key IS NULL", (mkey, key, name))
+                linked += 1
+    conn.commit()
+    return linked
 
 
 def classify_division(tax, wl, d, bill_areas):
@@ -785,6 +817,7 @@ def main():
         gaps += g
         print("pe-rollcalls: {0} new vote(s) parsed, {1} on our ground, {2} gap(s)".format(
             stored, ours, g))
+    print("pe-rollcalls: {0} stored vote row(s) linked to a member".format(relink(conn)))
     summary(conn)
     conn.close()
     return 3 if gaps else 0
