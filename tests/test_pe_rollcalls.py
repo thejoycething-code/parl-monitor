@@ -224,6 +224,25 @@ class VoteParseTest(unittest.TestCase):
         self.assertEqual((d["yes"], d["no"]), (20, 28))
         self.assertEqual(d["counts_match"], 1)
 
+    def test_bill_numbers_in_the_2021_congress_short_forms(self):
+        # forms the 2021-2026 Congress's vote subjects use (18 December 2026)
+        cases = {
+            "CUESTION PREVIA - RETORNE A LAS COMISIONES EL PL 2075, QUE MODIFICA LA LEY 30364": [2075],
+            "EXCLUSION DEL REINFO DEL TEXTO SUSTITUORIO DE LOS PLS 11871, 12727, 12871 Y 12973": [11871, 12727, 12871, 12973],
+            "PROYECTO DE RESOLUCION LEGISLATIVA DEL CONGRESO 4622, QUE IMPONE AL CONGRESISTA": [4622],
+            "TEXTO SUSTITUTORIO DE LOS PROYECTOS DE RESOLUCIÓN LEGISLATIVA DEL CONGRESO 7337, 8665 Y 10599": [7337, 8665, 10599],
+            "SEGUNDA VOTACION DEL TEXTO SUSTITUTORIO DEL PROYECTO RESOLUCION LEGISLATIVA 2563, QUE": [2563],
+            "RECAIDO EN LOS PROYECTOS DE LEY, 523, 679, 817, 1453 Y 1939, QUE PROPONEN": [523, 679, 817, 1453, 1939],
+        }
+        for subject, nums in cases.items():
+            self.assertEqual(per.bill_numbers(subject), nums, subject)
+        # a motion, a law and an ethics file are not bills
+        for subject in ("ADMISION DE LA MOCION 22132, QUE PROPONE INTERPELAR",
+                        "A QUE DEN ESTRICTO CUMPLIMIENTO A LA LEY 31520",
+                        "EL INFORME FINAL DEL EXPEDIENTE 020-2021-2022/CEP-CR",
+                        "DEL PLENO 2024-2025"):
+            self.assertEqual(per.bill_numbers(subject), [], subject)
+
     def test_attendance_record_is_not_a_vote(self):
         self.assertEqual(per.parse_vote_page(text("senado_20261007_attendance.txt"), "senado"), [])
 
