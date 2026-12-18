@@ -223,6 +223,21 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_asturias_committees_by_number(self):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, name, **kw):
+                asked.append(url)
+                raise ch.FetchError(url, feed, name, 1, Exception("HTTP Error 404: Not Found"))
+
+        ctx = type("C", (), {"done": lambda self, d: False, "max_docs": 5, "left": 0, "client": Client(),
+                             "budget": type("B", (), {"exhausted": lambda self: False})()})()
+        ch.asturias_committees(ctx)
+        self.assertEqual(asked[0], "https://agoranet.jgpa.es/documentos/Diarios/PDF/12C001.pdf")
+        self.assertEqual(len(asked), 10)
+        self.assertIn("as-com-12", ch.PAST)
+
     def test_navarra_committees_from_the_archive(self):
         base = "https://www.parlamentodenavarra.es/sites/default/files/diarios-sesiones/"
         rows = [("20250101000000", base + n) for n in
