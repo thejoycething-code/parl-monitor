@@ -79,5 +79,21 @@ class SquashedFallbackTests(unittest.TestCase):
                 la_pull.fetch_text(Client(), doc, "t")
 
 
+    def test_symbol_font_spaces_become_spaces(self):
+        from unittest import mock
+        from tools import la_pull
+        boxed = "Boris\u2423Johnson\u2423(Mayor\u2423of\u2423London):\u2423Thank\u2423you. " * 60
+
+        class Client:
+            def get_bytes(self, url, feed, slug):
+                return b"%PDF-1.4 x %%EOF"
+
+        doc = la.Doc("Transcript", "https://example/s1/T.pdf")
+        with mock.patch.object(la_pull, "read_doc", return_value=boxed):
+            got = la_pull.fetch_text(Client(), doc, "t")
+        self.assertIn("Boris Johnson (Mayor of London): Thank you.", got)
+        self.assertEqual(la_pull.unbox("a\x04b\x05c\x01d\nx"), "a b c d\nx")
+
+
 if __name__ == "__main__":
     unittest.main()
