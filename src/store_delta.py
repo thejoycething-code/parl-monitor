@@ -588,6 +588,12 @@ def _apply_all(conn, summary, log):
                 conn.execute(ddl)
                 have[name] = ddl
                 _insert(conn, name, cols, up, "")
+            elif not _count(conn, up):
+                # Created empty by the job's code in its copy (an init_db
+                # migration) and published meanwhile by its own job, perhaps
+                # keyed differently (18 December 2026: un_delegates refused two
+                # Australian saves): nothing of it to merge.
+                continue
             else:
                 _add_columns(conn, name, cols, n)
                 kind = json.loads(extra or "{}").get("kind")
