@@ -58,10 +58,10 @@
 - **Senate vote** on H.R. 185: On Overriding the Veto H.R. 185, Veto Overridden 98-1.
 - **House vote** on S 6019: On Motion to Suspend the Rules and Pass, Passed 423-0.
 - **[2]** [H.R. 1520](https://www.congress.gov/bill/119th-congress/house-bill/1520) Further Continuing Appropriations, Legislative Branch, Military Construction an…: law (public law 119-163).
-- · [H.R. 11244](https://www.congress.gov/bill/119th-congress/house-bill/11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027: failed on the floor.
 - **[1]** [S. 3618](https://www.congress.gov/bill/119th-congress/senate-bill/3618) No Fentanyl on Social Media Act of 2026: passed one chamber.
+- **[1]** [H.R. 11244](https://www.congress.gov/bill/119th-congress/house-bill/11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027: failed on the floor.
 - 6 new bill(s) on our ground were introduced.
-- 20 floor speech(es) on our ground in the Congressional Record, among them Brian J. Mast (R-FL) on S. 4009.
+- 20 floor speech(es) on our ground in the Congressional Record, among them Scott Perry (R-PA) on S. 4009.
 
 ### Dates that matter
 
@@ -73,10 +73,12 @@
   - *Broad regulatory and retirement account bill with no clear connection to CitizenGO's campaign areas.*
 - **[0]** **Senate**, [Senate vote 316](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm), 2026-12-17: On Overriding the Veto H.R. 185. **Veto Overridden** 98-1; R 51-1, D 45-0, I 2-0. *Areas: Assisted dying, Prostitution, trafficking and sexual exploitation (matched on bill only).*
   - *Broad regulatory and retirement account bill with no clear connection to CitizenGO's campaign areas.*
-- · **House**, [House vote 375](https://clerk.house.gov/Votes/2026375), 2026-12-16: On Motion to Suspend the Rules and Pass. **Passed** 423-0; R 214-0, D 208-0, I 1-0. *Areas: Free speech, privacy and civil liberties (matched on bill only).*
+- **[1]** **House**, [House vote 375](https://clerk.house.gov/Votes/2026375), 2026-12-16: On Motion to Suspend the Rules and Pass. **Passed** 423-0; R 214-0, D 208-0, I 1-0. *Areas: Free speech, privacy and civil liberties (matched on bill only).*
+  - *No summary or subject terms, and the title shows no link to our areas; keep as background until the text is published.*
 - **[1]** **House**, [House vote 369](https://clerk.house.gov/Votes/2026369), 2026-12-16: On Motion to Suspend the Rules and Pass, as Amended. **Passed** 376-44; R 168-44, D 207-0, I 1-0. *Areas: Prostitution, trafficking and sexual exploitation (matched on bill only).*
   - *Reauthorises anti-trafficking programmes and Megan's Law travel notifications, touching family and child protection but not core border or migration policy.*
-- · **House**, [House vote 366](https://clerk.house.gov/Votes/2026366), 2026-12-16: On Motion to Suspend the Rules and Pass. **Failed** 205-216; R 200-15, D 4-201, I 1-0. *Areas: Free speech, privacy and civil liberties (matched on bill only).*
+- **[1]** **House**, [House vote 366](https://clerk.house.gov/Votes/2026366), 2026-12-16: On Motion to Suspend the Rules and Pass. **Failed** 205-216; R 200-15, D 4-201, I 1-0. *Areas: Free speech, privacy and civil liberties (matched on bill only).*
+  - *Failed suspension vote on the FY2027 defence bill, with no abortion, gender or religious-liberty riders visible in the summary. Check the full text when it returns.*
 
 ### Bills that moved this week (8)
 
@@ -84,10 +86,10 @@
 |---|---|---|---|---|
 | **[3]** [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009) Falun Gong and Victims of Forced Organ Harvesting Protection Act | Assisted dying, Organ donation and transplant ethics | Introduced; floor 2 | Sen. Cruz (R-TX), 11 cosponsor(s) | Targets forced organ harvesting from Falun Gong practitioners in China, enabling sanctions and civil liability. Directly advances transplant ethics campaign ag… |
 | **[2]** [H.R. 1520](https://www.congress.gov/bill/119th-congress/house-bill/1520) Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans… | Organ donation and transplant ethics | Law (Public Law 119-163); floor 11 | Rep. Cammack (R-FL-3), 28 cosponsor(s) | Bars denying organ transplants based solely on disability. Touches transplant ethics and allocation fairness, relevant to protecting vulnerable patients' acces… |
-| · [H.R. 11244](https://www.congress.gov/bill/119th-congress/house-bill/11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 | Free speech, privacy and civil liberties | Failed on the floor; floor 7 | Rep. Rogers (R-AL-3), 0 cosponsor(s) | On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366). (2026-12-16) |
-| · [S. 3321](https://www.congress.gov/bill/119th-congress/senate-bill/3321) FAIR Leave Act | Parental rights education | Introduced; floor 2 | Sen. Ernst (R-IA), 1 cosponsor(s) | Motion to reconsider laid on the table Agreed to without objection. (2026-12-14) |
 | **[1]** [S. 3618](https://www.congress.gov/bill/119th-congress/senate-bill/3618) No Fentanyl on Social Media Act of 2026 | Parental rights education | Passed one chamber; floor 1 | Sen. Husted (R-OH), 6 cosponsor(s) | Targets fentanyl trafficking on social media; worth watching for platform regulation and content moderation mandates that could overreach. |
+| **[1]** [H.R. 11244](https://www.congress.gov/bill/119th-congress/house-bill/11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 | Free speech, privacy and civil liberties | Failed on the floor; floor 7 | Rep. Rogers (R-AL-3), 0 cosponsor(s) | Failed suspension vote on the FY2027 defence bill, with no abortion, gender or religious-liberty riders visible in the summary. Check the full text when it ret… |
 | **[1]** [H.R. 1144](https://www.congress.gov/bill/119th-congress/house-bill/1144) Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2… | Prostitution, trafficking and sexual exploitation | Introduced; floor 1 | Rep. Smith (R-NJ-4), 25 cosponsor(s) | Reauthorises anti-trafficking programmes and Megan's Law travel notifications, touching family and child protection but not core border or migration policy. |
+| **[1]** [S. 3321](https://www.congress.gov/bill/119th-congress/senate-bill/3321) FAIR Leave Act | Parental rights education | Introduced; floor 2 | Sen. Ernst (R-IA), 1 cosponsor(s) | FAIR Leave Act lets spouses at the same employer each claim full FMLA leave. It is family-policy background with no direct effect on marriage law. No action ne… |
 | **[0]** [H.R. 7432](https://www.congress.gov/bill/119th-congress/house-bill/7432) Fostering the Future Act | Parental rights education | Passed one chamber; floor 3 | Rep. LaHood (R-IL-16), 6 cosponsor(s) | Foster care housing funding bill with no bearing on CitizenGO's campaign areas. |
 | **[0]** [H.R. 185](https://www.congress.gov/bill/119th-congress/house-bill/185) Epstein Files Transparency Act II | Assisted dying, Prostitution, trafficking and sexual exploitation | Introduced; floor 3 | Rep. McGovern (D-MA-2), 0 cosponsor(s) | Broad regulatory and retirement account bill with no clear connection to CitizenGO's campaign areas. |
 
@@ -95,12 +97,12 @@
 
 | Bill | Areas | Stage | Sponsor | Why it matters, or the latest action |
 |---|---|---|---|---|
-| · [H.R. 11495](https://www.congress.gov/bill/119th-congress/house-bill/11495) To direct the Secretary of Health and Human Services to conduct a study to assess the uni… | Prostitution, trafficking and sexual exploitation | In committee | Rep. Khanna (D-CA-17), 2 cosponsor(s) | Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker,… |
-| · [H.R. 11521](https://www.congress.gov/bill/119th-congress/house-bill/11521) To amend the Internal Revenue Code of 1986 to include homeschool expenses as qualified el… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Referred to the House Committee on Ways and Means. (2026-12-16) |
-| · [H.R. 11522](https://www.congress.gov/bill/119th-congress/house-bill/11522) To amend the Internal Revenue Code of 1986 to index the limitation amount for the qualifi… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Referred to the House Committee on Ways and Means. (2026-12-16) |
-| · [H.R. 11523](https://www.congress.gov/bill/119th-congress/house-bill/11523) To amend the Internal Revenue Code of 1986 to clarify the spending requirement with respe… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Referred to the House Committee on Ways and Means. (2026-12-16) |
-| · [H.R. 11488](https://www.congress.gov/bill/119th-congress/house-bill/11488) To amend the Public Health Service Act to authorize a grant program to provide surge capa… | Abortion | In committee | Rep. Frankel (D-FL-22), 0 cosponsor(s) | Referred to the House Committee on Energy and Commerce. (2026-12-16) |
-| · [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019) James T. Woods Act | Free speech, privacy and civil liberties | Introduced; floor 2 | Sen. Grassley (R-IA), 1 cosponsor(s) | Motion to reconsider laid on the table Agreed to without objection. (2026-12-16) |
+| **[2]** [H.R. 11521](https://www.congress.gov/bill/119th-congress/house-bill/11521) To amend the Internal Revenue Code of 1986 to include homeschool expenses as qualified el… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Adds homeschool costs to the elementary and secondary scholarship credit, a direct parental-rights measure; track in committee and prepare supporter messaging… |
+| **[2]** [H.R. 11522](https://www.congress.gov/bill/119th-congress/house-bill/11522) To amend the Internal Revenue Code of 1986 to index the limitation amount for the qualifi… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Indexing the elementary and secondary scholarship credit to inflation expands the school-choice tax incentive over time; track for the weekly digest. |
+| **[2]** [H.R. 11523](https://www.congress.gov/bill/119th-congress/house-bill/11523) To amend the Internal Revenue Code of 1986 to clarify the spending requirement with respe… | Parental rights education | In committee | Rep. Smith (R-NE-3), 1 cosponsor(s) | Ways and Means referral on scholarship-granting organisations' spending rules; a school-choice tax measure that touches parental rights in education. Track for… |
+| **[1]** [H.R. 11495](https://www.congress.gov/bill/119th-congress/house-bill/11495) To direct the Secretary of Health and Human Services to conduct a study to assess the uni… | Prostitution, trafficking and sexual exploitation | In committee | Rep. Khanna (D-CA-17), 2 cosponsor(s) | Study of harms after the FOSTA-era loss of online sex-exchange platforms, plus a trafficking report; touches online safety but holds no immediate campaign hook. |
+| **[1]** [H.R. 11488](https://www.congress.gov/bill/119th-congress/house-bill/11488) To amend the Public Health Service Act to authorize a grant program to provide surge capa… | Abortion | In committee | Rep. Frankel (D-FL-22), 0 cosponsor(s) | Routine contraceptive-care funding; contraception is in scope only where it touches life or conscience, so background unless abortifacients or mandates appear. |
+| **[1]** [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019) James T. Woods Act | Free speech, privacy and civil liberties | Introduced; floor 2 | Sen. Grassley (R-IA), 1 cosponsor(s) | No summary or subject terms, and the title shows no link to our areas; keep as background until the text is published. |
 
 ### Live beyond committee (107)
 
@@ -190,21 +192,21 @@ _...and 77 more._
 
 #### This week (20, from 3 day(s) of the Record)
 
-- · **Brian J. Mast (R-FL)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): "Mr. Speaker, I move to suspend the rules and pass the bill (S. 4009) to provide for the imposition of sanctions with respect to forced organ harvesting within the People's Republi…" [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Organ donation and transplant ethics (matched on own words).*
-- · **Scott Perry (R-PA)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): "They finally have done something. There are 1,000 bills coming from the House, with 600 to 700 of them sitting in the Senate. This is one of them. I applaud Senator Cruz. Formerly…" [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Freedom of religion, Organ donation and transplant ethics (matched on own words).*
-- · **Bradley Scott Schneider (D-IL)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): "Mr. Speaker, I yield myself such time as I may consume. Mr. Speaker, I rise today in support of S. 4009, the Falun Gong and Victims of Forced Organ Harvesting Protection Act. Mr.…" [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Organ donation and transplant ethics (matched on own words).*
-- · **Laurel M. Lee (R-FL)**, House, 2026-12-16 on [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019): "Named in honor of James, this legislation directly addresses that gap in Federal law by making it a Federal criminal offense to threaten to distribute child sexual abuse material…" [172 Cong. Rec. H7497](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7497). *Areas: Parental rights education, Free speech, privacy and civil liberties (matched on own words).*
-- · **John Thune (R-SD)**, Senate, 2026-12-16: "Mr. President, later today, we will bid farewell to Senator Tommy Tuberville. Our colleague--a coach turned Senator--will have a new title come January, Governor of Alabama, and I…" [172 Cong. Rec. S6570](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6570-2). *Areas: Sex based rights (matched on own words).*
-- · **Katie Boyd Britt (R-AL)**, Senate, 2026-12-16: "If you-all remember, he got the bill passed or got the amendment on 99 to 0 to make sure that no one would get Federal funding that worked to defund the police. That was you. When…" [172 Cong. Rec. S6573](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6573). *Areas: Sex based rights (matched on own words).*
-- · **Marsha Blackburn (R-TN)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "Mr. President, I will begin with this. I would put my record protecting the unborn up against anyone, including the Senator from Kentucky. The very first bill I introduced as a Se…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
+- **[3]** **Scott Perry (R-PA)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): Perry's speech on the same forced organ harvesting bill adds a religious-freedom frame; the House is moving, so mobilise supporters and press for final enactment. [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Freedom of religion, Organ donation and transplant ethics (matched on own words).*
+- **[3]** **Bradley Scott Schneider (D-IL)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): House debate on the Falun Gong and Victims of Forced Organ Harvesting Protection Act, requiring sanctions lists for forced organ harvesting in China. Mobilise supporters now and press for final enactment. [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Organ donation and transplant ethics (matched on own words).*
+- **[3]** **Marsha Blackburn (R-TN)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): Blackburn cites her Planned Parenthood Title X defunding record and the Online Safety Act in the Ex-Im debate. Mobilise supporters now. [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Brian J. Mast (R-FL)**, House, 2026-12-16 on [S. 4009](https://www.congress.gov/bill/119th-congress/senate-bill/4009): Procedural motion only: suspension of the rules to pass the forced organ harvesting bill. Flag the bill itself rather than this record for supporter action. [172 Cong. Rec. H7292](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7292). *Areas: Organ donation and transplant ethics (matched on own words).*
+- **[2]** **Laurel M. Lee (R-FL)**, House, 2026-12-16 on [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019): Creates a federal offence for threatening to distribute child sexual abuse material. Child-safety measure; back its passage in the House. [172 Cong. Rec. H7497](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgH7497). *Areas: Parental rights education, Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Katie Boyd Britt (R-AL)**, Senate, 2026-12-16: Britt praises Tuberville's Title IX work on women's sports, a sex-based rights point; the tribute itself needs no action. [172 Cong. Rec. S6573](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6573). *Areas: Sex based rights (matched on own words).*
+- **[2]** **Ted Cruz (R-TX)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): Cruz reserves the right to object to a Senate bill touching on pornography and deepfakes, citing unresolved free speech concerns. Track the hold; a block is actionable. [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Rand Paul (R-KY)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): Paul ties the Ex-Im bill to online gambling and beer ad curbs, raising free speech concerns; monitor the Senate for amendments touching online speech. [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Chuck Grassley (R-IA)**, Senate, 2026-12-16 on [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019): James T. Woods Act, which passed Judiciary unanimously, targets online sextortion of children and awaits a House vote tonight. Support child-safety passage now. [172 Cong. Rec. S6598](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6598-3). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Michael Baumgartner (R-WA)**, House, 2026-12-15 on [S. 4668](https://www.congress.gov/bill/119th-congress/senate-bill/4668): The Protect College Sports Act is framed around Title IX and women's roster spots, which bears on single-sex spaces. Track the bills cited for any change to sex-based protections. [172 Cong. Rec. H7204](https://www.govinfo.gov/app/details/CREC-2026-12-15/CREC-2026-12-15-pt1-PgH7204). *Areas: Sex based rights (matched on own words).*
+- **[2]** **Nancy Mace (R-SC)**, House, 2026-12-15: Retiring Representative Mace recalls her fetal heartbeat bill with rape, incest and life-of-mother exceptions. Pro-life background for the weekly edition, with no live vote attached. [172 Cong. Rec. H7238](https://www.govinfo.gov/app/details/CREC-2026-12-15/CREC-2026-12-15-pt1-PgH7238-4). *Areas: Abortion (matched on own words).*
 - · **Jim Banks (R-IN)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "Mr. President, I am shocked by this. I can't believe it. I can't believe that we aren't doing everything that we can to get illegal truckdrivers off of the highways. Many of these…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on its bill only).*
-- · **Ted Cruz (R-TX)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "Mr. President, reserving the right to object, I would like to thank my colleague Senator Blackburn for calling attention to this important issue. I agree with a great deal of what…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on own words).*
 - · **Richard J. Durbin (D-IL)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "I announce that the Senator from Connecticut (Mr. Murphy) is necessarily absent. The result was announced--yeas 51, nays 47, as follows: [Rollcall Vote No. 310 Ex.] YEAS--51 Banks…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on its bill only).*
 - · **John Kennedy (R-LA)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "Mr. President, with me today is Mr. Henry Mali, one of my colleagues in my office. We are kind of down to it. Today is the 16th of December. Congress ends on the 31st. Christmas i…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on its bill only).*
-- · **Rand Paul (R-KY)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "The same goes for gambling. This bill restricts gambling ads. They don't want kids to see gambling ads. But your kid can turn on broadcast TV and watch PGA golf, and there are Fan…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
 - · **Adam B. Schiff (D-CA)**, Senate, 2026-12-16 on [S. 1748](https://www.congress.gov/bill/119th-congress/senate-bill/1748): "Mr. President, reserving the right to object, thousands of truckdrivers in my home State of California and around the country are losing their livelihoods because of the administr…" [172 Cong. Rec. S6575](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6575-3). *Areas: Free speech, privacy and civil liberties (matched on its bill only).*
-- · **Chuck Grassley (R-IA)**, Senate, 2026-12-16 on [S. 6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019): "This bill passed the Judiciary Committee unanimously in February, and this version before the Senate incorporates small changes at the request of Ranking Member Raskin in the Hous…" [172 Cong. Rec. S6598](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6598-3). *Areas: Free speech, privacy and civil liberties (matched on own words).*
-- · **Richard J. Durbin (D-IL)**, Senate, 2026-12-16 on [S. 2644](https://www.congress.gov/bill/119th-congress/senate-bill/2644): "Mr. President, today, the Senate will vote to confirm William Grayson Lambert to the U.S. District Court for the District of South Carolina. Mr. Lambert is yet another nominee who…" [172 Cong. Rec. S6610](https://www.govinfo.gov/app/details/CREC-2026-12-16/CREC-2026-12-16-pt1-PgS6610-5). *Areas: Abortion (matched on own words).*
 
 _...and 5 more; the store holds them all._
 
@@ -261,87 +263,135 @@ _...and 5 more; the store holds them all._
 
 ### The states
 
-*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (8 bill(s)), the Massachusetts Legislature's API (80 bill(s)), the Michigan Legislature's website (2 bill(s)), the Missouri House's XML exports (23 bill(s)), the New Jersey Legislature's data downloads (12 bill(s)), the Texas Legislative Council's FTP (16 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
+*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (8 bill(s)), the Massachusetts Legislature's API (143 bill(s)), the Michigan Legislature's website (5 bill(s)), the Missouri House's XML exports (23 bill(s)), the New Jersey Legislature's data downloads (16 bill(s)), the Texas Legislative Council's FTP (16 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
 
-**0 signed into law, 2 passed a chamber, 46 introduced**, in 10 state(s).
+**0 signed into law, 3 passed a chamber, 50 introduced**, in 12 state(s).
+
+#### New Jersey
+
+- **[3]** [NJ A 4532](https://www.njleg.state.nj.us/bill-search/2026/A4532): Prohibits sharing automated license plate recognition information with out-of-State law enforcement agency fo… *Passed in the General Assembly 2026-12-17; areas: Abortion.*
+  - *New Jersey bill blocking out-of-state police access to plate-reader data on abortion care has passed the Assembly. Oppose it before the Senate vote.*
+- **[2]** [NJ A 5964](https://www.njleg.gov/bill-search/2026/A5964): Requires school districts to allow students enrolled in nonpublic schools and home education programs to part… *Introduced 2026-12-17; areas: Parental rights education.* *(via the New Jersey Legislature's data downloads)*
+  - *New Jersey bill giving home-educated and private school pupils access to school-sponsored extracurricular activities. Parental choice is at stake: track committee action.*
 
 #### Ohio
 
+- **[1]** [OH HB 441](https://www.legislature.ohio.gov/legislation/136/hb441): Regards the one-year limitations period for libel or slander. *Passed in the Senate 2026-12-16; areas: Parental rights education.*
+  - *Ohio bill changing when the libel and slander limitation period starts, with no direct link to our areas. Background only.*
 - **[0]** [OH HB 507](https://www.legislature.ohio.gov/legislation/136/hb507): Prohibit a person from receiving proceeds of prostitution. *Passed in the Senate 2026-12-16; areas: Prostitution, trafficking and sexual exploitation.*
   - *Ohio's bill on proceeds of prostitution falls outside every monitored area; no action is needed.*
-- · [OH HB 441](https://www.legislature.ohio.gov/legislation/136/hb441): Regards the one-year limitations period for libel or slander. *Passed in the Senate 2026-12-16; areas: Parental rights education.*
 
 #### South Carolina
 
-- · [SC S 130](https://www.scstatehouse.gov/billsearch.php?billnumbers=130&session=127&summary=B): Child Abuse. *Introduced 2026-12-15; areas: Gender medicine children, Parental rights education.*
-- · [SC S 132](https://www.scstatehouse.gov/billsearch.php?billnumbers=132&session=127&summary=B): Abortion. *Introduced 2026-12-15; areas: Abortion.*
-- · [SC S 134](https://www.scstatehouse.gov/billsearch.php?billnumbers=134&session=127&summary=B): Freedom of Speech. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
-- · [SC S 135](https://www.scstatehouse.gov/billsearch.php?billnumbers=135&session=127&summary=B): Adoption. *Introduced 2026-12-15; areas: Parental rights education.*
-- · [SC S 163](https://www.scstatehouse.gov/billsearch.php?billnumbers=163&session=127&summary=B): Women's Childbirth Alternatives, Resources, and Education Act. *Introduced 2026-12-15; areas: Abortion.*
-- · [SC S 183](https://www.scstatehouse.gov/billsearch.php?billnumbers=183&session=127&summary=B): Human Embryos. *Introduced 2026-12-15; areas: Sex based rights.*
-- · [SC S 184](https://www.scstatehouse.gov/billsearch.php?billnumbers=184&session=127&summary=B): Life Begins at Conception Act. *Introduced 2026-12-15; areas: Abortion.*
-- · [SC S 231](https://www.scstatehouse.gov/billsearch.php?billnumbers=231&session=127&summary=B): Sextortion. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
+- **[3]** [SC S 130](https://www.scstatehouse.gov/billsearch.php?billnumbers=130&session=127&summary=B): Child Abuse. *Introduced 2026-12-15; areas: Gender medicine children, Parental rights education.*
+  - *Declares raising a child consistent with sex is not abuse, bars custody orders requiring gender transition, and protects religious foster providers. Direct trigger for youth gender-medicine and religious-freedom campaigns.*
+- **[3]** [SC S 132](https://www.scstatehouse.gov/billsearch.php?billnumbers=132&session=127&summary=B): Abortion. *Introduced 2026-12-15; areas: Abortion.*
+  - *Criminalises abortion-inducing drugs and self-induced abortion in South Carolina, with penalties for prescribers and suppliers. A major pro-life bill: mobilise supporters now.*
+- **[3]** [SC S 184](https://www.scstatehouse.gov/billsearch.php?billnumbers=184&session=127&summary=B): Life Begins at Conception Act. *Introduced 2026-12-15; areas: Abortion.*
+  - *Bans abortion from conception and lets the legislature defend the Fetal Heartbeat Act in legal challenges. A flagship pro-life bill: mobilise supporters and watch the committee vote.*
+- **[3]** [SC S 40](https://www.scstatehouse.gov/billsearch.php?billnumbers=40&session=127&summary=B): Delivery of Abortifacients by Mail. *Introduced 2026-12-15; areas: Abortion.*
+  - *Bans manufacture, mailing and possession of abortifacients in South Carolina, targeting telehealth abortion pills directly. A strong pro-life trigger: mobilise supporters and press for a hearing.*
+- **[3]** [SC S 7](https://www.scstatehouse.gov/billsearch.php?billnumbers=7&session=127&summary=B): Reproductive Rights. *Introduced 2026-12-15; areas: Abortion.*
+  - *Codifies abortion before viability, allows telemedicine abortion pills and mandates abortion cover in South Carolina. A direct pro-life trigger: mobilise supporters and contact state legislators now.*
+- **[3]** [SC S 241](https://www.scstatehouse.gov/billsearch.php?billnumbers=241&session=127&summary=B): South Carolina Prenatal Equal Protection Act. *Introduced 2026-12-15; areas: Abortion.*
+  - *Extends homicide and assault law to unborn children from fertilisation and allows wrongful-death suits; a major personhood bill in South Carolina. Mobilise supporters and monitor committee.*
+- **[2]** [SC S 134](https://www.scstatehouse.gov/billsearch.php?billnumbers=134&session=127&summary=B): Freedom of Speech. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
+  - *South Carolina's Free to Speak Act would bar school staff from using pronouns that conflict with a pupil's sex without parental consent, and protect staff who refuse. Track committee action and prepare parent-facing messaging.*
+- **[2]** [SC S 183](https://www.scstatehouse.gov/billsearch.php?billnumbers=183&session=127&summary=B): Human Embryos. *Introduced 2026-12-15; areas: Sex based rights.*
+  - *Bans altering an embryo's biological sex; an embryo-protection and sex-based-rights point with no immediate trigger, so track for the weekly digest.*
 - _...and 9 more in South Carolina; the store holds them all._
 
 #### Montana
 
-- · [MT LC 3599](https://bills.legmt.gov/#/lc/bill/3/LC3599): Generally revise laws regarding parental rights. *Introduced 2026-12-13; areas: Parental rights education.*
-- · [MT LC 3600](https://bills.legmt.gov/#/lc/bill/3/LC3600): Generally revise laws regarding parental rights in health education. *Introduced 2026-12-13; areas: Parental rights education.*
-- · [MT LC 3716](https://bills.legmt.gov/#/lc/bill/3/LC3716): Generally revise laws related to medication. *Introduced 2026-12-13; areas: Abortion.*
-- · [MT LC 3980](https://bills.legmt.gov/#/lc/bill/3/LC3980): Generally revise women’s healthcare laws. *Introduced 2026-12-13; areas: Abortion.*
-- · [MT LC 4089](https://bills.legmt.gov/#/lc/bill/3/LC4089): Constitutional amendment repealing ban on same sex marriage. *Introduced 2026-12-13; areas: Marriage family.*
-- · [MT LC 4384](https://bills.legmt.gov/#/lc/bill/3/LC4384): Generally revise laws related to freedom of speech. *Introduced 2026-12-14; areas: Free speech, privacy and civil liberties.*
-- · [MT LC 4385](https://bills.legmt.gov/#/lc/bill/3/LC4385): Generally revise laws related to freedom of speech. *Introduced 2026-12-14; areas: Free speech, privacy and civil liberties.*
-- · [MT LC 4484](https://bills.legmt.gov/#/lc/bill/3/LC4484): Generally revise parental rights laws. *Introduced 2026-12-14; areas: Parental rights education.*
+- **[3]** [MT LC 4089](https://bills.legmt.gov/#/lc/bill/3/LC4089): Constitutional amendment repealing ban on same sex marriage. *Introduced 2026-12-13; areas: Marriage family.*
+  - *Montana constitutional amendment would repeal the marriage ban, a direct hit on marriage and family. Campaign trigger: mobilise Montana supporters now and monitor the ballot route.*
+- **[2]** [MT LC 3599](https://bills.legmt.gov/#/lc/bill/3/LC3599): Generally revise laws regarding parental rights. *Introduced 2026-12-13; areas: Parental rights education.*
+  - *Montana drafter is revising general parental rights law, a core campaign area. Request the draft as soon as it is released to see what it changes for minors.*
+- **[2]** [MT LC 3600](https://bills.legmt.gov/#/lc/bill/3/LC3600): Generally revise laws regarding parental rights in health education. *Introduced 2026-12-13; areas: Parental rights education.*
+  - *Montana drafter is revising parental rights in K-12 health education. Health curricula often carry gender content, so track the draft closely for parental opt-out wording.*
+- **[2]** [MT LC 3716](https://bills.legmt.gov/#/lc/bill/3/LC3716): Generally revise laws related to medication. *Introduced 2026-12-13; areas: Abortion.*
+  - *Montana medication bill is tagged abortion and drugs, which suggests abortion-pill rules. Pro-life groups should seek the draft to check for any loosening of safeguards.*
+- **[2]** [MT LC 3980](https://bills.legmt.gov/#/lc/bill/3/LC3980): Generally revise women’s healthcare laws. *Introduced 2026-12-13; areas: Abortion.*
+  - *Montana bill revising women's healthcare laws, tagged abortion, is still at drafting stage. Obtain the text once released and check for any expansion of abortion access.*
+- **[2]** [MT LC 4484](https://bills.legmt.gov/#/lc/bill/3/LC4484): Generally revise parental rights laws. *Introduced 2026-12-14; areas: Parental rights education.*
+  - *Montana parental rights rewrite is in scope but on hold, with no text yet. Brief the state team now so they can respond fast if the draft is released.*
+- **[2]** [MT LC 4104](https://bills.legmt.gov/#/lc/bill/3/LC4104): Repeal discriminatory laws targeting transgender Montanans. *Introduced 2026-12-13; areas: Sex based rights.*
+  - *Montana drafter is repealing laws aimed at transgender residents, which could reach youth gender medicine and single-sex space rules. Track the text for any change to those protections.*
+- **[1]** [MT LC 4384](https://bills.legmt.gov/#/lc/bill/3/LC4384): Generally revise laws related to freedom of speech. *Introduced 2026-12-14; areas: Free speech, privacy and civil liberties.*
+  - *Second Montana free speech draft is also on hold with no published text. Nothing to act on yet; log it and watch for release.*
 - _...and 6 more in Montana; the store holds them all._
 
 #### Texas
 
-- · [TX HB 1508](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1508): Relating to the use of corporal punishment in public schools. *Introduced 2026-12-16; areas: Parental rights education.*
-- · [TX HB 1534](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1534): Relating to the medical accuracy of informational materials given to a woman seeking an abortion. *Introduced 2026-12-17; areas: Abortion.* *(via the Texas Legislative Council's FTP)*
-- · [TX HB 1485](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1485): Relating to the governance of public institutions of higher education, including the repeal of provisions reg… *Introduced 2026-12-14; areas: Parental rights education.*
-- · [TX HB 1514](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1514): Relating to the venue for the prosecution of certain criminal offenses involving online activities with minor… *Introduced 2026-12-16; areas: Free speech, privacy and civil liberties.*
-- · [TX HB 1533](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1533): Relating to the capacity of minors to consent to contraception-related examination or medical treatment. *Introduced 2026-12-17; areas: Abortion.* *(via the Texas Legislative Council's FTP)*
-- · [TX SB 560](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB560): Relating to the governance of public institutions of higher education, including the repeal of provisions reg… *Introduced 2026-12-17; areas: Parental rights education.* *(via the Texas Legislative Council's FTP)*
+- **[3]** [TX HB 1534](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1534): Relating to the medical accuracy of informational materials given to a woman seeking an abortion. *Introduced 2026-12-17; areas: Abortion.* *(via the Texas Legislative Council's FTP)*
+  - *Texas bill on the accuracy of abortion counselling materials. Mobilise supporters now to back informed-consent wording before committee hearings.*
+- **[2]** [TX HB 1508](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1508): Relating to the use of corporal punishment in public schools. *Introduced 2026-12-16; areas: Parental rights education.*
+  - *Texas bill on corporal punishment in public schools, with parental consent a listed subject. Press legislators now to confirm parents hold the final say over their children.*
+- **[2]** [TX HB 1533](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1533): Relating to the capacity of minors to consent to contraception-related examination or medical treatment. *Introduced 2026-12-17; areas: Abortion.* *(via the Texas Legislative Council's FTP)*
+  - *Texas bill letting minors consent to contraception exams without parents. Parental consent is the issue: write to legislators and insist parents are informed.*
+- **[1]** [TX HB 1514](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1514): Relating to the venue for the prosecution of certain criminal offenses involving online activities with minor… *Introduced 2026-12-16; areas: Free speech, privacy and civil liberties.*
+  - *Texas bill on venue for prosecuting online offences against minors. Background only; watch for any amendment touching online speech rules.*
+- **[1]** [TX SB 560](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=SB560): Relating to the governance of public institutions of higher education, including the repeal of provisions reg… *Introduced 2026-12-17; areas: Parental rights education.* *(via the Texas Legislative Council's FTP)*
+  - *Higher education governance changes with no link to our areas. Background only; watch for any parental rights or curriculum provisions added by amendment.*
+- **[0]** [TX HB 1485](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1485): Relating to the governance of public institutions of higher education, including the repeal of provisions reg… *Introduced 2026-12-14; areas: Parental rights education.*
+  - *Texas higher education governance bill covers curriculum review and hiring, with no link to our areas. No action required.*
 
-#### Missouri
+#### Michigan
 
-- · [MO HB 527](https://www.house.mo.gov/BillContent.aspx?bill=HB527&year=2027&code=R&style=new): Creates provisions relating to the use of reproductive or sexual health application information. *Introduced 2026-12-14; areas: Abortion.*
-- · [MO HB 541](https://www.house.mo.gov/BillContent.aspx?bill=HB541&year=2027&code=R&style=new): Modifies provisions relating to taxation. *Introduced 2026-12-14; areas: Abortion.*
-- · [MO HB 588](https://www.house.mo.gov/BillContent.aspx?bill=HB588&year=2027&code=R&style=new): Modifies provisions relating to termination of parental rights proceedings. *Introduced 2026-12-15; areas: Parental rights education.*
-
-#### Utah
-
-- · [UT SB 78](https://le.utah.gov/~2027/bills/static/SB0078.html): Online Age Verification Amendments. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
-- · [UT HB 119](https://le.utah.gov/~2027/bills/static/HB0119.html): Material Harmful to Minors Amendments. *Introduced 2026-12-14; areas: Parental rights education.*
-
-#### Florida
-
-- · [FL HB 55](https://flsenate.gov/Session/Bill/2027/55/ByCategory): Living Organ Donation. *Introduced 2026-12-14; areas: Organ donation and transplant ethics.*
-
-#### New Hampshire
-
-- · [NH HB 54](https://gc.nh.gov/bill_Status/billinfo.aspx?id=141&inflect=2): permitting classification based on biological sex in certain circumstances. *Introduced 2026-12-17; areas: Sex based rights.*
+- **[3]** [MI HB 6539](https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6539): Civil procedure: statute of limitations; statute of limitations for claims regarding conversion therapy; modi… *Introduced 2026-12-15; areas: Conversion practices.*
+  - *Michigan bill altering limitation periods for conversion therapy claims, which could expose counsellors and faith-based providers to suits. Mobilise now.*
+- **[2]** [MI HB 6540](https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6540): Mental health: other; guidelines for conversion therapy; provide for. Amends sec. 100a of 1974 PA 258 (MCL 33… *Introduced 2026-12-15; areas: Conversion practices.*
+  - *Michigan bill setting guidelines for conversion therapy in mental health care. Watch for guidance that restricts counselling freedom or parental consent.*
+- **[2]** [MI HB 6546](https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6546): Trade: business regulation; applications that nudify images and videos; prohibit. Creates new act. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
+  - *Michigan bill banning apps that nudify images, a child-safety measure with free speech implications. Engage on drafting to keep the ban narrow and enforceable.*
 
 #### Tennessee
 
-- · [TN HB 42](https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0042&ga=115): Abortion - As introduced, prohibits an organization that uses the mail, an express company, or a common carri… *Introduced 2026-12-16; areas: Abortion.*
+- **[3]** [TN HB 42](https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0042&ga=115): Abortion - As introduced, prohibits an organization that uses the mail, an express company, or a common carri… *Introduced 2026-12-16; areas: Abortion.*
+  - *Tennessee bill would bar any organisation mailing abortion drugs from operating in the state, enforced by private qui tam suits. Mobilise supporters now.*
+
+#### Missouri
+
+- **[2]** [MO HB 527](https://www.house.mo.gov/BillContent.aspx?bill=HB527&year=2027&code=R&style=new): Creates provisions relating to the use of reproductive or sexual health application information. *Introduced 2026-12-14; areas: Abortion.*
+  - *Prefiled Missouri bill governs abortion-related health app data and police access to it. Pro-life groups should track the text as soon as it is filed.*
+- **[1]** [MO HB 541](https://www.house.mo.gov/BillContent.aspx?bill=HB541&year=2027&code=R&style=new): Modifies provisions relating to taxation. *Introduced 2026-12-14; areas: Abortion.*
+  - *Prefiled Missouri tax bill carries an abortion subject tag but no abstract. Pull the full text before deciding whether it touches abortion funding.*
+- **[1]** [MO HB 588](https://www.house.mo.gov/BillContent.aspx?bill=HB588&year=2027&code=R&style=new): Modifies provisions relating to termination of parental rights proceedings. *Introduced 2026-12-15; areas: Parental rights education.*
+  - *Juvenile-court procedure for terminating parental rights, a family-law matter with a possible parental-rights angle. Title only; act once the text shows a clear trigger.*
+
+#### New Hampshire
+
+- **[2]** [NH HB 54](https://gc.nh.gov/bill_Status/billinfo.aspx?id=141&inflect=2): permitting classification based on biological sex in certain circumstances. *Introduced 2026-12-17; areas: Sex based rights.*
+  - *New Hampshire bill on sex classification, not yet introduced and without text. Watch closely: single-sex spaces are at stake, so prepare to act at introduction.*
+
+#### Utah
+
+- **[1]** [UT SB 78](https://le.utah.gov/~2027/bills/static/SB0078.html): Online Age Verification Amendments. *Introduced 2026-12-15; areas: Free speech, privacy and civil liberties.*
+  - *Title and status only: online age verification sits in the online-safety overreach area. Confirm the text before any campaign and watch for free-speech restrictions.*
+- **[1]** [UT HB 119](https://le.utah.gov/~2027/bills/static/HB0119.html): Material Harmful to Minors Amendments. *Introduced 2026-12-14; areas: Parental rights education.*
+  - *Utah harmful-to-minors amendments are at fiscal review with no abstract. Possible online safety and speech effects; check the text before the next stage.*
+
+#### Florida
+
+- **[1]** [FL HB 55](https://flsenate.gov/Session/Bill/2027/55/ByCategory): Living Organ Donation. *Introduced 2026-12-14; areas: Organ donation and transplant ethics.*
+  - *Paid leave for freely given living donation fits our organ donation position. No threat, so note it as supportive background only.*
 
 #### Arizona
 
-- · [AZ SB 1048](https://apps.azleg.gov/BillStatus/BillOverview/85853?SessionId=131): statewide post-quantum encryption system; implementation. *Introduced 2026-12-16; areas: Free speech, privacy and civil liberties.*
+- **[0]** [AZ SB 1048](https://apps.azleg.gov/BillStatus/BillOverview/85853?SessionId=131): statewide post-quantum encryption system; implementation. *Introduced 2026-12-16; areas: Free speech, privacy and civil liberties.*
+  - *Arizona bill on post-quantum encryption systems, which sits outside our campaign areas. No action needed.*
 
 ### Coverage
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 6 row(s) on our ground or watched to Sun 21 Feb; agenda read Fri 18 Dec (agenda run 2026-12-18), 2 point(s), 0 on our ground or watched.
 - Big dates are rows the free session judge scored 3 (1 of 6 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-12-18, 3469 in the window, 28 on our ground.
-- **Collected:** 136836 bills and resolutions (6529 on our ground), 10940 House and 6275 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-14.
+- **Collected:** 136836 bills and resolutions (6529 on our ground), 10940 House and 6275 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-18.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 463). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 98582 Federal Register documents since 20 January 2025 (536 on our ground); 1131 Supreme Court opinions and 129 certiorari grants (67 on our ground).
 - **Floor debate** (tools/us_record.py): 3372 day(s) of the Congressional Record read (2010-01-05 to 2026-12-16), 341773 member speech(es) read, 14039 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21744 bills on our ground kept from 50 state(s), 28530 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-18.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21748 bills on our ground kept from 50 state(s), 28532 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-18.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).
