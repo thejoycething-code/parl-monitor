@@ -16,7 +16,7 @@ import re
 _TITLES = (r"Mr|Ms|Mrs|Miss|Dr|Sir|Dame|Archbishop|Monsignor|Prince|Princess|Sheikh|"
            r"Sheikha|Cardinal|King|Queen|Lord|Baroness|Bishop|Father")
 HEAD = re.compile(
-    r"(?m)^(?P<head>(?:The (?:Acting )?President|The Secretary-General|The Deputy Secretary-General|"
+    r"(?m)^[ \t]{0,3}(?P<head>(?:The (?:Acting )?President|The Secretary-General|The Deputy Secretary-General|"
     r"(?:" + _TITLES + r")\.?\s)[^:.;]{0,200}?)\s*:\s")
 STATE = re.compile(r"\((?!\s*spoke\s)([^()]{2,80})\)")
 DATE = re.compile(r"(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s+(\d{1,2})\s+"

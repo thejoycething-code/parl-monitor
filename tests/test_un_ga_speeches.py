@@ -83,3 +83,32 @@ def test_third_committee_stores_states_only():
     assert (read, stored, gaps) == (1, 1, [])
     row = conn.execute("SELECT speech_id, body, state FROM un_speeches").fetchone()
     assert row == ("A/C.3/77/SR.1#4", "Third Committee", "Russian Federation")
+
+
+COUNCIL = """United Nations S/PV.6302
+Security Council
+Sixty-fifth year
+6302nd meeting
+Tuesday, 27 April 2010, 10 a.m.
+ The President : I give the floor to the representative of the United Kingdom.
+ Sir Mark Lyall Grant (United Kingdom): We cannot accept any reference to safe abortion in this text.
+"""
+
+
+def test_council_reads_meetings_by_number_from_2010():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    asked = []
+
+    def text_of(symbol):
+        asked.append(symbol)
+        if symbol == "S/PV.6302":
+            return COUNCIL
+        if symbol == "S/PV.6303":
+            return COUNCIL.replace("27 April 2010", "15 December 2009")   # before 2010: not kept
+        return ""
+    read, stored, gaps = ug.run(conn, None, [63], "2026-12-18", log=lambda *a: None, text_of=text_of,
+                                body="council")
+    assert asked[0] == "S/PV.6300" and "S/PV.6322" in asked          # closed meetings leave holes
+    assert (read, stored) == (2, 1)
+    assert conn.execute("SELECT speech_id, body, state, speaker FROM un_speeches").fetchall() == [
+        ("S/PV.6302#2", "Security Council", "United Kingdom", "Sir Mark Lyall Grant")]

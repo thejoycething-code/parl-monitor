@@ -5,6 +5,7 @@
     python3 tools/un_ga_speeches.py --sessions 65-80
     python3 tools/un_ga_speeches.py --sessions 77 --max-n 10 --dry-run
     python3 tools/un_ga_speeches.py --body third --sessions 65-80
+    python3 tools/un_ga_speeches.py --body council --sessions 62-101   # S/PV.6200 to S/PV.10199
 
 THE THIRD COMMITTEE (--body third). Where the Assembly's social texts are
 argued line by line (the family, sexual and reproductive health, gender):
@@ -52,7 +53,14 @@ FEED = "un-ga-speeches"
 BODIES = {
     "plenary": ("A/{0}/PV.{1}", "General Assembly", "speeches"),
     "third": ("A/C.3/{0}/SR.{1}", "Third Committee", "summary_speeches"),
+    # The Security Council's verbatim records are numbered straight through
+    # (S/PV.6253 in January 2010, about 10,000 by 2025), so a "session" here
+    # is a block of a hundred meetings: 63 is S/PV.6300 to S/PV.6399. Its open
+    # debates on women, peace and security and on sexual violence in conflict
+    # are where states argue over abortion and "gender" in that chamber.
+    "council": ("S/PV.{1}", "Security Council", "speeches"),
 }
+SINCE = "2010-01-01"
 WORDS = 2000
 MISSES = 5
 
@@ -68,6 +76,8 @@ def sessions_arg(text):
 def store_record(conn, symbol, text, today, tax, wl, body="plenary"):
     date = un_pv.meeting_date(text)
     stored = 0
+    if body == "council" and date and date < SINCE:
+        return 0
     _, body_name, split = BODIES[body]
     for n, speaker, state, agenda, words in getattr(un_pv, split)(text):
         if not state or not words:
@@ -103,7 +113,8 @@ def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text
     gaps = []
     for session in sessions:
         misses = s_read = s_stored = 0
-        for n in range(1, max_n + 1):
+        numbers = range(session * 100, session * 100 + 100) if body == "council" else range(1, max_n + 1)
+        for n in numbers:
             symbol = BODIES[body][0].format(session, n)
             try:
                 text = text_of(symbol)
@@ -112,7 +123,7 @@ def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text
                 text = None
             if not text:
                 misses += 1
-                if misses >= MISSES:
+                if misses >= (20 if body == "council" else MISSES):   # closed council meetings leave holes
                     break
                 continue
             misses = 0
