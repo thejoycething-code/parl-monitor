@@ -407,6 +407,89 @@ def run(conn, client, today, budget, max_docs, log=print, live=None):
     return stats
 
 
+# --- recent sittings from the Chamber's own servers --------------------------------
+#
+# 18 December 2026: the archive holds few Diarios after 2024 (2025: 8
+# sittings read, 2026: 2), and the Chamber's servers answer the Mac Mini
+# again. For each day with a Diputados vote since RECENT_FROM whose Diario is
+# not read, the day's first vote page on votaciones.hcdn.gob.ar names its
+# sitting ('Período 143 - Reunión 22 - Acta 2'); the sitting's Diario is then
+# asked at www4 under the name the archive shows the Chamber uses
+# (periodo-<P>/diario_<YYYYMMDD><R>.pdf, the sitting's first day). Two
+# requests a sitting, robots.txt first, 5 s apart; the Mini only (AR4).
+
+RECENT_FROM = "2024-01-01"
+VOTE_PAGE = "https://votaciones.hcdn.gob.ar/votacion/{0}"
+DIARIO_URL = "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-{0}/diario_{1}{2}.pdf"
+_MEETING = re.compile(r"Per[ií]odo\s+(\d+)\s*-\s*Reuni[oó]n\s+(\d+)")
+
+
+def vote_days(conn, since=RECENT_FROM):
+    """[(date, first acta id)] of the days with a Diputados vote since `since`."""
+    return [(d, a) for d, a in conn.execute(
+        "SELECT date, MIN(acta_id) FROM ar_divisions WHERE chamber='diputados' AND date >= ? "
+        "AND acta_id IS NOT NULL GROUP BY date ORDER BY date", (since,))]
+
+
+def meeting_of(page):
+    m = _MEETING.search(re.sub(r"<[^>]+>", " ", page or ""))
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
+def recent(conn, client, today, budget, log=print, since=RECENT_FROM):
+    have = done(conn)
+    read_dates = {d.split("/")[1] for d in have}
+    days = [(d, a) for d, a in vote_days(conn, since) if d not in read_dates]
+    taxes = cs.load_taxonomies(CC)
+    stats = {"days": len(days), "sittings": 0, "read": 0, "turns": 0, "matched": 0, "gaps": 0, "missing": 0}
+    sittings = {}
+    for date, acta in days:
+        if budget.exhausted():
+            break
+        try:
+            page = client.get_text(VOTE_PAGE.format(acta), FEED, "ar-votacion-{0}".format(acta))
+        except FetchError as e:
+            gap(conn, today, "vote page {0} ({1}): {2} ({3})".format(acta, date, getattr(e, "url", ""),
+                                                                    getattr(e, "cause", "")), log)
+            stats["gaps"] += 1
+            break                       # a refusal ends the step for the run
+        meet = meeting_of(page)
+        if meet and meet not in sittings:
+            sittings[meet] = date       # the sitting's first day with a vote
+    stats["sittings"] = len(sittings)
+    for (period, reunion), date in sorted(sittings.items(), key=lambda kv: kv[1]):
+        key = (date, reunion)
+        if "diputados/{0}/{1}".format(*key) in have or budget.exhausted():
+            continue
+        url = DIARIO_URL.format(period, date.replace("-", ""), reunion)
+        try:
+            data = client.get_bytes(url, FEED, "ar-diario-live-{0}-{1}".format(*key), timeout=180)
+        except FetchError as e:
+            if getattr(getattr(e, "cause", None), "code", None) == 404:
+                log("  Diario {0} n {1}: not published at {2}".format(date, reunion, url))
+                stats["missing"] += 1
+                continue
+            gap(conn, today, "Diario {0} n {1}: {2} ({3})".format(date, reunion, url, getattr(e, "cause", "")), log)
+            stats["gaps"] += 1
+            break
+        if data[:5] != b"%PDF-" or not opens(data):
+            gap(conn, today, "Diario {0} n {1}: {2} is cut short or not a PDF".format(date, reunion, url), log)
+            stats["gaps"] += 1
+            continue
+        try:
+            turns = dd_turns(ac.pdf_text(data))
+        except Exception as e:  # noqa: BLE001 - one bad PDF is a gap
+            gap(conn, today, "Diario {0} n {1}: no text ({2})".format(date, reunion, type(e).__name__), log)
+            stats["gaps"] += 1
+            continue
+        members, matched = store(conn, taxes, key, (None, url), turns, deputies(conn, date), today)
+        log("  Diario {0} n {1}: {2} contribution(s), {3} on our ground (www4)".format(date, reunion, members, matched))
+        stats["read"] += 1
+        stats["turns"] += members
+        stats["matched"] += matched
+    return stats
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -414,6 +497,9 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--raw-dir")
     ap.add_argument("--date")
+    ap.add_argument("--recent", action="store_true",
+                    help="also read sittings since RECENT_FROM from the Chamber's own servers "
+                         "(the Mac Mini only, AR4; not while the HCDN hold is on)")
     ap.add_argument("--live-fallback", action="store_true",
                     help="a sitting with no whole archived copy is asked of www4.hcdn.gob.ar itself "
                          "(the Mac Mini only, AR4; not while the HCDN hold is on)")
@@ -427,8 +513,20 @@ def main(argv=None):
         from src.robots_guard import GuardedClient
         if not hcdn_hold.held(today):
             live = GuardedClient(make_client(args.raw_dir), FEED)
-    stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_docs,
-                live=live)
+    budget = drain.Budget(args.budget_seconds)
+    stats = run(conn, make_client(args.raw_dir), today, budget, args.max_docs, live=live)
+    if args.recent:
+        from src import hcdn_hold
+        from src.robots_guard import GuardedClient
+        if hcdn_hold.held(today):
+            print("ar-wayback-diarios --recent: the HCDN hold is on; nothing asked")
+        else:
+            r = recent(conn, GuardedClient(make_client(args.raw_dir), FEED), today, budget)
+            print("ar-wayback-diarios --recent: {days} day(s) with votes unread, {sittings} sitting(s); "
+                  "{read} Diario(s) read from www4, {turns} contribution(s), {matched} on our ground; "
+                  "{missing} not published; {gaps} gap(s)".format(**r))
+            if stats is not None:
+                stats["gaps"] += r["gaps"]
     conn.commit()
     conn.close()
     if stats is None:

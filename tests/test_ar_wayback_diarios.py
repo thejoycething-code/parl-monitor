@@ -163,3 +163,47 @@ class LiveFallbackTest(unittest.TestCase):
         capture, data = wd.fetch_live(Live(), ("2019-12-19", 12), caps)
         self.assertEqual(capture, (None, "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-137/137-12-19.pdf"))
         self.assertEqual(data, whole)
+
+
+class RecentTest(unittest.TestCase):
+    """18 December 2026: sittings since 2024 from the Chamber's own servers."""
+
+    def test_vote_page_names_the_sitting_then_its_diario(self):
+        import io as _io
+        import pypdf
+        from src import ar_store, db
+        conn = ar_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        cs.ensure_schema(conn, ["ar"])
+        for key, date, acta in (("dip-acta-5852", "2026-02-19", 5852), ("dip-acta-5853", "2026-02-20", 5853)):
+            conn.execute("INSERT INTO ar_divisions (division_key, chamber, date, acta_id, title) VALUES (?,?,?,?,?)",
+                         (key, "diputados", date, acta, "x"))
+        w = pypdf.PdfWriter()
+        w.add_blank_page(width=100, height=100)
+        buf = _io.BytesIO()
+        w.write(buf)
+        fx = os.path.join(ROOT, "tests", "fixtures", "ar_votaciones_live", "votacion-5854.html")
+        page = open(fx, encoding="utf-8").read()
+        asked = []
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                asked.append(url)
+                return page                       # both days: Período 143 - Reunión 22
+
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                return buf.getvalue()
+
+        class Budget:
+            def exhausted(self):
+                return False
+        orig = wd.ac.pdf_text
+        wd.ac.pdf_text = lambda data: "–En la Ciudad de Buenos Aires, sin oradores."
+        try:
+            stats = wd.recent(conn, Client(), "2026-12-18", Budget(), log=lambda *_: None)
+        finally:
+            wd.ac.pdf_text = orig
+        self.assertEqual(stats["sittings"], 1)
+        self.assertEqual(stats["read"], 1)
+        self.assertEqual(asked[-1], "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-143/"
+                                    "diario_2026021922.pdf")
