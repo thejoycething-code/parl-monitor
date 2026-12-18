@@ -438,7 +438,7 @@ def castilla_leon(ctx):
 def castilla_leon_committees(ctx, leg):
     """Every committee sitting of a legislature, by number: the list page carries only the newest."""
     numbered(ctx, "cl", lambda n: "cl:DSCOM{0}{1:05d}".format(leg, n), lambda n: CL_COM_PDF.format(leg, n),
-             last=2000, cut=esr_diario.castilla_leon_turns)
+             last=2000, misses_end=30, cut=esr_diario.castilla_leon_turns)     # numbers are skipped in runs of 20 or more
 
 
 def castilla_leon_past(ctx, leg=11):
