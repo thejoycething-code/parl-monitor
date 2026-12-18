@@ -358,3 +358,28 @@ class ActSurnames(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT member_key FROM aus_votes").fetchone()[0], "act:name:andrew-barr")
         self.assertEqual(conn.execute("SELECT first_seen FROM aus_members WHERE member_key='act:name:andrew-barr'")
                          .fetchone()[0], "2011-02-01")
+
+
+class VicElectorates(unittest.TestCase):
+    """18 December 2026: 'Mr Smith (Kew)' and 'Mr Smith (Warrandyte)' were
+    stored as one 'Mr Smith' vote."""
+
+    def test_names_keep_their_electorate(self):
+        from src import au_states_votes as V
+        self.assertEqual(V._vic_names("Mr\xa0Smith (Kew); Mr\xa0Smith\xa0(Warrandyte); Mr\xa0Wells."),
+                         [("Mr Smith (Kew)", False), ("Mr Smith (Warrandyte)", False), ("Mr Wells", False)])
+        self.assertEqual(V._vic_names("Ms Wooldridge. (Tellers: Mr Ondarchie and Mr Ramsay)"),
+                         [("Ms Wooldridge", False), ("Mr Ondarchie", True), ("Mr Ramsay", True)])
+        self.assertEqual(V._vic_names("Ms Ryan (Recorded by Clerks-at-the-Table, 5.03 pm)"), [("Ms Ryan", False)])
+
+    def test_the_merged_vote_is_dropped_on_a_re_read(self):
+        from src import au_states_store
+        conn = db.init_db(db.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        for k in ("vic:name:mr-smith", "vic:name:mr-smith-kew", "vic:name:mr-smith-warrandyte"):
+            conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES "
+                         "('vic:2017-02-07:la:1', ?, 'no')", (k,))
+        divs = [{"votes": [("Mr Smith (Kew)", "no", False), ("Mr Smith (Warrandyte)", "no", False)]}]
+        S._vic_drop_merged(conn, "2017-02-07", "Legislative Assembly", divs)
+        self.assertEqual(sorted(k for (k,) in conn.execute("SELECT member_key FROM aus_votes")),
+                         ["vic:name:mr-smith-kew", "vic:name:mr-smith-warrandyte"])
