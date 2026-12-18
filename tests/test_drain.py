@@ -21,6 +21,31 @@ def _load(name):
 
 
 class BudgetTests(unittest.TestCase):
+    def test_a_budget_stops_short_of_the_jobs_own_limit(self):
+        env = {k: os.environ.get(k) for k in ("JOB_DEADLINE", "JOB_RESERVE_S", "COLLECT_PHASE")}
+        try:
+            os.environ.pop("JOB_RESERVE_S", None)
+            os.environ["COLLECT_PHASE"] = "collect"
+            os.environ["JOB_DEADLINE"] = "10000"
+            wall = [9000.0]
+            b = drain.Budget(10800, clock=lambda: 0.0, wall=lambda: wall[0])
+            self.assertFalse(b.exhausted())              # 1,000 s left, reserve 600
+            wall[0] = 9400.0
+            self.assertTrue(b.exhausted())               # within the reserve: stop, the rest next run
+            os.environ.pop("COLLECT_PHASE")
+            wall[0] = 8199.0
+            self.assertFalse(b.exhausted())              # a publishing job keeps 1,800 s
+            wall[0] = 8200.0
+            self.assertTrue(b.exhausted())
+            os.environ.pop("JOB_DEADLINE")
+            self.assertFalse(drain.Budget(10800, clock=lambda: 0.0, wall=lambda: 1e12).exhausted())
+        finally:
+            for k, v in env.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
     def test_exhaustion_is_read_off_the_injected_clock(self):
         t = [100.0]
         b = drain.Budget(30, clock=lambda: t[0])

@@ -946,6 +946,10 @@ rm -f "$PUBLISH_GUARD"
 # The save phase (step 0c) runs tools/collect_save.sh in place of the job.
 RUN_SCRIPT="jobs/$JOB.sh"
 [ "${COLLECT_PHASE:-}" = save ] && { RUN_SCRIPT=tools/collect_save.sh; STAGE="tools/collect_save.sh ($JOB)"; }
+# A backfill's drains stop short of the limit and leave the rest for the next run, so it ends
+# cleanly instead of being killed (src/drain.py, JOB_DEADLINE; 18 December 2026). Scheduled jobs
+# keep their own step budgets (tools/collector_budget.sh).
+case "$JOB" in *-backfill) export JOB_DEADLINE=$(( $(date +%s) + JOB_TIMEOUT )) ;; esac
 perl tools/timelimit.pl "$JOB_TIMEOUT" bash "$RUN_SCRIPT" 2>&1 | tee "$JOBLOG"
 rc=${PIPESTATUS[0]}
 job_failed=
