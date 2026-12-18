@@ -111,7 +111,7 @@ def parse_page(page):
         bits = [b.strip() for b in _html.unescape(title.group(1)).split(" - ")]
         committee = next((b for b in bits if "Committee" in b), "")
     paras = paragraphs(page)
-    if len(paras) < 40 and len(re.findall(r"<P\b", page)) > 10:
+    if len(re.findall(r"<P\b", page)) > 2 * len(re.findall(r"</p>", page, re.I)):
         paras = old_paragraphs(page)   # before 2012-13: unclosed upper-case <P> tags
     if not committee:
         m = re.search(r"Taken before the\s+(.*?Committee)", _html.unescape(re.sub(r"<[^>]+>", " ", page)))
