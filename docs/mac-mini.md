@@ -1953,14 +1953,43 @@ conditional requests where they pay, four lanes, no empty publishes).
   the run, as a refusing host is (`src/http.py` DOWN_TO_CLOSE_DAILY;
   `PM_DOWN_TO_CLOSE=N`, 0 for off). The weekly still waits them out.
 
-## Laptop-only work: the Google Drive backup (18 December 2026)
+## Where files live (18 December 2026)
 
-Two things live on the MacBook Air and nowhere else: the debate packs' clips
-(`data/packs/<pack>/clips/`, gitignored; the Mini's packs have none) and
-`~/Projects/video-studio` (Blender scenes, assets and renders; a local git repo
-with no remote). The Mini cannot take them: no Blender, no Drive, about 14 GB
-free. `tools/drive_backup.sh` copies both into Drive for desktop's "Air backup"
-folder (copy only, so clearing clips locally loses nothing) and keeps that
-folder under 700 GB by removing the oldest packs' clips from the backup
-(`DRIVE_BACKUP_CAP_GB`; video-studio is never trimmed). Run it on the laptop
-after making clips or renders; `--dry-run` shows what it would do.
+Chris, 18 December 2026: the Mac Mini, the NAS and the work Google Drive hold
+every file; laptops (the MacBook Air and the personal laptop) hold only
+working copies, so a lost or wiped laptop loses nothing. Claude on a laptop
+works from those places even when it processes locally.
+
+- **GitHub**: the code, config, docs, editions, reviews, profiles and the
+  committed state files.
+- **GitHub releases**: the store (`db-state`) and the raw archive
+  (`raw-archive`).
+- **Mac Mini, "M6 Mini SSD"** (1 TB external): the runner clone, its store and
+  raw archive, every scheduled job, and all judge work. Extra judge capacity
+  runs on the Mini too, never in a laptop folder (the Air's one-off lanes of
+  27 November 2026 are done and deleted).
+- **NAS** (`//192.168.1.238/personal_folder`, mounted as
+  `/Volumes/personal_folder` on the Mini and the laptops), folder
+  `CitizenGO/`: the master copy of the big files. `pack-clips/<pack>/` (the
+  debate packs' clips) and `video-studio/` (Blender scenes, assets, renders).
+  On a laptop, `data/packs/<pack>/clips` and `~/Projects/video-studio` are
+  links to these, so tools and Blender keep their paths; they work only while
+  the NAS is mounted. Render heavy jobs to a local folder, then copy to the NAS.
+- **Work Google Drive** (cjoyce@citizengo.net, Drive for desktop), folder
+  "Video backup": the off-site copy of the NAS folder, kept under 700 GB.
+- **Proton Pass** (CitizenGO vault): every secret.
+- **Vercel**: the tracker site and its Blob store.
+
+`tools/drive_backup.sh`, run on a laptop after making clips or renders, moves
+any new local clips folder (or a fresh video-studio) to the NAS and leaves a
+link, then copies the NAS folder to the work Drive and trims the oldest
+packs' clips from the backup (never from the NAS) once it passes 700 GB
+(`DRIVE_BACKUP_CAP_GB`). `--dry-run` shows what it would do.
+
+The Air runs it every Sunday at 19:00 through launchd
+(`ops/laptop/net.citizengo.drive-backup.plist`; it runs on the next wake if
+the laptop slept through it; log in `~/Library/Logs/drive-backup.log`). On
+another laptop: `cp ops/laptop/net.citizengo.drive-backup.plist
+~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u)
+~/Library/LaunchAgents/net.citizengo.drive-backup.plist` (edit the paths if
+the username or clone path differs).
