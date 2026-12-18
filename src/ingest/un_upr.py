@@ -17,6 +17,7 @@ other on abortion, sexual orientation and gender identity, marriage and the
 family, and so a record of each state's line abroad as well as at home.
 """
 
+import collections
 import re
 
 TITLE = re.compile(r"Report of the Working Group on the Universal\s+Periodic\s+Review\s*\*{0,3}\s*"
@@ -78,18 +79,98 @@ def report_date(text):
 
 
 # The reviewed state's answers since 2017 come in the report's addendum
-# (/Add.1), usually as a table "Recommendations | Position of <State>":
-#     140.1 Supported
-#     140.6 Noted
-# Only that table form is read; an addendum written as prose leaves the
-# recommendations "examined".
+# (/Add.1), in one of several shapes:
+#     a table          140.1 Supported      /  127.2 Uzbekistan Not accepted
+#     one per line     40.1: Noted.
+#     grouped lists    II. Recommendations accepted: 135 / 125.5, 125.8, ...
+#     prose            Recommendations 140.11 and 140.12 were noted.
+# 18 December 2026: only the first was read, so 2,259 of 3,647 stayed
+# "examined". A number takes the status named on its own line or in its own
+# sentence; failing that, the one named by the heading or sentence that
+# introduced its list. A sentence naming two statuses decides nothing.
 ANSWER = re.compile(r"(?m)^\s*(\d{2,3}\.\d{1,3})\.?\s+(Supported|Noted|Accepted|Partially supported|"
                     r"Supported in part|Not supported|Already implemented)\b", re.I)
 ANSWER_STATUS = {"supported": "supported", "accepted": "supported", "already implemented": "supported",
                  "partially supported": "partly supported", "supported in part": "partly supported",
                  "noted": "noted", "not supported": "noted"}
+REC_NUM = re.compile(r"(?<![\d.])(\d{2,3}) ?\. ?(\d{1,3})(?![\d])")
+REC_RANGE = re.compile(r"(?<![\d.])(\d{2,3})\.(\d{1,3})\s*(?:to|-|\u2013|\u2014)\s*(?:\1\.)?(\d{1,3})(?![\d.])")
+NEGATIVE = re.compile(r"\bnot\s+(?:be\s+)?(?:accepted|supported|accept|support)\w*|\breject\w*|"
+                      r"\b(?:does|do|did|can|could|will)\s*not\s+(?:accept|support)\w*|\bcannot\s+(?:accept|support)\w*|"
+                      r"\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have)\s+the\s+support\w*", re.I)
+PARTIAL = re.compile(r"\bpartial(?:ly)?\b|\bin\s+part\b|\baccepts?\s+(?:only\s+)?(?:the|a)\s+"
+                     r"(?:segment|part|parts|element|elements|portion)\b", re.I)
+THIS_SECTION = re.compile(r"\b(?:all|the|these)\s+(?:\w+\s+)?recommendations\s+(?:in|of|under|from)\s+"
+                          r"this\s+(?:section|cluster|group|chapter|heading)", re.I)
+POSITIVE = re.compile(r"\baccept\w*|\bsupport\w*|\balready\s+implemented\b", re.I)
+RECOMMENDATION = re.compile(r"\brecommendations?\b", re.I)
+UNIT = re.compile(r"(?<=[.:;])\s+(?=[A-Z(\u2022])|\n(?=\s*(?:[IVX]+\.|\d{1,2}\.\s|\u2022|Rec))")
 
 
-def answers(text):
-    """{'140.1': 'supported', ...} from an addendum's position table."""
-    return {m.group(1): ANSWER_STATUS[m.group(2).lower()] for m in ANSWER.finditer(text or "")}
+def _answer_status(unit):
+    """The one status a sentence or heading names, or None (none, or two)."""
+    rest, found = unit, set()
+    if NEGATIVE.search(rest):
+        found.add("noted")
+        rest = NEGATIVE.sub(" ", rest)
+    if PARTIAL.search(rest):
+        found.add("partly supported")
+        rest = PARTIAL.sub(" ", POSITIVE.sub(" ", rest)) if "partly supported" in found else rest
+    elif POSITIVE.search(rest):
+        found.add("supported")
+    return found.pop() if len(found) == 1 else ("ambiguous" if found else None)
+
+
+def _numbers(unit, prefix):
+    out = []
+    for m in REC_RANGE.finditer(unit):
+        if m.group(1) == prefix and int(m.group(2)) < int(m.group(3)) <= int(m.group(2)) + 400:
+            out += ["{0}.{1}".format(prefix, k) for k in range(int(m.group(2)), int(m.group(3)) + 1)]
+    for m in REC_NUM.finditer(unit):
+        if m.group(1) == prefix:
+            out.append("{0}.{1}".format(prefix, int(m.group(2))))
+    return out
+
+
+def answers(text, prefix=None):
+    """{'140.1': 'supported', ...} from an addendum (see above). `prefix`
+    is the report's recommendations paragraph ('140'); found when left out."""
+    text = text or ""
+    found = {m.group(1): ANSWER_STATUS[m.group(2).lower()] for m in ANSWER.finditer(text)}
+    if prefix is None:
+        counts = collections.Counter(m.group(1) for m in REC_NUM.finditer(text))
+        if not counts:
+            return found
+        prefix = counts.most_common(1)[0][0]
+    carried, current, last = {}, None, []
+    for line in text.splitlines():               # a table row: number, maybe a state, status
+        nums = _numbers(line, prefix)
+        if len(set(nums)) == 1 and nums[0] not in found:
+            st = _answer_status(line.split(nums[0].split(".")[1], 1)[-1])
+            if st and st != "ambiguous":
+                found[nums[0]] = st
+    for unit in UNIT.split(text):
+        nums = _numbers(unit, prefix)
+        st = _answer_status(unit)
+        if st and st != "ambiguous" and THIS_SECTION.search(unit) and (
+                not nums or re.search(r"\bexcept", unit)):
+            for n in last:                        # "All recommendations in this section were accepted
+                if n not in nums:                 # (with the exception of No. 140.227)."
+                    found.setdefault(n, st)
+            continue
+        if nums:
+            last = nums
+        if nums and st and st != "ambiguous":
+            for n in nums:
+                found.setdefault(n, st)
+        elif nums and st is None and current:
+            for n in nums:
+                carried.setdefault(n, current)
+        if st == "ambiguous":
+            current = None
+        elif st and not nums and RECOMMENDATION.search(unit) and (
+                re.match(r"\s*[IVX]+\.\s", unit) or re.search(r":\s*\d*\s*$", unit)):
+            current = st          # a heading or a list's lead-in: "II. Recommendations accepted: 135"
+    for n, st in carried.items():
+        found.setdefault(n, st)
+    return found
