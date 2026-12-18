@@ -762,6 +762,18 @@ def _act_cut(placed, threshold, ayes):
     return threshold
 
 
+def _act_rank_split(ranks, ayes):
+    """Where three columns are drawn as one fragment ('Mr Coe Mr Barr Ms
+    Hunter', 2010) x says nothing: a name's place in its printed row does.
+    The number of leading places that holds exactly the ayes, or None."""
+    if ayes is None:
+        return None
+    for split in range(1, max(ranks, default=0) + 1):
+        if sum(r < split for r in ranks) == ayes:
+            return split
+    return None
+
+
 def parse_act(rows, pages=None):
     """Divisions from the ACT Hansard pages read with positions
     (src/prov_fetch.pdf_rows on act_vote_pages; `pages` their numbers, so a
@@ -803,22 +815,29 @@ def parse_act(rows, pages=None):
             if d["ayes"] is not None and d["noes"] is not None:
                 break
         if threshold is not None:
-            placed = []
+            placed, ranks = [], []
             while j < len(lines) and j < i + 60:
                 t, frags = lines[j]
                 if ACT_RESULT.match(t) or t.startswith("Question") or "Assembly voted" in t:
                     break
+                rank = 0
                 for x0, name in _act_names(frags):
                     got = clean_name(name)
                     if got and act_is_name(got[0]):
                         placed.append((x0, got[0], got[1]))
+                        ranks.append(rank)
+                        rank += 1
                 j += 1
                 # The lists end once both sides are full; what follows is debate.
                 if d["ayes"] is not None and d["noes"] is not None and len(placed) >= d["ayes"] + d["noes"] \
                         and sum(x < threshold for x, _n, _t in placed) >= d["ayes"]:
                     break
             cut = _act_cut(placed, threshold, d["ayes"])
-            d["votes"] = [(n, "aye" if x < cut else "no", tl) for x, n, tl in placed]
+            sides = ["aye" if x < cut else "no" for x, _n, _t in placed]
+            split = _act_rank_split(ranks, d["ayes"]) if sides.count("aye") != d["ayes"] else None
+            if split is not None:
+                sides = ["aye" if r < split else "no" for r in ranks]
+            d["votes"] = [(n, side, tl) for (x, n, tl), side in zip(placed, sides)]
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
                 d["result"] = t.strip()
