@@ -91,7 +91,7 @@ CB_PAGES = 30      # the XI legislature began on page 22 on 14 December 2026; th
 CB_COMMITTEE = re.compile(r"-b(?:-?fasc-?\d*)?-?\d+(?:-\d+)?$")
 CB_OLD = re.compile(r"(?:a|b|c|supl|extra|fasc)-?\d?10$")
 EX_BASE = "https://www.asambleaex.es/publicacionesxii/"
-EX_LIST = EX_BASE + "?cat=21&paged={0}"
+EX_LIST = EX_BASE + "?cat={cat}&paged={0}"      # cat=21 the plenary Diarios, cat=22 the committees' (18 December 2026)
 EX_PAGES = 5
 EX_PDF = "https://www.asambleaex.es/apps/publicaciones/imagen2pub.php?pub={0}DSAE{1}.PDF"
 AS_BASE = "https://agoranet.jgpa.es/documentos/Diarios/PDF/"
@@ -638,12 +638,14 @@ def parse_ex_list(page):
     return out
 
 
-def extremadura(ctx, pages=EX_PAGES):
-    """The XII's plenary Diarios (cat=21) are posts whose body is the whole Diario as HTML."""
+def extremadura(ctx, pages=EX_PAGES, cat=21):
+    """The XII's plenary Diarios (cat=21), or with cat=22 its committee Diarios, are posts whose body is the
+    whole Diario as HTML."""
     items = []
     for n in range(1, pages + 1):
         try:
-            got = parse_ex_list(ctx.client.get_text(EX_LIST.format(n), FEED, "ex-diarios-{0}".format(n)))
+            got = parse_ex_list(ctx.client.get_text(EX_LIST.format(n, cat=cat), FEED,
+                                                    "ex-{0}-{1}".format("diarios" if cat == 21 else "cat{0}".format(cat), n)))
         except FetchError as e:
             if n == 1 or not cs.not_found(e):
                 ctx.gap("ex: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
@@ -664,7 +666,7 @@ def extremadura(ctx, pages=EX_PAGES):
         if not lines:
             ctx.gap("ex {0}: no text".format(doc_id))
             continue
-        head = next((i for i, ln in enumerate(lines) if re.match(r"DSAE\b|Sesi[oó]n plenaria", ln, re.I)), 0)
+        head = next((i for i, ln in enumerate(lines) if re.match(r"DSAE\b|Sesi[oó]n plenaria|Comisi[oó]n\b", ln, re.I)), 0)
         lines = lines[head:]
         store_doc(ctx, "ex", doc_id, esr_diario.first_date("\n".join(lines[:300])), url, lines)
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
@@ -1079,6 +1081,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
         "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
