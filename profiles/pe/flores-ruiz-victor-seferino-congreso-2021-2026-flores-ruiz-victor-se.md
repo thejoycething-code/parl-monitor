@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: FP (first 26 July 2021, last 17 February 2026); FP (first 5 August 2021, last 17 October 2024); EP (first 28 October 2021, last 17 October 2024); FP (first 28 October 2021, last 11 June 2026); FP (first 28 October 2021, last 19 September 2024); FP (first 28 October 2021, last 19 September 2024); FP (first 31 March 2022, last 24 June 2026); FP (first 2 June 2022, last 2 June 2022); FP (first 7 July 2022, last 21 December 2022); FR (first 7 September 2022, last 19 September 2024); FP (first 15 June 2023, last 17 October 2024); FP (first 24 November 2023, last 11 April 2024); FP (first 6 December 2023, last 24 June 2026); FP (first 15 December 2023, last 11 June 2026); FP (first 15 December 2023, last 8 May 2024); FP (first 1 March 2024, last 6 November 2025); FP (first 13 March 2024, last 6 June 2024); ER (first 4 April 2024, last 4 April 2024); FP (first 4 April 2024, last 22 August 2024); FP (first 10 April 2024, last 10 April 2024); EP (first 18 April 2024, last 18 April 2024); EP (first 8 May 2024, last 8 May 2024); FP (first 30 May 2024, last 30 May 2024); FP (first 4 September 2024, last 4 September 2024); EE (first 9 October 2024, last 9 October 2024); FP (first 17 October 2024, last 17 October 2024); FP (first 31 October 2024, last 31 October 2024); FP (first 7 November 2024, last 7 November 2024); EP (first 12 December 2024, last 1 October 2025); FP (first 12 December 2024, last 12 December 2024); FP (first 12 December 2024, last 12 December 2024); FP (first 13 March 2025, last 13 March 2025); EP (first 3 April 2025, last 3 April 2025); FP (first 15 April 2025, last 6 November 2025); EP (first 30 April 2025, last 30 April 2025); FP (first 14 May 2025, last 14 May 2025); PP (first 20 August 2025, last 20 August 2025); FP (first 4 September 2025, last 24 June 2026); FP (first 20 November 2025, last 20 November 2025); FF (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026); EP (first 12 March 2026, last 12 March 2026); FP (first 21 May 2026, last 21 May 2026); FR (first 12 June 2026, last 12 June 2026).
 
-## Votes on our ground (138)
+## Votes on our ground (139)
 
-Recorded positions (138): “SI” 87, “NO” 37, “AUS” 7, “ABST” 6, “SR” 1.
-By area (every vote): abortion: “SI” 17, “NO” 8, “AUS” 2; assisted dying: “SI” 3, “ABST” 2; sex-based rights: “SI” 24, “NO” 3, “ABST” 1, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 21, “NO” 18, “ABST” 3, “AUS” 1; religious freedom: “SI” 3, “AUS” 2, “NO” 2; marriage and family: “SI” 5, “NO” 2, “SR” 1; prostitution and trafficking: “SI” 14, “NO” 4, “AUS” 1; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 122 vote(s): with their party's majority 122, against it 0.
+Recorded positions (139): “SI” 88, “NO” 37, “AUS” 7, “ABST” 6, “SR” 1.
+By area (every vote): abortion: “SI” 17, “NO” 8, “AUS” 2; assisted dying: “SI” 3, “ABST” 2; sex-based rights: “SI” 25, “NO” 3, “ABST” 1, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 21, “NO” 18, “ABST” 3, “AUS” 1; religious freedom: “SI” 3, “AUS” 2, “NO” 2; marriage and family: “SI” 5, “NO” 2, “SR” 1; prostitution and trafficking: “SI” 14, “NO” 4, “AUS” 1; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 123, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Aug 2025 | SI | FP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 | 20 Aug 2025 | SI | FP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

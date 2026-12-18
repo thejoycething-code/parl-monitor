@@ -15,7 +15,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UN (first 2 December 2010, last 7 July 2011); UN (first 17 March 2011, last 17 March 2011); UN (first 28 April 2011, last 28 April 2011); UN (first 18 May 2011, last 18 May 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011).
+- Recorded at votes in the store: UN (first 2 December 2010, last 7 July 2011); UN (first 17 March 2011, last 17 March 2011); UN (first 20 April 2011, last 28 April 2011); UN (first 18 May 2011, last 18 May 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011); UN (first 16 June 2011, last 16 June 2011).
 
 ## Votes on our ground (3)
 

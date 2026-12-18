@@ -19,10 +19,10 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: SP (first 3 October 2024, last 24 June 2026); SP (first 17 October 2024, last 17 October 2024); SP (first 7 November 2024, last 7 November 2024); SP (first 6 March 2025, last 6 March 2025); SP (first 12 March 2025, last 12 March 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 16 April 2025, last 16 April 2025); SP (first 29 April 2025, last 29 April 2025); SP (first 30 April 2025, last 30 April 2025); SP (first 22 May 2025, last 12 June 2025); SP (first 14 August 2025, last 14 August 2025); SP (first 30 September 2025, last 30 September 2025); SP (first 30 September 2025, last 12 June 2026); ELA (first 17 February 2026, last 17 February 2026); JE (first 17 February 2026, last 17 February 2026); LP (first 17 February 2026, last 17 February 2026); SP (first 17 February 2026, last 17 February 2026); SP (first 17 February 2026, last 17 February 2026); SP (first 12 March 2026, last 12 March 2026).
 
-## Votes on our ground (56)
+## Votes on our ground (57)
 
-Recorded positions (56): “AUS” 20, “SI” 20, “SR” 8, “NO” 7, “LE” 1.
-By area (every vote): abortion: “AUS” 3, “SI” 1, “SR” 1; assisted dying: “SI” 2, “SR” 2, “AUS” 1; sex-based rights: “SI” 9, “LE” 1, “NO” 1, “SR” 1; parental rights and education: “AUS” 1; free speech and civil liberties: “AUS” 8, “NO” 5, “SI” 3, “SR” 1; religious freedom: “SI” 3, “SR” 2; prostitution and trafficking: “AUS” 7, “SI” 5, “NO” 1, “SR” 1.
+Recorded positions (57): “AUS” 20, “SI” 20, “SR” 8, “NO” 7, “LE” 1, “LO” 1.
+By area (every vote): abortion: “AUS” 3, “SI” 1, “SR” 1; assisted dying: “SI” 2, “SR” 2, “AUS” 1; sex-based rights: “SI” 9, “LE” 1, “LO” 1, “NO” 1, “SR” 1; parental rights and education: “AUS” 1; free speech and civil liberties: “AUS” 8, “NO” 5, “SI” 3, “SR” 1; religious freedom: “SI” 3, “SR” 2; prostitution and trafficking: “AUS” 7, “SI” 5, “NO” 1, “SR” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 21, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | SR | SP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | AUS | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

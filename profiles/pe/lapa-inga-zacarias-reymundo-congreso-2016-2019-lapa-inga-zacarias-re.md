@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FA (first 4 August 2016, last 30 September 2019); FA (first 22 June 2017, last 22 June 2017); FA (first 15 March 2018, last 15 March 2018); FA (first 6 November 2018, last 6 November 2018); EA (first 10 April 2019, last 10 April 2019).
+- Recorded at votes in the store: FA (first 4 August 2016, last 30 September 2019); FA (first 22 June 2017, last 22 June 2017); FA (first 8 March 2018, last 15 March 2018); FA (first 6 November 2018, last 6 November 2018); EA (first 10 April 2019, last 10 April 2019).
 
 ## Votes on our ground (44)
 

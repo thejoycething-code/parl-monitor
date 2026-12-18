@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PPK (first 4 August 2016, last 21 December 2017); PP (first 13 October 2016, last 13 October 2016); PER (first 8 March 2017, last 8 March 2017); PPK (first 22 June 2017, last 22 June 2017); PPK (first 24 August 2017, last 24 August 2017); PPK (first 5 October 2017, last 5 October 2017); PPK (first 19 October 2017, last 19 October 2017); PRK (first 19 October 2017, last 19 October 2017); NA (first 9 January 2018, last 17 December 2018); HA (first 8 March 2018, last 8 March 2018); HA (first 8 March 2018, last 8 March 2018); SA (first 8 March 2018, last 8 March 2018); SUD (first 8 March 2018, last 8 March 2018); NA (first 15 March 2018, last 15 March 2018); HA (first 23 March 2018, last 23 March 2018); BL (first 29 January 2019, last 30 September 2019).
+- Recorded at votes in the store: PPK (first 4 August 2016, last 21 December 2017); PP (first 13 October 2016, last 13 October 2016); PER (first 8 March 2017, last 8 March 2017); PPK (first 22 June 2017, last 22 June 2017); PPK (first 24 August 2017, last 24 August 2017); PPK (first 5 October 2017, last 5 October 2017); PPK (first 19 October 2017, last 19 October 2017); PRK (first 19 October 2017, last 19 October 2017); NA (first 9 January 2018, last 17 December 2018); HA (first 8 March 2018, last 8 March 2018); HA (first 8 March 2018, last 8 March 2018); NA (first 8 March 2018, last 15 March 2018); SA (first 8 March 2018, last 8 March 2018); SUD (first 8 March 2018, last 8 March 2018); NA (first 15 March 2018, last 15 March 2018); HA (first 23 March 2018, last 23 March 2018); BL (first 29 January 2019, last 30 September 2019).
 
 ## Votes on our ground (44)
 

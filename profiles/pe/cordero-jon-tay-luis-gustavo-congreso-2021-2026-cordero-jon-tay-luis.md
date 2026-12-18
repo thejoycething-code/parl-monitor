@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: FP (first 5 August 2021, last 23 June 2023); EP (first 16 September 2021, last 27 January 2023); JE (first 28 October 2021, last 28 October 2021); ID (first 30 November 2022, last 30 November 2022); ER (first 29 March 2023, last 29 March 2023); PR (first 4 May 2023, last 4 May 2023); EO (first 21 June 2023, last 21 June 2023); FP (first 21 June 2023, last 21 June 2023); FR (first 21 June 2023, last 21 June 2023); UDP (first 26 July 2023, last 15 December 2023); VO (first 21 September 2023, last 21 September 2023); UD (first 12 October 2023, last 12 October 2023); UDP (first 12 October 2023, last 15 December 2023); UOP (first 9 November 2023, last 9 November 2023); VOP (first 9 November 2023, last 9 November 2023); VDP (first 30 November 2023, last 30 November 2023); AP (first 1 March 2024, last 1 July 2024); AP (first 7 March 2024, last 1 July 2024); AP (first 10 April 2024, last 10 April 2024); AP (first 17 April 2024, last 17 April 2024); APR (first 10 May 2024, last 10 May 2024); AP (first 30 May 2024, last 30 May 2024); AP (first 13 June 2024, last 13 June 2024); APR (first 15 June 2024, last 19 March 2026); SP (first 5 August 2024, last 4 June 2025); SP (first 15 August 2024, last 12 June 2025); SP (first 11 October 2024, last 21 May 2025); SP (first 17 October 2024, last 17 October 2024); SP (first 6 November 2024, last 6 November 2024); SP (first 12 December 2024, last 12 December 2024); SP (first 6 March 2025, last 6 March 2025); SP (first 20 March 2025, last 20 March 2025); APP (first 1 August 2025, last 24 June 2026); APP (first 19 August 2025, last 24 June 2026); APP (first 30 September 2025, last 30 September 2025); APP (first 17 February 2026, last 17 February 2026); APP (first 14 May 2026, last 24 June 2026).
 
-## Votes on our ground (144)
+## Votes on our ground (145)
 
-Recorded positions (144): “SI” 81, “NO” 30, “AUS” 12, “LE” 11, “ABST” 7, “SR” 2, “LO” 1.
-By area (every vote): abortion: “SI” 16, “AUS” 6, “NO” 6, “LE” 1; assisted dying: “SI” 5; sex-based rights: “SI” 21, “LE” 5, “ABST” 2, “AUS” 1, “NO” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 18, “NO” 16, “ABST” 4, “LE” 4, “AUS” 2, “LO” 1, “SR” 1; religious freedom: “SI” 4, “LE” 1, “NO” 1, “SR” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 14, “NO” 4, “ABST” 1; organ donation: “AUS” 3, “SI” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 108, against it 1.
+Recorded positions (145): “SI” 82, “NO” 30, “AUS” 12, “LE” 11, “ABST” 7, “SR” 2, “LO” 1.
+By area (every vote): abortion: “SI” 16, “AUS” 6, “NO” 6, “LE” 1; assisted dying: “SI” 5; sex-based rights: “SI” 22, “LE” 5, “ABST” 2, “AUS” 1, “NO” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 18, “NO” 16, “ABST” 4, “LE” 4, “AUS” 2, “LO” 1, “SR” 1; religious freedom: “SI” 4, “LE” 1, “NO” 1, “SR” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 14, “NO” 4, “ABST” 1; organ donation: “AUS” 3, “SI” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 12 Jun 2025 | SI | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 9645, QUE PROPONE MODIFICAR LA LEY 31557, LEY QUE REGULA LA E…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/5510AD6FC0ED582A05258CA7007DD8DB/$FILE/Asis_y_vot_de_la_sesi%C3%B3n_del_12-6-2025.pdf) | free speech and civil liberties, tier 2 |
 | 12 Jun 2025 | SI | SP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 9645, QUE PROPONE MODIFICAR LA LEY 31557, LEY QUE REGULA LA EXPLOTACIÓN DE LOS JUEGOS A DISTANCIA Y…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/5510AD6FC0ED582A05258CA7007DD8DB/$FILE/Asis_y_vot_de_la_sesi%C3%B3n_del_12-6-2025.pdf) | free speech and civil liberties, tier 2 |
 
-124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

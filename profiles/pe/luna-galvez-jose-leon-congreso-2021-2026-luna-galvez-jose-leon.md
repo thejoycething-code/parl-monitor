@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: SN (first 7 May 2014, last 18 May 2016); PP (first 26 July 2021, last 17 February 2026); PP (first 5 August 2021, last 21 May 2026); PP (first 28 October 2021, last 28 October 2021); NA (first 28 March 2022, last 24 June 2026); PD (first 22 September 2022, last 22 September 2022); PP (first 21 June 2023, last 21 May 2026); RP (first 22 June 2023, last 22 June 2023); PP (first 15 December 2023, last 12 March 2026); PR (first 15 December 2023, last 13 March 2025); LD (first 4 April 2024, last 4 April 2024); PP (first 9 May 2024, last 15 August 2024); DA (first 15 August 2024, last 15 August 2024); DD (first 16 October 2024, last 16 October 2024); PE (first 16 October 2024, last 16 October 2024); DS (first 17 October 2024, last 17 October 2024); PP (first 31 October 2024, last 31 October 2024); PP (first 11 December 2024, last 11 December 2024); PP (first 12 December 2024, last 12 December 2024); PP (first 12 December 2024, last 12 December 2024); PP (first 12 December 2024, last 12 December 2024); PP (first 12 December 2024, last 12 December 2024); PP (first 12 December 2024, last 12 December 2024); LY (first 6 March 2025, last 6 March 2025); PP (first 12 March 2025, last 12 March 2025); AP (first 13 March 2025, last 13 March 2025); PP (first 22 May 2025, last 22 May 2025); PP (first 11 June 2025, last 11 June 2025); PP (first 1 October 2025, last 1 October 2025); DE (first 17 February 2026, last 17 February 2026); DE (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); PA (first 17 February 2026, last 17 February 2026); PE (first 17 February 2026, last 17 February 2026); PP (first 1 April 2026, last 1 April 2026); NA (first 21 May 2026, last 24 June 2026); PP (first 21 May 2026, last 21 May 2026); NA (first 3 June 2026, last 3 June 2026); HA (first 24 June 2026, last 24 June 2026).
 
-## Votes on our ground (158)
+## Votes on our ground (159)
 
-Recorded positions (158): “AUS” 72, “SI” 43, “NO” 19, “ABST” 13, “L25A” 6, “SR” 3, “LO” 1, “REP” 1.
-By area (every vote): abortion: “AUS” 15, “SI” 9, “ABST” 3, “NO” 2, “SR” 1; assisted dying: “L25A” 2, “SI” 2, “AUS” 1; sex-based rights: “AUS” 19, “SI” 12, “NO” 2, “SR” 1; parental rights and education: “SI” 3; free speech and civil liberties: “NO” 13, “AUS” 12, “SI” 12, “ABST” 9, “L25A” 1, “LO” 1, “SR” 1; religious freedom: “AUS” 6, “SI” 1; marriage and family: “AUS” 4, “NO” 2, “SI” 2; prostitution and trafficking: “AUS” 12, “SI” 6, “L25A” 3, “ABST” 1, “REP” 1; organ donation: “AUS” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 51, against it 6.
+Recorded positions (159): “AUS” 72, “SI” 44, “NO” 19, “ABST” 13, “L25A” 6, “SR” 3, “LO” 1, “REP” 1.
+By area (every vote): abortion: “AUS” 15, “SI” 9, “ABST” 3, “NO” 2, “SR” 1; assisted dying: “L25A” 2, “SI” 2, “AUS” 1; sex-based rights: “AUS” 19, “SI” 13, “NO” 2, “SR” 1; parental rights and education: “SI” 3; free speech and civil liberties: “NO” 13, “AUS” 12, “SI” 12, “ABST” 9, “L25A” 1, “LO” 1, “SR” 1; religious freedom: “AUS” 6, “SI” 1; marriage and family: “AUS” 4, “NO” 2, “SI” 2; prostitution and trafficking: “AUS” 12, “SI” 6, “L25A” 3, “ABST” 1, “REP” 1; organ donation: “AUS” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 52, against it 6.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Sep 2025 | AUS | PP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | AUS | PP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-138 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+139 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

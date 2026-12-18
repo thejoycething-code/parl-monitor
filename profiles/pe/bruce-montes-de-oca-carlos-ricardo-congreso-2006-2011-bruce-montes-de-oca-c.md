@@ -15,7 +15,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AP (first 10 November 2010, last 7 July 2011); AP (first 2 December 2010, last 16 June 2011); AR (first 15 December 2010, last 7 June 2011); AP (first 9 June 2011, last 6 July 2011); AP (first 16 June 2011, last 16 June 2011); AP (first 16 June 2011, last 16 June 2011); AP (first 7 July 2011, last 7 July 2011).
+- Recorded at votes in the store: AP (first 10 November 2010, last 7 July 2011); AP (first 2 December 2010, last 16 June 2011); AR (first 15 December 2010, last 7 June 2011); AP (first 7 June 2011, last 7 July 2011); AP (first 16 June 2011, last 16 June 2011); AP (first 16 June 2011, last 16 June 2011); AP (first 7 July 2011, last 7 July 2011).
 
 ## Votes on our ground (10)
 

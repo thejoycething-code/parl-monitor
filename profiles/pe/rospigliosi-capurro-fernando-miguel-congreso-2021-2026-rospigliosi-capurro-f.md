@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: FP (first 19 October 2023, last 24 June 2026); FR (first 9 November 2023, last 12 June 2025); PFP (first 15 November 2023, last 15 November 2023); FP (first 14 December 2023, last 24 June 2026); EP (first 14 March 2024, last 1 April 2026); FP (first 2 May 2024, last 7 May 2026); FP (first 2 May 2024, last 24 June 2026); FP (first 2 May 2024, last 8 May 2024); SP (first 2 May 2024, last 2 May 2024); FP (first 8 May 2024, last 8 May 2024); FP (first 8 May 2024, last 8 May 2024); FP (first 31 May 2024, last 31 May 2024); FP (first 11 June 2024, last 11 June 2024); FP (first 16 October 2024, last 7 November 2024); FP (first 16 October 2024, last 16 October 2024); FP (first 17 October 2024, last 17 October 2024); FP (first 17 October 2024, last 17 October 2024); FP (first 31 October 2024, last 31 October 2024); FA (first 6 November 2024, last 6 November 2024); FP (first 20 November 2024, last 6 March 2025); FP (first 13 December 2024, last 13 December 2024); FP (first 13 December 2024, last 13 December 2024); FP (first 20 March 2025, last 20 March 2025); FP (first 10 April 2025, last 10 April 2025); FP (first 15 May 2025, last 15 May 2025); FP (first 10 June 2025, last 10 June 2025); FP (first 11 June 2025, last 11 June 2025); PP (first 1 October 2025, last 1 October 2025); EP (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); FP (first 7 May 2026, last 24 June 2026).
 
-## Votes on our ground (75)
+## Votes on our ground (76)
 
-Recorded positions (75): “SI” 40, “PRES” 16, “NO” 8, “AUS” 6, “LE” 4, “SR” 1.
-By area (every vote): abortion: “SI” 9, “NO” 3, “PRES” 1; assisted dying: “PRES” 3, “SI” 2; sex-based rights: “SI” 14, “NO” 2, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “PRES” 7, “AUS” 4, “LE” 4, “SI” 4; religious freedom: “PRES” 5; marriage and family: “SI” 2; prostitution and trafficking: “SI” 10, “NO” 3, “AUS” 1, “PRES” 1, “SR” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 47, against it 0.
+Recorded positions (76): “SI” 41, “PRES” 16, “NO” 8, “AUS” 6, “LE” 4, “SR” 1.
+By area (every vote): abortion: “SI” 9, “NO” 3, “PRES” 1; assisted dying: “PRES” 3, “SI” 2; sex-based rights: “SI” 15, “NO” 2, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “PRES” 7, “AUS” 4, “LE” 4, “SI” 4; religious freedom: “PRES” 5; marriage and family: “SI” 2; prostitution and trafficking: “SI” 10, “NO” 3, “AUS” 1, “PRES” 1, “SR” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 48, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Aug 2025 | LE | FP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 | 20 Aug 2025 | LE | FP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-55 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+56 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

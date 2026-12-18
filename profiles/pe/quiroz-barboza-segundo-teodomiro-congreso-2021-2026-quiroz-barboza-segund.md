@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: PL (first 26 July 2021, last 26 July 2021); PL (first 5 August 2021, last 11 May 2022); PL (first 28 October 2021, last 28 October 2021); NA (first 12 May 2022, last 12 May 2022); BM (first 25 May 2022, last 12 June 2025); BMCN (first 7 December 2022, last 7 December 2022); EM (first 21 June 2023, last 4 June 2025); BM (first 10 April 2024, last 12 June 2025); EM (first 18 April 2024, last 18 April 2024); BM (first 8 May 2024, last 3 April 2025); BM (first 30 May 2024, last 30 May 2024); BM (first 31 May 2024, last 15 May 2025); BM (first 11 June 2024, last 22 May 2025); BM (first 11 June 2024, last 13 December 2024); BM (first 11 September 2024, last 11 September 2024); BM (first 10 October 2024, last 12 June 2025); BM (first 16 October 2024, last 16 October 2024); EM (first 16 October 2024, last 16 October 2024); BM (first 17 October 2024, last 17 October 2024); EM (first 6 November 2024, last 6 November 2024); BM (first 13 December 2024, last 13 December 2024); EM (first 3 April 2025, last 8 May 2025); BM (first 14 May 2025, last 14 May 2025); BM (first 5 June 2025, last 5 June 2025); APP (first 1 August 2025, last 24 June 2026); APP (first 30 September 2025, last 5 March 2026); APP (first 6 November 2025, last 6 November 2025); APP (first 4 December 2025, last 4 December 2025); APF (first 17 February 2026, last 17 February 2026); APP (first 17 February 2026, last 17 February 2026); APR (first 17 February 2026, last 17 February 2026); AR (first 17 February 2026, last 17 February 2026); ARR (first 17 February 2026, last 17 February 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 92, “NO” 26, “ABST” 12, “AUS” 9, “LP” 3, “SR” 3, “LO” 2.
-By area (every vote): abortion: “SI” 22, “ABST” 4, “NO” 2, “AUS” 1; assisted dying: “SI” 5; sex-based rights: “SI” 25, “NO” 2, “AUS” 1, “LP” 1, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 21, “NO” 16, “ABST” 6, “AUS” 3, “LP” 2, “LO” 1; religious freedom: “SI” 5, “ABST” 1, “LO” 1; marriage and family: “SI” 4, “NO” 2, “ABST” 1, “SR” 1; prostitution and trafficking: “SI” 12, “AUS” 4, “NO” 3; organ donation: “SI” 3, “SR” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 107, against it 4.
+Recorded positions (148): “SI” 93, “NO” 26, “ABST” 12, “AUS” 9, “LP” 3, “SR” 3, “LO” 2.
+By area (every vote): abortion: “SI” 22, “ABST” 4, “NO” 2, “AUS” 1; assisted dying: “SI” 5; sex-based rights: “SI” 26, “NO” 2, “AUS” 1, “LP” 1, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 21, “NO” 16, “ABST” 6, “AUS” 3, “LP” 2, “LO” 1; religious freedom: “SI” 5, “ABST” 1, “LO” 1; marriage and family: “SI” 4, “NO” 2, “ABST” 1, “SR” 1; prostitution and trafficking: “SI” 12, “AUS” 4, “NO” 3; organ donation: “SI” 3, “SR” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 108, against it 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | SI | APP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | APP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

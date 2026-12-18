@@ -19,10 +19,10 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: PL (first 26 July 2021, last 17 February 2026); PL (first 5 August 2021, last 24 June 2026); PR (first 28 April 2022, last 28 April 2022); PE (first 8 June 2023, last 3 September 2025); PL (first 21 June 2023, last 2 April 2025); PL (first 31 August 2023, last 12 June 2026); PL (first 12 October 2023, last 3 April 2025); PL (first 14 December 2023, last 14 December 2023); PL (first 4 April 2024, last 21 May 2026); PL (first 4 April 2024, last 4 April 2024); PL (first 2 May 2024, last 5 November 2025); PL (first 22 August 2024, last 22 August 2024); FL (first 18 September 2024, last 12 March 2026); PL (first 17 October 2024, last 17 October 2024); PT (first 17 October 2024, last 10 June 2025); FL (first 17 February 2026, last 17 February 2026); PL (first 17 February 2026, last 17 February 2026); PL (first 12 March 2026, last 12 March 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 63, “NO” 30, “AUS” 29, “LO” 13, “PRES” 6, “ABST” 4, “SR” 2.
-By area (every vote): abortion: “SI” 17, “NO” 7, “AUS” 3, “LO” 2; assisted dying: “SI” 4, “AUS” 1; sex-based rights: “SI” 10, “LO” 5, “NO” 5, “AUS” 4, “PRES” 3, “ABST” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 11, “AUS” 8, “LO” 6, “ABST” 2; religious freedom: “AUS” 5, “NO” 2; marriage and family: “NO” 4, “SI” 4; prostitution and trafficking: “AUS” 9, “SI” 5, “PRES” 3, “NO” 1, “SR” 1; organ donation: “SI” 3, “AUS” 1.
+Recorded positions (148): “SI” 63, “AUS” 30, “NO” 30, “LO” 13, “PRES” 6, “ABST” 4, “SR” 2.
+By area (every vote): abortion: “SI” 17, “NO” 7, “AUS” 3, “LO” 2; assisted dying: “SI” 4, “AUS” 1; sex-based rights: “SI” 10, “AUS” 5, “LO” 5, “NO” 5, “PRES” 3, “ABST” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 11, “AUS” 8, “LO” 6, “ABST” 2; religious freedom: “AUS” 5, “NO” 2; marriage and family: “NO” 4, “SI” 4; prostitution and trafficking: “AUS” 9, “SI” 5, “PRES” 3, “NO” 1, “SR” 1; organ donation: “SI” 3, “AUS” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 91, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | AUS | PL (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | AUS | PL (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

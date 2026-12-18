@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 1175082744,
+      "bytes": 1177440552,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7247,7 +7247,14 @@
         "nl-rollcalls",
         "nl-sweep",
         "pa-rollcalls",
+        "pe-agenda",
         "pe-chamber",
+        "pe-courts",
+        "pe-govdocs",
+        "pe-pq-answers",
+        "pe-questions",
+        "pe-regional-agenda",
+        "pe-regions",
         "pe-rollcalls",
         "pl-agenda",
         "pl-chamber",
@@ -7271,11 +7278,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 21057,
-      "parts": 9,
+      "files": 21250,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-18T08:23:27Z",
-      "sha256": "a2cdf6aeab2dfd1d5bd0e38ff831a9de442dbdbf32890b54bcf813e3de151179"
+      "published_utc": "2026-12-18T08:26:35Z",
+      "sha256": "8bddbbfaa44f7eafea7b7320ce6087ff66eaeb946dd88cdc06c0a6301df909a8"
     },
     "captions": {
       "bytes": 2035476,

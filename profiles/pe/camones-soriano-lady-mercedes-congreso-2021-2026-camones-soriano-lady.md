@@ -18,10 +18,10 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: APP (first 26 July 2021, last 17 February 2026); APP (first 5 August 2021, last 24 June 2026); APP (first 28 October 2021, last 6 November 2025); APP (first 28 October 2021, last 21 May 2026); APR (first 28 October 2021, last 17 February 2026); APP (first 4 April 2024, last 4 April 2024); APP (first 10 April 2024, last 10 April 2024); APP (first 3 October 2024, last 3 October 2024); APP (first 17 October 2024, last 17 October 2024); APP (first 2 April 2025, last 2 April 2025); APP (first 17 February 2026, last 17 February 2026); APR (first 17 February 2026, last 17 February 2026); APR (first 14 May 2026, last 14 May 2026); APPO (first 12 June 2026, last 12 June 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 47, “AUS” 41, “NO” 20, “SR” 11, “LE” 9, “LO” 9, “PRES” 5, “LP” 3, “ABST” 2.
-By area (every vote): abortion: “AUS” 9, “SI” 8, “LE” 6, “NO” 3, “SR” 3; assisted dying: “AUS” 3, “LO” 2; sex-based rights: “SI” 15, “AUS” 12, “LE” 1, “LO” 1, “NO” 1; parental rights and education: “AUS” 1; free speech and civil liberties: “SI” 16, “NO” 12, “AUS” 8, “LO” 4, “PRES” 3, “ABST” 2, “LE” 2, “SR” 2; religious freedom: “SI” 4, “AUS” 3; marriage and family: “LO” 2, “LP” 2, “PRES” 2, “AUS” 1, “SI” 1; prostitution and trafficking: “AUS” 5, “SI” 5, “SR” 5, “NO” 3, “LP” 1; organ donation: “SI” 2, “NO” 1, “SR” 1.
+Recorded positions (148): “SI” 47, “AUS” 42, “NO” 20, “SR” 11, “LE” 9, “LO” 9, “PRES” 5, “LP” 3, “ABST” 2.
+By area (every vote): abortion: “AUS” 9, “SI” 8, “LE” 6, “NO” 3, “SR” 3; assisted dying: “AUS” 3, “LO” 2; sex-based rights: “SI” 15, “AUS” 13, “LE” 1, “LO” 1, “NO” 1; parental rights and education: “AUS” 1; free speech and civil liberties: “SI” 16, “NO” 12, “AUS” 8, “LO” 4, “PRES” 3, “ABST” 2, “LE” 2, “SR” 2; religious freedom: “SI” 4, “AUS” 3; marriage and family: “LO” 2, “LP” 2, “PRES” 2, “AUS” 1, “SI” 1; prostitution and trafficking: “AUS” 5, “SI” 5, “SR” 5, “NO” 3, “LP” 1; organ donation: “SI” 2, “NO” 1, “SR” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 63, against it 1.
 
 The latest 20:
@@ -49,7 +49,7 @@ The latest 20:
 | 10 Sep 2025 | AUS | APP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | AUS | APP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

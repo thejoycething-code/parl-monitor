@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: SSP-PM (first 26 July 2021, last 26 July 2021); SP-PM (first 5 August 2021, last 11 November 2021); CP-PAF (first 28 October 2021, last 28 October 2021); SP (first 18 November 2021, last 4 August 2022); SP (first 9 December 2021, last 15 July 2022); SP (first 18 December 2021, last 18 December 2021); SP (first 8 March 2022, last 8 March 2022); SP (first 15 July 2022, last 15 July 2022); NA (first 11 August 2022, last 24 June 2026); ID (first 16 August 2022, last 5 November 2025); PD (first 15 September 2022, last 15 September 2022); ID (first 7 December 2022, last 7 December 2022); ID (first 28 December 2022, last 28 December 2022); PP (first 5 January 2023, last 6 November 2025); PP (first 5 January 2023, last 10 September 2025); PP (first 27 April 2023, last 11 June 2025); PP (first 11 May 2023, last 13 December 2024); DS (first 21 September 2023, last 21 September 2023); PO (first 9 November 2023, last 6 November 2024); PP (first 1 March 2024, last 1 August 2025); PP (first 11 March 2024, last 9 May 2024); DD (first 13 March 2024, last 21 March 2025); PE (first 11 June 2024, last 5 June 2025); DA (first 22 August 2024, last 22 August 2024); PR (first 19 September 2024, last 4 June 2025); PP (first 11 October 2024, last 11 October 2024); PP (first 16 October 2024, last 16 October 2024); LIA (first 26 November 2024, last 26 November 2024); BS (first 13 March 2025, last 13 March 2025); P (first 2 April 2025, last 2 April 2025); DE (first 16 April 2025, last 16 April 2025); PP (first 15 May 2025, last 15 May 2025); PP (first 10 June 2025, last 10 June 2025); HA (first 19 November 2025, last 3 June 2026); HA (first 17 February 2026, last 17 February 2026); LL (first 17 February 2026, last 17 February 2026); MA (first 17 February 2026, last 17 February 2026); NA (first 17 February 2026, last 17 February 2026); PATH (first 17 February 2026, last 17 February 2026); HAZ (first 12 March 2026, last 12 March 2026); NA (first 12 March 2026, last 7 May 2026).
 
-## Votes on our ground (146)
+## Votes on our ground (147)
 
-Recorded positions (146): “SI” 76, “NO” 32, “ABST” 12, “LE” 12, “AUS” 6, “LP” 6, “LO” 1, “SR” 1.
-By area (every vote): abortion: “SI” 14, “NO” 8, “LP” 4, “ABST” 3; assisted dying: “SI” 5; sex-based rights: “SI” 15, “NO” 5, “AUS” 4, “LE” 4, “ABST” 2; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 23, “NO” 14, “ABST” 5, “LE” 2, “LP” 2, “AUS” 1, “LO” 1; religious freedom: “SI” 6, “NO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 8, “LE” 6, “ABST” 2, “AUS” 1, “NO” 1, “SR” 1; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 75, against it 9.
+Recorded positions (147): “SI” 77, “NO” 32, “ABST” 12, “LE” 12, “AUS” 6, “LP” 6, “LO” 1, “SR” 1.
+By area (every vote): abortion: “SI” 14, “NO” 8, “LP” 4, “ABST” 3; assisted dying: “SI” 5; sex-based rights: “SI” 16, “NO” 5, “AUS” 4, “LE” 4, “ABST” 2; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 23, “NO” 14, “ABST” 5, “LE” 2, “LP” 2, “AUS” 1, “LO” 1; religious freedom: “SI” 6, “NO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 8, “LE” 6, “ABST” 2, “AUS” 1, “NO” 1, “SR” 1; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 76, against it 9.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 20 Aug 2025 | SI | PP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 | 20 Aug 2025 | SI | PP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SP (first 17 March 2020, last 3 April 2020); SP (first 7 May 2020, last 24 August 2020); NA (first 5 September 2020, last 4 February 2021); HA (first 20 October 2020, last 20 October 2020); MA (first 20 October 2020, last 21 January 2021); NA (first 11 February 2021, last 11 February 2021); NA (first 11 February 2021, last 16 July 2021); NA (first 30 March 2021, last 31 May 2021); NA (first 6 May 2021, last 6 May 2021); FA (first 14 May 2021, last 14 May 2021).
+- Recorded at votes in the store: SP (first 17 March 2020, last 3 April 2020); SP (first 7 May 2020, last 24 August 2020); NA (first 5 September 2020, last 4 February 2021); HA (first 20 October 2020, last 20 October 2020); MA (first 20 October 2020, last 21 January 2021); NA (first 4 February 2021, last 16 July 2021); NA (first 11 February 2021, last 11 February 2021); NA (first 30 March 2021, last 31 May 2021); NA (first 6 May 2021, last 6 May 2021); FA (first 14 May 2021, last 14 May 2021).
 
 ## Votes on our ground (31)
 

@@ -35,13 +35,13 @@ Life
 
 What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABLECER EL DÍA DE LA FAMILIA. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN COMISIÓN (last recorded event: 2026-10-02). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 83 with us, 18 against, 674 undecided or with no record (Congreso de la República). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 83 with us, 18 against, 679 undecided or with no record (Congreso de la República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PROPOSICIÓN LEGISLATIVA QUE MODIFICA LA LEY N.° 32671, LEY QUE DECLARA MES DE LA VIDA Y LA FAMILIA EL MES DE JUNIO DE CADA AÑO, PARA ESTABLECER EL DÍA DE LA FAMILIA (00502-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: EN COMISIÓN (2026-10-02)
 - Next date: none published
-- 5CA summary: 83 with us, 18 against, 674 undecided or with no record (Congreso de la República).
+- 5CA summary: 83 with us, 18 against, 679 undecided or with no record (Congreso de la República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Congreso de la República (congresistas).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 775; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 780; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 775; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 83 with us, 18 against, 674 undecided or with no record (Congreso de la República).
+1. **Vote arithmetic:** 83 with us, 18 against, 679 undecided or with no record (Congreso de la República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -151,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Congreso de la República): ++ x0  + x83  0 x674  - x18  -- x0. Targets (Y): 775. The sheet is beside this file: pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd-5ca.csv.
+Five Column Analysis (Congreso de la República): ++ x0  + x83  0 x679  - x18  -- x0. Targets (Y): 780. The sheet is beside this file: pe-proposicion-legislativa-que-modifica-la-ley-n-32-00502-2026-2031-cd-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -180,3 +180,4 @@ Changelog:
 - 2026-11-28 tools/country_briefs.py refreshed by the builder
 - 2026-12-12 tools/country_briefs.py refreshed by the builder
 - 2026-12-16 tools/country_briefs.py refreshed by the builder
+- 2026-12-18 tools/country_briefs.py refreshed by the builder

@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GPFP (first 4 August 2016, last 4 June 2019); GPEFP (first 11 August 2016, last 11 August 2016); GPEP (first 11 August 2016, last 15 May 2019); GPFP (first 8 March 2017, last 8 March 2017); GPFP (first 11 May 2017, last 11 May 2017); GPFP (first 15 June 2017, last 15 March 2018); PFP (first 22 June 2017, last 22 June 2017); GPFP (first 8 March 2018, last 8 March 2018); GPFR (first 8 March 2018, last 8 March 2018); GPFP (first 15 March 2018, last 15 March 2018); GPFP (first 15 March 2018, last 15 March 2018); GPFP (first 23 August 2018, last 7 March 2019); GPFP (first 2 May 2019, last 2 May 2019); APP (first 5 June 2019, last 30 September 2019).
+- Recorded at votes in the store: GPFP (first 4 August 2016, last 4 June 2019); GPEFP (first 11 August 2016, last 11 August 2016); GPEP (first 11 August 2016, last 15 May 2019); GPFP (first 8 March 2017, last 8 March 2017); GPFP (first 11 May 2017, last 11 May 2017); GPFP (first 15 June 2017, last 15 March 2018); PFP (first 22 June 2017, last 22 June 2017); GPFP (first 8 March 2018, last 15 March 2018); GPFP (first 8 March 2018, last 8 March 2018); GPFR (first 8 March 2018, last 8 March 2018); GPFP (first 15 March 2018, last 15 March 2018); GPFP (first 23 August 2018, last 7 March 2019); GPFP (first 2 May 2019, last 2 May 2019); APP (first 5 June 2019, last 30 September 2019).
 
 ## Votes on our ground (44)
 

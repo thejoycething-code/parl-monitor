@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: AP (first 26 July 2021, last 17 February 2026); AP (first 5 August 2021, last 24 June 2026); AR (first 9 November 2023, last 9 November 2023); AP (first 16 November 2023, last 12 June 2026); APR (first 18 April 2024, last 20 March 2025); AP (first 2 May 2024, last 2 May 2024); AP (first 17 October 2024, last 17 October 2024); AP (first 17 February 2026, last 17 February 2026); AP (first 17 February 2026, last 17 February 2026); AR (first 17 February 2026, last 17 February 2026); APO (first 12 March 2026, last 12 March 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 88, “NO” 28, “AUS” 13, “LO” 7, “ABST” 6, “SR” 4, “LP” 1.
-By area (every vote): abortion: “SI” 14, “AUS” 7, “NO” 5, “LO” 2, “SR” 1; assisted dying: “SI” 4, “SR” 1; sex-based rights: “SI” 19, “LO” 5, “NO” 3, “AUS” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 15, “ABST” 6, “AUS” 4, “LP” 1, “SR” 1; religious freedom: “SI” 6, “NO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 15, “LO” 2, “NO” 2; organ donation: “SI” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 110, against it 5.
+Recorded positions (148): “SI” 89, “NO” 28, “AUS” 13, “LO” 7, “ABST” 6, “SR” 4, “LP” 1.
+By area (every vote): abortion: “SI” 14, “AUS” 7, “NO” 5, “LO” 2, “SR” 1; assisted dying: “SI” 4, “SR” 1; sex-based rights: “SI” 20, “LO” 5, “NO” 3, “AUS” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 15, “ABST” 6, “AUS” 4, “LP” 1, “SR” 1; religious freedom: “SI” 6, “NO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 15, “LO” 2, “NO” 2; organ donation: “SI” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 116 vote(s): with their party's majority 111, against it 5.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | SI | AP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | AP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

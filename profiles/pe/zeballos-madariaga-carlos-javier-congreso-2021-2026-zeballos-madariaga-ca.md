@@ -19,12 +19,12 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: AP (first 26 July 2021, last 26 July 2021); AP (first 5 August 2021, last 28 October 2021); AP (first 28 October 2021, last 28 October 2021); AP (first 28 October 2021, last 28 October 2021); NA (first 4 November 2021, last 14 December 2024); PD (first 12 January 2022, last 5 January 2023); ID (first 4 August 2022, last 5 January 2023); ID (first 7 December 2022, last 7 December 2022); PP (first 10 January 2023, last 22 August 2024); PP (first 3 March 2023, last 5 August 2024); P (first 4 April 2024, last 4 April 2024); PP (first 2 May 2024, last 2 May 2024); DE (first 12 June 2024, last 12 June 2024); PP (first 12 June 2024, last 12 June 2024); HA (first 18 September 2024, last 18 September 2024); NA (first 17 October 2024, last 17 October 2024); NA (first 17 October 2024, last 21 November 2024); NA (first 17 October 2024, last 17 October 2024); NA (first 31 October 2024, last 31 October 2024); NA (first 4 December 2024, last 4 December 2024); NA (first 12 December 2024, last 12 December 2024); BDP (first 6 March 2025, last 24 June 2026); BOP (first 12 March 2025, last 12 June 2026); EDP (first 12 March 2025, last 1 October 2025); DP (first 3 April 2025, last 3 April 2025); B8DP (first 16 April 2025, last 22 May 2025); BDP (first 16 April 2025, last 16 April 2025); BDP (first 16 April 2025, last 16 April 2025); BDP (first 16 April 2025, last 6 November 2025); BOP (first 16 April 2025, last 16 April 2025); BDP (first 14 August 2025, last 14 August 2025); BDP (first 6 November 2025, last 6 November 2025); BEDP (first 6 November 2025, last 6 November 2025); AE (first 17 February 2026, last 17 February 2026); AF (first 17 February 2026, last 17 February 2026); ARNP (first 17 February 2026, last 17 February 2026); BDP (first 17 February 2026, last 17 February 2026); BF (first 17 February 2026, last 17 February 2026); BL (first 17 February 2026, last 17 February 2026); BP (first 17 February 2026, last 17 February 2026); EOP (first 17 February 2026, last 17 February 2026); JUL (first 17 February 2026, last 17 February 2026); PE (first 17 February 2026, last 17 February 2026); GOP (first 7 May 2026, last 7 May 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (146): “SI” 81, “NO” 28, “ABST” 15, “AUS” 9, “LP” 8, “SR” 3, “LE” 1, “LO” 1.
+Recorded positions (147): “SI” 82, “NO” 28, “ABST” 15, “AUS” 9, “LP” 8, “SR” 3, “LE” 1, “LO” 1.
 DERIVED positions (1, from the group's vote, X5; not recorded per member): “ABST” 1.
-By area (every vote): abortion: “SI” 19, “ABST” 6, “AUS” 1, “LO” 1, “LP” 1, “NO” 1; assisted dying: “SI” 4, “AUS” 1; sex-based rights: “SI” 15, “NO” 6, “LP” 4, “ABST” 3, “AUS” 1, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 16, “ABST” 5, “LP” 3, “AUS” 1, “LE” 1, “SR” 1; religious freedom: “SI” 5, “ABST” 2; marriage and family: “SI” 7, “NO” 1; prostitution and trafficking: “SI” 9, “AUS” 5, “LP” 2, “NO” 2, “SR” 1; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 81, against it 3.
+By area (every vote): abortion: “SI” 19, “ABST” 6, “AUS” 1, “LO” 1, “LP” 1, “NO” 1; assisted dying: “SI” 4, “AUS” 1; sex-based rights: “SI” 16, “NO” 6, “LP” 4, “ABST” 3, “AUS” 1, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 16, “ABST” 5, “LP” 3, “AUS” 1, “LE” 1, “SR” 1; religious freedom: “SI” 5, “ABST” 2; marriage and family: “SI” 7, “NO” 1; prostitution and trafficking: “SI” 9, “AUS” 5, “LP” 2, “NO” 2, “SR” 1; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 81, against it 4.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 10 Sep 2025 | SI | BDP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | BDP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

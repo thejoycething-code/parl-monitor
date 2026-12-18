@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: APP (first 5 August 2021, last 15 July 2022); APP (first 28 October 2021, last 28 October 2021); APP (first 28 October 2021, last 28 October 2021); CD-JPP (first 30 July 2022, last 30 July 2022); ID (first 4 August 2022, last 5 January 2023); PD (first 1 September 2022, last 28 December 2022); NA (first 10 January 2023, last 17 May 2024); UDP (first 26 July 2023, last 15 December 2023); VOR (first 21 September 2023, last 9 November 2023); UDP (first 9 November 2023, last 15 December 2023); UOP (first 9 November 2023, last 9 November 2023); VDP (first 9 November 2023, last 9 November 2023); UDP (first 14 December 2023, last 14 December 2023); NA (first 11 March 2024, last 16 May 2024); NA (first 11 March 2024, last 11 March 2024); HA (first 13 March 2024, last 16 May 2024); HA (first 4 April 2024, last 16 May 2024); NA (first 18 April 2024, last 18 April 2024); NA (first 2 May 2024, last 2 May 2024); HYD (first 29 May 2024, last 24 June 2026); HYD (first 30 May 2024, last 24 June 2026); HYD (first 22 August 2024, last 23 June 2026); HYO (first 22 August 2024, last 12 June 2025); HYO (first 19 September 2024, last 19 September 2024); HYO (first 16 October 2024, last 16 October 2024); HAYD (first 31 October 2024, last 31 October 2024); EYD (first 13 March 2025, last 13 March 2025); MHYD (first 17 September 2025, last 17 September 2025); MYD (first 2 October 2025, last 12 June 2026); HWYD (first 20 November 2025, last 20 November 2025); H (first 17 February 2026, last 17 February 2026); HD (first 17 February 2026, last 17 February 2026); HD (first 17 February 2026, last 17 February 2026); HE (first 17 February 2026, last 17 February 2026); HG (first 17 February 2026, last 17 February 2026); HO (first 17 February 2026, last 17 February 2026); YE (first 17 February 2026, last 17 February 2026); MYD (first 14 May 2026, last 14 May 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 77, “AUS” 31, “NO” 15, “LO” 8, “ABST” 7, “SR” 5, “LE” 4.
-By area (every vote): abortion: “SI” 13, “AUS” 8, “ABST” 4, “LO” 3, “SR” 1; assisted dying: “AUS” 3, “SR” 2; sex-based rights: “SI” 17, “AUS” 6, “LO” 3, “ABST” 2, “LE” 1, “NO” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 24, “AUS” 11, “NO” 10, “LE” 3, “LO” 1; religious freedom: “SI” 6, “LO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 14, “NO” 2, “ABST” 1, “AUS” 1, “SR” 1; organ donation: “AUS” 2, “SI” 1, “SR” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 69, against it 6.
+Recorded positions (148): “SI” 78, “AUS” 31, “NO” 15, “LO” 8, “ABST” 7, “SR” 5, “LE” 4.
+By area (every vote): abortion: “SI” 13, “AUS” 8, “ABST” 4, “LO” 3, “SR” 1; assisted dying: “AUS” 3, “SR” 2; sex-based rights: “SI” 18, “AUS” 6, “LO” 3, “ABST” 2, “LE” 1, “NO” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 24, “AUS” 11, “NO” 10, “LE” 3, “LO” 1; religious freedom: “SI” 6, “LO” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 14, “NO” 2, “ABST” 1, “AUS” 1, “SR” 1; organ donation: “AUS” 2, “SI” 1, “SR” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 70, against it 6.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 10 Sep 2025 | SI | HYD (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | HYD (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

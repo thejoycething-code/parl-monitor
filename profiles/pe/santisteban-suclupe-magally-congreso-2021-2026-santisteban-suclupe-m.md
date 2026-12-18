@@ -18,10 +18,10 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: FP (first 3 April 2024, last 24 June 2026); EP (first 2 May 2024, last 10 September 2025); FP (first 2 May 2024, last 11 June 2026); FP (first 11 June 2024, last 11 June 2024); FR (first 9 October 2024, last 19 November 2025); FP (first 17 October 2024, last 17 October 2024); FP (first 21 November 2024, last 12 March 2026); FP (first 12 December 2024, last 12 December 2024); FP (first 6 March 2025, last 6 March 2025); FP (first 20 March 2025, last 20 March 2025); PP (first 30 April 2025, last 30 April 2025); FP (first 12 June 2025, last 12 June 2025); FP (first 20 November 2025, last 3 June 2026); DE (first 17 February 2026, last 17 February 2026); FP (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); PP (first 17 February 2026, last 17 February 2026).
 
-## Votes on our ground (59)
+## Votes on our ground (60)
 
-Recorded positions (59): “SI” 37, “NO” 8, “AUS” 7, “SR” 5, “ABST” 2.
-By area (every vote): abortion: “SI” 3, “AUS” 1, “NO” 1; assisted dying: “SI” 3, “ABST” 1, “SR” 1; sex-based rights: “SI” 11, “AUS” 2; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 10, “NO” 4, “AUS” 2, “SR” 2, “ABST” 1; religious freedom: “SI” 3, “AUS” 1, “SR” 1; prostitution and trafficking: “SI” 8, “NO” 3, “AUS” 2, “SR” 1.
+Recorded positions (60): “SI” 37, “AUS” 8, “NO” 8, “SR” 5, “ABST” 2.
+By area (every vote): abortion: “SI” 3, “AUS” 1, “NO” 1; assisted dying: “SI” 3, “ABST” 1, “SR” 1; sex-based rights: “SI” 11, “AUS” 3; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 10, “NO” 4, “AUS” 2, “SR” 2, “ABST” 1; religious freedom: “SI” 3, “AUS” 1, “SR” 1; prostitution and trafficking: “SI” 8, “NO” 3, “AUS” 2, “SR” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 45, against it 0.
 
 The latest 20:
@@ -49,7 +49,7 @@ The latest 20:
 | 10 Sep 2025 | SI | FP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | FP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

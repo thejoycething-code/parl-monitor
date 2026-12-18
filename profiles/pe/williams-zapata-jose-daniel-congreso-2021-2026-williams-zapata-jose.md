@@ -18,10 +18,10 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: APAIS (first 26 July 2021, last 26 July 2021); AP-PIS (first 5 August 2021, last 24 June 2026); AP-PIS (first 28 October 2021, last 24 June 2026); BY (first 28 October 2021, last 28 October 2021); AP-PIS (first 17 December 2021, last 23 June 2026); AvP (first 7 December 2022, last 17 February 2026); AP-PIS (first 3 March 2023, last 3 March 2023); AP-PIS (first 9 November 2023, last 10 June 2025); AP-PIS (first 30 November 2023, last 18 April 2024); AP-PIS (first 8 May 2024, last 8 May 2024); AP-PIS (first 19 September 2024, last 19 September 2024); AP-PIS (first 3 October 2024, last 17 October 2024); AP-PIS (first 16 October 2024, last 16 October 2024); AP-PIS (first 16 October 2024, last 16 October 2024); AP-PIS (first 17 October 2024, last 2 April 2025); AP-PIS (first 6 November 2024, last 6 November 2024); AP-PIS (first 21 November 2024, last 21 November 2024); AP-PIS (first 10 April 2025, last 10 April 2025); AP-PIS (first 10 June 2025, last 10 June 2025); AB (first 17 February 2026, last 17 February 2026); ALP (first 17 February 2026, last 17 February 2026); ANP (first 17 February 2026, last 17 February 2026); AP (first 17 February 2026, last 17 February 2026); ARP (first 17 February 2026, last 17 February 2026); AYP (first 17 February 2026, last 17 February 2026); AYPR (first 17 February 2026, last 17 February 2026); AYÉ (first 17 February 2026, last 17 February 2026); AP-PIS (first 12 March 2026, last 12 March 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 75, “NO” 28, “PRES” 25, “AUS” 13, “SR” 4, “ABST” 1, “LP” 1.
-By area (every vote): abortion: “SI” 11, “PRES” 9, “AUS” 5, “NO” 3, “SR” 1; assisted dying: “SR” 2, “LP” 1, “NO” 1, “SI” 1; sex-based rights: “SI” 21, “AUS” 3, “NO” 3, “PRES” 3; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 21, “NO” 17, “PRES” 7, “AUS” 3, “ABST” 1; religious freedom: “AUS” 3, “SI” 3, “PRES” 1; marriage and family: “SI” 6, “NO” 1, “PRES” 1; prostitution and trafficking: “SI” 15, “NO” 3, “SR” 1; organ donation: “PRES” 4.
+Recorded positions (148): “SI” 75, “NO” 28, “PRES” 25, “AUS” 14, “SR” 4, “ABST” 1, “LP” 1.
+By area (every vote): abortion: “SI” 11, “PRES” 9, “AUS” 5, “NO” 3, “SR” 1; assisted dying: “SR” 2, “LP” 1, “NO” 1, “SI” 1; sex-based rights: “SI” 21, “AUS” 4, “NO” 3, “PRES” 3; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 21, “NO” 17, “PRES” 7, “AUS” 3, “ABST” 1; religious freedom: “AUS” 3, “SI” 3, “PRES” 1; marriage and family: “SI” 6, “NO” 1, “PRES” 1; prostitution and trafficking: “SI” 15, “NO” 3, “SR” 1; organ donation: “PRES” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 90, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Sep 2025 | AUS | AP-PIS (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | AP-PIS (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

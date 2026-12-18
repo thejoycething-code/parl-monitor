@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: FP (first 26 July 2021, last 17 February 2026); FP (first 5 August 2021, last 24 June 2026); EP (first 28 October 2021, last 12 March 2026); FP (first 28 October 2021, last 24 June 2026); FR (first 7 September 2022, last 19 November 2025); PD (first 22 September 2022, last 22 September 2022); DD (first 8 June 2023, last 8 June 2023); ER (first 22 June 2023, last 22 June 2023); EPR (first 11 June 2024, last 11 June 2024); FP (first 21 November 2024, last 11 December 2024); FP (first 12 December 2024, last 12 December 2024); FP (first 12 December 2024, last 12 December 2024); FP (first 12 December 2024, last 12 December 2024); FP (first 12 December 2024, last 12 December 2024); PP (first 13 December 2024, last 13 December 2024); RP (first 8 May 2025, last 8 May 2025); FF (first 17 February 2026, last 17 February 2026); FR (first 17 February 2026, last 17 February 2026); FP (first 12 March 2026, last 12 March 2026); FP (first 7 May 2026, last 7 May 2026).
 
-## Votes on our ground (138)
+## Votes on our ground (139)
 
-Recorded positions (138): “SI” 73, “NO” 32, “AUS” 15, “LE” 7, “SR” 6, “ABST” 3, “LO” 2.
-By area (every vote): abortion: “SI” 13, “NO” 7, “LE” 5, “SR” 2; assisted dying: “SI” 3, “ABST” 1, “AUS” 1; sex-based rights: “SI” 23, “LO” 2, “NO” 2, “ABST” 1, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “NO” 16, “SI” 13, “AUS” 10, “SR” 2, “ABST” 1, “LE” 1; religious freedom: “SI” 3, “AUS” 2, “NO” 2; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 12, “NO” 3, “SR” 2, “AUS” 1, “LE” 1; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 103, against it 1.
+Recorded positions (139): “SI” 74, “NO” 32, “AUS” 15, “LE” 7, “SR” 6, “ABST” 3, “LO” 2.
+By area (every vote): abortion: “SI” 13, “NO” 7, “LE” 5, “SR” 2; assisted dying: “SI” 3, “ABST” 1, “AUS” 1; sex-based rights: “SI” 24, “LO” 2, “NO” 2, “ABST” 1, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “NO” 16, “SI” 13, “AUS” 10, “SR” 2, “ABST” 1, “LE” 1; religious freedom: “SI” 3, “AUS” 2, “NO” 2; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 12, “NO” 3, “SR” 2, “AUS” 1, “LE” 1; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 105 vote(s): with their party's majority 104, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Aug 2025 | AUS | FP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 | 20 Aug 2025 | AUS | FP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LEY DE DELITOS INFORMÁTICOS, Y EL CÓDIGO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-118 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

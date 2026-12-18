@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: RP (first 26 July 2021, last 17 February 2026); RP (first 5 August 2021, last 24 June 2026); AP (first 28 October 2021, last 17 February 2026); SP (first 11 August 2022, last 9 June 2023); SP (first 7 December 2022, last 7 December 2022); NA (first 14 June 2023, last 15 June 2024); UDP (first 26 July 2023, last 15 December 2023); YOR (first 12 October 2023, last 12 October 2023); HA (first 6 March 2024, last 15 June 2024); NA (first 4 April 2024, last 4 April 2024); NA (first 18 April 2024, last 18 April 2024); NA (first 30 May 2024, last 30 May 2024); RP (first 15 August 2024, last 15 August 2024); RP (first 17 October 2024, last 17 October 2024); RP (first 11 December 2024, last 6 March 2025); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 March 2026); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 12 December 2024, last 12 December 2024); RP (first 13 December 2024, last 13 December 2024); RP (first 10 June 2025, last 10 June 2025); AP (first 5 November 2025, last 5 November 2025); AP (first 17 February 2026, last 17 February 2026); AR (first 17 February 2026, last 17 February 2026); EF (first 17 February 2026, last 17 February 2026); HR (first 17 February 2026, last 17 February 2026); RF (first 17 February 2026, last 17 February 2026); HP (first 30 April 2026, last 30 April 2026); RP (first 3 June 2026, last 3 June 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 86, “NO” 33, “LO” 9, “SR” 8, “AUS” 6, “LP” 3, “LE” 1, “PRES” 1.
-By area (every vote): abortion: “SI” 15, “NO” 7, “LO” 3, “LP” 3, “LE” 1; assisted dying: “SI” 3, “NO” 2; sex-based rights: “SI” 22, “AUS” 3, “NO” 3, “LO” 2; parental rights and education: “AUS” 1; free speech and civil liberties: “SI” 24, “NO” 15, “SR” 6, “LO” 3, “PRES” 1; religious freedom: “SI” 4, “NO” 2, “SR” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 11, “AUS” 4, “NO” 2, “LO” 1, “SR” 1; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 108, against it 1.
+Recorded positions (148): “SI” 87, “NO” 33, “LO” 9, “SR” 8, “AUS” 6, “LP” 3, “LE” 1, “PRES” 1.
+By area (every vote): abortion: “SI” 15, “NO” 7, “LO” 3, “LP” 3, “LE” 1; assisted dying: “SI” 3, “NO” 2; sex-based rights: “SI” 23, “AUS” 3, “NO” 3, “LO” 2; parental rights and education: “AUS” 1; free speech and civil liberties: “SI” 24, “NO” 15, “SR” 6, “LO” 3, “PRES” 1; religious freedom: “SI” 4, “NO” 2, “SR” 1; marriage and family: “SI” 6, “NO” 2; prostitution and trafficking: “SI” 11, “AUS” 4, “NO” 2, “LO” 1, “SR” 1; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | SI | RP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SR | RP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

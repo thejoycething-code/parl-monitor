@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: SP (first 27 January 2023, last 2 May 2024); SP (first 1 February 2023, last 24 June 2026); SE (first 21 June 2023, last 21 June 2023); SP (first 11 March 2024, last 11 March 2024); SP (first 18 April 2024, last 18 April 2024); SY (first 18 April 2024, last 18 April 2024); SP (first 2 May 2024, last 2 May 2024); S5P (first 15 June 2024, last 15 June 2024); SP (first 12 March 2025, last 12 March 2025); SP (first 10 June 2025, last 10 June 2025); AP (first 17 February 2026, last 17 February 2026); ID (first 17 February 2026, last 17 February 2026); JE (first 17 February 2026, last 17 February 2026); LA (first 17 February 2026, last 17 February 2026); LY (first 17 February 2026, last 17 February 2026); SP (first 17 February 2026, last 17 February 2026).
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “SI” 55, “NO” 14, “LP” 12, “AUS” 7, “ABST” 6, “LE” 3, “LO” 2, “SR” 2.
-By area (every vote): abortion: “SI” 15, “ABST” 4, “NO” 2, “AUS” 1; assisted dying: “SI” 3, “LO” 2; sex-based rights: “SI” 14, “LP” 6, “NO” 2, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 9, “NO” 6, “LP” 5, “ABST” 2, “AUS” 2; religious freedom: “SI” 4, “LE” 2, “SR” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 8, “AUS” 3, “NO” 3, “LP” 1, “SR” 1; organ donation: “SI” 2, “LE” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 62, against it 5.
+Recorded positions (102): “SI” 56, “NO” 14, “LP” 12, “AUS” 7, “ABST” 6, “LE” 3, “LO” 2, “SR” 2.
+By area (every vote): abortion: “SI” 15, “ABST” 4, “NO” 2, “AUS” 1; assisted dying: “SI” 3, “LO” 2; sex-based rights: “SI” 15, “LP” 6, “NO” 2, “AUS” 1; parental rights and education: “SI” 1; free speech and civil liberties: “SI” 9, “NO” 6, “LP” 5, “ABST” 2, “AUS” 2; religious freedom: “SI” 4, “LE” 2, “SR” 1; marriage and family: “SI” 2; prostitution and trafficking: “SI” 8, “AUS” 3, “NO” 3, “LP” 1, “SR” 1; organ donation: “SI” 2, “LE” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 63, against it 5.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Sep 2025 | SR | SP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

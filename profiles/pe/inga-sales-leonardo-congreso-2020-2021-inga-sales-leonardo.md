@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AP (first 17 March 2020, last 16 July 2021); AP (first 7 May 2020, last 4 February 2021); AR (first 13 July 2020, last 20 October 2020); AF (first 20 October 2020, last 20 October 2020); AP (first 11 February 2021, last 11 February 2021); AP (first 14 May 2021, last 14 May 2021); AP (first 14 May 2021, last 14 May 2021); AP (first 14 May 2021, last 14 May 2021).
+- Recorded at votes in the store: AP (first 17 March 2020, last 16 July 2021); AP (first 7 May 2020, last 4 February 2021); AR (first 13 July 2020, last 20 October 2020); AF (first 20 October 2020, last 20 October 2020); AP (first 4 February 2021, last 11 February 2021); AP (first 14 May 2021, last 14 May 2021); AP (first 14 May 2021, last 14 May 2021); AP (first 14 May 2021, last 14 May 2021).
 
 ## Votes on our ground (31)
 

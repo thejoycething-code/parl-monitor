@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: AP (first 26 July 2021, last 17 February 2026); AP (first 5 August 2021, last 24 June 2026); AR (first 9 November 2023, last 9 November 2023); AP (first 15 December 2023, last 3 June 2026); APO (first 4 April 2024, last 5 November 2025); AP (first 18 April 2024, last 4 December 2025); APR (first 10 May 2024, last 10 May 2024); AP (first 16 May 2024, last 16 May 2024); AP (first 9 October 2024, last 9 October 2024); AP (first 17 October 2024, last 17 October 2024); AP (first 29 November 2024, last 29 November 2024); AP (first 10 June 2025, last 10 June 2025); AP (first 30 September 2025, last 30 September 2025); APO (first 2 October 2025, last 19 November 2025); AP (first 12 June 2026, last 12 June 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 74, “NO” 30, “ABST” 16, “LO” 13, “AUS” 11, “SR” 2, “LE” 1.
-By area (every vote): abortion: “SI” 14, “AUS” 5, “NO” 5, “LO” 3, “ABST” 2; assisted dying: “SI” 3, “LO” 2; sex-based rights: “SI” 20, “NO” 4, “ABST” 3, “AUS” 2, “LE” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 16, “NO” 14, “ABST” 11, “LO” 4, “AUS” 2, “SR” 2; religious freedom: “SI” 5, “ABST” 1, “LO” 1; marriage and family: “SI” 5, “NO” 3; prostitution and trafficking: “SI” 12, “LO” 3, “AUS” 2, “NO” 2; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 96, against it 5.
+Recorded positions (148): “SI” 75, “NO” 30, “ABST” 16, “LO” 13, “AUS” 11, “SR” 2, “LE” 1.
+By area (every vote): abortion: “SI” 14, “AUS” 5, “NO” 5, “LO” 3, “ABST” 2; assisted dying: “SI” 3, “LO” 2; sex-based rights: “SI” 21, “NO” 4, “ABST” 3, “AUS” 2, “LE” 1; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 16, “NO” 14, “ABST” 11, “LO” 4, “AUS” 2, “SR” 2; religious freedom: “SI” 5, “ABST” 1, “LO” 1; marriage and family: “SI” 5, “NO” 3; prostitution and trafficking: “SI” 12, “LO” 3, “AUS” 2, “NO” 2; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 102 vote(s): with their party's majority 97, against it 5.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 10 Sep 2025 | SI | AP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | AP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

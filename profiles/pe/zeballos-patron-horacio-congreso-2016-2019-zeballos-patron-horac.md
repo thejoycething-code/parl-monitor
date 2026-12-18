@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FA (first 4 August 2016, last 28 June 2017); FA (first 11 August 2016, last 11 August 2016); FA (first 1 September 2016, last 28 June 2017); FA (first 8 March 2017, last 8 March 2017); FA (first 11 May 2017, last 11 May 2017); FA (first 15 June 2017, last 15 June 2017); FA (first 15 June 2017, last 15 June 2017); FA (first 22 June 2017, last 22 June 2017); NA (first 3 August 2017, last 14 September 2017); NA (first 24 August 2017, last 24 August 2017); NP (first 14 September 2017, last 30 September 2019); NP (first 19 October 2017, last 19 October 2017); HP (first 15 March 2018, last 15 March 2018); NP (first 15 March 2018, last 15 March 2018); NP (first 13 June 2018, last 13 June 2018); NP (first 16 April 2019, last 16 April 2019).
+- Recorded at votes in the store: FA (first 4 August 2016, last 28 June 2017); FA (first 11 August 2016, last 11 August 2016); FA (first 1 September 2016, last 28 June 2017); FA (first 8 March 2017, last 8 March 2017); FA (first 11 May 2017, last 11 May 2017); FA (first 15 June 2017, last 15 June 2017); FA (first 15 June 2017, last 15 June 2017); FA (first 22 June 2017, last 22 June 2017); NA (first 3 August 2017, last 14 September 2017); NA (first 24 August 2017, last 24 August 2017); NP (first 14 September 2017, last 30 September 2019); NP (first 19 October 2017, last 19 October 2017); HP (first 15 March 2018, last 15 March 2018); NP (first 15 March 2018, last 15 March 2018); NP (first 6 June 2018, last 13 June 2018); NP (first 16 April 2019, last 16 April 2019).
 
 ## Votes on our ground (44)
 

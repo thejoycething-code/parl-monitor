@@ -19,11 +19,11 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 - Recorded at votes in the store: AP (first 26 July 2021, last 17 February 2026); AP (first 5 August 2021, last 24 June 2026); AP (first 28 October 2021, last 30 April 2026); AP (first 28 October 2021, last 30 April 2026); APO (first 28 October 2021, last 12 March 2026); NA (first 14 August 2023, last 1 July 2024); NA (first 31 August 2023, last 12 June 2024); NA (first 9 November 2023, last 9 November 2023); HA (first 11 March 2024, last 1 July 2024); NA (first 30 May 2024, last 12 June 2024); NA (first 11 June 2024, last 11 June 2024); AP (first 17 October 2024, last 17 October 2024); APP (first 6 November 2024, last 12 March 2025); AP (first 7 November 2024, last 7 November 2024); AP (first 7 November 2024, last 15 May 2025); AP (first 11 December 2024, last 11 December 2024); AP (first 11 December 2024, last 11 December 2024); AP (first 12 December 2024, last 12 December 2024); AP (first 12 December 2024, last 12 December 2024); AP (first 12 December 2024, last 13 March 2025); APO (first 15 April 2025, last 15 April 2025); AP (first 16 April 2025, last 16 April 2025); AP (first 22 May 2025, last 22 May 2025); AP (first 5 November 2025, last 5 November 2025); AF (first 17 February 2026, last 17 February 2026); AF (first 17 February 2026, last 17 February 2026); AP (first 17 February 2026, last 17 February 2026); AR (first 17 February 2026, last 17 February 2026); BP (first 17 February 2026, last 17 February 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “SI” 83, “NO” 34, “LO” 12, “LE” 9, “ABST” 6, “AUS” 3.
-By area (every vote): abortion: “SI” 14, “LE” 5, “NO” 4, “LO” 3, “ABST” 2, “AUS” 1; assisted dying: “SI” 3, “NO” 2; sex-based rights: “SI” 21, “LO” 5, “ABST” 2, “NO” 2; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 21, “ABST” 2, “AUS” 2, “LE” 2; religious freedom: “SI” 4, “LO” 2, “ABST” 1; marriage and family: “SI” 6, “LO” 1, “NO” 1; prostitution and trafficking: “SI” 12, “LO” 3, “LE” 2, “NO” 2; organ donation: “SI” 3, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 105, against it 9.
+Recorded positions (148): “SI” 84, “NO” 34, “LO” 12, “LE” 9, “ABST” 6, “AUS” 3.
+By area (every vote): abortion: “SI” 14, “LE” 5, “NO” 4, “LO” 3, “ABST” 2, “AUS” 1; assisted dying: “SI” 3, “NO” 2; sex-based rights: “SI” 22, “LO” 5, “ABST” 2, “NO” 2; parental rights and education: “NO” 1; free speech and civil liberties: “SI” 22, “NO” 21, “ABST” 2, “AUS” 2, “LE” 2; religious freedom: “SI” 4, “LO” 2, “ABST” 1; marriage and family: “SI” 6, “LO” 1, “NO” 1; prostitution and trafficking: “SI” 12, “LO” 3, “LE” 2, “NO” 2; organ donation: “SI” 3, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 106, against it 9.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -51,7 +51,7 @@ The latest 20:
 | 10 Sep 2025 | SI | AP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | SI | AP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

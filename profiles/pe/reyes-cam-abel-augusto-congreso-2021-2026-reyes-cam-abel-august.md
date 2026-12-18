@@ -18,10 +18,10 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: PL (first 26 July 2021, last 17 February 2026); PL (first 5 August 2021, last 24 June 2026); PE (first 25 May 2023, last 14 August 2025); PP (first 5 June 2024, last 11 June 2025); PT (first 11 June 2024, last 5 June 2025); PL (first 16 April 2025, last 16 April 2025); PL (first 19 November 2025, last 19 November 2025); FL (first 17 February 2026, last 17 February 2026); FL (first 30 April 2026, last 30 April 2026).
 
-## Votes on our ground (147)
+## Votes on our ground (148)
 
-Recorded positions (147): “AUS” 99, “SI” 23, “LO” 11, “NO” 10, “ABST” 2, “SR” 2.
-By area (every vote): abortion: “AUS” 21, “SI” 5, “LO” 2, “SR” 1; assisted dying: “AUS” 5; sex-based rights: “AUS” 22, “LO” 5, “SI” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “AUS” 29, “SI” 10, “NO” 5, “LO” 3, “ABST” 2; religious freedom: “AUS” 6, “NO” 1; marriage and family: “AUS” 4, “NO” 3, “SI” 1; prostitution and trafficking: “AUS” 15, “LO” 3, “SI” 1; organ donation: “SI” 4.
+Recorded positions (148): “AUS” 100, “SI” 23, “LO” 11, “NO” 10, “ABST” 2, “SR” 2.
+By area (every vote): abortion: “AUS” 21, “SI” 5, “LO” 2, “SR” 1; assisted dying: “AUS” 5; sex-based rights: “AUS” 23, “LO” 5, “SI” 2, “SR” 1; parental rights and education: “NO” 1; free speech and civil liberties: “AUS” 29, “SI” 10, “NO” 5, “LO” 3, “ABST” 2; religious freedom: “AUS” 6, “NO” 1; marriage and family: “AUS” 4, “NO” 3, “SI” 1; prostitution and trafficking: “AUS” 15, “LO” 3, “SI” 1; organ donation: “SI” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 32, against it 1.
 
 The latest 20:
@@ -49,7 +49,7 @@ The latest 20:
 | 10 Sep 2025 | AUS | PL (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1446, 3561, 4016, 4103, 7906, 8020, 8836 Y 9172, QUE PROPONEN DECLARAR DE INTERÉS NACIONAL LA IN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/864A0C3F7EE3505705258D010079B963/$FILE/Asis_y_vot_del_10-9-2025.pdf) | religious freedom, tier 2 |
 | 20 Aug 2025 | AUS | PL (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 9136, 9240 Y 9656, QUE PROPONE MODIFICAR LA LEY 30096, LE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F13F9369151C84BC05258CED0001D98E/$FILE/Asis_y_vot_del_20-8-2025.pdf) | free speech and civil liberties, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
