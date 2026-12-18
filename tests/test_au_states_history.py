@@ -328,3 +328,9 @@ class TasOlderNames(unittest.TestCase):
         self.assertEqual(list(got), ["HA"])
         self.assertEqual(S.parse_tas_results(self.page("HA Tues 25 November 2013"), "Tuesday 25 November 2014"),
                          {})
+
+    def test_years_before_the_sitting_lists(self):
+        days = S.tas_weekdays(2010)
+        self.assertEqual(days["2010-10-14"], "Thursday 14 October 2010")
+        self.assertNotIn("2010-10-15", days)
+        self.assertEqual(len(days), 156)

@@ -1920,6 +1920,22 @@ def parse_tas_results(text, phrase):
     return out
 
 
+# The sitting-day lists start in 2013 (404 before, 18 December 2026); a
+# history read searches each Tuesday, Wednesday and Thursday of an earlier
+# year instead, and a day neither House's Hansard names is marked not sat.
+TAS_LISTS_FROM = 2013
+
+
+def tas_weekdays(year):
+    """{iso date: 'Tuesday 12 October 2010'} for the year's Tuesdays to Thursdays."""
+    out, d = {}, datetime.date(year, 1, 1)
+    while d.year == year:
+        if d.weekday() in (1, 2, 3):
+            out[d.isoformat()] = "{0} {1} {2} {3}".format(d.strftime("%A"), d.day, d.strftime("%B"), year)
+        d += datetime.timedelta(days=1)
+    return out
+
+
 def pull_tas_votes(conn, client, today, tax, budget):
     since, done = _since(today, TAS_WINDOW_DAYS), _days_read(conn, "tas")
     if HISTORY_SINCE:
@@ -1934,6 +1950,9 @@ def pull_tas_votes(conn, client, today, tax, budget):
             days.update(parse_tas_sittings(client.get_text(TAS_SITTINGS.format(year=year), FEED,
                                                            "tas-sittings-{0}".format(year))))
         except FetchError as e:
+            if HISTORY_SINCE and year <= TAS_LISTS_FROM - 1 and "404" in _cause(e):
+                days.update(tas_weekdays(year))
+                continue
             _gap(conn, today, "Tasmania sitting days {0}: {1}".format(year, _cause(e)))
             gaps += 1
     read = ndiv = ours = 0
