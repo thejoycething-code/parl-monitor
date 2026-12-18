@@ -57,6 +57,7 @@ Three more, read by eye on 18 December 2026: 9 May 2013 (clarifying the healthy 
 Three more, read by eye on 18 December 2026: 19 May 2016 (a previous question asking SUNAT for a report on bill 4889), 8 March 2018 (bill 2408, prompt payment of civil damages in corruption cases) and 17 May 2018 (bill 260, the Alzheimer's law).
 Two more, read by eye on 18 December 2026: 14 June 2016 (insisting on bills 5263 and 5265, private pension funds) and 13 December 2017 (bills 214, 798 and 1233, the science and technology framework law).
 One more, read by eye on 18 December 2026: 13 June 2018 (waiving the second vote on the national geoparks law; Campos Ramírez, Neyra Olaychea and Ramos Rosales had not yet taken their seats).
+One more, read by eye on 18 December 2026: 19 March 2021 (admitting motion 13987, inviting three ministers over the transport strike), whose printed totals count the presiding member among the absent.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -341,7 +342,9 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/00028-00307-00254": ({"SI": 77, "NO": 0, "ABST": 0, "SR": 4, "AUS": 32, "LO": 7, "LE": 2,
                                    "REP": 8, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "19:45", 130),
     "congreso/07321-11322-01598": ({"SI": 79, "NO": 0, "ABST": 3, "SR": 3, "AUS": 24, "LO": 12, "LE": 6,
-                                   "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 3}, "21:38", 130)}
+                                   "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 3}, "21:38", 130),
+    "congreso/sicr-2021-03-19-1830-p18": ({"SI": 93, "NO": 0, "ABST": 1, "SR": 0, "AUS": 27, "LO": 3, "LE": 5,
+                                          "LP": 1, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:30", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
@@ -441,7 +444,11 @@ def _sheet(key, rows):
         chair = n.pop("PRES", 0)
         more = PRINTED_MORE.get(key)
         if not (more and chair == 1 and {"SR", "AUS"} <= set(more[0]) and sum(more[0].values()) == more[2] - 1):
-            n["SR"] = n.get("SR", 0) + chair        # else the sheet's totals leave out whoever presides
+            # else the sheet's totals count whoever presides: under no response,
+            # or (some 2021 sheets) among the absent, whichever its totals print
+            to = "AUS" if (more and chair and more[0].get("SR", 0) == n.get("SR", 0)
+                           and more[0].get("AUS") == n.get("AUS", 0) + chair) else "SR"
+            n[to] = n.get(to, 0) + chair
         if key in PRINTED_2025:
             totals, time = PRINTED_2025[key]
             printed, members = dict(zip(CODES_2025, totals)), sum(totals)
