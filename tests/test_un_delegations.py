@@ -102,3 +102,26 @@ def test_store_matches_states_to_missions():
     # A re-read of the same session replaces it, never doubles it.
     ud.store(conn, 65, "ST/SG/SER.C/L.619", rows[:1], missions)
     assert conn.execute("SELECT COUNT(*) FROM un_delegates").fetchone()[0] == 1
+
+
+def test_delegates_link_to_their_own_parliament(tmp_path):
+    from src import un_profiles
+    site = tmp_path
+    page = site / "pl" / "politicians" / "sejm" / "123.html"
+    page.parent.mkdir(parents=True)
+    page.write_text("<html><head><title>Adam Kwiatkowski · Politician Profiles</title></head></html>")
+    twin = site / "politicians" / "commons" / "1.html"
+    twin.parent.mkdir(parents=True)
+    twin.write_text("<title>John Smith · Politician Profiles</title>")
+    (site / "politicians" / "lords" / "2.html").parent.mkdir(parents=True)
+    (site / "politicians" / "lords" / "2.html").write_text("<title>John Smith · Politician Profiles</title>")
+    found = un_profiles.national_profiles(str(site))
+    states = {"POLAND": {"name": "Poland", "long_name": "Republic of Poland",
+                         "ga": {71: [{"name": "Adam Kwiatkowski"}, {"name": "Nobody Else"}]}},
+              "UK": {"name": "United Kingdom", "long_name": None, "ga": {71: [{"name": "John Smith"}]}}}
+    people = {"Q1": {"name": "Adam Kwiatkowski", "mission": "POLAND"}}
+    assert un_profiles.link_national(states, people, found) == 2
+    assert states["POLAND"]["ga"][71][0]["home"] == "/pl/politicians/sejm/123.html"
+    assert states["POLAND"]["ga"][71][1]["home"] is None
+    assert states["UK"]["ga"][71][0]["home"] is None       # two John Smiths: not linked
+    assert people["Q1"]["home"] == "/pl/politicians/sejm/123.html"

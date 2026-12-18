@@ -16,6 +16,8 @@ score. Built by tools/make_politicians.py in every deploy; never fatal.
 
 from __future__ import annotations
 
+import glob
+import html
 import json
 import os
 import re
@@ -242,8 +244,9 @@ def state_page(st, people, today):
             rest = len(rows) - len(lead)
             body += "<details><summary>{0} session ({1}-{2}) · {3} delegates</summary><ul>{4}</ul>{5}</details>".format(
                 _nth(sess), 1945 + sess, str(1946 + sess)[2:], len(rows),
-                "".join("<li>{0}{1}</li>".format(e(r["name"]), " · " + e(r["function"]) if r["function"] else "")
-                        for r in lead),
+                "".join("<li>{0}{1}</li>".format(
+                    '<a href="{0}">{1}</a>'.format(e(r["home"]), e(r["name"])) if r.get("home") else e(r["name"]),
+                    " · " + e(r["function"]) if r["function"] else "") for r in lead),
                 "<p class=note>and {0} alternates and advisers</p>".format(rest) if rest else "")
         body += "<p class=note>From the UN's printed lists of delegations (ST/SG/SER.C/L.619 to L.625).</p>"
     body += "<h2>Speeches on our issues · {0}</h2>".format(len(st["speeches"]))
@@ -274,6 +277,8 @@ def person_page(p, states, today):
     if c.get("qid"):
         bits.append('<a href="https://www.wikidata.org/wiki/{0}" target="_blank" rel="noopener">Wikidata</a>'.format(e(c["qid"])))
     body += '<p class="note">{0}</p>'.format(" · ".join(e(b) if not b.startswith("<a") else b for b in bits))
+    if p.get("home"):
+        body += '<p class="note">Also a member of their own parliament: <a href="{0}">Politician Profile</a></p>'.format(e(p["home"]))
     if st:
         body += '<p class="note"><a href="/un/states/{0}.html">{1} at the UN</a> · <a href="/un/members.html">All states</a></p>'.format(
             e(st["slug"]), e(st["name"]))
@@ -338,12 +343,87 @@ def index_page(states, people, today):
     return _shell("UN member states · CitizenGO staff", body + FIND_JS)
 
 
+# The editions whose members have Politician Profiles, and the UN state each
+# one is (Latin America's chambers carry their country in the tab:
+# 'cl-camara'). The EU is not a state.
+EDITION_STATE = {
+    "": "United Kingdom", "gb": "United Kingdom", "ie": "Ireland", "us": "United States", "au": "Australia",
+    "ca": "Canada", "de": "Germany", "fr": "France", "es": "Spain", "it": "Italy", "pl": "Poland",
+    "pt": "Portugal", "nl": "Netherlands", "be": "Belgium", "at": "Austria", "ch": "Switzerland",
+    "hr": "Croatia", "hu": "Hungary", "sk": "Slovakia", "mx": "Mexico", "br": "Brazil", "ar": "Argentina",
+    "co": "Colombia", "cl": "Chile", "pe": "Peru", "ec": "Ecuador", "bo": "Bolivia", "uy": "Uruguay",
+    "gt": "Guatemala", "pa": "Panama", "hn": "Honduras", "sv": "El Salvador", "do": "Dominican Republic",
+}
+TITLE = re.compile(r"<title>(.*?) · Politician Profiles</title>")
+
+
+def _name_keys(name):
+    """The folded name, and its first and last words: 'Bogusław Marian Winid'
+    is found as 'boguslaw winid' too."""
+    f = up.fold(name)
+    words = f.split()
+    return {f, " ".join((words[0], words[-1]))} if len(words) > 2 else {f}
+
+
+def national_profiles(site_dir):
+    """{state key: {name key: [url, ...]}} from the Politician Profiles
+    already written (tools/make_politicians.py builds them first)."""
+    found = {}
+    for path in glob.glob(os.path.join(site_dir, "politicians", "*", "*.html")) + \
+            glob.glob(os.path.join(site_dir, "*", "politicians", "*", "*.html")):
+        rel = os.path.relpath(path, site_dir).replace(os.sep, "/")
+        parts = rel.split("/")
+        ed = "" if parts[0] == "politicians" else parts[0]
+        chamber = parts[-2]
+        code = chamber.split("-")[0] if ed == "latam" else ed
+        state = EDITION_STATE.get(code)
+        if not state:
+            continue
+        try:
+            with open(path, encoding="utf-8") as h:
+                m = TITLE.search(h.read(4096))
+        except OSError:
+            continue
+        if not m:
+            continue
+        name = html.unescape(m.group(1))
+        book = found.setdefault(up.fold(state), {})
+        for k in _name_keys(name):
+            book.setdefault(k, []).append("/" + rel)
+    return found
+
+
+def link_national(states, people, found):
+    """A UN person, or a General Assembly delegate, gets their own
+    parliament's profile when exactly one member of that state has the name."""
+    def one(st, name):
+        book = None
+        for key in up.state_keys(st["name"], st["long_name"] or ""):
+            book = book or found.get(key)
+        if not book:
+            return None
+        urls = {u for k in _name_keys(name) for u in book.get(k, [])}
+        return urls.pop() if len(urls) == 1 else None
+    n = 0
+    for st in states.values():
+        for rows in st["ga"].values():
+            for r in rows:
+                r["home"] = one(st, r["name"])
+                n += bool(r["home"])
+    for p in people.values():
+        st = states.get(p["mission"])
+        p["home"] = one(st, p["name"]) if st else None
+        n += bool(p["home"])
+    return n
+
+
 def write(site_dir, conn, today):
     """The index, a page per state and per person; {"states": n, "people": n}."""
     from src import home_page
     states, people = gather(conn)
     if not states:
         return {}
+    linked = link_national(states, people, national_profiles(site_dir))
     for sub in ("states", "people"):
         os.makedirs(os.path.join(site_dir, FOLDER, sub), exist_ok=True)
     for st in states.values():
@@ -357,4 +437,4 @@ def write(site_dir, conn, today):
     rel = "{0}/members.html".format(FOLDER)
     with open(os.path.join(site_dir, rel), "w", encoding="utf-8") as h:
         h.write(home_page.wrap(index_page(states, people, today), rel))
-    return {"states": len(states), "people": len(people)}
+    return {"states": len(states), "people": len(people), "linked to their parliament": linked}
