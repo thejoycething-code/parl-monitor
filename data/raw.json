@@ -7148,8 +7148,18 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 512639892,
+      "bytes": 513714153,
       "feeds": [
+        "au-agenda",
+        "au-committees",
+        "au-elections",
+        "au-govdocs",
+        "au-ministers",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-seat-results",
+        "au-secleg",
         "au-states",
         "esr-chamber",
         "eu-cre-wayback",
@@ -7163,11 +7173,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2707,
-      "parts": 7,
+      "files": 2833,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-18T03:09:24Z",
-      "sha256": "3cef589076dee79ad7f39100fe4adced6125c248fb35581448bcb234d5588665"
+      "published_utc": "2026-12-18T03:12:37Z",
+      "sha256": "f9ad59a7263fa4cd3b01cc03f8c6425d9846e90314fce4dad596e08848b9e973"
     },
     "captions": {
       "bytes": 2035476,
