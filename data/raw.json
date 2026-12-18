@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 741449392,
+      "bytes": 742855646,
       "feeds": [
         "ar-amendment-text",
         "ar-jgm-informes",
@@ -7177,11 +7177,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 4079,
-      "parts": 16,
+      "files": 4214,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-18T03:47:41Z",
-      "sha256": "28d66b457df5a235eff63d00d67b406e5a310787f3979a951f39f3eda52f43ba"
+      "published_utc": "2026-12-18T03:50:43Z",
+      "sha256": "f9482421dc5dea31a00ec644a77183ec34d358fe10585f480b1ed2255b9e364f"
     },
     "captions": {
       "bytes": 2035476,
