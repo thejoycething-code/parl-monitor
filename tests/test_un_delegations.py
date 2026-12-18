@@ -219,3 +219,24 @@ def test_un_people_save_replaces_an_old_keyed_published_table(tmp_path):
     sd.apply(theirs, stage, log=lambda *a: None)
     assert theirs.execute("SELECT body, name FROM un_delegates").fetchall() == [("csw", "A B")]
     assert "body" in [r[1] for r in theirs.execute("PRAGMA table_info(un_delegates)")]
+
+
+def test_library_file_takes_the_exact_symbols_english_pdf():
+    from src import un_delegations as ud
+    xml = ('<collection><record><datafield tag="191" ind1=" " ind2=" "><subfield code="a">'
+           'E/CN.6/2012/INF/1/Corr.1</subfield></datafield><datafield tag="856"><subfield code="u">'
+           'https://digitallibrary.un.org/record/1/files/E_CN.6_2012_INF_1_Corr.1-EN.pdf</subfield>'
+           '</datafield></record><record><datafield tag="191" ind1=" " ind2=" "><subfield code="a">'
+           'E/CN.6/2012/INF/1</subfield></datafield><datafield tag="856"><subfield code="u">'
+           'https://digitallibrary.un.org/record/2/files/E_CN-6_2012_INF_1-AR.pdf</subfield>'
+           '<subfield code="u">https://digitallibrary.un.org/record/2/files/E_CN-6_2012_INF_1-EN.pdf'
+           '</subfield></datafield></record></collection>')
+    asked = []
+
+    class Client:
+        def get_bytes(self, url, feed, slug, timeout=None):
+            asked.append(url)
+            return xml.encode() if "/search" in url else b"%PDF-1.5 list"
+    assert ud.library_file(Client(), "E/CN.6/2012/INF/1") == b"%PDF-1.5 list"
+    assert asked[-1].endswith("/record/2/files/E_CN-6_2012_INF_1-EN.pdf")
+    assert ud.commission_symbols("csw", 2015)[0] == "E/CN.6/2015/INF/14"

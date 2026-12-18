@@ -197,10 +197,16 @@ FUNCTION_WORDS = re.compile(r"\b(?:of|the|for|to|and|on|in|Ministry|Minister|Cou
 HOD = re.compile(r"\s*\((?:HOD|Head of Delegation|Chef de (?:la )?d[ée]l[ée]gation|Jefe de (?:la )?Delegaci[óo]n)\)", re.I)
 
 
+# Lists issued under another number: CSW 2015's is INF/14 (INF/1 there is
+# something else).
+OTHER_SYMBOLS = {("csw", 2015): ["E/CN.6/2015/INF/14"]}
+
+
 def commission_symbols(body, year):
     """The revised list first (it is the fuller one), then the first."""
     prefix = COMMISSIONS[body][0]
-    return ["{0}/{1}/INF/1/Rev.1".format(prefix, year), "{0}/{1}/INF/1".format(prefix, year)]
+    return OTHER_SYMBOLS.get((body, year), []) + [
+        "{0}/{1}/INF/1/Rev.1".format(prefix, year), "{0}/{1}/INF/1".format(prefix, year)]
 
 
 def _columns(starts):
@@ -357,3 +363,45 @@ def document_pages(client, symbol):
         return None
     reader = pypdf.PdfReader(io.BytesIO(raw))
     return [(p.extract_text(extraction_mode="layout") or "") for p in reader.pages]
+
+
+# 18 December 2026: docs.un.org holds no copy of some lists (E/CN.6/2012/INF/1:
+# its not-found page), but the UN Digital Library keeps the file, and its file
+# links (record/<id>/files/...-EN.pdf) answer programs where its record pages
+# do not. Found by the keyless MARCXML search on the symbol; read with
+# pdftotext's layout, which keeps that file's columns where pypdf's spreads them.
+LIBRARY_SEARCH = ("https://digitallibrary.un.org/search?ln=en&p=191__a%3A%22{0}%22&of=xm&rg=10")
+RECORD = re.compile(r"<record>.*?</record>", re.S)
+SYMBOL_FIELD = re.compile(r'<datafield tag="191"[^>]*>\s*<subfield code="a">([^<]+)</subfield>')
+EN_FILE = re.compile(r'<subfield code="u">(https://digitallibrary\.un\.org/record/\d+/files/[^<]*-EN\.pdf)</subfield>')
+
+
+def library_file(client, symbol):
+    """The Digital Library's English PDF of exactly this symbol, or None."""
+    from urllib.parse import quote
+    xml = client.get_bytes(LIBRARY_SEARCH.format(quote(symbol, safe="")), "undl",
+                           "dl-search-" + symbol.replace("/", "-"), timeout=90).decode("utf-8", "replace")
+    for rec in RECORD.findall(xml):
+        if symbol not in SYMBOL_FIELD.findall(rec):
+            continue
+        m = EN_FILE.search(rec)
+        if m:
+            raw = client.get_bytes(m.group(1), "undl", "dl-file-" + symbol.replace("/", "-"), timeout=120)
+            return raw if raw[:5] == b"%PDF-" else None
+    return None
+
+
+def pdftotext_pages(raw):
+    import subprocess
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(raw)
+        f.flush()
+        out = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True,
+                             text=True, timeout=300).stdout
+    return out.split("\f")
+
+
+def library_pages(client, symbol):
+    raw = library_file(client, symbol)
+    return pdftotext_pages(raw) if raw else None
