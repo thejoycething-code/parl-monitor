@@ -114,3 +114,36 @@ class RunTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReaderTwo(unittest.TestCase):
+    """18 December 2026: the first Wayback reader ran past a list into the
+    debate ('I table the following paper', 'Ms Lee: Yes')."""
+
+    def test_names_only(self):
+        from src import au_states_votes as V
+        for ok in ("Mr Barr", "Ms Stephen-Smith", "Mrs Kikkert", "Dr Paterson", "Andrew Barr",
+                   "Ms Le Couteur", "Mr Westra van Holthe", "Ms O'Connell"):
+            self.assertTrue(V.act_is_name(ok), ok)
+        for bad in ("I table the following paper", "Ms Lee-yes", "Mr Barr-hereissomething-we-prepared-earlier",
+                    "by Andrew Barr MLA undated", "mechanism for that to be"):
+            self.assertFalse(V.act_is_name(bad), bad)
+
+    def test_first_reader_mended_once(self):
+        from src import au_states_store, db as _db
+        conn = _db.init_db(_db.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, read_on, topics) VALUES "
+                     "('act', '2023-09-20', 'Legislative Assembly', 'wayback 1 20230920.pdf', '2026-12-18', 4)")
+        conn.execute("INSERT INTO aus_reads (source, last_seen, items, status) VALUES "
+                     "('act-wayback:20230920.pdf', '2026-12-18', 4, 'ok')")
+        for k, n in (("act:name:mr-barr", "Mr Barr"), ("act:name:i-table-the-following-paper",
+                                                       "I table the following paper")):
+            conn.execute("INSERT INTO aus_members (member_key, state, name) VALUES (?, 'act', ?)", (k, n))
+            conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES "
+                         "('act:2023-09-20:la:4', ?, 'aye')", (k,))
+        self.assertEqual(W.mend_first_reader(conn, "2026-12-18"), 1)
+        self.assertEqual([k for (k,) in conn.execute("SELECT member_key FROM aus_votes")], ["act:name:mr-barr"])
+        self.assertEqual(W.read_files(conn), set())
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_hansard_days").fetchone()[0], 0)
+        self.assertEqual(W.mend_first_reader(conn, "2026-12-19"), 0)

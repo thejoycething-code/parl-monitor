@@ -648,6 +648,18 @@ def parse_tas_votes(text):
 # --- The ACT: the daily Hansard PDF -------------------------------------------
 
 ACT_SKIP = re.compile(r"^PROOF\b|Legislative Assembly for the ACT|^P?\d{1,5}$")
+# A member as the ACT prints one in a division list: 'Mr Barr', 'Ms Stephen-Smith',
+# 'Mrs Kikkert' (before 2024) or 'Andrew Barr' (from 2024). Anything else
+# under the lists ('I table the following paper', 'Ms Lee: Yes') is not a name.
+ACT_NAME = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\s)?[A-Z][A-Za-z'\u2019]+(?:[- ](?:[A-Z][A-Za-z'\u2019]+|van|de|le|la|di))*$")
+
+
+def act_is_name(name):
+    # Some pdftotext builds space a name's letters out ('Mi chael Pet t er sson').
+    joined = re.sub(r"(?<=[a-z]) (?=[a-z])", "", name or "")
+    return bool(ACT_NAME.match(joined)) and len(joined.split()) <= 4
+
+
 ACT_RESULT = re.compile(r"^(?:Question resolved in the (affirmative|negative)"
                         r"|(?:Original question|Question|Amendments?|Motion)\b[^.]{0,60}?"
                         r"(?:resolved in the (?:affirmative|negative)|agreed to|negatived)\.?\s*$)", re.I)
@@ -723,9 +735,14 @@ def parse_act(rows, pages=None):
                     break
                 for x0, name in _act_names(frags):
                     got = clean_name(name)
-                    if got:
+                    if got and act_is_name(got[0]):
                         d["votes"].append((got[0], "aye" if x0 < threshold else "no", got[1]))
                 j += 1
+                # The lists end once both sides are full; what follows is debate.
+                if d["ayes"] is not None and d["noes"] is not None and \
+                        sum(v[1] == "aye" for v in d["votes"]) >= d["ayes"] and \
+                        sum(v[1] == "no" for v in d["votes"]) >= d["noes"]:
+                    break
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
                 d["result"] = t.strip()

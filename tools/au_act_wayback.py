@@ -155,6 +155,34 @@ def make_client(raw_dir=None):
     return GuardedClient(client, FEED)
 
 
+# The reader that stops at full lists and reads names only (18 December
+# 2026): days the first reader stored are read again once, and the non-names
+# it took from the debate under a list are dropped.
+READER = "act-wayback-reader"
+READER_VERSION = "2"
+
+
+def mend_first_reader(conn, today):
+    """Once: forget the days the first Wayback reader read, so they are read
+    again, and drop its votes keyed on text that is not a member's name."""
+    row = conn.execute("SELECT status FROM aus_reads WHERE source=?", (READER,)).fetchone()
+    if row and row[0] == READER_VERSION:
+        return 0
+    conn.execute("DELETE FROM aus_hansard_days WHERE state='act' AND toc_id LIKE 'wayback %'")
+    conn.execute("DELETE FROM aus_reads WHERE source LIKE 'act-wayback:%' AND status='ok'")
+    junk = [k for k, n in conn.execute("SELECT member_key, name FROM aus_members WHERE state='act' "
+                                       "AND member_key LIKE 'act:name:%'") if not votes.act_is_name(n)]
+    for k in junk:
+        conn.execute("DELETE FROM aus_votes WHERE member_key=?", (k,))
+        conn.execute("DELETE FROM aus_members WHERE member_key=?", (k,))
+    note_reader = ("INSERT INTO aus_reads (source, last_seen, items, status) VALUES (?,?,?,?) "
+                   "ON CONFLICT(source) DO UPDATE SET last_seen=excluded.last_seen, items=excluded.items, "
+                   "status=excluded.status")
+    conn.execute(note_reader, (READER, today, len(junk), READER_VERSION))
+    conn.commit()
+    return len(junk)
+
+
 def run(conn, client, tax, today, budget, max_files):
     import au_states as st
     q = urllib.parse.urlencode([("url", PREFIX), ("matchType", "prefix"), ("filter", "statuscode:200"),
@@ -165,6 +193,7 @@ def run(conn, client, tax, today, budget, max_files):
     except FetchError as e:
         st._gap(conn, today, "ACT Wayback index: {0}".format(st._cause(e)))
         return None
+    mend_first_reader(conn, today)
     todo = candidates(rows)
     seen = read_files(conn)
     left = sorted((d for d in todo if todo[d]["name"].lower() not in seen), reverse=True)
