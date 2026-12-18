@@ -31,7 +31,8 @@ POSITION = {"for": "Yes", "against": "No", "abstain": "Abstain", "not voting": "
 
 
 ROLE_NAMES = {"head": "head of delegation", "representative": "representative",
-              "alternate": "alternate representative", "adviser": "adviser"}
+              "alternate": "alternate representative", "adviser": "adviser", "delegate": "delegate"}
+BODY_NAMES = {"csw": "Commission on the Status of Women", "cpd": "Commission on Population and Development"}
 
 
 def _nth(n):
@@ -63,7 +64,7 @@ def gather(conn):
         states[m[0]] = {"mission": m[0], "name": m[1] or m[0].title(), "long_name": m[2],
                         "member_since": m[3], "observer": m[4] == "2", "website": m[5], "address": m[6],
                         "phone": m[7], "email": m[8], "slug": slug(m[1] or m[0]), "delegation": [],
-                        "past": [], "speeches": [], "votes": [], "ga": {}}
+                        "past": [], "speeches": [], "votes": [], "ga": {}, "cm": {}}
     names = {k: (v["name"], v["long_name"]) for k, v in states.items()}
     keymap = {}
     for k, v in states.items():
@@ -114,14 +115,17 @@ def gather(conn):
     # within that state.
     if _has(conn, "un_delegates"):
         by_name = {}
-        for sess, mission, role, title, name, key, function in conn.execute(
-                "SELECT session, mission, role, title, name, name_key, function FROM un_delegates"
-                " WHERE mission IS NOT NULL ORDER BY session, heading, seq"):
+        for body, sess, mission, role, title, name, key, function in conn.execute(
+                "SELECT body, session, mission, role, title, name, name_key, function FROM un_delegates"
+                " WHERE mission IS NOT NULL ORDER BY body DESC, session, heading, seq"):
             st = states.get(mission)
             if not st:
                 continue
-            row = {"session": sess, "role": role, "title": title, "name": name, "function": function}
-            st["ga"].setdefault(sess, []).append(row)
+            row = {"body": body, "session": sess, "role": role, "title": title, "name": name, "function": function}
+            if body == "ga":
+                st["ga"].setdefault(sess, []).append(row)
+            else:
+                st["cm"].setdefault((sess, body), []).append(row)
             by_name.setdefault((mission, key), []).append(row)
         for p in people.values():
             p["ga"] = by_name.get((p["mission"], up.fold(p["name"])), [])
@@ -249,6 +253,17 @@ def state_page(st, people, today):
                     " · " + e(r["function"]) if r["function"] else "") for r in lead),
                 "<p class=note>and {0} alternates and advisers</p>".format(rest) if rest else "")
         body += "<p class=note>From the UN's printed lists of delegations (ST/SG/SER.C/L.619 to L.625).</p>"
+    if st["cm"]:
+        body += "<h2>At the Commission on the Status of Women and on Population and Development</h2>"
+        for (year, bd) in sorted(st["cm"], reverse=True):
+            rows = st["cm"][(year, bd)]
+            body += "<details><summary>{0} {1} · {2} delegates</summary><ul>{3}</ul></details>".format(
+                e(BODY_NAMES[bd]), year, len(rows),
+                "".join("<li>{0}{1}</li>".format(
+                    '<a href="{0}">{1}</a>'.format(e(r["home"]), e(r["name"])) if r.get("home") else e(r["name"]),
+                    " · " + e(ROLE_NAMES[r["role"]]) if r["role"] not in ("delegate",) else "") for r in rows))
+        body += ("<p class=note>From each commission's yearly list of delegations (E/CN.6 and E/CN.9 .../INF/1). "
+                 "Roles are read from the list's columns and can be wrong where the columns run together.</p>")
     body += "<h2>Speeches on our issues · {0}</h2>".format(len(st["speeches"]))
     body += ("<ul>" + "".join(_speech_li(s, people) for s in st["speeches"][:SHOWN]) + "</ul>") if st["speeches"] else "<p class=note>None found.</p>"
     if len(st["speeches"]) > SHOWN:
@@ -295,11 +310,15 @@ def person_page(p, states, today):
             body += "<li>{0}{1}{2}</li>".format(e(role), e(dates), " · " + contact if contact else "")
         body += "</ul>"
     if p.get("ga"):
-        body += "<h2>At the General Assembly, 2010 to 2017</h2><ul>"
+        body += "<h2>In their state's delegations</h2><ul>"
         for r in p["ga"]:
-            body += "<li>{0} session ({1}-{2}) · {3}{4}</li>".format(
-                _nth(r["session"]), 1945 + r["session"], str(1946 + r["session"])[2:], e(ROLE_NAMES.get(r["role"], r["role"])),
-                " · " + e(r["function"]) if r["function"] else "")
+            if r["body"] == "ga":
+                when = "General Assembly, {0} session ({1}-{2})".format(
+                    _nth(r["session"]), 1945 + r["session"], str(1946 + r["session"])[2:])
+            else:
+                when = "{0} {1}".format(BODY_NAMES[r["body"]], r["session"])
+            body += "<li>{0} · {1}{2}</li>".format(
+                e(when), e(ROLE_NAMES.get(r["role"], r["role"])), " · " + e(r["function"]) if r["function"] else "")
         body += "</ul>"
     if c.get("spouses"):
         body += "<p class=note>Spouse in political office: {0}</p>".format(", ".join(
@@ -406,7 +425,7 @@ def link_national(states, people, found):
         return urls.pop() if len(urls) == 1 else None
     n = 0
     for st in states.values():
-        for rows in st["ga"].values():
+        for rows in list(st["ga"].values()) + list(st["cm"].values()):
             for r in rows:
                 r["home"] = one(st, r["name"])
                 n += bool(r["home"])

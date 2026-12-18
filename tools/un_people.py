@@ -140,7 +140,7 @@ def delegations(conn, client, log=print, redo=False):
     from src import un_delegations as ud
     from src.ingest import un_docs
     gaps = []
-    held = {r[0] for r in conn.execute("SELECT DISTINCT session FROM un_delegates")}
+    held = {r[0] for r in conn.execute("SELECT DISTINCT session FROM un_delegates WHERE body='ga'")}
     missions = conn.execute("SELECT mission, name, long_name FROM un_missions"
                             " WHERE category IN ('1', '2')").fetchall()
     for session, symbol in sorted(ud.LISTS.items()):
@@ -159,6 +159,7 @@ def delegations(conn, client, log=print, redo=False):
         conn.commit()
         log("  GA {0} delegations ({1}): {2} delegates, {3} state(s) not matched to a mission".format(
             session, symbol, n, unmatched))
+    gaps += commissions(conn, client, missions, log, redo)
     # Lists read before the Blue Book was: match their states now.
     names = {}
     for (heading,) in conn.execute("SELECT DISTINCT heading FROM un_delegates WHERE mission IS NULL").fetchall():
@@ -167,6 +168,46 @@ def delegations(conn, client, log=print, redo=False):
         if code:
             conn.execute("UPDATE un_delegates SET mission=? WHERE heading=? AND mission IS NULL", (code, heading))
     conn.commit()
+    return gaps
+
+
+def commissions(conn, client, missions, log=print, redo=False, today=None):
+    """1c. The Commission on the Status of Women's and the Commission on
+    Population and Development's yearly lists of delegations, 2010 on. A year
+    held is read again only while it is this year or last (lists are revised)."""
+    from src import un_delegations as ud
+    gaps = []
+    year = int((today or datetime.date.today().isoformat())[:4])
+    is_state = ud.state_matcher(missions)
+    for body in ud.COMMISSIONS:
+        held = {r[0] for r in conn.execute("SELECT DISTINCT session FROM un_delegates WHERE body=?", (body,))}
+        for y in range(ud.FIRST_YEAR, year + 1):
+            if y in held and y < year - 1 and not redo:
+                continue
+            got = None
+            for symbol in ud.commission_symbols(body, y):
+                try:
+                    pages = ud.document_pages(client, symbol)
+                except Exception as exc:  # noqa: BLE001
+                    gaps.append("Delegations {0}: {1}".format(symbol, str(getattr(exc, "cause", exc))[:80]))
+                    pages = None
+                if pages is None:
+                    continue
+                rows = ud.parse_table(pages, is_state)
+                got = (symbol, rows)
+                break
+            if not got:
+                if y < year:          # this year's list comes after the session
+                    gaps.append("Delegations {0} {1}: no list on docs.un.org".format(body.upper(), y))
+                continue
+            symbol, rows = got
+            if not rows:
+                gaps.append("Delegations {0}: nothing read (a scan?)".format(symbol))
+                continue
+            n, unmatched = ud.store_body(conn, body, y, symbol, rows, missions)
+            conn.commit()
+            log("  {0} {1} delegations ({2}): {3} delegates, {4} state(s) not matched".format(
+                body.upper(), y, symbol, n, unmatched))
     return gaps
 
 

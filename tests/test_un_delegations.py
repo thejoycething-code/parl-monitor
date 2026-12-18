@@ -117,11 +117,58 @@ def test_delegates_link_to_their_own_parliament(tmp_path):
     (site / "politicians" / "lords" / "2.html").write_text("<title>John Smith · Politician Profiles</title>")
     found = un_profiles.national_profiles(str(site))
     states = {"POLAND": {"name": "Poland", "long_name": "Republic of Poland",
-                         "ga": {71: [{"name": "Adam Kwiatkowski"}, {"name": "Nobody Else"}]}},
-              "UK": {"name": "United Kingdom", "long_name": None, "ga": {71: [{"name": "John Smith"}]}}}
+                         "ga": {71: [{"name": "Adam Kwiatkowski"}, {"name": "Nobody Else"}]}, "cm": {}},
+              "UK": {"name": "United Kingdom", "long_name": None, "ga": {71: [{"name": "John Smith"}]}, "cm": {}}}
     people = {"Q1": {"name": "Adam Kwiatkowski", "mission": "POLAND"}}
     assert un_profiles.link_national(states, people, found) == 2
     assert states["POLAND"]["ga"][71][0]["home"] == "/pl/politicians/sejm/123.html"
     assert states["POLAND"]["ga"][71][1]["home"] is None
     assert states["UK"]["ga"][71][0]["home"] is None       # two John Smiths: not linked
     assert people["Q1"]["home"] == "/pl/politicians/sejm/123.html"
+
+
+# A commission list page in the layout text's shape: header, three columns,
+# a wrapped country, a name cut at its column's edge, a post on the next
+# line, a head of delegation mark, and a body that is not a state.
+PAGE = (
+    " Country           Representative                    Alternates                        Advisers\n"
+    " Argentina         Ms. Ursula Basset (HOD)           H.E. Mr. Francisco Tropepi\n"
+    "                                                     Mr. Fabián Oddone\n"
+    " Antigua and       H.E. Mr. Walton Webson            Mr. Glentis Thomas                Ms. Asha Challenger\n"
+    " Barbuda                                                                               Mr. Jamie Saunders\n"
+    " Bahrain           H.E. Lulwa Saleh Al Awadhi –      Mr. Ali Hassan\n"
+    "                   Secretary-General of the Supreme\n"
+    "                   Council for Women\n"
+    " Bangladesh        H.E. Ms. Sharmeen Murshid         Mr. Mohammad Arifur Rahmankhan    Dr. Mohammad Wahid\n"
+    "                                                     Sheikh                            Hossain\n"
+    " UN Women          Ms. Sima Bahous                   Mr. Someone Else\n"
+    "                                                                     E/CN.6/2025/INF/1 2/30\n")
+
+
+def test_commission_table_rows():
+    missions = [("ARGENTINA", "Argentina", None), ("ANTIGUA AND BARBUDA", "Antigua and Barbuda", None),
+                ("BAHRAIN", "Bahrain", None), ("BANGLADESH", "Bangladesh", None)]
+    rows = ud.parse_table([PAGE], ud.state_matcher(missions))
+    got = {(h, n): (r, f) for h, sq, r, t, n, f in rows}
+    assert got[("Argentina", "Ursula Basset")] == ("head", None)
+    assert got[("Argentina", "Francisco Tropepi")][0] == "alternate"
+    assert got[("Argentina", "Fabián Oddone")][0] == "alternate"
+    assert got[("Antigua and Barbuda", "Walton Webson")][0] == "representative"
+    assert got[("Antigua and Barbuda", "Jamie Saunders")][0] == "adviser"
+    assert got[("Bahrain", "Lulwa Saleh Al Awadhi")] == (
+        "representative", "Secretary-General of the Supreme Council for Women")
+    assert ("Bangladesh", "Mohammad Wahid Hossain") in got
+    assert not any(h == "UN Women" for h, *_ in rows)
+
+
+def test_un_delegates_gains_body():
+    conn = sqlite3.connect(":memory:")
+    conn.execute("CREATE TABLE un_delegates (session INTEGER NOT NULL, symbol TEXT NOT NULL, heading TEXT NOT NULL,"
+                 " mission TEXT, seq INTEGER NOT NULL, role TEXT NOT NULL, title TEXT, name TEXT NOT NULL,"
+                 " name_key TEXT, function TEXT, PRIMARY KEY (session, heading, seq))")
+    conn.execute("INSERT INTO un_delegates VALUES (65, 'ST/SG/SER.C/L.619', 'CHAD', NULL, 1, 'head', NULL,"
+                 " 'A B', 'a b', NULL)")
+    db.init_db(conn)
+    assert conn.execute("SELECT body, session, name FROM un_delegates").fetchall() == [("ga", 65, "A B")]
+    conn.execute("INSERT INTO un_delegates (body, session, symbol, heading, seq, role, name) VALUES"
+                 " ('csw', 65, 'E/CN.6/2010/INF/1', 'CHAD', 1, 'delegate', 'C D')")   # same session number, other body
