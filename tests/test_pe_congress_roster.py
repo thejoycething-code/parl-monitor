@@ -141,6 +141,38 @@ class AliasTests(unittest.TestCase):
         got = {n: m for n, m in c.execute("SELECT name_raw, member_key FROM pe_votes")}
         self.assertEqual(got, {n: m and "congreso/2021-2026/" + m for n, m in names.items()})
 
+
+class SurnameTests(unittest.TestCase):
+    """A misread name is one of the members its sheet has no row for (18 December 2026)."""
+
+    MEMBERS = [("v", "VIEIRA PORTUGAL", "ROBERTO GAMANIEL"), ("g", "GILVONIO CONDEZO", "KATIA LUCIA"),
+               ("n", "NEYRA OLAYCHEA", "ANGEL"), ("i", "IBERICO NUNEZ", "LUIS CARLOS"),
+               ("c", "NUNEZ CAMPOS", "CARMEN ROSA"), ("ch", "BURGA CHUQUIPIONDO", "RICARDO MIGUEL"),
+               ("m", "MULDER BEDOYA", "CLAUDE MAURICE")]
+
+    def link(self, names, missing=None):
+        return roster.by_surname(names, missing or {m[0] for m in self.MEMBERS}, self.MEMBERS)
+
+    def test_a_letter_or_two_off(self):
+        self.assertEqual(self.link(["VIEXRA, ROBERTO", "Má VWIETRA, ROBERTO"][:1]), {"VIEXRA, ROBERTO": "v"})
+        self.assertEqual(self.link(["KULDER MEDOYA, MAURICIO"]), {"KULDER MEDOYA, MAURICIO": "m"})
+        self.assertEqual(self.link(["AP yaaa E QUIPIONDO, RICARDO"]), {"AP yaaa E QUIPIONDO, RICARDO": "ch"})
+
+    def test_the_given_name_settles_two_surnames(self):
+        # NUNEZ fits two missing members; LUIS only one of them.
+        self.assertEqual(self.link(["YIENICO NOÑEZ, LUIS"]), {"YIENICO NOÑEZ, LUIS": "i"})
+        self.assertEqual(self.link(["NOÑEZ"]), {})
+
+    def test_nothing_legible_or_contradictory_stays(self):
+        self.assertEqual(self.link(["HUMBERTO", "30 DÍAS DE MULTA EN SUS HABERES", ","]), {})
+        self.assertEqual(self.link(["NEYRA, KATIA"]), {})      # one's surname, another's name
+
+    def test_only_members_missing_from_the_sheet(self):
+        self.assertEqual(self.link(["VIEXRA, ROBERTO"], missing={"g", "n"}), {})
+
+    def test_two_names_for_one_member_link_neither(self):
+        self.assertEqual(self.link(["VIEXRA, ROBERTO", "VIEIRA PORTUGAL, ROBERTO"]), {})
+
 class NearTests(unittest.TestCase):
     M = [("k/heidinger", "Heidinger Ballesteros", "Nelcy Lidia", None),
          ("k/alva", "Alva Rojas", "Carlos Enrique", None),

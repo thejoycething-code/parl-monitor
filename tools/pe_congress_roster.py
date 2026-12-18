@@ -515,6 +515,39 @@ def by_given_names(names, missing, members):
     return {name: key for name, key in best.items() if taken[key] == 1}
 
 
+
+def _close(word, other):
+    """A misread word and a printed one: one letter off (two from eight letters),
+    or the word the end of the other, of seven letters or more ('QUIPIONDO')."""
+    if len(word) >= 7 and other.endswith(word):
+        return True
+    return _distance(word, other) <= (2 if len(word) >= 8 else 1)
+
+
+def by_surname(names, missing, members):
+    """{name: member_key} for a sheet's names that no other rule linked (18
+    December 2026). Every sheet prints every member once, so a misread name is one
+    of the members the sheet has no row for. It is linked when exactly one of them
+    has a surname that one of its words (five letters at least) nearly is, and,
+    when its given name is legible, a given name close to it too; no second name
+    of the vote may be that member's."""
+    words = {m[0]: (_read(m[1]).split() + [_read(m[1]).replace(" ", "")], _read(m[2]).split())
+             for m in members if m[0] in missing}
+    best = {}
+    for name in names:
+        surname, _, given = (name or "").partition(",")
+        mine = [w for w in _read(surname).split() if len(w) >= 5]
+        theirs = [w for w in _read(given).split() if len(w) >= 4]
+        if not mine:
+            continue
+        fits = {key for key, (sur, giv) in words.items()
+                if any(_close(w, x) for w in mine for x in sur)
+                and (not theirs or any(_close(w, x) for w in theirs for x in giv))}
+        if len(fits) == 1:
+            best[name] = fits.pop()
+    taken = collections.Counter(best.values())
+    return {name: key for name, key in best.items() if taken[key] == 1}
+
 def relink_by_sheet(conn, period):
     """who_is_missing over the period's votes that still hold an unlinked name;
     returns how many were linked."""
@@ -541,6 +574,8 @@ def relink_by_sheet(conn, period):
                                     {m[0] for m in members} - here - set(found.values()), members))
         rest = [n for n in names if n not in found]
         found.update(whoever_is_left(rest, missing - set(found.values()), members))
+        rest = [n for n in names if n not in found]
+        found.update(by_surname(rest, {m[0] for m in members} - here - set(found.values()), members))
         for name, mkey in found.items():
             conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? AND member_key IS NULL",
                          (mkey, key, name))
