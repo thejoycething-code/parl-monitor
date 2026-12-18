@@ -1,5 +1,33 @@
 {
  "entries": {
+  "dr1:decreto-lei/233-2026-1206154011": {
+   "body": null,
+   "closing_date": null,
+   "doc_id": "dr1:decreto-lei/233-2026-1206154011",
+   "doc_type": "law",
+   "published": "2026-12-18",
+   "refs": [],
+   "seen": "2026-12-18",
+   "source": "dr1",
+   "status": "Diário da República, Série I",
+   "summary": "Presidência do Conselho de Ministros No uso da autorização legislativa concedida pela Lei n.º 49/2026, de 17 de agosto, cria o regime legal do processo especial de venda de coisa imóvel integrada em herança indivisa e o regime legal da arbitragem sucessória e altera o Código Civil, o Código de Processo Civil e o regime da procriação medicamente assistida.",
+   "title": "Decreto-Lei n.º 233/2026: Presidência do Conselho de Ministros No uso da autorização legislativa concedida pela Lei n.º 49/2026, de 17 de agosto, cria o regime legal do processo especial de venda de coisa imóvel integrada em herança indivisa e o regime legal da arbitragem sucessória e altera o Código Civil, o Código de Processo Civil e o regime da procriação medicamente assistida.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/233-2026-1206154011"
+  },
+  "dr1:decreto-lei/234-2026-1206154012": {
+   "body": "Presidência do Conselho de Ministros",
+   "closing_date": null,
+   "doc_id": "dr1:decreto-lei/234-2026-1206154012",
+   "doc_type": "law",
+   "published": "2026-12-18",
+   "refs": [],
+   "seen": "2026-12-18",
+   "source": "dr1",
+   "status": "Diário da República, Série I",
+   "summary": "Altera o Regulamento da Nacionalidade Portuguesa, aprovado em anexo ao Decreto-Lei n.º 237-A/2006, de 14 de dezembro.",
+   "title": "Decreto-Lei n.º 234/2026: Altera o Regulamento da Nacionalidade Portuguesa, aprovado em anexo ao Decreto-Lei n.º 237-A/2006, de 14 de dezembro.",
+   "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012"
+  },
   "dr1:resolucao-assembleia-republica/290-2026-1197651189": {
    "body": "Assembleia da República",
    "closing_date": null,
