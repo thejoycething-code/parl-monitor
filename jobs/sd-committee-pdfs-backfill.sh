@@ -11,6 +11,7 @@
 #
 #     SD_PDFS_SECONDS   time budget (default 18000)
 #     SD_PDFS_REDO=1    re-read documents already read (after a reader fix)
+#     SD_PDFS_CACHE     folder that keeps each PDF for re-reads (default ~/runner/sd-committee-pdfs)
 #     SD_PDFS_CDX       comma list of saved CDX listing files (default: ask the Wayback index)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -23,6 +24,7 @@ cd "$(dirname "$0")/.."
 # Its own heartbeat (tools/coverage.py ON_DEMAND).
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Senedd committee PDFs backfill}"
 export PYTHONUNBUFFERED=1
+export SD_PDFS_CACHE="${SD_PDFS_CACHE:-$HOME/runner/sd-committee-pdfs}"
 rc=0
 cdx=()
 IFS=',' read -ra files <<< "${SD_PDFS_CDX:-}"
