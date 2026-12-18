@@ -17,6 +17,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import urllib.parse
 
@@ -88,7 +89,46 @@ def run(conn, client, today, wayback=False, wikidata=True, log=print):
     for did, q in got.items():
         conn.execute("UPDATE un_diplomats SET qid=? WHERE diplomat_id=?", (q, did))
     conn.commit()
-    log("  {0} careers stored; {1} Blue Book diplomats matched to Wikidata".format(n, len(got)))
+    log("  {0} careers stored; {1} Blue Book diplomats matched to Wikidata envoys".format(n, len(got)))
+    # 4. Heads of mission still unmatched (Wikidata seldom records the post
+    # itself): a name search, kept when exactly one human of that name has
+    # the state's citizenship or one of its offices.
+    heads = [dict(zip(cols + ("function",), r)) for r in conn.execute(
+        "SELECT " + ", ".join(cols) + ", function FROM un_diplomats WHERE qid IS NULL AND last_seen=?",
+        (today,))]
+    heads = [h for h in heads if up.is_head(h["function"])]
+    found = {}
+    for h in heads:
+        try:
+            hits = client.get_json(up.SEARCH.format(urllib.parse.quote(h["name"])), FEED,
+                                   "search-" + h["diplomat_id"]) or {}
+        except (FetchError, ValueError) as exc:
+            gaps.append("Wikidata search {0}: {1}".format(h["name"], str(getattr(exc, "cause", exc))[:60]))
+            continue
+        qs = [x["id"] for x in hits.get("search") or [] if re.fullmatch(r"Q\d+", x.get("id", ""))]
+        if not qs:
+            continue
+        try:
+            rows_ = sparql(client, up.CANDIDATES_QUERY % " ".join("wd:" + q for q in qs),
+                           "cand-" + h["diplomat_id"])
+        except (FetchError, ValueError):
+            continue
+        q = up.pick_candidate(h, rows_, names)
+        if q and q not in found.values():
+            found[h["diplomat_id"]] = q
+    new = sorted(set(found.values()) - set(car))
+    for i in range(0, len(new), BATCH):
+        chunk = new[i:i + BATCH]
+        try:
+            car2 = up.careers(sparql(client, up.CAREER_QUERY % " ".join("wd:" + q for q in chunk),
+                                     "careers-heads-{0}".format(i // BATCH)))
+            up.store_people(conn, env, car2, today)
+        except (FetchError, ValueError) as exc:
+            gaps.append("Wikidata careers (heads) {0}: {1}".format(i, str(getattr(exc, "cause", exc))[:80]))
+    for did, q in found.items():
+        conn.execute("UPDATE un_diplomats SET qid=? WHERE diplomat_id=?", (q, did))
+    conn.commit()
+    log("  {0} more heads of mission found by name search ({1} searched)".format(len(found), len(heads)))
     return gaps
 
 

@@ -86,7 +86,9 @@ def diplomats(data):
     for b in data.get("bluebooks") or []:
         if not b.get("BB_Mission") or not (b.get("BB_LastName") or b.get("BB_FirstName")):
             continue
-        first, last = (b.get("BB_FirstName") or "").strip(), (b.get("BB_LastName") or "").strip()
+        # Footnote marks ride on the names: 'Fock Tave*', 'Chanfi+'.
+        first = re.sub(r"[*+†‡#]+", "", b.get("BB_FirstName") or "").strip()
+        last = re.sub(r"[*+†‡#]+", "", b.get("BB_LastName") or "").strip()
         # BB_NameOrder false: the family name is written first (Chinese,
         # Korean, Hungarian names ...).
         name = " ".join(x for x in ((first, last) if b.get("BB_NameOrder", True) else (last, first)) if x)
@@ -255,6 +257,23 @@ def state_keys(*names):
     return keys
 
 
+def _close(a, b):
+    """One edit apart, for transliterations: 'nebenzia' / 'nebenzya'."""
+    if a == b:
+        return True
+    if abs(len(a) - len(b)) > 1 or min(len(a), len(b)) < 5:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    short, long_ = sorted((a, b), key=len)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
+
+
+def _surname_in(last, words):
+    """Every surname word in `words`, or one transliteration apart."""
+    return all(any(_close(w, x) for x in words) for w in last)
+
+
 def match_envoys(diplomat_rows, envoy_map, mission_names):
     """{diplomat_id: qid}: a Blue Book diplomat and a Wikidata envoy of the
     same state whose surname words and first given name both appear in the
@@ -271,7 +290,7 @@ def match_envoys(diplomat_rows, envoy_map, mission_names):
             if not any(st and fold(st) in keys for st, _s, _e in e["posts"]):
                 continue
             ew = words(e["name"])
-            if last <= ew and (not first or first[0] in ew):
+            if _surname_in(last, ew) and (not first or any(_close(first[0], w) for w in ew)):
                 cands.setdefault(d["diplomat_id"], set()).add(q)
     taken = {}
     for did, qs in cands.items():
@@ -296,6 +315,43 @@ def store_people(conn, envoy_map, career_map, today):
              json.dumps(c.get("spouses") or [], ensure_ascii=False), today, today))
         n += 1
     return n
+
+
+SEARCH = ("https://www.wikidata.org/w/api.php?action=wbsearchentities&search={0}"
+          "&language=en&type=item&limit=7&format=json")
+
+CANDIDATES_QUERY = """SELECT ?p ?pLabel ?citLabel ?posLabel WHERE {
+  VALUES ?p { %s }
+  ?p wdt:P31 wd:Q5 .
+  OPTIONAL { ?p wdt:P27 ?cit } OPTIONAL { ?p wdt:P39 ?pos }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}"""
+
+
+def pick_candidate(diplomat, rows, mission_names):
+    """The one human among a name search's items whose name matches the
+    diplomat's and whose citizenship, or an office held, names the
+    diplomat's state; None when none or several do."""
+    keys = state_keys(diplomat["mission"], *mission_names.get(diplomat["mission"], ()))
+    last = set(fold(diplomat["last_name"]).split())
+    first = fold(diplomat["first_name"]).split()[:1]
+    ok = {}
+    for r in rows:
+        q = _qid(_val(r, "p"))
+        name = _val(r, "pLabel") or ""
+        ew = set(fold(name).split())
+        if not q or not last or not _surname_in(last, ew):
+            continue
+        if first and not any(_close(first[0], w) for w in ew):
+            continue
+        cit, pos = fold(_val(r, "citLabel")), fold(_val(r, "posLabel"))
+        if cit in keys or any(k and len(k) > 3 and k in pos for k in keys):
+            ok[q] = name
+    return next(iter(ok)) if len(ok) == 1 else None
+
+
+def is_head(function):
+    return bool(HEADS.search((function or "").strip()))
 
 
 # -------------------------------------------------------------- UN speakers
