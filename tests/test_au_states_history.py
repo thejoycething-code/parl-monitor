@@ -407,3 +407,12 @@ class SaResultFirst(unittest.TestCase):
                          ["Hon. D K B Basham", "Hon. V A Chapman", "Dr Harvey"])
         self.assertEqual(a["result"], "So it was resolved in the affirmative")
         self.assertEqual(b["votes"], [])
+
+
+class QldLongGroupNames(unittest.TestCase):
+    def test_independents(self):
+        from src import au_states_votes as V
+        block = ("ALP, 7\u2014Byrne, Miller, Mulherin, Palaszczuk, Pitt, Scott, Trad.\n"
+                 "UAP, 1\u2014Judge.\nINDEPENDENTS, 2\u2014Cunningham, Wellington.\n")
+        self.assertEqual(len(V._qld_side(block)), 10)
+        self.assertIn("Wellington", V._qld_side(block))

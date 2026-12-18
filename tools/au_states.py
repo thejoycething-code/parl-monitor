@@ -248,6 +248,7 @@ QLD_GIVE_UP_DAYS = 14
 # parser (16 December 2026) are read again in a history read.
 QLD_OLD_LAYOUT_UNTIL = "2014-02-11"
 QLD_OLD_LAYOUT_PARSER = "2026-12-16"
+QLD_GROUPS_PARSER = "2026-12-19"
 VOTES_WINDOW_DAYS = 400          # how far back a first read goes
 TAS_WINDOW_DAYS = 180
 TAS_GIVE_UP_DAYS = 21            # a House with no Hansard this long after a sitting day did not sit
@@ -2167,6 +2168,11 @@ def pull_qld_votes(conn, client, today, tax, budget):
                                  "AND COALESCE(read_on, '') < ?",
                                  (chamber, QLD_OLD_LAYOUT_UNTIL, QLD_OLD_LAYOUT_PARSER)).fetchall():
             done.pop((d, chamber), None)
+        # A group of more than 11 letters ('INDEPENDENTS, 2—Cunningham,
+        # Wellington.', 2014) was not read until 18 December 2026: days whose
+        # lists do not add up are read again once.
+        for key in _short_days(conn, "qld", QLD_GROUPS_PARSER):
+            done.pop(key, None)
     give_up = _window_start(today, QLD_GIVE_UP_DAYS)
     read = ndiv = ours = gaps = 0
 
