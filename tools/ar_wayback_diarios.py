@@ -286,10 +286,30 @@ def fetch(client, key, captures, tries=MAX_CAPTURES):
     raise ValueError("no whole capture (every copy cut short or not a PDF)")
 
 
+def fetch_live(client, key, captures):
+    """(capture, PDF bytes) from the Chamber's own server (18 December 2026:
+    www4.hcdn.gob.ar answers the Mac Mini again) for a sitting whose every
+    archived copy is cut short: each distinct original URL once, robots.txt
+    asked first. The Mini only (AR4)."""
+    err = None
+    for url in dict.fromkeys(u for _l, _t, u in captures):
+        url = re.sub(r"^http://", "https://", url if "://" in url else "https://" + url)
+        try:
+            data = client.get_bytes(url, FEED, "ar-diario-live-{0}-{1}".format(*key), timeout=180)
+        except FetchError as e:
+            err = e
+            continue
+        if data[:5] == b"%PDF-" and opens(data):
+            return (None, url), data
+    if err:
+        raise err
+    raise ValueError("the Chamber's own copy is cut short or not a PDF too")
+
+
 def store(conn, taxes, key, capture, turns, roster, today):
     date, meeting = key
     doc_id = "diputados/{0}/{1}".format(date, meeting)
-    url = RAW.format(ts=capture[0], url=capture[1])
+    url = RAW.format(ts=capture[0], url=capture[1]) if capture[0] else capture[1]
     titles, matched, members, chars, keep = {}, 0, 0, 0, []
     for n, t in enumerate(turns, 1):
         if ac.is_chair(t["label"]) or not t["text"]:
@@ -347,7 +367,7 @@ def listing(client):
     return parse_cdx(client.get_text(CDX + "?" + q, FEED, "ar-diarios-cdx"))
 
 
-def run(conn, client, today, budget, max_docs, log=print):
+def run(conn, client, today, budget, max_docs, log=print, live=None):
     try:
         listed = listing(client)
     except FetchError as e:
@@ -361,7 +381,12 @@ def run(conn, client, today, budget, max_docs, log=print):
         if budget.exhausted():
             break
         try:
-            capture, data = fetch(client, key, listed[key])
+            try:
+                capture, data = fetch(client, key, listed[key])
+            except ValueError:
+                if live is None:
+                    raise
+                capture, data = fetch_live(live, key, listed[key])
             text = ac.pdf_text(data)
         except (FetchError, ValueError) as e:
             gap(conn, today, "Diario {0} n {1}: {2}".format(key[0], key[1], str(e)[:120]), log)
@@ -388,11 +413,21 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--raw-dir")
     ap.add_argument("--date")
+    ap.add_argument("--live-fallback", action="store_true",
+                    help="a sitting with no whole archived copy is asked of www4.hcdn.gob.ar itself "
+                         "(the Mac Mini only, AR4; not while the HCDN hold is on)")
     args = ap.parse_args(argv)
     today = args.date or datetime.date.today().isoformat()
     conn = ar_store.ensure_schema(db.init_db(db.connect(args.db)))
     cs.ensure_schema(conn, [CC])
-    stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_docs)
+    live = None
+    if args.live_fallback:
+        from src import hcdn_hold
+        from src.robots_guard import GuardedClient
+        if not hcdn_hold.held(today):
+            live = GuardedClient(make_client(args.raw_dir), FEED)
+    stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_docs,
+                live=live)
     conn.commit()
     conn.close()
     if stats is None:
