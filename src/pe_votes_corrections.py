@@ -60,6 +60,7 @@ One more, read by eye on 18 December 2026: 13 June 2018 (waiving the second vote
 One more, read by eye on 18 December 2026: 19 March 2021 (admitting motion 13987, inviting three ministers over the transport strike), whose printed totals count the presiding member among the absent.
 Two more, read by eye on 18 December 2026: 18 February 2021 (bills 2481 and others on human trafficking and exploitation) and 30 March 2021 (bills 134 and others, releasing severance funds during the pandemic; its totals count the chair among the absent).
 Two more, read by eye on 18 December 2026: 10 November 2010 (bill 3645, the Yurimaguas industrial park) and 16 December 2010 (waiving the second vote on bill 3938, the cinema law; its scan clips the last column's codes, but the stroke after each L tells LO from LE, and both give the printed totals).
+Three more, read by eye on 18 December 2026: 13 October 2011 (a motion to send bill 145, on the diplomatic service law, back to committee, 38-55) and two of 14 December 2011 (a 60-day extension for the Fiscalización committee's Banmat inquiry, 104-0, and waiving the second vote on bill 608, the sugar companies' shares, 62-21-12).
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -354,7 +355,13 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/sicr-2010-11-10-1938-p6": ({"SI": 65, "NO": 0, "ABST": 0, "SR": 2, "AUS": 28, "LO": 14, "LE": 9,
                                          "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 1}, "19:38", 120),
     "congreso/sicr-2010-12-16-1505-p19": ({"SI": 43, "NO": 24, "ABST": 2, "SR": 1, "AUS": 27, "LO": 12,
-                                          "LE": 10, "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "15:05", 120)}
+                                          "LE": 10, "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "15:05", 120),
+    "congreso/sicr-2011-10-13-1636-p10": ({"SI": 38, "NO": 55, "ABST": 0, "SR": 0, "AUS": 10, "LO": 21,
+                                          "LE": 4, "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 1}, "16:36", 130),
+    "congreso/sicr-2011-12-14-1929-p13": ({"SI": 62, "NO": 21, "ABST": 12, "SR": 7, "AUS": 9, "LO": 9, "LE": 6,
+                                          "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 3}, "19:29", 130),
+    "congreso/sicr-2011-12-14-1210-p2": ({"SI": 104, "NO": 0, "ABST": 0, "SR": 1, "AUS": 10, "LO": 6, "LE": 5,
+                                         "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 3}, "12:10", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
