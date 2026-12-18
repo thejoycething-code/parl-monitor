@@ -204,6 +204,10 @@ LONE_HEADING = re.compile(r'<font color="#c00000">(?:<font[^>]*>)?\s*(PROPOSICI(
 LONE_PRESENTER = re.compile(r",?\s*(?:a cargo|suscrita|presentada)\s+(?:de la|del|por la|por el|por)\s+"
                             r"(?:diputad[oa]\s+)?(.+?),?\s+del?\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?(.+?)\.?\s*$",
                             re.S | re.I)
+DISCARD_LIST = re.compile(r"DESECHAMIENTO\s+DE\s+[\d,.]+\s+PROPOSICIO", re.I)
+# The Junta "hace suyas" (adopts) proposiciones that deputies presented on
+# earlier days (20101215-I): not new ones either.
+ADOPTED_LIST = re.compile(r"hace suyas\s+(?:las\s+)?proposiciones", re.I)
 # A deputy's proposición names its presenter; a page with none holds only the
 # governing bodies' acuerdos (Junta, Conferencia) or communications.
 DEPUTY_PRESENTER = re.compile(r"(?:a cargo|suscrit[oa]s?|presentada)\s+(?:de|del|de la|por|por la|por el|por los)\s+"
@@ -487,7 +491,9 @@ def read_proposiciones(run, client, issues, wl=None):
             ptext = pdf_text(data)
             got = pdf_proposiciones(ptext, iso, BASE + href)
             found, section, _t = pdf_contents(ptext)
-            if not got and found and not section:
+            if not got and (found and not section or DISCARD_LIST.search(ptext[:3000] or "")):
+                # 20120713-II: the Mesa's list of 710 proposiciones of 2009-10
+                # discarded unanswered, not new ones (18 December 2026).
                 run.read(doc_id, "questions", iso, "Anexo III (PDF): no proposiciones", 0, 0, 0)
                 continue
             if not got:
@@ -545,7 +551,8 @@ def read_proposiciones(run, client, issues, wl=None):
         # A group page that would not download leaves the day 'partial', still
         # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
         # III-7 missing). A whole read says so in its version.
-        if not n and iso < LXII_FROM and not any(DEPUTY_PRESENTER.search(mxa.text_of(p)) for _u, p in pages):
+        if not n and iso < LXII_FROM and not any(DEPUTY_PRESENTER.search(mxa.text_of(p)) and not
+                                                 ADOPTED_LIST.search(mxa.text_of(p)) for _u, p in pages):
             # 18 December 2026: 20100414-I, 20100905-II, 20101118-I and
             # 20101215-I hold only the Junta's or the Conferencia's acuerdos:
             # nothing owed, read with none.
