@@ -809,6 +809,10 @@ def parse_act(rows, pages=None):
                 xn = next((x0 for x0, _x1, s in frags if "Noes" in s), None)
                 if xa is not None and xn is not None and xn > xa:
                     threshold = (xa + xn) / 2.0
+                else:
+                    # 'Ayes 11 Noes 6' drawn as one fragment (2010): no x to
+                    # cut by; the names' places in their rows decide.
+                    threshold = float("inf")
                 j += 1
                 break
             j += 1

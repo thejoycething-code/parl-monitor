@@ -686,6 +686,15 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Mr Coe", "Mr Doszpot", "Mr Smyth"])
         self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 5)
 
+    def test_act_counts_in_one_fragment(self):
+        rows = [[(800, [(0, 200, "The Assembly voted— ")]),
+                 (790, [(109, 300, "Ayes 4 Noes 2 ")]),
+                 (780, [(33, 300, "Mr Barr Ms Hunter Mr Coe ")]),
+                 (770, [(33, 300, "Ms Bresnan Ms Le Couteur Mr Doszpot ")]),
+                 (750, [(0, 200, "Question so resolved in the affirmative.")])]]
+        d = V.parse_act(rows)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Mr Coe", "Mr Doszpot"])
+
     def test_act_hansard_columns(self):
         raw = fixture_bytes("act_hansard_260924_p114-118.pdf")
         pages = pdf_text(raw).split("\n=====PAGE\n")
