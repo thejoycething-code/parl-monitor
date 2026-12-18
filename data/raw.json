@@ -7147,6 +7147,16 @@
       "published_utc": "2026-12-17T23:31:30Z",
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
+    "2026-12-18": {
+      "bytes": 11706123,
+      "feeds": [
+        "eu-cre-wayback"
+      ],
+      "files": 58,
+      "published_by": "local",
+      "published_utc": "2026-12-18T01:15:31Z",
+      "sha256": "21527b3a371e3039545a729384054dc935098fa31d466445206a8181a09fc723"
+    },
     "captions": {
       "bytes": 2035476,
       "feeds": [
