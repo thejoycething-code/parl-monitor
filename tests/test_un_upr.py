@@ -76,3 +76,17 @@ def test_addendum_answers_fill_examined_ones():
     rows = dict(conn.execute("SELECT number, status FROM un_upr_recs").fetchall())
     assert rows["90.1"] == "noted"                 # was 'examined'; the addendum answers it
     assert rows["91.1"] == "noted"                 # printed in the report already: kept
+
+
+def test_a_damaged_pdf_is_a_gap_and_the_run_goes_on():
+    from pypdf.errors import PdfReadError
+    conn = db.init_db(sqlite3.connect(":memory:"))
+
+    def text_of(s):
+        if s == "A/HRC/25/1":
+            raise PdfReadError("startxref not found")
+        return REPORT if s == "A/HRC/25/2" else ""
+    reviews, kept, gaps = tool.run(conn, None, [25], "2026-12-18", log=lambda *a: None,
+                                   text_of=text_of)
+    assert reviews == 1
+    assert gaps == ["A/HRC/25/1: startxref not found"]
