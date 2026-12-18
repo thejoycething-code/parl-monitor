@@ -1912,6 +1912,8 @@ ON_DEMAND = {
     "UN Security Council speeches backfill": "run by hand on the Mac Mini (jobs/un-council-speeches-backfill.sh, "
                                              "18 December 2026): states' speeches 2010 on from the Security "
                                              "Council's verbatim records; no cadence is expected.",
+    "UN UPR backfill": "run by hand on the Mac Mini (jobs/un-upr-backfill.sh, 18 December 2026): "
+                       "Universal Periodic Review recommendations 2010 on; no cadence is expected.",
     "UN Third Committee backfill": "run by hand on the Mac Mini (jobs/un-third-committee-backfill.sh, "
                                    "18 December 2026): states' speeches 2010 on from the Third "
                                    "Committee's summary records; no cadence is expected.",
@@ -2154,6 +2156,8 @@ ONCE_EVER = {
                        "December 2026), not a feed: last_seen moves only when it is re-run",
     "un_speeches": "a backfill run by hand (jobs/un-ga-speeches-backfill.sh, 18 December "
                    "2026), not a feed: last_seen moves only when it is re-run",
+    "un_upr_recs": "a backfill run by hand (jobs/un-upr-backfill.sh, 18 December 2026), not a "
+                   "feed: last_seen moves only when it is re-run",
     "un_resolutions": "a backfill run by hand (jobs/un-dl-votes-backfill.sh, 17 December "
                       "2026), not a feed: last_seen moves only when it is re-run",
     "un_documents": "UN pipeline is paused",

@@ -714,6 +714,19 @@ CREATE TABLE IF NOT EXISTS un_delegates (
 );
 CREATE INDEX IF NOT EXISTS un_delegates_mission ON un_delegates(mission);
 CREATE INDEX IF NOT EXISTS un_delegates_name ON un_delegates(name_key);
+-- Universal Periodic Review recommendations on our ground (src/ingest/un_upr.py,
+-- 18 December 2026): which states told the reviewed state to do what.
+CREATE TABLE IF NOT EXISTS un_upr_recs (
+  rec_id TEXT PRIMARY KEY,        -- 'A/HRC/63/4#140.45'
+  symbol TEXT NOT NULL, session INTEGER, date TEXT,
+  reviewed TEXT,                  -- the state under review, as the report names it
+  number TEXT, words TEXT,
+  by_states TEXT,                 -- json list: the states that made it
+  status TEXT,                    -- supported | examined | noted (as printed in the report)
+  areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS un_upr_recs_reviewed ON un_upr_recs(reviewed);
 CREATE TABLE IF NOT EXISTS un_people (
   qid TEXT PRIMARY KEY,
   name TEXT, description TEXT, born TEXT,
@@ -2788,6 +2801,7 @@ TABLES = (
     "un_diplomats",
     "un_people",
     "un_delegates",
+    "un_upr_recs",
     "sp_items",
     "sp_members",
     "sp_affiliations",
