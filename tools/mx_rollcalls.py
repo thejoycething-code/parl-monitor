@@ -155,6 +155,26 @@ def iso_date(text):
         return None
 
 
+def yearless_date(text, previous):
+    """'Jueves 3 de noviembre' under a heading of 25 October 2011 -> 2011-11-03
+    (18 December 2026: the LXI's third year printed most headings without the
+    year, so 155 votes from 25 October to December 2011 were all stored as
+    25 October). The year is the previous heading's, one more when the month
+    goes back (December to January). None without a previous date."""
+    hit = re.search(r"(\d{1,2})\s+de\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s*$", (text or "").strip())
+    if not hit or not previous:
+        return None
+    month = MONTHS.get(fold(hit.group(2)).lower())
+    if not month:
+        return None
+    prev = datetime.date.fromisoformat(previous)
+    year = prev.year + (1 if month < prev.month else 0)
+    try:
+        return datetime.date(year, month, int(hit.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
 def _int(text):
     try:
         return int(re.sub(r"[^\d]", "", text or ""))
@@ -390,6 +410,9 @@ def parse_iniciativas(page, legislature=LEGISLATURE, period=None):
     return out
 
 
+INNER_HEAD = re.compile(r'<font color="#CC0000">(?:\s*<font[^>]*>)?([^<]+)</font>', re.I)
+
+
 def parse_gaceta_votes(page):
     """{tabla: {date, title, favor, contra, abstencion}} from one Gaceta list of
     votes. A block can hold several votes (in general, then in particular);
@@ -400,15 +423,25 @@ def parse_gaceta_votes(page):
     vote is printed as 'el jueves 29 de agosto de 2021'."""
     out = {}
     date = None
-    for m in re.finditer(r'<font color="#CC0000">([^<]+)</font>|<ul><li>(.*?)</li></ul>', page,
+    for m in re.finditer(r'<font color="#CC0000">(?:\s*<font[^>]*>)?([^<]+)</font>|<ul><li>(.*?)</li></ul>', page,
                          flags=re.S | re.I):
         if m.group(1):
-            date = iso_date(m.group(1)) or date
+            date = iso_date(m.group(1)) or yearless_date(m.group(1), date) or date
             continue
         blk = m.group(2)
         title = clean(re.split(r"<br\s*/?>", blk, flags=re.I)[0])
+        # One debate's block can run over several sittings, each under its own
+        # heading inside the block (the LXI's political reform, 25 October to
+        # 4 November 2011): a vote takes the last heading before it, and the
+        # next block the last heading of this one.
+        heads = [(h.start(), h.group(1)) for h in INNER_HEAD.finditer(blk)]
+        start_date = date
         for link in re.finditer(r'href="(/Gaceta/Votaciones/[^"]+\.php3)"', blk, flags=re.I):
             before = blk[:link.start()]
+            date = start_date
+            for at, text in heads:
+                if at < link.start():
+                    date = iso_date(text) or yearless_date(text, date) or date
             sentence = clean(re.split(r"<br\s*/?>", before, flags=re.I)[-1]) or ""
             fav = re.search(r"(\d+)\s+votos?\s+en\s+pro", sentence)
             con = re.search(r"(\d+)\s+en\s+contra", sentence)
@@ -417,6 +450,9 @@ def parse_gaceta_votes(page):
                                   "favor": int(fav.group(1)) if fav else None,
                                   "contra": (int(con.group(1)) if con else 0) if fav else None,
                                   "abstencion": (int(abst.group(1)) if abst else 0) if fav else None}
+        date = start_date
+        for _at, text in heads:
+            date = iso_date(text) or yearless_date(text, date) or date
     return out
 
 
@@ -902,6 +938,10 @@ def pull_gaceta_history(conn, client, today, legislature, tax=None, log=print, b
                                 facts["title"], tabla, today, today))
             new += cur.rowcount
             conn.execute("UPDATE mx_divisions SET last_seen=? WHERE division_key=?", (today, key))
+            if facts["date"]:
+                # A date the index now reads better (yearless headings) is corrected.
+                conn.execute("UPDATE mx_divisions SET date=? WHERE division_key=? AND date IS NOT ?",
+                             (facts["date"], key, facts["date"]))
         conn.commit()
     todo = conn.execute("SELECT division_key, votaciont, title, gaceta_tabla FROM mx_divisions "
                         "WHERE legislature=? AND (positions IS NULL OR positions = 0) "

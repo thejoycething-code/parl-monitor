@@ -215,6 +215,25 @@ class GacetaParsers(unittest.TestCase):
         self.assertEqual((judicial["favor"], judicial["contra"]), (359, 135))
         self.assertIsNone(g["/Gaceta/Votaciones/66/tabla1or1-16.php3"]["favor"])
 
+    def test_gaceta_votes_read_yearless_and_in_block_headings(self):
+        # The LXI's third year (18 December 2026): headings without the year,
+        # nested in a <font size>, some inside one debate's block.
+        page_ = ('<font color="#CC0000">Martes 25 de octubre de 2011</font>\n'
+                 '<ul><li>Reforma pol&iacute;tica<br>En lo particular, art. 35. '
+                 '<a href="/Gaceta/Votaciones/61/tabla3or1-66.php3">Votaci&oacute;n</a>.\n'
+                 '<br><font color="#CC0000"><font size="-1">Viernes 4 de noviembre</font></font>\n'
+                 '<br>En lo particular, art. 35 fr. II. <a href="/Gaceta/Votaciones/61/tabla3or1-79.php3">Votaci&oacute;n</a>.'
+                 '</li></ul>\n<ul><li>Otro dictamen<br>En lo general. '
+                 '<a href="/Gaceta/Votaciones/61/tabla3or1-90.php3">Votaci&oacute;n</a>.</li></ul>\n'
+                 '<font color="#CC0000"><font size="-1">Jueves 15 de diciembre</font></font>\n'
+                 '<ul><li>Uno<br>X. <a href="/Gaceta/Votaciones/61/tabla3or1-217.php3">Votaci&oacute;n</a>.</li></ul>\n'
+                 '<font color="#CC0000"><font size="-1">Martes 3 de enero</font></font>\n'
+                 '<ul><li>Dos<br>Y. <a href="/Gaceta/Votaciones/61/tabla3or1-218.php3">Votaci&oacute;n</a>.</li></ul>')
+        g = mxr.parse_gaceta_votes(page_)
+        dates = {k.rsplit("-", 1)[-1]: v["date"] for k, v in g.items()}
+        self.assertEqual(dates, {"66.php3": "2011-10-25", "79.php3": "2011-11-04", "90.php3": "2011-11-04",
+                                 "217.php3": "2011-12-15", "218.php3": "2012-01-03"})
+
     def test_a_vote_table_gives_its_totals(self):
         self.assertEqual(mxr.parse_tabla(page("gaceta_tabla2or2-1.php3")), (452, 1, 0))
 
