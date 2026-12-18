@@ -199,11 +199,11 @@ OWN_PROP = re.compile(r"(?:Con punto de acuerdo|Proposici[oó]n|Propuesta)\b", r
 # A few 2009 extra pages (20091028-I) carry one proposición alone: no index,
 # a red capitals heading "PROPOSICIÓN CON PUNTO DE ACUERDO ..., SUSCRITA POR
 # EL DIPUTADO X DEL GRUPO PARLAMENTARIO DEL Y" and the text after it.
-LONE_HEADING = re.compile(r'<font color="#c00000">(?:<font[^>]*>)?\s*(PROPOSICI(?:&Oacute;|Ó|O)N\s+CON\s+PUNTO'
+LONE_HEADING = re.compile(r'<font color="#[cC]00000">(?:<font[^>]*>)?\s*((?:PROPOSICI(?:&Oacute;|Ó|O)N\s+)?CON\s+PUNTO'
                           r'\s+DE\s+ACUERDO.*?)</font>', re.S)
-LONE_PRESENTER = re.compile(r",?\s*(?:a cargo|suscrita|presentada)\s+(?:de la|del|por la|por el|por)\s+"
-                            r"(?:diputad[oa]\s+)?(.+?),?\s+del?\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?(.+?)\.?\s*$",
-                            re.S | re.I)
+LONE_PRESENTER = re.compile(r",?\s*(?:a cargo|suscrita|presentada|recibida)\s+(?:de la|del|por la|por el|por)\s+"
+                            r"(?:diputad[oa]\s+)?(.+?),?\s+del?\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?"
+                            r"([^,]+?)\.?\s*(?:,.*)?$", re.S | re.I)
 DISCARD_LIST = re.compile(r"DESECHAMIENTO\s+DE\s+[\d,.]+\s+PROPOSICIO", re.I)
 # The Junta "hace suyas" (adopts) proposiciones that deputies presented on
 # earlier days (20101215-I): not new ones either.
@@ -212,6 +212,12 @@ ADOPTED_LIST = re.compile(r"hace suyas\s+(?:las\s+)?proposiciones", re.I)
 # governing bodies' acuerdos (Junta, Conferencia) or communications.
 DEPUTY_PRESENTER = re.compile(r"(?:a cargo|suscrit[oa]s?|presentada)\s+(?:de|del|de la|por|por la|por el|por los)\s+"
                               r"(?:las?\s+|los?\s+)?diputad", re.I)
+
+
+def _caps_party(text):
+    """'CONVERGENCIA' -> 'Convergencia'; 'PRI' stays."""
+    t = (text or "").strip().rstrip(".")
+    return t.title().replace(" De ", " de ") if t.isupper() and len(t) > 6 else t
 
 
 def _key(n):
@@ -250,20 +256,26 @@ def proposiciones(page, date, url):
     # heading is its title.
     for (name, n), block in blocks.items():
         if name == "Prop" and isinstance(n, str) and re.match(r"\d{8}-\d+$", n) and (name, n) not in seen:
-            head = re.search(r'<font color="#c00000">(.*?)</font>\s*</font>', block, re.S)
+            head = re.search(r'<font color="#c00000">(.*?)</font>\s*</font>', block, re.S | re.I)
             if head:
                 seen.add((name, n))
                 index.append((name, n, mxa.text_of(head.group(1))))
     out = []
     if not index:
-        lone = LONE_HEADING.search(page or "")
+        # Only within the Proposiciones section when the page has one
+        # (2010-02-05: one proposición, no link, no anchor).
+        section = re.search(r'<a NAME="Proposiciones"></a>(.*?)(?:<a NAME="[A-Za-z]+"></a>|$)', page or "",
+                            re.S | re.I)
+        lone = LONE_HEADING.search(section.group(1) if section else page or "")
+        if lone and section:
+            page = section.group(1)
         if lone:
             title = mxa.text_of(lone.group(1))
             m = LONE_PRESENTER.search(title)
             text = mxa.text_of(page[lone.end():])
             return [{"n": "Prop{0}".format(date.replace("-", "")), "title": title, "text": text,
                      "asker": m.group(1).strip().title() if m else None,
-                     "party": m.group(2).strip().rstrip(".") if m else None, "url": url, "date": date}]
+                     "party": _caps_party(m.group(2)) if m else None, "url": url, "date": date}]
     for name, n, title in index:
         m = PRESENTER.search(title)
         asker = party = None
@@ -274,7 +286,7 @@ def proposiciones(page, date, url):
         elif title.isupper():
             m = LONE_PRESENTER.search(title)
             if m:
-                asker, party = m.group(1).strip().title(), m.group(2).strip().rstrip(".")
+                asker, party = m.group(1).strip().title(), _caps_party(m.group(2))
         text = mxa.text_of(blocks.get((name, n), ""))
         out.append({"n": n if name == "Proposicion" else "{0}{1}".format(name, n), "title": title, "text": text,
                     "asker": asker, "party": party, "url": "{0}#{1}{2}".format(url, name, n), "date": date})
@@ -564,7 +576,8 @@ def read_proposiciones(run, client, issues, wl=None):
             run.gap("proposiciones of {0}: {1} read 0 (LXI layout not recognised)".format(iso, href[-30:]))
             continue
         status = "partial" if run.stopped or missed else "read"
-        run.read(doc_id, "questions", iso, ALL_PAGES, n, matched, chars, status)
+        run.read(doc_id, "questions", iso, LXI_ALL_PAGES if iso < LXII_FROM else ALL_PAGES, n, matched, chars,
+                 status)
         run.log("  mx-gaceta: proposiciones of {0}: {1} read in {2} page(s), {3} on our ground"
                 .format(iso, n, len(pages), matched))
 
@@ -650,12 +663,18 @@ REREAD = {"prop/2023-09-19"}
 # 2026: such days read with the old version are asked once more.
 OLD_ALL_PAGES = "Anexo III, all pages"
 ALL_PAGES = "Anexo III, all pages (all anchors)"
+# 18 December 2026: the LXI's one-proposición extra pages (20090908-IV) and
+# unlisted blocks were read as none beside a day's main anexo: its days read
+# before are read again once.
+LXI_ALL_PAGES = "Anexo III, all pages (LXI lone pages)"
 
 
 def done_day(conn, doc_id):
     """True when a day's proposiciones need no more reading (both the backlog
     and read_proposiciones ask this, so a REREAD day gets through both)."""
     version, status = cs.read_state(conn, CC, doc_id)
+    if status == "read" and version in (OLD_ALL_PAGES, ALL_PAGES) and doc_id[5:15] < LXII_FROM:
+        return False                    # read before the LXI's lone pages were (18 December 2026)
     if status == "read" and version == OLD_ALL_PAGES and doc_id[5:15] < HISTORY_FROM:
         return False                    # read before the UOR / Propo anchors were (16 December 2026)
     return status == "read" and not (doc_id in REREAD and version == "Anexo III")
