@@ -23,6 +23,10 @@ LISTS = {
     65: "ST/SG/SER.C/L.619", 66: "ST/SG/SER.C/L.620", 67: "ST/SG/SER.C/L.621",
     68: "ST/SG/SER.C/L.622", 69: "ST/SG/SER.C/L.623", 70: "ST/SG/SER.C/L.624",
     71: "ST/SG/SER.C/L.625",
+    # 18 December 2026: the seventy-second session's list came out as a
+    # conference room paper, A/72/CRP.1 (on the Digital Library, not
+    # docs.un.org), with mixed-case part titles and "6/178" page marks.
+    72: "A/72/CRP.1",
 }
 
 # Parts are kept by their title, not their number (the numbering moves
@@ -61,7 +65,9 @@ TITLE_WORDS = re.compile(
     r"Ms\.|Miss|Mme\.?|Mlle\.?|Melle\.?|M\.|Dr\.|Dra\.|Sr\.|Sra\.|Srta\.|Prof\.|Hon\.|"
     r"Sir|Dame|Lord|Lady)\s+")
 HEADING = re.compile(r"^[A-Z\u00c0-\u00de][A-Z\u00c0-\u00de '’,().\-]+$")
-PAGE = re.compile(r"^\d{1,4}$")
+PAGE = re.compile(r"^\d{1,4}(?:/\d{1,4})?$")
+MIXED_PART = re.compile(r"^((?:I|II|III|IV|V|VI|VII|VIII|IX|X)\.\s+)((?:Member|Non-Member|Non-member|Entities|"
+                        r"Intergovernmental|Other|Specialized|Related)\b.*)$")
 
 
 def _role_of(line):
@@ -96,6 +102,9 @@ def parse(text):
         if lines and re.match(r"^(?:H\.E|S\.E)$", lines[-1]) and line.startswith("."):
             lines[-1] += line
             continue
+        m = MIXED_PART.match(line)
+        if m:                               # A/72/CRP.1: "I. Member States"
+            line = m.group(1) + m.group(2).upper()
         lines.append(line)
     starts = [i for i, l in enumerate(lines) if re.match(r"^I\.\s+MEMBER STATES", l)]
     if not starts:

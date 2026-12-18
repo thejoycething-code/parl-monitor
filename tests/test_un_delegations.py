@@ -240,3 +240,30 @@ def test_library_file_takes_the_exact_symbols_english_pdf():
     assert ud.library_file(Client(), "E/CN.6/2012/INF/1") == b"%PDF-1.5 list"
     assert asked[-1].endswith("/record/2/files/E_CN-6_2012_INF_1-EN.pdf")
     assert ud.commission_symbols("csw", 2015)[0] == "E/CN.6/2015/INF/14"
+
+
+def test_seventy_second_session_conference_room_paper():
+    text = """List of delegations to the seventy-second session of the General Assembly
+I. Member States ............ 4
+
+              I. Member States
+
+                                             ANDORRA
+
+           H.E. Mr. Antoni MARTI, Head of Government
+
+Representatives
+          H.E. Mrs. Elisenda Vives Balmana, Ambassador Extraordinary and Plenipotentiary, Permanent
+          Representative, Permanent Mission
+
+                                                                                                         7/178
+                                               ANGOLA
+
+  Representatives
+            Mr. Marcio Burity, Third Secretary, Permanent Mission
+"""
+    rows = ud.parse(text)
+    assert [(r[1], r[3], r[5]) for r in rows] == [
+        ("ANDORRA", "head", "Antoni MARTI"), ("ANDORRA", "representative", "Elisenda Vives Balmana"),
+        ("ANGOLA", "representative", "Marcio Burity")]
+    assert ud.LISTS[72] == "A/72/CRP.1"
