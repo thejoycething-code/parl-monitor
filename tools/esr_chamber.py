@@ -80,6 +80,8 @@ AN_PDF = "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento
 AR_LIST = "https://www.cortesaragon.es/Diario-de-Sesiones.2244.0.html?&no_cache=1"
 CM_BASE = "https://www.cortesclm.es/web2/paginas/"
 CM_LEG = 11
+# Committee sittings (18 December 2026): the same page lists them as DS(C), numbered on their own, DSCOM12xxxxx.
+CL_COM_PDF = "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/{0}L/DSCOM{0}{1:05d}A.pdf"
 CL_LIST = "https://www.ccyl.es/RecursosInformacion/DiarioDeSesiones?SeriePublicacion=DS(P)"
 RI_BASE = "https://www.parlamento-larioja.org/recursos-de-informacion/publicaciones-oficiales/diarios-de-sesiones/"
 RI_LEG = 11
@@ -403,8 +405,8 @@ def aragon(ctx, url=AR_LIST, slug="ar-diarios", since="", until="2999"):
     read_pdfs(ctx, "ar", items, cut=esr_diario.officer_turns, date_of=ar_date)
 
 
-def parse_cl_list(page):
-    """[(doc_id, url)] of the plenary Diarios (DS(P)) in the JSON the Cortes de Castilla y León's
+def parse_cl_list(page, series="DS(P)"):
+    """[(doc_id, url)] of the plenary Diarios (DS(P)), or of the committees' (DS(C)), in the JSON the Cortes de Castilla y León's
     Diario page carries; the PDFs are on sirdoc.ccyl.es. Newest first."""
     out, seen = [], set()
     for m in re.finditer(r'\{"PublicacionId":.*?"Sumario":"[^"]*"\}', page or ""):
@@ -413,7 +415,7 @@ def parse_cl_list(page):
         except ValueError:
             continue
         ref, link = item.get("Referencia") or "", item.get("EnlacePDF") or ""
-        if item.get("SeriePublicacion") != "DS(P)" or not ref or not link or ref in seen:
+        if item.get("SeriePublicacion") != series or not ref or not link or ref in seen:
             continue
         seen.add(ref)
         url = link.split("#")[0].replace("\\", "/")
@@ -430,6 +432,13 @@ def castilla_leon(ctx):
         ctx.gap("cl: the Diarios list did not answer ({0})".format(str(e)[:120]))
         return
     read_pdfs(ctx, "cl", parse_cl_list(page), cut=esr_diario.castilla_leon_turns)
+    read_pdfs(ctx, "cl", parse_cl_list(page, "DS(C)"), cut=esr_diario.castilla_leon_turns)
+
+
+def castilla_leon_committees(ctx, leg):
+    """Every committee sitting of a legislature, by number: the list page carries only the newest."""
+    numbered(ctx, "cl", lambda n: "cl:DSCOM{0}{1:05d}".format(leg, n), lambda n: CL_COM_PDF.format(leg, n),
+             last=2000, cut=esr_diario.castilla_leon_turns)
 
 
 def castilla_leon_past(ctx, leg=11):
@@ -1053,6 +1062,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
         "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
         "ib-10": lambda ctx: balears(ctx, 10, 104), "ga-11": lambda ctx: galicia(ctx, 11, 68),
