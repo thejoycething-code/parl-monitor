@@ -467,7 +467,7 @@ SA_PDF = json.loads(fixture("sa_link_011.json"))["downloadLink"]
 
 def votes_replies():
     """GET URL -> body (str, bytes or an Exception); POST (url, ctrl, folder) -> JSON text."""
-    tas = lambda p: S.TAS_SEARCH.format(phrase=urllib.parse.quote(p))  # noqa: E731
+    tas = lambda p: S.TAS_SEARCH.format(phrase=urllib.parse.quote(p)) + S.TAS_SEARCH_MORE  # noqa: E731
     get = {
         S.VIC_PAPERS.format(page=1): fixture("vic_papers.json"),
         S.VIC_PARL + "/4a5bc9/globalassets/house-paper-documents/house-paper-7246/2026vp199.docx":

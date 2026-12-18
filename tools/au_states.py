@@ -211,6 +211,12 @@ SA_LIBRARIES = (("7", "House of Assembly"), ("2", "Legislative Council"))
 TAS_SEARCH_BASE = "https://search.parliament.tas.gov.au"
 TAS_SITTINGS = TAS_SEARCH_BASE + "/search/quicksearch/{year}/sittingdays.html"
 TAS_SEARCH = TAS_SEARCH_BASE + "/Search/search/search?IW_FIELD_ADVANCE_PHRASE={phrase}&IW_DATABASE=Hansard&IW_SORT=-9"
+# The search lists 10 documents a page unless asked for more; a day before
+# 2014 has two or more parts a House, each in four formats.
+TAS_SEARCH_MORE = "&IW_BATCHSIZE=50"
+# Days whose Hansard was not found before the older file names were read
+# (18 December 2026) are searched again in a history read.
+TAS_NAMES_PARSER = "2026-12-18"
 TAS_HOUSES = (("HA", "House of Assembly"), ("LC", "Legislative Council"))
 # The ACT: the Assembly's Hansard site, each sitting day's PDF.
 ACT_HANSARD = "https://www.hansard.act.gov.au/hansard/{assembly}/{year}/debates(PDF).htm"
@@ -1870,20 +1876,57 @@ def parse_tas_sittings(text):
     return out
 
 
+TAS_NAME_NEW = re.compile(r"^(HA|LC)\s+(?:[A-Za-z]+\s+)?(\d{1,2})\s+([A-Za-z]+)(?:\s+(\d{4}))?$")
+TAS_NAME_OLD = re.compile(r"^([hc])(\d{1,2})([a-z]+?)(\d)?$")
+
+
+def _tas_names_day(name, phrase):
+    """'HA' or 'LC' when a Hansard file name is that House's record of the
+    day `phrase` ('Tuesday 25 November 2014'), else None.
+
+    The names have changed over the years (measured 18 December 2026):
+    'HA Thursday 10 September 2026', 'HA Tues 25 November 2014',
+    'HA 06 May 2014', and before 2014 'h29may1', 'c29may2' (h the House of
+    Assembly, c the Council, then the day, month and part)."""
+    _wd, day, month, year = phrase.split()
+    m = TAS_NAME_NEW.match(name)
+    if m:
+        code, d, mon, y = m.groups()
+        ok = (int(d) == int(day) and mon.lower()[:3] == month.lower()[:3]
+              and month.lower().startswith(mon.lower()) and (y is None or y == year))
+        return code if ok else None
+    m = TAS_NAME_OLD.match(name)
+    if m and int(m.group(2)) == int(day) and month.lower().startswith(m.group(3)) and len(m.group(3)) >= 3:
+        return "HA" if m.group(1) == "h" else "LC"
+    return None
+
+
 def parse_tas_results(text, phrase):
-    """{'HA' | 'LC': docx URL} for the day's Hansard of each House."""
+    """{'HA' | 'LC': [docx URL, ...]} for the day's Hansard of each House,
+    its parts in order."""
     out = {}
     for href in re.findall(r'href="([^"]+?\.docx)"', text or ""):
         href = html.unescape(href)
-        name = urllib.parse.unquote(href.rsplit("/", 1)[-1])[:-5]
-        for code, _c in TAS_HOUSES:
-            if name == "{0} {1}".format(code, phrase) and code not in out:
-                out[code] = urllib.parse.urljoin(TAS_SEARCH_BASE + "/", href)
+        name = urllib.parse.unquote(href.rsplit("/", 1)[-1])[:-5].strip()
+        code = _tas_names_day(name, phrase)
+        if code:
+            url = urllib.parse.urljoin(TAS_SEARCH_BASE + "/", href)
+            parts = out.setdefault(code, [])
+            if url not in parts and name not in [urllib.parse.unquote(u.rsplit("/", 1)[-1])[:-5].strip()
+                                                 for u in parts]:
+                parts.append(url)
+    for code in out:
+        out[code].sort(key=lambda u: urllib.parse.unquote(u.rsplit("/", 1)[-1]))
     return out
 
 
 def pull_tas_votes(conn, client, today, tax, budget):
     since, done = _since(today, TAS_WINDOW_DAYS), _days_read(conn, "tas")
+    if HISTORY_SINCE:
+        for d, chamber in conn.execute("SELECT date, chamber FROM aus_hansard_days WHERE state='tas' "
+                                       "AND toc_id IS NULL AND COALESCE(read_on, '') < ?",
+                                       (TAS_NAMES_PARSER,)).fetchall():
+            done.pop((d, chamber), None)
     give_up = _window_start(today, TAS_GIVE_UP_DAYS)
     days, gaps = {}, 0
     for year in range(int(since[:4]), int(today[:4]) + 1):
@@ -1906,21 +1949,24 @@ def pull_tas_votes(conn, client, today, tax, budget):
         phrase = days[date]
         try:
             found = parse_tas_results(client.get_text(
-                TAS_SEARCH.format(phrase=urllib.parse.quote(phrase)), FEED, "tas-search-" + date), phrase)
+                TAS_SEARCH.format(phrase=urllib.parse.quote(phrase)) + TAS_SEARCH_MORE, FEED,
+                "tas-search-" + date), phrase)
         except FetchError as e:
             _gap(conn, today, "Tasmania Hansard search {0}: {1}".format(date, _cause(e)))
             gaps += 1
             continue
         for code, chamber in want:
-            url = found.get(code)
-            if not url:
+            urls = found.get(code)
+            if not urls:
                 if date < give_up:   # that House did not sit, or never published the day
                     _mark_day(conn, "tas", date, chamber, None, today, 0)
                     conn.commit()    # before the next House's request
                 continue
             try:
-                divs = votes.parse_tas(votes.docx_body(client.get_bytes(url, FEED, "tas-{0}-{1}".format(
-                    code, date), archive=False)))
+                divs = []
+                for i, url in enumerate(urls, 1):
+                    divs += votes.parse_tas(votes.docx_body(client.get_bytes(url, FEED, "tas-{0}-{1}{2}".format(
+                        code, date, "" if len(urls) == 1 else "-" + str(i)), archive=False)))
             except FetchError as e:
                 _gap(conn, today, "Tasmania {0} {1}: {2}".format(chamber, date, _cause(e)))
                 gaps += 1

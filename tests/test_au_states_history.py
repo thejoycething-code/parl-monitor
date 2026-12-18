@@ -301,3 +301,30 @@ class QldWaybackFallback(unittest.TestCase):
                                          "parliament.qld.gov.au/") for u in asked) is False)
         S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
         self.assertTrue(any(u == S.QLD_WAYBACK.format(url=S.qld_hansard_url("2012-10-30")) for u in asked))
+
+
+class TasOlderNames(unittest.TestCase):
+    """Tasmania's Hansard files before 2015 carry other names (18 December
+    2026): 'HA Tues 25 November 2014', 'HA 06 May 2014', 'h29may1'."""
+
+    def page(self, *names):
+        return "".join('<a href="/search/isysquery/x/{0}/doc/{1}.docx">'.format(i, n.replace(" ", "%20"))
+                       for i, n in enumerate(names, 1))
+
+    def test_names_of_every_era(self):
+        base = S.TAS_SEARCH_BASE + "/search/isysquery/x/"
+        got = S.parse_tas_results(self.page("HA Thurs 6 November 2014", "HA Tues 25 November 2014",
+                                            "LC Tues 25 November 2014", "HA Estimates A - Tues 25 November 2014"),
+                                  "Tuesday 25 November 2014")
+        self.assertEqual(got, {"HA": [base + "2/doc/HA%20Tues%2025%20November%202014.docx"],
+                               "LC": [base + "3/doc/LC%20Tues%2025%20November%202014.docx"]})
+        got = S.parse_tas_results(self.page("HA 06 May 2014", "LC 06 May 2014"), "Tuesday 6 May 2014")
+        self.assertEqual(sorted(got), ["HA", "LC"])
+        got = S.parse_tas_results(self.page("h29may2", "c29may1", "h29may1", "c29may2", "h30may1"),
+                                  "Wednesday 29 May 2013")
+        self.assertEqual([u.rsplit("/", 1)[-1] for u in got["HA"]], ["h29may1.docx", "h29may2.docx"])
+        self.assertEqual([u.rsplit("/", 1)[-1] for u in got["LC"]], ["c29may1.docx", "c29may2.docx"])
+        got = S.parse_tas_results(self.page("HA Thursday 10 September 2026"), "Thursday 10 September 2026")
+        self.assertEqual(list(got), ["HA"])
+        self.assertEqual(S.parse_tas_results(self.page("HA Tues 25 November 2013"), "Tuesday 25 November 2014"),
+                         {})
