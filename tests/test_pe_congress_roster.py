@@ -342,6 +342,34 @@ class MissingFromTheSheetTests(unittest.TestCase):
         self.assertEqual(told(["x, WALTER YONNI"], ["m/ayquipa"]), {})      # already on the sheet
         self.assertEqual(told(["x, MARIA"], ["m/cordero-m"]), {})           # one given name is not enough
 
+    def test_one_absent_member_who_fits_is_linked_flagged_and_undone(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        per = roster.PERIODS[2021]
+        for key, sur, given, _ in self.MEMBERS:
+            conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES (?,'congreso',?,?)",
+                         (key, sur + ", " + given, per[0]))
+        printed = {"m/ascona": "ASCONA CALDERON, WALTER YONNI", "m/ayquipa": "AYQUIPA TORRES, JULIA BENIGNA",
+                   "m/cordero-l": "CORDERO JON TAY, LUIS GUSTAVO", "m/cordero-m": "CORDERO JON TAY, MARIA"}
+        for n in (1, 2, 3, 4):
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, counts_match) VALUES (?,'congreso',?,1)",
+                         ("v{0}".format(n), per[1]))
+            for mkey, name in printed.items():
+                gone = {3: ("m/ascona",), 4: ("m/cordero-l", "m/ayquipa")}.get(n, ())
+                if mkey not in gone:
+                    conn.execute("INSERT INTO pe_votes (division_key, name_raw, member_key, position) "
+                                 "VALUES (?,?,?,'SI')", ("v{0}".format(n), name, mkey))
+        conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES ('v3','y. PM WALTER','SI')")
+        conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES ('v4','CORDERO JON TAY','SI')")
+        conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES ('v4','$','SI')")
+        self.assertEqual(roster.link_one_absent(conn, 2021, today="2026-12-18"), 1)
+        self.assertEqual(conn.execute("SELECT member_key FROM pe_votes WHERE name_raw='y. PM WALTER'").fetchone()[0],
+                         "m/ascona")
+        self.assertIsNone(conn.execute("SELECT member_key FROM pe_votes WHERE name_raw='CORDERO JON TAY'").fetchone()[0])
+        self.assertEqual([r[0] for r in conn.execute("SELECT rule FROM pe_votes_inferred_links")], ["one-absent"])
+        self.assertEqual(roster.undo_one_absent(conn), 1)
+        self.assertIsNone(conn.execute("SELECT member_key FROM pe_votes WHERE name_raw='y. PM WALTER'").fetchone()[0])
+
     def test_relink_by_sheet(self):
         conn = db.init_db(db.connect(":memory:"))
         pe_store.ensure_schema(conn)

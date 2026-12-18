@@ -584,6 +584,87 @@ def relink_by_sheet(conn, period):
     return linked
 
 
+# Chris, 18 December 2026 ("Link them, flagged"): a partly printed name
+# ('HUMBERTO', 'V LOBOS, ROLANDO') is linked when exactly one member of the
+# sitting is missing from that vote and shares a word with the print; every
+# such link is written to pe_votes_inferred_links (flagged, undoable with
+# undo_one_absent). A surname two members share, a print two members fit and a
+# print that names no one stay as printed.
+INFERRED_LINKS = """CREATE TABLE IF NOT EXISTS pe_votes_inferred_links (
+    division_key TEXT NOT NULL,
+    name_raw     TEXT NOT NULL,
+    member_key   TEXT NOT NULL,
+    rule         TEXT NOT NULL,      -- 'one-absent': the only member missing from the vote who fits
+    linked_on    TEXT,
+    PRIMARY KEY (division_key, name_raw)
+)"""
+_FILLER = {"DEL", "LOS", "LAS", "VDA", "VIUDA", "SUS", "ABST", "AUS"}
+
+
+def _words(text):
+    return {w for w in re.findall(r"[A-Z]{3,}", fold(text or "").upper()) if w not in _FILLER}
+
+
+def link_one_absent(conn, period, today=None):
+    """The flagged links above, over the period's votes; returns how many."""
+    _, start, end = PERIODS[period]
+    members = roster_index(conn, period)
+    if not members:
+        return 0
+    conn.execute(INFERRED_LINKS)
+    surnames = collections.Counter(fold(m[1] or "").upper() for m in members)
+    shared = {s for s, n in surnames.items() if n > 1}
+    words = {m[0]: _words("{0} {1}".format(m[1], m[2])) for m in members}
+    shared_words = set().union(*[_words(s) for s in shared]) if shared else set()
+    votes = collections.defaultdict(list)
+    for date, key, name in conn.execute(
+            "SELECT d.date, v.division_key, v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
+            "WHERE v.member_key IS NULL AND d.chamber='congreso' AND d.date >= ? AND d.date < ? "
+            "AND COALESCE(v.position, '') <> 'PRES'", (start, end)).fetchall():
+        votes[date, key].append(name)
+    roster_keys = set(words)
+    days, linked = {}, 0
+    for (date, key), names in sorted(votes.items()):
+        if date not in days:
+            days[date] = {k for k, in conn.execute(
+                "SELECT v.member_key FROM pe_votes v JOIN pe_divisions d USING (division_key) WHERE d.chamber='congreso' "
+                "AND d.date=? AND v.member_key IS NOT NULL GROUP BY v.member_key HAVING COUNT(*) > 1", (date,))}
+        here = {k for k, in conn.execute("SELECT member_key FROM pe_votes WHERE division_key=? AND member_key IS NOT NULL",
+                                         (key,))}
+        missing = (days[date] & roster_keys) - here
+        found = {}
+        for name in names:
+            said = _words(name)
+            if not said or said & shared_words:
+                continue
+            fits = [k for k in missing if said & words[k]]
+            if len(fits) == 1 and fold(next(m[1] for m in members if m[0] == fits[0]) or "").upper() not in shared:
+                found[name] = fits[0]
+        taken = collections.Counter(found.values())
+        for name, mkey in found.items():
+            if taken[mkey] > 1:
+                continue            # two prints would be one member: neither
+            conn.execute("UPDATE pe_votes SET member_key=? WHERE division_key=? AND name_raw=? AND member_key IS NULL",
+                         (mkey, key, name))
+            conn.execute("INSERT OR REPLACE INTO pe_votes_inferred_links VALUES (?,?,?,'one-absent',?)",
+                         (key, name, mkey, today or datetime.date.today().isoformat()))
+            linked += 1
+    conn.commit()
+    return linked
+
+
+def undo_one_absent(conn):
+    """Unlink every flagged link above; returns how many."""
+    conn.execute(INFERRED_LINKS)
+    rows = conn.execute("SELECT division_key, name_raw, member_key FROM pe_votes_inferred_links").fetchall()
+    for key, name, mkey in rows:
+        conn.execute("UPDATE pe_votes SET member_key=NULL WHERE division_key=? AND name_raw=? AND member_key=?",
+                     (key, name, mkey))
+    conn.execute("DELETE FROM pe_votes_inferred_links")
+    conn.commit()
+    return len(rows)
+
+
 def relink(conn, period):
     """Link the period's unlinked SICR votes; (linked, still unlinked names).
     Never a second row of one vote to the same member: a misread name's row may
@@ -613,7 +694,7 @@ def relink(conn, period):
         else:
             left.add(name)
     conn.commit()
-    by_sheet = relink_by_sheet(conn, period)
+    by_sheet = relink_by_sheet(conn, period) + link_one_absent(conn, period)
     if by_sheet:
         left = {n for n, in conn.execute(
             "SELECT DISTINCT v.name_raw FROM pe_votes v JOIN pe_divisions d USING (division_key) "
