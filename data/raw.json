@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 514206953,
+      "bytes": 514578011,
       "feeds": [
         "ar-amendment-text",
         "au-act-wayback",
@@ -7175,11 +7175,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2877,
-      "parts": 10,
+      "files": 3053,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-18T03:20:27Z",
-      "sha256": "bf52bf4cce9275c8c14f41adb4c0ae310d0480554361a14efc74205b36738ff5"
+      "published_utc": "2026-12-18T03:23:49Z",
+      "sha256": "7820840831c535e9619d61e857663ab103d5237dceb3a5866870e2a0b002fe56"
     },
     "captions": {
       "bytes": 2035476,
