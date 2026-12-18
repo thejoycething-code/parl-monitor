@@ -389,7 +389,8 @@ def run(conn, client, today, budget, max_docs, log=print, live=None):
                 capture, data = fetch_live(live, key, listed[key])
             text = ac.pdf_text(data)
         except (FetchError, ValueError) as e:
-            gap(conn, today, "Diario {0} n {1}: {2}".format(key[0], key[1], str(e)[:120]), log)
+            why = "{0} ({1})".format(getattr(e, "url", ""), getattr(e, "cause", "")) if isinstance(e, FetchError) else str(e)
+            gap(conn, today, "Diario {0} n {1}: {2}".format(key[0], key[1], why[-240:]), log)
             stats["gaps"] += 1
             continue
         except Exception as e:  # noqa: BLE001 - one bad PDF is a gap
