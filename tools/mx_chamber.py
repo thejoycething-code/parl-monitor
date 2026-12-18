@@ -577,6 +577,8 @@ def _by_surnames(member, speaker):
     two, and one given name starts the same (4 letters) as one of the
     member's. 18 December 2026."""
     mw, sw = _name_words(member), _name_words(speaker)
+    if len(sw) == 2 and len(mw) >= 3:
+        return mw[:2] == sw     # surnames only ("Vázquez González"): one member of the legislature only
     if len(mw) < 3 or len(sw) < 3 or mw[:2] != sw[-2:]:
         return False
     return any(len(a) >= 4 and len(b) >= 4 and a[:4] == b[:4] for a in sw[:-2] for b in mw[2:])
