@@ -138,3 +138,17 @@ def test_words_broken_by_the_pdf_are_mended():
                          "5. Bahrain accep ts recommendation 115.3.\n"
                          "* The present document was not edited.\n", prefix="115")
     assert got == {"115.1": "noted", "115.2": "noted", "115.3": "supported"}
+
+
+def test_short_numbers_and_bare_lists():
+    from src.ingest import un_upr
+    table = "\n".join("{0}. {1}".format(k, "Accepted" if k % 3 else "Not accepted") for k in range(1, 13))
+    t = un_upr.answers(table + "\n6. Accepted in part\n", prefix="152")
+    assert t["152.1"] == "supported" and t["152.3"] == "noted"
+    bare = ("Recommendations that enjoy the support of the Government\n"
+            "Recommendations 8, 32, 38, 39, 40 and 41.\n"
+            "Recommendations that have been noted by the Government\n"
+            "Recommendations 1, 2, 3, 4, 5 and 6.\n")
+    b = un_upr.answers(bare, prefix="152")
+    assert b["152.32"] == "supported" and b["152.41"] == "supported" and b["152.6"] == "noted"
+    assert un_upr.answers("Recommendation 44.1 was taken under advisement.", prefix="44") == {"44.1": "noted"}

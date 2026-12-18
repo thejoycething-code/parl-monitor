@@ -97,7 +97,7 @@ REC_NUM = re.compile(r"(?<![\d.])(\d{2,3}) ?\. ?(\d{1,3})(?![\d])")
 REC_RANGE = re.compile(r"(?<![\d.])(\d{2,3})\.(\d{1,3})\s*(?:to|-|\u2013|\u2014)\s*(?:\1\.)?(\d{1,3})(?![\d.])")
 NEGATIVE = re.compile(r"\bnot\s+(?:be\s+)?(?:accepted|supported|accept|support)\w*|\breject\w*|"
                       r"\b(?:does|do|did|can|could|will)\s*not\s+(?:accept|support)\w*|\bcannot\s+(?:accept|support)\w*|"
-                      r"\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
+                      r"\bunder\s+advisement\b|\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
 PARTIAL = re.compile(r"\bpartial(?:ly)?\b|\bin\s+part\b|\baccepts?\s+(?:only\s+)?(?:the|a)\s+"
                      r"(?:segment|part|parts|element|elements|portion)\b", re.I)
 THIS_SECTION = re.compile(r"\b(?:all|the|these)\s+(?:\w+\s+)?recommendations\s+(?:in|of|under|from)\s+"
@@ -121,8 +121,16 @@ def _answer_status(unit):
     return found.pop() if len(found) == 1 else ("ambiguous" if found else None)
 
 
+# Lists of bare numbers ("I. Accepted recommendations 6. 22, 26, 27, ...",
+# Pakistan's "Recommendations 8, 32, 38, ...") when the addendum drops the
+# paragraph: a run of five or more, read as <paragraph>.<n>.
+BARE_RUN = re.compile(r"(?<![\d.])\d{1,3}(?:\s*,\s*\d{1,3}){4,}(?:\s*,?\s*and\s+\d{1,3})?(?!\d|\.\d)")
+
+
 def _numbers(unit, prefix):
     out = []
+    for run in BARE_RUN.finditer(unit):
+        out += ["{0}.{1}".format(prefix, int(k)) for k in re.findall(r"\d{1,3}", run.group(0))]
     for m in REC_RANGE.finditer(unit):
         if m.group(1) == prefix and int(m.group(2)) < int(m.group(3)) <= int(m.group(2)) + 400:
             out += ["{0}.{1}".format(prefix, k) for k in range(int(m.group(2)), int(m.group(3)) + 1)]
@@ -130,6 +138,15 @@ def _numbers(unit, prefix):
         if m.group(1) == prefix:
             out.append("{0}.{1}".format(prefix, int(m.group(2))))
     return out
+
+
+# Some addenda drop the paragraph from the number: "1. Accepted", "6. Accepted
+# in part <remark>", "14. Not accepted" (Viet Nam, A/HRC/41/7/Add.1). Read
+# only when a document holds ten or more such lines, so paragraphs stay out.
+SHORT = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(Accepted in part|Partially accepted|Partly accepted|Supported in part|"
+                   r"Partially supported|Not accepted|Not supported|Accepted|Supported|Noted|Rejected)\b", re.I)
+SHORT_STATUS = {"not accepted": "noted", "not supported": "noted", "rejected": "noted", "noted": "noted",
+                "accepted": "supported", "supported": "supported"}
 
 
 def _split_forms(word):
@@ -155,6 +172,11 @@ def answers(text, prefix=None):
         if not counts:
             return found
         prefix = counts.most_common(1)[0][0]
+    short = SHORT.findall(text)
+    if len(short) >= 10:
+        for n, word in short:
+            key = "{0}.{1}".format(prefix, int(n))
+            found.setdefault(key, SHORT_STATUS.get(word.lower(), "partly supported"))
     carried, current, last = {}, None, []
     for line in text.splitlines():               # a table row: number, maybe a state, status
         nums = _numbers(line, prefix)
@@ -182,7 +204,8 @@ def answers(text, prefix=None):
         if st == "ambiguous":
             current = None
         elif st and not nums and RECOMMENDATION.search(unit) and (
-                re.match(r"\s*[IVX]+\.\s", unit) or re.search(r":\s*\d*\s*$", unit)):
+                re.match(r"\s*[IVX]+\.\s", unit) or re.search(r":\s*\d*\s*$", unit)
+                or (len(unit.strip()) <= 160 and not unit.rstrip().endswith("."))):
             current = st          # a heading or a list's lead-in: "II. Recommendations accepted: 135"
     for n, st in carried.items():
         found.setdefault(n, st)
