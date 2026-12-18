@@ -15,6 +15,8 @@
 #     MX_SENATE_LEGS      legislatures, newest first (default all six, 61-66)
 #     MX_SENATE_SECONDS   the reader's clock (default 10800); what is left
 #                         stays owed (mx_sen_reads) for the next run
+#     MX_SENATE_REPLAY    1: first store senators' proposiciones from every
+#                         archived session page (offline)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -30,6 +32,13 @@ python3 tools/raw_state.py --pull || exit 1
 # Areas for every stored vote, offline, from SIL's titles (a taxonomy-es change
 # reaches the old votes too; 5 December 2026).
 python3 tools/mx_senate.py --reclassify || exit 1
+# MX_SENATE_REPLAY=1 (18 December 2026): senators' proposiciones from every
+# session page already archived (no request to SIL); new sessions store theirs
+# as they are read.
+if [ "${MX_SENATE_REPLAY:-0}" = 1 ]; then
+  python3 tools/raw_state.py --pull --feeds mx-senate_sil-sesion- || exit 1
+  python3 tools/mx_senate.py --replay-raw || exit 1
+fi
 rc=0
 python3 tools/mx_senate.py --legislatures ${MX_SENATE_LEGS:-66 65 64 63 62 61} \
   --budget-seconds "${MX_SENATE_SECONDS:-10800}"
