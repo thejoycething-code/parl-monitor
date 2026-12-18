@@ -17,6 +17,7 @@ score. Built by tools/make_politicians.py in every deploy; never fatal.
 from __future__ import annotations
 
 import glob
+import hashlib
 import html
 import json
 import os
@@ -113,8 +114,8 @@ def gather(conn):
     # General Assembly delegations 2010-17 (src/un_delegations.py), and the
     # same person's earlier sessions where the folded name is theirs alone
     # within that state.
+    by_name, by_sess = {}, {}
     if _has(conn, "un_delegates"):
-        by_name = {}
         for body, sess, mission, role, title, name, key, function in conn.execute(
                 "SELECT body, session, mission, role, title, name, name_key, function FROM un_delegates"
                 " WHERE mission IS NOT NULL ORDER BY body DESC, session, heading, seq"):
@@ -124,8 +125,10 @@ def gather(conn):
             row = {"body": body, "session": sess, "role": role, "title": title, "name": name, "function": function}
             if body == "ga":
                 st["ga"].setdefault(sess, []).append(row)
+                by_sess.setdefault((mission, sess), []).append((key, name))
             else:
                 st["cm"].setdefault((sess, body), []).append(row)
+                by_sess.setdefault((mission, ("year", sess)), []).append((key, name))
             by_name.setdefault((mission, key), []).append(row)
         for p in people.values():
             p["ga"] = by_name.get((p["mission"], up.fold(p["name"])), [])
@@ -148,6 +151,8 @@ def gather(conn):
                 continue
             row = {"id": r[0], "speaker": r[1], "body": r[3], "date": r[4], "symbol": r[5], "url": r[6],
                    "words": r[7], "areas": _areas(r[8]), "person": by_did.get(links.get(r[0]))}
+            if not row["person"] and r[4]:
+                row["person"] = _delegate_person(k, r[1], r[4], by_sess, by_name, people)
             states[k]["speeches"].append(row)
             if row["person"]:
                 people[row["person"]]["speeches"].append(row)
@@ -218,6 +223,37 @@ NOTE = ("States, not members: nothing here is a score. Delegation and contacts f
         "(as published, refreshed each run); careers from Wikidata (CC0), matched only when one item fits one "
         "diplomat of the state; speeches from the General Assembly's verbatim records and the Third Committee's "
         "summary records; votes from the UN Digital Library. Only speeches and votes on our issues are listed.")
+
+
+def _ga_session(date):
+    """The General Assembly session a day falls in (it opens in September)."""
+    y, m = int(date[:4]), int(date[5:7])
+    return y - 1945 if m >= 9 else y - 1946
+
+
+def _delegate_person(mission, speaker, date, by_sess, by_name, people):
+    """A speech made in a session whose printed delegation has exactly one
+    member of that state with the speaker's surname: that delegate, with a
+    page of their own ('dl-...') when the Blue Book does not know them."""
+    sur = up.speaker_surname(speaker)
+    if not sur:
+        return None
+    # The session's General Assembly list; after 2017 (none printed), the
+    # women's and population commissions' lists of that year, whose
+    # delegations are mostly the same mission staff.
+    pool = by_sess.get((mission, _ga_session(date))) or by_sess.get((mission, ("year", int(date[:4])))) or ()
+    hits = {(key, name) for key, name in pool
+            if key == sur or key.endswith(" " + sur) or set(key.split()) == set(sur.split())}
+    if len({k for k, _ in hits}) != 1:
+        return None
+    key, name = hits.pop()
+    for pid, p in people.items():
+        if p["mission"] == mission and up.fold(p["name"]) == key:
+            return pid
+    pid = "dl-" + hashlib.sha1((mission + "|" + key).encode("utf-8")).hexdigest()[:12]
+    people.setdefault(pid, {"id": pid, "name": name, "mission": mission, "career": None, "roles": [],
+                            "speeches": [], "ga": by_name.get((mission, key), [])})
+    return pid
 
 
 def state_page(st, people, today):
@@ -335,7 +371,7 @@ def person_page(p, states, today):
     body += "<h2>Their speeches on our issues · {0}</h2>".format(len(p["speeches"]))
     body += ("<ul>" + "".join(_speech_li(s, {}, show_speaker=False) for s in p["speeches"][:SHOWN]) + "</ul>") if p["speeches"] else (
         "<p class=note>None linked to them. A speech is linked only when the record's speaker is the one diplomat of "
-        "this state with that surname.</p>")
+        "this state with that surname, in the Blue Book or in that session's printed delegation.</p>")
     votes = [v for v in st.get("votes", []) if _during(v["date"], p["roles"], (c.get("posts") or []))]
     body += "<h2>Their state's votes on our issues while they led the mission · {0}</h2>".format(len(votes))
     body += ("<ul>" + "".join(_vote_li(v) for v in votes[:SHOWN]) + "</ul>") if votes else "<p class=note>None in their term.</p>"

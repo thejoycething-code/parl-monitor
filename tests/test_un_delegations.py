@@ -172,3 +172,19 @@ def test_un_delegates_gains_body():
     assert conn.execute("SELECT body, session, name FROM un_delegates").fetchall() == [("ga", 65, "A B")]
     conn.execute("INSERT INTO un_delegates (body, session, symbol, heading, seq, role, name) VALUES"
                  " ('csw', 65, 'E/CN.6/2010/INF/1', 'CHAD', 1, 'delegate', 'C D')")   # same session number, other body
+
+
+def test_speech_links_to_the_one_delegate_of_that_name():
+    from src import un_profiles
+    by_sess = {("POLAND", 67): [("ryszard sarkowicz", "Ryszard Sarkowicz"), ("anna nowak", "Anna Nowak"),
+                                ("jan nowak", "Jan Nowak")]}
+    by_name = {("POLAND", "ryszard sarkowicz"): [{"body": "ga", "session": 67}]}
+    people = {}
+    pid = un_profiles._delegate_person("POLAND", "Mr. Sarkowicz", "2012-10-15", by_sess, by_name, people)
+    assert pid and pid.startswith("dl-") and people[pid]["name"] == "Ryszard Sarkowicz"
+    assert people[pid]["ga"] == [{"body": "ga", "session": 67}]
+    # Two Nowaks: no link. A speech of the next session: no delegation, no link.
+    assert un_profiles._delegate_person("POLAND", "Ms. Nowak", "2012-10-15", by_sess, by_name, people) is None
+    assert un_profiles._delegate_person("POLAND", "Mr. Sarkowicz", "2013-10-15", by_sess, by_name, people) is None
+    # The same person again: the same page.
+    assert un_profiles._delegate_person("POLAND", "Mr. Sarkowicz", "2013-03-01", by_sess, by_name, people) == pid
