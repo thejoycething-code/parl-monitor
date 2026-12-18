@@ -690,3 +690,10 @@ class IssueProposiciones(unittest.TestCase):
         self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-22"), ("no Anexo III, issue read", "read"))
         self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-23"), ("no Anexo III, none in issue", "read"))
         self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-24"), ("no Anexo III", "partial"))
+
+
+def test_lists_of_old_proposiciones_are_not_new_ones():
+    # 18 December 2026: 20120713-II (PDF) and 20101215-I.
+    assert g.DISCARD_LIST.search("DA A CO-\nNOCER SOBRE EL DESECHAMIENTO DE 710 PROPOSICIO-\nNES CON PUNTO")
+    assert g.ADOPTED_LIST.search("De la Junta de Coordinación Política, por el que hace suyas proposiciones con "
+                                 "punto de acuerdo presentadas por diputados")
