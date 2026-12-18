@@ -348,3 +348,15 @@ def test_title_names_the_reserva_after_the_article():
     assert r["presenter"] == "Francisco Ricardo Sheffield Padilla y Lorena del Carmen Alfaro García"
     assert mr.title_reserva("(en lo particular, si se acepta votar por separado los artículos reservados de la Ley "
                             "del Impuesto al Valor Agregado).", 195, 278) is None
+
+
+def test_lone_block_a_few_votes_apart():
+    blk = {"votes": [{"what": "en lo general y en lo particular los artículos no reservados", "favor": 433, "contra": 9},
+                     {"what": "en lo particular los artículos uno y dos", "favor": 246, "contra": 111}],
+           "reservas": [{"presenter": "X"}]}
+    c = {"division_key": "dip-64-2", "favor": 244, "contra": 108}
+    assert mr.lone_drift(c, [("2018-09-18", blk)], [c]) == [("2018-09-18", blk)]
+    other = {"division_key": "dip-64-3", "favor": 250, "contra": 105}
+    assert mr.lone_drift(c, [("2018-09-18", blk)], [c, other]) == []
+    far = dict(c, favor=200)
+    assert mr.lone_drift(far, [("2018-09-18", blk)], [far]) == []
