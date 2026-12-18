@@ -132,8 +132,11 @@ def bill_text(text):
 
 
 _HEAD = {
-    "titulo": re.compile(r"\bT[ÍI]TULO\s+([IVXLC]+|\d+)\b"),
-    "capitulo": re.compile(r"\bCAP[ÍI]TULO\s+([IVXLC]+|\d+)\b"),
+    # 'TÍTULO II' in the Senate's dictámenes, 'Capítulo I' in the Deputies'
+    # text in revision (OD-705/2025): a capital first letter, never a
+    # reference in running text ('el capítulo II de la ley')
+    "titulo": re.compile(r"\bT(?i:[ÍI]TULO)\s+([IVXLC]+|\d+)\b(?!\s+(?:de|del|bis)\b)"),
+    "capitulo": re.compile(r"\bC(?i:AP[ÍI]TULO)\s+([IVXLC]+|\d+)\b(?!\s+(?:de|del|bis)\b)"),
     # OCR reads the degree sign as %, *, ? or o ("Artículo 1%-", OD-78/2024)
     "articulo": re.compile(r"(?i)\bART[ÍI]CULO\s+(\d+)\s*[°º%*?o]?\s*(?:bis\s*)?[-–.:]"),
 }
@@ -174,7 +177,7 @@ def find_part(bill, kind, number, within=None):
 
 class ArgentinaReader(amendtext.Reader):
     cc, table, key_col = "ar", "ar_divisions", "division_key"
-    version = "ar-3"
+    version = "ar-4"
 
     def __init__(self, client):
         self.client = client
