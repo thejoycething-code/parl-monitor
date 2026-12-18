@@ -492,6 +492,19 @@ def bill_numbers(subject):
     return nums
 
 
+def bill_period(chamber, date):
+    """The SPLey period whose bills a vote of this chamber and date can name:
+    the 2026 chambers' own, the single Congress's 2021-2026 register for its
+    votes from 26 July 2021, and None before (SPLey holds 2021 onward)."""
+    if chamber != "congreso":
+        return CURRENT_PERIOD
+    if date and date >= "2026-07-26":
+        return CURRENT_PERIOD
+    if date and date >= "2021-07-26":
+        return 2021
+    return None
+
+
 def resolve_bills(conn, chamber, subject, period=CURRENT_PERIOD):
     """bill_keys the subject names, resolved in this chamber first, then the
     Congress as a whole; a number that matches nothing (or several) is left out."""
@@ -742,9 +755,10 @@ def reclassify(conn, tax=None, log=print):
         conn.execute("UPDATE pe_bills SET areas=?, matched_terms=?, tier=? WHERE bill_key=?",
                      (new, pe_store.dumps((res.matched_terms or []) + (res.watchlist_hits or [])),
                       res.tier, key))
-    for key, chamber, subject, areas in conn.execute(
-            "SELECT division_key, chamber, subject, areas FROM pe_divisions").fetchall():
-        refs = resolve_bills(conn, chamber, subject)
+    for key, chamber, date, subject, areas in conn.execute(
+            "SELECT division_key, chamber, date, subject, areas FROM pe_divisions").fetchall():
+        period = bill_period(chamber, date)
+        refs = resolve_bills(conn, chamber, subject, period=period) if period else []
         own, combined = classify_division(tax, wl, {"subject": subject}, _bill_areas(conn, refs))
         new = pe_store.dumps(combined)
         changed_d += new != (areas or "[]")
@@ -801,6 +815,7 @@ def main():
     wl = empty_watchlist()
     budget = drain.Budget(args.budget_seconds)
     gaps = 0
+    past_read = False
     if not args.no_members:
         _n, g = pull_members(conn, client, today)
         gaps += g
@@ -812,11 +827,16 @@ def main():
             gaps += g
             print("pe-rollcalls: {0} proyecto(s) of {1} read, {2} on our ground, {3} gap(s)".format(
                 read, period, ours, g))
+            past_read = past_read or (period != CURRENT_PERIOD and read > 0)
     if not args.no_votes:
         stored, ours, g = pull_votes(conn, client, today, tax=tax, wl=wl, budget=budget)
         gaps += g
         print("pe-rollcalls: {0} new vote(s) parsed, {1} on our ground, {2} gap(s)".format(
             stored, ours, g))
+    if past_read:
+        # A past period's bills let that Congress's SICR votes name them (and
+        # inherit their areas): every stored vote re-resolved, offline.
+        reclassify(conn)
     print("pe-rollcalls: {0} stored vote row(s) linked to a member".format(relink(conn)))
     summary(conn)
     conn.close()

@@ -1528,6 +1528,15 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
                           ("sp", "sp_divisions' motions dump"))] + [
     with_plan("de", "bills", "the questions plan's de_documents reads Vorgänge and Drucksachen "
                              "(bills, Anfragen and answers) together"),
+    Plan("pe", "bills", "ready", "SPLey JSON API, the 2021-2026 single chamber's register", "2021",
+         "tools/pe_rollcalls.py --period 2021 --no-members --no-votes: every proyecto of the "
+         "2021-2026 Congress (code C, 100 rows a request), then the SICR votes of that Congress "
+         "re-resolve the bills their subjects name (18 December 2026: the store held 2026's "
+         "only). SPLey holds nothing before 2021.",
+         periods=(Period("congreso-2021", "2021-07-26", "2026-07-26",
+                         ("tools/pe_rollcalls.py", "--period", "2021", "--no-members", "--no-votes",
+                          "--budget-seconds", B), 140),),
+         hosts=("api.congreso.gob.pe",)),
     Plan("ca", "bills", "ready", "openparliament.ca API: bills by session", "1994",
          "Detail for the bills on our ground, as the weekly.",
          periods=openparl("bills", 300), hosts=("api.openparliament.ca",)),
