@@ -183,6 +183,21 @@ class OlderAssemblies(unittest.TestCase):
         self.assertIn("Mr Kirby", [n for n, v, _t in d["votes"] if v == "no"])
         self.assertEqual(d["result"], "Question negatived")
 
+    def test_the_twelfth_assemblys_dashed_heads(self):
+        from src import au_states_votes as V
+        text = ("      Question \u2013 put\n\n      The Assembly divided:\n\n"
+                "            Ayes - 9                  Noes - 15\n"
+                "            Ms Fyles                  Ms Anderson\n"
+                "            Mr Gunner                 Mr Chandler\n"
+                "            Mr Wood                   Mrs Lambley\n"
+                "                                      Mr Westra van Holthe\n\n"
+                "      Motion negatived.\n")
+        (d,) = V.parse_nt_minutes(text)
+        self.assertEqual((d["ayes"], d["noes"]), (9, 15))
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Ms Fyles", "Mr Gunner", "Mr Wood"])
+        self.assertIn("Mr Westra van Holthe", [n for n, v, _t in d["votes"] if v == "no"])
+        self.assertEqual(d["result"], "Motion negatived")
+
     def test_the_eleventh_assemblys_caps_heads_and_pairs(self):
         from src import au_states_votes as V
         text = ("      The Assembly divided (the Acting Speaker, Ms L. Walker, in the Chair) -\n\n"
