@@ -69,11 +69,6 @@
   "last": "2026-12-18",
   "reason": "500"
  },
- "https://sjconsulta.csjn.gov.ar": {
-  "first": "2026-12-15",
-  "last": "2026-12-15",
-  "reason": "<urlopen error timed out>"
- },
  "https://utics.congresonayarit.gob.mx": {
   "first": "2026-12-18",
   "last": "2026-12-18",

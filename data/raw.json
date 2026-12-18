@@ -7148,12 +7148,13 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 4776841233,
+      "bytes": 4777051638,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
         "ar-argdatos",
         "ar-chamber",
+        "ar-courts",
         "ar-govdocs",
         "ar-hcdn-actas",
         "ar-hcdn-supplied",
@@ -7334,11 +7335,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 32189,
-      "parts": 13,
+      "files": 32212,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-18T15:35:52Z",
-      "sha256": "1eea996a87f4f9c2ed7cb6f4590c93dcce1019e857e1449e8c7f8f7033a0d651"
+      "published_utc": "2026-12-18T16:15:51Z",
+      "sha256": "70af0a99283112f7b3b9a68a86dbdf3cf7037563a97e2daf94fd8b1b9e6d7e40"
     },
     "captions": {
       "bytes": 2035476,
