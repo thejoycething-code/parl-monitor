@@ -693,6 +693,9 @@ ACT_RESULT = re.compile(r"^(?:Question resolved in the (affirmative|negative)"
                         r"(?:resolved in the (?:affirmative|negative)|agreed to|negatived)\.?\s*$)", re.I)
 
 
+ACT_TITLE_INSIDE = re.compile(r"(?<=[a-z'\u2019])\s*(?=(?:Mrs|Mr|Ms|Miss|Dr)\s?[A-Z])")
+
+
 def _act_names(frags):
     """[(x0, name)] from one printed row's fragments: fragments drawn within
     3 pt of each other are one name."""
@@ -703,9 +706,21 @@ def _act_names(frags):
             names[-1] = (names[-1][0], names[-1][1] + sep + text.strip(), x1)
         else:
             names.append((x0, text.strip(), x1))
+    # Two columns' names drawn as one fragment ('Mr CorbellMr Rattenbury',
+    # 2010): split before each title after the first, each part placed in
+    # proportion along the fragment so its side is still told by x.
+    out = []
+    for x0, t, x1 in names:
+        if not t.strip():
+            continue
+        cuts = [0] + [m.start() for m in ACT_TITLE_INSIDE.finditer(t)] + [len(t)]
+        for a, b in zip(cuts, cuts[1:]):
+            part = t[a:b].strip()
+            if part:
+                out.append((x0 + (x1 - x0) * a / max(len(t), 1), part))
     # A title drawn as its own fragment ("Ms " then "Stephen") keeps its space.
     return [(x0, re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip()))
-            for x0, t, _x1 in names if t.strip()]
+            for x0, t in out]
 
 
 def act_vote_pages(page_texts):
