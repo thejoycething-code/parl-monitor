@@ -146,7 +146,7 @@ def read_one(conn, client, tax, item, today):
     divs = divisions(raw)
     ours = st._store_record(conn, tax, "act", item["date"], CHAMBER, divs, item["url"], today,
                             "wayback {0} {1}".format(item["ts"], item["name"]))
-    return "ok", len(divs), ours
+    return READ_OK, len(divs), ours
 
 
 def make_client(raw_dir=None):
@@ -156,29 +156,36 @@ def make_client(raw_dir=None):
 
 
 # The reader that stops at full lists and reads names only (18 December
-# 2026): days the first reader stored are read again once, and the non-names
-# it took from the debate under a list are dropped.
-READER = "act-wayback-reader"
-READER_VERSION = "2"
+# 2026) notes its reads "ok2". Every run forgets the days the first reader
+# noted "ok" (a run of it may save after this reader's first run), so they
+# are read again, and drops votes keyed on text that is not a member's name.
+READ_OK = "ok2"
+
+
+def _note_date(name):
+    m = re.search(r"(\d{6,8})", name or "")
+    if not m:
+        return None
+    ymd = m.group(1) if len(m.group(1)) == 8 else "20" + m.group(1)
+    return "{0}-{1}-{2}".format(ymd[:4], ymd[4:6], ymd[6:8])
 
 
 def mend_first_reader(conn, today):
-    """Once: forget the days the first Wayback reader read, so they are read
-    again, and drop its votes keyed on text that is not a member's name."""
-    row = conn.execute("SELECT status FROM aus_reads WHERE source=?", (READER,)).fetchone()
-    if row and row[0] == READER_VERSION:
-        return 0
-    conn.execute("DELETE FROM aus_hansard_days WHERE state='act' AND toc_id LIKE 'wayback %'")
-    conn.execute("DELETE FROM aus_reads WHERE source LIKE 'act-wayback:%' AND status='ok'")
+    """Forget the first reader's days and drop its non-name votes; the
+    number of non-name keys dropped."""
+    old = [src for (src,) in conn.execute("SELECT source FROM aus_reads WHERE source LIKE 'act-wayback:%' "
+                                          "AND status='ok'")]
+    for src in old:
+        date = _note_date(src[len("act-wayback:"):])
+        if date:
+            conn.execute("DELETE FROM aus_hansard_days WHERE state='act' AND date=? AND toc_id LIKE 'wayback %'",
+                         (date,))
+        conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
     junk = [k for k, n in conn.execute("SELECT member_key, name FROM aus_members WHERE state='act' "
                                        "AND member_key LIKE 'act:name:%'") if not votes.act_is_name(n)]
     for k in junk:
         conn.execute("DELETE FROM aus_votes WHERE member_key=?", (k,))
         conn.execute("DELETE FROM aus_members WHERE member_key=?", (k,))
-    note_reader = ("INSERT INTO aus_reads (source, last_seen, items, status) VALUES (?,?,?,?) "
-                   "ON CONFLICT(source) DO UPDATE SET last_seen=excluded.last_seen, items=excluded.items, "
-                   "status=excluded.status")
-    conn.execute(note_reader, (READER, today, len(junk), READER_VERSION))
     conn.commit()
     return len(junk)
 
