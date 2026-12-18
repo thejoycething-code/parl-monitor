@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 1174888804,
+      "bytes": 1175082744,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7209,6 +7209,7 @@
         "fr-senat-amendment-text",
         "hansard",
         "hn-rollcalls",
+        "holyrood",
         "hr-agenda",
         "hr-pq-answers",
         "hr-questions",
@@ -7270,11 +7271,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 21046,
-      "parts": 8,
+      "files": 21057,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-18T08:20:34Z",
-      "sha256": "47653f74631b7a684a30123057bab71684d7df35b399211d575856d95990fdb2"
+      "published_utc": "2026-12-18T08:23:27Z",
+      "sha256": "a2cdf6aeab2dfd1d5bd0e38ff831a9de442dbdbf32890b54bcf813e3de151179"
     },
     "captions": {
       "bytes": 2035476,
