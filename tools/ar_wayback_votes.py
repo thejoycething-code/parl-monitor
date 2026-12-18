@@ -40,6 +40,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -465,6 +466,16 @@ def run_live(conn, client, today, budget, max_pages, log=print, hold=None):
     def one(vid, ahead=False):
         """True when the id answered with a vote table. A missing id ahead
         of the newest is not noted: it may be published later."""
+        started = time.monotonic()
+        before = dict(stats)
+        try:
+            return _one(vid, ahead)
+        finally:
+            what = next((k for k in ("stored", "held", "gaps", "skipped") if stats[k] != before[k]), "missing")
+            log("  votacion {0}: {1} ({2:.0f}s){3}".format(vid, what, time.monotonic() - started,
+                                                         " ahead" if ahead else ""))
+
+    def _one(vid, ahead=False):
         try:
             page = client.get_text(LIVE.format(vid), FEED, "ar-votacion-{0}".format(vid))
         except FetchError as e:
@@ -519,7 +530,8 @@ def run_live(conn, client, today, budget, max_pages, log=print, hold=None):
 
 
 def make_live_client(raw_dir=None):
-    client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=THROTTLE_S)
+    client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=THROTTLE_S,
+                        max_retries=1)
     client.set_host_throttle("votaciones.hcdn.gob.ar", THROTTLE_S)
     return GuardedClient(client, FEED)
 
