@@ -51,15 +51,18 @@ DAY = ("https://web.archive.org/web/2022id_/https://www.europarl.europa.eu/doceo
 # anchor. The 7th term's carry an agenda item number only ('(9.9)'), and the
 # anchor sits in the link Parltrack gives ('...&detail=3-303-000').
 SINCE, UNTIL = "2010-01-01", "2021-07-01"     # eu_speeches reads July 2021 on
-ANCHOR_REF = re.compile(r"^P(\d)_CRE.*\((\d{1,2}-\d{3}-\d{4})\)\s*$")
+# 18 December 2026: the 8th term's first months end their anchors in three
+# digits ('(4-079-000)', 2014-15: 368 turns were skipped), and 2010's links
+# give two parts only ('detail=2-097': 175 turns).
+ANCHOR_REF = re.compile(r"^P(\d)_CRE.*\((\d{1,2}-\d{3}-\d{3,4})\)\s*$")
 TERM_REF = re.compile(r"^P(\d)_CRE")
-DETAIL = re.compile(r"detail=(\d{1,2}-\d{3}-\d{3,4})")
+DETAIL = re.compile(r"detail=(\d{1,2}-\d{3}(?:-\d{3,4})?)\b")
 # Before doceo (to 2019) the report lived at sides/getDoc.do; the Archive's
 # copies of those pages are whole (12 March 2014: 4.2 MB), so they serve the
 # 7th term and fill an 8th-term day whose doceo copy was cut short.
 SIDES = ("https://web.archive.org/web/2015id_/www.europarl.europa.eu/sides/getDoc.do?"
          "pubRef=-//EP//TEXT+CRE+{0}+ITEMS+DOC+XML+V0//EN")
-ANCHOR = re.compile(r'<a name="(\d{1,2}-\d{3}-\d{3,4})"></a>')
+ANCHOR = re.compile(r'<a name="(\d{1,2}-\d{3}(?:-\d{3,4})?)"></a>')
 # 18 December 2026: the Archive keeps at most 1 MB of a page, so a long day's
 # report stops part-way (2016-03-08: anchors to 2-3xx only). Its debate items
 # (CRE-<term>-<date>-ITM-<n>_EN.html, tens of KB each) were archived too:

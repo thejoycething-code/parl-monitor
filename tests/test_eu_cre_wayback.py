@@ -92,3 +92,21 @@ def test_seventh_term_reads_the_sides_page_by_the_links_anchor():
     assert (turns, stored, gaps) == (1, 1, [])
     assert conn.execute("SELECT speech_id FROM eu_speeches").fetchone()[0] == \
         "CRE-7-2014-03-12-3-303-000"
+
+
+def test_short_anchors_of_2010_and_early_eighth_term_are_read():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    _turn(conn, "P7_CRE(2010)12-14(7)", "401", "2010-12-14", "Abortion in Europe",
+          "http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+CRE+20101214+ITEM-007"
+          "+DOC+XML+V0//EN&language=EN&query=INTERV&detail=2-097")
+    _turn(conn, "P8_CRE-REV(2015)05-27(1-234-000)", "402", "2015-05-27", "Surrogacy",
+          "http://www.europarl.europa.eu/doceo/document/CRE-8-2015-05-27-INT-1-234-000_IT.html")
+    old = ('<a name="2-097"></a><p class="contents"><span class="bold">Anna Z\u00e1borsk\u00e1 '
+           '(PPE).</span> \u2013 Madam President, abortion is not a human right.</p>')
+    eighth = ('<a name="1-234-000"></a><p class="contents"><span class="bold">Jan Novak '
+              '(ECR).</span> \u2013 Surrogacy exploits women.</p>')
+    turns, stored, gaps = w.run(conn, FakeClient({"20101214": old, "2015-05-27": eighth}),
+                                "2026-12-18", log=lambda *a: None)
+    assert stored == 2, (turns, stored, gaps)
+    assert {r[0] for r in conn.execute("SELECT speech_id FROM eu_speeches")} == {
+        "CRE-7-2010-12-14-2-097", "CRE-8-2015-05-27-1-234-000"}
