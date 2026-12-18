@@ -134,13 +134,14 @@
  },
  "us-h-r-11244-michael-d-rogers-national-defense-auth-119-hr-11244": {
   "changelog": [
-   "2026-12-14 tools/country_briefs.py drafted every cell"
+   "2026-12-14 tools/country_briefs.py drafted every cell",
+   "2026-12-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "e0ba35e407cd67b6d26bb7e171074aa0703da18c3a6f1bcaea47fd2bef6699fb",
+  "content": "e3b4533e4555f274b0b598fff71832ad25a8bf65ebdc7ad0acd8c1256a733edf",
   "generated": "2026-12-14",
   "key": "119/hr/11244",
   "ready": false,
-  "sha": "7aee4130214b0bcbd7bf79e3a80c22ae9f8209c9e2fc60576a0fd56ed1a1f2e8",
+  "sha": "46680971a2eef98181a40cb3de3150d735a72e7b1cad99bf41b1c32118cbc7d2",
   "title": "H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027"
  },
  "us-h-r-11258-abortion-justice-act-of-2026-119-hr-11258": {
@@ -153,6 +154,17 @@
   "ready": false,
   "sha": "740d21face59d7d6495a6198e2555b264d339a7cea8503decf0d13c0ac309604",
   "title": "H.R. 11258: Abortion Justice Act of 2026"
+ },
+ "us-h-r-11521-to-amend-the-internal-revenue-code-of-119-hr-11521": {
+  "changelog": [
+   "2026-12-18 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c4e1803ae76c3109a6d998aadb2c309d4ed85e7d292eddba90a57ebd9af9794a",
+  "generated": "2026-12-18",
+  "key": "119/hr/11521",
+  "ready": false,
+  "sha": "9425aa8e327dfe712256dfd8f96c2ab7a31d9ee93c39de023d815d49f0e07150",
+  "title": "H.R. 11521: To amend the Internal Revenue Code of 1986 to include homeschool expenses as qualified elementary or secondary education expenses for purposes of the qualified elementary and secondary education scholarships credit."
  },
  "us-h-r-1520-charlotte-woodward-organ-transplant-dis-119-hr-1520": {
   "changelog": [
@@ -246,13 +258,14 @@
  "us-s-4009-falun-gong-and-victims-of-forced-organ-ha-119-s-4009": {
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
-   "2026-12-14 tools/country_briefs.py refreshed by the builder"
+   "2026-12-14 tools/country_briefs.py refreshed by the builder",
+   "2026-12-18 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d6a26a42202aef959e10aa53e860d62f5791926134a1827c9e5df09958e0e93a",
+  "content": "f5ede088b76fba5ab8e2897f9f97a9221d6e3232a3e9d6ee3b3d017fb7cc96b6",
   "generated": "2026-10-21",
   "key": "119/s/4009",
   "ready": false,
-  "sha": "90e6057aa1f38c0297b4291972bcd2b42a597aea74cd10739a89d85e86cf53ed",
+  "sha": "c8f5df701e4443756d1fd775a7c91d53cb442bd60f0dc89a9e0cd3f9d231276c",
   "title": "S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act"
  },
  "us-s-4407-chatbot-act-119-s-4407": {
@@ -345,6 +358,17 @@
   "ready": false,
   "sha": "3bac1d69fb34a769752e2bcc9f72c5864ce2b04115ed643cad8b5f30409970b0",
   "title": "S. 5823: James T. Woods Community Safety Act"
+ },
+ "us-s-6019-james-t-woods-act-119-s-6019": {
+  "changelog": [
+   "2026-12-18 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "d4e7c16be559138a08f845edcea9894ed123905148b12aff199d5fe7fb5f78e2",
+  "generated": "2026-12-18",
+  "key": "119/s/6019",
+  "ready": false,
+  "sha": "3809216f575a23b53f1569cb07d6e0ec9197c680a7531aef90500dfccf83ef8d",
+  "title": "S. 6019: James T. Woods Act"
  },
  "us-s-res-912-a-resolution-recognizing-the-50th-anni-119-sres-912": {
   "changelog": [

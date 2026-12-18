@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. Who: Rep. The decision lies with the United States Congress. Where it stands: Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit on each bill. (last recorded event: 2026-12-09). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027. Who: Rep. The decision lies with the United States Congress. Where it stands: On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366). (last recorded event: 2026-12-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027 (119/hr/11244)
 - Who: Rep; United States Congress
-- Stage: Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit on each bill. (2026-12-09)
+- Stage: On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366). (2026-12-16)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the United States Congress (members of Congress).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-12-09: H.R. 11244: Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, stage 'Rules Committee Resolution H. Res. 1691 Reported to House. Rule provides for consideration of H.R. 11244 and H.R. 11245. The resolution provides for consideration of H.R. 11244 and H.R. 11245 under a closed rule with one hour of general debate and one motion to recommit on each bill.'.
+2026-12-16: the United States Congress voted on 'House vote: On Motion to Suspend the Rules and Pass (H R 11244)' (?).
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -161,10 +161,12 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the US store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `119/hr/11244`, https://www.congress.gov/bill/119th-congress/house-bill/11244, areas 7 (free speech and civil liberties).
 - Store takeaway: Sponsored by Rep. Rogers, Mike D. [R-AL-3]
-- Key dates: introduced 2026-12-09; last recorded event 2026-12-09; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-12-16; last recorded event 2026-12-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-17; delivery 2027-01-07 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `119/hr/11244`. Add a `bill_directions` line (direction with/against, why) to config/us_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc us --confirm-direction 119/hr/11244 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
+- Recorded votes on the bill (1), newest last:
+  - 2026-12-16  'House vote: On Motion to Suspend the Rules and Pass (H R 11244)'
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in English (US spelling).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -173,3 +175,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-14 tools/country_briefs.py drafted every cell
+- 2026-12-18 tools/country_briefs.py refreshed by the builder

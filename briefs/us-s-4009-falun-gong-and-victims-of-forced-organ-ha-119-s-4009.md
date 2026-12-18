@@ -33,13 +33,13 @@ Life
 
 ### 🔒 Background / Context
 
-What: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Held at the desk. (last recorded event: 2026-10-05). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act. Who: Sen. Cruz, Ted [R-TX]. The decision lies with the United States Congress. Where it stands: Motion to reconsider laid on the table Agreed to without objection. (last recorded event: 2026-12-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act (119/s/4009)
 - Who: Sen. Cruz, Ted [R-TX]; United States Congress
-- Stage: Held at the desk. (2026-10-05)
+- Stage: Motion to reconsider laid on the table Agreed to without objection. (2026-12-16)
 - Next date: none published
 - 5CA summary: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -95,7 +95,7 @@ All members of the United States Congress (members of Congress).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-10-05: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act, stage 'Held at the desk.'.
+2026-12-16: S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act, stage 'Motion to reconsider laid on the table Agreed to without objection.'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -162,7 +162,7 @@ Left blank at build time (rulebook cell 35).
 - Subject: tier 1 `119/s/4009`, https://www.congress.gov/bill/119th-congress/senate-bill/4009, areas 2 (assisted dying), 13 (organ donation).
 - Topic runner-up: Other.
 - Store takeaway: Sponsored by Sen. Cruz, Ted [R-TX]
-- Key dates: introduced 2026-10-05; last recorded event 2026-10-05; next none in the store (no Urgent proposed: news-only dates never trigger it).
+- Key dates: introduced 2026-12-16; last recorded event 2026-12-16; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-10-26; delivery 2026-11-16 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `119/s/4009`. Add a `bill_directions` line (direction with/against, why) to config/us_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc us --confirm-direction 119/s/4009 --by NAME`.
 - 5CA: In this edition's own 5CA sheets (data/5ca/us-5ca-*.csv, signed readings only); not copied into this brief.
@@ -174,3 +174,4 @@ Changelog:
 
 - 2026-10-21 tools/country_briefs.py drafted every cell
 - 2026-12-14 tools/country_briefs.py refreshed by the builder
+- 2026-12-18 tools/country_briefs.py refreshed by the builder
