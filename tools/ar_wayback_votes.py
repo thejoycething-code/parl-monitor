@@ -107,11 +107,19 @@ def _fold(text):
     return _ad()._actas_tool()._fold(text or "").upper()
 
 
+TABLE_LIVE = 'id="tabla-votos"'
+
+
+def has_table(page):
+    return 'id="myTable"' in page or TABLE_LIVE in page
+
+
 def parse_page(page):
     """(header, rows) of one archived vote page. header: date, time, title,
     result, majority, counts, record (the acta PDF), meeting; rows: one per
     deputy {diputado, bloque, distrito, tipoVoto}."""
-    head_part = page.split('id="myTable"', 1)[0]
+    mark = 'id="myTable"' if 'id="myTable"' in page else TABLE_LIVE
+    head_part = page.split(mark, 1)[0]
     body = re.sub(r"<script.*?</script>|<style.*?</style>|<head\b.*?</head>", " ", head_part,
                   flags=re.S | re.I)
     lines = [ln for ln in (" ".join(html.unescape(x).split())
@@ -126,8 +134,11 @@ def parse_page(page):
             if i and lines[i - 1] != "Volver":
                 header["title"] = lines[i - 1][:400]
             rest = lines[i + 1:i + 30]
-            if "Presidida por" in rest[:2]:
+            # the live site (18 December 2026) prints share links between
+            if "Presidida por" in rest[:12]:
                 rest = rest[rest.index("Presidida por") + 2:]
+            if rest and rest[0].rstrip(":") == "Resultado":
+                rest = rest[1:]
             if rest and _fold(rest[0]) in ("AFIRMATIVO", "NEGATIVO", "EMPATE", "APROBADO", "RECHAZADO"):
                 header["result"] = _fold(rest[0])
                 rest = rest[1:]
@@ -142,12 +153,17 @@ def parse_page(page):
         if mm:
             header["meeting"] = "{0}/{1}/{2}".format(*mm.groups())
     rec = re.search(r'href="(https?://votaciones\.hcdn\.gob\.ar/[^"?]+\.pdf)', page, re.I)
-    header["record"] = rec.group(1) if rec else None
+    live = re.search(r'href="(/pdf/acta/\d+)"', page)
+    header["record"] = rec.group(1) if rec else (
+        "https://votaciones.hcdn.gob.ar" + live.group(1) if live else None)
+    canon = re.search(r'<link rel="canonical" href="https?://votaciones\.hcdn\.gob\.ar/votacion/(\d+)"', page)
+    header["id"] = canon.group(1) if canon else None
     rows = []
-    table = page.split('id="myTable"', 1)[1] if 'id="myTable"' in page else ""
+    table = page.split(mark, 1)[1] if mark in page else ""
     tbody = re.search(r"<tbody\b.*?</tbody>", table, re.S | re.I)
     for tr in re.findall(r"<tr\b.*?</tr>", tbody.group(0) if tbody else "", re.S | re.I):
-        cells = [_text(c) for c in re.findall(r"<td\b[^>]*>(.*?)</td>", tr, re.S | re.I)]
+        # the live site heads each row with <th scope="row">NAME</th>
+        cells = [_text(c) for c in re.findall(r"<t[dh]\b[^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
         if len(cells) < 5:
             continue
         vote = _fold(cells[4])
@@ -421,8 +437,10 @@ def run(conn, client, today, budget, max_pages, log=print):
 
 LIVE = "https://votaciones.hcdn.gob.ar/votacion/{0}"
 LIVE_SOURCE = "votaciones.hcdn.gob.ar"
+LIVE_READER = "live-2"     # 18 Dec: the live page layout (table id="tabla-votos", canonical id)
 LIVE_FROM = 3892          # 15 May 2019: below it votaciones-ar-datasets holds the site
 LIVE_MISSES = 25
+W_NEWEST = [None]
 
 
 def live_ids(have, newest):
@@ -452,6 +470,7 @@ def run_live(conn, client, today, budget, max_pages, log=print, hold=None):
         "(division_key LIKE 'dip-vot-%' OR division_key LIKE 'dip-acta-%')")
         if k.rsplit("-", 1)[-1].isdigit()]
     newest = max(nums) if nums else LIVE_FROM
+    W_NEWEST[0] = newest
     behind = live_ids(have, newest)
     try:
         deputies = client.get_text(_ds().LEGISLADORES, FEED, "ar-wayback-legisladores")
@@ -482,19 +501,31 @@ def run_live(conn, client, today, budget, max_pages, log=print, hold=None):
             if _status(e) in (404, 410):
                 if ahead:
                     return False
-                note(conn, vid, today, {"source": LIVE_SOURCE, "status": "not-found", "votes": 0})
+                note(conn, vid, today, {"source": LIVE_SOURCE, "status": "not-found", "votes": 0,
+                                        "reader": LIVE_READER})
                 stats["skipped"] += 1
                 return False
             raise
-        if 'id="myTable"' not in page:
+        if not has_table(page):
             if ahead:
                 return False
-            note(conn, vid, today, {"source": LIVE_SOURCE, "status": "no-table", "votes": 0})
+            note(conn, vid, today, {"source": LIVE_SOURCE, "status": "no-table", "votes": 0,
+                                    "reader": LIVE_READER})
+            stats["skipped"] += 1
+            return False
+        canon = parse_page(page)[0].get("id")
+        if canon and canon != vid:
+            # an id with no vote of its own serves the vote before it
+            # (5854 -> 5853, 18 December 2026): noted, never stored twice
+            if ahead:
+                return False
+            note(conn, vid, today, {"source": LIVE_SOURCE, "status": "alias", "of": canon, "votes": 0,
+                                    "reader": LIVE_READER})
             stats["skipped"] += 1
             return False
         status, votes, dropped = store_page(conn, vid, today, page, roster, terms, held, today, tax, wl,
                                             deputies, vid in again)
-        note(conn, vid, today, {"source": LIVE_SOURCE, "status": status, "votes": votes,
+        note(conn, vid, today, {"source": LIVE_SOURCE, "reader": LIVE_READER, "status": status, "votes": votes,
                                 "dropped": dropped, "matcher": _ad().MATCHER, "roster": ROSTER})
         stats["read"] += 1
         stats["stored"] += status == "ok"
@@ -557,6 +588,12 @@ def main(argv=None):
     conn.close()
     if stats is None:
         return GAPS_EXIT
+    if args.live:
+        print("ar-votaciones (live): ids {0} back to {1}; {{todo}} unheld behind, {{ahead}} new ahead; {{read}} read "
+              "({{stored}} stored, {{held}} already held), {{skipped}} missing or aliases, {{votes}} deputy votes, "
+              "{{dropped}} unmatched names; {{gaps}} gap(s); {{left}} left".format(
+                  W_NEWEST[0], LIVE_FROM).format(**stats))
+        return GAPS_EXIT if stats["left"] > 0 or stats["gaps"] else 0
     print("ar-wayback-votes: {listed} archived vote pages listed, {todo} to read ({again} again for former deputies); {read} read this run "
           "({stored} stored, {held} already held), {votes} deputy votes, {dropped} unmatched names; "
           "{gaps} gap(s); {left} left".format(**stats))

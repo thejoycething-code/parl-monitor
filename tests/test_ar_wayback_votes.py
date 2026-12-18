@@ -227,3 +227,53 @@ class LiveTests(unittest.TestCase):
         client, asked = self.client({})
         self.run_live(client, hold=True)
         self.assertEqual(asked, [])
+
+
+LIVE_FX = os.path.join(ROOT, "tests", "fixtures", "ar_votaciones_live")
+
+
+def live_page(vid):
+    with open(os.path.join(LIVE_FX, "votacion-{0}.html".format(vid)), encoding="utf-8") as f:
+        return f.read()
+
+
+class LivePageTests(unittest.TestCase):
+    """The live site's layout (18 December 2026): table id="tabla-votos",
+    the name in <th scope="row">, the acta at /pdf/acta/<id>."""
+
+    def test_live_page_parses(self):
+        h, rows = W.parse_page(live_page(5854))
+        self.assertEqual((h["id"], h["date"], h["time"], h["result"], h["meeting"]),
+                         ("5853", "2026-02-20", "00:29", "AFIRMATIVO", "143/22/2"))
+        self.assertEqual(h["counts"], {"ayes": 135, "noes": 115, "abstentions": 0, "absent": 6})
+        self.assertEqual(h["record"], "https://votaciones.hcdn.gob.ar/pdf/acta/5853")
+        self.assertTrue(h["title"].startswith("O.D. 6 - LEY DE MODERNIZACIÓN LABORAL"))
+        self.assertEqual(sum(r["tipoVoto"] == "AFIRMATIVO" for r in rows), 135)
+        self.assertEqual(rows[0]["diputado"], "AGUERO, GUILLERMO CESAR")
+
+    def test_an_id_serving_another_vote_is_an_alias(self):
+        conn = ar_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        conn.execute("INSERT INTO ar_divisions (division_key, chamber, date, title) VALUES "
+                     "('dip-acta-5855', 'diputados', '2026-02-20', 'x')")
+
+        class Client:
+            def get_text(self, url, feed, slug, *a, **k):
+                if url.endswith("/5854"):
+                    return live_page(5854)
+                if url == VDS.LEGISLADORES:
+                    return ""
+                raise FetchError(url, feed, slug, 1, type("G", (), {"code": 404})())
+
+        class Budget:
+            def exhausted(self):
+                return False
+        old = W.LIVE_FROM
+        W.LIVE_FROM = 5853
+        try:
+            stats = W.run_live(conn, Client(), "2026-12-18", Budget(), 100, log=lambda *_: None, hold=False)
+        finally:
+            W.LIVE_FROM = old
+        self.assertEqual(stats["stored"], 0)
+        payload = conn.execute("SELECT payload FROM ar_reads WHERE read_key='wayback-votacion/5854'").fetchone()[0]
+        self.assertIn('"alias"', payload)
+        self.assertIsNone(conn.execute("SELECT 1 FROM ar_divisions WHERE division_key='dip-vot-5854'").fetchone())
