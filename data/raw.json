@@ -7148,21 +7148,24 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 413352091,
+      "bytes": 432679630,
       "feeds": [
+        "au-states",
         "eu-cre-wayback",
+        "fr-rollcalls",
         "la",
         "mx-senate",
+        "pe-chamber",
         "undocs",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 1612,
-      "parts": 3,
+      "files": 1727,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-18T02:45:20Z",
-      "sha256": "10789b2f87d96dd0a042d96576d227a31a295fb772c0ea797821afab94d97a3e"
+      "published_utc": "2026-12-18T02:48:03Z",
+      "sha256": "e42d38899d78d6ba7adea611f40f098e04b1f31016f5b06c4a4cdba9af8f4363"
     },
     "captions": {
       "bytes": 2035476,
