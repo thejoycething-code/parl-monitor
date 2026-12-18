@@ -10,6 +10,7 @@
 #     >> ~/runner/logs/sd-committee-pdfs-backfill.log 2>&1 &
 #
 #     SD_PDFS_SECONDS   time budget (default 18000)
+#     SD_PDFS_REDO=1    re-read documents already read (after a reader fix)
 #     SD_PDFS_CDX       comma list of saved CDX listing files (default: ask the Wayback index)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of

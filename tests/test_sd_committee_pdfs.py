@@ -79,6 +79,26 @@ class SdCommitteePdfTests(unittest.TestCase):
         self.assertEqual(t.parse_cdx(cdx), {"500000103": ("2011-09-22", [(
             "20220808133020", "https://www.senedd.assembly.wales/documents/s500000103/22%20September%202011.pdf")])})
 
+    def test_2017_layout_and_ministers(self):
+        lines = ["Cofnod y Trafodion", "The Record of Proceedings", "Y Pwyllgor Craffu ar Waith y Prif Weinidog",
+                 "Committee for the Scrutiny of the First Minister", "27/10/2017", "Committee Transcripts",
+                 "Contents", "4", "Ministerial Scrutiny Session—The Rights of Children and Young People",
+                 "Committee members in attendance", "Ann Jones", "", "Llafur", "", "Bywgraffiad|Biography", "",
+                 "Labour", "Lynne Neagle", "", "Llafur", "", "Labour", "Others in attendance",
+                 "The meeting began 10:00.",
+                 "Ministerial Scrutiny Session—The Rights of Children and Young People", "[1]",
+                 "Ann Jones: Good morning.", "[2]", "The First Minister (Carwyn Jones): Yes.", "", "on abortion."]
+        committee, dated, members, turns = t.parse_transcript(lines)
+        self.assertEqual(committee, "Committee for the Scrutiny of the First Minister")
+        self.assertEqual(dated, "2017-10-27")
+        self.assertEqual(members, ["Ann Jones", "Lynne Neagle"])
+        self.assertEqual(turns[1], ("The First Minister (Carwyn Jones)",
+                                    "Ministerial Scrutiny Session—The Rights of Children and Young People",
+                                    "Yes. on abortion."))
+        idx = {"carwyn jones": "154"}
+        self.assertTrue(t.is_member(turns[1][0], members, idx))
+        self.assertFalse(t.is_member("Ms Cornish", members, idx))
+
 
 if __name__ == "__main__":
     unittest.main()
