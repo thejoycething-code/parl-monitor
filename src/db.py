@@ -702,14 +702,15 @@ CREATE TABLE IF NOT EXISTS un_diplomats (
 );
 CREATE INDEX IF NOT EXISTS un_diplomats_mission ON un_diplomats(mission);
 CREATE TABLE IF NOT EXISTS un_delegates (
-  session INTEGER NOT NULL,       -- General Assembly session (65 = 2010-11)
-  symbol TEXT NOT NULL,           -- ST/SG/SER.C/L.619
+  body TEXT NOT NULL DEFAULT 'ga',  -- ga | csw (Status of Women) | cpd (Population and Development)
+  session INTEGER NOT NULL,       -- ga: the session (65 = 2010-11); csw, cpd: the year
+  symbol TEXT NOT NULL,           -- ST/SG/SER.C/L.619, E/CN.6/2025/INF/1
   heading TEXT NOT NULL,          -- the state as the list prints it
   mission TEXT,                   -- un_missions code where the heading matches one
   seq INTEGER NOT NULL,           -- order within the state's delegation
-  role TEXT NOT NULL,             -- head|representative|alternate|adviser
+  role TEXT NOT NULL,             -- head|representative|alternate|adviser|delegate
   title TEXT, name TEXT NOT NULL, name_key TEXT, function TEXT,
-  PRIMARY KEY (session, heading, seq)
+  PRIMARY KEY (body, session, heading, seq)
 );
 CREATE INDEX IF NOT EXISTS un_delegates_mission ON un_delegates(mission);
 CREATE INDEX IF NOT EXISTS un_delegates_name ON un_delegates(name_key);
@@ -3873,12 +3874,32 @@ def init_db(conn):
     return _init_db(conn)
 
 
+def _migrate_un_delegates(conn):
+    """un_delegates gained `body` (and it joined the key) on 18 December 2026,
+    hours after it was made for the General Assembly lists alone: rebuild an
+    older table, its rows kept as 'ga'."""
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(un_delegates)")}
+    if not cols or "body" in cols:
+        return
+    conn.execute("ALTER TABLE un_delegates RENAME TO un_delegates_old")
+    for name in ("un_delegates_mission", "un_delegates_name"):
+        conn.execute("DROP INDEX IF EXISTS " + name)
+    start = SCHEMA.index("CREATE TABLE IF NOT EXISTS un_delegates (")
+    end = SCHEMA.index("CREATE TABLE IF NOT EXISTS un_people (")
+    conn.executescript(SCHEMA[start:end])
+    conn.execute("INSERT INTO un_delegates (body, session, symbol, heading, mission, seq, role, title, name,"
+                 " name_key, function) SELECT 'ga', session, symbol, heading, mission, seq, role, title, name,"
+                 " name_key, function FROM un_delegates_old")
+    conn.execute("DROP TABLE un_delegates_old")
+
+
 def _init_db(conn):
     from src import vote_intern   # eu_votes and sp_votes are stored as numbers
     vote_intern.ensure_for(conn, SCHEMA)
     conn.executescript(SCHEMA)
     _migrate_gaps(conn)
     _migrate_campaign_names(conn)
+    _migrate_un_delegates(conn)
     # amendment_text gained reader_version on 16 October 2026, the day it was made.
     at_cols = {r[1] for r in conn.execute("PRAGMA table_info(amendment_text)")}
     if at_cols and "reader_version" not in at_cols:

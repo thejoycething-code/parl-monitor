@@ -52,7 +52,7 @@ ROLES = {
 # continues the entry above it (long posts wrap).
 HONORIFIC = re.compile(
     r"^(?:(?:H\.\s?E\.|S\.\s?E\.|H\.\s?R\.\s?H\.|S\.\s?A\.\s?R\.|Excmo\.?|Excma\.?|"
-    r"Mr\.|Mrs\.|Ms\.|Miss|Mme\.?|Mlle\.?|Melle\.?|M\.|Dr\.|Dra\.|Sr\.|Sra\.|Srta\.|"
+    r"The Honourable|The Hon\.|Mr\.|Mrs\.|Ms\.|Miss\.?|Mme\.?|Mlle\.?|Melle\.?|M\.|Dr\.|Dra\.|Sr\.|Sra\.|Srta\.|"
     r"Prof\.|Professor|Sheikh|Sheikha|Shaikh|Shaikha|Archbishop|Monsignor|Mgr\.?|Msgr\.?|"
     r"Rev\.|Reverend|Father|Sister|Dato'?|Datuk|Tan Sri|Prince|Princess|King|Queen|"
     r"Lord|Lady|Sir|Dame|Br\.|Brother|Fr\.|Cardinal|Baroness|Baron|Count|Countess|Hon\.|Honourable|Honorable|Ambassador|Senator|Sen\.)\s)")
@@ -171,14 +171,189 @@ def mission_for(heading, missions):
 
 
 def store(conn, session, symbol, rows, missions):
-    conn.execute("DELETE FROM un_delegates WHERE session=?", (session,))
+    """A General Assembly list (rows from parse())."""
+    return store_body(conn, "ga", session, symbol, [r[1:] for r in rows], missions)
+
+
+# ------------------------------------------------- the two social commissions
+# The Commission on the Status of Women (E/CN.6) and the Commission on
+# Population and Development (E/CN.9) print a list of delegations every year:
+# the two bodies where the abortion, family and gender texts are negotiated,
+# and the only delegation lists the UN still prints after 2017. Their lists
+# are tables (country | representative | alternates | advisers), so they are
+# read from the layout text, page by page, with each page's columns found
+# from where the names start. A list that is a scan (CSW 2012) or that is not
+# on docs.un.org gives nothing and is logged.
+COMMISSIONS = {"csw": ("E/CN.6", "Commission on the Status of Women"),
+               "cpd": ("E/CN.9", "Commission on Population and Development")}
+FIRST_YEAR = 2010
+SEG = re.compile(r"\S+(?: \S+)*")
+COLUMN_ROLES = ("representative", "alternate", "adviser")
+# Two entries whose columns sit one space apart run into one segment
+# ("Marc Pecsteen de H.E. Mrs. Karen Van Buytswerve"): split at the second
+# form of address.
+INNER = re.compile(r"\s(?=(?:H\.\s?E\.|S\.\s?E\.|H\.H\.|Mr\.|Mrs\.|Ms\.|Miss\.?|Mme|Dr\.|Sr\.|Sra\.|The Honourable)\s)")
+FUNCTION_WORDS = re.compile(r"\b(?:of|the|for|to|and|on|in|Ministry|Minister|Council|Department|Office|Mission)\b")
+HOD = re.compile(r"\s*\((?:HOD|Head of Delegation|Chef de (?:la )?d[ée]l[ée]gation|Jefe de (?:la )?Delegaci[óo]n)\)", re.I)
+
+
+def commission_symbols(body, year):
+    """The revised list first (it is the fuller one), then the first."""
+    prefix = COMMISSIONS[body][0]
+    return ["{0}/{1}/INF/1/Rev.1".format(prefix, year), "{0}/{1}/INF/1".format(prefix, year)]
+
+
+def _columns(starts):
+    """Cluster where names start on a page into columns (left edges)."""
+    cols = []
+    for s in sorted(starts):
+        if cols and s - cols[-1][0] <= 8:
+            cols[-1][1] += 1
+        else:
+            cols.append([s, 1])
+    return [c for c, n in cols if n >= 2]
+
+
+def _full(start, text, col, cols):
+    """Whether a segment ran to its column's right edge (so may wrap)."""
+    width = (cols[col + 1] - cols[col]) if col + 1 < len(cols) else 34
+    return (start + len(text)) - cols[col] >= width - 8
+
+
+def parse_table(pages, is_state):
+    """Rows (heading, seq, role, title, name, function) from a commission's
+    table pages (layout text, one string a page). is_state(text) says whether
+    a country-column text is a state (wrapped names are joined first)."""
+    rows, heading, seq = [], None, 0
+    open_ = {}                     # column -> (index in rows of its last entry, line number, had a title)
+    n = 0
+    for page in pages:
+        lines = page.splitlines()
+        starts = [s for l in lines for s, t in ((m.start(), m.group(0)) for m in SEG.finditer(l))
+                  if s > 8 and HONORIFIC.match(t + " ")]
+        cols = _columns(starts)
+        if not cols:
+            continue
+        left = cols[0] - 3
+        roles = COLUMN_ROLES if len(cols) == 3 else None
+        def country_of(k):
+            return " ".join(m.group(0) for m in SEG.finditer(lines[k]) if m.start() < left) if k < len(lines) else ""
+
+        for k, line in enumerate(lines):
+            n += 1
+            segs = []
+            for m in SEG.finditer(line):
+                at, text = m.start(), m.group(0)
+                pieces = []
+                for piece in INNER.split(text):
+                    if pieces and re.fullmatch(r"(?:H\.\s?E\.|S\.\s?E\.|H\.H\.)", pieces[-1][1]):
+                        pieces[-1] = (pieces[-1][0], pieces[-1][1] + " " + piece)    # "H.E." + "Mrs. Karen ..."
+                    else:
+                        pieces.append((at, piece))
+                    at += len(piece) + 1
+                segs.extend(pieces)
+            if not segs:
+                continue
+            if re.match(r"\s*Country\b", line) or re.search(r"\b\d+/\d+\s*$", line) and len(segs) <= 2:
+                continue                                       # the header, the page footer
+            country = " ".join(t for s, t in segs if s < left)
+            names = [(s, t) for s, t in segs if s >= left]
+            if country:
+                joined = (heading + " " + country) if heading else country
+                if heading and not seq and is_state(joined):
+                    heading = joined                           # "Antigua and" / "Barbuda"
+                elif is_state(country):
+                    heading, seq, open_ = country, 0, {}
+                elif heading and is_state(joined):
+                    heading = joined
+                elif is_state(country + " " + country_of(k + 1)):
+                    heading, seq, open_ = country + " " + country_of(k + 1), 0, {}   # "Antigua and" / "Barbuda"
+                    lines[k + 1] = " " * left + lines[k + 1][left:] if len(lines[k + 1]) > left else ""
+                else:
+                    heading, seq, open_ = None, 0, {}          # a body that is not a state
+            if not heading:
+                continue
+            for s, t in names:
+                col = min(range(len(cols)), key=lambda i: abs(cols[i] - s))
+                last, last_line, cut = open_.get(col, (None, None, False))
+                head = bool(HOD.search(t))
+                t = HOD.sub("", t).strip(' "“”')
+                if not t:
+                    continue
+                # A line with no form of address continues the entry above it
+                # in that column when it is plainly a post ("Supreme Council
+                # for Women of the"), a lone word, or the rest of a titled
+                # name cut at the line end ("Dr. Mohammad Arifur" / "Rahman
+                # Sheikh": the line above ran to its column's edge). Otherwise
+                # it is a delegate printed without one.
+                cont = last is not None and not HONORIFIC.match(t + " ") and (
+                    t[:1].islower() or len(t.split()) == 1
+                    or (len(t.split()) > 3 and FUNCTION_WORDS.search(t))
+                    or re.search(r"[-–,]$|\b(?:of|and|the|de|del|la)$", rows[last][4] + " " + (rows[last][5] or ""))
+                    or (cut and last_line == n - 1 and len(t.split()) <= 3))
+                if cont:
+                    h, sq, r, ti, nm, fn = rows[last]
+                    if fn or re.search(r"[–,]$", nm) or (len(t.split()) > 3 and FUNCTION_WORDS.search(t)):
+                        fn = ((fn or "") + " " + t).strip()
+                    else:
+                        nm = (nm + " " + t).strip()
+                    rows[last] = (h, sq, r, ti, nm, fn)
+                    open_[col] = (last, n, _full(s, t, col, cols))
+                    continue
+                title, name, function = _split(re.sub(r"\s+[–-]\s+", ", ", t, count=1))
+                if not name:
+                    continue
+                seq += 1
+                role = "head" if head else (roles[col] if roles else "delegate")
+                rows.append((heading, seq, role, title, name, function))
+                open_[col] = (len(rows) - 1, n, _full(s, t, col, cols))
+    # tidy a name cut before its function: "Al Awadhi –"
+    out = []
+    for h, sq, r, ti, nm, fn in rows:
+        nm = nm.rstrip(" –-,")
+        if not fn and ", " in nm:
+            nm, _, fn = nm.partition(", ")
+        # A stray fragment ("W.", "z", "Mr.") is not a delegate.
+        if len([w for w in nm.split() if len(w.strip(".")) >= 2 and w[:1].isalpha()]) < 2:
+            continue
+        out.append((h, sq, r, ti, nm.strip(), (fn or "").strip(" –-,") or None))
+    return out
+
+
+def state_matcher(missions):
+    keys = set()
+    for code, name, long_name in missions:
+        keys |= state_keys(name) | state_keys(long_name or "")
+    keys |= state_keys("Nauru")         # a member with no New York mission
+
+    def is_state(text):
+        return bool(state_keys(text) & keys)
+    return is_state
+
+
+def store_body(conn, body, session, symbol, rows, missions):
+    """Rows (heading, seq, role, title, name, function) for one list."""
+    conn.execute("DELETE FROM un_delegates WHERE body=? AND session=?", (body, session))
     codes = {}
-    for part, heading, seq, role, title, name, function in rows:
+    for heading, seq, role, title, name, function in rows:
         if heading not in codes:
             codes[heading] = mission_for(heading, missions)
         conn.execute(
-            "INSERT OR REPLACE INTO un_delegates (session, symbol, heading, mission, seq, role,"
-            " title, name, name_key, function) VALUES (?,?,?,?,?,?,?,?,?,?)",
-            (session, symbol, heading, codes[heading], seq, role, title, name,
-             fold(name), function))
+            "INSERT OR REPLACE INTO un_delegates (body, session, symbol, heading, mission, seq, role,"
+            " title, name, name_key, function) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+            (body, session, symbol, heading, codes[heading], seq, role, title, name, fold(name), function))
     return len(rows), sum(1 for c in codes.values() if c is None)
+
+
+def document_pages(client, symbol):
+    """Layout text of each page of a docs.un.org PDF; [] when the symbol is
+    not there (the not-found page) or the PDF has no text layer."""
+    import io
+    import pypdf
+    from src.ingest import un_docs
+    raw = un_docs._guarded(client).get_bytes(un_docs.doc_url(symbol), "undocs",
+                                             "text-" + symbol.replace("/", "-"))
+    if raw[:5] != b"%PDF-":
+        return None
+    reader = pypdf.PdfReader(io.BytesIO(raw))
+    return [(p.extract_text(extraction_mode="layout") or "") for p in reader.pages]
