@@ -189,16 +189,25 @@ INICIATIVAS_TITLE = re.compile(r"^\s*iniciativas\b", re.I)
 # with self-closing anchors <a name="Propo1"/>; some issues also carry
 # "#ProposicionUOR<n>" (urgente u obvia resolución) and "#ProposicionOG<n>".
 PROP_INDEX = re.compile(r'class="Indice" href="#(Propo(?:sicion)?(?:UOR|OG|Ac)?)(\d+)">(.*?)</a>', re.S)
-PROP_ANCHOR = re.compile(r'<a name="([A-Za-z]+?)(\d*)"\s*(?:/>|>\s*</a>)')
+PROP_ANCHOR = re.compile(r'<a name="([A-Za-z]+?)(\d*(?:-\d+)?)"\s*(?:/>|>\s*</a>)', re.I)
+# Before about May 2010 (18 December 2026, raw-2026-12-18) the anexos index each
+# one as <li><font><a href="#Prop20091110-1">C</a>on punto de acuerdo ...</font>
+# and open its block with <a NAME="Prop20091110-1"></a>: the title is the link
+# letter and the text after it.
+PROP_INDEX_2009 = re.compile(r'<a href="#(Prop)(\d{8}-\d+)">(.*?)(?:</font>|</li>)', re.S | re.I)
+
+
+def _key(n):
+    return n if "-" in n else int(n)
 
 
 def _prop_blocks(page):
     out = {}
     marks = list(PROP_ANCHOR.finditer(page or ""))
     for i, m in enumerate(marks):
-        if m.group(2):
+        if m.group(2) and m.group(2)[0] != "-":
             end = marks[i + 1].start() if i + 1 < len(marks) else len(page)
-            out[(m.group(1), int(m.group(2)))] = page[m.end():end]
+            out[(m.group(1), _key(m.group(2)))] = page[m.end():end]
     return out
 
 
@@ -212,6 +221,10 @@ def proposiciones(page, date, url):
         if (name, int(n)) not in seen:
             seen.add((name, int(n)))
             index.append((name, int(n), mxa.text_of(t)))
+    for name, n, t in PROP_INDEX_2009.findall(page or ""):
+        if (name, n) not in seen:
+            seen.add((name, n))
+            index.append((name, n, mxa.text_of(re.sub(r"</?a\b[^>]*>", "", t))))
     blocks = _prop_blocks(page)
     out = []
     for name, n, title in index:
