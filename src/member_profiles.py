@@ -402,6 +402,38 @@ def sql_positions(sql):
     return run
 
 
+def _pe_positions(conn, key):
+    """Peru: as sql_positions, with `linked` true where the member was inferred
+    as the one absent from the vote who fits a partly printed name
+    (pe_votes_inferred_links, Chris 18 December 2026: linked, flagged)."""
+    if _rows(conn, "SELECT name FROM sqlite_master WHERE name = 'pe_votes_inferred_links'"):
+        got = _rows(conn, "SELECT v.member_key, v.name_raw, v.bancada, v.position, v.inferred, "
+                          "l.rule FROM pe_votes v LEFT JOIN pe_votes_inferred_links l "
+                          "ON l.division_key = v.division_key AND l.name_raw = v.name_raw "
+                          "AND l.member_key = v.member_key WHERE v.division_key = ?", (key,))
+    else:                                     # a store from before the links table
+        got = [tuple(r) + (None,) for r in _rows(
+            conn, "SELECT member_key, name_raw, bancada, position, inferred FROM pe_votes "
+                  "WHERE division_key = ?", (key,))]
+    return [{"member_id": r[0], "name": r[1], "party": r[2], "position": r[3],
+             "derived": bool(r[4]), "linked": bool(r[5])} for r in got]
+
+
+def _pe_note(v):
+    if v.get("linked"):
+        return ("member INFERRED: the name is only partly printed; the one member missing "
+                "from this vote whose name fits it")
+    return None
+
+
+# Peru's printed codes, spelt out (COM, 18 December 2026: away on committee
+# business, printed CO; never scored as a vote cast).
+PE_POSITIONS = {"SI": "sí", "NO": "no", "ABST": "abstención", "SR": "sin respuesta",
+                "AUS": "ausente", "LO": "licencia oficial", "LE": "licencia por enfermedad",
+                "LP": "licencia personal", "LV": "licencia", "SUS": "suspendido",
+                "PRES": "presidencia", "COM": "en comisión, away on committee business"}
+
+
 def store_derived(module):
     """The store's own X5 derivation (src/<cc>_store.derived_member_positions)."""
     def run(conn, key):
@@ -1234,8 +1266,7 @@ SPECS = {
     "pe": Spec(
         "pe", "SELECT member_key, name, bancada, chamber, district, status = 'en-ejercicio' "
               "FROM pe_members",
-        sql_positions("SELECT member_key, name_raw, bancada, position, inferred FROM pe_votes "
-                      "WHERE division_key = ?"),
+        _pe_positions, vote_note=_pe_note, position_words=PE_POSITIONS,
         vote_parties="SELECT v.member_key, v.name_raw, v.bancada, MIN(d.date), MAX(d.date) FROM "
                      "pe_votes v JOIN pe_divisions d USING (division_key) GROUP BY 1, 2, 3",
         extra="SELECT member_key, 'Party', party FROM pe_members",
@@ -1527,6 +1558,7 @@ def build(conn, cc, today, config_dir=None, since_vote=False):
                 "date": it["date"], "title": it["title"], "key": it["key"], "division": div,
                 "position": ce.clean(p.get("position")) or "(no position recorded)",
                 "party": party, "basis": basis, "derived": bool(p.get("derived")),
+                "linked": bool(p.get("linked")),
                 "areas": it["areas"], "tier": it["tier"], "watched": it["watched"],
                 "url": it["url"], "takeaway": it.get("takeaway"), "own": it.get("own"),
                 "group_title": it.get("group_title"), "judge": it.get("judge"),
