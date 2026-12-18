@@ -1884,6 +1884,8 @@ ON_DEMAND = {
                                       "NI committee Minutes of Evidence from the AIMS portal; 16 Dec 2026)",
     "Senedd committee PDFs backfill": "run by hand on the Mac Mini (jobs/sd-committee-pdfs-backfill.sh, "
                                       "Senedd committee transcripts 2010 to Nov 2017 from Wayback PDFs; 18 Dec 2026)",
+    "Commons evidence archive backfill": "run by hand on the Mac Mini (jobs/uk-oral-evidence-wayback-backfill.sh, "
+                                         "Commons select committee evidence 2010-13 from Internet Archive copies; 18 Dec 2026)",
     "Senedd committees backfill": "run by hand on the Mac Mini (jobs/sd-committees-backfill.sh, "
                                   "Senedd committee transcripts 2016 on; 16 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
