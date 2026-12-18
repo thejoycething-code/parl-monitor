@@ -627,6 +627,18 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(d["question"], "The question is that the amendment be agreed to.")
         self.assertEqual(d["result"], "Amendment negatived.")
 
+    def test_tasmania_lists_run_together_in_one_cell(self):
+        body = [("tbl", [["AYES 5", "NOES 3"], ["", ""],
+                         ["Mr Booth (Teller) Mr McKim Mr Morris Ms O'Connor Mr O'Halloran",
+                          "Ms Archer Mr Bacon (Teller) Mr Best"]]),
+                ("p", "Motion so negatived.")]
+        d = V.parse_tas(body)[0]
+        ayes = [n for n, v, _t in d["votes"] if v == "aye"]
+        noes = [n for n, v, _t in d["votes"] if v == "no"]
+        self.assertEqual(ayes, ["Mr Booth", "Mr McKim", "Mr Morris", "Ms O'Connor", "Mr O'Halloran"])
+        self.assertEqual(noes, ["Ms Archer", "Mr Bacon", "Mr Best"])
+        self.assertIn(("Mr Bacon", "no", True), d["votes"])
+
     def test_act_hansard_columns(self):
         raw = fixture_bytes("act_hansard_260924_p114-118.pdf")
         pages = pdf_text(raw).split("\n=====PAGE\n")
