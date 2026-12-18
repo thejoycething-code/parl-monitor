@@ -63,6 +63,26 @@ SCHEMA = (
         authors   INTEGER,
         read_on   TEXT,
         PRIMARY KEY (period, number))""",
+    # A partly printed name linked to the one member absent from that vote who
+    # fits it (tools/pe_congress_roster.py link_one_absent; Chris, 18 December
+    # 2026: "Link them, flagged"): every such link, so it shows as inferred and
+    # undo_one_absent can take it back.
+    """CREATE TABLE IF NOT EXISTS pe_votes_inferred_links (
+        division_key TEXT NOT NULL,
+        name_raw     TEXT NOT NULL,
+        member_key   TEXT NOT NULL,
+        rule         TEXT NOT NULL,      -- 'one-absent': the only member missing from the vote who fits
+        linked_on    TEXT,
+        PRIMARY KEY (division_key, name_raw))""",
+    # The 2006-2021 registers' bill pages read for proponent and authors
+    # (tools/pe_congress_roster.py --bill-authors, 18 December 2026): one row each.
+    """CREATE TABLE IF NOT EXISTS pe_bill_docs (
+        bill_key  TEXT PRIMARY KEY,   -- '00643/2016-2021' (pe_bills)
+        printed   TEXT,               -- the number as the page prints it: '00643/2016-CR'
+        proponent TEXT,
+        authors   INTEGER,            -- named on the page
+        linked    INTEGER,            -- of them, matched to one member of that Congress
+        read_on   TEXT)""",
     """CREATE TABLE IF NOT EXISTS pe_members (
         member_key   TEXT PRIMARY KEY,   -- 'senado/velasquez-garcia-miguel-angel'
         chamber      TEXT NOT NULL,      -- 'senado' / 'diputados'
@@ -232,7 +252,8 @@ SCHEMA = SCHEMA + (
 )
 
 TABLES = ("pe_members", "pe_bills", "pe_divisions", "pe_votes", "pe_vote_files", "pe_rulings",
-          "pe_vote_ocr", "pe_questions", "pe_roster_docs", "pe_votes_split")
+          "pe_vote_ocr", "pe_questions", "pe_roster_docs", "pe_votes_split", "pe_bill_docs",
+          "pe_votes_inferred_links")
 
 
 def ensure_schema(conn):
