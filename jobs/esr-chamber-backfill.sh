@@ -21,7 +21,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Spain regional speeches backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/esr_chamber.py --max-docs 200 --budget-seconds "${ESRC_SECONDS:-12600}" ${ESRC_ONLY:+--only "$ESRC_ONLY"}
+python3 tools/esr_chamber.py --max-docs "${ESRC_DOCS:-200}" --budget-seconds "${ESRC_SECONDS:-12600}" ${ESRC_ONLY:+--only "$ESRC_ONLY"}
 case $? in
   0) ;;
   3) echo "  [gap] some Diarios were not read or are left (lines above); run it again. Not a failure." ;;
