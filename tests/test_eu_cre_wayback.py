@@ -1,5 +1,6 @@
 """EU verbatim reports of 2019-21 from archived copies (18 December 2026)."""
 
+import json
 import os
 import sqlite3
 import sys
@@ -25,8 +26,12 @@ class FakeClient:
     def __init__(self, pages):
         self.pages = pages
 
-    def get_bytes(self, url, feed, slug, timeout=None):
+    def get_bytes(self, url, feed, slug, timeout=None, archive=True):
         from src.http import FetchError
+        if "/cdx/" in url:
+            items = [k for k in self.pages if "-ITM-" in k and k.split("-ITM-")[0] in url]
+            return json.dumps([["original"]] + [["http://x/doceo/document/" + k + "_EN.html"]
+                                                for k in items]).encode()
         for date, page in self.pages.items():
             if date in url:
                 return page.encode("utf-8")
@@ -61,3 +66,15 @@ def test_run_stores_words_under_the_turns_person_and_logs_missing_days():
     assert row[0] == "CRE-9-2020-01-15-3-011-0000" and row[1] == "197"
     assert row[2].startswith("Mr President")
     assert any("2020-02-12" in g for g in gaps) and any("1 contribution" in g for g in gaps)
+
+
+def test_a_report_cut_short_is_completed_from_its_items():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    _turn(conn, "P8_CRE-REV(2016)03-08(2-381-0000)", "300", "2016-03-08", "Abortion in Europe")
+    cut = PAGE[:PAGE.index('<a name="3-011-0000">')]          # the Archive kept the first part
+    item = ('<a name="2-381-0000"></a><p class="contents"><span class="bold">Anna Maria '
+            'Corazza Bildt (PPE).</span> \u2013 Fru talman! Abort.</p>')
+    client = FakeClient({"CRE-8-2016-03-08-ITM-012": item, "CRE-8-2016-03-08": cut})
+    turns, stored, gaps = w.run(conn, client, "2026-12-18", log=lambda *a: None)
+    assert (turns, stored, gaps) == (1, 1, [])
+    assert conn.execute("SELECT excerpt FROM eu_speeches").fetchone()[0] == "Fru talman! Abort."
