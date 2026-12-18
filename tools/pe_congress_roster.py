@@ -315,7 +315,18 @@ def roster_index(conn, period):
 # register misplaces her comma); María Teresa Céspedes Cárdenas as 'CÉSPEDES
 # CÁRDENAS DE VELÁSQUEZ'. Each pair of surnames is one member's in that Congress
 # (checked 13 December 2026). Keys are written as _key reads them.
-ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot"},
+# (Written as _key reads them: T as I, W as V.) The ruled sheets of 17 February
+# 2026 print surnames and one given name, read with letters lost; each below fits
+# one member of the Congress only (18 December 2026).
+ALIASES = {2021: {"ECHAIZ RAMOS": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot",
+                  "ECHA RAMOS YDA DE NUNEZ": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot",
+                  "ECHAN RAMOS YDA DE NUNEZ": "congreso/2021-2026/echaiz-de-nunez-izaga-gladys-margot",
+                  "BUSIAMANIE ERNESIO": "congreso/2021-2026/bustamante-donayre-carlos-ernesto",
+                  "BLSIAMANIE ERNESIO": "congreso/2021-2026/bustamante-donayre-carlos-ernesto",
+                  "EUSIAMANIE ERNESIO": "congreso/2021-2026/bustamante-donayre-carlos-ernesto",
+                  "JERIORE": "congreso/2021-2026/jeri-ore-jose-enrique",
+                  "JERIOAE": "congreso/2021-2026/jeri-ore-jose-enrique",
+                  "SP AZURIIN LOAYZA": "congreso/2021-2026/azurin-loayza-alfredo"},
            2020: {"CESPEDES CARDENAS DE": "congreso/2020-2021/cespedes-cardenas-maria-teresa"},
            2016: {"MULDER BEDOYA": "congreso/2016-2019/mulder-bedoya-claude-maurice",
                   "HERESI CHICOMA": "congreso/2016-2019/heresi-chicoma-saleh-carlos-salvador",
