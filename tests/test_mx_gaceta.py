@@ -612,3 +612,22 @@ class LxiAnexoTests(unittest.TestCase):
         self.assertFalse(g.done_day(conn, "prop/2011-03-01"))
         self.assertTrue(g.done_day(conn, "prop/2020-03-01"))
         self.assertTrue(g.done_day(conn, "prop/2011-03-02"))
+
+
+def test_proposiciones_2009_layout():
+    # Sep 2009 to about May 2010: "#Prop<date>-<n>" links, uppercase NAME anchors.
+    page = ('<b><font size=+0><a href="#Proposiciones">Proposiciones</a></font></b>\r\n<ul>\r\n<li>\r\n'
+            '<font size=+0><a href="#Prop20091110-1">C</a>on punto de acuerdo, relativo a la vida,\r\n'
+            'a cargo del diputado Jos&eacute; Luis Soto\r\nOseguera, del Grupo Parlamentario del PRI</font></li></ul>\r\n'
+            '<ul>\r\n<li>\r\n<font size=+0><a href="#Prop20091110-2">C</a>on punto de acuerdo, sobre salud, '
+            'a cargo de la diputada Ana P&eacute;rez, del Grupo Parlamentario del PAN</font></li></ul>\r\n'
+            '<p><a NAME="Proposiciones"></a>\r\n<a NAME="Prop20091110-1"></a>\r\n'
+            '<font color="#c00000">CON PUNTO DE ACUERDO, RELATIVO A LA VIDA</font><p>Primero texto.</p>\r\n'
+            '<p><a NAME="Prop20091110-2"></a><p>Segundo texto.</p><a NAME="Excitativas"></a><p>Otra cosa</p>')
+    out = g.proposiciones(page, "2009-11-10", "http://x/2009/nov/20091110-III.html")
+    assert [p["n"] for p in out] == ["Prop20091110-1", "Prop20091110-2"]
+    assert out[0]["title"].startswith("Con punto de acuerdo, relativo a la vida")
+    assert out[0]["asker"] == "José Luis Soto Oseguera" and out[0]["party"] == "PRI"
+    assert "Primero texto." in out[0]["text"] and "Segundo" not in out[0]["text"]
+    assert "Otra cosa" not in out[1]["text"]
+    assert out[1]["url"].endswith("#Prop20091110-2")
