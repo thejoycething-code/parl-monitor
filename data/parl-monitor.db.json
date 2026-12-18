@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9489809408,
+  "bytes": 9493401600,
   "form": "shards",
   "gz_bytes": 183524939,
-  "gz_total_bytes": 1914728851,
-  "manifest_sha256": "4e6d4969f2aec223941a7de3f639e2eac14df4c882aefe6593fa2eeb4210e898",
+  "gz_total_bytes": 1915694721,
+  "manifest_sha256": "fc17d04ff9d3d31a6aeed6eb23d574672c01805fcfafb85d5029fb32a6c344a1",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T17:13:07Z",
-  "sha256": "0f788ec97f0771f2f6f54bb31eab4490da43ccc055f6da8e046b6f6e500535b3",
+  "published_utc": "2026-12-18T17:19:08Z",
+  "sha256": "c5ea81f1668364a47382e4cfb6083ecd3dfb81a78a2991223403f7f00ccad5b5",
   "shards": {
     "ar": {
       "asset": "store-ar-a48ab608c50e5989.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "8f020a80477b2847667e1fd5668d75145c1c7df72d7f8b0ab54beb2b7f025c53"
     },
     "core": {
-      "asset": "store-core-c58b2c1dfa14a43e.db.gz",
+      "asset": "store-core-b7a1fdcc24f6fdd0.db.gz",
       "bytes": 400011264,
-      "gz_bytes": 71522024,
-      "gz_sha256": "c58b2c1dfa14a43e21008dd9fd18deef20aa2d103daffaab03d9e8c0a6b00142",
-      "sha256": "6b9e03866f7d30b4dd2ace1ff10d1a2a6ed1fcfa0a94019da8ba7d2513768db8"
+      "gz_bytes": 71522152,
+      "gz_sha256": "b7a1fdcc24f6fdd05713b282f9e0847d4ff6eee4bdeb5fb9657f91b235a880a8",
+      "sha256": "3b702fd6b812d679a5b873a2942655c8a985946dc8676f1f7a953146eefea7eb"
     },
     "de": {
       "asset": "store-de-abac78aefe0a1940.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "be3ad5eafad44ec0f3c8891f935ad8c42e6905e75eacaf0a256b1cdc858ca657"
     },
     "pe": {
-      "asset": "store-pe-2e828755720dd04c.db.gz",
-      "bytes": 395329536,
-      "gz_bytes": 44912196,
-      "gz_sha256": "2e828755720dd04ca828ed2f7f8cd83d5604e8f33113491eb986f0a0e25228e5",
-      "sha256": "0ff1d259c5b64bb2e2ce2e6e09d3ec33325aa691d6ee682f7c9a99bddf9a87a4"
+      "asset": "store-pe-bd24a5ef2cee8ef5.db.gz",
+      "bytes": 398737408,
+      "gz_bytes": 45877914,
+      "gz_sha256": "bd24a5ef2cee8ef5b6b380407616fe6699c85246108c5c2280461670ab491b74",
+      "sha256": "c5e5928a6faebaeed72332a22063e2ec5e40165c9a7bf6a52213c86032a5e5af"
     },
     "pl": {
       "asset": "store-pl-1df510cd1f1b232a.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "425365568396db245d5a24dc642012b2adf2725e02ca8a93232d891d3533ec82"
     },
     "runs": {
-      "asset": "store-runs-9e754e367ba34504.db.gz",
+      "asset": "store-runs-d7ac86076bbe5cb4.db.gz",
       "bytes": 249856,
-      "gz_bytes": 78274,
-      "gz_sha256": "9e754e367ba345049494a370eedd9275ab888d5ccd3d2e19dbb9ca083e816145",
-      "sha256": "293c7ab6b06f0088c60064dc0e741216fa7a7e3047274772611d8a36c013abff"
+      "gz_bytes": 78298,
+      "gz_sha256": "d7ac86076bbe5cb4920c4b1dfeb131837f1e0fed9719bcdfec9fa8dec46268c9",
+      "sha256": "8cd9c55773ce28511e1fa2b8c7b1507d48c0f79bf99176d7c9be1e7b03e0ae63"
     },
     "sk": {
       "asset": "store-sk-1fcf9ebe614fbac0.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "e5d7b3b2f24d9b65f97a4386a96e9e1ec0c411aed1306adbbd957adfe07f13d6",
+  "store_sha": "7f9070994dead65cca20fbf803792acf2be1f34efb48be5230a17bcc491f73aa",
   "tables": {
-    "_delta_applied": 1741,
+    "_delta_applied": 1742,
     "ad_spend": 1771,
     "amendment_text": 129984,
     "amendment_text_tries": 12585,
@@ -691,7 +691,7 @@
     "fr_votes": 4468902,
     "fr_votes_n": 4468902,
     "fundraising_series": 15,
-    "gaps": 74033,
+    "gaps": 74034,
     "gov_departments": 27,
     "gov_doc_runs": 906,
     "gov_doc_text_reads": 5454,
@@ -713,7 +713,7 @@
     "gt_votes": 898893,
     "gt_votes_n": 898893,
     "hansard_sections": 2679,
-    "history_backfill_progress": 857,
+    "history_backfill_progress": 860,
     "hn_agenda_items": 1933,
     "hn_bills": 1583,
     "hn_divisions": 1206,
@@ -890,7 +890,7 @@
     "pa_speeches": 4116,
     "pa_tallies": 3152,
     "pa_tallies_read": 2,
-    "pe_bills": 16120,
+    "pe_bills": 28939,
     "pe_divisions": 9950,
     "pe_divisions_set_aside": 49,
     "pe_members": 970,
