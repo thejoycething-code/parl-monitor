@@ -1,0 +1,71 @@
+{
+ "deleted": "2026-12-18",
+ "why": "Chris's decision card, 18 December 2026: the 8 Sí rows the vote's own board does not show",
+ "division_key": "sen/2026-07-08/123/001",
+ "rows": [
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/bernardo-aleman-rodrigues",
+   "name": "Bernardo Alemán Rodríguez",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/carlos-manuel-gomes-urena",
+   "name": "Carlos Manuel Gómez Ureña",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/cristobal-venerado-antonio-castillo-liriano",
+   "name": "Cristóbal Venerado Antonio Castillo Liriano",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/eduard-alexis-espiritusanto-castillo",
+   "name": "Eduard Alexis Espiritusanto Castillo",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/felix-ramon-bautista-rosario",
+   "name": "Félix Ramón Bautista Rosario",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/julito-fulcar-encarnacion",
+   "name": "Julito Fulcar Encarnación",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/manuel-maria-rodrigues-ortega",
+   "name": "Manuel María Rodríguez Ortega",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  },
+  {
+   "division_key": "sen/2026-07-08/123/001",
+   "member_key": "sen/rafael-baron-duluc-rijo",
+   "name": "Rafael Barón Duluc Rijo",
+   "party": null,
+   "position": "SI",
+   "label": "Sí (tablero de votación)"
+  }
+ ]
+}
