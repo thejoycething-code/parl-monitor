@@ -189,23 +189,36 @@ INICIATIVAS_TITLE = re.compile(r"^\s*iniciativas\b", re.I)
 # with self-closing anchors <a name="Propo1"/>; some issues also carry
 # "#ProposicionUOR<n>" (urgente u obvia resolución) and "#ProposicionOG<n>".
 PROP_INDEX = re.compile(r'class="Indice" href="#(Propo(?:sicion)?(?:UOR|OG|Ac)?)(\d+)">(.*?)</a>', re.S)
-PROP_ANCHOR = re.compile(r'<a name="([A-Za-z]+?)(\d*(?:-\d+)?)"\s*(?:/>|>\s*</a>)', re.I)
+PROP_ANCHOR = re.compile(r'<a name="([A-Za-z]+?)(\d+[-A-Za-z0-9]*)?"\s*(?:/>|>\s*</a>)', re.I)
 # Before about May 2010 (18 December 2026, raw-2026-12-18) the anexos index each
 # one as <li><font><a href="#Prop20091110-1">C</a>on punto de acuerdo ...</font>
 # and open its block with <a NAME="Prop20091110-1"></a>: the title is the link
 # letter and the text after it.
-PROP_INDEX_2009 = re.compile(r'<a href="#(Prop)(\d{8}-\d+)">(.*?)(?:</font>|</li>)', re.S | re.I)
+PROP_INDEX_2009 = re.compile(r'<a href="#(Prop)(\d{8}[-A-Za-z0-9]*)">(.*?)(?:</font>|</li>)', re.S | re.I)
+OWN_PROP = re.compile(r"(?:Con punto de acuerdo|Proposici[oó]n|Propuesta)\b", re.I)
+# A few 2009 extra pages (20091028-I) carry one proposición alone: no index,
+# a red capitals heading "PROPOSICIÓN CON PUNTO DE ACUERDO ..., SUSCRITA POR
+# EL DIPUTADO X DEL GRUPO PARLAMENTARIO DEL Y" and the text after it.
+LONE_HEADING = re.compile(r'<font color="#c00000">(?:<font[^>]*>)?\s*(PROPOSICI(?:&Oacute;|Ó|O)N\s+CON\s+PUNTO'
+                          r'\s+DE\s+ACUERDO.*?)</font>', re.S)
+LONE_PRESENTER = re.compile(r",?\s*(?:a cargo|suscrita|presentada)\s+(?:de la|del|por la|por el|por)\s+"
+                            r"(?:diputad[oa]\s+)?(.+?),?\s+del?\s+(?:Grupo Parlamentario|Partido)\s+(?:del?\s+)?(.+?)\.?\s*$",
+                            re.S | re.I)
+# A deputy's proposición names its presenter; a page with none holds only the
+# governing bodies' acuerdos (Junta, Conferencia) or communications.
+DEPUTY_PRESENTER = re.compile(r"(?:a cargo|suscrit[oa]s?|presentada)\s+(?:de|del|de la|por|por la|por el|por los)\s+"
+                              r"(?:las?\s+|los?\s+)?diputad", re.I)
 
 
 def _key(n):
-    return n if "-" in n else int(n)
+    return int(n) if n.isdigit() else n
 
 
 def _prop_blocks(page):
     out = {}
     marks = list(PROP_ANCHOR.finditer(page or ""))
     for i, m in enumerate(marks):
-        if m.group(2) and m.group(2)[0] != "-":
+        if m.group(2):
             end = marks[i + 1].start() if i + 1 < len(marks) else len(page)
             out[(m.group(1), _key(m.group(2)))] = page[m.end():end]
     return out
@@ -222,11 +235,31 @@ def proposiciones(page, date, url):
             seen.add((name, int(n)))
             index.append((name, int(n), mxa.text_of(t)))
     for name, n, t in PROP_INDEX_2009.findall(page or ""):
-        if (name, n) not in seen:
+        title = mxa.text_of(re.sub(r"</?a\b[^>]*>", "", t))
+        # The Oficios list also links "#Prop..." items that other congresses or
+        # the Senate remit: not this Chamber's deputies'.
+        if (name, n) not in seen and OWN_PROP.match(title):
             seen.add((name, n))
-            index.append((name, n, mxa.text_of(re.sub(r"</?a\b[^>]*>", "", t))))
+            index.append((name, n, title))
     blocks = _prop_blocks(page)
+    # 20091022-I: a block "Prop20091022-1" the index never lists; its red
+    # heading is its title.
+    for (name, n), block in blocks.items():
+        if name == "Prop" and isinstance(n, str) and re.match(r"\d{8}-\d+$", n) and (name, n) not in seen:
+            head = re.search(r'<font color="#c00000">(.*?)</font>\s*</font>', block, re.S)
+            if head:
+                seen.add((name, n))
+                index.append((name, n, mxa.text_of(head.group(1))))
     out = []
+    if not index:
+        lone = LONE_HEADING.search(page or "")
+        if lone:
+            title = mxa.text_of(lone.group(1))
+            m = LONE_PRESENTER.search(title)
+            text = mxa.text_of(page[lone.end():])
+            return [{"n": "Prop{0}".format(date.replace("-", "")), "title": title, "text": text,
+                     "asker": m.group(1).strip().title() if m else None,
+                     "party": m.group(2).strip().rstrip(".") if m else None, "url": url, "date": date}]
     for name, n, title in index:
         m = PRESENTER.search(title)
         asker = party = None
@@ -234,6 +267,10 @@ def proposiciones(page, date, url):
             asker = re.sub(r"^(?:las? |los? )?(?:diputad[oa]s?|dip\.)\s+", "", m.group(1).strip(),
                            flags=re.I)
             party = (m.group(2) or "").strip().rstrip(".") or None
+        elif title.isupper():
+            m = LONE_PRESENTER.search(title)
+            if m:
+                asker, party = m.group(1).strip().title(), m.group(2).strip().rstrip(".")
         text = mxa.text_of(blocks.get((name, n), ""))
         out.append({"n": n if name == "Proposicion" else "{0}{1}".format(name, n), "title": title, "text": text,
                     "asker": asker, "party": party, "url": "{0}#{1}{2}".format(url, name, n), "date": date})
@@ -382,6 +419,39 @@ def proposiciones_anexo(page, iso=None):
     return third[0] if third else None
 
 
+# LXI ISSUES WITH NO ANEXO (18 December 2026): recess days (the Comisión
+# Permanente) and short sittings print their few proposiciones in the issue
+# itself, in the anexos' layouts (2009-11-09, 2010-08-27, 2011-08-22: 15).
+# Read there; an issue with none and no "Proposiciones" section is read
+# empty; one with a section the reader cannot parse stays owed ('partial').
+ISSUE_PROP_SECTION = re.compile(r'href="#Propo?(?:siciones)?"', re.I)
+
+
+def read_issue_proposiciones(run, doc_id, iso, url, page):
+    got = proposiciones(page, iso, url)
+    n = matched = chars = 0
+    anchor = url.rsplit("/", 1)[-1].replace(".html", "")
+    for prop in got:
+        n += 1
+        chars += len(prop["text"])
+        m = cs.classify_question(run.taxes, prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
+        if not m:
+            continue
+        matched += 1
+        run.question({"question_id": "{0}/prop/{1}#{2}".format(mxa.leg_of(iso), anchor, prop["n"]),
+                      "kind": "proposicion", "date": iso, "title": prop["title"],
+                      "text": prop["text"], "asker": prop["asker"], "party": prop["party"],
+                      "addressee": None, "answered": "untracked", "url": prop["url"]}, m)
+    if n:
+        run.read(doc_id, "questions", iso, "no Anexo III, issue read", n, matched, chars)
+        run.log("  mx-gaceta: proposiciones of {0}: {1} read in the issue itself, {2} on our "
+                "ground".format(iso, n, matched))
+    elif ISSUE_PROP_SECTION.search(page or ""):
+        run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page), "partial")
+    else:
+        run.read(doc_id, "questions", iso, "no Anexo III, none in issue", 0, 0, len(page))
+
+
 def read_proposiciones(run, client, issues, wl=None):
     """Every issue's Anexo III, its group pages, each proposición classified."""
     for iso, (url, page) in sorted(issues.items()):
@@ -475,7 +545,13 @@ def read_proposiciones(run, client, issues, wl=None):
         # A group page that would not download leaves the day 'partial', still
         # owed (10 December 2026: 2023-09-19 was marked read with III-3 and
         # III-7 missing). A whole read says so in its version.
-        if not n and iso < LXII_FROM:
+        if not n and iso < LXII_FROM and not any(DEPUTY_PRESENTER.search(mxa.text_of(p)) for _u, p in pages):
+            # 18 December 2026: 20100414-I, 20100905-II, 20101118-I and
+            # 20101215-I hold only the Junta's or the Conferencia's acuerdos:
+            # nothing owed, read with none.
+            run.log("  mx-gaceta: proposiciones of {0}: none, the anexo holds only governing-body "
+                    "acuerdos".format(iso))
+        elif not n and iso < LXII_FROM:
             # An LXI anexo page whose layout the reader does not know: owed,
             # never marked read empty (15 December 2026).
             run.gap("proposiciones of {0}: {1} read 0 (LXI layout not recognised)".format(iso, href[-30:]))
@@ -610,10 +686,10 @@ def read_backlog(run, client, budget, floor=OLDER_FROM, shard=None):
                     run.gap("Gaceta issue of {0} unreadable: {1}".format(iso, str(exc)[:100]))
                 continue
             if not proposiciones_anexo(page, iso):
-                # An LXI issue with no anexo titled proposiciones stays owed
-                # ('partial') until that legislature's layout is known.
-                run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page),
-                         "partial" if iso < LXII_FROM else "read")
+                if iso < LXII_FROM:
+                    read_issue_proposiciones(run, doc_id, iso, url, page)
+                else:
+                    run.read(doc_id, "questions", iso, "no Anexo III", 0, 0, len(page))
                 continue
             read_proposiciones(run, client, {iso: (url, page)})
     finally:
