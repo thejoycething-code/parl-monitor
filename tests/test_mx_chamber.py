@@ -451,3 +451,28 @@ class FillPartiesTests(unittest.TestCase):
         self.assertEqual(mc.fill_parties(conn), 3)
         self.assertEqual(dict(conn.execute("SELECT speech_id, party FROM mx_speeches")),
                          {"s1": "PT", "s2": "PT", "s3": "MORENA", "s4": None})
+
+
+class FillPartiesTypoTests(unittest.TestCase):
+    def test_one_letter_typos_and_senators(self):
+        # 18 December 2026: "Arturo Zarmora Jiménez", and senators in the Comisión Permanente.
+        conn = sqlite3.connect(":memory:")
+        conn.executescript(
+            "CREATE TABLE mx_speeches (speech_id TEXT, date TEXT, chamber TEXT, speaker TEXT, party TEXT, "
+            "person_id TEXT);"
+            "CREATE TABLE mx_members (member_key TEXT, legislature INT, name TEXT, party TEXT);"
+            "CREATE TABLE mx_sen_members (member_key TEXT, legislature INT, name TEXT, party TEXT);"
+            "CREATE TABLE mx_votes (division_key TEXT, member_key TEXT, position TEXT, party TEXT);"
+            "CREATE TABLE mx_divisions (division_key TEXT, legislature INT);")
+        conn.execute("INSERT INTO mx_members VALUES ('m1', 61, 'Zamora Jiménez Arturo', 'PRI')")
+        conn.execute("INSERT INTO mx_sen_members VALUES ('s1', 63, 'Carmen Victoria Campa Almaral', 'PNA')")
+        cd = "Cámara de Diputados"
+        conn.executemany("INSERT INTO mx_speeches VALUES (?,?,?,?,?,?)", [
+            ("a", "2009-11-10", cd, "Arturo Zarmora Jiménez", None, None),
+            ("b", "2016-02-23", cd, "Carmen Victoria Campa Almaral", None, None),
+            ("c", "2016-02-23", cd, "Carmen Victoria Campo Almeral", None, None)])
+        self.assertEqual(mc.fill_parties(conn), 2)
+        self.assertEqual(dict(conn.execute("SELECT speech_id, party FROM mx_speeches")),
+                         {"a": "PRI", "b": "PNA", "c": None})
+        self.assertTrue(mc._one_off("zarmora", "zamora"))
+        self.assertFalse(mc._one_off("garcia", "garza"))
