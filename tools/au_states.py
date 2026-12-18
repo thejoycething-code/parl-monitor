@@ -216,7 +216,7 @@ TAS_SEARCH = TAS_SEARCH_BASE + "/Search/search/search?IW_FIELD_ADVANCE_PHRASE={p
 TAS_SEARCH_MORE = "&IW_BATCHSIZE=50"
 # Days whose Hansard was not found before the older file names were read
 # (18 December 2026) are searched again in a history read.
-TAS_NAMES_PARSER = "2026-12-18"
+TAS_NAMES_PARSER = "2026-12-19"
 TAS_HOUSES = (("HA", "House of Assembly"), ("LC", "Legislative Council"))
 # The ACT: the Assembly's Hansard site, each sitting day's PDF.
 ACT_HANSARD = "https://www.hansard.act.gov.au/hansard/{assembly}/{year}/debates(PDF).htm"
@@ -1658,16 +1658,20 @@ def _vic_drop_merged(conn, date, chamber, divs):
     conn.commit()
 
 
-def _vic_short_days(conn):
-    """(date, chamber) of the days read before VIC_ELECTORATE_PARSER with a
-    division whose stored votes do not match its counts."""
+def _short_days(conn, state, before):
+    """(date, chamber) of a state's days read before `before` with a division
+    whose stored votes do not match its counts."""
     return set(conn.execute(
-        "SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state='vic' "
-        "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state='vic' AND COALESCE(h.read_on, '') < ? "
+        "SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state "
+        "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state=? AND COALESCE(h.read_on, '') < ? "
         "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
         "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
         "AND EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key)",
-        (VIC_ELECTORATE_PARSER,)).fetchall())
+        (state, before)).fetchall())
+
+
+def _vic_short_days(conn):
+    return _short_days(conn, "vic", VIC_ELECTORATE_PARSER)
 
 
 def pull_vic_votes(conn, client, today, tax, budget):
@@ -1991,6 +1995,10 @@ def pull_tas_votes(conn, client, today, tax, budget):
                                        "AND toc_id IS NULL AND COALESCE(read_on, '') < ?",
                                        (TAS_NAMES_PARSER,)).fetchall():
             done.pop((d, chamber), None)
+        # Days an older reader read with lists that do not add up (the
+        # Council's 2018 lists all on one side) are read again once.
+        for key in _short_days(conn, "tas", TAS_NAMES_PARSER):
+            done.pop(key, None)
     give_up = _window_start(today, TAS_GIVE_UP_DAYS)
     days, gaps = {}, 0
     for year in range(int(since[:4]), int(today[:4]) + 1):
