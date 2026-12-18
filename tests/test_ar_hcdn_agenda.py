@@ -142,6 +142,15 @@ class MonitorTests(unittest.TestCase):
         self.assertIn("https://www.hcdn.gob.ar/", inner.asked)
         self.assertTrue(any("agenda-unparsed" in g for g in probe.gaps))
 
+    def test_empty_week_is_not_a_gap(self):
+        result, inner, _logs, probe = self.run_probe(
+            {AGENDA: "<html><body><main><p>Home » Comisiones » Agenda » No hay reuniones activas "
+                     "por el momento.</p>" + "<p>menu</p>" * 30 + "</main></body></html>",
+             "https://www.hcdn.gob.ar/": "<html></html>"})
+        self.assertEqual(result["agenda"]["status"], "no-meetings")
+        self.assertIn("https://www.hcdn.gob.ar/", inner.asked)
+        self.assertFalse(any("agenda" in g for g in probe.gaps))
+
 
 class FillFromStoreTests(unittest.TestCase):
     def setUp(self):
