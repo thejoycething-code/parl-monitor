@@ -983,13 +983,15 @@ if [ "${COLLECT_PHASE:-}" = collect ]; then
   exit 0
 fi
 # 3d. A save the merge partly refused (exit 5): what it could merge is
-# published; the job is queued again the old way, under the lock.
+# published; the job is queued again the old way, under the lock. The run
+# still FAILS (exit 1, the failure DM) once state is committed: 18 December
+# 2026, three saves refused at 07:00Z exited 0 and nobody was told.
 if [ "${COLLECT_PHASE:-}" = save ] && [ "$rc" -eq 5 ]; then
-  job_failed=
   COLLECT_FRESH=1 MINI_COLLECT=0 JOB_TIMEOUT="${COLLECT_JOB_TIMEOUT:-3600}" nohup perl -MPOSIX -e 'POSIX::setsid(); exec(@ARGV) or die "exec: $!"' \
     bash "$RUNNER/parl-monitor/tools/mini_run.sh" "$JOB" \
     >> "$RUNNER/logs/$JOB.log" 2>&1 < /dev/null &
   echo "  the merge refused a stage (see conflict/ in $COLLECT_STAGE); queued again the old way (pid $!)"
+  job_failed="the merge refused a stage (kept in conflict/ in $COLLECT_STAGE; queued again the old way, pid $!)"
 fi
 # The collect phase's own failure (a job that exits 3 for gaps, a timeout)
 # is the run's failure, reported once its work is saved and committed.
