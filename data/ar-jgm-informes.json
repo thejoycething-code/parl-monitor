@@ -2,6 +2,13 @@
  "about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; AR4). Built blind on 13 November 2026.",
  "history": [
   {
+   "date": "2026-12-18",
+   "index_status": "read",
+   "links": 146,
+   "newest": 146,
+   "requests": 3
+  },
+  {
    "date": "2026-12-17",
    "index_status": "read",
    "links": 146,
@@ -77,17 +84,10 @@
    "links": 0,
    "newest": null,
    "requests": 0
-  },
-  {
-   "date": "2026-11-14",
-   "index_status": null,
-   "links": 0,
-   "newest": null,
-   "requests": 0
   }
  ],
  "latest": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "gaps": [
    "informe N° 88 not at https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2088%20-%20Diputados.pdf (HTTP 404); skipped, the run goes on"
   ],
@@ -95,9 +95,23 @@
   "index_url": "https://docs.google.com/spreadsheets/d/1mIdBUktztBamiB12FRcX7LbmubRo0QtYGlLUuc_gaRA/gviz/tq?tqx=out:csv&sheet=Hoja%201",
   "links": 146,
   "newest": 146,
-  "read": [],
-  "reader": "jgm-5",
-  "requests": 2
+  "read": [
+   {
+    "answered": 628,
+    "blocs": [],
+    "bytes": 12032174,
+    "chars": 2408471,
+    "date": "2014-03-01",
+    "number": 83,
+    "on_ground": 40,
+    "questions": 629,
+    "reader": "jgm-6",
+    "sample": "2014 - “Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo” INFORME DEL JEFE DE GABINETE DE MINISTROS Contador Jorge Milton CAPITANICH A LA HONORABLE CAMARA DE SENADORES DE LA NACIÓN INFORME Nº 83 12 de Marzo 2014 Honorable Cámara de Senadores de la Nación Informe N° 83 Jefatura de Gabinete de Ministros PODER EJECUTIVO NACIONAL PRESIDEN",
+    "url": "https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2083%20-%20Senado.pdf"
+   }
+  ],
+  "reader": "jgm-6",
+  "requests": 3
  },
  "read": {
   "100": {
@@ -525,11 +539,15 @@
    "url": "https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2082%20-%20Senado.pdf"
   },
   "83": {
-   "answered": 43,
+   "answered": 628,
+   "blocs": [],
+   "bytes": 12032174,
+   "chars": 2408471,
    "date": "2014-03-01",
-   "on_ground": 8,
-   "questions": 43,
-   "reader": "jgm-5",
+   "on_ground": 40,
+   "questions": 629,
+   "reader": "jgm-6",
+   "sample": "2014 - “Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo” INFORME DEL JEFE DE GABINETE DE MINISTROS Contador Jorge Milton CAPITANICH A LA HONORABLE CAMARA DE SENADORES DE LA NACIÓN INFORME Nº 83 12 de Marzo 2014 Honorable Cámara de Senadores de la Nación Informe N° 83 Jefatura de Gabinete de Ministros PODER EJECUTIVO NACIONAL PRESIDEN",
    "url": "https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2083%20-%20Senado.pdf"
   },
   "84": {
