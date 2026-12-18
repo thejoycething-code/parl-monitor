@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 1180455492,
+      "bytes": 1181636625,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7219,6 +7219,7 @@
         "hu-gazette",
         "hu-wapi",
         "ie-rollcalls",
+        "igov",
         "it-agenda",
         "it-allegato-b",
         "it-chamber",
@@ -7247,6 +7248,7 @@
         "nl-eerstekamer",
         "nl-rollcalls",
         "nl-sweep",
+        "ohchr",
         "pa-rollcalls",
         "pe-agenda",
         "pe-chamber",
@@ -7258,6 +7260,7 @@
         "pe-regional-agenda",
         "pe-regions",
         "pe-rollcalls",
+        "pga",
         "pl-agenda",
         "pl-chamber",
         "pl-pq-answers",
@@ -7272,6 +7275,7 @@
         "sk-rollcalls",
         "sk-slovlex",
         "un-people",
+        "uncal",
         "undocs",
         "us-division-brief",
         "us-record",
@@ -7280,11 +7284,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 21558,
-      "parts": 15,
+      "files": 21591,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-18T08:43:04Z",
-      "sha256": "5252c7c470c5dcc204be9340148b0e01c2063fe59f82f71ce4067f5cb1e8fa54"
+      "published_utc": "2026-12-18T09:06:37Z",
+      "sha256": "078b32c3ce69774fbcb20da6097136438541d68b3c099d3139a64fe180cf70c7"
     },
     "captions": {
       "bytes": 2035476,
