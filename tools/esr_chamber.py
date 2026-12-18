@@ -493,6 +493,13 @@ def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
              lambda n: CM_BASE + "publicaciones/diario/pleno/pleno{0}/pdf/{1:03d}.pdf".format(leg, n), first, last)
 
 
+def asturias_committees(ctx, leg=AS_LEG, first=1, last=1500):
+    """The Junta General's committee Diarios, a series of their own on the same host: 12C001.pdf upwards
+    (18 December 2026)."""
+    numbered(ctx, "as", lambda n: "as:{0}C{1:03d}".format(leg, n),
+             lambda n: AS_BASE + "{0}C{1:03d}.pdf".format(leg, n), first, last, misses_end=10)
+
+
 def asturias(ctx, leg=AS_LEG, first=1, last=400):
     """The Junta General's plenary Diarios on its document host (agoranet.jgpa.es, open; www.jgpa.es
     puts a browser check in front of its pages, which we never answer): 12J001.pdf upwards."""
@@ -1072,6 +1079,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
