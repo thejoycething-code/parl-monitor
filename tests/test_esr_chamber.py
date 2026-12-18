@@ -223,6 +223,13 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_andalucia_committee_list(self):
+        items = ch.parse_an_list(text("an-committees.html"))
+        self.assertEqual(len(items), 85)
+        self.assertTrue(all(u.startswith(ch.AN_PDF) for _, u in items))
+        self.assertIn("comision=0", ch.AN_COM_LIST)
+        self.assertIn("an-com-12", ch.PAST)
+
     def test_extremadura_committee_list(self):
         items = ch.parse_ex_list(text("ex-committees.html"))
         self.assertIn(("ex:p-9885", "https://www.asambleaex.es/publicacionesxii/?p=9885"), items)
