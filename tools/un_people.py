@@ -149,6 +149,8 @@ def delegations(conn, client, log=print, redo=False):
             continue
         try:
             text = un_docs.document_text(client, symbol)
+            if not text.strip():                   # not on docs.un.org: the Digital Library's file
+                text = "\f".join(ud.library_pages(client, symbol) or [])
         except Exception as exc:  # noqa: BLE001 -- one list must not stop the rest
             gaps.append("Delegations {0}: {1}".format(symbol, str(getattr(exc, "cause", exc))[:80]))
             continue
