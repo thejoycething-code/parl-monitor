@@ -2073,6 +2073,7 @@ def pull_act_votes(conn, client, today, tax, budget):
         ours += _store_record(conn, tax, "act", date, chamber, divs, url, today, url.rsplit("/", 1)[-1])
         read += 1
         ndiv += len(divs)
+    mend_act_names(conn)
     _votes_read(conn, "act-votes", today, read, gaps)
     return read, ndiv, ours, gaps
 
@@ -2396,6 +2397,38 @@ def pull_nt_votes(conn, client, today, tax, budget):
     mend_nt_names(conn)
     _votes_read(conn, "nt-votes", today, read, gaps)
     return read, ndiv, ours, gaps
+
+
+ACT_TITLED = re.compile(r"^(?:mr|mrs|ms|miss|dr)-(.+)$")
+
+
+def mend_act_names(conn):
+    """Fold the ACT Hansard's titled surnames ('Mr Barr', the print before
+    2024) into the member keyed by full name ('Andrew Barr') when exactly
+    one full-name member has that surname. Returns the names folded."""
+    keys = [k for (k,) in conn.execute("SELECT member_key FROM aus_members WHERE state='act' "
+                                       "AND member_key LIKE 'act:name:%'")]
+    full = [k for k in keys if not ACT_TITLED.match(k.split(":", 2)[2])]
+    folded = 0
+    for key in keys:
+        m = ACT_TITLED.match(key.split(":", 2)[2])
+        if not m:
+            continue
+        hits = [k for k in full if k.split(":", 2)[2].endswith("-" + m.group(1))]
+        if len(hits) != 1:
+            continue
+        target = hits[0]
+        conn.execute("UPDATE OR IGNORE aus_votes SET member_key=? WHERE member_key=?", (target, key))
+        conn.execute("DELETE FROM aus_votes WHERE member_key=?", (key,))
+        first, last = conn.execute("SELECT first_seen, last_seen FROM aus_members WHERE member_key=?",
+                                   (key,)).fetchone()
+        conn.execute("UPDATE aus_members SET first_seen=MIN(COALESCE(first_seen, ?), ?), "
+                     "last_seen=MAX(COALESCE(last_seen, ?), ?) WHERE member_key=?",
+                     (first, first, last, last, target))
+        conn.execute("DELETE FROM aus_members WHERE member_key=?", (key,))
+        folded += 1
+    conn.commit()
+    return folded
 
 
 def mend_nt_names(conn, rare=4, common=10, ratio=0.85):
