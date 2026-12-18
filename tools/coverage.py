@@ -58,6 +58,9 @@ PIPELINES = {
     # with a grace of 3, as the Day sweep: Friday to Monday is the longest
     # legitimate gap. GitHub's backup is stateless, so it stamps nothing.
     "UN calls weekday": (1, 3, "UN first signs and calls for input, DM to Chris"),
+    # 18 December 2026: the UN Blue Book (missions, diplomats) and Wikidata's
+    # envoys' careers, Sundays on the Mac Mini (jobs/un-people.sh).
+    "UN people weekly": (7, 3, "UN missions, envoys and delegations"),
     # Missing until 2026-09-04, like EU weekly was from the alert list:
     # it pulls service history, party spells and contact details for
     # every chamber, and nothing would have said if it stopped.
@@ -233,6 +236,9 @@ FEEDS = [
     ("eu_pqs", "last_seen", 7, 3, "EP written questions"),
     ("eu_cmte_docs", "last_seen", 7, 3, "EP committee documents"),
     ("eu_ecis", "last_seen", 7, 3, "European Citizens' Initiatives"),
+    ("un_missions", "last_seen", 7, 3, "UN missions (Blue Book)"),
+    ("un_diplomats", "last_seen", 7, 3, "UN diplomats (Blue Book)"),
+    ("un_people", "last_seen", 7, 3, "UN envoys' careers (Wikidata)"),
     ("eu_consultations", "last_seen", 7, 3, "Commission consultations"),
     ("eu_meps", "last_seen", 7, 3, "MEP roster"),
 
@@ -1043,6 +1049,7 @@ PAUSED_TABLES = {"un_votes", "un_documents", "un_calendar"}
 
 
 PIPELINE_FEEDS = {
+    "UN people weekly": ["un_missions", "un_diplomats", "un_people"],
     "Holyrood weekly": ["sp_items", "sp_divisions", "sp_members",
                         "sp_events", "sp_bills", "sp_committees"],
     "Senedd weekly": ["sd_items", "sd_divisions", "sd_members",
@@ -1151,6 +1158,8 @@ PIPELINE_FEEDS = {
 # excuse expires by itself: once source_runs holds the pipeline, an empty
 # table is OVERDUE again, so this entry can never hide a later wipe.
 AWAITING_FIRST_RUN = {
+    "UN people weekly": (("un_missions", "un_diplomats", "un_people"),
+                         "built 18 December 2026; its tables fill on its first run"),
     "Ireland weekly": (("ie_members", "ie_bills", "ie_divisions"),
                        "scheduled 9 October 2026; its tables fill on its first run"),
     "US weekly": (("us_bills", "us_members", "us_divisions"),
