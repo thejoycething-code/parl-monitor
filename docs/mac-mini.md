@@ -1952,3 +1952,15 @@ conditional requests where they pay, four lanes, no empty publishes).
   unanswered two requests in a row (timeouts, connection errors) is closed for
   the run, as a refusing host is (`src/http.py` DOWN_TO_CLOSE_DAILY;
   `PM_DOWN_TO_CLOSE=N`, 0 for off). The weekly still waits them out.
+
+## Laptop-only work: the Google Drive backup (18 December 2026)
+
+Two things live on the MacBook Air and nowhere else: the debate packs' clips
+(`data/packs/<pack>/clips/`, gitignored; the Mini's packs have none) and
+`~/Projects/video-studio` (Blender scenes, assets and renders; a local git repo
+with no remote). The Mini cannot take them: no Blender, no Drive, about 14 GB
+free. `tools/drive_backup.sh` copies both into Drive for desktop's "Air backup"
+folder (copy only, so clearing clips locally loses nothing) and keeps that
+folder under 700 GB by removing the oldest packs' clips from the backup
+(`DRIVE_BACKUP_CAP_GB`; video-studio is never trimmed). Run it on the laptop
+after making clips or renders; `--dry-run` shows what it would do.
