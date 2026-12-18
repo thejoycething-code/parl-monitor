@@ -631,3 +631,62 @@ def test_proposiciones_2009_layout():
     assert "Primero texto." in out[0]["text"] and "Segundo" not in out[0]["text"]
     assert "Otra cosa" not in out[1]["text"]
     assert out[1]["url"].endswith("#Prop20091110-2")
+
+
+def test_proposiciones_2009_extra_pages():
+    # 20090910-A: named id; 20091022-I: Senate remits skipped, an unlisted block read.
+    page = ('<li><font size=+0><a href="#Prop20090910Mich">C</a>on punto de acuerdo, sobre Michoac&aacute;n, '
+            'a cargo del diputado Juan P&eacute;rez, del Grupo Parlamentario del PRD</font></li>'
+            '<li><font size=+0><a href="#Prop20091022Sen1">D</a>e la C&aacute;mara de Senadores, con el que remite '
+            'proposici&oacute;n con punto de acuerdo</font></li>'
+            '<a NAME="Prop20090910Mich"></a><p>Texto uno.</p><a NAME="Prop20091022Sen1"></a><p>Senado.</p>'
+            '<a NAME="Prop20091022-1"></a>\n<br>\n<font color="#c00000"><font size=+0>CON PUNTO DE ACUERDO, '
+            'POR EL QUE SE EXHORTA A LA PGR, A CARGO\nDEL DIPUTADO ANTONIO BEN&Iacute;TEZ LUCHO, DEL GRUPO '
+            'PARLAMENTARIO DEL\nPRI</font></font>\n<p>Texto dos.</p>')
+    out = g.proposiciones(page, "2009-10-22", "http://x/20091022-I.html")
+    assert [p["n"] for p in out] == ["Prop20090910Mich", "Prop20091022-1"]
+    assert out[0]["text"] == "Texto uno."
+    assert out[1]["asker"] == "Antonio Benítez Lucho" and out[1]["party"] == "PRI"
+    assert "Texto dos." in out[1]["text"]
+
+
+def test_proposiciones_lone_page():
+    # 20091028-I: one proposición alone, no index.
+    page = ('<center>Gaceta Parlamentaria</center><hr>\r\n<font color="#c00000"><font size=+0>PROPOSICI&Oacute;N CON\r\n'
+            'PUNTO DE ACUERDO, POR EL QUE SE SOLICITA RECURSOS, SUSCRITA POR EL DIPUTADO OVIDIO\r\n'
+            'CORT&Aacute;ZAR RAMOS DEL GRUPO PARLAMENTARIO DEL PAN</font></font>\r\n<p><font>Texto.</font>')
+    out = g.proposiciones(page, "2009-10-28", "http://x/20091028-I.html")
+    assert len(out) == 1 and out[0]["n"] == "Prop20091028"
+    assert out[0]["asker"] == "Ovidio Cortázar Ramos" and out[0]["party"] == "PAN"
+    assert out[0]["text"] == "Texto."
+
+
+def test_organ_acuerdos_only_page_names_no_deputy():
+    t = ("Proposición de acuerdo de la Junta de Coordinación Política, por el que se integra la delegación "
+         "que participará en la XVII Reunión Interparlamentaria México-Canadá")
+    assert not g.DEPUTY_PRESENTER.search(t)
+    assert g.DEPUTY_PRESENTER.search("relativo a la salud, a cargo del diputado Juan Pérez, del Grupo Parlamentario")
+
+
+class IssueProposiciones(unittest.TestCase):
+    """LXI issues with no anexo print their proposiciones in the issue (18 December 2026)."""
+
+    def run_(self, conn):
+        return cs.Run("mx", conn, mock.Mock(), "2026-12-18", "2026-12-18", mock.Mock(exhausted=lambda: False),
+                      cs.load_taxonomies("mx"), log=lambda *a: None)
+
+    def test_read_none_or_owed(self):
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        run = self.run_(conn)
+        with_props = ('<a href="#Proposiciones">Proposiciones</a><li><font><a href="#Prop20110822-1">C</a>on punto '
+                      'de acuerdo, sobre el aborto, a cargo del diputado Juan P&eacute;rez, del Grupo Parlamentario '
+                      'del PAN</font></li><a NAME="Prop20110822-1"></a><p>Texto sobre el aborto.</p>')
+        g.read_issue_proposiciones(run, "prop/2011-08-22", "2011-08-22", "http://x/20110822.html", with_props)
+        g.read_issue_proposiciones(run, "prop/2011-08-23", "2011-08-23", "http://x/20110823.html",
+                                   '<a href="#Avisos">Avisos</a>')
+        g.read_issue_proposiciones(run, "prop/2011-08-24", "2011-08-24", "http://x/20110824.html",
+                                   '<a href="#Proposiciones">Proposiciones</a><p>???</p>')
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-22"), ("no Anexo III, issue read", "read"))
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-23"), ("no Anexo III, none in issue", "read"))
+        self.assertEqual(cs.read_state(conn, "mx", "prop/2011-08-24"), ("no Anexo III", "partial"))
