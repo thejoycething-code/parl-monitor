@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9394835456,
+  "bytes": 9394839552,
   "form": "shards",
   "gz_bytes": 182915272,
-  "gz_total_bytes": 1892111253,
-  "manifest_sha256": "c5134e10f8ccf0eb746212d0e4cea83810b84f20424e449c5a4cd731aa718eee",
+  "gz_total_bytes": 1892111698,
+  "manifest_sha256": "8871488e8e18e46db48b33f39f7939ebe1701b5e7de1729446725b2e37c7080f",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T02:44:32Z",
-  "sha256": "98f10b7934182a21b2483f96d6df6287d0c9b0d34421990ebf01a8849a610804",
+  "published_utc": "2026-12-18T02:47:19Z",
+  "sha256": "744e0db8427b241afb4d124ce209ff41b7eb6485561fa6cad5ff7889e899fed6",
   "shards": {
     "ar": {
       "asset": "store-ar-cebcd9481d4cd860.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "9f32aa25e74b78773afca12d09667a4336aaad7a0f83da61c6dd12f4c1d81833"
     },
     "core": {
-      "asset": "store-core-64f44d865a5d8b87.db.gz",
-      "bytes": 399056896,
-      "gz_bytes": 71311344,
-      "gz_sha256": "64f44d865a5d8b8733f9233ebc81f4d6844de880878d56b82f09c9d6a37e71ae",
-      "sha256": "7c2b8be774f4ffdd644baa0f1f99a249993234bb90ac2f01d1f6637809228c3c"
+      "asset": "store-core-eae19129cc9fc6fc.db.gz",
+      "bytes": 399060992,
+      "gz_bytes": 71311757,
+      "gz_sha256": "eae19129cc9fc6fc47787b4c9588d78141fc5065454789586f5099d10122f151",
+      "sha256": "c693f0dd1dc19d67f6767615783d703d2d18fa378ad0c884cd56dc79a6510058"
     },
     "de": {
       "asset": "store-de-5c488cd75f833f7a.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "d55a88686cf20a3d6a332b348819491a1903324273f2e129b5f1ab01d51d5742"
     },
     "runs": {
-      "asset": "store-runs-edb2887c6981aed9.db.gz",
+      "asset": "store-runs-937d70fb37ea0414.db.gz",
       "bytes": 237568,
-      "gz_bytes": 73344,
-      "gz_sha256": "edb2887c6981aed906d4f5e084e2cb29e23a4bc92ef03183ab13b510875e317c",
-      "sha256": "fc83c327dc1ea7d30afd3665efc3650057dd1f39d18e68c1bee7fc66f5b6153b"
+      "gz_bytes": 73376,
+      "gz_sha256": "937d70fb37ea04143105014dc47187929c5d8b5e245c30dac130f4e9eb5d612a",
+      "sha256": "26c4cc87cf48dd9af66549610318b3b201f828e78e79632c123cbeeee789a0e4"
     },
     "sk": {
       "asset": "store-sk-a237c458fc3a4d25.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "8ed2d31c6ba28b5e69c3fc5b51cc11eff287766f3f3a797ad3bca6ffaa3c334d",
+  "store_sha": "deacce64ddaa2a3266e93d8824f93d19848aac5e41e4fd50575c146d166930bc",
   "tables": {
-    "_delta_applied": 1621,
+    "_delta_applied": 1622,
     "ad_spend": 1569,
     "amendment_text": 128711,
     "amendment_text_tries": 11232,
@@ -796,7 +796,7 @@
     "la_divisions": 724,
     "la_items": 60363,
     "la_members": 25,
-    "la_speeches": 54,
+    "la_speeches": 55,
     "la_votes": 352,
     "latam_election_results": 290,
     "latam_gov_posts": 47,
