@@ -190,6 +190,7 @@ def run(conn, client, tax, today, budget, max_files):
         stats["ours"] += ours
         stats["held"] += status == "held"
     stats["left"] = len(left) - stats["read"] - stats["gaps"]
+    stats["folded"] = st.mend_act_names(conn)
     return stats
 
 

@@ -334,3 +334,27 @@ class TasOlderNames(unittest.TestCase):
         self.assertEqual(days["2010-10-14"], "Thursday 14 October 2010")
         self.assertNotIn("2010-10-15", days)
         self.assertEqual(len(days), 156)
+
+
+class ActSurnames(unittest.TestCase):
+    def test_titled_surnames_fold_into_the_full_name(self):
+        from src import au_states_store
+        conn = db.init_db(db.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        for key, name, first in (("act:name:andrew-barr", "Andrew Barr", "2025-01-01"),
+                                 ("act:name:mr-barr", "Mr Barr", "2011-02-01"),
+                                 ("act:name:ms-gallagher", "Ms Gallagher", "2011-02-01"),
+                                 ("act:name:chris-steel", "Chris Steel", "2025-01-01"),
+                                 ("act:name:james-steel", "James Steel", "2025-01-01"),
+                                 ("act:name:mr-steel", "Mr Steel", "2017-01-01")):
+            conn.execute("INSERT INTO aus_members (member_key, state, name, first_seen, last_seen) "
+                         "VALUES (?, 'act', ?, ?, ?)", (key, name, first, first))
+        conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES ('d1', 'act:name:mr-barr', 'aye')")
+        self.assertEqual(S.mend_act_names(conn), 1)
+        keys = {k for (k,) in conn.execute("SELECT member_key FROM aus_members")}
+        self.assertNotIn("act:name:mr-barr", keys)
+        self.assertIn("act:name:ms-gallagher", keys)     # no full name to fold into
+        self.assertIn("act:name:mr-steel", keys)         # two Steels: left alone
+        self.assertEqual(conn.execute("SELECT member_key FROM aus_votes").fetchone()[0], "act:name:andrew-barr")
+        self.assertEqual(conn.execute("SELECT first_seen FROM aus_members WHERE member_key='act:name:andrew-barr'")
+                         .fetchone()[0], "2011-02-01")
