@@ -231,6 +231,23 @@ def day_client(fail=()):
         files=files, fail=fail)
 
 
+class XviMembers(unittest.TestCase):
+    def test_seats_taken_after_the_dissolution_go_to_the_xvi(self):
+        page = '<a href="/webpublica/opendata/diputados/DiputadosActivos__20261223050008.json">' \
+               '<a href="/webpublica/opendata/diputados/DiputadosDeBaja__20261223050010.json">'
+        active = [{"NOMBRE": "Ruiz, Ana", "FECHAALTA": "15/12/2026", "GRUPOPARLAMENTARIO": "GP"},
+                  {"NOMBRE": "Sol, Juan", "FECHAALTA": "01/08/2023", "GRUPOPARLAMENTARIO": "GS"}]
+        gone = [{"NOMBRE": "Ruiz, Ana", "FECHAALTA": "01/08/2023", "FECHABAJA": "05/10/2026", "GRUPOPARLAMENTARIO": "GS"}]
+        client = FakeClient(pages={"opendata/diputados": page},
+                            files={"DiputadosActivos": json.dumps(active), "DiputadosDeBaja": json.dumps(gone)})
+        conn = store()
+        self.assertEqual(esr.pull_members(conn, client, "2026-12-23", 15, log=lambda *a: None), (3, 0))
+        rows = conn.execute("SELECT legislature, name, baja FROM es_members ORDER BY 1, 2").fetchall()
+        self.assertEqual(rows, [(15, "Ruiz, Ana", "2026-10-05"), (15, "Sol, Juan", None), (16, "Ruiz, Ana", None)])
+        self.assertEqual(esr.term_of("2023-07-31", 14), 15)
+        self.assertEqual(esr.term_of(None, 15), 15)
+
+
 class PullVotes(unittest.TestCase):
     def test_one_day_end_to_end_unclassified(self):
         conn = store()

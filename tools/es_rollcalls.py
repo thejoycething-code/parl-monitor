@@ -483,6 +483,21 @@ def store_member(conn, leg, m, today):
          m["baja"], today, today))
 
 
+# A legislature's deputies take their seats after the Cortes before it is dissolved: a seat taken after a
+# dissolution belongs to the next one. The members files carry no legislature, and the votes page names the
+# old one until the new one first votes (the XVI sits on 23 December 2026, after RD 806/2026 of 5 October).
+DISSOLVED = ((16, "2026-10-05"), (15, "2023-05-30"))
+
+
+def term_of(alta, leg):
+    """The legislature a seat taken on `alta` belongs to: `leg`, or a later one if the seat came after the
+    dissolution of the one before it."""
+    for later, dissolved in DISSOLVED:
+        if later > leg and alta and alta > dissolved:
+            return later
+    return leg
+
+
 def pull_members(conn, client, today, leg, log=print):
     """Sitting and departed deputies. A deputy who left and came back appears
     in both files; the sitting record is written last and wins (baja NULL).
@@ -511,7 +526,7 @@ def pull_members(conn, client, today, leg, log=print):
             gaps += 1
             continue
         for m in parse_members(records, sitting):
-            store_member(conn, leg, m, today)
+            store_member(conn, term_of(m["alta"], leg), m, today)
             n += 1
         # Commit per item: never hold the write lock across a request (24 October 2026: Chris, 'fix the Ecuador lock issue now').
         conn.commit()
