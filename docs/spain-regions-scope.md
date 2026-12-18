@@ -567,7 +567,7 @@ The Corts Valencianes' heads are in ordinary case, alone on their line, so the a
 ### Catalonia in parts
 
 The site is slow (up to a minute and a half a page of 50 on 13 December), and each run starts from the newest.
-`ESRQ_CT_FROM="314:120,310"` with `ESRQ_ONLY=ct` reads on from a page.
+`ESRQ_CT_FROM="314:120,310"` with `ESRQ_ONLY=ct` reads on from a page. `ESRQ_PAGES` and `ESRC_DOCS` set how many list pages and Diarios a run reads (1,500 and 200 by default); a catch-up between weeklies uses `ESRQ_PAGES=3 ESRC_DOCS=10`.
 
 **Cantabria's debates go back to June 2023 (14 December 2026).** The reader took the first 6 pages of the
 Diarios list, which reached only December 2025. The legislature starts on page 22. It now reads until the first
