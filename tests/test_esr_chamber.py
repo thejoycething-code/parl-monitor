@@ -223,6 +223,12 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_weekly_reads_the_committees(self):
+        for key in ("an-com", "ex-com", "as-com", "cb-com"):
+            self.assertIn(key, ch.READERS)
+        # after every plenary reader, so a short budget still reaches Catalonia and the Basque Country
+        self.assertLess(list(ch.READERS).index("pv"), list(ch.READERS).index("an-com"))
+
     def test_andalucia_committee_list(self):
         items = ch.parse_an_list(text("an-committees.html"))
         self.assertEqual(len(items), 85)
