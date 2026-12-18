@@ -64,9 +64,9 @@ class CorrectionTests(unittest.TestCase):
         for key in fixes.sheets():
             self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, yes, counts_match) "
                               "VALUES (?,'congreso','2011-12-01',9,0)", (key,))
-        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15", dry_run=True), (156, []))
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15", dry_run=True), (158, []))
         self.assertEqual(self.votes(), self.before)
-        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15"), (156, []))
+        self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15"), (158, []))
         self.assertEqual(tuple(self.conn.execute(
             "SELECT yes, no, time, counts_match FROM pe_divisions WHERE division_key LIKE '%-0000-p13'").fetchone()),
             (81, 4, "16:23", 1))
@@ -79,12 +79,12 @@ class CorrectionTests(unittest.TestCase):
         self.assertEqual(tuple(self.conn.execute(          # its totals count the chair among the absent
             "SELECT yes, no, abstain, no_answer, absent, on_leave FROM pe_divisions "
             "WHERE division_key='congreso/sicr-2021-03-19-1830-p18'").fetchone()), (93, 0, 1, 0, 27, 9))
-        self.assertEqual(len(self.votes()), len(self.before) + 520 + 17 * 130 + 389 + 121 + 259 + 650 + 908 + 2204 + 520 + 3372 + 1819 + 2830 + 1399 + 650 + 130 + 520 + 390 + 389 + 390 + 260 + 130 + 130)
+        self.assertEqual(len(self.votes()), len(self.before) + 520 + 17 * 130 + 389 + 121 + 259 + 650 + 908 + 2204 + 520 + 3372 + 1819 + 2830 + 1399 + 650 + 130 + 520 + 390 + 389 + 390 + 260 + 130 + 130 + 260)
         self.assertEqual(fixes.store_sheets(self.conn, "2026-12-15")[0], 0)
-        self.assertEqual(fixes.restore_sheets(self.conn), 156)
+        self.assertEqual(fixes.restore_sheets(self.conn), 158)
         self.assertEqual(self.votes(), self.before)
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM pe_divisions WHERE yes=9 AND counts_match=0 "
-                                           "AND time IS NULL").fetchone()[0], 156)
+                                           "AND time IS NULL").fetchone()[0], 158)
 
     def test_a_sheet_that_misses_a_printed_total_is_not_stored(self):
         for key, rows in fixes.sheets().items():
