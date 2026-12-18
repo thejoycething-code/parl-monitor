@@ -1659,16 +1659,19 @@ def _vic_drop_merged(conn, date, chamber, divs):
     conn.commit()
 
 
-def _short_days(conn, state, before):
+def _short_days(conn, state, before, empty=False):
     """(date, chamber) of a state's days read before `before` with a division
-    whose stored votes do not match its counts."""
-    return set(conn.execute(
+    whose stored votes do not match its counts; with `empty`, also one with
+    no votes stored at all (where the source always prints the lists)."""
+    # Tuples, not sqlite3.Row: the store's rows don't hash like the
+    # (date, chamber) keys they are popped by.
+    return set(tuple(r) for r in conn.execute(
         "SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state "
         "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state=? AND COALESCE(h.read_on, '') < ? "
         "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
         "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
-        "AND EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key)",
-        (state, before)).fetchall())
+        "AND (? OR EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key))",
+        (state, before, 1 if empty else 0)).fetchall())
 
 
 def _vic_short_days(conn):
@@ -2006,7 +2009,7 @@ def pull_tas_votes(conn, client, today, tax, budget):
             done.pop((d, chamber), None)
         # Days an older reader read with lists that do not add up (the
         # Council's 2018 lists all on one side) are read again once.
-        for key in _short_days(conn, "tas", TAS_NAMES_PARSER):
+        for key in _short_days(conn, "tas", TAS_NAMES_PARSER, empty=True):
             done.pop(key, None)
     give_up = _window_start(today, TAS_GIVE_UP_DAYS)
     days, gaps = {}, 0
