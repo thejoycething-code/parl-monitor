@@ -220,6 +220,19 @@ class SchemaTests(Base):
         self.assertEqual(self.rows("SELECT * FROM br_speeches ORDER BY 1"),
                          [("b1", "mine"), ("b2", "mine"), ("b3", "theirs")])
 
+    def test_an_empty_new_table_keyed_otherwise_here_is_left_alone(self):
+        # 18 December 2026: a lane's copy made un_delegates empty with one key;
+        # its own job published it with another meanwhile.
+        self.mine.execute("CREATE TABLE un_delegates (session INTEGER, heading TEXT, seq INTEGER, "
+                          "name TEXT, PRIMARY KEY (session, heading, seq))")
+        self.theirs.execute("CREATE TABLE un_delegates (session INTEGER, symbol TEXT, seq INTEGER, "
+                            "name TEXT, PRIMARY KEY (symbol, seq))")
+        self.theirs.execute("INSERT INTO un_delegates VALUES (65, 'L.619', 1, 'A')")
+        self.mine.execute("INSERT INTO log_lines VALUES ('d2', 'new')")
+        self.merge()
+        self.assertEqual(self.rows("SELECT name FROM un_delegates"), [("A",)])
+        self.assertIn(("new",), self.rows("SELECT line FROM log_lines"))
+
     def test_a_rebuilt_table_replaces_whole(self):
         self.mine.executescript("""
             DROP TABLE members;
