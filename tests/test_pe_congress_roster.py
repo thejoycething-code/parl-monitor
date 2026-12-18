@@ -118,6 +118,29 @@ class AliasTests(unittest.TestCase):
         self.assertEqual(got, {(k, n): "congreso/" + m for (k, _, n), m in want.items()})
 
 
+    def test_the_ruled_sheets_of_february_2026(self):
+        # Surnames and one given name, letters lost; one member each.
+        c = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(c)
+        roster.store_roster(c, 2021, ["BUSTAMANTE DONAYRE, CARLOS ERNESTO", "JERÍ ORÉ, JOSÉ ENRIQUE",
+                                      "ECHAÍZ DE NÚÑEZ IZAGA, GLADYS MARGOT", "AZURÍN LOAYZA, ALFREDO",
+                                      "CORDERO JON TAY, LUIS GUSTAVO", "CORDERO JON TAY, MARÍA DEL PILAR"],
+                            "2026-12-18")
+        names = {"BUSTAMANTE ERNESTO": "bustamante-donayre-carlos-ernesto",
+                 "EUSTAMANTE ERNESTO": "bustamante-donayre-carlos-ernesto",
+                 "JERÍORÉ": "jeri-ore-jose-enrique", "JERÍOAÉ": "jeri-ore-jose-enrique",
+                 "ECHAN RAMOS YDA DE NUÑEZ": "echaiz-de-nunez-izaga-gladys-margot",
+                 "sP AZURÍIN LOAYZA, ALFREDO": "azurin-loayza-alfredo",
+                 "CORDERO JON TAY": None}            # two members: stays as printed
+        for i, n in enumerate(names):
+            k = "congreso/sicr-2026-02-17-10{0:02d}-p1".format(i)
+            c.execute("INSERT INTO pe_divisions (division_key, chamber, date, counts_match) "
+                      "VALUES (?, 'congreso', '2026-02-17', 1)", (k,))
+            c.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES (?,?,'SI')", (k, n))
+        roster.relink(c, 2021)
+        got = {n: m for n, m in c.execute("SELECT name_raw, member_key FROM pe_votes")}
+        self.assertEqual(got, {n: m and "congreso/2021-2026/" + m for n, m in names.items()})
+
 class NearTests(unittest.TestCase):
     M = [("k/heidinger", "Heidinger Ballesteros", "Nelcy Lidia", None),
          ("k/alva", "Alva Rojas", "Carlos Enrique", None),
