@@ -138,6 +138,7 @@ def on_our_ground(areas):
 def _gap(conn, today, detail):
     conn.execute("INSERT OR IGNORE INTO gaps (edition, feed, detail) VALUES (?,?,?)",
                  (today, FEED, detail))
+    conn.commit()        # never a write held across the next request (history backfill)
     print("[gap] " + detail)
 
 
@@ -200,6 +201,7 @@ def pull_members(conn, client, today, log=print):
             for rec in recs:
                 store_member(conn, parse_member(chamber, rec), today)
                 stored += 1
+            conn.commit()
             if len(recs) < 100:
                 break
             page += 1
@@ -291,6 +293,7 @@ def pull_bills(conn, client, today, period=CURRENT_PERIOD, codes=("S", "D", "C")
                 store_bill(conn, b, res, today)
                 read += 1
                 ours += on_our_ground(res.issue_areas)
+            conn.commit()
             row_start += len(rows)
         conn.commit()
     return read, ours, gaps
