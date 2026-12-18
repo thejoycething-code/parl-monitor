@@ -1081,7 +1081,11 @@ def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None):
 READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "cm": castilla_la_mancha, "ri": la_rioja, "cb": cantabria, "ex": extremadura, "ga": galicia, "as": asturias, "ib": balears,
            "md": lambda ctx: wayback_only(ctx, "md"), "nc": lambda ctx: wayback_only(ctx, "nc"),
            "vc": lambda ctx: wayback_only(ctx, "vc"),
-           "ct": catalonia, "pv": pais_vasco}
+           "ct": catalonia, "pv": pais_vasco,
+           # the committees' newest sittings each week, after every plenary reader (18 December 2026); the
+           # backfills are the --only keys in PAST. Castilla y León's weekly reader reads both lists already.
+           "an-com": lambda ctx: andalucia(ctx, AN_LEG, True), "ex-com": lambda ctx: extremadura(ctx, 2, 22),
+           "as-com": asturias_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True)}
 
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
