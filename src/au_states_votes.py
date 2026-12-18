@@ -678,7 +678,8 @@ ACT_SKIP = re.compile(r"^PROOF\b|Legislative Assembly for the ACT|^P?\d{1,5}$")
 # A member as the ACT prints one in a division list: 'Mr Barr', 'Ms Stephen-Smith',
 # 'Mrs Kikkert' (before 2024) or 'Andrew Barr' (from 2024). Anything else
 # under the lists ('I table the following paper', 'Ms Lee: Yes') is not a name.
-ACT_NAME = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\s)?[A-Z][A-Za-z'\u2019]+(?:[- ](?:[A-Z][A-Za-z'\u2019]+|van|de|le|la|di))*$")
+# 'Miss C Burch' / 'Ms J Burch': an initial tells two same-surname members apart.
+ACT_NAME = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\s(?:[A-Z]\.?\s)?)?[A-Z][A-Za-z'\u2019]+(?:[- ](?:[A-Z][A-Za-z'\u2019]+|van|de|le|la|di))*$")
 
 
 def act_is_name(name):

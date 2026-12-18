@@ -2483,7 +2483,13 @@ def mend_act_names(conn):
         m = ACT_TITLED.match(key.split(":", 2)[2])
         if not m:
             continue
-        hits = [k for k in full if k.split(":", 2)[2].endswith("-" + m.group(1))]
+        rest = m.group(1)
+        init = re.match(r"^([a-z])-(.+)$", rest)  # 'miss-c-burch': initial, then surname
+        if init:
+            hits = [k for k in full if k.split(":", 2)[2].startswith(init.group(1))
+                    and k.split(":", 2)[2].endswith("-" + init.group(2))]
+        else:
+            hits = [k for k in full if k.split(":", 2)[2].endswith("-" + rest)]
         if len(hits) != 1:
             continue
         target = hits[0]
