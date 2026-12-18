@@ -1,6 +1,6 @@
 # Mexico: member profiles
 
-Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
+Store read 18 December 2026. 4852 member(s) listed (sitting, or with a record), 3719 with a record on our ground (a profile each); 198 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -763,6 +763,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | Carlos Martín Jiménez Macías | PRI | Senado |  |  |  |  |  |  |
 | Carlos Mendoza Davis | PAN | Senado |  |  |  |  |  |  |
 | Carlos Navarrete Ruiz | PRD | Senado |  |  |  |  |  |  |
+| Carlos Osuna Dávila | PAN | Senado |  |  |  |  |  |  |
 | Carlos Sotelo García | PRD | Senado |  |  |  |  |  |  |
 | Carmen Dorantes Martínez | PRI | Senado |  |  |  |  |  |  |
 | Carmen Guadalupe Fonz Sáenz | PRI | Senado |  |  |  |  |  |  |
@@ -2475,6 +2476,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | Layda Elena Sansores San Román | PT | Senado |  |  |  |  |  |  |
 | Layda Elena Sansores San Román | PT | Senado |  |  |  |  |  |  |
 | Lázara Nelly González Aguilar | PAN | Senado |  |  |  |  |  |  |
+| Lázaro Mazón Alonso | PRD | Senado |  |  |  |  |  |  |
 | [Le Baron González Alex](le-baron-gonzalez-alex-63-n-le-baron-gonzalez-alex.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 4 area(s) (4 auto) |
 | [Leal Montoy Luz Giovanna](leal-montoy-luz-giovanna-65-689.md) |  | Cámara de Diputados |  |  | 4 |  |  |  |
 | [Ledesma Magaña Israel Reyes](ledesma-magana-israel-reyes-61-n-ledesma-magana-israel-reyes.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
@@ -2680,6 +2682,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | [Madrigal Méndez Liliana Ivette](madrigal-mendez-liliana-ivette-63-n-madrigal-mendez-liliana-ivette.md) | PRI | Cámara de Diputados |  |  | 39 |  |  | 4 area(s) (4 auto) |
 | [Madrigal Sánchez Araceli](madrigal-sanchez-araceli-63-n-madrigal-sanchez-araceli.md) | PRD | Cámara de Diputados |  |  | 41 |  |  | 3 area(s) (3 auto) |
 | Madriz Estrada Antonio de Jesús |  | Cámara de Diputados |  |  |  |  |  |  |
+| Magaly Ramírez Hermosillo | PRI | Senado |  |  |  |  |  |  |
 | [Magaña Zepeda María Angélica](magana-zepeda-maria-angelica-62-n-magana-zepeda-maria-angelica.md) | PRI | Cámara de Diputados |  |  | 17 |  |  | 3 area(s) (3 auto) |
 | [Majul González Salomón](majul-gonzalez-salomon-63-n-majul-gonzalez-salomon.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | Maki Esther Ortiz Domínguez | PAN | Senado |  |  |  |  |  |  |
@@ -2750,6 +2753,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | María Celeste Sánchez Sugía | Morena | Senado |  |  |  |  |  |  |
 | María Cristina Díaz Salazar | PRI | Senado |  |  |  |  |  |  |
 | María Cristina Díaz Salazar | PRI | Senado |  |  |  |  |  |  |
+| María Cruz García Sánchez | Convergencia | Senado |  |  |  |  |  |  |
 | María de Jesús Díaz Marmolejo | PAN | Senado |  |  |  |  |  |  |
 | María de los Ángeles Moreno Uriegas | PRI | Senado |  |  |  |  |  |  |
 | María de los Ángeles Verónica González Rodríguez | PRD | Senado |  |  |  |  |  |  |
@@ -2777,6 +2781,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | María Guadalupe Chavira De La Rosa | Morena | Senado |  |  |  |  |  |  |
 | María Guadalupe Covarrubias Cervantes | Morena | Senado |  |  |  |  |  |  |
 | María Guadalupe Covarrubias Cervantes | Morena | Senado |  |  |  |  |  |  |
+| María Guadalupe Mondragón González | PAN | Senado |  |  |  |  |  |  |
 | María Guadalupe Murguía Gutiérrez | PAN | Senado |  |  |  |  |  |  |
 | María Guadalupe Murguía Gutiérrez | PAN | Senado |  |  |  |  |  |  |
 | María Guadalupe Murguía Gutiérrez | PAN | Senado |  |  |  |  |  |  |
@@ -2935,6 +2940,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | Maura Hernández Fernández | Morena | Senado |  |  |  |  |  | 2 area(s) (2 auto) |
 | Mauricio Kuri González | PAN | Senado |  |  |  |  |  |  |
 | Mauricio Vila Dosal | PAN | Senado |  |  |  |  |  |  |
+| Maurilio Hernández González | PRD | Senado |  |  |  |  |  |  |
 | [Mávil Soto Angel Abel](mavil-soto-angel-abel-62-n-mavil-soto-angel-abel.md) | PRI | Cámara de Diputados |  |  | 5 |  |  | 1 area(s) (1 auto) |
 | [Maya Martínez Hirepan](maya-martinez-hirepan-64-486.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 39 |  |  |  |
 | [Maya Martínez Hirepan](maya-martinez-hirepan-65-490.md) | MORENA | Cámara de Diputados | Michoacán, Circ. 5 |  | 67 |  |  |  |
@@ -4047,6 +4053,7 @@ Store read 18 December 2026. 4845 member(s) listed (sitting, or with a record), 
 | [Rosales Reyes Salomón Fernando](rosales-reyes-salomon-fernando-63-n-rosales-reyes-salomon-fernando.md) | PRI | Cámara de Diputados |  |  | 41 |  |  | 6 area(s) (6 auto) |
 | [Rosales Villegas Lucía](rosales-villegas-lucia-62-n-rosales-villegas-lucia.md) | PRD | Cámara de Diputados |  |  | 1 |  |  |  |
 | Rosalía Peredo Aguilar | Panal | Senado |  |  |  |  |  |  |
+| Rosalinda Elena Mondragón Santoyo | PRI | Senado |  |  |  |  |  |  |
 | Rosalinda López Hernández | PRD | Senado |  |  |  |  |  |  |
 | Rosario Alejandro Esquer Verdugo | Morena | Senado |  |  |  |  |  |  |
 | [Rosario Morales Florentina](rosario-morales-florentina-61-n-rosario-morales-florentina.md) | PRD | Cámara de Diputados |  |  | 18 |  |  | 3 area(s) (3 auto) |
