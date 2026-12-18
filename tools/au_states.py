@@ -1836,9 +1836,22 @@ def sa_files(listing, since):
     return sorted(out, reverse=True)
 
 
+# Until 18 December 2026 the Assembly's lists printed after the result
+# ('So it was resolved ...' then 'Ayes, 23 Noes, 21') were not read: a history
+# read reads again the days read before then with a division but no names.
+SA_RESULT_FIRST_PARSER = "2026-12-19"
+
+
 def pull_sa_votes(conn, client, today, tax, budget):
     from src.prov_fetch import pdf_text
     since, done = _since(today), _days_read(conn, "sa")
+    if HISTORY_SINCE:
+        for key in conn.execute(
+                "SELECT DISTINCT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d "
+                "ON d.state='sa' AND d.date=h.date AND d.chamber=h.chamber WHERE h.state='sa' "
+                "AND COALESCE(h.read_on, '') < ? AND NOT EXISTS (SELECT 1 FROM aus_votes v "
+                "WHERE v.division_key=d.division_key)", (SA_RESULT_FIRST_PARSER,)).fetchall():
+            done.pop(tuple(key), None)
     read = ndiv = ours = gaps = 0
     for ctrl, chamber in SA_LIBRARIES:
         try:

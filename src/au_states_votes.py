@@ -385,6 +385,18 @@ def parse_sa(text):
         d = {"heading": None, "question": None, "result": None, "ayes": 0, "noes": 0,
              "pairs": 0, "votes": []}
         j = i + 1
+        # From about 2018 the Assembly prints the result first: 'House divided
+        # (No. 1):', 'So it was resolved in the affirmative.', 'Ayes, 23 Noes, 21'.
+        for k in range(i + 1, min(i + 4, len(lines))):
+            if SA_BOTH.search(lines[k]):
+                if k > i + 1:
+                    first = next((x for x in lines[i + 1:k] if SA_RESULT.search(x)), None)
+                    if first:
+                        d["result"] = first
+                    j = k
+                break
+            if SA_DIVIDED.search(lines[k]) or not (SA_RESULT.search(lines[k]) or lines[k].startswith("Casting")):
+                break
         both = SA_BOTH.search(lines[j]) if j < len(lines) else None
         if both:
             d["ayes"], d["noes"] = int(both.group(1)), int(both.group(2))
