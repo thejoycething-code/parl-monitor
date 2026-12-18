@@ -16,16 +16,49 @@ import time
 DEFAULT_S = 600.0     # ten minutes: a drain is one step of a job, not the job
 
 
+# THE JOB'S OWN LIMIT (18 December 2026). tools/mini_run.sh kills a job at JOB_TIMEOUT and exports the
+# moment as JOB_DEADLINE (epoch seconds). A backfill started with a budget longer than its job's limit
+# (a three-hour budget under a two-hour JOB_TIMEOUT) was killed mid-read and raised a failure alert,
+# though what it read was staged. Every Budget now also counts as spent JOB_RESERVE_S before that
+# deadline, so the drain stops at its next check, says the rest is left for the next run, and the job
+# ends cleanly with time to stage or publish.
+RESERVE_COLLECT_S = 600      # a collect lane only stages its change
+RESERVE_PUBLISH_S = 1800     # a job that publishes the store and archive itself
+
+
+def deadline_reserve():
+    if os.environ.get("JOB_RESERVE_S"):
+        return float(os.environ["JOB_RESERVE_S"])
+    return RESERVE_COLLECT_S if os.environ.get("COLLECT_PHASE") == "collect" else RESERVE_PUBLISH_S
+
+
+def past_deadline(wall=time.time):
+    """True once the job is within its reserve of mini_run's JOB_DEADLINE (never without one)."""
+    try:
+        deadline = float(os.environ.get("JOB_DEADLINE") or 0)
+    except ValueError:
+        return False
+    return bool(deadline) and wall() >= deadline - deadline_reserve()
+
+
 class Budget:
-    def __init__(self, seconds=DEFAULT_S, clock=None):
+    def __init__(self, seconds=DEFAULT_S, clock=None, wall=time.time):
         self.seconds = float(seconds)
         self._clock = clock or time.monotonic
+        self._wall = wall
         self._start = self._clock()
+        self._told = False
 
     def spent(self):
         return self._clock() - self._start
 
     def exhausted(self):
+        if past_deadline(self._wall):
+            if not self._told:
+                self._told = True
+                print("  the job's time limit is near: this drain stops here and the rest is left "
+                      "for the next run", flush=True)
+            return True
         return self.spent() >= self.seconds or yield_now()
 
     def disclose(self, what, done):
