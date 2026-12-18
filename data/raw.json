@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 5192417578,
+      "bytes": 5192418137,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7270,6 +7270,7 @@
         "la",
         "legislation-gov-uk",
         "member-intel",
+        "members",
         "mx-agenda",
         "mx-chamber",
         "mx-gaceta",
@@ -7335,11 +7336,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 33889,
-      "parts": 27,
+      "files": 33890,
+      "parts": 28,
       "published_by": "local",
-      "published_utc": "2026-12-18T18:52:13Z",
-      "sha256": "3a9cae604742ebcbc0b112efce2a937f9bdeca7c47a533f9c4ba31353fa42850"
+      "published_utc": "2026-12-18T19:14:16Z",
+      "sha256": "28099c40deffdc1c5d958af5fc866ff358d5ad3d718013d2cb16c7de0611e4df"
     },
     "captions": {
       "bytes": 2035476,
