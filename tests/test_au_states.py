@@ -541,6 +541,13 @@ class VotesClient:
 
 
 class VotesParserTests(unittest.TestCase):
+    def test_victoria_result_line_and_broken_teller_end_the_list(self):
+        paras = ["The Council divided on the question", "Ayes, 2", "Ms Aa, Mr Bb", "Noes, 2",
+                 "Mr Young. (", "Teller)", "Ms Wooldridge. (Teller)", "Reasoned amendment agreed to.", "Mr Cc"]
+        d = V.parse_vic(paras)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Mr Young", "Ms Wooldridge"])
+        self.assertEqual(d["result"], "Reasoned amendment agreed to.")
+
     def test_victoria_votes_and_proceedings(self):
         divs = V.parse_vic(V.docx_paragraphs(fixture_bytes("vic_vp199.docx")))
         self.assertEqual(len(divs), 2)

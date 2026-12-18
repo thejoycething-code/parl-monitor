@@ -210,6 +210,11 @@ VIC_ITEM = re.compile(r"^(\d{1,3})\s*([A-Z0-9‘’'(][A-Z0-9 ,’'‘()\-–&:/
 VIC_RESULT = re.compile(r"^(Question|Motion|Amendments?|Bill|Clause|Original question)\b[^.]{0,80}?"
                         r"\b(agreed to|defeated|negatived|resolved in the (?:affirmative|negative))", re.I)
 VIC_QUESTION = re.compile(r"[Qq]uestion\s*[—–-]?\s*(That\b.+?)\s*[—–]\s*(?:after debate,\s*)?put\b")
+# A result line that names no member ('Reasoned amendment agreed to.', the
+# 2017 Council) ends a list too, as does a teller mark broken onto its own
+# line ('Mr Young. (' then 'Teller)').
+VIC_RESULT_ANY = re.compile(r"\b(agreed to|defeated|negatived|resolved in the (?:affirmative|negative))\.?\s*$", re.I)
+VIC_TELLER_BIT = re.compile(r"^\(?\s*Tellers?\s*\)?\.?$", re.I)
 VIC_MOVED = re.compile(r"\bmoved,?\s*(?:by leave,\s*)?(That\b.+)")
 VIC_RESUMED = re.compile(r"\bon (?:the )?question,?\s*(?:—\s*)?(That\b.+?)(?:;|$)")
 
@@ -266,8 +271,11 @@ def parse_vic(paragraphs):
                 if t.group(2) and side in ("aye", "no"):
                     d["ayes" if side == "aye" else "noes"] = int(t.group(2))
                 continue
-            if VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q):
-                if VIC_RESULT.match(q):
+            if VIC_TELLER_BIT.match(q):
+                continue
+            if (VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q)
+                    or (side and VIC_RESULT_ANY.search(q))):
+                if VIC_RESULT.match(q) or VIC_RESULT_ANY.search(q):
                     d["result"] = q
                 break
             if side:
