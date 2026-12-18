@@ -24,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from src import courts, db, filter as filt  # noqa: E402
+from pypdf.errors import PyPdfError  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.ingest import un_docs, un_upr  # noqa: E402
 
@@ -74,7 +75,7 @@ def add_answers(conn, symbol, text_of):
         return 0
     try:
         found = un_upr.answers(text_of(symbol + "/Add.1"))
-    except (FetchError, ValueError):
+    except (FetchError, ValueError, PyPdfError):
         return 0
     n = 0
     for number, status in found.items():
@@ -95,7 +96,7 @@ def run(conn, client, sessions, today, dry_run=False, log=print, text_of=None):
             symbol = "A/HRC/{0}/{1}".format(session, n)
             try:
                 text = text_of(symbol)
-            except (FetchError, ValueError) as exc:
+            except (FetchError, ValueError, PyPdfError) as exc:      # a damaged PDF too
                 gaps.append("{0}: {1}".format(symbol, str(getattr(exc, "cause", exc))[:80]))
                 text = None
             if not text:
