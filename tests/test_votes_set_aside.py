@@ -207,7 +207,7 @@ class PeruRecordTests(Base):
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), votes)
         self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
-        self.assertEqual(vsa.APPROVED["pediv"], 45)
+        self.assertEqual(vsa.APPROVED["pediv"], 49)
 
     def test_a_whole_copy_moves_with_its_votes_and_both_come_back(self):
         (key, kept, _), = vsa.WHOLE_COPIES
@@ -272,6 +272,30 @@ class PeruRecordTests(Base):
         self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
         self.assertEqual(len(vsa.PAGES), 17)
+
+
+    def test_the_four_by_sheet_move_only_while_their_copy_agrees(self):
+        (gone, kept), (votes, kept2), (other, kept3), (dup, kept4) = vsa.SHEETS
+        self.record(gone, "18:12", 0, date="2018-03-15")
+        self.record(kept, None, 1, 3, date="2018-03-15")
+        self.conn.execute("UPDATE pe_divisions SET yes=NULL, subject='EXONERACION DE SEGUNDA VOTACION' "
+                          "WHERE division_key=?", (gone,))
+        self.conn.execute("UPDATE pe_divisions SET yes=90, subject='Ásunio: EXONERACIÓN DE SEGUNDA VOTACIÓN' "
+                          "WHERE division_key=?", (kept,))
+        self.record(votes, "18:42", 0, 1, date="2018-03-15")                 # a member's vote: stays
+        self.record(kept2, "18:92", 1, 3, date="2018-03-15")
+        self.record(other, "18:59", 0, date="2018-03-15")
+        self.record(kept3, "18:59", 1, 3, date="2018-03-15")
+        self.conn.execute("UPDATE pe_divisions SET subject='PROY. 1684' WHERE division_key=?", (other,))
+        self.conn.execute("UPDATE pe_divisions SET subject='PROY. 2223' WHERE division_key=?", (kept3,))  # another subject: stays
+        self.record(dup, None, 0, date="2024-10-17")
+        self.record(kept4, "23:02", 1, 3, date="2024-10-17")                 # same totals (5)
+        before = rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1")
+        self.assertEqual(vsa.move(self.conn, "pediv", TODAY)["moved"], 2)
+        self.assertEqual(rows(self.conn, "SELECT division_key, kept FROM pe_divisions_set_aside ORDER BY 1"),
+                         sorted([(gone, kept), (dup, kept4)]))
+        self.assertEqual(vsa.restore(self.conn, "pediv"), (2, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
 
 
 class ChileTests(Base):

@@ -37,6 +37,10 @@ Only these, and nothing else:
       below, the empty second copy of a sheet stored whole, moved only while
       it holds no member's vote and the copy that stays is the same scan's
       same page, adds up, holds votes and agrees with every total it printed.
+      Four more by name (Chris, 18 December 2026): SHEETS below, three empty
+      copies of 15 March 2018 votes and one of 17 October 2024, moved only
+      while each holds no member's vote and the copy that stays is the same
+      scan and subject, adds up, holds votes and agrees with every total.
 
   ca  Canada. Until 11 December 2026 a page break in a Prince Edward Island
       Journal split one division into two; the re-read makes it whole and
@@ -59,7 +63,7 @@ import os
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "perow": 72, "cl": 412, "ca": 10, "pediv": 45, "co": 122}
+APPROVED = {"be": 26375, "pe": 3080, "perow": 72, "cl": 412, "ca": 10, "pediv": 49, "co": 122}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -255,7 +259,50 @@ def find_pediv(conn):
     for key, kept in PAGES:
         if (key,) not in taken and same_page(conn, key, kept):
             out.append(((key,), "the same sheet stored whole under another key", kept))
+    taken = {k for k, _, _ in out}
+    for key, kept in SHEETS:
+        if (key,) not in taken and same_sheet(conn, key, kept):
+            out.append(((key,), "an empty copy of a sheet stored whole under another key", kept))
     return out
+
+
+# (moves, stays): empty copies left from an earlier reading of a sheet now
+# stored whole under another key, checked 18 December 2026 and set aside on
+# Chris's yes of that day. The keys and minutes differ, so the scan and the
+# subject say they are one sheet.
+SHEETS = (
+    ("congreso/07276-11012-01381", "congreso/sicr-2018-03-15-0000-p21"),
+    ("congreso/07276-11013-01383", "congreso/07476-11013-01383"),
+    ("congreso/sicr-2018-03-15-1859-p26", "congreso/sicr-2018-03-15-0000-p26"),
+    ("congreso/31291-46863-07885", "congreso/sicr-2024-10-17-2302-p48"),
+)
+
+
+def _head(subject):
+    """The subject's first words, without the 'Asunto:' a scan may print first
+    (read 'Ásunio:' as often as not)."""
+    text = subject or ""
+    if ":" in text[:12]:
+        text = text.split(":", 1)[1]
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(c for c in text if not unicodedata.combining(c)).lower()
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", text).split())[:40]
+
+
+def same_sheet(conn, key, kept):
+    """`key` holds no vote; `kept` is the same scan, adds up, holds votes,
+    agrees with every total `key` holds, and its subject starts the same."""
+    cols = "source_url, yes, no, abstain, no_answer, absent, on_leave, counts_match, subject"
+    a, b = (conn.execute("SELECT {0} FROM pe_divisions WHERE division_key=? AND chamber='congreso'".format(cols),
+                         (k,)).fetchone() for k in (key, kept))
+    if not a or not b or a[0] != b[0] or a[7] != 0 or b[7] != 1:
+        return False
+    if any(x is not None and x != y for x, y in zip(a[1:7], b[1:7])):
+        return False
+    if a[8] and b[8] and _head(a[8]) != _head(b[8]):
+        return False
+    has = [conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1", (k,)).fetchone() for k in (key, kept)]
+    return has[0] is None and has[1] is not None
 
 
 # (moves, stays): the empty second copies of sheets stored whole, read 16
