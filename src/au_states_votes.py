@@ -983,8 +983,10 @@ def parse_qld(page_texts):
 #     Question agreed to.
 
 NT_DIVIDED = re.compile(r"(?:Assembly|Committee) divided\s*:?", re.I)
-NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes),?\s+(\d+)\s{2,}(Ayes|Noes),?\s+(\d+)\s*$", re.I)
-NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(\d+)?\s*$", re.I)
+# 'Ayes 4   Noes 16' (2018); 'Ayes - 9   Noes - 15' (the 12th Assembly, 2013-16).
+NT_TWO_SIDES = re.compile(r"^\s*(Ayes|Noes),?\s*(?:[-\u2013]\s*)?(\d+)\s{2,}(Ayes|Noes),?\s*(?:[-\u2013]\s*)?(\d+)\s*$",
+                          re.I)
+NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(?:[-\u2013]\s*)?(\d+)?\s*$", re.I)
 NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
 NT_ITEM = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(\S.*)$")
