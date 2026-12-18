@@ -609,9 +609,14 @@ class LxiAnexoTests(unittest.TestCase):
         run.read("prop/2011-03-01", "questions", "2011-03-01", g.OLD_ALL_PAGES, 5, 0, 0)
         run.read("prop/2020-03-01", "questions", "2020-03-01", g.OLD_ALL_PAGES, 5, 0, 0)
         run.read("prop/2011-03-02", "questions", "2011-03-02", g.ALL_PAGES, 5, 0, 0)
+        run.read("prop/2011-03-03", "questions", "2011-03-03", g.LXI_ALL_PAGES, 5, 0, 0)
+        run.read("prop/2014-03-02", "questions", "2014-03-02", g.ALL_PAGES, 5, 0, 0)
         self.assertFalse(g.done_day(conn, "prop/2011-03-01"))
         self.assertTrue(g.done_day(conn, "prop/2020-03-01"))
-        self.assertTrue(g.done_day(conn, "prop/2011-03-02"))
+        # LXI days read before the lone pages were (18 December 2026): once more.
+        self.assertFalse(g.done_day(conn, "prop/2011-03-02"))
+        self.assertTrue(g.done_day(conn, "prop/2011-03-03"))
+        self.assertTrue(g.done_day(conn, "prop/2014-03-02"))
 
 
 def test_proposiciones_2009_layout():
@@ -697,3 +702,18 @@ def test_lists_of_old_proposiciones_are_not_new_ones():
     assert g.DISCARD_LIST.search("DA A CO-\nNOCER SOBRE EL DESECHAMIENTO DE 710 PROPOSICIO-\nNES CON PUNTO")
     assert g.ADOPTED_LIST.search("De la Junta de Coordinación Política, por el que hace suyas proposiciones con "
                                  "punto de acuerdo presentadas por diputados")
+
+
+def test_lone_proposicion_in_issue_section():
+    # 2010-02-05: the issue's own Proposiciones section, one item, no link or anchor.
+    page = ('<a href="#Proposiciones">Proposiciones</a><li><font>Con punto de acuerdo, x</font></li>'
+            '<a NAME="Comunicaciones"></a><font color="#C00000"><font size=+0>CON PUNTO DE ACUERDO, OTRA COSA'
+            '</font></font><p>No.</p>'
+            '<a NAME="Proposiciones"></a>\n<font color="#C00000"><font size=+0>CON PUNTO DE ACUERDO, A FIN DE '
+            'SOLICITAR, SUSCRITA POR\nEL DIPUTADO JAIME &Aacute;LVAREZ CISNEROS, DEL GRUPO PARLAMENTARIO DE '
+            'CONVERGENCIA, Y RECIBIDA EN LA SESI&Oacute;N DEL JUEVES 4 DE FEBRERO DE 2010</font></font>'
+            '<p>Consideraciones.</p><a NAME="Convocatorias"></a><p>Convocatoria.</p>')
+    out = g.proposiciones(page, "2010-02-05", "http://x/20100205.html")
+    assert len(out) == 1 and out[0]["title"].startswith("CON PUNTO DE ACUERDO, A FIN DE SOLICITAR")
+    assert out[0]["asker"] == "Jaime Álvarez Cisneros" and out[0]["party"] == "Convergencia"
+    assert out[0]["text"] == "Consideraciones."
