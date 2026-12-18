@@ -142,6 +142,12 @@ _HEAD = {
 }
 
 
+def _upper(m):
+    """True for a heading printed in capitals ("TÍTULO", "CAPÍTULO")."""
+    word = m.group(0).split()[0]
+    return word == word.upper()
+
+
 def find_part(bill, kind, number, within=None):
     """(text of the part, None) or (None, reason). `within`: the title a
     chapter sits in ("Título I, capítulo VI"), read first."""
@@ -154,10 +160,16 @@ def find_part(bill, kind, number, within=None):
     hits = [m for m in heads if roman(m.group(1)) == number]
     if not hits:
         return None, "{0} {1} not in the dictamen's text".format(kind, number)
+    if len(hits) > 1 and sum(1 for h in hits if _upper(h)) == 1:
+        # the bill's own heading is in capitals ("TÍTULO VII"); its text
+        # refers to parts in mixed case ("el Título VII - Régimen...", OD-699/2025)
+        hits = [h for h in hits if _upper(h)]
     if len(hits) > 1:
         return None, "{0} {1} appears {2} times in the dictamen (quoted laws): not guessed".format(
             kind, number, len(hits))
     m = hits[0]
+    if kind != "articulo" and _upper(m):
+        heads = [h for h in heads if _upper(h)]     # mixed-case ones are references
     if kind == "articulo":
         # To the bill's next article (the first "ARTÍCULO number + 1" after
         # this one), so the text an article substitutes or adds, quoted with
@@ -169,7 +181,8 @@ def find_part(bill, kind, number, within=None):
         same = [h for h in heads if h.start() > m.start()]
         nxt = same[0] if same else None
         if kind == "capitulo":
-            t = _HEAD["titulo"].search(bill, m.end())
+            ts = [t for t in _HEAD["titulo"].finditer(bill, m.end()) if _upper(t) or not _upper(m)]
+            t = ts[0] if ts else None
             if t and (nxt is None or t.start() < nxt.start()):
                 nxt = t
     return bill[m.start():nxt.start() if nxt else len(bill)].strip(), None
@@ -177,7 +190,7 @@ def find_part(bill, kind, number, within=None):
 
 class ArgentinaReader(amendtext.Reader):
     cc, table, key_col = "ar", "ar_divisions", "division_key"
-    version = "ar-4"
+    version = "ar-5"
 
     def __init__(self, client):
         self.client = client

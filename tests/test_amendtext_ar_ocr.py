@@ -69,3 +69,17 @@ class MixedCaseHeadingTest(unittest.TestCase):
         b = "Capítulo I Objeto Artículo 1- x. Capítulo II Penas Artículo 2- y. Ver el capítulo II de la ley."
         self.assertTrue(a.find_part(b, "capitulo", 2)[0].startswith("Capítulo II Penas"))
         self.assertIsNone(a.find_part(b, "capitulo", 3)[0])
+
+
+class CapitalHeadingWinsTest(unittest.TestCase):
+    """OD-699/2025: 'TÍTULO VII' heads the part, 'el Título VII - ...' refers to it."""
+
+    def test_capital_heading_over_mixed_case_reference(self):
+        from src import amendtext_ar as a
+        b = ("TÍTULO I Uno ARTÍCULO 1- bajo el Título VII, Sección XII. TÍTULO VII Siete ARTÍCULO 2- y. "
+             "TÍTULO VIII Ocho ARTÍCULO 3- vigencia del Título VII Siete.")
+        part, why = a.find_part(b, "titulo", 7)
+        self.assertIsNone(why)
+        self.assertTrue(part.startswith("TÍTULO VII Siete"))
+        self.assertTrue(part.endswith("y."))
+        self.assertTrue(a.find_part(b, "titulo", 1)[0].endswith("Sección XII."))
