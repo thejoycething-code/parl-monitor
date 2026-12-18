@@ -476,3 +476,29 @@ class FillPartiesTypoTests(unittest.TestCase):
                          {"a": "PRI", "b": "PNA", "c": None})
         self.assertTrue(mc._one_off("zarmora", "zamora"))
         self.assertFalse(mc._one_off("garcia", "garza"))
+
+
+class FillPartiesSurnameTests(unittest.TestCase):
+    def test_misprinted_given_names_match_on_surnames(self):
+        # 18 December 2026: "María Luis Sánchez Meza", "Gloria Rincón Chanona" (Sonia: no).
+        conn = sqlite3.connect(":memory:")
+        conn.executescript(
+            "CREATE TABLE mx_speeches (speech_id TEXT, date TEXT, chamber TEXT, speaker TEXT, party TEXT, "
+            "person_id TEXT);"
+            "CREATE TABLE mx_members (member_key TEXT, legislature INT, name TEXT, party TEXT);"
+            "CREATE TABLE mx_sen_members (member_key TEXT, legislature INT, name TEXT, party TEXT);"
+            "CREATE TABLE mx_votes (division_key TEXT, member_key TEXT, position TEXT, party TEXT);"
+            "CREATE TABLE mx_divisions (division_key TEXT, legislature INT);")
+        conn.executemany("INSERT INTO mx_members VALUES (?,?,?,?)", [
+            ("m1", 63, "Sánchez Meza María Luisa", "PAN"),
+            ("m2", 62, "Rincón Chanona Sonia", "PRI"),
+            ("m3", 63, "Pérez López Juan", "PRI"),
+            ("m4", 63, "Pérez López Juana", "PAN")])
+        cd = "Cámara de Diputados"
+        conn.executemany("INSERT INTO mx_speeches VALUES (?,?,?,?,?,?)", [
+            ("s1", "2017-09-28", cd, "María Luis Sánchez Meza", None, None),
+            ("s2", "2013-04-03", cd, "Gloria Rincón Chanona", None, None),
+            ("s3", "2017-09-28", cd, "Juanito Pérez López", None, None)])
+        self.assertEqual(mc.fill_parties(conn), 1)
+        self.assertEqual(dict(conn.execute("SELECT speech_id, party FROM mx_speeches")),
+                         {"s1": "PAN", "s2": None, "s3": None})
