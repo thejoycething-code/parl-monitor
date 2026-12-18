@@ -147,3 +147,4 @@ class ReaderTwo(unittest.TestCase):
         self.assertEqual(W.read_files(conn), set())
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_hansard_days").fetchone()[0], 0)
         self.assertEqual(W.mend_first_reader(conn, "2026-12-19"), 0)
+        self.assertEqual(W._note_date("tP260924.pdf"), "2026-09-24")
