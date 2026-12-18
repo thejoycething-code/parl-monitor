@@ -61,6 +61,20 @@ class WaybackEvidenceTests(unittest.TestCase):
                                        "/pa/cm201213/cmselect/cmhealth/6/120124.htm"])
         self.assertEqual(got["/pa/cm201213/cmselect/cmhealth/6/120124.htm"][0], "2012-01-24")
 
+    def test_numbered_pages_join(self):
+        cdx = ("20100101000000 http://www.publications.parliament.uk/pa/cm200809/cmselect/cmhealth/151/09042302.htm\n"
+               "20100101000000 http://www.publications.parliament.uk/pa/cm200809/cmselect/cmhealth/151/09042301.htm\n"
+               "20110101000000 http://www.publications.parliament.uk/pa/cm200809/cmselect/cmhealth/151/09042301.htm\n")
+        t.FLOOR, floor = "2009-01-01", t.FLOOR
+        try:
+            got = t.parse_cdx(cdx)
+        finally:
+            t.FLOOR = floor
+        self.assertEqual(list(got), ["/pa/cm200809/cmselect/cmhealth/151/090423.htm"])
+        parts = t.parts_of(got["/pa/cm200809/cmselect/cmhealth/151/090423.htm"][1])
+        self.assertEqual(sorted(parts), ["01", "02"])
+        self.assertEqual(parts["01"][0][0], "20110101000000")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -56,7 +56,9 @@ RAW = "https://web.archive.org/web/{ts}id_/{url}"
 SESSIONS = ("cm200910", "cm201011", "cm201012", "cm201213", "cm201314")
 THROTTLE_S = 3
 FLOOR, CEILING = "2010-01-01", "2013-12-31"
-_PAGE = re.compile(r"/pa/(cm20\d{4})/cmselect/(cm[a-z]+)/(\d+[ivx]*)/(\d{6})\.htm$", re.I)
+# 2012-13 on: one page a session (yymmdd.htm); before that a session runs over
+# numbered pages (yymmdd01.htm, yymmdd02.htm ...), read and joined in order.
+_PAGE = re.compile(r"/pa/(cm20\d{4})/cmselect/(cm[a-z]+)/(\d+[ivx]*)/(\d{6})(\d{2})?\.htm$", re.I)
 _DATE = re.compile(r"\bon\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+"
                    r"(\d{1,2})\s+([A-Z][a-z]+)\s+(20\d\d)")
 _MONTHS = {m: i + 1 for i, m in enumerate(
@@ -85,9 +87,18 @@ def parse_cdx(text):
         folder = re.sub(r"[ivx]+$", "", m.group(3).lower())
         if len(ymd) == len(folder) + 2 and ymd.startswith(folder):
             continue        # the report's own page numbering (/1110/111002.htm)
-        path = "/pa/{0}/cmselect/{1}/{2}/{3}.htm".format(*[g.lower() for g in m.groups()])
+        path = "/pa/{0}/cmselect/{1}/{2}/{3}.htm".format(*[g.lower() for g in m.groups()[:4]])
         out.setdefault(path, (guess, []))[1].append((ts, url))
     return {k: (d, sorted(set(c), reverse=True)) for k, (d, c) in out.items()}
+
+
+def parts_of(caps):
+    """{page number ('' for a one-page session, '01', '02' ...): captures newest first}."""
+    out = {}
+    for ts, url in caps:
+        m = re.search(r"/\d{6}(\d{2})?\.htm$", url)
+        out.setdefault((m.group(1) or "") if m else "", []).append((ts, url))
+    return {k: sorted(set(v), reverse=True) for k, v in out.items()}
 
 
 def parse_page(page):
@@ -195,7 +206,7 @@ def main(argv=None):
             for host in ("publications.parliament.uk", "www.publications.parliament.uk"):
                 q = urllib.parse.urlencode([("url", "{0}/pa/{1}/cmselect/".format(host, s)),
                                             ("matchType", "prefix"), ("filter", "statuscode:200"),
-                                            ("filter", r"original:.*/[0-9]{6}\.htm$"),
+                                            ("filter", r"original:.*/[0-9]{6}([0-9]{2})?\.htm$"),
                                             ("collapse", "urlkey"), ("fl", "timestamp,original")])
                 try:
                     listings.append(client.get_text(CDX + "?" + q, FEED, "wayback-cdx-{0}-{1}".format(s, host[:3]),
@@ -222,14 +233,20 @@ def main(argv=None):
             print("  time budget reached after {0} page(s)".format(read))
             break
         guess, caps = pages[path]
-        page, err = None, None
-        for ts, url in sorted(set(caps), reverse=True)[:3]:
-            try:
-                page = client.get_text(RAW.format(ts=ts, url=url), FEED, "wb-" + path.strip("/").replace("/", "-"),
-                                       timeout=180, archive=False)
+        page, err = "", None
+        for part, pcaps in sorted(parts_of(caps).items()):
+            got = None
+            for ts, url in pcaps[:3]:
+                try:
+                    got = client.get_text(RAW.format(ts=ts, url=url), FEED,
+                                          "wb-" + path.strip("/").replace("/", "-") + part, timeout=180, archive=False)
+                    break
+                except FetchError as exc:
+                    err = exc
+            if got is None:
+                page = None
                 break
-            except FetchError as exc:
-                err = exc
+            page += got
         if page is None:
             gaps.append("page {0}: {1}".format(path, str(err)[:120]))
             continue
