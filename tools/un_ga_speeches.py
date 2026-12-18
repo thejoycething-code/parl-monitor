@@ -4,6 +4,14 @@
 
     python3 tools/un_ga_speeches.py --sessions 65-80
     python3 tools/un_ga_speeches.py --sessions 77 --max-n 10 --dry-run
+    python3 tools/un_ga_speeches.py --body third --sessions 65-80
+
+THE THIRD COMMITTEE (--body third). Where the Assembly's social texts are
+argued line by line (the family, sexual and reproductive health, gender):
+its summary records, A/C.3/<session>/SR.<n>, numbered paragraphs in the
+third person, split by un_pv.summary_speeches. Stored in the same table
+with body 'Third Committee'; the words are the record's summary, not a
+verbatim text.
 
 WHY. The store held no UN speech at all: un_resolutions and un_state_votes
 (tools/un_dl_votes.py) say how each state voted, not what it said. The
@@ -40,6 +48,11 @@ from src.http import FetchError, HttpClient  # noqa: E402
 from src.ingest import un_docs, un_pv  # noqa: E402
 
 FEED = "un-ga-speeches"
+# body: (symbol pattern, body name, splitter)
+BODIES = {
+    "plenary": ("A/{0}/PV.{1}", "General Assembly", "speeches"),
+    "third": ("A/C.3/{0}/SR.{1}", "Third Committee", "summary_speeches"),
+}
 WORDS = 2000
 MISSES = 5
 
@@ -52,10 +65,11 @@ def sessions_arg(text):
     return out
 
 
-def store_record(conn, symbol, text, today, tax, wl):
+def store_record(conn, symbol, text, today, tax, wl, body="plenary"):
     date = un_pv.meeting_date(text)
     stored = 0
-    for n, speaker, state, agenda, words in un_pv.speeches(text):
+    _, body_name, split = BODIES[body]
+    for n, speaker, state, agenda, words in getattr(un_pv, split)(text):
         if not state or not words:
             continue
         res = filt.filter_item(tax, wl, words)
@@ -73,14 +87,15 @@ def store_record(conn, symbol, text, today, tax, wl):
             "date=excluded.date, speaker=excluded.speaker, state=excluded.state, "
             "agenda_item=excluded.agenda_item, words=excluded.words, areas=excluded.areas, "
             "matched_terms=excluded.matched_terms, tier=excluded.tier, last_seen=excluded.last_seen",
-            ("{0}#{1}".format(symbol, n), symbol, "General Assembly", date, speaker, state, agenda,
+            ("{0}#{1}".format(symbol, n), symbol, body_name, date, speaker, state, agenda,
              words[:WORDS], json.dumps(areas), json.dumps(res.matched_terms or []), res.tier,
              un_docs.doc_url(symbol), today, today))
         stored += 1
     return stored
 
 
-def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text_of=None):
+def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text_of=None,
+        body="plenary"):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     text_of = text_of or (lambda symbol: un_docs.document_text(client, symbol))
@@ -89,7 +104,7 @@ def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text
     for session in sessions:
         misses = s_read = s_stored = 0
         for n in range(1, max_n + 1):
-            symbol = "A/{0}/PV.{1}".format(session, n)
+            symbol = BODIES[body][0].format(session, n)
             try:
                 text = text_of(symbol)
             except (FetchError, ValueError) as exc:
@@ -102,7 +117,7 @@ def run(conn, client, sessions, today, max_n=200, dry_run=False, log=print, text
                 continue
             misses = 0
             s_read += 1
-            s_stored += store_record(conn, symbol, text, today, tax, wl)
+            s_stored += store_record(conn, symbol, text, today, tax, wl, body)
             if not dry_run:
                 conn.commit()
         log("  session {0}: {1} record(s) read, {2} speech(es) on our ground".format(
@@ -122,6 +137,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--sessions", default="65-80")
     ap.add_argument("--max-n", type=int, default=200)
+    ap.add_argument("--body", choices=sorted(BODIES), default="plenary")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
@@ -129,9 +145,10 @@ def main(argv=None):
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=2.0, max_retries=2)
     today = datetime.date.today().isoformat()
     read, stored, gaps = run(conn, client, sessions_arg(args.sessions), today, args.max_n,
-                             dry_run=args.dry_run)
-    print("un-ga-speeches: {0} record(s) read, {1} state speech(es) on our ground {2}; {3} "
-          "gap(s).".format(read, stored, "found (dry run)" if args.dry_run else "stored", len(gaps)))
+                             dry_run=args.dry_run, body=args.body)
+    print("un-ga-speeches ({4}): {0} record(s) read, {1} state speech(es) on our ground {2}; {3} "
+          "gap(s).".format(read, stored, "found (dry run)" if args.dry_run else "stored", len(gaps),
+                                                     args.body))
     for g in gaps[:20]:
         print("  [gap] " + g)
     conn.close()

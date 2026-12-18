@@ -44,3 +44,42 @@ def test_only_state_speeches_on_our_ground_are_stored():
     assert (read, stored, gaps) == (1, 1, [])
     row = conn.execute("SELECT speech_id, state, date FROM un_speeches").fetchone()
     assert row == ("A/77/PV.1#3", "Russian Federation", "2022-12-16")
+
+
+SUMMARY = """Third Committee
+Summary record of the 20th meeting
+Held at Headquarters, New York, on Friday, 14 October 2022, at 3 p.m.
+Agenda item 68: Promotion and protection of human rights (continued)
+5. The Chair said that the Committee would continue its dialogue.
+6. Mr. Pérez Ayestarán (Bolivarian Republic of
+Venezuela) said that sanctions had a lethal impact.
+7. Unilateral coercive measures constituted an attack.
+8. Ms. Szelivanov (Repre sentative of the European Union, in its capacity as observer) said that
+the Union supported safe abortion.
+9. Mr. Kuzmenkov (Russian Federation) said that safe abortion was not a human right.
+44. Mr. Blanco Conde (Dominican Republic) took the
+Chair.
+45. Ms. Khan (Special Rapporteur on the promotion and protection of the right to freedom of opinion
+and expression), introducing her report, said that abortion was mentioned.
+"""
+
+
+def test_summary_record_split_by_numbered_paragraphs():
+    assert un_pv.meeting_date(SUMMARY) == "2022-10-14"
+    got = un_pv.summary_speeches(SUMMARY)
+    assert [(s[1], s[2], s[3]) for s in got] == [
+        ("The Chair", None, "68"), ("Mr. Pérez Ayestarán", "Bolivarian Republic of Venezuela", "68"),
+        ("Ms. Szelivanov", None, "68"), ("Mr. Kuzmenkov", "Russian Federation", "68"),
+        ("Mr. Blanco Conde", None, "68"), ("Ms. Khan", None, "68")]
+    # A speaker's later paragraphs stay with them.
+    assert "7. Unilateral coercive measures" in got[1][4]
+
+
+def test_third_committee_stores_states_only():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    read, stored, gaps = ug.run(conn, None, [77], "2026-12-18", max_n=8, log=lambda *a: None,
+                                body="third",
+                                text_of=lambda s: SUMMARY if s == "A/C.3/77/SR.1" else "")
+    assert (read, stored, gaps) == (1, 1, [])
+    row = conn.execute("SELECT speech_id, body, state FROM un_speeches").fetchone()
+    assert row == ("A/C.3/77/SR.1#4", "Third Committee", "Russian Federation")
