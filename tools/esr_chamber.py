@@ -839,15 +839,24 @@ WAYBACK_PAST = {
 }
 
 
-def wayback_only(ctx, region, past=False):
-    url, match, pattern, original = (WAYBACK_PAST if past else WAYBACK_ONLY)[region][:4]
+# Committee sittings from the archive (18 December 2026): Navarra's committee Diarios sit in the same folder as its
+# plenary ones, named by committee and legislature (PRES11003, SALU11012, UNIV10021).
+WAYBACK_COMMITTEES = {
+    "nc": ("parlamentodenavarra.es/sites/default/files/diarios-sesiones/", "prefix",
+           r"/((?!Plen|plen)[A-Za-z]{3,5}11\d{3,4})\.pdf$", None),
+}
+
+
+def wayback_only(ctx, region, past=False, spec=None):
+    url, match, pattern, original = (spec or (WAYBACK_PAST if past else WAYBACK_ONLY)[region])[:4]
     first = WAYBACK_PAST[region][4] if past else 0
     q = [("url", url), ("matchType", match), ("filter", "statuscode:200"), ("fl", "timestamp,original")]
     if original:
         q.append(("filter", "original:" + original))
     try:
         rows = parse_cdx(ctx.client.get_text(CDX + "?" + urllib.parse.urlencode(q), FEED,
-                                             "{0}-wayback-cdx{1}".format(region, "-past" if past else ""), timeout=180))
+                                             "{0}-wayback-cdx{1}".format(region, "-com" if spec else "-past" if past else ""),
+                                             timeout=180))
     except FetchError as e:
         ctx.gap("{0}: Wayback index: {1}".format(region, str(e)[:120]))
         return
@@ -1063,6 +1072,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
         "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
