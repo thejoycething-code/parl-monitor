@@ -25,7 +25,7 @@
   "reason": "502"
  },
  "https://documents.parliament.qld.gov.au": {
-  "first": "2026-12-16",
+  "first": "2026-12-18",
   "last": "2026-12-18",
   "reason": "504"
  },
@@ -116,7 +116,7 @@
  },
  "https://www.legislation.act.gov.au": {
   "first": "2026-12-17",
-  "last": "2026-12-17",
+  "last": "2026-12-18",
   "reason": "999"
  }
 }
