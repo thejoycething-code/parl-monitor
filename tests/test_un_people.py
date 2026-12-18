@@ -110,7 +110,7 @@ def test_pages_build(tmp_path):
                  "first_seen, last_seen) VALUES ('A/77/PV.1#2','A/77/PV.1','General Assembly','2022-12-16',"
                  "'Mr. Nebenzia','Russian Federation','No to safe abortion.','[1]','u','x','x')")
     done = un_profiles.write(str(tmp_path), conn, datetime.date(2026, 12, 18))
-    assert done == {"states": 2, "people": 1}
+    assert done == {"states": 2, "people": 1, "linked to their parliament": 0}
     page = (tmp_path / "un" / "people" / "Q1000053.html").read_text()
     assert "No to safe abortion." in page and "pr@russiaun.ru" in page and "1962" in page
     state = (tmp_path / "un" / "states" / "russian-federation.html").read_text()

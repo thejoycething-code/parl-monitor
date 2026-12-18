@@ -6,8 +6,9 @@ home and at the UN (18 December 2026; src/un_people.py says what and why).
     python3 tools/un_people.py --wayback        # also past Blue Book copies, 2020 on
     python3 tools/un_people.py --no-wikidata    # the Blue Book only (the cloud: no Wikidata)
 
-Writes un_missions, un_diplomats (with a Wikidata item where one matches)
-and un_people. Re-running is safe (upserts; a diplomat is never deleted, so
+Writes un_missions, un_diplomats (with a Wikidata item where one matches),
+un_people, and un_delegates (the General Assembly's printed lists of
+delegations, 2010-17, read once). Re-running is safe (upserts; a diplomat is never deleted, so
 one who has left keeps their last_seen). ONE WRITER AT A TIME.
 """
 
@@ -64,6 +65,7 @@ def run(conn, client, today, wayback=False, wikidata=True, log=print):
     m, d = up.store_bluebook(conn, data, today)
     conn.commit()
     log("  Blue Book now: {0} missions, {1} diplomats".format(m, d))
+    gaps += delegations(conn, client, log)
     if not wikidata:
         return gaps
     # 2. Wikidata: every UN envoy since 2010, then their careers.
@@ -132,24 +134,66 @@ def run(conn, client, today, wayback=False, wikidata=True, log=print):
     return gaps
 
 
+def delegations(conn, client, log=print, redo=False):
+    """1b. The General Assembly's printed lists of delegations, sessions 65
+    to 71 (src/un_delegations.py). Each list is read once; redo re-reads."""
+    from src import un_delegations as ud
+    from src.ingest import un_docs
+    gaps = []
+    held = {r[0] for r in conn.execute("SELECT DISTINCT session FROM un_delegates")}
+    missions = conn.execute("SELECT mission, name, long_name FROM un_missions"
+                            " WHERE category IN ('1', '2')").fetchall()
+    for session, symbol in sorted(ud.LISTS.items()):
+        if session in held and not redo:
+            continue
+        try:
+            text = un_docs.document_text(client, symbol)
+        except Exception as exc:  # noqa: BLE001 -- one list must not stop the rest
+            gaps.append("Delegations {0}: {1}".format(symbol, str(getattr(exc, "cause", exc))[:80]))
+            continue
+        rows = ud.parse(text)
+        if not rows:
+            gaps.append("Delegations {0}: nothing read".format(symbol))
+            continue
+        n, unmatched = ud.store(conn, session, symbol, rows, missions)
+        conn.commit()
+        log("  GA {0} delegations ({1}): {2} delegates, {3} state(s) not matched to a mission".format(
+            session, symbol, n, unmatched))
+    # Lists read before the Blue Book was: match their states now.
+    names = {}
+    for (heading,) in conn.execute("SELECT DISTINCT heading FROM un_delegates WHERE mission IS NULL").fetchall():
+        names[heading] = ud.mission_for(heading, missions)
+    for heading, code in names.items():
+        if code:
+            conn.execute("UPDATE un_delegates SET mission=? WHERE heading=? AND mission IS NULL", (code, heading))
+    conn.commit()
+    return gaps
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--wayback", action="store_true")
     ap.add_argument("--no-wikidata", action="store_true")
+    ap.add_argument("--delegations-only", action="store_true",
+                    help="only the General Assembly lists of delegations, 2010-17")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=2.0, max_retries=2)
     today = datetime.date.today().isoformat()
-    gaps = run(conn, client, today, wayback=args.wayback, wikidata=not args.no_wikidata)
+    if args.delegations_only:
+        gaps = delegations(conn, client)
+    else:
+        gaps = run(conn, client, today, wayback=args.wayback, wikidata=not args.no_wikidata)
     for g in gaps:
         db.record_gap(conn, FEED, g, today)
     conn.commit()
     for g in gaps[:20]:
         print("  [gap] " + g)
     held = conn.execute("SELECT (SELECT COUNT(*) FROM un_missions), (SELECT COUNT(*) FROM un_diplomats), "
-                        "(SELECT COUNT(*) FROM un_people)").fetchone()
-    print("un-people: {0} missions, {1} diplomats, {2} envoy careers held; {3} gap(s).".format(*held, len(gaps)))
+                        "(SELECT COUNT(*) FROM un_people), (SELECT COUNT(*) FROM un_delegates)").fetchone()
+    print("un-people: {0} missions, {1} diplomats, {2} envoy careers, {3} GA delegates 2010-17 held;"
+          " {4} gap(s).".format(*held, len(gaps)))
     conn.close()
     return 3 if gaps else 0
 

@@ -701,6 +701,18 @@ CREATE TABLE IF NOT EXISTS un_diplomats (
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS un_diplomats_mission ON un_diplomats(mission);
+CREATE TABLE IF NOT EXISTS un_delegates (
+  session INTEGER NOT NULL,       -- General Assembly session (65 = 2010-11)
+  symbol TEXT NOT NULL,           -- ST/SG/SER.C/L.619
+  heading TEXT NOT NULL,          -- the state as the list prints it
+  mission TEXT,                   -- un_missions code where the heading matches one
+  seq INTEGER NOT NULL,           -- order within the state's delegation
+  role TEXT NOT NULL,             -- head|representative|alternate|adviser
+  title TEXT, name TEXT NOT NULL, name_key TEXT, function TEXT,
+  PRIMARY KEY (session, heading, seq)
+);
+CREATE INDEX IF NOT EXISTS un_delegates_mission ON un_delegates(mission);
+CREATE INDEX IF NOT EXISTS un_delegates_name ON un_delegates(name_key);
 CREATE TABLE IF NOT EXISTS un_people (
   qid TEXT PRIMARY KEY,
   name TEXT, description TEXT, born TEXT,
@@ -2774,6 +2786,7 @@ TABLES = (
     "un_missions",
     "un_diplomats",
     "un_people",
+    "un_delegates",
     "sp_items",
     "sp_members",
     "sp_affiliations",
