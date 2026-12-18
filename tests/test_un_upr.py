@@ -1,0 +1,58 @@
+"""Universal Periodic Review recommendations (src/ingest/un_upr.py, tools/un_upr.py)."""
+
+import os
+import sqlite3
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db  # noqa: E402
+from src.ingest import un_upr  # noqa: E402
+import un_upr as tool  # noqa: E402
+
+REPORT = """Human Rights Council
+Twenty-fifth session
+Report of the Working Group on the Universal
+Periodic Review*
+  Monaco
+
+United Nations A/HRC/25/12
+General Assembly Distr.: General
+3 January 2014
+5. The delegation said the following (Monaco):
+89. The recommendations formulated during the interactive dialogue/listed below have been examined by
+Monaco and enjoy the support of Monaco:
+89.1 Ratify the Convention on the Rights of Persons with Disabilities (Togo);
+89.2 Ensure access to safe and legal abortion
+in all circumstances (Iceland) (Sweden);
+90. The following recommendations will be examined by Monaco which will provide responses in due time:
+90.1 Protect the family as the natural and fundamental unit of society (Egypt);
+91. The recommendations below did not enjoy the support of Monaco:
+91.1 Legalize same-sex marriage (Iceland);
+92. All conclusions and/or recommendations contained in the present report reflect the position of the
+submitting State(s).
+Annex
+"""
+
+
+def test_recommendations_with_states_and_status():
+    assert un_upr.reviewed_state(REPORT) == "Monaco"
+    assert un_upr.report_date(REPORT) == "2014-01-03"
+    got = un_upr.recommendations(REPORT)
+    assert [(n, s, st) for n, w, s, st in got] == [
+        ("89.1", ["Togo"], "supported"), ("89.2", ["Iceland", "Sweden"], "supported"),
+        ("90.1", ["Egypt"], "examined"), ("91.1", ["Iceland"], "noted")]
+    assert got[1][1] == "Ensure access to safe and legal abortion in all circumstances"
+
+
+def test_only_reviews_and_our_ground_are_stored():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    reviews, kept, gaps = tool.run(conn, None, [25], "2026-12-18", log=lambda *a: None,
+                                   text_of=lambda s: REPORT if s == "A/HRC/25/2" else
+                                   ("Annual report of the High Commissioner" if s == "A/HRC/25/1" else ""))
+    assert (reviews, gaps) == (1, [])
+    rows = dict(conn.execute("SELECT number, by_states FROM un_upr_recs").fetchall())
+    assert "89.1" not in rows                              # disabilities: not our ground
+    assert rows["89.2"] == '["Iceland", "Sweden"]'

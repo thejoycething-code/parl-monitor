@@ -65,7 +65,8 @@ def gather(conn):
         states[m[0]] = {"mission": m[0], "name": m[1] or m[0].title(), "long_name": m[2],
                         "member_since": m[3], "observer": m[4] == "2", "website": m[5], "address": m[6],
                         "phone": m[7], "email": m[8], "slug": slug(m[1] or m[0]), "delegation": [],
-                        "past": [], "speeches": [], "votes": [], "ga": {}, "cm": {}}
+                        "past": [], "speeches": [], "votes": [], "ga": {}, "cm": {},
+                        "upr_got": [], "upr_made": []}
     names = {k: (v["name"], v["long_name"]) for k, v in states.items()}
     keymap = {}
     for k, v in states.items():
@@ -156,6 +157,21 @@ def gather(conn):
             states[k]["speeches"].append(row)
             if row["person"]:
                 people[row["person"]]["speeches"].append(row)
+    # Universal Periodic Review recommendations on our ground: those a state
+    # was given, and those it made to others (src/ingest/un_upr.py).
+    if _has(conn, "un_upr_recs"):
+        for rid, date, reviewed, number, words, by, status, areas, url in conn.execute(
+                "SELECT rec_id, date, reviewed, number, words, by_states, status, areas, url FROM un_upr_recs"
+                " ORDER BY date DESC, rec_id"):
+            row = {"date": date, "reviewed": reviewed, "words": words, "by": json.loads(by or "[]"),
+                   "status": status, "areas": _areas(areas), "url": url}
+            k = state_of(reviewed or "")
+            if k:
+                states[k]["upr_got"].append(row)
+            for b in row["by"]:
+                k = state_of(b)
+                if k:
+                    states[k]["upr_made"].append(row)
     # Recorded votes on our issues.
     if _has(conn, "un_resolutions") and _has(conn, "un_state_votes"):
         res = {}
@@ -304,6 +320,20 @@ def state_page(st, people, today):
     body += ("<ul>" + "".join(_speech_li(s, people) for s in st["speeches"][:SHOWN]) + "</ul>") if st["speeches"] else "<p class=note>None found.</p>"
     if len(st["speeches"]) > SHOWN:
         body += "<p class=note>and {0} more</p>".format(len(st["speeches"]) - SHOWN)
+    for key, title, who in (("upr_got", "Told by other states in its human rights review (UPR)", "by"),
+                            ("upr_made", "What it told other states in their human rights reviews (UPR)", "to")):
+        recs = st[key]
+        if not recs:
+            continue
+        body += "<h2>{0} · {1}</h2><ul>".format(title, len(recs))
+        for r in recs[:SHOWN]:
+            whom = ", ".join(r["by"]) if who == "by" else r["reviewed"]
+            body += '<li>{0} · <a href="{1}" target="_blank" rel="noopener">{2}</a> {3} {4}{5}</li>'.format(
+                e(_day(r["date"]) or ""), e(r["url"]), e(r["words"]), who, e(whom),
+                " · " + e(r["status"]) if r["status"] else "")
+        body += "</ul>"
+        if len(recs) > SHOWN:
+            body += "<p class=note>and {0} more</p>".format(len(recs) - SHOWN)
     body += "<h2>Recorded votes on our issues · {0}</h2>".format(len(st["votes"]))
     body += ("<ul>" + "".join(_vote_li(v) for v in st["votes"][:SHOWN]) + "</ul>") if st["votes"] else "<p class=note>None found.</p>"
     if len(st["votes"]) > SHOWN:
