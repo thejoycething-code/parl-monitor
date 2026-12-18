@@ -26,6 +26,18 @@ REAL = """<html><head><title>House of Commons - Health Committee - Minutes of Ev
 <h2>________________</h2><p class="Para"><em>Witnesses: </em><strong>Dame Julie Moore</strong>.</p>
 <p class="Para"><strong>Q210 Valerie Vaz:</strong> Could that not have been done?</p></body></html>"""
 
+OLD = """<HTML><HEAD><TITLE>House of Commons - Value for money in the NHS - Health Committee</TITLE></HEAD><BODY>
+<CENTER>Oral evidence</CENTER><P><CENTER>Taken before the Health Committee<BR>on</CENTER>
+<P><CENTER>Thursday 25 March 2010</CENTER><P><CENTER>Members present</CENTER><P><CENTER><P>
+<TABLE WIDTH="60%"><TR><TD VALIGN=TOP>Mr Kevin Barron, in the Chair
+</TD><TD VALIGN=TOP>Dr Doug Naysmith</TD></TR></TABLE><P></CENTER>
+<P><I>Witnesses: </I><B>Mr Andrew Haldenby</B>, Director, Reform, gave evidence.<BR>
+<P>&nbsp;&nbsp;<B>Q1 Chair:</B> Good morning,
+gentlemen.<BR>
+<P>&nbsp;&nbsp;<I><B>Mr Haldenby:</B></I> Andrew Haldenby.<BR>
+<P>&nbsp;&nbsp;<B>Q2&nbsp;&nbsp;Dr Naysmith:</B> What about abortion?
+<P>&nbsp;&nbsp;<I><B>Mr Haldenby:</B></I> No.</BODY></HTML>"""
+
 
 class WaybackEvidenceTests(unittest.TestCase):
     def test_parse_page(self):
@@ -46,6 +58,13 @@ class WaybackEvidenceTests(unittest.TestCase):
         self.assertEqual(named, [("Mr Stephen Dorrell", True), ("Valerie Vaz", False)])
         got = turns(paras, set(t.keys_for(named)))
         self.assertEqual(got, [("valerie vaz", "Could that not have been done?")])
+
+    def test_old_layout(self):
+        committee, dated, named, paras = t.parse_page(OLD)
+        self.assertEqual((committee, dated), ("Health Committee", "2010-03-25"))
+        self.assertEqual(named, [("Mr Kevin Barron", True), ("Dr Doug Naysmith", False)])
+        got = turns(paras, set(t.keys_for(named)))
+        self.assertEqual(got, [("chair", "Good morning, gentlemen."), ("naysmith", "What about abortion?")])
 
     def test_not_evidence(self):
         self.assertIsNone(t.parse_page("<html><title>Report</title><p>Conclusions</p></html>"))
