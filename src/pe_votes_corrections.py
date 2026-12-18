@@ -367,7 +367,7 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
                                          "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 3}, "12:10", 130),
     "congreso/sicr-2011-06-16-1854-p38": ({"SI": 66, "NO": 1, "ABST": 1, "SR": 6, "AUS": 34, "LO": 7, "LE": 4,
                                           "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:54", 120),
-    "congreso/sicr-2011-06-16-2058-p64": ({"SI": 65, "NO": 1, "ABST": 3, "SR": 4, "AUS": 34, "LO": 8, "LE": 4,
+    "congreso/sicr-2011-06-16-2053-p64": ({"SI": 65, "NO": 1, "ABST": 3, "SR": 4, "AUS": 34, "LO": 8, "LE": 4,
                                           "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "20:58", 120),
     "congreso/sicr-2018-03-15-0000-p26": ({"SI": 78, "NO": 0, "ABST": 2, "SR": 6, "AUS": 25, "LO": 10, "LE": 9,
                                           "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:59", 130),
