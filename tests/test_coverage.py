@@ -222,7 +222,9 @@ class ScopeTests(unittest.TestCase):
                  # GitHub backup (they would cost Actions minutes every day).
                  "Daily sweep Europe": "sweep-europe",
                  "Daily sweep Americas": "sweep-americas",
-                 "Daily sweep Asia-Pacific": "sweep-asia-pacific"}
+                 "Daily sweep Asia-Pacific": "sweep-asia-pacific",
+                 # 18 December 2026: Wikidata answers the Mini only.
+                 "UN people weekly": "un-people"}
 
     def test_every_watched_pipeline_is_alerted_on(self):
         """coverage.py noticing is no use if nobody is told. Since 22 October

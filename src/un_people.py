@@ -379,7 +379,10 @@ def link_speakers(speeches, diplomat_rows, mission_names):
         if not sur or not state:
             continue
         hits = {d["diplomat_id"] for k in state_keys(state) for d in by_state.get(k, ())
-                if fold(d["last_name"]) == sur or fold(d["name"]).endswith(" " + sur)}
+                # 'Mr. Nebenzia' (the surname), or the whole name as printed
+                # family name first: 'Ms. Yu Kaili'.
+                if fold(d["last_name"]) == sur or fold(d["name"]).endswith(" " + sur)
+                or set(fold(d["name"]).split()) == set(sur.split())}
         if len(hits) == 1:
             out[sid] = hits.pop()
     return out

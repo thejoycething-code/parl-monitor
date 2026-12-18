@@ -61,6 +61,14 @@ def main(argv=None):
         print("us state legislators: {0} state page(s), {1} legislators".format(len(done), sum(done.values())))
     except Exception as exc:                                # noqa: BLE001
         print("[gap] us state legislators not built ({0})".format(exc))
+    # UN member states, their envoys and delegations (src/un_profiles.py,
+    # 18 December 2026). Never fatal.
+    try:
+        from src import un_profiles
+        done = un_profiles.write(site, conn, datetime.date.today())
+        print("un profiles: {0} state(s), {1} people".format(done.get("states", 0), done.get("people", 0)))
+    except Exception as exc:                                # noqa: BLE001
+        print("[gap] un profiles not built ({0})".format(exc))
     return 0
 
 

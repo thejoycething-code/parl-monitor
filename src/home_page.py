@@ -49,7 +49,8 @@ COUNTRIES = (
         ("hu", "Hungary", "dev", None), ("sk", "Slovakia", "dev", None),
         ("mx", "Mexico", "dev", None), ("br", "Brazil", "dev", None),
         ("ar", "Argentina", "dev", None), ("latam", "Rest of Latin America", "dev", None))),
-    ("Planned", (("un", "United Nations", "plan", None), ("africa", "Africa", "plan", None))),
+    ("Planned", (("un", "United Nations", "plan", "/un/members.html"),  # member states and envoys (src/un_profiles.py, 18 Dec 2026)
+                  ("africa", "Africa", "plan", None))),
 )
 STATUS_WORD = {"live": "LIVE", "dev": "SOON", "plan": "PLANNED"}
 
