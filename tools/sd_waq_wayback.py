@@ -19,6 +19,13 @@ Each question is a paragraph "<strong>Name (Constituency): </strong>text
 exactly as sd_pull writes them (id 'sd-question:<number>', every question
 stored, its answer kept only when it is on our ground); the number series is
 the same one, so nothing collides with the newer rows.
+
+--senedd-archive FROM TO (18 December 2026): the Senedd's own site keeps the
+days of mid-2014 to November 2017 at
+senedd.wales/archive/written-questions/<dd-mm-yyyy>-written-assembly-questions-and-answers/
+(same layout, "Answer received on <date>"), and answers us there. No index
+lists them, so every calendar day in the range is tried; a 404 is a day with
+no questions, not a gap.
 """
 
 from __future__ import annotations
@@ -37,7 +44,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from src import db, filter as filt  # noqa: E402
+from src import chamber_store as cs, db, filter as filt  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from sd_speeches_wayback import CDX, RAW, THROTTLE_S, parse_html_cdx  # noqa: E402
 
@@ -49,6 +56,8 @@ _PARA = re.compile(r"<(h1|h2|p)\b[^>]*>(.*?)</\1>", re.S | re.I)
 _WAQ = re.compile(r"\((WAQ(\d+))\)\s*$")
 _ASKER = re.compile(r"^\s*<strong>\s*(.*?)\s*\(([^()]*)\)\s*:?\s*</strong>\s*:?\s*(.*)$", re.S | re.I)
 _DATE = r"(\d{1,2} [A-Z][a-z]+ \d{4})"
+ARCHIVE = "https://senedd.wales/archive/written-questions/{0}-written-assembly-questions-and-answers/"
+ARCHIVE_THROTTLE_S = 2
 
 
 def _plain(fragment):
@@ -67,7 +76,12 @@ def parse_page(page):
     answered_by, answer, minister)] of one archived day of written questions."""
     tabled = due = None
     minister, out, cur = "", [], None
-    for tag, inner in _PARA.findall(page or ""):
+    page = (page or "").replace("&#58;", ":")
+    body = page.find('class="body-text"')
+    if body >= 0:   # the Senedd's archive pages: leave out the side bar
+        end = page.find('content-page__right-col', body)
+        page = page[body:end if end > 0 else len(page)]
+    for tag, inner in _PARA.findall(page):
         text = _plain(inner)
         tag = tag.lower()
         if tag == "h1":
@@ -78,6 +92,10 @@ def parse_page(page):
             continue
         if tag == "h2":
             minister, cur = text, None
+            continue
+        m = re.match(r"Answer received (?:for publication )?on " + _DATE, text)
+        if m and cur is not None:
+            cur["answered"] = _iso(m.group(1))
             continue
         w = _WAQ.search(text)
         if w:
@@ -92,10 +110,6 @@ def parse_page(page):
             out.append(cur)
             continue
         if cur is None:
-            continue
-        m = re.match(r"Answer received for publication on " + _DATE, text)
-        if m:
-            cur["answered"] = _iso(m.group(1))
             continue
         if cur["answered"] is not None or cur["answer"]:
             if not cur["answer"]:
@@ -132,7 +146,11 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=3600)
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
+    ap.add_argument("--senedd-archive", nargs=2, metavar=("FROM", "TO"),
+                    help="read the Senedd's own archive day by day, ISO dates (no Wayback)")
     args = ap.parse_args(argv)
+    if args.senedd_archive:
+        return archive_main(args)
     started = time.monotonic()
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=args.raw_dir)
@@ -181,6 +199,57 @@ def main(argv=None):
         print("  [gap] {0}: {1}".format(FEED, g))
     print("sd-waq-wayback: {0} page(s) read, {1} question(s) stored, {2} on our ground; {3} gap(s)".format(
         read, stored, ours, len(gaps)))
+    conn.close()
+    return 3 if gaps else 0
+
+
+def archive_days(start, end):
+    """Every calendar day from start to end (ISO), as the archive spells it (dd-mm-yyyy)."""
+    day = datetime.date.fromisoformat(start)
+    stop = datetime.date.fromisoformat(end)
+    while day <= stop:
+        yield day.isoformat(), day.strftime("%d-%m-%Y")
+        day += datetime.timedelta(days=1)
+
+
+def archive_main(args):
+    started = time.monotonic()
+    conn = db.init_db(db.connect(args.db))
+    client = HttpClient(raw_dir=args.raw_dir)
+    client.set_host_throttle("senedd.wales", ARCHIVE_THROTTLE_S)
+    tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    now = datetime.datetime.now().isoformat(timespec="seconds")
+    have = {r[0] for r in conn.execute("SELECT id FROM sd_items WHERE kind='question'")}
+    tried = read = stored = ours = 0
+    gaps = []
+    for iso, spelt in archive_days(*args.senedd_archive):
+        if time.monotonic() - started > args.budget_seconds:
+            gaps.append("budget at " + iso)
+            break
+        if datetime.date.fromisoformat(iso).weekday() >= 5:
+            continue   # nothing is answered on a Saturday or Sunday
+        tried += 1
+        try:
+            page = client.get_text(ARCHIVE.format(spelt), FEED, "waq-archive-" + iso, timeout=60, archive=False)
+        except FetchError as exc:
+            if not cs.not_found(exc):
+                gaps.append("{0}: {1}".format(iso, str(exc)[:120]))
+            continue
+        read += 1
+        for q in parse_page(page):
+            if q["number"] >= 75000 or not q["dated"] or q["dated"] < FLOOR:
+                continue
+            stored += 0 if "sd-question:{0}".format(q["number"]) in have else 1
+            ours += 1 if store(conn, q, tax, wl, now) else 0
+        conn.commit()
+        if read % 50 == 0:
+            print("  ...{0} day(s) at {1}, {2} new question(s), {3} on our ground".format(read, iso, stored, ours),
+                  flush=True)
+    for g in gaps[:100]:
+        print("  [gap] {0}: {1}".format(FEED, g))
+    print("sd-waq-archive: {0} weekday(s) tried, {1} day page(s) read, {2} new question(s), {3} on our ground; "
+          "{4} gap(s)".format(tried, read, stored, ours, len(gaps)))
     conn.close()
     return 3 if gaps else 0
 

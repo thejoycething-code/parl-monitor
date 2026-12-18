@@ -1886,6 +1886,8 @@ ON_DEMAND = {
                                       "Senedd committee transcripts 2010 to Nov 2017 from Wayback PDFs; 18 Dec 2026)",
     "Commons evidence archive backfill": "run by hand on the Mac Mini (jobs/uk-oral-evidence-wayback-backfill.sh, "
                                          "Commons select committee evidence 2010-13 from Internet Archive copies; 18 Dec 2026)",
+    "Senedd written questions archive backfill": "run by hand on the Mac Mini (jobs/sd-waq-archive-backfill.sh, "
+                                                 "Senedd written questions mid-2014 to Nov 2017 from senedd.wales/archive; 18 Dec 2026)",
     "Senedd committees backfill": "run by hand on the Mac Mini (jobs/sd-committees-backfill.sh, "
                                   "Senedd committee transcripts 2016 on; 16 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
