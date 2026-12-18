@@ -764,7 +764,12 @@ def _act_cut(placed, threshold, ayes):
 
 
 def _act_surname(name):
-    return re.sub(r"^(?:Mrs|Mr|Ms|Miss|Dr)\s+", "", name).split()[-1].lower() if name.split() else ""
+    """'Ms Le Couteur' -> 'le couteur' (a title and a surname, before 2024);
+    'Andrew Barr' -> 'barr'."""
+    m = re.match(r"^(?:Mrs|Mr|Ms|Miss|Dr)\s+(.+)$", name)
+    if m:
+        return m.group(1).lower().replace("’", "'")
+    return name.split()[-1].lower() if name.split() else ""
 
 
 def _act_rank_split(ranks, ayes, noes=None, names=None):
