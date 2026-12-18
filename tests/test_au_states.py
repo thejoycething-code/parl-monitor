@@ -586,6 +586,13 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(d["heading"], "Voluntary Assisted Dying Amendment Bill 2025")
         self.assertEqual(d["question"], "That this Bill be now read a second time")
 
+    def test_south_australia_title_with_a_full_stop(self):
+        text = ("House divided (No. 1):\nAyes, 3 Noes, 2\nS Andrews Mr Basham\nMr. Brown Mrs Hurn (Teller)\n"
+                "Mr Odenwalder (Teller)\nSo it was resolved in the affirmative.")
+        d = V.parse_sa(text)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["S Andrews", "Mr Brown", "Mr Odenwalder"])
+        self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 2)
+
     def test_south_australia_two_columns(self):
         divs = V.parse_sa(pdf_text(fixture_bytes("sa_votes_011.pdf")))
         self.assertEqual([(d["ayes"], d["noes"]) for d in divs], [(33, 8), (28, 11), (9, 36)])

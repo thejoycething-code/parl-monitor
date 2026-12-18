@@ -334,11 +334,12 @@ SA_PAIRS = re.compile(r"^Pairs?,?\s*(\d+)?\s*$")
 SA_RESULT = re.compile(r"So it (?:was resolved in the (?:affirmative|negative)|passed in the "
                        r"(?:affirmative|negative))|resolved in the (?:affirmative|negative)", re.I)
 # 'Hon.' (from about 2014) or 'Hon' with no full stop (before: 'Hon I F Evans').
-SA_HONORIFIC = r"(?:The Hon\.?|Hon\.?|Mr|Mrs|Ms|Dr|Miss|Mx|Prof\.?)"
+# 'Mr. Brown' with a full stop (2022).
+SA_HONORIFIC = r"(?:The Hon\.?|Hon\.?|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss|Mx|Prof\.?)"
 SA_NAME_START = re.compile(r"^" + SA_HONORIFIC + r"\s|^[A-Z]\s[A-Z][a-z’']")
 # Two names on one line: split before an honorific, or before 'S Andrews'
 # (a member printed with an initial and no title) after a surname.
-SA_SPLIT = re.compile(r"\s+(?=(?:The Hon\.?|Hon\.?|Mr|Mrs|Ms|Dr|Miss|Mx|Prof\.?)\s)"
+SA_SPLIT = re.compile(r"\s+(?=(?:The Hon\.?|Hon\.?|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss|Mx|Prof\.?)\s)"
                       r"|(?<=[a-z’'\)])(?<!Hon)\s+(?=[A-Z]\s[A-Z][a-z’'])")
 SA_ITEM = re.compile(r"^(\d{1,3})\s+([A-Z][^\n]{3,170})$")      # the Assembly's '3 Births ... Bill'
 SA_LC_ITEM = re.compile(r"^(\d{1,3})\.\s")                       # the Council's ' 27.  On the Order ...'
@@ -372,6 +373,7 @@ def _sa_lines(text):
     out = []
     for line in (text or "").split("\n"):
         s = re.sub(r"\s+", " ", line.replace("\xa0", " ")).strip()
+        s = re.sub(r"\b(Mr|Mrs|Ms|Dr)\.(?=\s)", r"\1", s)   # 'Mr. Brown' (2022) is 'Mr Brown'
         if not s or s == "=====PAGE" or re.fullmatch(r"\d{1,4}", s):
             continue
         out.append(s)
