@@ -214,10 +214,18 @@ VIC_MOVED = re.compile(r"\bmoved,?\s*(?:by leave,\s*)?(That\b.+)")
 VIC_RESUMED = re.compile(r"\bon (?:the )?question,?\s*(?:—\s*)?(That\b.+?)(?:;|$)")
 
 
+VIC_ELECTORATE = re.compile(r"^[A-Z][A-Za-z\u2019'-]+(?: [A-Z][A-Za-z\u2019'-]+){0,3}$")
+
+
 def _vic_names(text):
     out = []
-    # '(Recorded by Clerks-at-the-Table, ...)' trails the Council's lists.
-    text = re.sub(r"\((?!\s*Teller)[^)]*\)", " ", text or "")
+    # '(Recorded by Clerks-at-the-Table, ...)' trails the Council's lists; an
+    # electorate tells two members of one name apart ('Mr Smith (Kew)',
+    # 'Mr Smith (Warrandyte)') and stays with the name.
+    text = re.sub(r"\((?!\s*Teller)([^)]*)\)",
+                  lambda m: ("(" + re.sub(r"\s+", " ", m.group(1)).strip() + ")")
+                  if VIC_ELECTORATE.match(re.sub(r"\s+", " ", m.group(1)).strip()) else " ",
+                  (text or "").replace("\xa0", " "))
     # A free vote names its tellers after the list: '... Jess Wilson.
     # Tellers: Bronwyn Halfpenny; Michaela Settle.'
     parts = re.split(r"\.?\s*Tellers?\s*:\s*", text, maxsplit=1)
@@ -225,7 +233,7 @@ def _vic_names(text):
         # '(Tellers: Mr Ramsay and Ms Springle)' in the 2015 Minutes.
         chunk = chunk.strip(" ()") if k == 1 else chunk.lstrip(" (")
         for part in re.split(r"[;,]|\s+and\s+" if k == 1 else r"[;,]", chunk):
-            got = clean_name(part)
+            got = clean_name(part.strip().rstrip("( ."))
             if got:
                 out.append((got[0], got[1] or k == 1))
     return out

@@ -1639,9 +1639,43 @@ def parse_vic_papers(data, since):
     return out, older
 
 
+# Until 18 December 2026 a name's electorate was dropped, so two members of
+# one name ('Mr Smith (Kew)', 'Mr Smith (Warrandyte)') were stored as one
+# vote. A history read reads again the days read before then whose lists do
+# not add up to the Clerk's counts.
+VIC_ELECTORATE_PARSER = "2026-12-19"
+
+
+def _vic_drop_merged(conn, date, chamber, divs):
+    """The one vote a day's earlier read stored for two members of one name
+    ('Mr Smith'), now each stored under their electorate, is dropped."""
+    code = CHAMBER_CODE.get(chamber, slug(chamber))
+    for n, d in enumerate(divs, 1):
+        bare = {name.split(" (", 1)[0] for name, _v, _t in d["votes"] if " (" in name}
+        for b in bare:
+            conn.execute("DELETE FROM aus_votes WHERE division_key=? AND member_key=?",
+                         ("vic:{0}:{1}:{2}".format(date, code, n), "vic:name:" + votes.name_key(b)))
+    conn.commit()
+
+
+def _vic_short_days(conn):
+    """(date, chamber) of the days read before VIC_ELECTORATE_PARSER with a
+    division whose stored votes do not match its counts."""
+    return set(conn.execute(
+        "SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state='vic' "
+        "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state='vic' AND COALESCE(h.read_on, '') < ? "
+        "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
+        "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
+        "AND EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key)",
+        (VIC_ELECTORATE_PARSER,)).fetchall())
+
+
 def pull_vic_votes(conn, client, today, tax, budget):
     """(records read, divisions, on our ground, gaps)."""
     since, done = _since(today), _days_read(conn, "vic")
+    if HISTORY_SINCE:
+        for key in _vic_short_days(conn):
+            done.pop(key, None)
     todo, gaps = [], 0
     for page in range(1, (HISTORY_LIST_PAGES if HISTORY_SINCE else MAX_LIST_PAGES) + 1):
         try:
@@ -1677,6 +1711,7 @@ def pull_vic_votes(conn, client, today, tax, budget):
             gaps += 1
             continue
         ours += _store_record(conn, tax, "vic", date, chamber, divs, url, today, pid)
+        _vic_drop_merged(conn, date, chamber, divs)
         read += 1
         ndiv += len(divs)
     if len(todo) > _cap(VIC_VOTES_PER_RUN):
