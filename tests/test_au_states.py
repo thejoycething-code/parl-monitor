@@ -644,6 +644,16 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual([n for _x, n in names], ["Mr Corbell", "Mr Rattenbury", "Mr Coe"])
         self.assertTrue(all(x < 250 for x, n in names if n != "Mr Coe"))
 
+    def test_act_cut_finds_the_gap_the_ayes_count_fits(self):
+        # Four columns: ayes in the first two, noes in the last two; the
+        # third column starts left of the headers' midpoint (18 December 2026).
+        placed = [(50, "A1", False), (50, "A2", False), (150, "A3", False),
+                  (230, "N1", False), (230, "N2", False), (330, "N3", False)]
+        cut = V._act_cut(placed, 260, 3)
+        self.assertTrue(150 < cut < 230)
+        self.assertEqual(V._act_cut(placed, 200, 3), 200)   # already fits
+        self.assertEqual(V._act_cut(placed, 260, None), 260)
+
     def test_act_hansard_columns(self):
         raw = fixture_bytes("act_hansard_260924_p114-118.pdf")
         pages = pdf_text(raw).split("\n=====PAGE\n")
