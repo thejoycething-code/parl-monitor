@@ -323,3 +323,17 @@ class RunTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_title_names_the_reserva():
+    # 18 December 2026: the official vote title is the record.
+    r = mr.title_reserva("Ley X (en lo particular el artículo 6, si se admite a discusión la modificación "
+                         "propuesta por la diputada Verónica Delgadillo García).", 159, 179)
+    assert r["presenter"] == "Verónica Delgadillo García" and r["fate"] == "desechada"
+    r = mr.title_reserva("(en lo particular, el artículo 35, fracción VI, si se acepta la modificación propuesta "
+                         "por el diputado Jaime Cárdenas Gracia).", 230, 200)
+    assert r["presenter"] == "Jaime Cárdenas Gracia" and r["fate"] == "aceptada"
+    r = mr.title_reserva("noveno transitorio con la modificación propuesta por el diputado Waldo Fernández "
+                         "González y aceptada por la asamblea).", 308, 1)
+    assert r["presenter"] == "Waldo Fernández González" and r["fate"] == "aceptada"
+    assert mr.title_reserva("(en lo particular el artículo 3, reservado, en sus términos).", 300, 10) is None
