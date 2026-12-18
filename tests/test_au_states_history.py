@@ -428,3 +428,19 @@ class SaHonWithoutStop(unittest.TestCase):
         self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Mr Brock", "Hon I F Evans", "Mr Gardner"])
         self.assertEqual([n for n, v, _t in d["votes"] if v == "no"],
                          ["Mr Atkinson", "Ms Bedford", "Hon P Caica", "Hon J W Weatherill"])
+
+
+class ShortDaysEmpty(unittest.TestCase):
+    """18 December 2026: Tasmania 2010-14 divisions stored with no names at
+    all (a side's list run together in one cell) are re-read too."""
+
+    def test_empty_flag(self):
+        from src import au_states_store, db as _db
+        conn = _db.init_db(_db.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, read_on, topics) VALUES "
+                     "('tas', '2011-03-08', 'HA', 'h8march1', '2026-12-18', 1)")
+        conn.execute("INSERT INTO aus_divisions (division_key, state, date, chamber, ayes, noes) VALUES "
+                     "('tas:2011-03-08:ha:1', 'tas', '2011-03-08', 'HA', 10, 14)")
+        self.assertEqual(S._short_days(conn, "tas", "2026-12-19"), set())
+        self.assertEqual(S._short_days(conn, "tas", "2026-12-19", empty=True), {("2011-03-08", "HA")})
