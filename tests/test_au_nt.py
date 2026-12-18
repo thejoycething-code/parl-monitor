@@ -198,6 +198,29 @@ class OlderAssemblies(unittest.TestCase):
         self.assertIn("Mr Westra van Holthe", [n for n, v, _t in d["votes"] if v == "no"])
         self.assertEqual(d["result"], "Motion negatived")
 
+    def test_long_names_and_page_breaks_in_the_lists(self):
+        from src import au_states_votes as V
+        text = ("      The Assembly divided:\n\n"
+                "            Ayes - 11                  Noes - 3\n\n"
+                "            Ms Anderson                Mr Barrett\n\n\n"
+                "                                                    822\n\n"
+                "MINUTES OF PROCEEDINGS \u2013 Wednesday 25 May 2016\n\n"
+                "            Mrs Finocchiaro          Mr Chandler\n"
+                "                                     Mr Westra van Holthe\n\n"
+                "      Motion not agreed to.\n\n"
+                "      The Assembly divided:\n\n"
+                "            Ayes - 3                 Noes - 1\n\n"
+                "            Mr Barrett                Ms Anderson\n"
+                "            Mr Westra van Holthe\n"
+                "            Mr Wood\n\n"
+                "      Motion agreed to.\n")
+        a, b = V.parse_nt_minutes(text)
+        self.assertEqual([n for n, v, _t in a["votes"] if v == "no"],
+                         ["Mr Barrett", "Mr Chandler", "Mr Westra van Holthe"])
+        self.assertEqual([n for n, v, _t in b["votes"] if v == "aye"],
+                         ["Mr Barrett", "Mr Westra van Holthe", "Mr Wood"])
+        self.assertEqual([n for n, v, _t in b["votes"] if v == "no"], ["Ms Anderson"])
+
     def test_the_eleventh_assemblys_caps_heads_and_pairs(self):
         from src import au_states_votes as V
         text = ("      The Assembly divided (the Acting Speaker, Ms L. Walker, in the Chair) -\n\n"

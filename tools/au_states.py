@@ -2240,7 +2240,7 @@ def _pdftotext_layout(raw):
 
 NT_TS_SEARCH = NT_TS + "/api/search"
 NT_DASH_UNTIL = "2016-09-01"     # the 12th Assembly's last sittings
-NT_DASH_PARSER = "2026-12-18"
+NT_DASH_PARSER = "2026-12-19"
 
 
 def nt_minutes_handles(results):
@@ -2295,15 +2295,16 @@ def pull_nt_votes(conn, client, today, tax, budget):
                      "member_key NOT IN (SELECT member_key FROM aus_votes)")
         conn.commit()
     if HISTORY_SINCE:
-        # The 12th Assembly's heads ('Ayes - 9') were read from 18 December
-        # 2026: its days read before then with no division are read again.
+        # The 12th Assembly's heads ('Ayes - 9'), its running heads and long
+        # names in the left column ('Mr Westra van Holthe') were read from
+        # 18 December 2026: the days before September 2016 read before then
+        # are read again (the votes stay; a re-read adds the names missed).
         again = [d for (d,) in conn.execute(
-            "SELECT date FROM aus_hansard_days WHERE state='nt' AND COALESCE(topics, 0)=0 AND date < ? "
-            "AND COALESCE(read_on, '') < ?", (NT_DASH_UNTIL, NT_DASH_PARSER)).fetchall()]
+            "SELECT date FROM aus_hansard_days WHERE state='nt' AND date >= ? AND date < ? "
+            "AND COALESCE(read_on, '') < ?", (HISTORY_SINCE, NT_DASH_UNTIL, NT_DASH_PARSER)).fetchall()]
         for d in again:
             conn.execute("UPDATE aus_nt_records SET read_on=NULL WHERE kind='minutes' AND date=?", (d,))
-            conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND date=? AND COALESCE(topics, 0)=0",
-                         (d,))
+            conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND date=?", (d,))
         conn.commit()
     seen = {h for (h,) in conn.execute("SELECT handle FROM aus_nt_records")}
     cand = {}
