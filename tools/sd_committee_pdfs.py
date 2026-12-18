@@ -224,6 +224,8 @@ def main(argv=None):
     ap.add_argument("--dry-run", action="store_true", help="read and count, store nothing")
     ap.add_argument("--gaps-ok", action="store_true")
     ap.add_argument("--cdx-file", action="append", default=[], help="read a saved CDX listing instead")
+    ap.add_argument("--cache-dir", default=os.environ.get("SD_PDFS_CACHE", ""),
+                    help="keep each PDF here, so a re-read after a reader fix fetches nothing")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     args = ap.parse_args(argv)
@@ -261,10 +263,18 @@ def main(argv=None):
             break
         dated, caps = docs[k]
         raw, err = None, None
-        for ts, url in sorted(set(caps), reverse=True)[:3]:
+        cached = os.path.join(args.cache_dir, k + ".pdf") if args.cache_dir else None
+        if cached and os.path.exists(cached):
+            with open(cached, "rb") as fh:
+                raw = fh.read()
+        for ts, url in ([] if raw else sorted(set(caps), reverse=True)[:3]):
             try:
                 raw = client.get_bytes(RAW.format(ts=ts, url=url), FEED, "sd-doc-" + k, timeout=180,
                                         archive=False)
+                if cached and raw[:5] == b"%PDF-":
+                    os.makedirs(args.cache_dir, exist_ok=True)
+                    with open(cached, "wb") as fh:
+                        fh.write(raw)
                 break
             except FetchError as exc:
                 err = exc
@@ -294,7 +304,10 @@ def main(argv=None):
             if not is_member(name, members, idx):
                 continue
             turns_n += 1
-            matches = filt.match_passages(tax, wl, words, title="")
+            # The agenda item is the title, as the Record reader (tools/sd_committees.py) and the
+            # NI and Westminster committee readers do: a Member's turn in an evidence session on
+            # a bill on our ground is on our ground.
+            matches = filt.match_passages(tax, wl, words, title=heading or "")
             if not matches:
                 continue
             areas, terms, excerpt = filt.aggregate_passages(matches)
