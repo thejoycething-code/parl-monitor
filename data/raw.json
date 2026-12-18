@@ -7148,14 +7148,16 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 11706123,
+      "bytes": 392071162,
       "feeds": [
-        "eu-cre-wayback"
+        "eu-cre-wayback",
+        "undocs"
       ],
-      "files": 58,
+      "files": 1192,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-18T01:15:31Z",
-      "sha256": "21527b3a371e3039545a729384054dc935098fa31d466445206a8181a09fc723"
+      "published_utc": "2026-12-18T02:22:26Z",
+      "sha256": "301ddeb2f456667fd7ec19e9c60204c2839a8707566135affbc00dce7d7146f2"
     },
     "captions": {
       "bytes": 2035476,
