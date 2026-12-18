@@ -197,6 +197,18 @@ def commissions(conn, client, missions, log=print, redo=False, today=None):
                 rows = ud.parse_table(pages, is_state)
                 got = (symbol, rows)
                 break
+            if not got or not got[1]:
+                for symbol in ud.commission_symbols(body, y):    # the Digital Library's copy
+                    try:
+                        pages = ud.library_pages(client, symbol)
+                    except Exception as exc:  # noqa: BLE001
+                        gaps.append("Delegations {0} (Digital Library): {1}".format(
+                            symbol, str(getattr(exc, "cause", exc))[:80]))
+                        pages = None
+                    rows = ud.parse_table(pages, is_state) if pages else []
+                    if rows:
+                        got = (symbol, rows)
+                        break
             if not got:
                 if y < year:          # this year's list comes after the session
                     gaps.append("Delegations {0} {1}: no list on docs.un.org".format(body.upper(), y))
