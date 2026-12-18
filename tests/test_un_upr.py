@@ -56,3 +56,23 @@ def test_only_reviews_and_our_ground_are_stored():
     rows = dict(conn.execute("SELECT number, by_states FROM un_upr_recs").fetchall())
     assert "89.1" not in rows                              # disabilities: not our ground
     assert rows["89.2"] == '["Iceland", "Sweden"]'
+
+
+ADDENDUM = """Views on conclusions and/or recommendations
+Recommendations Position of Monaco
+ 90.1 Noted
+91.1 Supported
+A/HRC/25/12/Add.1
+"""
+
+
+def test_addendum_answers_fill_examined_ones():
+    assert un_upr.answers(ADDENDUM) == {"90.1": "noted", "91.1": "supported"}
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    report = REPORT.replace("Protect the family as the natural and fundamental unit of society",
+                            "Decriminalize abortion")
+    tool.run(conn, None, [25], "2026-12-18", log=lambda *a: None,
+             text_of=lambda s: {"A/HRC/25/2": report, "A/HRC/25/2/Add.1": ADDENDUM}.get(s, ""))
+    rows = dict(conn.execute("SELECT number, status FROM un_upr_recs").fetchall())
+    assert rows["90.1"] == "noted"                 # was 'examined'; the addendum answers it
+    assert rows["91.1"] == "noted"                 # printed in the report already: kept

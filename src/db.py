@@ -3888,6 +3888,29 @@ def init_db(conn):
     return _init_db(conn)
 
 
+def rebuild_un_delegates(conn):
+    """Drop and re-create un_delegates with this code's key, rows kept.
+
+    tools/un_people.py calls it on every run (18 December 2026): a lane's
+    store copy is migrated to the new key before capture begins, so its rows
+    staged as keyed rows that the published table, still on the old key,
+    could not take ("ON CONFLICT clause does not match"). Re-created inside
+    the job, the table is staged whole and the save replaces it."""
+    cols = [r[1] for r in conn.execute("PRAGMA table_info(un_delegates)")]
+    rows = conn.execute("SELECT * FROM un_delegates").fetchall() if cols else []
+    conn.execute("DROP TABLE IF EXISTS un_delegates")
+    start = SCHEMA.index("CREATE TABLE IF NOT EXISTS un_delegates (")
+    end = SCHEMA.index("-- Universal Periodic Review recommendations")
+    conn.executescript(SCHEMA[start:end])
+    if rows:
+        if "body" not in cols:
+            rows = [("ga",) + tuple(r) for r in rows]
+            cols = ["body"] + cols
+        conn.executemany("INSERT OR REPLACE INTO un_delegates ({0}) VALUES ({1})".format(
+            ", ".join(cols), ", ".join("?" * len(cols))), [tuple(r) for r in rows])
+    return len(rows)
+
+
 def _migrate_un_delegates(conn):
     """un_delegates gained `body` (and it joined the key) on 18 December 2026,
     hours after it was made for the General Assembly lists alone: rebuild an

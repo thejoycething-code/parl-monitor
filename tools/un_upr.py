@@ -64,6 +64,25 @@ def store_report(conn, symbol, session, text, today, tax, wl):
     return kept
 
 
+def add_answers(conn, symbol, text_of):
+    """Since 2017 a report prints every recommendation as 'examined'; the
+    state's answer is in the addendum. Fill it in where the addendum has the
+    position table (un_upr.answers)."""
+    waiting = conn.execute("SELECT COUNT(*) FROM un_upr_recs WHERE symbol=? AND status='examined'",
+                           (symbol,)).fetchone()[0]
+    if not waiting:
+        return 0
+    try:
+        found = un_upr.answers(text_of(symbol + "/Add.1"))
+    except (FetchError, ValueError):
+        return 0
+    n = 0
+    for number, status in found.items():
+        n += conn.execute("UPDATE un_upr_recs SET status=? WHERE rec_id=? AND status='examined'",
+                          (status, "{0}#{1}".format(symbol, number))).rowcount
+    return n
+
+
 def run(conn, client, sessions, today, dry_run=False, log=print, text_of=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
@@ -88,6 +107,8 @@ def run(conn, client, sessions, today, dry_run=False, log=print, text_of=None):
             got = store_report(conn, symbol, session, text, today, tax, wl)
             if got is None:
                 continue
+            if got:
+                add_answers(conn, symbol, text_of)
             s_reviews += 1
             s_kept += got
             if not dry_run:

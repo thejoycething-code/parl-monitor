@@ -188,3 +188,34 @@ def test_speech_links_to_the_one_delegate_of_that_name():
     assert un_profiles._delegate_person("POLAND", "Mr. Sarkowicz", "2013-10-15", by_sess, by_name, people) is None
     # The same person again: the same page.
     assert un_profiles._delegate_person("POLAND", "Mr. Sarkowicz", "2013-03-01", by_sess, by_name, people) == pid
+
+
+def test_un_people_save_replaces_an_old_keyed_published_table(tmp_path):
+    """18 December 2026: the published store held un_delegates on the old key
+    (session, heading, seq); a lane copy keyed it (body, ...) and the save
+    refused its rows. un-people now re-creates the table in the job, so the
+    stage carries it whole and the save replaces it."""
+    import shutil
+    from src import store_delta as sd
+    old = ("CREATE TABLE un_delegates (session INTEGER NOT NULL, symbol TEXT NOT NULL, heading TEXT NOT NULL,"
+           " mission TEXT, seq INTEGER NOT NULL, role TEXT NOT NULL, title TEXT, name TEXT NOT NULL,"
+           " name_key TEXT, function TEXT, PRIMARY KEY (session, heading, seq))")
+    pub = str(tmp_path / "pub.db")
+    c = sqlite3.connect(pub)
+    c.execute(old)
+    c.commit()
+    c.close()
+    shutil.copy(pub, str(tmp_path / "mine.db"))
+    shutil.copy(pub, str(tmp_path / "theirs.db"))
+    mine = sqlite3.connect(str(tmp_path / "mine.db"))
+    theirs = sqlite3.connect(str(tmp_path / "theirs.db"))
+    sd.begin(mine, base="pub")
+    db.rebuild_un_delegates(mine)
+    mine.execute("INSERT INTO un_delegates (body, session, symbol, heading, seq, role, name) VALUES"
+                 " ('csw', 2025, 'E/CN.6/2025/INF/1', 'Chad', 1, 'delegate', 'A B')")
+    mine.commit()
+    stage = str(tmp_path / "stage.db")
+    sd.export(mine, stage, job="un-people")
+    sd.apply(theirs, stage, log=lambda *a: None)
+    assert theirs.execute("SELECT body, name FROM un_delegates").fetchall() == [("csw", "A B")]
+    assert "body" in [r[1] for r in theirs.execute("PRAGMA table_info(un_delegates)")]

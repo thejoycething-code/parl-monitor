@@ -75,3 +75,21 @@ DISTR = re.compile(r"Distr\.:\s*General\s+(\d{1,2})\s+(" + "|".join(_MONTHS) + r
 def report_date(text):
     m = DISTR.search(text or "")
     return "{0}-{1:02d}-{2:02d}".format(m.group(3), _MONTHS[m.group(2)], int(m.group(1))) if m else None
+
+
+# The reviewed state's answers since 2017 come in the report's addendum
+# (/Add.1), usually as a table "Recommendations | Position of <State>":
+#     140.1 Supported
+#     140.6 Noted
+# Only that table form is read; an addendum written as prose leaves the
+# recommendations "examined".
+ANSWER = re.compile(r"(?m)^\s*(\d{2,3}\.\d{1,3})\.?\s+(Supported|Noted|Accepted|Partially supported|"
+                    r"Supported in part|Not supported|Already implemented)\b", re.I)
+ANSWER_STATUS = {"supported": "supported", "accepted": "supported", "already implemented": "supported",
+                 "partially supported": "partly supported", "supported in part": "partly supported",
+                 "noted": "noted", "not supported": "noted"}
+
+
+def answers(text):
+    """{'140.1': 'supported', ...} from an addendum's position table."""
+    return {m.group(1): ANSWER_STATUS[m.group(2).lower()] for m in ANSWER.finditer(text or "")}
