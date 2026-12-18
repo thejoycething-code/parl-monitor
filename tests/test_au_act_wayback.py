@@ -148,3 +148,30 @@ class ReaderTwo(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_hansard_days").fetchone()[0], 0)
         self.assertEqual(W.mend_first_reader(conn, "2026-12-19"), 0)
         self.assertEqual(W._note_date("tP260924.pdf"), "2026-09-24")
+
+    def test_initials_and_short_days_read_again(self):
+        from src import au_states_votes as V, au_states_store, db as _db
+        import au_states as st
+        self.assertTrue(V.act_is_name("Miss C Burch"))
+        self.assertTrue(V.act_is_name("Ms J Burch"))
+        conn = _db.init_db(_db.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, read_on, topics) VALUES "
+                     "('act', '2019-05-16', 'Legislative Assembly', 'wayback 1 20190516.pdf', '2026-12-18', 1)")
+        conn.execute("INSERT INTO aus_reads (source, last_seen, items, status) VALUES "
+                     "('act-wayback:20190516.pdf', '2026-12-18', 1, 'ok2')")
+        conn.execute("INSERT INTO aus_divisions (division_key, state, date, chamber, ayes, noes) VALUES "
+                     "('act:2019-05-16:la:1', 'act', '2019-05-16', 'Legislative Assembly', 2, 0)")
+        for k, n in (("act:name:mr-coe", "Mr Coe"), ("act:name:candice-burch", "Candice Burch"),
+                     ("act:name:joy-burch", "Joy Burch"), ("act:name:miss-c-burch", "Miss C Burch")):
+            conn.execute("INSERT INTO aus_members (member_key, state, name) VALUES (?, 'act', ?)", (k, n))
+        conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES "
+                     "('act:2019-05-16:la:1', 'act:name:mr-coe', 'aye')")
+        W.mend_first_reader(conn, "2026-12-18")
+        self.assertEqual(W.read_files(conn), set())
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_hansard_days").fetchone()[0], 0)
+        conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES "
+                     "('act:2019-05-16:la:1', 'act:name:miss-c-burch', 'aye')")
+        st.mend_act_names(conn)
+        self.assertEqual(sorted(k for (k,) in conn.execute("SELECT member_key FROM aus_votes")),
+                         ["act:name:candice-burch", "act:name:mr-coe"])

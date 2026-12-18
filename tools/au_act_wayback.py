@@ -159,7 +159,7 @@ def make_client(raw_dir=None):
 # 2026) notes its reads "ok2". Every run forgets the days the first reader
 # noted "ok" (a run of it may save after this reader's first run), so they
 # are read again, and drops votes keyed on text that is not a member's name.
-READ_OK = "ok2"
+READ_OK = "ok3"  # ok3: read with initials kept (18 December 2026)
 
 
 def _note_date(name):
@@ -181,6 +181,21 @@ def mend_first_reader(conn, today):
             conn.execute("DELETE FROM aus_hansard_days WHERE state='act' AND date=? AND toc_id LIKE 'wayback %'",
                          (date,))
         conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
+    # Days read before the initials fix ('Miss C Burch' was dropped; noted
+    # ok2) whose lists do not add up: forget them so they are read again.
+    short = {d for (d,) in conn.execute(
+        "SELECT DISTINCT h.date FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state AND d.date=h.date "
+        "WHERE h.state='act' AND h.toc_id LIKE 'wayback %' "
+        "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
+        "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0)")}
+    if short:
+        for (src,) in conn.execute("SELECT source FROM aus_reads WHERE source LIKE 'act-wayback:%' "
+                                   "AND status='ok2'").fetchall():
+            d = _note_date(src[len("act-wayback:"):])
+            if d in short:
+                conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
+                conn.execute("DELETE FROM aus_hansard_days WHERE state='act' AND date=? AND toc_id LIKE 'wayback %'",
+                             (d,))
     junk = [k for k, n in conn.execute("SELECT member_key, name FROM aus_members WHERE state='act' "
                                        "AND member_key LIKE 'act:name:%'") if not votes.act_is_name(n)]
     for k in junk:
