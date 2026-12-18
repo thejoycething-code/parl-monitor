@@ -675,25 +675,26 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(V._act_cut(placed, 200, 3), 200)   # already fits
         self.assertEqual(V._act_cut(placed, 260, None), 260)
 
-    def test_act_three_columns_in_one_fragment_split_by_place_in_row(self):
-        rows = [[(800, [(0, 200, "The Assembly voted—")]),
-                 (790, [(112, 140, "Ayes 3 "), (307, 335, "Noes 5 ")]),
-                 (780, [(33, 300, "Mr Coe Mr Barr Ms Hunter ")]),
-                 (770, [(33, 60, "Mr Doszpot "), (77, 120, " Ms Bresnan "), (217, 260, "Ms Le Couteur ")]),
-                 (760, [(33, 300, "Mr Smyth Mr Hargreaves ")]),
-                 (750, [(0, 200, "Question so resolved in the negative. ")])]]
-        d = V.parse_act(rows)[0]
-        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Mr Coe", "Mr Doszpot", "Mr Smyth"])
-        self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 5)
-
-    def test_act_counts_in_one_fragment(self):
+    def test_act_columns_in_one_fragment_split_by_rows_and_alphabet(self):
+        # 2010: 'Ayes 7 Noes 4' and each row's names drawn as one fragment;
+        # the ayes' second column is a name short of the first.
         rows = [[(800, [(0, 200, "The Assembly voted— ")]),
-                 (790, [(109, 300, "Ayes 4 Noes 2 ")]),
-                 (780, [(33, 300, "Mr Barr Ms Hunter Mr Coe ")]),
-                 (770, [(33, 300, "Ms Bresnan Ms Le Couteur Mr Doszpot ")]),
-                 (750, [(0, 200, "Question so resolved in the affirmative.")])]]
+                 (790, [(112, 300, "Ayes 7 Noes 4 ")]),
+                 (780, [(33, 300, "Ms Bresnan Ms Le Couteur Mr Barr ")]),
+                 (770, [(33, 300, "Mr Coe Mr Rattenbury Ms Burch ")]),
+                 (760, [(33, 300, "Mrs Dunne Mr Seselja Mr Corbell ")]),
+                 (750, [(33, 300, "Ms Hunter Mr Stanhope ")]),
+                 (740, [(0, 200, "Question so resolved in the affirmative.")])]]
         d = V.parse_act(rows)[0]
-        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Mr Coe", "Mr Doszpot"])
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"],
+                         ["Mr Barr", "Ms Burch", "Mr Corbell", "Mr Stanhope"])
+        rows[0][1] = (790, [(112, 300, "Ayes 11 Noes 6 ")])
+        rows[0][2:6] = [(780 - k, [(33, 300, t)]) for k, t in enumerate([
+            "Mr Barr Ms Hunter Mr Coe ", "Ms Bresnan Ms Le Couteur Mr Doszpot ", "Ms Burch Ms Porter Mrs Dunne ",
+            "Mr Corbell Mr Rattenbury Mr Hanson ", "Ms Gallagher Mr Stanhope Mr Seselja ", "Mr Hargreaves Mr Smyth "])]
+        d = V.parse_act(rows)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"],
+                         ["Mr Coe", "Mr Doszpot", "Mrs Dunne", "Mr Hanson", "Mr Seselja", "Mr Smyth"])
 
     def test_act_hansard_columns(self):
         raw = fixture_bytes("act_hansard_260924_p114-118.pdf")
