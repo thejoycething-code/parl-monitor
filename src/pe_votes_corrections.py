@@ -65,6 +65,7 @@ Two more, read by eye on 18 December 2026, both of 16 June 2011: bills 3652, 375
 One more, read by eye on 18 December 2026: 15 March 2018, 18:59, bill 1684 (Ilo as a strategic port zone), 78-0-2, stored under the key whose totals already matched the sheet's printed SI, NO and abstentions.
 One more, read by eye on 18 December 2026: 28 October 2021, 11:08, reconsideration of waiving the second vote on the substitute text of bill 296 (the 2022 regional and municipal elections), 79-33-3. The stored yes count was a misreading (73) of the printed 79. Herrera Mamani's row is blacked out on the sheet and outside its totals, so he is left off it.
 One more, read by eye on 18 December 2026: 29 December 2022, 01:15 (session of 28 December), reconsideration of waiving the second vote on bills 94, 150, 436, 553 and 796 (aquaculture), 80-19-1. The stored NO count (159) was a misreading of the printed 19. Díaz Monago's row is blacked out on the sheet, so he is left off it.
+Two more, read by eye on 18 December 2026, both of 29 April 2025: 16:28, the clarification of the firearms registration and amnesty law (bills 6569 and 9215), 75-7-2, with the chair counted under no response; and 18:35, the amendment to Law 30364 on violence against women (bills 2921 and others), 79-4-8, with the chair counted among the absent. Two codes sit under a stamp (Zegarra Saboya SI on the first, Zeta Chunga aus on the second): both are legible through it and are the only reading the printed totals allow.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -373,7 +374,11 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/sicr-2018-03-15-0000-p26": ({"SI": 78, "NO": 0, "ABST": 2, "SR": 6, "AUS": 25, "LO": 10, "LE": 9,
                                           "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:59", 130),
     "congreso/sicr-2021-10-28-0000-p40": ({"SI": 79, "NO": 33, "ABST": 3, "AUS": 9, "LO": 3, "LE": 2}, "11:08", 129),
-    "congreso/sicr-2022-12-23-0115-p80": ({"SI": 80, "NO": 19, "ABST": 1, "AUS": 24, "LP": 2, "LE": 2}, "01:15", 129)}
+    "congreso/sicr-2022-12-23-0115-p80": ({"SI": 80, "NO": 19, "ABST": 1, "AUS": 24, "LP": 2, "LE": 2}, "01:15", 129),
+    "congreso/31355-47795-08683": ({"SI": 75, "NO": 7, "ABST": 2, "SR": 13, "AUS": 26, "LO": 0, "LE": 6,
+                                   "LP": 1, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "16:28", 130),
+    "congreso/31355-47806-08693": ({"SI": 79, "NO": 4, "ABST": 8, "SR": 4, "AUS": 20, "LO": 4, "LE": 7,
+                                   "LP": 4, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:35", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
