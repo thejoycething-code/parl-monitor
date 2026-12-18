@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9409097728,
+  "bytes": 9410260992,
   "form": "shards",
   "gz_bytes": 182915272,
-  "gz_total_bytes": 1895189036,
-  "manifest_sha256": "2fde6c77b74b9ac47ebc5cfb8e11584f1a54fdc154e46187170b853b73f8a4c8",
+  "gz_total_bytes": 1895603255,
+  "manifest_sha256": "9fb01bc19592bb759cec29363b04cdbfaa6ea0d1f564a773cb0a9e482649b25a",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T03:51:53Z",
-  "sha256": "99dccbd7e46515f86cd65567a0d7cc7732af2f8839c208a2e9d8bb45eefb790f",
+  "published_utc": "2026-12-18T03:54:26Z",
+  "sha256": "e1bd8e7332d858454ab59e315d5d0c2bef74f15a984ae715da3e9ad6cda95c0f",
   "shards": {
     "ar": {
       "asset": "store-ar-0584d1a41e796518.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "b3278f8005341cf9af66e778ac563a3f325a097b4032876e1cc269139995e5a9"
     },
     "core": {
-      "asset": "store-core-0d3da47e76d42c12.db.gz",
+      "asset": "store-core-878821da991b08d4.db.gz",
       "bytes": 399638528,
-      "gz_bytes": 71461240,
-      "gz_sha256": "0d3da47e76d42c12a404a4c128cb2ab6526908e7797e2dc09e1a432da541f484",
-      "sha256": "bf273e43fcda88d7e9ccbfd723b899bb9e1a4f40aa79358bda9e5a18086637b1"
+      "gz_bytes": 71461258,
+      "gz_sha256": "878821da991b08d426fe1557f36e80a15ccc44bbfd6b97490316e41840ee946f",
+      "sha256": "9ec5c8a9215f7c2d20831cf10e4c0194d90587073bb8d18b3e0c9156fb9f7ad5"
     },
     "de": {
       "asset": "store-de-5c488cd75f833f7a.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "d55a88686cf20a3d6a332b348819491a1903324273f2e129b5f1ab01d51d5742"
     },
     "runs": {
-      "asset": "store-runs-3136c597b3ccc737.db.gz",
-      "bytes": 241664,
-      "gz_bytes": 74696,
-      "gz_sha256": "3136c597b3ccc7379bc703b601db1953eaaa55da59983355b248167e437aaa2f",
-      "sha256": "6d7aed316cdc6770aab976dec7915889699eb49113855e6795dcd59045ccbe3d"
+      "asset": "store-runs-471121f474b30349.db.gz",
+      "bytes": 245760,
+      "gz_bytes": 74817,
+      "gz_sha256": "471121f474b30349cbce4df981038ed9bec80d666b2cc628ae0f72bb9239edb3",
+      "sha256": "0b9736a39e25dad17c333d9fe8de62d9428172c1a924d9d6562eecacc4f0f901"
     },
     "sk": {
       "asset": "store-sk-a237c458fc3a4d25.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "846861ea06b0bf7cd6fadd477d56e842241bc77e86de9d840f0d44e89e310bfd"
     },
     "un": {
-      "asset": "store-un-67413feebc1cffac.db.gz",
-      "bytes": 27451392,
-      "gz_bytes": 5406435,
-      "gz_sha256": "67413feebc1cffac1c8627872f939335251e4d20da6855ec1e8560b66bc0e92c",
-      "sha256": "56ad07fb122f528847698f3d34ee809950975d3a2de86257866dc65a21940d30"
+      "asset": "store-un-646f2d98dc9922f6.db.gz",
+      "bytes": 28606464,
+      "gz_bytes": 5820515,
+      "gz_sha256": "646f2d98dc9922f6d3f0c100eaacf0d4ad8f2d8f478f8084bd8824d90d8aafad",
+      "sha256": "beb8b5619507d36b80b4f7184a53a3af4ffe5f8db4cac56e270cb0afae40cdf2"
     },
     "us": {
       "asset": "store-us-f59b86c6c87f27d2.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "37691fd7500c0c04d655b75841c833acd1bd6cef16af6f16729bee32cdeff755",
+  "store_sha": "ec7a31b50badc3bf93bbf15ee40df8a991f9000be69e8d1831a8f4565c030e13",
   "tables": {
-    "_delta_applied": 1651,
+    "_delta_applied": 1652,
     "ad_spend": 1569,
     "amendment_text": 128725,
     "amendment_text_tries": 11334,
@@ -691,7 +691,7 @@
     "fr_votes": 4468902,
     "fr_votes_n": 4468902,
     "fundraising_series": 15,
-    "gaps": 72843,
+    "gaps": 72845,
     "gov_departments": 27,
     "gov_doc_runs": 884,
     "gov_doc_text_reads": 5342,
@@ -988,7 +988,7 @@
     "sk_votes": 3707621,
     "social_scan": 695,
     "social_seen": 573529,
-    "source_runs": 192,
+    "source_runs": 193,
     "sp_affiliations": 978,
     "sp_agenda": 430,
     "sp_bills": 477,
@@ -1028,10 +1028,10 @@
     "uk_sis": 80,
     "uksc_cases": 1544,
     "un_calendar": 167,
-    "un_diplomats": 0,
+    "un_diplomats": 4220,
     "un_documents": 229,
-    "un_missions": 0,
-    "un_people": 0,
+    "un_missions": 252,
+    "un_people": 382,
     "un_resolutions": 6493,
     "un_speeches": 1177,
     "un_state_votes": 327157,

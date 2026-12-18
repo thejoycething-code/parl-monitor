@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 742855646,
+      "bytes": 747575187,
       "feeds": [
         "ar-amendment-text",
         "ar-jgm-informes",
@@ -7172,16 +7172,17 @@
         "mx-gaceta",
         "mx-senate",
         "pe-chamber",
+        "un-people",
         "undocs",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 4214,
-      "parts": 17,
+      "files": 4688,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-18T03:50:43Z",
-      "sha256": "f9482421dc5dea31a00ec644a77183ec34d358fe10585f480b1ed2255b9e364f"
+      "published_utc": "2026-12-18T03:52:31Z",
+      "sha256": "107c0a7146d104b16b0c4b87fb615cd3e28245239b7ac569031d63d16eb02702"
     },
     "captions": {
       "bytes": 2035476,
