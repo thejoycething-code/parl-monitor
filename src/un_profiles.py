@@ -28,6 +28,14 @@ SHOWN = 60
 POSITION = {"for": "Yes", "against": "No", "abstain": "Abstain", "not voting": "Not voting"}
 
 
+ROLE_NAMES = {"head": "head of delegation", "representative": "representative",
+              "alternate": "alternate representative", "adviser": "adviser"}
+
+
+def _nth(n):
+    return "{0}{1}".format(n, "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th"))
+
+
 def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", up.fold(text)).strip("-") or "x"
 
@@ -53,7 +61,7 @@ def gather(conn):
         states[m[0]] = {"mission": m[0], "name": m[1] or m[0].title(), "long_name": m[2],
                         "member_since": m[3], "observer": m[4] == "2", "website": m[5], "address": m[6],
                         "phone": m[7], "email": m[8], "slug": slug(m[1] or m[0]), "delegation": [],
-                        "past": [], "speeches": [], "votes": []}
+                        "past": [], "speeches": [], "votes": [], "ga": {}}
     names = {k: (v["name"], v["long_name"]) for k, v in states.items()}
     keymap = {}
     for k, v in states.items():
@@ -99,6 +107,22 @@ def gather(conn):
             states[k]["past"].append((start, end, q, c["name"]))
             people.setdefault(q, {"id": q, "name": c["name"], "mission": k, "career": c, "roles": [],
                                   "speeches": []})
+    # General Assembly delegations 2010-17 (src/un_delegations.py), and the
+    # same person's earlier sessions where the folded name is theirs alone
+    # within that state.
+    if _has(conn, "un_delegates"):
+        by_name = {}
+        for sess, mission, role, title, name, key, function in conn.execute(
+                "SELECT session, mission, role, title, name, name_key, function FROM un_delegates"
+                " WHERE mission IS NOT NULL ORDER BY session, heading, seq"):
+            st = states.get(mission)
+            if not st:
+                continue
+            row = {"session": sess, "role": role, "title": title, "name": name, "function": function}
+            st["ga"].setdefault(sess, []).append(row)
+            by_name.setdefault((mission, key), []).append(row)
+        for p in people.values():
+            p["ga"] = by_name.get((p["mission"], up.fold(p["name"])), [])
     for st in states.values():
         st["past"] = sorted(set(st["past"]), key=lambda x: (x[0] or x[1] or ""), reverse=True)
         st["delegation"].sort(key=lambda d: (not d["head"], (d["function"] or "").startswith("Deputy"),
@@ -210,6 +234,18 @@ def state_page(st, people, today):
             body += '<li><a href="/un/people/{0}.html">{1}</a> · {2} to {3}</li>'.format(
                 e(q), e(name), e(_day(start) or "?"), e(_day(end) or "?"))
         body += "</ul>"
+    if st["ga"]:
+        body += "<h2>General Assembly delegations, 2010 to 2017</h2>"
+        for sess in sorted(st["ga"], reverse=True):
+            rows = st["ga"][sess]
+            lead = [r for r in rows if r["role"] in ("head", "representative")]
+            rest = len(rows) - len(lead)
+            body += "<details><summary>{0} session ({1}-{2}) · {3} delegates</summary><ul>{4}</ul>{5}</details>".format(
+                _nth(sess), 1945 + sess, str(1946 + sess)[2:], len(rows),
+                "".join("<li>{0}{1}</li>".format(e(r["name"]), " · " + e(r["function"]) if r["function"] else "")
+                        for r in lead),
+                "<p class=note>and {0} alternates and advisers</p>".format(rest) if rest else "")
+        body += "<p class=note>From the UN's printed lists of delegations (ST/SG/SER.C/L.619 to L.625).</p>"
     body += "<h2>Speeches on our issues · {0}</h2>".format(len(st["speeches"]))
     body += ("<ul>" + "".join(_speech_li(s, people) for s in st["speeches"][:SHOWN]) + "</ul>") if st["speeches"] else "<p class=note>None found.</p>"
     if len(st["speeches"]) > SHOWN:
@@ -252,6 +288,13 @@ def person_page(p, states, today):
                 dates += " · last listed " + _day(d["last_seen"])
             contact = _contact(d["phone"], d["email"])
             body += "<li>{0}{1}{2}</li>".format(e(role), e(dates), " · " + contact if contact else "")
+        body += "</ul>"
+    if p.get("ga"):
+        body += "<h2>At the General Assembly, 2010 to 2017</h2><ul>"
+        for r in p["ga"]:
+            body += "<li>{0} session ({1}-{2}) · {3}{4}</li>".format(
+                _nth(r["session"]), 1945 + r["session"], str(1946 + r["session"])[2:], e(ROLE_NAMES.get(r["role"], r["role"])),
+                " · " + e(r["function"]) if r["function"] else "")
         body += "</ul>"
     if c.get("spouses"):
         body += "<p class=note>Spouse in political office: {0}</p>".format(", ".join(

@@ -242,6 +242,9 @@ ALIASES = {
     "state of palestine": ("palestine", "state of palestine"), "the bahamas": ("bahamas",),
     "the gambia": ("gambia",), "micronesia federated states of": ("federated states of micronesia",),
     "netherlands kingdom of the": ("netherlands", "kingdom of the netherlands"),
+    # Older names, as the 2010-17 lists of delegations print them.
+    "cape verde": ("cabo verde",), "libyan arab jamahiriya": ("libya",),
+    "swaziland": ("eswatini",), "the former yugoslav republic of macedonia": ("north macedonia",),
 }
 
 
