@@ -122,7 +122,10 @@ def position_of(tokens):
         return "NO", toks[:-1]
     simple = {"SI": "SI", "NO": "NO", "ABST": "ABST", "AUS": "AUS", "LO": "LO", "L0": "LO",
               "LE": "LE", "LP": "LP", "COM": "COM", "CEI": "CEI", "JP": "JP", "BAN": "BAN",
-              "SUS": "SUS", "PRE": "PRE", "SINRES": "SR"}
+              "SUS": "SUS", "PRE": "PRE", "SINRES": "SR",
+              # 'CO': at an ordinary committee's session, printed by 2018's
+              # sheets (Chris, 18 December 2026: COM, never scored)
+              "CO": "COM"}
     if u in simple and (u not in ("SI", "NO") or marker is None or len(toks) > 1):
         return simple[u], toks[:-1]
     return None, toks
