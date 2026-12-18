@@ -68,7 +68,7 @@ _PARTY = re.compile(
     r"^(?:Llafur|Labour|Plaid Cymru|The Party of Wales|Ceidwadwyr Cymreig|Welsh Conservatives|"
     r"Democratiaid Rhyddfrydol Cymru|Welsh Liberal Democrats|UKIP Cymru|UKIP Wales|Annibynnol|"
     r"Independent|Plaid Diddymu|Abolish the Welsh Assembly Party)\b")
-_PAGE_NOISE = re.compile(r"^(?:\d{1,3}|\d{2}/\d{2}/20\d\d|\d{1,2}[.:]\d{2}\s*(?:a\.m\.|p\.m\.)?)$")
+_PAGE_NOISE = re.compile(r"^(?:\d{1,3}|\[\d{1,4}\]|Bywgraffiad\|Biography|\d{2}/\d{2}/20\d\d|\d{1,2}[.:]\d{2}\s*(?:a\.m\.|p\.m\.)?)$")
 
 
 def parse_cdx(text):
@@ -134,8 +134,14 @@ def parse_transcript(lines):
     head = [ln for ln in lines[:40] if ln]
     committee, dated = "", None
     for i, ln in enumerate(head):
-        if ln.startswith("The ") and "Committee" in ln and not committee:
+        if "Committee" in ln and not committee and not re.match(r"(?i)^committee (members|transcripts)", ln):
             committee = ln[4:] if ln.lower().startswith("the ") else ln
+        n = re.match(r"^(\d{2})/(\d{2})/(20\d\d)$", ln)
+        if n and not dated:
+            try:
+                dated = datetime.date(int(n.group(3)), int(n.group(2)), int(n.group(1))).isoformat()
+            except ValueError:
+                pass
         m = _DAY_LINE.match(ln)
         if m and not dated and _MONTHS.get(m.group(2).lower()):
             try:
@@ -190,9 +196,13 @@ def parse_transcript(lines):
     return committee, dated, members, [(n, h, " ".join(t)) for n, h, t in turns]
 
 
-def is_member(name, members):
+def is_member(name, members, idx=None):
     """True when a speaker label is one of the Members in the attendance box (by full name,
-    or by surname when one Member alone has it)."""
+    or by surname when one Member alone has it), or a minister named in brackets whom the
+    Senedd tables know ("The First Minister (Carwyn Jones)")."""
+    inner = re.search(r"\(([^()]+)\)\s*$", name)
+    if inner and idx is not None and resolve_name(inner.group(1).strip(), idx, {}):
+        return True
     bare = re.sub(r"\s*\([^()]*\)\s*$", "", name).strip()
     if bare in members:
         return True
@@ -235,7 +245,7 @@ def main(argv=None):
     for text in listings:
         for k, (d, caps) in parse_cdx(text).items():
             docs.setdefault(k, (d, []))[1].extend(caps)
-    done = held(conn)
+    done = set() if os.environ.get("SD_PDFS_REDO") == "1" else held(conn)   # re-read after a reader fix
     todo = sorted((k for k in docs if k not in done), key=lambda k: docs[k][0], reverse=True)
     if args.limit:
         todo = todo[:args.limit]
@@ -273,7 +283,7 @@ def main(argv=None):
         n_ours = 0
         titles = {}
         for n, (name, heading, words) in enumerate(turns, 1):
-            if not is_member(name, members):
+            if not is_member(name, members, idx):
                 continue
             turns_n += 1
             matches = filt.match_passages(tax, wl, words, title="")
@@ -282,7 +292,9 @@ def main(argv=None):
             areas, terms, excerpt = filt.aggregate_passages(matches)
             if not areas:
                 continue
-            mid = resolve_name(re.sub(r"\s*\([^()]*\)\s*$", "", name), idx, titles)
+            inner = re.search(r"\(([^()]+)\)\s*$", name)
+            shown = inner.group(1).strip() if inner else re.sub(r"\s*\([^()]*\)\s*$", "", name)
+            mid = resolve_name(shown, idx, titles)
             if not mid:
                 unplaced += 1
                 continue
@@ -294,7 +306,7 @@ def main(argv=None):
                 "excerpt, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(key) DO UPDATE SET "
                 "areas=excluded.areas, matched_terms=excluded.matched_terms, excerpt=excluded.excerpt, "
                 "last_seen=excluded.last_seen",
-                ("sdp{0}-{1}".format(k, n), mid, re.sub(r"\s*\([^()]*\)\s*$", "", name), day,
+                ("sdp{0}-{1}".format(k, n), mid, shown, day,
                  "{0} -- {1}".format(committee, heading).strip(" -") if heading else committee,
                  json.dumps(areas), json.dumps(terms), excerpt, now, now))
         ours += n_ours
