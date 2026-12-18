@@ -17,7 +17,7 @@ Mexico, Cámara de Diputados. From the parliamentary monitor's store; positions 
 
 ## Party history
 
-- Recorded at votes in the store: PRI (first 20 October 2009, last 15 February 2011); PRD (first 2 February 2011, last 30 April 2012); SP (first 22 February 2011, last 25 October 2011).
+- Recorded at votes in the store: PRI (first 20 October 2009, last 15 February 2011); PRD (first 2 February 2011, last 30 April 2012); SP (first 22 February 2011, last 15 December 2011).
 
 ## Votes on our ground (8)
 
