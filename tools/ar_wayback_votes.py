@@ -407,6 +407,123 @@ def run(conn, client, today, budget, max_pages, log=print):
     return stats
 
 
+# --- the live site ------------------------------------------------------------------
+#
+# 18 December 2026: votaciones.hcdn.gob.ar answers the Mac Mini again (the
+# collector's knock, 15 and 17 Dec: "VOTACIONES.HCDN.GOB.AR ANSWERED"; the
+# HCDN hold reads www as open since 12 Dec). --live reads the same vote pages
+# from the Chamber's own site, on the Mini only (AR4: never from a Claude
+# session), robots.txt asked first and its Crawl-delay kept, 5 s apart, for
+# the ids no route holds: from LIVE_FROM up to the newest id held, then on
+# while ids answer (LIVE_MISSES misses in a row end it). A 404 or a page with
+# no vote table is noted, not a gap; a refusal or bot page stops the run.
+
+LIVE = "https://votaciones.hcdn.gob.ar/votacion/{0}"
+LIVE_SOURCE = "votaciones.hcdn.gob.ar"
+LIVE_FROM = 3892          # 15 May 2019: below it votaciones-ar-datasets holds the site
+LIVE_MISSES = 25
+
+
+def live_ids(have, newest):
+    """Ids to ask: the unheld ones up to `newest`, newest first."""
+    return [str(v) for v in range(newest, LIVE_FROM - 1, -1) if str(v) not in have]
+
+
+def _status(exc):
+    return getattr(getattr(exc, "cause", None), "code", None)
+
+
+def run_live(conn, client, today, budget, max_pages, log=print, hold=None):
+    arr, A = _ad()._rollcalls(), _ad()._actas_tool()
+    if hold is None:
+        from src import hcdn_hold
+        hold = hcdn_hold.held(today)
+    if hold:
+        log("ar-wayback-votes --live: the HCDN hold is on (src/hcdn_hold.py); nothing asked")
+        return {"listed": 0, "todo": 0, "again": 0, "read": 0, "stored": 0, "held": 0, "votes": 0,
+                "dropped": 0, "gaps": 0, "skipped": 0, "left": 0}
+    again = reread_ids(conn)
+    have = held_ids(conn)
+    # the newest id a stored vote has (an id noted missing is asked again
+    # when it is ahead of that: the site may not have published it yet)
+    nums = [int(k.rsplit("-", 1)[-1]) for (k,) in conn.execute(
+        "SELECT division_key FROM ar_divisions WHERE chamber='diputados' AND "
+        "(division_key LIKE 'dip-vot-%' OR division_key LIKE 'dip-acta-%')")
+        if k.rsplit("-", 1)[-1].isdigit()]
+    newest = max(nums) if nums else LIVE_FROM
+    behind = live_ids(have, newest)
+    try:
+        deputies = client.get_text(_ds().LEGISLADORES, FEED, "ar-wayback-legisladores")
+    except FetchError as e:
+        deputies = ""
+        log("  [gap] votaciones-ar-datasets deputies: {0}".format(str(e)[:120]))
+    tax, wl = arr.load_terms(), arr.empty_watchlist()
+    roster, terms, held = A.roster_index(conn), _ad().terms_index(conn), held_times(conn)
+    stats = {"listed": newest - LIVE_FROM + 1, "todo": len(behind), "again": 0, "read": 0, "stored": 0,
+             "held": 0, "votes": 0, "dropped": 0, "gaps": 0, "skipped": 0, "ahead": 0}
+
+    def one(vid, ahead=False):
+        """True when the id answered with a vote table. A missing id ahead
+        of the newest is not noted: it may be published later."""
+        try:
+            page = client.get_text(LIVE.format(vid), FEED, "ar-votacion-{0}".format(vid))
+        except FetchError as e:
+            if _status(e) in (404, 410):
+                if ahead:
+                    return False
+                note(conn, vid, today, {"source": LIVE_SOURCE, "status": "not-found", "votes": 0})
+                stats["skipped"] += 1
+                return False
+            raise
+        if 'id="myTable"' not in page:
+            if ahead:
+                return False
+            note(conn, vid, today, {"source": LIVE_SOURCE, "status": "no-table", "votes": 0})
+            stats["skipped"] += 1
+            return False
+        status, votes, dropped = store_page(conn, vid, today, page, roster, terms, held, today, tax, wl,
+                                            deputies, vid in again)
+        note(conn, vid, today, {"source": LIVE_SOURCE, "status": status, "votes": votes,
+                                "dropped": dropped, "matcher": _ad().MATCHER, "roster": ROSTER})
+        stats["read"] += 1
+        stats["stored"] += status == "ok"
+        stats["held"] += status == "held"
+        stats["gaps"] += status == "unreadable"
+        stats["votes"] += votes
+        stats["dropped"] += dropped
+        return True
+
+    asked, misses, vid = 0, 0, newest + 1
+    try:
+        while misses < LIVE_MISSES and asked < max_pages and not budget.exhausted():
+            asked += 1
+            if one(str(vid), ahead=True):
+                misses = 0
+                stats["ahead"] += 1
+            else:
+                misses += 1
+            vid += 1
+        for v in behind:
+            if asked >= max_pages or budget.exhausted():
+                break
+            asked += 1
+            one(v)
+    except FetchError as e:
+        arr._gap(conn, today, "votaciones.hcdn.gob.ar: {0}; the run stops".format(str(e)[:160]))  # noqa: SLF001
+        stats["gaps"] += 1
+    done = stats["read"] + stats["skipped"] - stats["ahead"]   # 'skipped' counts ids behind only
+    stats["left"] = max(0, stats["todo"] - max(0, done))
+    if stats["stored"]:
+        arr.reclassify(conn, tax)
+    return stats
+
+
+def make_live_client(raw_dir=None):
+    client = HttpClient(raw_dir=raw_dir or os.path.join(ROOT, "data", "raw"), throttle=THROTTLE_S)
+    client.set_host_throttle("votaciones.hcdn.gob.ar", THROTTLE_S)
+    return GuardedClient(client, FEED)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -414,10 +531,16 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=float, default=drain.DEFAULT_S)
     ap.add_argument("--raw-dir")
     ap.add_argument("--date")
+    ap.add_argument("--live", action="store_true",
+                    help="read votaciones.hcdn.gob.ar itself (the Mac Mini only; AR4)")
     args = ap.parse_args(argv)
     today = args.date or datetime.date.today().isoformat()
     conn = ar_store.ensure_schema(db.init_db(db.connect(args.db)))
-    stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_pages)
+    if args.live:
+        stats = run_live(conn, make_live_client(args.raw_dir), today, drain.Budget(args.budget_seconds),
+                         args.max_pages)
+    else:
+        stats = run(conn, make_client(args.raw_dir), today, drain.Budget(args.budget_seconds), args.max_pages)
     conn.commit()
     conn.close()
     if stats is None:

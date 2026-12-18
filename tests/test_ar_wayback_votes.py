@@ -157,3 +157,73 @@ class ChamberListTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LiveTests(unittest.TestCase):
+    """--live (18 December 2026): the Chamber's own site, on the Mini."""
+
+    def setUp(self):
+        self.conn = ar_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        _, rows = W.parse_page(page(3906))
+        for i, r in enumerate(rows):
+            self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES (?,?,?)",
+                              ("dip/HCDN{0}".format(i), "diputados", r["diputado"].upper()))
+        self.conn.execute("INSERT INTO ar_divisions (division_key, chamber, date, title) VALUES "
+                          "('dip-vot-3900', 'diputados', '2019-06-01', 'x')")
+
+    def client(self, pages, refuse=None):
+        asked = []
+
+        class Gone:
+            code = 404
+
+        class Refused:
+            code = 403
+
+        class Client:
+            def get_text(self, url, feed, slug, *a, **k):
+                asked.append(url)
+                if url == VDS.LEGISLADORES:
+                    return ""
+                vid = url.rsplit("/", 1)[-1]
+                if refuse and vid == refuse:
+                    raise FetchError(url, feed, slug, 1, Refused())
+                if vid in pages:
+                    return pages[vid]
+                raise FetchError(url, feed, slug, 1, Gone())
+        return Client(), asked
+
+    def run_live(self, client, hold=False):
+        class Budget:
+            def exhausted(self):
+                return False
+        return W.run_live(self.conn, client, "2026-12-18", Budget(), 1000, log=lambda *_: None, hold=hold)
+
+    def test_ahead_until_misses_then_the_unheld_ids_behind(self):
+        client, asked = self.client({"3901": page(3906), "3895": "<html>sin tabla</html>"})
+        stats = self.run_live(client)
+        self.assertEqual(stats["stored"], 1)
+        self.assertEqual(stats["ahead"], 1)
+        live = [u for u in asked if u.startswith("https://votaciones.hcdn.gob.ar/votacion/")]
+        self.assertEqual(live[0], "https://votaciones.hcdn.gob.ar/votacion/3901")
+        self.assertEqual(len(live), 1 + W.LIVE_MISSES + 8)          # 3892-3899 behind
+        self.assertEqual(stats["gaps"], 0)
+        self.assertIsNotNone(self.conn.execute("SELECT 1 FROM ar_divisions WHERE division_key='dip-vot-3901'").fetchone())
+        kinds = dict(self.conn.execute("SELECT read_key, payload FROM ar_reads").fetchall())
+        self.assertIn('"no-table"', kinds["wayback-votacion/3895"])
+        # a second run asks only what is new
+        client2, asked2 = self.client({})
+        self.run_live(client2)
+        self.assertEqual(asked2[1], "https://votaciones.hcdn.gob.ar/votacion/3902")
+        self.assertNotIn("https://votaciones.hcdn.gob.ar/votacion/3895", asked2)
+
+    def test_a_refusal_stops_the_run_as_one_gap(self):
+        client, asked = self.client({}, refuse="3901")
+        stats = self.run_live(client)
+        self.assertEqual(stats["gaps"], 1)
+        self.assertEqual(len([u for u in asked if "votacion/" in u]), 1)
+
+    def test_the_hold_asks_nothing(self):
+        client, asked = self.client({})
+        self.run_live(client, hold=True)
+        self.assertEqual(asked, [])

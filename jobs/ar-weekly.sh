@@ -223,6 +223,16 @@ if [ "${GITHUB_ACTIONS:-}" != "true" ]; then
   # PDFs committed under data/ar/hcdn-supplied/<year>/ by the Gmail check; read
   # once each, never a request to hcdn.gob.ar. A gap never costs the run.
   python3 tools/ar_hcdn_supplied.py || echo "  [gap] ar-hcdn-supplied recorded gaps or failed; the next weekly reads again"
+  # The Chamber's own vote pages (18 December 2026, tools/ar_wayback_votes.py
+  # --live): votaciones.hcdn.gob.ar answers the Mini again. New ids past the
+  # newest held, then the unheld ids back to May 2019, robots.txt and its
+  # Crawl-delay kept, 5 s apart; never while the HCDN hold is on (AR4: the Mini
+  # only). jobs/ar-votaciones-backfill.sh reads the back years by hand.
+  if [ "${HCDN_HELD:-}" != "true" ]; then
+    python3 tools/ar_wayback_votes.py --live --max-pages 150 \
+      --budget-seconds "$(bash tools/collector_budget.sh 900 "$SECONDS" 1200)" \
+      || echo "  [gap] ar-votaciones (live) recorded gaps or pages remain; the next weekly reads on"
+  fi
 fi
 # CONGRESS IN THE NEWS (19 November 2026, Chris: "News watch", tools/ar_news.py):
 # Parlamentario.com's RSS back to the newest stored headline, at most twelve
