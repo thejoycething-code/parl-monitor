@@ -45,10 +45,10 @@ def test_contributions_strip_the_speaker_and_join_paragraphs():
     assert c["3-010-0000"] == "L'ordine del giorno reca la discussione."
 
 
-def _turn(conn, ref, pid, date, debate):
-    conn.execute("INSERT INTO eu_debate_turns (reference, person_id, date, debate, areas, "
-                 "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?)",
-                 (ref, pid, date, debate, "[1]", "[]", 1, "2026-12-17", "2026-12-17"))
+def _turn(conn, ref, pid, date, debate, url=None):
+    conn.execute("INSERT INTO eu_debate_turns (reference, person_id, date, debate, url, areas, "
+                 "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                 (ref, pid, date, debate, url, "[1]", "[]", 1, "2026-12-17", "2026-12-17"))
 
 
 def test_run_stores_words_under_the_turns_person_and_logs_missing_days():
@@ -78,3 +78,17 @@ def test_a_report_cut_short_is_completed_from_its_items():
     turns, stored, gaps = w.run(conn, client, "2026-12-18", log=lambda *a: None)
     assert (turns, stored, gaps) == (1, 1, [])
     assert conn.execute("SELECT excerpt FROM eu_speeches").fetchone()[0] == "Fru talman! Abort."
+
+
+def test_seventh_term_reads_the_sides_page_by_the_links_anchor():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    _turn(conn, "P7_CRE-REV(2014)03-12(9.9)", "400", "2014-03-12", "Abortion in Europe",
+          "http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+CRE+20140312+ITEM-"
+          "009-09+DOC+XML+V0//EN&language=EN&query=INTERV&detail=3-303-000")
+    page = ('<a name="3-303-000"></a><p class="contents"><span class="bold">Anna Z\u00e1borsk\u00e1 '
+            '(PPE).</span> \u2013 Pani predsedaj\u00faca, potraty.</p>')
+    turns, stored, gaps = w.run(conn, FakeClient({"20140312": page}), "2026-12-18",
+                                log=lambda *a: None)
+    assert (turns, stored, gaps) == (1, 1, [])
+    assert conn.execute("SELECT speech_id FROM eu_speeches").fetchone()[0] == \
+        "CRE-7-2014-03-12-3-303-000"
