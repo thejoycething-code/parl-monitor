@@ -59,6 +59,7 @@ Two more, read by eye on 18 December 2026: 14 June 2016 (insisting on bills 5263
 One more, read by eye on 18 December 2026: 13 June 2018 (waiving the second vote on the national geoparks law; Campos Ramírez, Neyra Olaychea and Ramos Rosales had not yet taken their seats).
 One more, read by eye on 18 December 2026: 19 March 2021 (admitting motion 13987, inviting three ministers over the transport strike), whose printed totals count the presiding member among the absent.
 Two more, read by eye on 18 December 2026: 18 February 2021 (bills 2481 and others on human trafficking and exploitation) and 30 March 2021 (bills 134 and others, releasing severance funds during the pandemic; its totals count the chair among the absent).
+Two more, read by eye on 18 December 2026: 10 November 2010 (bill 3645, the Yurimaguas industrial park) and 16 December 2010 (waiving the second vote on bill 3938, the cinema law; its scan clips the last column's codes, but the stroke after each L tells LO from LE, and both give the printed totals).
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -349,7 +350,11 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/17629-25142-02768": ({"SI": 93, "NO": 0, "ABST": 0, "SR": 7, "AUS": 25, "LO": 2, "LE": 3,
                                    "LP": 0, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "17:26", 130),
     "congreso/17659-25421-02975": ({"SI": 71, "NO": 12, "ABST": 12, "SR": 5, "AUS": 22, "LO": 1,
-                                   "LE": 6, "LP": 1, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "23:17", 130)}
+                                   "LE": 6, "LP": 1, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "23:17", 130),
+    "congreso/sicr-2010-11-10-1938-p6": ({"SI": 65, "NO": 0, "ABST": 0, "SR": 2, "AUS": 28, "LO": 14, "LE": 9,
+                                         "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 1}, "19:38", 120),
+    "congreso/sicr-2010-12-16-1505-p19": ({"SI": 43, "NO": 24, "ABST": 2, "SR": 1, "AUS": 27, "LO": 12,
+                                          "LE": 10, "REP": 0, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "15:05", 120)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
