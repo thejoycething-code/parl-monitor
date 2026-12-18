@@ -1679,8 +1679,10 @@ def pull_vic_votes(conn, client, today, tax, budget):
     """(records read, divisions, on our ground, gaps)."""
     since, done = _since(today), _days_read(conn, "vic")
     if HISTORY_SINCE:
-        for key in _vic_short_days(conn):
+        short = _vic_short_days(conn)
+        for key in short:
             done.pop(key, None)
+        print("  vic-votes: {0} day(s) whose lists don't add up are read again".format(len(short)))
     todo, gaps = [], 0
     for page in range(1, (HISTORY_LIST_PAGES if HISTORY_SINCE else MAX_LIST_PAGES) + 1):
         try:
@@ -1693,6 +1695,8 @@ def pull_vic_votes(conn, client, today, tax, budget):
         todo += [g for g in got if (g[0], g[1]) not in done]
         if older or not got and not ((data or {}).get("result") or {}).get("hits"):
             break
+    if HISTORY_SINCE:
+        print("  vic-votes: {0} record(s) to read".format(len(todo)))
     read = ndiv = ours = 0
     for date, chamber, pid, url, title in sorted(todo, reverse=True)[:_cap(VIC_VOTES_PER_RUN)]:
         if budget.exhausted():
