@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9406656512,
+  "bytes": 9408536576,
   "form": "shards",
   "gz_bytes": 182915272,
-  "gz_total_bytes": 1894667333,
-  "manifest_sha256": "d48efc0045e08bcfb11fc9b03a3ce30244985f70588323111dcb2f702232e873",
+  "gz_total_bytes": 1895058310,
+  "manifest_sha256": "153ffa0550f53ae04b94f523a96271fda8541b03f76f5a7f777e4187dae5d8d0",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T03:25:41Z",
-  "sha256": "f52e061003ae21d1bc134c6be00f16557b73e6253612a31f0e81a6052033c984",
+  "published_utc": "2026-12-18T03:30:03Z",
+  "sha256": "5e46b7df5a7f891f2b23b0940e2720e3d2269be42bbfa9a9b5b218ebc7753e2b",
   "shards": {
     "ar": {
       "asset": "store-ar-16a276e1ae5520cc.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "b3278f8005341cf9af66e778ac563a3f325a097b4032876e1cc269139995e5a9"
     },
     "core": {
-      "asset": "store-core-63ad48e9559d77c4.db.gz",
-      "bytes": 399638528,
-      "gz_bytes": 71460692,
-      "gz_sha256": "63ad48e9559d77c48123cada848e5f33a50f1205411a76401e4532a34c4bfa4c",
-      "sha256": "11d873a1753e3ee96a91e6c9c38359523cb55c2610cb21cce3efd2a04a116289"
+      "asset": "store-core-994dc8120411e1d7.db.gz",
+      "bytes": 399642624,
+      "gz_bytes": 71460796,
+      "gz_sha256": "994dc8120411e1d76577164ccaf09a665bfb10a955fd3156f755c179e989b880",
+      "sha256": "e780091ce8b03e3e670935a2a5a279a832971258e8bfc7a60154b53d10730747"
     },
     "de": {
       "asset": "store-de-5c488cd75f833f7a.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "d55a88686cf20a3d6a332b348819491a1903324273f2e129b5f1ab01d51d5742"
     },
     "runs": {
-      "asset": "store-runs-1649d2dcbe992f9f.db.gz",
+      "asset": "store-runs-b624f92c9f33aff9.db.gz",
       "bytes": 237568,
-      "gz_bytes": 74117,
-      "gz_sha256": "1649d2dcbe992f9ffc1aa68ebb517dd816c84f07afa303c9b4f24bde16319f4a",
-      "sha256": "3916bf4985cf0a4f812d09b5fe68bd07fda59cf6df8e166501e274ff3412e411"
+      "gz_bytes": 74154,
+      "gz_sha256": "b624f92c9f33aff94811cdff99588763f920e86d50be505f9dc2fc33475594fb",
+      "sha256": "e6c720ae9fbce72a40706625fcd67401d74f6c1e9783f414c567b8b1e80a313a"
     },
     "sk": {
       "asset": "store-sk-a237c458fc3a4d25.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "846861ea06b0bf7cd6fadd477d56e842241bc77e86de9d840f0d44e89e310bfd"
     },
     "un": {
-      "asset": "store-un-eaebefefedb92fca.db.gz",
-      "bytes": 25571328,
-      "gz_bytes": 5015599,
-      "gz_sha256": "eaebefefedb92fca6b2910bbcd059a9c8a42444c87f617cfeb32c69f5333118f",
-      "sha256": "bfeaeceefd4d389e5dabdc91c53125e185c7ceb8fabf8919b92f4f3104b481ee"
+      "asset": "store-un-67413feebc1cffac.db.gz",
+      "bytes": 27451392,
+      "gz_bytes": 5406435,
+      "gz_sha256": "67413feebc1cffac1c8627872f939335251e4d20da6855ec1e8560b66bc0e92c",
+      "sha256": "56ad07fb122f528847698f3d34ee809950975d3a2de86257866dc65a21940d30"
     },
     "us": {
       "asset": "store-us-f59b86c6c87f27d2.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "4bf1de1412dd4e12719bd1adfc2162010d40f9c10c73755bfd084a436ae2f370",
+  "store_sha": "9dc3ec1c8217cf10ab5a962300a35644775550c2d95e64506592d964e466dd0d",
   "tables": {
-    "_delta_applied": 1643,
+    "_delta_applied": 1644,
     "ad_spend": 1569,
     "amendment_text": 128725,
     "amendment_text_tries": 11334,
@@ -691,7 +691,7 @@
     "fr_votes": 4468902,
     "fr_votes_n": 4468902,
     "fundraising_series": 15,
-    "gaps": 72837,
+    "gaps": 72838,
     "gov_departments": 27,
     "gov_doc_runs": 884,
     "gov_doc_text_reads": 5342,
@@ -1033,7 +1033,7 @@
     "un_missions": 0,
     "un_people": 0,
     "un_resolutions": 6493,
-    "un_speeches": 683,
+    "un_speeches": 1177,
     "un_state_votes": 327157,
     "un_votes": 43294,
     "upcoming_elections": 6101,
