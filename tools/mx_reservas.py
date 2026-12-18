@@ -476,6 +476,67 @@ def candidates(conn):
         (REREAD_BEFORE,)) if is_asked(r[4])]
 
 
+# THE VOTE'S OWN TITLE NAMES THE RESERVA (18 December 2026): "(en lo
+# particular el artículo 6, si se admite a discusión la modificación propuesta
+# por la diputada Verónica Delgadillo García)" is a roll call on one deputy's
+# reserva; "con la modificación propuesta por el diputado X y aceptada por la
+# asamblea" an article voted with one accepted. 42 of 294 votes still asked
+# (mostly LXII-LXIII) need no acta: the official title and tally are the record.
+TITLE_ASKED = re.compile(
+    r"si se (acepta|admite)( a discusi[oó]n)?,? (?:la |las )?(?:modificaci[oó]n(?:es)?|propuestas?|"
+    r"adici[oó]n(?:es)?|reserva)?\s*(?:propuesta\s+|presentada\s+)?(?:por|de|del)\s+(?:el |la )?"
+    r"diputad[oa]s?\s+([A-ZÁÉÍÓÚÑ][^,;().]+?)(?=[,;).]|\s+del\s+Grupo|\s+y\s+|$)", re.I)
+TITLE_ACCEPTED = re.compile(r"con la modificaci[oó]n propuesta por (?:el |la )?diputad[oa] ([A-ZÁÉÍÓÚÑ][^,;()]+?) "
+                            r"y aceptada por la asamblea", re.I)
+
+
+def _fold(text):
+    import unicodedata
+    return "".join(ch for ch in unicodedata.normalize("NFKD", text or "") if not unicodedata.combining(ch)).lower()
+
+
+def title_reserva(title, favor, contra):
+    """{presenter, fate, text} when the vote's title names one deputy's reserva, else None."""
+    m = TITLE_ASKED.search(title or "")
+    if m and favor is not None and contra is not None:
+        won = favor > contra
+        fate = ("admitida" if m.group(2) or m.group(1).lower() == "admite" else "aceptada") if won else "desechada"
+        return {"presenter": m.group(3).strip(), "fate": fate, "text": m.group(0)}
+    m = TITLE_ACCEPTED.search(title or "")
+    if m:
+        return {"presenter": m.group(1).strip(), "fate": "aceptada", "text": m.group(0)}
+    return None
+
+
+def member_party(conn, legislature, name):
+    """The party of the one member of the legislature whose listed name holds
+    every word of `name`, else None."""
+    words = set(_fold(name).split())
+    hits = {p for n, p in conn.execute("SELECT name, party FROM mx_members WHERE legislature = ?", (legislature,))
+            if words <= set(_fold(n).replace(",", " ").split())}
+    return hits.pop() if len(hits) == 1 else None
+
+
+def from_titles(conn, todo, tax, today, log=print):
+    """Store the reservas the votes' titles name; returns the keys done."""
+    done = set()
+    for c in todo:
+        row = conn.execute("SELECT title, legislature, gaceta_tabla FROM mx_divisions WHERE division_key = ?",
+                           (c["division_key"],)).fetchone()
+        r = title_reserva(row[0], c["favor"], c["contra"]) if row else None
+        if not r:
+            continue
+        r["party"] = member_party(conn, row[1], r["presenter"])
+        url = ("https://gaceta.diputados.gob.mx" + row[2]) if row[2] else None
+        store(conn, c["division_key"], {"reservas": [r]}, url, tax, today)
+        cs.mark_read(conn, "mx", "reservas/" + c["division_key"], "reservas", c["date"], "from title", 1, 0, 0,
+                     today, "asked")
+        conn.commit()
+        done.add(c["division_key"])
+        log("  [reservas] {0} {1}: 1 reserva from the vote's title".format(c["division_key"], c["date"]))
+    return done
+
+
 def store(conn, key, block, url, tax, today):
     conn.execute("DELETE FROM mx_reservas WHERE division_key = ?", (key,))
     for i, r in enumerate(block["reservas"], 1):
@@ -497,6 +558,8 @@ def run(conn, client, today, tax, budget=None, log=print):
     # ('reservas/<division_key>', status 'asked'); a vote with reservas stored
     # leaves the candidates as before.
     cs.ensure_schema(conn, ("mx",))
+    titled = from_titles(conn, todo, tax, today, log)
+    todo = [c for c in todo if c["division_key"] not in titled]
     asked = dict(conn.execute("SELECT doc_id, read_on FROM mx_record_reads WHERE doc_id LIKE 'reservas/%'"))
     by_date = {}
     for c in todo:
@@ -509,7 +572,7 @@ def run(conn, client, today, tax, budget=None, log=print):
                      today, "asked")
         conn.commit()
 
-    read = stored = gaps = 0
+    read, stored, gaps = len(titled), len(titled), 0
     for date in order:
         if budget and time.monotonic() - started > budget:
             log("  mx-reservas: budget spent; {0} vote day(s) wait for next run".format(len(by_date)))
