@@ -1007,7 +1007,8 @@ NT_SIDE = re.compile(r"^\s*(Ayes|Noes|Pairs?)\s*(?:[-\u2013]\s*)?(\d+)?\s*$", re
 NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|passed|negatived|"
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
 NT_ITEM = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(\S.*)$")
-NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS:.*|\d{1,4})\s*$")
+# 'MINUTES OF PROCEEDINGS: ...' (now); 'MINUTES OF PROCEEDINGS – Wednesday 25 May 2016' (2013-16).
+NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS\s*[:\u2013\u2014-].*|\d{1,4})\s*$")
 NT_HONORIFIC = re.compile(r"^(Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?=[A-Z])")
 
 
@@ -1104,16 +1105,14 @@ def parse_nt_minutes(text):
             if cols and cols != "ended" and ln.strip() and not NT_RESULT.match(ln) and not NT_SIDE.match(ln):
                 split, left, right = cols
                 got = []
-                for part, who in ((ln[:split], left), (ln[split:], right)):
-                    for c in (x for x in re.split(r"\s{2,}", part.strip()) if x):
-                        n = nt_name(c)
-                        if n:
-                            got.append((n[0], who, n[1]))
-                        else:
-                            got = None
-                            break
-                    if got is None:
+                # A name is on the side its first letter is: a long name in
+                # the left column runs past the middle ('Mr Westra van Holthe').
+                for m in re.finditer(r"\S+(?: \S+)*", ln):
+                    n = nt_name(m.group(0))
+                    if not n:
+                        got = None
                         break
+                    got.append((n[0], left if m.start() < split else right, n[1]))
                 if got:
                     d["votes"] += got
                     continue
