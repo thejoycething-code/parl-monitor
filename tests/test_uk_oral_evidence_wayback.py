@@ -18,6 +18,14 @@ PAGE = """<html><head><title>House of Commons - Health Committee - No - Minutes 
 <p>And a second paragraph.</p>
 <p><b>Rosie Cooper:</b> Thank you.</p></body></html>"""
 
+REAL = """<html><head><title>House of Commons - Health Committee - Minutes of Evidence</title></head><body>
+<h1 class="mainTitle">Health Committee - Minutes of Evidence<span>HC 6-ii</span></h1>
+<h2 class="XFCTitle2B">Oral Evidence</h2><h4 class="XFCTitle4">Taken before the Health Committee</h4>
+<h4 class="XFCTitle4">on Tuesday 24 January 2012</h4><h2 class="XFCTitle2B">Members present:</h2>
+<p class="memberName">Mr Stephen Dorrell (Chair)</p><p class="memberName">Valerie Vaz</p>
+<h2>________________</h2><p class="Para"><em>Witnesses: </em><strong>Dame Julie Moore</strong>.</p>
+<p class="Para"><strong>Q210 Valerie Vaz:</strong> Could that not have been done?</p></body></html>"""
+
 
 class WaybackEvidenceTests(unittest.TestCase):
     def test_parse_page(self):
@@ -31,6 +39,13 @@ class WaybackEvidenceTests(unittest.TestCase):
         self.assertEqual([w for w, _ in got], ["chair", "wollaston", "rosie cooper"])
         self.assertEqual(got[1][1], "What about abortion services? And a second paragraph.")
         self.assertEqual(keys["wollaston"], "Dr Sarah Wollaston")
+
+    def test_heading_date_and_member_paras(self):
+        committee, dated, named, paras = t.parse_page(REAL)
+        self.assertEqual((committee, dated), ("Health Committee", "2012-01-24"))
+        self.assertEqual(named, [("Mr Stephen Dorrell", True), ("Valerie Vaz", False)])
+        got = turns(paras, set(t.keys_for(named)))
+        self.assertEqual(got, [("valerie vaz", "Could that not have been done?")])
 
     def test_not_evidence(self):
         self.assertIsNone(t.parse_page("<html><title>Report</title><p>Conclusions</p></html>"))

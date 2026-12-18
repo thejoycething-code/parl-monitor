@@ -101,16 +101,20 @@ def parse_page(page):
         committee = next((b for b in bits if "Committee" in b), "")
     paras = paragraphs(page)
     dated = None
-    for p in paras[:80]:
-        m = _DATE.search(p)
-        if m and _MONTHS.get(m.group(2).lower()):
+    # the date sits in a heading ("on Tuesday 24 January 2012"), not a paragraph
+    plain = _html.unescape(re.sub(r"<[^>]+>", " ", page[:page.find("Members present")]))
+    for m in _DATE.finditer(re.sub(r"\s+", " ", plain)):
+        if _MONTHS.get(m.group(2).lower()):
             try:
                 dated = datetime.date(int(m.group(3)), _MONTHS[m.group(2).lower()], int(m.group(1))).isoformat()
             except ValueError:
-                pass
+                continue
             break
     present, on = [], False
-    for p in paras:
+    marked = re.findall(r'<p[^>]*class="memberName"[^>]*>(.*?)</p>', page, re.S)
+    if marked:
+        present = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in marked]
+    for p in ([] if marked else paras):
         if p.startswith("Members present"):
             on = True
             rest = p.split(":", 1)[1].strip() if ":" in p else ""
