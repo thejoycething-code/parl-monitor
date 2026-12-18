@@ -59,3 +59,13 @@ class RevisionTextTest(unittest.TestCase):
     def test_joined_phrase(self):
         from src import amendtext_ar as a
         self.assertTrue(a.bill_text("x PROYECTODELEY ARTÍCULO 1°- Algo.").startswith("PROYECTODELEY"))
+
+
+class MixedCaseHeadingTest(unittest.TestCase):
+    """OD-705/2025: the Deputies' text heads chapters 'Capítulo I'."""
+
+    def test_capitulo_mixed_case_not_references(self):
+        from src import amendtext_ar as a
+        b = "Capítulo I Objeto Artículo 1- x. Capítulo II Penas Artículo 2- y. Ver el capítulo II de la ley."
+        self.assertTrue(a.find_part(b, "capitulo", 2)[0].startswith("Capítulo II Penas"))
+        self.assertIsNone(a.find_part(b, "capitulo", 3)[0])
