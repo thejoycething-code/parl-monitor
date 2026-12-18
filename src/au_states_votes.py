@@ -808,7 +808,7 @@ QLD_HEAD = re.compile(r"^\s*(?:\d{3,5}\s+.{0,90}?\s+)?(\d{1,2})\s+([A-Z][a-z]{2}
 # "Division: Question put—That ..." (the table of contents repeats it with
 # dot leaders, skipped); "In division—" and interjections may come before AYES.
 QLD_DIVISION = re.compile(r"Division:\s*Question put\s*[—–-]\s*([^\n]*)(\n[^\n]*)?")
-QLD_PARTY = re.compile(r"(?:^|\n|\.\s)\s*([A-Z][A-Za-z]{1,10}),\s*\d+\s*[—–]\s*")
+QLD_PARTY = re.compile(r"(?:^|\n|\.\s)\s*([A-Z][A-Za-z]{1,14}),\s*\d+\s*[—–]\s*")
 QLD_RESULT = re.compile(r"Resolved in the (affirmative|negative)\.?", re.I)
 QLD_PAIR = re.compile(r"Pairs?:\s*([^\n]*)")
 
