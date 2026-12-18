@@ -129,7 +129,7 @@ def co_store_deaccent(text):
 # --- what an issue is, from page 1 -------------------------------------------
 
 def classify(page1):
-    """'senado_acta', 'camara_acta' or 'other', from page 1's text. An acta
+    """'senado_acta', 'camara_acta', 'comision_acta' or 'other', from page 1's text. An acta
     issue's masthead names the chamber and its contents name the acta:
     Senate 'ACTAS DE PLENARIA' ... 'Acta número 74 de la sesión plenaria',
     Cámara 'Acta de Plenaria número 297'. Committee actas ('Acta número 23
@@ -143,6 +143,11 @@ def classify(page1):
         return "senado_acta"
     if camara and re.search(r"ACTADEPLENARIA(?:NUMERO|N[O°º])\d+", flat):
         return "camara_acta"
+    # A committee's actas (18 December 2026): the section head 'ACTAS DE COMISIÓN',
+    # either chamber's committees and the legal ones; read by co_chamber.py
+    # --only committees. Before then such issues were filed 'other'.
+    if "ACTASDECOMISION" in flat:
+        return "comision_acta"
     return "other"
 
 

@@ -61,7 +61,8 @@ def store():
 class ClassifyTests(unittest.TestCase):
     def test_every_fixture(self):
         want = {769: "senado_acta", 815: "senado_acta", 366: "camara_acta", 309: "camara_acta",
-                337: "other", 307: "other", 334: "other", 316: "other"}
+                337: "other", 307: "other", 334: "other",
+                316: "comision_acta"}             # Comisión Quinta, acta 23 of 2026 (18 December 2026)
         for number, kind in want.items():
             self.assertEqual(g.classify(page1(number)), kind, number)
 

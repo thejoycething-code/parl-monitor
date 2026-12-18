@@ -1,11 +1,12 @@
 """Colombia's committee actas in the Gaceta del Congreso: the cases a reader must
-meet (18 December 2026, sampled from 2025 issues). The reader is not built yet:
-these are skipped until tools/co_gaceta.classify knows a committee acta and
-tools/co_chamber reads one.
+meet (18 December 2026, sampled from 2024 and 2025 issues), and the reader
+that meets them: tools/co_gaceta.classify ('comision_acta') and tools/co_chamber
+--only committees.
 
-WHAT WAS SEEN. Of 14 random 2025 issues the ledger files as 'other', one was a
-committee acta (2025/764, Cámara, 37 pages); five more name a committee on page 1
-but are reports on bills (ponencias), not minutes. Page 1 of an acta:
+WHAT WAS SEEN. Of 50 random 2024 and 2025 issues the ledger filed as 'other',
+eleven were committee actas, under the section head 'ACTAS DE COMISIÓN' (both
+chambers' standing committees and the legal ones); others name a committee on
+page 1 but are reports on bills (ponencias), not minutes. Page 1 of an acta:
     'C Á M A R A D E R E P R E S E N T A N T E S ... ACTAS DE COMISIÓN
      COMISIÓN PRIMERA CONSTITUCIONAL PERMANENTE ACTA NÚMERO 44 DE 2025 (mayo 6)
      Legislatura 2024-2025'
@@ -14,8 +15,8 @@ Inside, a speaker's heading is a line of its own ending in a colon:
     'Presidente:' / 'Presidenta:'          the chair, never stored
     'Secretaria:'                           never stored
 and lists such as 'Votaron los honorables Representantes:' are not headings.
-One issue in 14 suggests some 150 committee actas a year among 2,300 issues;
-finding them means page 1 of every 'other' issue (two Range requests each)."""
+Finding those filed before the check means page 1 of every 'other' issue again
+(two Range requests each), a year at a time."""
 import os
 import sys
 import unittest
@@ -24,6 +25,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
+import co_chamber  # noqa: E402
 import co_gaceta  # noqa: E402
 
 PAGE1 = ("SENADO Y CÁMARA AÑO XXXIV - Nº 764 Bogotá, D. C., jueves, 22 de mayo de 2025 "
@@ -38,21 +40,80 @@ BODY = ("Presidenta:\nGracias. Tiene el uso de la palabra.\n"
         "Representante Astrid Sánchez\nMontes de Oca:\nUna constancia.\n"
         "Secretaria:\nSe registra.\n")
 
-BUILT = hasattr(co_gaceta, "committee_heads")
+WRAPPED = ("La Presidencia concede el uso de la palabra al\n"
+           "honorable Representante Jorge Eliécer Tamayo\n"
+           "Marulanda:\nGracias, señora Presidenta.\n"
+           "Presidente; honorable Representante José Octavio Cardona León:\nSeñor Secretario, verifique.\n"
+           "La Presidencia concede el uso de la palabra a\nla doctora Luz Adriana Camargo Garzón, Fiscal\n"
+           "General de la Nación:\nMuchas gracias.\n")
 
 
 class ClassifyTests(unittest.TestCase):
-    @unittest.skipUnless(BUILT, "the committee reader is not built yet")
     def test_page1_of_a_committee_acta(self):
         self.assertEqual(co_gaceta.classify(PAGE1), "comision_acta")
         self.assertEqual(co_gaceta.classify(PONENCIA), "other")
 
-    @unittest.skipUnless(BUILT, "the committee reader is not built yet")
+    def test_the_acta_heading(self):
+        self.assertEqual(co_chamber.committee_actas(PAGE1),
+                         [(PAGE1.index("PRIMERA") - len("COMISIÓN "), "PRIMERA CONSTITUCIONAL PERMANENTE",
+                           44, "2025-05-06")])
+        self.assertEqual(co_chamber.committee_actas("COMISIÓN SÉPTIMA CONSTITUCIONAL PERMANENTE DEL HONORABLE "
+                                                    "SENADO DE LA REPÚBLICA ACTA NÚMERO 01 DE 2025 (julio 30)")[0][1:],
+                         ("SÉPTIMA CONSTITUCIONAL PERMANENTE DEL HONORABLE SENADO DE LA REPÚBLICA", 1, "2025-07-30"))
+        self.assertEqual(co_chamber.committee_actas("AUDIENCIA PÚBLICA NÚMERO 42 DE 2024 (mayo 9)")[0][1:],
+                         (None, 42, "2024-05-09"))
+
     def test_speaker_headings(self):
-        self.assertEqual(co_gaceta.committee_heads(BODY), [
+        self.assertEqual(co_chamber.committee_heads(BODY), [
             ("chair", None), ("member", "Ana Paola García Soto"),
             ("member", "Astrid Sánchez Montes de Oca"), ("secretary", None)])
+
+    def test_the_presidency_gives_the_floor(self):
+        said = co_chamber.committee_contributions(WRAPPED)
+        self.assertEqual([(t["who"], t["name"], t["text"]) for t in said],
+                         [("Representante", "Jorge Eliécer Tamayo Marulanda", "Gracias, señora Presidenta.")])
+        # the chair's turn and the guest's are never stored, nor run into a member's
+        self.assertEqual([r for r, _n in co_chamber.committee_heads(WRAPPED)], ["member", "chair"])
 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class StepTests(unittest.TestCase):
+    def setUp(self):
+        import sqlite3
+        from unittest import mock
+        from src import db, drain
+        self.mock, self.drain = mock, drain
+        self.conn = db.init_db(sqlite3.connect(":memory:"))
+        co_chamber.cs.ensure_schema(self.conn, "co")
+        for number, kind in ((764, "other"), (765, "other"), (766, "comision_acta")):
+            self.conn.execute("INSERT INTO co_gacetas (gaceta_key, year, number, kind) VALUES (?,?,?,?)",
+                              ("2025/{0:04d}".format(number), 2025, number, kind))
+        self.client = mock.Mock()
+
+    def run_step(self, term="2025"):
+        run = co_chamber.cs.Run("co", self.conn, self.client, "2026-12-18", "2025-01-01",
+                                self.drain.Budget(600), co_chamber.cs.load_taxonomies("co"), log=lambda *a: None)
+        run.term = term
+        text = PAGE1 + "\n" + ("Representante Ana Paola García Soto:\nEl aborto no es un derecho y la eutanasia "
+                               "tampoco.\nPresidenta:\nGracias.\n")
+        with self.mock.patch.object(co_chamber.gaceta, "peek",
+                                    side_effect=lambda c, y, n: ("comision_acta" if n == 764 else "other", "")) as peek, \
+                self.mock.patch.object(co_chamber, "issue_text", return_value=text) as whole:
+            co_chamber.committees(run)
+        return peek.call_count, whole.call_count
+
+    def test_a_year_is_probed_then_its_committee_actas_read_once(self):
+        self.assertEqual(self.run_step(), (2, 2))             # 764 and 765 asked; 764 and 766 read
+        kinds = dict(self.conn.execute("SELECT number, kind FROM co_gacetas"))
+        self.assertEqual(kinds, {764: "comision_acta", 765: "other", 766: "comision_acta"})
+        rows = self.conn.execute("SELECT speech_id, date, chamber, debate, speaker, role FROM co_speeches "
+                                 "ORDER BY speech_id").fetchall()
+        self.assertEqual(rows[0], ("gaceta/2025/0764#k1", "2025-05-06", "Cámara de Representantes",
+                                   "Comisión Primera Constitucional Permanente, acta 44",
+                                   "Ana Paola García Soto", "member"))
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(self.run_step(), (0, 0))             # nothing asked again
+        self.assertEqual(self.run_step(term=None), (0, 0))    # the weekly reads only new committee actas

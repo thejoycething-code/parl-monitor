@@ -1048,7 +1048,14 @@ QUESTIONS = [
                                "--budget-seconds", B), r)
                        for name, y, r in (("2026", "2026", 125), ("2025", "2025", 140),
                                           ("2024", "2024", 35), ("2024-jan-aug", "2024", 3000)) +
-                       tuple((str(y), str(y), 3000) for y in range(2023, 2012, -1))),
+                       tuple((str(y), str(y), 3000) for y in range(2023, 2012, -1)))
+         # The committees' actas, a year at a time, newest first (18 December 2026): page 1
+         # of each issue filed 'other' asked again (two small requests), a committee acta
+         # read whole; about a quarter of them in a 2024-2025 sample.
+         + tuple(Period("committees-" + y, y + "-01-01", y + "-12-31",
+                        ("tools/co_chamber.py", "--only", "committees", "--term", y,
+                         "--budget-seconds", B), 5000)
+                 for y in (str(n) for n in range(2026, 2012, -1))),
          hosts=("www.redjurista.com",)),
     Plan("pa", "speeches", "ready", "Legispan actas, full text", "2004",
          "pa_chamber: plenary and committee actas, 20 a page of 1 to 4 MB, some 450 pages with text in "
