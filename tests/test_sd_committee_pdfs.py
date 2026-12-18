@@ -88,6 +88,8 @@ class SdCommitteePdfTests(unittest.TestCase):
                  "The meeting began 10:00.",
                  "Ministerial Scrutiny Session—The Rights of Children and Young People", "[1]",
                  "Ann Jones: Good morning.", "[2]", "The First Minister (Carwyn Jones): Yes.", "", "on abortion."]
+        wrapped = ["The National Assembly for Wales", "Children, Young People and Education", "Committee", "27/10/2017"]
+        self.assertEqual(t.parse_transcript(wrapped + lines[5:])[0], "Children, Young People and Education Committee")
         committee, dated, members, turns = t.parse_transcript(lines)
         self.assertEqual(committee, "Committee for the Scrutiny of the First Minister")
         self.assertEqual(dated, "2017-10-27")
