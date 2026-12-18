@@ -34,9 +34,8 @@ python3 tools/raw_state.py --pull || exit 1
 python3 tools/mx_senate.py --reclassify || exit 1
 # MX_SENATE_REPLAY=1 (18 December 2026): senators' proposiciones from every
 # session page already archived (no request to SIL); new sessions store theirs
-# as they are read.
+# as they are read. The --pull above already holds the whole archive on the Mini.
 if [ "${MX_SENATE_REPLAY:-0}" = 1 ]; then
-  python3 tools/raw_state.py --pull --feeds mx-senate_sil-sesion- || exit 1
   python3 tools/mx_senate.py --replay-raw || exit 1
 fi
 rc=0
