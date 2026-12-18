@@ -122,9 +122,12 @@ REFRESH_DAYS = 30
 # Migration is collated, never campaigned (src/partner.py HIDDEN_AREAS).
 HIDDEN_AREAS = (11,)
 
-# The AN's position groups -> our stored word.
-POSITIONS = (("pours", "pour"), ("contres", "contre"), ("abstentions", "abstention"),
-             ("nonVotants", "nonVotant"), ("nonVotantsVolontaires", "nonVotantVolontaire"))
+# The AN's position groups -> our stored word. The 14th legislature's file names
+# the first two in the singular ('pour', 'contre'): read as 'pours' and 'contres',
+# so that its votes held only the abstentions and non-voters (18 December 2026).
+POSITIONS = (("pours", "pour"), ("pour", "pour"), ("contres", "contre"), ("contre", "contre"),
+             ("abstentions", "abstention"), ("nonVotants", "nonVotant"),
+             ("nonVotantsVolontaires", "nonVotantVolontaire"))
 
 # French words the Quebec list reads as ours when they are not. MEASURED in
 # the scope probe: "censure" (Quebec area 7, tier 2) matched all 23 motions
@@ -632,6 +635,10 @@ def store_scrutins(conn, zf, today, dossiers, legislature, tax, wl, log=print):
         (CHAMBER, legislature))}
     cutoff = (datetime.date.fromisoformat(today)
               - datetime.timedelta(days=sweep.days(REFRESH_DAYS, conn, today=today))).isoformat()
+    held = dict(conn.execute(
+        "SELECT d.number, COUNT(v.acteur_ref) FROM fr_divisions d LEFT JOIN fr_votes v "
+        "ON v.division_key = d.division_key WHERE d.chamber=? AND d.legislature=? GROUP BY d.number",
+        (CHAMBER, legislature)))
     index = title_index(dossiers)
     stored = ours = gaps = 0
     for name, obj in members_of(zf, "json/"):
@@ -640,7 +647,8 @@ def store_scrutins(conn, zf, today, dossiers, legislature, tax, wl, log=print):
             _gap(conn, today, "{0}: not a scrutin".format(name))
             gaps += 1
             continue
-        if s["number"] in have and (have[s["number"]] or "") < cutoff:
+        if s["number"] in have and (have[s["number"]] or "") < cutoff \
+                and len(s["positions"]) <= held.get(s["number"], 0):     # read again if it names more
             continue
         if not s["positions"]:
             _gap(conn, today, "scrutin {0}: no positions".format(s["number"]))

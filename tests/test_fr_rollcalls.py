@@ -128,6 +128,20 @@ class ParsingTests(unittest.TestCase):
         self.assertEqual(frr._votants([None, {"votant": [{"acteurRef": "PA1"}, {"acteurRef": "PA2"}]}]),
                          [{"acteurRef": "PA1"}, {"acteurRef": "PA2"}])
 
+    def test_the_14th_legislatures_singular_keys(self):
+        # Scrutins_XIV.json, nº 511 (23 April 2013): 'pour' and 'contre', not 'pours' and 'contres'
+        obj = {"scrutin": {"numero": "511", "legislature": "14", "dateScrutin": "2013-04-23",
+                           "syntheseVote": {"decompte": {"pour": "2", "contre": "1", "abstentions": "1", "nonVotants": "0"}},
+                           "ventilationVotes": {"organe": {"groupes": {"groupe": [
+                               {"organeRef": "PO656002", "vote": {"decompteNominatif": {
+                                   "pour": {"votant": [{"acteurRef": "PA606899"}, {"acteurRef": "PA1886"}]},
+                                   "contre": None, "abstentions": {"votant": {"acteurRef": "PA1"}}, "nonVotants": None}}},
+                               {"organeRef": "PO656006", "vote": {"decompteNominatif": {
+                                   "pour": None, "contre": {"votant": {"acteurRef": "PA2"}}}}}]}}}}}
+        got = {p["acteur_ref"]: (p["position"], p["group_ref"]) for p in frr.parse_scrutin(obj)["positions"]}
+        self.assertEqual(got, {"PA606899": ("pour", "PO656002"), "PA1886": ("pour", "PO656002"),
+                               "PA1": ("abstention", "PO656002"), "PA2": ("contre", "PO656006")})
+
     def test_the_dossier_timeline_reaches_promulgation(self):
         zf = zipfile.ZipFile(os.path.join(FIX, "Dossiers_Legislatifs.json.zip"))
         d = frr.parse_dossier(json.loads(zf.read(
@@ -271,6 +285,21 @@ class ResumeAndReclassifyTests(unittest.TestCase):
         stored, _ours, _g = frr.pull_scrutins(conn, client, "2026-07-20", dossiers, tax=TAX,
                                               wl=WL, log=lambda *a: None)
         self.assertEqual(stored, 2)  # 15 July (8280) and 6 July (7979)
+
+    def test_a_stored_scrutin_short_of_names_is_read_again(self):
+        conn = store()
+        full_run(conn)
+        key, held = conn.execute("SELECT division_key, COUNT(*) FROM fr_votes GROUP BY 1 LIMIT 1").fetchone()
+        for (ref,) in conn.execute("SELECT acteur_ref FROM fr_votes WHERE division_key=? LIMIT 3", (key,)).fetchall():
+            conn.execute("DELETE FROM fr_votes WHERE division_key=? AND acteur_ref=?", (key, ref))
+        short = conn.execute("SELECT division_key FROM fr_divisions d WHERE (SELECT COUNT(*) FROM fr_votes v "
+                             "WHERE v.division_key = d.division_key) < ?", (held,)).fetchall()
+        client = FakeClient()
+        dossiers, _r, _o = frr.pull_dossiers(conn, client, TODAY, tax=TAX, wl=WL)
+        stored, _ours, _g = frr.pull_scrutins(conn, client, TODAY, dossiers, tax=TAX, wl=WL, log=lambda *a: None)
+        self.assertGreaterEqual(stored, 1)
+        self.assertLessEqual(stored, len(short))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM fr_votes WHERE division_key=?", (key,)).fetchone()[0], held)
 
     def test_reclassify_rederives_dossiers_then_divisions(self):
         conn = store()
