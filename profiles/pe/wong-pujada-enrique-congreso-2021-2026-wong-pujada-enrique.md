@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: SN (first 7 May 2014, last 18 May 2016); PP (first 26 July 2021, last 7 December 2022); PP (first 5 August 2021, last 1 July 2024); PP (first 28 October 2021, last 28 October 2021); PP (first 18 December 2021, last 18 December 2021); DE (first 8 March 2022, last 8 March 2022); NA (first 28 March 2022, last 11 May 2023); NA (first 21 December 2022, last 21 December 2022); PP (first 18 April 2024, last 18 April 2024).
 
-## Votes on our ground (127)
+## Votes on our ground (129)
 
-Recorded positions (127): “SI” 52, “NO” 19, “AUS” 15, “SUS” 14, “LE” 8, “PRES” 8, “ABST” 6, “SR” 5.
-By area (every vote): abortion: “SI” 15, “AUS” 5, “LE” 2, “NO” 2, “SR” 2, “SUS” 2, “ABST” 1; assisted dying: “AUS” 2; sex-based rights: “SI” 17, “LE” 3, “NO” 3, “AUS” 2, “PRES” 2, “ABST” 1, “SR” 1, “SUS” 1; parental rights and education: “SI” 5, “ABST” 1, “AUS” 1, “LE” 1, “NO” 1, “SUS” 1; free speech and civil liberties: “NO” 13, “SI” 7, “PRES” 4, “ABST” 3, “SUS” 3, “AUS” 2, “LE” 1, “SR” 1; religious freedom: “LE” 2, “SI” 2, “AUS” 1, “SUS” 1; marriage and family: “SI” 6, “ABST” 1, “AUS” 1, “NO” 1, “PRES” 1, “SR” 1; prostitution and trafficking: “SI” 6, “AUS” 3, “PRES” 3, “SUS” 2, “NO” 1; organ donation: “SUS” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 64, against it 4.
+Recorded positions (129): “SI” 54, “NO” 19, “AUS” 15, “SUS” 14, “LE” 8, “PRES” 8, “ABST” 6, “SR” 5.
+By area (every vote): abortion: “SI” 15, “AUS” 5, “LE” 2, “NO” 2, “SR” 2, “SUS” 2, “ABST” 1; assisted dying: “AUS” 2; sex-based rights: “SI” 19, “LE” 3, “NO” 3, “AUS” 2, “PRES” 2, “ABST” 1, “SR” 1, “SUS” 1; parental rights and education: “SI” 7, “ABST” 1, “AUS” 1, “LE” 1, “NO” 1, “SUS” 1; free speech and civil liberties: “NO” 13, “SI” 8, “PRES” 4, “ABST” 3, “SUS” 3, “AUS” 2, “LE” 1, “SR” 1; religious freedom: “LE” 2, “SI” 2, “AUS” 1, “SUS” 1; marriage and family: “SI” 6, “ABST” 1, “AUS” 1, “NO” 1, “PRES” 1, “SR” 1; prostitution and trafficking: “SI” 8, “AUS” 3, “PRES” 3, “SUS” 2, “NO” 1; organ donation: “SUS” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 70 vote(s): with their party's majority 66, against it 4.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -50,7 +50,7 @@ The latest 20:
 | 16 Nov 2023 | AUS | PP (at the vote) | [CUESTIÓN PREVIA - RETORNE A LA COM. DE JUSTICIA EL PL 1765, QUE PROPONE MODIFICAR EL CÓDIGO PENAL, DL 635; EL NUEVO CÓDIGO PROCESAL PENAL,…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EA9E306D6C69FDA405258A7100724C18/$FILE/Asis_votac_OFICIAL_16-11-23.pdf) | sex-based rights, tier 2 |
 | 15 Nov 2023 | NO | PP (at the vote) | [TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR AL MINISTRO DEL INTERIOR VICENTE ROMERO FERNÁNDEZ, POR LAS…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/8337EF187522EF0505258A6A0076DA21/$FILE/Asis_vot_OFICIAL_15-11-23.pdf) | free speech and civil liberties, tier 1 |
 
-107 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

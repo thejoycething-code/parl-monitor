@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: GPFP (first 7 May 2014, last 18 May 2016); GPFP (first 15 May 2014, last 23 April 2015); GPEP (first 1 October 2015, last 1 October 2015); GPFP (first 19 November 2015, last 19 November 2015); FP (first 5 August 2021, last 4 May 2023); FP (first 28 October 2021, last 28 October 2021); FP (first 28 October 2021, last 7 December 2022); HR (first 28 October 2021, last 28 October 2021); EP (first 2 June 2022, last 13 April 2023); FP (first 29 August 2022, last 4 May 2023); FR (first 7 September 2022, last 7 September 2022); ER (first 5 January 2023, last 5 January 2023); NA (first 10 May 2023, last 14 March 2024); NA (first 21 June 2023, last 14 March 2024); HA (first 15 December 2023, last 13 March 2024).
 
-## Votes on our ground (117)
+## Votes on our ground (119)
 
-Recorded positions (117): “SI” 64, “NO” 29, “SUS” 8, “AUS” 6, “SR” 4, “ABST” 3, “LE” 3.
-By area (every vote): abortion: “SI” 11, “NO” 6, “SUS” 6, “AUS” 2, “SR” 1; assisted dying: “SI” 2; sex-based rights: “SI” 18, “NO” 4, “AUS” 3, “ABST” 1, “SR” 1; parental rights and education: “SI” 5, “NO” 2, “AUS” 1, “SR” 1; free speech and civil liberties: “NO” 14, “SI” 12, “ABST” 2, “LE” 2, “SR” 2; religious freedom: “SI” 4; marriage and family: “SI” 6, “SUS” 3, “NO” 2; prostitution and trafficking: “SI” 10, “NO” 3, “SUS” 2; organ donation: “SI” 2, “LE” 1, “NO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 87, against it 5.
+Recorded positions (119): “SI” 66, “NO” 29, “SUS” 8, “AUS” 6, “SR” 4, “ABST” 3, “LE” 3.
+By area (every vote): abortion: “SI” 11, “NO” 6, “SUS” 6, “AUS” 2, “SR” 1; assisted dying: “SI” 2; sex-based rights: “SI” 19, “NO” 5, “AUS” 3, “ABST” 1, “SR” 1; parental rights and education: “SI” 5, “AUS” 3, “NO” 2, “SR” 1; free speech and civil liberties: “NO” 14, “SI” 13, “ABST” 2, “LE” 2, “SR” 2; religious freedom: “SI” 4; marriage and family: “SI” 6, “SUS” 3, “NO” 2; prostitution and trafficking: “SI” 12, “NO” 3, “SUS” 2; organ donation: “SI” 2, “LE” 1, “NO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 89, against it 5.
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 2 Nov 2023 | SI | NA (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1523 Y 3194, QUE PROPONE PROHIBIR EL MATRIMONIO DE PERSON…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/675F492B20FB2F4E05258A66006C7D0D/$FILE/Asis_vot_OFICIAL_02-11-2023.pdf) | marriage and family, tier 2 |
 | 2 Nov 2023 | SI | NA (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 1523 Y 3194, QUE PROPONE PROHIBIR EL MATRIMONIO DE PERSONAS MENORES DE EDAD](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/675F492B20FB2F4E05258A66006C7D0D/$FILE/Asis_vot_OFICIAL_02-11-2023.pdf) | marriage and family, tier 2 |
 
-97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
