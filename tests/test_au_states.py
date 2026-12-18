@@ -639,6 +639,11 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(noes, ["Ms Archer", "Mr Bacon", "Mr Best"])
         self.assertIn(("Mr Bacon", "no", True), d["votes"])
 
+    def test_act_two_columns_drawn_as_one_fragment(self):
+        names = V._act_names([(50, 160, "Mr CorbellMr Rattenbury"), (350, 410, "Mr Coe")])
+        self.assertEqual([n for _x, n in names], ["Mr Corbell", "Mr Rattenbury", "Mr Coe"])
+        self.assertTrue(all(x < 250 for x, n in names if n != "Mr Coe"))
+
     def test_act_hansard_columns(self):
         raw = fixture_bytes("act_hansard_260924_p114-118.pdf")
         pages = pdf_text(raw).split("\n=====PAGE\n")
