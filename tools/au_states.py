@@ -1857,6 +1857,10 @@ def pull_sa_votes(conn, client, today, tax, budget):
                 "AND COALESCE(h.read_on, '') < ? AND NOT EXISTS (SELECT 1 FROM aus_votes v "
                 "WHERE v.division_key=d.division_key)", (SA_RESULT_FIRST_PARSER,)).fetchall():
             done.pop(tuple(key), None)
+        # 'Hon I F Evans' (no full stop, before about 2014) ended a list
+        # early: days whose lists do not add up are read again once.
+        for key in _short_days(conn, "sa", SA_RESULT_FIRST_PARSER):
+            done.pop(key, None)
     read = ndiv = ours = gaps = 0
     for ctrl, chamber in SA_LIBRARIES:
         try:

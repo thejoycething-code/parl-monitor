@@ -416,3 +416,15 @@ class QldLongGroupNames(unittest.TestCase):
                  "UAP, 1\u2014Judge.\nINDEPENDENTS, 2\u2014Cunningham, Wellington.\n")
         self.assertEqual(len(V._qld_side(block)), 10)
         self.assertIn("Wellington", V._qld_side(block))
+
+
+class SaHonWithoutStop(unittest.TestCase):
+    def test_hon_with_no_full_stop(self):
+        from src import au_states_votes as V
+        text = "\n".join(["Question put.", "House divided (No 1):", "Ayes, 3 Noes, 4",
+                          "Mr Brock Mr Atkinson", "Hon I F Evans Ms Bedford", "Mr Gardner Hon P Caica",
+                          "Hon J W Weatherill", "So it passed in the negative."])
+        (d,) = V.parse_sa(text)
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Mr Brock", "Hon I F Evans", "Mr Gardner"])
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"],
+                         ["Mr Atkinson", "Ms Bedford", "Hon P Caica", "Hon J W Weatherill"])
