@@ -486,6 +486,12 @@ TITLE_ASKED = re.compile(
     r"si se (acepta|admite)( a discusi[oó]n)?,? (?:la |las )?(?:modificaci[oó]n(?:es)?|propuestas?|"
     r"adici[oó]n(?:es)?|reserva)?\s*(?:propuesta\s+|presentada\s+)?(?:por|de|del)\s+(?:el |la )?"
     r"diputad[oa]s?\s+([A-ZÁÉÍÓÚÑ][^,;().]+?)(?=[,;).]|\s+del\s+Grupo|\s+y\s+|$)", re.I)
+# "si se admite a discusión la modificación al anexo 18, propuesta por el
+# diputado Ricardo Monreal Avila"; "si se admiten ... propuestas por los
+# diputados X y Y" (one reserva each).
+TITLE_ASKED_LATE = re.compile(
+    r"si se (acepta|admite)n?( a discusi[oó]n)?[^()]{0,300}?\bpropuestas?\s+(?:por|de|del)\s+"
+    r"(?:el |la |los |las )?diputad[oa]s?\s+([A-ZÁÉÍÓÚÑ][^,;().]+?)(?=[,;).]|\s+del\s+Grupo|$)", re.I)
 TITLE_ACCEPTED = re.compile(r"con la modificaci[oó]n propuesta por (?:el |la )?diputad[oa] ([A-ZÁÉÍÓÚÑ][^,;()]+?) "
                             r"y aceptada por la asamblea", re.I)
 
@@ -497,7 +503,7 @@ def _fold(text):
 
 def title_reserva(title, favor, contra):
     """{presenter, fate, text} when the vote's title names one deputy's reserva, else None."""
-    m = TITLE_ASKED.search(title or "")
+    m = TITLE_ASKED.search(title or "") or TITLE_ASKED_LATE.search(title or "")
     if m and favor is not None and contra is not None:
         won = favor > contra
         fate = ("admitida" if m.group(2) or m.group(1).lower() == "admite" else "aceptada") if won else "desechada"
@@ -526,14 +532,18 @@ def from_titles(conn, todo, tax, today, log=print):
         r = title_reserva(row[0], c["favor"], c["contra"]) if row else None
         if not r:
             continue
-        r["party"] = member_party(conn, row[1], r["presenter"])
+        names = [n.strip() for n in re.split(r"\s+y\s+", r["presenter"])]
+        if len(names) > 1 and not all(len(n.split()) >= 2 for n in names):
+            names = [r["presenter"]]
+        rows = [dict(r, presenter=n, party=member_party(conn, row[1], n)) for n in names]
         url = ("https://gaceta.diputados.gob.mx" + row[2]) if row[2] else None
-        store(conn, c["division_key"], {"reservas": [r]}, url, tax, today)
+        store(conn, c["division_key"], {"reservas": rows}, url, tax, today)
         cs.mark_read(conn, "mx", "reservas/" + c["division_key"], "reservas", c["date"], "from title", 1, 0, 0,
                      today, "asked")
         conn.commit()
         done.add(c["division_key"])
-        log("  [reservas] {0} {1}: 1 reserva from the vote's title".format(c["division_key"], c["date"]))
+        log("  [reservas] {0} {1}: {2} reserva(s) from the vote's title".format(c["division_key"], c["date"],
+                                                                                len(rows)))
     return done
 
 

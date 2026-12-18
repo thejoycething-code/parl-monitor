@@ -337,3 +337,14 @@ def test_title_names_the_reserva():
                          "González y aceptada por la asamblea).", 308, 1)
     assert r["presenter"] == "Waldo Fernández González" and r["fate"] == "aceptada"
     assert mr.title_reserva("(en lo particular el artículo 3, reservado, en sus términos).", 300, 10) is None
+
+
+def test_title_names_the_reserva_after_the_article():
+    r = mr.title_reserva("(en lo particular, si se admite a discusión la modificación al anexo 18, propuesta por el "
+                         "diputado Ricardo Monreal Avila).", 218, 235)
+    assert r["presenter"] == "Ricardo Monreal Avila" and r["fate"] == "desechada"
+    r = mr.title_reserva("(si se admiten a discusión las modificaciones a los artículos 40 y 41, propuestas por los "
+                         "diputados Francisco Ricardo Sheffield Padilla y Lorena del Carmen Alfaro García).", 206, 250)
+    assert r["presenter"] == "Francisco Ricardo Sheffield Padilla y Lorena del Carmen Alfaro García"
+    assert mr.title_reserva("(en lo particular, si se acepta votar por separado los artículos reservados de la Ley "
+                            "del Impuesto al Valor Agregado).", 195, 278) is None
