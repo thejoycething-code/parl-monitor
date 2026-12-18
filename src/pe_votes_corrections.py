@@ -56,6 +56,7 @@ Three more, read by eye on 18 December 2026: 12 May 2016 at 11:23 (the private p
 Three more, read by eye on 18 December 2026: 9 May 2013 (clarifying the healthy eating law for children), 20 October 2020 (the Peruvian coffee law) and 21 January 2021 (insisting on the law that repeals Emergency Decree 014-2020).
 Three more, read by eye on 18 December 2026: 19 May 2016 (a previous question asking SUNAT for a report on bill 4889), 8 March 2018 (bill 2408, prompt payment of civil damages in corruption cases) and 17 May 2018 (bill 260, the Alzheimer's law).
 Two more, read by eye on 18 December 2026: 14 June 2016 (insisting on bills 5263 and 5265, private pension funds) and 13 December 2017 (bills 214, 798 and 1233, the science and technology framework law).
+One more, read by eye on 18 December 2026: 13 June 2018 (waiving the second vote on the national geoparks law; Campos Ramírez, Neyra Olaychea and Ramos Rosales had not yet taken their seats).
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -338,7 +339,9 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/07247-10860-01287": ({"SI": 82, "NO": 0, "ABST": 0, "SR": 3, "AUS": 19, "LO": 18, "LE": 8,
                                    "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:30", 130),
     "congreso/00028-00307-00254": ({"SI": 77, "NO": 0, "ABST": 0, "SR": 4, "AUS": 32, "LO": 7, "LE": 2,
-                                   "REP": 8, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "19:45", 130)}
+                                   "REP": 8, "COM": 0, "JP": 0, "BAN": 0, "SUS": 0}, "19:45", 130),
+    "congreso/07321-11322-01598": ({"SI": 79, "NO": 0, "ABST": 3, "SR": 3, "AUS": 24, "LO": 12, "LE": 6,
+                                   "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 3}, "21:38", 130)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (
