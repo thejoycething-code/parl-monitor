@@ -1554,7 +1554,18 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
                           "--budget-seconds", B), 20, hosts=("www2.congreso.gob.pe",)),
                   Period("congreso-2006", "2006-07-27", "2011-07-27",
                          ("tools/pe_rollcalls.py", "--period", "2006", "--no-members", "--no-votes",
-                          "--budget-seconds", B), 20, hosts=("www2.congreso.gob.pe",))),
+                          "--budget-seconds", B), 20, hosts=("www2.congreso.gob.pe",))) + tuple(
+             # Each 2006-2021 bill's own page: proponent and authors (18 December
+             # 2026), ~25 s a page; the bills on our ground first ('authors-ours-'),
+             # then the rest (8,104 + 5,420 + 4,714 pages: days, resumable).
+             Period("authors-{0}{1}".format(kind, year), start, end,
+                    ("tools/pe_congress_roster.py", "--period", str(year), "--bill-authors")
+                    + (("--ours-only",) if kind else ()) + ("--budget-seconds", B), n,
+                    hosts=("www2.congreso.gob.pe",))
+             for kind in ("ours-", "")
+             for year, start, end, n in ((2016, "2016-07-27", "2021-07-26", 8104),
+                                         (2011, "2011-07-27", "2016-07-27", 5420),
+                                         (2006, "2006-07-27", "2011-07-27", 4714))),
          hosts=("api.congreso.gob.pe", "www2.congreso.gob.pe")),
     Plan("ca", "bills", "ready", "openparliament.ca API: bills by session", "1994",
          "Detail for the bills on our ground, as the weekly.",

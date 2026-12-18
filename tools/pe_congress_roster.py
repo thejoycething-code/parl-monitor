@@ -590,14 +590,7 @@ def relink_by_sheet(conn, period):
 # such link is written to pe_votes_inferred_links (flagged, undoable with
 # undo_one_absent). A surname two members share, a print two members fit and a
 # print that names no one stay as printed.
-INFERRED_LINKS = """CREATE TABLE IF NOT EXISTS pe_votes_inferred_links (
-    division_key TEXT NOT NULL,
-    name_raw     TEXT NOT NULL,
-    member_key   TEXT NOT NULL,
-    rule         TEXT NOT NULL,      -- 'one-absent': the only member missing from the vote who fits
-    linked_on    TEXT,
-    PRIMARY KEY (division_key, name_raw)
-)"""
+# (the table, pe_votes_inferred_links, is declared in src/pe_store.py)
 _FILLER = {"DEL", "LOS", "LAS", "VDA", "VIUDA", "SUS", "ABST", "AUS"}
 
 
@@ -611,7 +604,7 @@ def link_one_absent(conn, period, today=None):
     members = roster_index(conn, period)
     if not members:
         return 0
-    conn.execute(INFERRED_LINKS)
+    pe_store.ensure_schema(conn)
     surnames = collections.Counter(fold(m[1] or "").upper() for m in members)
     shared = {s for s, n in surnames.items() if n > 1}
     words = {m[0]: _words("{0} {1}".format(m[1], m[2])) for m in members}
@@ -655,7 +648,7 @@ def link_one_absent(conn, period, today=None):
 
 def undo_one_absent(conn):
     """Unlink every flagged link above; returns how many."""
-    conn.execute(INFERRED_LINKS)
+    pe_store.ensure_schema(conn)
     rows = conn.execute("SELECT division_key, name_raw, member_key FROM pe_votes_inferred_links").fetchall()
     for key, name, mkey in rows:
         conn.execute("UPDATE pe_votes SET member_key=NULL WHERE division_key=? AND name_raw=? AND member_key=?",
@@ -822,6 +815,113 @@ def pull_register(conn, client, period, today, budget_s=None, log=print):
     return total, gaps, finished
 
 
+# --- bill authors, 2006-2021 (18 December 2026) -----------------------------------
+# The registers' lists (tools/pe_rollcalls.py REGISTER_BILLS) give a bill's
+# number, dates, status and title; its own page gives the proponent and the
+# authors. Read one page at a time at the register's pace (~25 s), bills on our
+# ground first, the rest after; resumable (pe_bill_docs). An author is stored
+# by the member's own roster name when exactly one member of the Congress then
+# sitting matches, else as printed.
+
+def _cells(page):
+    return [c for c in (html.unescape(t).replace("\xa0", " ").strip()
+                        for t in re.split(r"<[^>]+>", page)) if c and c != ","]
+
+
+def doc_bill(page):
+    """(number as printed, proponent, [authors 'Surname, Given']) of a bill page."""
+    num = re.search(r"Expediente.*?(\d{5}/\d{4}-[A-Z]+)", page, re.S)
+    prop, names = doc_authors(page)
+    head = re.search(r">\s*Autores\s*<(.*?)(?:Adherentes|Seguimiento)", page, re.S)
+    if head:
+        cells = [c for c in _cells("<" + head.group(1)) if c not in ("(*)", ":")]
+        names = [n for n in (register_name(c) for c in cells) if n]
+    return (num.group(1) if num else None), prop, names
+
+
+def _members_then(conn, period, date):
+    """The roster of the Congress that sat on a bill's date: [(key, surname, given, bancada)]."""
+    if period == 2016:
+        p = period_of(date, (2016, 2020))
+        return roster_index(conn, p) if p else roster_index(conn, 2016) + roster_index(conn, 2020)
+    return roster_index(conn, period)
+
+
+def pull_bill_authors(conn, client, period, today, budget_s=None, log=print, ours_only=False):
+    """Proponent and authors of the register's bills; (read, linked, gaps, finished)."""
+    label, nsf, _start, _end = rc.REGISTER_BILLS[period]
+    done = {k for k, in conn.execute("SELECT bill_key FROM pe_bill_docs WHERE bill_key LIKE ?",
+                                     ("%/" + label,))}
+    bills = conn.execute("SELECT bill_key, number, presented, areas FROM pe_bills WHERE period=? AND chamber='congreso'",
+                         (period,)).fetchall()
+    todo = sorted((b for b in bills if b[0] not in done),
+                  key=lambda b: (not rc.on_our_ground(json.loads(b[3] or "[]")), b[1]))
+    if ours_only:
+        todo = [b for b in todo if rc.on_our_ground(json.loads(b[3] or "[]"))]
+    log("pe-congress-roster {0} bill authors: {1} bill(s), {2} read before, {3} to read ({4} on our ground)".format(
+        label, len(bills), len(done), len(todo), sum(1 for b in todo if rc.on_our_ground(json.loads(b[3] or "[]")))))
+    if not todo:
+        return 0, 0, 0, True
+    paths, at = {}, 1
+    while True:
+        url = "{0}{1}/Local%20Por%20Numero?OpenView&Start={2}&Count=1000".format(rc.REGISTERS, nsf, at)
+        try:
+            rows = view_rows(_decode(client.get_bytes(url, FEED, "bills-view-{0}-{1}".format(period, at),
+                                                      archive=False, timeout=180)))
+        except FetchError as exc:
+            db.record_gap(conn, FEED, "{0} register view at {1} unreadable: {2}".format(label, at, str(exc)[:100]),
+                          today)
+            return 0, 0, 1, False
+        paths.update({int(num): path for path, num, _ in rows})
+        if len(rows) < 1000:
+            break
+        at += 1000
+    t0, read, linked, gaps = time.monotonic(), 0, 0, 0
+    members = {}
+    for key, number, presented, _areas in todo:
+        if budget_s and time.monotonic() - t0 > budget_s:
+            log("  time budget ({0:.0f} s) reached after {1} bill page(s); the rest next run".format(budget_s, read))
+            break
+        path = paths.get(number)
+        if not path:
+            db.record_gap(conn, FEED, "{0} bill {1}: not in the register's list".format(label, key), today)
+            gaps += 1
+            continue
+        try:
+            page = _decode(client.get_bytes("https://www2.congreso.gob.pe" + path, FEED,
+                                            "bill-doc-{0}-{1}".format(period, number), archive=False, timeout=180))
+        except FetchError as exc:
+            db.record_gap(conn, FEED, "{0} bill {1} page unreadable: {2}".format(label, key, str(exc)[:90]), today)
+            gaps += 1
+            continue
+        printed, prop, names = doc_bill(page)
+        then = period_of(presented, (2016, 2020)) if period == 2016 else period
+        if then not in members:
+            members[then] = _members_then(conn, period, presented)
+            members[then, "names"] = {m[0]: n for m in members[then]
+                                      for n, in conn.execute("SELECT name FROM pe_members WHERE member_key=?",
+                                                             (m[0],))}
+        stored, n_linked = [], 0
+        for name in names:
+            mkey = resolve(members[then], name)
+            if mkey:
+                n_linked += 1
+                stored.append(members[then, "names"].get(mkey) or name)
+            else:
+                stored.append(name)
+        conn.execute("UPDATE pe_bills SET proponent=COALESCE(?, proponent), authors=? WHERE bill_key=?",
+                     (prop, json.dumps(stored, ensure_ascii=False), key))
+        conn.execute("INSERT OR REPLACE INTO pe_bill_docs VALUES (?,?,?,?,?,?)",
+                     (key, printed, prop, len(names), n_linked, today))
+        conn.commit()
+        read += 1
+        linked += n_linked
+    finished = read + gaps == len(todo) and not gaps
+    log("pe-congress-roster {0} bill authors: {1} page(s) read this run, {2} author(s) linked to a member, "
+        "{3} gap(s)".format(label, read, linked, gaps))
+    return read, linked, gaps, finished
+
+
 def pull(conn, client, period, today, log=print, budget_s=None):
     """(authors stored, gaps)."""
     if period == 2016 or period in FORMS:
@@ -860,12 +960,25 @@ def main(argv=None):
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
     ap.add_argument("--period", type=int, choices=sorted(PERIODS), default=2021)
     ap.add_argument("--relink", action="store_true", help="link the period's stored, unlinked votes")
+    ap.add_argument("--bill-authors", action="store_true",
+                    help="read the 2016, 2011 or 2006 register's bill pages for proponent and authors "
+                         "(bills on our ground first; resumable)")
+    ap.add_argument("--ours-only", action="store_true", help="--bill-authors: only bills on our ground")
     ap.add_argument("--budget-seconds", type=float, default=None, help="2016: stop reading proposals after this")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     pe_store.ensure_schema(conn)
     client = guard(HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S), FEED)
+    if args.bill_authors:
+        if args.period not in rc.REGISTER_BILLS:
+            print("--bill-authors reads the 2016, 2011 or 2006 register")
+            return 2
+        _read, _linked, gaps, finished = pull_bill_authors(conn, client, args.period, today,
+                                                           budget_s=args.budget_seconds,
+                                                           ours_only=args.ours_only)
+        conn.close()
+        return 0 if finished and not gaps else 3
     n, gaps = pull(conn, client, args.period, today, budget_s=args.budget_seconds)
     if args.relink:
         linked, left = relink(conn, args.period)

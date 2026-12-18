@@ -1,5 +1,6 @@
 """The 2021-2026 Congress's roster from SPLey's authors, and the linking of
 printed SICR vote names to it (tools/pe_congress_roster.py)."""
+import json
 import os
 import sqlite3
 import sys
@@ -256,6 +257,63 @@ class LooseTests(unittest.TestCase):
         self.assertEqual([r[0] for r in conn.execute("SELECT member_key FROM pe_members")],
                          ["congreso/2006-2011/mulder-bedoya-claude-maurice"])
 
+
+
+class BillAuthorsTests(unittest.TestCase):
+    """The 2006-2021 registers' bill pages: proponent and authors (18 December 2026)."""
+
+    def page(self, period):
+        with open(os.path.join(ROOT, "tests", "fixtures", "pe", "register_{0}_bill_page.html".format(period)),
+                  "rb") as handle:
+            return roster._decode(handle.read())
+
+    def test_each_register_page_gives_number_proponent_and_authors(self):
+        num, prop, names = roster.doc_bill(self.page(2016))
+        self.assertEqual((num, prop, len(names)), ("00006/2016-CR", "Congreso", 10))
+        self.assertEqual(names[0], "Salgado Rubianes, Luz Filomena")
+        num, prop, names = roster.doc_bill(self.page(2011))
+        self.assertEqual((num, prop), ("00006/2011-CR", "Congreso"))
+        self.assertEqual(names[:2], ["Lescano Ancieta, Yonhy", "Merino De Lama, Manuel"])
+        self.assertNotIn("Julca Jara, Dalmacio Modesto", names)       # an adherent, not an author
+        num, prop, names = roster.doc_bill(self.page(2006))
+        self.assertEqual((num, prop, len(names)), ("00006/2006-CR", "Congreso", 6))
+
+    def test_pull_reads_our_ground_first_links_authors_and_resumes(self):
+        conn = db.init_db(db.connect(":memory:"))
+        pe_store.ensure_schema(conn)
+        label = roster.PERIODS[2011][0]
+        conn.execute("INSERT INTO pe_members (member_key, chamber, name, period) VALUES "
+                     "('congreso/2011-2016/lescano', 'congreso', 'LESCANO ANCIETA, YONHY', ?)", (label,))
+        for num, areas in ((5, "[]"), (6, '["life"]')):
+            conn.execute("INSERT INTO pe_bills (bill_key, period, chamber, number, title, presented, areas, authors) "
+                         "VALUES (?, 2011, 'congreso', ?, 'T', '2011-08-03', ?, '[]')",
+                         ("{0:05d}/2011-2016".format(num), num, areas))
+        view = ('<a href="/Sicr/x/5?OpenDocument">00005</a></td><td><font>x</font></td><td><font>08/03/2011</font>'
+                '<a href="/Sicr/x/6?OpenDocument">00006</a></td><td><font>x</font></td><td><font>08/03/2011</font>')
+        doc = self.page(2011)
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                return (view if "OpenView" in url else doc).encode("utf-8")
+        orig = roster.rc.on_our_ground
+        roster.rc.on_our_ground = lambda areas: bool(areas)
+        try:
+            read, linked, gaps, finished = roster.pull_bill_authors(conn, Client(), 2011, "2026-12-18",
+                                                                    budget_s=None, log=lambda *a: None)
+            self.assertEqual((read, linked, gaps, finished), (2, 2, 0, True))
+            self.assertTrue(asked[1].endswith("/6?OpenDocument"))        # on our ground first
+            authors = json.loads(conn.execute("SELECT authors FROM pe_bills WHERE number=6").fetchone()[0])
+            self.assertEqual(authors[0], "LESCANO ANCIETA, YONHY")          # the member's own name
+            self.assertEqual(authors[1], "Merino De Lama, Manuel")          # no member: as printed
+            self.assertEqual(conn.execute("SELECT proponent FROM pe_bills WHERE number=6").fetchone()[0], "Congreso")
+            asked.clear()
+            self.assertEqual(roster.pull_bill_authors(conn, Client(), 2011, "2026-12-18", log=lambda *a: None),
+                             (0, 0, 0, True))
+            self.assertEqual(asked, [])                                     # nothing left: nothing asked
+        finally:
+            roster.rc.on_our_ground = orig
 
 class Register2016Tests(unittest.TestCase):
     """2016-2021: two Congresses, from the 2016-2021 bill register (10 December 2026)."""
