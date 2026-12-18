@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""UN member states, their envoys and delegates, and the envoys' careers at
+home and at the UN (18 December 2026; src/un_people.py says what and why).
+
+    python3 tools/un_people.py                  # Blue Book now + Wikidata
+    python3 tools/un_people.py --wayback        # also past Blue Book copies, 2020 on
+    python3 tools/un_people.py --no-wikidata    # the Blue Book only (the cloud: no Wikidata)
+
+Writes un_missions, un_diplomats (with a Wikidata item where one matches)
+and un_people. Re-running is safe (upserts; a diplomat is never deleted, so
+one who has left keeps their last_seen). ONE WRITER AT A TIME.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import json
+import os
+import sys
+import urllib.parse
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import db, un_people as up  # noqa: E402
+from src.http import FetchError, HttpClient  # noqa: E402
+
+FEED = "un-people"
+SINCE = "2010-01-01"
+CDX = ("https://web.archive.org/cdx/search/cdx?url=bluebook.e-delegate.un.org/data.json"
+       "&output=json&fl=timestamp,statuscode&filter=statuscode:200&collapse=timestamp:6")
+ARCHIVED = "https://web.archive.org/web/{0}id_/https://bluebook.e-delegate.un.org/data.json"
+BATCH = 80
+
+
+def sparql(client, query, slug):
+    url = "{0}?format=json&query={1}".format(up.SPARQL, urllib.parse.quote(query, safe=""))
+    return (client.get_json(url, FEED, slug) or {}).get("results", {}).get("bindings", [])
+
+
+def run(conn, client, today, wayback=False, wikidata=True, log=print):
+    gaps = []
+    # 1. Past copies first, so the current one has the last word.
+    if wayback:
+        try:
+            rows = client.get_json(CDX, FEED, "bluebook-cdx") or []
+        except (FetchError, ValueError) as exc:
+            rows = []
+            gaps.append("Blue Book archive list: {0}".format(str(getattr(exc, "cause", exc))[:80]))
+        for ts, _code in rows[1:]:
+            try:
+                data = client.get_json(ARCHIVED.format(ts), FEED, "bluebook-" + ts)
+            except (FetchError, ValueError) as exc:
+                gaps.append("Blue Book copy {0}: {1}".format(ts, str(getattr(exc, "cause", exc))[:80]))
+                continue
+            if isinstance(data, dict):
+                seen = "{0}-{1}-{2}".format(ts[:4], ts[4:6], ts[6:8])
+                m, d = up.store_bluebook(conn, data, seen)
+                log("  Blue Book copy {0}: {1} missions, {2} diplomats".format(seen, m, d))
+        conn.commit()
+    data = client.get_json(up.BLUEBOOK, FEED, "bluebook")
+    m, d = up.store_bluebook(conn, data, today)
+    conn.commit()
+    log("  Blue Book now: {0} missions, {1} diplomats".format(m, d))
+    if not wikidata:
+        return gaps
+    # 2. Wikidata: every UN envoy since 2010, then their careers.
+    env = up.envoys(sparql(client, up.ENVOYS_QUERY % (up.PR_CLASS, SINCE + "T00:00:00Z"), "envoys"))
+    log("  Wikidata: {0} UN envoys since 2010".format(len(env)))
+    qids = sorted(env)
+    car = {}
+    for i in range(0, len(qids), BATCH):
+        chunk = qids[i:i + BATCH]
+        try:
+            car.update(up.careers(sparql(client, up.CAREER_QUERY % " ".join("wd:" + q for q in chunk),
+                                         "careers-{0}".format(i // BATCH))))
+        except (FetchError, ValueError) as exc:
+            gaps.append("Wikidata careers {0}-{1}: {2}".format(i, i + len(chunk),
+                                                                str(getattr(exc, "cause", exc))[:80]))
+    n = up.store_people(conn, env, car, today)
+    # 3. Blue Book heads of mission <-> Wikidata, one to one.
+    names = {r[0]: (r[1], r[2]) for r in conn.execute("SELECT mission, name, long_name FROM un_missions")}
+    cols = ("diplomat_id", "mission", "first_name", "last_name", "name")
+    rows = [dict(zip(cols, r)) for r in conn.execute(
+        "SELECT " + ", ".join(cols) + " FROM un_diplomats")]
+    got = up.match_envoys(rows, env, names)
+    for did, q in got.items():
+        conn.execute("UPDATE un_diplomats SET qid=? WHERE diplomat_id=?", (q, did))
+    conn.commit()
+    log("  {0} careers stored; {1} Blue Book diplomats matched to Wikidata".format(n, len(got)))
+    return gaps
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--wayback", action="store_true")
+    ap.add_argument("--no-wikidata", action="store_true")
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    args = ap.parse_args(argv)
+    conn = db.init_db(db.connect(args.db))
+    client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=2.0, max_retries=2)
+    today = datetime.date.today().isoformat()
+    gaps = run(conn, client, today, wayback=args.wayback, wikidata=not args.no_wikidata)
+    for g in gaps:
+        db.record_gap(conn, FEED, g, today)
+    conn.commit()
+    for g in gaps[:20]:
+        print("  [gap] " + g)
+    held = conn.execute("SELECT (SELECT COUNT(*) FROM un_missions), (SELECT COUNT(*) FROM un_diplomats), "
+                        "(SELECT COUNT(*) FROM un_people)").fetchone()
+    print("un-people: {0} missions, {1} diplomats, {2} envoy careers held; {3} gap(s).".format(*held, len(gaps)))
+    conn.close()
+    return 3 if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -676,6 +676,39 @@ CREATE TABLE IF NOT EXISTS un_state_votes (
   position TEXT NOT NULL,         -- for | against | abstain | not voting
   PRIMARY KEY (record_id, state_code)
 ) WITHOUT ROWID;
+-- UN member states and observers, their diplomats, and the envoys' careers
+-- (src/un_people.py, tools/un_people.py, 18 December 2026). From the UN
+-- Blue Book (bluebook.e-delegate.un.org/data.json) and Wikidata. Official
+-- phones and e-mails are kept; a spouse only when Wikidata shows them in
+-- political office (Chris, 18 December 2026).
+CREATE TABLE IF NOT EXISTS un_missions (
+  mission TEXT PRIMARY KEY,       -- the Blue Book's key: 'RUSSIAN FEDERATION'
+  name TEXT, long_name TEXT, member_since TEXT,
+  category TEXT,                  -- '1' member state, '2' observer state, others bodies
+  website TEXT, address TEXT, phone TEXT, email TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS un_diplomats (
+  diplomat_id TEXT PRIMARY KEY,   -- the Blue Book's BB_RefId
+  mission TEXT NOT NULL,
+  title TEXT, first_name TEXT, last_name TEXT, name TEXT,
+  rank TEXT,                      -- 'Ambassador Extraordinary and Plenipotentiary'
+  function TEXT,                  -- 'Permanent Representative', 'Deputy ...'
+  position INTEGER,
+  appointed TEXT, credentials TEXT,
+  phone TEXT, email TEXT,         -- official, as the Blue Book prints them (Chris, 18 Dec)
+  qid TEXT,                       -- the Wikidata item, matched one to one
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS un_diplomats_mission ON un_diplomats(mission);
+CREATE TABLE IF NOT EXISTS un_people (
+  qid TEXT PRIMARY KEY,
+  name TEXT, description TEXT, born TEXT,
+  envoy_posts TEXT,               -- json [[state, start, end]]: their UN envoy posts
+  positions TEXT,                 -- json [[office, start, end, of]]: every P39, newest first
+  spouses TEXT,                   -- json [[qid, name]]: only spouses who hold(held) office (P39)
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 -- Northern Ireland Assembly. A SEPARATE table from `items` on purpose: the
 -- published edition is built by "SELECT ... FROM items", so anything stored
 -- there can reach the Slack digest. NI is a watching brief (Christopher,
@@ -2738,6 +2771,9 @@ TABLES = (
     "eu_council_positions",
     "un_state_votes",
     "un_speeches",
+    "un_missions",
+    "un_diplomats",
+    "un_people",
     "sp_items",
     "sp_members",
     "sp_affiliations",
