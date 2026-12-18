@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""EU: the words of plenary speeches on our ground, July 2014 to June 2021,
+"""EU: the words of plenary speeches on our ground, 2010 to June 2021,
 from archived copies of the Parliament's verbatim reports (18 December 2026).
 
     python3 tools/eu_cre_wayback.py
@@ -48,10 +48,18 @@ FEED = "eu-cre-wayback"
 DAY = ("https://web.archive.org/web/2022id_/https://www.europarl.europa.eu/doceo/document/"
        "CRE-{0}-{1}_EN.html")
 # The 8th and 9th terms: their Parltrack references carry the verbatim's
-# anchor. The 7th term's carry an agenda item number only ('(9.9)').
-SINCE, UNTIL = "2014-07-01", "2021-07-01"     # eu_speeches reads July 2021 on
+# anchor. The 7th term's carry an agenda item number only ('(9.9)'), and the
+# anchor sits in the link Parltrack gives ('...&detail=3-303-000').
+SINCE, UNTIL = "2010-01-01", "2021-07-01"     # eu_speeches reads July 2021 on
 ANCHOR_REF = re.compile(r"^P(\d)_CRE.*\((\d{1,2}-\d{3}-\d{4})\)\s*$")
-ANCHOR = re.compile(r'<a name="(\d{1,2}-\d{3}-\d{4})"></a>')
+TERM_REF = re.compile(r"^P(\d)_CRE")
+DETAIL = re.compile(r"detail=(\d{1,2}-\d{3}-\d{3,4})")
+# Before doceo (to 2019) the report lived at sides/getDoc.do; the Archive's
+# copies of those pages are whole (12 March 2014: 4.2 MB), so they serve the
+# 7th term and fill an 8th-term day whose doceo copy was cut short.
+SIDES = ("https://web.archive.org/web/2015id_/www.europarl.europa.eu/sides/getDoc.do?"
+         "pubRef=-//EP//TEXT+CRE+{0}+ITEMS+DOC+XML+V0//EN")
+ANCHOR = re.compile(r'<a name="(\d{1,2}-\d{3}-\d{3,4})"></a>')
 # 18 December 2026: the Archive keeps at most 1 MB of a page, so a long day's
 # report stops part-way (2016-03-08: anchors to 2-3xx only). Its debate items
 # (CRE-<term>-<date>-ITM-<n>_EN.html, tens of KB each) were archived too:
@@ -118,19 +126,25 @@ def run(conn, client, today, since=SINCE, until=UNTIL, dry_run=False, tax=None, 
     tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = wl if wl is not None else filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     by_day = collections.defaultdict(list)
-    for ref, pid, date, debate in conn.execute(
-            "SELECT reference, person_id, date, debate FROM eu_debate_turns "
-            "WHERE (reference LIKE 'P8_CRE%' OR reference LIKE 'P9_CRE%') "
+    for ref, pid, date, debate, url in conn.execute(
+            "SELECT reference, person_id, date, debate, url FROM eu_debate_turns "
+            "WHERE (reference LIKE 'P7_CRE%' OR reference LIKE 'P8_CRE%' OR reference LIKE 'P9_CRE%') "
             "AND date >= ? AND date < ? ORDER BY date", (since, until)):
         m = ANCHOR_REF.search(ref or "")
         if m:
             by_day[(m.group(1), date)].append((m.group(2), pid, debate))
+            continue
+        t, d = TERM_REF.match(ref or ""), DETAIL.search(url or "")
+        if t and d:
+            by_day[(t.group(1), date)].append((d.group(1), pid, debate))
     stored = missing = 0
     gaps = []
     for term, date in sorted(by_day, key=lambda k: (k[1], k[0])):
         key = (term, date)
+        day_url = (SIDES.format(date.replace("-", "")) if term == "7"
+                   else DAY.format(term, date))
         try:
-            page = client.get_bytes(DAY.format(term, date), FEED, "cre-{0}-{1}".format(term, date),
+            page = client.get_bytes(day_url, FEED, "cre-{0}-{1}".format(term, date),
                                     timeout=120).decode("utf-8", "replace")
         except FetchError as exc:
             gaps.append("verbatim report of {0}: no archived copy ({1})".format(
@@ -138,6 +152,14 @@ def run(conn, client, today, since=SINCE, until=UNTIL, dry_run=False, tax=None, 
             continue
         words = contributions(page)
         lost = {a for a, _p, _d in by_day[key] if a not in words}
+        if lost and term == "8":
+            try:
+                words.update(contributions(client.get_bytes(
+                    SIDES.format(date.replace("-", "")), FEED, "cre-sides-" + date,
+                    timeout=120).decode("utf-8", "replace")))
+            except FetchError:
+                pass
+            lost = {a for a, _p, _d in by_day[key] if a not in words}
         if lost:
             words.update(item_words(client, term, date, lost, log=log))
         if not words:
