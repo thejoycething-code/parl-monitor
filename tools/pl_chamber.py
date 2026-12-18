@@ -684,5 +684,140 @@ def speeches(run):
             return
 
 
+
+# --- committee sittings (18 December 2026) ------------------------------------------
+#
+# What was said in the Sejm's committees, from the same API: each term's
+# committees (/committees), each committee's sittings (/committees/<code>/sittings:
+# date, number, agenda, whether closed) and each sitting's record as one HTML page
+# (/committees/<code>/sittings/<num>/html, 20 to 150 KB). Asked on 18 December 2026,
+# the record is there for the 7th to the 10th terms (from November 2011); the 6th
+# term's lists answered 500. A contribution opens on a bold heading, the speaker's
+# office, name and club, and a colon ('<p><b>Poseł Joanna Mucha (Polska2050-TD):
+# </b><br>'), and runs to the next. Whoever chairs ('Przewodnicząca poseł ...',
+# 'Zastępca przewodniczącego ...') is never stored, as the plenary's chair is not.
+# A closed sitting has no record and is not asked for. The debate is the committee
+# and the sitting's agenda.
+
+COMMITTEE_TIMEOUT = 90
+# A sitting this old with no record published is read as empty, so it is not asked again.
+COMMITTEE_PUBLISHED_DAYS = 60
+_BOLD = re.compile(r"(?is)<p(?:\s[^>]*)?>\s*<b>(.*?)</b>")
+_DEPUTY = re.compile(r"^(?:Poseł|Posłanka)(?:\s+sprawozdaw(?:ca|czyni))?\s+(.+?)\s*(?:\(([^()]+)\))?$")
+
+
+def committee_sittings(run):
+    """[(code, committee name, sitting number, ISO date, agenda)] of the term's open
+    committee sittings from --since to --until (or today), newest first."""
+    term = term_of(run)
+    until = getattr(run, "until", None) or run.today
+    listed = run.client.get_json("{0}/term{1}/committees".format(API, term), FEED,
+                                 "committees-t{0}".format(term), timeout=TIMEOUT)
+    out = []
+    for c in listed or []:
+        code = c.get("code")
+        if not code:
+            continue
+        try:
+            sittings = run.client.get_json("{0}/term{1}/committees/{2}/sittings".format(API, term, code),
+                                           FEED, "committee-sittings-t{0}-{1}".format(term, code),
+                                           timeout=TIMEOUT)
+        except (FetchError, ValueError) as exc:
+            run.gap("committee {0} (term {1}): sittings unreadable: {2}".format(code, term, str(exc)[:80]))
+            continue
+        for s in sittings or []:
+            date = (s.get("date") or "")[:10]
+            if s.get("num") and not s.get("closed") and run.since <= date <= until:
+                out.append((code, c.get("name") or code, s["num"], date, _plain(s.get("agenda") or "")))
+    return sorted(out, key=lambda x: (x[3], x[0], x[2]), reverse=True)
+
+
+def committee_parts(page):
+    """[(heading, words)] of a sitting's record, in order: each bold heading that
+    ends in a colon opens a contribution, which runs to the next such heading.
+    The House's reactions and interjections in brackets are cut."""
+    heads = [m for m in _BOLD.finditer(page or "") if _plain(m.group(1)).endswith(":")]
+    out = []
+    for i, m in enumerate(heads):
+        end = heads[i + 1].start() if i + 1 < len(heads) else len(page)
+        paras = [" ".join(_NOISE.sub(" ", _plain(p)).split())
+                 for p in re.split(r"(?i)<p(?:\s[^>]*)?>|<br\s*/?>", page[m.end():end])]
+        out.append((_plain(m.group(1)).rstrip(":").strip(), "\n".join(p for p in paras if p)))
+    return out
+
+
+def committee_speaker(head):
+    """(name, club, role) of a heading; None for the chair."""
+    if "przewodnicząc" in head.lower():
+        return None
+    m = _DEPUTY.match(head)
+    if m:
+        return m.group(1).strip(), (m.group(2) or "").strip() or None, "member"
+    return head, None, head
+
+
+def committees(run):
+    term = term_of(run)
+    names = {}
+    for mid, (name, _club) in members(run.conn, term).items():
+        names.setdefault(" ".join((name or "").split()).casefold(), []).append(mid)
+    clubs = DayClubs(run.conn)
+    try:
+        sittings = committee_sittings(run)
+    except (FetchError, ValueError) as exc:
+        run.gap("committees list (term {0}) unreadable: {1}".format(term, str(exc)[:100]))
+        return
+    run.log("  [komisje] {0} committee sitting(s) since {1}".format(len(sittings), run.since))
+    old = (datetime.date.fromisoformat(run.today)
+           - datetime.timedelta(days=COMMITTEE_PUBLISHED_DAYS)).isoformat()
+    fetched = 0
+    for code, cname, num, date, agenda in sittings:
+        doc_id = "komisja/{0}/{1}/{2}".format(term, code, num)
+        if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+            continue
+        if run.out_of_time("committee sittings", fetched):
+            return
+        url = "{0}/term{1}/committees/{2}/sittings/{3}/html".format(API, term, code, num)
+        try:
+            page = run.client.get_text(url, FEED, "committee-t{0}-{1}-{2}".format(term, code, num),
+                                       timeout=COMMITTEE_TIMEOUT)
+        except FetchError as exc:
+            if cs.not_found(exc):
+                if date < old:
+                    run.read(doc_id, "committee", date, None, 0, 0, 0)
+                continue
+            run.gap("committee sitting {0} unreadable: {1}".format(doc_id, str(exc)[:80]))
+            continue
+        fetched += 1
+        parts = committee_parts(page)
+        if not parts:
+            if date < old:
+                run.read(doc_id, "committee", date, None, 0, 0, 0)
+            continue
+        debate = "{0}, posiedzenie nr {1}{2}".format(cname, num, (": " + agenda) if agenda else "")[:400]
+        title = cs.classify_title(run.taxes, debate)
+        matched = chars = 0
+        for i, (head, text) in enumerate(parts, 1):
+            who = committee_speaker(head)
+            if not who or not text:
+                continue
+            chars += len(text)
+            m = cs.classify_speech(run.taxes, text, title)
+            if not m:
+                continue
+            matched += 1
+            name, club, role = who
+            ids = names.get(" ".join(name.split()).casefold(), []) if role == "member" else []
+            key = "{0}/{1}".format(term, ids[0]) if len(ids) == 1 else None
+            run.speech({"speech_id": "{0}#{1}".format(doc_id, i), "doc_id": doc_id, "date": date,
+                        "chamber": None, "debate_id": cs.short_id(doc_id), "debate": debate,
+                        "speaker": name, "party": (clubs.of(key, date) if key else None) or club,
+                        "role": role, "person_id": key, "text": text, "url": url,
+                        "title_areas": title.areas}, m)
+        run.read(doc_id, "committee", date, None, len(parts), matched, chars)
+        run.log("  [komisja] {0} {1}: {2} contribution(s), {3} on our ground".format(
+            doc_id, date, len(parts), matched))
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches}, doc=__doc__))
+    sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches,
+                                  "committees": committees}, doc=__doc__))
