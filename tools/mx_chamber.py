@@ -570,6 +570,18 @@ def _named_by(member, speaker):
     return len(sw) >= 3 and len(off) <= 1 and all(_has(w, mw) for w in off)
 
 
+def _by_surnames(member, speaker):
+    """The record misprints a given name ("María Luis Sánchez Meza", "Nora
+    Lilia Oropeza Olguín", "José Fernando Rodolfo Fernández Noroña"): the
+    member list's two surnames (its first two words) are the speaker's last
+    two, and one given name starts the same (4 letters) as one of the
+    member's. 18 December 2026."""
+    mw, sw = _name_words(member), _name_words(speaker)
+    if len(mw) < 3 or len(sw) < 3 or mw[:2] != sw[-2:]:
+        return False
+    return any(len(a) >= 4 and len(b) >= 4 and a[:4] == b[:4] for a in sw[:-2] for b in mw[2:])
+
+
 def fill_parties(conn):
     """Speeches with no party given the one matching member's (see above).
     Returns how many were filled."""
@@ -594,6 +606,11 @@ def fill_parties(conn):
                 except Exception:                   # noqa: BLE001
                     lists[("sen", leg)] = []
             hits = {k: p for k, n, p in lists[("sen", leg)] if _named_by(n, speaker) and p}
+        if not hits and not person:
+            # Surnames alone, one member of the legislature only.
+            hits = {k: p for k, n, p in lists[leg] if _by_surnames(n, speaker)}
+            if len(hits) != 1:
+                hits = {}
         if not hits or len(set(hits.values())) != 1:     # one member (or one listed twice, one party)
             continue
         key, party = sorted(hits.items())[0]
