@@ -223,6 +223,14 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_navarra_committees_from_the_archive(self):
+        base = "https://www.parlamentodenavarra.es/sites/default/files/diarios-sesiones/"
+        rows = [("20250101000000", base + n) for n in
+                ("PRES11003.pdf", "SALU11012.pdf", "Plen11007.pdf", "UNIV10021.pdf", "diario-sesiones-EDUC11001.pdf")]
+        items = ch.wayback_items(rows, ch.WAYBACK_COMMITTEES["nc"][2], "nc")
+        self.assertEqual([d for d, _ in items], ["nc:SALU11012", "nc:PRES11003"])
+        self.assertIn("nc-com-11", ch.PAST)
+
     def test_cantabria_committee_list(self):
         page = text("cb-transcripts.html")
         items = ch.parse_cb_list(page, committees=True)
