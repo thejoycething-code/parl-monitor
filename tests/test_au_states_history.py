@@ -383,3 +383,27 @@ class VicElectorates(unittest.TestCase):
         S._vic_drop_merged(conn, "2017-02-07", "Legislative Assembly", divs)
         self.assertEqual(sorted(k for (k,) in conn.execute("SELECT member_key FROM aus_votes")),
                          ["vic:name:mr-smith-kew", "vic:name:mr-smith-warrandyte"])
+
+
+class SaResultFirst(unittest.TestCase):
+    """18 December 2026: the Assembly's Votes and Proceedings from about 2018
+    print the result before the counts."""
+
+    def test_result_before_the_counts(self):
+        from src import au_states_votes as V
+        text = "\n".join([
+            "4 Rearrange Private Members Business", "Question put.", "House divided (No. 1):",
+            "So it was resolved in the affirmative.", "Ayes, 4 Noes, 3",
+            "Ms Bedford Hon. D K B Basham", "Mr Bell Hon. V A Chapman", "Mr Szakacs Dr Harvey (Teller)",
+            "Mr Brown (Teller)", "=====PAGE", "462", "5 Statutes Amendment (Barossa Rail Corridor) Bill",
+            "Question put.", "House divided (No. 2):", "Casting vote",
+            "The number of Ayes and Noes being equal, the Speaker gave his casting vote for the Noes.",
+            "So it passed in the negative.", "Debate resumed."])
+        a, b = V.parse_sa(text)
+        self.assertEqual((a["ayes"], a["noes"]), (4, 3))
+        self.assertEqual([n for n, v, _t in a["votes"] if v == "aye"],
+                         ["Ms Bedford", "Mr Bell", "Mr Szakacs", "Mr Brown"])
+        self.assertEqual([n for n, v, _t in a["votes"] if v == "no"],
+                         ["Hon. D K B Basham", "Hon. V A Chapman", "Dr Harvey"])
+        self.assertEqual(a["result"], "So it was resolved in the affirmative")
+        self.assertEqual(b["votes"], [])
