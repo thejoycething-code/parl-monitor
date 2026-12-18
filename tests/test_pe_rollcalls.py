@@ -405,6 +405,26 @@ class ReclassifyTest(unittest.TestCase):
         own = json.loads(conn.execute("SELECT own_areas FROM pe_divisions").fetchone()[0])
         self.assertEqual(own, [])
 
+    def test_old_congress_vote_names_its_own_period_bill(self):
+        # A SICR vote of the 2021-2026 Congress names a 2021 proyecto; a
+        # reclassify resolves it against period 2021, not 2026's, and a vote
+        # before July 2021 names none (SPLey holds 2021 onward).
+        conn = store()
+        for period, key, code, title in ((2021, "03292-2022-CR", "C", "LEY CON MIS HIJOS NO TE METAS"),
+                                         (2026, "03292-2026-2031-CD", "D", "OTRA COSA")):
+            b = per.parse_bill({"perParId": period, "pleyNum": 3292, "proyectoLey": key,
+                                "titulo": title, "codTipoParl": code})
+            per.store_bill(conn, b, per.classify_bill(TAX, WL, b, watch={}), TODAY)
+        for key, date in (("congreso/a", "2023-05-11"), ("congreso/b", "2019-05-02")):
+            conn.execute("INSERT INTO pe_divisions (division_key, chamber, date, subject, areas) "
+                         "VALUES (?, 'congreso', ?, 'PROYECTO DE LEY 3292, QUE', '[]')", (key, date))
+        per.reclassify(conn, TAX, log=lambda *_: None)
+        got = dict(conn.execute("SELECT division_key, bill_refs FROM pe_divisions").fetchall())
+        self.assertEqual(json.loads(got["congreso/a"]), ["03292-2022-CR"])
+        self.assertEqual(json.loads(got["congreso/b"]), [])
+        self.assertEqual(per.bill_period("congreso", "2026-08-01"), 2026)
+        self.assertEqual(per.bill_period("senado", None), 2026)
+
 
 if __name__ == "__main__":
     unittest.main()
