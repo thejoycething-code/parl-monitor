@@ -136,6 +136,8 @@ def parse_transcript(lines):
     for i, ln in enumerate(head):
         if "Committee" in ln and not committee and not re.match(r"(?i)^committee (members|transcripts)", ln):
             committee = ln[4:] if ln.lower().startswith("the ") else ln
+            if committee == "Committee" and i:          # an English name wrapped over two lines
+                committee = re.sub(r"^The ", "", head[i - 1]) + " Committee"
         n = re.match(r"^(\d{2})/(\d{2})/(20\d\d)$", ln)
         if n and not dated:
             try:
@@ -283,6 +285,12 @@ def main(argv=None):
         n_ours = 0
         titles = {}
         for n, (name, heading, words) in enumerate(turns, 1):
+            # "The First Minister (Carwyn Jones)" once, then "The First Minister": carry the name on.
+            inner = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", name)
+            if inner:
+                titles[inner.group(1).strip().lower()] = inner.group(2).strip()
+            elif name.lower() in titles:
+                name = "{0} ({1})".format(name, titles[name.lower()])
             if not is_member(name, members, idx):
                 continue
             turns_n += 1
