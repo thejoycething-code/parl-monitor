@@ -11,6 +11,7 @@
 #     >> ~/runner/logs/uk-oral-evidence-wayback-backfill.log 2>&1 &
 #
 #     UK_OEW_SECONDS   time budget (default 18000)
+#     UK_OEW_REDO_EMPTY=1  read again sessions read with no Member turns (after a reader fix)
 #     UK_OEW_CDX       comma list of saved CDX listing files (default: ask the Wayback index)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
@@ -27,6 +28,8 @@ rc=0
 cdx=()
 IFS=',' read -ra files <<< "${UK_OEW_CDX:-}"
 for f in "${files[@]}"; do [ -n "$f" ] && cdx+=(--cdx-file "$f"); done
-python3 tools/uk_oral_evidence_wayback.py "${cdx[@]}" --budget-seconds "${UK_OEW_SECONDS:-18000}" --gaps-ok || rc=1
+redo=()
+[ "${UK_OEW_REDO_EMPTY:-}" = 1 ] && redo=(--redo-empty)
+python3 tools/uk_oral_evidence_wayback.py "${cdx[@]}" "${redo[@]}" --budget-seconds "${UK_OEW_SECONDS:-18000}" --gaps-ok || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
