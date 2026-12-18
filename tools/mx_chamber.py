@@ -527,14 +527,32 @@ def _name_words(name):
     return [w for w in re.split(r"[\s,]+", _fold(name or "")) if w and w not in _NAME_STOP]
 
 
+def _one_off(a, b):
+    """True when a and b (5+ letters) differ by one letter changed, added or
+    dropped: the record's typos ("Zarmora", "Barreras", "Cerillo")."""
+    if min(len(a), len(b)) < 5 or abs(len(a) - len(b)) > 1 or a == b:
+        return a == b
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b)) == 1
+    short, long_ = sorted((a, b), key=len)
+    return any(long_[:i] + long_[i + 1:] == short for i in range(len(long_)))
+
+
+def _has(word, words):
+    return word in words or any(_one_off(word, x) for x in words)
+
+
 def _same_person(member, speaker):
     words = set(_name_words(speaker))
-    full = 0
+    full = fuzzy = 0
     for w in _name_words(member):
         if w.endswith(".") or w in ("ma", "j"):
             if not any(x.startswith(w.rstrip(".")[:1]) for x in words):
                 return False
         elif w in words:
+            full += 1
+        elif _has(w, words) and not fuzzy:          # one typo per name at most
+            fuzzy = 1
             full += 1
         else:
             return False
@@ -544,11 +562,12 @@ def _same_person(member, speaker):
 def _named_by(member, speaker):
     """_same_person, or every word of the speaker's (3 or more) is in the
     member's longer name ("Porfirio Muñoz Ledo" in "Muñoz Ledo y Lazo de la
-    Vega Porfirio Alejandro")."""
+    Vega Porfirio Alejandro"), one typo allowed."""
     if _same_person(member, speaker):
         return True
     sw, mw = _name_words(speaker), set(_name_words(member))
-    return len(sw) >= 3 and all(w in mw for w in sw)
+    off = [w for w in sw if w not in mw]
+    return len(sw) >= 3 and len(off) <= 1 and all(_has(w, mw) for w in off)
 
 
 def fill_parties(conn):
@@ -567,6 +586,14 @@ def fill_parties(conn):
             lists[leg] = conn.execute("SELECT member_key, name, party FROM mx_members WHERE legislature = ?",
                                       (leg,)).fetchall()
         hits = {k: p for k, n, p in lists[leg] if (k == person if person else _named_by(n, speaker))}
+        if not hits and not person:     # a senator in the Comisión Permanente
+            if ("sen", leg) not in lists:
+                try:
+                    lists[("sen", leg)] = conn.execute("SELECT member_key, name, party FROM mx_sen_members "
+                                                       "WHERE legislature = ?", (leg,)).fetchall()
+                except Exception:                   # noqa: BLE001
+                    lists[("sen", leg)] = []
+            hits = {k: p for k, n, p in lists[("sen", leg)] if _named_by(n, speaker) and p}
         if not hits or len(set(hits.values())) != 1:     # one member (or one listed twice, one party)
             continue
         key, party = sorted(hits.items())[0]
