@@ -40,6 +40,7 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import html
 import io
 import json
 import os
@@ -299,6 +300,86 @@ def pull_bills(conn, client, today, period=CURRENT_PERIOD, codes=("S", "D", "C")
     return read, ours, gaps
 
 
+# --- bills before 2021: the Congress's own Lotus registers ------------------------
+
+# Each Congress's bill register (18 December 2026). Its 'Local Por Numero' view
+# lists every proposal of the period, 1,000 a page: number, last movement,
+# presented, status and title. It prints no proponent and no authors (each
+# proposal's own page does, at some 25 s a page), so a bill is keyed on its
+# number and the register's period, '00643/2016-2021', never on its title.
+# The 2016-2021 register holds both Congresses of those years (the 2020
+# Congress went on numbering where the 2016 one stopped).
+REGISTER_BILLS = {2016: ("2016-2021", "CLProLey2016.nsf", "2016-07-27", "2021-07-26"),
+                  2011: ("2011-2016", "CLProLey2011.nsf", "2011-07-27", "2016-07-27"),
+                  2006: ("2006-2011", "CLProLey2006.nsf", "2006-07-27", "2011-07-27")}
+REGISTERS = "https://www2.congreso.gob.pe/Sicr/TraDocEstProc/"
+REGISTER_PAGE = 1000
+
+
+def _cell(text):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text))).strip()
+
+
+def _us_date(text):
+    hit = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4})", text or "")
+    return "{0}-{1}-{2}".format(hit.group(3), hit.group(1), hit.group(2)) if hit else None
+
+
+def register_bills(page, period):
+    """The proposals one page of a register's 'Local Por Numero' view lists."""
+    label = REGISTER_BILLS[period][0]
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S | re.I):
+        cells = [_cell(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)]
+        if len(cells) < 5 or not re.fullmatch(r"\d{5}", cells[0]):
+            continue
+        out.append({"bill_key": "{0}/{1}".format(cells[0], label), "period": period,
+                    "chamber": "congreso", "number": int(cells[0]), "title": cells[4],
+                    "status": cells[3] or None, "presented": _us_date(cells[2]),
+                    "proponent": None, "authors": []})
+    return out
+
+
+def _decode(raw):
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("iso-8859-1")
+
+
+def pull_register_bills(conn, client, today, period, tax=None, wl=None, watch=None, log=print,
+                        budget=None):
+    """Every proposal of an older Congress's register. Returns (read, ours, gaps)."""
+    tax = tax if tax is not None else load_taxonomy()
+    wl = wl if wl is not None else empty_watchlist()
+    watch = watch if watch is not None else pe_store.watchlist()
+    label, nsf, _start, _end = REGISTER_BILLS[period]
+    read = ours = 0
+    at = 1
+    while True:
+        if budget is not None and budget.exhausted():
+            log(budget.disclose("proyectos", read))
+            _gap(conn, today, "budget spent before the {0} register at {1}".format(label, at))
+            return read, ours, 1
+        url = "{0}{1}/Local%20Por%20Numero?OpenView&Start={2}&Count={3}".format(
+            REGISTERS, nsf, at, REGISTER_PAGE)
+        try:
+            page = _decode(client.get_bytes(url, FEED, "register-{0}-{1}".format(period, at), timeout=180))
+        except FetchError as exc:
+            _gap(conn, today, "the {0} register at {1}: {2}".format(label, at, str(exc)[:120]))
+            return read, ours, 1
+        rows = register_bills(page, period)
+        for b in rows:
+            res = classify_bill(tax, wl, b, watch)
+            store_bill(conn, b, res, today)
+            read += 1
+            ours += on_our_ground(res.issue_areas)
+        conn.commit()
+        if len(rows) < REGISTER_PAGE:
+            return read, ours, 0
+        at += REGISTER_PAGE
+
+
 # --- vote records ----------------------------------------------------------------
 
 def _int(pattern, text):
@@ -486,7 +567,9 @@ BILL_REF = re.compile(
     r"PROPOSICI[ÓO]N(?:ES)? (?:LEGISLATIVAS?|DE LEY)|PROPUESTAS? LEGISLATIVAS?|"
     # the 2021-2026 Congress's own short forms (18 December 2026): 'EL PL 2075',
     # 'LOS PLS 11871, 12727 Y 12973', 'LOS PROYECTOS DE LEY, 523, 679 Y 1939'
-    r"\bPLS?\b\.?)[\s,]+"
+    r"\bPLS?\b\.?|"
+    # the 2006-2021 Congresses' own (18 December 2026): 'PROY. 643;', 'LOS PROYS. 270, 338 Y 720'
+    r"\bPROYS?\b\.?)[\s,]+"
     r"((?:N[°º.*]+\s*)?\d+(?:/\d{4}-[A-Z]+)?(?:\s*(?:,|Y|E)\s*\d+(?:/\d{4}-[A-Z]+)?)*)")
 
 
@@ -500,15 +583,19 @@ def bill_numbers(subject):
 
 
 def bill_period(chamber, date):
-    """The SPLey period whose bills a vote of this chamber and date can name:
-    the 2026 chambers' own, the single Congress's 2021-2026 register for its
-    votes from 26 July 2021, and None before (SPLey holds 2021 onward)."""
+    """The period whose bills a vote of this chamber and date can name: the
+    2026 chambers' own, the single Congress's 2021-2026 register (SPLey) for
+    its votes from 26 July 2021, and the older Congresses' own Lotus registers
+    (REGISTER_BILLS) back to 27 July 2006; None before."""
     if chamber != "congreso":
         return CURRENT_PERIOD
     if date and date >= "2026-07-26":
         return CURRENT_PERIOD
     if date and date >= "2021-07-26":
         return 2021
+    for period, (_label, _nsf, start, _end) in sorted(REGISTER_BILLS.items(), reverse=True):
+        if date and date >= start:
+            return period
     return None
 
 
@@ -829,8 +916,12 @@ def main():
     if not args.no_bills:
         for period in [CURRENT_PERIOD] + [p for p in (args.period or []) if p != CURRENT_PERIOD]:
             codes = ("S", "D", "C") if period >= 2026 else ("C",)
-            read, ours, g = pull_bills(conn, client, today, period=period, codes=codes,
-                                       tax=tax, wl=wl, budget=budget)
+            if period in REGISTER_BILLS:
+                read, ours, g = pull_register_bills(conn, client, today, period, tax=tax, wl=wl,
+                                                    budget=budget)
+            else:
+                read, ours, g = pull_bills(conn, client, today, period=period, codes=codes,
+                                           tax=tax, wl=wl, budget=budget)
             gaps += g
             print("pe-rollcalls: {0} proyecto(s) of {1} read, {2} on our ground, {3} gap(s)".format(
                 read, period, ours, g))

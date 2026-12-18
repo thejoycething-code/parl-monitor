@@ -200,6 +200,63 @@ class BillsTest(unittest.TestCase):
                          ["00012-2026-2031-CD"])
 
 
+class RegisterBillsTest(unittest.TestCase):
+    """The 2006-2021 Congresses' Lotus registers (18 December 2026)."""
+
+    def page(self, name):
+        with open(os.path.join(FIX, name), "rb") as handle:
+            return per._decode(handle.read())
+
+    def test_a_view_page_lists_number_dates_status_and_title(self):
+        rows = per.register_bills(self.page("register_2016_view_head.html"), 2016)
+        self.assertEqual([b["bill_key"] for b in rows],
+                         ["00001/2016-2021", "00002/2016-2021", "00003/2016-2021", "00004/2016-2021"])
+        first = rows[0]
+        self.assertEqual((first["number"], first["period"], first["chamber"]), (1, 2016, "congreso"))
+        self.assertEqual((first["presented"], first["status"]), ("2016-08-04", "Al Archivo"))
+        self.assertTrue(first["title"].startswith("LEY DEL ACUERDO PATRIÓTICO DE SOBERANÍA"))
+        self.assertIsNone(first["proponent"])
+        old = per.register_bills(self.page("register_2006_view_head.html"), 2006)
+        self.assertEqual(old[1]["bill_key"], "00002/2006-2011")
+        self.assertEqual(old[1]["presented"], "2006-07-31")
+
+    def test_pull_reads_pages_until_a_short_one_and_votes_resolve(self):
+        conn = store()
+        full = self.page("register_2016_view_head.html")
+        client = FakeClient(routes={per.REGISTERS + "CLProLey2016.nsf/": full.encode("utf-8")})
+        old_size = per.REGISTER_PAGE
+        per.REGISTER_PAGE = 4                 # a full page: read the next one
+        try:
+            client.routes = {per.REGISTERS + "CLProLey2016.nsf/Local%20Por%20Numero?OpenView&Start=1&":
+                             full.encode("utf-8"),
+                             per.REGISTERS + "CLProLey2016.nsf/Local%20Por%20Numero?OpenView&Start=5&":
+                             b"<table></table>"}
+            read, _ours, gaps = per.pull_register_bills(conn, client, TODAY, 2016, tax=TAX, wl=WL,
+                                                        watch={}, log=lambda *_: None)
+        finally:
+            per.REGISTER_PAGE = old_size
+        self.assertEqual((read, gaps), (4, 0))
+        self.assertEqual(len(client.calls), 2)
+        self.assertEqual(per.bill_period("congreso", "2018-10-30"), 2016)
+        self.assertEqual(per.resolve_bills(conn, "congreso", "PROY. 2; LEY QUE MODIFICA", period=2016),
+                         ["00002/2016-2021"])
+
+    def test_each_vote_names_the_register_of_its_date(self):
+        P = per.bill_period
+        self.assertEqual([P("congreso", d) for d in ("2006-07-26", "2006-07-27", "2011-07-26",
+                                                     "2011-07-27", "2016-07-26", "2016-07-27",
+                                                     "2021-07-25", "2021-07-26")],
+                         [None, 2006, 2006, 2011, 2011, 2016, 2016, 2021])
+
+    def test_the_older_congresses_short_forms(self):
+        self.assertEqual(per.bill_numbers("PROY. 643; LEY QUE MODIFICA EL ARTICULO 3"), [643])
+        self.assertEqual(per.bill_numbers("ALLANAMIENTO DE LOS PROYS. 88, 301, 448 Y 1008; L"),
+                         [88, 301, 448, 1008])
+        self.assertEqual(per.bill_numbers("DE 2DA VOTACION DEL PROY 4079, LEY DE PROTECCION"), [4079])
+        self.assertEqual(per.bill_numbers("ACLARACION DEL PROY. 2660/2013-CR, LEY QUE"), [2660])
+        self.assertEqual(per.bill_numbers("LEY QUE DECLARA DE INTERES EL PROYECTO MAJES"), [])
+
+
 class VoteParseTest(unittest.TestCase):
     def test_senate_vote_subject_before_positions(self):
         [d] = per.parse_vote_page(text("senado_20261007_vote_10009.txt"), "senado")
