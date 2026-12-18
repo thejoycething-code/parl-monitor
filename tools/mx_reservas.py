@@ -463,6 +463,31 @@ def match(block, divisions):
     return keys.pop() if len(keys) == 1 else None
 
 
+# ONE VOTE, ONE BLOCK, A FEW VOTES APART (18 December 2026): the acta's count
+# can differ from SITL's by more than NEAR when late votes are added (Ley de
+# Ingresos 2017: SITL 250-198, acta 248-193). When the day's minutes narrate
+# exactly one vote on reserved articles, and no other reserved-articles vote
+# of that day comes near it, that block is the vote's if the two differ by
+# no more than DRIFT votes and 3 per cent of the vote.
+DRIFT = 10
+
+
+def lone_drift(c, blocks, divs):
+    particular = [(day, b, v) for day, b in blocks for v in b["votes"]
+                  if "no reservado" not in v["what"] and "general" not in v["what"]]
+    if len({(v["favor"], v["contra"]) for _d, _b, v in particular}) != 1:
+        return []
+    day, b, v = particular[0]
+    gap = abs(c["favor"] - v["favor"]) + abs(c["contra"] - v["contra"])
+    if gap > DRIFT or gap > 0.03 * (c["favor"] + c["contra"]):
+        return []
+    near = [d for d in divs if d["division_key"] != c["division_key"]
+            and abs(d["favor"] - v["favor"]) + abs(d["contra"] - v["contra"]) <= 2 * DRIFT]
+    if near:
+        return []
+    return [(day, b)]
+
+
 def candidates(conn):
     """Reserved-articles votes with a tally and no reservas stored (or only
     reservas stored before REREAD_BEFORE: read once more, then restamped),
@@ -626,6 +651,8 @@ def run(conn, client, today, tax, budget=None, log=print):
                     any(v["what"] == "reserva" for _, b in hits for v in b["votes"])
                     and len({tuple(r["presenter"] for r in b["reservas"]) for _, b in hits}) > 1):
                 hits = [max(hits, key=lambda h: len(h[1]["reservas"]))]    # one dictamen, printed twice
+            if not hits:
+                hits = lone_drift(c, blocks, divs)
             if len(hits) != 1:
                 db.record_gap(conn, FEED, "{0} ({1}): no acta block of {2} matches its tally {3}-{4}".format(
                     c["division_key"], date, ", ".join(days), c["favor"], c["contra"]), today)
