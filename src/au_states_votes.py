@@ -731,6 +731,26 @@ def act_vote_pages(page_texts):
     return sorted({j for i in hits for j in (i - 1, i, i + 1) if 0 <= j < len(page_texts)})
 
 
+def _act_cut(placed, threshold, ayes):
+    """Where the Ayes' columns end. The headings' midpoint, unless that does
+    not give the Ayes' count and a gap between printed columns does (2010:
+    four columns, the Noes' first left of the midpoint)."""
+    if ayes is None or sum(x < threshold for x, _n, _t in placed) == ayes:
+        return threshold
+    starts = sorted({round(x) for x, _n, _t in placed})
+    cols = []
+    for x in starts:
+        if cols and x - cols[-1][-1] < 8:
+            cols[-1].append(x)
+        else:
+            cols.append([x])
+    for k in range(1, len(cols)):
+        cut = (cols[k - 1][-1] + cols[k][0]) / 2.0
+        if sum(x < cut for x, _n, _t in placed) == ayes:
+            return cut
+    return threshold
+
+
 def parse_act(rows, pages=None):
     """Divisions from the ACT Hansard pages read with positions
     (src/prov_fetch.pdf_rows on act_vote_pages; `pages` their numbers, so a
@@ -772,6 +792,7 @@ def parse_act(rows, pages=None):
             if d["ayes"] is not None and d["noes"] is not None:
                 break
         if threshold is not None:
+            placed = []
             while j < len(lines) and j < i + 60:
                 t, frags = lines[j]
                 if ACT_RESULT.match(t) or t.startswith("Question") or "Assembly voted" in t:
@@ -779,13 +800,14 @@ def parse_act(rows, pages=None):
                 for x0, name in _act_names(frags):
                     got = clean_name(name)
                     if got and act_is_name(got[0]):
-                        d["votes"].append((got[0], "aye" if x0 < threshold else "no", got[1]))
+                        placed.append((x0, got[0], got[1]))
                 j += 1
                 # The lists end once both sides are full; what follows is debate.
-                if d["ayes"] is not None and d["noes"] is not None and \
-                        sum(v[1] == "aye" for v in d["votes"]) >= d["ayes"] and \
-                        sum(v[1] == "no" for v in d["votes"]) >= d["noes"]:
+                if d["ayes"] is not None and d["noes"] is not None and len(placed) >= d["ayes"] + d["noes"] \
+                        and sum(x < threshold for x, _n, _t in placed) >= d["ayes"]:
                     break
+            cut = _act_cut(placed, threshold, d["ayes"])
+            d["votes"] = [(n, "aye" if x < cut else "no", tl) for x, n, tl in placed]
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
                 d["result"] = t.strip()
