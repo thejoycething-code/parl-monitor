@@ -241,8 +241,12 @@ class DivisionTests(unittest.TestCase):
         rows = self.conn.execute("SELECT division_key, date, result, yeas, nays, paired, bill_number, "
                                  "source, positions_fetched FROM ca_divisions WHERE number > 178 "
                                  "ORDER BY number").fetchall()
+        # The fixture's totals match its four ballots (23 October 2026: Chris,
+        # parity for the leaders): since #380 a division whose ballots fall
+        # short of its tally is left pending (tally_short), so 186 and 137
+        # against four ballots left 179 unfetched and this test failing on main.
         self.assertEqual(rows, [
-            ("commons-45-1-179", "2026-10-21", "Agreed To", 186, 137, 2, "C-9", "openparliament", 1),
+            ("commons-45-1-179", "2026-10-21", "Agreed To", 1, 1, 2, "C-9", "openparliament", 1),
             ("commons-45-1-180", "2026-10-21", "Negatived", 140, 170, 0, "C-266", "openparliament", 0)])
         self.assertEqual(self.result[:3], (2, 1, 1))
 

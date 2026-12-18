@@ -465,3 +465,16 @@ Examples:
 - "Ministerin Prien wirbt in Brüssel für gemeinsame europäische Regeln zum Schutz von Kindern und Jugendlichen im Netz", `press_release`, BMBFSFJ, 16 July 2026 (area 7).
 
 Just outside the window on 16 October: BMG's Suizidpräventionsgesetz Referentenentwurf of 3 July 2026 (the listing's date); it would have been a `bill_draft` on our ground with no deadline printed.
+
+## Parity for the leaders: Verordnungen and the questions page (23 October 2026, branch `leaders-pq-secleg-de`)
+
+Chris, 23 October 2026: bring Germany to the UK's "Written questions and government answers" and "Secondary legislation with scrutiny stages", per the UK Parity audit of 21 October.
+
+**Before.** Secondary legislation: `sec_leg` held nothing for Germany (the `dip` source mirrored only the Rechtsverordnungen the document layer's title search had found: one, outside the year's window; "0 in the window"), and the edition's "Secondary legislation" table listed `de_vorgaenge` rows by stage word only. Questions: 441 answers in `pq_answers`, but the questions page (`partner_site/de/questions.html`) showed each Bundestag question from `de_vorgaenge` as unanswered and listed its answer again as a separate row (87 rows in six months, 37 of them duplicates).
+
+**After.**
+- `src/secondary_leg_sources/de.py`, source `dip`: every Vorgang of type Rechtsverordnung dated in the year is listed from DIP (`/vorgang?f.vorgangstyp=Rechtsverordnung`, guarded client, 100 a page), classified on its title, abstract and DIP's descriptors under the made-regulation gate (tier 1 or watched), and each kept one's positions (`/vorgangsposition`) give laid (Bundesrat or Bundestag, with the Drucksache, the ministry and the committees), the committees' recommendations, a Land's Plenarantrag, the plenary's consent ("Zustimmung", "Zustimmung/Änderungen": the Maßgabe procedure, verbatim) or refusal, and promulgation (ausgefertigt, verkündet in the BGBl, as the final instrument). No scrutiny deadline: none is printed as a date. `SL.got(listed=...)` lets the coverage line count what was read, not only what was kept.
+- `tools/de_monitor.py`: the countdown edition carries the UK-style block (`src/country_countdown.secondary_leg_block`) after the publications, replacing the older Reference table when it prints, and the coverage notes carry the secondary legislation line.
+- `src/country_home.question_rows` (minimal hook): a Bundestag question is joined to its `pq_answers` row on the Vorgang id, so it carries the answer, the ministry and the asker once.
+
+**Measured on a copy of store f71c0c8b0384 (dry run, nothing published).** DIP: 110 Rechtsverordnungen dated since 23 October 2025 (two requests), 0 on our ground: the only matches were migration (area 11, never shown: the Ukraine residence orders, the Aufenthaltsverordnung) and tier 2 (Kindergeld data exchange), which the gate keeps out, so the block stays empty this week and the coverage line says "111 in the window, 0 on our ground". Questions page: 87 rows (50 answered, 37 duplicates shown unanswered) became 52 rows, 51 answered.

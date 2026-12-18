@@ -67,8 +67,30 @@ l'industrie et de l'énergie"). Interruptions from the benches are neither. A
 QG with a compte rendu but no government turn is unreadable, never
 "unanswered"; a QG with no compte rendu yet is unanswered.
 
-THE SÉNAT is out of scope here: its questions are not in fr_questions
-(tools/fr_senat.py collects its votes only).
+THE SÉNAT (23 October 2026: Chris, parity for the leaders). Its questions
+are in fr_questions since tools/fr_chamber.py reads data.senat.fr's one-year
+CSV, keyed on the Sénat's own reference ('SEQ251006348', 'SEQ25110538G'),
+which the CSV gives with the question's page on www.senat.fr
+(/questions/base/<year>/q<reference>.html; robots.txt allows it and is
+asked through the guarded client). The CSV has no texts, so the page is
+read, one request a question, and nothing is matched on a title: the page
+is the reference's own. Its two sections, as the page prints them
+(measured 23 October 2026):
+
+  section#question   h2 "Question de Mme DUMONT Françoise (Var - Les
+                     Républicains) publiée le 23/10/2025", then the text
+  section#answer     h2 "Réponse du Ministère de l'agriculture, ... publiée
+                     le 20/08/2026", then the answer (for a question
+                     d'actualité, the exchange in the chamber as the JO
+                     prints it); or "La question a été retirée pour cause
+                     de fin de mandat." with no heading
+
+An answer heading with text: 'answered' (the ministry and the date from the
+heading); a withdrawal or lapse ("retirée", "caduque"): 'withdrawn'; neither:
+'unanswered' (the Sénat publishes no due date). The asker is the heading's
+name as printed; senators are not in fr_members (the Assemblée's roster), so
+asker_id stays empty. The page's furniture (the aside, "À voir aussi") is
+outside both sections and never read.
 
 Language: French. The key line is the answer's own sentence, verbatim.
 """
@@ -97,6 +119,16 @@ CLOSED_UNANSWERED = {"FM": "fin de mandat", "AU": "retrait à l'initiative de l'
 ASKER = re.compile(r"^\s*((?:M\.|Mme)\s+[^,]{2,60}?)\s+(?:appelle|attire|interroge|demande|"
                    r"alerte|souhaite|sollicite|rappelle|signale|expose|questionne|porte)\b")
 KEY = re.compile(r"^\s*(QE|QG|QOSD)\s+(\d+)\s*$")
+SENATE_KEY = re.compile(r"^SEQ(\d{2})\d{2}\d+[A-Z]?$")
+SENATE_PAGE = "https://www.senat.fr/questions/base/20{0}/q{1}.html"
+_SECTION = r'<section id="{0}"[^>]*>(.*?)</section>'
+_H2 = re.compile(r"<h2[^>]*>(.*?)</h2>", re.S | re.I)
+_MUTED = re.compile(r'<p class="text-muted">.*?</p>', re.S | re.I)
+_BOLD = re.compile(r'<p class="fw-bold">.*?</p>', re.S | re.I)
+_PUBLISHED = re.compile(r"publi(?:é|&eacute;)e le (\d{2})/(\d{2})/(\d{4})", re.I)
+_ASKED_BY = re.compile(r"^Question de (.+?) \(", re.S)
+_ANSWER_FROM = re.compile(r"^Réponse (?:du|de la|de l['’]|des) (.+?)\s+publi", re.S | re.I)
+_WITHDRAWN = re.compile(r"retirée|caduque|transformée", re.I)
 CHAIR = re.compile(r"^(?:M\.\s+le\s+président|Mme\s+la\s+présidente)\b", re.I)
 GOVERNMENT = re.compile(r"\b(?:ministre|secrétaire\s+d['’]\s*état|garde\s+des\s+sceaux|"
                         r"porte-parole\s+du\s+gouvernement)\b", re.I)
@@ -219,6 +251,50 @@ def parse_question(q):
     return pq_answers.Answer("unanswered", **base)
 
 
+def _section(page, name):
+    m = re.search(_SECTION.format(name), page or "", re.S | re.I)
+    return m.group(1) if m else None
+
+
+def _text(fragment):
+    body = _MUTED.sub(" ", _BOLD.sub(" ", _H2.sub(" ", fragment or "", count=1)))
+    paras = (" ".join(plain(p).split()) for p in re.split(r"</p>|(?:<br\s*/?>\s*){2}", body, flags=re.I))
+    # a question d'actualité's exchange: the chair's turns are not speech
+    return "\n\n".join(p for p in paras if p and not CHAIR.match(p))
+
+
+def _iso(m):
+    return "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)) if m else None
+
+
+def parse_senate_page(page, url):
+    """A Sénat question's page -> pq_answers.Answer (see THE SÉNAT above)."""
+    q = _section(page, "question")
+    if q is None:
+        return pq_answers.unreadable("the Sénat page has no question section (has it changed?)", [url])
+    head = " ".join(plain((_H2.search(q) or [None, ""])[1]).split())
+    m = _ASKED_BY.match(head)
+    asker = " ".join(m.group(1).split()) if m else None
+    qtext = _text(q)
+    base = dict(question_text=qtext or None, asker=asker, url=url, refs=[url.rsplit("/q", 1)[-1][:-5]],
+                language="fr")
+    a = _section(page, "answer")
+    ahead = " ".join(plain((_H2.search(a or "") or [None, ""])[1]).split())
+    if a is not None and ahead.lower().startswith("réponse"):
+        atext = _text(a)
+        mm = _ANSWER_FROM.match(ahead)
+        ministry = " ".join(mm.group(1).split()) if mm else None
+        if ministry and not ministry.lower().startswith(("ministère", "secrétariat", "premier")):
+            ministry = "Ministère " + ministry
+        if not atext:
+            return pq_answers.unreadable("Sénat answer heading with no text", base["refs"])
+        return pq_answers.Answer("answered", answer_text=atext, answered=_iso(_PUBLISHED.search(ahead)),
+                                 ministry=ministry, **base)
+    if a is not None and _WITHDRAWN.search(plain(a)):
+        return pq_answers.Answer("withdrawn", **base)
+    return pq_answers.Answer("unanswered", **base)
+
+
 class Dumps:
     """The two question dumps, each downloaded once per run on first use."""
 
@@ -264,6 +340,15 @@ class FranceReader(pq_answers.Reader):
             conn, "SELECT question_id AS key, kind, date, title, areas, url FROM fr_questions")
 
     def fetch(self, row):
+        sm = SENATE_KEY.match(str(row["key"]))
+        if sm:
+            url = row["url"] if str(row["url"] or "").startswith("https://www.senat.fr/") else \
+                SENATE_PAGE.format(sm.group(1), row["key"])
+            try:
+                page = self.client.get_text(url, FEED, "senat-{0}".format(row["key"]))
+            except Exception as exc:                    # noqa: BLE001 - a gap, never "unanswered"
+                return pq_answers.unreadable("{0}: {1}: {2}".format(url, type(exc).__name__, str(exc)[:120]))
+            return parse_senate_page(page, url)
         m = KEY.match(str(row["key"]))
         if not m:
             return pq_answers.unreadable("question id {0!r} is not 'QE <n>' or 'QG <n>'".format(row["key"]))

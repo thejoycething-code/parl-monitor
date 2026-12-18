@@ -1400,7 +1400,26 @@ def render_edition(conn, today):
     notes = mc.notes(conn, ca_edition.COUNTRY, today, cdn, ca_agenda.SOURCE)
     return mc.assemble(render_classic(conn, today), cdn, today, ca_edition.COUNTRY,
                        promote=PROMOTE, reference_order=REFERENCE_ORDER, dropped=DROPPED,
-                       note_lines=notes)
+                       note_lines=notes, extra=secondary_leg_blocks(conn, today))
+
+
+def secondary_leg_blocks(conn, today):
+    """The UK-style 'Secondary legislation' block (23 October 2026: Chris,
+    parity for the leaders): the regulations on our ground in sec_leg
+    (src/secondary_leg_sources/ca.py: Canada Gazette Part I proposals with
+    their comment period, Part II registrations, the Scrutiny of Regulations
+    committee's steps where they were read) that moved in the edition's week,
+    then those still live, each with its procedure and its status read from
+    its recorded steps, through the countdown editions' own renderer
+    (src/country_countdown.secondary_leg_block), as the UK's
+    src/digest.render_si. The comment deadlines stay rows of the tables and
+    of "Dates that matter". Nothing on our ground: no block."""
+    from src import country_countdown as ccd
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WEEK_DAYS)).isoformat()
+    try:
+        return (ccd.secondary_leg_block(conn, ["ca"], since, today),)
+    except Exception:                       # noqa: BLE001 - the block never costs the edition
+        return ()
 
 
 def dm_summary(conn, today, path=None):

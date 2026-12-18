@@ -27,13 +27,38 @@ The whole-legislature Syceron dump (57 MB) is not used.
 
 QUESTIONS: questions écrites (QE, Questions_ecrites.json.zip, 49 MB, about
 800 a month) and questions au gouvernement (QG, 5.4 MB), the nightly dumps
-of the whole legislature, read whole once a week. A question is classified
+of the whole legislature, read whole once a week; and the Sénat's (below). A question is classified
 on the Assemblée's own index of it (rubrique, tête d'analyse, analyse),
 never its full text: the index is the subject, the text cites much else.
 The minister asked is `minInt`; the asker's name is the text's own opening
 ("Mme Mathilde Hignet appelle l'attention de ..."), the group `auteur.groupe`.
 A published answer is recorded by its date in the Journal officiel; its text
 is never read.
+
+THE WHOLE LEGISLATURE, EVERY WEEK (23 October 2026: Chris, parity for the
+leaders). The dumps hold the whole 17th legislature whatever the window, so
+the questions step no longer drops what was published before --since: it
+keeps every question on our ground since the legislature opened
+(LEGISLATURE_START, 18 July 2024), as the UK keeps every written question
+of the session, and an answer published this week to a question of last
+year updates its row. Measured on a copy of store f71c0c8b0384: 446 questions
+écrites and 56 questions au gouvernement on our ground, where the three-week
+window had kept 22. No extra request: the same two dumps.
+
+THE SÉNAT (23 October 2026: Chris, parity for the leaders). Its questions
+come from data.senat.fr's open data (Licence Ouverte; /data/ is in
+src/robots_guard.DOCUMENTED_APIS): questions-depuis-un-an.csv (1.8 MB,
+Windows-1252, ';'), one row per question écrite (QE), orale sans débat
+(QOSD) and d'actualité au Gouvernement (QG) published in the last year,
+with the Sénat's own reference ('SEQ251006348', the key), the title, the
+senator, the group, the ministry asked, the dates of publication and of the
+answer in the JO, the Sénat's themes and the question's page. Classified on
+the title and themes (as the Assemblée's on its own index), stored with the
+kinds 'senate written', 'senate oral' and 'senate government'. The CSV
+gives no text: src/pq_answers_fr.py reads the question and the answer from
+the question's page on www.senat.fr (robots.txt asked). The 283 MB SQL dump
+of every question since 1978 is not read. Measured on 23 October 2026: 5,157
+questions in the year, 72 on our ground. One request.
 
 RAW ARCHIVE. The sitting documents are archived. The two question dumps are
 NOT (55 MB a week of a file rebuilt nightly and re-fetchable at the same
@@ -43,6 +68,7 @@ does not archive its weeks.
 
 from __future__ import annotations
 
+import csv
 import datetime
 import io
 import json
@@ -66,6 +92,10 @@ DUMPS = "https://data.assemblee-nationale.fr/static/openData/repository/{0}/ques
 QUESTION_DUMPS = (("written", DUMPS + "questions_ecrites/Questions_ecrites.json.zip"),
                   ("government", DUMPS + "questions_gouvernement/Questions_gouvernement.json.zip"))
 QUESTION_PAGE = "https://questions.assemblee-nationale.fr/q{0}/{0}-{1}{2}.htm"
+LEGISLATURE_START = "2024-07-18"         # the 17th legislature's first sitting
+SENATE_CSV = "https://data.senat.fr/data/questions/questions-depuis-un-an.csv"
+SENATE_KINDS = {"QE": "senate written", "QOSD": "senate oral", "QG": "senate government"}
+SENATE_CLOSED = ("Retirée", "Caduque", "Transformée")
 CHAIR = re.compile(r"^(?:M\. le président|Mme la présidente)\b", re.I)
 MAX_WALK = 60
 
@@ -349,7 +379,66 @@ def parse_question(q, kind):
             "url": QUESTION_PAGE.format(LEG, num, code)}
 
 
+def parse_senate_row(r):
+    """One row of the Sénat's one-year CSV -> a question record, or None for a
+    row with no reference."""
+    ref = (r.get("Référence") or "").strip()
+    if not ref:
+        return None
+    who = " ".join(x for x in ((r.get("Civilité") or "").strip(), (r.get("Prénom") or "").strip(),
+                               (r.get("Nom") or "").strip()) if x)
+    sort = (r.get("Sort") or "").strip()
+    answered = (r.get("Date de réponse JO") or "").strip()[:10] or None
+    if sort.startswith(SENATE_CLOSED):
+        answered = None
+    url = (r.get("URL Question") or "").strip().replace("http://", "https://", 1) or None
+    return {"question_id": ref, "kind": SENATE_KINDS.get((r.get("Nature") or "").strip(), "senate written"),
+            "date": (r.get("Date de publication JO") or "").strip()[:10],
+            "title": (r.get("Titre") or "").strip(), "text": (r.get("Thème(s)") or "").strip(),
+            "asker": who or None, "party": (r.get("Groupe") or "").strip() or None,
+            "addressee": (r.get("Ministère de dépôt") or "").strip() or None,
+            "answered": answered, "url": url}
+
+
+def senate_rows(blob):
+    """The CSV's rows as dicts (Windows-1252, ';')."""
+    try:
+        text = blob.decode("utf-8")
+    except UnicodeDecodeError:
+        text = blob.decode("cp1252", errors="replace")
+    return list(csv.DictReader(io.StringIO(text), delimiter=";"))
+
+
+def senate_questions(run):
+    """The Sénat's questions of the last year (see THE SÉNAT above)."""
+    try:
+        blob = run.client.get_bytes(SENATE_CSV, FEED, "senat-questions-un-an", archive=False, timeout=120)
+        rows = senate_rows(blob)
+    except (FetchError, ValueError, csv.Error) as exc:
+        run.gap("Sénat questions (data.senat.fr) unreadable: {0}".format(str(exc)[:100]))
+        return
+    if rows and "Référence" not in rows[0]:
+        run.gap("Sénat questions CSV: no 'Référence' column (has the file changed?)")
+        return
+    listed = matched = 0
+    for r in rows:
+        q = parse_senate_row(r)
+        if not q or not q["date"]:
+            continue
+        listed += 1
+        m = cs.classify_question(run.taxes, q["title"], q["text"])
+        if not m:
+            continue
+        matched += 1
+        run.question(q, m)
+    run.read("senat:{0}".format(run.today), "questions", run.today, None, listed, matched, len(blob))
+    run.log("  [questions sénat] {0} published in the last year, {1} on our ground".format(listed, matched))
+
+
 def questions(run):
+    # The whole legislature every week (23 October 2026: Chris, parity for the
+    # leaders): the dumps hold it all, so nothing before --since is dropped.
+    since = min(run.since, LEGISLATURE_START)
     for kind, url in QUESTION_DUMPS:
         if run.out_of_time("question dumps", run.questions):
             return
@@ -368,7 +457,7 @@ def questions(run):
                 q = parse_question(json.loads(zf.read(name))["question"], kind)
             except (KeyError, ValueError, TypeError):
                 continue
-            if not q["date"] or q["date"] <= run.since:
+            if not q["date"] or q["date"] <= since:
                 continue
             listed += 1
             m = cs.classify_question(run.taxes, q["title"], q["text"])
@@ -376,10 +465,12 @@ def questions(run):
                 continue
             matched += 1
             run.question(q, m)
-        run.read("{0}:{1}:{2}".format(kind, run.since, run.today), "questions", run.today,
+        run.read("{0}:{1}:{2}".format(kind, since, run.today), "questions", run.today,
                  None, listed, matched, len(blob))
         run.log("  [questions {0}] {1} published since {2}, {3} on our ground".format(
-            kind, listed, run.since, matched))
+            kind, listed, since, matched))
+    if not run.out_of_time("Sénat questions", run.questions):
+        senate_questions(run)
 
 
 if __name__ == "__main__":

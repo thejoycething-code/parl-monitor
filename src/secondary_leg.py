@@ -187,7 +187,12 @@ GAPS = {
            "page text, with no instrument number or stage; no adapter",
 }
 
-Got = collections.namedtuple("Got", "instruments note gaps")
+# `listed` (23 October 2026: Chris, parity for the leaders): a source that
+# reads a whole register and returns only what is ours (Germany's DIP sweep
+# of every Verordnung) says how many it read, so the coverage line counts
+# what was read in the window, not only what was kept. None: the instruments
+# returned in the window, as before.
+Got = collections.namedtuple("Got", "instruments note gaps listed", defaults=(None,))
 
 
 @dataclasses.dataclass
@@ -203,8 +208,8 @@ class Source:
     window_days: Optional[int] = None
 
 
-def got(instruments, note=None, gaps=()):
-    return Got(list(instruments), note, list(gaps))
+def got(instruments, note=None, gaps=(), listed=None):
+    return Got(list(instruments), note, list(gaps), listed)
 
 
 def one_line(value):
@@ -405,7 +410,8 @@ def collect(conn, cc, client, today, log=print, mod=None, window_days=WINDOW_DAY
         listed = [i for i in result.instruments if in_window(i, today, days)]
         ours = [dict(i, procedure=i.get("procedure") or src.procedure) for i in listed if on_ground(i)]
         new = store(conn, cc, ours, today)
-        record_run(conn, cc, src.code, today, not result.gaps, len(listed), len(ours),
+        n_listed = max(len(listed), result.listed or 0)
+        record_run(conn, cc, src.code, today, not result.gaps, n_listed, len(ours),
                    "; ".join(result.gaps) if result.gaps else result.note)
         for i in ours:
             _st, _sd, dl, dk, status = stage_of(i["steps"], today, cc)
@@ -413,9 +419,9 @@ def collect(conn, cc, client, today, log=print, mod=None, window_days=WINDOW_DAY
                 cc, i["inst_id"], " new" if i["inst_id"] in new else "", i["areas"] or "watched",
                 i["title"][:70], status))
         log("{0}: {1} in the window, {2} on our ground ({3} new){4}, {5:.0f} s.".format(
-            feed, len(listed), len(ours), len(new),
+            feed, n_listed, len(ours), len(new),
             "; {0} gap(s)".format(len(result.gaps)) if result.gaps else "", time.monotonic() - started))
-        total += len(listed)
+        total += n_listed
         kept_total += len(ours)
     refresh_stages(conn, cc, today)
     return total, kept_total, gaps_total

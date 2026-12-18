@@ -40,6 +40,16 @@ an instrument of its own, keyed on the resolution. Enacted ("Public Law")
 is 'disallowed'. The CRA's own clock (60 days of continuous session, the
 Senate's 60 session days for fast-track) is counted in session days that no
 source we read prints, so NO scrutiny_deadline is invented for it.
+
+RECEIVED BY EACH HOUSE (23 October 2026: Chris, parity for the leaders).
+The day a rule reached Congress opens its review window, as an SI's laying
+does in the UK. src/us_cra.py stores every rule each House's Record prints
+among its executive communications (us_cra_receipts: the EC number, the
+title, the date received, the committee). A receipt whose title matches a
+stored rule's EXACTLY (folded, as a resolution's) adds a 'laid' step for that
+House on the date received as printed (else the Record's day), with the EC
+number and the committee; a receipt dated before the rule's first step is
+not about it (the same guard as the resolutions'). Still no window's end.
 """
 
 from __future__ import annotations
@@ -207,6 +217,34 @@ def attach_cra(insts, bills):
     return matched, own
 
 
+RECORD_PAGE = "https://www.govinfo.gov/content/pkg/{0}/html/{1}.htm"
+
+
+def attach_receipts(insts, receipts):
+    """Add a 'laid' step to each stored rule a House received (us_cra_receipts
+    rows as dicts), matched on its exact folded title. Returns the count."""
+    by_title = {}
+    for inst in insts.values():
+        for t in inst.get("fold_titles") or []:
+            by_title.setdefault(t, inst["inst_id"])
+    n = 0
+    for r in receipts:
+        target = by_title.get(fold(r["title"])) if r.get("title") else None
+        when = r.get("received") or r.get("record_date")
+        if not target or not when:
+            continue
+        if min((x["date"] for x in insts[target]["steps"] if x["date"]), default="9999") > when:
+            continue
+        detail = "{0} received{1}{2} (5 U.S.C. 801(a)(1)(A))".format(
+            r["ec_number"], " from the {0}".format(r["agency"]) if r.get("agency") else "",
+            "; referred to the Committee on {0}".format(r["committee"]) if r.get("committee") else "")
+        insts[target]["steps"].append(SL.step("laid", when, house=r["chamber"], detail=detail,
+                                              url=RECORD_PAGE.format(r["package_id"], r["granule_id"])
+                                              if r.get("package_id") and r.get("granule_id") else None))
+        n += 1
+    return n
+
+
 def read(conn, client, today, log):
     try:
         cur = conn.execute("SELECT * FROM us_fr_documents WHERE doc_type IN ('Proposed Rule', 'Rule')")
@@ -225,6 +263,15 @@ def read(conn, client, today, log):
             matched + own, matched, own)
     except Exception as exc:                                # noqa: BLE001
         gaps.append("us_bills unreadable (CRA resolutions not read): {0}".format(str(exc)[:160]))
+    try:
+        cur = conn.execute("SELECT * FROM us_cra_receipts WHERE title IS NOT NULL")
+        cols = [c[0] for c in cur.description]
+        laid = attach_receipts(insts, [dict(zip(cols, r)) for r in cur.fetchall()])
+        held = conn.execute("SELECT COUNT(*), MIN(date) FROM us_cra_days WHERE status='read'").fetchone()
+        note += "; {0} receipt(s) by a House under the CRA joined to a rule (the Record's communications, " \
+                "{1} day(s) read since {2})".format(laid, held[0] or 0, held[1] or "none")
+    except Exception as exc:                                # noqa: BLE001 - an old store: no receipts yet
+        note += "; CRA receipts not read ({0})".format(str(exc)[:80])
     for inst in insts.values():
         inst.pop("fold_titles", None)
     if not rows:
