@@ -478,6 +478,11 @@ TAS_QUESTION = re.compile(r"((?:The )?question is (?:that|whether)\b.*)", re.I)
 TAS_HEADING = re.compile(r"\bBill\s+\d{4}\b", re.I)
 
 
+# Some 2014 Hansards hold a whole side's list in one cell, its names run
+# together ("Mr Booth (Teller) Mr McKim Mr Morris"): split before each title.
+TAS_CELL_SPLIT = re.compile(r"\s+(?=(?:Mr|Mrs|Ms|Miss|Dr|Prof)\.?\s)")
+
+
 def parse_tas(body):
     """Divisions from a Tasmanian Hansard's body (docx_body)."""
     out = []
@@ -502,10 +507,11 @@ def parse_tas(body):
                 pairs = True
                 continue
             for c, cell in enumerate(row[:2]):
-                got = clean_name(cell)
-                if got:
-                    side = "pair" if pairs else ("aye" if c == 0 else "no")
-                    d["votes"].append((got[0], side, got[1]))
+                for part in TAS_CELL_SPLIT.split(cell or ""):
+                    got = clean_name(part)
+                    if got:
+                        side = "pair" if pairs else ("aye" if c == 0 else "no")
+                        d["votes"].append((got[0], side, got[1]))
         # After the table: PAIRS given as paragraphs, then the result.
         in_pairs = False
         for kind2, val2 in body[k + 1:k + 16]:
