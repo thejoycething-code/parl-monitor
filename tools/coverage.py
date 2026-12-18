@@ -1895,6 +1895,9 @@ ON_DEMAND = {
     "EU verbatim Wayback backfill": "run by hand on the Mac Mini (jobs/eu-cre-wayback-backfill.sh, "
                                     "18 December 2026): EU speeches' words 2019-21 from archived "
                                     "verbatim reports; no cadence is expected.",
+    "UN GA speeches backfill": "run by hand on the Mac Mini (jobs/un-ga-speeches-backfill.sh, "
+                               "18 December 2026): states' speeches 2010 on from the General "
+                               "Assembly's verbatim records; no cadence is expected.",
     "EU Parltrack backfill": "run by hand on the Mac Mini (jobs/eu-parltrack-backfill.sh, "
                              "17 December 2026): EU roll calls 2010 to June 2019 from "
                              "Parltrack's dumps; no cadence is expected.",
@@ -2126,6 +2129,8 @@ ONCE_EVER = {
                        "December 2026) of a discontinued dataset: last_seen moves only when re-run",
     "eu_debate_turns": "a backfill run by hand (jobs/eu-parltrack-speeches-backfill.sh, 17 "
                        "December 2026), not a feed: last_seen moves only when it is re-run",
+    "un_speeches": "a backfill run by hand (jobs/un-ga-speeches-backfill.sh, 18 December "
+                   "2026), not a feed: last_seen moves only when it is re-run",
     "un_resolutions": "a backfill run by hand (jobs/un-dl-votes-backfill.sh, 17 December "
                       "2026), not a feed: last_seen moves only when it is re-run",
     "un_documents": "UN pipeline is paused",

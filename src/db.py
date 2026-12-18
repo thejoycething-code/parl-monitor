@@ -659,6 +659,16 @@ CREATE TABLE IF NOT EXISTS un_resolutions (
   first_seen TEXT, last_seen TEXT
 );
 CREATE INDEX IF NOT EXISTS un_resolutions_date ON un_resolutions(date);
+-- What each state said on our ground in the General Assembly's plenary, 2010
+-- on, from its verbatim records (tools/un_ga_speeches.py, 18 December 2026).
+-- States, not members: nothing here feeds a member's score.
+CREATE TABLE IF NOT EXISTS un_speeches (
+  speech_id TEXT PRIMARY KEY,     -- 'A/77/PV.55#5' (order in the record)
+  symbol TEXT NOT NULL, body TEXT, date TEXT,
+  speaker TEXT, state TEXT, agenda_item TEXT, words TEXT,
+  areas TEXT, matched_terms TEXT, tier INTEGER, url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS un_state_votes (
   record_id TEXT NOT NULL,
   state_code TEXT NOT NULL,       -- ISO 3166 alpha-3 as the Library prints it
@@ -2727,6 +2737,7 @@ TABLES = (
     "eu_council_acts",
     "eu_council_positions",
     "un_state_votes",
+    "un_speeches",
     "sp_items",
     "sp_members",
     "sp_affiliations",
