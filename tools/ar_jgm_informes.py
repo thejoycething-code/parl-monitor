@@ -76,9 +76,10 @@ import ar_hcdn_actas as hca  # noqa: E402  (link, date and refusal helpers)
 CC = "ar"
 FEED = "ar-jgm-informes"
 KIND = "jgm-informe"
-READER = "jgm-5"                     # bump when the parser changes: informes are read again
+READER = "jgm-6"                     # bump when the parser changes: informes are read again
 # earlier readers whose reads still stand, but for the informes listed (read again)
-STILL_GOOD = {}                      # jgm-5 (16 Dec): every informe read again for its PDF date
+# jgm-6 (18 Dec): the dashed layout ('25- ...'); only N° 83 is read again
+STILL_GOOD = {"jgm-5": {83}}
 KIND_REPLACED = "jgm-informe-replaced"
 INDEX = "https://www.hcdn.gob.ar/secparl/dgral_info_parlamentaria/informes/index.html"
 HOSTS = ("www.hcdn.gob.ar", "www2.hcdn.gob.ar", "www3.hcdn.gob.ar", "www4.hcdn.gob.ar")
@@ -110,6 +111,8 @@ _MULTI = re.compile(r"\n{3,}")
 # Informes before about 2016 number the questions plainly ('5. ¿Está en la agenda...')
 # and print 'RESPUESTA: MINISTERIO DE ...' under each.
 _NUMBERED = re.compile(r"(?m)^[ \t]*(\d{1,4})[ \t]*[.)][ \t]+(?=\S)")
+# N° 83 (2014) numbers them '25- Acompañe cuadro...', restarting per senator.
+_DASHED = re.compile(r"(?m)^[ \t]*(\d{1,4})[ \t]*[-\u2013][ \t]+(?=\S)")
 _ANY_DATE = re.compile(r"\b(\d{1,2})\s+de\s+([a-z]+)\s+(?:de|del)\s+(\d{4})\b|\b(\d{1,2})/(\d{1,2})/(\d{4})\b")
 
 
@@ -354,7 +357,10 @@ def questions_nmark(text):
     return out
 
 
-def questions_anchored(text):
+LONG_Q = 2000      # a longer dashed question has swallowed the answer before it
+
+
+def questions_anchored(text, numbered=_NUMBERED):
     """questions_numbered for an informe not printed in number order (N° 84:
     questions 59-77 answered 2,000 pages later): each RESPUESTA is the
     answer to the numbered question just before it. Between two RESPUESTAs
@@ -362,7 +368,7 @@ def questions_anchored(text):
     (the answer before it may hold its own '1.' lists), else the highest."""
     t = text or ""
     resp = list(_RESPUESTA.finditer(t))
-    cands = list(_NUMBERED.finditer(t))
+    cands = list(numbered.finditer(t))
     out, prev_end, last, ci = [], 0, 0, 0
     for k, r in enumerate(resp):
         inside = []
@@ -375,6 +381,12 @@ def questions_anchored(text):
             up = [m for m in inside if int(m.group(1)) > last]
             m = min(up, key=lambda x: int(x.group(1))) if up else max(inside, key=lambda x: int(x.group(1)))
             q = _clean(t[m.end():r.start()])
+            if numbered is _DASHED and len(q) > LONG_Q:
+                # the question's own number was not printed: the window holds
+                # the answer before it too; keep the tail, from a sentence start
+                tail = q[-LONG_Q:]
+                cut = max(tail.find(". ") + 2, 0)
+                q = tail[cut:] if 0 < cut < len(tail) // 2 else tail
             # the answer runs to the next question's number, not the next RESPUESTA
             stop = nxt
             later = [c for c in cands[ci:] if c.start() < nxt]
@@ -402,6 +414,9 @@ def parse_questions(text):
     anchored = questions_anchored(text)
     if len(anchored) > 1.3 * len(old):
         old = anchored
+    dashed = questions_anchored(text, _DASHED)
+    if len(dashed) > 1.3 * max(len(old), len(items)):
+        old = dashed
     if len(old) <= len(items):
         return items
     ranges = bloc_ranges(text)

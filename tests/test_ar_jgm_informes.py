@@ -283,6 +283,19 @@ class IndexFirstLayoutTest(unittest.TestCase):
         self.assertEqual(sorted(i["n"] for i in got), list(range(1, 40)))
         self.assertEqual(got[0]["answer"], "Se informa 1.")
 
+    def test_dashed_layout(self):
+        parts = ["\nPREAMBULO\n"]
+        for n in list(range(1, 12)) + list(range(1, 8)) + list(range(12, 30)):
+            parts.append("\n{0}- ¿Pregunta numero {0} del senador?\nRESPUESTA\n\nSe informa {0}.\n".format(n))
+        items = jgm.parse_questions("".join(parts))
+        self.assertEqual(len(items), 36)
+        self.assertEqual(items[11]["n"], 1)
+        self.assertEqual(items[0]["answer"], "Se informa 1.")
+
+    def test_only_83_redone_from_jgm5(self):
+        self.assertFalse(jgm.current("83", {"reader": "jgm-5", "questions": 43}))
+        self.assertTrue(jgm.current("84", {"reader": "jgm-5", "questions": 643}))
+
     def test_redo_82_87(self):
         self.assertFalse(jgm.current("87", {"reader": "jgm-3", "questions": 78}))
         self.assertTrue(jgm.current("110", {"reader": jgm.READER, "questions": 377}))
