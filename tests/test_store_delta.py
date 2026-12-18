@@ -242,6 +242,15 @@ class SchemaTests(Base):
         self.merge()
         self.assertEqual(self.rows("SELECT * FROM members"), [(1, "Ana", "X")])
 
+    def test_a_table_rebuilt_empty_keeps_the_rows_here(self):
+        self.mine.executescript("""
+            DROP TABLE members;
+            CREATE TABLE members (id INTEGER PRIMARY KEY, name TEXT, party TEXT);
+        """)
+        self.merge()
+        self.assertTrue(self.rows("SELECT count(*) FROM members")[0][0] > 0)
+        self.assertIn("  members: rebuilt empty by the job, kept here", self.logs)
+
     def test_a_dropped_table_is_kept(self):
         self.mine.execute("DROP TABLE log_lines")
         self.merge()

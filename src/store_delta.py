@@ -572,6 +572,14 @@ def _apply_all(conn, summary, log):
         if mode == "rebuilt":
             if name in views:
                 raise Conflict("{0}: rebuilt as a table by the job, a view here".format(name))
+            if name in have and not _count(conn, up) and conn.execute(
+                    "SELECT 1 FROM main.{0} LIMIT 1".format(q(name))).fetchone():
+                # 18 December 2026: a migration re-created un_delegates in
+                # lanes whose copy held none of its rows; every save then
+                # emptied the published 71,333 and was refused at publish.
+                # An empty rebuild never replaces rows here.
+                log("  {0}: rebuilt empty by the job, kept here".format(name))
+                continue
             if name in have:
                 conn.execute("DROP TABLE main.{0}".format(q(name)))
             conn.execute(ddl)
