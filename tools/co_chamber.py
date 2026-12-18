@@ -440,5 +440,185 @@ def process(run, doc_id, key, url, kind, text, rolls, former=()):
             "ground".format(key, chamber, actas[-1][2] if actas else "undated", len(said), named, matched))
 
 
+
+# --- the committees (18 December 2026) -------------------------------------------------
+#
+# The committees' actas are printed in the same Gaceta under 'ACTAS DE COMISIÓN':
+# the Cámara's and the Senate's seven standing committees and the legal ones. A
+# quarter of the issues the ledger called 'other' in a sample of 2024 and 2025
+# (10 of 36). An acta opens 'COMISIÓN PRIMERA CONSTITUCIONAL PERMANENTE ACTA
+# NÚMERO 44 DE 2025 (mayo 6)' (or 'AUDIENCIA PÚBLICA NÚMERO 42 DE 2024 (mayo 9)').
+# A member's contribution opens on one of
+#     'La Presidencia concede el uso de la palabra al honorable Representante
+#      Jorge Eliécer Tamayo Marulanda:'          (the name may wrap)
+#     'Representante Ana Paola García Soto:'      (a line of its own)
+#     'honorable Senadora Nadia Blel Scaff:'
+# and runs to the next voice. The chair ('Presidente:', 'Presidente; honorable
+# Representante X:') and the secretary are never stored; nor, yet, are guests.
+#
+# Issues that were filed 'other' before the check existed are asked for page 1
+# again in a --term run (two small requests each) and those that are committee
+# actas read whole. A weekly run reads the new ones the ledger files as such.
+
+COMMITTEE_READER = "k1"
+PROBED = "p1"
+MAX_COMMITTEE_ISSUES = 6         # committee actas a weekly run reads, at most
+_COMMITTEE_ACTA = re.compile(
+    r"(?:COMISI[OÓ]N\s+(?!COMISI)(?P<committee>[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ ,\n]{2,220}?)\s+)?"
+    r"(?:ACTA|AUDIENCIA\s+P[UÚ]BLICA)\s+N[UÚ]MERO\s+(?P<num>\d+)\s+DE\s+(?P<year>\d{4})\s*"
+    r"\(\s*(?P<month>[A-Za-záéíóú]+)\s+(?P<day>\d{1,2})\s*\)")
+_MEMBER_HEAD = re.compile(
+    r"^(?:(?P<lead>La\s+Presidencia\s+(?:le\s+)?concede\s+el\s+uso\s+de\s+la\s+palabra\s+(?:al|a\s+la|a)\s+)|"
+    r"(?P<chair>(?:Presidente|Presidenta|Vicepresident[ea])\s*[;,]\s*)|"
+    r"(?P<secretary>(?:Sub)?[Ss]ecretari[oa]\s*[;,]\s*))?"
+    r"(?:(?:el|la)\s+)?(?:[Hh]onorable\s+)?(?P<who>Representante|Senadora?)\s+(?P<name>" + _NAME + r")\s*:",
+    re.M)
+# Any other voice: the contribution above ends.
+_COMMITTEE_CLOSE = re.compile(
+    r"^(?:La\s+Presidencia\b|(?:Presidente|Presidenta|Vicepresident[ea]|(?:Sub)?[Ss]ecretari[oa])\b[^:\n]{0,90}[:;]|"
+    r"(?:Interviene|Intervenci[oó]n)\b|(?:(?:El|La)\s+)?(?:[Dd]octora?|[Ss]eñora?|(?:Vice)?[Mm]inistr[oa])\b[^:\n]{0,140}:)",
+    re.M)
+
+
+def committee_actas(text):
+    """[(offset, committee or None, acta number, ISO date)] of every committee acta
+    heading in the text."""
+    out = []
+    for m in _COMMITTEE_ACTA.finditer(text or ""):
+        month = gaceta.MONTHS.get(fold(m.group("month")))
+        if not month:
+            continue
+        try:
+            date = datetime.date(int(m.group("year")), month, int(m.group("day"))).isoformat()
+        except ValueError:
+            continue
+        committee = " ".join((m.group("committee") or "").split()).strip(" ,") or None
+        out.append((m.start(), committee, int(m.group("num")), date))
+    return out
+
+
+def committee_heads(text):
+    """[(role, name)] of the voices a committee acta's text gives, in order:
+    ('member', name) for a member, ('chair', None) and ('secretary', None)."""
+    return [(t["role"], t["name"]) for t in committee_contributions(text, keep_all=True)]
+
+
+def committee_contributions(text, keep_all=False):
+    """[{'offset', 'role', 'who', 'name', 'text'}] of the members' contributions
+    (and with keep_all the chair's and secretary's turns, no words)."""
+    heads = []
+    for m in _MEMBER_HEAD.finditer(text or ""):
+        role = "chair" if m.group("chair") else "secretary" if m.group("secretary") else "member"
+        name = clean_name(m.group("name")) if role == "member" else None
+        if role == "member" and name is None:
+            continue
+        heads.append((m.start(), m.end(), role, m.group("who"), name))
+    for m in _COMMITTEE_CLOSE.finditer(text or ""):
+        if not any(a <= m.start() < b for a, b, *_r in heads):
+            role = "secretary" if re.match(r"(?:Sub)?[Ss]ecretari", m.group(0)) else \
+                "chair" if re.match(r"Presiden|Vicepresiden", m.group(0)) and m.group(0).rstrip().endswith(":") \
+                and len(m.group(0).split()) <= 2 else "other"
+            heads.append((m.start(), m.end(), role, None, None))
+    heads.sort()
+    out = []
+    for i, (start, end, role, who, name) in enumerate(heads):
+        if role in ("chair", "secretary"):
+            if keep_all and (not out or out[-1]["role"] != role or True):
+                out.append({"offset": start, "role": role, "who": None, "name": None, "text": ""})
+            continue
+        if role != "member":
+            continue
+        stop = heads[i + 1][0] if i + 1 < len(heads) else len(text)
+        out.append({"offset": start, "role": "member", "who": who, "name": name,
+                    "text": prose(text[end:stop])})
+    return out
+
+
+def committee_due(conn, doc_id):
+    version, status = cs.read_state(conn, CC, doc_id)
+    return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
+
+
+def committees(run):
+    """The committees' actas of a year (--term) or, weekly, the newest the ledger
+    knows. A year's issues filed 'other' are asked for page 1 again first."""
+    year = int(run.term) if run.term else None
+    kinds = ("comision_acta", "other") if year else ("comision_acta",)
+    rows = run.conn.execute(
+        "SELECT gaceta_key, year, number, kind FROM co_gacetas WHERE kind IN ({0}) "
+        "AND (? IS NULL OR year = ?) ORDER BY year DESC, number DESC".format(",".join("?" * len(kinds))),
+        kinds + (year, year)).fetchall()
+    rolls, former, done = rosters(run.conn), former_members(), 0
+    run.log("  [comisiones] {0} issue(s) to look at".format(len(rows)))
+    for key, y, number, kind in rows:
+        doc_id = "gaceta/" + key
+        if not committee_due(run.conn, doc_id):
+            continue
+        if year is None and done >= MAX_COMMITTEE_ISSUES:
+            run.log("  [comisiones] {0} read, the most one run reads; the rest next run".format(done))
+            return
+        if run.out_of_time("committee actas", done):
+            return
+        done += 1
+        if kind == "other":
+            try:
+                kind, _page1 = gaceta.peek(run.client, y, number)
+            except FetchError as exc:
+                run.gap("gaceta {0}: page 1 unreadable: {1}".format(key, str(exc)[:100]))
+                continue
+            if kind != "comision_acta":
+                run.read(doc_id, "committee-probe", None, PROBED, 0, 0, 0, "read")
+                run.conn.commit()
+                continue
+            run.conn.execute("UPDATE co_gacetas SET kind='comision_acta' WHERE gaceta_key=?", (key,))
+        try:
+            text = issue_text(run, y, number)
+        except (FetchError, ValueError) as exc:
+            run.gap("gaceta {0} is unreadable: {1}".format(key, str(exc)[:100]))
+            continue
+        except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
+            run.gap("gaceta {0}: no text ({1})".format(key, str(exc)[:80]))
+            continue
+        process_committee(run, doc_id, key, gaceta.url_for(y, number), text, rolls, former)
+        run.conn.commit()
+
+
+def process_committee(run, doc_id, key, url, text, rolls, former=()):
+    text = tidy(text)
+    actas = committee_actas(text)
+    said = committee_contributions(text)
+    if not actas:
+        run.gap("gaceta {0}: no committee acta heading with a date, {1} contribution(s) not stored".format(
+            key, len(said)), permanent=True)
+    none = cs.classify_title(run.taxes, "")
+    matched = chars = named = 0
+    for n, t in enumerate(said if actas else (), 1):
+        if not t["text"]:
+            continue
+        chars += len(t["text"])
+        before = [a for a in actas if a[0] <= t["offset"]] or actas[:1]
+        _off, committee, acta, date = before[-1]
+        chamber, chamber_name = KINDS["camara_acta" if t["who"] == "Representante" else "senado_acta"]
+        hit = resolve(t["name"], chamber, rolls)
+        if not (hit and hit[1]):
+            party = former_party(t["name"], chamber, date, former)
+            hit = (hit[0] if hit else None, party) if hit or party else None
+        named += hit is not None
+        m = cs.classify_speech(run.taxes, t["text"], none)
+        if not m:
+            continue
+        matched += 1
+        where = "Comisión " + committee.title() if committee else "Comisión"
+        run.speech({"speech_id": "{0}#k{1}".format(doc_id, n), "doc_id": doc_id, "date": date,
+                    "chamber": chamber_name, "debate_id": cs.short_id(doc_id, "k", str(acta)),
+                    "debate": "{0}, acta {1}".format(where, acta)[:400],
+                    "speaker": t["name"], "party": hit[1] if hit else None, "role": "member",
+                    "person_id": hit[0] if hit else None, "text": t["text"], "url": url,
+                    "title_areas": none.areas}, m)
+    run.read(doc_id, "committees", actas[-1][3] if actas else None, COMMITTEE_READER,
+             len(said), matched, chars, "read")
+    run.log("  [comisiones] {0} {1}: {2} contribution(s), {3} by a member on the roster, {4} on our "
+            "ground".format(key, actas[-1][3] if actas else "undated", len(said), named, matched))
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches, "committees": committees}, doc=__doc__, configure=configure))
