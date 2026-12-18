@@ -1892,6 +1892,9 @@ ON_DEMAND = {
     "EU Council votes backfill": "run by hand on the Mac Mini (jobs/eu-council-votes-backfill.sh, "
                                  "17 December 2026): Council of the EU votes 2009 to May 2023 from the "
                                  "archived open dataset; no cadence is expected.",
+    "EU verbatim Wayback backfill": "run by hand on the Mac Mini (jobs/eu-cre-wayback-backfill.sh, "
+                                    "18 December 2026): EU speeches' words 2019-21 from archived "
+                                    "verbatim reports; no cadence is expected.",
     "EU Parltrack backfill": "run by hand on the Mac Mini (jobs/eu-parltrack-backfill.sh, "
                              "17 December 2026): EU roll calls 2010 to June 2019 from "
                              "Parltrack's dumps; no cadence is expected.",
