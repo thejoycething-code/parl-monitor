@@ -327,6 +327,27 @@ class MemberResolveTest(unittest.TestCase):
                          "diputados/duarte-georgina")
         self.assertIsNone(per.resolve_member(dip, "DUARTE PATIÑO DE PEZET,", "FUERZA POPULAR"))
 
+    def test_a_misspelt_title_links_by_its_address(self):
+        # The site retitled Abensur 'Abensuro Pinasco, Jaimesss Américo'
+        # (15 December 2026); its address kept the name the record prints.
+        self.conn.execute("UPDATE pe_members SET name='Abensuro Pinasco, Jaimesss Américo' "
+                          "WHERE member_key='diputados/abensur-pinasco-jaime-americo'")
+        dip = per.member_index(self.conn, "diputados")
+        for printed in ("ABENSUR PINASCO, JAIME AMÉRICO", "ABENSUR PINASCO, JAIME"):
+            self.assertEqual(per.resolve_member(dip, printed), "diputados/abensur-pinasco-jaime-americo")
+        self.assertIsNone(per.resolve_member(dip, "PINASCO, JAIME"))   # two words are no address
+
+    def test_relink_fills_stored_rows_once(self):
+        self.conn.execute("UPDATE pe_members SET name='Abensuro Pinasco, Jaimesss Américo' "
+                          "WHERE member_key='diputados/abensur-pinasco-jaime-americo'")
+        self.conn.execute("INSERT INTO pe_divisions (division_key, chamber, date) "
+                          "VALUES ('diputados/1-1-1', 'diputados', '2026-12-03')")
+        for name in ("ABENSUR PINASCO, JAIME AMÉRICO", "ABENSUR PINASCO, JAIME"):
+            self.conn.execute("INSERT INTO pe_votes (division_key, name_raw, position) VALUES (?,?,'SI')",
+                              ("diputados/1-1-1", name))
+        self.assertEqual(per.relink(self.conn), 1)   # never a second row of one vote
+        self.assertEqual(per.relink(self.conn), 0)
+
     def test_store_division_resolves_every_senator(self):
         [d] = per.parse_vote_page(text("senado_20261007_vote_10009.txt"), "senado")
         key, _areas = per.store_division(self.conn, d, "u", TAX, WL, TODAY)
