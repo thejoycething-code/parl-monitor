@@ -6,6 +6,13 @@
    "index_status": "read",
    "links": 146,
    "newest": 146,
+   "requests": 2
+  },
+  {
+   "date": "2026-12-18",
+   "index_status": "read",
+   "links": 146,
+   "newest": 146,
    "requests": 3
   },
   {
@@ -77,13 +84,6 @@
    "links": 0,
    "newest": null,
    "requests": 1
-  },
-  {
-   "date": "2026-11-21",
-   "index_status": null,
-   "links": 0,
-   "newest": null,
-   "requests": 0
   }
  ],
  "latest": {
@@ -95,23 +95,9 @@
   "index_url": "https://docs.google.com/spreadsheets/d/1mIdBUktztBamiB12FRcX7LbmubRo0QtYGlLUuc_gaRA/gviz/tq?tqx=out:csv&sheet=Hoja%201",
   "links": 146,
   "newest": 146,
-  "read": [
-   {
-    "answered": 628,
-    "blocs": [],
-    "bytes": 12032174,
-    "chars": 2408471,
-    "date": "2014-03-01",
-    "number": 83,
-    "on_ground": 40,
-    "questions": 629,
-    "reader": "jgm-6",
-    "sample": "2014 - “Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo” INFORME DEL JEFE DE GABINETE DE MINISTROS Contador Jorge Milton CAPITANICH A LA HONORABLE CAMARA DE SENADORES DE LA NACIÓN INFORME Nº 83 12 de Marzo 2014 Honorable Cámara de Senadores de la Nación Informe N° 83 Jefatura de Gabinete de Ministros PODER EJECUTIVO NACIONAL PRESIDEN",
-    "url": "https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2083%20-%20Senado.pdf"
-   }
-  ],
+  "read": [],
   "reader": "jgm-6",
-  "requests": 3
+  "requests": 2
  },
  "read": {
   "100": {
@@ -540,14 +526,10 @@
   },
   "83": {
    "answered": 628,
-   "blocs": [],
-   "bytes": 12032174,
-   "chars": 2408471,
    "date": "2014-03-01",
    "on_ground": 40,
    "questions": 629,
    "reader": "jgm-6",
-   "sample": "2014 - “Año de Homenaje al Almirante Guillermo Brown, en el Bicentenario del Combate Naval de Montevideo” INFORME DEL JEFE DE GABINETE DE MINISTROS Contador Jorge Milton CAPITANICH A LA HONORABLE CAMARA DE SENADORES DE LA NACIÓN INFORME Nº 83 12 de Marzo 2014 Honorable Cámara de Senadores de la Nación Informe N° 83 Jefatura de Gabinete de Ministros PODER EJECUTIVO NACIONAL PRESIDEN",
    "url": "https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2083%20-%20Senado.pdf"
   },
   "84": {
