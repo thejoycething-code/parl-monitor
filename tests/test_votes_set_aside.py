@@ -207,7 +207,7 @@ class PeruRecordTests(Base):
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_votes ORDER BY 1, 2"), votes)
         self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
         self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
-        self.assertEqual(vsa.APPROVED["pediv"], 28)
+        self.assertEqual(vsa.APPROVED["pediv"], 45)
 
     def test_a_whole_copy_moves_with_its_votes_and_both_come_back(self):
         (key, kept, _), = vsa.WHOLE_COPIES
@@ -253,6 +253,25 @@ class PeruRecordTests(Base):
         self.assertEqual(rows(self.conn, "SELECT division_key, kept FROM pe_divisions_set_aside ORDER BY 1"),
                          sorted([(gone, kept), (dated, kept5)]))
         self.assertEqual(vsa.restore(self.conn, "pediv"), (2, 0))
+
+
+    def test_the_seventeen_by_page_move_only_while_their_copy_agrees(self):
+        (gone, kept), (votes, kept2), (wrong, kept3), (other, kept4) = vsa.PAGES[:4]
+        self.record(gone, None, 0, date="2011-10-06")
+        self.record(kept, "20:50", 1, 3, date="2011-10-06")                   # another minute is fine
+        self.record(votes, None, 0, 1, date="2011-10-20")                     # a member's vote: stays
+        self.record(kept2, "16:59", 1, 3, date="2011-10-20")
+        self.record(wrong, None, 0, date="2011-12-14")
+        self.record(kept3, "17:14", 1, 3, date="2011-12-14")
+        self.conn.execute("UPDATE pe_divisions SET yes=6 WHERE division_key=?", (kept3,))   # totals differ: stays
+        self.record(other, None, 0, date="2015-10-01")
+        self.record(kept4, "16:06", 1, 3, date="2015-10-01", url="v")         # another scan: stays
+        before = rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1")
+        self.assertEqual(vsa.move(self.conn, "pediv", TODAY)["moved"], 1)
+        self.assertEqual(rows(self.conn, "SELECT division_key, kept FROM pe_divisions_set_aside"), [(gone, kept)])
+        self.assertEqual(vsa.restore(self.conn, "pediv"), (1, 0))
+        self.assertEqual(rows(self.conn, "SELECT * FROM pe_divisions ORDER BY 1"), before)
+        self.assertEqual(len(vsa.PAGES), 17)
 
 
 class ChileTests(Base):

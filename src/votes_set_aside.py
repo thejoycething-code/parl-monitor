@@ -33,7 +33,10 @@ Only these, and nothing else:
       member's vote, moves; the one that adds up stays. Five more by name
       (Chris, 15 December 2026): NAMED below, each moved only while it still
       holds totals and no member's vote and its full copy of the same scan and
-      minute is there.
+      minute is there. Seventeen more by name (Chris, 18 December 2026): PAGES
+      below, the empty second copy of a sheet stored whole, moved only while
+      it holds no member's vote and the copy that stays is the same scan's
+      same page, adds up, holds votes and agrees with every total it printed.
 
   ca  Canada. Until 11 December 2026 a page break in a Prince Edward Island
       Journal split one division into two; the re-read makes it whole and
@@ -56,7 +59,7 @@ import os
 import re
 import unicodedata
 
-APPROVED = {"be": 26375, "pe": 3080, "perow": 72, "cl": 412, "ca": 10, "pediv": 28, "co": 122}
+APPROVED = {"be": 26375, "pe": 3080, "perow": 72, "cl": 412, "ca": 10, "pediv": 45, "co": 122}
 
 SCHEMA = {
     "be": """CREATE TABLE IF NOT EXISTS ch_canton_divisions_set_aside (
@@ -248,7 +251,51 @@ def find_pediv(conn):
                 "counts_match=1 AND EXISTS (SELECT 1 FROM pe_votes v WHERE v.division_key=d.division_key)",
                 (kept,) + tuple(have)).fetchone():
             out.append(((key,), reason, kept))
+    taken = {k for k, _, _ in out}
+    for key, kept in PAGES:
+        if (key,) not in taken and same_page(conn, key, kept):
+            out.append(((key,), "the same sheet stored whole under another key", kept))
     return out
+
+
+# (moves, stays): the empty second copies of sheets stored whole, read 16
+# December 2026 and set aside on Chris's yes of 18 December. The minute is not
+# compared: one copy may have none, or another reading of it (20:18, 20:13).
+PAGES = (
+    ("congreso/sicr-2011-10-06-0000-p9", "congreso/sicr-2011-10-06-2050-p9"),
+    ("congreso/sicr-2011-10-20-0000-p12", "congreso/sicr-2011-10-20-1659-p12"),
+    ("congreso/sicr-2011-12-14-0000-p8", "congreso/sicr-2011-12-14-1714-p8"),
+    ("congreso/sicr-2015-10-01-0000-p19", "congreso/sicr-2015-10-01-1606-p19"),
+    ("congreso/sicr-2015-10-15-1744-p16", "congreso/sicr-2015-10-15-0000-p16"),
+    ("congreso/sicr-2015-11-05-0000-p20", "congreso/sicr-2015-11-05-1844-p20"),
+    ("congreso/sicr-2015-11-11-2022-p7", "congreso/sicr-2015-11-11-0000-p7"),
+    ("congreso/sicr-2015-11-19-0000-p51", "congreso/sicr-2015-11-19-2030-p51"),
+    ("congreso/sicr-2013-03-23-1109-p3", "congreso/sicr-2018-03-23-1109-p3"),
+    ("congreso/sicr-2021-04-23-1143-p6", "congreso/sicr-2021-04-23-0000-p6"),
+    ("congreso/sicr-2021-04-23-0000-p24", "congreso/sicr-2021-04-23-1636-p24"),
+    ("congreso/sicr-2021-05-06-2018-p27", "congreso/sicr-2021-05-06-2013-p27"),
+    ("congreso/sicr-2021-05-13-1422-p18", "congreso/sicr-2021-05-13-0000-p18"),
+    ("congreso/sicr-2021-05-33-2204-p36", "congreso/sicr-2021-05-13-2204-p36"),
+    ("congreso/sicr-2021-05-14-1240-p24", "congreso/sicr-2021-05-14-0000-p24"),
+    ("congreso/sicr-2021-05-21-0000-p36", "congreso/sicr-2021-05-21-1904-p36"),
+    ("congreso/sicr-2021-06-16-0000-p11", "congreso/sicr-2021-06-16-1519-p11"),
+)
+
+
+def same_page(conn, key, kept):
+    """`key` holds totals and no vote; `kept` is the same scan's same page, adds
+    up, holds votes, and agrees with every total `key` printed."""
+    if key.rsplit("-", 1)[-1] != kept.rsplit("-", 1)[-1]:
+        return False
+    cols = "source_url, yes, no, abstain, counts_match"
+    a, b = (conn.execute("SELECT {0} FROM pe_divisions WHERE division_key=? AND chamber='congreso'".format(cols),
+                         (k,)).fetchone() for k in (key, kept))
+    if not a or not b or a[0] != b[0] or a[-1] != 0 or b[-1] != 1:
+        return False
+    if any(x is not None and x != y for x, y in zip(a[1:4], b[1:4])):
+        return False
+    has = [conn.execute("SELECT 1 FROM pe_votes WHERE division_key=? LIMIT 1", (k,)).fetchone() for k in (key, kept)]
+    return has[0] is None and has[1] is not None
 
 
 # Records that hold their members' votes too, each moved with them (to
