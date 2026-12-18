@@ -66,6 +66,7 @@ One more, read by eye on 18 December 2026: 15 March 2018, 18:59, bill 1684 (Ilo 
 One more, read by eye on 18 December 2026: 28 October 2021, 11:08, reconsideration of waiving the second vote on the substitute text of bill 296 (the 2022 regional and municipal elections), 79-33-3. The stored yes count was a misreading (73) of the printed 79. Herrera Mamani's row is blacked out on the sheet and outside its totals, so he is left off it.
 One more, read by eye on 18 December 2026: 29 December 2022, 01:15 (session of 28 December), reconsideration of waiving the second vote on bills 94, 150, 436, 553 and 796 (aquaculture), 80-19-1. The stored NO count (159) was a misreading of the printed 19. Díaz Monago's row is blacked out on the sheet, so he is left off it.
 Two more, read by eye on 18 December 2026, both of 29 April 2025: 16:28, the clarification of the firearms registration and amnesty law (bills 6569 and 9215), 75-7-2, with the chair counted under no response; and 18:35, the amendment to Law 30364 on violence against women (bills 2921 and others), 79-4-8, with the chair counted among the absent. Two codes sit under a stamp (Zegarra Saboya SI on the first, Zeta Chunga aus on the second): both are legible through it and are the only reading the printed totals allow.
+Two more, read by eye on 18 December 2026, both of 30 October 2018 on bill 643 (customs revenue for Callao): 16:45, 67-0-0, and 16:47, the exoneration of the second vote, 61-0-3. Nine members on each are printed CO (Comision Ordinaria, away on committee business) and are stored as COM, a position that is never scored (Chris, 18 December 2026). The chair is counted under no response.
 29 April 2025 18:35 is left: it counts whoever presides among the absent.
 """
 
@@ -378,7 +379,11 @@ PRINTED_MORE = {        # every total the sheet prints, its time, and the member
     "congreso/31355-47795-08683": ({"SI": 75, "NO": 7, "ABST": 2, "SR": 13, "AUS": 26, "LO": 0, "LE": 6,
                                    "LP": 1, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "16:28", 130),
     "congreso/31355-47806-08693": ({"SI": 79, "NO": 4, "ABST": 8, "SR": 4, "AUS": 20, "LO": 4, "LE": 7,
-                                   "LP": 4, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:35", 130)}
+                                   "LP": 4, "COM": 0, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 0}, "18:35", 130),
+    "congreso/09387-13695-01844": ({"SI": 67, "NO": 0, "ABST": 0, "SR": 6, "AUS": 30, "LO": 7, "LE": 7,
+                                   "LP": 1, "COM": 9, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 2, "F": 0}, "16:45", 129),
+    "congreso/09387-13696-01845": ({"SI": 61, "NO": 0, "ABST": 3, "SR": 9, "AUS": 30, "LO": 7, "LE": 7,
+                                   "LP": 1, "COM": 9, "CEI": 0, "JP": 0, "BAN": 0, "SUS": 2, "F": 0}, "16:47", 129)}
 CODES_2025 = ("SI", "NO", "ABST", "SR", "AUS", "LO", "LE", "LP")
 HELD = ("yes", "no", "abstain", "no_answer", "absent", "on_leave", "time", "counts_match")
 SHEET_SCHEMA = """CREATE TABLE IF NOT EXISTS pe_votes_sheets (

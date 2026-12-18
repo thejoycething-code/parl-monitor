@@ -123,6 +123,7 @@ SCHEMA = (
         member_key   TEXT,               -- NULL unless exactly one member matches
         bancada      TEXT,               -- AT THE VOTE: 'FP', 'JP', ...
         position     TEXT,               -- 'SI' / 'NO' / 'ABST' / 'AUS' / 'LO' / 'LE' / 'LP' / 'LV' / 'SUS' / 'PRES' / 'SR'
+                                         -- / 'COM' (away on committee business, printed CO; never scored)
         inferred     INTEGER,            -- 1: not read, proven from the printed totals (flagged)
         PRIMARY KEY (division_key, name_raw)
     ) WITHOUT ROWID""",

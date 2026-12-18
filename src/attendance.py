@@ -2108,9 +2108,9 @@ VOTE_RECORDS = {
            "d.date FROM pe_votes v JOIN pe_divisions d USING (division_key) LEFT JOIN pe_members m "
            "USING (member_key)",
            {"aus": ABSENT, "le": EXCUSED, "lo": EXCUSED, "lp": EXCUSED, "lv": EXCUSED, "l25a": EXCUSED,
-            "pres": OTHER, "sr": PRESENT},
-           "the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR "
-           "(no answer)"),
+            "com": EXCUSED, "pres": OTHER, "sr": PRESENT},
+           "the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM "
+           "(away on committee business) and SR (no answer)"),
     "do": ("SELECT COALESCE(v.member_key, v.name), COALESCE(m.name, v.name), v.position, d.date "
            "FROM do_votes v JOIN do_divisions d USING (division_key) LEFT JOIN do_members m "
            "USING (member_key)",

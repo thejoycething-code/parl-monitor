@@ -88,6 +88,7 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(P(["SURNAME,", "NAME", "Abst."])[0], "ABST")
         self.assertEqual(P(["SURNAME,", "NAME", "SinRes"])[0], "SR")
         self.assertIsNone(P(["SURNAME,", "NAME", "ao"])[0])
+        self.assertEqual(P(["SURNAME,", "NAME", "CO"])[0], "COM")
 
 
 class StoreTests(unittest.TestCase):

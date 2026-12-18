@@ -295,6 +295,18 @@ class Participation(unittest.TestCase):
         self.assertEqual(att.participation_text(got["10/3"]),
                          "cast a vote in 0 of 1 recorded vote(s) (1 absent)")
 
+    def test_pe_on_committee_is_excused_not_a_vote_cast(self):
+        # Peru's 'CO' (Comision Ordinaria), stored as COM (Chris, 18 December 2026)
+        from src import pe_store
+        conn = sqlite3.connect(":memory:")
+        pe_store.ensure_schema(conn)
+        conn.execute("INSERT INTO pe_divisions (division_key, chamber, date) VALUES ('d1', 'congreso', '2026-09-01')")
+        conn.executemany("INSERT INTO pe_votes (division_key, name_raw, member_key, position) VALUES (?,?,?,?)",
+                         [("d1", "A", "m/a", "SI"), ("d1", "B", "m/b", "COM")])
+        got, basis = att.participation(conn, "pe", TODAY)
+        self.assertEqual((got["m/a"]["cast"], got["m/b"]["cast"], got["m/b"]["excused"]), (1, 0, 1))
+        self.assertIn("COM", basis)
+
     def test_no_figure_where_absences_are_not_recorded(self):
         self.assertEqual(att.participation(fresh(), "fr", TODAY), ({}, None))
         self.assertEqual(att.participation(fresh(), "it", TODAY), ({}, None))  # no tables
