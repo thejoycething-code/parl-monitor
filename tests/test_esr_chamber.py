@@ -204,6 +204,17 @@ class Reader(unittest.TestCase):
         self.assertEqual(items[-1][0], "cl:DSPLN1200001")
         self.assertIn("cl", ch.READERS)
 
+    def test_castilla_leon_committee_list(self):
+        items = ch.parse_cl_list(text("cl-transcripts.html"), "DS(C)")
+        self.assertEqual(len(items), 39)
+        self.assertTrue(all(d.startswith("cl:DSCOM12") for d, _ in items))
+        self.assertTrue(all(u.startswith("https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/12L/DSCOM12")
+                            and u.endswith("A.pdf") for _, u in items))
+        self.assertEqual(ch.CL_COM_PDF.format(11, 7),
+                         "https://sirdoc.ccyl.es/sirdoc/PDF/PUBLOFI/DS/COM/11L/DSCOM1100007A.pdf")
+        self.assertIn("cl-com-11", ch.PAST)
+        self.assertIn("cl-com-12", ch.PAST)
+
     def test_cantabria_plenary_list_skips_committees(self):
         items = ch.parse_cb_list(text("cb-transcripts.html"))
         self.assertTrue(items)
