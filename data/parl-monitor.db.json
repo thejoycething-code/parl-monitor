@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9427681280,
+  "bytes": 9422053376,
   "form": "shards",
   "gz_bytes": 182915270,
-  "gz_total_bytes": 1898745353,
-  "manifest_sha256": "3ec3feead1a6b7fc6962f8d334dd1b0b3ceb83dad91099fa9b49b0fb65a7b28d",
+  "gz_total_bytes": 1898804442,
+  "manifest_sha256": "1ee5aac8a67c5ffe9bbd41f52b7bbcafc1ad494a16fbdf9493b6925416022751",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T07:12:02Z",
-  "sha256": "f53fa402d22913ba0539e99cf57311b6983c96bda203dccf5d69e5c0855f9397",
+  "published_utc": "2026-12-18T07:38:09Z",
+  "sha256": "931ba5ccc0cba7da556961a6e9aaf34f73169ba7e2e854bc5fe4f8b147805d97",
   "shards": {
     "ar": {
       "asset": "store-ar-0584d1a41e796518.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "90c022700fa29bbb8cb15bac49e58dbe457ab6c7a788501db5d7b3ddb335009a"
     },
     "pe": {
-      "asset": "store-pe-4e9633ef378d0fd5.db.gz",
-      "bytes": 384663552,
-      "gz_bytes": 42827676,
-      "gz_sha256": "4e9633ef378d0fd5966ef292c7c2a90e0f1dcd5537cb25cace3a8c25a5393f50",
-      "sha256": "2812111980eb97238f6444e717357e78ba5485bbe1a10d15156a1889865aa92e"
+      "asset": "store-pe-b6376fa978d335ba.db.gz",
+      "bytes": 385503232,
+      "gz_bytes": 42886240,
+      "gz_sha256": "b6376fa978d335baeaa3f337a22739ac5d09188346843536edc5ae3f824daf84",
+      "sha256": "fc4acad384ef58947f14bcab19a6360fb365c9fbcca10c528e56cb5d55c72996"
     },
     "pl": {
       "asset": "store-pl-0810ac6dd91011d1.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "34904a02ec9a9e5083d686af940ac058aa5ed33538facb8fed4676ab16b1d7c4"
     },
     "runs": {
-      "asset": "store-runs-fec07100f97bc24e.db.gz",
+      "asset": "store-runs-f470663a17e83da5.db.gz",
       "bytes": 245760,
-      "gz_bytes": 75653,
-      "gz_sha256": "fec07100f97bc24e4b25dff5837292f44545e88ef4254d46d1abbe209fe43967",
-      "sha256": "576fe2cadfd411ae2d670d5a72401b39c59e47de9173ce881e3ac29bb7403b46"
+      "gz_bytes": 75660,
+      "gz_sha256": "f470663a17e83da5abe8a42590ddc8162fc8b30ba0794496efac6ce02c4511cf",
+      "sha256": "a129466d53ce38162439d4520a8d8c9c1f4691430cc0f20e372a77a1410d54fd"
     },
     "sk": {
       "asset": "store-sk-69a850c8fc4425f3.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "9acf77bcc623fde81ed9d7ade658db88e5a25b40c4493cbb317be678b5d01ab6"
     },
     "un": {
-      "asset": "store-un-7730057d67c740ff.db.gz",
-      "bytes": 32907264,
-      "gz_bytes": 6837167,
-      "gz_sha256": "7730057d67c740ffe5521e0daaa4401833d069bcb298be3190a54b3f94393b5a",
-      "sha256": "3d828decde0e646451936c4cb3e8fd10de79cd711572b698e6177744ac03d3c9"
+      "asset": "store-un-8d118e2edc2c4b2d.db.gz",
+      "bytes": 32919552,
+      "gz_bytes": 6837685,
+      "gz_sha256": "8d118e2edc2c4b2d09eb3f4f9ebcaffebbb4754a70d92ecf93847a67557936c9",
+      "sha256": "10d2e44e231098f6dac13e90f1396af729a31cbc58a2922fba2bcb4c271482c5"
     },
     "us": {
       "asset": "store-us-45fb0dfe19599c8a.db.gz",
@@ -348,7 +348,7 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "dc99c799d6231c8307abd56ac5c8617ead71feb354d0ffd4c320132e2ae3f9ef",
+  "store_sha": "7272262d59bcfaae169412942b6cf90191236f528bfe4fe0cf0059851a3f2617",
   "tables": {
     "_delta_applied": 1673,
     "ad_spend": 1569,
@@ -902,10 +902,10 @@
     "pe_speeches": 8370,
     "pe_vote_files": 1037,
     "pe_vote_ocr": 33,
-    "pe_votes": 1281311,
+    "pe_votes": 1284778,
     "pe_votes_corrections": 20,
     "pe_votes_set_aside": 3281,
-    "pe_votes_sheets": 142,
+    "pe_votes_sheets": 169,
     "pe_votes_split": 297,
     "petition_alerts": 5,
     "petition_snapshots": 1418,
@@ -1036,6 +1036,7 @@
     "un_resolutions": 6493,
     "un_speeches": 2919,
     "un_state_votes": 327157,
+    "un_upr_recs": 0,
     "un_votes": 43294,
     "upcoming_elections": 6101,
     "upr_recommendations": 4804,
