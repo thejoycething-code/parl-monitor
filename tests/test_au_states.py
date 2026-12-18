@@ -593,6 +593,13 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["S Andrews", "Mr Brown", "Mr Odenwalder"])
         self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 2)
 
+    def test_south_australia_hon_with_a_comma(self):
+        text = ("Committee divided (No. 1):\nAyes, 2 Noes, 1\nHon, M J Atkinson Mr Bell (Teller)\n"
+                "Hon J R Rau (Teller)\nSo it was resolved in the affirmative.")
+        d = V.parse_sa(text)[0]
+        self.assertEqual(sum(v == "aye" for _n, v, _t in d["votes"]), 2)
+        self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 1)
+
     def test_south_australia_two_columns(self):
         divs = V.parse_sa(pdf_text(fixture_bytes("sa_votes_011.pdf")))
         self.assertEqual([(d["ayes"], d["noes"]) for d in divs], [(33, 8), (28, 11), (9, 36)])
