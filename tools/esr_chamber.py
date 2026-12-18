@@ -552,15 +552,15 @@ def la_rioja(ctx, leg=RI_LEG, first=1, last=300):
                   turns=esr_diario.officer_turns(lines))
 
 
-def parse_cb_list(page):
-    """[(doc_id, url)] of the plenary Diarios (Serie A) on the Parlamento de Cantabria's list; the
-    committee series (Serie B, "-b11", "-b-fasc211") and the legislature before this one ("-a10") are left
-    out. Newest first, as listed."""
+def parse_cb_list(page, committees=False):
+    """[(doc_id, url)] of the plenary Diarios (Serie A) on the Parlamento de Cantabria's list, or with
+    `committees` of the committee series (Serie B, "-b11", "-b-fasc211"); the legislature before this one
+    ("-a10") is left out. Newest first, as listed."""
     out, seen = [], set()
     for m in re.finditer(r'href="(/publicaciones/diariodesesion/(diario-de-sesion-n(?:o|º|%C2%BA)-[^"/?#]+))"',
                          page or "", re.I):
         slug = re.sub(r"-n(?:º|%C2%BA)-", "-no-", m.group(2), flags=re.I)
-        if CB_COMMITTEE.search(slug) or CB_OLD.search(slug) or slug in seen:
+        if bool(CB_COMMITTEE.search(slug)) != committees or CB_OLD.search(slug) or slug in seen:
             continue
         seen.add(slug)
         out.append(("cb:" + slug, CB_HOST + m.group(1)))
@@ -580,7 +580,7 @@ def pdf_links(page, base):
     return out
 
 
-def cantabria(ctx, pages=CB_PAGES):
+def cantabria(ctx, pages=CB_PAGES, committees=False):
     """Each Diario's page links one PDF per item of business: all are read as one document."""
     items = []
     for n in range(pages):
@@ -589,9 +589,10 @@ def cantabria(ctx, pages=CB_PAGES):
         except FetchError as e:
             ctx.gap("cb: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
             break
-        got = parse_cb_list(page)
-        if not got and not re.search(r'/diario-de-sesion-[^"]*-b(?:-?fasc-?\d*)?11\b', page):
-            break       # a page of committees only is passed over; one of the legislature before ends it
+        got = parse_cb_list(page, committees)
+        if not got and not (parse_cb_list(page, not committees) if committees else
+                            re.search(r'/diario-de-sesion-[^"]*-b(?:-?fasc-?\d*)?11\b', page)):
+            break       # a page of the other series only is passed over; one of the legislature before ends it
         items += [i for i in got if i not in items]
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
@@ -1062,6 +1063,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
+        "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
         "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),

@@ -223,6 +223,14 @@ class Reader(unittest.TestCase):
                        "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-113-fasc-211"),
                       items)
 
+    def test_cantabria_committee_list(self):
+        page = text("cb-transcripts.html")
+        items = ch.parse_cb_list(page, committees=True)
+        self.assertIn(("cb:diario-de-sesion-no-196-b11",
+                       "https://parlamento-cantabria.es/publicaciones/diariodesesion/diario-de-sesion-no-196-b11"), items)
+        self.assertFalse(set(items) & set(ch.parse_cb_list(page)))
+        self.assertIn("cb-com-11", ch.PAST)
+
     def test_cantabria_list_back_to_the_start_of_the_legislature(self):
         page = "".join('<a href="/publicaciones/diariodesesion/diario-de-sesion-{0}">x</a>'.format(s) for s in (
             "no-120-2", "no-202-b11-0", "no-86-b-fasc211", "n%C2%BA-36-fasc311", "no-32-asupl11", "no-37-extra11",
