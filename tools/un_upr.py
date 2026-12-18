@@ -74,7 +74,9 @@ def add_answers(conn, symbol, text_of):
     if not waiting:
         return 0
     try:
-        found = un_upr.answers(text_of(symbol + "/Add.1"))
+        number = conn.execute("SELECT number FROM un_upr_recs WHERE symbol=? LIMIT 1", (symbol,)).fetchone()
+        found = un_upr.answers(text_of(symbol + "/Add.1"),
+                               prefix=number[0].split(".")[0] if number else None)
     except (FetchError, ValueError, PyPdfError):
         return 0
     n = 0
