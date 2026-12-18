@@ -1,8 +1,8 @@
 # Peru: member profiles
 
-Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 818 with a record on our ground (a profile each); 276 vote(s) on our ground in the store.
-9 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
-37 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 18 December 2026. 974 member(s) listed (sitting, or with a record), 816 with a record on our ground (a profile each); 324 vote(s) on our ground in the store.
+6 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
+473 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -16,15 +16,15 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Acuña Núñez, Richard Frank](acuna-nunez-richard-frank-congreso-2016-2019-acuna-nunez-richard-f.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | Acuña Peralta, César |  | congreso |  |  |  |  |  |  |
 | [ACUÑA PERALTA, HUMBERTO](acuna-peralta-humberto-congreso-2020-2021-acuna-peralta-humbert.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Acuña Peralta, María Grimaneza](acuna-peralta-maria-grimaneza-congreso-2021-2026-acuna-peralta-maria-g.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Acuña Peralta, Segundo Héctor](acuna-peralta-segundo-hector-congreso-2021-2026-acuna-peralta-segundo.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Acuña Peralta, María Grimaneza](acuna-peralta-maria-grimaneza-congreso-2021-2026-acuna-peralta-maria-g.md) |  | congreso |  | in the source: 2021-2026 | 197 | 26 |  | 1 area(s) (1 auto) |
+| [Acuña Peralta, Segundo Héctor](acuna-peralta-segundo-hector-congreso-2021-2026-acuna-peralta-segundo.md) |  | congreso |  | in the source: 2021-2026 | 197 | 11 |  |  |
 | [ACUÑA PERALTA, VIRGILIO](acuna-peralta-virgilio-congreso-2011-2016-acuna-peralta-virgili.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Agüero Gutiérrez, María Antonieta](aguero-gutierrez-maria-antonieta-congreso-2021-2026-aguero-gutierrez-mari.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Agüero Gutiérrez, María Antonieta](aguero-gutierrez-maria-antonieta-congreso-2021-2026-aguero-gutierrez-mari.md) |  | congreso |  | in the source: 2021-2026 | 197 | 24 |  | 1 area(s) (1 auto) |
 | [Aguilar Montenegro, Wilmer](aguilar-montenegro-wilmer-congreso-2016-2019-aguilar-montenegro-wi.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [AGUILAR ZAMORA, MANUEL](aguilar-zamora-manuel-congreso-2020-2021-aguilar-zamora-manuel.md) |  | congreso |  | in the source: 2020-2021 | 30 |  |  |  |
 | [AGUINAGA RECUENCO, ALEJANDRO](aguinaga-recuenco-alejandro-congreso-2011-2016-aguinaga-recuenco-ale.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Aguinaga Recuenco, Alejandro Aurelio](aguinaga-recuenco-alejandro-aurelio-congreso-2006-2011-aguinaga-recuenco-ale.md) |  | congreso |  |  | 10 |  |  |  |
-| [Aguinaga Recuenco, Alejandro Aurelio](aguinaga-recuenco-alejandro-aurelio-congreso-2021-2026-aguinaga-recuenco-ale.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Aguinaga Recuenco, Alejandro Aurelio](aguinaga-recuenco-alejandro-aurelio-congreso-2021-2026-aguinaga-recuenco-ale.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Aguinaga Recuenco, Alejandro Aurelio](aguinaga-recuenco-alejandro-aurelio-senado-aguinaga-recuenco-alejandro-aurel.md) | fuerza-popular | Senado | lambayeque | in the source: 2026-2031 | 9 |  |  |  |
 | [Aguirre Ramos, Marlon Alberto](aguirre-ramos-marlon-alberto-diputados-aguirre-ramos-marlon-alberto.md) | juntos-por-el-peru | Cámara de Diputados | junin | in the source: 2026-2031 | 1 | 2 |  |  |
 | Aíta Campodónico, Rafael |  | congreso |  |  |  |  |  |  |
@@ -33,12 +33,12 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Albañil Carmona, Henry Antonio](albanil-carmona-henry-antonio-diputados-albanil-carmona-henry-antonio.md) | partido-civico-obras | Cámara de Diputados | piura | in the source: 2026-2031 | 1 |  |  |  |
 | [Albrecht Rodríguez, Víctor Augusto](albrecht-rodriguez-victor-augusto-congreso-2016-2019-albrecht-rodriguez-vi.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Alcalá Mateo, Percy Eloy](alcala-mateo-percy-eloy-congreso-2016-2019-alcala-mateo-percy-el.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Alcarraz Agüero, Yorel Kira](alcarraz-aguero-yorel-kira-congreso-2021-2026-alcarraz-aguero-yorel.md) |  | congreso |  | in the source: 2021-2026 | 147 |  |  | 1 area(s) (1 auto) |
+| [Alcarraz Agüero, Yorel Kira](alcarraz-aguero-yorel-kira-congreso-2021-2026-alcarraz-aguero-yorel.md) |  | congreso |  | in the source: 2021-2026 | 196 | 15 |  | 1 area(s) (1 auto) |
 | [Alcorta Suero, María Lourdes Pia Luisa](alcorta-suero-maria-lourdes-pia-luisa-congreso-2006-2011-alcorta-suero-maria-l.md) |  | congreso |  |  | 10 |  |  |  |
 | [ALCORTA SUERO, MARÍA LOURDES PÍA LUISA](alcorta-suero-maria-lourdes-pia-luisa-congreso-2011-2016-alcorta-suero-maria-l.md) |  | congreso |  | in the source: 2011-2016 | 31 |  |  |  |
 | [Alcorta Suero, María Lourdes Pía Luisa](alcorta-suero-maria-lourdes-pia-luisa-congreso-2016-2019-alcorta-suero-maria-l.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Alcorta Suero, María Lourdes Pía Luisa](alcorta-suero-maria-lourdes-pia-luisa-senado-alcorta-suero-maria-lourdes-pia-l.md) | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 | 11 |  |  |  |
-| [Alegría García, Luis Arturo](alegria-garcia-luis-arturo-congreso-2021-2026-alegria-garcia-luis-a.md) |  | congreso |  | in the source: 2021-2026 | 141 |  |  |  |
+| [Alegría García, Luis Arturo](alegria-garcia-luis-arturo-congreso-2021-2026-alegria-garcia-luis-a.md) |  | congreso |  | in the source: 2021-2026 | 190 |  |  |  |
 | [Alegría García, Luis Arturo](alegria-garcia-luis-arturo-diputados-alegria-garcia-luis-arturo.md) | fuerza-popular | Cámara de Diputados | san-martin | in the source: 2026-2031 | 8 |  |  |  |
 | [Alegría Pastor, Mario Arturo](alegria-pastor-mario-arturo-congreso-2006-2011-alegria-pastor-mario.md) |  | congreso |  |  | 10 |  |  |  |
 | Alejos Calderón, Walter |  | congreso |  |  |  |  |  |  |
@@ -50,18 +50,18 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [ALONZO FERNÁNDEZ, GILBERT JUAN](alonzo-fernandez-gilbert-juan-congreso-2020-2021-alonzo-fernandez-gilb.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Alva Castro, Luis |  | congreso |  |  |  |  |  |  |
 | [Alva Castro, Luis Juan](alva-castro-luis-juan-congreso-2006-2011-alva-castro-luis-juan.md) |  | congreso |  |  | 10 |  |  |  |
-| [Alva Prieto, María del Carmen](alva-prieto-maria-del-carmen-congreso-2021-2026-alva-prieto-maria-del.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Alva Rojas, Carlos Enrique](alva-rojas-carlos-enrique-congreso-2021-2026-alva-rojas-carlos-enr.md) |  | congreso |  | in the source: 2021-2026 | 147 |  |  | 1 area(s) (1 auto) |
+| [Alva Prieto, María del Carmen](alva-prieto-maria-del-carmen-congreso-2021-2026-alva-prieto-maria-del.md) |  | congreso |  | in the source: 2021-2026 | 197 | 6 |  | 1 area(s) (1 auto) |
+| [Alva Rojas, Carlos Enrique](alva-rojas-carlos-enrique-congreso-2021-2026-alva-rojas-carlos-enr.md) |  | congreso |  | in the source: 2021-2026 | 196 | 17 |  | 1 area(s) (1 auto) |
 | Alvarado Dodero, Fausto |  | congreso |  |  |  |  |  |  |
 | Alvarado Hidalgo, Jesús |  | congreso |  |  |  |  |  |  |
 | [Alvaron de la Cruz, Edgar Adrián](alvaron-de-la-cruz-edgar-adrian-diputados-alvaron-de-la-cruz-edgar-adria.md) | partido-civico-obras | Cámara de Diputados | ancash | in the source: 2026-2031 | 1 |  |  |  |
 | [Ambrosio Dominguez, Yuli Liliana](ambrosio-dominguez-yuli-liliana-diputados-ambrosio-dominguez-yuli-lilian.md) | juntos-por-el-peru | Cámara de Diputados | huanuco | in the source: 2026-2031 | 1 | 2 |  |  |
 | Amprimo Pla, Natale |  | congreso |  |  |  |  |  |  |
 | Ampuero Meza, Katherine Milagros | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
-| [Amuruz Dulanto, Yessica Rosselli](amuruz-dulanto-yessica-rosselli-congreso-2021-2026-amuruz-dulanto-yessic.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Amuruz Dulanto, Yessica Rosselli](amuruz-dulanto-yessica-rosselli-congreso-2021-2026-amuruz-dulanto-yessic.md) |  | congreso |  | in the source: 2021-2026 | 197 | 8 |  | 1 area(s) (1 auto) |
 | [Ananculi Gómez, Betty Gladys](ananculi-gomez-betty-gladys-congreso-2016-2019-ananculi-gomez-betty.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [ANCALLE GUTIERREZ, JOSÉ LUIS](ancalle-gutierrez-jose-luis-congreso-2020-2021-ancalle-gutierrez-jos.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Anderson Ramírez, Carlos Antonio](anderson-ramirez-carlos-antonio-congreso-2021-2026-anderson-ramirez-carl.md) |  | congreso |  | in the source: 2021-2026 | 138 |  |  |  |
+| [Anderson Ramírez, Carlos Antonio](anderson-ramirez-carlos-antonio-congreso-2021-2026-anderson-ramirez-carl.md) |  | congreso |  | in the source: 2021-2026 | 177 | 3 |  |  |
 | [ANDRADE CARMONA, FERNANDO](andrade-carmona-fernando-congreso-2011-2016-andrade-carmona-ferna.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Andrade Salguero de Álvarez, Gladys Griselda](andrade-salguero-de-alvarez-gladys-griselda-congreso-2016-2019-andrade-salguero-de-a.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Andrade Salguero de Alvarez, Gladys Griselda](andrade-salguero-de-alvarez-gladys-griselda-diputados-andrade-salguero-de-alvarez-gl.md) | fuerza-popular | Cámara de Diputados | lima-provincias | in the source: 2026-2031 | 1 |  |  |  |
@@ -72,7 +72,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [APAZA ORDÓÑEZ, JUSTINIANO RÓMULO](apaza-ordonez-justiniano-romulo-congreso-2011-2016-apaza-ordonez-justini.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Apaza Ordóñez, Justiniano Rómulo](apaza-ordonez-justiniano-romulo-congreso-2016-2019-apaza-ordonez-justini.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [APAZA QUISPE, YESSICA MARISELA](apaza-quispe-yessica-marisela-congreso-2020-2021-apaza-quispe-yessica.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Aragón Carreño, Luis Ángel](aragon-carreno-luis-angel-congreso-2021-2026-aragon-carreno-luis-a.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Aragón Carreño, Luis Ángel](aragon-carreno-luis-angel-congreso-2021-2026-aragon-carreno-luis-a.md) |  | congreso |  | in the source: 2021-2026 | 197 | 34 |  | 1 area(s) (1 auto) |
 | [Aramayo Gaona, Alejandra](aramayo-gaona-alejandra-congreso-2016-2019-aramayo-gaona-alejand.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Arana Zegarra, Marco Antonio](arana-zegarra-marco-antonio-congreso-2016-2019-arana-zegarra-marco-a.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Aranda Dextre, Ernesto |  | congreso |  |  |  |  |  |  |
@@ -87,7 +87,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Armas Vela, Carlos |  | congreso |  |  |  |  |  |  |
 | [Arminta Valencia, Marleny Bibiana](arminta-valencia-marleny-bibiana-diputados-arminta-valencia-marleny-bibia.md) | ahora-nacion | Cámara de Diputados | arequipa | in the source: 2026-2031 | 1 | 2 |  |  |
 | Arpasi Velásquez, Paulina |  | congreso |  |  |  |  |  |  |
-| [Arriola Tueros, José Alberto](arriola-tueros-jose-alberto-congreso-2021-2026-arriola-tueros-jose-a.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Arriola Tueros, José Alberto](arriola-tueros-jose-alberto-congreso-2021-2026-arriola-tueros-jose-a.md) |  | congreso |  | in the source: 2021-2026 | 197 | 23 |  | 1 area(s) (1 auto) |
 | [ASCONA CALDERÓN, WALTER YONNI](ascona-calderon-walter-yonni-congreso-2020-2021-ascona-calderon-walte.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Astucuri Laura, Roger Miguel | partido-civico-obras | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | Astudillo Salcedo, César Augusto | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
@@ -96,13 +96,13 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Ayaipoma Alvarado, Marcial |  | congreso |  |  |  |  |  |  |
 | [AYASTA DE DÍAZ, RITA ELENA](ayasta-de-diaz-rita-elena-congreso-2020-2021-ayasta-de-diaz-rita-e.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [AYQUIPA TORRES, JULIA BENIGNA](ayquipa-torres-julia-benigna-congreso-2020-2021-ayquipa-torres-julia.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Azurín Loayza, Alfredo](azurin-loayza-alfredo-congreso-2021-2026-azurin-loayza-alfredo.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Azurín Loayza, Alfredo](azurin-loayza-alfredo-congreso-2021-2026-azurin-loayza-alfredo.md) |  | congreso |  | in the source: 2021-2026 | 197 | 9 |  | 1 area(s) (1 auto) |
 | [Baella Malca, José Isidro](baella-malca-jose-isidro-diputados-baella-malca-jose-isidro.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 13 |  |  |
 | [BAJONERO OLIVAS, WILMER SOLIS](bajonero-olivas-wilmer-solis-congreso-2020-2021-bajonero-olivas-wilme.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Balcázar Zelada, José María](balcazar-zelada-jose-maria-congreso-2021-2026-balcazar-zelada-jose.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Balcázar Zelada, José María](balcazar-zelada-jose-maria-congreso-2021-2026-balcazar-zelada-jose.md) |  | congreso |  | in the source: 2021-2026 | 197 | 7 |  | 1 area(s) (1 auto) |
 | [Balta Salazar, María Helvezia](balta-salazar-maria-helvezia-congreso-2006-2011-balta-salazar-maria-h.md) |  | congreso |  |  | 10 |  |  |  |
 | Barba Caballero, José |  | congreso |  |  |  |  |  |  |
-| [Barbarán Reyes, Rosangella Andrea](barbaran-reyes-rosangella-andrea-congreso-2021-2026-barbaran-reyes-rosang.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Barbarán Reyes, Rosangella Andrea](barbaran-reyes-rosangella-andrea-congreso-2021-2026-barbaran-reyes-rosang.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Barbaran Reyes, Rosangella Andrea](barbaran-reyes-rosangella-andrea-diputados-barbaran-reyes-rosangela-andre.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 10 |  |  |  |
 | [BARDÁLEZ COCHAGNE, ALDO MAXIMILIANO](bardalez-cochagne-aldo-maximiliano-congreso-2011-2016-bardalez-cochagne-ald.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | Barragán Coloma, Daniel Hugo | partido-civico-obras | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
@@ -110,9 +110,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Barrón Cebreros, Xavier |  | congreso |  |  |  |  |  |  |
 | [BARTOLO ROMERO, MARÍA ISABEL](bartolo-romero-maria-isabel-congreso-2020-2021-bartolo-romero-maria.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Bartra Barriga, Rosa María](bartra-barriga-rosa-maria-congreso-2016-2019-bartra-barriga-rosa-m.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Bazán Calderón, Diego Alonso Fernando](bazan-calderon-diego-alonso-fernando-congreso-2021-2026-bazan-calderon-diego.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Bazán Calderón, Diego Alonso Fernando](bazan-calderon-diego-alonso-fernando-congreso-2021-2026-bazan-calderon-diego.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Bazán Calderón, Diego Alonso Fernando](bazan-calderon-diego-alonso-fernando-diputados-bazan-calderon-diego-alonso-fe.md) | renovacion-popular | Cámara de Diputados | la-libertad | in the source: 2026-2031 | 10 |  |  |  |
-| [Bazán Narro, Sigrid Tesoro](bazan-narro-sigrid-tesoro-congreso-2021-2026-bazan-narro-sigrid-te.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Bazán Narro, Sigrid Tesoro](bazan-narro-sigrid-tesoro-congreso-2021-2026-bazan-narro-sigrid-te.md) |  | congreso |  | in the source: 2021-2026 | 197 | 35 |  |  |
 | [BAZÁN VILLANUEVA, LENIN FERNANDO](bazan-villanueva-lenin-fernando-congreso-2020-2021-bazan-villanueva-leni.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [BECERRIL RODRÍGUEZ, HÉCTOR VIRGILIO](becerril-rodriguez-hector-virgilio-congreso-2011-2016-becerril-rodriguez-he.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Becerril Rodríguez, Héctor Virgilio](becerril-rodriguez-hector-virgilio-congreso-2016-2019-becerril-rodriguez-he.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
@@ -120,14 +120,14 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [BEDOYA DE VIVANCO, JAVIER ALONSO](bedoya-de-vivanco-javier-alonso-congreso-2011-2016-bedoya-de-vivanco-jav.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [BEINGOLEA DELGADO, ALBERTO ISMAEL](beingolea-delgado-alberto-ismael-congreso-2011-2016-beingolea-delgado-alb.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [BELAUNDE MOREYRA, MARTIN](belaunde-moreyra-martin-congreso-2011-2016-belaunde-moreyra-mart.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Bellido Ugarte, Guido](bellido-ugarte-guido-congreso-2021-2026-bellido-ugarte-guido.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Bellido Ugarte, Guido](bellido-ugarte-guido-congreso-2021-2026-bellido-ugarte-guido.md) |  | congreso |  | in the source: 2021-2026 | 197 | 20 |  |  |
 | [Belmont Cassinelli, Ricardo](belmont-cassinelli-ricardo-congreso-2006-2011-belmont-cassinelli-ri.md) |  | congreso |  |  | 10 |  |  |  |
 | [BENAVIDES GAVIDIA, WALTER](benavides-gavidia-walter-congreso-2020-2021-benavides-gavidia-wal.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [BENITES AGURTO, ALFREDO](benites-agurto-alfredo-congreso-2020-2021-benites-agurto-alfred.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Benitez Barrionuevo, Jessica](benitez-barrionuevo-jessica-diputados-benitez-barrionuevo-jessica.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 1 |  |  |
 | Benítez Rivas, Heriberto |  | congreso |  |  |  |  |  |  |
 | [BENÍTEZ RIVAS, HERIBERTO MANUEL](benitez-rivas-heriberto-manuel-congreso-2011-2016-benitez-rivas-heriber.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Bermejo Rojas, Guillermo](bermejo-rojas-guillermo-congreso-2021-2026-bermejo-rojas-guiller.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Bermejo Rojas, Guillermo](bermejo-rojas-guillermo-congreso-2021-2026-bermejo-rojas-guiller.md) |  | congreso |  | in the source: 2021-2026 | 197 | 17 |  |  |
 | [Beteta Rubín, Karina Juliza](beteta-rubin-karina-juliza-congreso-2006-2011-beteta-rubin-karina-j.md) |  | congreso |  |  | 10 |  |  |  |
 | [BETETA RUBÍN, KARINA JULIZA](beteta-rubin-karina-juliza-congreso-2011-2016-beteta-rubin-karina-j.md) |  | congreso |  | in the source: 2011-2016 | 3 |  |  |  |
 | [Beteta Rubín, Karina Juliza](beteta-rubin-karina-juliza-congreso-2016-2019-beteta-rubin-karina-j.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
@@ -141,9 +141,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Bruce Montes De Oca, Carlos Ricardo](bruce-montes-de-oca-carlos-ricardo-congreso-2016-2019-bruce-montes-de-oca-c.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Buitron Martínez, Freshman](buitron-martinez-freshman-diputados-buitron-martinez-freshman.md) | ahora-nacion | Cámara de Diputados | ayacucho | in the source: 2026-2031 | 1 | 6 |  |  |
 | [BURGA CHUQUIPIONDO, RICARDO MIGUEL](burga-chuquipiondo-ricardo-miguel-congreso-2020-2021-burga-chuquipiondo-ri.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Burgos Oliveros, Juan Bartolomé](burgos-oliveros-juan-bartolome-congreso-2021-2026-burgos-oliveros-juan.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Burgos Oliveros, Juan Bartolomé](burgos-oliveros-juan-bartolome-congreso-2021-2026-burgos-oliveros-juan.md) |  | congreso |  | in the source: 2021-2026 | 197 | 22 |  | 1 area(s) (1 auto) |
 | Bustamante Coronado, Manuel |  | congreso |  |  |  |  |  |  |
-| [Bustamante Donayre, Carlos Ernesto](bustamante-donayre-carlos-ernesto-congreso-2021-2026-bustamante-donayre-ca.md) |  | congreso |  | in the source: 2021-2026 | 147 |  |  |  |
+| [Bustamante Donayre, Carlos Ernesto](bustamante-donayre-carlos-ernesto-congreso-2021-2026-bustamante-donayre-ca.md) |  | congreso |  | in the source: 2021-2026 | 197 |  |  |  |
 | [Bustos Espinoza, Estelita Sonia](bustos-espinoza-estelita-sonia-congreso-2016-2019-bustos-espinoza-estel.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Caballero León, Carlos David | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | Cabanillas Bustamante, Mercedes |  | congreso |  |  |  |  |  |  |
@@ -158,9 +158,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Calderón Castillo, Iván |  | congreso |  |  |  |  |  |  |
 | [Calderón Castro, Wilder Félix](calderon-castro-wilder-felix-congreso-2006-2011-calderon-castro-wilde.md) |  | congreso |  |  | 10 |  |  |  |
 | Calisto Giampietri, Francisco José | renovacion-popular | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |  |
-| [Calle Lobatón, Digna](calle-lobaton-digna-congreso-2021-2026-calle-lobaton-digna.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Calle Lobatón, Digna](calle-lobaton-digna-congreso-2021-2026-calle-lobaton-digna.md) |  | congreso |  | in the source: 2021-2026 | 197 | 10 |  | 1 area(s) (1 auto) |
 | [Camargo Porta, Raúl Jesús](camargo-porta-raul-jesus-diputados-camargo-porta-raul-jesus.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 1 |  |  |
-| [Camones Soriano, Lady Mercedes](camones-soriano-lady-mercedes-congreso-2021-2026-camones-soriano-lady.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Camones Soriano, Lady Mercedes](camones-soriano-lady-mercedes-congreso-2021-2026-camones-soriano-lady.md) |  | congreso |  | in the source: 2021-2026 | 197 | 20 |  |  |
 | [Campos Ramírez, César Milton](campos-ramirez-cesar-milton-congreso-2016-2019-campos-ramirez-cesar.md) |  | congreso |  |  | 17 |  |  |  |
 | [CAMPOS VILLALOBOS, ROLANDO](campos-villalobos-rolando-congreso-2020-2021-campos-villalobos-rol.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [CANCHES GUZMÁN, ROGELIO ANTENOR](canches-guzman-rogelio-antenor-congreso-2011-2016-canches-guzman-rogeli.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
@@ -176,7 +176,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [CARRILLO CAVERO, HUGO](carrillo-cavero-hugo-congreso-2011-2016-carrillo-cavero-hugo.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [CASTAGNINO LEMA, JUAN CÉSAR](castagnino-lema-juan-cesar-congreso-2011-2016-castagnino-lema-juan.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [CASTILLO OLIVA, LUIS FELIPE](castillo-oliva-luis-felipe-congreso-2020-2021-castillo-oliva-luis-f.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Castillo Rivas, Eduardo Enrique](castillo-rivas-eduardo-enrique-congreso-2021-2026-castillo-rivas-eduard.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Castillo Rivas, Eduardo Enrique](castillo-rivas-eduardo-enrique-congreso-2021-2026-castillo-rivas-eduard.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Castillo Rivas, Eduardo Enrique](castillo-rivas-eduardo-enrique-diputados-castillo-rivas-eduardo-enrique.md) | fuerza-popular | Cámara de Diputados | piura | in the source: 2026-2031 | 10 |  |  |  |
 | Castillo Terrones, José Mercedes | juntos-por-el-peru | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [Castrejon Fernandez, Segundo Juan](castrejon-fernandez-segundo-juan-diputados-castrejon-fernandez-segundo-ju.md) | partido-del-buen-gobierno | Cámara de Diputados | lambayeque | in the source: 2026-2031 | 1 | 2 |  |  |
@@ -185,28 +185,28 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Castro Grández, Miguel Antonio](castro-grandez-miguel-antonio-congreso-2016-2019-castro-grandez-miguel.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Castro Grandez, Royser](castro-grandez-royser-diputados-castro-grandez-royser.md) | fuerza-popular | Cámara de Diputados | amazonas | in the source: 2026-2031 | 1 |  |  |  |
 | [Castro Stagnaro, Raúl Eduardo](castro-stagnaro-raul-eduardo-congreso-2006-2011-castro-stagnaro-raul.md) |  | congreso |  |  | 10 |  |  |  |
-| [Cavero Alva, Alejandro Enrique](cavero-alva-alejandro-enrique-congreso-2021-2026-cavero-alva-alejandro.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Cavero Alva, Alejandro Enrique](cavero-alva-alejandro-enrique-congreso-2021-2026-cavero-alva-alejandro.md) |  | congreso |  | in the source: 2021-2026 | 197 | 8 |  |  |
 | [CAYGUARAY GAMBINI, LUZ MILAGROS](cayguaray-gambini-luz-milagros-congreso-2020-2021-cayguaray-gambini-luz.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [CAYLLAHUA BARRIENTOS, WILMER](cayllahua-barrientos-wilmer-congreso-2020-2021-cayllahua-barrientos.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Ccahuana Aymachoque, Hugo Isaac | juntos-por-el-peru | Senado | madre-de-dios | in the source: 2026-2031 |  |  |  |  |
 | [CCAMA LAYME, FRANCISCO](ccama-layme-francisco-congreso-2011-2016-ccama-layme-francisco.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Celiz Castillo, Rafael Aldo](celiz-castillo-rafael-aldo-diputados-celiz-castillo-rafael-aldo.md) | fuerza-popular | Cámara de Diputados | tumbes | in the source: 2026-2031 | 1 |  |  |  |
 | [Cenzano Sierralta, Alfredo Tomás](cenzano-sierralta-alfredo-tomas-congreso-2006-2011-cenzano-sierralta-alf.md) |  | congreso |  |  | 10 |  |  |  |
-| [Cerrón Rojas, Waldemar José](cerron-rojas-waldemar-jose-congreso-2021-2026-cerron-rojas-waldemar.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Cerrón Rojas, Waldemar José](cerron-rojas-waldemar-jose-congreso-2021-2026-cerron-rojas-waldemar.md) |  | congreso |  | in the source: 2021-2026 | 197 | 24 |  | 1 area(s) (1 auto) |
 | [CÉSPEDES CÁRDENAS, MARÍA TERESA](cespedes-cardenas-maria-teresa-congreso-2020-2021-cespedes-cardenas-mar.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Cevallos Flores, Hernando Ismael](cevallos-flores-hernando-ismael-congreso-2016-2019-cevallos-flores-herna.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Chacón de Vettori, Cecilia Isabel](chacon-de-vettori-cecilia-isabel-congreso-2006-2011-chacon-de-vettori-cec.md) |  | congreso |  |  | 10 |  |  |  |
 | [CHACÓN DE VETTORI, CECILIA ISABEL](chacon-de-vettori-cecilia-isabel-congreso-2011-2016-chacon-de-vettori-cec.md) |  | congreso |  | in the source: 2011-2016 | 31 |  |  |  |
 | [Chacón De Vettori, Cecilia Isabel](chacon-de-vettori-cecilia-isabel-congreso-2016-2019-chacon-de-vettori-cec.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Chacón De Vettori, Cecilia Isabel](chacon-de-vettori-cecilia-isabel-diputados-chacon-de-vettori-cecilia-isab.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 12 |  |  |  |
-| [Chacón Trujillo, Nilza Merly](chacon-trujillo-nilza-merly-congreso-2021-2026-chacon-trujillo-nilza.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Chacón Trujillo, Nilza Merly](chacon-trujillo-nilza-merly-congreso-2021-2026-chacon-trujillo-nilza.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Chacón Trujillo, Nilza Merly](chacon-trujillo-nilza-merly-senado-chacon-trujillo-nilza-merly.md) | fuerza-popular | Senado | ancash | in the source: 2026-2031 | 9 |  |  |  |
 | [CHAGUA PAYANO, POSEMOSCROWTE IRRHOSCOPT](chagua-payano-posemoscrowte-irrhoscopt-congreso-2020-2021-chagua-payano-posemos.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [CHAIÑA CONTRERAS, HIPÓLITO](chaina-contreras-hipolito-congreso-2020-2021-chaina-contreras-hipo.md) |  | congreso |  | in the source: 2020-2021 | 19 |  |  |  |
 | Chamorro Balvín, Alcides |  | congreso |  |  |  |  |  |  |
 | [Chang Apuy, Felix See Hung](chang-apuy-felix-see-hung-diputados-chang-apuy-felix-see-hung.md) | renovacion-popular | Cámara de Diputados | piura | in the source: 2026-2031 | 1 | 4 |  |  |
 | [CHAVARRÍA VILCATOMA, ROBERTO CARLOS](chavarria-vilcatoma-roberto-carlos-congreso-2020-2021-chavarria-vilcatoma-r.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Chávez Chino, Betssy Betzabet](chavez-chino-betssy-betzabet-congreso-2021-2026-chavez-chino-betssy-b.md) |  | congreso |  | in the source: 2021-2026 | 52 |  |  |  |
+| [Chávez Chino, Betssy Betzabet](chavez-chino-betssy-betzabet-congreso-2021-2026-chavez-chino-betssy-b.md) |  | congreso |  | in the source: 2021-2026 | 60 | 6 |  |  |
 | Chávez Chuchón, Héctor Hugo |  | congreso |  |  |  |  |  |  |
 | Chávez Cossío, Martha |  | congreso |  |  |  |  |  |  |
 | [CHÁVEZ COSSÍO, MARTHA GLADYS](chavez-cossio-martha-gladys-congreso-2011-2016-chavez-cossio-martha.md) |  | congreso |  | in the source: 2011-2016 | 30 |  |  |  |
@@ -217,20 +217,20 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [CHECCO CHAUCA, LENIN ABRAHAM](checco-chauca-lenin-abraham-congreso-2020-2021-checco-chauca-lenin-a.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [CHEHADE MOYA, OMAR KARIM](chehade-moya-omar-karim-congreso-2011-2016-chehade-moya-omar-kar.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [CHEHADE MOYA, OMAR KARIM](chehade-moya-omar-karim-congreso-2020-2021-chehade-moya-omar-kar.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Chiabra León, Roberto Enrique](chiabra-leon-roberto-enrique-congreso-2021-2026-chiabra-leon-roberto.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Chiabra León, Roberto Enrique](chiabra-leon-roberto-enrique-congreso-2021-2026-chiabra-leon-roberto.md) |  | congreso |  | in the source: 2021-2026 | 197 | 21 |  | 1 area(s) (1 auto) |
 | [CHIHUÁN RAMOS, LEYLA FELÍCITA](chihuan-ramos-leyla-felicita-congreso-2011-2016-chihuan-ramos-leyla-f.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Chihuán Ramos, Leyla Felícita](chihuan-ramos-leyla-felicita-congreso-2016-2019-chihuan-ramos-leyla-f.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | Chipana Chipana, José Moisés | juntos-por-el-peru | Senado | puno | in the source: 2026-2031 |  |  |  |  |
 | [Chipana Condori, Graciela](chipana-condori-graciela-diputados-chipana-condori-graciela.md) | juntos-por-el-peru | Cámara de Diputados | moquegua | in the source: 2026-2031 | 1 |  |  |  |
-| [Chirinos Venegas, Patricia Rosa](chirinos-venegas-patricia-rosa-congreso-2021-2026-chirinos-venegas-patr.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Chirinos Venegas, Patricia Rosa](chirinos-venegas-patricia-rosa-congreso-2021-2026-chirinos-venegas-patr.md) |  | congreso |  | in the source: 2021-2026 | 197 | 14 |  | 1 area(s) (1 auto) |
 | Chocano Olivera, Tito |  | congreso |  |  |  |  |  |  |
 | [Choquehuanca De Villanueva, Ana María](choquehuanca-de-villanueva-ana-maria-congreso-2016-2019-choquehuanca-de-villa.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Chuquival Saavedra, Enith |  | congreso |  |  |  |  |  |  |
-| [Ciccia Vásquez, Miguel Ángel](ciccia-vasquez-miguel-angel-congreso-2021-2026-ciccia-vasquez-miguel.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Ciccia Vásquez, Miguel Ángel](ciccia-vasquez-miguel-angel-congreso-2021-2026-ciccia-vasquez-miguel.md) |  | congreso |  | in the source: 2021-2026 | 197 | 42 |  |  |
 | [Cipriani Thorne, Javier José María](cipriani-thorne-javier-jose-maria-diputados-cipriani-thorne-javier-jose-ma.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 15 |  |  |
 | [COA AGUILAR, RUBÉN ROLANDO](coa-aguilar-ruben-rolando-congreso-2011-2016-coa-aguilar-ruben-rol.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [COARI MAMANI, CLAUDIA FAUSTINA](coari-mamani-claudia-faustina-congreso-2011-2016-coari-mamani-claudia.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Coayla Juárez, Jorge Samuel](coayla-juarez-jorge-samuel-congreso-2021-2026-coayla-juarez-jorge-s.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Coayla Juárez, Jorge Samuel](coayla-juarez-jorge-samuel-congreso-2021-2026-coayla-juarez-jorge-s.md) |  | congreso |  | in the source: 2021-2026 | 197 | 21 |  |  |
 | [Colchado Huamani, Harvey Julio](colchado-huamani-harvey-julio-diputados-colchado-huamani-harvey-julio.md) | ahora-nacion | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 3 |  |  |
 | [COLUMBUS MURATA, DIETHELL](columbus-murata-diethell-congreso-2020-2021-columbus-murata-dieth.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Columbus Murata, Diethell](columbus-murata-diethell-diputados-columbus-murata-diethell.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 |  |  |  |
@@ -240,28 +240,28 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Condori Flores, Remigio](condori-flores-remigio-diputados-condori-flores-remigio.md) | juntos-por-el-peru | Cámara de Diputados | puno | in the source: 2026-2031 | 1 |  |  |  |
 | [CONDORI JAHUIRA, GLADYS NATALIE](condori-jahuira-gladys-natalie-congreso-2011-2016-condori-jahuira-glady.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [CONTRERAS BAUTISTA, CINDY ARLETTE](contreras-bautista-cindy-arlette-congreso-2020-2021-contreras-bautista-ci.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Cordero Jon Tay, Luis Gustavo](cordero-jon-tay-luis-gustavo-congreso-2021-2026-cordero-jon-tay-luis.md) |  | congreso |  | in the source: 2021-2026 | 145 |  |  | 1 area(s) (1 auto) |
+| [Cordero Jon Tay, Luis Gustavo](cordero-jon-tay-luis-gustavo-congreso-2021-2026-cordero-jon-tay-luis.md) |  | congreso |  | in the source: 2021-2026 | 194 | 10 |  | 1 area(s) (1 auto) |
 | [CORDERO JON TAY, MARÍA DEL PILAR](cordero-jon-tay-maria-del-pilar-congreso-2011-2016-cordero-jon-tay-maria.md) |  | congreso |  | in the source: 2011-2016 | 30 |  |  |  |
-| [Cordero Jon Tay, María Del Pilar](cordero-jon-tay-maria-del-pilar-congreso-2021-2026-cordero-jon-tay-maria.md) |  | congreso |  | in the source: 2021-2026 | 99 |  |  |  |
-| [Córdova Lobatón, María Jessica](cordova-lobaton-maria-jessica-congreso-2021-2026-cordova-lobaton-maria.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
-| [Cortez Aguirre, Isabel](cortez-aguirre-isabel-congreso-2021-2026-cortez-aguirre-isabel.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Cordero Jon Tay, María Del Pilar](cordero-jon-tay-maria-del-pilar-congreso-2021-2026-cordero-jon-tay-maria.md) |  | congreso |  | in the source: 2021-2026 | 117 |  |  |  |
+| [Córdova Lobatón, María Jessica](cordova-lobaton-maria-jessica-congreso-2021-2026-cordova-lobaton-maria.md) |  | congreso |  | in the source: 2021-2026 | 197 | 21 |  |  |
+| [Cortez Aguirre, Isabel](cortez-aguirre-isabel-congreso-2021-2026-cortez-aguirre-isabel.md) |  | congreso |  | in the source: 2021-2026 | 197 | 30 |  |  |
 | [Costa Santolalla, Gino Francisco](costa-santolalla-gino-francisco-congreso-2016-2019-costa-santolalla-gino.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [COSTA SANTOLALLA, GINO FRANCISCO](costa-santolalla-gino-francisco-congreso-2020-2021-costa-santolalla-gino.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Cribilleros Shigihara, Olga Amelia](cribilleros-shigihara-olga-amelia-congreso-2006-2011-cribilleros-shigihara.md) |  | congreso |  |  | 10 |  |  |  |
 | [CRISÓLOGO ESPEJO, VÍCTOR WALBERTO](crisologo-espejo-victor-walberto-congreso-2011-2016-crisologo-espejo-vict.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | Cruz Loyola, Alberto |  | congreso |  |  |  |  |  |  |
-| [Cruz Mamani, Flavio](cruz-mamani-flavio-congreso-2021-2026-cruz-mamani-flavio.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Cruz Mamani, Flavio](cruz-mamani-flavio-congreso-2021-2026-cruz-mamani-flavio.md) |  | congreso |  | in the source: 2021-2026 | 197 | 33 |  | 1 area(s) (1 auto) |
 | [Cruz Tévez, Luz Rebeca](cruz-tevez-luz-rebeca-congreso-2016-2019-cruz-tevez-luz-rebeca.md) |  | congreso |  |  | 17 |  |  |  |
 | [Cuadros Candia, Nelly Lady](cuadros-candia-nelly-lady-congreso-2016-2019-cuadros-candia-nelly.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Cuculiza Torre, Luisa María](cuculiza-torre-luisa-maria-congreso-2006-2011-cuculiza-torre-luisa.md) |  | congreso |  |  | 3 |  |  |  |
 | [CUCULIZA TORRE, LUISA MARÍA](cuculiza-torre-luisa-maria-congreso-2011-2016-cuculiza-torre-luisa.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
-| [Cueto Aservi, José Ernesto](cueto-aservi-jose-ernesto-congreso-2021-2026-cueto-aservi-jose-ern.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Cueto Aservi, José Ernesto](cueto-aservi-jose-ernesto-congreso-2021-2026-cueto-aservi-jose-ern.md) |  | congreso |  | in the source: 2021-2026 | 197 | 26 |  | 1 area(s) (1 auto) |
 | [Curro López, Edilberto](curro-lopez-edilberto-congreso-2016-2019-curro-lopez-edilberto.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-congreso-2021-2026-cutipa-ccama-victor-r.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-congreso-2021-2026-cutipa-ccama-victor-r.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-senado-cutipa-ccama-victor-raul.md) | juntos-por-el-peru | Senado | moquegua | in the source: 2026-2031 | 9 |  |  |  |
 | [DAMMERT EGO AGUIRRE, MANUEL ENRIQUE ERNESTO](dammert-ego-aguirre-manuel-enrique-ernesto-congreso-2011-2016-dammert-ego-aguirre-m.md) |  | congreso |  | in the source: 2011-2016 | 27 |  |  |  |
 | [Dammert Ego Aguirre, Manuel Enrique Ernesto](dammert-ego-aguirre-manuel-enrique-ernesto-congreso-2016-2019-dammert-ego-aguirre-m.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [Dávila Atanacio, Pasión Neomías](davila-atanacio-pasion-neomias-congreso-2021-2026-davila-atanacio-pasio.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Dávila Atanacio, Pasión Neomías](davila-atanacio-pasion-neomias-congreso-2021-2026-davila-atanacio-pasio.md) |  | congreso |  | in the source: 2021-2026 | 197 | 8 |  | 1 area(s) (1 auto) |
 | [Dávila Vizcarra, Sergio Francisco Félix](davila-vizcarra-sergio-francisco-felix-congreso-2016-2019-davila-vizcarra-sergi.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [De Belaunde De Cárdenas, Alberto](de-belaunde-de-cardenas-alberto-congreso-2016-2019-de-belaunde-de-carden.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [DE BELAUNDE DE CÁRDENAS, ALBERTO](de-belaunde-de-cardenas-alberto-congreso-2020-2021-de-belaunde-de-carden.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -281,7 +281,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Delgado Zegarra, Jaime Ricardo](delgado-zegarra-jaime-ricardo-senado-delgado-zegarra-jaime-ricardo.md) | ahora-nacion | Senado | nacional-distrito-unico | in the source: 2026-2031 | 11 |  |  |  |
 | Devescovi Dzierson, José Miguel Gerardo |  | congreso |  |  |  |  |  |  |
 | [DÍAZ DIOS, JUAN JOSÉ](diaz-dios-juan-jose-congreso-2011-2016-diaz-dios-juan-jose.md) |  | congreso |  | in the source: 2011-2016 | 40 |  |  |  |
-| [Díaz Monago, Freddy Roland](diaz-monago-freddy-roland-congreso-2021-2026-diaz-monago-freddy-ro.md) |  | congreso |  | in the source: 2021-2026 | 46 |  |  |  |
+| [Díaz Monago, Freddy Roland](diaz-monago-freddy-roland-congreso-2021-2026-diaz-monago-freddy-ro.md) |  | congreso |  | in the source: 2021-2026 | 54 | 2 |  |  |
 | Díaz Peralta, Gilberto |  | congreso |  |  |  |  |  |  |
 | Diez Canseco Cisneros, Javier |  | congreso |  |  |  |  |  |  |
 | [DIEZ CANSECO CISNEROS, JAVIER](diez-canseco-cisneros-javier-congreso-2011-2016-diez-canseco-cisneros.md) |  | congreso |  |  | 14 |  |  |  |
@@ -292,17 +292,17 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Dominguez Herrera, Carlos Alberto](dominguez-herrera-carlos-alberto-diputados-dominguez-herrera-carlos-alber.md) | fuerza-popular | Cámara de Diputados | ancash | in the source: 2026-2031 | 1 |  |  |  |
 | [Donayre Gotzch, Edwin Alberto](donayre-gotzch-edwin-alberto-congreso-2016-2019-donayre-gotzch-edwin.md) |  | congreso |  | in the source: 2016-2019 | 40 |  |  |  |
 | [Donayre Pasquel, Patricia Elizabeth](donayre-pasquel-patricia-elizabeth-congreso-2016-2019-donayre-pasquel-patri.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Doroteo Carbajo, Raúl Felipe](doroteo-carbajo-raul-felipe-congreso-2021-2026-doroteo-carbajo-raul.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Doroteo Carbajo, Raúl Felipe](doroteo-carbajo-raul-felipe-congreso-2021-2026-doroteo-carbajo-raul.md) |  | congreso |  | in the source: 2021-2026 | 197 | 16 |  |  |
 | [Duarte, Georgina](duarte-georgina-diputados-duarte-georgina.md) | partido-del-buen-gobierno | Cámara de Diputados | junin | in the source: 2026-2031 | 1 |  |  |  |
 | [DURAND BUSTAMANTE, KENYON EDUARDO](durand-bustamante-kenyon-eduardo-congreso-2020-2021-durand-bustamante-ken.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Echaíz de Núñez Izaga, Gladys Margot](echaiz-de-nunez-izaga-gladys-margot-congreso-2021-2026-echaiz-de-nunez-izaga.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Echaíz de Núñez Izaga, Gladys Margot](echaiz-de-nunez-izaga-gladys-margot-congreso-2021-2026-echaiz-de-nunez-izaga.md) |  | congreso |  | in the source: 2021-2026 | 197 | 7 |  | 1 area(s) (1 auto) |
 | [Echevarría Huamán, Sonia Rosario](echevarria-huaman-sonia-rosario-congreso-2016-2019-echevarria-huaman-son.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Echeverría Rodríguez, Hamlet](echeverria-rodriguez-hamlet-congreso-2021-2026-echeverria-rodriguez.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Echeverría Rodríguez, Hamlet](echeverria-rodriguez-hamlet-congreso-2021-2026-echeverria-rodriguez.md) |  | congreso |  | in the source: 2021-2026 | 197 | 20 |  | 1 area(s) (1 auto) |
 | [Eguren Neuenschwander, Juan Carlos](eguren-neuenschwander-juan-carlos-congreso-2006-2011-eguren-neuenschwander.md) |  | congreso |  |  | 3 |  |  |  |
 | [EGUREN NEUENSCHWANDER, JUAN CARLOS](eguren-neuenschwander-juan-carlos-congreso-2011-2016-eguren-neuenschwander.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
-| [Elera García, Wilmar Alberto](elera-garcia-wilmar-alberto-congreso-2021-2026-elera-garcia-wilmar-a.md) |  | congreso |  | in the source: 2021-2026 | 46 |  |  |  |
+| [Elera García, Wilmar Alberto](elera-garcia-wilmar-alberto-congreso-2021-2026-elera-garcia-wilmar-a.md) |  | congreso |  | in the source: 2021-2026 | 54 | 4 |  |  |
 | [ELÍAS ÁVALOS, JOSÉ LUIS](elias-avalos-jose-luis-congreso-2011-2016-elias-avalos-jose-lui.md) |  | congreso |  | in the source: 2011-2016 | 30 |  |  |  |
-| [Elías Ávalos, José Luis](elias-avalos-jose-luis-congreso-2021-2026-elias-avalos-jose-lui.md) |  | congreso |  | in the source: 2021-2026 | 159 |  |  |  |
+| [Elías Ávalos, José Luis](elias-avalos-jose-luis-congreso-2021-2026-elias-avalos-jose-lui.md) |  | congreso |  | in the source: 2021-2026 | 208 |  |  |  |
 | [Elías Ávalos, Miguel Ángel](elias-avalos-miguel-angel-congreso-2016-2019-elias-avalos-miguel-a.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Escalante León, Dacia Nena](escalante-leon-dacia-nena-congreso-2006-2011-escalante-leon-dacia.md) |  | congreso |  |  | 10 |  |  |  |
 | [Escudero Casquino, Francisco Alberto](escudero-casquino-francisco-alberto-congreso-2006-2011-escudero-casquino-fra.md) |  | congreso |  |  | 10 |  |  |  |
@@ -313,9 +313,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Espinoza Ramos, Eduardo](espinoza-ramos-eduardo-congreso-2006-2011-espinoza-ramos-eduard.md) |  | congreso |  |  | 10 |  |  |  |
 | [ESPINOZA ROSALES, RENNÁN SAMUEL](espinoza-rosales-rennan-samuel-congreso-2011-2016-espinoza-rosales-renn.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [ESPINOZA ROSALES, RENNÁN SAMUEL](espinoza-rosales-rennan-samuel-congreso-2020-2021-espinoza-rosales-renn.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Espinoza Vargas, Jhaec Darwin](espinoza-vargas-jhaec-darwin-congreso-2021-2026-espinoza-vargas-jhaec.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Espinoza Vargas, Jhaec Darwin](espinoza-vargas-jhaec-darwin-congreso-2021-2026-espinoza-vargas-jhaec.md) |  | congreso |  | in the source: 2021-2026 | 197 | 30 |  | 1 area(s) (1 auto) |
 | [ESPINOZA VELARDE, YEREMI ARON](espinoza-velarde-yeremi-aron-congreso-2020-2021-espinoza-velarde-yere.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Espiritu Cavero, Raul](espiritu-cavero-raul-congreso-2021-2026-espiritu-cavero-raul.md) |  | congreso |  | in the source: 2021-2026 | 6 |  |  |  |
+| [Espiritu Cavero, Raul](espiritu-cavero-raul-congreso-2021-2026-espiritu-cavero-raul.md) |  | congreso |  | in the source: 2021-2026 | 16 | 1 |  |  |
 | [Estrada Choque, Aldo Vladimiro](estrada-choque-aldo-vladimiro-congreso-2006-2011-estrada-choque-aldo-v.md) |  | congreso |  |  | 10 |  |  |  |
 | Estrada Pérez, Daniel |  | congreso |  |  |  |  |  |  |
 | [Eusebio Padilla, Arturo César](eusebio-padilla-arturo-cesar-diputados-eusebio-padilla-arturo-cesar.md) | partido-civico-obras | Cámara de Diputados | lima-provincias | in the source: 2026-2031 | 1 | 1 |  |  |
@@ -332,10 +332,10 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Figari Mendoza, Pier Paolo](figari-mendoza-pier-paolo-diputados-figari-mendoza-pier-paolo.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 |  |  |  |
 | [Figueroa Minaya, Modesto](figueroa-minaya-modesto-congreso-2016-2019-figueroa-minaya-modes.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Figueroa Quintana, Juan |  | congreso |  |  |  |  |  |  |
-| [Flores Ancachi, Jorge Luis](flores-ancachi-jorge-luis-congreso-2021-2026-flores-ancachi-jorge.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Flores Ancachi, Jorge Luis](flores-ancachi-jorge-luis-congreso-2021-2026-flores-ancachi-jorge.md) |  | congreso |  | in the source: 2021-2026 | 197 | 26 |  | 1 area(s) (1 auto) |
 | Flores Córdova, Agripina María del Pilar | partido-civico-obras | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
-| [Flores Ramírez, Alex Randu](flores-ramirez-alex-randu-congreso-2021-2026-flores-ramirez-alex-r.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Flores Ruiz, Víctor Seferino](flores-ruiz-victor-seferino-congreso-2021-2026-flores-ruiz-victor-se.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Flores Ramírez, Alex Randu](flores-ramirez-alex-randu-congreso-2021-2026-flores-ramirez-alex-r.md) |  | congreso |  | in the source: 2021-2026 | 197 | 6 |  | 1 area(s) (1 auto) |
+| [Flores Ruiz, Víctor Seferino](flores-ruiz-victor-seferino-congreso-2021-2026-flores-ruiz-victor-se.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Flores Ruiz, Víctor Seferino](flores-ruiz-victor-seferino-senado-flores-ruiz-victor-seferino.md) | fuerza-popular | Senado | la-libertad | in the source: 2026-2031 | 9 |  |  |  |
 | Flores Suárez, Juver Nilson | partido-del-buen-gobierno | Senado | arequipa | in the source: 2026-2031 |  |  |  |  |
 | [Flores Torres, Jorge León](flores-torres-jorge-leon-congreso-2006-2011-flores-torres-jorge-l.md) |  | congreso |  |  | 10 |  |  |  |
@@ -367,7 +367,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [García Belaunde, Víctor Andrés](garcia-belaunde-victor-andres-congreso-2006-2011-garcia-belaunde-victo.md) |  | congreso |  |  | 10 |  |  |  |
 | [GARCÍA BELAUNDE, VÍCTOR ANDRÉS](garcia-belaunde-victor-andres-congreso-2011-2016-garcia-belaunde-victo.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [García Belaunde, Víctor Andrés](garcia-belaunde-victor-andres-congreso-2016-2019-garcia-belaunde-victo.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [García Correa, Idelso Manuel](garcia-correa-idelso-manuel-congreso-2021-2026-garcia-correa-idelso.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [García Correa, Idelso Manuel](garcia-correa-idelso-manuel-congreso-2021-2026-garcia-correa-idelso.md) |  | congreso |  | in the source: 2021-2026 | 197 | 29 |  | 1 area(s) (1 auto) |
 | [García Huby, Fernando Alberto](garcia-huby-fernando-alberto-diputados-garcia-huby-fernando-alberto.md) | partido-del-buen-gobierno | Cámara de Diputados | callao | in the source: 2026-2031 | 1 | 1 |  |  |
 | [García Jiménez, Maritza Matilde](garcia-jimenez-maritza-matilde-congreso-2016-2019-garcia-jimenez-maritz.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [GARCÍA OVIEDO, PAUL GABRIEL](garcia-oviedo-paul-gabriel-congreso-2020-2021-garcia-oviedo-paul-ga.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -379,9 +379,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Giampietri Rojas, Luis Alejandro](giampietri-rojas-luis-alejandro-congreso-2006-2011-giampietri-rojas-luis.md) |  | congreso |  |  | 10 |  |  |  |
 | [Gilvonio Condezo, Katia Lucía](gilvonio-condezo-katia-lucia-congreso-2016-2019-gilvonio-condezo-kati.md) |  | congreso |  |  | 13 |  |  |  |
 | [Glave Remy, Marisa](glave-remy-marisa-congreso-2016-2019-glave-remy-marisa.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Gonza Castillo, Américo](gonza-castillo-americo-congreso-2021-2026-gonza-castillo-americ.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Gonza Castillo, Américo](gonza-castillo-americo-congreso-2021-2026-gonza-castillo-americ.md) |  | congreso |  | in the source: 2021-2026 | 197 | 21 |  | 1 area(s) (1 auto) |
 | [Gonzales Ardiles, Juan Carlos Eugenio](gonzales-ardiles-juan-carlos-eugenio-congreso-2016-2019-gonzales-ardiles-juan.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Gonzales Delgado, Diana Carolina](gonzales-delgado-diana-carolina-congreso-2021-2026-gonzales-delgado-dian.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Gonzales Delgado, Diana Carolina](gonzales-delgado-diana-carolina-congreso-2021-2026-gonzales-delgado-dian.md) |  | congreso |  | in the source: 2021-2026 | 197 | 13 |  |  |
 | [Gonzales Delgado, Gabriel Robertino](gonzales-delgado-gabriel-robertino-diputados-gonzales-delgado-gabriel-rober.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 | 1 | 11 |  |  |
 | [Gonzales Polar, Edgar Dember](gonzales-polar-edgar-dember-diputados-gonzales-polar-edgar-dember.md) | partido-del-buen-gobierno | Cámara de Diputados | arequipa | in the source: 2026-2031 | 1 | 4 |  |  |
 | Gonzáles Posada Eyzaguirre, Luis |  | congreso |  |  |  |  |  |  |
@@ -392,7 +392,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [GONZALEZ CRUZ, MOISES](gonzalez-cruz-moises-congreso-2020-2021-gonzalez-cruz-moises.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | González Salazar, Alfredo |  | congreso |  |  |  |  |  |  |
 | [GRANDEZ SALDAÑA, VÍCTOR RAÚL](grandez-saldana-victor-raul-congreso-2011-2016-grandez-saldana-victo.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Guerra García Campos, Hernando](guerra-garcia-campos-hernando-congreso-2021-2026-guerra-garcia-campos.md) |  | congreso |  | in the source: 2021-2026 | 66 |  |  |  |
+| [Guerra García Campos, Hernando](guerra-garcia-campos-hernando-congreso-2021-2026-guerra-garcia-campos.md) |  | congreso |  | in the source: 2021-2026 | 81 | 11 |  |  |
 | Guerrero Figueroa, Luis |  | congreso |  |  |  |  |  |  |
 | [GUEVARA AMASIFUEN, MESIAS ANTONIO](guevara-amasifuen-mesias-antonio-congreso-2011-2016-guevara-amasifuen-mes.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Guevara Gómez, Hilda Elizabeth](guevara-gomez-hilda-elizabeth-congreso-2006-2011-guevara-gomez-hilda-e.md) |  | congreso |  |  | 10 |  |  |  |
@@ -405,15 +405,15 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [GUTARRA RAMOS, ROBLEDO NOÉ](gutarra-ramos-robledo-noe-congreso-2020-2021-gutarra-ramos-robledo.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [GUTIÉRREZ CÓNDOR, JOSUE MANUEL](gutierrez-condor-josue-manuel-congreso-2011-2016-gutierrez-condor-josu.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Gutierrez Cueva, Alvaro Gonzalo](gutierrez-cueva-alvaro-gonzalo-congreso-2006-2011-gutierrez-cueva-alvar.md) |  | congreso |  |  | 10 |  |  |  |
-| [Gutiérrez Ticona, Paul Silvio](gutierrez-ticona-paul-silvio-congreso-2021-2026-gutierrez-ticona-paul.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Gutiérrez Ticona, Paul Silvio](gutierrez-ticona-paul-silvio-congreso-2021-2026-gutierrez-ticona-paul.md) |  | congreso |  | in the source: 2021-2026 | 197 | 29 |  | 1 area(s) (1 auto) |
 | [Hancco Hancco, Dina Irene](hancco-hancco-dina-irene-diputados-hancco-hancco-dina-irene.md) | partido-civico-obras | Cámara de Diputados | puno | in the source: 2026-2031 | 1 | 2 |  |  |
-| [Heidinger Ballesteros, Nelcy Lidia](heidinger-ballesteros-nelcy-lidia-congreso-2021-2026-heidinger-ballesteros.md) |  | congreso |  | in the source: 2021-2026 | 102 |  |  | 1 area(s) (1 auto) |
+| [Heidinger Ballesteros, Nelcy Lidia](heidinger-ballesteros-nelcy-lidia-congreso-2021-2026-heidinger-ballesteros.md) |  | congreso |  | in the source: 2021-2026 | 143 | 17 |  | 1 area(s) (1 auto) |
 | Helfer Palacios, Gloria |  | congreso |  |  |  |  |  |  |
 | [Heresi Chicoma, Saleh Carlos Salvador](heresi-chicoma-saleh-carlos-salvador-congreso-2016-2019-heresi-chicoma-saleh.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Herrera Arévalo, Marita](herrera-arevalo-marita-congreso-2016-2019-herrera-arevalo-marit.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Herrera Becerra, Ernesto |  | congreso |  |  |  |  |  |  |
 | [Herrera Mamani, Fernando Mario](herrera-mamani-fernando-mario-congreso-2021-2026-herrera-mamani-fernan.md) |  | congreso |  | in the source: 2021-2026 | 6 |  |  |  |
-| [Herrera Medina, Noelia Rossvith](herrera-medina-noelia-rossvith-congreso-2021-2026-herrera-medina-noelia.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Herrera Medina, Noelia Rossvith](herrera-medina-noelia-rossvith-congreso-2021-2026-herrera-medina-noelia.md) |  | congreso |  | in the source: 2021-2026 | 197 | 20 |  | 1 area(s) (1 auto) |
 | [Herrera Pumayauli, Julio Roberto](herrera-pumayauli-julio-roberto-congreso-2006-2011-herrera-pumayauli-jul.md) |  | congreso |  |  | 10 |  |  |  |
 | Heysen Zegarra, Luis |  | congreso |  |  |  |  |  |  |
 | [HIDALGO ZAMALLOA, ALEXANDER](hidalgo-zamalloa-alexander-congreso-2020-2021-hidalgo-zamalloa-alex.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -426,7 +426,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [HUAIRE CHUQUICHAICO, CASIO FAUSTINO](huaire-chuquichaico-casio-faustino-congreso-2011-2016-huaire-chuquichaico-c.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [HUAMÁN CHAMPI, JUAN DE DIOS](huaman-champi-juan-de-dios-congreso-2020-2021-huaman-champi-juan-de.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Huamán Cornejo, Miguel Felix](huaman-cornejo-miguel-felix-diputados-huaman-cornejo-miguel-felix.md) | partido-del-buen-gobierno | Cámara de Diputados | piura | in the source: 2026-2031 | 1 | 3 |  |  |
-| [Huamán Coronado, Raúl](huaman-coronado-raul-congreso-2021-2026-huaman-coronado-raul.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Huamán Coronado, Raúl](huaman-coronado-raul-congreso-2021-2026-huaman-coronado-raul.md) |  | congreso |  | in the source: 2021-2026 | 197 | 19 |  |  |
 | [HUAMANÍ MACHACA, NELLY](huamani-machaca-nelly-congreso-2020-2021-huamani-machaca-nelly.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Huancahuari Paucar, Juana Aide](huancahuari-paucar-juana-aide-congreso-2006-2011-huancahuari-paucar-ju.md) |  | congreso |  |  | 10 |  |  |  |
 | [HUAYAMA NEIRA, LEONIDAS](huayama-neira-leonidas-congreso-2011-2016-huayama-neira-leonida.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
@@ -438,7 +438,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [IBERICO NÚÑEZ, LUIS CARLOS ANTONIO](iberico-nunez-luis-carlos-antonio-congreso-2011-2016-iberico-nunez-luis-ca.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Iberico Nuñez, Luis Carlos Antonio](iberico-nunez-luis-carlos-antonio-congreso-2016-2019-iberico-nunez-luis-ca.md) |  | congreso |  |  | 4 |  |  |  |
 | Infantas Fernández, Carlos |  | congreso |  |  |  |  |  |  |
-| [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-congreso-2021-2026-infantes-castaneda-me.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-congreso-2021-2026-infantes-castaneda-me.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-diputados-infantes-castaneda-mery-eliana.md) | fuerza-popular | Cámara de Diputados | amazonas | in the source: 2026-2031 | 10 |  |  |  |
 | [INGA SALES, LEONARDO](inga-sales-leonardo-congreso-2020-2021-inga-sales-leonardo.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [INGA VÁSQUEZ, LEONARDO AGUSTÍN](inga-vasquez-leonardo-agustin-congreso-2011-2016-inga-vasquez-leonardo.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
@@ -448,24 +448,24 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Iturregui Byrne, Patricia Milagros | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | Jaimes Serkovic, Santos |  | congreso |  |  |  |  |  |  |
 | [JARA VELÁSQUEZ, ANA ETHEL DEL ROSARIO](jara-velasquez-ana-ethel-del-rosario-congreso-2011-2016-jara-velasquez-ana-et.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Jáuregui Martínez de Aguayo, María de los Milagros Jackeline](jauregui-martinez-de-aguayo-maria-de-los-milagros-congreso-2021-2026-jauregui-martinez-de.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Jáuregui Martínez de Aguayo, María de los Milagros Jackeline](jauregui-martinez-de-aguayo-maria-de-los-milagros-congreso-2021-2026-jauregui-martinez-de.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Jauregui Martínez de Aguayo, María de los Milagros Jackeline](jauregui-martinez-de-aguayo-maria-de-los-milagros-senado-jauregui-martinez-maria-de-los-mi.md) | renovacion-popular | Senado | lima-metropolitana | in the source: 2026-2031 | 9 |  |  |  |
-| [Jerí Oré, José Enrique](jeri-ore-jose-enrique-congreso-2021-2026-jeri-ore-jose-enrique.md) |  | congreso |  | in the source: 2021-2026 | 146 |  |  |  |
+| [Jerí Oré, José Enrique](jeri-ore-jose-enrique-congreso-2021-2026-jeri-ore-jose-enrique.md) |  | congreso |  | in the source: 2021-2026 | 197 | 6 |  |  |
 | [Jibaja Ramos, Luis Angel](jibaja-ramos-luis-angel-diputados-jibaja-ramos-luis-angel.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 | 1 | 7 |  |  |
-| [Jiménez Heredia, David Julio](jimenez-heredia-david-julio-congreso-2021-2026-jimenez-heredia-david.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Jiménez Heredia, David Julio](jimenez-heredia-david-julio-congreso-2021-2026-jimenez-heredia-david.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Jiménez Heredia, David Julio](jimenez-heredia-david-julio-senado-jimenez-heredia-david-julio.md) | fuerza-popular | Senado | junin | in the source: 2026-2031 | 9 |  |  |  |
-| [Juárez Calle, Heidy Lisbeth](juarez-calle-heidy-lisbeth-congreso-2021-2026-juarez-calle-heidy-li.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Juárez Gallegos, Carmen Patricia](juarez-gallegos-carmen-patricia-congreso-2021-2026-juarez-gallegos-carme.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Juárez Calle, Heidy Lisbeth](juarez-calle-heidy-lisbeth-congreso-2021-2026-juarez-calle-heidy-li.md) |  | congreso |  | in the source: 2021-2026 | 197 | 18 |  | 1 area(s) (1 auto) |
+| [Juárez Gallegos, Carmen Patricia](juarez-gallegos-carmen-patricia-congreso-2021-2026-juarez-gallegos-carme.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Juárez Gallegos, Carmen Patricia](juarez-gallegos-carmen-patricia-senado-juarez-gallegos-carmen-patricia.md) | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 | 9 |  |  |  |
 | [JULCA JARA, DALMACIO MODESTO](julca-jara-dalmacio-modesto-congreso-2011-2016-julca-jara-dalmacio-m.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Julón Irigoín, Elva Edhit](julon-irigoin-elva-edhit-congreso-2021-2026-julon-irigoin-elva-ed.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Julón Irigoín, Elva Edhit](julon-irigoin-elva-edhit-congreso-2021-2026-julon-irigoin-elva-ed.md) |  | congreso |  | in the source: 2021-2026 | 197 | 24 |  |  |
 | Jurado Adriazola, Ronnie |  | congreso |  |  |  |  |  |  |
-| [Kamiche Morante, Luis Roberto](kamiche-morante-luis-roberto-congreso-2021-2026-kamiche-morante-luis.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Kamiche Morante, Luis Roberto](kamiche-morante-luis-roberto-congreso-2021-2026-kamiche-morante-luis.md) |  | congreso |  | in the source: 2021-2026 | 197 | 23 |  | 1 area(s) (1 auto) |
 | [KOBASHIGAWA KOBASHIGAWA, RAMÓN](kobashigawa-kobashigawa-ramon-congreso-2011-2016-kobashigawa-kobashiga.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Krklec Torres, Frank](krklec-torres-frank-diputados-krklec-torres-frank.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 8 |  | 1 area(s) (1 speech) |
 | [Lapa Inga, Zacarías Reymundo](lapa-inga-zacarias-reymundo-congreso-2016-2019-lapa-inga-zacarias-re.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Latorre López, Adolfo |  | congreso |  |  |  |  |  |  |
-| [Laura Rojas, Judith](laura-rojas-judith-congreso-2021-2026-laura-rojas-judith.md) |  | congreso |  | in the source: 2021-2026 | 9 |  |  |  |
+| [Laura Rojas, Judith](laura-rojas-judith-congreso-2021-2026-laura-rojas-judith.md) |  | congreso |  | in the source: 2021-2026 | 19 | 4 |  |  |
 | [Lavado Valdivia, Marino Teofilo](lavado-valdivia-marino-teofilo-diputados-lavado-valdivia-marino-teofilo.md) | juntos-por-el-peru | Cámara de Diputados | la-libertad | in the source: 2026-2031 | 1 | 3 |  |  |
 | [LAY SUN, HUMBERTO](lay-sun-humberto-congreso-2011-2016-lay-sun-humberto.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Lazo Julca, Israel Tito](lazo-julca-israel-tito-congreso-2016-2019-lazo-julca-israel-tit.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
@@ -485,11 +485,11 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Lescano Ancieta, Yonhy](lescano-ancieta-yonhy-congreso-2016-2019-lescano-ancieta-yonhy.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Letona Pereyra, María Úrsula Ingrid](letona-pereyra-maria-ursula-ingrid-congreso-2016-2019-letona-pereyra-maria.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [LEWIS DEL ALCÁZAR, NORMAN DAVID](lewis-del-alcazar-norman-david-congreso-2011-2016-lewis-del-alcazar-nor.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Limachi Quispe, Nieves Esmeralda](limachi-quispe-nieves-esmeralda-congreso-2021-2026-limachi-quispe-nieves.md) |  | congreso |  | in the source: 2021-2026 | 142 |  |  | 1 area(s) (1 auto) |
+| [Limachi Quispe, Nieves Esmeralda](limachi-quispe-nieves-esmeralda-congreso-2021-2026-limachi-quispe-nieves.md) |  | congreso |  | in the source: 2021-2026 | 191 | 12 |  | 1 area(s) (1 auto) |
 | [Lizana Santos, Mártires](lizana-santos-martires-congreso-2016-2019-lizana-santos-martire.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [LIZANA SANTOS, MÁRTIRES](lizana-santos-martires-congreso-2020-2021-lizana-santos-martire.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [LIZÁRRAGA HOUGHTON, CAROLINA](lizarraga-houghton-carolina-congreso-2020-2021-lizarraga-houghton-ca.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Lizarzaburu Lizarzaburu, Juan Carlos Martin](lizarzaburu-lizarzaburu-juan-carlos-martin-congreso-2021-2026-lizarzaburu-lizarzabu.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Lizarzaburu Lizarzaburu, Juan Carlos Martin](lizarzaburu-lizarzaburu-juan-carlos-martin-congreso-2021-2026-lizarzaburu-lizarzabu.md) |  | congreso |  | in the source: 2021-2026 | 197 | 15 |  | 1 area(s) (1 auto) |
 | [Llaque Linares, Nora María](llaque-linares-nora-maria-diputados-llaque-linares-nora-maria.md) | partido-del-buen-gobierno | Cámara de Diputados | la-libertad | in the source: 2026-2031 | 1 |  |  |  |
 | [LLATAS ALTAMIRANO, CRISTÓBAL LUIS](llatas-altamirano-cristobal-luis-congreso-2011-2016-llatas-altamirano-cri.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [LLAULLI ROMERO, FREDDY](llaulli-romero-freddy-congreso-2020-2021-llaulli-romero-freddy.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -499,20 +499,20 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | López Chau Nava, Pablo Alfonso | ahora-nacion | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [LÓPEZ CÓRDOVA, MARÍA MAGDALENA](lopez-cordova-maria-magdalena-congreso-2011-2016-lopez-cordova-maria-m.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [López Letona, Heber](lopez-letona-heber-diputados-lopez-letona-heber.md) | partido-civico-obras | Cámara de Diputados | cusco | in the source: 2026-2031 | 1 | 2 |  |  |
-| [López Morales, Jeny Luz](lopez-morales-jeny-luz-congreso-2021-2026-lopez-morales-jeny-lu.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
-| [López Ureña, Ilich Fredy](lopez-urena-ilich-fredy-congreso-2021-2026-lopez-urena-ilich-fre.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [López Morales, Jeny Luz](lopez-morales-jeny-luz-congreso-2021-2026-lopez-morales-jeny-lu.md) |  | congreso |  | in the source: 2021-2026 | 197 | 11 |  |  |
+| [López Ureña, Ilich Fredy](lopez-urena-ilich-fredy-congreso-2021-2026-lopez-urena-ilich-fre.md) |  | congreso |  | in the source: 2021-2026 | 197 | 13 |  | 1 area(s) (1 auto) |
 | [López Vilela, Luis Humberto](lopez-vilela-luis-humberto-congreso-2016-2019-lopez-vilela-luis-hum.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [LOZANO INOSTROZA, ALEXANDER](lozano-inostroza-alexander-congreso-2020-2021-lozano-inostroza-alex.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Luizar Obregón, Oswaldo](luizar-obregon-oswaldo-congreso-2006-2011-luizar-obregon-oswald.md) |  | congreso |  |  | 10 |  |  |  |
 | [Luna Gálvez, José León](luna-galvez-jose-leon-congreso-2006-2011-luna-galvez-jose-leon.md) |  | congreso |  |  | 10 |  |  |  |
 | [LUNA GÁLVEZ, JOSÉ LEÓN](luna-galvez-jose-leon-congreso-2011-2016-luna-galvez-jose-leon.md) |  | congreso |  | in the source: 2011-2016 | 30 |  |  |  |
-| [Luna Gálvez, José León](luna-galvez-jose-leon-congreso-2021-2026-luna-galvez-jose-leon.md) |  | congreso |  | in the source: 2021-2026 | 159 |  |  |  |
+| [Luna Gálvez, José León](luna-galvez-jose-leon-congreso-2021-2026-luna-galvez-jose-leon.md) |  | congreso |  | in the source: 2021-2026 | 208 |  |  |  |
 | [LUNA MORALES, JOSÉ LUIS](luna-morales-jose-luis-congreso-2020-2021-luna-morales-jose-lui.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Luque Ibarra, Ruth](luque-ibarra-ruth-congreso-2021-2026-luque-ibarra-ruth.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Luque Ibarra, Ruth](luque-ibarra-ruth-congreso-2021-2026-luque-ibarra-ruth.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Luque Ibarra, Ruth](luque-ibarra-ruth-senado-luque-ibarra-ruth.md) | ahora-nacion | Senado | nacional-distrito-unico | in the source: 2026-2031 | 9 |  |  |  |
 | [Macedo Sánchez, José](macedo-sanchez-jose-congreso-2006-2011-macedo-sanchez-jose.md) |  | congreso |  |  | 10 |  |  |  |
 | [MACHACA MAMANI, RAÚL](machaca-mamani-raul-congreso-2020-2021-machaca-mamani-raul.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Málaga Trillo, George Edward](malaga-trillo-george-edward-congreso-2021-2026-malaga-trillo-george.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Málaga Trillo, George Edward](malaga-trillo-george-edward-congreso-2021-2026-malaga-trillo-george.md) |  | congreso |  | in the source: 2021-2026 | 197 | 4 |  |  |
 | Maldonado Reátegui, Arturo |  | congreso |  |  |  |  |  |  |
 | [Mallqui Beas, José Eucebio](mallqui-beas-jose-eucebio-congreso-2006-2011-mallqui-beas-jose-euc.md) |  | congreso |  |  | 10 |  |  |  |
 | [MAMANI BARRIGA, JIM ALI](mamani-barriga-jim-ali-congreso-2020-2021-mamani-barriga-jim-al.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -526,18 +526,18 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Maraví Olarte, Iber Antenor | juntos-por-el-peru | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [Marcelo Salazar, José Miguel](marcelo-salazar-jose-miguel-diputados-marcelo-salazar-jose-miguel.md) | ahora-nacion | Cámara de Diputados | ancash | in the source: 2026-2031 | 1 |  |  |  |
 | [Marquez Huanca, Anali](marquez-huanca-anali-diputados-marquez-huanca-anali.md) | juntos-por-el-peru | Cámara de Diputados | cusco | in the source: 2026-2031 | 1 |  |  |  |
-| [Marticorena Mendoza, Jorge Alfonso](marticorena-mendoza-jorge-alfonso-congreso-2021-2026-marticorena-mendoza-j.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Marticorena Mendoza, Jorge Alfonso](marticorena-mendoza-jorge-alfonso-congreso-2021-2026-marticorena-mendoza-j.md) |  | congreso |  | in the source: 2021-2026 | 197 | 11 |  | 1 area(s) (1 auto) |
 | Martínez González, Michel |  | congreso |  |  |  |  |  |  |
 | [Martínez Paitán, Paola Isabel](martinez-paitan-paola-isabel-diputados-martinez-paitan-paola-isabel.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 14 |  |  |
-| [Martínez Talavera, Pedro Edwin](martinez-talavera-pedro-edwin-congreso-2021-2026-martinez-talavera-ped.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Martínez Talavera, Pedro Edwin](martinez-talavera-pedro-edwin-congreso-2021-2026-martinez-talavera-ped.md) |  | congreso |  | in the source: 2021-2026 | 197 | 14 |  | 1 area(s) (1 auto) |
 | [Martorell Sobero, Guillermo Hernán](martorell-sobero-guillermo-hernan-congreso-2016-2019-martorell-sobero-guil.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Masco Cáceres, Luis Aurelio](masco-caceres-luis-aurelio-diputados-masco-caceres-luis-aurelio.md) | partido-civico-obras | Cámara de Diputados | arequipa | in the source: 2026-2031 | 1 | 1 |  |  |
 | [Maslucán Culqui, José Alfonso](maslucan-culqui-jose-alfonso-congreso-2006-2011-maslucan-culqui-jose.md) |  | congreso |  |  | 10 |  |  |  |
 | Matute Charún, Susana Flor de María | partido-del-buen-gobierno | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [MAVILA LEÓN, ROSA DELSA](mavila-leon-rosa-delsa-congreso-2011-2016-mavila-leon-rosa-dels.md) |  | congreso |  | in the source: 2011-2016 | 40 |  |  |  |
 | [Mayorga Miranda, Víctor Ricardo](mayorga-miranda-victor-ricardo-congreso-2006-2011-mayorga-miranda-victo.md) |  | congreso |  |  | 10 |  |  |  |
-| [Medina Hermosilla, Elizabeth Sara](medina-hermosilla-elizabeth-sara-congreso-2021-2026-medina-hermosilla-eli.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Medina Minaya, Esdras Ricardo](medina-minaya-esdras-ricardo-congreso-2021-2026-medina-minaya-esdras.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Medina Hermosilla, Elizabeth Sara](medina-hermosilla-elizabeth-sara-congreso-2021-2026-medina-hermosilla-eli.md) |  | congreso |  | in the source: 2021-2026 | 197 | 25 |  | 1 area(s) (1 auto) |
+| [Medina Minaya, Esdras Ricardo](medina-minaya-esdras-ricardo-congreso-2021-2026-medina-minaya-esdras.md) |  | congreso |  | in the source: 2021-2026 | 197 | 30 |  | 1 area(s) (1 auto) |
 | [MEDINA ORTÍZ, ANTONIO](medina-ortiz-antonio-congreso-2011-2016-medina-ortiz-antonio.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Medina Stein, Andrea Dayna](medina-stein-andrea-dayna-diputados-medina-stein-andrea-dayna.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 1 |  |  |
 | [Mekler Neiman, Isaac](mekler-neiman-isaac-congreso-2006-2011-mekler-neiman-isaac.md) |  | congreso |  |  | 10 |  |  |  |
@@ -562,30 +562,30 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [MESÍA RAMIREZ, CARLOS FERNANDO](mesia-ramirez-carlos-fernando-congreso-2020-2021-mesia-ramirez-carlos.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Mesía Ramírez, Carlos Fernando | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [Meza Rivera, Flor de Jesús](meza-rivera-flor-de-jesus-diputados-meza-rivera-flor-de-jesus.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 3 |  |  |
-| [Mita Alanoca, Isaac](mita-alanoca-isaac-congreso-2021-2026-mita-alanoca-isaac.md) |  | congreso |  | in the source: 2021-2026 | 96 |  |  | 1 area(s) (1 auto) |
+| [Mita Alanoca, Isaac](mita-alanoca-isaac-congreso-2021-2026-mita-alanoca-isaac.md) |  | congreso |  | in the source: 2021-2026 | 137 | 15 |  | 1 area(s) (1 auto) |
 | [Miyashiro Arashiro, Marco Enrique](miyashiro-arashiro-marco-enrique-congreso-2016-2019-miyashiro-arashiro-ma.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Miyashiro Arashiro, Marco Enrique | fuerza-popular | Senado | lima-metropolitana | in the source: 2026-2031 |  |  |  |  |
 | Molina Almanza, Mario |  | congreso |  |  |  |  |  |  |
 | [MOLINA MARTINEZ, AGUSTÍN F.](molina-martinez-agustin-f-congreso-2011-2016-molina-martinez-agust.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Molina Soto, Nathaly Milagros](molina-soto-nathaly-milagros-diputados-molina-soto-nathaly-milagros.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 3 |  |  |
-| [Montalvo Cubas, Segundo Toribio](montalvo-cubas-segundo-toribio-congreso-2021-2026-montalvo-cubas-segund.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Montalvo Cubas, Segundo Toribio](montalvo-cubas-segundo-toribio-congreso-2021-2026-montalvo-cubas-segund.md) |  | congreso |  | in the source: 2021-2026 | 197 | 16 |  | 1 area(s) (1 auto) |
 | [Montenegro Figueroa, Gloria Edelmira](montenegro-figueroa-gloria-edelmira-congreso-2016-2019-montenegro-figueroa-g.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [MONTEROLA ABREGU, WUILIAN ALFONSO](monterola-abregu-wuilian-alfonso-congreso-2011-2016-monterola-abregu-wuil.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Monterola Abregu, Wuilian Alfonso](monterola-abregu-wuilian-alfonso-congreso-2016-2019-monterola-abregu-wuil.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [Monteza Facho, Silvia María](monteza-facho-silvia-maria-congreso-2021-2026-monteza-facho-silvia.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Monteza Facho, Silvia María](monteza-facho-silvia-maria-congreso-2021-2026-monteza-facho-silvia.md) |  | congreso |  | in the source: 2021-2026 | 197 | 17 |  | 1 area(s) (1 auto) |
 | [MONTOYA GUIVIN, ABSALÓN](montoya-guivin-absalon-congreso-2020-2021-montoya-guivin-absalo.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Montoya Manrique, Jorge Carlos](montoya-manrique-jorge-carlos-congreso-2021-2026-montoya-manrique-jorg.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Montoya Manrique, Jorge Carlos](montoya-manrique-jorge-carlos-congreso-2021-2026-montoya-manrique-jorg.md) |  | congreso |  | in the source: 2021-2026 | 197 | 25 |  | 1 area(s) (1 auto) |
 | [MORA ZEVALLOS, DANIEL EMILIANO](mora-zevallos-daniel-emiliano-congreso-2011-2016-mora-zevallos-daniel.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | Morales Castillo, Fabiola |  | congreso |  |  |  |  |  |  |
 | [Morales Castillo, Fabiola María](morales-castillo-fabiola-maria-congreso-2006-2011-morales-castillo-fabi.md) |  | congreso |  |  | 10 |  |  |  |
 | Morales Mansilla, Pedro |  | congreso |  |  |  |  |  |  |
 | [Morales Ramírez, Edyson Humberto](morales-ramirez-edyson-humberto-congreso-2016-2019-morales-ramirez-edyso.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Morales Ramírez, Edyson Humberto | juntos-por-el-peru | Senado | ayacucho | in the source: 2026-2031 |  |  |  |  |
-| [Morante Figari, Jorge Alberto](morante-figari-jorge-alberto-congreso-2021-2026-morante-figari-jorge.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
-| [Mori Celis, Juan Carlos](mori-celis-juan-carlos-congreso-2021-2026-mori-celis-juan-carlo.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Morante Figari, Jorge Alberto](morante-figari-jorge-alberto-congreso-2021-2026-morante-figari-jorge.md) |  | congreso |  | in the source: 2021-2026 | 197 | 8 |  |  |
+| [Mori Celis, Juan Carlos](mori-celis-juan-carlos-congreso-2021-2026-mori-celis-juan-carlo.md) |  | congreso |  | in the source: 2021-2026 | 197 | 13 |  | 1 area(s) (1 auto) |
 | Moyano Delgado, Martha Lupe |  | congreso |  |  |  |  |  |  |
 | [Moyano Delgado, Martha Lupe](moyano-delgado-martha-lupe-congreso-2006-2011-moyano-delgado-martha.md) |  | congreso |  |  | 10 |  |  |  |
-| [Moyano Delgado, Martha Lupe](moyano-delgado-martha-lupe-congreso-2021-2026-moyano-delgado-martha.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Moyano Delgado, Martha Lupe](moyano-delgado-martha-lupe-congreso-2021-2026-moyano-delgado-martha.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Moyano Delgado, Martha Lupe](moyano-delgado-martha-lupe-senado-moyano-delgado-martha-lupe.md) | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 | 9 |  |  |  |
 | [Muedas Balbiese, Cesar Augusto](muedas-balbiese-cesar-augusto-diputados-muedas-balbiese-cesar-augusto.md) | ahora-nacion | Cámara de Diputados | junin | in the source: 2026-2031 | 1 | 5 |  |  |
 | Mufarech Nemy, Jorge |  | congreso |  |  |  |  |  |  |
@@ -593,7 +593,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [MULDER BEDOYA, CLAUDE MAURICE](mulder-bedoya-claude-maurice-congreso-2011-2016-mulder-bedoya-claude.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Mulder Bedoya, Claude Maurice](mulder-bedoya-claude-maurice-congreso-2016-2019-mulder-bedoya-claude.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | Mulder Bedoya, Mauricio |  | congreso |  |  |  |  |  |  |
-| [Muñante Barrios, Alejandro](munante-barrios-alejandro-congreso-2021-2026-munante-barrios-aleja.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Muñante Barrios, Alejandro](munante-barrios-alejandro-congreso-2021-2026-munante-barrios-aleja.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Muñante Barrios, Alejandro](munante-barrios-alejandro-senado-munante-barrios-alejandro.md) | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 | 9 |  |  |  |
 | [Muñoz Yurivilca, Kim Tami](munoz-yurivilca-kim-tami-diputados-munoz-yurivilca-kim-tami.md) | fuerza-popular | Cámara de Diputados | pasco | in the source: 2026-2031 | 1 | 2 |  |  |
 | [Nájar Kokally, Roger](najar-kokally-roger-congreso-2006-2011-najar-kokally-roger.md) |  | congreso |  |  | 10 |  |  |  |
@@ -614,7 +614,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Núñez Román, Edgar](nunez-roman-edgar-congreso-2006-2011-nunez-roman-edgar.md) |  | congreso |  |  | 10 |  |  |  |
 | [NÚÑEZ SALAS, JOSÉ ANTONIO](nunez-salas-jose-antonio-congreso-2020-2021-nunez-salas-jose-anto.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [NÚÑEZ, CAMPOS CARMEN ROSA](nunez-campos-carmen-rosa-congreso-2011-2016-nunez-campos-carmen-r.md) |  | congreso |  | in the source: 2011-2016 | 18 |  |  |  |
-| [Obando Morgan, Auristela Ana](obando-morgan-auristela-ana-congreso-2021-2026-obando-morgan-auriste.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Obando Morgan, Auristela Ana](obando-morgan-auristela-ana-congreso-2021-2026-obando-morgan-auriste.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Obando Morgan, Auristela Ana](obando-morgan-auristela-ana-diputados-obando-morgan-auristela-ana.md) | fuerza-popular | Cámara de Diputados | callao | in the source: 2026-2031 | 10 |  |  |  |
 | [Obregón Peralta, Nancy Rufina](obregon-peralta-nancy-rufina-congreso-2006-2011-obregon-peralta-nancy.md) |  | congreso |  |  | 10 |  |  |  |
 | [Ochoa Pezo, Édgar Américo](ochoa-pezo-edgar-americo-congreso-2016-2019-ochoa-pezo-edgar-amer.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
@@ -623,23 +623,23 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Olaechea García, Manuel |  | congreso |  |  |  |  |  |  |
 | [Oliva Corrales, Alberto Eugenio](oliva-corrales-alberto-eugenio-congreso-2016-2019-oliva-corrales-albert.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [OLIVARES CORTES, DANIEL FEDERICO](olivares-cortes-daniel-federico-congreso-2020-2021-olivares-cortes-danie.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Olivos Martínez, Vivian](olivos-martinez-vivian-congreso-2021-2026-olivos-martinez-vivia.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Olivos Martínez, Vivian](olivos-martinez-vivian-congreso-2021-2026-olivos-martinez-vivia.md) |  | congreso |  | in the source: 2021-2026 | 197 | 18 |  |  |
 | [OMONTE DURAND, MARÍA DEL CARMEN](omonte-durand-maria-del-carmen-congreso-2011-2016-omonte-durand-maria-d.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [OMONTE DURAND, MARÍA DEL CARMEN](omonte-durand-maria-del-carmen-congreso-2020-2021-omonte-durand-maria-d.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Oré Mora, Alejandro |  | congreso |  |  |  |  |  |  |
-| [Orué Medina, Ariana Maybee](orue-medina-ariana-maybee-congreso-2021-2026-orue-medina-ariana-ma.md) |  | congreso |  | in the source: 2021-2026 | 57 |  |  | 1 area(s) (1 auto) |
+| [Orué Medina, Ariana Maybee](orue-medina-ariana-maybee-congreso-2021-2026-orue-medina-ariana-ma.md) |  | congreso |  | in the source: 2021-2026 | 81 | 4 |  | 1 area(s) (1 auto) |
 | [OSEDA SOTO, DORIS GLADYS](oseda-soto-doris-gladys-congreso-2011-2016-oseda-soto-doris-glad.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [OSEDA YUCRA, DANIEL](oseda-yucra-daniel-congreso-2020-2021-oseda-yucra-daniel.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Osorio Palpán, Percy Herbert | juntos-por-el-peru | Senado | pasco | in the source: 2026-2031 |  |  |  |  |
 | [Otárola Peñaranda, Fredy Rolando](otarola-penaranda-fredy-rolando-congreso-2006-2011-otarola-penaranda-fre.md) |  | congreso |  |  | 3 |  |  |  |
 | [OTÁROLA PEÑARANDA, FREDY ROLANDO](otarola-penaranda-fredy-rolando-congreso-2011-2016-otarola-penaranda-fre.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [OYOLA RODRÍGUEZ, JUAN CARLOS](oyola-rodriguez-juan-carlos-congreso-2020-2021-oyola-rodriguez-juan.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Pablo Medina, Flor Aidee](pablo-medina-flor-aidee-congreso-2021-2026-pablo-medina-flor-aid.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Pablo Medina, Flor Aidee](pablo-medina-flor-aidee-congreso-2021-2026-pablo-medina-flor-aid.md) |  | congreso |  | in the source: 2021-2026 | 197 | 5 |  | 1 area(s) (1 auto) |
 | [Pacheco Quispe, Marco Antonio](pacheco-quispe-marco-antonio-diputados-pacheco-quispe-marco-antonio.md) | fuerza-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 1 |  |  |
 | Pacheco Villar, Gustavo |  | congreso |  |  |  |  |  |  |
 | [Pacori Mamani, Oracio Ángel](pacori-mamani-oracio-angel-congreso-2016-2019-pacori-mamani-oracio.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Padilla Romero, Javier Rommel](padilla-romero-javier-rommel-congreso-2021-2026-padilla-romero-javier.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Palacios Huamán, Margot](palacios-huaman-margot-congreso-2021-2026-palacios-huaman-margo.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Padilla Romero, Javier Rommel](padilla-romero-javier-rommel-congreso-2021-2026-padilla-romero-javier.md) |  | congreso |  | in the source: 2021-2026 | 197 | 15 |  | 1 area(s) (1 auto) |
+| [Palacios Huamán, Margot](palacios-huaman-margot-congreso-2021-2026-palacios-huaman-margo.md) |  | congreso |  | in the source: 2021-2026 | 197 | 15 |  | 1 area(s) (1 auto) |
 | [Palma Mendoza, José Marvín](palma-mendoza-jose-marvin-congreso-2016-2019-palma-mendoza-jose-ma.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Palma Mendoza, José Marvin](palma-mendoza-jose-marvin-diputados-palma-mendoza-jose-marvin.md) | fuerza-popular | Cámara de Diputados | lambayeque | in the source: 2026-2031 | 1 |  |  |  |
 | [Palomino Casavilca, Catherin Norma](palomino-casavilca-catherin-norma-diputados-palomino-casavilca-catherin-no.md) | juntos-por-el-peru | Cámara de Diputados | huancavelica | in the source: 2026-2031 | 1 | 4 |  |  |
@@ -649,23 +649,23 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Palomino Sulca, Celina |  | congreso |  |  |  |  |  |  |
 | [Pando Córdova, Ricardo](pando-cordova-ricardo-congreso-2006-2011-pando-cordova-ricardo.md) |  | congreso |  |  | 10 |  |  |  |
 | [PANTOJA CALVO, RUBEN](pantoja-calvo-ruben-congreso-2020-2021-pantoja-calvo-ruben.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Paredes Castro, Francis Jhasmina](paredes-castro-francis-jhasmina-congreso-2021-2026-paredes-castro-franci.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Paredes Castro, Francis Jhasmina](paredes-castro-francis-jhasmina-congreso-2021-2026-paredes-castro-franci.md) |  | congreso |  | in the source: 2021-2026 | 197 | 18 |  |  |
 | [PAREDES EYZAGUIRRE, ROSARIO](paredes-eyzaguirre-rosario-congreso-2020-2021-paredes-eyzaguirre-ro.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Paredes Fonseca, Karol Ivett](paredes-fonseca-karol-ivett-congreso-2021-2026-paredes-fonseca-karol.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Paredes Gonzales, Alex Antonio](paredes-gonzales-alex-antonio-congreso-2021-2026-paredes-gonzales-alex.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Paredes Fonseca, Karol Ivett](paredes-fonseca-karol-ivett-congreso-2021-2026-paredes-fonseca-karol.md) |  | congreso |  | in the source: 2021-2026 | 197 | 15 |  | 1 area(s) (1 auto) |
+| [Paredes Gonzales, Alex Antonio](paredes-gonzales-alex-antonio-congreso-2021-2026-paredes-gonzales-alex.md) |  | congreso |  | in the source: 2021-2026 | 197 | 29 |  | 1 area(s) (1 auto) |
 | [Paredes Navarro, Yenifer Noelia](paredes-navarro-yenifer-noelia-diputados-paredes-navarro-yenifer-noelia.md) | juntos-por-el-peru | Cámara de Diputados | cajamarca | in the source: 2026-2031 | 1 | 1 |  |  |
-| [Paredes Piqué, Susel Ana María](paredes-pique-susel-ana-maria-congreso-2021-2026-paredes-pique-susel-a.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Paredes Piqué, Susel Ana María](paredes-pique-susel-ana-maria-congreso-2021-2026-paredes-pique-susel-a.md) |  | congreso |  | in the source: 2021-2026 | 197 | 19 |  | 1 area(s) (1 auto) |
 | [Pari Choquecota, Juan Donato](pari-choquecota-juan-donato-congreso-2006-2011-pari-choquecota-juan.md) |  | congreso |  |  | 3 |  |  |  |
 | [PARI CHOQUECOTA, JUAN DONATO](pari-choquecota-juan-donato-congreso-2011-2016-pari-choquecota-juan.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [PARIONA GALINDO, FEDERICO](pariona-galindo-federico-congreso-2011-2016-pariona-galindo-feder.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Pariona Galindo, Federico](pariona-galindo-federico-congreso-2016-2019-pariona-galindo-feder.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [Pariona Sinche, Alfredo](pariona-sinche-alfredo-congreso-2021-2026-pariona-sinche-alfred.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Pariona Sinche, Alfredo](pariona-sinche-alfredo-congreso-2021-2026-pariona-sinche-alfred.md) |  | congreso |  | in the source: 2021-2026 | 197 | 12 |  | 1 area(s) (1 auto) |
 | [Pariona Tarqui, Tania Edith](pariona-tarqui-tania-edith-congreso-2016-2019-pariona-tarqui-tania.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Pastor Valdivieso, Aurelio |  | congreso |  |  |  |  |  |  |
 | [Pastor Valdivieso, Aurelio](pastor-valdivieso-aurelio-congreso-2006-2011-pastor-valdivieso-aur.md) |  | congreso |  |  | 10 |  |  |  |
 | [Patiño Urco, Ana Bertha](patino-urco-ana-bertha-diputados-patino-urco-ana-bertha.md) | fuerza-popular | Cámara de Diputados | junin | in the source: 2026-2031 | 1 | 1 |  |  |
 | [Paucara Paxi, Carmela](paucara-paxi-carmela-diputados-paucara-paxi-carmela.md) | fuerza-popular | Cámara de Diputados | piura | in the source: 2026-2031 | 1 | 1 |  |  |
-| [Pazo Nunura, Jose Bernardo](pazo-nunura-jose-bernardo-congreso-2021-2026-pazo-nunura-jose-bern.md) |  | congreso |  | in the source: 2021-2026 | 102 |  |  |  |
+| [Pazo Nunura, Jose Bernardo](pazo-nunura-jose-bernardo-congreso-2021-2026-pazo-nunura-jose-bern.md) |  | congreso |  | in the source: 2021-2026 | 143 | 1 |  |  |
 | Pease Garcia, Henry |  | congreso |  |  |  |  |  |  |
 | [Peláez Bardales, Eduardo](pelaez-bardales-eduardo-congreso-2006-2011-pelaez-bardales-eduar.md) |  | congreso |  |  | 10 |  |  |  |
 | [Peña Córdova, Olver](pena-cordova-olver-diputados-pena-cordova-olver.md) | juntos-por-el-peru | Cámara de Diputados | san-martin | in the source: 2026-2031 | 1 | 1 |  |  |
@@ -686,7 +686,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Perry Cruz, Juan David](perry-cruz-juan-david-congreso-2006-2011-perry-cruz-juan-david.md) |  | congreso |  |  | 10 |  |  |  |
 | [Petrozzi Franco, Francisco Enrique Hugo](petrozzi-franco-francisco-enrique-hugo-congreso-2016-2019-petrozzi-franco-franc.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [PICHILINGUE GOMEZ, MARCOS ANTONIO](pichilingue-gomez-marcos-antonio-congreso-2020-2021-pichilingue-gomez-mar.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Picón Quedo, Luis Raúl](picon-quedo-luis-raul-congreso-2021-2026-picon-quedo-luis-raul.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Picón Quedo, Luis Raúl](picon-quedo-luis-raul-congreso-2021-2026-picon-quedo-luis-raul.md) |  | congreso |  | in the source: 2021-2026 | 197 | 13 |  | 1 area(s) (1 auto) |
 | [Piñán Mamani, Víctor Eduardo](pinan-mamani-victor-eduardo-diputados-pinan-mamani-victor-eduardo.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 2 |  |  |
 | [Pinasco Montenegro, Nary Benvinda](pinasco-montenegro-nary-benvinda-diputados-pinasco-montenegro-nary-benvin.md) | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 | 1 |  |  |  |
 | [PINEDA SANTOS, ISAÍAS](pineda-santos-isaias-congreso-2020-2021-pineda-santos-isaias.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -694,25 +694,25 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Poma Huamaní, Haydee Celinda](poma-huamani-haydee-celinda-diputados-poma-huamani-haydee-celinda.md) | juntos-por-el-peru | Cámara de Diputados | madre-de-dios | in the source: 2026-2031 | 1 | 2 |  |  |
 | [Ponce Villarreal De Vargas, Yesenia](ponce-villarreal-de-vargas-yesenia-congreso-2016-2019-ponce-villarreal-de-v.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | PONCE VILLARREAL DE VARGAS, YESENIA |  | congreso |  | in the source: 2020-2021 |  |  |  |  |
-| [Portalatino Ávalos, Kelly Roxana](portalatino-avalos-kelly-roxana-congreso-2021-2026-portalatino-avalos-ke.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Portero López, Hilda Marleny](portero-lopez-hilda-marleny-congreso-2021-2026-portero-lopez-hilda-m.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Portalatino Ávalos, Kelly Roxana](portalatino-avalos-kelly-roxana-congreso-2021-2026-portalatino-avalos-ke.md) |  | congreso |  | in the source: 2021-2026 | 197 | 22 |  | 1 area(s) (1 auto) |
+| [Portero López, Hilda Marleny](portero-lopez-hilda-marleny-congreso-2021-2026-portero-lopez-hilda-m.md) |  | congreso |  | in the source: 2021-2026 | 197 | 24 |  |  |
 | [PORTUGAL CATACORA, MARIANO EUTROPIO](portugal-catacora-mariano-eutropio-congreso-2011-2016-portugal-catacora-mar.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Prado Vallejos, Lila Marianela](prado-vallejos-lila-marianela-diputados-prado-vallejos-lila-marianela.md) | partido-del-buen-gobierno | Cámara de Diputados | ica | in the source: 2026-2031 | 1 | 3 |  |  |
 | [PUÑO LECARNAQUE, NAPOLEÓN](puno-lecarnaque-napoleon-congreso-2020-2021-puno-lecarnaque-napol.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Quezada Castro, Geanmarco Antonio](quezada-castro-geanmarco-antonio-diputados-quezada-castro-geanmarco-anton.md) | fuerza-popular | Cámara de Diputados | la-libertad | in the source: 2026-2031 | 1 |  |  |  |
 | [Quintanilla Chacón, Alberto Eugenio](quintanilla-chacon-alberto-eugenio-congreso-2016-2019-quintanilla-chacon-al.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Quiroz Barboza, Segundo Teodomiro](quiroz-barboza-segundo-teodomiro-congreso-2021-2026-quiroz-barboza-segund.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Quiroz Barboza, Segundo Teodomiro](quiroz-barboza-segundo-teodomiro-congreso-2021-2026-quiroz-barboza-segund.md) |  | congreso |  | in the source: 2021-2026 | 197 | 23 |  | 1 area(s) (1 auto) |
 | [QUISPE APAZA, YVAN](quispe-apaza-yvan-congreso-2020-2021-quispe-apaza-yvan.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Quispe Candia, Luis Eliseo](quispe-candia-luis-eliseo-diputados-quispe-candia-luis-eliseo.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 2 |  |  |
-| [Quispe Mamani, Wilson Rusbel](quispe-mamani-wilson-rusbel-congreso-2021-2026-quispe-mamani-wilson.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Quispe Mamani, Wilson Rusbel](quispe-mamani-wilson-rusbel-congreso-2021-2026-quispe-mamani-wilson.md) |  | congreso |  | in the source: 2021-2026 | 197 | 15 |  | 1 area(s) (1 auto) |
 | [QUISPE SUÁREZ, MARIO JAVIER](quispe-suarez-mario-javier-congreso-2020-2021-quispe-suarez-mario-j.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Quito Sarmiento, Bernardo Jaime](quito-sarmiento-bernardo-jaime-congreso-2021-2026-quito-sarmiento-berna.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Quito Sarmiento, Bernardo Jaime](quito-sarmiento-bernardo-jaime-congreso-2021-2026-quito-sarmiento-berna.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Quito Sarmiento, Bernardo Jaime](quito-sarmiento-bernardo-jaime-senado-quito-sarmiento-bernardo-jaime.md) | juntos-por-el-peru | Senado | nacional-distrito-unico | in the source: 2026-2031 | 9 |  |  |  |
 | [Raffo Arce, Carlos Fernando](raffo-arce-carlos-fernando-congreso-2006-2011-raffo-arce-carlos-fer.md) |  | congreso |  |  | 10 |  |  |  |
 | Ramírez Canchari, Juan De Dios |  | congreso |  |  |  |  |  |  |
 | [Ramírez Gamarra, Osías](ramirez-gamarra-osias-congreso-2016-2019-ramirez-gamarra-osias.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [RAMÍREZ GAMARRA, REBER JOAQUÍN](ramirez-gamarra-reber-joaquin-congreso-2011-2016-ramirez-gamarra-reber.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Ramírez García, Tania Estefany](ramirez-garcia-tania-estefany-congreso-2021-2026-ramirez-garcia-tania.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Ramírez García, Tania Estefany](ramirez-garcia-tania-estefany-congreso-2021-2026-ramirez-garcia-tania.md) |  | congreso |  | in the source: 2021-2026 | 197 | 6 |  |  |
 | [Ramírez Tandazo, Bienvenido](ramirez-tandazo-bienvenido-congreso-2016-2019-ramirez-tandazo-bienv.md) |  | congreso |  | in the source: 2016-2019 | 27 |  |  |  |
 | Ramos Cuya, Eittel |  | congreso |  |  |  |  |  |  |
 | Ramos Huillcas, Andrés Avelino | juntos-por-el-peru | Senado | apurimac | in the source: 2026-2031 |  |  |  |  |
@@ -734,22 +734,22 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Requena Oliva, Juan |  | congreso |  |  |  |  |  |  |
 | [RETAMOZO LEZAMA, MARÍA CRISTINA](retamozo-lezama-maria-cristina-congreso-2020-2021-retamozo-lezama-maria.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Reto Otero, Oscar de Jesús](reto-otero-oscar-de-jesus-diputados-reto-otero-oscar-de-jesus.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 |  |  |  |
-| [Revilla Villanueva, César Manuel](revilla-villanueva-cesar-manuel-congreso-2021-2026-revilla-villanueva-ce.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Revilla Villanueva, César Manuel](revilla-villanueva-cesar-manuel-congreso-2021-2026-revilla-villanueva-ce.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Revilla Villanueva, César Manuel](revilla-villanueva-cesar-manuel-diputados-revilla-villanueva-cesar-manue.md) | fuerza-popular | Cámara de Diputados | piura | in the source: 2026-2031 | 10 |  |  |  |
 | Rey Rey, Rafael |  | congreso |  |  |  |  |  |  |
-| [Reyes Cam, Abel Augusto](reyes-cam-abel-augusto-congreso-2021-2026-reyes-cam-abel-august.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Reyes Cam, Abel Augusto](reyes-cam-abel-augusto-congreso-2021-2026-reyes-cam-abel-august.md) |  | congreso |  | in the source: 2021-2026 | 197 | 1 |  |  |
 | [Reymundo Mercado, Edgard Cornelio](reymundo-mercado-edgard-cornelio-congreso-2006-2011-reymundo-mercado-edga.md) |  | congreso |  |  | 3 |  |  |  |
-| [Reymundo Mercado, Edgard Cornelio](reymundo-mercado-edgard-cornelio-congreso-2021-2026-reymundo-mercado-edga.md) |  | congreso |  | in the source: 2021-2026 | 155 |  |  |  |
+| [Reymundo Mercado, Edgard Cornelio](reymundo-mercado-edgard-cornelio-congreso-2021-2026-reymundo-mercado-edga.md) |  | congreso |  | in the source: 2021-2026 | 204 |  |  |  |
 | [REYNAGA SOTO, JHON ARQUÍMIDES](reynaga-soto-jhon-arquimides-congreso-2011-2016-reynaga-soto-jhon-arq.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [RIMARACHÍN CABRERA, JORGE ANTONIO](rimarachin-cabrera-jorge-antonio-congreso-2011-2016-rimarachin-cabrera-jo.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Ríos Ocsa, Benicio](rios-ocsa-benicio-congreso-2016-2019-rios-ocsa-benicio.md) |  | congreso |  | in the source: 2016-2019 | 27 |  |  |  |
 | Risco Montalván, José Luis |  | congreso |  |  |  |  |  |  |
-| [Rivas Chacara, Janet Milagros](rivas-chacara-janet-milagros-congreso-2021-2026-rivas-chacara-janet-m.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Rivas Chacara, Janet Milagros](rivas-chacara-janet-milagros-congreso-2021-2026-rivas-chacara-janet-m.md) |  | congreso |  | in the source: 2021-2026 | 197 | 5 |  | 1 area(s) (1 auto) |
 | [RIVAS OCEJO, PERCI](rivas-ocejo-perci-congreso-2020-2021-rivas-ocejo-perci.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [RIVAS TEIXEIRA, MARTÍN AMADO](rivas-teixeira-martin-amado-congreso-2011-2016-rivas-teixeira-martin.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [Rivas Texeira, Martín Amado](rivas-texeira-martin-amado-congreso-2006-2011-rivas-texeira-martin.md) |  | congreso |  |  | 3 |  |  |  |
 | [RIVERA GUERRA, WALTER JESÚS](rivera-guerra-walter-jesus-congreso-2020-2021-rivera-guerra-walter.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-congreso-2021-2026-robles-araujo-silvana.md) |  | congreso |  | in the source: 2021-2026 | 140 |  |  |  |
+| [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-congreso-2021-2026-robles-araujo-silvana.md) |  | congreso |  | in the source: 2021-2026 | 189 |  |  |  |
 | [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-senado-robles-araujo-silvana-emperatriz.md) | juntos-por-el-peru | Senado | nacional-distrito-unico | in the source: 2026-2031 | 8 |  |  |  |
 | Robles López, Daniel |  | congreso |  |  |  |  |  |  |
 | [Robles López, Daniel](robles-lopez-daniel-congreso-2006-2011-robles-lopez-daniel.md) |  | congreso |  |  | 10 |  |  |  |
@@ -767,15 +767,15 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [RONDÓN FUDINAGA, GUSTAVO BERNARDO](rondon-fudinaga-gustavo-bernardo-congreso-2011-2016-rondon-fudinaga-gusta.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [ROSAS HUARANGA, JULIO PABLO](rosas-huaranga-julio-pablo-congreso-2011-2016-rosas-huaranga-julio.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Rosas Huaranga, Julio Pablo](rosas-huaranga-julio-pablo-congreso-2016-2019-rosas-huaranga-julio.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [Rospigliosi Capurro, Fernando Miguel](rospigliosi-capurro-fernando-miguel-congreso-2021-2026-rospigliosi-capurro-f.md) |  | congreso |  | in the source: 2021-2026 | 76 |  |  |  |
+| [Rospigliosi Capurro, Fernando Miguel](rospigliosi-capurro-fernando-miguel-congreso-2021-2026-rospigliosi-capurro-f.md) |  | congreso |  | in the source: 2021-2026 | 109 |  |  |  |
 | [Rospigliosi Capurro, Fernando Miguel](rospigliosi-capurro-fernando-miguel-senado-rospigliosi-capurro-fernando-migu.md) | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 | 1 |  |  |  |
 | [Rozas Beltrán, Wilbert Gabriel](rozas-beltran-wilbert-gabriel-congreso-2016-2019-rozas-beltran-wilbert.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [RUBIO GARIZA, RICHARD](rubio-gariza-richard-congreso-2020-2021-rubio-gariza-richard.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Ruiz Delgado, Miró](ruiz-delgado-miro-congreso-2006-2011-ruiz-delgado-miro.md) |  | congreso |  |  | 10 |  |  |  |
 | [RUIZ LOAYZA, WILDER](ruiz-loayza-wilder-congreso-2011-2016-ruiz-loayza-wilder.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [RUÍZ PINEDO, ROLANDO RUBÉN](ruiz-pinedo-rolando-ruben-congreso-2020-2021-ruiz-pinedo-rolando-r.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Ruíz Rodríguez, Magaly Rosmery](ruiz-rodriguez-magaly-rosmery-congreso-2021-2026-ruiz-rodriguez-magaly.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Saavedra Casternoque, Hitler](saavedra-casternoque-hitler-congreso-2021-2026-saavedra-casternoque.md) |  | congreso |  | in the source: 2021-2026 | 91 |  |  |  |
+| [Ruíz Rodríguez, Magaly Rosmery](ruiz-rodriguez-magaly-rosmery-congreso-2021-2026-ruiz-rodriguez-magaly.md) |  | congreso |  | in the source: 2021-2026 | 197 | 28 |  | 1 area(s) (1 auto) |
+| [Saavedra Casternoque, Hitler](saavedra-casternoque-hitler-congreso-2021-2026-saavedra-casternoque.md) |  | congreso |  | in the source: 2021-2026 | 118 | 5 |  |  |
 | Saavedra Mesones, Cruz Gerardo |  | congreso |  |  |  |  |  |  |
 | [SAAVEDRA OCHARÁN, MÓNICA ELIZABETH](saavedra-ocharan-monica-elizabeth-congreso-2020-2021-saavedra-ocharan-moni.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [SAAVEDRA VELA, ESTHER](saavedra-vela-esther-congreso-2011-2016-saavedra-vela-esther.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
@@ -791,19 +791,19 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [SALGADO RUBIANES, LUZ FILOMENA](salgado-rubianes-luz-filomena-congreso-2011-2016-salgado-rubianes-luz.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Salgado Rubianes, Luz Filomena](salgado-rubianes-luz-filomena-congreso-2016-2019-salgado-rubianes-luz.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | Salhuana Cavides, Eduardo |  | congreso |  |  |  |  |  |  |
-| [Salhuana Cavides, Eduardo](salhuana-cavides-eduardo-congreso-2021-2026-salhuana-cavides-edua.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Salhuana Cavides, Eduardo](salhuana-cavides-eduardo-congreso-2021-2026-salhuana-cavides-edua.md) |  | congreso |  | in the source: 2021-2026 | 197 |  |  |  |
 | [SALINAS LÓPEZ, FRANCO](salinas-lopez-franco-congreso-2020-2021-salinas-lopez-franco.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Samanez Gonzales Vigil, Jeenny Cristina](samanez-gonzales-vigil-jeenny-cristina-diputados-samanez-gonzales-vigil-jeenny.md) | partido-civico-obras | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 1 |  |  |
 | [Sánchez Alva, Janet Emilia](sanchez-alva-janet-emilia-congreso-2016-2019-sanchez-alva-janet-em.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [SÁNCHEZ LUIS, ORESTES POMPEYO](sanchez-luis-orestes-pompeyo-congreso-2020-2021-sanchez-luis-orestes.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | Sánchez Mejía, Glodomiro |  | congreso |  |  |  |  |  |  |
 | [Sánchez Ortiz, Franklin Humberto](sanchez-ortiz-franklin-humberto-congreso-2006-2011-sanchez-ortiz-frankli.md) |  | congreso |  |  | 10 |  |  |  |
-| [Sánchez Palomino, Roberto Helbert](sanchez-palomino-roberto-helbert-congreso-2021-2026-sanchez-palomino-robe.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Sánchez Palomino, Roberto Helbert](sanchez-palomino-roberto-helbert-congreso-2021-2026-sanchez-palomino-robe.md) |  | congreso |  | in the source: 2021-2026 | 197 | 32 |  | 1 area(s) (1 auto) |
 | Sánchez Pinedo, Luz Doris |  | congreso |  |  |  |  |  |  |
 | Santa María Calderón, Luis |  | congreso |  |  |  |  |  |  |
 | [Santana Vera, Milagros Karina](santana-vera-milagros-karina-diputados-santana-vera-milagros-karina.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-provincias | in the source: 2026-2031 | 1 | 1 |  |  |
 | [SANTILLANA PAREDES, ROBERTINA](santillana-paredes-robertina-congreso-2020-2021-santillana-paredes-ro.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Santisteban Suclupe, Magally](santisteban-suclupe-magally-congreso-2021-2026-santisteban-suclupe-m.md) |  | congreso |  | in the source: 2021-2026 | 60 |  |  |  |
+| [Santisteban Suclupe, Magally](santisteban-suclupe-magally-congreso-2021-2026-santisteban-suclupe-m.md) |  | congreso |  | in the source: 2021-2026 | 91 | 3 |  |  |
 | [Santos Carpio, Pedro Julián Bautista](santos-carpio-pedro-julian-bautista-congreso-2006-2011-santos-carpio-pedro-j.md) |  | congreso |  |  | 10 |  |  |  |
 | [SARMIENTO BETANCOURT, FREDDY FERNANDO](sarmiento-betancourt-freddy-fernando-congreso-2011-2016-sarmiento-betancourt.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Sarmiento Betancourt, Freddy Fernando](sarmiento-betancourt-freddy-fernando-congreso-2016-2019-sarmiento-betancourt.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
@@ -826,16 +826,16 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [SOLORZANO FLORES, ANA MARÍA](solorzano-flores-ana-maria-congreso-2011-2016-solorzano-flores-ana.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Sonco Villanueva, Helard Bladimir](sonco-villanueva-helard-bladimir-diputados-sonco-villanueva-helard-bladim.md) | ahora-nacion | Cámara de Diputados | puno | in the source: 2026-2031 | 1 | 2 |  |  |
 | [Soto Ferrari, Luz Mérida](soto-ferrari-luz-merida-diputados-soto-ferrari-luz-merida.md) | juntos-por-el-peru | Cámara de Diputados | apurimac | in the source: 2026-2031 | 1 | 4 |  |  |
-| [Soto Palacios, Wilson](soto-palacios-wilson-congreso-2021-2026-soto-palacios-wilson.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
-| [Soto Reyes, Alejandro](soto-reyes-alejandro-congreso-2021-2026-soto-reyes-alejandro.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Soto Palacios, Wilson](soto-palacios-wilson-congreso-2021-2026-soto-palacios-wilson.md) |  | congreso |  | in the source: 2021-2026 | 197 | 24 |  |  |
+| [Soto Reyes, Alejandro](soto-reyes-alejandro-congreso-2021-2026-soto-reyes-alejandro.md) |  | congreso |  | in the source: 2021-2026 | 197 | 31 |  | 1 area(s) (1 auto) |
 | [Sousa Huanambal, Víctor Rolando](sousa-huanambal-victor-rolando-congreso-2006-2011-sousa-huanambal-victo.md) |  | congreso |  |  | 10 |  |  |  |
 | [SPADARO PHILIPPS, PEDRO CARMELO](spadaro-philipps-pedro-carmelo-congreso-2011-2016-spadaro-philipps-pedr.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Sucari Cari, Margarita Teodora](sucari-cari-margarita-teodora-congreso-2006-2011-sucari-cari-margarita.md) |  | congreso |  |  | 10 |  |  |  |
 | [Sulca Castillo, Pilar](sulca-castillo-pilar-diputados-sulca-castillo-pilar.md) | juntos-por-el-peru | Cámara de Diputados | ayacucho | in the source: 2026-2031 | 1 | 2 |  |  |
 | [Sumire de Conde, Maria Cleofé](sumire-de-conde-maria-cleofe-congreso-2006-2011-sumire-de-conde-maria.md) |  | congreso |  |  | 10 |  |  |  |
 | [Supa Huamán, Hilaria](supa-huaman-hilaria-congreso-2006-2011-supa-huaman-hilaria.md) |  | congreso |  |  | 10 |  |  |  |
-| [Tacuri Valdivia, Germán Adolfo](tacuri-valdivia-german-adolfo-congreso-2021-2026-tacuri-valdivia-germa.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Taipe Coronado, María Elizabeth](taipe-coronado-maria-elizabeth-congreso-2021-2026-taipe-coronado-maria.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Tacuri Valdivia, Germán Adolfo](tacuri-valdivia-german-adolfo-congreso-2021-2026-tacuri-valdivia-germa.md) |  | congreso |  | in the source: 2021-2026 | 197 | 25 |  | 1 area(s) (1 auto) |
+| [Taipe Coronado, María Elizabeth](taipe-coronado-maria-elizabeth-congreso-2021-2026-taipe-coronado-maria.md) |  | congreso |  | in the source: 2021-2026 | 197 | 23 |  | 1 area(s) (1 auto) |
 | Tait Villacorta, Cecilia |  | congreso |  |  |  |  |  |  |
 | [TAIT VILLACORTA, CECILIA ROXANA](tait-villacorta-cecilia-roxana-congreso-2011-2016-tait-villacorta-cecil.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Takayama Jiménez, Liliana Milagros](takayama-jimenez-liliana-milagros-congreso-2016-2019-takayama-jimenez-lili.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
@@ -848,7 +848,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Tapia Samaniego, Hildebrando](tapia-samaniego-hildebrando-congreso-2006-2011-tapia-samaniego-hilde.md) |  | congreso |  |  | 10 |  |  |  |
 | [Tapullima Insapillo, Jacqueline Viviana](tapullima-insapillo-jacqueline-viviana-diputados-tapullima-insapillo-jacqueline.md) | juntos-por-el-peru | Cámara de Diputados | san-martin | in the source: 2026-2031 | 1 | 1 |  |  |
 | [TEJADA GALINDO, SERGIO FERNANDO](tejada-galindo-sergio-fernando-congreso-2011-2016-tejada-galindo-sergio.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Tello Montes, Nivardo Edgar](tello-montes-nivardo-edgar-congreso-2021-2026-tello-montes-nivardo.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Tello Montes, Nivardo Edgar](tello-montes-nivardo-edgar-congreso-2021-2026-tello-montes-nivardo.md) |  | congreso |  | in the source: 2021-2026 | 197 | 19 |  | 1 area(s) (1 auto) |
 | [TEVES QUISPE, JULIA](teves-quispe-julia-congreso-2011-2016-teves-quispe-julia.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Ticlla Rafael, Carlos Humberto](ticlla-rafael-carlos-humberto-congreso-2016-2019-ticlla-rafael-carlos.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Ticlla Rafael, Segundo Senovio](ticlla-rafael-segundo-senovio-diputados-ticlla-rafael-segundo-senovio.md) | fuerza-popular | Cámara de Diputados | cajamarca | in the source: 2026-2031 | 1 |  |  |  |
@@ -859,9 +859,9 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Torres Caro, Carlos Alberto](torres-caro-carlos-alberto-congreso-2006-2011-torres-caro-carlos-al.md) |  | congreso |  |  | 10 |  |  |  |
 | [Torres Morales, Miguel Ángel](torres-morales-miguel-angel-congreso-2016-2019-torres-morales-miguel.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Torres Morales, Miguel Ángel | fuerza-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
-| [Torres Salinas, Rosio](torres-salinas-rosio-congreso-2021-2026-torres-salinas-rosio.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Torres Salinas, Rosio](torres-salinas-rosio-congreso-2021-2026-torres-salinas-rosio.md) |  | congreso |  | in the source: 2021-2026 | 197 | 16 |  | 1 area(s) (1 auto) |
 | Townsend Diez-Canseco, Ana Elena |  | congreso |  |  |  |  |  |  |
-| [Trigozo Reátegui, Cheryl](trigozo-reategui-cheryl-congreso-2021-2026-trigozo-reategui-cher.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Trigozo Reátegui, Cheryl](trigozo-reategui-cheryl-congreso-2021-2026-trigozo-reategui-cher.md) |  | congreso |  | in the source: 2021-2026 | 197 | 29 |  | 1 area(s) (1 auto) |
 | [TROYES DELGADO, HANS](troyes-delgado-hans-congreso-2020-2021-troyes-delgado-hans.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Trujillo Zegarra, Gilmer](trujillo-zegarra-gilmer-congreso-2016-2019-trujillo-zegarra-gilm.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [TRUJILLO ZEGARRA, GILMER](trujillo-zegarra-gilmer-congreso-2020-2021-trujillo-zegarra-gilm.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
@@ -869,8 +869,8 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [TUBINO ARIAS SCHREIBER, CARLOS MARIO DEL CARMEN](tubino-arias-schreiber-carlos-mario-del-carmen-congreso-2011-2016-tubino-arias-schreibe.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Tubino Arias Schreiber, Carlos Mario Del Carmen](tubino-arias-schreiber-carlos-mario-del-carmen-congreso-2016-2019-tubino-arias-schreibe.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Tucto Castillo, Rogelio Robert](tucto-castillo-rogelio-robert-congreso-2016-2019-tucto-castillo-rogeli.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
-| [Tudela Gutiérrez, Adriana Josefina](tudela-gutierrez-adriana-josefina-congreso-2021-2026-tudela-gutierrez-adri.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Ugarte Mamani, Jhakeline Katy](ugarte-mamani-jhakeline-katy-congreso-2021-2026-ugarte-mamani-jhakeli.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Tudela Gutiérrez, Adriana Josefina](tudela-gutierrez-adriana-josefina-congreso-2021-2026-tudela-gutierrez-adri.md) |  | congreso |  | in the source: 2021-2026 | 197 | 11 |  | 1 area(s) (1 auto) |
+| [Ugarte Mamani, Jhakeline Katy](ugarte-mamani-jhakeline-katy-congreso-2021-2026-ugarte-mamani-jhakeli.md) |  | congreso |  | in the source: 2021-2026 | 197 | 43 |  | 1 area(s) (1 auto) |
 | [Uribe Medina, Cenaida Cebastiana](uribe-medina-cenaida-cebastiana-congreso-2006-2011-uribe-medina-cenaida.md) |  | congreso |  |  | 3 |  |  |  |
 | [URIBE MEDINA, CENAIDA CEBASTIANA](uribe-medina-cenaida-cebastiana-congreso-2011-2016-uribe-medina-cenaida.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [Uribe Saenz, Romina Alejandra](uribe-saenz-romina-alejandra-diputados-uribe-saenz-romina-alejandra.md) | partido-del-buen-gobierno | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 1 | 2 |  |  |
@@ -889,13 +889,13 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | Valencia-Dongo Cárdenas, Rafael |  | congreso |  |  |  |  |  |  |
 | Valenzuela Cuéllar, Julia |  | congreso |  |  |  |  |  |  |
 | [VALER COLLADO, VALERIA CAROLINA](valer-collado-valeria-carolina-congreso-2020-2021-valer-collado-valeria.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Valer Pinto, Héctor](valer-pinto-hector-congreso-2021-2026-valer-pinto-hector.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Valer Pinto, Héctor](valer-pinto-hector-congreso-2021-2026-valer-pinto-hector.md) |  | congreso |  | in the source: 2021-2026 | 197 | 5 |  | 1 area(s) (1 auto) |
 | [VALLE RAMÍREZ, TITO](valle-ramirez-tito-congreso-2011-2016-valle-ramirez-tito.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Valle Riestra Gonzales Olaechea, Javier Maximiliano Alfredo Hipól](valle-riestra-gonzales-olaechea-javier-maximiliano-congreso-2006-2011-valle-riestra-gonzale.md) |  | congreso |  |  | 10 |  |  |  |
 | [Valqui Calderón, Demetrio Flavio](valqui-calderon-demetrio-flavio-diputados-valqui-calderon-demetrio-flavi.md) | partido-civico-obras | Cámara de Diputados | la-libertad | in the source: 2026-2031 | 1 | 1 |  |  |
 | [VALQUI MATOS, NÉSTOR ANTONIO](valqui-matos-nestor-antonio-congreso-2011-2016-valqui-matos-nestor-a.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
 | [Valqui Ordoñez, Jhonn Brayam](valqui-ordonez-jhonn-brayam-diputados-valqui-ordonez-jhonn-brayam.md) | fuerza-popular | Cámara de Diputados | pasco | in the source: 2026-2031 | 1 | 1 |  |  |
-| [Varas Meléndez, Elías Marcial](varas-melendez-elias-marcial-congreso-2021-2026-varas-melendez-elias.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Varas Meléndez, Elías Marcial](varas-melendez-elias-marcial-congreso-2021-2026-varas-melendez-elias.md) |  | congreso |  | in the source: 2021-2026 | 197 | 19 |  | 1 area(s) (1 auto) |
 | [Varas Seguin, Daniel Jefferson](varas-seguin-daniel-jefferson-diputados-varas-seguin-daniel-jefferson.md) | juntos-por-el-peru | Cámara de Diputados | ancash | in the source: 2026-2031 | 1 | 1 |  |  |
 | Vargas de Benavides, Emma |  | congreso |  |  |  |  |  |  |
 | [Vargas Fernández, José Augusto](vargas-fernandez-jose-augusto-congreso-2006-2011-vargas-fernandez-jose.md) |  | congreso |  |  | 10 |  |  |  |
@@ -905,7 +905,7 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Vásquez Rodríguez, Rafael](vasquez-rodriguez-rafael-congreso-2006-2011-vasquez-rodriguez-raf.md) |  | congreso |  |  | 10 |  |  |  |
 | [Vásquez Sánchez, César Henry](vasquez-sanchez-cesar-henry-congreso-2016-2019-vasquez-sanchez-cesar.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [VÁSQUEZ TAN, GRIMALDO](vasquez-tan-grimaldo-congreso-2020-2021-vasquez-tan-grimaldo.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Vásquez Vela, Lucinda](vasquez-vela-lucinda-congreso-2021-2026-vasquez-vela-lucinda.md) |  | congreso |  | in the source: 2021-2026 | 142 |  |  | 1 area(s) (1 auto) |
+| [Vásquez Vela, Lucinda](vasquez-vela-lucinda-congreso-2021-2026-vasquez-vela-lucinda.md) |  | congreso |  | in the source: 2021-2026 | 181 | 33 |  | 1 area(s) (1 auto) |
 | Vásquez Villanueva, Absalón | renovacion-popular | Senado | nacional-distrito-unico | in the source: 2026-2031 |  |  |  |  |
 | [Vega Antonio, José Alejandro](vega-antonio-jose-alejandro-congreso-2006-2011-vega-antonio-jose-ale.md) |  | congreso |  |  | 3 |  |  |  |
 | [VEGA ANTONIO, JOSÉ ALEJANDRO](vega-antonio-jose-alejandro-congreso-2020-2021-vega-antonio-jose-ale.md) |  | congreso |  | in the source: 2020-2021 | 38 |  |  |  |
@@ -917,12 +917,12 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [VELÁSQUEZ QUESQUÉN, ÁNGEL JAVIER](velasquez-quesquen-angel-javier-congreso-2011-2016-velasquez-quesquen-an.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Velásquez Quesquén, Angel Javier](velasquez-quesquen-angel-javier-congreso-2016-2019-velasquez-quesquen-an.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
 | [Venegas Mello, Rosa María](venegas-mello-rosa-maria-congreso-2006-2011-venegas-mello-rosa-ma.md) |  | congreso |  |  | 10 |  |  |  |
-| [Ventura Ángel, Héctor José](ventura-angel-hector-jose-congreso-2021-2026-ventura-angel-hector.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Ventura Ángel, Héctor José](ventura-angel-hector-jose-congreso-2021-2026-ventura-angel-hector.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Ventura Ángel, Héctor José](ventura-angel-hector-jose-senado-ventura-angel-hector-jose.md) | fuerza-popular | Senado | tumbes | in the source: 2026-2031 | 9 |  |  |  |
 | [Ventura Ángel, Roy Ernesto](ventura-angel-roy-ernesto-congreso-2016-2019-ventura-angel-roy-ern.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | Verano Saravia, Wilfredo | juntos-por-el-peru | Senado | cusco | in the source: 2026-2031 |  |  |  |  |
 | [VERDE HEIDINGER, MARCO ANTONIO](verde-heidinger-marco-antonio-congreso-2020-2021-verde-heidinger-marco.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Vergara Mendoza, Elvis Hernán](vergara-mendoza-elvis-hernan-congreso-2021-2026-vergara-mendoza-elvis.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Vergara Mendoza, Elvis Hernán](vergara-mendoza-elvis-hernan-congreso-2021-2026-vergara-mendoza-elvis.md) |  | congreso |  | in the source: 2021-2026 | 197 | 29 |  | 1 area(s) (1 auto) |
 | [Vergara Pinto, Edwin](vergara-pinto-edwin-congreso-2016-2019-vergara-pinto-edwin.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [Vidaurre Floridas, César Manuel](vidaurre-floridas-cesar-manuel-diputados-vidaurre-floridas-cesar-manuel.md) | fuerza-popular | Cámara de Diputados | loreto | in the source: 2026-2031 | 1 |  |  |  |
 | [Vieira Portugal, Roberto Gamaniel](vieira-portugal-roberto-gamaniel-congreso-2016-2019-vieira-portugal-rober.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
@@ -939,15 +939,15 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Violeta López, Gilbert Félix](violeta-lopez-gilbert-felix-congreso-2016-2019-violeta-lopez-gilbert.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [VIVANCO REYES, MIGUEL ANGEL](vivanco-reyes-miguel-angel-congreso-2020-2021-vivanco-reyes-miguel.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
 | [Waisman Rjavinsthi, David](waisman-rjavinsthi-david-congreso-2006-2011-waisman-rjavinsthi-da.md) |  | congreso |  |  | 10 |  |  |  |
-| [Williams Zapata, José Daniel](williams-zapata-jose-daniel-congreso-2021-2026-williams-zapata-jose.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  |  |
+| [Williams Zapata, José Daniel](williams-zapata-jose-daniel-congreso-2021-2026-williams-zapata-jose.md) |  | congreso |  | in the source: 2021-2026 | 197 | 11 |  |  |
 | [Wilson Ugarte, Luis Daniel](wilson-ugarte-luis-daniel-congreso-2006-2011-wilson-ugarte-luis-da.md) |  | congreso |  |  | 10 |  |  |  |
 | [WONG PUJADA, ENRIQUE](wong-pujada-enrique-congreso-2011-2016-wong-pujada-enrique.md) |  | congreso |  | in the source: 2011-2016 | 30 |  |  |  |
-| [Wong Pujada, Enrique](wong-pujada-enrique-congreso-2021-2026-wong-pujada-enrique.md) |  | congreso |  | in the source: 2021-2026 | 102 |  |  |  |
+| [Wong Pujada, Enrique](wong-pujada-enrique-congreso-2021-2026-wong-pujada-enrique.md) |  | congreso |  | in the source: 2021-2026 | 127 |  |  |  |
 | [Yalta Sotelo, Carlos Alberto](yalta-sotelo-carlos-alberto-diputados-yalta-sotelo-carlos-alberto.md) | renovacion-popular | Cámara de Diputados | callao | in the source: 2026-2031 | 1 | 9 |  |  |
 | [Yamashiro Oré, Rafael Gustavo](yamashiro-ore-rafael-gustavo-congreso-2006-2011-yamashiro-ore-rafael.md) |  | congreso |  |  | 4 |  |  |  |
 | [Yamashiro Oré, Rafael Gustavo](yamashiro-ore-rafael-gustavo-senado-yamashiro-ore-rafael-gustavo.md) | fuerza-popular | Senado | ica | in the source: 2026-2031 | 6 |  |  |  |
 | Yanarico Huanca, Rosa |  | congreso |  |  |  |  |  |  |
-| [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-congreso-2021-2026-yarrow-lumbreras-norm.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-congreso-2021-2026-yarrow-lumbreras-norm.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-diputados-yarrow-lumbreras-norma-martina.md) | renovacion-popular | Cámara de Diputados | lima-metropolitana | in the source: 2026-2031 | 10 |  |  |  |
 | [Yataco Torrealva, José Ricardo](yataco-torrealva-jose-ricardo-diputados-yataco-torrealva-jose-ricardo.md) | partido-civico-obras | Cámara de Diputados | ica | in the source: 2026-2031 | 1 |  |  |  |
 | Yauri Tunque, Joaquín | juntos-por-el-peru | Senado | huancavelica | in the source: 2026-2031 |  |  |  |  |
@@ -961,26 +961,24 @@ Store read 18 December 2026. 976 member(s) listed (sitting, or with a record), 8
 | [Zamudio Briceño, Tomás Martín](zamudio-briceno-tomas-martin-congreso-2006-2011-zamudio-briceno-tomas.md) |  | congreso |  |  | 3 |  |  |  |
 | [ZAMUDIO BRICEÑO, TOMÁS MARTÍN](zamudio-briceno-tomas-martin-congreso-2011-2016-zamudio-briceno-tomas.md) |  | congreso |  | in the source: 2011-2016 | 48 |  |  |  |
 | [ZARATE ANTON, EDWARD ALEXANDER](zarate-anton-edward-alexander-congreso-2020-2021-zarate-anton-edward-a.md) |  | congreso |  | in the source: 2020-2021 | 31 |  |  |  |
-| [Zea Choquechambi, Oscar](zea-choquechambi-oscar-congreso-2021-2026-zea-choquechambi-osca.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
-| [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-congreso-2021-2026-zeballos-aponte-jorge.md) |  | congreso |  | in the source: 2021-2026 | 139 |  |  |  |
+| [Zea Choquechambi, Oscar](zea-choquechambi-oscar-congreso-2021-2026-zea-choquechambi-osca.md) |  | congreso |  | in the source: 2021-2026 | 197 | 8 |  | 1 area(s) (1 auto) |
+| [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-congreso-2021-2026-zeballos-aponte-jorge.md) |  | congreso |  | in the source: 2021-2026 | 188 |  |  |  |
 | [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-diputados-zeballos-aponte-jorge-arturo.md) | renovacion-popular | Cámara de Diputados | peruanos-en-el-extranjero | in the source: 2026-2031 | 10 |  |  |  |
 | [Zeballos Gámez, Washington](zeballos-gamez-washington-congreso-2006-2011-zeballos-gamez-washin.md) |  | congreso |  |  | 10 |  |  |  |
-| [Zeballos Madariaga, Carlos Javier](zeballos-madariaga-carlos-javier-congreso-2021-2026-zeballos-madariaga-ca.md) |  | congreso |  | in the source: 2021-2026 | 148 |  |  | 1 area(s) (1 auto) |
+| [Zeballos Madariaga, Carlos Javier](zeballos-madariaga-carlos-javier-congreso-2021-2026-zeballos-madariaga-ca.md) |  | congreso |  | in the source: 2021-2026 | 197 | 16 |  | 1 area(s) (1 auto) |
 | [Zeballos Patrón, Horacio](zeballos-patron-horacio-congreso-2016-2019-zeballos-patron-horac.md) |  | congreso |  | in the source: 2016-2019 | 44 |  |  |  |
 | [ZEBALLOS SALINAS, VICENTE ANTONIO](zeballos-salinas-vicente-antonio-congreso-2011-2016-zeballos-salinas-vice.md) |  | congreso |  | in the source: 2011-2016 | 42 |  |  |  |
 | [Zeballos Salinas, Vicente Antonio](zeballos-salinas-vicente-antonio-congreso-2016-2019-zeballos-salinas-vice.md) |  | congreso |  | in the source: 2016-2019 | 43 |  |  |  |
-| [Zegarra Saboya, Ana Zadith](zegarra-saboya-ana-zadith-congreso-2021-2026-zegarra-saboya-ana-za.md) |  | congreso |  | in the source: 2021-2026 | 57 |  |  | 1 area(s) (1 auto) |
+| [Zegarra Saboya, Ana Zadith](zegarra-saboya-ana-zadith-congreso-2021-2026-zegarra-saboya-ana-za.md) |  | congreso |  | in the source: 2021-2026 | 79 |  |  | 1 area(s) (1 auto) |
 | [Zegarra Sánchez, Carlos Alberto](zegarra-sanchez-carlos-alberto-diputados-zegarra-sanchez-carlos-alberto.md) | fuerza-popular | Cámara de Diputados | ica | in the source: 2026-2031 | 1 |  |  |  |
 | [ZERILLO BAZALAR, MANUEL SALVADOR](zerillo-bazalar-manuel-salvador-congreso-2011-2016-zerillo-bazalar-manue.md) |  | congreso |  | in the source: 2011-2016 | 41 |  |  |  |
-| [Zeta Chunga, Cruz Maria](zeta-chunga-cruz-maria-congreso-2021-2026-zeta-chunga-cruz-mari.md) |  | congreso |  | in the source: 2021-2026 | 147 |  |  |  |
+| [Zeta Chunga, Cruz Maria](zeta-chunga-cruz-maria-congreso-2021-2026-zeta-chunga-cruz-mari.md) |  | congreso |  | in the source: 2021-2026 | 196 | 12 |  |  |
 | Zumaeta Flores, César |  | congreso |  |  |  |  |  |  |
 | [Zumaeta Flores, César Alejandro](zumaeta-flores-cesar-alejandro-congreso-2006-2011-zumaeta-flores-cesar.md) |  | congreso |  |  | 10 |  |  |  |
 | [Zunini Yerren, Ernesto Alonzo](zunini-yerren-ernesto-alonzo-diputados-zunini-yerren-ernesto-alonzo.md) | juntos-por-el-peru | Cámara de Diputados | lambayeque | in the source: 2026-2031 | 1 | 10 |  |  |
 | [1 ANORA, MANUEL](1-anora-manuel-name-1-anora-manuel.md) |  |  |  |  | 1 |  |  |  |
 | [ALVA ACHAS](alva-achas-name-alva-achas.md) |  |  |  |  | 1 |  |  |  |
 | [CORDERO JON TAY](cordero-jon-tay-name-cordero-jon-tay.md) |  |  |  |  | 3 |  |  |  |
-| [EUSTAMANTE ERNESTO](eustamante-ernesto-name-eustamante-ernesto.md) |  |  |  |  | 1 |  |  |  |
-| [JERÍORÉ](jeriore-name-jeriore.md) |  |  |  |  | 2 |  |  |  |
 | [LALIRA ROJAS](lalira-rojas-name-lalira-rojas.md) |  |  |  |  | 1 |  |  |  |
 
 ## Votes against their party's majority on our ground
@@ -989,129 +987,139 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 
 | Member | Party | Against | Of votes with a line | Latest |
 |---|---|---|---|---|
-| [Paredes Fonseca, Karol Ivett](paredes-fonseca-karol-ivett-congreso-2021-2026-paredes-fonseca-karol.md) | AvP | 17 | 99 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Martínez Talavera, Pedro Edwin](martinez-talavera-pedro-edwin-congreso-2021-2026-martinez-talavera-ped.md) | AP | 16 | 122 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
-| [Alva Rojas, Carlos Enrique](alva-rojas-carlos-enrique-congreso-2021-2026-alva-rojas-carlos-enr.md) | AP | 15 | 74 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Chiabra León, Roberto Enrique](chiabra-leon-roberto-enrique-congreso-2021-2026-chiabra-leon-roberto.md) | APP | 15 | 138 | 21 Mar 2025: TEXTO SUSTITUTORIO DE LAS MOCIONES DE ORDEN DEL DÍA 16182, 16191 Y 16195, MOCIO… |
-| [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-congreso-2021-2026-robles-araujo-silvana.md) | NA | 15 | 93 | 11 Apr 2024: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENCIA DE LA REPÚBLICA RECAÍD… |
-| [Pablo Medina, Flor Aidee](pablo-medina-flor-aidee-congreso-2021-2026-pablo-medina-flor-aid.md) | NA | 14 | 71 | 29 Apr 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2921, 5770, 6310 Y 7427, QUE PROPONE… |
-| [Vergara Mendoza, Elvis Hernán](vergara-mendoza-elvis-hernan-congreso-2021-2026-vergara-mendoza-elvis.md) | AP | 14 | 78 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Alva Prieto, María del Carmen](alva-prieto-maria-del-carmen-congreso-2021-2026-alva-prieto-maria-del.md) | NA | 13 | 86 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
-| [Flores Ramírez, Alex Randu](flores-ramirez-alex-randu-congreso-2021-2026-flores-ramirez-alex-r.md) | BM | 12 | 122 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
-| [López Ureña, Ilich Fredy](lopez-urena-ilich-fredy-congreso-2021-2026-lopez-urena-ilich-fre.md) | AP | 12 | 96 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
-| [Anderson Ramírez, Carlos Antonio](anderson-ramirez-carlos-antonio-congreso-2021-2026-anderson-ramirez-carl.md) | NA | 10 | 83 | 9 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN EL PROYECTO DE LEY… |
-| [Flores Ancachi, Jorge Luis](flores-ancachi-jorge-luis-congreso-2021-2026-flores-ancachi-jorge.md) | AP | 10 | 97 | 18 Oct 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
-| [Quito Sarmiento, Bernardo Jaime](quito-sarmiento-bernardo-jaime-congreso-2021-2026-quito-sarmiento-berna.md) | BS | 10 | 110 | 29 Apr 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2921, 5770, 6310 Y 7427, QUE PROPONE… |
-| [Rivas Chacara, Janet Milagros](rivas-chacara-janet-milagros-congreso-2021-2026-rivas-chacara-janet-m.md) | PL | 10 | 112 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
-| [Alcarraz Agüero, Yorel Kira](alcarraz-aguero-yorel-kira-congreso-2021-2026-alcarraz-aguero-yorel.md) | PP | 9 | 85 | 10 Apr 2024: RECONSIDERACIÓN DE LA VOTACIÓN DE LAS MOCIONES 10873 Y 10874, QUE PROPONEN CENS… |
-| [Arriola Tueros, José Alberto](arriola-tueros-jose-alberto-congreso-2021-2026-arriola-tueros-jose-a.md) | NA | 9 | 117 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
-| [Burgos Oliveros, Juan Bartolomé](burgos-oliveros-juan-bartolome-congreso-2021-2026-burgos-oliveros-juan.md) | PP | 9 | 111 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
-| [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-congreso-2021-2026-cutipa-ccama-victor-r.md) | JPP-VP | 9 | 99 | 17 Oct 2024: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2075, QUE MODIFICA LA LEY 30364, LEY PAR… |
-| [Doroteo Carbajo, Raúl Felipe](doroteo-carbajo-raul-felipe-congreso-2021-2026-doroteo-carbajo-raul.md) | NA | 9 | 92 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Gonza Castillo, Américo](gonza-castillo-americo-congreso-2021-2026-gonza-castillo-americ.md) | PL | 9 | 107 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
-| [Monteza Facho, Silvia María](monteza-facho-silvia-maria-congreso-2021-2026-monteza-facho-silvia.md) | AP | 9 | 114 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
-| [Mori Celis, Juan Carlos](mori-celis-juan-carlos-congreso-2021-2026-mori-celis-juan-carlo.md) | AP | 9 | 115 | 16 Apr 2025: / EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE… |
-| [Paredes Piqué, Susel Ana María](paredes-pique-susel-ana-maria-congreso-2021-2026-paredes-pique-susel-a.md) | CD-JPP | 9 | 89 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
-| [Pariona Sinche, Alfredo](pariona-sinche-alfredo-congreso-2021-2026-pariona-sinche-alfred.md) | BS | 9 | 112 | 17 Oct 2024: RECONSIDERACIÓN DE LA VOTACIÓN, POR LA QUE SE APROBÓ EN PRIMERA VOTACIÓN Y SE E… |
-| [Picón Quedo, Luis Raúl](picon-quedo-luis-raul-congreso-2021-2026-picon-quedo-luis-raul.md) | LN | 9 | 97 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Sánchez Palomino, Roberto Helbert](sanchez-palomino-roberto-helbert-congreso-2021-2026-sanchez-palomino-robe.md) | JPP-WP | 9 | 83 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
-| [Azurín Loayza, Alfredo](azurin-loayza-alfredo-congreso-2021-2026-azurin-loayza-alfredo.md) | SP | 8 | 113 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Martínez Talavera, Pedro Edwin](martinez-talavera-pedro-edwin-congreso-2021-2026-martinez-talavera-ped.md) | AP | 20 | 159 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Alva Rojas, Carlos Enrique](alva-rojas-carlos-enrique-congreso-2021-2026-alva-rojas-carlos-enr.md) | AP | 19 | 100 | 23 Jun 2026: RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS D… |
+| [Paredes Fonseca, Karol Ivett](paredes-fonseca-karol-ivett-congreso-2021-2026-paredes-fonseca-karol.md) | AvP | 19 | 136 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [Chiabra León, Roberto Enrique](chiabra-leon-roberto-enrique-congreso-2021-2026-chiabra-leon-roberto.md) | APP | 18 | 186 | 21 Mar 2025: TEXTO SUSTITUTORIO DE LAS MOCIONES DE ORDEN DEL DÍA 16182, 16191 Y 16195, MOCIO… |
+| [Pablo Medina, Flor Aidee](pablo-medina-flor-aidee-congreso-2021-2026-pablo-medina-flor-aid.md) | NA | 18 | 107 | 29 Apr 2025: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE L… |
+| [Arriola Tueros, José Alberto](arriola-tueros-jose-alberto-congreso-2021-2026-arriola-tueros-jose-a.md) | LN | 15 | 153 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Burgos Oliveros, Juan Bartolomé](burgos-oliveros-juan-bartolome-congreso-2021-2026-burgos-oliveros-juan.md) | LN | 15 | 145 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Gutiérrez Ticona, Paul Silvio](gutierrez-ticona-paul-silvio-congreso-2021-2026-gutierrez-ticona-paul.md) | SP | 15 | 150 | 23 Jun 2026: RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS D… |
+| [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-congreso-2021-2026-robles-araujo-silvana.md) | NA | 15 | 129 | 11 Apr 2024: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENCIA DE LA REPÚBLICA RECAÍD… |
+| [Alva Prieto, María del Carmen](alva-prieto-maria-del-carmen-congreso-2021-2026-alva-prieto-maria-del.md) | NA | 14 | 117 | 13 Jun 2024: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS D… |
+| [Medina Hermosilla, Elizabeth Sara](medina-hermosilla-elizabeth-sara-congreso-2021-2026-medina-hermosilla-eli.md) | SP | 14 | 125 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Vergara Mendoza, Elvis Hernán](vergara-mendoza-elvis-hernan-congreso-2021-2026-vergara-mendoza-elvis.md) | AP | 14 | 106 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [Alcarraz Agüero, Yorel Kira](alcarraz-aguero-yorel-kira-congreso-2021-2026-alcarraz-aguero-yorel.md) | NA | 13 | 121 | 23 Jun 2026: RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS D… |
+| [Flores Ramírez, Alex Randu](flores-ramirez-alex-randu-congreso-2021-2026-flores-ramirez-alex-r.md) | BM | 13 | 165 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
+| [Málaga Trillo, George Edward](malaga-trillo-george-edward-congreso-2021-2026-malaga-trillo-george.md) | NA | 13 | 123 | 23 Jun 2026: Asunto; CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL LOS… |
+| [Quito Sarmiento, Bernardo Jaime](quito-sarmiento-bernardo-jaime-congreso-2021-2026-quito-sarmiento-berna.md) | BS | 13 | 156 | 29 Apr 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2921, 5770, 6310 Y 7427, QUE PROPONE… |
+| [Anderson Ramírez, Carlos Antonio](anderson-ramirez-carlos-antonio-congreso-2021-2026-anderson-ramirez-carl.md) | NA | 12 | 111 | 9 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN EL PROYECTO DE LEY… |
+| [Doroteo Carbajo, Raúl Felipe](doroteo-carbajo-raul-felipe-congreso-2021-2026-doroteo-carbajo-raul.md) | NA | 12 | 128 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [López Ureña, Ilich Fredy](lopez-urena-ilich-fredy-congreso-2021-2026-lopez-urena-ilich-fre.md) | AP | 12 | 121 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Marticorena Mendoza, Jorge Alfonso](marticorena-mendoza-jorge-alfonso-congreso-2021-2026-marticorena-mendoza-j.md) | APP | 12 | 149 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Acuña Peralta, Segundo Héctor](acuna-peralta-segundo-hector-congreso-2021-2026-acuna-peralta-segundo.md) | HYD | 11 | 102 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Jerí Oré, José Enrique](jeri-ore-jose-enrique-congreso-2021-2026-jeri-ore-jose-enrique.md) | NA | 11 | 113 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Mori Celis, Juan Carlos](mori-celis-juan-carlos-congreso-2021-2026-mori-celis-juan-carlo.md) | AP | 11 | 156 | 16 Apr 2025: / EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE… |
+| [Portero López, Hilda Marleny](portero-lopez-hilda-marleny-congreso-2021-2026-portero-lopez-hilda-m.md) | AP | 11 | 143 | 23 Jun 2026: RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS D… |
+| [Soto Palacios, Wilson](soto-palacios-wilson-congreso-2021-2026-soto-palacios-wilson.md) | AP | 11 | 129 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Tacuri Valdivia, Germán Adolfo](tacuri-valdivia-german-adolfo-congreso-2021-2026-tacuri-valdivia-germa.md) | BM | 11 | 145 | 13 Mar 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 4431 Y 6718, QUE PROPONE MODIFICAR E… |
+| [Vásquez Vela, Lucinda](vasquez-vela-lucinda-congreso-2021-2026-vasquez-vela-lucinda.md) | JPP-WP | 11 | 125 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
+| [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-congreso-2021-2026-cutipa-ccama-victor-r.md) | JPP-VP | 10 | 133 | 17 Oct 2024: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2075, QUE MODIFICA LA LEY 30364, LEY PAR… |
+| [Flores Ancachi, Jorge Luis](flores-ancachi-jorge-luis-congreso-2021-2026-flores-ancachi-jorge.md) | AP | 10 | 143 | 18 Oct 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
+| [Monteza Facho, Silvia María](monteza-facho-silvia-maria-congreso-2021-2026-monteza-facho-silvia.md) | AP | 10 | 151 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
+| [Palacios Huamán, Margot](palacios-huaman-margot-congreso-2021-2026-palacios-huaman-margo.md) | NA | 10 | 139 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Paredes Piqué, Susel Ana María](paredes-pique-susel-ana-maria-congreso-2021-2026-paredes-pique-susel-a.md) | CD-JPP | 10 | 125 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
+| [Pariona Sinche, Alfredo](pariona-sinche-alfredo-congreso-2021-2026-pariona-sinche-alfred.md) | BS | 10 | 148 | 17 Oct 2024: RECONSIDERACIÓN DE LA VOTACIÓN, POR LA QUE SE APROBÓ EN PRIMERA VOTACIÓN Y SE E… |
+| [Rivas Chacara, Janet Milagros](rivas-chacara-janet-milagros-congreso-2021-2026-rivas-chacara-janet-m.md) | PL | 10 | 153 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
+| [Gonza Castillo, Américo](gonza-castillo-americo-congreso-2021-2026-gonza-castillo-americ.md) | PL | 9 | 152 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
+| [Pazo Nunura, Jose Bernardo](pazo-nunura-jose-bernardo-congreso-2021-2026-pazo-nunura-jose-bern.md) | SP | 9 | 101 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Picón Quedo, Luis Raúl](picon-quedo-luis-raul-congreso-2021-2026-picon-quedo-luis-raul.md) | LN | 9 | 130 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Sánchez Palomino, Roberto Helbert](sanchez-palomino-roberto-helbert-congreso-2021-2026-sanchez-palomino-robe.md) | JPP-WP | 9 | 107 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Azurín Loayza, Alfredo](azurin-loayza-alfredo-congreso-2021-2026-azurin-loayza-alfredo.md) | SP | 8 | 159 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
 | [CHÁVEZ COSSÍO, MARTHA GLADYS](chavez-cossio-martha-gladys-congreso-2020-2021-chavez-cossio-martha.md) | NA | 8 | 25 | 13 May 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 14405, MEDIANTE LA CUAL SE PROPONE CENSURAR AL P… |
-| [Gutiérrez Ticona, Paul Silvio](gutierrez-ticona-paul-silvio-congreso-2021-2026-gutierrez-ticona-paul.md) | SP | 8 | 108 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Málaga Trillo, George Edward](malaga-trillo-george-edward-congreso-2021-2026-malaga-trillo-george.md) | AP-PIS | 8 | 91 | 6 Mar 2025: ADMISIÓN A DEBATE DE LA MOCIÓN 15442, MEDIANTE LA CUAL PROPONEN QUE EL. CONGRES… |
-| [Marticorena Mendoza, Jorge Alfonso](marticorena-mendoza-jorge-alfonso-congreso-2021-2026-marticorena-mendoza-j.md) | PB | 8 | 112 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
-| [Medina Hermosilla, Elizabeth Sara](medina-hermosilla-elizabeth-sara-congreso-2021-2026-medina-hermosilla-eli.md) | BM | 8 | 96 | 17 Oct 2024: ARTÍCULO 2 DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2217 Y 7760, QUE PROP… |
-| [Palacios Huamán, Margot](palacios-huaman-margot-congreso-2021-2026-palacios-huaman-margo.md) | NA | 8 | 106 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Valer Pinto, Héctor](valer-pinto-hector-congreso-2021-2026-valer-pinto-hector.md) | SP | 8 | 94 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
-| [Vásquez Vela, Lucinda](vasquez-vela-lucinda-congreso-2021-2026-vasquez-vela-lucinda.md) | JPP-WP | 8 | 99 | 16 Oct 2025: ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A L… |
-| [Zea Choquechambi, Oscar](zea-choquechambi-oscar-congreso-2021-2026-zea-choquechambi-osca.md) | BM | 8 | 78 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
-| [Balcázar Zelada, José María](balcazar-zelada-jose-maria-congreso-2021-2026-balcazar-zelada-jose.md) | PL | 7 | 81 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Cortez Aguirre, Isabel](cortez-aguirre-isabel-congreso-2021-2026-cortez-aguirre-isabel.md) | PP | 7 | 111 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Dávila Atanacio, Pasión Neomías](davila-atanacio-pasion-neomias-congreso-2021-2026-davila-atanacio-pasio.md) | BM | 7 | 110 | 10 Apr 2024: RECONSIDERACIÓN DE LA VOTACIÓN DE LAS MOCIONES 10873 Y 10874, QUE PROPONEN CENS… |
-| [Salhuana Cavides, Eduardo](salhuana-cavides-eduardo-congreso-2021-2026-salhuana-cavides-edua.md) | APP | 7 | 84 | 4 Apr 2023: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE L… |
-| [Soto Palacios, Wilson](soto-palacios-wilson-congreso-2021-2026-soto-palacios-wilson.md) | AP | 7 | 93 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
-| [Acuña Peralta, Segundo Héctor](acuna-peralta-segundo-hector-congreso-2021-2026-acuna-peralta-segundo.md) | HYD | 6 | 76 | 7 May 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
+| [Dávila Atanacio, Pasión Neomías](davila-atanacio-pasion-neomias-congreso-2021-2026-davila-atanacio-pasio.md) | BM | 8 | 150 | 10 May 2024: RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE LEY 4086 |
+| [Valer Pinto, Héctor](valer-pinto-hector-congreso-2021-2026-valer-pinto-hector.md) | SP | 8 | 130 | 24 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE ECONOMÍA EL PROYECTO DE LEY 9… |
+| [Zea Choquechambi, Oscar](zea-choquechambi-oscar-congreso-2021-2026-zea-choquechambi-osca.md) | BM | 8 | 107 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
+| [Balcázar Zelada, José María](balcazar-zelada-jose-maria-congreso-2021-2026-balcazar-zelada-jose.md) | PL | 7 | 106 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Bellido Ugarte, Guido](bellido-ugarte-guido-congreso-2021-2026-bellido-ugarte-guido.md) | FP | 7 | 151 | 17 Feb 2026: Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 2… |
+| [Cortez Aguirre, Isabel](cortez-aguirre-isabel-congreso-2021-2026-cortez-aguirre-isabel.md) | PP | 7 | 152 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Echaíz de Núñez Izaga, Gladys Margot](echaiz-de-nunez-izaga-gladys-margot-congreso-2021-2026-echaiz-de-nunez-izaga.md) | HYD | 7 | 131 | 12 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Paredes Castro, Francis Jhasmina](paredes-castro-francis-jhasmina-congreso-2021-2026-paredes-castro-franci.md) | LN | 7 | 136 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Salhuana Cavides, Eduardo](salhuana-cavides-eduardo-congreso-2021-2026-salhuana-cavides-edua.md) | APP | 7 | 111 | 4 Apr 2023: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE L… |
+| [Tello Montes, Nivardo Edgar](tello-montes-nivardo-edgar-congreso-2021-2026-tello-montes-nivardo.md) | PP | 7 | 104 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Aragón Carreño, Luis Ángel](aragon-carreno-luis-angel-congreso-2021-2026-aragon-carreno-luis-a.md) | AP | 6 | 157 | 4 Sep 2024: CUESTIÓN PREVIA PARA QUE PASEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE L… |
 | [BEDOYA DE VIVANCO, JAVIER ALONSO](bedoya-de-vivanco-javier-alonso-congreso-2011-2016-bedoya-de-vivanco-jav.md) | AGC | 6 | 34 | 16 Jul 2013: Sr, £ o S l o ayol SA % Rolatona:] Sen es SS E ADMISIÓN AL DEBATE DE LA MOCIÓN… |
-| [Bellido Ugarte, Guido](bellido-ugarte-guido-congreso-2021-2026-bellido-ugarte-guido.md) | FP | 6 | 107 | 17 Feb 2026: Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 2… |
-| [Echaíz de Núñez Izaga, Gladys Margot](echaiz-de-nunez-izaga-gladys-margot-congreso-2021-2026-echaiz-de-nunez-izaga.md) | RP | 6 | 97 | 18 Oct 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
-| [Elías Ávalos, José Luis](elias-avalos-jose-luis-congreso-2021-2026-elias-avalos-jose-lui.md) | APP | 6 | 78 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Luna Gálvez, José León](luna-galvez-jose-leon-congreso-2021-2026-luna-galvez-jose-leon.md) | PP | 6 | 58 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
-| [Paredes Castro, Francis Jhasmina](paredes-castro-francis-jhasmina-congreso-2021-2026-paredes-castro-franci.md) | LN | 6 | 96 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Paredes Gonzales, Alex Antonio](paredes-gonzales-alex-antonio-congreso-2021-2026-paredes-gonzales-alex.md) | BM | 6 | 96 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
-| [Tacuri Valdivia, Germán Adolfo](tacuri-valdivia-german-adolfo-congreso-2021-2026-tacuri-valdivia-germa.md) | BM | 6 | 105 | 4 Dec 2024: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL TEXTO SUSTITUTORIO DEL… |
-| [Tello Montes, Nivardo Edgar](tello-montes-nivardo-edgar-congreso-2021-2026-tello-montes-nivardo.md) | PP | 6 | 72 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Aragón Carreño, Luis Ángel](aragon-carreno-luis-angel-congreso-2021-2026-aragon-carreno-luis-a.md) | AP | 5 | 116 | 12 Apr 2023: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE SALUD Y DE JUSTICIA, LOS PRO… |
-| [Bermejo Rojas, Guillermo](bermejo-rojas-guillermo-congreso-2021-2026-bermejo-rojas-guiller.md) | JPP-WP | 5 | 89 | 12 Mar 2025: , TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 9482, QUE PROPONE MODIFICAR LA LEY 274… |
+| [Calle Lobatón, Digna](calle-lobaton-digna-congreso-2021-2026-calle-lobaton-digna.md) | NA | 6 | 129 | 12 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Elías Ávalos, José Luis](elias-avalos-jose-luis-congreso-2021-2026-elias-avalos-jose-lui.md) | APP | 6 | 111 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Espinoza Vargas, Jhaec Darwin](espinoza-vargas-jhaec-darwin-congreso-2021-2026-espinoza-vargas-jhaec.md) | PP | 6 | 112 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [Kamiche Morante, Luis Roberto](kamiche-morante-luis-roberto-congreso-2021-2026-kamiche-morante-luis.md) | APP | 6 | 146 | 13 Dec 2024: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE… |
+| [Luna Gálvez, José León](luna-galvez-jose-leon-congreso-2021-2026-luna-galvez-jose-leon.md) | PP | 6 | 81 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
+| [Paredes Gonzales, Alex Antonio](paredes-gonzales-alex-antonio-congreso-2021-2026-paredes-gonzales-alex.md) | BM | 6 | 129 | 12 Mar 2025: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE DEFENSA NACIONAL EL PROYECTO… |
+| [Ugarte Mamani, Jhakeline Katy](ugarte-mamani-jhakeline-katy-congreso-2021-2026-ugarte-mamani-jhakeli.md) | JPP-WP | 6 | 141 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Bermejo Rojas, Guillermo](bermejo-rojas-guillermo-congreso-2021-2026-bermejo-rojas-guiller.md) | JPP-WP | 5 | 119 | 12 Mar 2025: , TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 9482, QUE PROPONE MODIFICAR LA LEY 274… |
 | [CHÁVEZ COSSÍO, MARTHA GLADYS](chavez-cossio-martha-gladys-congreso-2011-2016-chavez-cossio-martha.md) | GPFP | 5 | 18 | 3 Apr 2014: , Sox, 5 Al X e, oy y TS Se A) ÉS ¡ay EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PR… |
-| [Cordero Jon Tay, María Del Pilar](cordero-jon-tay-maria-del-pilar-congreso-2021-2026-cordero-jon-tay-maria.md) | NA | 5 | 78 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
-| [Jerí Oré, José Enrique](jeri-ore-jose-enrique-congreso-2021-2026-jeri-ore-jose-enrique.md) | SP | 5 | 76 | 21 Sep 2023: RECONSIDERACIÓN DE LA VOTACIÓN RESPECTO DE LA MOCIÓN 8039, QUE PROPONE CENSURAR… |
-| [Kamiche Morante, Luis Roberto](kamiche-morante-luis-roberto-congreso-2021-2026-kamiche-morante-luis.md) | CD-JPP | 5 | 105 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
-| [Pazo Nunura, Jose Bernardo](pazo-nunura-jose-bernardo-congreso-2021-2026-pazo-nunura-jose-bern.md) | SP | 5 | 68 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Portero López, Hilda Marleny](portero-lopez-hilda-marleny-congreso-2021-2026-portero-lopez-hilda-m.md) | AP | 5 | 102 | 5 Oct 2023: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS… |
-| [Agüero Gutiérrez, María Antonieta](aguero-gutierrez-maria-antonieta-congreso-2021-2026-aguero-gutierrez-mari.md) | PL | 4 | 125 | 13 Apr 2023: SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RE… |
+| [Cordero Jon Tay, María Del Pilar](cordero-jon-tay-maria-del-pilar-congreso-2021-2026-cordero-jon-tay-maria.md) | NA | 5 | 92 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
+| [Medina Minaya, Esdras Ricardo](medina-minaya-esdras-ricardo-congreso-2021-2026-medina-minaya-esdras.md) | NA | 5 | 149 | 13 Jun 2024: CUESTIÓN PREVIA, RESPECTO AL NUEVO TEXTO PRESENTADO A LAS 19:27 HORAS, PARA QUE… |
+| [Varas Meléndez, Elías Marcial](varas-melendez-elias-marcial-congreso-2021-2026-varas-melendez-elias.md) | JPP-WP | 5 | 146 | 3 Oct 2024: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENCIA DE LA REPÚBLICA RECAID… |
+| [Zeballos Madariaga, Carlos Javier](zeballos-madariaga-carlos-javier-congreso-2021-2026-zeballos-madariaga-ca.md) | BDP | 5 | 119 | 29 Apr 2025: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE L… |
+| [Agüero Gutiérrez, María Antonieta](aguero-gutierrez-maria-antonieta-congreso-2021-2026-aguero-gutierrez-mari.md) | PL | 4 | 170 | 13 Apr 2023: SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RE… |
 | [BENITES AGURTO, ALFREDO](benites-agurto-alfredo-congreso-2020-2021-benites-agurto-alfred.md) | FREPAP | 4 | 20 | 13 Apr 2021: MOCIÓN DE ORDEN DEL DÍA 14077 (ADMISIÓN A DEBATE), QUE PROPONE CENSURAR AL SEÑO… |
-| [Calle Lobatón, Digna](calle-lobaton-digna-congreso-2021-2026-calle-lobaton-digna.md) | PP | 4 | 94 | 13 Mar 2024: RECONSIDERACIÓN DE LA VOTACIÓN POR LA CUAL SE APROBÓ LA CUESTIÓN PREVIA PARA QU… |
-| [Espinoza Vargas, Jhaec Darwin](espinoza-vargas-jhaec-darwin-congreso-2021-2026-espinoza-vargas-jhaec.md) | PP | 4 | 81 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Quiroz Barboza, Segundo Teodomiro](quiroz-barboza-segundo-teodomiro-congreso-2021-2026-quiroz-barboza-segund.md) | BM | 4 | 112 | 9 Nov 2023: CUESTIÓN PREVIA - RETORNE A LAS COMISIONES DE MUJER Y DE INCLUSIÓN SOCIAL EL PL… |
-| [Quispe Mamani, Wilson Rusbel](quispe-mamani-wilson-rusbel-congreso-2021-2026-quispe-mamani-wilson.md) | PL | 4 | 111 | 13 Mar 2024: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1… |
+| [Ciccia Vásquez, Miguel Ángel](ciccia-vasquez-miguel-angel-congreso-2021-2026-ciccia-vasquez-miguel.md) | RP | 4 | 172 | 23 Jun 2026: SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 7238, 7922, 918… |
+| [Coayla Juárez, Jorge Samuel](coayla-juarez-jorge-samuel-congreso-2021-2026-coayla-juarez-jorge-s.md) | PB | 4 | 152 | 27 Apr 2023: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA,… |
+| [Córdova Lobatón, María Jessica](cordova-lobaton-maria-jessica-congreso-2021-2026-cordova-lobaton-maria.md) | AP-PIS | 4 | 149 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
+| [Padilla Romero, Javier Rommel](padilla-romero-javier-rommel-congreso-2021-2026-padilla-romero-javier.md) | HD | 4 | 154 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [Quiroz Barboza, Segundo Teodomiro](quiroz-barboza-segundo-teodomiro-congreso-2021-2026-quiroz-barboza-segund.md) | BM | 4 | 142 | 9 Nov 2023: CUESTIÓN PREVIA - RETORNE A LAS COMISIONES DE MUJER Y DE INCLUSIÓN SOCIAL EL PL… |
+| [Quispe Mamani, Wilson Rusbel](quispe-mamani-wilson-rusbel-congreso-2021-2026-quispe-mamani-wilson.md) | PL | 4 | 146 | 13 Mar 2024: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1… |
 | [RUBIO GARIZA, RICHARD](rubio-gariza-richard-congreso-2020-2021-rubio-gariza-richard.md) | FREPAP | 4 | 16 | 4 Dec 2020: Exoneración de la segunda votación del texto sustitutorio de los proyectos de l… |
-| [Ugarte Mamani, Jhakeline Katy](ugarte-mamani-jhakeline-katy-congreso-2021-2026-ugarte-mamani-jhakeli.md) | JPP-WP | 4 | 103 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Zeballos Madariaga, Carlos Javier](zeballos-madariaga-carlos-javier-congreso-2021-2026-zeballos-madariaga-ca.md) | BDP | 4 | 85 | 29 Apr 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2921, 5770, 6310 Y 7427, QUE PROPONE… |
-| [Amuruz Dulanto, Yessica Rosselli](amuruz-dulanto-yessica-rosselli-congreso-2021-2026-amuruz-dulanto-yessic.md) | AP-PIS | 3 | 86 | 7 May 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
+| [Wong Pujada, Enrique](wong-pujada-enrique-congreso-2021-2026-wong-pujada-enrique.md) | PP | 4 | 68 | 10 May 2024: RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE LEY 4086 |
+| [Amuruz Dulanto, Yessica Rosselli](amuruz-dulanto-yessica-rosselli-congreso-2021-2026-amuruz-dulanto-yessic.md) | AP-PIS | 3 | 112 | 7 May 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
 | [BELAUNDE MOREYRA, MARTIN](belaunde-moreyra-martin-congreso-2011-2016-belaunde-moreyra-mart.md) | SN | 3 | 25 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
-| [Ciccia Vásquez, Miguel Ángel](ciccia-vasquez-miguel-angel-congreso-2021-2026-ciccia-vasquez-miguel.md) | RP | 3 | 126 | 3 Aug 2023: PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE… |
-| [Coayla Juárez, Jorge Samuel](coayla-juarez-jorge-samuel-congreso-2021-2026-coayla-juarez-jorge-s.md) | PB | 3 | 112 | 3 Nov 2022: RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE… |
-| [Juárez Calle, Heidy Lisbeth](juarez-calle-heidy-lisbeth-congreso-2021-2026-juarez-calle-heidy-li.md) | PP | 3 | 84 | 15 Jun 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635… |
+| [Chirinos Venegas, Patricia Rosa](chirinos-venegas-patricia-rosa-congreso-2021-2026-chirinos-venegas-patr.md) | AP-PIS | 3 | 157 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
+| [Cueto Aservi, José Ernesto](cueto-aservi-jose-ernesto-congreso-2021-2026-cueto-aservi-jose-ern.md) | HYD | 3 | 151 | 4 Sep 2024: CUESTIÓN PREVIA PARA QUE PASEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE L… |
+| [Elera García, Wilmar Alberto](elera-garcia-wilmar-alberto-congreso-2021-2026-elera-garcia-wilmar-a.md) | SP | 3 | 23 | 8 Mar 2022: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE L… |
+| [Gonzales Delgado, Diana Carolina](gonzales-delgado-diana-carolina-congreso-2021-2026-gonzales-delgado-dian.md) | AvP | 3 | 155 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [Herrera Medina, Noelia Rossvith](herrera-medina-noelia-rossvith-congreso-2021-2026-herrera-medina-noelia.md) | RP | 3 | 173 | 3 Aug 2023: PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE… |
+| [Huamán Coronado, Raúl](huaman-coronado-raul-congreso-2021-2026-huaman-coronado-raul.md) | FP | 3 | 162 | 12 Jun 2026: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS… |
+| [Juárez Calle, Heidy Lisbeth](juarez-calle-heidy-lisbeth-congreso-2021-2026-juarez-calle-heidy-li.md) | PP | 3 | 113 | 15 Jun 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635… |
 | [LOZANO INOSTROZA, ALEXANDER](lozano-inostroza-alexander-congreso-2020-2021-lozano-inostroza-alex.md) | UPP | 3 | 25 | 13 Apr 2021: MOCIÓN DE ORDEN DEL DÍA 14077 (ADMISIÓN A DEBATE), QUE PROPONE CENSURAR AL SEÑO… |
-| [Luque Ibarra, Ruth](luque-ibarra-ruth-congreso-2021-2026-luque-ibarra-ruth.md) | BDP | 3 | 104 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
-| [Montalvo Cubas, Segundo Toribio](montalvo-cubas-segundo-toribio-congreso-2021-2026-montalvo-cubas-segund.md) | PL | 3 | 105 | 15 Jun 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635… |
-| [Orué Medina, Ariana Maybee](orue-medina-ariana-maybee-congreso-2021-2026-orue-medina-ariana-ma.md) | LN | 3 | 37 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Luque Ibarra, Ruth](luque-ibarra-ruth-congreso-2021-2026-luque-ibarra-ruth.md) | BDP | 3 | 144 | 5 Nov 2025: MOCIÓN 19370, MEDIANTE LA CUAL SE PROPONE QUE EL CONGRESO DE LA REPÚBLICA CONST… |
+| [Montalvo Cubas, Segundo Toribio](montalvo-cubas-segundo-toribio-congreso-2021-2026-montalvo-cubas-segund.md) | PL | 3 | 139 | 15 Jun 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635… |
+| [Orué Medina, Ariana Maybee](orue-medina-ariana-maybee-congreso-2021-2026-orue-medina-ariana-ma.md) | LN | 3 | 47 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
 | [PANTOJA CALVO, RUBEN](pantoja-calvo-ruben-congreso-2020-2021-pantoja-calvo-ruben.md) | UPP | 3 | 28 | 8 Mar 2021: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE LEY… |
 | [ROSAS HUARANGA, JULIO PABLO](rosas-huaranga-julio-pablo-congreso-2011-2016-rosas-huaranga-julio.md) | GPFP | 3 | 21 | 3 Sep 2015: Oz ] ' ES p caj Mayo E ” S EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS 7121… |
-| [Taipe Coronado, María Elizabeth](taipe-coronado-maria-elizabeth-congreso-2021-2026-taipe-coronado-maria.md) | PL | 3 | 84 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
-| [Varas Meléndez, Elías Marcial](varas-melendez-elias-marcial-congreso-2021-2026-varas-melendez-elias.md) | JPP-WP | 3 | 112 | 3 Oct 2024: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENCIA DE LA REPÚBLICA RECAID… |
-| [Wong Pujada, Enrique](wong-pujada-enrique-congreso-2021-2026-wong-pujada-enrique.md) | PP | 3 | 56 | 14 Sep 2023: RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO… |
-| [Zeta Chunga, Cruz Maria](zeta-chunga-cruz-maria-congreso-2021-2026-zeta-chunga-cruz-mari.md) | FP | 3 | 102 | 9 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN EL PROYECTO DE LEY… |
+| [Taipe Coronado, María Elizabeth](taipe-coronado-maria-elizabeth-congreso-2021-2026-taipe-coronado-maria.md) | PL | 3 | 115 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
+| [Trigozo Reátegui, Cheryl](trigozo-reategui-cheryl-congreso-2021-2026-trigozo-reategui-cher.md) | RP | 3 | 128 | 23 Jun 2026: RECONSIDERACIÓN A LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS D… |
+| [Zeta Chunga, Cruz Maria](zeta-chunga-cruz-maria-congreso-2021-2026-zeta-chunga-cruz-mari.md) | FP | 3 | 137 | 9 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE EDUCACIÓN EL PROYECTO DE LEY… |
 | [ARAPA ROQUE, JESÚS ORLANDO](arapa-roque-jesus-orlando-congreso-2020-2021-arapa-roque-jesus-orl.md) | NC | 2 | 21 | 13 May 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 14405, MEDIANTE LA CUAL SE PROPONE CENSURAR AL P… |
 | [Arce Cáceres, Richard](arce-caceres-richard-congreso-2016-2019-arce-caceres-richard.md) | NP | 2 | 30 | 19 Oct 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS, 612 Y 669; LEY QUE DECLARA EL… |
-| [Barbarán Reyes, Rosangella Andrea](barbaran-reyes-rosangella-andrea-congreso-2021-2026-barbaran-reyes-rosang.md) | FP | 2 | 107 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
+| [Barbarán Reyes, Rosangella Andrea](barbaran-reyes-rosangella-andrea-congreso-2021-2026-barbaran-reyes-rosang.md) | FP | 2 | 143 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
 | [BEINGOLEA DELGADO, ALBERTO ISMAEL](beingolea-delgado-alberto-ismael-congreso-2011-2016-beingolea-delgado-alb.md) | AGC | 2 | 25 | 20 Jun 2013: > Za W NS y / + % Y So Y ey AS SEGUNDA VOTACIÓN DE LOS PROYS. 287, 1561 Y 1 EY-… |
 | [Bocangel Weydert, Guillermo Augusto](bocangel-weydert-guillermo-augusto-congreso-2016-2019-bocangel-weydert-guil.md) | GPFP | 2 | 21 | 22 Jun 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 153; LEY QUE MODIFICA LOS ARTÍCULO… |
+| [Camones Soriano, Lady Mercedes](camones-soriano-lady-mercedes-congreso-2021-2026-camones-soriano-lady.md) | APP | 2 | 95 | 4 Sep 2024: CUESTIÓN PREVIA PARA QUE PASEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE L… |
 | [CCAMA LAYME, FRANCISCO](ccama-layme-francisco-congreso-2011-2016-ccama-layme-francisco.md) | GPFP | 2 | 37 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
 | [Chihuán Ramos, Leyla Felícita](chihuan-ramos-leyla-felicita-congreso-2016-2019-chihuan-ramos-leyla-f.md) | GPFP | 2 | 27 | 19 Oct 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS, 612 Y 669; LEY QUE DECLARA EL… |
-| [Córdova Lobatón, María Jessica](cordova-lobaton-maria-jessica-congreso-2021-2026-cordova-lobaton-maria.md) | AP-PIS | 2 | 114 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
-| [Cruz Mamani, Flavio](cruz-mamani-flavio-congreso-2021-2026-cruz-mamani-flavio.md) | PL | 2 | 137 | 15 Sep 2022: CUESTIÓN DE ORDEN EN EL SENTIDO DE QUE SE CONSULTE A LA COMISIÓN DE CONSTITUCIÓ… |
-| [Cueto Aservi, José Ernesto](cueto-aservi-jose-ernesto-congreso-2021-2026-cueto-aservi-jose-ern.md) | RP | 2 | 109 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
+| [Cordero Jon Tay, Luis Gustavo](cordero-jon-tay-luis-gustavo-congreso-2021-2026-cordero-jon-tay-luis.md) | APP | 2 | 146 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
+| [Cruz Mamani, Flavio](cruz-mamani-flavio-congreso-2021-2026-cruz-mamani-flavio.md) | PL | 2 | 186 | 15 Sep 2022: CUESTIÓN DE ORDEN EN EL SENTIDO DE QUE SE CONSULTE A LA COMISIÓN DE CONSTITUCIÓ… |
 | [Cutipa Ccama, Víctor Raúl](cutipa-ccama-victor-raul-senado-cutipa-ccama-victor-raul.md) | PL | 2 | 5 | 2 Feb 2022: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE RESOLUCIÓN LEGISLATIVA 164 Y 486, QUE OP… |
 | [DÍAZ DIOS, JUAN JOSÉ](diaz-dios-juan-jose-congreso-2011-2016-diaz-dios-juan-jose.md) | GPFP | 2 | 21 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
 | [Donayre Pasquel, Patricia Elizabeth](donayre-pasquel-patricia-elizabeth-congreso-2016-2019-donayre-pasquel-patri.md) | UPR | 2 | 22 | 30 Sep 2019: MOCIÓN 10648 (ADMISIÓN); CENSURA A LA MESA DIRECTIVA DEL CONGRESO DE LA REPÚBLI… |
-| [Elera García, Wilmar Alberto](elera-garcia-wilmar-alberto-congreso-2021-2026-elera-garcia-wilmar-a.md) | SP | 2 | 19 | 8 Mar 2022: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE L… |
 | [GARCÍA BELAUNDE, VÍCTOR ANDRÉS](garcia-belaunde-victor-andres-congreso-2011-2016-garcia-belaunde-victo.md) | AP-FA | 2 | 16 | 12 Mar 2015: QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERS… |
-| [Gonzales Delgado, Diana Carolina](gonzales-delgado-diana-carolina-congreso-2021-2026-gonzales-delgado-dian.md) | AvP | 2 | 119 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
+| [García Correa, Idelso Manuel](garcia-correa-idelso-manuel-congreso-2021-2026-garcia-correa-idelso.md) | APP | 2 | 152 | 13 Mar 2025: TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 4431 Y 6718, QUE PROPONE MODIFICAR E… |
 | [Guía Pianto, Moisés Bartolomé](guia-pianto-moises-bartolome-congreso-2016-2019-guia-pianto-moises-ba.md) | PPK | 2 | 28 | 5 May 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1319; LEY QUE DEROGA PARCIALMENTE… |
-| [Herrera Medina, Noelia Rossvith](herrera-medina-noelia-rossvith-congreso-2021-2026-herrera-medina-noelia.md) | RP | 2 | 129 | 3 Aug 2023: PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE… |
-| [Huamán Coronado, Raúl](huaman-coronado-raul-congreso-2021-2026-huaman-coronado-raul.md) | FP | 2 | 119 | 5 Oct 2023: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS… |
 | [INGA VÁSQUEZ, LEONARDO AGUSTÍN](inga-vasquez-leonardo-agustin-congreso-2011-2016-inga-vasquez-leonardo.md) | AP-FA | 2 | 26 | 12 Mar 2015: QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERS… |
+| [Jáuregui Martínez de Aguayo, María de los Milagros Jackeline](jauregui-martinez-de-aguayo-maria-de-los-milagros-congreso-2021-2026-jauregui-martinez-de.md) | RP | 2 | 153 | 10 May 2024: RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE LEY 4086 |
 | [LLAULLI ROMERO, FREDDY](llaulli-romero-freddy-congreso-2020-2021-llaulli-romero-freddy.md) | AP | 2 | 31 | 13 Apr 2021: MOCIÓN DE ORDEN DEL DÍA 14077 (ADMISIÓN A DEBATE), QUE PROPONE CENSURAR AL SEÑO… |
 | [MACHACA MAMANI, RAÚL](machaca-mamani-raul-congreso-2020-2021-machaca-mamani-raul.md) | FREPAP | 2 | 20 | 4 Dec 2020: Exoneración de la segunda votación del texto sustitutorio de los proyectos de l… |
 | [MERINO DE LAMA, MANUEL ARTURO](merino-de-lama-manuel-arturo-congreso-2011-2016-merino-de-lama-manuel.md) | AP | 2 | 29 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [MESÍA RAMIREZ, CARLOS FERNANDO](mesia-ramirez-carlos-fernando-congreso-2020-2021-mesia-ramirez-carlos.md) | FP | 2 | 18 | 18 Jun 2021: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 7… |
 | [Miyashiro Arashiro, Marco Enrique](miyashiro-arashiro-marco-enrique-congreso-2016-2019-miyashiro-arashiro-ma.md) | GPFP | 2 | 39 | 7 Mar 2019: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2888 Y 3606; LEY QUE FORTALECE… |
 | [Montenegro Figueroa, Gloria Edelmira](montenegro-figueroa-gloria-edelmira-congreso-2016-2019-montenegro-figueroa-g.md) | APP | 2 | 26 | 5 May 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1319; LEY QUE DEROGA PARCIALMENTE… |
-| [Morante Figari, Jorge Alberto](morante-figari-jorge-alberto-congreso-2021-2026-morante-figari-jorge.md) | SP | 2 | 125 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Morante Figari, Jorge Alberto](morante-figari-jorge-alberto-congreso-2021-2026-morante-figari-jorge.md) | SP | 2 | 167 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
 | [Narváez Soto, Eloy Ricardo](narvaez-soto-eloy-ricardo-congreso-2016-2019-narvaez-soto-eloy-ric.md) | APP | 2 | 38 | 5 May 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1319; LEY QUE DEROGA PARCIALMENTE… |
 | [OSEDA YUCRA, DANIEL](oseda-yucra-daniel-congreso-2020-2021-oseda-yucra-daniel.md) | FREPAP | 2 | 28 | 4 Dec 2020: Exoneración de la segunda votación del texto sustitutorio de los proyectos de l… |
-| [Padilla Romero, Javier Rommel](padilla-romero-javier-rommel-congreso-2021-2026-padilla-romero-javier.md) | HD | 2 | 112 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
-| [Portalatino Ávalos, Kelly Roxana](portalatino-avalos-kelly-roxana-congreso-2021-2026-portalatino-avalos-ke.md) | PL | 2 | 77 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
+| [Portalatino Ávalos, Kelly Roxana](portalatino-avalos-kelly-roxana-congreso-2021-2026-portalatino-avalos-ke.md) | PL | 2 | 94 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
 | [Quintanilla Chacón, Alberto Eugenio](quintanilla-chacon-alberto-eugenio-congreso-2016-2019-quintanilla-chacon-al.md) | NP | 2 | 26 | 19 Oct 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS, 612 Y 669; LEY QUE DECLARA EL… |
 | [Robles Araujo, Silvana Emperatriz](robles-araujo-silvana-emperatriz-senado-robles-araujo-silvana-emperatriz.md) | PL | 2 | 6 | 16 Mar 2022: ADMISIÓN A DEBATE DE LA MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTE… |
-| [Trigozo Reátegui, Cheryl](trigozo-reategui-cheryl-congreso-2021-2026-trigozo-reategui-cher.md) | APP | 2 | 92 | 23 Mar 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL C… |
-| [Tudela Gutiérrez, Adriana Josefina](tudela-gutierrez-adriana-josefina-congreso-2021-2026-tudela-gutierrez-adri.md) | AP | 2 | 98 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
-| [Ventura Ángel, Héctor José](ventura-angel-hector-jose-congreso-2021-2026-ventura-angel-hector.md) | FP | 2 | 107 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
+| [Torres Salinas, Rosio](torres-salinas-rosio-congreso-2021-2026-torres-salinas-rosio.md) | APP | 2 | 135 | 4 Sep 2024: CUESTIÓN PREVIA PARA QUE PASEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE L… |
+| [Tudela Gutiérrez, Adriana Josefina](tudela-gutierrez-adriana-josefina-congreso-2021-2026-tudela-gutierrez-adri.md) | AP | 2 | 126 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
+| [Ventura Ángel, Héctor José](ventura-angel-hector-jose-congreso-2021-2026-ventura-angel-hector.md) | FP | 2 | 151 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
 | [Villanueva Arévalo, César](villanueva-arevalo-cesar-congreso-2016-2019-villanueva-arevalo-ce.md) | APP | 2 | 8 | 5 May 2017: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1319; LEY QUE DEROGA PARCIALMENTE… |
+| [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-congreso-2021-2026-yarrow-lumbreras-norm.md) | RP | 2 | 154 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Zegarra Saboya, Ana Zadith](zegarra-saboya-ana-zadith-congreso-2021-2026-zegarra-saboya-ana-za.md) | SP | 2 | 35 | 12 Jun 2026: RECONSIDERACIÓN DE LA PRIMERA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS… |
 | [ACUÑA NÚÑEZ, RICHARD FRANK](acuna-nunez-richard-frank-congreso-2011-2016-acuna-nunez-richard-f.md) | AGC | 1 | 9 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [AGUILAR ZAMORA, MANUEL](aguilar-zamora-manuel-congreso-2020-2021-aguilar-zamora-manuel.md) | AP | 1 | 24 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
 | [AGUINAGA RECUENCO, ALEJANDRO](aguinaga-recuenco-alejandro-congreso-2011-2016-aguinaga-recuenco-ale.md) | GPFP | 1 | 21 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
+| [Aguinaga Recuenco, Alejandro Aurelio](aguinaga-recuenco-alejandro-aurelio-congreso-2021-2026-aguinaga-recuenco-ale.md) | FP | 1 | 149 | 23 Jun 2026: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA LOS PROYECTOS DE LE… |
 | [ALCORTA SUERO, MARÍA LOURDES PÍA LUISA](alcorta-suero-maria-lourdes-pia-luisa-congreso-2011-2016-alcorta-suero-maria-l.md) | UR | 1 | 18 | 21 Oct 2013: AA, 9 (A 2 > 2 y, ANGELES /: MOCIÓN 8597; CENSURA A LA MINISTRA DE RELACIONES E… |
 | [ALVA ACHAS](alva-achas-name-alva-achas.md) | AP | 1 | 1 | 17 Feb 2026: Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 2… |
 | [Ananculi Gómez, Betty Gladys](ananculi-gomez-betty-gladys-congreso-2016-2019-ananculi-gomez-betty.md) | GPFP | 1 | 39 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
@@ -1122,33 +1130,31 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [BAJONERO OLIVAS, WILMER SOLIS](bajonero-olivas-wilmer-solis-congreso-2020-2021-bajonero-olivas-wilme.md) | AP | 1 | 23 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
 | [BARDÁLEZ COCHAGNE, ALDO MAXIMILIANO](bardalez-cochagne-aldo-maximiliano-congreso-2011-2016-bardalez-cochagne-ald.md) | F | 1 | 30 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [Bartra Barriga, Rosa María](bartra-barriga-rosa-maria-congreso-2016-2019-bartra-barriga-rosa-m.md) | GPFP | 1 | 30 | 7 Mar 2019: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2888 Y 3606; LEY QUE FORTALECE… |
-| [Bazán Calderón, Diego Alonso Fernando](bazan-calderon-diego-alonso-fernando-congreso-2021-2026-bazan-calderon-diego.md) | AP-PIS | 1 | 98 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
-| [Bazán Narro, Sigrid Tesoro](bazan-narro-sigrid-tesoro-congreso-2021-2026-bazan-narro-sigrid-te.md) | CD-JPP | 1 | 107 | 5 Oct 2023: SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3463, 3501, 360… |
+| [Bazán Calderón, Diego Alonso Fernando](bazan-calderon-diego-alonso-fernando-congreso-2021-2026-bazan-calderon-diego.md) | AP-PIS | 1 | 133 | 9 Nov 2023: RECONSIDERACIÓN DE LA VOTACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR… |
+| [Bazán Narro, Sigrid Tesoro](bazan-narro-sigrid-tesoro-congreso-2021-2026-bazan-narro-sigrid-te.md) | CD-JPP | 1 | 143 | 5 Oct 2023: SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3463, 3501, 360… |
 | [Becerril Rodríguez, Héctor Virgilio](becerril-rodriguez-hector-virgilio-congreso-2016-2019-becerril-rodriguez-he.md) | GPFP | 1 | 28 | 7 Mar 2019: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2888 Y 3606; LEY QUE FORTALECE… |
 | [BECERRIL RODRÍGUEZ, HÉCTOR VIRGILIO](becerril-rodriguez-hector-virgilio-congreso-2011-2016-becerril-rodriguez-he.md) | F | 1 | 31 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [BENÍTEZ RIVAS, HERIBERTO MANUEL](benitez-rivas-heriberto-manuel-congreso-2011-2016-benitez-rivas-heriber.md) | NOAG | 1 | 23 | 12 Mar 2015: QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERS… |
 | [BURGA CHUQUIPIONDO, RICARDO MIGUEL](burga-chuquipiondo-ricardo-miguel-congreso-2020-2021-burga-chuquipiondo-ri.md) | AP | 1 | 17 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
-| [Bustamante Donayre, Carlos Ernesto](bustamante-donayre-carlos-ernesto-congreso-2021-2026-bustamante-donayre-ca.md) | FP | 1 | 108 | 12 Apr 2023: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE SALUD Y DE JUSTICIA, LOS PRO… |
+| [Bustamante Donayre, Carlos Ernesto](bustamante-donayre-carlos-ernesto-congreso-2021-2026-bustamante-donayre-ca.md) | FP | 1 | 147 | 12 Apr 2023: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE SALUD Y DE JUSTICIA, LOS PRO… |
 | [CABRERA GANOZA, EDUARDO FELIPE](cabrera-ganoza-eduardo-felipe-congreso-2011-2016-cabrera-ganoza-eduard.md) | GPFP | 1 | 29 | 12 Sep 2013: Py E AJ ey de Mayo! > Rele - Oo Y EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS P S… |
-| [Camones Soriano, Lady Mercedes](camones-soriano-lady-mercedes-congreso-2021-2026-camones-soriano-lady.md) | APP | 1 | 64 | 8 Mar 2022: RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 6… |
 | [CAMPOS VILLALOBOS, ROLANDO](campos-villalobos-rolando-congreso-2020-2021-campos-villalobos-rol.md) | S | 1 | 24 | 8 Mar 2021: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE LEY… |
 | [CANCHES GUZMÁN, ROGELIO ANTENOR](canches-guzman-rogelio-antenor-congreso-2011-2016-canches-guzman-rogeli.md) | NGP | 1 | 35 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [CARRILLO CAVERO, HUGO](carrillo-cavero-hugo-congreso-2011-2016-carrillo-cavero-hugo.md) | NGP | 1 | 30 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
-| [Cavero Alva, Alejandro Enrique](cavero-alva-alejandro-enrique-congreso-2021-2026-cavero-alva-alejandro.md) | AP | 1 | 83 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
-| [Cerrón Rojas, Waldemar José](cerron-rojas-waldemar-jose-congreso-2021-2026-cerron-rojas-waldemar.md) | PL | 1 | 92 | 9 Nov 2023: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA RECAÍDA… |
+| [Cavero Alva, Alejandro Enrique](cavero-alva-alejandro-enrique-congreso-2021-2026-cavero-alva-alejandro.md) | AP | 1 | 104 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
+| [Cerrón Rojas, Waldemar José](cerron-rojas-waldemar-jose-congreso-2021-2026-cerron-rojas-waldemar.md) | PL | 1 | 116 | 9 Nov 2023: INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR LA PRESIDENTA DE LA REPÚBLICA RECAÍDA… |
 | [CHAGUA PAYANO, POSEMOSCROWTE IRRHOSCOPT](chagua-payano-posemoscrowte-irrhoscopt-congreso-2020-2021-chagua-payano-posemos.md) | UPP | 1 | 21 | 8 Oct 2020: Texto sustitutorio de los proyectos de ley 5905, 5992, 6019, 6164, 6251, 6273,… |
 | [CHAVARRÍA VILCATOMA, ROBERTO CARLOS](chavarria-vilcatoma-roberto-carlos-congreso-2020-2021-chavarria-vilcatoma-r.md) | UPP | 1 | 24 | 8 Oct 2020: Texto sustitutorio de los proyectos de ley 5905, 5992, 6019, 6164, 6251, 6273,… |
 | [Chávez Cossío, Martha Gladys](chavez-cossio-martha-gladys-senado-chavez-cossio-martha-gladys.md) | GPFP | 1 | 4 | 3 Sep 2015: Oz ] ' ES p caj Mayo E ” S EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS 7121… |
 | [CHEHADE MOYA, OMAR KARIM](chehade-moya-omar-karim-congreso-2011-2016-chehade-moya-omar-kar.md) | NGP | 1 | 26 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
-| [Chirinos Venegas, Patricia Rosa](chirinos-venegas-patricia-rosa-congreso-2021-2026-chirinos-venegas-patr.md) | AP-PIS | 1 | 115 | 15 Nov 2023: TEXTO SUSTITUTORIO DE LAS MOCIONES DE CENSURA 8911 Y 8927, QUE PROPONE CENSURAR… |
 | [COARI MAMANI, CLAUDIA FAUSTINA](coari-mamani-claudia-faustina-congreso-2011-2016-coari-mamani-claudia.md) | NGP | 1 | 28 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [COLUMBUS MURATA, DIETHELL](columbus-murata-diethell-congreso-2020-2021-columbus-murata-dieth.md) | FP | 1 | 17 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
-| [Cordero Jon Tay, Luis Gustavo](cordero-jon-tay-luis-gustavo-congreso-2021-2026-cordero-jon-tay-luis.md) | APP | 1 | 110 | 17 Feb 2026: Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de… |
 | [Cribilleros Shigihara, Olga Amelia](cribilleros-shigihara-olga-amelia-congreso-2006-2011-cribilleros-shigihara.md) | PAP | 1 | 7 | 2 Dec 2010: CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY… |
 | [CRISÓLOGO ESPEJO, VÍCTOR WALBERTO](crisologo-espejo-victor-walberto-congreso-2011-2016-crisologo-espejo-vict.md) | AP | 1 | 31 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [Cuadros Candia, Nelly Lady](cuadros-candia-nelly-lady-congreso-2016-2019-cuadros-candia-nelly.md) | GPFP | 1 | 22 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [CUCULIZA TORRE, LUISA MARÍA](cuculiza-torre-luisa-maria-congreso-2011-2016-cuculiza-torre-luisa.md) | GPFP | 1 | 31 | 12 Sep 2013: Py E AJ ey de Mayo! > Rele - Oo Y EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS P S… |
 | [DE LA TORRE DUEÑAS, HERNÁN](de-la-torre-duenas-hernan-congreso-2011-2016-de-la-torre-duenas-he.md) | NGP | 1 | 32 | 12 Mar 2015: QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERS… |
+| [Díaz Monago, Freddy Roland](diaz-monago-freddy-roland-congreso-2021-2026-diaz-monago-freddy-ro.md) | APP | 1 | 29 | 13 Jan 2022: RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISI… |
 | [Dipas Huamán, Miky Joaquín](dipas-huaman-miky-joaquin-congreso-2016-2019-dipas-huaman-miky-joa.md) | GPFP | 1 | 39 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [Elías Ávalos, Miguel Ángel](elias-avalos-miguel-angel-congreso-2016-2019-elias-avalos-miguel-a.md) | GPFP | 1 | 31 | 20 Sep 2017: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMSIONES DE JUSTICIA Y DE LA MUJER EL PR… |
 | [Escalante León, Dacia Nena](escalante-leon-dacia-nena-congreso-2006-2011-escalante-leon-dacia.md) | N | 1 | 7 | 2 Dec 2010: CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY… |
@@ -1158,62 +1164,61 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [FALCONÍ PICARDO, MARCO TULIO](falconi-picardo-marco-tulio-congreso-2011-2016-falconi-picardo-marco.md) | PP | 1 | 7 | 30 May 2013: PROYS 287, 1561 Y 1616 LEY QUE INCORPORA EL ARTÍCULO 108-A AL CÓDIGO PENAL Y MO… |
 | [FERNÁNDEZ CHACÓN, CARLOS ENRIQUE](fernandez-chacon-carlos-enrique-congreso-2020-2021-fernandez-chacon-carl.md) | FA | 1 | 12 | 13 May 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 14405, MEDIANTE LA CUAL SE PROPONE CENSURAR AL P… |
 | [Figueroa Minaya, Modesto](figueroa-minaya-modesto-congreso-2016-2019-figueroa-minaya-modes.md) | GPFP | 1 | 33 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
-| [García Correa, Idelso Manuel](garcia-correa-idelso-manuel-congreso-2021-2026-garcia-correa-idelso.md) | APP | 1 | 109 | 8 Mar 2022: RECONSIDERACIÓN DE LA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 6… |
 | [GASTAÑADUI RAMÍREZ, SANTIAGO](gastanadui-ramirez-santiago-congreso-2011-2016-gastanadui-ramirez-sa.md) | NGP | 1 | 23 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [Gonzales Ardiles, Juan Carlos Eugenio](gonzales-ardiles-juan-carlos-eugenio-congreso-2016-2019-gonzales-ardiles-juan.md) | GPFP | 1 | 35 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [GONZALES TUANAMA, CÉSAR](gonzales-tuanama-cesar-congreso-2020-2021-gonzales-tuanama-cesa.md) | SP | 1 | 20 | 15 Sep 2020: Moción 12073, mediante la cual se propone censurar a ta señorita ministra de Ec… |
-| [Guerra García Campos, Hernando](guerra-garcia-campos-hernando-congreso-2021-2026-guerra-garcia-campos.md) | FP | 1 | 61 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
+| [Guerra García Campos, Hernando](guerra-garcia-campos-hernando-congreso-2021-2026-guerra-garcia-campos.md) | FP | 1 | 73 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
 | [GUEVARA AMASIFUEN, MESIAS ANTONIO](guevara-amasifuen-mesias-antonio-congreso-2011-2016-guevara-amasifuen-mes.md) | AP | 1 | 29 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [Herrera Mamani, Fernando Mario](herrera-mamani-fernando-mario-congreso-2021-2026-herrera-mamani-fernan.md) | PL | 1 | 5 | 9 Sep 2021: TEXTO SUSTITUTORIO DE LA MOCIÓN 295, QUE PROPONE DECLARAR DE IMPORTANCIA E INTE… |
 | [HURTADO ZAMUDIO, JESÚS PÁNFILO](hurtado-zamudio-jesus-panfilo-congreso-2011-2016-hurtado-zamudio-jesus.md) | GPFP | 1 | 36 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
-| [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-congreso-2021-2026-infantes-castaneda-me.md) | FP | 1 | 105 | 9 Nov 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2075, QUE MODIFICA LA LEY 30364, LEY PAR… |
-| [Jáuregui Martínez de Aguayo, María de los Milagros Jackeline](jauregui-martinez-de-aguayo-maria-de-los-milagros-congreso-2021-2026-jauregui-martinez-de.md) | RP | 1 | 115 | 9 Nov 2023: CUESTIÓN PREVIA - RETORNE A LAS COMISIONES DE MUJER Y DE INCLUSIÓN SOCIAL EL PL… |
-| [Juárez Gallegos, Carmen Patricia](juarez-gallegos-carmen-patricia-congreso-2021-2026-juarez-gallegos-carme.md) | FP | 1 | 78 | 7 May 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
-| [Julón Irigoín, Elva Edhit](julon-irigoin-elva-edhit-congreso-2021-2026-julon-irigoin-elva-ed.md) | APP | 1 | 112 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
+| [Infantes Castañeda, Mery Eliana](infantes-castaneda-mery-eliana-congreso-2021-2026-infantes-castaneda-me.md) | FP | 1 | 150 | 9 Nov 2023: TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2075, QUE MODIFICA LA LEY 30364, LEY PAR… |
+| [Juárez Gallegos, Carmen Patricia](juarez-gallegos-carmen-patricia-congreso-2021-2026-juarez-gallegos-carme.md) | FP | 1 | 113 | 7 May 2026: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE CONSTITUCIÓN EL PROYECTO DE L… |
+| [Julón Irigoín, Elva Edhit](julon-irigoin-elva-edhit-congreso-2021-2026-julon-irigoin-elva-ed.md) | APP | 1 | 151 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
 | [KOBASHIGAWA KOBASHIGAWA, RAMÓN](kobashigawa-kobashigawa-ramon-congreso-2011-2016-kobashigawa-kobashiga.md) | GPFP | 1 | 32 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
-| [Laura Rojas, Judith](laura-rojas-judith-congreso-2021-2026-laura-rojas-judith.md) | FP | 1 | 5 | 17 Feb 2026: Moción 21251, mediante la cual proponen que el Congreso de la República censura… |
+| [Laura Rojas, Judith](laura-rojas-judith-congreso-2021-2026-laura-rojas-judith.md) | FP | 1 | 13 | 17 Feb 2026: Moción 21251, mediante la cual proponen que el Congreso de la República censura… |
 | [Lescano Ancieta, Yonhy](lescano-ancieta-yonhy-congreso-2016-2019-lescano-ancieta-yonhy.md) | AP | 1 | 29 | 30 Sep 2019: MOCIÓN 10648 (ADMISIÓN); CENSURA A LA MESA DIRECTIVA DEL CONGRESO DE LA REPÚBLI… |
 | [LESCANO ANCIETA, YONHY](lescano-ancieta-yonhy-congreso-2011-2016-lescano-ancieta-yonhy.md) | AP | 1 | 25 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [Lombardi Elías, Guido Ricardo](lombardi-elias-guido-ricardo-congreso-2016-2019-lombardi-elias-guido.md) | UN | 1 | 21 | 8 Jun 2011: INSISTENCIA 2969 Y 3407, MODIFICACIÓN DEL ARTÍCULO 2 DE LA LEY 28457, LEY QUE R… |
 | [LÓPEZ CÓRDOVA, MARÍA MAGDALENA](lopez-cordova-maria-magdalena-congreso-2011-2016-lopez-cordova-maria-m.md) | F | 1 | 32 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
-| [López Morales, Jeny Luz](lopez-morales-jeny-luz-congreso-2021-2026-lopez-morales-jeny-lu.md) | FP | 1 | 114 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 785, QU… |
+| [López Morales, Jeny Luz](lopez-morales-jeny-luz-congreso-2021-2026-lopez-morales-jeny-lu.md) | FP | 1 | 149 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 785, QU… |
 | [MAMANI BARRIGA, JIM ALI](mamani-barriga-jim-ali-congreso-2020-2021-mamani-barriga-jim-al.md) | UPP | 1 | 15 | 24 Aug 2020: Moción 11865 (Admisión a debate), que propone censurar al Presidente del Congre… |
 | [Martorell Sobero, Guillermo Hernán](martorell-sobero-guillermo-hernan-congreso-2016-2019-martorell-sobero-guil.md) | GPFP | 1 | 34 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [Mayorga Miranda, Víctor Ricardo](mayorga-miranda-victor-ricardo-congreso-2006-2011-mayorga-miranda-victo.md) | N | 1 | 6 | 15 Dec 2010: PROY 4543, LEY QUE DECLARA AL INSTITUTO MATERNO PERINATAL, EX MATERNIDAD DE LIM… |
-| [Medina Minaya, Esdras Ricardo](medina-minaya-esdras-ricardo-congreso-2021-2026-medina-minaya-esdras.md) | SP | 1 | 110 | 3 Nov 2022: RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE… |
 | [MEDINA ORTÍZ, ANTONIO](medina-ortiz-antonio-congreso-2011-2016-medina-ortiz-antonio.md) | GPFP | 1 | 36 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
 | [Melgar Valdez, Elard Galo](melgar-valdez-elard-galo-congreso-2016-2019-melgar-valdez-elard-g.md) | GPFP | 1 | 21 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [MELGAR VALDEZ, ELARD GALO](melgar-valdez-elard-galo-congreso-2011-2016-melgar-valdez-elard-g.md) | GPFP | 1 | 19 | 12 Sep 2013: Py E AJ ey de Mayo! > Rele - Oo Y EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS P S… |
 | [MENDOZA MARQUINA, JAVIER](mendoza-marquina-javier-congreso-2020-2021-mendoza-marquina-javi.md) | UPP | 1 | 25 | 4 Dec 2020: Texto sustitutorio de los proyectos de ley 5905, 5992, 6019, 6164, 6251, 6273,… |
 | [MERINO DE LAMA, MANUEL ARTURO](merino-de-lama-manuel-arturo-congreso-2020-2021-merino-de-lama-manuel.md) | AP | 1 | 17 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
-| [Mita Alanoca, Isaac](mita-alanoca-isaac-congreso-2021-2026-mita-alanoca-isaac.md) | PL | 1 | 87 | 17 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA, LOS PROYECTOS DE L… |
+| [Mita Alanoca, Isaac](mita-alanoca-isaac-congreso-2021-2026-mita-alanoca-isaac.md) | PL | 1 | 128 | 17 Oct 2024: CUESTIÓN PREVIA PARA QUE RETORNEN A LA COMISIÓN DE JUSTICIA, LOS PROYECTOS DE L… |
 | [MONTEROLA ABREGU, WUILIAN ALFONSO](monterola-abregu-wuilian-alfonso-congreso-2011-2016-monterola-abregu-wuil.md) | AP | 1 | 14 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [MONTOYA GUIVIN, ABSALÓN](montoya-guivin-absalon-congreso-2020-2021-montoya-guivin-absalo.md) | FA | 1 | 27 | 13 Apr 2021: MOCIÓN DE ORDEN DEL DÍA 14077 (ADMISIÓN A DEBATE), QUE PROPONE CENSURAR AL SEÑO… |
-| [Montoya Manrique, Jorge Carlos](montoya-manrique-jorge-carlos-congreso-2021-2026-montoya-manrique-jorg.md) | RP | 1 | 107 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
+| [Montoya Manrique, Jorge Carlos](montoya-manrique-jorge-carlos-congreso-2021-2026-montoya-manrique-jorg.md) | RP | 1 | 142 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
 | [MORA ZEVALLOS, DANIEL EMILIANO](mora-zevallos-daniel-emiliano-congreso-2011-2016-mora-zevallos-daniel.md) | PP | 1 | 23 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [Moyano Delgado, Martha Lupe](moyano-delgado-martha-lupe-senado-moyano-delgado-martha-lupe.md) | PP | 1 | 8 | 3 Aug 2023: PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE… |
 | [Muñante Barrios, Alejandro](munante-barrios-alejandro-senado-munante-barrios-alejandro.md) | RP | 1 | 8 | 3 Aug 2023: PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE… |
-| [Muñante Barrios, Alejandro](munante-barrios-alejandro-congreso-2021-2026-munante-barrios-aleja.md) | RP | 1 | 105 | 9 Nov 2023: CUESTIÓN PREVIA - RETORNE A LAS COMISIONES DE MUJER Y DE INCLUSIÓN SOCIAL EL PL… |
+| [Muñante Barrios, Alejandro](munante-barrios-alejandro-congreso-2021-2026-munante-barrios-aleja.md) | RP | 1 | 142 | 9 Nov 2023: CUESTIÓN PREVIA - RETORNE A LAS COMISIONES DE MUJER Y DE INCLUSIÓN SOCIAL EL PL… |
 | [Negreiros Criado, Luis Alberto](negreiros-criado-luis-alberto-congreso-2006-2011-negreiros-criado-luis.md) | PAP | 1 | 10 | 2 Dec 2010: CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY… |
 | [NEYRA HUAMANÍ, ROFILIO](neyra-huamani-rofilio-congreso-2011-2016-neyra-huamani-rofilio.md) | F | 1 | 28 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
-| [Obando Morgan, Auristela Ana](obando-morgan-auristela-ana-congreso-2021-2026-obando-morgan-auriste.md) | FP | 1 | 107 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
+| [Obando Morgan, Auristela Ana](obando-morgan-auristela-ana-congreso-2021-2026-obando-morgan-auriste.md) | FP | 1 | 145 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 7… |
 | [Olaechea Álvarez Calderón, Pedro Carlos](olaechea-alvarez-calderon-pedro-carlos-congreso-2016-2019-olaechea-alvarez-cald.md) | PPK | 1 | 25 | 6 Jun 2018: MOCIÓN 6093 (ADMISIÓN), (CENSURA AL PRESIDENTE DEL CONGRESO SEÑOR LUIS GALARRET… |
 | [OSEDA SOTO, DORIS GLADYS](oseda-soto-doris-gladys-congreso-2011-2016-oseda-soto-doris-glad.md) | NGP | 1 | 36 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [PÉREZ DEL SOLAR CUCULIZA, GABRIELA LOURDES](perez-del-solar-cuculiza-gabriela-lourdes-congreso-2011-2016-perez-del-solar-cucul.md) | AGC | 1 | 25 | 1 Dec 2011: CUESTIÓN PREVIA PARA QUE VUELVAN A LA COMISIÓN DE JUSTICIA LOS PROYS 537, 008,… |
 | [Pérez Monteverde, Martín](perez-monteverde-martin-congreso-2006-2011-perez-monteverde-mart.md) | UN | 1 | 1 | 8 Jun 2011: INSISTENCIA 2969 Y 3407, MODIFICACIÓN DEL ARTÍCULO 2 DE LA LEY 28457, LEY QUE R… |
 | [PINEDA SANTOS, ISAÍAS](pineda-santos-isaias-congreso-2020-2021-pineda-santos-isaias.md) | FREPAP | 1 | 29 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
 | [PINEDO ACHACA, LILIANA ANGÉLICA](pinedo-achaca-liliana-angelica-congreso-2020-2021-pinedo-achaca-liliana.md) | FP | 1 | 20 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
-| [Ramírez García, Tania Estefany](ramirez-garcia-tania-estefany-congreso-2021-2026-ramirez-garcia-tania.md) | FP | 1 | 121 | 14 Sep 2023: RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO… |
+| [Ramírez García, Tania Estefany](ramirez-garcia-tania-estefany-congreso-2021-2026-ramirez-garcia-tania.md) | FP | 1 | 157 | 14 Sep 2023: RECONSIDERACIÓN DE LA EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO… |
 | [Ramírez Tandazo, Bienvenido](ramirez-tandazo-bienvenido-congreso-2016-2019-ramirez-tandazo-bienv.md) | GPFP | 1 | 22 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [Reátegui Flores, Rolando](reategui-flores-rolando-congreso-2016-2019-reategui-flores-rolan.md) | GPFP | 1 | 28 | 13 Jun 2018: EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS.1412, 1440 Y 1982; LEY QUE MODI… |
 | [REÁTEGUI FLORES, ROLANDO](reategui-flores-rolando-congreso-2011-2016-reategui-flores-rolan.md) | GPFP | 1 | 28 | 9 Apr 2015: ad Y o, MS O. O elatorbE Sonera paro -: Mayo EXONERACIÓN DE LA SEGUNDA VOTACIÓN… |
-| [Revilla Villanueva, César Manuel](revilla-villanueva-cesar-manuel-congreso-2021-2026-revilla-villanueva-ce.md) | FP | 1 | 95 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
-| [Reyes Cam, Abel Augusto](reyes-cam-abel-augusto-congreso-2021-2026-reyes-cam-abel-august.md) | PL | 1 | 33 | 9 Sep 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 295, QUE PROPONE DECLARAR DE IMPORTANCIA E INTER… |
+| [Revilla Villanueva, César Manuel](revilla-villanueva-cesar-manuel-congreso-2021-2026-revilla-villanueva-ce.md) | FP | 1 | 127 | 17 Feb 2026: Cuestión previa para finalizar el debate de las mociones de censura acumuladas… |
+| [Reyes Cam, Abel Augusto](reyes-cam-abel-augusto-congreso-2021-2026-reyes-cam-abel-august.md) | PL | 1 | 36 | 9 Sep 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 295, QUE PROPONE DECLARAR DE IMPORTANCIA E INTER… |
 | [RIMARACHÍN CABRERA, JORGE ANTONIO](rimarachin-cabrera-jorge-antonio-congreso-2011-2016-rimarachin-cabrera-jo.md) | AP-FA | 1 | 31 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [Ríos Ocsa, Benicio](rios-ocsa-benicio-congreso-2016-2019-rios-ocsa-benicio.md) | APP | 1 | 13 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [RIVAS TEIXEIRA, MARTÍN AMADO](rivas-teixeira-martin-amado-congreso-2011-2016-rivas-teixeira-martin.md) | NGP | 1 | 30 | 7 Mar 2013: PROY. 1184; LEY QUE MODIFICA LOS ARTÍCULOS 326, 724, 816 Y 2030 DEL CÓDIGO CIVI… |
 | [RIVERA GUERRA, WALTER JESÚS](rivera-guerra-walter-jesus-congreso-2020-2021-rivera-guerra-walter.md) | AP | 1 | 21 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
-| [Saavedra Casternoque, Hitler](saavedra-casternoque-hitler-congreso-2021-2026-saavedra-casternoque.md) | SP | 1 | 69 | 15 Sep 2022: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 1520, Q… |
+| [Rospigliosi Capurro, Fernando Miguel](rospigliosi-capurro-fernando-miguel-congreso-2021-2026-rospigliosi-capurro-f.md) | FP | 1 | 68 | 10 May 2024: RECONSIDERACIÓN DE LA VOTACIÓN DEL PROYECTO DE LEY 4086 |
+| [Ruíz Rodríguez, Magaly Rosmery](ruiz-rodriguez-magaly-rosmery-congreso-2021-2026-ruiz-rodriguez-magaly.md) | APP | 1 | 143 | 4 Sep 2024: CUESTIÓN PREVIA PARA QUE PASEN A LA COMISIÓN DE CONSTITUCIÓN LOS PROYECTOS DE L… |
+| [Saavedra Casternoque, Hitler](saavedra-casternoque-hitler-congreso-2021-2026-saavedra-casternoque.md) | SP | 1 | 89 | 15 Sep 2022: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 1520, Q… |
 | [SAAVEDRA OCHARÁN, MÓNICA ELIZABETH](saavedra-ocharan-monica-elizabeth-congreso-2020-2021-saavedra-ocharan-moni.md) | AP | 1 | 26 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
 | [SAAVEDRA VELA, ESTHER](saavedra-vela-esther-congreso-2011-2016-saavedra-vela-esther.md) | DYD | 1 | 36 | 12 Mar 2015: QURUL VACÍA POR DELITOS DE TRÁFICO ILÍCITO DE DROGAS, TERRORISMO, TRATA DE PERS… |
 | [SALAZAR MIRANDA, OCTAVIO EDILBERTO](salazar-miranda-octavio-edilberto-congreso-2011-2016-salazar-miranda-octav.md) | GPFP | 1 | 24 | 12 Sep 2013: Py E AJ ey de Mayo! > Rele - Oo Y EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS P S… |
@@ -1226,7 +1231,6 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [Tapia Bernal, Segundo Leocadio](tapia-bernal-segundo-leocadio-congreso-2016-2019-tapia-bernal-segundo.md) | GPFP | 1 | 23 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [TEJADA GALINDO, SERGIO FERNANDO](tejada-galindo-sergio-fernando-congreso-2011-2016-tejada-galindo-sergio.md) | NGP | 1 | 29 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [TOCTO GUERRERO, FELÍCITA MADALEINE](tocto-guerrero-felicita-madaleine-congreso-2020-2021-tocto-guerrero-felici.md) | DD | 1 | 26 | 13 May 2021: ADMISIÓN A DEBATE DE LA MOCIÓN 14405, MEDIANTE LA CUAL SE PROPONE CENSURAR AL P… |
-| [Torres Salinas, Rosio](torres-salinas-rosio-congreso-2021-2026-torres-salinas-rosio.md) | APP | 1 | 105 | 23 Mar 2023: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 785, QU… |
 | [Tubino Arias Schreiber, Carlos Mario Del Carmen](tubino-arias-schreiber-carlos-mario-del-carmen-congreso-2016-2019-tubino-arias-schreibe.md) | GPFP | 1 | 41 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [URIBE MEDINA, CENAIDA CEBASTIANA](uribe-medina-cenaida-cebastiana-congreso-2011-2016-uribe-medina-cenaida.md) | NGP | 1 | 25 | 4 Jul 2013: Ne. 7 No ey l o l/. So P a A a Es LD, / % Refatot eneral panas CUESTION PREVIA… |
 | [Vásquez Rodríguez, Rafael](vasquez-rodriguez-rafael-congreso-2006-2011-vasquez-rodriguez-raf.md) | N | 1 | 9 | 2 Dec 2010: CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY… |
@@ -1236,12 +1240,10 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 | [VIGO GUTIÉRREZ, WIDMAN NAPOLEÓN](vigo-gutierrez-widman-napoleon-congreso-2020-2021-vigo-gutierrez-widman.md) | FP | 1 | 23 | 4 Dec 2020: Reconsideración a la primera votación del texto sustitutorio de los proyectos d… |
 | [Vilca Achata, Susana Gladis](vilca-achata-susana-gladis-congreso-2006-2011-vilca-achata-susana-g.md) | N | 1 | 9 | 2 Dec 2010: CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY… |
 | [Vilcatoma De La Cruz, Yeni](vilcatoma-de-la-cruz-yeni-congreso-2016-2019-vilcatoma-de-la-cruz.md) | NA | 1 | 14 | 6 Jun 2018: MOCIÓN 6093 (ADMISIÓN), (CENSURA AL PRESIDENTE DEL CONGRESO SEÑOR LUIS GALARRET… |
-| [Williams Zapata, José Daniel](williams-zapata-jose-daniel-congreso-2021-2026-williams-zapata-jose.md) | AP-PIS | 1 | 91 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
-| [Yarrow Lumbreras, Norma Martina](yarrow-lumbreras-norma-martina-congreso-2021-2026-yarrow-lumbreras-norm.md) | RP | 1 | 121 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
+| [Williams Zapata, José Daniel](williams-zapata-jose-daniel-congreso-2021-2026-williams-zapata-jose.md) | AP-PIS | 1 | 124 | 11 Oct 2023: ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRES… |
 | [Yuyes Meza, Juan Carlo](yuyes-meza-juan-carlo-congreso-2016-2019-yuyes-meza-juan-carlo.md) | GPFP | 1 | 34 | 8 Jun 2017: SEGUNDA VOTACIÓN DEL PROY 938; LEY QUE MODIFICA EL CÓDIGO DE EJECUCIÓN PENAL PA… |
 | [ZAMUDIO BRICEÑO, TOMÁS MARTÍN](zamudio-briceno-tomas-martin-congreso-2011-2016-zamudio-briceno-tomas.md) | NGP | 1 | 34 | 7 Mar 2013: PROY. 1184; LEY QUE MODIFICA LOS ARTÍCULOS 326, 724, 816 Y 2030 DEL CÓDIGO CIVI… |
-| [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-congreso-2021-2026-zeballos-aponte-jorge.md) | RP | 1 | 111 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
-| [Zegarra Saboya, Ana Zadith](zegarra-saboya-ana-zadith-congreso-2021-2026-zegarra-saboya-ana-za.md) | SP | 1 | 22 | 4 Dec 2024: CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL TEXTO SUSTITUTORIO DEL… |
+| [Zeballos Aponte, Jorge Arturo](zeballos-aponte-jorge-arturo-congreso-2021-2026-zeballos-aponte-jorge.md) | RP | 1 | 141 | 24 Jun 2026: RECONSIDERACIÓN DE LA VOTACIÓN DE LA CUESTIÓN PREVIA PARA QUE RETORNE A LA COMI… |
 
 ## Notes
 
@@ -1253,5 +1255,5 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - 5CA placement: the country's 5CA sheets (data/5ca/pe-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; pe-roster read 12 December 2026: the current period on the member roster only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A) and SR (no answer)); the 365 days to 2026-12-11. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

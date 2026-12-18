@@ -15,7 +15,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PAP (first 10 November 2010, last 7 July 2011); PAP (first 18 November 2010, last 7 July 2011); PAP (first 31 March 2011, last 31 March 2011); PAP (first 26 May 2011, last 26 May 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAR (first 16 June 2011, last 16 June 2011); PAP (first 7 July 2011, last 7 July 2011).
+- Recorded at votes in the store: PAP (first 10 November 2010, last 7 July 2011); PAP (first 10 November 2010, last 7 July 2011); PAP (first 31 March 2011, last 31 March 2011); PAP (first 26 May 2011, last 26 May 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAP (first 16 June 2011, last 16 June 2011); PAR (first 16 June 2011, last 16 June 2011); PAP (first 7 July 2011, last 7 July 2011).
 
 ## Votes on our ground (10)
 

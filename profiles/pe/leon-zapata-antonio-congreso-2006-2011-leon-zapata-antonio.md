@@ -15,7 +15,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AN (first 10 November 2010, last 7 July 2011); AN (first 15 December 2010, last 15 December 2010); AN (first 20 April 2011, last 7 July 2011); AN (first 14 June 2011, last 14 June 2011); AN (first 15 June 2011, last 15 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 7 July 2011); AN (first 7 July 2011, last 7 July 2011).
+- Recorded at votes in the store: AN (first 10 November 2010, last 7 July 2011); AN (first 15 December 2010, last 16 December 2010); AN (first 20 April 2011, last 7 July 2011); AN (first 14 June 2011, last 14 June 2011); AN (first 15 June 2011, last 15 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AM (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 16 June 2011); AN (first 16 June 2011, last 7 July 2011); AN (first 7 July 2011, last 7 July 2011).
 
 ## Votes on our ground (10)
 

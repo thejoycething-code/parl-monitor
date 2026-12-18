@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 - Recorded at votes in the store: SP-PM (first 26 July 2021, last 26 July 2021); SP-PM (first 5 August 2021, last 11 November 2021); PH (first 28 October 2021, last 28 October 2021); S5P-PM (first 28 October 2021, last 28 October 2021); SP-PM (first 28 October 2021, last 28 October 2021); SP (first 18 November 2021, last 16 January 2023).
 
-## Votes on our ground (46)
+## Votes on our ground (54)
 
-Recorded positions (46): “AUS” 20, “SI” 11, “NO” 9, “LO” 3, “ABST” 2, “SR” 1.
-By area (every vote): abortion: “AUS” 6, “SI” 1; sex-based rights: “SI” 4, “AUS” 2, “NO” 1; free speech and civil liberties: “AUS” 9, “NO” 8, “SI” 3, “ABST” 2, “LO” 2, “SR” 1; marriage and family: “AUS” 3, “SI” 3; prostitution and trafficking: “SI” 2, “LO” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 17, against it 2.
+Recorded positions (54): “AUS” 24, “SI” 13, “NO” 11, “LO” 3, “ABST” 2, “SR” 1.
+By area (every vote): abortion: “AUS” 6, “SI” 1; assisted dying: “AUS” 2; sex-based rights: “SI” 6, “AUS” 4, “NO” 3; free speech and civil liberties: “AUS” 9, “NO” 8, “SI” 3, “ABST” 2, “LO” 2, “SR” 1; marriage and family: “AUS” 3, “SI” 3; prostitution and trafficking: “SI” 4, “NO” 2, “LO” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 20, against it 3.
 
 The latest 20:
 
@@ -33,7 +33,11 @@ The latest 20:
 | 17 Nov 2022 | AUS | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1223, QUE PROPONE MODIFICAR LA LEY 30364, LEY PARA PREVENIR,…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/9533B043A3F7B0B6052589010079394E/$FILE/Asis_vot_OFICIAL_17-11-22.pdf) | sex-based rights, tier 2 |
 | 17 Nov 2022 | AUS | SP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1223, QUE PROPONE MODIFICAR LA LEY 30364, LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA VIOLENCIA CONT…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/9533B043A3F7B0B6052589010079394E/$FILE/Asis_vot_OFICIAL_17-11-22.pdf) | sex-based rights, tier 2 |
 | 3 Nov 2022 | AUS | SP (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 485, QUE PROPONE MODIFICAR EL CÓDIGO CIVIL…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2506B1A1940DE369052588F50054F194/$FILE/Asis_vot_OFICIAL_03-11-22.pdf) | marriage and family, tier 2 |
+| 20 Oct 2022 | AUS | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 772, 883, 942, 1329, 1553 Y 1965, QUE PROPONE MODIFICAR L…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2D5F57ED3673C811052588E6006B72A8/$FILE/Asis_vot_OFICIAL_20-10-22.pdf) | assisted dying |
+| 20 Oct 2022 | AUS | SP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 772, 883, 942, 1329, 1553 Y 1965, QUE PROPONE MODIFICAR LA LEY 30947, LEY DE SALUD MENTAL, A FIN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2D5F57ED3673C811052588E6006B72A8/$FILE/Asis_vot_OFICIAL_20-10-22.pdf) | assisted dying |
 | 19 Oct 2022 | AUS | SP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 4320, QUE PROPONE CENSURAR AL TERCER VICEPRESIDENTE, ALEJANDRO MUÑANTE BARRIOS](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/4C39FB4735154DAA052588E1006E04A1/$FILE/Asis_vot_OFICIAL_19-10-22.pdf) | free speech and civil liberties, tier 1 |
+| 13 Oct 2022 | AUS | SP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1317, QUE PROPONE PROMOVER LOS SERVICIOS DE PROTECCIÓN TEMPORAL PARA VICTIMAS DE VIOLENCIA FAMILIAR…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/B1222E9A410675FA052588DF005B65E4/$FILE/Asis_vot_OFICIAL_13-10-22.pdf) | sex-based rights |
+| 13 Oct 2022 | AUS | SP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 1317, QUE PROPONE PROMOVER LOS SERVICIOS DE PROTECCIÓN TEMPOR…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/B1222E9A410675FA052588DF005B65E4/$FILE/Asis_vot_OFICIAL_13-10-22.pdf) | sex-based rights |
 | 6 Oct 2022 | AUS | SP (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA ADMISIÓN A DEBATE DE LA MOCIÓN 4171, QUE PROPONE CENSURAR A LA SEGUNDA VICEPRESIDENTA, CONGRESISTA DIG…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/DDF44B09D743B9A0052588DA005AAF1A/$FILE/Asis_vot_OFICIAL_06-10-22.pdf) | free speech and civil liberties, tier 1 |
 | 6 Oct 2022 | AUS | SP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 4171, QUE PROPONE CENSURAR A LA SEGUNDA VICEPRESIDENTA, CONGRESISTA DIGNA CALLE LOBATÓN](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/DDF44B09D743B9A0052588DA005AAF1A/$FILE/Asis_vot_OFICIAL_06-10-22.pdf) | free speech and civil liberties, tier 1 |
 | 23 Sep 2022 | AUS | SP (at the vote) | [MOCIÓN 3979, QUE PROPONE CENSURAR AL MINISTRO DEL INTERIOR, WILLY ARTURO HUERTA OLIVAS, POR LAS CONSIDERACIONES QUE FORMAN PARTE DE LA PRES…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/B5B81B19A77F7B4A052588CA0074F25B/$FILE/Asis_vot_OFICIAL_23-09-22.pdf) | free speech and civil liberties, tier 1 |
@@ -44,12 +48,17 @@ The latest 20:
 | 1 Sep 2022 | AUS | SP (at the vote) | [CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 485, QUE PROPONE MODIFICAR EL CÓDIGO CIVIL PARA FACULTAR A LO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EDB9FB3A6DCC1C34052588B700526CB2/$FILE/Asis_vot_OFICIAL_01-09-22.pdf) | marriage and family, tier 2 |
 | 1 Sep 2022 | AUS | SP (at the vote) | [SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 485, QUE PROPONE MODIFICAR EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEB…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EDB9FB3A6DCC1C34052588B700526CB2/$FILE/Asis_vot_OFICIAL_01-09-22.pdf) | marriage and family, tier 2 |
 | 30 Jun 2022 | ABST | SP (at the vote) | [MOCIÓN 3185, QUE PROPONE CENSURAR AL MINISTRO DEL INTERIOR, DIMITRI NICOLÁS SENMACHE ARTOLA, POR SU FALTA DE CAPACIDAD DE GESTIÓN EN LA CON…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/CA6ADB62271F33DF0525887600526F62/$FILE/Asis_vot_OFICIAL_30-06-22.pdf) | free speech and civil liberties, tier 1 |
-| 2 Jun 2022 | SI | SP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 485, QUE PROPONE MODIFICAR EL CÓDIGO CIVIL PARA FACULTAR A LOS NOTARIOS A CELEBRAR MATRIMONIO CIVIL](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/19EA839126FB30640525885D006F8F80/$FILE/Asis_vot_OFICIAL_02-06-22.pdf) | marriage and family, tier 2 |
-| 26 May 2022 | ABST | SP (at the vote) | [MOCIÓN 2695, QUE PROPONE CENSURAR A LA MINISTRA DE TRABAJO Y PROMOCIÓN DEL EMPLEO, SEÑORA BETSSY BETZABETH CHÁVEZ CHINO, POR SU FALTA DE CA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6C9162D6F45230A005258854005D835F/$FILE/Asis_vot_OFICIAL_26-05-22.pdf) | free speech and civil liberties, tier 1 |
-| 26 May 2022 | NO | SP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 2727, QUE PROPONE CENSURAR A LA TERCERA VICEPRESIDENTA DE LA MESA DIRECTIVA DEL CONGRESO DE LA REPÚBLICA, PA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6C9162D6F45230A005258854005D835F/$FILE/Asis_vot_OFICIAL_26-05-22.pdf) | free speech and civil liberties, tier 1 |
-| 5 May 2022 | AUS | SP (at the vote) | [INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA RECAÍDA EN LOS PROYECTOS DE LEY 327,905 Y 1335, QUE PROPONE M…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6917D587EA90A3AD052588440072A258/$FILE/Asis_vot_OFICIAL_05-05-22.pdf) | abortion, tier 2 |
 
-26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Bills and items on our ground they authored or introduced (4)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 3 May 2022 | Ley que garantiza la protección de datos personales adopciones de menores de edad | 01933/2021-CR | author | free speech and civil liberties, marriage and family |
+| 18 Feb 2022 | LEY DE ATENCIÓN INMEDIATA DE LA GESTANTE EN ESSALUD | 01335/2021-CR | author | abortion |
+| 18 Nov 2021 | LEY QUE RECONOCE DERECHOS AL CONCEBIDO | 00785/2021-CR | author | abortion |
+| 18 Oct 2021 | Ley de fortalecimiento sobre la tenencia y adopción de niños y adolescentes | 00467/2021-CR | author | marriage and family |
 
 ## Notes
 

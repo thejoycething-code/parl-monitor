@@ -16,7 +16,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: AP-FA (first 16 May 2013, last 16 June 2016); AF (first 17 October 2013, last 17 October 2013); AP-FA (first 19 May 2016, last 19 May 2016); AP-FA (first 16 June 2016, last 16 June 2016); AP-FA (first 16 June 2016, last 16 June 2016); NP (first 19 April 2018, last 6 November 2018).
+- Recorded at votes in the store: AP-FA (first 16 May 2013, last 16 June 2016); AF (first 17 October 2013, last 17 October 2013); AP-FA (first 19 May 2016, last 19 May 2016); AP-FA (first 14 June 2016, last 16 June 2016); AP-FA (first 16 June 2016, last 16 June 2016); NP (first 19 April 2018, last 6 November 2018).
 
 ## Votes on our ground (27)
 
