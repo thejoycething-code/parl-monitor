@@ -63,7 +63,7 @@ import unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from src import db, drain, mx_store  # noqa: E402
+from src import chamber_store as cs, db, drain, mx_store  # noqa: E402
 from src.prov_store import PARTIAL, PARTIAL_WORDS  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
@@ -189,6 +189,84 @@ def parse_asuntos(page):
         out.append({"asunto": asunto, "heading": heading, "title": title, "tramite": tramite,
                     "intervenciones": int(iv.group(1)) if iv else None})
     return out
+
+
+# SENATORS' PROPOSICIONES (18 December 2026): the session page already lists
+# every "Proposición con punto de acuerdo" with its title, SIL's summary
+# ("Aspectos Relevantes"), its presenters ("Sen. NAME (PARTY)") and the
+# document. Stored in mx_questions (kind proposicion, id "S/<leg>/prop/<key>",
+# so member_questions matches the presenters among senators) when on our
+# ground; no extra request.
+PROP_HEAD = "proposicion con punto de acuerdo"
+_PRESENTER = re.compile(r">\s*(Sen|Dip)\.\s+([^<(]+?)\s*\(([^)<]+)\)\s*<br", re.I)
+
+
+def parse_proposiciones(page):
+    """[{asunto, title, text, presenters [(Sen|Dip, name, party)], pdf}] of one session page."""
+    start = page.find("ASUNTOS</")
+    body = page[start:] if start >= 0 else page
+    parts = re.split(r"<A name='(\d+)'></A>", body)
+    out = []
+    for i in range(1, len(parts) - 1, 2):
+        block = parts[i + 1]
+        if not fold(clean(block.split("</td>", 1)[0])).lower().startswith(PROP_HEAD):
+            continue
+        tm = re.search(r"simpletextmayor2'\s+style='text-align:justify'><br>(.*?)</td>", block, re.S)
+        am = re.search(r"Aspectos Relevantes:.*?<font class='simpletextmayor2'>(.*?)</font>", block,
+                       re.S | re.I)
+        pm = re.search(r"href='([^']+\.pdf)'", block, re.I)
+        out.append({"asunto": int(parts[i]), "title": clean(tm.group(1)) if tm else "",
+                    "text": clean(am.group(1)) if am else "",
+                    "presenters": [(k.capitalize(), clean(n), clean(pa))
+                                   for k, n, pa in _PRESENTER.findall(block)],
+                    "pdf": pm.group(1) if pm else None})
+    return out
+
+
+_TAXES = []
+
+
+def store_proposiciones(conn, leg, session, date, page, today):
+    """Senators' proposiciones on our ground from one session page: (seen, stored)."""
+    if not _TAXES:
+        _TAXES.append(cs.load_taxonomies("mx"))
+    props = parse_proposiciones(page)
+    if props:
+        cs.ensure_schema(conn, ("mx",))
+    stored = 0
+    for prop in props:
+        if not prop["title"]:
+            continue
+        m = cs.classify_question(_TAXES[0], prop["title"], prop["text"][:cs.QUESTION_TEXT_CAP])
+        if not m.areas:
+            continue
+        names = [n for _k, n, _p in prop["presenters"]]
+        parties = {p for _k, _n, p in prop["presenters"]}
+        # ONE ROW PER PROPOSICIÓN: SIL lists one still pending at each later
+        # session under a new asunto (one 2011 item at five sessions), so the
+        # key is its title and presenters; the first session's date and the
+        # first document link stand.
+        # "S/": senators only, matched among senators; "P/": a deputy among
+        # the presenters (a Comisión Permanente sitting), matched among all.
+        side = "S" if all(k == "Sen" for k, _n, _p in prop["presenters"]) else "P"
+        qid = "{0}/{1}/prop/{2}".format(side, leg, cs.short_id(fold(prop["title"]).lower(), *names))
+        url = prop["pdf"] or sessions_url(leg, session)
+        had = conn.execute("SELECT date, url FROM mx_questions WHERE question_id = ?",
+                           (qid,)).fetchone()
+        first = date
+        if had:
+            if had[0] and had[0] < date:
+                first = had[0]
+            if had[1] and (had[1].endswith(".pdf") or not prop["pdf"]):
+                url = had[1]
+        cs.store_question(conn, "mx", {
+            "question_id": qid, "kind": "proposicion",
+            "date": first, "title": prop["title"], "text": prop["text"],
+            "asker": "; ".join(names) or None,
+            "party": parties.pop() if len(parties) == 1 else None, "addressee": None,
+            "answered": "untracked", "url": url}, m, today)
+        stored += 1
+    return len(props), stored
 
 
 def may_have_roll_call(item):
@@ -389,7 +467,7 @@ class Run:
     def __init__(self, conn, client, today, budget, dry_run=False, log=print):
         self.conn, self.client, self.today, self.budget = conn, client, today, budget
         self.dry_run, self.log = dry_run, log
-        self.gaps = self.votes = self.sessions = self.asked = self.skipped = 0
+        self.gaps = self.votes = self.sessions = self.asked = self.skipped = self.props = 0
         self.stopped = self.refused = False
 
     def gap(self, detail):
@@ -470,6 +548,9 @@ def read_session(run, leg, session, date):
         run.gap("Senate session {0} ({1}) unreadable: {2}".format(session, date, str(exc)[:100]))
         return False
     items = parse_asuntos(page)
+    if not run.dry_run:
+        _seen, props = store_proposiciones(run.conn, leg, session, date, page, run.today)
+        run.props += props
     asked = stored = held = 0
     for item in items:
         if not may_have_roll_call(item):
@@ -593,6 +674,33 @@ def read_all(run, legislatures):
         read_sessions(run, leg, rechecks)
 
 
+def replay_raw(conn, raw_dir, today, log=print):
+    """Senators' proposiciones from every archived session page (newest copy of each)."""
+    import glob
+    import gzip
+    pages = {}
+    for path in sorted(glob.glob(os.path.join(raw_dir, "*", FEED + "_sil-sesion-*.json.gz"))):
+        m = re.search(r"sil-sesion-(\d+)-(\d+)\.json\.gz$", path)
+        if m:
+            pages[(int(m.group(1)), int(m.group(2)))] = path      # sorted: the latest folder wins
+    sessions = seen = stored = undated = 0
+    for (leg, session), path in sorted(pages.items()):
+        row = conn.execute("SELECT date FROM mx_sen_reads WHERE session_key = ?",
+                           ("sen-{0}-{1}".format(leg, session),)).fetchone()
+        if not row or not row[0]:
+            undated += 1
+            continue
+        with gzip.open(path) as fh:
+            got = store_proposiciones(conn, leg, session, row[0], decode(fh.read()), today)
+        sessions += 1
+        seen += got[0]
+        stored += got[1]
+    conn.commit()
+    log("mx-senate: replayed {0} session page(s) ({1} with no read date): {2} proposición(es), "
+        "{3} on our ground stored".format(sessions, undated, seen, stored))
+    return sessions, seen, stored
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -601,6 +709,9 @@ def main(argv=None):
     ap.add_argument("--legislatures", nargs="+", type=int, default=[66, 65, 64, 63, 62, 61])
     ap.add_argument("--budget-seconds", type=float, default=3600.0)
     ap.add_argument("--dry-run", action="store_true", help="fetch and check; store nothing")
+    ap.add_argument("--replay-raw", action="store_true",
+                    help="store senators' proposiciones from the session pages already in "
+                         "--raw-dir (no request)")
     ap.add_argument("--reclassify", action="store_true",
                     help="re-derive the stored votes' areas from their titles, offline")
     args = ap.parse_args(argv)
@@ -610,6 +721,11 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     conn = db.init_db(db.connect(args.db))
     mx_store.ensure_schema(conn)
+    cs.ensure_schema(conn, ("mx",))
+    if args.replay_raw:
+        replay_raw(conn, args.raw_dir, today)
+        conn.close()
+        return 0
     if args.reclassify:
         reclassify(conn)
         conn.close()
@@ -624,10 +740,10 @@ def main(argv=None):
                 "stopped, the rest stays owed".format(str(exc)[-90:]))
     conn.commit()
     print("mx-senate: {0} session(s) read, {1} dictamen(es) asked ({5} settled without a roll "
-          "call, not asked), {2} roll call(s) stored, "
+          "call, not asked), {2} roll call(s) stored, {6} proposición(es) on our ground, "
           "{3} gap(s){4}".format(run.sessions, run.asked, run.votes, run.gaps,
                                  "; " + run.budget.disclose("sessions", run.sessions)
-                                 if run.stopped and not run.refused else "", run.skipped))
+                                 if run.stopped and not run.refused else "", run.skipped, run.props))
     return 3 if run.gaps else 0
 
 

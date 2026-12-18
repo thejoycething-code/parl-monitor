@@ -357,3 +357,95 @@ class InFiveCAAndProfiles(unittest.TestCase):
         conn.execute("INSERT INTO mx_divisions (division_key, chamber, legislature, votaciont, date, "
                      "title) VALUES ('dip-66-1', 'diputados', 66, 1, '2026-10-01', 'X')")
         self.assertEqual([r["key"] for r in c5.divisions(conn, "mx")], ["dip-66-1"])
+
+
+def _prop_block(asunto, title, presenters, pdf=None):
+    who = "".join("<a href='#L{0}' onclick ='x'>{1}<br></a>".format(asunto, p) for p in presenters)
+    doc = ("<a border='0' class='tddatosazul' href='{0}' target='_blank'>Ver archivo</a>".format(pdf)
+           if pdf else "")
+    return ("<A name='{0}'></A>Proposición con punto de acuerdo</td></tr><tr>"
+            "<td class='simpletextmayor2'  style='text-align:justify'><br>{1}</td></tr>"
+            "<tr style='text-align:justify'><td><font class='simpletextmayor'><br>Aspectos "
+            "Relevantes: <br></font>\n<font class='simpletextmayor2'>Resumen de {0}.</font></td>"
+            "<font class='simpletextmayor'>Presentadora/Presentador:<br></font>"
+            "<font class='simpletextmayor2'>{2}</font>{3}").format(asunto, title, who, doc)
+
+
+ON_GROUND = ("Por la que exhorta a los congresos locales a rechazar la despenalización del aborto "
+             "y a proteger la vida desde la concepción.")
+
+
+class TestSenateProposiciones(unittest.TestCase):
+    def page(self, *blocks):
+        return "<b>ASUNTOS</b>" + "".join(blocks) + "<A name='9'></A>Iniciativa</td>"
+
+    def test_parse(self):
+        got = s.parse_proposiciones(self.page(
+            _prop_block(11, ON_GROUND, ["Sen. Ana Pérez López (PAN)", "Dip. Luis Ruiz (PRI)"],
+                        "http://sil.gobernacion.gob.mx/Archivos/Documentos/2011/03/asun_11.pdf")))
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0]["asunto"], 11)
+        self.assertEqual(got[0]["title"], ON_GROUND)
+        self.assertEqual(got[0]["text"], "Resumen de 11.")
+        self.assertEqual(got[0]["presenters"], [("Sen", "Ana Pérez López", "PAN"),
+                                                ("Dip", "Luis Ruiz", "PRI")])
+        self.assertTrue(got[0]["pdf"].endswith("asun_11.pdf"))
+
+    def test_store_once_with_first_date_and_document(self):
+        conn = sqlite3.connect(":memory:")
+        from src import chamber_store as cs
+        cs.ensure_schema(conn, ("mx",))
+        first = self.page(_prop_block(11, ON_GROUND, ["Sen. Ana Pérez López (PAN)"], "http://x/a.pdf"),
+                          _prop_block(12, "Por la que exhorta a la SCT a reparar carreteras.",
+                                      ["Sen. Ana Pérez López (PAN)"]))
+        later = self.page(_prop_block(21, ON_GROUND, ["Sen. Ana Pérez López (PAN)"]))
+        self.assertEqual(s.store_proposiciones(conn, 61, 200, "2011-04-05", later, "2026-12-18"), (1, 1))
+        self.assertEqual(s.store_proposiciones(conn, 61, 100, "2011-03-24", first, "2026-12-18"), (2, 1))
+        rows = conn.execute("SELECT question_id, kind, date, asker, party, url FROM mx_questions").fetchall()
+        self.assertEqual(len(rows), 1)
+        qid, kind, date, asker, party, url = rows[0]
+        self.assertTrue(qid.startswith("S/61/prop/"))
+        self.assertEqual((kind, date, asker, party, url),
+                         ("proposicion", "2011-03-24", "Ana Pérez López", "PAN", "http://x/a.pdf"))
+        s.store_proposiciones(conn, 61, 300, "2011-04-12", later, "2026-12-18")
+        self.assertEqual(conn.execute("SELECT date, url FROM mx_questions").fetchone(),
+                         ("2011-03-24", "http://x/a.pdf"))
+
+    def test_a_deputy_presenter_is_matched_among_everyone(self):
+        conn = sqlite3.connect(":memory:")
+        from src import chamber_store as cs
+        cs.ensure_schema(conn, ("mx",))
+        s.store_proposiciones(conn, 66, 1, "2026-06-01", self.page(
+            _prop_block(5, ON_GROUND, ["Dip. Luis Ruiz Soto (PRI)"])), "2026-12-18")
+        self.assertTrue(conn.execute("SELECT question_id FROM mx_questions").fetchone()[0]
+                        .startswith("P/66/prop/"))
+
+    def test_senators_matched_among_senators(self):
+        from src import member_questions as mq
+        conn = sqlite3.connect(":memory:")
+        from src import chamber_store as cs
+        cs.ensure_schema(conn, ("mx",))
+        s.store_proposiciones(conn, 66, 1, "2026-06-01", self.page(
+            _prop_block(5, ON_GROUND, ["Sen. Ana Pérez López (PAN)"])), "2026-12-18")
+        got, _stats = mq.by_member(conn, "mx", [("66/7", "Ana Pérez López", "Cámara de Diputados"),
+                                                ("sen/66/ana", "Ana Pérez López", "Senado")])
+        self.assertEqual(list(got), ["sen/66/ana"])
+
+    def test_replay_raw(self):
+        import gzip
+        import tempfile
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        from src import chamber_store as cs
+        cs.ensure_schema(conn, ("mx",))
+        conn.execute("INSERT INTO mx_sen_reads (session_key, legislature, session, date, status) "
+                     "VALUES ('sen-61-100', 61, 100, '2011-03-24', 'read')")
+        with tempfile.TemporaryDirectory() as raw:
+            os.makedirs(os.path.join(raw, "2026-12-01"))
+            for sess in (100, 101):
+                with gzip.open(os.path.join(raw, "2026-12-01",
+                                            "mx-senate_sil-sesion-61-{0}.json.gz".format(sess)), "wb") as fh:
+                    fh.write(self.page(_prop_block(11, ON_GROUND, ["Sen. Ana Pérez López (PAN)"]))
+                             .encode("latin-1"))
+            self.assertEqual(s.replay_raw(conn, raw, "2026-12-18", log=lambda *a: None), (1, 1, 1))
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_questions").fetchone()[0], 1)

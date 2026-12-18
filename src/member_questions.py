@@ -46,7 +46,9 @@ SURNAME_YEARS = 6                                           # a Senate term
 # Where a question's number says its chamber (Argentina: "S-1814/26" is the
 # Senate's), the askers are matched among that chamber's members only: a
 # word the chamber's folded name contains.
-ASKED_IN = {"ar": (("S-", "sen"), ("D-", "diput"))}
+ASKED_IN = {"ar": (("S-", "sen"), ("D-", "diput")),
+            # Mexico: senators' proposiciones from SIL (tools/mx_senate.py).
+            "mx": (("S/", "senad"),)}
 # Several askers joined by a conjunction (Argentina: "Basualdo Y Negre De Alonso").
 JOINED = {"ar": r"\s+[Yy]\s+"}
 
