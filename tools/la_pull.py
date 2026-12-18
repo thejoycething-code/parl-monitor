@@ -74,11 +74,21 @@ def poppler_text(raw):
     return out.stdout.decode("utf-8", "replace")
 
 
+# Some 2014-15 transcripts draw their word spaces with a symbol font: pypdf
+# reads them as U+2423 (open box), pdftotext as control characters 1-8.
+_ODD_SPACES = re.compile("[\u2423\x01-\x08\x0b\x0e-\x1f]")
+
+
+def unbox(text):
+    """Text with symbol-font word spaces turned back into spaces."""
+    return _ODD_SPACES.sub(" ", text or "")
+
+
 def fetch_text(client, doc, slug):
     raw = client.get_bytes(doc.url, FEED, slug)
-    text = read_doc(raw)
+    text = unbox(read_doc(raw))
     if la.squashed(text):
-        alt = poppler_text(raw)
+        alt = unbox(poppler_text(raw))
         if alt and not la.squashed(alt):
             return alt
         raise ValueError("text lost its word spaces")
