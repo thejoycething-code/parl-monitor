@@ -374,6 +374,7 @@ def _sa_lines(text):
     for line in (text or "").split("\n"):
         s = re.sub(r"\s+", " ", line.replace("\xa0", " ")).strip()
         s = re.sub(r"\b(Mr|Mrs|Ms|Dr)\.(?=\s)", r"\1", s)   # 'Mr. Brown' (2022) is 'Mr Brown'
+        s = re.sub(r"\bHon,(?=\s)", "Hon.", s)              # 'Hon, M J Atkinson' (2016) is 'Hon. M J Atkinson'
         if not s or s == "=====PAGE" or re.fullmatch(r"\d{1,4}", s):
             continue
         out.append(s)
