@@ -7148,16 +7148,18 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 392071162,
+      "bytes": 392729498,
       "feeds": [
         "eu-cre-wayback",
-        "undocs"
+        "undocs",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 1192,
-      "parts": 2,
+      "files": 1240,
       "published_by": "local",
-      "published_utc": "2026-12-18T02:22:26Z",
-      "sha256": "301ddeb2f456667fd7ec19e9c60204c2839a8707566135affbc00dce7d7146f2"
+      "published_utc": "2026-12-18T02:33:09Z",
+      "sha256": "caa49419478597b56988996d31ee9a92cdcfcd59f533651786bef49715728584"
     },
     "captions": {
       "bytes": 2035476,
