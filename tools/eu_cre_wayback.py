@@ -52,6 +52,14 @@ DAY = ("https://web.archive.org/web/2022id_/https://www.europarl.europa.eu/doceo
 SINCE, UNTIL = "2014-07-01", "2021-07-01"     # eu_speeches reads July 2021 on
 ANCHOR_REF = re.compile(r"^P(\d)_CRE.*\((\d{1,2}-\d{3}-\d{4})\)\s*$")
 ANCHOR = re.compile(r'<a name="(\d{1,2}-\d{3}-\d{4})"></a>')
+# 18 December 2026: the Archive keeps at most 1 MB of a page, so a long day's
+# report stops part-way (2016-03-08: anchors to 2-3xx only). Its debate items
+# (CRE-<term>-<date>-ITM-<n>_EN.html, tens of KB each) were archived too:
+# listed by the Archive's index, read until every missing anchor is found.
+ITEMS = ("https://web.archive.org/cdx/search/cdx?url=europarl.europa.eu/doceo/document/"
+         "CRE-{0}-{1}-ITM*&output=json&fl=original&filter=statuscode:200"
+         "&filter=original:.*_EN%5C.html$&collapse=urlkey&limit=400")
+ARCHIVED = "https://web.archive.org/web/2022id_/{0}"
 PARA = re.compile(r'<p class="contents">(.*?)</p>', re.S)
 PROCEDURAL = re.compile(r"^(The next (vote|item)|The sitting|I declare|The debate is closed|"
                         r"Voting time)")
@@ -78,6 +86,33 @@ def contributions(page):
     return out
 
 
+def item_words(client, term, date, wanted, log=print):
+    """{anchor: words} for the wanted anchors, from the day's archived items."""
+    try:
+        rows = json.loads(client.get_bytes(ITEMS.format(term, date), FEED,
+                                           "cre-items-{0}-{1}".format(term, date), timeout=120,
+                                           archive=False) or b"[]")
+    except (FetchError, ValueError) as exc:
+        log("  [gap] items of {0}: {1}".format(date, str(getattr(exc, "cause", exc))[:80]))
+        return {}
+    found = {}
+    for row in rows[1:]:
+        url = row[0]
+        if "?" in url:
+            continue
+        try:
+            page = client.get_bytes(ARCHIVED.format(url), FEED, "cre-item-" + url.rsplit("/", 1)[-1],
+                                    timeout=120).decode("utf-8", "replace")
+        except FetchError:
+            continue
+        for anchor, text in contributions(page).items():
+            if anchor in wanted:
+                found[anchor] = text
+        if wanted <= set(found):
+            break
+    return found
+
+
 def run(conn, client, today, since=SINCE, until=UNTIL, dry_run=False, tax=None, wl=None,
         log=print):
     tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
@@ -102,6 +137,9 @@ def run(conn, client, today, since=SINCE, until=UNTIL, dry_run=False, tax=None, 
                 date, str(getattr(exc, "cause", exc))[:80]))
             continue
         words = contributions(page)
+        lost = {a for a, _p, _d in by_day[key] if a not in words}
+        if lost:
+            words.update(item_words(client, term, date, lost, log=log))
         if not words:
             gaps.append("verbatim report of {0}: archived copy holds no speeches".format(date))
             continue
