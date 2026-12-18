@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 1062885393,
+      "bytes": 1101524528,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7199,8 +7199,15 @@
         "it-agenda",
         "it-rollcalls",
         "la",
+        "mx-agenda",
+        "mx-chamber",
         "mx-gaceta",
+        "mx-govdocs",
+        "mx-regional-agenda",
+        "mx-reservas",
+        "mx-rollcalls",
         "mx-senate",
+        "mx-states",
         "nl-agenda",
         "nl-chamber",
         "nl-rollcalls",
@@ -7224,11 +7231,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 17894,
-      "parts": 4,
+      "files": 18954,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-18T07:54:19Z",
-      "sha256": "2217ff2565d8aa7c6411043b406d956afae4c6af96c2670ad679a0bb45810fd2"
+      "published_utc": "2026-12-18T07:59:33Z",
+      "sha256": "b84d99aab9861db3d5f32c9eb64fc82d08b443e788a94a79308debf7cdfc2733"
     },
     "captions": {
       "bytes": 2035476,
