@@ -140,6 +140,7 @@ def delegations(conn, client, log=print, redo=False):
     from src import un_delegations as ud
     from src.ingest import un_docs
     gaps = []
+    db.rebuild_un_delegates(conn)     # staged whole, so the save takes this code's key
     held = {r[0] for r in conn.execute("SELECT DISTINCT session FROM un_delegates WHERE body='ga'")}
     missions = conn.execute("SELECT mission, name, long_name FROM un_missions"
                             " WHERE category IN ('1', '2')").fetchall()
