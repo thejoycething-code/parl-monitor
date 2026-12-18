@@ -502,3 +502,8 @@ class FillPartiesSurnameTests(unittest.TestCase):
         self.assertEqual(mc.fill_parties(conn), 1)
         self.assertEqual(dict(conn.execute("SELECT speech_id, party FROM mx_speeches")),
                          {"s1": "PAN", "s2": None, "s3": None})
+
+
+def test_surnames_only_unique_in_the_legislature():
+    assert mc._by_surnames("Vázquez González Pedro", "Vázquez González")
+    assert not mc._by_surnames("Vázquez González Pedro", "Vázquez López")
