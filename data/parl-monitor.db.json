@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9425477632,
+  "bytes": 9425494016,
   "form": "shards",
   "gz_bytes": 182915270,
-  "gz_total_bytes": 1898198064,
-  "manifest_sha256": "de0ab2bf641043d68fa5decb9ee471fda6f88311c5bba0a6114248883452dfb4",
+  "gz_total_bytes": 1898199163,
+  "manifest_sha256": "c5674d5c02ed0f9f2c5fb816d6256cba71d00164514401b2f8339ad353b696f9",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T06:34:08Z",
-  "sha256": "2e0966d707bf4c4d07c31a3279558cc9377c64d6b1a15463292d4d09d4015cc3",
+  "published_utc": "2026-12-18T06:39:23Z",
+  "sha256": "df97f6d2b3bbe743e56b1fd61979904f0739c019ef0daecc9d83efc6fb3f4409",
   "shards": {
     "ar": {
       "asset": "store-ar-0584d1a41e796518.db.gz",
@@ -40,11 +40,11 @@
       "sha256": "49b46c13b7c205ce385f8f8cee3d6da5dadce4402d4170d31a18ec3754f252fb"
     },
     "au": {
-      "asset": "store-au-c61e97088bfd264f.db.gz",
+      "asset": "store-au-c2d926e0da8d5111.db.gz",
       "bytes": 93777920,
-      "gz_bytes": 17408796,
-      "gz_sha256": "c61e97088bfd264f02528859e7164737a919225f2a1eb5676d1e9ca2554ffa31",
-      "sha256": "6a33508fb41c863b04f9173bc12d47494245a534a6b1a2499fb86b9b9c816d9a"
+      "gz_bytes": 17408754,
+      "gz_sha256": "c2d926e0da8d5111b6e8048f8e97b1f8a7ab8bcd666b7aa944c7a9070b62cb95",
+      "sha256": "98eb6dabf300bb0abd4fead55365b2b9b7c8fe7f0f995c1df3891db778358c26"
     },
     "aus": {
       "asset": "store-aus-6bb126419aa0eccd.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "34904a02ec9a9e5083d686af940ac058aa5ed33538facb8fed4676ab16b1d7c4"
     },
     "runs": {
-      "asset": "store-runs-59b7ce8593fd52c3.db.gz",
+      "asset": "store-runs-384a1b642a4a3783.db.gz",
       "bytes": 245760,
-      "gz_bytes": 75346,
-      "gz_sha256": "59b7ce8593fd52c32607dd4806497a876a72df78edc0bb8d97f600640646fbc8",
-      "sha256": "c979b32d265a9fd708bc1401712e2b49d873e740c62da3e3232b1b76aa164492"
+      "gz_bytes": 75414,
+      "gz_sha256": "384a1b642a4a37839971bbb5f6a6bddbd8b324c7da9bd34cf26896d1c1d18eaa",
+      "sha256": "05a2432b196efaca53e93258cae690279e6ed020d3f18aa4bb5082a4cd1f5355"
     },
     "sk": {
       "asset": "store-sk-69a850c8fc4425f3.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "9acf77bcc623fde81ed9d7ade658db88e5a25b40c4493cbb317be678b5d01ab6"
     },
     "un": {
-      "asset": "store-un-d30fda1d55f000dc.db.gz",
-      "bytes": 32890880,
-      "gz_bytes": 6835683,
-      "gz_sha256": "d30fda1d55f000dcef3d8941bb14969350f8f9d7945c44fe61fb210c5b5db704",
-      "sha256": "8e37b63a91aadd05a5c7366cf9962efbf38e6a12093a3f450e4782e7acdf428a"
+      "asset": "store-un-a6c1339fbb1875ff.db.gz",
+      "bytes": 32907264,
+      "gz_bytes": 6836757,
+      "gz_sha256": "a6c1339fbb1875ff193a9dd7a740a0b027a7a514028d4df6e9fec96ef0ab5618",
+      "sha256": "06ead1438fcf252486275dc2d2cf8c136af4570bdaf161fd1f5b59ed36143eaf"
     },
     "us": {
       "asset": "store-us-45fb0dfe19599c8a.db.gz",
@@ -334,11 +334,11 @@
       "sha256": "f623cbc8c8626a37c326fe2edcc99f1465cb8e6f9b6480bd8a3638cd2cb47827"
     },
     "uy": {
-      "asset": "store-uy-e5f4241e09af1fef.db.gz",
+      "asset": "store-uy-046b59b47f3a3fac.db.gz",
       "bytes": 17321984,
-      "gz_bytes": 4863022,
-      "gz_sha256": "e5f4241e09af1fefe19d0cd4e35e15d250a5e27e3356c923a1c9766c71df493b",
-      "sha256": "53ae4246c2559529b83370ea0827ddc1fbc63bea9c2262cc3dd7b97e51e68331"
+      "gz_bytes": 4863021,
+      "gz_sha256": "046b59b47f3a3fac961f9f7c0d5db8c7407f2c1bd4cae2a97eca64624c645b7d",
+      "sha256": "c1abb1eea5daf013f0cb9c711b8dc9a07b50ad741ba03a66ffe86f376b98f6bd"
     },
     "ve": {
       "asset": "store-ve-58ee9436dbe2c75f.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "bf5926469719e6ad3422b8924326f5956301ae86102132bb49a1e34444b61ff4",
+  "store_sha": "3b0a0560e27e6999b63fb624730fbaf9781bb42ec261dd2adb64d835a6e10a29",
   "tables": {
-    "_delta_applied": 1665,
+    "_delta_applied": 1667,
     "ad_spend": 1569,
     "amendment_text": 128725,
     "amendment_text_tries": 11334,
@@ -1028,6 +1028,7 @@
     "uk_sis": 80,
     "uksc_cases": 1544,
     "un_calendar": 167,
+    "un_delegates": 0,
     "un_diplomats": 4220,
     "un_documents": 229,
     "un_missions": 252,
