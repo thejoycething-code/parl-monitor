@@ -478,9 +478,13 @@ def parse_vote_pdf(raw, chamber):
 
 
 BILL_REF = re.compile(
-    r"(?:PROYECTOS? DE (?:LEY|RESOLUCI[ÓO]N LEGISLATIVA)(?: DEL SENADO| DE LA C[ÁA]MARA)?|"
-    r"PROPOSICI[ÓO]N(?:ES)? (?:LEGISLATIVAS?|DE LEY)|PROPUESTAS? LEGISLATIVAS?)\s+"
-    r"((?:N[°º.]+\s*)?\d+(?:/\d{4}-[A-Z]+)?(?:\s*(?:,|Y|E)\s*\d+(?:/\d{4}-[A-Z]+)?)*)")
+    r"(?:PROYECTOS? (?:DE LEY|(?:DE )?RESOLUCI[ÓO]N LEGISLATIVA)"
+    r"(?: DEL SENADO| DE LA C[ÁA]MARA| DEL CONGRESO)?|"
+    r"PROPOSICI[ÓO]N(?:ES)? (?:LEGISLATIVAS?|DE LEY)|PROPUESTAS? LEGISLATIVAS?|"
+    # the 2021-2026 Congress's own short forms (18 December 2026): 'EL PL 2075',
+    # 'LOS PLS 11871, 12727 Y 12973', 'LOS PROYECTOS DE LEY, 523, 679 Y 1939'
+    r"\bPLS?\b\.?)[\s,]+"
+    r"((?:N[°º.*]+\s*)?\d+(?:/\d{4}-[A-Z]+)?(?:\s*(?:,|Y|E)\s*\d+(?:/\d{4}-[A-Z]+)?)*)")
 
 
 def bill_numbers(subject):
