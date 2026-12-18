@@ -136,6 +136,7 @@ WWW = "https://www.hcdn.gob.ar/"
 WWW_HOST = "www.hcdn.gob.ar"
 # HCDN's nominal-vote site: unreachable from everywhere we run (TLS handshake
 # timeout), knocked once a run by tools/ar_rollcalls.py. Never asked here.
+NO_MEETINGS = re.compile(r"(?i)no\s+hay\s+reuniones\s+(?:activas|programadas)")
 VOTACIONES_HOSTS = ("votaciones.hcdn.gob.ar", "votaciones.hcdn.gov.ar")
 STATE = os.path.join(ROOT, "data", "ar-hcdn-actas-probe.json")
 HISTORY_KEEP = 12
@@ -1134,6 +1135,12 @@ class Probe:
         a["meetings"] = len(meetings)
         a["ahead"] = sum(1 for m in meetings if m["date"] >= self.today)
         a["with_subject"] = sum(1 for m in meetings if m.get("subject"))
+        if not meetings and NO_MEETINGS.search(page):
+            # "No hay reuniones activas por el momento" (17 Dec 2026): an empty week
+            a["status"] = a["status"] or "no-meetings"
+            ar_hcdn.save_cache(meetings, self.today, a["status"], cache_path, details)
+            self.say("committee agenda: the page lists no meetings this week")
+            return True
         if not meetings:
             a["status"] = a["status"] or "agenda-unparsed"
             self.gap("committee agenda: the page answered ({0} byte(s)) but no meeting was "
