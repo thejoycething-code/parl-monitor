@@ -1902,7 +1902,8 @@ def pull_sa_votes(conn, client, today, tax, budget):
                 url = (link or {}).get("downloadLink")
                 if not url:
                     raise ValueError("no download link")
-                divs = votes.parse_sa(pdf_text(client.get_bytes(url, FEED, "sa-" + fid, archive=False)))
+                raw = client.get_bytes(url, FEED, "sa-" + fid, archive=False)
+                divs = _sa_best(raw, votes.parse_sa(pdf_text(raw)))
             except FetchError as e:
                 _gap(conn, today, "South Australia {0} {1}: {2}".format(chamber, date, _cause(e)))
                 gaps += 1
@@ -2294,6 +2295,28 @@ def nt_record_date(rec):
 
 def nt_is_draft(rec):
     return "draft" in ((rec.get("pdfpath") or "") + " " + (rec.get("title") or "")).lower()
+
+
+def _sa_adds_up(divs):
+    """How many divisions' lists match their counts (a 0-0 one never does)."""
+    return sum(1 for d in divs if (d["ayes"] or d["noes"])
+               and sum(v[1] == "aye" for v in d["votes"]) == d["ayes"]
+               and sum(v[1] == "no" for v in d["votes"]) == d["noes"])
+
+
+def _sa_best(raw, divs):
+    """pypdf's text, unless `pdftotext -layout` reads more divisions whole.
+    pypdf puts some Assembly pages' text out of order (2014-21): 'House
+    divided (No. 2)', then the debate, then the list, so a division was
+    stored 0-0 with no names, or took the next one's list (18 December
+    2026: 152 divisions)."""
+    if all(d["ayes"] or d["noes"] for d in divs) and _sa_adds_up(divs) == len(divs):
+        return divs
+    try:
+        other = votes.parse_sa(_pdftotext_layout(raw))
+    except Exception:  # no poppler here, or it could not read the file
+        return divs
+    return other if _sa_adds_up(other) > _sa_adds_up(divs) else divs
 
 
 def _pdftotext_layout(raw):

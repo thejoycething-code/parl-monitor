@@ -444,3 +444,22 @@ class ShortDaysEmpty(unittest.TestCase):
                      "('tas:2011-03-08:ha:1', 'tas', '2011-03-08', 'HA', 10, 14)")
         self.assertEqual(S._short_days(conn, "tas", "2026-12-19"), set())
         self.assertEqual(S._short_days(conn, "tas", "2026-12-19", empty=True), {("2011-03-08", "HA")})
+
+
+class SaLayoutFallback(unittest.TestCase):
+    """18 December 2026: pypdf put SA Assembly lists after the debate; the
+    `pdftotext -layout` reading is kept when more divisions add up."""
+
+    def test_layout_kept_when_it_adds_up(self):
+        bad = [{"ayes": 0, "noes": 0, "votes": []}]
+        good = [{"ayes": 1, "noes": 1, "votes": [("Mr A", "aye", False), ("Mr B", "no", False)]}]
+        saved = (S._pdftotext_layout, S.votes.parse_sa)
+        try:
+            S._pdftotext_layout = lambda raw: "layout"
+            S.votes.parse_sa = lambda text: good if text == "layout" else bad
+            self.assertIs(S._sa_best(b"%PDF", bad), good)
+            self.assertIs(S._sa_best(b"%PDF", good), good)
+            S.votes.parse_sa = lambda text: bad
+            self.assertIs(S._sa_best(b"%PDF", bad), bad)
+        finally:
+            S._pdftotext_layout, S.votes.parse_sa = saved
