@@ -111,6 +111,11 @@ def parse_page(page):
         bits = [b.strip() for b in _html.unescape(title.group(1)).split(" - ")]
         committee = next((b for b in bits if "Committee" in b), "")
     paras = paragraphs(page)
+    if len(paras) < 40 and len(re.findall(r"<P\b", page)) > 10:
+        paras = old_paragraphs(page)   # before 2012-13: unclosed upper-case <P> tags
+    if not committee:
+        m = re.search(r"Taken before the\s+(.*?Committee)", _html.unescape(re.sub(r"<[^>]+>", " ", page)))
+        committee = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
     dated = None
     # the date sits in a heading ("on Tuesday 24 January 2012"), not a paragraph
     plain = _html.unescape(re.sub(r"<[^>]+>", " ", page[:page.find("Members present")]))
@@ -125,6 +130,13 @@ def parse_page(page):
     marked = re.findall(r'<p[^>]*class="memberName"[^>]*>(.*?)</p>', page, re.S)
     if marked:
         present = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in marked]
+    if not marked:
+        i = page.find("Members present")
+        end = page.lower().find("</table>", i)
+        if i >= 0 and 0 < end - i < 4000 and "<td" in page[i:end].lower():   # the old two-column table
+            marked = re.findall(r"<td[^>]*>(.*?)</td>", page[i:end], re.S | re.I)
+            present = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in marked]
+            present = [x for x in present if x]
     for p in ([] if marked else paras):
         if p.startswith("Members present"):
             on = True
@@ -139,11 +151,23 @@ def parse_page(page):
             present.append(p)
     named = []
     for p in present:
-        chair = "(Chair)" in p or "(in the Chair)" in p
-        name = re.sub(r"\s*\([^()]*\)\s*$", "", p).strip()
+        chair = "(Chair)" in p or "(in the Chair)" in p or p.endswith(", in the Chair")
+        name = re.sub(r"\s*\([^()]*\)\s*$|,\s*in the Chair$", "", p).strip()
         if name and len(name.split()) <= 6:
             named.append((name, chair))
     return committee, dated, named, paras
+
+
+def old_paragraphs(page):
+    """Paragraph texts of an old-style page whose <P> tags are never closed."""
+    body = page[page.lower().find("<body"):] if "<body" in page.lower() else page
+    out = []
+    for block in re.split(r"<p\b[^>]*>", body, flags=re.I):
+        text = _html.unescape(re.sub(r"<[^>]+>", "", block)).replace("\xa0", " ")
+        text = re.sub(r"\s+", " ", text).strip()
+        if text:
+            out.append(text)
+    return out
 
 
 def keys_for(named):
@@ -190,6 +214,7 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--dry-run", action="store_true", help="read and count, store nothing")
     ap.add_argument("--gaps-ok", action="store_true")
+    ap.add_argument("--redo-empty", action="store_true", help="read again sessions read with no Member turns")
     ap.add_argument("--cdx-file", action="append", default=[], help="read saved CDX listings instead")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -218,7 +243,8 @@ def main(argv=None):
         for k, (d, caps) in parse_cdx(text).items():
             pages.setdefault(k, (d, []))[1].extend(caps)
     done = {r[0][4:] for r in conn.execute(
-        "SELECT oral_evidence_id FROM uk_oral_evidence_reads WHERE oral_evidence_id LIKE 'web:%'")}
+        "SELECT oral_evidence_id FROM uk_oral_evidence_reads WHERE oral_evidence_id LIKE 'web:%'"
+        + (" AND turns > 0" if args.redo_empty else ""))}
     api_days = {r[0] for r in conn.execute(
         "SELECT dated FROM uk_oral_evidence_reads WHERE oral_evidence_id NOT LIKE 'web:%'")}
     todo = sorted((p for p in pages if p not in done), key=lambda p: pages[p][0], reverse=True)
