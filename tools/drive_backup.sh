@@ -1,63 +1,78 @@
 #!/usr/bin/env bash
-# Back up the laptop-only video work to Google Drive (Drive for desktop), and
-# keep the backup folder under a cap by removing the OLDEST pack clips there.
+# The big video files live on the NAS, with an off-site copy in the work
+# Google Drive. Run on a laptop after making clips or renders.
 #
-#   tools/drive_backup.sh             copy new and changed files, then trim
-#   tools/drive_backup.sh --dry-run   say what it would copy and trim
+#   tools/drive_backup.sh             settle on the NAS, then back up to Drive
+#   tools/drive_backup.sh --dry-run   say what it would do; change nothing
 #
-# What, and why here: the debate packs' clips (data/packs/<pack>/clips/,
-# gitignored, made on the laptop; the Mini holds the packs without clips) and
-# ~/Projects/video-studio (a local git repo with no remote: Blender scenes,
-# assets, renders). Neither exists anywhere else.
+# 1. Settle: any pack clips folder (data/packs/<pack>/clips/, gitignored) or
+#    video-studio folder that is still a real folder on this laptop is copied
+#    to the NAS, checked (same file count and bytes), removed here and
+#    replaced by a link to the NAS copy, so tools and Blender keep their paths.
+# 2. Back up: the NAS copies go to the work Drive's backup folder (copy only:
+#    a file deleted on the NAS stays in the backup).
+# 3. Trim: while the backup is over DRIVE_BACKUP_CAP_GB (default 700, decimal
+#    GB), the oldest pack's clips are removed from the backup (never from the
+#    NAS); video-studio is never trimmed. Removed files sit in Drive's trash,
+#    still counting against the quota, for 30 days.
 #
-# Copies only: a file deleted on the laptop stays in the backup, so clearing
-# old clips locally to free disk loses nothing. Trimming removes whole pack
-# folders from the backup, oldest pack date first, until the backup is under
-# DRIVE_BACKUP_CAP_GB (default 700, decimal GB); video-studio is never trimmed.
-# Removed files go to Drive's trash, which still counts against the quota for
-# 30 days unless emptied.
-#
-# Settings (environment): DRIVE_ROOT (default: the one Drive for desktop
-# mount under ~/Library/CloudStorage), DRIVE_BACKUP_DIR (default
-# "Air backup"), DRIVE_BACKUP_CAP_GB, VIDEO_STUDIO (default
-# ~/Projects/video-studio).
+# Settings (environment): NAS_ROOT (default
+# /Volumes/personal_folder/CitizenGO), DRIVE_ROOT (default the work account's
+# Drive for desktop "My Drive"), DRIVE_BACKUP_DIR (default "Video backup"),
+# DRIVE_BACKUP_CAP_GB, VIDEO_STUDIO (default ~/Projects/video-studio).
+# docs/mac-mini.md, "Where files live".
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 DRY=""; [ "${1:-}" = "--dry-run" ] && DRY="--dry-run"
-CAP_GB="${DRIVE_BACKUP_CAP_GB:-700}"
+NAS="${NAS_ROOT:-/Volumes/personal_folder/CitizenGO}"
 STUDIO="${VIDEO_STUDIO:-$HOME/Projects/video-studio}"
+CAP_GB="${DRIVE_BACKUP_CAP_GB:-700}"
 
+[ -d "$NAS" ] || { echo "NAS not mounted ($NAS): connect to it in Finder first" >&2; exit 1; }
 if [ -z "${DRIVE_ROOT:-}" ]; then
-  mounts=("$HOME"/Library/CloudStorage/GoogleDrive-*)
-  [ "${#mounts[@]}" -eq 1 ] && [ -d "${mounts[0]}/My Drive" ] \
-    || { echo "set DRIVE_ROOT: found ${#mounts[@]} Google Drive mounts (or none running)" >&2; exit 1; }
+  mounts=("$HOME"/Library/CloudStorage/GoogleDrive-*@citizengo.net)
+  [ -d "${mounts[0]}/My Drive" ] || { echo "work Google Drive not running; set DRIVE_ROOT" >&2; exit 1; }
   DRIVE_ROOT="${mounts[0]}/My Drive"
 fi
-DEST="$DRIVE_ROOT/${DRIVE_BACKUP_DIR:-Air backup}"
-mkdir -p "$DEST/pack-clips"
+DEST="$DRIVE_ROOT/${DRIVE_BACKUP_DIR:-Video backup}"
 
-# rsync -rt: Drive's file system keeps no owners or modes; size+mtime decide.
+count_bytes() { find "$1/" -type f -print0 2>/dev/null | xargs -0 stat -f%z 2>/dev/null | awk '{n++; s+=$1} END {print n+0, s+0}'; }
+
+# Move a real local folder to the NAS and leave a link behind.
+settle() {  # settle LOCAL NAS_COPY
+  local here=$1 there=$2
+  [ -d "$here" ] && [ ! -L "$here" ] || return 0
+  echo "== settle $here -> $there"
+  [ -n "$DRY" ] && return 0
+  mkdir -p "$there"
+  rsync -rlt "$here/" "$there/"
+  if [ "$(count_bytes "$here")" != "$(count_bytes "$there")" ]; then
+    echo "   copy differs from $here; left it in place" >&2; return 1
+  fi
+  rm -rf "$here" && ln -s "$there" "$here"
+}
+
 for clips in data/packs/*/clips; do
-  [ -d "$clips" ] || continue
-  pack=$(basename "$(dirname "$clips")")
-  echo "== pack-clips/$pack"
-  rsync -rt $DRY --stats "$clips/" "$DEST/pack-clips/$pack/" | grep -E 'files transferred|total transferred' || true
+  settle "$clips" "$NAS/pack-clips/$(basename "$(dirname "$clips")")"
 done
+settle "$STUDIO" "$NAS/video-studio"
 
-if [ -d "$STUDIO" ]; then
-  echo "== video-studio"
-  rsync -rt $DRY --stats --exclude '.DS_Store' "$STUDIO/" "$DEST/video-studio/" | grep -E 'files transferred|total transferred' || true
-fi
+[ -n "$DRY" ] || mkdir -p "$DEST/pack-clips"
+for pack in "$NAS"/pack-clips/*/; do
+  pack=$(basename "$pack")
+  echo "== backup pack-clips/$pack"
+  rsync -rt $DRY --stats "$NAS/pack-clips/$pack/" "$DEST/pack-clips/$pack/" | grep -E 'files transferred' || true
+done
+echo "== backup video-studio"
+rsync -rt $DRY --stats --exclude '.DS_Store' "$NAS/video-studio/" "$DEST/video-studio/" | grep -E 'files transferred' || true
 
-# Logical sizes (stat), not du: cloud-only files take no local blocks.
-bytes_of() { find "$1" -type f -print0 2>/dev/null | xargs -0 stat -f%z 2>/dev/null | awk '{s+=$1} END {print s+0}'; }
+[ -d "$DEST" ] || exit 0
+bytes_of() { count_bytes "$1" | awk '{print $2}'; }  # logical sizes: cloud-only files take no local blocks
 cap=$((CAP_GB * 1000000000))
 total=$(bytes_of "$DEST")
 echo "backup holds $((total / 1000000000)) GB (cap $CAP_GB GB)"
-
-# Oldest pack first: folder names start with the sitting date.
-for old in $(ls "$DEST/pack-clips" | sort); do
+for old in $(ls "$DEST/pack-clips" | sort); do  # oldest first: names start with the sitting date
   [ "$total" -le "$cap" ] && break
   size=$(bytes_of "$DEST/pack-clips/$old")
   if [ -n "$DRY" ]; then echo "would remove pack-clips/$old ($((size / 1000000000)) GB)"
