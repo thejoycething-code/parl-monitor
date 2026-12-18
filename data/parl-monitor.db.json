@@ -4,12 +4,12 @@
   "bytes": 9422708736,
   "form": "shards",
   "gz_bytes": 182915270,
-  "gz_total_bytes": 1898186679,
-  "manifest_sha256": "4612dfddf90f2de2f1e94380fd0fa8deaa8ce15818bfe67e50efad2b78460d8c",
+  "gz_total_bytes": 1898186719,
+  "manifest_sha256": "1ab64e8ac08e66f42fe5188a9d645a263e6dbf8dfd6dbd041b33564df3379bd1",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-18T06:22:31Z",
-  "sha256": "cf2b7ba0a1cdc43cf543c5696eaacfcdc8efbb9f8b22bbeb69e1790b6da057a4",
+  "published_utc": "2026-12-18T06:25:19Z",
+  "sha256": "d702faf8625f9a9c499ecf23497c92c6914600426906e4e10e6d6f620bb2c4d6",
   "shards": {
     "ar": {
       "asset": "store-ar-0584d1a41e796518.db.gz",
@@ -40,11 +40,11 @@
       "sha256": "49b46c13b7c205ce385f8f8cee3d6da5dadce4402d4170d31a18ec3754f252fb"
     },
     "au": {
-      "asset": "store-au-d30dd0a1c629ae3a.db.gz",
+      "asset": "store-au-c61e97088bfd264f.db.gz",
       "bytes": 93777920,
-      "gz_bytes": 17408795,
-      "gz_sha256": "d30dd0a1c629ae3ae1bbb32159edd3ac7662f25ab846599d21779a6f4951b85c",
-      "sha256": "c42e244faa2a48adec103cbc5722b48f20559de3bc0d085524324b4ca0e7792e"
+      "gz_bytes": 17408796,
+      "gz_sha256": "c61e97088bfd264f02528859e7164737a919225f2a1eb5676d1e9ca2554ffa31",
+      "sha256": "6a33508fb41c863b04f9173bc12d47494245a534a6b1a2499fb86b9b9c816d9a"
     },
     "aus": {
       "asset": "store-aus-6bb126419aa0eccd.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "34904a02ec9a9e5083d686af940ac058aa5ed33538facb8fed4676ab16b1d7c4"
     },
     "runs": {
-      "asset": "store-runs-a431e8763660ba49.db.gz",
+      "asset": "store-runs-0af04550781f4495.db.gz",
       "bytes": 245760,
-      "gz_bytes": 75318,
-      "gz_sha256": "a431e8763660ba49fb92f2b36f529fa9ee4d92e008253437840185aeaadb876b",
-      "sha256": "951206a9e4785fbc38ff029d0fb53ed1b2b262f5b16cfb8e3d5d8e627b28d96c"
+      "gz_bytes": 75357,
+      "gz_sha256": "0af04550781f4495a513cac952e6fe57ae36ec5e8e62bcf3d25f75d1ce21e758",
+      "sha256": "ca7602b9640c8e714cf31995688c4a12b3aec5db5c309ee5e87dc553203ac18b"
     },
     "sk": {
       "asset": "store-sk-69a850c8fc4425f3.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "ee0db5686392232200ee3f96a122c5c839f51851903daf3ddf0e154d6f20789b",
+  "store_sha": "1c14cdff45b71b4ae77718cc2694c595b4129a3da1db2e3feb7fde02457f070f",
   "tables": {
-    "_delta_applied": 1664,
+    "_delta_applied": 1665,
     "ad_spend": 1569,
     "amendment_text": 128725,
     "amendment_text_tries": 11334,
