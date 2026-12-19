@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1017116685,
+      "bytes": 1035602622,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7379,7 +7379,10 @@
         "hr-questions",
         "hr-rollcalls",
         "hr-transcripts",
+        "hu-felicitas",
+        "hu-wapi",
         "it-agenda",
+        "it-allegato-b",
         "it-chamber",
         "it-courts",
         "it-govdocs",
@@ -7399,11 +7402,11 @@
         "undl",
         "undocs"
       ],
-      "files": 6361,
-      "parts": 24,
+      "files": 12584,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-19T04:17:24Z",
-      "sha256": "f5c06d440bc39ebc6935f32ca3cacc6d6b1149a627f5c2aec4fa35419f66ff44"
+      "published_utc": "2026-12-19T04:47:04Z",
+      "sha256": "664d89c5c84f0ccab0bdfb023adf7a4770bdd66cb95b90c7af38ff62f996ab32"
     },
     "captions": {
       "bytes": 2035476,

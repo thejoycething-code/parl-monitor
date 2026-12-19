@@ -26,7 +26,7 @@
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "reason": "504"
  },
  "https://edziennik.gdansk.uw.gov.pl": {
@@ -38,11 +38,6 @@
   "first": "2026-12-18",
   "last": "2026-12-18",
   "reason": "<urlopen error timed out>"
- },
- "https://igvm-iefh.belgium.be": {
-  "first": "2026-12-19",
-  "last": "2026-12-19",
-  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
@@ -91,7 +86,7 @@
  },
  "https://www.assemblea.emr.it": {
   "first": "2026-12-15",
-  "last": "2026-12-19",
+  "last": "2026-12-15",
   "reason": "Remote end closed connection without response"
  },
  "https://www.chrisevansmp.com": {
