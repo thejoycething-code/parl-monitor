@@ -198,3 +198,13 @@ def test_position_before_number_and_response_lines():
               "13. Recommendation 109.57 and 109.58: Review the amendments.\nResponse \nNoted. \n")
     got = un_upr.answers(gambia, prefix="109")
     assert got["109.52"] == got["109.57"] == got["109.58"] == "noted"
+
+
+def test_unlisted_recommendations_supported_by_the_addendums_own_count():
+    text = ("1. Kazakhstan noted 3 recommendations because they contradict the laws in force.\n"
+            "3. Kazakhstan noted the following recommendations:\n I. Recommendations Nos. 140.1\u2013140.2 relating to treaties\n"
+            " IX. Recommendations Nos. 168 relating to education\n")
+    found = un_upr.answers(text, prefix="140")
+    assert found == {"140.1": "noted", "140.2": "noted", "140.168": "noted"}
+    assert un_upr.unlisted_status(text, found, "140") == "supported (by count)"
+    assert un_upr.unlisted_status(text, {"140.1": "noted"}, "140") is None

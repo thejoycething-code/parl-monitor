@@ -127,10 +127,15 @@ def _answer_status(unit):
 BARE_RUN = re.compile(r"(?<![\d.])\d{1,3}(?:\s*,\s*\d{1,3}){4,}(?:\s*,?\s*and\s+\d{1,3})?(?!\d|\.\d)")
 
 
+NOS_BARE = re.compile(r"\bRecommendations?\s+Nos?\.\s+(\d{1,3}(?:\s*(?:,|and)\s*\d{1,3})*)(?![\d.])")
+
+
 def _numbers(unit, prefix):
     out = []
     for run in BARE_RUN.finditer(unit):
         out += ["{0}.{1}".format(prefix, int(k)) for k in re.findall(r"\d{1,3}", run.group(0))]
+    for m in NOS_BARE.finditer(unit):           # "Recommendations Nos. 168 and 169" (paragraph dropped)
+        out += ["{0}.{1}".format(prefix, int(k)) for k in re.findall(r"\d{1,3}", m.group(1))]
     for m in REC_RANGE.finditer(unit):
         if m.group(1) == prefix and int(m.group(2)) < int(m.group(3)) <= int(m.group(2)) + 400:
             out += ["{0}.{1}".format(prefix, k) for k in range(int(m.group(2)), int(m.group(3)) + 1)]
@@ -278,3 +283,21 @@ def answers(text, prefix=None):
     for n, st in carried.items():
         found.setdefault(n, st)
     return found
+
+
+# "Kazakhstan noted 35 recommendations" (A/HRC/59/10/Add.1): when the
+# addendum lists exactly that many as noted and none as supported, every
+# other recommendation of the review was supported. Shown as inferred.
+NOTED_COUNT = re.compile(r"\b(?:noted|took note of|has taken note of|takes note of)\s+(?:a total of\s+)?"
+                         r"(\d{1,3})\s+(?:of the\s+)?recommendations", re.I)
+BY_COUNT = "supported (by count)"
+
+
+def unlisted_status(text, found, prefix):
+    """The status of the recommendations an addendum doesn't list, when its
+    own count proves it (see above); else None."""
+    m = NOTED_COUNT.search(_mend(text or ""))
+    if not m or any(v != "noted" for v in found.values()):
+        return None
+    noted = {k for k, v in found.items() if v == "noted" and k.split(".")[0] == prefix}
+    return BY_COUNT if len(noted) == int(m.group(1)) else None
