@@ -1,0 +1,70 @@
+"""Chile: what members said in committee, from the committees' reports on bills
+in the BCN's linked data (19 December 2026). No network; the XML is cut down
+from two real reports (Senate Hacienda, August 2026; Cámara Hacienda, June 2025)."""
+import os
+import sqlite3
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import cl_chamber as cl  # noqa: E402
+from src import db, drain  # noqa: E402
+
+REPORT = """<akomaNtoso xmlns="http://www.akomantoso.org/2.0"><debateReport name="InformeDeComision">
+<debateBody><debateSection><heading>DISCUSIÓN EN GENERAL</heading>
+<p>Las asesoras de la Honorable Senadora Gatica, señoras Arlette Bravo y Yoselin Gallardo.</p>
+<p>El Honorable Senador señor Macaya remarcó el alto consenso que la iniciativa legal tuvo en primer trámite.</p>
+<p>Agregó que el aborto no puede ser una prestación de salud.</p>
+<p>El señor Portales explicó el subsidio.</p>
+<p>Agregó que el Banco Estado concentra el producto.</p>
+<p>La Honorable Senadora señora Gatica felicitó la iniciativa del Ejecutivo.</p>
+<p>La Diputada Bello realizó algunas apreciaciones sobre la ley SBAP.</p>
+</debateSection></debateBody></debateReport></akomaNtoso>""".encode("utf-8")
+
+
+class TurnTests(unittest.TestCase):
+    def test_turns(self):
+        said = cl.report_turns(REPORT)
+        self.assertEqual([(t["house"], t["woman"], t["name"]) for t in said],
+                         [("senado", False, "Macaya"), ("senado", True, "Gatica"), ("camara", True, "Bello")])
+        # the same voice goes on; a guest's turn and an adviser are never a member's
+        self.assertEqual(said[0]["text"], "El Honorable Senador señor Macaya remarcó el alto consenso que la "
+                                          "iniciativa legal tuvo en primer trámite.\\nAgregó que el aborto no puede "
+                                          "ser una prestación de salud.".replace("\\n", "\n"))
+
+    def test_committee_name(self):
+        self.assertEqual(cl.committee_name("comision-de-hacienda-de-la-camara-de-diputados"),
+                         "Comisión de Hacienda de la Camara de Diputados")
+
+
+class StepTests(unittest.TestCase):
+    def test_a_report_is_read_once(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        cl.cs.ensure_schema(conn, "cl")
+        client = mock.Mock()
+        client.get_json.return_value = {"results": {"bindings": [{
+            "d": {"value": "http://datos.bcn.cl/recurso/cl/documento/710716"}, "date": {"value": "2026-08-10"},
+            "who": {"value": "http://datos.bcn.cl/recurso/cl/organismo/senado"},
+            "com": {"value": "http://datos.bcn.cl/recurso/cl/organismo/comision-de-hacienda-del-senado"},
+            "bill": {"value": "http://datos.bcn.cl/recurso/cl/proyecto-de-ley/18524-05"}}]}}
+        client.get_bytes.return_value = REPORT
+
+        def run_it():
+            run = cl.cs.Run("cl", conn, client, "2026-12-19", "2026-01-01", drain.Budget(600),
+                            cl.cs.load_taxonomies("cl"), log=lambda *a: None)
+            run.until = "2026-12-12"
+            cl.committees(run)
+        run_it()
+        run_it()
+        self.assertEqual(client.get_bytes.call_count, 1)
+        rows = conn.execute("SELECT speech_id, date, chamber, debate, speaker, role FROM cl_speeches").fetchall()
+        self.assertEqual(rows, [("bcn-informe/710716#1", "2026-08-10", "Senado",
+                                 "Comisión de Hacienda del Senado, informe, boletín 18524-05", "Macaya", "member")])
+
+
+if __name__ == "__main__":
+    unittest.main()

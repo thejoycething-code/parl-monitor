@@ -1074,7 +1074,14 @@ QUESTIONS = [
                               ("tools/cl_chamber.py", "--only", "speeches", "--since", a,
                                "--until", b, "--budget-seconds", B), 235)
                        for a, b in [("2026-01-01", "2026-12-12")] + [
-                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)]),
+                           ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)])
+         # The committees' reports on bills, a year at a time, newest first (19 December
+         # 2026): some 500 a year, one file each, 10 s apart: about 85 minutes a year.
+         + tuple(Period("informes-" + a[:4], a, b,
+                        ("tools/cl_chamber.py", "--only", "committees", "--since", a,
+                         "--until", b, "--budget-seconds", B), 550)
+                 for a, b in [("2026-01-01", "2026-12-12")] + [
+                     ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)]),
          hosts=("datos.bcn.cl",)),
     Plan("ec", "speeches", "ready", "The Asamblea's archive, plenary minutes", "2009",
          "ec_chamber: some 1,470 sittings from July 2009 to 2025, one scan of 5 to 25 MB each with its "

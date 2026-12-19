@@ -81,6 +81,9 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   $STEP speeches 300 --keep 1500 -- python3 tools/cl_chamber.py --only speeches --budget-seconds 240 \
     || [ $? -eq 3 ] || echo "  [gap] cl-chamber failed; the next run retries"
+  # The committees' reports on bills (19 December 2026): up to 15 new ones.
+  $STEP committees 220 --keep 1500 -- python3 tools/cl_chamber.py --only committees --budget-seconds 180 \
+    || [ $? -eq 3 ] || echo "  [gap] cl-chamber committees failed; the next run retries"
 fi
 # Same-day vote briefs (tools/country_vote_briefs.py, src/country_vote_brief.py):
 # this country's watched and tier-1 votes not briefed yet, written to
