@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9511612416,
+  "bytes": 9512742912,
   "form": "shards",
   "gz_bytes": 183527830,
-  "gz_total_bytes": 1920435272,
-  "manifest_sha256": "31ccfb0f7a19d320b106841e7a5db62de51b4db0a6dd4897f22499669aab87c1",
+  "gz_total_bytes": 1920792637,
+  "manifest_sha256": "aa52f678665bca24699810bf964b395c9ad54f158d93176a1ab7324ff5da71fe",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-19T00:42:38Z",
-  "sha256": "114aaf5b04c66f7a8db54dafb0f7c7cad62331beaa1010069b8bf693bc81885f",
+  "published_utc": "2026-12-19T00:46:07Z",
+  "sha256": "303028d3f74689ac88dc9c18178e768d57ffc1d387d40ddded7ec05688ab0359",
   "shards": {
     "ar": {
       "asset": "store-ar-a48ab608c50e5989.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "5c679088b268a379e6241ea8e5d1de49538feb99d6ac8862b561cebf7012a960"
     },
     "core": {
-      "asset": "store-core-e4069ad337657a24.db.gz",
+      "asset": "store-core-70942c7aa4ceb183.db.gz",
       "bytes": 400080896,
-      "gz_bytes": 71543162,
-      "gz_sha256": "e4069ad337657a240c987d02975d7b6ef340e64f213f12d975ecfb53bc077b49",
-      "sha256": "26a2cabe7a5f4befba0dc0f5253254b469807c1aaa24d416fdff72827d40408e"
+      "gz_bytes": 71543384,
+      "gz_sha256": "70942c7aa4ceb183411abc55814fea42b92218f4a8c7c1130dcf9a4bb5ecc408",
+      "sha256": "e47308d1c14032fdbd84a0869696a2a8a57d7f546f4c6f75270b9665ead3cbb6"
     },
     "de": {
       "asset": "store-de-abac78aefe0a1940.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "425365568396db245d5a24dc642012b2adf2725e02ca8a93232d891d3533ec82"
     },
     "runs": {
-      "asset": "store-runs-d192e50d9b08ae39.db.gz",
+      "asset": "store-runs-72746ece726b7aa6.db.gz",
       "bytes": 258048,
-      "gz_bytes": 79343,
-      "gz_sha256": "d192e50d9b08ae39e4bc502c541e1953767ee2ca43567a443192137d39f67451",
-      "sha256": "5551492b13cae06b64b690a2243c73219b5aba439d0d5a993462c2b38ea3abe7"
+      "gz_bytes": 79422,
+      "gz_sha256": "72746ece726b7aa69a46cd20269f25ef09b8e94cfd7b32a2cd0ee9c14e9f2aa6",
+      "sha256": "25cba9203fb48c4ecd821d02e0230d7435de7a198dd4a64aa728cbd1967af30e"
     },
     "sk": {
       "asset": "store-sk-1fcf9ebe614fbac0.db.gz",
@@ -313,11 +313,11 @@
       "sha256": "08c4738f70ac611bdd33227dbcd90c30ece8e9eb30e2cabc1e482369e26ee201"
     },
     "un": {
-      "asset": "store-un-281bf849352a3fa0.db.gz",
-      "bytes": 55242752,
-      "gz_bytes": 13161161,
-      "gz_sha256": "281bf849352a3fa04208b0c5498f2436534e643d431ef911fd5f326ba8be50ff",
-      "sha256": "9d712d03a1d8a5daeedeb005e1db26aba759a3f0ce9f4a6432b8fb9124bc4189"
+      "asset": "store-un-901c862ef37fb50f.db.gz",
+      "bytes": 56369152,
+      "gz_bytes": 13518225,
+      "gz_sha256": "901c862ef37fb50f1e301969c6912609f4c89d175ff6f59f119a460393e87a57",
+      "sha256": "4e6dfaa9afb647576e4780de1d3d257eea2f9313d73a2cb69ee416f1f518b3a9"
     },
     "us": {
       "asset": "store-us-5f33aea3c9ce5837.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "107a6f97bfe646939464ce7068519b7572fcdbc1b17dd39653c6af15a94f0626",
+  "store_sha": "e23dc448ff693e369777c126f352d872c9898532d7d0e6ad6c94d865f411309b",
   "tables": {
-    "_delta_applied": 1765,
+    "_delta_applied": 1767,
     "ad_spend": 1771,
     "amendment_text": 129984,
     "amendment_text_tries": 12585,
@@ -691,7 +691,7 @@
     "fr_votes": 4468902,
     "fr_votes_n": 4468902,
     "fundraising_series": 15,
-    "gaps": 74051,
+    "gaps": 74055,
     "gov_departments": 27,
     "gov_doc_runs": 906,
     "gov_doc_text_reads": 5454,
@@ -1030,8 +1030,8 @@
     "uk_sis": 80,
     "uksc_cases": 1544,
     "un_calendar": 175,
-    "un_delegates": 71333,
-    "un_diplomats": 4220,
+    "un_delegates": 76763,
+    "un_diplomats": 4221,
     "un_documents": 229,
     "un_missions": 252,
     "un_people": 382,

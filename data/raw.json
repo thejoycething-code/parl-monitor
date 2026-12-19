@@ -7148,7 +7148,7 @@
       "sha256": "31e597ab5008ad617af69498733141be47df2f0275b1f6b2a177b03817b1435c"
     },
     "2026-12-18": {
-      "bytes": 5195787397,
+      "bytes": 5196955848,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7320,6 +7320,7 @@
         "sv-rollcalls",
         "un-people",
         "uncal",
+        "undl",
         "undocs",
         "us-courts",
         "us-division-brief",
@@ -7337,21 +7338,25 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 34280,
-      "parts": 4,
+      "files": 34292,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-18T23:50:26Z",
-      "sha256": "1f14645f288259a7ff4c6439180dad0f4f22247be0ced0c41a40720213583a2b"
+      "published_utc": "2026-12-19T00:43:34Z",
+      "sha256": "a5aff9d89fb35a8e44b760b8c2fc92bd98460e5018341fab1c8973d193b2eeaf"
     },
     "2026-12-19": {
-      "bytes": 147730,
+      "bytes": 4482972,
       "feeds": [
-        "pe-chamber"
+        "pe-chamber",
+        "un-people",
+        "undl",
+        "undocs"
       ],
-      "files": 2,
+      "files": 377,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-19T00:40:20Z",
-      "sha256": "40fb51198716ebb8556b37595abf76c3a34fc3b1f3b0925b9b072b79c254b00d"
+      "published_utc": "2026-12-19T00:43:34Z",
+      "sha256": "b673492d2ce20958f3a202fdd369d5bd2e4cba679b6383302964e39a165da1a1"
     },
     "captions": {
       "bytes": 2035476,
