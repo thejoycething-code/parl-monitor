@@ -9,13 +9,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
 - abortion (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; conflicting (1 item point the other way)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 months ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; conflicting (1 item point the other way)).
 - From the sheets (data/5ca/br-5ca-*.csv): 4 of these 5 rest on speech readings.

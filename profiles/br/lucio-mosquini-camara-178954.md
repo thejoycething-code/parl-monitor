@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 25 March 2026); PL (first 8 April 2026, last 11 December 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 25 March 2026); PL (first 8 April 2026, last 16 December 2026).
 
 ## Votes on our ground (75)
 

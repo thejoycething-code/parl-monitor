@@ -16,17 +16,17 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; consistent (6 items)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (6 items)).
+- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (6 items)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
 - gender medicine and children (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (7 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 7 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 11 December 2026).
+- Recorded at votes in the store: PL (first 14 March 2023, last 16 December 2026).
 
 ## Votes on our ground (44)
 

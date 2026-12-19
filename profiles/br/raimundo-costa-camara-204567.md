@@ -16,12 +16,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PRP (first 12 February 2019, last 21 February 2019); PR (first 12 March 2019, last 21 May 2019); PL (first 22 May 2019, last 5 April 2022); PODE (first 6 April 2022, last 24 March 2026); PSD (first 25 March 2026, last 11 December 2026).
+- Recorded at votes in the store: PRP (first 12 February 2019, last 21 February 2019); PR (first 12 March 2019, last 21 May 2019); PL (first 22 May 2019, last 5 April 2022); PODE (first 6 April 2022, last 24 March 2026); PSD (first 25 March 2026, last 16 December 2026).
 
 ## Votes on our ground (97)
 

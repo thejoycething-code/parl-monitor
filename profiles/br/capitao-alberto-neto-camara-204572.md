@@ -16,16 +16,16 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (6 items)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
-- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (10 items)).
+- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (10 items)).
 - parental rights and education (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (5 items)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 10 March 2022); PL (first 15 March 2022, last 11 December 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 10 March 2022); PL (first 15 March 2022, last 16 December 2026).
 
 ## Votes on our ground (117)
 

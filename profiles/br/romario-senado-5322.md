@@ -21,18 +21,19 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 25 February 2015, last 27 June 2017); PODE (first 4 July 2017, last 7 April 2021); PL (first 8 April 2021, last 3 September 2026); S/Partido (first 14 October 2026, last 10 December 2026).
+- Recorded at votes in the store: PSB (first 25 February 2015, last 27 June 2017); PODE (first 4 July 2017, last 7 April 2021); PL (first 8 April 2021, last 3 September 2026); S/Partido (first 14 October 2026, last 16 December 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Sim” 10, “Não” 4, “P-NRV” 1.
-By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 2, “P-NRV” 1; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
+Recorded positions (16): “Sim” 11, “Não” 4, “P-NRV” 1.
+By area (every vote): abortion: “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 3, “P-NRV” 1; marriage and family: “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 2, “Sim” 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | S/Partido (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 22 May 2024 | Sim | PL (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | Não | PL (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |
 | 12 Dec 2023 | Não | PL (at the vote) | [Votação nominal da Emenda nº 147 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas · their vote meant: voting No opposed Amendment 147, so the fixed-odds betting bill would not take that change (read by the free session judge) | gambling and betting, tier 1 |

@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 18 December 2023); PRD (first 24 April 2024, last 24 November 2026); PODE (first 25 November 2026, last 11 December 2026).
+- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 18 December 2023); PRD (first 24 April 2024, last 24 November 2026); PODE (first 25 November 2026, last 16 December 2026).
 
 ## Votes on our ground (86)
 

@@ -19,13 +19,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - gambling and betting (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (12 items)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (6 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 23 February 2010, last 11 December 2026).
+- Recorded at votes in the store: PCdoB (first 23 February 2010, last 16 December 2026).
 
 ## Votes on our ground (138)
 

@@ -1,6 +1,6 @@
 # Brazil: member profiles
 
-Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 1848 with a record on our ground (a profile each); 218 vote(s) on our ground in the store.
+Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 1853 with a record on our ground (a profile each); 219 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Airton Sandoval](airton-sandoval-senado-5140.md) | MDB | Senado Federal | SP |  | 1 |  |  | 1 area(s) (1 auto) |
 | [AJ Albuquerque](aj-albuquerque-camara-204549.md) | PP | Câmara dos Deputados | CE | serving since 1 February 2019 | 120 |  |  | 4 area(s) (3 auto) |
 | [Alan Rick](alan-rick-camara-178836.md) | UNIÃO | Câmara dos Deputados | AC |  | 94 |  |  |  |
-| [Alan Rick](alan-rick-senado-5672.md) | REPUBLICANOS | Senado Federal | AC | serving since 1 February 2023 | 7 |  |  |  |
+| [Alan Rick](alan-rick-senado-5672.md) | REPUBLICANOS | Senado Federal | AC | serving since 1 February 2023 | 8 |  |  |  |
 | [Albano Franco](albano-franco-camara-141373.md) | PSDB | Câmara dos Deputados | SE |  | 3 |  |  |  |
 | [Alberto Filho](alberto-filho-camara-160582.md) | PP | Câmara dos Deputados | MA |  | 8 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Alberto Fraga](alberto-fraga-camara-73579.md) | PL | Câmara dos Deputados | DF | serving since 1 February 2023; 8 earlier period(s) from 1 February 2003 | 51 |  |  | 5 area(s) (4 speech) |
@@ -52,7 +52,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Alê Silva](ale-silva-camara-204545.md) | REPUBLICANOS | Câmara dos Deputados | MG |  | 91 |  |  | 2 area(s) (2 auto) |
 | [Alencar Santana](alencar-santana-camara-204501.md) | PT | Câmara dos Deputados | SP | serving since 1 February 2019 | 105 |  |  | 6 area(s) (3 speech, 2 auto) |
 | [Alessandro Molon](alessandro-molon-camara-160511.md) | PSB | Câmara dos Deputados | RJ |  | 74 |  |  | 4 area(s) (3 speech, 1 auto) |
-| [Alessandro Vieira](alessandro-vieira-senado-5982.md) | MDB | Senado Federal | SE | serving since 1 February 2019 | 13 |  |  | 4 area(s) (4 speech) |
+| [Alessandro Vieira](alessandro-vieira-senado-5982.md) | MDB | Senado Federal | SE | serving since 1 February 2019 | 14 |  |  | 4 area(s) (4 speech) |
 | [Alex Canziani](alex-canziani-camara-73458.md) | PTB | Câmara dos Deputados | PR |  | 10 |  |  |  |
 | [Alex Manente](alex-manente-camara-178972.md) | CIDADANIA | Câmara dos Deputados | SP | serving since 1 February 2015 | 94 |  |  | 7 area(s) (5 speech, 1 auto) |
 | [Alex Santana](alex-santana-camara-204571.md) | REPUBLICANOS | Câmara dos Deputados | BA |  | 93 |  |  | 4 area(s) (4 auto) |
@@ -99,7 +99,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ana Arraes](ana-arraes-camara-141377.md) | PSB | Câmara dos Deputados | PE |  | 3 |  |  |  |
 | [Ana Paula Leão](ana-paula-leao-camara-107970.md) | PP | Câmara dos Deputados | MG | serving since 1 February 2023 | 40 |  |  | 3 area(s) (2 auto) |
 | [Ana Paula Lima](ana-paula-lima-camara-220556.md) | PT | Câmara dos Deputados | SC | serving since 1 February 2023 | 39 |  |  | 6 area(s) (4 speech, 1 auto) |
-| [Ana Paula Lobato](ana-paula-lobato-senado-6358.md) | PSB | Senado Federal | MA | serving since 6 October 2026; 2 earlier period(s) from 2 February 2023 | 7 |  |  | 2 area(s) (2 speech) |
+| [Ana Paula Lobato](ana-paula-lobato-senado-6358.md) | PSB | Senado Federal | MA | serving since 6 October 2026; 2 earlier period(s) from 2 February 2023 | 8 |  |  | 2 area(s) (2 speech) |
 | [Ana Perugini](ana-perugini-camara-178973.md) | PT | Câmara dos Deputados | SP |  | 6 |  |  | 1 area(s) (1 auto) |
 | [Ana Pimentel](ana-pimentel-camara-220632.md) | PT | Câmara dos Deputados | MG | serving since 1 February 2023 | 40 |  |  | 5 area(s) (3 speech, 1 auto) |
 | [Ana Rita](ana-rita-senado-4869.md) | PT | Senado Federal | ES |  | 1 |  |  |  |
@@ -123,7 +123,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ângela Portela](angela-portela-senado-4697.md) | PDT | Senado Federal | RR |  | 5 |  |  |  |
 | [Angelim](angelim-camara-178837.md) | PT | Câmara dos Deputados | AC |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Ângelo Agnolin](angelo-agnolin-camara-160638.md) | PDT | Câmara dos Deputados | TO |  | 1 |  |  |  |
-| [Angelo Coronel](angelo-coronel-senado-5967.md) | REPUBLICANOS | Senado Federal | BA | serving since 1 February 2019 | 13 |  |  | 2 area(s) (2 speech) |
+| [Angelo Coronel](angelo-coronel-senado-5967.md) | REPUBLICANOS | Senado Federal | BA | serving since 1 February 2019 | 14 |  |  | 2 area(s) (2 speech) |
 | [Angelo Vanhoni](angelo-vanhoni-camara-141381.md) | PT | Câmara dos Deputados | PR |  | 3 |  |  |  |
 | [Anibal Diniz](anibal-diniz-senado-4837.md) | PT | Senado Federal | AC |  | 1 |  |  |  |
 | [Aníbal Gomes](anibal-gomes-camara-74212.md) | DEM | Câmara dos Deputados | CE |  | 23 |  |  | 1 area(s) (1 auto) |
@@ -178,7 +178,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Assis Carvalho](assis-carvalho-camara-159237.md) | PT | Câmara dos Deputados | PI |  | 11 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Assis do Couto](assis-do-couto-camara-74378.md) | PDT | Câmara dos Deputados | PR |  | 15 |  |  | 2 area(s) (2 auto) |
 | [Assis Melo](assis-melo-camara-160581.md) | PCdoB | Câmara dos Deputados | RS |  | 4 |  |  |  |
-| [Astronauta Marcos Pontes](astronauta-marcos-pontes-senado-6009.md) | PL | Senado Federal | SP | serving since 1 February 2023 | 7 |  |  | 4 area(s) (4 speech) |
+| [Astronauta Marcos Pontes](astronauta-marcos-pontes-senado-6009.md) | PL | Senado Federal | SP | serving since 1 February 2023 | 8 |  |  | 4 area(s) (4 speech) |
 | [Ataídes Oliveira](ataides-oliveira-senado-5164.md) | PSDB | Senado Federal | TO |  | 5 |  |  | 1 area(s) (1 auto) |
 | [Átila Lins](atila-lins-camara-74090.md) | PSD | Câmara dos Deputados | AM | serving since 1 February 2003 | 116 |  |  | 3 area(s) (2 auto) |
 | [Átila Lira](atila-lira-camara-123086.md) | PP | Câmara dos Deputados | PI | serving since 1 February 2023 | 44 |  |  |  |
@@ -212,7 +212,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Betinho Rosado](betinho-rosado-camara-74321.md) | PP | Câmara dos Deputados | RN |  | 3 |  |  |  |
 | [Beto Albuquerque](beto-albuquerque-camara-73478.md) | PSB | Câmara dos Deputados | RS |  | 2 |  |  |  |
 | [Beto Faro](beto-faro-camara-141335.md) | PT | Câmara dos Deputados | PA |  | 81 |  |  |  |
-| [Beto Faro](beto-faro-senado-4639.md) | PT | Senado Federal | PA | serving since 1 February 2023 | 7 |  |  |  |
+| [Beto Faro](beto-faro-senado-4639.md) | PT | Senado Federal | PA | serving since 1 February 2023 | 8 |  |  |  |
 | [Beto Mansur](beto-mansur-camara-73437.md) | MDB | Câmara dos Deputados | SP |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Beto Pereira](beto-pereira-camara-204358.md) | REPUBLICANOS | Câmara dos Deputados | MS | serving since 1 February 2019 | 119 |  |  | 3 area(s) (2 auto) |
 | [Beto Preto](beto-preto-camara-220698.md) | PSD | Câmara dos Deputados | PR | serving since 6 April 2026; 5 earlier period(s) from 1 February 2023 | 6 |  |  | 1 area(s) |
@@ -255,7 +255,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Camila Jara](camila-jara-camara-220548.md) | PT | Câmara dos Deputados | MS | serving since 1 February 2023 | 41 |  |  | 3 area(s) (2 auto) |
 | [Camilo Capiberibe](camilo-capiberibe-camara-204352.md) | PSB | Câmara dos Deputados | AP |  | 70 |  |  | 2 area(s) (2 auto) |
 | [Camilo Cola](camilo-cola-camara-141395.md) | PMDB | Câmara dos Deputados | ES |  | 4 |  |  |  |
-| Camilo Santana | PT | Senado Federal | CE | serving since 2 April 2026; 3 earlier period(s) from 1 February 2023 |  |  |  |  |
+| [Camilo Santana](camilo-santana-senado-6336.md) | PT | Senado Federal | CE | serving since 2 April 2026; 3 earlier period(s) from 1 February 2023 | 1 |  |  |  |
 | [Cândido Vaccarezza](candido-vaccarezza-camara-141396.md) | PT | Câmara dos Deputados | SP |  | 1 |  |  |  |
 | [Capitão Alberto Neto](capitao-alberto-neto-camara-204572.md) | PL | Câmara dos Deputados | AM | serving since 1 February 2019 | 117 |  |  | 7 area(s) (6 speech) |
 | [Capitão Alden](capitao-alden-camara-220690.md) | PL | Câmara dos Deputados | BA | serving since 1 February 2023 | 44 |  |  | 6 area(s) (4 speech, 1 auto) |
@@ -277,7 +277,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Carlos Brandão](carlos-brandao-camara-141402.md) | PSDB | Câmara dos Deputados | MA |  | 5 |  |  |  |
 | [Carlos Chiodini](carlos-chiodini-camara-204361.md) | MDB | Câmara dos Deputados | SC | serving since 3 February 2026; 3 earlier period(s) from 1 February 2019 | 89 |  |  | 3 area(s) (2 auto) |
 | [Carlos Eduardo Cadoca](carlos-eduardo-cadoca-camara-74474.md) | PDT | Câmara dos Deputados | PE |  | 15 |  |  | 2 area(s) (2 auto) |
-| [Carlos Fávaro](carlos-favaro-senado-6295.md) | PSD | Senado Federal | MT | serving since 27 March 2026; 9 earlier period(s) from 17 April 2020 | 4 |  |  | 2 area(s) (2 speech) |
+| [Carlos Fávaro](carlos-favaro-senado-6295.md) | PSD | Senado Federal | MT | serving since 27 March 2026; 9 earlier period(s) from 17 April 2020 | 5 |  |  | 2 area(s) (2 speech) |
 | [Carlos Gomes](carlos-gomes-camara-178962.md) | REPUBLICANOS | Câmara dos Deputados | RS | serving since 5 February 2026; 5 earlier period(s) from 1 February 2015 | 105 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Carlos Henrique Gaguim](carlos-henrique-gaguim-camara-178993.md) | UNIÃO | Câmara dos Deputados | TO | serving since 1 February 2015 | 124 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Carlos Jordy](carlos-jordy-camara-204460.md) | PL | Câmara dos Deputados | RJ | serving since 4 September 2024; 1 earlier period(s) from 1 February 2019 | 142 |  |  | 9 area(s) (8 speech) |
@@ -285,12 +285,12 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Carlos Manato](carlos-manato-camara-74163.md) | PSL | Câmara dos Deputados | ES |  | 15 |  |  | 2 area(s) (2 speech) |
 | [Carlos Marun](carlos-marun-camara-178900.md) | PMDB | Câmara dos Deputados | MS |  | 7 |  |  | 2 area(s) (2 auto) |
 | [Carlos Melles](carlos-melles-camara-74651.md) | DEM | Câmara dos Deputados | MG |  | 7 |  |  | 1 area(s) (1 auto) |
-| [Carlos Portinho](carlos-portinho-senado-5936.md) | PL | Senado Federal | RJ | serving since 3 November 2020 | 9 |  |  | 7 area(s) (7 speech) |
+| [Carlos Portinho](carlos-portinho-senado-5936.md) | PL | Senado Federal | RJ | serving since 3 November 2020 | 10 |  |  | 7 area(s) (7 speech) |
 | [Carlos Sampaio](carlos-sampaio-camara-74262.md) | PSD | Câmara dos Deputados | SP | serving since 1 February 2003 | 119 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Carlos Santana](carlos-santana-camara-74835.md) | PT | Câmara dos Deputados | RJ |  | 3 |  |  |  |
 | [Carlos Souza](carlos-souza-camara-73934.md) | PSDB | Câmara dos Deputados | AM |  | 3 |  |  |  |
 | [Carlos Veras](carlos-veras-camara-204426.md) | PT | Câmara dos Deputados | PE | serving since 1 February 2019 | 105 |  |  | 5 area(s) (2 speech, 2 auto) |
-| [Carlos Viana](carlos-viana-senado-5990.md) | PSD | Senado Federal | MG | serving since 16 November 2024; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 6 area(s) (6 speech) |
+| [Carlos Viana](carlos-viana-senado-5990.md) | PSD | Senado Federal | MG | serving since 16 November 2024; 1 earlier period(s) from 1 February 2019 | 14 |  |  | 6 area(s) (6 speech) |
 | [Carlos Willian](carlos-willian-camara-74148.md) | PTC | Câmara dos Deputados | MG |  | 1 |  |  |  |
 | [Carlos Zarattini](carlos-zarattini-camara-141398.md) | PT | Câmara dos Deputados | SP | serving since 1 February 2007 | 125 |  |  | 5 area(s) (3 speech, 1 auto) |
 | [Carmen Zanotto](carmen-zanotto-camara-164360.md) | CIDADANIA | Câmara dos Deputados | SC |  | 92 |  |  | 5 area(s) (3 speech, 2 auto) |
@@ -326,7 +326,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Chico da Princesa](chico-da-princesa-camara-74000.md) | PR | Câmara dos Deputados | PR |  | 2 |  |  |  |
 | [Chico das Verduras](chico-das-verduras-camara-160634.md) | PRP | Câmara dos Deputados | RR |  | 1 |  |  |  |
 | [Chico Lopes](chico-lopes-camara-141440.md) | PCdoB | Câmara dos Deputados | CE |  | 14 |  |  | 2 area(s) (2 auto) |
-| [Chico Rodrigues](chico-rodrigues-senado-470.md) | PSB | Senado Federal | RR | serving since 18 February 2021; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 7 area(s) (7 speech) |
+| [Chico Rodrigues](chico-rodrigues-senado-470.md) | PSB | Senado Federal | RR | serving since 18 February 2021; 1 earlier period(s) from 1 February 2019 | 14 |  |  | 7 area(s) (7 speech) |
 | [Chiquinho Brazão](chiquinho-brazao-camara-204476.md) | UNIÃO | Câmara dos Deputados | RJ |  | 99 |  |  | 3 area(s) (3 auto) |
 | [Chiquinho Feitosa](chiquinho-feitosa-senado-611.md) | DEM | Senado Federal | CE |  | 1 |  |  |  |
 | [Chris Tonietto](chris-tonietto-camara-204462.md) | PL | Câmara dos Deputados | RJ | serving since 1 February 2019 | 131 |  |  | 8 area(s) (5 speech, 1 auto) |
@@ -334,7 +334,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Christino Aureo](christino-aureo-camara-204440.md) | PP | Câmara dos Deputados | RJ |  | 76 |  |  | 2 area(s) (2 auto) |
 | [Cícero Almeida](cicero-almeida-camara-178841.md) | PHS | Câmara dos Deputados | AL |  | 6 |  |  | 1 area(s) (1 auto) |
 | [Cícero Lucena](cicero-lucena-senado-4529.md) | PSDB | Senado Federal | PB |  | 4 |  |  | 1 area(s) (1 auto) |
-| [Cid Gomes](cid-gomes-senado-5973.md) | PSB | Senado Federal | CE | serving since 4 January 2023; 2 earlier period(s) from 1 February 2019 | 13 |  |  |  |
+| [Cid Gomes](cid-gomes-senado-5973.md) | PSB | Senado Federal | CE | serving since 4 January 2023; 2 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Cida Borghetti](cida-borghetti-camara-160580.md) | PROS | Câmara dos Deputados | PR |  | 2 |  |  |  |
 | [Cida Diogo](cida-diogo-camara-141501.md) | PT | Câmara dos Deputados | RJ |  | 3 |  |  |  |
 | [Cidinho Santos](cidinho-santos-senado-5108.md) | PL | Senado Federal | MT |  | 2 |  |  | 1 area(s) (1 auto) |
@@ -347,13 +347,13 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Cláudio Diaz](claudio-diaz-camara-141057.md) | PSDB | Câmara dos Deputados | RS |  | 3 |  |  |  |
 | [Cláudio Puty](claudio-puty-camara-160557.md) | PT | Câmara dos Deputados | PA |  | 3 |  |  |  |
 | [Cleber Verde](cleber-verde-camara-141408.md) | MDB | Câmara dos Deputados | MA | serving since 2 April 2020; 2 earlier period(s) from 1 February 2007 | 130 |  |  | 5 area(s) (1 speech, 3 auto) |
-| [Cleitinho](cleitinho-senado-6337.md) | REPUBLICANOS | Senado Federal | MG | serving since 1 February 2023 | 7 |  |  | 5 area(s) (5 speech) |
+| [Cleitinho](cleitinho-senado-6337.md) | REPUBLICANOS | Senado Federal | MG | serving since 1 February 2023 | 8 |  |  | 5 area(s) (5 speech) |
 | [Clésio Andrade](clesio-andrade-senado-4895.md) | MDB | Senado Federal | MG |  | 1 |  |  |  |
 | [Clodoaldo Magalhães](clodoaldo-magalhaes-camara-88256.md) | PV | Câmara dos Deputados | PE | serving since 1 February 2023 | 35 |  |  | 2 area(s) (1 auto) |
 | [Cobalchini](cobalchini-camara-98148.md) | MDB | Câmara dos Deputados | SC | serving since 1 February 2023 | 41 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Colbert Martins](colbert-martins-camara-74230.md) | PMDB | Câmara dos Deputados | BA |  | 4 |  |  |  |
 | [Conceição Sampaio](conceicao-sampaio-camara-178848.md) | PSDB | Câmara dos Deputados | AM |  | 10 |  |  | 3 area(s) (3 auto) |
-| [Confúcio Moura](confucio-moura-senado-475.md) | MDB | Senado Federal | RO | serving since 25 January 2022; 1 earlier period(s) from 1 February 2019 | 12 |  |  | 2 area(s) (2 speech) |
+| [Confúcio Moura](confucio-moura-senado-475.md) | MDB | Senado Federal | RO | serving since 25 January 2022; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 2 area(s) (2 speech) |
 | [Coronel Armando](coronel-armando-camara-204376.md) | PP | Câmara dos Deputados | SC |  | 72 |  |  | 1 area(s) (1 auto) |
 | [Coronel Assis](coronel-assis-camara-220594.md) | PL | Câmara dos Deputados | MT | serving since 1 February 2023 | 46 |  |  | 6 area(s) (4 speech) |
 | [Coronel Chrisóstomo](coronel-chrisostomo-camara-204378.md) | PL | Câmara dos Deputados | RO | serving since 1 February 2019 | 127 |  |  | 6 area(s) (4 speech, 1 auto) |
@@ -370,7 +370,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Cristiano](cristiano-camara-114586.md) | PTdoB | Câmara dos Deputados | RJ |  | 1 |  |  |  |
 | [Cristiano Furlan](cristiano-furlan-camara-234840.md) | REDE | Câmara dos Deputados | AP |  | 1 |  |  |  |
 | [Cristiano Vale](cristiano-vale-camara-135054.md) | PP | Câmara dos Deputados | PA |  | 71 |  |  | 2 area(s) (2 auto) |
-| [Cristovam Buarque](cristovam-buarque-senado-3398.md) | CIDADANIA | Senado Federal | DF |  | 8 |  |  | 1 area(s) (1 speech) |
+| [Cristovam Buarque](cristovam-buarque-senado-3398.md) | CIDADANIA | Senado Federal | DF |  | 8 |  |  | 2 area(s) (2 speech) |
 | [Cyro Miranda](cyro-miranda-senado-4877.md) | PSDB | Senado Federal | GO |  | 1 |  |  |  |
 | [Da Vitoria](da-vitoria-camara-204355.md) | PP | Câmara dos Deputados | ES | serving since 1 February 2019 | 127 |  |  | 4 area(s) (3 auto) |
 | [Dagoberto Nogueira](dagoberto-nogueira-camara-141411.md) | PP | Câmara dos Deputados | MS | serving since 1 February 2015; 1 earlier period(s) from 1 February 2007 | 130 |  |  | 3 area(s) (2 auto) |
@@ -378,7 +378,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Dal Barreto](dal-barreto-camara-220692.md) | UNIÃO | Câmara dos Deputados | BA | serving since 1 February 2023 | 33 |  |  | 2 area(s) (1 auto) |
 | [Dalirio Beber](dalirio-beber-senado-5132.md) | PSDB | Senado Federal | SC |  | 4 |  |  | 1 area(s) (1 auto) |
 | [Dalva Figueiredo](dalva-figueiredo-camara-141502.md) | PT | Câmara dos Deputados | AP |  | 6 |  |  |  |
-| [Damares Alves](damares-alves-senado-6335.md) | REPUBLICANOS | Senado Federal | DF | serving since 1 February 2023 | 7 |  |  | 9 area(s) (9 speech) |
+| [Damares Alves](damares-alves-senado-6335.md) | REPUBLICANOS | Senado Federal | DF | serving since 1 February 2023 | 8 |  |  | 9 area(s) (9 speech) |
 | [Damião Feliciano](damiao-feliciano-camara-74467.md) | UNIÃO | Câmara dos Deputados | PB | serving since 1 February 2007; 1 earlier period(s) from 1 July 2004 | 95 |  |  | 4 area(s) (3 auto) |
 | [Dâmina Pereira](damina-pereira-camara-178892.md) | PODE | Câmara dos Deputados | MG |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Dandara](dandara-camara-220629.md) | PT | Câmara dos Deputados | MG | serving since 1 February 2023 | 27 |  |  | 6 area(s) (5 speech) |
@@ -393,7 +393,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Daniel Vilela](daniel-vilela-camara-144523.md) | MDB | Câmara dos Deputados | GO |  | 4 |  |  | 1 area(s) (1 auto) |
 | [Daniela do Waguinho](daniela-do-waguinho-camara-204459.md) | REPUBLICANOS | Câmara dos Deputados | RJ | serving since 17 July 2023; 2 earlier period(s) from 1 February 2019 | 109 |  |  | 5 area(s) (4 speech) |
 | [Daniela Reinehr](daniela-reinehr-camara-220557.md) | PL | Câmara dos Deputados | SC | serving since 1 February 2023 | 35 |  |  | 3 area(s) (2 speech) |
-| [Daniella Ribeiro](daniella-ribeiro-senado-5998.md) | PP | Senado Federal | PB | serving since 22 January 2021; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
+| [Daniella Ribeiro](daniella-ribeiro-senado-5998.md) | PP | Senado Federal | PB | serving since 22 January 2021; 1 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Danilo Cabral](danilo-cabral-camara-160528.md) | PSB | Câmara dos Deputados | PE |  | 61 |  |  | 3 area(s) (2 speech, 1 auto) |
 | [Danilo Forte](danilo-forte-camara-62881.md) | PP | Câmara dos Deputados | CE | serving since 10 December 2020; 2 earlier period(s) from 1 February 2011 | 67 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Danrlei de Deus Hinterholz](danrlei-de-deus-hinterholz-camara-160552.md) | PSD | Câmara dos Deputados | RS | serving since 17 October 2024; 4 earlier period(s) from 1 February 2011 | 57 |  |  | 4 area(s) (3 auto) |
@@ -401,7 +401,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Darcísio Perondi](darcisio-perondi-camara-73891.md) | MDB | Câmara dos Deputados | RS |  | 17 |  |  | 2 area(s) (2 auto) |
 | [Dário Berger](dario-berger-senado-5537.md) | PSB | Senado Federal | SC |  | 10 |  |  | 1 area(s) (1 auto) |
 | [Davi Alcolumbre](davi-alcolumbre-camara-73924.md) | DEM | Câmara dos Deputados | AP |  | 2 |  |  |  |
-| [Davi Alcolumbre](davi-alcolumbre-senado-3830.md) | UNIÃO | Senado Federal | AP | serving since 1 February 2015 | 17 |  |  |  |
+| [Davi Alcolumbre](davi-alcolumbre-senado-3830.md) | UNIÃO | Senado Federal | AP | serving since 1 February 2015 | 18 |  |  |  |
 | [Davi Alves Silva Júnior](davi-alves-silva-junior-camara-141412.md) | PR | Câmara dos Deputados | MA |  | 4 |  |  |  |
 | [David Miranda](david-miranda-camara-205548.md) | PDT | Câmara dos Deputados | RJ |  | 58 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [David Soares](david-soares-camara-204511.md) | PODE | Câmara dos Deputados | SP | serving since 13 March 2022; 1 earlier period(s) from 1 February 2019 | 82 |  |  | 6 area(s) (4 speech, 1 auto) |
@@ -450,7 +450,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Domingos Neto](domingos-neto-camara-143632.md) | PSD | Câmara dos Deputados | CE | serving since 13 December 2020; 2 earlier period(s) from 1 February 2011 | 77 |  |  | 6 area(s) (3 speech, 2 auto) |
 | [Domingos Sávio](domingos-savio-camara-160758.md) | PL | Câmara dos Deputados | MG | serving since 1 February 2011 | 112 |  |  | 5 area(s) (3 speech, 1 auto) |
 | [Donizeti Nogueira](donizeti-nogueira-senado-5637.md) | PT | Senado Federal | TO |  | 3 |  |  |  |
-| [Dorinaldo Malafaia](dorinaldo-malafaia-camara-220573.md) | PDT | Câmara dos Deputados | AP | serving since 1 February 2023 | 32 |  |  | 4 area(s) (2 speech, 1 auto) |
+| [Dorinaldo Malafaia](dorinaldo-malafaia-camara-220573.md) | PT | Câmara dos Deputados | AP | serving since 1 February 2023 | 32 |  |  | 4 area(s) (2 speech, 1 auto) |
 | [Douglas Cintra](douglas-cintra-senado-5178.md) | PTB | Senado Federal | PE |  | 3 |  |  |  |
 | [Douglas Viegas](douglas-viegas-camara-227433.md) | UNIÃO | Câmara dos Deputados | SP |  | 19 |  |  | 1 area(s) (1 auto) |
 | [Doutor Luizinho](doutor-luizinho-camara-204450.md) | PP | Câmara dos Deputados | RJ | serving since 12 September 2023; 2 earlier period(s) from 1 February 2019 | 69 |  |  | 2 area(s) (1 speech) |
@@ -467,7 +467,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Dr. Frederico](dr-frederico-camara-204518.md) | PL | Câmara dos Deputados | MG | serving since 1 February 2019 | 104 |  |  | 4 area(s) (2 speech, 1 auto) |
 | [Dr. Gonçalo](dr-goncalo-camara-212625.md) | PODE | Câmara dos Deputados | MA |  | 3 |  |  |  |
 | [Dr. Grilo](dr-grilo-camara-160514.md) | SD | Câmara dos Deputados | MG |  | 3 |  |  |  |
-| [Dr. Hiran](dr-hiran-senado-5793.md) | PP | Senado Federal | RR | serving since 1 February 2023 | 7 |  |  | 2 area(s) (2 speech) |
+| [Dr. Hiran](dr-hiran-senado-5793.md) | PP | Senado Federal | RR | serving since 1 February 2023 | 8 |  |  | 2 area(s) (2 speech) |
 | [Dr. Ismael Alexandrino](dr-ismael-alexandrino-camara-220570.md) | PSD | Câmara dos Deputados | GO | serving since 1 February 2023 | 41 |  |  | 3 area(s) (2 auto) |
 | [Dr. Jaziel](dr-jaziel-camara-204481.md) | PL | Câmara dos Deputados | CE | serving since 1 February 2019 | 104 |  |  | 7 area(s) (4 speech, 1 auto) |
 | [Dr. João](dr-joao-camara-178940.md) | PR | Câmara dos Deputados | RJ |  | 7 |  |  |  |
@@ -484,7 +484,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Dr. Victor Linhalis](dr-victor-linhalis-camara-220528.md) | PSB | Câmara dos Deputados | ES | serving since 1 February 2023 | 38 |  |  | 3 area(s) (2 auto) |
 | [Dr. Zacharias Calil](dr-zacharias-calil-camara-204412.md) | MDB | Câmara dos Deputados | GO | serving since 1 February 2019 | 134 |  |  | 8 area(s) (6 speech, 1 auto) |
 | [Dra. Alessandra Haber](dra-alessandra-haber-camara-220674.md) | PODE | Câmara dos Deputados | PA | serving since 1 February 2023 | 30 |  |  | 3 area(s) (2 auto) |
-| [Dra. Eudócia](dra-eudocia-senado-5906.md) | PSDB | Senado Federal | AL | serving since 29 December 2024; 1 earlier period(s) from 24 May 2022 | 3 |  |  |  |
+| [Dra. Eudócia](dra-eudocia-senado-5906.md) | PSDB | Senado Federal | AL | serving since 29 December 2024; 1 earlier period(s) from 24 May 2022 | 4 |  |  |  |
 | [Dra. Mayra Pinheiro](dra-mayra-pinheiro-camara-230088.md) | PL | Câmara dos Deputados | CE |  | 3 |  |  |  |
 | [Dra. Soraya Manato](dra-soraya-manato-camara-81297.md) | PTB | Câmara dos Deputados | ES |  | 97 |  |  | 3 area(s) (3 speech) |
 | [Dra. Vanda Milani](dra-vanda-milani-camara-204434.md) | PROS | Câmara dos Deputados | AC |  | 87 |  |  | 2 area(s) (2 auto) |
@@ -500,7 +500,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Edinho Araújo](edinho-araujo-camara-73447.md) | PMDB | Câmara dos Deputados | SP |  | 7 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Edinho Bez](edinho-bez-camara-73793.md) | PMDB | Câmara dos Deputados | SC |  | 11 |  |  | 1 area(s) (1 auto) |
 | [Edio Lopes](edio-lopes-camara-141417.md) | PL | Câmara dos Deputados | RR |  | 58 |  |  | 3 area(s) (3 auto) |
-| [Edison Lobão](edison-lobao-senado-16.md) | MDB | Senado Federal | MA |  | 7 |  |  | 1 area(s) (1 auto) |
+| [Edison Lobão](edison-lobao-senado-16.md) | MDB | Senado Federal | MA |  | 7 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Edivaldo Holanda Junior](edivaldo-holanda-junior-camara-160616.md) | PTC | Câmara dos Deputados | MA |  | 2 |  |  |  |
 | [Edmar Arruda](edmar-arruda-camara-160578.md) | PSD | Câmara dos Deputados | PR |  | 3 |  |  |  |
 | [Edmar Moreira](edmar-moreira-camara-74580.md) | PTB | Câmara dos Deputados | MG |  | 2 |  |  |  |
@@ -520,15 +520,15 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Eduardo Barbosa](eduardo-barbosa-camara-74655.md) | PSDB | Câmara dos Deputados | MG |  | 107 |  |  | 4 area(s) (4 auto) |
 | [Eduardo Bismarck](eduardo-bismarck-camara-204541.md) | PV | Câmara dos Deputados | CE | serving since 1 April 2026; 3 earlier period(s) from 1 February 2019 | 94 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Eduardo Bolsonaro](eduardo-bolsonaro-camara-92346.md) | PL | Câmara dos Deputados | SP |  | 110 |  |  | 6 area(s) (6 speech) |
-| [Eduardo Braga](eduardo-braga-senado-4994.md) | MDB | Senado Federal | AM | serving since 22 April 2016; 1 earlier period(s) from 1 February 2011 | 15 |  |  | 4 area(s) (4 speech) |
+| [Eduardo Braga](eduardo-braga-senado-4994.md) | MDB | Senado Federal | AM | serving since 22 April 2016; 1 earlier period(s) from 1 February 2011 | 16 |  |  | 4 area(s) (4 speech) |
 | [Eduardo Braide](eduardo-braide-camara-204552.md) | PODE | Câmara dos Deputados | MA |  | 17 |  |  |  |
 | [Eduardo Costa](eduardo-costa-camara-204500.md) | PSD | Câmara dos Deputados | PA |  | 73 |  |  | 1 area(s) (1 auto) |
 | [Eduardo Cunha](eduardo-cunha-camara-74173.md) | PMDB | Câmara dos Deputados | RJ |  | 13 |  |  |  |
 | [Eduardo Cury](eduardo-cury-camara-178977.md) | PSDB | Câmara dos Deputados | SP |  | 84 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Eduardo da Fonte](eduardo-da-fonte-camara-141421.md) | PP | Câmara dos Deputados | PE | serving since 1 February 2007 | 103 |  |  | 2 area(s) (1 auto) |
-| [Eduardo Girão](eduardo-girao-senado-5976.md) | NOVO | Senado Federal | CE |  | 13 |  |  | 3 area(s) (3 speech) |
+| [Eduardo Girão](eduardo-girao-senado-5976.md) | NOVO | Senado Federal | CE | serving since 9 December 2026; 1 earlier period(s) from 1 February 2019 | 14 |  |  | 12 area(s) (12 speech) |
 | [Eduardo Gomes](eduardo-gomes-camara-73945.md) | SD | Câmara dos Deputados | TO |  | 1 |  |  |  |
-| [Eduardo Gomes](eduardo-gomes-senado-3777.md) | PL | Senado Federal | TO | serving since 11 November 2022; 2 earlier period(s) from 1 February 2019 | 12 |  |  |  |
+| [Eduardo Gomes](eduardo-gomes-senado-3777.md) | PL | Senado Federal | TO | serving since 11 November 2022; 2 earlier period(s) from 1 February 2019 | 13 |  |  |  |
 | [Eduardo Lopes](eduardo-lopes-camara-4928.md) | PRB | Câmara dos Deputados | RJ |  | 2 |  |  |  |
 | [Eduardo Lopes](eduardo-lopes-senado-4767.md) | REPUBLICANOS | Senado Federal | RJ |  | 1 |  |  |  |
 | [Eduardo Sciarra](eduardo-sciarra-camara-74382.md) | PSD | Câmara dos Deputados | PR |  | 4 |  |  |  |
@@ -537,7 +537,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Eduardo Velloso](eduardo-velloso-camara-220589.md) | SOLIDARIEDADE | Câmara dos Deputados | AC | serving since 12 April 2024; 1 earlier period(s) from 1 February 2023 | 30 |  |  |  |
 | [Eduardo Velloso](eduardo-velloso-senado-5902.md) | UNIÃO | Senado Federal | AC |  | 1 |  |  |  |
 | [Efraim Filho](efraim-filho-camara-141422.md) | UNIÃO | Câmara dos Deputados | PB |  | 32 |  |  |  |
-| [Efraim Filho](efraim-filho-senado-4642.md) | PL | Senado Federal | PB | serving since 18 October 2024; 1 earlier period(s) from 1 February 2023 | 7 |  |  |  |
+| [Efraim Filho](efraim-filho-senado-4642.md) | PL | Senado Federal | PB | serving since 18 October 2024; 1 earlier period(s) from 1 February 2023 | 8 |  |  |  |
 | [Efraim Morais](efraim-morais-senado-707.md) | DEM | Senado Federal | PB |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Elcione Barbalho](elcione-barbalho-camara-74075.md) | MDB | Câmara dos Deputados | PA | serving since 1 February 2007 | 103 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Eleuses Paiva](eleuses-paiva-camara-154919.md) | PSD | Câmara dos Deputados | SP |  | 13 |  |  | 1 area(s) (1 auto) |
@@ -554,7 +554,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Eliza Virgínia](eliza-virginia-camara-220008.md) | PP | Câmara dos Deputados | PB |  | 3 |  |  |  |
 | [Elizeu Dionizio](elizeu-dionizio-camara-181316.md) | PSB | Câmara dos Deputados | MS |  | 8 |  |  | 3 area(s) (3 auto) |
 | [Eliziane Gama](eliziane-gama-camara-178883.md) | PPS | Câmara dos Deputados | MA |  | 9 |  |  |  |
-| [Eliziane Gama](eliziane-gama-senado-5718.md) | PSD | Senado Federal | MA | serving since 17 October 2024; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
+| [Eliziane Gama](eliziane-gama-senado-5718.md) | PSD | Senado Federal | MA | serving since 17 October 2024; 1 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Elmano Férrer](elmano-ferrer-camara-234406.md) | PP | Câmara dos Deputados | PI |  | 5 |  |  |  |
 | [Elmano Férrer](elmano-ferrer-senado-5531.md) | PP | Senado Federal | PI |  | 10 |  |  |  |
 | [Elmar Nascimento](elmar-nascimento-camara-178854.md) | UNIÃO | Câmara dos Deputados | BA | serving since 1 February 2015 | 62 |  |  | 3 area(s) (2 auto) |
@@ -578,7 +578,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ernandes Amorim](ernandes-amorim-camara-141425.md) | PTB | Câmara dos Deputados | RO |  | 1 |  |  |  |
 | [Eros Biondini](eros-biondini-camara-160640.md) | PL | Câmara dos Deputados | MG | serving since 27 December 2013; 2 earlier period(s) from 1 February 2011 | 136 |  |  | 8 area(s) (7 speech) |
 | [Esperidião Amin](esperidiao-amin-camara-160649.md) | PP | Câmara dos Deputados | SC |  | 12 |  |  |  |
-| [Esperidião Amin](esperidiao-amin-senado-22.md) | PP | Senado Federal | SC | serving since 1 February 2019; 2 earlier period(s) from 1 February 1991 | 13 |  |  |  |
+| [Esperidião Amin](esperidiao-amin-senado-22.md) | PP | Senado Federal | SC | serving since 1 February 2019; 2 earlier period(s) from 1 February 1991 | 14 |  |  |  |
 | [Euclydes Pettersen](euclydes-pettersen-camara-204482.md) | REPUBLICANOS | Câmara dos Deputados | MG | serving since 25 July 2026; 3 earlier period(s) from 1 February 2019 | 75 |  |  | 2 area(s) (2 auto) |
 | [Eudes Xavier](eudes-xavier-camara-141386.md) | PT | Câmara dos Deputados | CE |  | 5 |  |  |  |
 | [Eugênio Rabelo](eugenio-rabelo-camara-141426.md) | PP | Câmara dos Deputados | CE |  | 3 |  |  |  |
@@ -591,7 +591,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ezequiel Fonseca](ezequiel-fonseca-camara-178904.md) | PP | Câmara dos Deputados | MT |  | 7 |  |  |  |
 | [Ezequiel Teixeira](ezequiel-teixeira-camara-178941.md) | PODE | Câmara dos Deputados | RJ |  | 7 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Fabiano Cazeca](fabiano-cazeca-camara-234388.md) | PRD | Câmara dos Deputados | MG |  | 6 |  |  | 1 area(s) (1 auto) |
-| [Fabiano Contarato](fabiano-contarato-senado-5953.md) | PT | Senado Federal | ES | serving since 1 February 2019 | 13 |  |  | 7 area(s) (7 speech) |
+| [Fabiano Contarato](fabiano-contarato-senado-5953.md) | PT | Senado Federal | ES | serving since 1 February 2019 | 14 |  |  | 7 area(s) (7 speech) |
 | [Fabiano Horta](fabiano-horta-camara-146829.md) | PT | Câmara dos Deputados | RJ |  | 2 |  |  |  |
 | [Fabiano Tolentino](fabiano-tolentino-camara-211866.md) | CIDADANIA | Câmara dos Deputados | MG |  | 1 |  |  |  |
 | [Fábio Faria](fabio-faria-camara-141428.md) | PSD | Câmara dos Deputados | RN |  | 9 |  |  | 2 area(s) (2 auto) |
@@ -630,7 +630,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Fernando Chucre](fernando-chucre-camara-141344.md) | PSDB | Câmara dos Deputados | SP |  | 2 |  |  |  |
 | [Fernando Coelho Filho](fernando-coelho-filho-camara-141431.md) | UNIÃO | Câmara dos Deputados | PE | serving since 6 April 2018; 6 earlier period(s) from 1 February 2007 | 106 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Fernando Collor](fernando-collor-senado-4525.md) | PTB | Senado Federal | AL |  | 14 |  |  | 2 area(s) (2 auto) |
-| [Fernando Dueire](fernando-dueire-senado-5917.md) | PSD | Senado Federal | PE | serving since 7 December 2022 | 7 |  |  |  |
+| [Fernando Dueire](fernando-dueire-senado-5917.md) | PSD | Senado Federal | PE | serving since 7 December 2022 | 8 |  |  |  |
 | [Fernando Farias](fernando-farias-senado-6345.md) | MDB | Senado Federal | AL |  | 7 |  |  |  |
 | [Fernando Ferro](fernando-ferro-camara-74417.md) | PT | Câmara dos Deputados | PE |  | 6 |  |  |  |
 | [Fernando Gabeira](fernando-gabeira-camara-74841.md) | PV | Câmara dos Deputados | RJ |  | 3 |  |  |  |
@@ -651,12 +651,12 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Flaviano Melo](flaviano-melo-camara-141434.md) | MDB | Câmara dos Deputados | AC |  | 94 |  |  |  |
 | [Flavinha](flavinha-camara-225727.md) | MDB | Câmara dos Deputados | MT |  | 4 |  |  |  |
 | [Flavinho](flavinho-camara-178978.md) | PSC | Câmara dos Deputados | SP |  | 9 |  |  | 3 area(s) (3 speech) |
-| [Flávio Arns](flavio-arns-senado-345.md) | PSB | Senado Federal | PR | serving since 1 February 2019; 1 earlier period(s) from 1 February 2003 | 16 |  |  | 6 area(s) (6 speech) |
+| [Flávio Arns](flavio-arns-senado-345.md) | PSB | Senado Federal | PR | serving since 1 February 2019; 1 earlier period(s) from 1 February 2003 | 17 |  |  | 6 area(s) (6 speech) |
 | [Flávio Bezerra](flavio-bezerra-camara-141435.md) | PRB | Câmara dos Deputados | CE |  | 3 |  |  |  |
-| [Flávio Bolsonaro](flavio-bolsonaro-senado-5894.md) | PL | Senado Federal | RJ | serving since 1 February 2019 | 13 |  |  | 3 area(s) (3 speech) |
+| [Flávio Bolsonaro](flavio-bolsonaro-senado-5894.md) | PL | Senado Federal | RJ | serving since 1 February 2019 | 14 |  |  | 3 area(s) (3 speech) |
 | [Flávio Dino](flavio-dino-camara-141436.md) | PCdoB | Câmara dos Deputados | MA |  | 1 |  |  |  |
 | [Flávio Nogueira](flavio-nogueira-camara-191923.md) | PT | Câmara dos Deputados | PI | serving since 1 February 2019; 2 earlier period(s) from 6 October 2015 | 135 |  |  | 3 area(s) (2 auto) |
-| [Flexa Ribeiro](flexa-ribeiro-senado-3634.md) | PSDB | Senado Federal | PA |  | 8 |  |  | 2 area(s) (2 auto) |
+| [Flexa Ribeiro](flexa-ribeiro-senado-3634.md) | PSDB | Senado Federal | PA |  | 8 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Flordelis](flordelis-camara-204447.md) | PSD | Câmara dos Deputados | RJ |  | 28 |  |  |  |
 | [Florentino Neto](florentino-neto-camara-220700.md) | PT | Câmara dos Deputados | PI | serving since 1 February 2023 | 35 |  |  | 3 area(s) (2 auto) |
 | [Floriano Pesaro](floriano-pesaro-camara-178979.md) | PSDB | Câmara dos Deputados | SP |  | 2 |  |  | 1 area(s) (1 auto) |
@@ -681,7 +681,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Gabriel Guimarães](gabriel-guimaraes-camara-129037.md) | PT | Câmara dos Deputados | MG |  | 11 |  |  | 2 area(s) (2 auto) |
 | [Gabriel Mota](gabriel-mota-camara-224117.md) | UNIÃO | Câmara dos Deputados | RR | serving since 8 March 2023 | 42 |  |  | 3 area(s) (2 auto) |
 | [Gabriel Nunes](gabriel-nunes-camara-220708.md) | PSD | Câmara dos Deputados | BA | serving since 1 February 2023 | 42 |  |  | 2 area(s) (1 auto) |
-| [Garibaldi Alves Filho](garibaldi-alves-filho-senado-87.md) | MDB | Senado Federal | RN |  | 6 |  |  | 2 area(s) (2 auto) |
+| [Garibaldi Alves Filho](garibaldi-alves-filho-senado-87.md) | MDB | Senado Federal | RN |  | 6 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Gastão Vieira](gastao-vieira-camara-74200.md) | PROS | Câmara dos Deputados | MA |  | 46 |  |  | 1 area(s) (1 auto) |
 | [Gean Loureiro](gean-loureiro-camara-165429.md) | PMDB | Câmara dos Deputados | SC |  | 1 |  |  |  |
 | [Gelson Azevedo](gelson-azevedo-camara-115746.md) | PL | Câmara dos Deputados | RJ |  | 89 |  |  | 2 area(s) (2 auto) |
@@ -707,6 +707,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Gervásio Silva](gervasio-silva-camara-73472.md) | PSDB | Câmara dos Deputados | SC |  | 2 |  |  |  |
 | [Giacobo](giacobo-camara-74383.md) | PSD | Câmara dos Deputados | PR |  | 82 |  |  | 3 area(s) (3 auto) |
 | [Gil Cutrim](gil-cutrim-camara-204575.md) | REPUBLICANOS | Câmara dos Deputados | MA |  | 73 |  |  | 2 area(s) (2 auto) |
+| [Gil Paraibano](gil-paraibano-senado-5900.md) | PP | Senado Federal | PI | serving since 15 December 2026 | 1 |  |  |  |
 | [Gilberto Abramo](gilberto-abramo-camara-204491.md) | REPUBLICANOS | Câmara dos Deputados | MG | serving since 1 February 2019 | 99 |  |  | 2 area(s) (1 auto) |
 | [Gilberto Nascimento](gilberto-nascimento-camara-74270.md) | PODE | Câmara dos Deputados | SP | serving since 1 February 2015; 1 earlier period(s) from 1 February 2003 | 67 |  |  | 7 area(s) (7 speech) |
 | [Gilmar Machado](gilmar-machado-camara-74581.md) | PT | Câmara dos Deputados | MG | serving since 15 September 2026; 1 earlier period(s) from 1 February 2003 | 4 |  |  | 4 area(s) (4 speech) |
@@ -715,7 +716,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Gilvam Borges](gilvam-borges-senado-30.md) | MDB | Senado Federal | AP |  | 3 |  |  |  |
 | [Gilvan da Federal](gilvan-da-federal-camara-220526.md) | PL | Câmara dos Deputados | ES | serving since 4 August 2025; 1 earlier period(s) from 1 February 2023 | 40 |  |  | 5 area(s) (4 speech) |
 | [Gilvan Maximo](gilvan-maximo-camara-220531.md) | REPUBLICANOS | Câmara dos Deputados | DF |  | 20 |  |  | 1 area(s) (1 auto) |
-| [Giordano](giordano-senado-6008.md) | PODE | Senado Federal | SP | serving since 31 March 2021 | 9 |  |  |  |
+| [Giordano](giordano-senado-6008.md) | PODE | Senado Federal | SP | serving since 31 March 2021 | 10 |  |  |  |
 | [Giovani Cherini](giovani-cherini-camara-160673.md) | PL | Câmara dos Deputados | RS | serving since 1 February 2011 | 132 |  |  | 8 area(s) (7 speech) |
 | [Giovani Feltes](giovani-feltes-camara-178996.md) | MDB | Câmara dos Deputados | RS |  | 82 |  |  | 2 area(s) (2 auto) |
 | [Giovanni Queiroz](giovanni-queiroz-camara-74077.md) | PDT | Câmara dos Deputados | PA |  | 5 |  |  |  |
@@ -749,7 +750,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Gustavo Gayer](gustavo-gayer-camara-220568.md) | PL | Câmara dos Deputados | GO | serving since 1 February 2023 | 40 |  |  | 8 area(s) (7 speech) |
 | [Gustinho Ribeiro](gustinho-ribeiro-camara-204408.md) | PP | Câmara dos Deputados | SE | serving since 1 February 2019 | 108 |  |  | 3 area(s) (2 auto) |
 | [Gutemberg Reis](gutemberg-reis-camara-204456.md) | MDB | Câmara dos Deputados | RJ | serving since 1 February 2019 | 106 |  |  | 4 area(s) (3 auto) |
-| [Hamilton Mourão](hamilton-mourao-senado-6341.md) | REPUBLICANOS | Senado Federal | RS | serving since 1 February 2023 | 7 |  |  | 2 area(s) (2 speech) |
+| [Hamilton Mourão](hamilton-mourao-senado-6341.md) | REPUBLICANOS | Senado Federal | RS | serving since 1 February 2023 | 8 |  |  | 2 area(s) (2 speech) |
 | [Haroldo Cathedral](haroldo-cathedral-camara-204465.md) | PSD | Câmara dos Deputados | RR |  | 60 |  |  | 1 area(s) (1 auto) |
 | [Heitor Freire](heitor-freire-camara-204548.md) | UNIÃO | Câmara dos Deputados | CE |  | 65 |  |  | 1 area(s) (1 speech) |
 | [Heitor Schuch](heitor-schuch-camara-178964.md) | PSD | Câmara dos Deputados | RS | serving since 1 February 2015 | 97 |  |  | 4 area(s) (3 auto) |
@@ -784,7 +785,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Hugo Leal](hugo-leal-camara-141450.md) | PSD | Câmara dos Deputados | RJ | serving since 30 January 2024; 5 earlier period(s) from 1 February 2007 | 111 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Hugo Motta](hugo-motta-camara-160674.md) | REPUBLICANOS | Câmara dos Deputados | PB | serving since 1 February 2011 | 78 |  |  | 4 area(s) (3 speech, 1 auto) |
 | [Hugo Napoleão](hugo-napoleao-camara-160974.md) | PSD | Câmara dos Deputados | PI |  | 2 |  |  |  |
-| [Humberto Costa](humberto-costa-senado-5008.md) | PT | Senado Federal | PE | serving since 1 February 2011 | 18 |  |  | 9 area(s) (9 speech) |
+| [Humberto Costa](humberto-costa-senado-5008.md) | PT | Senado Federal | PE | serving since 1 February 2011 | 19 |  |  | 9 area(s) (9 speech) |
 | [Humberto Souto](humberto-souto-camara-74662.md) | PPS | Câmara dos Deputados | MG |  | 4 |  |  |  |
 | [Ibsen Pinheiro](ibsen-pinheiro-camara-133853.md) | PMDB | Câmara dos Deputados | RS |  | 1 |  |  |  |
 | [Icaro de Valmir](icaro-de-valmir-camara-220563.md) | REPUBLICANOS | Câmara dos Deputados | SE | serving since 4 November 2024; 1 earlier period(s) from 1 February 2023 | 40 |  |  | 4 area(s) (3 speech) |
@@ -794,12 +795,12 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Igor Timo](igor-timo-camara-204508.md) | UNIÃO | Câmara dos Deputados | MG | serving since 1 February 2019 | 88 |  |  | 3 area(s) (2 auto) |
 | [Ilacir Bicalho](ilacir-bicalho-camara-235620.md) | REPUBLICANOS | Câmara dos Deputados | MG |  | 9 |  |  | 1 area(s) |
 | [Ilderlei Cordeiro](ilderlei-cordeiro-camara-141451.md) | PPS | Câmara dos Deputados | AC |  | 1 |  |  |  |
-| [Inácio Arruda](inacio-arruda-camara-74295.md) | PCdoB | Câmara dos Deputados | CE | serving since 14 April 2026; 1 earlier period(s) from 1 February 2003 | 10 |  |  |  |
+| [Inácio Arruda](inacio-arruda-camara-74295.md) | PCdoB | Câmara dos Deputados | CE | serving since 25 November 2026; 2 earlier period(s) from 1 February 2003 | 10 |  |  |  |
 | [Inácio Arruda](inacio-arruda-senado-613.md) | PCdoB | Senado Federal | CE |  | 4 |  |  |  |
 | [Indio da Costa](indio-da-costa-camara-141389.md) | PSD | Câmara dos Deputados | RJ |  | 5 |  |  |  |
 | [Inocêncio Oliveira](inocencio-oliveira-camara-74421.md) | PR | Câmara dos Deputados | PE |  | 6 |  |  |  |
 | [Iracema Portella](iracema-portella-camara-67138.md) | PP | Câmara dos Deputados | PI |  | 54 |  |  | 3 area(s) (3 speech) |
-| [Irajá](iraja-senado-5385.md) | PSD | Senado Federal | TO | serving since 1 February 2019 | 13 |  |  | 3 area(s) (3 speech) |
+| [Irajá](iraja-senado-5385.md) | PSD | Senado Federal | TO | serving since 1 February 2019 | 14 |  |  | 3 area(s) (3 speech) |
 | [Irajá Abreu](iraja-abreu-camara-81232.md) | PSD | Câmara dos Deputados | TO |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Iran Barbosa](iran-barbosa-camara-141468.md) | PT | Câmara dos Deputados | SE |  | 1 |  |  |  |
 | [Ireneu Orth](ireneu-orth-senado-6015.md) | PP | Senado Federal | RS |  | 1 |  |  |  |
@@ -809,20 +810,20 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Isaias Silvestre](isaias-silvestre-camara-74152.md) | PSB | Câmara dos Deputados | MG |  | 1 |  |  |  |
 | [Ismael](ismael-camara-98615.md) | PL | Câmara dos Deputados | SC | serving since 1 February 2023 | 39 |  |  | 7 area(s) (6 speech) |
 | [Isnaldo Bulhões Jr.](isnaldo-bulhoes-jr-camara-204436.md) | MDB | Câmara dos Deputados | AL | serving since 1 February 2019 | 67 |  |  | 4 area(s) (1 speech, 2 auto) |
-| [Itamar Paim](itamar-paim-camara-225846.md) | PL | Câmara dos Deputados | PR | serving since 5 May 2026 | 9 |  |  | 1 area(s) |
+| [Itamar Paim](itamar-paim-camara-225846.md) | PL | Câmara dos Deputados | PR | serving since 23 November 2026; 1 earlier period(s) from 5 May 2026 | 9 |  |  | 1 area(s) |
 | [Ivan Valente](ivan-valente-camara-73531.md) | PSOL | Câmara dos Deputados | SP |  | 116 |  |  | 7 area(s) (7 speech) |
-| [Ivete da Silveira](ivete-da-silveira-senado-6010.md) | MDB | Senado Federal | SC | serving since 30 November 2024; 2 earlier period(s) from 24 August 2022 | 8 |  |  |  |
-| [Ivo Cassol](ivo-cassol-senado-5004.md) | PP | Senado Federal | RO |  | 5 |  |  | 1 area(s) (1 speech) |
+| [Ivete da Silveira](ivete-da-silveira-senado-6010.md) | MDB | Senado Federal | SC | serving since 30 November 2024; 2 earlier period(s) from 24 August 2022 | 9 |  |  |  |
+| [Ivo Cassol](ivo-cassol-senado-5004.md) | PP | Senado Federal | RO |  | 5 |  |  | 2 area(s) (2 speech) |
 | [Ivoneide Caetano](ivoneide-caetano-camara-220696.md) | PT | Câmara dos Deputados | BA | serving since 1 February 2023 | 40 |  |  | 2 area(s) (1 auto) |
 | [Ivonete Dantas](ivonete-dantas-senado-4937.md) | MDB | Senado Federal | RN |  | 1 |  |  |  |
 | [Iza Arruda](iza-arruda-camara-220670.md) | MDB | Câmara dos Deputados | PE | serving since 1 February 2023 | 31 |  |  | 3 area(s) (2 auto) |
 | [Izalci Lucas](izalci-lucas-camara-4931.md) | PSDB | Câmara dos Deputados | DF |  | 11 |  |  |  |
-| [Izalci Lucas](izalci-lucas-senado-4770.md) | PL | Senado Federal | DF | serving since 1 February 2019 | 13 |  |  |  |
+| [Izalci Lucas](izalci-lucas-senado-4770.md) | PL | Senado Federal | DF | serving since 1 February 2019 | 14 |  |  |  |
 | [Izaque Silva](izaque-silva-camara-196378.md) | PSDB | Câmara dos Deputados | SP |  | 1 |  |  |  |
 | [Jack Rocha](jack-rocha-camara-220527.md) | PT | Câmara dos Deputados | ES | serving since 1 February 2023 | 48 |  |  | 7 area(s) (6 speech) |
-| [Jader Barbalho](jader-barbalho-senado-35.md) | MDB | Senado Federal | PA | serving since 7 April 2015; 2 earlier period(s) from 1 February 1995 | 18 |  |  |  |
+| [Jader Barbalho](jader-barbalho-senado-35.md) | MDB | Senado Federal | PA | serving since 7 April 2015; 2 earlier period(s) from 1 February 1995 | 19 |  |  |  |
 | [Jadyel Alencar](jadyel-alencar-camara-220697.md) | REPUBLICANOS | Câmara dos Deputados | PI | serving since 1 February 2023 | 33 |  |  | 3 area(s) (1 speech, 1 auto) |
-| [Jaime Bagattoli](jaime-bagattoli-senado-6340.md) | PL | Senado Federal | RO | serving since 1 February 2023 | 7 |  |  | 6 area(s) (6 speech) |
+| [Jaime Bagattoli](jaime-bagattoli-senado-6340.md) | PL | Senado Federal | RO | serving since 1 February 2023 | 8 |  |  | 6 area(s) (6 speech) |
 | [Jaime Martins](jaime-martins-camara-74665.md) | PROS | Câmara dos Deputados | MG |  | 11 |  |  | 2 area(s) (2 auto) |
 | [Jair Bolsonaro](jair-bolsonaro-camara-74847.md) | PSL | Câmara dos Deputados | RJ |  | 15 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Jairo Ataíde](jairo-ataide-camara-3151.md) | DEM | Câmara dos Deputados | MG |  | 5 |  |  |  |
@@ -833,10 +834,10 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Jânio Natal](janio-natal-camara-160675.md) | PRP | Câmara dos Deputados | BA |  | 1 |  |  |  |
 | [Jaqueline Cassol](jaqueline-cassol-camara-108338.md) | PP | Câmara dos Deputados | RO |  | 73 |  |  | 1 area(s) (1 auto) |
 | [Jaqueline Roriz](jaqueline-roriz-camara-97822.md) | PMN | Câmara dos Deputados | DF |  | 3 |  |  |  |
-| [Jaques Wagner](jaques-wagner-senado-581.md) | PT | Senado Federal | BA | serving since 1 February 2019 | 13 |  |  | 2 area(s) (2 speech) |
+| [Jaques Wagner](jaques-wagner-senado-581.md) | PT | Senado Federal | BA | serving since 1 February 2019 | 14 |  |  | 2 area(s) (2 speech) |
 | [Jarbas Vasconcelos](jarbas-vasconcelos-camara-131943.md) | MDB | Câmara dos Deputados | PE |  | 6 |  |  |  |
 | [Jarbas Vasconcelos](jarbas-vasconcelos-senado-4545.md) | MDB | Senado Federal | PE |  | 10 |  |  |  |
-| [Jayme Campos](jayme-campos-senado-4531.md) | UNIÃO | Senado Federal | MT | serving since 30 July 2022; 4 earlier period(s) from 1 February 2007 | 17 |  |  | 4 area(s) (3 speech, 1 auto) |
+| [Jayme Campos](jayme-campos-senado-4531.md) | UNIÃO | Senado Federal | MT | serving since 30 July 2022; 4 earlier period(s) from 1 February 2007 | 18 |  |  | 4 area(s) (3 speech, 1 auto) |
 | [Jean Wyllys](jean-wyllys-camara-160672.md) | PSOL | Câmara dos Deputados | RJ |  | 8 |  |  | 2 area(s) (2 speech) |
 | [Jean-Paul Prates](jean-paul-prates-senado-5627.md) | PT | Senado Federal | RN |  | 6 |  |  |  |
 | [Jeferson Rodrigues](jeferson-rodrigues-camara-220567.md) | PSDB | Câmara dos Deputados | GO | serving since 11 April 2024; 1 earlier period(s) from 1 February 2023 | 27 |  |  | 3 area(s) (1 speech, 1 auto) |
@@ -856,7 +857,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [João Arruda](joao-arruda-camara-160573.md) | MDB | Câmara dos Deputados | PR |  | 11 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [João Bittar](joao-bittar-camara-141457.md) | DEM | Câmara dos Deputados | MG |  | 2 |  |  |  |
 | [João Campos](joao-campos-camara-74366.md) | REPUBLICANOS | Câmara dos Deputados | GO |  | 93 |  |  | 6 area(s) (5 speech, 1 auto) |
-| [João Capiberibe](joao-capiberibe-senado-3394.md) | PSB | Senado Federal | AP |  | 5 |  |  | 1 area(s) (1 auto) |
+| [João Capiberibe](joao-capiberibe-senado-3394.md) | PSB | Senado Federal | AP |  | 5 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [João Carlos](joao-carlos-camara-235869.md) | REPUBLICANOS | Câmara dos Deputados | AM |  | 10 |  |  | 1 area(s) |
 | [João Carlos Bacelar](joao-carlos-bacelar-camara-141458.md) | PL | Câmara dos Deputados | BA | serving since 3 June 2013; 1 earlier period(s) from 1 February 2007 | 73 |  |  | 2 area(s) (1 auto) |
 | [João Castelo](joao-castelo-camara-74445.md) | PSDB | Câmara dos Deputados | MA |  | 7 |  |  | 1 area(s) (1 auto) |
@@ -902,10 +903,10 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Jorge Braz](jorge-braz-camara-205550.md) | REPUBLICANOS | Câmara dos Deputados | RJ | serving since 1 February 2019 | 110 |  |  | 4 area(s) (3 auto) |
 | [Jorge Côrte Real](jorge-corte-real-camara-160572.md) | PTB | Câmara dos Deputados | PE |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Jorge Goetten](jorge-goetten-camara-214694.md) | REPUBLICANOS | Câmara dos Deputados | SC | serving since 24 August 2025; 2 earlier period(s) from 6 October 2020 | 60 |  |  | 4 area(s) (1 speech, 2 auto) |
-| [Jorge Kajuru](jorge-kajuru-senado-5895.md) | PSB | Senado Federal | GO | serving since 1 February 2019 | 13 |  |  | 6 area(s) (6 speech) |
+| [Jorge Kajuru](jorge-kajuru-senado-5895.md) | PSB | Senado Federal | GO | serving since 1 February 2019 | 14 |  |  | 6 area(s) (6 speech) |
 | [Jorge Khoury](jorge-khoury-camara-74552.md) | DEM | Câmara dos Deputados | BA |  | 1 |  |  |  |
 | [Jorge Pinheiro](jorge-pinheiro-camara-73569.md) | PRB | Câmara dos Deputados | DF |  | 1 |  |  |  |
-| [Jorge Seif](jorge-seif-senado-6342.md) | PL | Senado Federal | SC | serving since 2 September 2026; 1 earlier period(s) from 1 February 2023 | 7 |  |  | 7 area(s) (7 speech) |
+| [Jorge Seif](jorge-seif-senado-6342.md) | PL | Senado Federal | SC | serving since 2 September 2026; 1 earlier period(s) from 1 February 2023 | 8 |  |  | 7 area(s) (7 speech) |
 | [Jorge Solla](jorge-solla-camara-178857.md) | PT | Câmara dos Deputados | BA | serving since 1 February 2015 | 110 |  |  | 6 area(s) (4 speech, 1 auto) |
 | [Jorge Tadeu Mudalen](jorge-tadeu-mudalen-camara-73535.md) | DEM | Câmara dos Deputados | SP |  | 11 |  |  | 2 area(s) (2 speech) |
 | [Jorge Viana](jorge-viana-senado-4990.md) | PT | Senado Federal | AC |  | 5 |  |  | 1 area(s) (1 speech) |
@@ -987,7 +988,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Jurandil Juarez](jurandil-juarez-camara-74346.md) | PMDB | Câmara dos Deputados | AP |  | 1 |  |  |  |
 | [Jurandy Loureiro](jurandy-loureiro-camara-141475.md) | PSC | Câmara dos Deputados | ES |  | 3 |  |  |  |
 | [Juscelino Filho](juscelino-filho-camara-178886.md) | PSDB | Câmara dos Deputados | MA | serving since 9 April 2025; 3 earlier period(s) from 1 February 2015 | 84 |  |  | 3 area(s) (2 auto) |
-| [Jussara Lima](jussara-lima-senado-6369.md) | PSD | Senado Federal | PI | serving since 6 May 2026; 3 earlier period(s) from 6 February 2023 | 7 |  |  |  |
+| [Jussara Lima](jussara-lima-senado-6369.md) | PSD | Senado Federal | PI | serving since 25 November 2026; 4 earlier period(s) from 6 February 2023 | 8 |  |  |  |
 | [Jutahy Junior](jutahy-junior-camara-74570.md) | PSDB | Câmara dos Deputados | BA |  | 9 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Kaio Maniçoba](kaio-manicoba-camara-178918.md) | SD | Câmara dos Deputados | PE |  | 6 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Kátia Abreu](katia-abreu-senado-1249.md) | PP | Senado Federal | TO |  | 10 |  |  | 2 area(s) (2 auto) |
@@ -998,7 +999,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Kim Kataguiri](kim-kataguiri-camara-204536.md) | MISSÃO | Câmara dos Deputados | SP | serving since 1 February 2019 | 84 |  |  | 6 area(s) (4 speech, 1 auto) |
 | [Lael Varella](lael-varella-camara-74742.md) | DEM | Câmara dos Deputados | MG |  | 1 |  |  |  |
 | [Laercio Oliveira](laercio-oliveira-camara-151208.md) | PP | Câmara dos Deputados | SE |  | 73 |  |  |  |
-| [Laércio Oliveira](laercio-oliveira-senado-4811.md) | PP | Senado Federal | SE | serving since 1 February 2023 | 7 |  |  |  |
+| [Laércio Oliveira](laercio-oliveira-senado-4811.md) | PP | Senado Federal | SE | serving since 1 February 2023 | 8 |  |  |  |
 | [Laerte Bessa](laerte-bessa-camara-141478.md) | PL | Câmara dos Deputados | DF |  | 37 |  |  | 1 area(s) (1 auto) |
 | [Lafayette de Andrada](lafayette-de-andrada-camara-98057.md) | PL | Câmara dos Deputados | MG | serving since 1 February 2019 | 85 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Lasier Martins](lasier-martins-senado-5533.md) | PODE | Senado Federal | RS |  | 10 |  |  | 2 area(s) (1 speech, 1 auto) |
@@ -1009,7 +1010,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Lázaro Botelho](lazaro-botelho-camara-141480.md) | PP | Câmara dos Deputados | TO |  | 38 |  |  | 2 area(s) (2 auto) |
 | [Leandre](leandre-camara-178832.md) | PSD | Câmara dos Deputados | PR | serving since 6 April 2026; 4 earlier period(s) from 1 February 2015 | 75 |  |  | 5 area(s) (1 speech, 3 auto) |
 | [Leandro Vilela](leandro-vilela-camara-74367.md) | PMDB | Câmara dos Deputados | GO |  | 5 |  |  |  |
-| Leany Lemos | PSB | Senado Federal | DF | serving since 6 October 2026 |  |  |  |  |
+| [Leany Lemos](leany-lemos-senado-5977.md) | PSB | Senado Federal | DF | serving since 6 October 2026 | 1 |  |  |  |
 | [Lebrão](lebrao-camara-220600.md) | UNIÃO | Câmara dos Deputados | RO |  | 16 |  |  | 1 area(s) (1 auto) |
 | [Lêda Borges](leda-borges-camara-220566.md) | REPUBLICANOS | Câmara dos Deputados | GO | serving since 1 February 2023 | 23 |  |  | 2 area(s) (1 auto) |
 | [Leda Sadala](leda-sadala-camara-204375.md) | PP | Câmara dos Deputados | AP |  | 43 |  |  | 1 area(s) (1 auto) |
@@ -1048,7 +1049,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Lourival Mendes](lourival-mendes-camara-160555.md) | PTdoB | Câmara dos Deputados | MA |  | 3 |  |  |  |
 | [Luana Costa](luana-costa-camara-81366.md) | PSC | Câmara dos Deputados | MA |  | 1 |  |  |  |
 | [Lucas Abrahao](lucas-abrahao-camara-234253.md) | REDE | Câmara dos Deputados | AP |  | 3 |  |  |  |
-| [Lucas Barreto](lucas-barreto-senado-5926.md) | PSD | Senado Federal | AP | serving since 20 April 2020; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 3 area(s) (3 speech) |
+| [Lucas Barreto](lucas-barreto-senado-5926.md) | PSD | Senado Federal | AP | serving since 20 April 2020; 1 earlier period(s) from 1 February 2019 | 14 |  |  | 3 area(s) (3 speech) |
 | [Lucas Follador](lucas-follador-camara-219592.md) | PSC | Câmara dos Deputados | RO |  | 2 |  |  |  |
 | [Lucas Gonzalez](lucas-gonzalez-camara-204523.md) | NOVO | Câmara dos Deputados | MG |  | 89 |  |  | 3 area(s) (2 speech, 1 auto) |
 | [Lucas Ramos](lucas-ramos-camara-220662.md) | PSB | Câmara dos Deputados | PE | serving since 1 February 2023 | 40 |  |  | 2 area(s) (1 auto) |
@@ -1075,7 +1076,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Lucyana Genésio](lucyana-genesio-camara-229082.md) | PDT | Câmara dos Deputados | MA |  |  |  |  |  |
 | [Luis Carlos Gomes](luis-carlos-gomes-camara-222429.md) | REPUBLICANOS | Câmara dos Deputados | RJ |  | 26 |  |  | 1 area(s) (1 auto) |
 | [Luis Carlos Heinze](luis-carlos-heinze-camara-73483.md) | PP | Câmara dos Deputados | RS |  | 15 |  |  |  |
-| [Luis Carlos Heinze](luis-carlos-heinze-senado-1186.md) | PP | Senado Federal | RS | serving since 7 August 2024; 1 earlier period(s) from 1 February 2019 | 12 |  |  |  |
+| [Luis Carlos Heinze](luis-carlos-heinze-senado-1186.md) | PP | Senado Federal | RS | serving since 7 August 2024; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
 | [Luis Miranda](luis-miranda-camara-204381.md) | REPUBLICANOS | Câmara dos Deputados | DF |  | 86 |  |  | 2 area(s) (2 auto) |
 | [Luis Tibé](luis-tibe-camara-160510.md) | AVANTE | Câmara dos Deputados | MG | serving since 31 July 2026; 1 earlier period(s) from 1 February 2011 | 66 |  |  | 3 area(s) (3 auto) |
 | [Luisa Canziani](luisa-canziani-camara-204410.md) | UNIÃO | Câmara dos Deputados | PR | serving since 1 February 2019 | 76 |  |  | 5 area(s) (3 speech, 1 auto) |
@@ -1119,7 +1120,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Macedo](macedo-camara-178867.md) | PP | Câmara dos Deputados | CE |  | 3 |  |  |  |
 | [Magda Mofatto](magda-mofatto-camara-166402.md) | PL | Câmara dos Deputados | GO | serving since 3 December 2013; 3 earlier period(s) from 13 July 2011 | 121 |  |  | 4 area(s) (3 auto) |
 | [Magela](magela-camara-74802.md) | PT | Câmara dos Deputados | DF |  | 2 |  |  |  |
-| [Magno Malta](magno-malta-senado-631.md) | PL | Senado Federal | ES | serving since 1 February 2023; 2 earlier period(s) from 1 February 2003 | 15 |  |  | 13 area(s) (13 speech) |
+| [Magno Malta](magno-malta-senado-631.md) | PL | Senado Federal | ES | serving since 1 February 2023; 2 earlier period(s) from 1 February 2003 | 16 |  |  | 13 area(s) (13 speech) |
 | [Maia Filho](maia-filho-camara-151965.md) | PP | Câmara dos Deputados | PI |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Mailza Gomes](mailza-gomes-senado-5557.md) | PP | Senado Federal | AC |  | 6 |  |  |  |
 | [Major Fabiana](major-fabiana-camara-204458.md) | PL | Câmara dos Deputados | RJ |  | 84 |  |  | 2 area(s) (2 auto) |
@@ -1135,7 +1136,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Manuela D`Ávila](manuela-d-avila-camara-141492.md) | PCdoB | Câmara dos Deputados | RS |  | 3 |  |  |  |
 | [Mão Santa](mao-santa-senado-3364.md) | PSC | Senado Federal | PI |  | 3 |  |  |  |
 | [Mara Gabrilli](mara-gabrilli-camara-160565.md) | PSDB | Câmara dos Deputados | SP |  | 5 |  |  |  |
-| [Mara Gabrilli](mara-gabrilli-senado-5376.md) | PSD | Senado Federal | SP | serving since 1 February 2019 | 13 |  |  |  |
+| [Mara Gabrilli](mara-gabrilli-senado-5376.md) | PSD | Senado Federal | SP | serving since 1 February 2019 | 14 |  |  |  |
 | [Mara Rocha](mara-rocha-camara-204471.md) | MDB | Câmara dos Deputados | AC |  | 87 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Marangoni](marangoni-camara-220648.md) | PODE | Câmara dos Deputados | SP | serving since 1 February 2023 | 34 |  |  | 3 area(s) (2 auto) |
 | [Marçal Filho](marcal-filho-camara-74124.md) | PMDB | Câmara dos Deputados | MS |  | 3 |  |  |  |
@@ -1148,7 +1149,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Marcelo Brum](marcelo-brum-camara-205863.md) | REPUBLICANOS | Câmara dos Deputados | RS |  | 68 |  |  | 2 area(s) (2 speech) |
 | [Marcelo Calero](marcelo-calero-camara-204433.md) | PSD | Câmara dos Deputados | RJ |  | 36 |  |  | 1 area(s) (1 speech) |
 | [Marcelo Castro](marcelo-castro-camara-74460.md) | MDB | Câmara dos Deputados | PI |  | 10 |  |  |  |
-| [Marcelo Castro](marcelo-castro-senado-742.md) | MDB | Senado Federal | PI | serving since 1 February 2019 | 13 |  |  |  |
+| [Marcelo Castro](marcelo-castro-senado-742.md) | MDB | Senado Federal | PI | serving since 1 February 2019 | 14 |  |  |  |
 | [Marcelo Crivella](marcelo-crivella-camara-220599.md) | REPUBLICANOS | Câmara dos Deputados | RJ | serving since 1 February 2023 | 48 |  |  |  |
 | [Marcelo Crivella](marcelo-crivella-senado-3366.md) | REPUBLICANOS | Senado Federal | RJ |  | 7 |  |  |  |
 | [Marcelo Delaroli](marcelo-delaroli-camara-195826.md) | PR | Câmara dos Deputados | RJ |  | 1 |  |  |  |
@@ -1159,7 +1160,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Marcelo Matos](marcelo-matos-camara-76287.md) | PSD | Câmara dos Deputados | RJ |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Marcelo Melo](marcelo-melo-camara-141494.md) | PMDB | Câmara dos Deputados | GO |  | 3 |  |  |  |
 | [Marcelo Moraes](marcelo-moraes-camara-133810.md) | PL | Câmara dos Deputados | RS | serving since 1 February 2019 | 105 |  |  | 4 area(s) (1 speech, 2 auto) |
-| [Marcelo Nilo](marcelo-nilo-camara-204558.md) | REPUBLICANOS | Câmara dos Deputados | BA | serving since 8 April 2026; 1 earlier period(s) from 1 February 2019 | 73 |  |  | 1 area(s) |
+| [Marcelo Nilo](marcelo-nilo-camara-204558.md) | REPUBLICANOS | Câmara dos Deputados | BA | serving since 30 November 2026; 2 earlier period(s) from 1 February 2019 | 73 |  |  | 1 area(s) |
 | [Marcelo Ortiz](marcelo-ortiz-camara-74278.md) | PODE | Câmara dos Deputados | SP |  | 3 |  |  |  |
 | [Marcelo Queiroz](marcelo-queiroz-camara-160161.md) | PSDB | Câmara dos Deputados | RJ | serving since 2 March 2026; 4 earlier period(s) from 1 February 2023 | 33 |  |  | 1 area(s) |
 | [Marcelo Ramos](marcelo-ramos-camara-204556.md) | PSD | Câmara dos Deputados | AM |  | 49 |  |  | 2 area(s) (2 speech) |
@@ -1169,7 +1170,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Marcio Alvino](marcio-alvino-camara-178983.md) | PL | Câmara dos Deputados | SP | serving since 1 February 2015 | 137 |  |  | 4 area(s) (3 auto) |
 | [Márcio Biolchi](marcio-biolchi-camara-179001.md) | MDB | Câmara dos Deputados | RS | serving since 6 April 2018; 8 earlier period(s) from 1 February 2015 | 98 |  |  | 4 area(s) (3 auto) |
 | [Marcio Bittar](marcio-bittar-camara-74363.md) | PSDB | Câmara dos Deputados | AC |  | 1 |  |  |  |
-| [Marcio Bittar](marcio-bittar-senado-285.md) | PL | Senado Federal | AC | serving since 15 October 2022; 1 earlier period(s) from 1 February 2019 | 12 |  |  |  |
+| [Marcio Bittar](marcio-bittar-senado-285.md) | PL | Senado Federal | AC | serving since 15 October 2022; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
 | [Márcio Correa](marcio-correa-camara-226410.md) | MDB | Câmara dos Deputados | GO |  | 5 |  |  |  |
 | [Márcio França](marcio-franca-camara-141497.md) | PSB | Câmara dos Deputados | SP |  | 4 |  |  |  |
 | [Márcio Honaiser](marcio-honaiser-camara-220687.md) | SOLIDARIEDADE | Câmara dos Deputados | MA | serving since 16 October 2024; 1 earlier period(s) from 1 February 2023 | 33 |  |  | 3 area(s) (2 auto) |
@@ -1190,7 +1191,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Marcos Abrão](marcos-abrao-camara-178880.md) | PPS | Câmara dos Deputados | GO |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Marcos Aurélio Sampaio](marcos-aurelio-sampaio-camara-204431.md) | MDB | Câmara dos Deputados | PI | serving since 1 February 2019 | 117 |  |  | 4 area(s) (3 auto) |
 | [Marcos Braz](marcos-braz-camara-236375.md) | PSDB | Câmara dos Deputados | RJ |  | 1 |  |  |  |
-| [Marcos do Val](marcos-do-val-senado-5942.md) | AVANTE | Senado Federal | ES | serving since 1 February 2019 | 13 |  |  | 5 area(s) (5 speech) |
+| [Marcos do Val](marcos-do-val-senado-5942.md) | AVANTE | Senado Federal | ES | serving since 1 February 2019 | 14 |  |  | 5 area(s) (5 speech) |
 | [Marcos Lima](marcos-lima-camara-74745.md) | PMDB | Câmara dos Deputados | MG |  | 2 |  |  |  |
 | [Marcos Medrado](marcos-medrado-camara-74634.md) | PODE | Câmara dos Deputados | BA |  | 5 |  |  |  |
 | [Marcos Montes](marcos-montes-camara-141500.md) | PSD | Câmara dos Deputados | MG |  | 13 |  |  | 2 area(s) (1 speech, 1 auto) |
@@ -1198,7 +1199,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Marcos Pollon](marcos-pollon-camara-220547.md) | PL | Câmara dos Deputados | MS | serving since 1 February 2023 | 47 |  |  | 7 area(s) (5 speech) |
 | [Marcos Reategui](marcos-reategui-camara-178852.md) | PSD | Câmara dos Deputados | AP |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Marcos Rogério](marcos-rogerio-camara-167722.md) | DEM | Câmara dos Deputados | RO |  | 8 |  |  |  |
-| [Marcos Rogério](marcos-rogerio-senado-5422.md) | PL | Senado Federal | RO | serving since 12 June 2023; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
+| [Marcos Rogério](marcos-rogerio-senado-5422.md) | PL | Senado Federal | RO | serving since 12 June 2023; 1 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Marcos Rotta](marcos-rotta-camara-178850.md) | PMDB | Câmara dos Deputados | AM |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Marcos Soares](marcos-soares-camara-178943.md) | PSDB | Câmara dos Deputados | RJ | serving since 1 January 2023; 4 earlier period(s) from 1 February 2015 | 64 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Marcos Tavares](marcos-tavares-camara-220604.md) | PDT | Câmara dos Deputados | RJ | serving since 1 February 2023 | 32 |  |  | 1 area(s) |
@@ -1277,7 +1278,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Miro Teixeira](miro-teixeira-camara-74862.md) | REDE | Câmara dos Deputados | RJ |  | 15 |  |  | 1 area(s) (1 speech) |
 | [Misael Varella](misael-varella-camara-178895.md) | PSD | Câmara dos Deputados | MG | serving since 1 February 2015 | 102 |  |  | 4 area(s) (3 auto) |
 | [Missionário José Olimpio](missionario-jose-olimpio-camara-160561.md) | PL | Câmara dos Deputados | SP | serving since 18 December 2025; 2 earlier period(s) from 1 February 2011 | 22 |  |  | 4 area(s) (1 speech, 2 auto) |
-| Moaceny Félix | MDB | Câmara dos Deputados | CE |  |  |  |  |  |
+| Moaceny Félix | MDB | Câmara dos Deputados | CE | serving since 10 December 2026 |  |  |  |  |
 | [Moacir Micheletto](moacir-micheletto-camara-74238.md) | PMDB | Câmara dos Deputados | PR |  | 2 |  |  |  |
 | [Moema Gramacho](moema-gramacho-camara-178859.md) | PT | Câmara dos Deputados | BA |  | 9 |  |  | 2 area(s) (2 speech) |
 | [Moises Avelino](moises-avelino-camara-139311.md) | PMDB | Câmara dos Deputados | TO |  | 3 |  |  |  |
@@ -1295,7 +1296,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Neilton Mulim](neilton-mulim-camara-141510.md) | PR | Câmara dos Deputados | RJ |  | 3 |  |  |  |
 | [Nelho Bezerra](nelho-bezerra-camara-218879.md) | UNIÃO | Câmara dos Deputados | CE |  | 15 |  |  | 1 area(s) (1 auto) |
 | [Nelinho Freitas](nelinho-freitas-camara-233218.md) | MDB | Câmara dos Deputados | CE |  | 2 |  |  |  |
-| [Nelsinho Trad](nelsinho-trad-senado-5985.md) | PSD | Senado Federal | MS | serving since 1 February 2019 | 13 |  |  | 1 area(s) (1 speech) |
+| [Nelsinho Trad](nelsinho-trad-senado-5985.md) | PSD | Senado Federal | MS | serving since 1 February 2019 | 14 |  |  | 1 area(s) (1 speech) |
 | [Nelson Barbudo](nelson-barbudo-camara-204449.md) | PODE | Câmara dos Deputados | MT | serving since 21 May 2024; 1 earlier period(s) from 1 February 2019 | 72 |  |  | 2 area(s) (1 speech) |
 | [Nelson Bornier](nelson-bornier-camara-73416.md) | PMDB | Câmara dos Deputados | RJ |  | 5 |  |  |  |
 | [Nelson Goetten](nelson-goetten-camara-141511.md) | PR | Câmara dos Deputados | SC |  | 3 |  |  |  |
@@ -1308,7 +1309,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Nely Aquino](nely-aquino-camara-220622.md) | PODE | Câmara dos Deputados | MG | serving since 19 March 2026; 1 earlier period(s) from 1 February 2023 | 39 |  |  | 3 area(s) (2 auto) |
 | [Nereu Crispim](nereu-crispim-camara-204415.md) | PSD | Câmara dos Deputados | RS |  | 84 |  |  | 2 area(s) (2 auto) |
 | [Neri Geller](neri-geller-camara-146307.md) | PP | Câmara dos Deputados | MT |  | 30 |  |  | 1 area(s) (1 auto) |
-| [Neto Carletto](neto-carletto-camara-220703.md) | AVANTE | Câmara dos Deputados | BA | serving since 1 February 2023 | 41 |  |  | 3 area(s) (1 speech, 1 auto) |
+| [Neto Carletto](neto-carletto-camara-220703.md) | PODE | Câmara dos Deputados | BA | serving since 1 February 2023 | 41 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Neucimar Fraga](neucimar-fraga-camara-74165.md) | PP | Câmara dos Deputados | ES |  | 36 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Neuto de Conto](neuto-de-conto-senado-3644.md) | MDB | Senado Federal | SC |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Newton Bonin](newton-bonin-camara-229939.md) | UNIÃO | Câmara dos Deputados | PR |  | 3 |  |  |  |
@@ -1337,10 +1338,10 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Odorico Monteiro](odorico-monteiro-camara-178868.md) | PSB | Câmara dos Deputados | CE |  | 14 |  |  | 2 area(s) (2 auto) |
 | [Ogari Pacheco](ogari-pacheco-senado-6006.md) | UNIÃO | Senado Federal | TO |  | 1 |  |  |  |
 | [Olival Marques](olival-marques-camara-204498.md) | PODE | Câmara dos Deputados | PA | serving since 1 February 2019 | 100 |  |  | 3 area(s) (2 auto) |
-| [Omar Aziz](omar-aziz-senado-5525.md) | PSD | Senado Federal | AM | serving since 1 February 2015 | 17 |  |  | 3 area(s) (2 speech, 1 auto) |
+| [Omar Aziz](omar-aziz-senado-5525.md) | PSD | Senado Federal | AM | serving since 1 February 2015 | 18 |  |  | 3 area(s) (2 speech, 1 auto) |
 | [Onofre Santo Agostini](onofre-santo-agostini-camara-160563.md) | PSD | Câmara dos Deputados | SC |  | 3 |  |  |  |
 | [Onyx Lorenzoni](onyx-lorenzoni-camara-74399.md) | PL | Câmara dos Deputados | RS |  | 18 |  |  | 2 area(s) (1 speech, 1 auto) |
-| [Oriovisto Guimarães](oriovisto-guimaraes-senado-5924.md) | PSDB | Senado Federal | PR | serving since 1 February 2019 | 13 |  |  | 1 area(s) (1 speech) |
+| [Oriovisto Guimarães](oriovisto-guimaraes-senado-5924.md) | PSDB | Senado Federal | PR | serving since 1 February 2019 | 14 |  |  | 1 area(s) (1 speech) |
 | [Orlando Silva](orlando-silva-camara-178987.md) | PCdoB | Câmara dos Deputados | SP | serving since 3 February 2025; 2 earlier period(s) from 1 February 2015 | 104 |  |  | 9 area(s) (7 speech) |
 | [Osires Damaso](osires-damaso-camara-204363.md) | PSC | Câmara dos Deputados | TO |  | 79 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Osmar Bertoldi](osmar-bertoldi-camara-180545.md) | DEM | Câmara dos Deputados | PR |  | 4 |  |  |  |
@@ -1354,7 +1355,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Otoni de Paula](otoni-de-paula-camara-204441.md) | PSD | Câmara dos Deputados | RJ | serving since 1 February 2019 | 95 |  |  | 11 area(s) (10 speech) |
 | [Otoniel Lima](otoniel-lima-camara-160540.md) | PRB | Câmara dos Deputados | SP |  | 3 |  |  |  |
 | [Ottaci Nascimento](ottaci-nascimento-camara-204475.md) | SOLIDARIEDADE | Câmara dos Deputados | RR |  | 58 |  |  | 2 area(s) (2 auto) |
-| [Otto Alencar](otto-alencar-senado-5523.md) | PSD | Senado Federal | BA | serving since 1 February 2015 | 17 |  |  | 3 area(s) (2 speech, 1 auto) |
+| [Otto Alencar](otto-alencar-senado-5523.md) | PSD | Senado Federal | BA | serving since 1 February 2015 | 18 |  |  | 3 area(s) (2 speech, 1 auto) |
 | [Otto Alencar Filho](otto-alencar-filho-camara-204573.md) | PSD | Câmara dos Deputados | BA |  | 99 |  |  | 4 area(s) (4 auto) |
 | [Oziel Oliveira](oziel-oliveira-camara-160650.md) | PDT | Câmara dos Deputados | BA |  | 2 |  |  |  |
 | [Padovani](padovani-camara-220706.md) | PP | Câmara dos Deputados | PR | serving since 9 October 2026; 1 earlier period(s) from 1 February 2023 | 26 |  |  | 3 area(s) (2 speech, 1 auto) |
@@ -1403,7 +1404,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Paulo Magalhães](paulo-magalhaes-camara-74574.md) | PSD | Câmara dos Deputados | BA | serving since 1 February 2023; 6 earlier period(s) from 1 February 2003 | 134 |  |  | 4 area(s) (3 auto) |
 | [Paulo Maluf](paulo-maluf-camara-132056.md) | PP | Câmara dos Deputados | SP |  | 5 |  |  |  |
 | [Paulo Marinho Jr](paulo-marinho-jr-camara-128760.md) | PL | Câmara dos Deputados | MA |  | 31 |  |  | 2 area(s) (1 auto) |
-| [Paulo Paim](paulo-paim-senado-825.md) | PT | Senado Federal | RS | serving since 1 February 2003 | 21 |  |  | 8 area(s) (7 speech, 1 auto) |
+| [Paulo Paim](paulo-paim-senado-825.md) | PT | Senado Federal | RS | serving since 1 February 2003 | 22 |  |  | 8 area(s) (7 speech, 1 auto) |
 | [Paulo Piau](paulo-piau-camara-141519.md) | PMDB | Câmara dos Deputados | MG |  | 4 |  |  |  |
 | [Paulo Pimenta](paulo-pimenta-camara-74400.md) | PT | Câmara dos Deputados | RS | serving since 14 January 2025; 2 earlier period(s) from 1 February 2003 | 92 |  |  | 5 area(s) (3 speech, 2 auto) |
 | [Paulo Ramos](paulo-ramos-camara-133968.md) | PDT | Câmara dos Deputados | RJ |  | 67 |  |  | 1 area(s) (1 auto) |
@@ -1445,7 +1446,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Pinheirinho](pinheirinho-camara-204524.md) | PP | Câmara dos Deputados | MG | serving since 1 February 2019 | 88 |  |  | 4 area(s) (3 auto) |
 | [Pinto Itamaraty](pinto-itamaraty-camara-141465.md) | PSDB | Câmara dos Deputados | MA |  | 1 |  |  |  |
 | [Plínio Valério](plinio-valerio-camara-172711.md) | PSDB | Câmara dos Deputados | AM |  | 1 |  |  |  |
-| [Plínio Valério](plinio-valerio-senado-5502.md) | PSDB | Senado Federal | AM | serving since 1 February 2019 | 13 |  |  |  |
+| [Plínio Valério](plinio-valerio-senado-5502.md) | PSDB | Senado Federal | AM | serving since 1 February 2019 | 14 |  |  |  |
 | [Policarpo](policarpo-camara-162174.md) | PT | Câmara dos Deputados | DF |  | 2 |  |  |  |
 | [Policial Katia Sastre](policial-katia-sastre-camara-204529.md) | PL | Câmara dos Deputados | SP |  | 80 |  |  | 2 area(s) (2 auto) |
 | [Pollyana Gama](pollyana-gama-camara-195997.md) | PPS | Câmara dos Deputados | SP |  | 1 |  |  |  |
@@ -1462,7 +1463,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Professor Setimo](professor-setimo-camara-141543.md) | PMDB | Câmara dos Deputados | MA |  | 5 |  |  |  |
 | [Professor Victório Galli](professor-victorio-galli-camara-148134.md) | PSL | Câmara dos Deputados | MT |  | 8 |  |  | 3 area(s) (3 speech) |
 | [Professora Dayane Pimentel](professora-dayane-pimentel-camara-204565.md) | UNIÃO | Câmara dos Deputados | BA |  | 83 |  |  | 2 area(s) (2 auto) |
-| [Professora Dorinha Seabra](professora-dorinha-seabra-senado-5386.md) | UNIÃO | Senado Federal | TO | serving since 1 February 2023 | 7 |  |  | 4 area(s) (4 speech) |
+| [Professora Dorinha Seabra](professora-dorinha-seabra-senado-5386.md) | UNIÃO | Senado Federal | TO | serving since 1 February 2023 | 8 |  |  | 4 area(s) (4 speech) |
 | [Professora Dorinha Seabra Rezende](professora-dorinha-seabra-rezende-camara-160639.md) | UNIÃO | Câmara dos Deputados | TO |  | 69 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Professora Goreth](professora-goreth-camara-220580.md) | PDT | Câmara dos Deputados | AP |  | 15 |  |  | 1 area(s) (1 auto) |
 | [Professora Luciene Cavalcante](professora-luciene-cavalcante-camara-221338.md) | PSOL | Câmara dos Deputados | SP | serving since 3 February 2023 | 40 |  |  | 4 area(s) (1 speech, 2 auto) |
@@ -1483,7 +1484,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Raimundo Gomes de Matos](raimundo-gomes-de-matos-camara-74216.md) | PSDB | Câmara dos Deputados | CE |  | 12 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Raimundo Lira](raimundo-lira-senado-2207.md) | PSD | Senado Federal | PB |  | 4 |  |  | 1 area(s) (1 auto) |
 | [Raimundo Santos](raimundo-santos-camara-74084.md) | PSD | Câmara dos Deputados | PA | serving since 1 February 2023; 1 earlier period(s) from 1 February 2003 | 42 |  |  | 4 area(s) (3 speech) |
-| [Randolfe Rodrigues](randolfe-rodrigues-senado-5012.md) | PT | Senado Federal | AP | serving since 1 February 2011 | 18 |  |  | 4 area(s) (4 speech) |
+| [Randolfe Rodrigues](randolfe-rodrigues-senado-5012.md) | PT | Senado Federal | AP | serving since 1 February 2011 | 19 |  |  | 4 area(s) (4 speech) |
 | [Raniery Paulino](raniery-paulino-camara-115200.md) | REPUBLICANOS | Câmara dos Deputados | PB |  | 2 |  |  |  |
 | [Raquel Muniz](raquel-muniz-camara-178998.md) | PSD | Câmara dos Deputados | MG |  | 7 |  |  | 1 area(s) (1 auto) |
 | [Ratinho Junior](ratinho-junior-camara-141403.md) | PSC | Câmara dos Deputados | PR |  | 4 |  |  |  |
@@ -1491,7 +1492,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Raul Jungmann](raul-jungmann-camara-74048.md) | PPS | Câmara dos Deputados | PE |  | 8 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Raul Lima](raul-lima-camara-160656.md) | PP | Câmara dos Deputados | RR |  | 2 |  |  |  |
 | [Rebecca Garcia](rebecca-garcia-camara-141525.md) | PP | Câmara dos Deputados | AM |  | 4 |  |  |  |
-| [Regina Sousa](regina-sousa-senado-5182.md) | PT | Senado Federal | PI |  | 4 |  |  | 1 area(s) (1 auto) |
+| [Regina Sousa](regina-sousa-senado-5182.md) | PT | Senado Federal | PI |  | 4 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Reginaldo Lopes](reginaldo-lopes-camara-74161.md) | PT | Câmara dos Deputados | MG | serving since 1 February 2003 | 93 |  |  | 7 area(s) (5 speech, 1 auto) |
 | [Reginete Bispo](reginete-bispo-camara-221378.md) | PT | Câmara dos Deputados | RS |  | 19 |  |  | 1 area(s) (1 speech) |
 | [Regis de Oliveira](regis-de-oliveira-camara-73556.md) | PSC | Câmara dos Deputados | SP |  | 3 |  |  |  |
@@ -1503,9 +1504,9 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Reinhold Stephanes](reinhold-stephanes-camara-73786.md) | PSD | Câmara dos Deputados | PR |  | 4 |  |  |  |
 | [Rejane Dias](rejane-dias-camara-178925.md) | PT | Câmara dos Deputados | PI |  | 66 |  |  | 1 area(s) (1 auto) |
 | [Remídio Monai](remidio-monai-camara-178960.md) | PR | Câmara dos Deputados | RR |  | 6 |  |  | 1 area(s) (1 auto) |
-| [Renan Calheiros](renan-calheiros-senado-70.md) | MDB | Senado Federal | AL | serving since 1 October 2022; 2 earlier period(s) from 1 February 1995 | 20 |  |  | 4 area(s) (2 speech, 2 auto) |
+| [Renan Calheiros](renan-calheiros-senado-70.md) | MDB | Senado Federal | AL | serving since 1 October 2022; 2 earlier period(s) from 1 February 1995 | 21 |  |  | 4 area(s) (2 speech, 2 auto) |
 | [Renan Filho](renan-filho-camara-160623.md) | PMDB | Câmara dos Deputados | AL |  | 1 |  |  |  |
-| Renan Filho | MDB | Senado Federal | AL | serving since 1 April 2026; 2 earlier period(s) from 1 February 2023 |  |  |  |  |
+| [Renan Filho](renan-filho-senado-5207.md) | MDB | Senado Federal | AL | serving since 1 April 2026; 2 earlier period(s) from 1 February 2023 | 1 |  |  |  |
 | [Renata Abreu](renata-abreu-camara-178989.md) | PODE | Câmara dos Deputados | SP | serving since 15 October 2026; 5 earlier period(s) from 1 February 2015 | 105 |  |  | 3 area(s) (2 auto) |
 | [Renato Andrade](renato-andrade-camara-171620.md) | PP | Câmara dos Deputados | MG |  | 2 |  |  |  |
 | [Renato Casagrande](renato-casagrande-senado-3868.md) | PSB | Senado Federal | ES |  | 3 |  |  | 1 area(s) (1 auto) |
@@ -1513,7 +1514,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Renilce Nicodemos](renilce-nicodemos-camara-153423.md) | MDB | Câmara dos Deputados | PA | serving since 1 February 2023 | 25 |  |  | 2 area(s) (1 auto) |
 | [Renildo Calheiros](renildo-calheiros-camara-73801.md) | PCdoB | Câmara dos Deputados | PE | serving since 1 February 2019; 1 earlier period(s) from 1 February 2003 | 105 |  |  | 5 area(s) (2 speech, 1 auto) |
 | [Renzo Braz](renzo-braz-camara-160654.md) | PP | Câmara dos Deputados | MG |  | 7 |  |  |  |
-| Renzo Braz | PP | Senado Federal | MG | serving since 30 September 2026 |  |  |  |  |
+| [Renzo Braz](renzo-braz-senado-5257.md) | PP | Senado Federal | MG | serving since 30 September 2026 | 1 |  |  |  |
 | [Ribamar Alves](ribamar-alves-camara-74027.md) | PSB | Câmara dos Deputados | MA |  | 3 |  |  |  |
 | [Ribamar Silva](ribamar-silva-camara-175765.md) | PODE | Câmara dos Deputados | SP | serving since 18 December 2024 | 24 |  |  | 2 area(s) (1 auto) |
 | [Ribeiro Neto](ribeiro-neto-camara-235088.md) | SOLIDARIEDADE | Câmara dos Deputados | MA |  | 11 |  |  | 1 area(s) |
@@ -1523,7 +1524,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ricardo Barros](ricardo-barros-camara-73788.md) | PP | Câmara dos Deputados | PR | serving since 19 March 2025; 6 earlier period(s) from 1 February 2003 | 95 |  |  | 4 area(s) (2 speech, 1 auto) |
 | [Ricardo Berzoini](ricardo-berzoini-camara-74793.md) | PT | Câmara dos Deputados | SP |  | 5 |  |  |  |
 | [Ricardo da Karol](ricardo-da-karol-camara-215042.md) | PDT | Câmara dos Deputados | RJ |  | 60 |  |  | 2 area(s) (2 auto) |
-| [Ricardo Ferraço](ricardo-ferraco-senado-635.md) | PSDB | Senado Federal | ES |  | 5 |  |  | 1 area(s) (1 auto) |
+| [Ricardo Ferraço](ricardo-ferraco-senado-635.md) | PSDB | Senado Federal | ES |  | 5 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Ricardo Franco](ricardo-franco-senado-5635.md) | DEM | Senado Federal | SE |  | 3 |  |  |  |
 | [Ricardo Galvão](ricardo-galvao-camara-234310.md) | REDE | Câmara dos Deputados | SP |  | 9 |  |  | 1 area(s) (1 auto) |
 | [Ricardo Guidi](ricardo-guidi-camara-204362.md) | PL | Câmara dos Deputados | SC | serving since 2 November 2024; 3 earlier period(s) from 1 February 2019 | 101 |  |  | 4 area(s) (3 auto) |
@@ -1537,7 +1538,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ricardo Tripoli](ricardo-tripoli-camara-141472.md) | PSDB | Câmara dos Deputados | SP |  | 7 |  |  | 2 area(s) (2 auto) |
 | [Rita Camata](rita-camata-camara-74777.md) | PSDB | Câmara dos Deputados | ES |  | 3 |  |  |  |
 | [Robério Monteiro](roberio-monteiro-camara-204489.md) | PSB | Câmara dos Deputados | CE | serving since 21 June 2024; 3 earlier period(s) from 1 February 2019 | 89 |  |  | 1 area(s) |
-| [Roberta Acioly](roberta-acioly-senado-6025.md) | REPUBLICANOS | Senado Federal | RR | serving since 11 March 2026 | 1 |  |  |  |
+| [Roberta Acioly](roberta-acioly-senado-6025.md) | REPUBLICANOS | Senado Federal | RR | serving since 11 March 2026 | 2 |  |  |  |
 | [Roberta Roma](roberta-roma-camara-220693.md) | PL | Câmara dos Deputados | BA | serving since 1 February 2023 | 32 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Roberth Bringel](roberth-bringel-senado-5892.md) | UNIÃO | Senado Federal | MA |  | 1 |  |  |  |
 | [Roberto Alves](roberto-alves-camara-152610.md) | REPUBLICANOS | Câmara dos Deputados | SP |  | 65 |  |  | 3 area(s) (3 speech) |
@@ -1553,7 +1554,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Roberto Monteiro Pai](roberto-monteiro-pai-camara-220613.md) | PL | Câmara dos Deputados | RJ | serving since 1 February 2023 | 28 |  |  | 6 area(s) (5 speech, 1 auto) |
 | [Roberto Muniz](roberto-muniz-senado-5052.md) | PP | Senado Federal | BA |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Roberto Pessoa](roberto-pessoa-camara-74305.md) | PSDB | Câmara dos Deputados | CE |  | 15 |  |  |  |
-| [Roberto Requião](roberto-requiao-senado-72.md) | MDB | Senado Federal | PR |  | 5 |  |  | 1 area(s) (1 auto) |
+| [Roberto Requião](roberto-requiao-senado-72.md) | MDB | Senado Federal | PR |  | 5 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [Roberto Rocha](roberto-rocha-camara-74209.md) | PSDB | Câmara dos Deputados | MA |  | 1 |  |  |  |
 | [Roberto Rocha](roberto-rocha-senado-677.md) | PTB | Senado Federal | MA |  | 10 |  |  |  |
 | [Roberto Sales](roberto-sales-camara-178944.md) | DEM | Câmara dos Deputados | RJ |  | 5 |  |  | 2 area(s) (2 auto) |
@@ -1582,17 +1583,17 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Rodrigo Valadares](rodrigo-valadares-camara-165470.md) | PL | Câmara dos Deputados | SE | serving since 1 February 2023 | 44 |  |  | 6 area(s) (5 speech) |
 | [Rogéria Santos](rogeria-santos-camara-220695.md) | REPUBLICANOS | Câmara dos Deputados | BA | serving since 1 February 2023 | 43 |  |  | 6 area(s) (3 speech, 2 auto) |
 | [Rogério Carvalho](rogerio-carvalho-camara-160568.md) | PT | Câmara dos Deputados | SE |  | 1 |  |  |  |
-| [Rogério Carvalho](rogerio-carvalho-senado-5352.md) | PT | Senado Federal | SE | serving since 1 February 2019 | 13 |  |  |  |
+| [Rogério Carvalho](rogerio-carvalho-senado-5352.md) | PT | Senado Federal | SE | serving since 1 February 2019 | 14 |  |  |  |
 | [Rogério Correia](rogerio-correia-camara-204480.md) | PT | Câmara dos Deputados | MG | serving since 1 February 2019 | 113 |  |  | 6 area(s) (5 speech) |
 | [Rogerio Lisboa](rogerio-lisboa-camara-141534.md) | DEM | Câmara dos Deputados | RJ |  | 2 |  |  |  |
 | [Rogério Marinho](rogerio-marinho-camara-141535.md) | PSDB | Câmara dos Deputados | RN |  | 11 |  |  |  |
-| [Rogerio Marinho](rogerio-marinho-senado-4694.md) | PL | Senado Federal | RN | serving since 18 October 2024; 1 earlier period(s) from 1 February 2023 | 7 |  |  |  |
+| [Rogerio Marinho](rogerio-marinho-senado-4694.md) | PL | Senado Federal | RN | serving since 18 October 2024; 1 earlier period(s) from 1 February 2023 | 8 |  |  |  |
 | [Rogério Peninha Mendonça](rogerio-peninha-mendonca-camara-160651.md) | MDB | Câmara dos Deputados | SC |  | 74 |  |  | 4 area(s) (4 auto) |
 | [Rogério Rosso](rogerio-rosso-camara-160426.md) | PSD | Câmara dos Deputados | DF |  | 9 |  |  | 1 area(s) (1 auto) |
 | [Roman](roman-camara-178930.md) | PP | Câmara dos Deputados | PR |  | 68 |  |  | 3 area(s) (3 auto) |
 | [Romário](romario-camara-160597.md) | PSB | Câmara dos Deputados | RJ |  | 3 |  |  |  |
-| [Romário](romario-senado-5322.md) | S/Partido | Senado Federal | RJ | serving since 10 April 2026; 1 earlier period(s) from 1 February 2015 | 15 |  |  |  |
-| [Romero Jucá](romero-juca-senado-73.md) | MDB | Senado Federal | RR |  | 8 |  |  | 2 area(s) (2 auto) |
+| [Romário](romario-senado-5322.md) | S/Partido | Senado Federal | RJ | serving since 10 April 2026; 1 earlier period(s) from 1 February 2015 | 16 |  |  |  |
+| [Romero Jucá](romero-juca-senado-73.md) | MDB | Senado Federal | RR |  | 8 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Romero Rodrigues](romero-rodrigues-camara-160629.md) | PODE | Câmara dos Deputados | PB | serving since 6 November 2026; 3 earlier period(s) from 1 February 2011 | 44 |  |  | 3 area(s) (2 auto) |
 | [Romeu Tuma](romeu-tuma-senado-74.md) | PTB | Senado Federal | SP |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Rômulo Gouveia](romulo-gouveia-camara-141536.md) | PSD | Câmara dos Deputados | PB |  | 8 |  |  | 1 area(s) (1 auto) |
@@ -1659,9 +1660,9 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Sergio Guerra](sergio-guerra-camara-74435.md) | PSDB | Câmara dos Deputados | PE |  | 1 |  |  |  |
 | [Sergio Guerra](sergio-guerra-senado-735.md) | PSDB | Senado Federal | PE |  | 3 |  |  |  |
 | [Sérgio Moraes](sergio-moraes-camara-141542.md) | PTB | Câmara dos Deputados | RS |  | 10 |  |  |  |
-| [Sergio Moro](sergio-moro-senado-6331.md) | PL | Senado Federal | PR | serving since 1 February 2023 | 7 |  |  | 4 area(s) (4 speech) |
+| [Sergio Moro](sergio-moro-senado-6331.md) | PL | Senado Federal | PR | serving since 1 February 2023 | 8 |  |  | 4 area(s) (4 speech) |
 | [Sergio Petecão](sergio-petecao-camara-141541.md) | PMN | Câmara dos Deputados | AC |  | 3 |  |  |  |
-| [Sérgio Petecão](sergio-petecao-senado-4560.md) | PSD | Senado Federal | AC | serving since 4 November 2022; 1 earlier period(s) from 1 February 2011 | 17 |  |  |  |
+| [Sérgio Petecão](sergio-petecao-senado-4560.md) | PSD | Senado Federal | AC | serving since 4 November 2022; 1 earlier period(s) from 1 February 2011 | 18 |  |  |  |
 | [Sérgio Reis](sergio-reis-camara-178991.md) | PRB | Câmara dos Deputados | SP |  | 6 |  |  | 1 area(s) (1 auto) |
 | [Sergio Santos Rodrigues](sergio-santos-rodrigues-camara-77003.md) | PODE | Câmara dos Deputados | MG |  | 2 |  |  |  |
 | [Sergio Souza](sergio-souza-camara-178933.md) | MDB | Câmara dos Deputados | PR | serving since 1 February 2015 | 110 |  |  |  |
@@ -1699,11 +1700,11 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Sônia Guajajara](sonia-guajajara-camara-220643.md) | PSOL | Câmara dos Deputados | SP | serving since 31 March 2026; 1 earlier period(s) from 1 February 2023 | 9 |  |  | 1 area(s) |
 | [Sonize Barbosa](sonize-barbosa-camara-220575.md) | PL | Câmara dos Deputados | AP |  | 9 |  |  |  |
 | [Soraya Santos](soraya-santos-camara-178946.md) | PL | Câmara dos Deputados | RJ | serving since 1 February 2015 | 84 |  |  | 5 area(s) (4 speech) |
-| [Soraya Thronicke](soraya-thronicke-senado-5988.md) | PSB | Senado Federal | MS | serving since 1 February 2019 | 13 |  |  | 5 area(s) (5 speech) |
+| [Soraya Thronicke](soraya-thronicke-senado-5988.md) | PSB | Senado Federal | MS | serving since 1 February 2019 | 14 |  |  | 5 area(s) (5 speech) |
 | [Sóstenes Cavalcante](sostenes-cavalcante-camara-178947.md) | PL | Câmara dos Deputados | RJ | serving since 1 February 2015 | 99 |  |  | 9 area(s) (8 speech) |
 | [Stefano Aguiar](stefano-aguiar-camara-92776.md) | PSD | Câmara dos Deputados | MG | serving since 16 July 2013; 3 earlier period(s) from 24 February 2011 | 95 |  |  | 6 area(s) (5 speech) |
 | [Stepan Nercessian](stepan-nercessian-camara-160627.md) | PPS | Câmara dos Deputados | RJ |  | 1 |  |  |  |
-| [Styvenson Valentim](styvenson-valentim-senado-5959.md) | PODE | Senado Federal | RN | serving since 1 February 2019 | 13 |  |  | 4 area(s) (4 speech) |
+| [Styvenson Valentim](styvenson-valentim-senado-5959.md) | PODE | Senado Federal | RN | serving since 1 February 2019 | 14 |  |  | 4 area(s) (4 speech) |
 | [Subtenente Gonzaga](subtenente-gonzaga-camara-177282.md) | PSD | Câmara dos Deputados | MG |  | 75 |  |  | 4 area(s) (4 auto) |
 | [Sueli Vidigal](sueli-vidigal-camara-141548.md) | PDT | Câmara dos Deputados | ES |  | 6 |  |  |  |
 | [Suely](suely-camara-141549.md) | PR | Câmara dos Deputados | RJ |  | 1 |  |  |  |
@@ -1721,9 +1722,9 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Ted Conti](ted-conti-camara-206231.md) | PSB | Câmara dos Deputados | ES |  | 62 |  |  | 1 area(s) (1 auto) |
 | [Telmário Mota](telmario-mota-senado-5535.md) | PROS | Senado Federal | RR |  | 10 |  |  | 3 area(s) (3 speech) |
 | [Tenente Lúcio](tenente-lucio-camara-178898.md) | PR | Câmara dos Deputados | MG |  | 9 |  |  | 1 area(s) (1 auto) |
-| [Teresa Leitão](teresa-leitao-senado-6338.md) | PT | Senado Federal | PE | serving since 1 February 2023 | 7 |  |  | 6 area(s) (6 speech) |
+| [Teresa Leitão](teresa-leitao-senado-6338.md) | PT | Senado Federal | PE | serving since 1 February 2023 | 8 |  |  | 6 area(s) (6 speech) |
 | [Tereza Cristina](tereza-cristina-camara-178901.md) | PP | Câmara dos Deputados | MS |  | 26 |  |  |  |
-| [Tereza Cristina](tereza-cristina-senado-5736.md) | PP | Senado Federal | MS | serving since 1 February 2023 | 7 |  |  |  |
+| [Tereza Cristina](tereza-cristina-senado-5736.md) | PP | Senado Federal | MS | serving since 1 February 2023 | 8 |  |  |  |
 | [Tereza Nelma](tereza-nelma-camara-204466.md) | PSD | Câmara dos Deputados | AL |  | 54 |  |  | 1 area(s) (1 auto) |
 | [Thelma de Oliveira](thelma-de-oliveira-camara-74286.md) | PSDB | Câmara dos Deputados | MT |  | 2 |  |  |  |
 | [Thiago de Joaldo](thiago-de-joaldo-camara-220560.md) | REPUBLICANOS | Câmara dos Deputados | SE | serving since 13 October 2024; 1 earlier period(s) from 1 February 2023 | 40 |  |  | 3 area(s) (2 auto) |
@@ -1749,7 +1750,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Valdemar Costa Neto](valdemar-costa-neto-camara-73565.md) | PR | Câmara dos Deputados | SP |  | 2 |  |  |  |
 | [Valdevan Noventa](valdevan-noventa-camara-204385.md) | PL | Câmara dos Deputados | SE |  | 55 |  |  | 1 area(s) (1 auto) |
 | [Valdir Colatto](valdir-colatto-camara-74010.md) | MDB | Câmara dos Deputados | SC |  | 12 |  |  | 1 area(s) (1 auto) |
-| [Valdir Raupp](valdir-raupp-senado-3372.md) | MDB | Senado Federal | RO |  | 8 |  |  | 2 area(s) (2 auto) |
+| [Valdir Raupp](valdir-raupp-senado-3372.md) | MDB | Senado Federal | RO |  | 8 |  |  | 3 area(s) (1 speech, 2 auto) |
 | [Valdivino de Oliveira](valdivino-de-oliveira-camara-162490.md) | PSDB | Câmara dos Deputados | GO |  | 2 |  |  |  |
 | [Valmir Assunção](valmir-assuncao-camara-160610.md) | PT | Câmara dos Deputados | BA | serving since 1 February 2011 | 117 |  |  | 8 area(s) (7 speech) |
 | [Valmir Prascidelli](valmir-prascidelli-camara-113247.md) | PT | Câmara dos Deputados | SP |  | 8 |  |  | 2 area(s) (2 auto) |
@@ -1757,7 +1758,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Valter Pereira](valter-pereira-senado-3629.md) | MDB | Senado Federal | MS |  | 3 |  |  | 1 area(s) (1 auto) |
 | [Vander Loubet](vander-loubet-camara-74376.md) | PT | Câmara dos Deputados | MS | serving since 1 February 2003 | 120 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Vanderlan Alves](vanderlan-alves-camara-234673.md) | SOLIDARIEDADE | Câmara dos Deputados | CE |  | 13 |  |  | 1 area(s) |
-| [Vanderlan Cardoso](vanderlan-cardoso-senado-5899.md) | PSD | Senado Federal | GO | serving since 30 October 2025; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 1 area(s) (1 speech) |
+| [Vanderlan Cardoso](vanderlan-cardoso-senado-5899.md) | PSD | Senado Federal | GO | serving since 30 October 2025; 1 earlier period(s) from 1 February 2019 | 14 |  |  | 1 area(s) (1 speech) |
 | [Vanderlei Macris](vanderlei-macris-camara-141553.md) | PSDB | Câmara dos Deputados | SP |  | 92 |  |  | 4 area(s) (1 speech, 3 auto) |
 | [Vanderlei Siraque](vanderlei-siraque-camara-167617.md) | PT | Câmara dos Deputados | SP |  | 2 |  |  |  |
 | [Vanessa Grazziotin](vanessa-grazziotin-camara-74357.md) | PCdoB | Câmara dos Deputados | AM |  | 2 |  |  |  |
@@ -1767,7 +1768,7 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Vaz de Lima](vaz-de-lima-camara-160595.md) | PSDB | Câmara dos Deputados | SP |  | 3 |  |  |  |
 | [Veloso](veloso-camara-141524.md) | PMDB | Câmara dos Deputados | BA |  | 3 |  |  |  |
 | [Veneziano Vital do Rêgo](veneziano-vital-do-rego-camara-178913.md) | PSB | Câmara dos Deputados | PB |  | 9 |  |  |  |
-| [Veneziano Vital do Rêgo](veneziano-vital-do-rego-senado-5748.md) | MDB | Senado Federal | PB | serving since 22 January 2021; 1 earlier period(s) from 1 February 2019 | 13 |  |  |  |
+| [Veneziano Vital do Rêgo](veneziano-vital-do-rego-senado-5748.md) | MDB | Senado Federal | PB | serving since 22 January 2021; 1 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Vermelho](vermelho-camara-204396.md) | PL | Câmara dos Deputados | PR | serving since 1 February 2019 | 88 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Vicente Arruda](vicente-arruda-camara-74308.md) | PR | Câmara dos Deputados | CE |  | 6 |  |  | 2 area(s) (2 auto) |
 | [Vicente Candido](vicente-candido-camara-160622.md) | PT | Câmara dos Deputados | SP |  | 5 |  |  | 1 area(s) (1 auto) |
@@ -1813,12 +1814,12 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Weliton Prado](weliton-prado-camara-160518.md) | PSD | Câmara dos Deputados | MG | serving since 1 February 2011 | 128 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Wellington Dias](wellington-dias-senado-5016.md) | PT | Senado Federal | PI |  | 1 |  |  |  |
 | [Wellington Fagundes](wellington-fagundes-camara-73653.md) | PR | Câmara dos Deputados | MT |  | 4 |  |  |  |
-| [Wellington Fagundes](wellington-fagundes-senado-1173.md) | PL | Senado Federal | MT | serving since 28 October 2024; 2 earlier period(s) from 1 February 2015 | 17 |  |  |  |
+| [Wellington Fagundes](wellington-fagundes-senado-1173.md) | PL | Senado Federal | MT | serving since 28 October 2024; 2 earlier period(s) from 1 February 2015 | 18 |  |  |  |
 | [Wellington Roberto](wellington-roberto-camara-74043.md) | PSD | Câmara dos Deputados | PB | serving since 6 June 2006; 1 earlier period(s) from 1 February 2003 | 70 |  |  |  |
 | [Welter](welter-camara-224333.md) | PT | Câmara dos Deputados | PR | serving since 14 March 2023 | 39 |  |  | 4 area(s) (2 speech, 1 auto) |
-| [Weverton](weverton-senado-5411.md) | PDT | Senado Federal | MA | serving since 4 November 2022; 1 earlier period(s) from 1 February 2019 | 12 |  |  | 2 area(s) (2 speech) |
+| [Weverton](weverton-senado-5411.md) | PDT | Senado Federal | MA | serving since 4 November 2022; 1 earlier period(s) from 1 February 2019 | 13 |  |  | 2 area(s) (2 speech) |
 | [Weverton Rocha](weverton-rocha-camara-167493.md) | PDT | Câmara dos Deputados | MA |  | 6 |  |  |  |
-| [Wilder Morais](wilder-morais-senado-5070.md) | PL | Senado Federal | GO | serving since 1 February 2023 | 12 |  |  | 2 area(s) (1 speech, 1 auto) |
+| [Wilder Morais](wilder-morais-senado-5070.md) | PL | Senado Federal | GO | serving since 1 February 2023 | 13 |  |  | 2 area(s) (1 speech, 1 auto) |
 | [William Dib](william-dib-camara-160586.md) | PSDB | Câmara dos Deputados | SP |  | 2 |  |  |  |
 | [William Woo](william-woo-camara-141563.md) | PP | Câmara dos Deputados | SP |  | 4 |  |  |  |
 | [Wilson Braga](wilson-braga-camara-74414.md) | PMDB | Câmara dos Deputados | PB |  | 2 |  |  |  |
@@ -1847,10 +1848,10 @@ Store read 12 December 2026. 1853 member(s) listed (sitting, or with a record), 
 | [Zeca Dirceu](zeca-dirceu-camara-160592.md) | PT | Câmara dos Deputados | PR | serving since 1 February 2011 | 114 |  |  | 6 area(s) (4 speech, 1 auto) |
 | [Zeca do Pt](zeca-do-pt-camara-178902.md) | PT | Câmara dos Deputados | MS |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Zenaide Maia](zenaide-maia-camara-178949.md) | PHS | Câmara dos Deputados | RN |  | 9 |  |  |  |
-| [Zenaide Maia](zenaide-maia-senado-5783.md) | PSD | Senado Federal | RN | serving since 1 February 2019 | 13 |  |  |  |
+| [Zenaide Maia](zenaide-maia-senado-5783.md) | PSD | Senado Federal | RN | serving since 1 February 2019 | 14 |  |  |  |
 | [Zenaldo Coutinho](zenaldo-coutinho-camara-74354.md) | PSDB | Câmara dos Deputados | PA |  | 4 |  |  |  |
 | [Zequinha Marinho](zequinha-marinho-camara-73933.md) | PSC | Câmara dos Deputados | PA |  | 4 |  |  |  |
-| [Zequinha Marinho](zequinha-marinho-senado-3806.md) | PODE | Senado Federal | PA | serving since 1 February 2019 | 13 |  |  |  |
+| [Zequinha Marinho](zequinha-marinho-senado-3806.md) | PODE | Senado Federal | PA | serving since 1 February 2019 | 14 |  |  |  |
 | [Zeze Perrella](zeze-perrella-senado-5144.md) | MDB | Senado Federal | MG |  | 5 |  |  | 1 area(s) (1 auto) |
 | [Zezéu Ribeiro](zezeu-ribeiro-camara-74145.md) | PT | Câmara dos Deputados | BA |  | 4 |  |  |  |
 | [Zezinho Barbary](zezinho-barbary-camara-220592.md) | PP | Câmara dos Deputados | AC | serving since 1 February 2023 | 34 |  |  | 2 area(s) (1 auto) |
@@ -1885,7 +1886,7 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-br.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/br-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; br-historico read 21 November 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; br-historico read 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; br-frentes read 2026-12-12 (57340 row(s)); br-orgaos read 2026-12-12 (3054 row(s)); br-tse-bens read 2026-12-12 (4866 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Attendance: sittings from the parliament's own open data (src/attendance.py; br-presenca read 2026-12-12 (years 2026)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 1 member(s) in the attendance record matched no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

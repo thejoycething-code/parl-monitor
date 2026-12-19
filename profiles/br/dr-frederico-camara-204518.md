@@ -17,12 +17,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 17 months ago; consistent (3 items)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 11 December 2026).
+- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 16 December 2026).
 
 ## Votes on our ground (104)
 

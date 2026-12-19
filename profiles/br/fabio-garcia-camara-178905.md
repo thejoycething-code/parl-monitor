@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 3 February 2015, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 27 November 2018); UNIÃO (first 14 March 2023, last 11 December 2026).
+- Recorded at votes in the store: PSB (first 3 February 2015, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 27 November 2018); UNIÃO (first 14 March 2023, last 16 December 2026).
 
 ## Votes on our ground (19)
 

@@ -16,15 +16,15 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; consistent (4 items)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 months ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-10; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 4 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 4 March 2026); MISSÃO (first 10 March 2026, last 11 December 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 4 March 2026); MISSÃO (first 10 March 2026, last 16 December 2026).
 
 ## Votes on our ground (84)
 

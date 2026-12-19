@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - marriage and family (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; consistent (9 items)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; conflicting (2 items point the other way)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
 - From the sheets (data/5ca/br-5ca-*.csv): 7 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 23 February 2010, last 11 December 2026).
+- Recorded at votes in the store: PSOL (first 23 February 2010, last 16 December 2026).
 
 ## Votes on our ground (60)
 

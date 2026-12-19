@@ -17,12 +17,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 6 October 2015, last 16 March 2022); PT (first 7 July 2021, last 11 December 2026); S.PART. (first 22 March 2022, last 30 March 2022).
+- Recorded at votes in the store: PDT (first 6 October 2015, last 16 March 2022); PT (first 7 July 2021, last 16 December 2026); S.PART. (first 22 March 2022, last 30 March 2022).
 
 ## Votes on our ground (135)
 

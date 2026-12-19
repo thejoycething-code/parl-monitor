@@ -20,13 +20,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - marriage and family (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (9 items)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (9 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 6 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PTN (first 3 February 2015, last 16 May 2017); PODE (first 23 May 2017, last 31 March 2022); PV (first 5 April 2022, last 11 December 2026).
+- Recorded at votes in the store: PTN (first 3 February 2015, last 16 May 2017); PODE (first 23 May 2017, last 31 March 2022); PV (first 5 April 2022, last 16 December 2026).
 
 ## Votes on our ground (147)
 

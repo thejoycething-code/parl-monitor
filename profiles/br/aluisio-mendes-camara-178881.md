@@ -18,12 +18,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDC (first 10 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 15 December 2015); PTN (first 3 February 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 September 2019); PSC (first 4 September 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 11 December 2026).
+- Recorded at votes in the store: PSDC (first 10 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 15 December 2015); PTN (first 3 February 2016, last 16 May 2017); PODE (first 23 May 2017, last 3 September 2019); PSC (first 4 September 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 16 December 2026).
 
 ## Votes on our ground (109)
 

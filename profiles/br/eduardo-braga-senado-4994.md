@@ -19,23 +19,24 @@ Party spells, as the source dates them: MDB (28 January 2011 to now).
 
 - drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
-- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; neutral (spoke, no stance)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; neutral (spoke, no stance)).
 - religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 4 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 8 February 2011, last 10 December 2026).
+- Recorded at votes in the store: MDB (first 8 February 2011, last 16 December 2026).
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “Sim” 7, “Não” 3, “AP” 2, “P-NRV” 2, “LP” 1.
-By area (every vote): abortion: “AP” 1, “Não” 1, “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “P-NRV” 1; religious freedom: “Sim” 2, “LP” 1; marriage and family: “AP” 1, “Não” 1; prostitution and trafficking: “AP” 1; gambling and betting: “Não” 2, “P-NRV” 1, “Sim” 1.
+Recorded positions (16): “Sim” 7, “Não” 3, “AP” 2, “P-NRV” 2, “LP” 1, “NCom” 1.
+By area (every vote): abortion: “AP” 1, “Não” 1, “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “P-NRV” 1; religious freedom: “Sim” 2, “LP” 1, “NCom” 1; marriage and family: “AP” 1, “Não” 1; prostitution and trafficking: “AP” 1; gambling and betting: “Não” 2, “P-NRV” 1, “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | NCom | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | MDB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | P-NRV | MDB (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

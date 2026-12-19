@@ -14,22 +14,22 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 24 months ago; consistent (10 items)).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (10 items)).
 - conversion practices (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
 - drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (5 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (4 items)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
-- marriage and family (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (8 items)).
 - prostitution and trafficking (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; consistent (4 items)).
-- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (12 items)).
 - surrogacy and embryology (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 10 of these 11 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 15 February 2011, last 15 March 2016); PHS (first 16 March 2016, last 27 March 2018); PEN (first 10 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 28 May 2019); PATRIOTA (first 5 June 2019, last 29 March 2022); PSDB (first 11 December 2019, last 11 December 2026); PL (first 30 March 2022, last 8 April 2026).
+- Recorded at votes in the store: PSB (first 15 February 2011, last 15 March 2016); PHS (first 16 March 2016, last 27 March 2018); PEN (first 10 April 2018, last 22 May 2018); PATRI (first 28 May 2018, last 28 May 2019); PATRIOTA (first 5 June 2019, last 29 March 2022); PSDB (first 11 December 2019, last 16 December 2026); PL (first 30 March 2022, last 8 April 2026).
 
 ## Votes on our ground (151)
 

@@ -17,17 +17,17 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; consistent (5 items)).
 - drug decriminalisation (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; conflicting (8 items point the other way)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 months ago; neutral (spoke, no stance)).
 - marriage and family (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; consistent (8 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 8 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSOL (first 12 February 2019, last 11 December 2026).
+- Recorded at votes in the store: PSOL (first 12 February 2019, last 16 December 2026).
 
 ## Votes on our ground (96)
 

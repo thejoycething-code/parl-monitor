@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 3 February 2015, last 23 May 2023); PSD (first 24 May 2023, last 28 April 2026); PODE (first 6 May 2026, last 11 December 2026).
+- Recorded at votes in the store: PSC (first 3 February 2015, last 23 May 2023); PSD (first 24 May 2023, last 28 April 2026); PODE (first 6 May 2026, last 16 December 2026).
 
 ## Votes on our ground (67)
 

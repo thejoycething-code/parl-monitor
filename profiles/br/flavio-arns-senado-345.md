@@ -19,7 +19,7 @@ Party spells, as the source dates them: PT (1 February 2003 to 10 September 2009
 
 - abortion (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - free speech and civil liberties (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
-- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
+- gambling and betting (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; neutral (spoke, no stance)).
 - parental rights and education (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Senado): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
@@ -27,17 +27,18 @@ Party spells, as the source dates them: PT (1 February 2003 to 10 September 2009
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 10 December 2026).
+- Recorded at votes in the store: PSDB (first 24 February 2010, last 15 December 2010); REDE (first 26 February 2019, last 27 August 2020); PODE (first 1 September 2020, last 20 December 2022); PSB (first 8 February 2023, last 16 December 2026).
 
-## Votes on our ground (16)
+## Votes on our ground (17)
 
-Recorded positions (16): “Sim” 9, “AP” 3, “Não” 3, “P-NRV” 1.
-By area (every vote): abortion: “Não” 2, “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “AP” 3, “Sim” 1; religious freedom: “Sim” 3; marriage and family: “Não” 2, “P-NRV” 1; gambling and betting: “Sim” 3, “Não” 1.
+Recorded positions (17): “Sim” 10, “AP” 3, “Não” 3, “P-NRV” 1.
+By area (every vote): abortion: “Não” 2, “Sim” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “AP” 3, “Sim” 1; religious freedom: “Sim” 4; marriage and family: “Não” 2, “P-NRV” 1; gambling and betting: “Sim” 3, “Não” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | PSB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | PSB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Não | PSB (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PSB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

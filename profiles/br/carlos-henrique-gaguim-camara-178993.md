@@ -18,12 +18,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; neutral (spoke, no stance)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); PTN (first 9 March 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 11 December 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); PTN (first 9 March 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 December 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
 
 ## Votes on our ground (124)
 

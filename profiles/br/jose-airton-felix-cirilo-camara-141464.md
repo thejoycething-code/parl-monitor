@@ -18,13 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; conflicting (1 item point the other way)).
-- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 2 March 2010, last 11 December 2026).
+- Recorded at votes in the store: PT (first 2 March 2010, last 16 December 2026).
 
 ## Votes on our ground (110)
 

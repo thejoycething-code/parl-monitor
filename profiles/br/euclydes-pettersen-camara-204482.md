@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 12 February 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 11 December 2026).
+- Recorded at votes in the store: PSC (first 12 February 2019, last 21 December 2022); REPUBLICANOS (first 14 March 2023, last 16 December 2026).
 
 ## Votes on our ground (75)
 

@@ -23,7 +23,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 15 February 2011, last 23 September 2015); PSB (first 30 September 2015, last 18 October 2017); S.PART. (first 7 November 2017, last 6 December 2017); DEM (first 12 December 2017, last 10 April 2018); PSDB (first 11 April 2018, last 7 April 2022); UNIÃO (first 11 April 2022, last 25 March 2026); PP (first 7 April 2026, last 11 December 2026).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 23 September 2015); PSB (first 30 September 2015, last 18 October 2017); S.PART. (first 7 November 2017, last 6 December 2017); DEM (first 12 December 2017, last 10 April 2018); PSDB (first 11 April 2018, last 7 April 2022); UNIÃO (first 11 April 2022, last 25 March 2026); PP (first 7 April 2026, last 16 December 2026).
 
 ## Votes on our ground (67)
 

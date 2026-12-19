@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1070593986,
+      "bytes": 1074493478,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7377,7 +7377,15 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "br-agenda",
+        "br-chamber",
+        "br-govdocs",
+        "br-ministers",
+        "br-petitions",
+        "br-pq-answers",
         "br-regional-agenda",
+        "br-rollcalls",
+        "br-states",
         "ch-agenda",
         "ch-cantons",
         "ch-chamber",
@@ -7450,10 +7458,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 13905,
+      "files": 14590,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-19T10:10:28Z",
-      "sha256": "8432d2fda93b826b99717ccf2e7132a1f6fdc29c7af69913c2dc803d39ed0e83"
+      "published_utc": "2026-12-19T10:47:28Z",
+      "sha256": "b52a7b0a61df3fb53d8c3468b54c69c64cc8bd40cc3803575daa6c3fae17a79c"
     },
     "captions": {
       "bytes": 2035476,

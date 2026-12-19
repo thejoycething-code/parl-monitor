@@ -20,23 +20,24 @@ Party spells, as the source dates them: AVANTE (1 February 2007 to 1 August 2007
 - drug decriminalisation (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Senado): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (4 items)).
 - marriage and family (Senado): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-07-07; weak (automatic verdict, not signed off)).
-- parental rights and education (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Senado): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 24 February 2010, last 30 March 2022); UNIÃO (first 3 August 2022, last 10 December 2026).
+- Recorded at votes in the store: DEM (first 24 February 2010, last 30 March 2022); UNIÃO (first 3 August 2022, last 16 December 2026).
 
-## Votes on our ground (17)
+## Votes on our ground (18)
 
-Recorded positions (17): “Sim” 12, “Não” 4, “AP” 1.
-By area (every vote): abortion: “Sim” 3, “AP” 1, “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 3; marriage and family: “AP” 1, “Não” 1, “Sim” 1; gambling and betting: “Não” 2, “Sim” 2.
+Recorded positions (18): “Sim” 13, “Não” 4, “AP” 1.
+By area (every vote): abortion: “Sim” 3, “AP” 1, “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 4; marriage and family: “AP” 1, “Não” 1, “Sim” 1; gambling and betting: “Não” 2, “Sim” 2.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | UNIÃO (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | UNIÃO (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Sim | UNIÃO (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | UNIÃO (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

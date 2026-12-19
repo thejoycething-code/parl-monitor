@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 15 February 2011, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 29 April 2014, last 16 March 2016); PPS (first 17 March 2016, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 11 December 2026).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 29 April 2014, last 16 March 2016); PPS (first 17 March 2016, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 December 2026).
 
 ## Votes on our ground (76)
 

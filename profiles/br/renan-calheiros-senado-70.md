@@ -25,18 +25,19 @@ Party spells, as the source dates them: MDB (1 February 1995 to now).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 24 February 2010, last 10 December 2026).
+- Recorded at votes in the store: MDB (first 24 February 2010, last 16 December 2026).
 
-## Votes on our ground (20)
+## Votes on our ground (21)
 
-Recorded positions (20): “P-NRV” 6, “Sim” 5, “AP” 3, “Presidente (art. 51 RISF)” 3, “Não” 2, “Abstenção” 1.
-By area (every vote): abortion: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1; sex-based rights: “AP” 1; free speech and civil liberties: “P-NRV” 2, “Abstenção” 1, “Sim” 1; religious freedom: “AP” 2, “P-NRV” 1, “Sim” 1; marriage and family: “Presidente (art. 51 RISF)” 2, “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “P-NRV” 3, “Não” 1.
+Recorded positions (21): “P-NRV” 6, “Sim” 5, “AP” 4, “Presidente (art. 51 RISF)” 3, “Não” 2, “Abstenção” 1.
+By area (every vote): abortion: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1; sex-based rights: “AP” 1; free speech and civil liberties: “P-NRV” 2, “Abstenção” 1, “Sim” 1; religious freedom: “AP” 3, “P-NRV” 1, “Sim” 1; marriage and family: “Presidente (art. 51 RISF)” 2, “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “P-NRV” 3, “Não” 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | AP | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | MDB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Não | MDB (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | AP | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
@@ -56,7 +57,8 @@ Every vote:
 | 3 Jun 2014 | Presidente (art. 51 RISF) | MDB (at the vote) | [Votação do Projeto de Lei da Câmara de 62, de 2009 (Complentar) que estende a estabilidade provisória prevista na alínea "B" do inciso II d…](https://www25.senado.leg.br/web/atividade/materias/-/materia/90932) | abortion, tier 2 |
 | 3 Aug 2010 | Sim | MDB (at the vote) | [Votação da Proposta de Emenda à Constituição nº 64, de 2007 (2º Turno) - Altera a redação do inciso XVIII do art. 7º da Constituição Federa…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
 | 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 64, de 2007 - Altera a redação do inciso XVIII do art. 7º da Constituição Federal, para aumentar para 180 (cento e oitent…](https://www25.senado.leg.br/web/atividade/materias/-/materia/82056) | abortion, tier 2 |
-| 7 Jul 2010 | Sim | MDB (at the vote) | [Votação da PEC nº 28, de 2009 (2º turno) - Dá nova redação ao § 6º do art. 226 da Constituição Federal, que dispõe sobre a dissolubilidade…](https://www25.senado.leg.br/web/atividade/materias/-/materia/91651) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes approved, in the second round, a constitutional amendment letting couples divorce without first being legally or de facto separated (read by the free session judge) | marriage and family, tier 1 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

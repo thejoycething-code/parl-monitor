@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 13 May 2026); PODE (first 19 May 2026, last 11 December 2026).
+- Recorded at votes in the store: PL (first 14 March 2023, last 13 May 2026); PODE (first 19 May 2026, last 16 December 2026).
 
 ## Votes on our ground (32)
 

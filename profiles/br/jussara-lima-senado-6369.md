@@ -9,8 +9,8 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- **Serving since:** 6 May 2026 (Senado Federal; 57-58; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 3 February 2025 to 28 April 2026 (57-58); 14 December 2023 to 1 February 2025 (57-58); 6 February 2023 to 12 December 2023 (57-58)
+- **Serving since:** 25 November 2026 (Senado Federal; 57-58; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 6 May 2026 to 19 November 2026 (57-58); 3 February 2025 to 28 April 2026 (57-58); 14 December 2023 to 1 February 2025 (57-58); 6 February 2023 to 12 December 2023 (57-58)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 Party spells, as the source dates them: PSD (2 February 2023 to now).
@@ -21,17 +21,18 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 8 February 2023, last 10 December 2026).
+- Recorded at votes in the store: PSD (first 8 February 2023, last 16 December 2026).
 
-## Votes on our ground (7)
+## Votes on our ground (8)
 
-Recorded positions (7): “Não” 4, “Sim” 3.
-By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1; marriage and family: “Não” 1; gambling and betting: “Não” 3, “Sim” 1.
+Recorded positions (8): “Não” 4, “Sim” 4.
+By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 2; marriage and family: “Não” 1; gambling and betting: “Não” 3, “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | PSD (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | PSD (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Sim | PSD (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PSD (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 16 July 2025); PSDB (first 12 August 2025, last 11 December 2026).
+- Recorded at votes in the store: PP (first 14 March 2023, last 16 July 2025); PSDB (first 12 August 2025, last 16 December 2026).
 
 ## Votes on our ground (33)
 

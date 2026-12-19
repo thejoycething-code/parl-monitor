@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 21 March 2023, last 25 March 2026); PL (first 7 April 2026, last 11 December 2026).
+- Recorded at votes in the store: UNIÃO (first 21 March 2023, last 25 March 2026); PL (first 7 April 2026, last 16 December 2026).
 
 ## Votes on our ground (37)
 

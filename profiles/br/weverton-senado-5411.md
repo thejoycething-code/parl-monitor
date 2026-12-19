@@ -23,17 +23,18 @@ Party spells, as the source dates them: PDT (4 October 2011 to now).
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 26 February 2019, last 10 December 2026).
+- Recorded at votes in the store: PDT (first 26 February 2019, last 16 December 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Sim” 7, “Presidente (art. 51 RISF)” 3, “MIS” 1, “Não” 1.
-By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 2, “MIS” 1; marriage and family: “Não” 1; gambling and betting: “Presidente (art. 51 RISF)” 3, “Sim” 1.
+Recorded positions (13): “Sim” 8, “Presidente (art. 51 RISF)” 3, “MIS” 1, “Não” 1.
+By area (every vote): abortion: “Não” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 3, “MIS” 1; marriage and family: “Não” 1; gambling and betting: “Presidente (art. 51 RISF)” 3, “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | PDT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | PDT (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Sim | PDT (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PDT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

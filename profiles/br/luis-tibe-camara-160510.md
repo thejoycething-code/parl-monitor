@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTdoB (first 15 February 2011, last 20 September 2017); AVANTE (first 26 September 2017, last 11 December 2026).
+- Recorded at votes in the store: PTdoB (first 15 February 2011, last 20 September 2017); AVANTE (first 26 September 2017, last 16 December 2026).
 
 ## Votes on our ground (66)
 

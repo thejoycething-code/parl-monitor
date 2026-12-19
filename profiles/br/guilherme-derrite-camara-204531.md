@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 12 February 2019, last 11 December 2026); PL (first 29 March 2022, last 19 March 2024).
+- Recorded at votes in the store: PP (first 12 February 2019, last 16 December 2026); PL (first 29 March 2022, last 19 March 2024).
 
 ## Votes on our ground (87)
 

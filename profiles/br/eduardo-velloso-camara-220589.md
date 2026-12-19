@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 25 March 2026); SOLIDARIEDADE (first 7 April 2026, last 11 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 25 March 2026); SOLIDARIEDADE (first 7 April 2026, last 16 December 2026).
 
 ## Votes on our ground (30)
 

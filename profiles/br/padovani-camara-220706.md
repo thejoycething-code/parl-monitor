@@ -16,13 +16,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
-- religious freedom (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
+- free speech and civil liberties (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- religious freedom (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; consistent (2 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 18 March 2026); PL (first 25 March 2026, last 25 March 2026); REPUBLICANOS (first 8 April 2026, last 8 April 2026); PP (first 15 April 2026, last 11 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 18 March 2026); PL (first 25 March 2026, last 25 March 2026); REPUBLICANOS (first 8 April 2026, last 8 April 2026); PP (first 15 April 2026, last 16 December 2026).
 
 ## Votes on our ground (26)
 

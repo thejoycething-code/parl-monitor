@@ -23,17 +23,18 @@ Party spells, as the source dates them: PSD (10 April 2020 to now).
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 17 April 2020, last 10 December 2026).
+- Recorded at votes in the store: PSD (first 17 April 2020, last 16 December 2026).
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “Sim” 3, “Não” 1.
-By area (every vote): free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 1.
+Recorded positions (5): “Sim” 3, “Não” 2.
+By area (every vote): free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Não” 1, “Sim” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Não | PSD (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 16 Nov 2021 | Sim | PSD (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 134, de 2019, nos termos do Parecer.; on: PLP 134/2019: Estabelece as condições legais re…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203957) · bill's areas | religious freedom, tier 2 |
 | 30 Jun 2020 | Sim | PSD (at the vote) | [Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de 2020, destacado.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdad…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Votação do Art. 10 do Substitutivo ao Projeto de Lei nº 2.630, de…”) on PL 2630/2020 (platform regulation) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |
 | 30 Jun 2020 | Não | PSD (at the vote) | [Votação da Emenda nº 142 - PLEN ao Projeto de Lei nº 2.630, de 2020, destacada.; on: PL 2630/2020: Institui a Lei Brasileira de Liberdade,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735) · **watched** · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 2 |

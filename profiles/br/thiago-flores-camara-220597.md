@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 10 April 2024); REPUBLICANOS (first 16 April 2024, last 8 April 2026); UNIÃO (first 15 April 2026, last 11 December 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 10 April 2024); REPUBLICANOS (first 16 April 2024, last 8 April 2026); UNIÃO (first 15 April 2026, last 16 December 2026).
 
 ## Votes on our ground (22)
 

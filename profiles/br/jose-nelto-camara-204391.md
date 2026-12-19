@@ -19,12 +19,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (3 items point the other way)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 4 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 12 February 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 11 December 2026); PP (first 11 April 2022, last 14 August 2024).
+- Recorded at votes in the store: PODE (first 12 February 2019, last 6 April 2022); UNIÃO (first 11 December 2019, last 16 December 2026); PP (first 11 April 2022, last 14 August 2024).
 
 ## Votes on our ground (68)
 

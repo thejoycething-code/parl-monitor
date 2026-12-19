@@ -15,12 +15,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 11 December 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 16 December 2026).
 
 ## Votes on our ground (58)
 

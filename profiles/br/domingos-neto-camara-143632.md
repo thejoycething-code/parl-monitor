@@ -20,12 +20,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - marriage and family (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; neutral (spoke, no stance)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 16 February 2011, last 4 December 2012); PROS (first 19 February 2014, last 17 November 2015); PMB (first 24 November 2015, last 1 March 2016); PSD (first 2 March 2016, last 11 December 2026).
+- Recorded at votes in the store: PSB (first 16 February 2011, last 4 December 2012); PROS (first 19 February 2014, last 17 November 2015); PMB (first 24 November 2015, last 1 March 2016); PSD (first 2 March 2016, last 16 December 2026).
 
 ## Votes on our ground (77)
 

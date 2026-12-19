@@ -21,17 +21,18 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 26 February 2019, last 30 March 2022); PL (first 6 April 2022, last 10 December 2026).
+- Recorded at votes in the store: MDB (first 26 February 2019, last 30 March 2022); PL (first 6 April 2022, last 16 December 2026).
 
-## Votes on our ground (12)
+## Votes on our ground (13)
 
-Recorded positions (12): “Sim” 7, “Não” 2, “P-NRV” 2, “Presidente (art. 51 RISF)” 1.
-By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “P-NRV” 2, “Não” 1, “Sim” 1; religious freedom: “Sim” 3; marriage and family: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1.
+Recorded positions (13): “Sim” 8, “Não” 2, “P-NRV” 2, “Presidente (art. 51 RISF)” 1.
+By area (every vote): abortion: “Sim” 1; sex-based rights: “Sim” 1; free speech and civil liberties: “P-NRV” 2, “Não” 1, “Sim” 1; religious freedom: “Sim” 4; marriage and family: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1, “Presidente (art. 51 RISF)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | Sim | PL (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
 | 24 Mar 2026 | Sim | PL (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Presidente (art. 51 RISF) | PL (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PL (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |

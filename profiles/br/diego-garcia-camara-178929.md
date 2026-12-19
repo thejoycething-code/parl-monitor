@@ -18,13 +18,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
 - marriage and family (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (3 items)).
 - parental rights and education (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (4 items)).
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 3 February 2015, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 11 December 2026).
+- Recorded at votes in the store: PHS (first 3 February 2015, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 16 December 2026).
 
 ## Votes on our ground (140)
 

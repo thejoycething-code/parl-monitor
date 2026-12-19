@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 15 February 2011, last 21 March 2018); PRB (first 10 April 2018, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 11 December 2026).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 21 March 2018); PRB (first 10 April 2018, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 16 December 2026).
 
 ## Votes on our ground (78)
 

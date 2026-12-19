@@ -9,8 +9,8 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- **Serving since:** 14 April 2026 (Câmara dos Deputados; legislature 57; PCdoB; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 1 February 2003 to 31 January 2007 (legislature 52; PCdoB)
+- **Serving since:** 25 November 2026 (Câmara dos Deputados; legislature 57; PCdoB; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 14 April 2026 to 23 November 2026 (legislature 57; PCdoB); 1 February 2003 to 31 January 2007 (legislature 52; PCdoB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 15 April 2026, last 11 December 2026).
+- Recorded at votes in the store: PCdoB (first 15 April 2026, last 16 December 2026).
 
 ## Votes on our ground (10)
 

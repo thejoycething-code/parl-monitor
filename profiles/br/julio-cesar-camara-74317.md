@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 23 February 2010, last 19 October 2011); PSD (first 26 October 2011, last 11 December 2026).
+- Recorded at votes in the store: DEM (first 23 February 2010, last 19 October 2011); PSD (first 26 October 2011, last 16 December 2026).
 
 ## Votes on our ground (103)
 

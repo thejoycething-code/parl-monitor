@@ -9,18 +9,18 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- **Serving since:** 8 April 2026 (Câmara dos Deputados; legislature 57; REPUBLICANOS; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 1 February 2019 to 31 January 2023 (legislature 56; PSB)
+- **Serving since:** 30 November 2026 (Câmara dos Deputados; legislature 57; REPUBLICANOS; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 8 April 2026 to 18 November 2026 (legislature 57; REPUBLICANOS); 1 February 2019 to 31 January 2023 (legislature 56; PSB)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 12 February 2019, last 30 March 2022); REPUBLICANOS (first 31 March 2022, last 11 December 2026).
+- Recorded at votes in the store: PSB (first 12 February 2019, last 30 March 2022); REPUBLICANOS (first 31 March 2022, last 16 December 2026).
 
 ## Votes on our ground (73)
 

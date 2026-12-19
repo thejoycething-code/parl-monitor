@@ -169,6 +169,17 @@
   "sha": "00b5024b887e2c5500a241efa970585997bcd5d720dabd25970551cde88639fc",
   "title": "Institui a \"Semana Nacional de Combate à Ludopatia e Proteção de Crianças e Adolescentes contra os Perigos dos Jogos de Azar\" e dá outras providências."
  },
+ "br-institui-o-dia-nacional-do-nascituro-a-ser-comem-camara-85802-10": {
+  "changelog": [
+   "2026-12-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "81b3aadfb2e7c0113170b817809e5db91c113cb2fdb266e71cf80cb9bda8ef23",
+  "generated": "2026-12-19",
+  "key": "camara-85802-10",
+  "ready": false,
+  "sha": "44c3cc3cdbb333eb90fe0c805f75940ab4d0a48876bb325eb833f723434ff5f6",
+  "title": "Institui o Dia Nacional do Nascituro, a ser comemorado, anualmente, em 8 de outubro, e a Semana de Defesa e Promoção da Vida, a ser comemorada na semana que o antecede."
+ },
  "br-institui-o-programa-de-parentalidade-consciente-camara-85616-50": {
   "changelog": [
    "2026-12-05 tools/country_briefs.py drafted every cell"
