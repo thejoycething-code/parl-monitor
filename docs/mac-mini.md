@@ -1988,10 +1988,11 @@ to the NAS, then copies the NAS folder to the work Drive and trims the oldest
 packs' clips from the backup (never from the NAS) once it passes 700 GB
 (`DRIVE_BACKUP_CAP_GB`). `--dry-run` shows what it would do.
 
-The Air runs it every Sunday at 19:00 through launchd
-(`ops/laptop/net.citizengo.drive-backup.plist`; it runs on the next wake if
-the laptop slept through it; log in `~/Library/Logs/drive-backup.log`). On
-another laptop: `cp ops/laptop/net.citizengo.drive-backup.plist
-~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u)
-~/Library/LaunchAgents/net.citizengo.drive-backup.plist` (edit the paths if
-the username or clone path differs).
+The Air runs it every Sunday at 19:00 through launchd and a small app,
+`~/Applications/Drive Backup.app` (it runs on the next wake if the laptop
+slept through it; log in `~/Library/Logs/drive-backup.log`). The app exists
+because macOS will not let a background shell job read the NAS: allow the app
+once ("access files on a network volume", or System Settings > Privacy &
+Security > Files & Folders > Drive Backup > Network Volumes). On another
+laptop, run `tools/install_drive_backup.sh` from the clone, then
+`launchctl kickstart gui/$(id -u)/net.citizengo.drive-backup` and click Allow.
