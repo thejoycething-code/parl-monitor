@@ -97,7 +97,7 @@ REC_NUM = re.compile(r"(?<![\d.])(\d{2,3}) ?\. ?(\d{1,3})(?![\d])")
 REC_RANGE = re.compile(r"(?<![\d.])(\d{2,3})\.(\d{1,3})\s*(?:to|-|\u2013|\u2014)\s*(?:\1\.)?(\d{1,3})(?![\d.])")
 NEGATIVE = re.compile(r"\bnot\s+(?:be\s+)?(?:accepted|supported|accept|support)\w*|\breject\w*|"
                       r"\b(?:does|do|did|can|could|will)\s*not\s+(?:accept|support)\w*|\bcannot\s+(?:accept|support)\w*|"
-                      r"\bunder\s+advisement\b|\bnoted\b|\b(?:takes?|taken|took)\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
+                      r"\bunder\s+advisement\b|\bnoted\b|\bnote\s+taken\b|\b(?:takes?|taken|took)\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
 PARTIAL = re.compile(r"\bpartial(?:ly)?\b|\bin\s+part\b|\baccepts?\s+(?:only\s+)?(?:the|a)\s+"
                      r"(?:segment|part|parts|element|elements|portion)\b", re.I)
 THIS_SECTION = re.compile(r"\b(?:all|the|these)\s+(?:\w+\s+)?recommendations\s+(?:in|of|under|from)\s+"
@@ -182,6 +182,22 @@ def answers(text, prefix=None):
         for n, word in short:
             key = "{0}.{1}".format(prefix, int(n))
             found.setdefault(key, SHORT_STATUS.get(word.lower(), "partly supported"))
+    # The position column before the number, one row a line: "Accepted 131.73"
+    # (Oman A/HRC/62/11/Add.1, Kuwait A/HRC/60/17/Add.1); ten or more such lines.
+    first = re.findall(r"(?m)^[ \t]*(Accepted|Supported|Noted|Note taken|Not accepted|Rejected|"
+                       r"Partially (?:accepted|supported))[ \t]+(" + re.escape(prefix) + r"\.\d{1,3})[ \t]*$", text)
+    if len(first) >= 10:
+        for word, n in first:
+            found.setdefault(n, _answer_status(word))
+    # "Recommendation 109.57 and 109.58: <text> Response Noted." (The Gambia, A/HRC/28/6/Add.1)
+    heads = [(m.end(), _numbers(m.group(1), prefix)) for m in re.finditer(
+        r"Recommendations?\s+((?:" + re.escape(prefix) + r"\.\d{1,3}(?:\s*(?:,|and|to|-|\u2013)\s*)?)+)", text)]
+    for m in re.finditer(r"\bResponse\s*:?\s+(Rejected|Noted|Accepted|Supported|Partially accepted|"
+                         r"Partially supported|Not accepted)\b", text):
+        before = [nums for end, nums in heads if end < m.start()]
+        if before:
+            for n in before[-1]:
+                found.setdefault(n, _answer_status(m.group(1)))
     # Table rows: one or more leading numbers ("135.6; 135.7 Noted"), maybe
     # running over lines, with the status after them on the same line or on
     # a line of its own under the recommendation's text (Kyrgyzstan

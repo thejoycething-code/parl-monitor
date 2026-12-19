@@ -187,3 +187,14 @@ def test_lists_over_lines_headings_and_lists_under_headings():
     assert got["22.2"] == got["22.6"] == got["22.51"] == "noted"
     latvia = "135.8 Supported/noted Noted: Ratify the protocol. \nSupported: Maintain efforts.\n"
     assert "135.8" not in un_upr.answers(latvia, prefix="135")
+
+
+def test_position_before_number_and_response_lines():
+    oman = "Comments Position of Oman Recommendation\n" + "".join(
+        " {0} 131.{1} \n".format("Noted" if k % 3 == 0 else "Accepted", k) for k in range(1, 13))
+    got = un_upr.answers(oman, prefix="131")
+    assert got["131.3"] == "noted" and got["131.4"] == "supported"
+    gambia = ("12. Recommendation 109.51\u2013109.53: That The Gambia repeals all provisions.\nResponse \nRejected. \n"
+              "13. Recommendation 109.57 and 109.58: Review the amendments.\nResponse \nNoted. \n")
+    got = un_upr.answers(gambia, prefix="109")
+    assert got["109.52"] == got["109.57"] == got["109.58"] == "noted"
