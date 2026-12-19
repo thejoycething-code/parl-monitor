@@ -496,6 +496,7 @@ def recent(conn, client, today, budget, log=print, since=RECENT_FROM):
             stats["gaps"] += 1
             break
         if data == b"":
+            log("  Diario {0} n {1}: already read under {2}".format(date, reunion, d.isoformat()))
             continue                    # read already under the day before
         if data is None:
             log("  Diario {0} n {1}: not published (www3/www4, that day or the day before)".format(date, reunion))
@@ -553,7 +554,7 @@ def main(argv=None):
         else:
             r = recent(conn, GuardedClient(make_client(args.raw_dir), FEED), today, budget)
             print("ar-wayback-diarios --recent: {days} day(s) with votes unread, {sittings} sitting(s); "
-                  "{read} Diario(s) read from www4, {turns} contribution(s), {matched} on our ground; "
+                  "{read} Diario(s) read from the Chamber's servers, {turns} contribution(s), {matched} on our ground; "
                   "{missing} not published; {gaps} gap(s)".format(**r))
             if stats is not None:
                 stats["gaps"] += r["gaps"]
