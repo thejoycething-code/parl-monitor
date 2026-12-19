@@ -1007,6 +1007,7 @@ def catalonia_committees(ctx, pages=CT_COM_PAGES):
                 continue
             if pdf:     # read at once: the site is slow, and a budget spent on the sittings' pages read nothing
                 ct_read(ctx, [(doc_id, pdf)], names, more=more, unknown=False)
+                ctx.conn.commit()      # before the next request
             else:
                 ctx.gap("ct {0}: its page links no transcript".format(doc_id))
 
