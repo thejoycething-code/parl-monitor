@@ -10,6 +10,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (79): “SI” 46, “ABSTENCION” 17, “NO” 16.
 By area (every vote): abortion: “ABSTENCION” 6, “SI” 2, “NO” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 17, “NO” 5, “ABSTENCION” 4; parental rights and education: “SI” 5, “ABSTENCION” 1; free speech and civil liberties: “SI” 16, “NO” 5, “ABSTENCION” 3; religious freedom: “NO” 1, “SI” 1; marriage and family: “NO” 3, “SI” 3, “ABSTENCION” 1; prostitution and trafficking: “ABSTENCION” 8, “SI” 8, “NO” 1; organ donation: “NO” 1, “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -21,7 +22,7 @@ The latest 20:
 | 10 Sep 2025 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to shelve (archive) the bill reforming the organ, tissue and cell donation and transplant law, ending its progress (read by the free session judge) | organ donation, tier 1 |
 | 12 May 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolesc… · **watched** | parental rights and education, tier 2 |
-| 28 Apr 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 23 Apr 2025 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
 | 23 Apr 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
 | 3 Apr 2025 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |

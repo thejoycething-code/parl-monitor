@@ -6,15 +6,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `JUAN MOLINA PABLO SALDANA`
 
-## Votes on our ground (21)
+## Votes on our ground (22)
 
-Recorded positions (21): “SI” 16, “NO” 5.
-By area (every vote): assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 8, “NO” 2; parental rights and education: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “SI” 2, “NO” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (22): “SI” 17, “NO” 5.
+By area (every vote): assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 9, “NO” 2; parental rights and education: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “SI” 2, “NO” 1; organ donation: “NO” 1, “SI” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to reconsider the decision to archive the organ donation and transplant reform bill, reopening that decision (read by the free session judge) | organ donation, tier 1 |
@@ -34,9 +35,8 @@ The latest 20:
 | 20 Feb 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Justicia y Estructura del Estado, el inicio del proceso verifi… | sex-based rights, tier 2 |
 | 12 Dec 2023 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Reconsid… | sex-based rights, tier 2 |
 | 12 Dec 2023 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Aprobaci… | sex-based rights, tier 2 |
-| 12 Dec 2023 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Gestión de Identidad y Datos Civiles / Aprobaci… | sex-based rights, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

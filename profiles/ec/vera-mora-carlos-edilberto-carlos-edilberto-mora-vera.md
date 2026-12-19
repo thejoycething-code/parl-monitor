@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (15): “SI” 8, “ABSTENCION” 4, “NO” 3.
 By area (every vote): assisted dying: “SI” 1; sex-based rights: “ABSTENCION” 4, “NO” 2, “SI” 2; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -19,7 +20,7 @@ Every vote:
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 2 May 2024 | SI | not known (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
 | 16 Apr 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que dispone a la Comisión Especializada Permanente de Garantías Constitucionales, Derechos Humanos, Derechos Colecti… | prostitution and trafficking, tier 2 |
 | 25 Jan 2024 | ABSTENCION | not known (as listed, not at the vote) | Himno Nacional de la República del Ecuador / Reconsideración de las mociones 1, 2 y 4 respecto de la Objeción Parcial al Proyecto de Ley Or… | sex-based rights, tier 2 |

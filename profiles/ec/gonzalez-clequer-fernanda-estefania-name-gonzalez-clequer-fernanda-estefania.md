@@ -9,12 +9,13 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (13): “SI” 11, “NO” 2.
 By area (every vote): abortion: “SI” 1; sex-based rights: “SI” 7, “NO” 1; marriage and family: “SI” 3, “NO” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |

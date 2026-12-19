@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (34): “SI” 26, “NO” 6, “ABSTENCION” 2.
 By area (every vote): assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 13, “NO” 3, “ABSTENCION” 1; parental rights and education: “ABSTENCION” 1, “SI” 1; free speech and civil liberties: “SI” 2, “NO” 1; religious freedom: “SI” 1; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -26,7 +27,7 @@ The latest 20:
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 10 Oct 2024 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
 | 24 Sep 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
 | 14 Aug 2024 | SI | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |

@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1121006149,
+      "bytes": 1121166645,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7414,6 +7414,9 @@
         "do-amendment-text",
         "do-rollcalls",
         "do-senate-actas",
+        "ec-courts",
+        "ec-govdocs",
+        "ec-rollcalls",
         "es-agenda",
         "es-govdocs",
         "es-ministers",
@@ -7490,11 +7493,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 16238,
-      "parts": 7,
+      "files": 16250,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-19T15:10:17Z",
-      "sha256": "c3da6958e852e04855bca912adc55b94f32faf1eedb735591bcacf689d28b73c"
+      "published_utc": "2026-12-19T15:31:45Z",
+      "sha256": "78cc31b5fd35121293b501c51c069689f4a16d57d45dc0016751e349983b542c"
     },
     "captions": {
       "bytes": 2236753,

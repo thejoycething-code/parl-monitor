@@ -6,15 +6,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Los Ríos
 - **Source id:** `ALVARADO ESPINEL HUMBERTO MARCOS`
 
-## Votes on our ground (22)
+## Votes on our ground (23)
 
-Recorded positions (22): “SI” 12, “ABSTENCION” 6, “NO” 4.
-By area (every vote): abortion: “ABSTENCION” 6; sex-based rights: “SI” 4, “NO” 2; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 5, “NO” 2; marriage and family: “SI” 2; prostitution and trafficking: “ABSTENCION” 6, “SI” 5, “NO” 3; organ donation: “NO” 1, “SI” 1.
+Recorded positions (23): “SI” 13, “ABSTENCION” 6, “NO” 4.
+By area (every vote): abortion: “ABSTENCION” 6; sex-based rights: “SI” 5, “NO” 2; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 5, “NO” 2; marriage and family: “SI” 2; prostitution and trafficking: “ABSTENCION” 6, “SI” 5, “NO” 3; organ donation: “NO” 1, “SI” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
@@ -34,9 +35,8 @@ The latest 20:
 | 9 Jul 2021 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 9 Jul 2021 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
 | 9 Jul 2021 | NO | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
-| 9 Jul 2021 | NO | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Proyecto de Ley Orgánica Reformatoria del Código Orgánico Integral Penal, para Prevenir y C… | sex-based rights, free speech and civil liberties, prostitution and trafficking, tier 2 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

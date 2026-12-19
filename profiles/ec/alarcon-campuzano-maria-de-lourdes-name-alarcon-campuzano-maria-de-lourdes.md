@@ -5,18 +5,20 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (27)
+## Votes on our ground (28)
 
-Recorded positions (27): “SI” 15, “ABSTENCION” 6, “NO” 6.
-By area (every vote): abortion: “NO” 2, “SI” 2, “ABSTENCION” 1; assisted dying: “SI” 2, “NO” 1; sex-based rights: “ABSTENCION” 1, “SI” 1; parental rights and education: “SI” 3, “ABSTENCION” 1; free speech and civil liberties: “SI” 4, “ABSTENCION” 3, “NO” 1; marriage and family: “SI” 3, “NO” 1; prostitution and trafficking: “NO” 2, “ABSTENCION” 1.
+Recorded positions (28): “SI” 15, “ABSTENCION” 7, “NO” 6.
+By area (every vote): abortion: “NO” 2, “SI” 2, “ABSTENCION” 1; assisted dying: “SI” 2, “NO” 1; sex-based rights: “ABSTENCION” 2, “SI” 1; parental rights and education: “SI” 3, “ABSTENCION” 1; free speech and civil liberties: “SI” 4, “ABSTENCION” 3, “NO” 1; marriage and family: “SI” 3, “NO” 1; prostitution and trafficking: “NO” 2, “ABSTENCION” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 12 May 2025 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolesc… · **watched** | parental rights and education, tier 2 |
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 3 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
 | 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
 | 27 Feb 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
@@ -33,9 +35,8 @@ The latest 20:
 | 18 Nov 2022 | NO | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 13 Oct 2022 | SI | not known (as listed, not at the vote) | Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Movilidad Humana / Moción presentada por la Asambleísta Vivian… | free speech and civil liberties, tier 1 |
-| 1 Sep 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Presidenta del Consejo de la Judicatura, María del Carmen Maldonado Sánchez, y de los vocales del Consej… | free speech and civil liberties, tier 1 |
 
-7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

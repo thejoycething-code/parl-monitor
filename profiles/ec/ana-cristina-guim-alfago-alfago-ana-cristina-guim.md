@@ -6,15 +6,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `ALFAGO ANA CRISTINA GUIM`
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): prostitution and trafficking: “SI” 1.
+Recorded positions (2): “NO” 1, “SI” 1.
+By area (every vote): sex-based rights: “NO” 1; prostitution and trafficking: “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes

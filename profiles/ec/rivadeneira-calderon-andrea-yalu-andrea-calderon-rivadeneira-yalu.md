@@ -9,12 +9,13 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (27): “SI” 23, “NO” 4.
 By area (every vote): abortion: “SI” 1; assisted dying: “SI” 2; sex-based rights: “SI” 14, “NO” 2; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 4, “NO” 1; prostitution and trafficking: “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
 | 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
 | 25 Mar 2025 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |

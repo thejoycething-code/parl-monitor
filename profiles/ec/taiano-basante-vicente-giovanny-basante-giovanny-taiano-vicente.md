@@ -9,13 +9,14 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (14): “SI” 10, “NO” 3, “ABSTENCION” 1.
 By area (every vote): abortion: “NO” 1; assisted dying: “SI” 1; sex-based rights: “SI” 9, “NO” 2, “ABSTENCION” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
-| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
 | 19 Mar 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución para exhortar al Ejecutivo declare en emergencia el Sistema Nacional Integral para Prevenir y Erradicar la Violencia… | sex-based rights, tier 2 |
 | 23 Jan 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe No Vinculante Objeción Parcial al Proyecto de Ley Orgánica Reformatoria de Gestión de Identidad y D… | sex-based rights, tier 2 |

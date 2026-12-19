@@ -9,12 +9,13 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (9): “SI” 7, “NO” 2.
 By area (every vote): abortion: “SI” 2, “NO” 1; parental rights and education: “SI” 1; marriage and family: “SI” 3, “NO” 1; organ donation: “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 3 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate de la Ley Interpretativa al artículo 113 de la Ley Orgánica de Educación Intercultural, actual artículo 187 de l… | parental rights and education, tier 2 |
 | 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
 | 5 Dec 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |

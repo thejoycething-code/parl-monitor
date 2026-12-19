@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (22): “SI” 13, “NO” 6, “ABSTENCION” 3.
 By area (every vote): abortion: “SI” 2, “NO” 1; assisted dying: “SI” 1; sex-based rights: “SI” 7, “ABSTENCION” 3, “NO” 2; free speech and civil liberties: “NO” 1, “SI” 1; marriage and family: “NO” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -17,11 +18,11 @@ The latest 20:
 | 7 May 2026 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 10 Sep 2025 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |
 | 10 Sep 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: to shelve (archive) the bill reforming the organ, tissue and cell donation and transplant law, ending its progress (read by the free session judge) | organ donation, tier 1 |
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
 | 5 Dec 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
 | 5 Dec 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
-| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 10 Oct 2024 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
 | 24 Sep 2024 | SI | not known (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
 | 14 Aug 2024 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |

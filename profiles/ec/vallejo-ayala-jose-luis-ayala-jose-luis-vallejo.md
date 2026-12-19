@@ -5,15 +5,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `AYALA JOSE LUIS VALLEJO`
 
-## Votes on our ground (69)
+## Votes on our ground (70)
 
-Recorded positions (69): “SI” 50, “NO” 19.
-By area (every vote): abortion: “NO” 4, “SI” 4; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 15, “NO” 3; parental rights and education: “SI” 6; free speech and civil liberties: “SI” 16, “NO” 10; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 6, “NO” 1; prostitution and trafficking: “SI” 10, “NO” 6.
+Recorded positions (70): “SI” 51, “NO” 19.
+By area (every vote): abortion: “NO” 4, “SI” 4; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 16, “NO” 3; parental rights and education: “SI” 6; free speech and civil liberties: “SI” 16, “NO” 10; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 6, “NO” 1; prostitution and trafficking: “SI” 10, “NO” 6.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | not known (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
@@ -33,9 +34,8 @@ The latest 20:
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
 | 10 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
-| 14 Aug 2024 | SI | not known (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
 
-49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+50 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

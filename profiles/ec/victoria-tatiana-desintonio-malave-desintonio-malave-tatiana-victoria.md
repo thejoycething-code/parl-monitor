@@ -10,6 +10,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (63): “SI” 45, “NO” 17, “ABSTENCION” 1.
 By area (every vote): abortion: “NO” 2, “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 17, “NO” 4; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 14, “NO” 9; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 5, “NO” 1; prostitution and trafficking: “SI” 7, “NO” 5, “ABSTENCION” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -29,7 +30,7 @@ The latest 20:
 | 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 17 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… | assisted dying, tier 2 |
+| 17 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 15 Oct 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
 | 14 Aug 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
 | 4 Jul 2024 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe del Convenio sobre la Ciberdelincuencia - Convenio de Budapest / Reconsideración de la Aprobación d… | free speech and civil liberties, tier 2 |

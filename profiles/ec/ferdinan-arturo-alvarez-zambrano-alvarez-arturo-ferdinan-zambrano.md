@@ -6,15 +6,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Guayas
 - **Source id:** `ALVAREZ ARTURO FERDINAN ZAMBRANO`
 
-## Votes on our ground (66)
+## Votes on our ground (67)
 
-Recorded positions (66): “SI” 38, “NO” 18, “ABSTENCION” 10.
-By area (every vote): abortion: “SI” 4, “NO” 3, “ABSTENCION” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 11, “ABSTENCION” 7, “NO” 3; parental rights and education: “SI” 4, “ABSTENCION” 1; free speech and civil liberties: “SI” 15, “NO” 9; marriage and family: “NO” 3, “SI” 2; prostitution and trafficking: “SI” 9, “NO” 4, “ABSTENCION” 2; organ donation: “NO” 1, “SI” 1.
+Recorded positions (67): “SI” 38, “NO” 19, “ABSTENCION” 10.
+By area (every vote): abortion: “SI” 4, “NO” 3, “ABSTENCION” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 11, “ABSTENCION” 7, “NO” 4; parental rights and education: “SI” 4, “ABSTENCION” 1; free speech and civil liberties: “SI” 15, “NO” 9; marriage and family: “NO” 3, “SI” 2; prostitution and trafficking: “SI” 9, “NO” 4, “ABSTENCION” 2; organ donation: “NO” 1, “SI” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 7 May 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |
@@ -34,9 +35,8 @@ The latest 20:
 | 10 Oct 2024 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |
 | 24 Sep 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Proyecto de Resolución que declara el 27 de septiembre de cada año como el Día Nacional en memoria de las víctimas de femicidio y otras mue… | sex-based rights, tier 2 |
 | 14 Aug 2024 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Informe No Vinculante respecto al Proceso de Verificación sobre el cumplimiento del Proceso de Evaluación de la Ley Orgánica Integral para… | sex-based rights, tier 2 |
-| 28 May 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
 
-46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+47 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
