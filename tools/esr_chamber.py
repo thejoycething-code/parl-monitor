@@ -978,8 +978,11 @@ def catalonia_committees(ctx, pages=CT_COM_PAGES):
         return
     with open(CT_SEED, encoding="utf-8") as fh:
         more = json.load(fh)["names"]
-    items, wanted = [], 0
+    seen, wanted = set(), 0
     for n in range(1, pages + 1):
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            break
         try:
             found = parse_ct_committees(ctx.client.get_text(CT_COM_LIST.format(n), FEED, "ct-comissions-{0}".format(n)))
         except FetchError as e:
@@ -989,8 +992,9 @@ def catalonia_committees(ctx, pages=CT_COM_PAGES):
             break
         for p_id, _ in found:
             doc_id = "ct:com-" + p_id
-            if ctx.done(doc_id) or any(d == doc_id for d, _ in items):
+            if ctx.done(doc_id) or doc_id in seen:
                 continue
+            seen.add(doc_id)
             if wanted >= ctx.max_docs or ctx.budget.exhausted():
                 ctx.left += 1
                 continue
@@ -1001,11 +1005,10 @@ def catalonia_committees(ctx, pages=CT_COM_PAGES):
             except FetchError as e:
                 ctx.gap("ct {0}: {1}".format(doc_id, str(e)[:120]))
                 continue
-            if pdf:
-                items.append((doc_id, pdf))
+            if pdf:     # read at once: the site is slow, and a budget spent on the sittings' pages read nothing
+                ct_read(ctx, [(doc_id, pdf)], names, more=more, unknown=False)
             else:
                 ctx.gap("ct {0}: its page links no transcript".format(doc_id))
-    ct_read(ctx, items, names, more=more, unknown=False)
 
 
 def catalonia_past(ctx):
