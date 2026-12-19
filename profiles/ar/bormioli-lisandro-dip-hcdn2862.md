@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Frente De Todos (first 13 May 2020, last 11 October 2023); Frente de Todos (first 26 October 2022, last 26 October 2022).
+- Recorded at votes in the store: Frente De Todos (first 13 May 2020, last 11 October 2023); Frente de Todos (first 31 July 2020, last 26 October 2022).
 
 ## Votes on our ground (8)
 

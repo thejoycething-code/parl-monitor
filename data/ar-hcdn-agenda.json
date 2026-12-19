@@ -1,8 +1,25 @@
 {
  "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
- "details": {},
- "meetings": [],
- "read_on": "2026-12-18",
- "status": "no-meetings",
+ "details": {
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1430&prosecretaria=comisiones": {
+   "read_on": "2026-12-19",
+   "room": "Sala 1 - Anexo \"A\"",
+   "subject": "Fue invitado el Secretario de Desregulación de la Nación. Proyectos de ley sobre Fortalecimiento de la Alianza Estratégica República Argentina – Estados Unidos. Proyecto de ley de fecha 15 de septiembre de 2026, de Presupuesto General de la Administración nacional para el Ejercicio Fiscal del año 2027. Consideración de las modificaciones introducidas por el Honorable Senado. Proyecto de ley por el cual se establece un Régimen de Incentivo para Grandes Inversiones en nuevas industrias (“Súper RIGI”). Consideración de las modificaciones introducidas por el Honorable Senado. Fueron invitados especialistas y representantes de organizaciones a fin de abordar el impacto que podrían tener los procesos de privatizaciones y licitaciones en curso. BICAMERAL DE SUPERVISIÓN PARLAMENTARIA DE LA OFICINA DE PRESUPUESTO DEL CONGRESO DE LA NACIÓN (LEY 27.343) Solicitudes e informes relacionados al funcionamiento de la Oficina de Presupuesto del Congreso (OPC)."
+  }
+ },
+ "meetings": [
+  {
+   "committee": "REUNIÓN CONJUNTA",
+   "date": "2026-12-21",
+   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1430/archivo/07XCCPB48DW4G6TD.pdf",
+   "id": "hcdn/2026-12-21/5891d195e8",
+   "room": "Sala 1 - Anexo \"A\"",
+   "subject": "--> PRESUPUESTO Y HACIENDA, INDUSTRIA, CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA Proyecto de ley por el cual se establece un Régimen de Incentivo para Grandes Inversiones en nuevas industrias (“Súper RIGI”). Consideración de las modificaciones introducidas por el Honorable Senado.",
+   "time": "17:30",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1430&prosecretaria=comisiones"
+  }
+ ],
+ "read_on": "2026-12-19",
+ "status": "ok",
  "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
 }

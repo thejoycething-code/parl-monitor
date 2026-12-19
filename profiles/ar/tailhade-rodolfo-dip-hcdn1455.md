@@ -58,9 +58,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 151 of 175 recorded vote(s) (24 absent), 2025-12-17 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 172 of 196 recorded vote(s) (24 absent), 2025-12-17 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

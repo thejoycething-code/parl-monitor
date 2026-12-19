@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FRENTE DE TODOS (first 30 March 2016, last 9 December 2021); JUSTICIALISTA (first 29 December 2021, last 26 November 2026).
+- Recorded at votes in the store: FRENTE DE TODOS (first 30 March 2016, last 9 December 2021); JUSTICIALISTA (first 29 December 2021, last 17 December 2026).
 
 ## Votes on our ground (51)
 
@@ -92,9 +92,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 124 of 224 recorded vote(s) (100 absent), 2025-12-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 149 of 255 recorded vote(s) (106 absent), 2025-12-26 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -38,9 +38,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 67 of 80 recorded vote(s) (13 absent), 2026-08-26 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 88 of 101 recorded vote(s) (13 absent), 2026-08-26 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

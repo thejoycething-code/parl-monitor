@@ -9,7 +9,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Length of service
 
-- Not in the service source read (ar-roster, 12 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
+- Not in the service source read (ar-roster, 19 December 2026: each sitting member's current mandate on the Senate and Diputados rosters (the member's own mandate dates); earlier mandates are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -42,9 +42,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 173 of 175 recorded vote(s) (2 absent), 2025-12-17 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 194 of 196 recorded vote(s) (2 absent), 2025-12-17 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

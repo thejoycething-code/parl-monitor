@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Justicialista por Tucumán (first 18 December 2017, last 20 November 2019); Frente de Todos (first 19 December 2019, last 13 May 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
+- Recorded at votes in the store: Justicialista por Tucumán (first 18 December 2017, last 20 November 2019); Frente de Todos (first 19 December 2019, last 30 November 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
 
 ## Votes on our ground (19)
 
@@ -53,9 +53,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 130 of 175 recorded vote(s) (45 absent), 2025-12-17 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 151 of 196 recorded vote(s) (45 absent), 2025-12-17 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

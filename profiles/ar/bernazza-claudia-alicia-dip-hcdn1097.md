@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 26 December 2007, last 25 November 2009); Frente De Todos (first 13 May 2020, last 27 October 2021).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 26 December 2007, last 25 November 2009); Frente De Todos (first 13 May 2020, last 27 October 2021); Frente de Todos (first 31 July 2020, last 30 November 2020).
 
 ## Votes on our ground (8)
 

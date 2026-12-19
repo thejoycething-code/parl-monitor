@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente De Todos (first 7 October 2020, last 27 October 2021).
+- Recorded at votes in the store: Frente De Todos (first 7 October 2020, last 27 October 2021); Frente de Todos (first 30 November 2020, last 30 November 2020).
 
 ## Votes on our ground (3)
 

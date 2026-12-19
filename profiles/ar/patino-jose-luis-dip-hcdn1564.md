@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Unión PRO (first 15 March 2016, last 23 November 2017); Pro (first 13 May 2020, last 27 October 2021).
+- Recorded at votes in the store: Unión PRO (first 15 March 2016, last 23 November 2017); Pro (first 13 May 2020, last 27 October 2021); PRO (first 31 July 2020, last 30 November 2020).
 
 ## Votes on our ground (10)
 

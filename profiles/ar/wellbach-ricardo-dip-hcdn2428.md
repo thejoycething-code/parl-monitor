@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Frente de la Concordia Misionero (first 18 December 2017, last 13 May 2020); Frente De La Concordia Misionero (first 26 June 2019, last 27 October 2021).
+- Recorded at votes in the store: Frente de la Concordia Misionero (first 18 December 2017, last 30 November 2020); Frente De La Concordia Misionero (first 26 June 2019, last 27 October 2021).
 
 ## Votes on our ground (10)
 

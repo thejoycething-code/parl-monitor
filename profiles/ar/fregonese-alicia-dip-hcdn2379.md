@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: PRO (first 18 December 2017, last 13 May 2020); Pro (first 26 June 2019, last 27 October 2021).
+- Recorded at votes in the store: PRO (first 18 December 2017, last 30 November 2020); Pro (first 26 June 2019, last 27 October 2021).
 
 ## Votes on our ground (10)
 
@@ -45,9 +45,9 @@ Every vote:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 173 of 175 recorded vote(s) (2 absent), 2025-12-17 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 194 of 196 recorded vote(s) (2 absent), 2025-12-17 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

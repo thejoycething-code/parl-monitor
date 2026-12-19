@@ -7345,9 +7345,24 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1165648527,
+      "bytes": 1181873034,
       "feeds": [
+        "ar-agenda",
+        "ar-amendment-text",
+        "ar-argdatos",
+        "ar-chamber",
+        "ar-courts",
+        "ar-govdocs",
+        "ar-hcdn-actas",
+        "ar-hcdn-supplied",
+        "ar-jgm-informes",
+        "ar-news",
+        "ar-petitions",
+        "ar-regional-agenda",
+        "ar-regions",
+        "ar-rollcalls",
         "ar-wayback-diarios",
+        "ar-wayback-votes",
         "at-agenda",
         "at-chamber",
         "at-courts",
@@ -7510,11 +7525,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 18182,
-      "parts": 11,
+      "files": 18367,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-19T17:36:05Z",
-      "sha256": "10f7d41881241bf3e7c58b8116f55eef211fe3d83975d3d8c4b7e283530db6ae"
+      "published_utc": "2026-12-19T19:25:54Z",
+      "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "captions": {
       "bytes": 2236753,

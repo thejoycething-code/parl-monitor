@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Coalición Cívica - ARI - GEN - UPT (first 26 December 2007, last 25 November 2009); Coalición Cívica (first 18 March 2010, last 13 May 2020); Coalicion Civica (first 26 June 2019, last 27 October 2021).
+- Recorded at votes in the store: Coalición Cívica - ARI - GEN - UPT (first 26 December 2007, last 25 November 2009); Coalición Cívica (first 18 March 2010, last 30 November 2020); Coalicion Civica (first 26 June 2019, last 27 October 2021).
 
 ## Votes on our ground (22)
 

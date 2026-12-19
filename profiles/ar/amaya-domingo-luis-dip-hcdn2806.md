@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: PRO (first 19 December 2019, last 13 May 2020); Pro (first 20 December 2019, last 27 October 2021); Encuentro Federal (first 16 December 2021, last 11 October 2023).
+- Recorded at votes in the store: PRO (first 19 December 2019, last 30 November 2020); Pro (first 20 December 2019, last 27 October 2021); Encuentro Federal (first 16 December 2021, last 11 October 2023).
 
 ## Votes on our ground (8)
 

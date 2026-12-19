@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Justicialista (first 6 December 2005, last 6 December 2005); Frente para la Victoria - PJ (first 14 December 2005, last 20 November 2019); Frente de Todos (first 19 December 2019, last 13 May 2020); Frente De Todos (first 20 December 2019, last 2 July 2021).
+- Recorded at votes in the store: Justicialista (first 6 December 2005, last 6 December 2005); Frente para la Victoria - PJ (first 14 December 2005, last 20 November 2019); Frente de Todos (first 19 December 2019, last 30 November 2020); Frente De Todos (first 20 December 2019, last 2 July 2021).
 
 ## Votes on our ground (23)
 

@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Partido Propuesta Salteña (first 19 December 2019, last 21 May 2020); Pro (first 25 June 2020, last 11 October 2023); PRO (first 26 October 2022, last 26 October 2022).
+- Recorded at votes in the store: Partido Propuesta Salteña (first 19 December 2019, last 21 May 2020); Pro (first 25 June 2020, last 11 October 2023); PRO (first 31 July 2020, last 26 October 2022).
 
 ## Votes on our ground (7)
 

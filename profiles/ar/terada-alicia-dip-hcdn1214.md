@@ -20,7 +20,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Coalición Cívica (first 18 March 2010, last 13 May 2020); Diálogo y Trabajo (first 14 December 2011, last 28 November 2013); Coalición Cívica - ARI - UNEN (first 23 October 2014, last 26 November 2015); Coalicion Civica (first 26 June 2019, last 27 October 2021).
+- Recorded at votes in the store: Coalición Cívica (first 18 March 2010, last 30 November 2020); Diálogo y Trabajo (first 14 December 2011, last 28 November 2013); Coalición Cívica - ARI - UNEN (first 23 October 2014, last 26 November 2015); Coalicion Civica (first 26 June 2019, last 27 October 2021).
 
 ## Votes on our ground (42)
 

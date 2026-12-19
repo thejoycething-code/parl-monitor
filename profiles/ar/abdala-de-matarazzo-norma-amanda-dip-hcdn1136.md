@@ -21,7 +21,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Frente Cívico por Santiago (first 18 March 2010, last 20 November 2019); Frente de Todos (first 19 December 2019, last 13 May 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
+- Recorded at votes in the store: Frente Cívico por Santiago (first 18 March 2010, last 20 November 2019); Frente de Todos (first 19 December 2019, last 30 November 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
 
 ## Votes on our ground (42)
 

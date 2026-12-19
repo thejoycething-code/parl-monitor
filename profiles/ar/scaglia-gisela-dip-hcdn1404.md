@@ -19,7 +19,7 @@ Argentina, Cámara de Diputados. From the parliamentary monitor's store; positio
 
 ## Party history
 
-- Recorded at votes in the store: Unión PRO (first 14 May 2014, last 23 November 2017); PRO (first 18 December 2017, last 13 May 2020); Pro (first 26 June 2019, last 27 October 2021).
+- Recorded at votes in the store: Unión PRO (first 14 May 2014, last 23 November 2017); PRO (first 18 December 2017, last 30 November 2020); Pro (first 26 June 2019, last 27 October 2021).
 
 ## Votes on our ground (25)
 
@@ -57,9 +57,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 158 of 175 recorded vote(s) (17 absent), 2025-12-17 to 2026-11-27.
+- **Plenary votes** (derived): cast a vote in 179 of 196 recorded vote(s) (17 absent), 2025-12-17 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 March 2010, last 28 November 2013); Somos Mendoza (first 18 December 2017, last 20 November 2019); Frente de Todos (first 19 December 2019, last 13 May 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
+- Recorded at votes in the store: Frente para la Victoria - PJ (first 18 March 2010, last 28 November 2013); Somos Mendoza (first 18 December 2017, last 20 November 2019); Frente de Todos (first 19 December 2019, last 30 November 2020); Frente De Todos (first 20 December 2019, last 27 October 2021).
 
 ## Votes on our ground (26)
 

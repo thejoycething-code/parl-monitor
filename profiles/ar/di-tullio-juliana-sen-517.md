@@ -18,7 +18,7 @@ Not placed on any 5CA sheet (data/5ca/ar-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UNIDAD CIUDADANA (first 19 August 2021, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 26 November 2026).
+- Recorded at votes in the store: UNIDAD CIUDADANA (first 19 August 2021, last 28 September 2023); JUSTICIALISTA (first 23 February 2024, last 17 December 2026).
 
 ## Votes on our ground (11)
 
@@ -52,9 +52,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 195 of 224 recorded vote(s) (29 absent), 2025-12-26 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 226 of 255 recorded vote(s) (29 absent), 2025-12-26 to 2026-12-17.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-11-27. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Senate's records list AUSENTE); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
