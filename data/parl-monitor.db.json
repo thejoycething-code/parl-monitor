@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9516662784,
+  "bytes": 9516703744,
   "form": "shards",
   "gz_bytes": 183527830,
-  "gz_total_bytes": 1921542716,
-  "manifest_sha256": "6d314b22105053037980314dd519456aff976b5aae89259f8470697ca8138065",
+  "gz_total_bytes": 1921553323,
+  "manifest_sha256": "5c108604c45b61c08944620054761c8a8b8ac435f0ba3162a752008b61d31727",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-19T00:51:56Z",
-  "sha256": "c03eae12c3376a3004e860cd07cc581f38656851d9999e0cb9c4bad6495af4f5",
+  "published_utc": "2026-12-19T00:55:28Z",
+  "sha256": "ec5b3d2c8f2c96cb07950653bd367f5c40289ed44b84a41e17b974ede0b07a08",
   "shards": {
     "ar": {
       "asset": "store-ar-a48ab608c50e5989.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "5c679088b268a379e6241ea8e5d1de49538feb99d6ac8862b561cebf7012a960"
     },
     "core": {
-      "asset": "store-core-db908232015f0177.db.gz",
-      "bytes": 400080896,
-      "gz_bytes": 71543586,
-      "gz_sha256": "db908232015f0177d88f80d86bc377d6690de4c15cec3eb0c6b05cf78f2bc70b",
-      "sha256": "9d42a219382e6bbbfd455783d252b476bd7fa9c48659c62edaff73206c9fde21"
+      "asset": "store-core-a79016a262a441ae.db.gz",
+      "bytes": 400101376,
+      "gz_bytes": 71553103,
+      "gz_sha256": "a79016a262a441aeca663b2144149fe5f13cd7583f58d8eb72aec226ae2bcc8c",
+      "sha256": "b0c7eec8988ef37699f4281fc37c9d9eb81ba606e2536848c0c0a340143d65b4"
     },
     "de": {
       "asset": "store-de-abac78aefe0a1940.db.gz",
@@ -250,11 +250,11 @@
       "sha256": "be3ad5eafad44ec0f3c8891f935ad8c42e6905e75eacaf0a256b1cdc858ca657"
     },
     "pe": {
-      "asset": "store-pe-b0226f7ce719fad3.db.gz",
-      "bytes": 401092608,
-      "gz_bytes": 46453057,
-      "gz_sha256": "b0226f7ce719fad3987103897eccc87ea8f245dad435d896cc0f83cd93292d40",
-      "sha256": "7b00c948c579abcee8b1437c0e9640b8d5b3a7fb0f3f0ff04084d77c4a9af67f"
+      "asset": "store-pe-ceab8f432ca05bd1.db.gz",
+      "bytes": 401113088,
+      "gz_bytes": 46454110,
+      "gz_sha256": "ceab8f432ca05bd111a525c132d964a99785dc61b0c878905c119475744d7725",
+      "sha256": "e12a3e8f1fa4fcf0a5a17c5540562477ecddbbb24cc637a59698643b79b78f7e"
     },
     "pl": {
       "asset": "store-pl-5e21345cb10b6ee3.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "425365568396db245d5a24dc642012b2adf2725e02ca8a93232d891d3533ec82"
     },
     "runs": {
-      "asset": "store-runs-71af08ef3d754520.db.gz",
+      "asset": "store-runs-b0a80b77f1f545cb.db.gz",
       "bytes": 258048,
-      "gz_bytes": 79503,
-      "gz_sha256": "71af08ef3d754520a68c5828a7bc597365035bc5745744cba200980d333afad6",
-      "sha256": "8bbd2e19e320dde3cd6f5854828a005360d095dd1d945a431e1dd792bdbf1e00"
+      "gz_bytes": 79540,
+      "gz_sha256": "b0a80b77f1f545cb328c65f1ee60ba21759b9949e7615fa9df3cb71ec3a19224",
+      "sha256": "00086c083438271cee6c422753f0d14cbd1d80a0b12e90bfd4edeb57ff87f22b"
     },
     "sk": {
       "asset": "store-sk-1fcf9ebe614fbac0.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "0c1d66b20566eed8159db1b50a12da0d31ab3fad919009ccad185bdeadb5d8ec",
+  "store_sha": "9f21a387c6594180ef6a8ab46c472be6f9139b7f8011c84aa52ff951a181423a",
   "tables": {
-    "_delta_applied": 1769,
+    "_delta_applied": 1770,
     "ad_spend": 1771,
     "amendment_text": 129984,
     "amendment_text_tries": 12585,
@@ -691,7 +691,7 @@
     "fr_votes": 4468902,
     "fr_votes_n": 4468902,
     "fundraising_series": 15,
-    "gaps": 74056,
+    "gaps": 74136,
     "gov_departments": 27,
     "gov_doc_runs": 906,
     "gov_doc_text_reads": 5454,
@@ -896,7 +896,7 @@
     "pe_divisions_set_aside": 49,
     "pe_members": 970,
     "pe_questions": 13164,
-    "pe_record_reads": 2448,
+    "pe_record_reads": 2545,
     "pe_regional_norms": 1813,
     "pe_roster_docs": 4849,
     "pe_rulings": 4465,

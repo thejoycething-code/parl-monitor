@@ -7345,7 +7345,7 @@
       "sha256": "0b61a26825764e9fe15d51c0800fc19731d4cdf6a2364df2b00393cf0567bc9f"
     },
     "2026-12-19": {
-      "bytes": 5987272,
+      "bytes": 6790774,
       "feeds": [
         "au-states",
         "mx-senate",
@@ -7354,11 +7354,11 @@
         "undl",
         "undocs"
       ],
-      "files": 827,
-      "parts": 4,
+      "files": 838,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-19T00:49:23Z",
-      "sha256": "264e4ca761ded7e1a0aa6bb5783c8dbef1e78c9f169b7ac0d38579714d0dd257"
+      "published_utc": "2026-12-19T00:53:04Z",
+      "sha256": "e27fa9f025ed32ef49020295bfdd8f17cb01e4ce581c01a650bc993586f67d26"
     },
     "captions": {
       "bytes": 2035476,
