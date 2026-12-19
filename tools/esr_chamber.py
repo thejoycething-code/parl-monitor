@@ -1107,7 +1107,9 @@ def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None, com
     items = []
     slug = ("pv-comisiones-" if committees else "pv-plenos-") + ("" if leg == PV_LEG else "{0}-".format(leg))
     for y in range(last or int(ctx.today[:4]), first - 1, -1):
-        for start, end in (("01.07", "31.12"), ("01.01", "30.06")):
+        halves = (("01.07", "31.12"), ("01.01", "30.06"))
+        quarters = (("01.10", "31.12"), ("01.07", "30.09"), ("01.04", "30.06"), ("01.01", "31.03"))
+        for start, end in quarters if committees else halves:      # committees: over 50 sittings a half-year
             if "{0}-{1}".format(y, start[3:]) > ctx.today[:7] or ctx.budget.exhausted():
                 continue
             url = (PV_COM_LIST if committees else PV_LIST).format(leg=leg, start="{0}.{1}".format(start, y),
