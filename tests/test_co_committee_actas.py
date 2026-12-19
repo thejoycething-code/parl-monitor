@@ -63,6 +63,13 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(co_chamber.committee_actas("AUDIENCIA PÚBLICA NÚMERO 42 DE 2024 (mayo 9)")[0][1:],
                          (None, 42, "2024-05-09"))
 
+    def test_a_notice_stands_for_the_heading(self):
+        notice = ("ACTAS DE COMISIÓN PLATAFORMA YOUTUBE: Compartiremos transmisión en vivo de la sesión a través del "
+                  "Canal de la Comisión Séptima del Senado mediante la plataforma de YouTube CUARTA SESIÓN ORDINARIA "
+                  "PRESENCIAL FECHA: martes 9 de septiembre de 2025 HORA: diez de la mañana")
+        self.assertEqual(co_chamber.committee_actas(notice), [(0, "SÉPTIMA DEL SENADO", None, "2025-09-09")])
+        self.assertEqual(co_chamber.committee_actas(PAGE1 + " FECHA: martes 9 de septiembre de 2025")[0][2:], (44, "2025-05-06"))
+
     def test_speaker_headings(self):
         self.assertEqual(co_chamber.committee_heads(BODY), [
             ("chair", None), ("member", "Ana Paola García Soto"),
@@ -117,3 +124,9 @@ class StepTests(unittest.TestCase):
         self.assertEqual(len(rows), 2)
         self.assertEqual(self.run_step(), (0, 0))             # nothing asked again
         self.assertEqual(self.run_step(term=None), (0, 0))    # the weekly reads only new committee actas
+
+    def test_an_undated_acta_is_read_once_more(self):
+        co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1", 16, 0, 900, "2026-12-19")
+        self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+        co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d2", 16, 0, 900, "2026-12-19")
+        self.assertFalse(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))

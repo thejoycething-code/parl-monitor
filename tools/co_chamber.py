@@ -480,9 +480,19 @@ _COMMITTEE_CLOSE = re.compile(
     re.M)
 
 
+# A Senate committee's acta may be headed by its notice instead ('CUARTA SESIÓN
+# ORDINARIA PRESENCIAL ... FECHA: martes 9 de septiembre de 2025'): its date and
+# the committee it names stand for the heading (19 December 2026).
+_FECHA = re.compile(r"FECHA:\s*(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s*)?"
+                    r"(\d{1,2})\s+de\s+([a-zA-Z]+)\s+de\s+(\d{4})", re.I)
+_NAMED = re.compile(r"Comisi[oó]n\s+((?:Primera|Segunda|Tercera|Cuarta|Quinta|Sexta|S[eé]ptima)"
+                    r"(?:\s+Constitucional\s+Permanente)?(?:\s+del\s+(?:Honorable\s+)?Senado(?:\s+de\s+la\s+Rep[uú]blica)?|"
+                    r"\s+de\s+la\s+C[aá]mara(?:\s+de\s+Representantes)?)?)", re.I)
+
+
 def committee_actas(text):
     """[(offset, committee or None, acta number, ISO date)] of every committee acta
-    heading in the text."""
+    heading in the text; where there is none, the notice's date (acta number None)."""
     out = []
     for m in _COMMITTEE_ACTA.finditer(text or ""):
         month = gaceta.MONTHS.get(fold(m.group("month")))
@@ -494,6 +504,16 @@ def committee_actas(text):
             continue
         committee = " ".join((m.group("committee") or "").split()).strip(" ,") or None
         out.append((m.start(), committee, int(m.group("num")), date))
+    if not out:
+        m = _FECHA.search(text or "")
+        month = gaceta.MONTHS.get(fold(m.group(2))) if m else None
+        if month:
+            try:
+                date = datetime.date(int(m.group(3)), month, int(m.group(1))).isoformat()
+            except ValueError:
+                return out
+            named = _NAMED.search(text or "")
+            out.append((0, " ".join(named.group(1).split()).upper() if named else None, None, date))
     return out
 
 
@@ -534,8 +554,14 @@ def committee_contributions(text, keep_all=False):
     return out
 
 
+UNDATED_AGAIN = "/d2"          # an acta k1 found no date in is read once more with the notice's date
+
+
 def committee_due(conn, doc_id):
     version, status = cs.read_state(conn, CC, doc_id)
+    if status == "read" and version == COMMITTEE_READER:
+        row = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
+        return not (row and row[0])
     return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
 
 
@@ -611,12 +637,12 @@ def process_committee(run, doc_id, key, url, text, rolls, former=()):
         where = "Comisión " + committee.title() if committee else "Comisión"
         run.speech({"speech_id": "{0}#k{1}".format(doc_id, n), "doc_id": doc_id, "date": date,
                     "chamber": chamber_name, "debate_id": cs.short_id(doc_id, "k", str(acta)),
-                    "debate": "{0}, acta {1}".format(where, acta)[:400],
+                    "debate": ("{0}, acta {1}".format(where, acta) if acta else where)[:400],
                     "speaker": t["name"], "party": hit[1] if hit else None, "role": "member",
                     "person_id": hit[0] if hit else None, "text": t["text"], "url": url,
                     "title_areas": none.areas}, m)
-    run.read(doc_id, "committees", actas[-1][3] if actas else None, COMMITTEE_READER,
-             len(said), matched, chars, "read")
+    run.read(doc_id, "committees", actas[-1][3] if actas else None,
+             COMMITTEE_READER + ("" if actas else UNDATED_AGAIN), len(said), matched, chars, "read")
     run.log("  [comisiones] {0} {1}: {2} contribution(s), {3} by a member on the roster, {4} on our "
             "ground".format(key, actas[-1][3] if actas else "undated", len(said), named, matched))
 
