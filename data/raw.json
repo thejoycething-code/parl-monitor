@@ -7345,9 +7345,10 @@
       "sha256": "76d8c7cb9c43ac5f56d4f36f75bd3bead82581de23e6ab00f6c8214bd574e99c"
     },
     "2026-12-19": {
-      "bytes": 205556983,
+      "bytes": 205589969,
       "feeds": [
         "ar-wayback-diarios",
+        "au-act-wayback",
         "au-states",
         "mx-senate",
         "pe-chamber",
@@ -7356,11 +7357,11 @@
         "undl",
         "undocs"
       ],
-      "files": 2258,
-      "parts": 9,
+      "files": 2259,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-19T01:21:26Z",
-      "sha256": "e6faac1e350a15dd26a9c6b1234f1579432ac4e94d652721d6cb551b60987d7d"
+      "published_utc": "2026-12-19T01:26:48Z",
+      "sha256": "d1b0ed6a9abe3e21e6118fb58e6717f6df9a60ee2731cea587b1b9740e607e9a"
     },
     "captions": {
       "bytes": 2035476,
