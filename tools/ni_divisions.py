@@ -131,6 +131,10 @@ def main():
 
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
+    if "--since" not in sys.argv and "--days" not in sys.argv:
+        # A daily sweep (src/sweep.py): back to the last good run, not a year.
+        from src import sweep
+        start = today - datetime.timedelta(days=sweep.days(days, conn, today=today))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     watch = watched_bills()

@@ -28,7 +28,9 @@ rc=0
 # The Marshalled Lists of Amendments (13 December 2026): an amendment's own
 # wording where Hansard printed only its number, read by ni_classify below.
 # New lists only; a gap here never stops the weekly.
-python3 tools/ni_marshalled.py --budget-seconds 900 || rc=1
+# Exit 3 is "some lists unread" (gaps recorded, e.g. two 2013-14 lists with
+# no amendments in them): not a failure of the job (19 December 2026).
+python3 tools/ni_marshalled.py --budget-seconds 900 || [ $? -eq 3 ] || rc=1
 (
   set -e
   python3 tools/ni_pull.py

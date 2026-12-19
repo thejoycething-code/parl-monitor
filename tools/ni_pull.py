@@ -124,6 +124,11 @@ def main():
 
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     conn = db.init_db(db.connect(os.path.join(ROOT, "data", "parl-monitor.db")))
+    if "--since" not in sys.argv:
+        # A daily sweep (src/sweep.py): back to the last good run, not two years.
+        from src import sweep
+        since = max(since, today - datetime.timedelta(
+            days=sweep.days((today - since).days, conn, today=today)))
     tax, wl = load_filter()
     terms = sweep_terms()
     print("NI Assembly harvest: questions since {0}, diary {1} days, {2} terms"

@@ -106,6 +106,11 @@ class EveryTableWrittenIsDeclaredTests(unittest.TestCase):
                 # (_delta_*), which db_state.py refuses to publish (14 November 2026).
                 if os.path.basename(path) == "store_delta.py":
                     continue
+                # Writes shard and delta FILES, every table by name, and its
+                # own delta bookkeeping (_sd_*) in a delta file, never the
+                # store (19 December 2026).
+                if os.path.basename(path) == "store_shards.py":
+                    continue
                 with open(path, encoding="utf-8") as fh:
                     text = fh.read()
                 for table in set(self.WRITE.findall(text)):
