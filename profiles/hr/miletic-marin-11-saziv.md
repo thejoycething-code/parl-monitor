@@ -19,17 +19,19 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 16 May 2024 to 27 November 2026 (the Sabor's transcripts, seen in debate 172 time(s))
+- MOST: 16 May 2024 to 3 December 2026 (the Sabor's transcripts, seen in debate 173 time(s))
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “against” 5, “abstained” 3.
-By area (every vote): sex-based rights: “against” 1; parental rights and education: “abstained” 2, “against” 2; free speech and civil liberties: “against” 2, “abstained” 1.
+Recorded positions (9): “against” 5, “abstained” 3, “for” 1.
+By area (every vote): sex-based rights: “against” 1; parental rights and education: “abstained” 2, “against” 2; free speech and civil liberties: “against” 2, “abstained” 1; marriage and family: “for” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | for | Most (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 6 Mar 2026 | against | MOST (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 20 Feb 2026 | against | MOST (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, drugo čitanje, P.Z. br. 211 - predlagateljica: Vl…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i?t=159037&tid=214278) | parental rights and education, tier 2 |
 | 5 Dec 2025 | against | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI DIREKTI…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog-okvira-za?t=157443&tid=214089) · their vote meant: to reject that bill at first reading (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -39,9 +41,9 @@ Every vote:
 | 14 Mar 2025 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2023. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2023-godinu?t=152678&tid=213317) | sex-based rights, tier 2 |
 | 11 Oct 2024 | abstained | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) | free speech and civil liberties, tier 1 |
 
-## Committees and groups (7)
+## Committees and groups (5)
 
-- **Committees:** Odbor za europske poslove (Članovi); Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za obitelj, mlade i sport (Potpredsjednik); Odbor za obrazovanje, znanost i kulturu (Članovi); Odbor za zaštitu okoliša i prirode (Članovi).
+- **Committees:** Odbor za europske poslove (Članovi); Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za obrazovanje, znanost i kulturu (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Mađarska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Poljska (Voditelj).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

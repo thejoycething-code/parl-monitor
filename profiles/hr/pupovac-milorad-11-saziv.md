@@ -21,16 +21,17 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 - SDSS: 16 May 2024 to 24 November 2026 (the Sabor's transcripts, seen in debate 55 time(s))
 
-## Votes on our ground (10)
+## Votes on our ground (11)
 
-Recorded positions (10): “for” 7, “abstained” 2, “against” 1.
-By area (every vote): sex-based rights: “for” 3; parental rights and education: “abstained” 2, “for” 2; free speech and civil liberties: “against” 1, “for” 1; marriage and family: “for” 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (11): “for” 8, “abstained” 2, “against” 1.
+By area (every vote): sex-based rights: “for” 3; parental rights and education: “abstained” 2, “for” 2; free speech and civil liberties: “against” 1, “for” 1; marriage and family: “for” 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | for | SDSS (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | SDSS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | SDSS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 6 Mar 2026 | against | SDSS (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2024/1083 O USPOSTAVI ZAJEDNIČKOG OKVIRA ZA MEDIJSKE USLUGE NA UNUTARNJEM TRŽIŠTU I IZMJENI…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-provedbi-uredbe-eu-2024/1083-o-uspostavi-zajednickog?t=159362&tid=214304) · their vote meant: voting against passing the government law that implements the EU European Media Freedom Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -42,10 +43,10 @@ Every vote:
 | 21 Jun 2024 | for | SDSS (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDSS (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
 - **Committees:** Odbor za europske poslove (Članovi); Odbor za ljudska prava i prava nacionalnih manjina (Predsjednik); Odbor za međuparlamentarnu suradnju (Članovi); Odbor za vanjsku politiku (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Španjolska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Nizozemska (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Norveška (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

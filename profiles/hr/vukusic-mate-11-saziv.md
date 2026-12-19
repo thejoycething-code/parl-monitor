@@ -22,18 +22,20 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- SDP: 16 May 2024 to 2 December 2026 (the Sabor's transcripts, seen in debate 116 time(s))
+- SDP: 16 May 2024 to 4 December 2026 (the Sabor's transcripts, seen in debate 118 time(s))
 
-## Votes on our ground (14)
+## Votes on our ground (16)
 
-Recorded positions (14): “against” 7, “for” 6, “abstained” 1.
-By area (every vote): sex-based rights: “for” 2, “against” 1; parental rights and education: “against” 4, “abstained” 1, “for” 1; free speech and civil liberties: “against” 3, “for” 1; marriage and family: “for” 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (16): “for” 8, “against” 7, “abstained” 1.
+By area (every vote): abortion: “for” 1; sex-based rights: “for” 2, “against” 1; parental rights and education: “against” 4, “abstained” 1, “for” 1; free speech and civil liberties: “against” 3, “for” 1; marriage and family: “for” 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | for | SDP (as listed, not at the vote) | [INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru](https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&tid=214841) | abortion, tier 2 |
+| 15 Dec 2026 | for | SDP (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 25 Sep 2026 | against | SDP (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 | 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | SDP (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
@@ -49,9 +51,9 @@ Every vote:
 | 21 Jun 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 | 24 May 2024 | for | SDP (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (9)
+## Committees and groups (8)
 
-- **Committees:** Odbor za financije i državni proračun (Članovi); Odbor za poljoprivredu (Članovi).
+- **Committees:** Odbor za financije i državni proračun (Članovi).
 - **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Češka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Crna Gora (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kosovo (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovačka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Slovenija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Srbija (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.

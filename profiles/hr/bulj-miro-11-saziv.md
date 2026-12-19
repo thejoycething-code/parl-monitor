@@ -19,17 +19,19 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 16 May 2024 to 1 December 2026 (the Sabor's transcripts, seen in debate 97 time(s))
+- MOST: 16 May 2024 to 8 December 2026 (the Sabor's transcripts, seen in debate 98 time(s))
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “against” 2.
-By area (every vote): sex-based rights: “against” 1; parental rights and education: “against” 1.
+Recorded positions (3): “against” 2, “for” 1.
+By area (every vote): sex-based rights: “against” 1; parental rights and education: “against” 1; marriage and family: “for” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | for | Most (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 20 Feb 2026 | against | MOST (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, drugo čitanje, P.Z. br. 211 - predlagateljica: Vl…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i?t=159037&tid=214278) | parental rights and education, tier 2 |
 | 21 Jun 2024 | against | MOST (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
 

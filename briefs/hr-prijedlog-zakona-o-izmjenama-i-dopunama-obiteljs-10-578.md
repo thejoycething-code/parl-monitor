@@ -35,13 +35,13 @@ Family & Education
 
 What: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 - predlagateljica: Vlada Republike Hrvatske. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: voted (last recorded event: 2026-11-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 339 with us, 7 against, 561 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 387 with us, 3 against, 517 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578 - predlagateljica: Vlada Republike Hrvatske (10/578)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: voted (2026-11-16)
 - Next date: none published
-- 5CA summary: 339 with us, 7 against, 561 undecided or with no record (Sabor).
+- 5CA summary: 387 with us, 3 against, 517 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sabor (zastupnici).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; allies (++): 0; firm opponents (--): 6, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 905; allies (++): 0; firm opponents (--): 2, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 901; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 339 with us, 7 against, 561 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 387 with us, 3 against, 517 undecided or with no record (Sabor).
 2. **Earlier votes:** 2023-11-16 'PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578...' (Za 77, Protiv 4, Abst. 44); 2023-12-15 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z....' (Za 78, Protiv 9, Abst. 27)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x339  0 x561  - x1  -- x6. Targets (Y): 901. The sheet is beside this file: hr-prijedlog-zakona-o-izmjenama-i-dopunama-obiteljs-10-578-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x387  0 x517  - x1  -- x2. Targets (Y): 905. The sheet is beside this file: hr-prijedlog-zakona-o-izmjenama-i-dopunama-obiteljs-10-578-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -171,7 +171,7 @@ Left blank at build time (rulebook cell 35).
   - `hr-10-212263` 2023-11-16 PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z...: needs reading
   - `hr-10-212316` 2023-12-15 KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čit...: needs reading
 - Confirm in docs/5ca-hr-readings.md (tick, then `python3 tools/country_5ca.py --cc hr --sign-from-doc --by NAME`).
-- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 13 unsigned; 5 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: sabor marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 14 unsigned; 6 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (2), newest last:
   - 2023-11-16 sabor 'PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 578...' Za 77, Protiv 4, Abst. 44 Na 19. sjednici, 16. studenoga 2023....
   - 2023-12-15 sabor 'KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA OBITELJSKOG ZAKONA, drugo čitanje, P.Z....' Za 78, Protiv 9, Abst. 27 Zakon je donesen na 19. sjednici, 15....
@@ -182,3 +182,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-12 tools/country_briefs.py drafted every cell
+- 2026-12-19 tools/country_briefs.py refreshed by the builder

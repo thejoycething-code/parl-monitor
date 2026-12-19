@@ -22,18 +22,20 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- HDZ: 16 May 2024 to 1 December 2026 (the Sabor's transcripts, seen in debate 46 time(s))
+- HDZ: 16 May 2024 to 8 December 2026 (the Sabor's transcripts, seen in debate 47 time(s))
 
-## Votes on our ground (19)
+## Votes on our ground (21)
 
-Recorded positions (19): “for” 18, “against” 1.
-By area (every vote): sex-based rights: “for” 3, “against” 1; parental rights and education: “for” 8; free speech and civil liberties: “for” 5; marriage and family: “for” 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (21): “for” 19, “against” 2.
+By area (every vote): abortion: “against” 1; sex-based rights: “for” 3, “against” 1; parental rights and education: “for” 8; free speech and civil liberties: “for” 5; marriage and family: “for” 4.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 4, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | against | HDZ (as listed, not at the vote) | [INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru](https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&tid=214841) | abortion, tier 2 |
+| 15 Dec 2026 | for | HDZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 30 Apr 2026 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **with us** (confirmed reading) · their vote meant: to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 27 Mar 2026 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | against | HDZ (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
@@ -52,12 +54,13 @@ Every vote:
 | 21 Feb 2025 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-rodiljnim-i-roditeljskim-17?t=152949&tid=213367) | marriage and family, tier 2 |
 | 11 Oct 2024 | for | HDZ (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O PROVEDBI UREDBE (EU) 2022/2065 EUROPSKOG PARLAMENTA I VIJEĆA OD 19. LISTOPADA 2022. O JEDINSTVENOM TRŽIŠTU DIGITALNIH US…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-provedbi-uredbe-eu-2022/2065-europskog-parlamenta-i-vijeca-od-19?t=149408&tid=212876) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: voted to accept at first reading the government's bill implementing the EU Digital Services Act in Croatia (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 21 Jun 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA RAVNOPRAVNOST SPOLOVA ZA 2022. GODINU - podnositeljica: pravobraniteljica za ravnopravnost spolova](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-ravnopravnost-spolova-za-2022-godinu-4?t=146926&tid=212732) | sex-based rights, tier 2 |
-| 24 May 2024 | for | HDZ (seen in debate, transcripts) | [IZVJEŠĆE O RADU PRAVOBRANITELJICE ZA DJECU ZA 2022. GODINU - podnositeljica: pravobraniteljica za djecu](https://www.sabor.hr/hr/sjednice-sabora/izvjesce-o-radu-pravobraniteljice-za-djecu-za-2022-godinu-podnositeljica-4?t=145970&tid=212661) | parental rights and education, tier 2 |
 
-## Committees and groups (18)
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Committees and groups (17)
 
 - **Committees:** Odbor za gospodarstvo (Članovi); Odbor za prostorno uređenje i graditeljstvo (Članovi).
-- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Katar (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Kuba (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Maroko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - San Marino (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turska (Članovi).
+- **Cross-party groups:** Međuparlamentarna skupina prijateljstva Hrvatska - Argentina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Australija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Bosna i Hercegovina (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Grčka (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Italija (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Japan (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Kanada (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Katar (Voditelj); Međuparlamentarna skupina prijateljstva Hrvatska - Luksemburg (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Maroko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Meksiko (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Novi Zeland (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - SAD (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - San Marino (Članovi); Međuparlamentarna skupina prijateljstva Hrvatska - Turska (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
