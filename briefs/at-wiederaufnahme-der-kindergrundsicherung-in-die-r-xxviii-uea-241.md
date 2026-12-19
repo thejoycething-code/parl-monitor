@@ -163,13 +163,14 @@ Left blank at build time (rulebook cell 35).
 - Tier: B (open parliamentary data, the AT store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `XXVIII/UEA/241`, https://www.parlament.gv.at/gegenstand/XXVIII/UEA/241, areas 9 (marriage and family).
 - Store takeaway: Motion for a resolution moved in plenary, 241/UEA; concluded (stage 5 of 5)
+- Session judge: A Green motion on a child benefit scheme, already concluded at stage five of five. It is a welfare funding matter with no live family-policy trigger.
 - Key dates: introduced 2026-12-10; last recorded event 2026-12-10; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-16; delivery 2027-01-06 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XXVIII/UEA/241`. Add a `bill_directions` line (direction with/against, why) to config/at_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc at --confirm-direction XXVIII/UEA/241 --by NAME`.
 - Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
-  - `XXVIII/UEA/241@NR/2026-12-10#1` 2026-12-10 Unselbständiger Entschließungsantrag: no entry yet (drafted on Sunday's 5CA step)
+  - `XXVIII/UEA/241@NR/2026-12-10#1` 2026-12-10 Unselbständiger Entschließungsantrag: needs reading
 - Confirm in docs/5ca-at-readings.md (tick, then `python3 tools/country_5ca.py --cc at --sign-from-doc --by NAME`).
-- 5CA: NR marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 105 unsigned; 105 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: NR marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 106 unsigned; 105 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-12-10 NR 'Unselbständiger Entschließungsantrag'  abgelehnt
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
@@ -179,3 +180,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-12 tools/country_briefs.py drafted every cell
+- 2026-12-19 tools/country_briefs.py refreshed by the builder

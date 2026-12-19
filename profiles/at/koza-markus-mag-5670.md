@@ -66,10 +66,11 @@ The latest 20:
 | 14 Oct 2026 | [Unterstützungsfondsgesetz - Alleinerziehende, Änderung (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/A/1080) | XXVIII/A/1080 | named on the item (Selbständiger Antrag) | marriage and family |
 | 24 Feb 2022 | [Hospiz- und Palliativfondsgesetz - HosPalFG (ÖVP, GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVII/AA/225) | XXVII/AA/225 | named on the item (Abänderungsantrag im Plenum) | assisted dying |
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | [angekündigte Studien zur Kindergrundsicherung - Frist für die Beantwortung 17.02.2027 (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7728) | XXVIII/J/7728 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 9 Oct 2025 | [Vorbereitung der Schaffung einer Kindergrundsicherung - beantwortet durch 3151/AB (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/3624) | XXVIII/J/3624 | named on the item (Schriftliche Anfrage) | marriage and family |
 
 ## Committees and groups (11)

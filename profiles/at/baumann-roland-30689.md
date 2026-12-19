@@ -63,7 +63,7 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (14)
+## Declared interests (15)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -73,6 +73,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Gewerkschaft ProGe | Mitglied Landesvorstand OÖ | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SK VÖEST Linz | Obmann Stv. | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Linz | Mitglied Vorstand | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Linz | Stv. Bezirksparteivorsitzender (ab 20.11.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Oberösterreich | Mitglied des Landesparteivorstands SPÖ Oberösterreich (ab 07.11.2024) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Sektion Voest | Obmann Stv. (bis 01.12.2025) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | SPÖ Sektion Voest | Vorsitzender (ab 01.12.2025) | keine Vermögensvorteile |  |
@@ -82,7 +83,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Stadt Linz | Gemeinderat (bis 23.01.2025) | Vermögensvorteile (lit. c) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | voestalpine Stahl GmbH | Maschinenbautechniker | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 16 July 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 18 December 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

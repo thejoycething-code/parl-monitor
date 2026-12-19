@@ -76,12 +76,13 @@ The latest 20:
 | 18 Mar 2015 | [Valorisierungsbericht über die Umsetzung des "Islamgesetzes" (FPÖ)](https://www.parlament.gv.at/gegenstand/XXV/A/983) | XXV/A/983 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 | 11 Mar 2009 | [Zweites Gewaltschutzgesetz - 2. GeSchG (FPÖ)](https://www.parlament.gv.at/gegenstand/XXIV/AA/15) | XXIV/AA/15 | named on the item (Abänderungsantrag im Plenum) | sex-based rights |
 
-## Questions on our ground (17)
+## Questions on our ground (18)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 16 Dec 2026 | [EU-Chatkontrolle - Schutz des anwaltlichen Berufsgeheimnisses und Rolle des Bundesministeriums für Justiz vor dem Trilog am 8. Dezember 202…](https://www.parlament.gv.at/gegenstand/XXVIII/J/7700) | XXVIII/J/7700 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 18 Nov 2026 | [Terrorlistung des Grazer Moscheevereins "Liga Kultur" in Ägypten - Frist für die Beantwortung 18.01.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7522) | XXVIII/J/7522 | named on the item (Schriftliche Anfrage) | religious freedom |
-| 16 Oct 2026 | [Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - Frist für die Beantwortung 16.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312) | XXVIII/J/7312 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 16 Oct 2026 | [Inkonsequente Vollziehung des Anti-Gesichtsverhüllungsgesetzes - beantwortet durch 6702/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7312) | XXVIII/J/7312 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 22 Jul 2026 | [Dokumentations- und Beratungsstelle Islamfeindlichkeit & antimuslimischer Rassismus - beantwortet durch 6091/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6710) | XXVIII/J/6710 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 21 May 2026 | [Folgeanfrage zu 3479/J "Einstellung der Ermittlungen gegen 'Jüdische österreichische Hochschüler:innen (JöH)' wegen des Verdachts der Verhe…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6122) | XXVIII/J/6122 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |
 | 30 Sep 2025 | [Einstellung der Ermittlungen gegen "Jüdische österreichische Hochschüler:innen (JöH)" wegen des Verdachts der Verhetzung im Vorfeld des Wie…](https://www.parlament.gv.at/gegenstand/XXVIII/J/3479) | XXVIII/J/3479 | named on the item (Schriftliche Anfrage) | free speech and civil liberties |

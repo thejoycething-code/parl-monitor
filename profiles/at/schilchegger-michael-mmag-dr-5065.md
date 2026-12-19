@@ -64,10 +64,11 @@ The latest 20:
 |---|---|---|---|---|
 | 26 Feb 2025 | [Schaffung eines Verbotsgesetzes für den politischen Islam (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/A/41) | XXVIII/A/41 | named on the item (Selbständiger Entschließungsantrag) | religious freedom |
 
-## Questions on our ground (11)
+## Questions on our ground (12)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | [Moscheen mit islamistischen Tendenzen mit Fokus Oberösterreich und Linz - Frist für die Beantwortung 18.02.2027 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7742) | XXVIII/J/7742 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 11 Jul 2025 | [Kontrolle des Verbots der Gesichtsverhüllung in Wien - beantwortet durch 2444/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2891) | XXVIII/J/2891 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 11 Jul 2025 | [Kontrolle des Verbots der Gesichtsverhüllung in Vorarlberg - beantwortet durch 2444/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2890) | XXVIII/J/2890 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 11 Jul 2025 | [Kontrolle des Verbots der Gesichtsverhüllung in Tirol - beantwortet durch 2444/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/2889) | XXVIII/J/2889 | named on the item (Schriftliche Anfrage) | religious freedom |
