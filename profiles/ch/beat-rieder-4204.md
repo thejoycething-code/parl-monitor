@@ -22,7 +22,7 @@ Party spells, as the source dates them: CVP (30 November 2015 to 3 December 2023
 - assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
@@ -70,7 +70,7 @@ The latest 20:
 ## Committees and groups (18)
 
 - **Committees:** Aussenpolitische Kommission Ständerat (Mitglied); Finanzkommission Ständerat (Vizepräsident/in); Finanzkommission Ständerat Subkommission 3 (EDI/UVEK) (Mitglied); Gerichtskommission (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied).
-- **Cross-party groups:** Bergberufe (Mitglied); Bürgergemeinden und Korporationen (Mitglied); Fair ist anders (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Hauptstadtregion Schweiz (Mitglied); lingua e cultura rumantscha (Mitglied); Pfadibewegung Schweiz (Präsident/in); Rotes Kreuz (Mitglied); Schweiz - Norwegen (Mitglied); Schweiz - Russland (Mitglied); Tourismus PGT (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Bergberufe (Mitglied); Bürgergemeinden und Korporationen (Mitglied); Fair ist anders (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Hauptstadtregion Schweiz (Mitglied); lingua e cultura rumantscha (Mitglied); Pfadibewegung Schweiz (Präsident/in); Rotes Kreuz (Mitglied); Schweiz - Norwegen (Mitglied); Schweiz - Russland (Mitglied); Tourismus (Mitglied); Wohn- und Grundeigentum (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 613 of 634 recorded vote(s) (21 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 530 of 551 recorded vote(s) (21 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

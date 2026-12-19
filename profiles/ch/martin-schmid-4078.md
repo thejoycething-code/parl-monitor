@@ -68,7 +68,7 @@ The latest 20:
 ## Committees and groups (12)
 
 - **Committees:** Begnadigungskommission (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied); Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied).
-- **Cross-party groups:** Bergbevölkerung (Mitglied); Inlandbanken (PGI) (Mitglied); Rotes Kreuz (Mitglied); Tourismus PGT (Mitglied); Treuhand (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
+- **Cross-party groups:** Bergbevölkerung (Mitglied); Inlandbanken (PGI) (Mitglied); Rotes Kreuz (Mitglied); Tourismus (Mitglied); Treuhand (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
 - **Delegations:** Delegation für die Beziehungen zum Italienischen Parlament (Mitglied); Delegation für die Beziehungen zum Österreichischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 585 of 634 recorded vote(s) (49 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 508 of 551 recorded vote(s) (43 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

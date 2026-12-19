@@ -73,10 +73,10 @@ The latest 20:
 | 18 Sep 2024 | [Pilotbetrieb für E-Collecting mit der E-ID-Vertrauensinfrastruktur](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243905) | 24.3905 | submitted by | free speech and civil liberties |
 | 18 Mar 2022 | [Strafrechtliches Verbot von geschlechtsverändernden Eingriffen an Kindern mit einer angeborenen Variation der Geschlechtsmerkmale (Interges…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20223355) | 22.3355 | submitted by | gender medicine and children, sex-based rights |
 
-## Committees and groups (20)
+## Committees and groups (21)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Präsident/in)** (on our ground: the science, education and culture committee (WBK)); Aussenpolitische Kommission Ständerat (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied).
-- **Cross-party groups:** **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Digitale Nachhaltigkeit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Friedensförderung (Mitglied); Gemeinnütziger Wohnungsbau (Mitglied); Klima (Co-Präsident/in); Kultur (Co-Präsident/in); Medien und Journalismus (Mitglied); Medizintechnik (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Lateinamerika (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
+- **Cross-party groups:** **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Digitale Nachhaltigkeit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Friedensförderung (Mitglied); Gemeinnütziger Wohnungsbau (Mitglied); Höhere Fachschulen (Mitglied); Klima (Co-Präsident/in); Kultur (Co-Präsident/in); Medien und Journalismus (Mitglied); Medizintechnik (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Schweiz - Europäische Union (Mitglied); Schweiz - Lateinamerika (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 - **Delegations:** Delegation bei der Parlamentarischen Versammlung des Europarates (Stellvertreter/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -102,9 +102,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 608 of 634 recorded vote(s) (26 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 528 of 551 recorded vote(s) (23 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

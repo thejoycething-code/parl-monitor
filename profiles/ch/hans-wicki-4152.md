@@ -69,7 +69,7 @@ The latest 20:
 ## Committees and groups (25)
 
 - **Committees:** Gruppe Parlaments-IT (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Bergbevölkerung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Fair ist anders (Präsident/in); Glasfasernetz Schweiz (Präsident/in); Inlandbanken (PGI) (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Medizintechnik (Mitglied); Mittelständischer Detailhandel (Mitglied); Musik PGM (Mitglied); Physiotherapie (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Sport (Mitglied); Tourismus PGT (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Bergbevölkerung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Fair ist anders (Präsident/in); Glasfasernetz Schweiz (Präsident/in); Inlandbanken (PGI) (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Medizintechnik (Mitglied); Mittelständischer Detailhandel (Mitglied); Musik PGM (Mitglied); Physiotherapie (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Sport (Mitglied); Tourismus (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Ständige parlamentarische Delegation zur Teilnahme an Aktivitäten im Rahmen der OECD (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -98,9 +98,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 595 of 634 recorded vote(s) (39 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 521 of 551 recorded vote(s) (30 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

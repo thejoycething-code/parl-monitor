@@ -22,7 +22,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-19; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
@@ -77,7 +77,7 @@ The latest 20:
 ## Committees and groups (31)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EDI/UVEK (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission Gerichte/BA (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der französischen Sprache (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Aktive Mobilität (Mitglied); Altersfragen (Mitglied); Behindertengleichstellung (Mitglied); Bergbevölkerung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Frauen (Mitglied); Hauptstadtregion Schweiz (Président/e); Kommunalpolitik (Coprésident/e); Konsumenteninformation und -schutz (Mitglied); Landesausstellung (Mitglied); Polarregionen (Mitglied); Raumentwicklung (Mitglied); Schweiz - Kirgisistan (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus PGT (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Aktive Mobilität (Mitglied); Altersfragen (Mitglied); Behindertengleichstellung (Mitglied); Bergbevölkerung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Frauen (Mitglied); Hauptstadtregion Schweiz (Président/e); Kommunalpolitik (Coprésident/e); Konsumenteninformation und -schutz (Mitglied); Landesausstellung (Mitglied); Polarregionen (Mitglied); Raumentwicklung (Mitglied); Schweiz - Kirgisistan (Mitglied); Schweiz - Rumänien (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus (Mitglied); Wandern (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 607 of 634 recorded vote(s) (27 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 528 of 551 recorded vote(s) (23 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

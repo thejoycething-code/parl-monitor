@@ -11,10 +11,10 @@ Switzerland, Ständerat. From the parliamentary monitor's store; positions are a
 ## Length of service
 
 - **Last period ended:** 29 November 2015
-- **Periods:** 1 June 2010 to 29 November 2015 (Ständerat; M-E / FRAKTIONSLOS / GL)
+- **Periods:** 1 June 2010 to 29 November 2015 (Ständerat; FRAKTIONSLOS / M-E / GL)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: M-E (1 June 2010 to 4 December 2011); FRAKTIONSLOS (1 June 2010 to 4 December 2011); GL (5 December 2011 to 29 November 2015).
+Group spells, as the source dates them: FRAKTIONSLOS (1 June 2010 to 4 December 2011); M-E (1 June 2010 to 4 December 2011); GL (5 December 2011 to 29 November 2015).
 
 Party spells, as the source dates them: glp (1 June 2010 to 29 November 2015).
 

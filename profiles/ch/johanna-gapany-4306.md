@@ -23,10 +23,11 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to now).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- parental rights and education (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv).
+- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -75,7 +76,7 @@ The latest 20:
 ## Committees and groups (31)
 
 - **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Vizepräsident/in)** (on our ground: the social security and health committee (SGK)); **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Finanzkommission Ständerat (Mitglied); Finanzkommission Ständerat Subkommission 2 (EDA/WBF) (Präsident/in).
-- **Cross-party groups:** Altersfragen (Mitglied); Arbeit (Mitglied); Behindertengleichstellung (Mitglied); Bergbevölkerung (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Elektromobilität (Mitglied); Energieversorgungssicherheit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fair ist anders (Mitglied); Frauen (Mitglied); Globale Gesundheit (Mitglied); Hauptstadtregion Schweiz (Mitglied); Käser (Mitglied); Kinder und Jugend (KJ) (Mitglied); Kinder- und Jugendmedizin (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Markt und Werbung (Mitglied); Menschenrechte (Mitglied); Nichtübertragbare Krankheiten NCD (Président/e); Print und Kommunikation (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Rotes Kreuz (Président/e); Schweiz - Armenien (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Startups und Unternehmertum (Mitglied); Tourismus PGT (Mitglied).
+- **Cross-party groups:** Altersfragen (Mitglied); Arbeit (Mitglied); Behindertengleichstellung (Mitglied); Bergbevölkerung (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Elektromobilität (Mitglied); Energieversorgungssicherheit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fair ist anders (Mitglied); Frauen (Mitglied); Globale Gesundheit (Mitglied); Hauptstadtregion Schweiz (Mitglied); Käser (Mitglied); Kinder und Jugend (KJ) (Mitglied); Kinder- und Jugendmedizin (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Markt und Werbung (Mitglied); Menschenrechte (Mitglied); Nichtübertragbare Krankheiten NCD (Président/e); Print und Kommunikation (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Rotes Kreuz (Président/e); Schweiz - Armenien (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Startups und Unternehmertum (Mitglied); Tourismus (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -103,9 +104,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 538 of 634 recorded vote(s) (75 absent, 21 excused or on leave), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 467 of 551 recorded vote(s) (63 absent, 21 excused or on leave), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

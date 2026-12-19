@@ -20,6 +20,7 @@ Party spells, as the source dates them: CVP (11 June 2018 to 3 December 2023); M
 ## 5CA placement
 
 - abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-19; weak (automatic verdict, not signed off)).
@@ -30,19 +31,21 @@ Party spells, as the source dates them: CVP (11 June 2018 to 3 December 2023); M
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 11 June 2018, last 10 December 2026).
+- Recorded at votes in the store: M-E (first 11 June 2018, last 18 December 2026).
 
-## Votes on our ground (701)
+## Votes on our ground (703)
 
-Recorded positions (701): “Ja” 338, “Nein” 138, “Nicht teilgenommen” 126, “Entschuldigt” 91, “Enthaltung” 8.
-By area (every vote): abortion: “Ja” 15, “Nein” 10, “Entschuldigt” 6, “Nicht teilgenommen” 3; assisted dying: “Nein” 8, “Entschuldigt” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 8, “Nicht teilgenommen” 3, “Enthaltung” 1, “Nein” 1; conversion practices: “Ja” 6, “Entschuldigt” 1, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 72, “Entschuldigt” 22, “Nein” 17, “Nicht teilgenommen” 10; parental rights and education: “Ja” 29, “Nein” 13, “Entschuldigt” 3, “Enthaltung” 2, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 44, “Nein” 13, “Nicht teilgenommen” 9, “Entschuldigt” 5, “Enthaltung” 2; religious freedom: “Ja” 22, “Nein” 7, “Entschuldigt” 5, “Nicht teilgenommen” 5, “Enthaltung” 1; marriage and family: “Ja” 159, “Nicht teilgenommen” 96, “Nein” 70, “Entschuldigt” 40, “Enthaltung” 4; surrogacy and embryology: “Entschuldigt” 3, “Ja” 3, “Nein” 2; prostitution and trafficking: “Ja” 16, “Entschuldigt” 11, “Nein” 7, “Nicht teilgenommen” 6, “Enthaltung” 1; organ donation: “Ja” 16, “Entschuldigt” 3, “Nein” 2, “Nicht teilgenommen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 474 vote(s): with their party's majority 441, against it 33.
-With us or against us, on the 84 recorded vote(s) with a verdict: with us 42, against us 42 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (703): “Ja” 339, “Nein” 139, “Nicht teilgenommen” 126, “Entschuldigt” 91, “Enthaltung” 8.
+By area (every vote): abortion: “Ja” 15, “Nein” 10, “Entschuldigt” 6, “Nicht teilgenommen” 3; assisted dying: “Nein” 8, “Entschuldigt” 1, “Ja” 1, “Nicht teilgenommen” 1; gender medicine and children: “Ja” 8, “Nicht teilgenommen” 3, “Enthaltung” 1, “Nein” 1; conversion practices: “Ja” 6, “Entschuldigt” 1, “Nein” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 73, “Entschuldigt” 22, “Nein” 18, “Nicht teilgenommen” 10; parental rights and education: “Ja” 29, “Nein” 13, “Entschuldigt” 3, “Enthaltung” 2, “Nicht teilgenommen” 2; free speech and civil liberties: “Ja” 45, “Nein” 13, “Nicht teilgenommen” 9, “Entschuldigt” 5, “Enthaltung” 2; religious freedom: “Ja” 22, “Nein” 7, “Entschuldigt” 5, “Nicht teilgenommen” 5, “Enthaltung” 1; marriage and family: “Ja” 159, “Nicht teilgenommen” 96, “Nein” 70, “Entschuldigt” 40, “Enthaltung” 4; surrogacy and embryology: “Entschuldigt” 3, “Ja” 3, “Nein” 2; prostitution and trafficking: “Ja” 16, “Entschuldigt” 11, “Nein” 7, “Nicht teilgenommen” 6, “Enthaltung” 1; organ donation: “Ja” 16, “Entschuldigt” 3, “Nein” 2, “Nicht teilgenommen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 476 vote(s): with their party's majority 442, against it 34.
+With us or against us, on the 83 recorded vote(s) with a verdict: with us 42, against us 41 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | Ja | M-E (at the vote) | [(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527); on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210513) · bill's areas · their vote meant: for the committee majority's proposal (Fristverlängerung um 2 Jahre) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
+| 16 Dec 2026 | Nein | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Wiederholte Lohngleichheitsanalysen durch die Unternehmen müssen die Norm sein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240478) · bill's areas · **against their party's majority** (derived from the roll call) | sex-based rights |
 | 1 Oct 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
 | 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
@@ -61,10 +64,8 @@ The latest 20:
 | 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes backed the committee majority's proposal to proceed with the initiative on a transitional rule extending the storage period for frozen eggs (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Nicht teilgenommen | M-E (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas | prostitution and trafficking |
-| 30 Apr 2026 | Nein | M-E (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
-| 29 Apr 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
 
-681 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+683 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 
@@ -77,7 +78,7 @@ The latest 20:
 ## Committees and groups (37)
 
 - **Committees:** Kommission für Verkehr und Fernmeldewesen Nationalrat (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Co-Präsident/in)** (on our ground: the parliamentary group on family policy); **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Aktive Mobilität (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Berufsbildung (Co-Präsident/in); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Cleantech (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Genuss und Verantwortung (Mitglied); Geschichte (Mitglied); Höhere Fachschulen (Co-Präsident/in); Kinder und Jugend (KJ) (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Co-Präsident/in); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Luft- und Raumfahrt PGLR (Präsident/in); Markt und Werbung (Mitglied); Medien und Journalismus (Co-Präsident/in); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Pfadibewegung Schweiz (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Raumentwicklung (Mitglied); Schweiz - Indien (Mitglied); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Städte (Mitglied); Tourismus PGT (Mitglied); Weiterbildung (Präsident/in); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Co-Präsident/in)** (on our ground: the parliamentary group on family policy); **LGBTI (Präsident/in)** (on our ground: an LGBT or sexual-health organisation); Aktive Mobilität (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Berufsbildung (Co-Präsident/in); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Cleantech (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Genuss und Verantwortung (Mitglied); Geschichte (Mitglied); Höhere Fachschulen (Co-Präsident/in); Kinder und Jugend (KJ) (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Co-Präsident/in); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Luft- und Raumfahrt PGLR (Präsident/in); Markt und Werbung (Mitglied); Medien und Journalismus (Co-Präsident/in); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Pfadibewegung Schweiz (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Raumentwicklung (Mitglied); Schweiz - Indien (Mitglied); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Städte (Mitglied); Tourismus (Mitglied); Weiterbildung (Präsident/in); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -101,9 +102,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1338 of 1511 recorded vote(s) (134 absent, 39 excused or on leave), 2025-12-10 to 2026-12-10.
+- **Plenary votes** (derived): cast a vote in 1464 of 1637 recorded vote(s) (134 absent, 39 excused or on leave), 2025-12-18 to 2026-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

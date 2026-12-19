@@ -82,17 +82,11 @@ The latest 20:
 | 16 Jun 2023 | [Paradigmenwechsel in der Asylpolitik. Unterbinden von Migrationsrouten, Bekämpfung von Schlepperwesen und Kriminalität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20233950) | 23.3950 | submitted by | prostitution and trafficking |
 | 2 Mar 2021 | [Eidgenössische Kommission gegen Rassismus. Ethik auf Slalomfahrt?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20211003) | 21.1003 | submitted by | religious freedom |
 
-## Committees and groups (27)
-
-- **Cross-party groups:** Altersfragen (Mitglied); Bienen (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Président/e); Italianità (Mitglied); Kinder- und Jugendmedizin (Mitglied); Kommunalpolitik (Mitglied); Landesausstellung (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Mehrsprachigkeit CH (Mitglied); Pflege (Mitglied); Physiotherapie (Coprésident/e); Schweiz - Armenien (Mitglied); Schweiz - Georgien (Président/e); Schweiz - Kasachstan (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ungarn (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Sport (Mitglied); Tourismus PGT (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Président/e).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 606 of 634 recorded vote(s) (28 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 527 of 551 recorded vote(s) (24 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

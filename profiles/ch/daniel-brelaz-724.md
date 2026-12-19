@@ -11,10 +11,10 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 ## Length of service
 
 - **Last period ended:** 27 February 2022
-- **Periods:** 30 November 2015 to 27 February 2022 (Nationalrat; G); 3 December 2007 to 4 December 2011 (Nationalrat; G); 26 November 1979 to 15 December 1989 (Nationalrat; FRAKTIONSLOS / G)
+- **Periods:** 30 November 2015 to 27 February 2022 (Nationalrat; G); 3 December 2007 to 4 December 2011 (Nationalrat; G); 26 November 1979 to 15 December 1989 (Nationalrat; G / FRAKTIONSLOS)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: FRAKTIONSLOS (26 November 1979 to 15 December 1989); G (26 November 1979 to 15 December 1989); G (3 December 2007 to 4 December 2011); G (30 November 2015 to 27 February 2022).
+Group spells, as the source dates them: G (26 November 1979 to 15 December 1989); FRAKTIONSLOS (26 November 1979 to 15 December 1989); G (3 December 2007 to 4 December 2011); G (30 November 2015 to 27 February 2022).
 
 Party spells, as the source dates them: GPS (26 November 1979 to 15 December 1989); GPS (3 December 2007 to 4 December 2011); GPS (30 November 2015 to 27 February 2022).
 

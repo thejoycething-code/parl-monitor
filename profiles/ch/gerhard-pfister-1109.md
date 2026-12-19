@@ -34,19 +34,21 @@ Party spells, as the source dates them: CVP (1 December 2003 to 3 December 2023)
 
 ## Party history
 
-- Recorded at votes in the store: M-E (first 3 December 2007, last 10 December 2026).
+- Recorded at votes in the store: M-E (first 3 December 2007, last 18 December 2026).
 
-## Votes on our ground (1054)
+## Votes on our ground (1056)
 
-Recorded positions (1054): “Ja” 607, “Nein” 295, “Nicht teilgenommen” 122, “Enthaltung” 27, “Entschuldigt” 3.
-By area (every vote): abortion: “Ja” 20, “Nein” 17, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 12, “Ja” 3, “Nicht teilgenommen” 2; gender medicine and children: “Nicht teilgenommen” 8, “Ja” 3, “Nein” 2, “Enthaltung” 1; conversion practices: “Nein” 7, “Enthaltung” 2, “Ja” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 72, “Nein” 48, “Nicht teilgenommen” 21, “Enthaltung” 5; parental rights and education: “Ja” 59, “Nein” 35, “Nicht teilgenommen” 20, “Enthaltung” 3, “Entschuldigt” 1; free speech and civil liberties: “Ja” 53, “Nicht teilgenommen” 29, “Nein” 26, “Enthaltung” 4; religious freedom: “Ja” 41, “Nein” 16, “Nicht teilgenommen” 8, “Enthaltung” 1, “Entschuldigt” 1; marriage and family: “Ja” 348, “Nein” 129, “Nicht teilgenommen” 27, “Enthaltung” 13, “Entschuldigt” 1; surrogacy and embryology: “Nein” 13, “Ja” 11, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Ja” 45, “Nein” 21, “Nicht teilgenommen” 13, “Enthaltung” 2; organ donation: “Ja” 24, “Nicht teilgenommen” 7, “Nein” 4, “Enthaltung” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 816 vote(s): with their party's majority 766, against it 50.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 101, against us 51 (143 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1056): “Ja” 608, “Nein” 295, “Nicht teilgenommen” 123, “Enthaltung” 27, “Entschuldigt” 3.
+By area (every vote): abortion: “Ja” 20, “Nein” 17, “Enthaltung” 1, “Nicht teilgenommen” 1; assisted dying: “Nein” 12, “Ja” 3, “Nicht teilgenommen” 2; gender medicine and children: “Nicht teilgenommen” 8, “Ja” 3, “Nein” 2, “Enthaltung” 1; conversion practices: “Nein” 7, “Enthaltung” 2, “Ja” 1, “Nicht teilgenommen” 1; sex-based rights: “Ja” 73, “Nein” 48, “Nicht teilgenommen” 22, “Enthaltung” 5; parental rights and education: “Ja” 59, “Nein” 35, “Nicht teilgenommen” 20, “Enthaltung” 3, “Entschuldigt” 1; free speech and civil liberties: “Ja” 54, “Nicht teilgenommen” 29, “Nein” 26, “Enthaltung” 4; religious freedom: “Ja” 41, “Nein” 16, “Nicht teilgenommen” 8, “Enthaltung” 1, “Entschuldigt” 1; marriage and family: “Ja” 348, “Nein” 129, “Nicht teilgenommen” 27, “Enthaltung” 13, “Entschuldigt” 1; surrogacy and embryology: “Nein” 13, “Ja” 11, “Nicht teilgenommen” 2, “Enthaltung” 1; prostitution and trafficking: “Ja” 45, “Nein” 21, “Nicht teilgenommen” 13, “Enthaltung” 2; organ donation: “Ja” 24, “Nicht teilgenommen” 7, “Nein” 4, “Enthaltung” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 817 vote(s): with their party's majority 767, against it 50.
+With us or against us, on the 152 recorded vote(s) with a verdict: with us 102, against us 50 (143 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | Ja | M-E (at the vote) | [(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527); on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210513) · bill's areas · their vote meant: for the committee majority's proposal (Fristverlängerung um 2 Jahre) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
+| 16 Dec 2026 | Nicht teilgenommen | M-E (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Wiederholte Lohngleichheitsanalysen durch die Unternehmen müssen die Norm sein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240478) · bill's areas | sex-based rights |
 | 1 Oct 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
 | 24 Sep 2026 | Nein | M-E (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
@@ -65,10 +67,8 @@ The latest 20:
 | 9 Jun 2026 | Ja | M-E (at the vote) | [Proposition de la majorité (donner suite à l'initiative); on: Übergangsregelung zur Verlängerung der Lagerfrist für kryokonservierte Eizell…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250405) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes backed the committee majority's proposal to proceed with the initiative on a transitional rule extending the storage period for frozen eggs (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Jun 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Eine Strategie zur Bekämpfung von Desinformation](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244519) · bill's areas | free speech and civil liberties |
 | 4 Jun 2026 | Ja | M-E (at the vote) | [Adopter le postulat; on: Reform der Militärjustiz im Bereich sexueller Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244119) · bill's areas · **against their party's majority** (derived from the roll call) | prostitution and trafficking |
-| 30 Apr 2026 | Nein | M-E (at the vote) | [Adopter le postulat; on: Die Ost-West-Bahnverbindung über den Jurasüdfuss stärken, ohne andere Verbindungen zu verschlechtern](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243483) · bill's areas | assisted dying |
-| 29 Apr 2026 | Nein | M-E (at the vote) | [Adopter la motion; on: Für den Schutz werdender Mütter und ihrer ungeborenen Kinder gegen Ende der Schwangerschaft](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244492) · bill's areas | abortion |
 
-1034 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1036 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (5)
 
@@ -83,7 +83,7 @@ The latest 20:
 ## Committees and groups (23)
 
 - **Committees:** Aussenpolitische Kommission Nationalrat (Vizepräsident/in); Immunitätskommission Nationalrat (Mitglied); Legislaturplanungskommission Nationalrat (Mitglied); Staatspolitische Kommission Nationalrat (Mitglied).
-- **Cross-party groups:** Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Gebärdensprache (Präsident/in); Höhere Fachschulen (Mitglied); Inter-Parliamentary Alliance on China (IPAC) (Präsident/in); Kultur (Mitglied); Künstliche Intelligenz (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Polen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus PGT (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Gebärdensprache (Präsident/in); Höhere Fachschulen (Mitglied); Inter-Parliamentary Alliance on China (IPAC) (Präsident/in); Kultur (Mitglied); Künstliche Intelligenz (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Kanada (Mitglied); Schweiz - Korea (Mitglied); Schweiz - Polen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Tourismus (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Deutschen Bundestag (Vizepräsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -115,9 +115,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1322 of 1511 recorded vote(s) (189 absent), 2025-12-10 to 2026-12-10.
+- **Plenary votes** (derived): cast a vote in 1451 of 1637 recorded vote(s) (186 absent), 2025-12-18 to 2026-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -88,10 +88,10 @@ The latest 20:
 | 11 Sep 2014 | [Christenverfolgung durch Mitglieder der Organisation "Islamischer Staat". Was unternimmt die Schweiz?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143713) | 14.3713 | submitted by | religious freedom |
 | 5 Jun 2014 | [Schutz der Minderjährigen und des gesunden Menschenverstandes. Braucht es für eine Stop-Aids-Kampagne unbedingt pornografische Bilder?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20143421) | 14.3421 | submitted by | parental rights and education, free speech and civil liberties, prostitution and trafficking |
 
-## Committees and groups (30)
+## Committees and groups (31)
 
 - **Committees:** Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Redaktionskommission (Mitglied); Redaktionskommission Subkommission der italienischen Sprache (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Arbeit (Mitglied); Auslandschweizer (Mitglied); Aussenhandel (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Genuss und Verantwortung (Mitglied); Glasfasernetz Schweiz (Präsident/in); Inlandbanken (PGI) (Mitglied); Jagd und Biodiversität (Mitglied); Medizintechnik (Mitglied); Mehrsprachigkeit CH (Mitglied); Schweiz - Israel (Mitglied); Schweiz - Kasachstan (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Taiwan (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); Tourismus PGT (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); Arbeit (Mitglied); Auslandschweizer (Mitglied); Aussenhandel (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Fahrlehrer/innen/Fahrausbildung (Mitglied); Fische und Gewässer (Mitglied); Für ein freiheitliches Waffenrecht (Mitglied); Genuss und Verantwortung (Mitglied); Glasfasernetz Schweiz (Präsident/in); Inlandbanken (PGI) (Mitglied); Jagd und Biodiversität (Mitglied); Medizintechnik (Mitglied); Mehrsprachigkeit CH (Mitglied); Schweiz - Israel (Mitglied); Schweiz - Kasachstan (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Taiwan (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); Tourismus (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation für die Beziehungen zum Italienischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -134,9 +134,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 628 of 634 recorded vote(s) (6 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 546 of 551 recorded vote(s) (5 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

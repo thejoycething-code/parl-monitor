@@ -26,19 +26,21 @@ Party spells, as the source dates them: glp (1 June 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: GL (first 1 June 2026, last 10 December 2026).
+- Recorded at votes in the store: GL (first 1 June 2026, last 18 December 2026).
 
-## Votes on our ground (18)
+## Votes on our ground (20)
 
-Recorded positions (18): “Ja” 12, “Nein” 5, “Enthaltung” 1.
-By area (every vote): abortion: “Ja” 2; assisted dying: “Nein” 1; sex-based rights: “Ja” 5; parental rights and education: “Ja” 2, “Enthaltung” 1, “Nein” 1; free speech and civil liberties: “Ja” 1, “Nein” 1; marriage and family: “Ja” 2, “Nein” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
+Recorded positions (20): “Ja” 14, “Nein” 5, “Enthaltung” 1.
+By area (every vote): abortion: “Ja” 2; assisted dying: “Nein” 1; sex-based rights: “Ja” 7; parental rights and education: “Ja” 2, “Enthaltung” 1, “Nein” 1; free speech and civil liberties: “Ja” 2, “Nein” 1; marriage and family: “Ja” 2, “Nein” 2; surrogacy and embryology: “Ja” 1; prostitution and trafficking: “Ja” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 19 vote(s): with their party's majority 19, against it 0.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | Ja | GL (at the vote) | [(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527); on: Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müss…](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20210513) · bill's areas · their vote meant: for the committee majority's proposal (Fristverlängerung um 2 Jahre) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden” (by rule, from the vote's wording and the bill) | sex-based rights, free speech and civil liberties, tier 1 |
+| 16 Dec 2026 | Ja | GL (at the vote) | [Antrag der Mehrheit (keine Folge geben); on: Wiederholte Lohngleichheitsanalysen durch die Unternehmen müssen die Norm sein](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20240478) · bill's areas | sex-based rights |
 | 1 Oct 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision - Recht auf Schutz vor patriarchaler Gewalt](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250460) · bill's areas | sex-based rights |
 | 29 Sep 2026 | Ja | GL (at the vote) | [Proposition de la majorité (ne pas donner suite); on: Feministische Verfassungsrevision. Recht auf körperliche und sexuelle Selbstbestimmung](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20250455) · bill's areas | abortion |
 | 24 Sep 2026 | Nein | GL (at the vote) | [Proposition de la majorité (classer); on: Für eine angemessene Finanzierung der Palliative Care](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20204264) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
@@ -67,7 +69,7 @@ Every vote:
 ## Committees and groups (6)
 
 - **Committees:** Kommission für Rechtsfragen Nationalrat (Mitglied).
-- **Cross-party groups:** Cleantech (Mitglied); Höhere Fachschulen (Mitglied); Künstliche Intelligenz (Mitglied); Schweiz - Portugal (Mitglied); Tourismus PGT (Mitglied).
+- **Cross-party groups:** Cleantech (Mitglied); Höhere Fachschulen (Mitglied); Künstliche Intelligenz (Mitglied); Schweiz - Portugal (Mitglied); Tourismus (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 832 of 858 recorded vote(s) (26 absent), 2026-06-01 to 2026-12-10.
+- **Plenary votes** (derived): cast a vote in 1053 of 1079 recorded vote(s) (26 absent), 2026-06-01 to 2026-12-18.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

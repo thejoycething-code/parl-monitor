@@ -25,7 +25,7 @@ Party spells, as the source dates them: glp (3 December 2007 to now).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
-- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-30; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-30; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
@@ -80,10 +80,10 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Mar 2026 | [PFAS-Belastung bei Fischern und in Schweizer Gewässern. Weshalb handelt der Bundesrat nicht entschlossener?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20263357) | 26.3357 | submitted by | surrogacy and embryology |
 
-## Committees and groups (23)
+## Committees and groups (24)
 
 - **Committees:** Aussenpolitische Kommission Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Auslandschweizer (Mitglied); Biodiversität und Artenschutz (Präsident/in); Dialog Flüchtlingssession (Co-Präsident/in); Frauen (Mitglied); Genf International (Mitglied); Kinder- und Jugendmedizin (Präsident/in); Kommunalpolitik (Mitglied); Physiotherapie (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Armenien (Co-Präsident/in); Schweiz - Finnland (Mitglied); Schweiz - Norwegen (Co-Präsident/in); Schweiz - Schweden (Mitglied); Schweiz - Tibet (Co-Präsident/in); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Städte (Co-Präsident/in); Startups und Unternehmertum (Co-Präsident/in); Textilwirtschaft (Mitglied); Uhrenindustrie (Co-Präsident/in).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Biodiversität und Artenschutz (Präsident/in); Dialog Flüchtlingssession (Co-Präsident/in); Frauen (Mitglied); Frauengesundheit (Präsident/in); Genf International (Mitglied); Kinder- und Jugendmedizin (Präsident/in); Kommunalpolitik (Mitglied); Physiotherapie (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Armenien (Co-Präsident/in); Schweiz - Finnland (Mitglied); Schweiz - Norwegen (Co-Präsident/in); Schweiz - Schweden (Mitglied); Schweiz - Tibet (Co-Präsident/in); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Städte (Co-Präsident/in); Startups und Unternehmertum (Co-Präsident/in); Textilwirtschaft (Mitglied); Uhrenindustrie (Co-Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -104,9 +104,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 610 of 634 recorded vote(s) (24 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 531 of 551 recorded vote(s) (20 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -30,11 +30,11 @@ Party spells, as the source dates them: SP (1 December 2003 to now).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
 - marriage and family (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
-- parental rights and education (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-14; weak (automatic verdict, not signed off)).
+- parental rights and education (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-09-13; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 14 rest on speech readings.
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 14 rest on speech readings.
 
 ## Party history
 
@@ -101,10 +101,10 @@ The latest 20:
 
 5 earlier item(s) are in the store.
 
-## Committees and groups (54)
+## Committees and groups (55)
 
 - **Committees:** Aussenpolitische Kommission Ständerat (Präsident/in); Gerichtskommission (Mitglied); Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EJPD/BK (Präsident/in); Geschäftsprüfungskommission Ständerat Subkommission Gerichte/BA (Mitglied); GPK-NS Koordinationsgruppe (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied).
-- **Cross-party groups:** Arbeit (Mitglied); Auslandschweizer (Président/e); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Ernährungssouveränität (Mitglied); Gebärdensprache (Mitglied); Genf International (Président/e); Geschichte (Mitglied); Globale Gesundheit (Mitglied); Gutes Hören (Mitglied); Internationale Zusammenarbeit (Président/e); Italianità (Mitglied); Koloniale Schweiz (Mitglied); Konsumenteninformation und -schutz (Mitglied); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Mehrsprachigkeit CH (Mitglied); Menschenrechte (Président/e); Migration (Mitglied); Musik PGM (Mitglied); Pfadibewegung Schweiz (Mitglied); Raumentwicklung (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Armenien (Coprésident/e); Schweiz - Europäische Union (Mitglied); Schweiz - Griechenland (Président/e); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Kurdisches Volk (Président/e); Schweiz - Palästina (Président/e); Schweiz - Slowenien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Tibet (Mitglied); Schweiz - Ukraine (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Schweiz - Westsahara (Mitglied); Sport (Mitglied); Tierschutz (Mitglied); Tourismus PGT (Mitglied).
+- **Cross-party groups:** Arbeit (Mitglied); Auslandschweizer (Président/e); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Ernährungssouveränität (Mitglied); Fische und Gewässer (Mitglied); Gebärdensprache (Mitglied); Genf International (Président/e); Geschichte (Mitglied); Globale Gesundheit (Mitglied); Gutes Hören (Mitglied); Internationale Zusammenarbeit (Président/e); Italianità (Mitglied); Koloniale Schweiz (Mitglied); Konsumenteninformation und -schutz (Mitglied); Kultur (Mitglied); lingua e cultura rumantscha (Mitglied); Mehrsprachigkeit CH (Mitglied); Menschenrechte (Président/e); Migration (Mitglied); Musik PGM (Mitglied); Pfadibewegung Schweiz (Mitglied); Raumentwicklung (Mitglied); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Armenien (Coprésident/e); Schweiz - Europäische Union (Mitglied); Schweiz - Griechenland (Président/e); Schweiz - Grönland / Kalaallit Nunaat (Mitglied); Schweiz - Japan (Mitglied); Schweiz - Kosovo (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Kurdisches Volk (Président/e); Schweiz - Palästina (Président/e); Schweiz - Slowenien (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Tibet (Mitglied); Schweiz - Ukraine (Mitglied); Schweiz - Vereinte Nationen (Mitglied); Schweiz - Westsahara (Mitglied); Sport (Mitglied); Tierschutz (Mitglied); Tourismus (Mitglied).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Präsident/in); Delegation EFTA / Europäisches Parlament (Stellvertreter/in); Delegation für die Beziehungen zum Italienischen Parlament (Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -125,9 +125,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 616 of 634 recorded vote(s) (18 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 536 of 551 recorded vote(s) (15 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

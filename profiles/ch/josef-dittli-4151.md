@@ -78,11 +78,11 @@ The latest 20:
 ## Committees and groups (37)
 
 - **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Mitglied)** (on our ground: the social security and health committee (SGK)); Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EDA/VBS (Präsident/in); Geschäftsprüfungskommission Ständerat Subkommission EFD/WBF (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EJPD/BK (Mitglied); GPK-NS Koordinationsgruppe (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Auslandschweizer (Mitglied); Bergberufe (Mitglied); Bundeshaus-Band (Mitglied); Friedensförderung (Präsident/in); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Gesundheitspolitik der Bundesversammlung (Co-Präsident/in); Gutes Hören (Mitglied); Italianità (Mitglied); Käser (Mitglied); Kommunalpolitik (Mitglied); lingua e cultura rumantscha (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Medien und Journalismus (Mitglied); Medizintechnik (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Präsident/in); Nichtübertragbare Krankheiten NCD (Mitglied); Physiotherapie (Mitglied); Psychische Gesundheit und Psychiatrie (Co-Präsident/in); Schweiz - Kasachstan (Präsident/in); Schweiz - Norwegen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Tourismus PGT (Mitglied); Volkskultur & Volksmusik (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Auslandschweizer (Mitglied); Bergberufe (Mitglied); Bundeshaus-Band (Mitglied); Friedensförderung (Präsident/in); Für ein freiheitliches Waffenrecht (Mitglied); Genf International (Mitglied); Gesundheitspolitik der Bundesversammlung (Co-Präsident/in); Gutes Hören (Mitglied); Italianità (Mitglied); Käser (Mitglied); Kommunalpolitik (Mitglied); lingua e cultura rumantscha (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Medien und Journalismus (Mitglied); Medizintechnik (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Präsident/in); Nichtübertragbare Krankheiten NCD (Mitglied); Physiotherapie (Mitglied); Psychische Gesundheit und Psychiatrie (Co-Präsident/in); Schweiz - Kasachstan (Präsident/in); Schweiz - Norwegen (Co-Präsident/in); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Tourismus (Mitglied); Volkskultur & Volksmusik (Mitglied); Weinbau (Mitglied); Wohn- und Grundeigentum (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (9)
+## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -94,15 +94,16 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Stiftung | Stiftung Eishockeyförderung Gotthard, Andermatt | Präsident(in) | ehrenamtlich |  |
 | Stiftung | Stiftung Vier-Quellen-Weg im Gotthardmassiv, Seedorf | Mitglied | ehrenamtlich |  |
 | Stiftung | Swisspeace Foundation (Schweizerische Friedensstiftung), Bern | Mitglied | ehrenamtlich |  |
+| Stiftung | Vesicherungskasse Swisslos | Präsident(in) | bezahlt |  |
 | Verein | Verband für verladende Wirtschaft (VAP) | Präsident(in) | bezahlt |  |
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 615 of 634 recorded vote(s) (19 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 536 of 551 recorded vote(s) (15 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

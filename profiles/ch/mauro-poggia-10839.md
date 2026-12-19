@@ -77,11 +77,11 @@ The latest 20:
 | 22 Dec 2023 | [Bekämpfung von Hassreden im Internet. Öffentliche Gelder sollten nicht zur Unterstützung anonymer Kommentare eingesetzt werden](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20234530) | 23.4530 | submitted by | free speech and civil liberties |
 | 12 Dec 2012 | [Sensibilisierung von Kindern und Jugendlichen für die Gefahren des Internets. Was macht der Bund?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20121113) | 12.1113 | submitted by | parental rights and education |
 
-## Committees and groups (11)
+## Committees and groups (12)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Kommission für Rechtsfragen Ständerat (Mitglied); Legislaturplanungskommission Ständerat (Mitglied); Redaktionskommission (Stellvertreter/in); Redaktionskommission Subkommission der französischen Sprache (Stellvertreter/in); RK-S Subkommission Einen Pacs für die Schweiz (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
 - **Cross-party groups:** Konsumenteninformation und -schutz (Mitglied); Psychische Gesundheit und Psychiatrie (Mitglied); Sport (Mitglied).
-- **Delegations:** Delegation für die Beziehungen zum Französischen Parlament (Mitglied).
+- **Delegations:** Delegation bei der parlamentarischen Versammlung der Frankophonie (Stellvertreter/in); Delegation für die Beziehungen zum Französischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 592 of 634 recorded vote(s) (42 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 514 of 551 recorded vote(s) (37 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

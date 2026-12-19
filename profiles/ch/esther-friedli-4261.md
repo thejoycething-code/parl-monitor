@@ -23,6 +23,7 @@ Party spells, as the source dates them: SVP (2 December 2019 to now).
 - assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-11; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-04; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-01; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-09-30; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-05; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-16; weak (automatic verdict, not signed off)).
@@ -85,7 +86,7 @@ The latest 20:
 ## Committees and groups (27)
 
 - **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Mitglied)** (on our ground: the social security and health committee (SGK)); Finanzkommission Ständerat (Mitglied); Finanzkommission Ständerat Subkommission 1 (B+G/EFD) (Präsident/in); Kommission für Verkehr und Fernmeldewesen Ständerat (Präsident/in); Staatspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Behindertengleichstellung (Co-Präsident/in); Bergbevölkerung (Mitglied); Bienen (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fair ist anders (Mitglied); Frauen (Co-Präsident/in); Gastgewerbe (GastroSuisse) (Mitglied); Genuss und Verantwortung (Co-Präsident/in); Inlandbanken (PGI) (Mitglied); Käser (Präsident/in); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Markt und Werbung (Mitglied); Medizintechnik (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Startups und Unternehmertum (Mitglied); Tourismus PGT (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
+- **Cross-party groups:** Behindertengleichstellung (Co-Präsident/in); Bergbevölkerung (Mitglied); Bienen (Mitglied); ePower - ICT für die Schweiz (Mitglied); Fair ist anders (Mitglied); Frauen (Co-Präsident/in); Gastgewerbe (GastroSuisse) (Mitglied); Genuss und Verantwortung (Co-Präsident/in); Inlandbanken (PGI) (Mitglied); Käser (Präsident/in); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Markt und Werbung (Mitglied); Medizintechnik (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Startups und Unternehmertum (Mitglied); Tourismus (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Co-Präsident/in).
 - **Delegations:** Delegation für die Beziehungen zum Landtag des Fürstentums Liechtenstein (Mitglied); Delegation für die Beziehungen zum Österreichischen Parlament (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -105,9 +106,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 606 of 634 recorded vote(s) (28 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 523 of 551 recorded vote(s) (28 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

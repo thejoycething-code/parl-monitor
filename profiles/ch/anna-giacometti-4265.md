@@ -20,7 +20,7 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to 29 Nove
 
 ## 5CA placement
 
-- abortion (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
+- assisted dying (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
@@ -41,7 +41,7 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to 29 Nove
 Recorded positions (623): “Ja” 381, “Nein” 214, “Enthaltung” 19, “Nicht teilgenommen” 9.
 By area (every vote): abortion: “Ja” 16, “Nein” 15, “Nicht teilgenommen” 2, “Enthaltung” 1; assisted dying: “Nein” 7, “Ja” 3, “Enthaltung” 1; gender medicine and children: “Ja” 12, “Enthaltung” 1; conversion practices: “Ja” 7, “Enthaltung” 1, “Nein” 1; sex-based rights: “Ja” 55, “Nein” 31, “Enthaltung” 5, “Nicht teilgenommen” 1; parental rights and education: “Nein” 24, “Ja” 20, “Enthaltung” 1, “Nicht teilgenommen” 1; free speech and civil liberties: “Ja” 20, “Nein” 15, “Enthaltung” 2, “Nicht teilgenommen” 2; religious freedom: “Ja” 23, “Nein” 14; marriage and family: “Ja” 239, “Nein” 107, “Enthaltung” 8, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 4, “Nein” 3; prostitution and trafficking: “Ja” 23, “Nein” 16, “Enthaltung” 1, “Nicht teilgenommen” 1; organ donation: “Ja” 15, “Nein” 5, “Enthaltung” 1, “Nicht teilgenommen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 594 vote(s): with their party's majority 543, against it 51.
-With us or against us, on the 103 recorded vote(s) with a verdict: with us 40, against us 63 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 104 recorded vote(s) with a verdict: with us 41, against us 63 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -78,17 +78,11 @@ The latest 20:
 | 17 Dec 2024 | [Für Bürokratieabbau und die Entlastung des Bundeshaushalts. Familienzulagen harmonisieren?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20244385) | 24.4385 | submitted by | marriage and family |
 | 25 Sep 2024 | [Ist das Bundesgesetz über die Familienzulagen in der Landwirtschaft noch zeitgemäss?](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20243996) | 24.3996 | submitted by | marriage and family |
 
-## Committees and groups (28)
-
-- **Cross-party groups:** Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Bergberufe (Mitglied); Bergbevölkerung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Präsident/in); Elektromobilität (Mitglied); Frauen (Mitglied); Für die Zukunft der Bilateralen (Mitglied); Gebärdensprache (Mitglied); Geschichte (Mitglied); Italianità (Co-Präsident/in); Klima (Mitglied); Kunst (Präsident/in); lingua e cultura rumantscha (Mitglied); Mehrsprachigkeit CH (Präsident/in); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Polarregionen (Co-Präsident/in); Raumentwicklung (Mitglied); Rotes Kreuz (Mitglied); Sustainable Finance (Mitglied); Textilwirtschaft (Mitglied); Tierschutz (Präsident/in); Treuhand (Mitglied); Volkskultur & Volksmusik (Mitglied); Wald und Holz (Mitglied); Zivildienst (Mitglied).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1239 of 1284 recorded vote(s) (45 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 1145 of 1189 recorded vote(s) (44 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

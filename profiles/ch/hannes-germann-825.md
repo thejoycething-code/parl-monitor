@@ -76,7 +76,7 @@ The latest 20:
 ## Committees and groups (33)
 
 - **Committees:** **Kommission für soziale Sicherheit und Gesundheit Ständerat (Präsident/in)** (on our ground: the social security and health committee (SGK)); Aussenpolitische Kommission Ständerat (Mitglied); Kommission für Wirtschaft und Abgaben Ständerat (Mitglied).
-- **Cross-party groups:** Arbeit (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Fussball (Präsident/in); Inlandbanken (PGI) (Mitglied); Kommunalpolitik (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Mehrsprachigkeit CH (Präsident/in); Motorrad Mobilität (Mitglied); Print und Kommunikation (Co-Präsident/in); Psychische Gesundheit und Psychiatrie (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Schweden (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Tourismus PGT (Mitglied); Treuhand (Mitglied); Uhrenindustrie (Co-Präsident/in); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Arbeit (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Fussball (Präsident/in); Inlandbanken (PGI) (Mitglied); Kommunalpolitik (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Mehrsprachigkeit CH (Präsident/in); Motorrad Mobilität (Mitglied); Print und Kommunikation (Co-Präsident/in); Psychische Gesundheit und Psychiatrie (Mitglied); Schweiz - Katar (Mitglied); Schweiz - Königreich Saudi Arabien (Mitglied); Schweiz - Kuba (Mitglied); Schweiz - Kuwait (Mitglied); Schweiz - Polen (Mitglied); Schweiz - Schweden (Mitglied); Schweiz - Serbien (Mitglied); Schweiz - Vereinigte Arabische Emirate (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Spirituosen und Prävention (Präsident/in); Sport (Mitglied); Tourismus (Mitglied); Treuhand (Mitglied); Uhrenindustrie (Co-Präsident/in); Wohn- und Grundeigentum (Mitglied).
 - **Delegations:** Delegation bei der Parlamentarischen Versammlung des Europarates (Mitglied); Delegation EFTA / Europäisches Parlament (Mitglied); Delegation für die Beziehungen zum Deutschen Bundestag (Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 588 of 634 recorded vote(s) (46 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 513 of 551 recorded vote(s) (38 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

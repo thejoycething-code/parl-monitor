@@ -14,7 +14,7 @@ Switzerland, Nationalrat. From the parliamentary monitor's store; positions are 
 - **Periods:** 4 December 2006 to 1 December 2019 (Nationalrat; M-E / V)
 - **What the source covers:** every Nationalrat and Ständerat period since 1848 (MemberCouncilHistory). Service outside it is not in it, and nothing here says whether this is a first term.
 
-Group spells, as the source dates them: M-E (4 December 2006 to 4 December 2011); V (3 December 2007 to 1 December 2019).
+Group spells, as the source dates them: M-E (4 December 2006 to 2 December 2007); V (3 December 2007 to 4 December 2011); M-E (3 December 2007 to 4 December 2011); V (5 December 2011 to 1 December 2019).
 
 Party spells, as the source dates them: CVP (4 December 2006 to 4 December 2011); SVP (5 December 2011 to 1 December 2019).
 

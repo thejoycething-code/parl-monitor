@@ -27,11 +27,12 @@ Party spells, as the source dates them: SP (3 December 2007 to now).
 - surrogacy and embryology (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-12-12; weak (automatic verdict, not signed off)).
 - conversion practices (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-09; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-11; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Ständerat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-18; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/ch-5ca-*.csv): 1 of these 11 rest on speech readings.
+- surrogacy and embryology (Ständerat): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/ch-5ca-*.csv): 2 of these 12 rest on speech readings.
 
 ## Party history
 
@@ -78,10 +79,10 @@ The latest 20:
 | 15 Sep 2026 | [Explizite Verankerung des Lebensschutzes im Tierschutzgesetz](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20264117) | 26.4117 | submitted by | abortion |
 | 29 Apr 2009 | [Diskriminierungsverbot aufgrund der sexuellen Identität](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20093395) | 09.3395 | submitted by | sex-based rights |
 
-## Committees and groups (52)
+## Committees and groups (53)
 
 - **Committees:** Aussenpolitische Kommission Ständerat (Mitglied); Kommission für Rechtsfragen Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); Altersfragen (Mitglied); Arbeit (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Bundeshaus-Band (Mitglied); Digitale Nachhaltigkeit (Mitglied); Erneuerbare Energien (Mitglied); Für die Zukunft der Bilateralen (Mitglied); Gegen Rassismus (Mitglied); Genf International (Mitglied); Höhere Fachschulen (Mitglied); Inlandbanken (PGI) (Mitglied); Klima (Mitglied); Kryptowährungen/Digital Assets (Mitglied); Kultur (Mitglied); Künstliche Intelligenz (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Luftverkehr und Klima (Mitglied); Mehrsprachigkeit CH (Mitglied); Migration (Mitglied); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Raumentwicklung (Mitglied); Rock/Pop im Bundeshaus (Co-Präsident/in); Rotes Kreuz (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Indien (Präsident/in); Schweiz - Israel (Präsident/in); Schweiz - Kolumbien (Präsident/in); Schweiz - Lateinamerika (Präsident/in); Schweiz - Marokko (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Vereinte Nationen (Präsident/in); Treuhand (Mitglied); Wandern (Präsident/in); Weinbau (Mitglied); Weiterbildung (Mitglied); Zivildienst (Mitglied).
+- **Cross-party groups:** **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); Altersfragen (Mitglied); Arbeit (Mitglied); Auslandschweizer (Mitglied); Behindertengleichstellung (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Bundeshaus-Band (Mitglied); Digitale Nachhaltigkeit (Mitglied); Erneuerbare Energien (Mitglied); Fische und Gewässer (Präsident/in); Für die Zukunft der Bilateralen (Mitglied); Gegen Rassismus (Mitglied); Genf International (Mitglied); Höhere Fachschulen (Mitglied); Inlandbanken (PGI) (Mitglied); Klima (Mitglied); Kryptowährungen/Digital Assets (Mitglied); Kultur (Mitglied); Künstliche Intelligenz (Mitglied); Landwirtschaftlicher Klub der Bundesversammlung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Luftverkehr und Klima (Mitglied); Mehrsprachigkeit CH (Mitglied); Migration (Mitglied); Musik PGM (Mitglied); Nachhaltigkeitsziele 2030 (SDGs) (Mitglied); Raumentwicklung (Mitglied); Rock/Pop im Bundeshaus (Co-Präsident/in); Rotes Kreuz (Mitglied); Schweiz - Afrika (Mitglied); Schweiz - Indien (Präsident/in); Schweiz - Israel (Präsident/in); Schweiz - Kolumbien (Präsident/in); Schweiz - Lateinamerika (Präsident/in); Schweiz - Marokko (Mitglied); Schweiz - Portugal (Mitglied); Schweiz - Russland (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Vereinte Nationen (Präsident/in); Treuhand (Mitglied); Wandern (Präsident/in); Weinbau (Mitglied); Weiterbildung (Mitglied); Zivildienst (Mitglied).
 - **Delegations:** Delegation bei der Interparlamentarischen Union (Vizepräsident/in); Delegation bei der Parlamentarischen Versammlung der OSZE (Stellvertreter/in); Delegation für die Beziehungen zum Österreichischen Parlament (Vizepräsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -120,9 +121,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 485 of 520 recorded vote(s) (35 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 404 of 437 recorded vote(s) (33 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

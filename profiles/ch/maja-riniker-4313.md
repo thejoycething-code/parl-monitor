@@ -20,7 +20,7 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to 3 Decem
 
 ## 5CA placement
 
-- assisted dying (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-24; weak (automatic verdict, not signed off)).
+- abortion (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-09-24; weak (automatic verdict, not signed off)).
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-03-20; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
@@ -41,7 +41,7 @@ Party spells, as the source dates them: FDP-Liberale (2 December 2019 to 3 Decem
 Recorded positions (623): “Ja” 332, “Nein” 208, “Präsident” 63, “Entschuldigt” 17, “Nicht teilgenommen” 3.
 By area (every vote): abortion: “Ja” 18, “Nein” 15, “Präsident” 1; assisted dying: “Nein” 6, “Ja” 3, “Präsident” 2; gender medicine and children: “Ja” 10, “Nein” 3; conversion practices: “Ja” 7, “Nein” 2; sex-based rights: “Ja” 47, “Nein” 37, “Entschuldigt” 3, “Präsident” 3, “Nicht teilgenommen” 2; parental rights and education: “Nein” 26, “Ja” 17, “Präsident” 2, “Entschuldigt” 1; free speech and civil liberties: “Ja” 18, “Nein” 14, “Präsident” 7; religious freedom: “Ja” 21, “Nein” 10, “Präsident” 4, “Entschuldigt” 2; marriage and family: “Ja” 207, “Nein” 98, “Präsident” 44, “Entschuldigt” 5, “Nicht teilgenommen” 1; surrogacy and embryology: “Ja” 4, “Nein” 3; prostitution and trafficking: “Nein” 19, “Ja” 17, “Entschuldigt” 5; organ donation: “Ja” 16, “Nein” 4, “Entschuldigt” 1, “Präsident” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 539 vote(s): with their party's majority 506, against it 33.
-With us or against us, on the 86 recorded vote(s) with a verdict: with us 38, against us 48 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 39, against us 48 (83 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -78,17 +78,11 @@ The latest 20:
 | 7 Dec 2021 | [Fake News und Mittel der Desinformation bezüglich Evaluationsprozess des neuen Kampfflugzeugs](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20218132) | 21.8132 | submitted by | free speech and civil liberties |
 | 22 Sep 2021 | [Gesichtserkennung zur Identifizierung im öffentlichen Raum](https://www.parlament.ch/de/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20217896) | 21.7896 | submitted by | free speech and civil liberties |
 
-## Committees and groups (31)
-
-- **Cross-party groups:** Auslandschweizer (Mitglied); Berufsbildung (Mitglied); Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Biodiversität und Artenschutz (Mitglied); Bundeshaus-Band (Mitglied); Cyber (Mitglied); Digitale Nachhaltigkeit (Mitglied); Elektromobilität (Mitglied); Energieversorgungssicherheit (Mitglied); ePower - ICT für die Schweiz (Mitglied); Frauen (Mitglied); Gegen Rassismus (Mitglied); Inlandbanken (PGI) (Mitglied); Klima (Mitglied); Kryptowährungen/Digital Assets (Mitglied); Landesausstellung (Mitglied); Luft- und Raumfahrt PGLR (Mitglied); Musik PGM (Mitglied); Pfadibewegung Schweiz (Präsident/in); Rock/Pop im Bundeshaus (Mitglied); Rotes Kreuz (Mitglied); Schweiz - Japan (Mitglied); Sport (Mitglied); Startups und Unternehmertum (Mitglied); Sustainable Finance (Mitglied); Textilwirtschaft (Mitglied); Tourismus PGT (Mitglied); Uhrenindustrie (Mitglied); Volkskultur & Volksmusik (Mitglied); Wohn- und Grundeigentum (Mitglied).
-
-As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
-
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1374 of 1433 recorded vote(s) (59 absent), 2025-12-10 to 2026-12-03.
+- **Plenary votes** (derived): cast a vote in 1280 of 1338 recorded vote(s) (58 absent), 2025-12-18 to 2026-12-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

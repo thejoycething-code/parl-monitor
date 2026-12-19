@@ -78,7 +78,7 @@ The latest 20:
 ## Committees and groups (17)
 
 - **Committees:** Kommission für Umwelt, Raumplanung und Energie Ständerat (Mitglied); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Aktive Mobilität (Mitglied); Auslandschweizer (Mitglied); Bergbevölkerung (Mitglied); Bienen (Mitglied); Bundeshaus-Band (Mitglied); Inlandbanken (PGI) (Mitglied); Jagd und Biodiversität (Vizepräsident/in); Kerngruppe Feuerwehr (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Sport (Mitglied); Tourismus PGT (Mitglied); Wald und Holz (Mitglied); Wohn- und Grundeigentum (Mitglied).
+- **Cross-party groups:** Aktive Mobilität (Mitglied); Auslandschweizer (Mitglied); Bergbevölkerung (Mitglied); Bienen (Mitglied); Bundeshaus-Band (Mitglied); Inlandbanken (PGI) (Mitglied); Jagd und Biodiversität (Vizepräsident/in); Kerngruppe Feuerwehr (Mitglied); lingua e cultura rumantscha (Mitglied); Rotes Kreuz (Mitglied); Sport (Mitglied); Tourismus (Mitglied); Wald und Holz (Mitglied); Wohn- und Grundeigentum (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 19 of 56 recorded vote(s) (18 absent, 19 excused or on leave), 2025-12-16 to 2026-10-01.
+- **Plenary votes** (derived): cast a vote in 18 of 50 recorded vote(s) (18 absent, 14 excused or on leave), 2025-12-18 to 2026-10-01.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

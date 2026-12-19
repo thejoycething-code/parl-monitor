@@ -84,7 +84,7 @@ The latest 20:
 ## Committees and groups (18)
 
 - **Committees:** **Kommission für Wissenschaft, Bildung und Kultur Ständerat (Mitglied)** (on our ground: the science, education and culture committee (WBK)); Kommission für Verkehr und Fernmeldewesen Ständerat (Mitglied); Sicherheitspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Frauen (Mitglied); Inlandbanken (PGI) (Mitglied); Kultur (Mitglied); Mittelständischer Detailhandel (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sport (Präsident/in); Textilwirtschaft (Mitglied); Tourismus PGT (Mitglied); Weiterbildung (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
+- **Cross-party groups:** Bienen (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Bundeshaus-Band (Mitglied); Frauen (Mitglied); Inlandbanken (PGI) (Mitglied); Kultur (Mitglied); Mittelständischer Detailhandel (Mitglied); Schweiz - Vereinigtes Königreich (Mitglied); Sport (Präsident/in); Textilwirtschaft (Mitglied); Tourismus (Mitglied); Weiterbildung (Mitglied); Wohn- und Grundeigentum (Mitglied); World Winter Games Switzerland 2029 (WWG) (Mitglied).
 - **Delegations:** Delegation bei der parlamentarischen Versammlung der NATO (Präsident/in).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -116,9 +116,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 590 of 634 recorded vote(s) (44 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 516 of 551 recorded vote(s) (35 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

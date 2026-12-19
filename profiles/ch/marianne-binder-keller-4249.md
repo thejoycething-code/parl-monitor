@@ -24,6 +24,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - conversion practices (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-21; weak (automatic verdict, not signed off)).
 - gender medicine and children (Nationalrat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-12; weak (automatic verdict, not signed off)).
+- marriage and family (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - parental rights and education (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-05; weak (automatic verdict, not signed off)).
 - religious freedom (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-09-29; weak (automatic verdict, not signed off)).
@@ -31,7 +32,7 @@ Party spells, as the source dates them: CVP (2 December 2019 to 3 December 2023)
 - surrogacy and embryology (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-17; weak (automatic verdict, not signed off)).
 - assisted dying (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-20; weak (automatic verdict, not signed off)).
-- marriage and family (Ständerat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
+- marriage and family (Ständerat): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Ständerat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-12-18; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ch-5ca-*.csv).
 
@@ -103,7 +104,7 @@ The latest 20:
 ## Committees and groups (37)
 
 - **Committees:** Geschäftsprüfungskommission Ständerat (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission EFD/WBF (Mitglied); Geschäftsprüfungskommission Ständerat Subkommission Gerichte/BA (Präsident/in); GPK-NS Koordinationsgruppe (Mitglied); Legislaturplanungskommission Ständerat (Vizepräsident/in); Sicherheitspolitische Kommission Ständerat (Mitglied); Staatspolitische Kommission Ständerat (Mitglied).
-- **Cross-party groups:** **Christ+Politik (Mitglied)** (on our ground: the parliamentary group Christ+Politik (Christian politics)); **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); Auslandschweizer (Mitglied); Aussenhandel (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Energieversorgung (Mitglied); Frauen (Mitglied); Gegen Rassismus (Präsident/in); Kerngruppe Feuerwehr (Mitglied); Landesausstellung (Mitglied); Mehrsprachigkeit CH (Mitglied); Pfadibewegung Schweiz (Mitglied); Schweiz - Finnland (Mitglied); Schweiz - Griechenland (Mitglied); Schweiz - Israel (Co-Präsident/in); Schweiz - Schweden (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); Textilwirtschaft (Mitglied); Tourismus PGT (Mitglied); Wasser (Mitglied); Wohn- und Grundeigentum (Mitglied); Zoll und Grenzsicherheit (Co-Präsident/in).
+- **Cross-party groups:** **Christ+Politik (Mitglied)** (on our ground: the parliamentary group Christ+Politik (Christian politics)); **Familienpolitik (Mitglied)** (on our ground: the parliamentary group on family policy); **Menschenhandel (Mitglied)** (on our ground: the parliamentary group on human trafficking); Auslandschweizer (Mitglied); Aussenhandel (Mitglied); Berufsbildung (Mitglied); Bildung, Forschung und Innovation (BFI) (Mitglied); Care Leaving - ehemalige Heim- und Pflegekinder (Mitglied); Energieversorgung (Mitglied); Frauen (Mitglied); Gegen Rassismus (Präsident/in); Kerngruppe Feuerwehr (Mitglied); Landesausstellung (Mitglied); Mehrsprachigkeit CH (Mitglied); Pfadibewegung Schweiz (Mitglied); Schweiz - Finnland (Mitglied); Schweiz - Griechenland (Mitglied); Schweiz - Israel (Co-Präsident/in); Schweiz - Schweden (Mitglied); Schweiz - Taiwan (Mitglied); Schweiz - Ukraine (Mitglied); Sport (Mitglied); Swiss Oldtimers - Kulturgut Historische Strassenfahrzeuge (Mitglied); Textilwirtschaft (Mitglied); Tourismus (Mitglied); Wasser (Mitglied); Wohn- und Grundeigentum (Mitglied); Zoll und Grenzsicherheit (Co-Präsident/in).
 - **Delegations:** Delegation bei der Parlamentarischen Versammlung des Europarates (Präsident/in); Delegation für die Beziehungen zum Deutschen Bundestag (Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -126,9 +127,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 625 of 634 recorded vote(s) (9 absent), 2025-12-10 to 2026-10-02.
+- **Plenary votes** (derived): cast a vote in 542 of 551 recorded vote(s) (9 absent), 2025-12-18 to 2026-10-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-10. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Federal Assembly's records list 'Nicht teilgenommen' and 'Entschuldigt'); the 365 days to 2026-12-18. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 
