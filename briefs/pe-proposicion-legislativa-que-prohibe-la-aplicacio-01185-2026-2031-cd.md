@@ -33,13 +33,13 @@ Freedom
 
 ### 🔒 Background / Context
 
-What: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: PRESENTADO (last recorded event: 2026-12-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN COMISIÓN (last recorded event: 2026-12-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
 
 - What: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES. (01185-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
-- Stage: PRESENTADO (2026-12-17)
+- Stage: EN COMISIÓN (2026-12-17)
 - Next date: none published
 - 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 780. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -96,7 +96,7 @@ All members of the Congreso de la República (congresistas).
 
 ### 🔒 What is happening that we are responding to?
 
-2026-12-17: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE P..., stage 'PRESENTADO'.
+2026-12-17: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE P..., stage 'EN COMISIÓN'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -172,3 +172,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-18 tools/country_briefs.py drafted every cell
+- 2026-12-19 tools/country_briefs.py refreshed by the builder

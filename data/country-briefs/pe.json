@@ -218,13 +218,14 @@
  },
  "pe-proposicion-legislativa-que-prohibe-la-aplicacio-01185-2026-2031-cd": {
   "changelog": [
-   "2026-12-18 tools/country_briefs.py drafted every cell"
+   "2026-12-18 tools/country_briefs.py drafted every cell",
+   "2026-12-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "64586ed25600abc4c4b982c4e4ab643efa487776942bf42d4f9f1d3ed63d8271",
+  "content": "bef03591abc2b7b372ac4f80505ed85f9e5b169780efac8e70fe4d7295ffff54",
   "generated": "2026-12-18",
   "key": "01185-2026-2031-CD",
   "ready": false,
-  "sha": "b9fc67559dce6b21056572fc64caf5667537abb89dd3000ca463457b69dd142a",
+  "sha": "db924427842aaeaeec233612971f2cbbb9f7650ca05bee3f6bd47845ded2162a",
   "title": "PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES."
  },
  "pe-proposicion-legislativa-que-protege-la-salud-men-00472-2026-2031-cd": {

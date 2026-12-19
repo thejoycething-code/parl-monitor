@@ -23,14 +23,14 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “SR” 1.
-By area (every vote): free speech and civil liberties: “SR” 1.
+Recorded positions (1): “SR (sin respuesta)” 1.
+By area (every vote): free speech and civil liberties: “SR (sin respuesta)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 16 Oct 2025 | SR | FP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F959FA145412595605258D250064D8D1/$FILE/Asis_y_vot_del_16-10-2025.pdf) | free speech and civil liberties, tier 1 |
+| 16 Oct 2025 | SR (sin respuesta) | FP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN DE ORDEN DEL DÍA 19895, QUE PROPONE CENSURAR A LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F959FA145412595605258D250064D8D1/$FILE/Asis_y_vot_del_16-10-2025.pdf) | free speech and civil liberties, tier 1 |
 
 ## Attendance
 

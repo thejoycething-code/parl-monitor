@@ -7,7 +7,7 @@ Peru. From the parliamentary monitor's store; positions are as the record gives 
 
 ## Length of service
 
-- Not in the service source read (pe-roster, 12 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (pe-roster, 19 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -15,14 +15,14 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Votes on our ground (1)
 
-Recorded positions (1): “SI” 1.
-By area (every vote): free speech and civil liberties: “SI” 1.
+Recorded positions (1): “SI (sí)” 1.
+By area (every vote): free speech and civil liberties: “SI (sí)” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Feb 2026 | SI | PE (at the vote) | [Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 21284 (acumuladas), que propone censurar al actual presidente…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/081459D0697084D505258DA1007005B2/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_17_2_2026.pdf) | free speech and civil liberties, tier 1 |
+| 17 Feb 2026 | SI (sí) | PE (at the vote) | [Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 21284 (acumuladas), que propone censurar al actual presidente…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/081459D0697084D505258DA1007005B2/$FILE/Asistencia_y_votaci%C3%B3n_sesi%C3%B3n_17_2_2026.pdf) | free speech and civil liberties, tier 1 |
 
 ## Notes
 
