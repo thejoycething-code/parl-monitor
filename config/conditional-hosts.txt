@@ -2,3 +2,15 @@
 # 16 December 2026). Only hosts the measurements show are worth it: many
 # byte-identical re-downloads and validators offered
 # (python3 tools/fetch_stats.py --conditional on the Mini). One host per line.
+#
+# 19 December 2026, from 3 days of fetch stats (17-19 Dec): share of requests
+# byte-identical to last time. docs.un.org (43%, 1.9 GB) and the NT library's
+# S3 bucket (59%) are left out: their repeats are backfills re-reading, and
+# their bodies would make the validator cache gigabytes.
+data.oireachtas.ie
+www.legislation.gov.uk
+bills-api.parliament.uk
+www.assnat.qc.ca
+www.parliament.vic.gov.au
+www.parlamento-larioja.org
+lims.leg.bc.ca
