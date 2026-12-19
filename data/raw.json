@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1035602622,
+      "bytes": 1036669409,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7400,13 +7400,16 @@
         "pl-chamber",
         "un-people",
         "undl",
-        "undocs"
+        "undocs",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 12584,
-      "parts": 25,
+      "files": 12627,
+      "parts": 26,
       "published_by": "local",
-      "published_utc": "2026-12-19T04:47:04Z",
-      "sha256": "664d89c5c84f0ccab0bdfb023adf7a4770bdd66cb95b90c7af38ff62f996ab32"
+      "published_utc": "2026-12-19T06:24:03Z",
+      "sha256": "07309d65415b4dffc5e7f58840e0e007e42059544cc1e6d3f6fa3f5a619ff144"
     },
     "captions": {
       "bytes": 2035476,
