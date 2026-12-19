@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1164464576,
+      "bytes": 1165648527,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7479,6 +7479,7 @@
         "nl-chamber",
         "nl-eerstekamer",
         "nl-rollcalls",
+        "pa-rollcalls",
         "pe-agenda",
         "pe-chamber",
         "pe-courts",
@@ -7509,11 +7510,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 18129,
-      "parts": 10,
+      "files": 18182,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-19T16:18:38Z",
-      "sha256": "6223fe90ebb9e8b084897f8ef7cfa3b04b654d33e0e62f755964e68364ab24d9"
+      "published_utc": "2026-12-19T17:36:05Z",
+      "sha256": "10f7d41881241bf3e7c58b8116f55eef211fe3d83975d3d8c4b7e283530db6ae"
     },
     "captions": {
       "bytes": 2236753,
