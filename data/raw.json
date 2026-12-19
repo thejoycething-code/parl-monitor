@@ -7345,7 +7345,7 @@
       "sha256": "069db83f9baaad488a0aad3863755972475901e7ca12df2cc7104eb8732da409"
     },
     "2026-12-19": {
-      "bytes": 181815444,
+      "bytes": 182110046,
       "feeds": [
         "ar-wayback-diarios",
         "au-states",
@@ -7355,11 +7355,11 @@
         "undl",
         "undocs"
       ],
-      "files": 1056,
-      "parts": 7,
+      "files": 1060,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-19T00:58:45Z",
-      "sha256": "b5b296e9e2d81f6c20d1cbb5a1ded9c9bb8b02f524c633408c287190d67bbccb"
+      "published_utc": "2026-12-19T01:06:58Z",
+      "sha256": "b45a87aa549b28f8ecd82373b57dc55174e09b64445de9a4c3e6a0a52db73552"
     },
     "captions": {
       "bytes": 2035476,
