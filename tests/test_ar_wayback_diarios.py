@@ -205,5 +205,34 @@ class RecentTest(unittest.TestCase):
             wd.ac.pdf_text = orig
         self.assertEqual(stats["sittings"], 1)
         self.assertEqual(stats["read"], 1)
-        self.assertEqual(asked[-1], "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-143/"
+        self.assertEqual(asked[-1], "https://www3.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-143/"
                                     "diario_2026021922.pdf")
+
+
+class RecentFallbackTest(unittest.TestCase):
+    def test_day_before_and_www4(self):
+        from src import ar_store, db
+        from src.http import FetchError
+        conn = ar_store.ensure_schema(db.init_db(db.connect(":memory:")))
+        cs.ensure_schema(conn, ["ar"])
+        conn.execute("INSERT INTO ar_divisions (division_key, chamber, date, acta_id, title) VALUES "
+                     "('dip-acta-5153', 'diputados', '2024-04-30', 5153, 'x')")
+        page = '<p class="barra-titulo">Período 142 - Reunión 3 - Acta 11</p>'
+        asked = []
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                return page
+
+            def get_bytes(self, url, *a, **k):
+                asked.append(url)
+                raise FetchError(url, "f", "s", 1, type("G", (), {"code": 404})())
+
+        class Budget:
+            def exhausted(self):
+                return False
+        stats = wd.recent(conn, Client(), "2026-12-19", Budget(), log=lambda *_: None)
+        self.assertEqual(stats["missing"], 1)
+        self.assertEqual([u.split("/")[2] + "/" + u.rsplit("/", 1)[1] for u in asked],
+                         ["www3.hcdn.gob.ar/diario_202404303.pdf", "www4.hcdn.gob.ar/diario_202404303.pdf",
+                          "www3.hcdn.gob.ar/diario_202404293.pdf", "www4.hcdn.gob.ar/diario_202404293.pdf"])
