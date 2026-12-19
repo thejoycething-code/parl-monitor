@@ -693,14 +693,26 @@ SENATE_COMMITTEES = SENATE + "/comisiones/{0}/"
 # pe-k2 (19 December 2026): a sitting's acta is listed twice, once under the sitting
 # and once under the next one for approval, under two document ids: it is now kept
 # as the committee's acta of that day, so the second copy is the same record.
-COMMITTEE_READER = "pe-k2"
-COMMITTEE_READERS = ("pe-k1", "pe-k2")
+COMMITTEE_READER = "pe-k3"
+COMMITTEE_READERS = ("pe-k1", "pe-k2", "pe-k3")
+# pe-k3 (19 December 2026): the turn as other committees write it ('El senador
+# Muñante Barrios señaló ...', 'Participó la senadora Karla Schaefer Cuculiza quien
+# señaló ...', no party), and the date in words ('jueves veintinueve de octubre').
+# An acta an earlier reader found no turn in is read again.
 _COMMITTEE_LINK = re.compile(r'href="(?:https://senado\.congreso\.gob\.pe)?/comisiones/(\d{4})/([a-z0-9-]+)/"')
 _DOCUMENT = re.compile(r'href="/\?cco_documento=([0-9a-f-]{36})"[^>]*>(.*?)</a>', re.S)
 _ACTA_DATE = re.compile(r"Lima,\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
                         r"(\d{1,2})\s+de\s+([a-záéíóú]+)\s+(?:de|del)\s+(\d{4})", re.I)
 _ACTA_COMMITTEE = re.compile(r"(COMISI[ÓO]N\s+(?:DE\s+|ESPECIAL\s+|MULTIPARTIDARIA\s+)?[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,\n]{3,160}?)\s*\n\s*(?:\d{4}|Periodo|“)")
-_SENATOR = re.compile(r"^(?:El\s+señor|La\s+señora)\s+senadora?\s+(?P<name>[A-ZÁÉÍÓÚÑ][^()\n]{2,70}?)\s*\((?P<party>[^()\n]{1,15})\)\s+\S")
+_SENATOR = re.compile(r"^(?:(?:El|La)\s+(?:señora?\s+)?senadora?|Particip[óo]\s+(?:el|la)\s+(?:señora?\s+)?senadora?)\s+"
+                      r"(?P<name>[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+(?:\s+(?:de\s+la\s+|del\s+|de\s+)?[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+){1,4}?)"
+                      r"\s*(?:\((?P<party>[^()\n]{1,15})\))?\s*,?\s+(?:quien\s+)?(?=[a-záéíóúñ])")
+_DAY_WORDS = {w: i for i, w in enumerate(
+    "uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete "
+    "dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete "
+    "veintiocho veintinueve treinta treintaiuno".split(), 1)}
+_WORD_DATE = re.compile(r"(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s+(?:(\d{1,2})|([a-záéíóúñ]+))\s+"
+                        r"de\s+([a-záéíóú]+)(?:\s+(?:de|del)\s+(\d{4}))?", re.I)
 _NARRATION = re.compile(r"^(?:(?:El|La)\s+señora?\b|Seguido|Acto\s+seguido|Siendo\s+las|A\s+continuaci[oó]n|Luego|"
                         r"Finalmente|Al\s+no\s+haber|Sometid[oa]|Se\s+(?:aprob|dio|levant|registr)|[IVX]+\.\s|"
                         r"Concluid[oa]|No\s+habiendo)")
@@ -736,6 +748,16 @@ def acta_parts(text):
             date = datetime.date(int(m.group(3)), MONTHS[fold(m.group(2)).lower()], int(m.group(1))).isoformat()
         except ValueError:
             date = None
+    if not date:
+        w = _WORD_DATE.search(text)
+        month = MONTHS.get(fold(w.group(3)).lower()) if w else None
+        day = (int(w.group(1)) if w.group(1) else _DAY_WORDS.get(w.group(2).lower())) if month else None
+        year = w.group(4) if w and w.group(4) else (re.search(r"(?<!\d)(20\d\d)(?!\d)", text) or [None, None])[1] if month else None
+        if day and year:
+            try:
+                date = datetime.date(int(year), month, day).isoformat()
+            except ValueError:
+                date = None
     c = _ACTA_COMMITTEE.search(text)
     committee = " ".join(c.group(1).split()).strip(" ,") if c else None
     # A turn opens a line of its own and runs to a blank line or the next line
@@ -750,7 +772,7 @@ def acta_parts(text):
             said.append((cur[0], cur[1], " ".join(" ".join(cur[2]).split())))
             cur = None
         if s:
-            cur = (" ".join(s.group("name").split()), s.group("party").strip(), [line])
+            cur = (" ".join(s.group("name").split()), (s.group("party") or "").strip() or None, [line])
         elif cur:
             cur[2].append(line)
     return date, committee, said
@@ -758,6 +780,11 @@ def acta_parts(text):
 
 _LABEL_DATE = (re.compile(r"(?<!\d)(20\d\d)-(\d\d)-(\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)-(\d\d)-(20\d\d)(?!\d)"),
                re.compile(r"(?<!\d)(\d\d)(\d\d)(20\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)(\d\d)(\d\d)(?!\d)"))
+
+
+_LABEL_MONTH = re.compile(r"(?<!\d)(\d{1,2})\s*(ene|feb|mar|abr|may|jun|jul|ago|sept?|set|oct|nov|dic)[a-z]*\.?\s*(20\d\d|\d\d)(?!\d)", re.I)
+_MONTH3 = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "sept": 9,
+           "set": 9, "oct": 10, "nov": 11, "dic": 12}
 
 
 def label_date(label):
@@ -772,7 +799,20 @@ def label_date(label):
             return datetime.date(int(y if len(y) == 4 else "20" + y), int(mo), int(d)).isoformat()
         except ValueError:
             continue
+    m = _LABEL_MONTH.search(label or "")
+    if m:
+        y = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
+        try:
+            return datetime.date(int(y), _MONTH3[m.group(2).lower()], int(m.group(1))).isoformat()
+        except ValueError:
+            return None
     return None
+
+
+def empty_read(conn, doc_id):
+    """An earlier reader read the acta and found no turn in it."""
+    row = conn.execute("SELECT segments FROM pe_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
+    return bool(row) and not row[0]
 
 
 def committees(run):
@@ -798,7 +838,8 @@ def committees(run):
             for doc, label in committee_actas(page):
                 copy_id = "senado/comision/" + doc
                 version, status = cs.read_state(run.conn, CC, copy_id)
-                if status == "read" and (version or "").startswith(COMMITTEE_READERS):
+                if status == "read" and (version or "").startswith(COMMITTEE_READERS) and not (
+                        version != COMMITTEE_READER and empty_read(run.conn, copy_id)):
                     continue
                 if run.out_of_time("committee actas", done):
                     return
@@ -814,6 +855,8 @@ def committees(run):
                 doc_id = "senado/comision/{0}/{1}".format(slug, date) if date else copy_id
                 if doc_id != copy_id:
                     version, status = cs.read_state(run.conn, CC, doc_id)
+                    if version != COMMITTEE_READER and empty_read(run.conn, doc_id):
+                        status = None                    # an earlier reader found no turn: read again
                     # pe-k1 kept a copy under its document id: the same day and turns is the same acta
                     twin = run.conn.execute(
                         "SELECT 1 FROM pe_record_reads WHERE feed='committees' AND version='pe-k1' AND date=? "

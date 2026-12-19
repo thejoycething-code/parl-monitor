@@ -52,6 +52,16 @@ class PartsTests(unittest.TestCase):
                                                      "Acta de la Quinta Sesion Ordinaria CCRYRREE 290926", "Acta")],
                          ["2026-10-06", "2026-11-30", "2026-09-08", "2026-09-29", None])
 
+    def test_the_other_committees_form(self):
+        text = ("En Lima, siendo las once horas con catorce minutos del jueves veintinueve de\noctubre de 2026, se reunió la comisión.\n\n"
+                "El senador Muñante Barrios señaló que había un error material en la conclusión número uno.\n\n"
+                "Participó la senadora Karla Schaefer Cuculiza quien señaló aún con los constantes decretos supremos\nno se avanza.\n\n"
+                "La presidenta sometió a consideración de los senadores presentes el acta.\n")
+        date, _, turns = pe.acta_parts(text)
+        self.assertEqual(date, "2026-10-29")
+        self.assertEqual([(t[0], t[1]) for t in turns], [("Muñante Barrios", None), ("Karla Schaefer Cuculiza", None)])
+        self.assertEqual(pe.label_date("Acta Segunda Sesión Ordinaria Comisión 01sept26"), "2026-09-01")
+
     def test_an_acta(self):
         date, committee, said = pe.acta_parts(ACTA)
         self.assertEqual((date, committee), ("2026-11-24", "COMISIÓN DE CONSTITUCIÓN, REGLAMENTO Y RELACIONES EXTERIORES"))
