@@ -1056,10 +1056,13 @@ PV_LEG = 13
 PV_FIRST = 2024
 PV_LIST = (PV_HOST + "/ords/f?p=120:7:::NO:RP,RIR:P7_LEGISLATURA,P7_NUM_SESION,P7_FECHA_DESDE,P7_FECHA_HASTA:"
            "{leg},,{start},{end}&p_lang=es")
+# The committees' sittings: the same report on page 13 (19 December 2026); most have no transcript yet
+PV_COM_LIST = (PV_HOST + "/ords/f?p=120:13:::NO:RP,RIR:P13_LEGISLATURA,P13_FECHA_DESDE,P13_FECHA_HASTA:"
+               "{leg},{start},{end}&p_lang=es")
 PV_WAITS = (5, 15, 40)          # an exit drops a long file about every other time
 
 
-def parse_pv_list(page, leg=PV_LEG):
+def parse_pv_list(page, leg=PV_LEG, committees=False):
     """([(doc_id, date, url)], complete): the sittings of one page that have a transcript (the last column; the
     one before it is the minutes or a dash). `complete` is False when the list runs past its 50 rows."""
     out = []
@@ -1068,8 +1071,11 @@ def parse_pv_list(page, leg=PV_LEG):
         if len(cells) < 6 or "P15_SESION_ID" not in htmlmod.unescape(row):
             continue
         n, date = re.sub(r"<[^>]+>", "", cells[2]).strip(), re.search(r"(\d{2})\.(\d{2})\.(\d{4})", cells[3])
+        if committees:     # a committee's name in place of a number: the sitting's own id
+            m = re.search(r"P15_SESION_ID:(\d+)", htmlmod.unescape(row))
+            n = "com-" + m.group(1) if m else ""
         link = re.search(r"/dok/restAPI/pvgune_descargar/default/[0-9a-f-]{36}", cells[-1])
-        if n.isdigit() and date and link:
+        if (n.startswith("com-") if committees else n.isdigit()) and date and link:
             out.append(("pv:{0}-{1}".format(leg, n), "-".join(reversed(date.groups())), PV_HOST + link.group(0)))
     m = re.search(r"\b\d+ - (\d+) de (\d+)\b", page or "")
     return out, bool(m) and m.group(1) == m.group(2)
@@ -1079,7 +1085,7 @@ def _letters(name):
     return re.sub(r"[^A-Z]", "", esr_diario.fold(name))
 
 
-def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None):
+def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None, committees=False):
     """Every plenary sitting of the legislature, half a year a page. What is said in Basque is kept as spoken
     but has no word list, so only turns in Spanish can be found to be on our ground."""
     def ask(fn, ok):
@@ -1095,19 +1101,20 @@ def pais_vasco(ctx, sleep=time.sleep, leg=PV_LEG, first=PV_FIRST, last=None):
                 raise ValueError(err)
             sleep(wait)
     items = []
-    slug = "pv-plenos-" + ("" if leg == PV_LEG else "{0}-".format(leg))
+    slug = ("pv-comisiones-" if committees else "pv-plenos-") + ("" if leg == PV_LEG else "{0}-".format(leg))
     for y in range(last or int(ctx.today[:4]), first - 1, -1):
         for start, end in (("01.07", "31.12"), ("01.01", "30.06")):
             if "{0}-{1}".format(y, start[3:]) > ctx.today[:7] or ctx.budget.exhausted():
                 continue
-            url = PV_LIST.format(leg=leg, start="{0}.{1}".format(start, y), end="{0}.{1}".format(end, y))
+            url = (PV_COM_LIST if committees else PV_LIST).format(leg=leg, start="{0}.{1}".format(start, y),
+                                                                  end="{0}.{1}".format(end, y))
             try:
                 page = ask(lambda: ctx.client.get_text(url, FEED, slug + "{0}-{1}".format(y, start[3:]), timeout=120),
-                           lambda p: "P7_LEGISLATURA" in p or "P15_SESION_ID" in htmlmod.unescape(p))
+                           lambda p: "P7_LEGISLATURA" in p or "P13_LEGISLATURA" in p or "P15_SESION_ID" in htmlmod.unescape(p))
             except ValueError as e:
                 ctx.gap("pv: the sittings of {0} from {1}: {2}".format(y, start, e))
                 continue
-            rows, complete = parse_pv_list(page, leg)
+            rows, complete = parse_pv_list(page, leg, committees)
             if not complete and rows:
                 ctx.gap("pv: the list of {0} from {1} runs past its first page".format(y, start))
             items += rows
@@ -1140,13 +1147,15 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            # backfills are the --only keys in PAST. Castilla y León's weekly reader reads both lists already.
            "an-com": lambda ctx: andalucia(ctx, AN_LEG, True), "ex-com": lambda ctx: extremadura(ctx, 2, 22),
            "as-com": asturias_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True),
-           "ct-com": lambda ctx: catalonia_committees(ctx, 1)}
+           "ct-com": lambda ctx: catalonia_committees(ctx, 1),
+           "pv-com": lambda ctx: pais_vasco(ctx, first=int(ctx.today[:4]), committees=True)}
 
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "an-com-13": lambda ctx: andalucia(ctx, 13, True), "an-com-12": lambda ctx: andalucia(ctx, 12, True),
-        "ct-com-15": catalonia_committees, "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
+        "ct-com-15": catalonia_committees, "pv-com-13": lambda ctx: pais_vasco(ctx, committees=True),
+        "pv-com-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024, committees=True), "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
         "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True),

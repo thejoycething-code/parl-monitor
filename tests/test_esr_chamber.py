@@ -229,6 +229,16 @@ class Reader(unittest.TestCase):
         # after every plenary reader, so a short budget still reaches Catalonia and the Basque Country
         self.assertLess(list(ch.READERS).index("pv"), list(ch.READERS).index("an-com"))
 
+    def test_pais_vasco_committee_list(self):
+        rows, complete = ch.parse_pv_list(text("pv-committees.html"), committees=True)
+        self.assertTrue(complete)
+        self.assertEqual(len(rows), 7)       # of 37 sittings, the ones with a transcript
+        self.assertIn(("pv:13-com-10873", "2026-11-12",
+                       ch.PV_HOST + "/dok/restAPI/pvgune_descargar/default/4024bc3f-8a9d-4e4f-927f-16a62fb85b2f"), rows)
+        self.assertEqual(ch.parse_pv_list(text("pv-committees.html"))[0], [])     # not read as plenary sittings
+        self.assertIn("P13_LEGISLATURA", ch.PV_COM_LIST)
+        self.assertIn("pv-com", ch.READERS)
+
     def test_catalonia_committee_transcripts(self):
         found = ch.parse_ct_committees(text("ct-committee-transcripts.html"))
         self.assertGreaterEqual(len(found), 15)
