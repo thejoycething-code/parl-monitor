@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1083071455,
+      "bytes": 1118848206,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7426,6 +7426,9 @@
         "esr-questions",
         "eu-amendment-text",
         "eu-ministers",
+        "fr-chamber",
+        "fr-pq-answers",
+        "fr-rollcalls",
         "hn-chamber",
         "hn-rollcalls",
         "holyrood",
@@ -7485,11 +7488,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 16170,
-      "parts": 5,
+      "files": 16175,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-19T12:45:03Z",
-      "sha256": "0ad591b218e16805e15b0ee817d1f9a069fdd0eb7e3f31a8b9d2e20b71505f38"
+      "published_utc": "2026-12-19T14:01:30Z",
+      "sha256": "260c733ee738660c2802193737112547f22dd7d04a93a0accd72a75851c9e10a"
     },
     "captions": {
       "bytes": 2035476,
