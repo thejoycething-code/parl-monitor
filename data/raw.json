@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1052351127,
+      "bytes": 1070092838,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7382,7 +7382,16 @@
         "ch-regional-agenda",
         "ch-rollcalls",
         "de-agenda",
+        "es-agenda",
+        "es-govdocs",
+        "es-ministers",
+        "es-pq-answers",
+        "es-regional-agenda",
+        "es-regions",
+        "es-rollcalls",
         "esr-chamber",
+        "esr-members",
+        "esr-questions",
         "holyrood",
         "hr-agenda",
         "hr-govdocs",
@@ -7435,11 +7444,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 13592,
-      "parts": 31,
+      "files": 13828,
+      "parts": 32,
       "published_by": "local",
-      "published_utc": "2026-12-19T09:03:05Z",
-      "sha256": "53db917ef547bd37a67472a9611fb75b1353492ed56446c920f3c6287c04cae6"
+      "published_utc": "2026-12-19T09:33:16Z",
+      "sha256": "89ec6b6b9cfdc5829d325e25cf84bdd6582fa1c91a59ca921819da1e92f199cd"
     },
     "captions": {
       "bytes": 2035476,
