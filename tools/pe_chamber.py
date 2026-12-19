@@ -673,5 +673,141 @@ def process(run, doc_id, date, title, url, said, rolls, chamber=CHAMBER):
         date, title, len(spoken), matched))
 
 
+
+# --- the Senate's committees (19 December 2026) ----------------------------------------
+#
+# Each of the Senate's committees has a page of its sittings
+# (senado.congreso.gob.pe/comisiones/<year>/<committee>/sesiones/) with the
+# sitting's documents: the agenda, guests' slides and the acta of an earlier
+# sitting, offered for approval ('SO-008-ACTA-30-11-2026', 'Acta'). The acta is
+# a PDF of minutes in reported speech, dated in its head ('Lima, martes 24 de
+# noviembre de 2026'); a member's turn is a paragraph of its own:
+#     'La señora senadora Alcorta Suero (RP) informó sobre 2 proposiciones ...'
+#     'El señor senador Morales Ramírez (JPP) informó que el plan de trabajo ...'
+# and that paragraph is what is stored, as the record words it. The chair ('El
+# señor presidente ...') is never stored. The Cámara de Diputados lists no
+# committee pages yet (19 December 2026).
+
+SENATE = "https://senado.congreso.gob.pe"
+SENATE_COMMITTEES = SENATE + "/comisiones/{0}/"
+COMMITTEE_READER = "pe-k1"
+_COMMITTEE_LINK = re.compile(r'href="(?:https://senado\.congreso\.gob\.pe)?/comisiones/(\d{4})/([a-z0-9-]+)/"')
+_DOCUMENT = re.compile(r'href="/\?cco_documento=([0-9a-f-]{36})"[^>]*>(.*?)</a>', re.S)
+_ACTA_DATE = re.compile(r"Lima,\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
+                        r"(\d{1,2})\s+de\s+([a-záéíóú]+)\s+(?:de|del)\s+(\d{4})", re.I)
+_ACTA_COMMITTEE = re.compile(r"(COMISI[ÓO]N\s+(?:DE\s+|ESPECIAL\s+|MULTIPARTIDARIA\s+)?[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,\n]{3,160}?)\s*\n\s*(?:\d{4}|Periodo|“)")
+_SENATOR = re.compile(r"^(?:El\s+señor|La\s+señora)\s+senadora?\s+(?P<name>[A-ZÁÉÍÓÚÑ][^()\n]{2,70}?)\s*\((?P<party>[^()\n]{1,15})\)\s+\S")
+_NARRATION = re.compile(r"^(?:(?:El|La)\s+señora?\b|Seguido|Acto\s+seguido|Siendo\s+las|A\s+continuaci[oó]n|Luego|"
+                        r"Finalmente|Al\s+no\s+haber|Sometid[oa]|Se\s+(?:aprob|dio|levant|registr)|[IVX]+\.\s|"
+                        r"Concluid[oa]|No\s+habiendo)")
+_PAGE = re.compile(r"Pág\.\s*\d+\s+de\s+\d+")
+MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
+          "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
+
+
+def senate_committees(page):
+    """[(year, slug)] of a year's committee pages."""
+    return sorted({(y, slug) for y, slug in _COMMITTEE_LINK.findall(page or "")})
+
+
+def committee_actas(page):
+    """[(document id, label)] of the actas a committee's sittings page offers."""
+    out, seen = [], set()
+    for doc, inner in _DOCUMENT.findall(page or ""):
+        inner = re.sub(r'<span class="screen-reader-text">.*?</span>', " ", inner, flags=re.S)
+        label = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", inner)).split())
+        if re.search(r"(?i)\bacta\b", label) and not re.search(r"(?i)sumilla", label) and doc not in seen:
+            seen.add(doc)
+            out.append((doc, label))
+    return out
+
+
+def acta_parts(text):
+    """(ISO date or None, committee or None, [(name, party, paragraph)]) of an acta's text."""
+    text = (text or "").replace("\f", "\n")
+    m = _ACTA_DATE.search(text)
+    date = None
+    if m and MONTHS.get(fold(m.group(2)).lower()):
+        try:
+            date = datetime.date(int(m.group(3)), MONTHS[fold(m.group(2)).lower()], int(m.group(1))).isoformat()
+        except ValueError:
+            date = None
+    c = _ACTA_COMMITTEE.search(text)
+    committee = " ".join(c.group(1).split()).strip(" ,") if c else None
+    # A turn opens a line of its own and runs to a blank line or the next line
+    # that opens a turn or the record's own narration.
+    said, cur = [], None
+    for line in text.split("\n") + [""]:
+        line = _PAGE.sub(" ", line).strip()
+        if line and not re.search(r"[a-záéíóúñ]", line) and len(line) > 12 or line.startswith(("“DECENIO", "“AÑO")):
+            continue                                  # the page's running head
+        s = _SENATOR.match(line)
+        if cur and (not line or s or _NARRATION.match(line)):
+            said.append((cur[0], cur[1], " ".join(" ".join(cur[2]).split())))
+            cur = None
+        if s:
+            cur = (" ".join(s.group("name").split()), s.group("party").strip(), [line])
+        elif cur:
+            cur[2].append(line)
+    return date, committee, said
+
+
+def committees(run):
+    """The Senate committees' actas, every year from 2026 to this one."""
+    pe_store.ensure_schema(run.conn)
+    members = chamber_roster(run.conn, "senado")
+    none = cs.classify_title(run.taxes, "")
+    done = 0
+    for year in range(2026, int(run.today[:4]) + 1):
+        try:
+            listing = decode(run.client.get_bytes(SENATE_COMMITTEES.format(year), FEED,
+                                                  "senado-comisiones-{0}".format(year), timeout=TIMEOUT))
+        except FetchError as exc:
+            run.gap("the Senate's committees of {0} are unreadable: {1}".format(year, str(exc)[:100]))
+            continue
+        for y, slug in senate_committees(listing):
+            url = "{0}/comisiones/{1}/{2}/sesiones/".format(SENATE, y, slug)
+            try:
+                page = decode(run.client.get_bytes(url, FEED, "senado-comision-" + slug, timeout=TIMEOUT))
+            except FetchError as exc:
+                run.gap("the Senate committee {0}'s sittings are unreadable: {1}".format(slug, str(exc)[:100]))
+                continue
+            for doc, label in committee_actas(page):
+                doc_id = "senado/comision/" + doc
+                version, status = cs.read_state(run.conn, CC, doc_id)
+                if status == "read" and (version or "").startswith(COMMITTEE_READER):
+                    continue
+                if run.out_of_time("committee actas", done):
+                    return
+                pdf = "{0}/?cco_documento={1}".format(SENATE, doc)
+                try:
+                    text = pdf_text(run.client.get_bytes(pdf, FEED, "acta-" + doc, timeout=TIMEOUT, archive=False))
+                except (FetchError, subprocess.SubprocessError) as exc:
+                    run.gap("the Senate committee acta {0} ({1}) is unreadable: {2}".format(doc, label, str(exc)[:100]))
+                    continue
+                done += 1
+                date, committee, said = acta_parts(text)
+                if not date:
+                    run.gap("the Senate committee acta {0} ({1}) has no date".format(doc, label), permanent=True)
+                where = proper(committee) if committee else proper(slug.replace("-", " "))
+                matched = chars = 0
+                for i, (name, party, para) in enumerate(said if date else (), 1):
+                    chars += len(para)
+                    m = cs.classify_speech(run.taxes, para, none)
+                    if not m:
+                        continue
+                    matched += 1
+                    hit = resolve(name.upper(), date, members)
+                    run.speech({"speech_id": "{0}#{1}".format(doc_id, i), "doc_id": doc_id, "date": date,
+                                "chamber": "Senado", "debate_id": cs.short_id(doc_id),
+                                "debate": "{0}, acta ({1})".format(where, label)[:400],
+                                "speaker": person(hit) if hit else name, "party": party,
+                                "role": "member", "person_id": hit[0] if hit else None,
+                                "text": para, "url": pdf, "title_areas": none.areas}, m)
+                run.read(doc_id, "committees", date, COMMITTEE_READER, len(said), matched, chars, "read")
+                run.conn.commit()
+                run.log("  [comisiones] {0} {1} ({2}): {3} turn(s), {4} on our ground".format(
+                    date or "undated", where, label, len(said), matched))
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, lookback_days=60, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches, "committees": committees}, lookback_days=60, doc=__doc__, configure=configure))
