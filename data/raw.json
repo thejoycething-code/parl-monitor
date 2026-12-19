@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1076625543,
+      "bytes": 1076626071,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7460,11 +7460,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 15124,
-      "parts": 3,
+      "files": 15127,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-19T12:19:35Z",
-      "sha256": "7910007adbea695a95c1fd3da26fdae3a3cf5a58ea0eea91fe6cec65eb0b7a23"
+      "published_utc": "2026-12-19T12:37:07Z",
+      "sha256": "c70ea9eb7c1aaa5c114c0e413ce15e7905b599cfa90cda093590ab679a2c1f9a"
     },
     "captions": {
       "bytes": 2035476,

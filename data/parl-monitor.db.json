@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 9540546560,
+  "bytes": 9540947968,
   "form": "shards",
   "gz_bytes": 183527830,
-  "gz_total_bytes": 1927543497,
-  "manifest_sha256": "fe0e576f80fb82846fab2f721670e61378fdd5998dfdef499aa52c8d059ce178",
+  "gz_total_bytes": 1927600392,
+  "manifest_sha256": "e6241f74e54cb9f0decc68e98a4a8614c17a756a4de442e86167416ad8eb75f5",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-19T12:21:50Z",
-  "sha256": "47c0b8c948561149d27cee3e15f0453cd40a593e6cfddecfe220db663119ea7f",
+  "published_utc": "2026-12-19T12:39:31Z",
+  "sha256": "b7fb0795894e07935d8dab530771ee9f480ff30b2999040bc0120c63921437e3",
   "shards": {
     "ar": {
       "asset": "store-ar-796ebe5a4ab1d263.db.gz",
@@ -117,11 +117,11 @@
       "sha256": "0475cdfa3d0d231bf10fe439c8106961b559d9d0d622545ecb963b7613f1a752"
     },
     "core": {
-      "asset": "store-core-7f29a153176f8995.db.gz",
-      "bytes": 400433152,
-      "gz_bytes": 71608494,
-      "gz_sha256": "7f29a153176f89954c820bdd08f797a5cf07730180d219827fd52058d348098e",
-      "sha256": "cf79d2bb0c1c14b973b4775b59e58aaae62f634f075dac59b07c2acaaaf68863"
+      "asset": "store-core-dd82b0a63f1a8fd4.db.gz",
+      "bytes": 400510976,
+      "gz_bytes": 71638267,
+      "gz_sha256": "dd82b0a63f1a8fd424fa47f5ad20297da33f28c32a20123c934713b62f1d490e",
+      "sha256": "1d16b09ea24d79134860ae98b52ba36bf0da2926c4d7e641001329b16390b986"
     },
     "de": {
       "asset": "store-de-dad5342cd42983fb.db.gz",
@@ -285,11 +285,11 @@
       "sha256": "8804ec8e036aee79a52502914d032738ad2d22960ab45e4115401a61030365ec"
     },
     "runs": {
-      "asset": "store-runs-e507c83a3948be2e.db.gz",
+      "asset": "store-runs-5d4cd37dcb1e01e4.db.gz",
       "bytes": 262144,
-      "gz_bytes": 81157,
-      "gz_sha256": "e507c83a3948be2eb714f5b033627e0be84a87c50b880c95375f35433d689ed8",
-      "sha256": "725c1116b59097c5d1cdf6a0e0aa0435ece6b1efe33971ed0da9409582a742dc"
+      "gz_bytes": 81194,
+      "gz_sha256": "5d4cd37dcb1e01e440250c3996076794d43aac85d39c3b35a77f280a28e24866",
+      "sha256": "db98c526e70705f90dfdb4cfb87927888d286a7a3627573036c1753367752d29"
     },
     "sk": {
       "asset": "store-sk-0302ceee73a73e72.db.gz",
@@ -306,11 +306,11 @@
       "sha256": "afbfd6a9807ec48bc7de66147e06d835d5185531dfcdaec631cd5398f80b62ef"
     },
     "uk": {
-      "asset": "store-uk-dcbecc21ab45abb3.db.gz",
-      "bytes": 255283200,
-      "gz_bytes": 59724364,
-      "gz_sha256": "dcbecc21ab45abb3a3c8fdd9b93fa43208ce2082d3a4b2436a8323d457147468",
-      "sha256": "cac001d7eab0de162e93ddd002649ccf551c63e672949a1f89ee4c262f7a06b0"
+      "asset": "store-uk-425323d0447b06d9.db.gz",
+      "bytes": 255430656,
+      "gz_bytes": 59751449,
+      "gz_sha256": "425323d0447b06d9f6eee8bf344429c4799745b054aed9199f0701c67a2bb005",
+      "sha256": "2c75b7ba37c0100f2234be33117d906518df6b686bde0044b08aa3ac49e3e987"
     },
     "un": {
       "asset": "store-un-c120bf56554a031a.db.gz",
@@ -348,9 +348,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "aa8facefd9ee0d9e865785fe59a8081b961e7c8fc059fc7dedf1635eafce6f12",
+  "store_sha": "decd34c7ca091a4ea490f8e4a56d880b783de44643f9d3c223d3b3e787b9bda9",
   "tables": {
-    "_delta_applied": 1810,
+    "_delta_applied": 1811,
     "ad_spend": 1771,
     "amendment_text": 130710,
     "amendment_text_tries": 12650,
@@ -827,7 +827,7 @@
     "mp_ads": 6512,
     "mp_alignment": 656,
     "mp_defiance": 98,
-    "mp_events": 248701,
+    "mp_events": 248894,
     "ms_party": 39040,
     "ms_periods": 33304,
     "ms_runs": 25,
@@ -1024,7 +1024,7 @@
     "uk_civic_runs": 29,
     "uk_committee_pubs_history": 142,
     "uk_court_rulings": 13273,
-    "uk_oral_evidence_reads": 16567,
+    "uk_oral_evidence_reads": 17582,
     "uk_petition_counts": 2634,
     "uk_petitions": 1193,
     "uk_sis": 80,
