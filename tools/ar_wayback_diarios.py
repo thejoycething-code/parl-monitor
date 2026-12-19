@@ -52,6 +52,7 @@ FEED = "ar-wayback-diarios"
 CDX = "https://web.archive.org/cdx/search/cdx"
 RAW = "https://web.archive.org/web/{ts}id_/{url}"
 HOST_PATH = "www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/"
+HOST_PATH_3 = "www3.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/"   # 2025 on
 FIRST_PERIOD, LAST_PERIOD = 128, 144          # 2010 .. 2026
 DIARIO_READER = "dd-3"
 THROTTLE_S = 5.0
@@ -362,9 +363,18 @@ def make_client(raw_dir=None):
 
 
 def listing(client):
-    q = urllib.parse.urlencode([("url", HOST_PATH), ("matchType", "prefix"), ("filter", "statuscode:200"),
-                                ("fl", "timestamp,original,length")])
-    return parse_cdx(client.get_text(CDX + "?" + q, FEED, "ar-diarios-cdx"))
+    """The archive's Diarios under www4 and (from 2025, 18 December 2026)
+    www3, merged by sitting."""
+    text = []
+    for i, prefix in enumerate((HOST_PATH, HOST_PATH_3)):
+        q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
+                                    ("fl", "timestamp,original,length")])
+        try:
+            text.append(client.get_text(CDX + "?" + q, FEED, "ar-diarios-cdx" + ("" if i == 0 else "-www3")))
+        except FetchError:
+            if i == 0:
+                raise
+    return parse_cdx("\n".join(text))
 
 
 def run(conn, client, today, budget, max_docs, log=print, live=None):
@@ -420,7 +430,8 @@ def run(conn, client, today, budget, max_docs, log=print, live=None):
 
 RECENT_FROM = "2024-01-01"
 VOTE_PAGE = "https://votaciones.hcdn.gob.ar/votacion/{0}"
-DIARIO_URL = "https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-{0}/diario_{1}{2}.pdf"
+DIARIO_URL = "https://{3}.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-{0}/diario_{1}{2}.pdf"
+DIARIO_HOSTS = ("www3", "www4")     # www3 from 2025 (the archive's copies), www4 before
 _MEETING = re.compile(r"Per[ií]odo\s+(\d+)\s*-\s*Reuni[oó]n\s+(\d+)")
 
 
@@ -461,17 +472,36 @@ def recent(conn, client, today, budget, log=print, since=RECENT_FROM):
         key = (date, reunion)
         if "diputados/{0}/{1}".format(*key) in have or budget.exhausted():
             continue
-        url = DIARIO_URL.format(period, date.replace("-", ""), reunion)
-        try:
-            data = client.get_bytes(url, FEED, "ar-diario-live-{0}-{1}".format(*key), timeout=180)
-        except FetchError as e:
-            if getattr(getattr(e, "cause", None), "code", None) == 404:
-                log("  Diario {0} n {1}: not published at {2}".format(date, reunion, url))
-                stats["missing"] += 1
-                continue
-            gap(conn, today, "Diario {0} n {1}: {2} ({3})".format(date, reunion, url, getattr(e, "cause", "")), log)
+        # a sitting runs past midnight: its first vote may carry the next day's date
+        day = datetime.date.fromisoformat(date)
+        tries = [(h, d) for d in (day, day - datetime.timedelta(days=1)) for h in DIARIO_HOSTS]
+        data, url, refused = None, None, None
+        for host, d in tries:
+            if "diputados/{0}/{1}".format(d.isoformat(), reunion) in have:
+                data = b""
+                break
+            url = DIARIO_URL.format(period, d.strftime("%Y%m%d"), reunion, host)
+            try:
+                data = client.get_bytes(url, FEED, "ar-diario-live-{0}-{1}".format(d.isoformat(), reunion),
+                                        timeout=180)
+                key = (d.isoformat(), reunion)
+                break
+            except FetchError as e:
+                if getattr(getattr(e, "cause", None), "code", None) == 404:
+                    continue
+                refused = e
+                break
+        if refused is not None:
+            gap(conn, today, "Diario {0} n {1}: {2} ({3})".format(date, reunion, url, getattr(refused, "cause", "")), log)
             stats["gaps"] += 1
             break
+        if data == b"":
+            continue                    # read already under the day before
+        if data is None:
+            log("  Diario {0} n {1}: not published (www3/www4, that day or the day before)".format(date, reunion))
+            stats["missing"] += 1
+            continue
+        date = key[0]
         if data[:5] != b"%PDF-" or not opens(data):
             gap(conn, today, "Diario {0} n {1}: {2} is cut short or not a PDF".format(date, reunion, url), log)
             stats["gaps"] += 1
@@ -483,7 +513,7 @@ def recent(conn, client, today, budget, log=print, since=RECENT_FROM):
             stats["gaps"] += 1
             continue
         members, matched = store(conn, taxes, key, (None, url), turns, deputies(conn, date), today)
-        log("  Diario {0} n {1}: {2} contribution(s), {3} on our ground (www4)".format(date, reunion, members, matched))
+        log("  Diario {0} n {1}: {2} contribution(s), {3} on our ground ({4})".format(date, reunion, members, matched, url.split("/")[2]))
         stats["read"] += 1
         stats["turns"] += members
         stats["matched"] += matched
