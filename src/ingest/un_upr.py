@@ -97,12 +97,12 @@ REC_NUM = re.compile(r"(?<![\d.])(\d{2,3}) ?\. ?(\d{1,3})(?![\d])")
 REC_RANGE = re.compile(r"(?<![\d.])(\d{2,3})\.(\d{1,3})\s*(?:to|-|\u2013|\u2014)\s*(?:\1\.)?(\d{1,3})(?![\d.])")
 NEGATIVE = re.compile(r"\bnot\s+(?:be\s+)?(?:accepted|supported|accept|support)\w*|\breject\w*|"
                       r"\b(?:does|do|did|can|could|will)\s*not\s+(?:accept|support)\w*|\bcannot\s+(?:accept|support)\w*|"
-                      r"\bunder\s+advisement\b|\bnoted\b|\btakes?\s+note\b|\btook\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
+                      r"\bunder\s+advisement\b|\bnoted\b|\b(?:takes?|taken|took)\s+note\b|\bnot\s+(?:enjoy|have|receive)\s+(?:the|our|its)\s+support\w*", re.I)
 PARTIAL = re.compile(r"\bpartial(?:ly)?\b|\bin\s+part\b|\baccepts?\s+(?:only\s+)?(?:the|a)\s+"
                      r"(?:segment|part|parts|element|elements|portion)\b", re.I)
 THIS_SECTION = re.compile(r"\b(?:all|the|these)\s+(?:\w+\s+)?recommendations\s+(?:in|of|under|from)\s+"
                           r"this\s+(?:section|cluster|group|chapter|heading)", re.I)
-POSITIVE = re.compile(r"\baccept\w*|\bsupport\w*|\balready\s+implemented\b", re.I)
+POSITIVE = re.compile(r"\baccept\w*|\bsupport\w*|\bapproved\b|\balready\s+implemented\b", re.I)
 RECOMMENDATION = re.compile(r"\brecommendations?\b", re.I)
 UNIT = re.compile(r"(?<=[.:;])\s+(?=[A-Z(\u2022])|\n(?=\s*(?:[IVX]+\.|\d{1,2}\.\s|\u2022|Rec))")
 
@@ -134,9 +134,10 @@ def _numbers(unit, prefix):
     for m in REC_RANGE.finditer(unit):
         if m.group(1) == prefix and int(m.group(2)) < int(m.group(3)) <= int(m.group(2)) + 400:
             out += ["{0}.{1}".format(prefix, k) for k in range(int(m.group(2)), int(m.group(3)) + 1)]
-    for m in REC_NUM.finditer(unit):
-        if m.group(1) == prefix:
-            out.append("{0}.{1}".format(prefix, int(m.group(2))))
+    # The paragraph itself is searched for, so a row number in front
+    # ("89. 125.90 Accepted", Guinea) can't swallow it.
+    for m in re.finditer(r"(?<![\d.])" + re.escape(prefix) + r" ?\. ?(\d{1,3})(?![\d])", unit):
+        out.append("{0}.{1}".format(prefix, int(m.group(1))))
     return out
 
 
@@ -147,6 +148,10 @@ SHORT = re.compile(r"(?m)^\s*(\d{1,3})\.\s+(Accepted in part|Partially accepted|
                    r"Partially supported|Not accepted|Not supported|Accepted|Supported|Noted|Rejected)\b", re.I)
 SHORT_STATUS = {"not accepted": "noted", "not supported": "noted", "rejected": "noted", "noted": "noted",
                 "accepted": "supported", "supported": "supported"}
+
+
+STATUS_LINE = re.compile(r"\s*(Approved|Accepted|Supported|Noted|Not accepted|Not supported|Rejected|"
+                         r"Partially (?:accepted|supported)|(?:Accepted|Supported) in part)\s*$", re.I)
 
 
 def _split_forms(word):
@@ -177,6 +182,17 @@ def answers(text, prefix=None):
         for n, word in short:
             key = "{0}.{1}".format(prefix, int(n))
             found.setdefault(key, SHORT_STATUS.get(word.lower(), "partly supported"))
+    row = None                                   # a table whose status sits on its own line under
+    for line in text.splitlines():               # the recommendation (Kyrgyzstan, A/HRC/29/4/Add.1)
+        m = re.match(r"\s*" + re.escape(prefix) + r"\.(\d{1,3})\b", line)
+        if m:
+            row = "{0}.{1}".format(prefix, int(m.group(1)))
+        alone = STATUS_LINE.match(line)
+        if alone and row:
+            st = _answer_status(alone.group(1))
+            if st and st != "ambiguous":
+                found.setdefault(row, st)
+            row = None
     carried, current, last = {}, None, []
     for line in text.splitlines():               # a table row: number, maybe a state, status
         nums = _numbers(line, prefix)
@@ -203,6 +219,15 @@ def answers(text, prefix=None):
                 carried.setdefault(n, current)
         if st == "ambiguous":
             current = None
+            pos = 0                     # "accepted 7 recommendations (35.4, ...) and did not accept 15 (35.1, ...)"
+            for g in re.finditer(r"\(([^()]*)\)", unit):
+                group = _numbers(g.group(1), prefix)
+                if group:
+                    part = _answer_status(unit[pos:g.start()])
+                    if part and part != "ambiguous":
+                        for n in group:
+                            found.setdefault(n, part)
+                    pos = g.end()
         elif st and not nums and RECOMMENDATION.search(unit) and (
                 re.match(r"\s*[IVX]+\.\s", unit) or re.search(r":\s*\d*\s*$", unit)
                 or (len(unit.strip()) <= 160 and not unit.rstrip().endswith("."))):

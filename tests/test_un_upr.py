@@ -152,3 +152,21 @@ def test_short_numbers_and_bare_lists():
     b = un_upr.answers(bare, prefix="152")
     assert b["152.32"] == "supported" and b["152.41"] == "supported" and b["152.6"] == "noted"
     assert un_upr.answers("Recommendation 44.1 was taken under advisement.", prefix="44") == {"44.1": "noted"}
+
+
+def test_row_numbers_clauses_approved_and_status_lines():
+    guinea = "No. Recommendation No. Position of Guinea\n89. 125.90 Accepted\n90. 125.91 Not accepted\n"
+    got = un_upr.answers(guinea, prefix="125")
+    assert got["125.90"] == "supported" and got["125.91"] == "noted"
+    russia = ("8. The Russian Federation accepted 2 recommendations (35.4, 35.7) and did not "
+              "accept 2 (35.1, 35.2). Russia intends to continue.")
+    got = un_upr.answers(russia, prefix="35")
+    assert got == {"35.4": "supported", "35.7": "supported", "35.1": "noted", "35.2": "noted"}
+    uae = ("5. The following recommendations have been approved: 141.19, 141.41.\n"
+           "6. The United Arab Emirates have taken note of the following recommendations: 141.1, 141.2.\n")
+    got = un_upr.answers(uae, prefix="141")
+    assert got["141.19"] == "supported" and got["141.1"] == "noted"
+    table = ("119.12  See to it that changes uphold freedoms (Australia)\nApproved\n"
+             "119.13  Refrain from adopting the bill (Canada)\nNoted\n")
+    got = un_upr.answers(table, prefix="119")
+    assert got["119.12"] == "supported" and got["119.13"] == "noted"
