@@ -488,5 +488,131 @@ def process(run, diary, roll):
         run.gap("Diario {0} of {1}: no speaker found in {2} bytes".format(n, date, len(raw)), permanent=True)
 
 
+
+# --- the committees' reports (19 December 2026) ---------------------------------------
+#
+# The library holds no committee transcripts, but it holds the committees' reports
+# on bills (bcn:InformeComisionLegislativa, 23,615 from 1990 to August 2026, some
+# 500 a year), each with its committee, its bill and an Akoma Ntoso file. A report
+# tells the committee's debate in reported speech, a member's turn a paragraph of
+# its own:
+#     'El Honorable Senador señor Macaya remarcó el alto consenso que ...'
+#     'La Honorable Senadora señora Gatica felicitó la iniciativa del Ejecutivo ...'
+#     'El diputado señor Longton señaló que ...'
+# with what follows it on the same voice ('Agregó que ...'). That turn is what is
+# stored, as the report words it, dated the report's day. Guests, advisers and the
+# committee's own narration are not stored.
+
+REPORT_READER = "cl-k1"
+REPORT_WEEKLY_MAX = 15
+REPORTS = """PREFIX bcn: <http://datos.bcn.cl/ontologies/bcn-resources#>
+PREFIX dc: <http://purl.org/dc/elements/1.1/>
+SELECT ?d ?date ?who ?com ?bill WHERE {{
+ ?d a bcn:InformeComisionLegislativa ; dc:date ?date ; bcn:tieneAutor ?who .
+ OPTIONAL {{ ?d bcn:tieneComision ?com }}
+ OPTIONAL {{ ?d bcn:tieneProyectoDeLey ?bill }}
+ FILTER(str(?date) >= "{0}" && str(?date) <= "{1}")
+}}"""
+_TURN = re.compile(r"^(?P<woman>El|La)\s+(?:(?:[Hh]onorable|H\.)\s+)?(?P<office>[Ss]enador(?:a)?|[Dd]iputad[oa])\s+"
+                   r"(?:señora?\s+)?(?P<name>[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+(?:\s+(?:de\s+la\s+|del\s+|de\s+)?[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+){0,3})"
+                   r"(?:\s*\([^)]{0,60}\))?\s*,?\s+(?P<rest>[a-záéíóúñ¿].*)$")
+_SAME_VOICE = re.compile(r"^(?:Agreg[óo]|Añadi[óo]|Indic[óo]|Señal[óo]|Precis[óo]|Explic[óo]|Sostuvo|Manifest[óo]|"
+                         r"Recalc[óo]|Enfatiz[óo]|Plante[óo]|Destac[óo]|Expres[óo]|Afirm[óo]|Advirti[óo]|Consult[óo]|"
+                         r"Pregunt[óo]|Asimismo|Adem[áa]s|Por otra parte|Por otro lado|Finalmente|En ese sentido|"
+                         r"En tal sentido|Luego|A su juicio|En su opini[óo]n|Concluy[óo]|Reiter[óo]|Insisti[óo]|Hizo presente)\b")
+
+
+def report_turns(raw):
+    """[{'name', 'woman', 'house', 'text'}] of a committee report's XML."""
+    out, cur = [], None
+    for _debate, text in paragraphs(ET.fromstring(raw)):
+        if not text:
+            continue
+        m = _TURN.match(text)
+        if m:
+            cur = {"name": m.group("name"), "woman": m.group("woman") == "La",
+                   "house": "senado" if m.group("office").lower().startswith("senador") else "camara",
+                   "paras": [text]}
+            out.append(cur)
+        elif cur is not None and _SAME_VOICE.match(text):
+            cur["paras"].append(text)
+        else:
+            cur = None
+    for t in out:
+        t["text"] = "\n".join(t.pop("paras"))
+    return out
+
+
+def reports(run, since, until):
+    """[(id, date, chamber key, committee, bill)], newest first."""
+    url = SPARQL + "?" + urllib.parse.urlencode(
+        {"query": REPORTS.format(since, until), "format": "application/sparql-results+json"})
+    reply = run.client.get_json(url, FEED, "informes-{0}-{1}".format(since, until), archive=False, timeout=TIMEOUT)
+    out = {}
+    for b in ((reply or {}).get("results") or {}).get("bindings") or []:
+        who = b["who"]["value"].rsplit("/", 1)[-1]
+        n = b["d"]["value"].rsplit("/", 1)[-1]
+        com = (b.get("com") or {}).get("value", "").rsplit("/", 1)[-1]
+        bill = (b.get("bill") or {}).get("value", "").rsplit("/", 1)[-1]
+        out[n] = (n, b["date"]["value"][:10], who, com, bill)
+    return sorted(out.values(), key=lambda r: (r[1], r[0]), reverse=True)
+
+
+def committee_name(slug):
+    """'Comisión de Hacienda del Senado' of 'comision-de-hacienda-del-senado'."""
+    words = (slug or "").replace("-", " ").split()
+    name = " ".join(w if w in _PARTICLES or w in ("e", "a", "en", "para", "con", "sobre") else w.capitalize()
+                    for w in words)
+    return re.sub(r"^Comision\b", "Comisión", name) or "Comisión"
+
+
+def committees(run):
+    until = run.until or run.today
+    since = run.since if run.until else min(run.since, (datetime.date.fromisoformat(run.today)
+                                                        - datetime.timedelta(days=WEEKLY_BACK)).isoformat())
+    try:
+        listed = reports(run, since, until)
+    except (FetchError, ValueError) as exc:
+        run.gap("the BCN's committee reports from {0} to {1}: {2}".format(since, until, str(exc)[:120]))
+        return
+    todo = [r for r in listed if not (cs.read_state(run.conn, CC, "bcn-informe/" + r[0])[1] == "read")]
+    run.log("  [informes] {0} committee report(s) listed {1} to {2}; {3} to read".format(
+        len(listed), since, until, len(todo)))
+    if not run.until:
+        todo = todo[:REPORT_WEEKLY_MAX]
+    roll = Roll(run.conn)
+    for i, (n, date, who, com, bill) in enumerate(todo):
+        if run.out_of_time("committee reports", len(todo) - i):
+            return
+        doc_id = "bcn-informe/" + n
+        try:
+            raw = run.client.get_bytes(DOC.format(n) + ".xml", FEED, "informe-" + n, archive=False, timeout=TIMEOUT)
+            said = report_turns(raw)
+        except (FetchError, ET.ParseError) as exc:
+            run.gap("committee report {0} of {1}: {2}: {3}".format(n, date, type(exc).__name__, str(exc)[:120]))
+            continue
+        debate = "{0}, informe{1}".format(committee_name(com), ", boletín " + bill if bill else "")
+        about = cs.classify_title(run.taxes, debate)
+        matched = chars = named = 0
+        for j, t in enumerate(said, 1):
+            chars += len(t["text"])
+            house = t["house"]
+            hit = resolve(t["name"], "", roll.near(house, date), t["woman"])
+            named += hit is not None
+            m = cs.classify_speech(run.taxes, t["text"], about)
+            if not m:
+                continue
+            matched += 1
+            run.speech({"speech_id": "{0}#{1}".format(doc_id, j), "doc_id": doc_id, "date": date,
+                        "chamber": dict(CHAMBERS.values())[house], "debate_id": cs.short_id(doc_id),
+                        "debate": debate, "speaker": proper(hit[1]) if hit and "," not in hit[1] else t["name"],
+                        "party": roll.party(hit[0], date, hit[3]) if hit else None, "role": "member",
+                        "person_id": hit[0] if hit else None, "text": t["text"], "url": DOC.format(n),
+                        "title_areas": about.areas}, m)
+        run.read(doc_id, "committees", date, REPORT_READER, len(said), matched, chars, "read")
+        run.conn.commit()
+        run.log("  [informes] {0} {1} {2}: {3} turn(s), {4} joined to the roll, {5} on our ground".format(
+            date, n, debate[:60], len(said), named, matched))
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches}, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches, "committees": committees}, doc=__doc__, configure=configure))
