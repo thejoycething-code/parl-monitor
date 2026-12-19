@@ -75,14 +75,19 @@ def add_answers(conn, symbol, text_of):
         return 0
     try:
         number = conn.execute("SELECT number FROM un_upr_recs WHERE symbol=? LIMIT 1", (symbol,)).fetchone()
-        found = un_upr.answers(text_of(symbol + "/Add.1"),
-                               prefix=number[0].split(".")[0] if number else None)
+        prefix = number[0].split(".")[0] if number else None
+        text = text_of(symbol + "/Add.1")
+        found = un_upr.answers(text, prefix=prefix)
     except (FetchError, ValueError, PyPdfError):
         return 0
     n = 0
     for number, status in found.items():
         n += conn.execute("UPDATE un_upr_recs SET status=? WHERE rec_id=? AND status='examined'",
                           (status, "{0}#{1}".format(symbol, number))).rowcount
+    rest = un_upr.unlisted_status(text, found, prefix) if prefix else None
+    if rest:                  # proven by the addendum's own count of noted recommendations
+        n += conn.execute("UPDATE un_upr_recs SET status=? WHERE symbol=? AND status='examined'",
+                          (rest, symbol)).rowcount
     return n
 
 
