@@ -88,6 +88,9 @@ fi
 if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pe_chamber.py --only speeches --budget-seconds "$(bash tools/collector_budget.sh 240 "$SECONDS" 300)" \
     || [ $? -eq 3 ] || echo "  [gap] pe-chamber failed; the next run retries"
+  # The Senate committees' actas (19 December 2026): 17 pages and the actas not read yet.
+  python3 tools/pe_chamber.py --only committees --budget-seconds "$(bash tools/collector_budget.sh 180 "$SECONDS" 300)" \
+    || [ $? -eq 3 ] || echo "  [gap] pe-chamber committees failed; the next run retries"
 fi
 # Ministers (29 October 2026, tools/pull_latam_ministers.py) for the Latam
 # edition's Ministers page (src/country_ministers_page.py): gob.pe's list and each minister's page (20 requests), at least

@@ -1275,7 +1275,10 @@ SPEECHES += [
                                        ("2006-07-27", "2011-07-26", 470),
                                        ("2001-07-27", "2006-07-26", 780),
                                        ("1995-07-27", "2001-07-26", 1300),
-                                       ("1992-12-01", "1995-07-26", 360))),
+                                       ("1992-12-01", "1995-07-26", 360)))
+         # The Senate committees' actas, from October 2026 (19 December 2026).
+         + (Period("senado-comisiones", "2026-07-26", WEEKLIES_FROM,
+                   ("tools/pe_chamber.py", "--only", "committees", "--budget-seconds", B), 300),),
          hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
