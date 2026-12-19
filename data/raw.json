@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1042833660,
+      "bytes": 1043140049,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7402,6 +7402,9 @@
         "member-intel",
         "members",
         "mx-senate",
+        "ni-marshalled",
+        "ni-speeches",
+        "niassembly",
         "nl-agenda",
         "nl-chamber",
         "nl-eerstekamer",
@@ -7421,11 +7424,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 13263,
-      "parts": 28,
+      "files": 13415,
+      "parts": 29,
       "published_by": "local",
-      "published_utc": "2026-12-19T07:08:05Z",
-      "sha256": "979fa9f2c7f9d8c2a82d3d0f9b55decf30976f6c91006df84b7322e2dc6c6ec1"
+      "published_utc": "2026-12-19T07:57:58Z",
+      "sha256": "c6915413636c74e47cd31408177ba307c1e0200eabe461454e641a8899fe0949"
     },
     "captions": {
       "bytes": 2035476,
