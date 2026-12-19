@@ -81,5 +81,21 @@ class StepTests(unittest.TestCase):
                                  "2026-11-24", "Senado", "Alcorta Suero", "RP", "member")])
 
 
+    def test_a_copy_the_first_reader_kept_is_not_stored_again(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        pe.cs.ensure_schema(conn, "pe")
+        pe.cs.mark_read(conn, "pe", "senado/comision/12a2a61a-0331-460d-a830-12c8ef7bb5ef", "committees",
+                        "2026-11-24", "pe-k1", 2, 1, 300, "2026-12-19")
+        client = mock.Mock()
+        client.get_bytes.side_effect = lambda url, *a, **k: (
+            LISTING if url.endswith("/comisiones/2026/") else SITTINGS if url.endswith("/sesiones/") else "%PDF").encode()
+        run = pe.cs.Run("pe", conn, client, "2026-12-19", "2026-07-26", drain.Budget(600),
+                        pe.cs.load_taxonomies("pe"), log=lambda *a: None)
+        with mock.patch.object(pe, "pdf_text", return_value=ACTA) as text:
+            pe.committees(run)
+        self.assertEqual(text.call_count, 1)                  # the other copy, read and found the same
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM pe_speeches").fetchone()[0], 0)
+
+
 if __name__ == "__main__":
     unittest.main()

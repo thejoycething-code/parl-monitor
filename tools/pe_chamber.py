@@ -814,7 +814,12 @@ def committees(run):
                 doc_id = "senado/comision/{0}/{1}".format(slug, date) if date else copy_id
                 if doc_id != copy_id:
                     version, status = cs.read_state(run.conn, CC, doc_id)
-                    if status == "read":                 # the same sitting's acta, listed again
+                    # pe-k1 kept a copy under its document id: the same day and turns is the same acta
+                    twin = run.conn.execute(
+                        "SELECT 1 FROM pe_record_reads WHERE feed='committees' AND version='pe-k1' AND date=? "
+                        "AND segments=? AND status='read' AND doc_id LIKE 'senado/comision/%'",
+                        (date, len(said))).fetchone() if said else None
+                    if status == "read" or twin:         # the same sitting's acta, listed again
                         run.read(copy_id, "committees", date, COMMITTEE_READER, 0, 0, 0, "read")
                         run.conn.commit()
                         continue
