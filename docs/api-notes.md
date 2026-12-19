@@ -2484,3 +2484,30 @@ SenatoDellaRepubblica/OpenData at commit 1d7714d1 has Leg18/dump-{sedute,composi
 votazioni}-18.zip, the same layout as the 16th and 17th. Read from the cloud on 14 December: 6,478 bill
 readings, 7,683 votes, 11 quorum checks, every open vote's names adding up to its totals. dati.senato.it has
 refused us since 19 November, so the history plan's senato-18 period now reads these files ("senato-18-dump").
+
+## Committee records: Poland, Colombia, Chile and Peru (18 and 19 December 2026)
+
+- **Poland.** The Sejm API serves each committee sitting's record as one HTML page
+  (`/sejm/term{t}/committees/{code}/sittings/{num}/html`) for the 7th to the 10th terms
+  (November 2011 on). The 6th term's sitting lists answer 500. Pages are slow: about 8 s
+  of wire time each on 18 December, so a term of 6,000 to 8,000 sittings takes several
+  nights (`tools/pl_chamber.py --only committees`).
+- **Colombia.** The Gaceta prints committee actas under the section head "ACTAS DE
+  COMISIÓN". Until 18 December page 1 filed them `other`; in a sample of 50 such issues
+  from 2024 and 2025, 11 were committee actas. Some Senate committee actas open on the
+  sitting's notice ("FECHA: martes 9 de septiembre de 2025") with no "ACTA NÚMERO"
+  heading (`tools/co_chamber.py --only committees`).
+- **Chile.** datos.bcn.cl holds no committee transcripts. It does hold the committees'
+  reports on bills (`bcn:InformeComisionLegislativa`, 23,615 from 1990), which give
+  each member's turn in reported speech. Some reports have no Akoma Ntoso file, and
+  their `.txt` answers 500 `{"status":"error"}` (19 of 2026's first 47). They are
+  marked `cl-k1/none` and asked again only when the library lists a file.
+- **Peru.** Since October 2026 each Senate committee page
+  (`senado.congreso.gob.pe/comisiones/{year}/{slug}/sesiones/`) offers its actas as PDFs
+  of minutes in reported speech. The same acta is listed twice under two document ids:
+  once under its own sitting and once under the next, for approval. They are now kept
+  once per committee and day. The first run (reader `pe-k1`) stored one speech twice,
+  from Constitución on 10 November 2026, and it stays. The Cámara de Diputados' committee
+  pages list no documents; its sittings sit in an Angular viewer
+  (`wb2server.congreso.gob.pe/visor-sesiones`, API base
+  `api.congreso.gob.pe/service-portal-publico`) whose calls are not mapped yet.
