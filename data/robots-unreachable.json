@@ -39,14 +39,9 @@
   "last": "2026-12-13",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://gaceta.congresosinaloa.gob.mx": {
-  "first": "2026-12-18",
-  "last": "2026-12-18",
-  "reason": "<urlopen error timed out>"
- },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "reason": "<urlopen error timed out>"
  },
  "https://nautilus.parlement-wallon.be": {
@@ -68,11 +63,6 @@
   "first": "2026-10-12",
   "last": "2026-12-18",
   "reason": "500"
- },
- "https://utics.congresonayarit.gob.mx": {
-  "first": "2026-12-18",
-  "last": "2026-12-18",
-  "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",

@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1123566632,
+      "bytes": 1164464576,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7463,7 +7463,15 @@
         "member-intel",
         "member-service",
         "members",
+        "mx-agenda",
+        "mx-chamber",
+        "mx-gaceta",
+        "mx-govdocs",
+        "mx-regional-agenda",
+        "mx-reservas",
+        "mx-rollcalls",
         "mx-senate",
+        "mx-states",
         "ni-marshalled",
         "ni-speeches",
         "niassembly",
@@ -7501,11 +7509,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 16443,
-      "parts": 9,
+      "files": 18129,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-19T16:14:49Z",
-      "sha256": "0090fc6a5d1f8c319d5f0bbcad376a0d46e699fe20d4064ea94bfbf2e7f2c23e"
+      "published_utc": "2026-12-19T16:18:38Z",
+      "sha256": "6223fe90ebb9e8b084897f8ef7cfa3b04b654d33e0e62f755964e68364ab24d9"
     },
     "captions": {
       "bytes": 2236753,

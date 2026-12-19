@@ -17,18 +17,19 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 20 October 2026, last 18 November 2026).
+- Recorded at votes in the store: MORENA (first 20 October 2026, last 10 December 2026).
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “A favor” 1.
-By area (every vote): prostitution and trafficking: “A favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+Recorded positions (2): “A favor” 2.
+By area (every vote): sex-based rights: “A favor” 1; prostitution and trafficking: “A favor” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO NACIONAL DE PROCEDIMIENTOS PENALES, EN MATERIA DE PROTECCIÓN P…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=345) | sex-based rights, prostitution and trafficking, tier 2 |
 | 20 Oct 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) · their vote meant: yes voted to approve the decree reforming the general law on human trafficking and victim protection, covering criminal recruitment, both overall and article by article (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Notes

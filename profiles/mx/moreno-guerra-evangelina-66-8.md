@@ -17,12 +17,12 @@ Not placed on any 5CA sheet (data/5ca/mx-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MORENA (first 3 September 2024, last 18 November 2026).
+- Recorded at votes in the store: MORENA (first 3 September 2024, last 10 December 2026).
 
-## Votes on our ground (13)
+## Votes on our ground (14)
 
-Recorded positions (13): “A favor” 12, “Ausente” 1.
-By area (every vote): sex-based rights: “A favor” 9; prostitution and trafficking: “A favor” 3, “Ausente” 1.
+Recorded positions (14): “A favor” 12, “Ausente” 2.
+By area (every vote): sex-based rights: “A favor” 9, “Ausente” 1; prostitution and trafficking: “A favor” 3, “Ausente” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -30,6 +30,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 9 Dec 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO NACIONAL DE PROCEDIMIENTOS PENALES, EN MATERIA DE PROTECCIÓN P…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=345) | sex-based rights, prostitution and trafficking, tier 2 |
 | 20 Oct 2026 | Ausente | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MAT…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=316) | prostitution and trafficking, tier 1 |
 | 21 Apr 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 73, FRACCIÓN XXI, INCISO A) DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN MATER…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=272) | sex-based rights, tier 2 |
 | 3 Mar 2026 | A favor | MORENA (at the vote) | [DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE TURISMO, EN MATERIA DE TRATA DE PERSONAS (EN LO GENERAL Y EN LO…](https://sitl.diputados.gob.mx/LXVI_leg/estadistico_votacionnplxvi.php?votaciont=234) · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to approve 66/1952 (Adds provisions to the General Tourism Law on human trafficking, strengthening anti-trafficking measures in…) in general and in its articles, in one vote (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
