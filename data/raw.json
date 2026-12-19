@@ -7345,18 +7345,19 @@
       "sha256": "a5aff9d89fb35a8e44b760b8c2fc92bd98460e5018341fab1c8973d193b2eeaf"
     },
     "2026-12-19": {
-      "bytes": 4482972,
+      "bytes": 4662302,
       "feeds": [
+        "au-states",
         "pe-chamber",
         "un-people",
         "undl",
         "undocs"
       ],
-      "files": 377,
-      "parts": 2,
+      "files": 535,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-19T00:43:34Z",
-      "sha256": "b673492d2ce20958f3a202fdd369d5bd2e4cba679b6383302964e39a165da1a1"
+      "published_utc": "2026-12-19T00:47:04Z",
+      "sha256": "b440e4dfb2a8351784732a3a4a2ba6f161b638dbe0590260f389f1ecf5c15292"
     },
     "captions": {
       "bytes": 2035476,
