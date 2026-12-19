@@ -450,7 +450,7 @@ def describe(paths, old=None, out_dir=None, log=None):
         digest, size = sha256(paths[shard]), os.path.getsize(paths[shard])
         prev = old.get(shard) or {}
         if prev.get("sha256") == digest and prev.get("asset"):
-            out[shard] = {k: prev[k] for k in ("sha256", "bytes", "gz_sha256", "gz_bytes", "asset")}
+            out[shard] = dict(prev)          # a delta shard keeps its base and delta
             continue
         gz_sha, gz_size = compress(paths[shard], paths[shard] + ".gz")
         out[shard] = {"sha256": digest, "bytes": size, "gz_sha256": gz_sha,
@@ -508,6 +508,184 @@ def same_content(a, b):
         return True
     finally:
         ca.close()
+
+
+# DELTA SHARDS (19 December 2026, Chris: "yes build that and other
+# efficiencies possible"). A daily sweep changes a few thousand rows of a
+# country, but the shard holding them went up whole: the Europe sweep of 19
+# December uploaded 709 MB (nl 145 MB, pl 140 MB, it 130 MB, hu 184 MB ...),
+# 46 minutes under the writers' lock. Now a changed shard can be published
+# as its BASE (the last full upload, already on the release) plus ONE delta:
+# the rows that differ from the base, as a small SQLite file. Each publish
+# makes the delta afresh from the base (never a chain), so a reader needs
+# the base and at most one delta. When the delta grows past DELTA_MAX_RATIO
+# of the base, or the schema moved, the shard goes up whole and becomes the
+# new base.
+#
+# A delta is only published once it is proved: applied to a copy of the base
+# and exported again, it must give the very bytes of the new shard (the
+# export is deterministic; module docstring). Anything else is a full upload.
+DELTA_MAX_RATIO = 0.25          # delta gz over this share of the base gz: upload whole
+DELTA_MIN_BASE = 4 * 1024 * 1024   # a base under this (gz) always goes up whole
+DELTA_FORMAT = "1"
+
+
+def delta_asset_name(shard, gz_sha):
+    return "store-{0}-delta-{1}.db.gz".format(shard, gz_sha[:16])
+
+
+def _schema_rows(conn, schema):
+    return conn.execute(
+        "SELECT type, name, tbl_name, sql FROM {0}.sqlite_master "
+        "WHERE name NOT LIKE 'sqlite\\_%' ESCAPE '\\' ORDER BY type, name".format(schema)).fetchall()
+
+
+def _kc(j):
+    return "_k{0}".format(j)
+
+
+def _keys(conn, schema, table, has_rowid):
+    """The columns that name a row: rowid, or a WITHOUT ROWID table's primary
+    key (quoted). None when a key column may be NULL (no safe match)."""
+    if has_rowid:
+        return ["rowid"]
+    info = conn.execute("PRAGMA {0}.table_info({1})".format(schema, q(table))).fetchall()
+    pks = [r[1] for r in sorted((r for r in info if r[5]), key=lambda r: r[5])]
+    return [q(c) for c in pks] or None
+
+
+def make_delta(base, new, dest):
+    """Write the delta that turns shard file `base` into `new`'s rows at
+    `dest`. -> True, or False when no delta can carry it (schema changed, a
+    virtual or WITHOUT ROWID table changed): publish `new` whole."""
+    _fresh(dest)
+    conn = sqlite3.connect(uri(dest), uri=True, isolation_level=None)
+    try:
+        _fast(conn)
+        conn.execute("ATTACH DATABASE ? AS b", (uri(base, "ro"),))
+        conn.execute("ATTACH DATABASE ? AS n", (uri(new, "ro"),))
+        if _schema_rows(conn, "b") != _schema_rows(conn, "n"):
+            return False
+        conn.execute("BEGIN")
+        conn.execute("CREATE TABLE _delta_meta (k TEXT PRIMARY KEY, v TEXT)")
+        conn.execute("CREATE TABLE _delta_tables (name TEXT PRIMARY KEY, ins TEXT, del TEXT)")
+        conn.execute("CREATE TABLE _delta_seq (name TEXT PRIMARY KEY, seq INTEGER)")
+        conn.executemany("INSERT INTO _delta_meta VALUES (?, ?)", [
+            ("format", DELTA_FORMAT),
+            ("user_version", str(conn.execute("PRAGMA n.user_version").fetchone()[0]))])
+        try:
+            conn.execute("INSERT INTO _delta_seq SELECT name, seq FROM n.sqlite_sequence")
+        except sqlite3.Error:
+            pass
+        for i, (table, sql) in enumerate(_tables(conn, "n")):
+            cols, has_rowid, _alias, _order = _columns(conn, "n", table)
+            if re.match(r"\s*CREATE\s+VIRTUAL", sql or "", re.I):
+                listing = ", ".join(q(c) for c in cols)
+                differs = conn.execute(
+                    "SELECT EXISTS (SELECT {c} FROM n.{t} EXCEPT SELECT {c} FROM b.{t}) "
+                    "OR EXISTS (SELECT {c} FROM b.{t} EXCEPT SELECT {c} FROM n.{t})".format(
+                        c=listing, t=q(table))).fetchone()[0]
+                if differs:
+                    return False
+                continue
+            keys = _keys(conn, "n", table, has_rowid)
+            if keys is None:
+                return False
+            ins, dele = "i{0}".format(i), "d{0}".format(i)
+            on = " AND ".join("y.{0} = x.{0}".format(k) for k in keys)
+            same = " AND ".join("x.{0} IS y.{0}".format(q(c)) for c in cols) or "1"
+            first = keys[0]
+            xk = ", ".join("x.{0} AS {1}".format(k, _kc(j)) for j, k in enumerate(keys))
+            yk = ", ".join("y.{0} AS {1}".format(k, _kc(j)) for j, k in enumerate(keys))
+            conn.execute(
+                "CREATE TABLE {ins} AS SELECT {xk}{sep}{xc} FROM n.{t} x "
+                "LEFT JOIN b.{t} y ON {on} "
+                "WHERE y.{first} IS NULL OR NOT ({same})".format(
+                    ins=ins, t=q(table), same=same, on=on, first=first, xk=xk,
+                    sep=", " if cols else "",
+                    xc=", ".join("x.{0}".format(q(c)) for c in cols)))
+            conn.execute(
+                "CREATE TABLE {d} AS SELECT {yk} FROM b.{t} y "
+                "WHERE NOT EXISTS (SELECT 1 FROM n.{t} x WHERE {on})".format(
+                    d=dele, t=q(table), yk=yk, on=on))
+            n_ins = conn.execute("SELECT COUNT(*) FROM {0}".format(ins)).fetchone()[0]
+            n_del = conn.execute("SELECT COUNT(*) FROM {0}".format(dele)).fetchone()[0]
+            if n_ins or n_del:
+                conn.execute("INSERT INTO _delta_tables VALUES (?, ?, ?)", (table, ins, dele))
+            else:
+                conn.execute("DROP TABLE {0}".format(ins))
+                conn.execute("DROP TABLE {0}".format(dele))
+        conn.execute("COMMIT")
+        conn.execute("DETACH DATABASE b")
+        conn.execute("DETACH DATABASE n")
+        conn.execute("VACUUM")
+        return True
+    finally:
+        conn.close()
+
+
+def apply_delta(path, delta):
+    """Apply delta file `delta` to shard file `path` in place. Triggers are
+    set aside while rows go in (an INSTEAD OF or capture trigger must not
+    fire) and put back after."""
+    conn = sqlite3.connect(uri(path), uri=True, isolation_level=None)
+    try:
+        _fast(conn)
+        conn.execute("ATTACH DATABASE ? AS d", (uri(delta, "ro"),))
+        meta = dict(conn.execute("SELECT k, v FROM d._delta_meta").fetchall())
+        if meta.get("format") != DELTA_FORMAT:
+            raise ValueError("delta format {0!r} not understood".format(meta.get("format")))
+        conn.execute("BEGIN")
+        triggers = conn.execute("SELECT name, sql FROM main.sqlite_master "
+                                "WHERE type='trigger' AND sql IS NOT NULL ORDER BY name").fetchall()
+        for name, _sql in triggers:
+            conn.execute("DROP TRIGGER main.{0}".format(q(name)))
+        for table, ins, dele in conn.execute(
+                "SELECT name, ins, del FROM d._delta_tables ORDER BY name").fetchall():
+            cols, has_rowid, _alias, _order = _columns(conn, "main", table)
+            keys = _keys(conn, "main", table, has_rowid)
+            kcs = ", ".join(_kc(j) for j in range(len(keys)))
+            conn.execute("DELETE FROM main.{t} WHERE ({k}) IN (SELECT {kc} FROM d.{d})".format(
+                t=q(table), d=q(dele), k=", ".join(keys), kc=kcs))
+            listing = ", ".join(q(c) for c in cols)
+            if has_rowid:
+                conn.execute("INSERT OR REPLACE INTO main.{t} (rowid{sep}{c}) "
+                             "SELECT _k0{sep}{c} FROM d.{i} ORDER BY _k0".format(
+                                 t=q(table), i=q(ins), c=listing, sep=", " if cols else ""))
+            else:
+                conn.execute("INSERT OR REPLACE INTO main.{t} ({c}) SELECT {c} FROM d.{i}".format(
+                    t=q(table), i=q(ins), c=listing))
+        try:
+            seqs = conn.execute("SELECT name, seq FROM d._delta_seq").fetchall()
+            conn.execute("DELETE FROM main.sqlite_sequence")
+            conn.executemany("INSERT INTO main.sqlite_sequence (name, seq) VALUES (?, ?)", seqs)
+        except sqlite3.Error:
+            pass
+        for _name, sql in triggers:
+            conn.execute(sql)
+        conn.execute("COMMIT")
+        uv = int(meta.get("user_version") or 0)
+        conn.execute("PRAGMA main.user_version={0:d}".format(uv))
+        conn.execute("DETACH DATABASE d")
+    finally:
+        conn.close()
+
+
+def prove_delta(shard, base, delta, new_sha, work):
+    """True when base + delta exports to exactly the bytes whose sha is
+    new_sha (the shard being published)."""
+    trial = os.path.join(work, shard + ".trial.db")
+    out = os.path.join(work, shard + ".trial-out")
+    try:
+        shutil.copyfile(base, trial)
+        apply_delta(trial, delta)
+        got = export(trial, out, only={shard})
+        return shard in got and sha256(got[shard]) == new_sha
+    except (sqlite3.Error, OSError, ValueError):
+        return False
+    finally:
+        _fresh(trial)
+        shutil.rmtree(out, ignore_errors=True)
 
 
 def write_json(path, data):

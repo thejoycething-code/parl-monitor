@@ -1793,7 +1793,7 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
     if assets is None:
         return 1
     shards = side["shards"]
-    missing = sorted(m["asset"] for m in shards.values() if m["asset"] not in assets)
+    missing = sorted(a for m in shards.values() for a in shard_assets(m) if a not in assets)
     if missing:
         log("CANNOT PULL: the release no longer holds {0} shard(s) this sidecar names "
             "({1}). A newer store was published: git pull, then pull again. The working "
@@ -1813,17 +1813,26 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
     started = time.time()
     fetched = []
     try:
+        def fetch_one(shard, name, gz_sha, dest):
+            kept = os.path.join(cache, name)
+            if os.path.exists(kept) and sha256(kept) == gz_sha:
+                os.link(kept, dest) if _same_device(kept, work) else shutil.copyfile(kept, dest)
+                return False
+            _fetch_asset(assets[name], dest, tok)
+            if sha256(dest) != gz_sha:
+                raise IOError("shard {0}: the download does not match its sha".format(shard))
+            return True
+
         def fetch(shard):
             meta = shards[shard]
-            dest = os.path.join(work, shard + ".db.gz")
-            kept = os.path.join(cache, meta["asset"])
-            if os.path.exists(kept) and sha256(kept) == meta["gz_sha256"]:
-                os.link(kept, dest) if _same_device(kept, work) else shutil.copyfile(kept, dest)
-                return shard
-            _fetch_asset(assets[meta["asset"]], dest, tok)
-            if sha256(dest) != meta["gz_sha256"]:
-                raise IOError("shard {0}: the download does not match its sha".format(shard))
-            fetched.append(shard)
+            got = fetch_one(shard, meta["asset"], meta["gz_sha256"],
+                            os.path.join(work, shard + ".db.gz"))
+            if meta.get("delta"):
+                d = meta["delta"]
+                got = fetch_one(shard, d["asset"], d["gz_sha256"],
+                                os.path.join(work, shard + ".delta.db.gz")) or got
+            if got:
+                fetched.append(shard)
             return shard
 
         with concurrent.futures.ThreadPoolExecutor(max_workers=SHARD_PULL_WORKERS) as pool:
@@ -1837,15 +1846,27 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
         def prepare(shard):
             gz = os.path.join(work, shard + ".db.gz")
             path = os.path.join(work, shard + ".db")
+            meta = shards[shard]
             got = store_shards.decompress(gz, path)
-            keep = os.path.join(cache, shards[shard]["asset"])
+            keep = os.path.join(cache, meta["asset"])
             try:
                 os.replace(gz, keep)
             except OSError:
                 os.remove(gz)
-            if got != shards[shard]["sha256"]:
+            want = meta.get("base_sha256") or meta["sha256"]
+            if got != want:
                 raise IOError("shard {0}: decompressed to {1}, the manifest says {2}".format(
-                    shard, got[:12], shards[shard]["sha256"][:12]))
+                    shard, got[:12], want[:12]))
+            if meta.get("delta"):
+                dgz = os.path.join(work, shard + ".delta.db.gz")
+                dpath = os.path.join(work, shard + ".delta.db")
+                store_shards.decompress(dgz, dpath)
+                try:
+                    os.replace(dgz, os.path.join(cache, meta["delta"]["asset"]))
+                except OSError:
+                    os.remove(dgz)
+                store_shards.apply_delta(path, dpath)
+                os.remove(dpath)
             return path
 
         store_shards.rebuild({s: None for s in shards}, got_path, prepare=prepare,
@@ -1858,7 +1879,7 @@ def pull_shards(side, tok, db=None, pulled=None, log=print, assets=None):
                 "({1}). The working copy is UNTOUCHED.".format(len(wrong), ", ".join(wrong[:5])))
             return 1
         log("  rebuilt the store from its shards in {0:.0f}s".format(time.time() - started))
-        prune_shard_cache(cache, {m["asset"] for m in shards.values()})
+        prune_shard_cache(cache, {a for m in shards.values() for a in shard_assets(m)})
         manifest = side.get("manifest_sha256")
         return install_rebuilt(got_path, side["sha256"], sha256(got_path), db=db,
                                pulled=pulled, log=log,
@@ -2006,6 +2027,104 @@ def skipped_moved(store_shards, only, side, counts):
     return out
 
 
+# DELTA SHARDS (19 December 2026; tools/store_shards.py "DELTA SHARDS"). A
+# changed shard whose base is on the release goes up as one small delta
+# against that base, proved before it is sent; SHARD_DELTAS=0 turns it off
+# (every changed shard whole, as before).
+def _deltas_on():
+    return os.environ.get("SHARD_DELTAS", "1").strip() != "0"
+
+
+def _cache_put(src, name, db=None):
+    """Keep an uploaded asset in the shard cache, so the next publish finds
+    its base without a download."""
+    cache = shard_cache_dir(db)
+    try:
+        os.makedirs(cache, exist_ok=True)
+        dest = os.path.join(cache, name)
+        if not os.path.exists(dest):
+            tmp = dest + ".tmp"
+            shutil.copyfile(src, tmp)
+            os.replace(tmp, dest)
+    except OSError:
+        pass
+
+
+def _local_asset(name, gz_sha, dest, assets, tok):
+    """The asset `name` at dest, from the shard cache or the release; its gz
+    sha checked. -> True, or False if it cannot be had."""
+    kept = os.path.join(shard_cache_dir(), name)
+    if os.path.exists(kept) and sha256(kept) == gz_sha:
+        shutil.copyfile(kept, dest)
+        return True
+    if not assets or name not in assets:
+        return False
+    try:
+        _fetch_asset(assets[name], dest, tok)
+    except Exception:                                     # noqa: BLE001 -- a full upload instead
+        return False
+    if sha256(dest) != gz_sha:
+        return False
+    _cache_put(dest, name)
+    return True
+
+
+def try_delta(store_shards, shard, meta, prev, new_path, work, assets, tok, log=print):
+    """`meta` for `shard` published as its base (prev's) plus one delta, or
+    None (upload it whole). On success the delta's gz is at work/<shard>.delta.db.gz."""
+    if not prev or not prev.get("asset") or prev.get("asset") not in (assets or {}):
+        return None
+    base_sha = prev.get("base_sha256") or prev.get("sha256")
+    if prev.get("gz_bytes", 0) < store_shards.DELTA_MIN_BASE or not base_sha:
+        return None
+    started = time.time()
+    base_gz = os.path.join(work, shard + ".base.db.gz")
+    base_db = os.path.join(work, shard + ".base.db")
+    delta_db = os.path.join(work, shard + ".delta.db")
+    try:
+        if not _local_asset(prev["asset"], prev["gz_sha256"], base_gz, assets, tok):
+            return None
+        if store_shards.decompress(base_gz, base_db) != base_sha:
+            return None
+        os.remove(base_gz)
+        if not store_shards.make_delta(base_db, new_path, delta_db):
+            log("  shard {0}: schema moved since its base; uploading it whole".format(shard))
+            return None
+        if not store_shards.prove_delta(shard, base_db, delta_db, meta["sha256"], work):
+            log("  shard {0}: its delta did not rebuild the shard exactly; uploading it "
+                "whole".format(shard))
+            return None
+        gz_sha, gz_size = store_shards.compress(delta_db, delta_db + ".gz")
+        if gz_size > store_shards.DELTA_MAX_RATIO * prev["gz_bytes"]:
+            log("  shard {0}: delta {1:.1f} MB is over {2:.0%} of its base; uploading it whole "
+                "(a new base)".format(shard, gz_size / 1e6, store_shards.DELTA_MAX_RATIO))
+            return None
+        out = {"sha256": meta["sha256"], "bytes": meta["bytes"],
+               "asset": prev["asset"], "gz_sha256": prev["gz_sha256"],
+               "gz_bytes": prev["gz_bytes"], "base_sha256": base_sha,
+               "delta": {"asset": store_shards.delta_asset_name(shard, gz_sha),
+                         "gz_sha256": gz_sha, "gz_bytes": gz_size}}
+        log("  shard {0}: delta {1:.2f} MB against its {2:.1f} MB base, proved in "
+            "{3:.0f}s".format(shard, gz_size / 1e6, prev["gz_bytes"] / 1e6,
+                              time.time() - started))
+        return out
+    except Exception as exc:                              # noqa: BLE001 -- a full upload instead
+        log("  shard {0}: no delta ({1}); uploading it whole".format(shard, str(exc)[:160]))
+        return None
+    finally:
+        for path in (base_gz, base_db, delta_db):
+            if os.path.exists(path):
+                os.remove(path)
+
+
+def shard_assets(meta):
+    """Every release asset a shard's meta needs: its base, and its delta."""
+    out = {meta.get("asset")}
+    if meta.get("delta"):
+        out.add(meta["delta"]["asset"])
+    return out - {None}
+
+
 def _publish_shards(tok, counts, digest, size, log=print):
     """Export the store as shards, upload the changed ones, then the manifest
     (swapped in like the single store, so the release always has one), then
@@ -2041,8 +2160,23 @@ def _publish_shards(tok, counts, digest, size, log=print):
                 if shard not in shards and shard in _layout_cache["layout"]:
                     shards[shard] = dict(old[shard])
         fresh = store_shards.changed(shards, old)
+        _ensure_release(tok)
+        if fresh and _deltas_on():
+            by_name = _release_by_name(tok) or {}
+            delta_started = time.time()
+            for shard in fresh:
+                if shard not in paths:
+                    continue
+                got = try_delta(store_shards, shard, shards[shard], old.get(shard),
+                                paths[shard], work, by_name, tok, log=log)
+                if got:
+                    shards[shard] = got
+            if any(shards[s].get("delta") for s in fresh):
+                log("  deltas made in {0:.0f}s".format(time.time() - delta_started))
         gz_total = sum(m["gz_bytes"] for m in shards.values())
-        sending = sum(shards[s]["gz_bytes"] for s in fresh)
+        sending = sum((shards[s]["delta"]["gz_bytes"] if shards[s].get("delta")
+                       and shards[s]["asset"] == (old.get(s) or {}).get("asset")
+                       else shards[s]["gz_bytes"]) for s in fresh)
         log("  exported {0} shards in {1:.0f}s; {2} changed: {3:.1f} MB to upload of "
             "{4:.1f} MB".format(len(shards), time.time() - started, len(fresh),
                                 sending / 1e6, gz_total / 1e6))
@@ -2053,11 +2187,35 @@ def _publish_shards(tok, counts, digest, size, log=print):
             log("REFUSING TO PUBLISH: shard {0} is {1:.2f} GB compressed, over GitHub's "
                 "per-asset limit.".format(biggest["asset"], biggest["gz_bytes"] / 1e9))
             return 1
-        _ensure_release(tok)
         api_tok = tok if not have_gh() else None
         present = {r["name"]: r for r in _asset_records(api_tok)}
         for shard in sorted(shards):
             meta = shards[shard]
+            delta = meta.get("delta")
+            if delta:
+                if meta["asset"] not in present:
+                    # The base went missing: the shard goes up whole.
+                    if shard not in paths:
+                        paths.update(store_shards.export(DB, work, only={shard}))
+                    for k in ("delta", "base_sha256"):
+                        meta.pop(k, None)
+                    meta.update(sha256=sha256(paths[shard]), bytes=os.path.getsize(paths[shard]))
+                    delta = None
+                else:
+                    rec = present.get(delta["asset"])
+                    if (rec and rec.get("state") == "uploaded"
+                            and rec.get("size") == delta["gz_bytes"]):
+                        continue
+                    dgz = os.path.join(work, shard + ".delta.db.gz")
+                    if not os.path.exists(dgz) or not _upload_shard(
+                            dgz, delta["asset"], delta["gz_sha256"], delta["gz_bytes"],
+                            tok, api_tok, log=log):
+                        log("REFUSING TO PUBLISH: the delta of shard {0} did not upload. The "
+                            "release still names the previous store; nothing was "
+                            "swapped.".format(shard))
+                        return 1
+                    _cache_put(dgz, delta["asset"])
+                    continue
             rec = present.get(meta["asset"])
             if (rec and rec.get("state") == "uploaded" and rec.get("size") == meta["gz_bytes"]
                     and (not rec.get("digest") or rec["digest"] == meta["gz_sha256"])):
@@ -2076,6 +2234,8 @@ def _publish_shards(tok, counts, digest, size, log=print):
                 log("REFUSING TO PUBLISH: shard {0} did not upload. The release still "
                     "names the previous store; nothing was swapped.".format(shard))
                 return 1
+            if _deltas_on() and meta["gz_bytes"] >= store_shards.DELTA_MIN_BASE:
+                _cache_put(gz, meta["asset"])     # the next publish's base, without a download
         store_id = store_shards.manifest_id(shards)
         utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         manifest_path = os.path.join(work, "manifest.json")
@@ -2091,8 +2251,8 @@ def _publish_shards(tok, counts, digest, size, log=print):
                              verify=lambda: check_upload(MANIFEST_ASSET, msha, msize, api_tok),
                              held=held_shas(), ours=msha):
             return 1
-        prune_shard_assets({m["asset"] for m in shards.values()}
-                           | {m.get("asset") for m in old.values()}, api_tok, log=log)
+        prune_shard_assets({a for m in shards.values() for a in shard_assets(m)}
+                           | {a for m in old.values() for a in shard_assets(m)}, api_tok, log=log)
         with open(SIDECAR, "w", encoding="utf-8") as handle:
             json.dump({"asset": "{0} release {1}".format(REPO, TAG),
                        "form": "shards",
