@@ -20,7 +20,7 @@ SITTINGS = ('<h3>Actas de sesiones anteriores, para su aprobación</h3><ul><li><
             '<span>SO-008-ACTA-30-11-2026.</span><span class="screen-reader-text"> (PDF, se abre en una pestaña '
             'nueva)</span></a></li></ul><a href="/?cco_documento=7f03e956-b051-4d68-9b22-918f595b1758"><span>Sumilla '
             'de Documentos recibidos</span></a><a href="/?cco_documento=f00fdc68-12e6-4465-bf08-733d186c963a">'
-            '<span>Citación</span></a>')
+            '<span>Citación</span></a><a href="/?cco_documento=61119966-b919-4360-8867-5c07e5fa6db8"><span>Acta</span></a>')
 # As pdftotext gives an acta (cut short).
 ACTA = """                          COMISIÓN DE CONSTITUCIÓN,
                      REGLAMENTO Y RELACIONES EXTERIORES
@@ -43,7 +43,14 @@ class PartsTests(unittest.TestCase):
     def test_the_listing_and_the_actas(self):
         self.assertEqual(pe.senate_committees(LISTING), [("2026", "constitucion-reglamento-relaciones-exteriores")])
         self.assertEqual(pe.committee_actas(SITTINGS),
-                         [("12a2a61a-0331-460d-a830-12c8ef7bb5ef", "SO-008-ACTA-30-11-2026.")])
+                         [("12a2a61a-0331-460d-a830-12c8ef7bb5ef", "SO-008-ACTA-30-11-2026."),
+                          ("61119966-b919-4360-8867-5c07e5fa6db8", "Acta")])
+
+    def test_a_date_from_the_label(self):
+        self.assertEqual([pe.label_date(x) for x in ("Sexta Ord_2026-10-06-ACTA-SO-006-ZL", "SO-008-ACTA-30-11-2026.",
+                                                     "Acta de la Tercera Sesion Ordinaria CCRYRREE 08092026",
+                                                     "Acta de la Quinta Sesion Ordinaria CCRYRREE 290926", "Acta")],
+                         ["2026-10-06", "2026-11-30", "2026-09-08", "2026-09-29", None])
 
     def test_an_acta(self):
         date, committee, said = pe.acta_parts(ACTA)
@@ -67,10 +74,11 @@ class StepTests(unittest.TestCase):
         with mock.patch.object(pe, "pdf_text", return_value=ACTA) as text:
             pe.committees(run)
             pe.committees(run)
-        self.assertEqual(text.call_count, 1)
+        # the acta is listed twice under two ids: both are read once, and stored once
+        self.assertEqual(text.call_count, 2)
         rows = conn.execute("SELECT speech_id, date, chamber, speaker, party, role FROM pe_speeches").fetchall()
-        self.assertEqual(rows, [("senado/comision/12a2a61a-0331-460d-a830-12c8ef7bb5ef#1", "2026-11-24", "Senado",
-                                 "Alcorta Suero", "RP", "member")])
+        self.assertEqual(rows, [("senado/comision/constitucion-reglamento-relaciones-exteriores/2026-11-24#1",
+                                 "2026-11-24", "Senado", "Alcorta Suero", "RP", "member")])
 
 
 if __name__ == "__main__":

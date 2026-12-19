@@ -690,7 +690,11 @@ def process(run, doc_id, date, title, url, said, rolls, chamber=CHAMBER):
 
 SENATE = "https://senado.congreso.gob.pe"
 SENATE_COMMITTEES = SENATE + "/comisiones/{0}/"
-COMMITTEE_READER = "pe-k1"
+# pe-k2 (19 December 2026): a sitting's acta is listed twice, once under the sitting
+# and once under the next one for approval, under two document ids: it is now kept
+# as the committee's acta of that day, so the second copy is the same record.
+COMMITTEE_READER = "pe-k2"
+COMMITTEE_READERS = ("pe-k1", "pe-k2")
 _COMMITTEE_LINK = re.compile(r'href="(?:https://senado\.congreso\.gob\.pe)?/comisiones/(\d{4})/([a-z0-9-]+)/"')
 _DOCUMENT = re.compile(r'href="/\?cco_documento=([0-9a-f-]{36})"[^>]*>(.*?)</a>', re.S)
 _ACTA_DATE = re.compile(r"Lima,\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
@@ -752,6 +756,25 @@ def acta_parts(text):
     return date, committee, said
 
 
+_LABEL_DATE = (re.compile(r"(?<!\d)(20\d\d)-(\d\d)-(\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)-(\d\d)-(20\d\d)(?!\d)"),
+               re.compile(r"(?<!\d)(\d\d)(\d\d)(20\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)(\d\d)(\d\d)(?!\d)"))
+
+
+def label_date(label):
+    """The sitting's date a document's label carries ('Sexta Ord_2026-10-06-ACTA',
+    'SO-008-ACTA-30-11-2026', 'CCRYRREE 08092026', 'CCRYRREE 290926'), or None."""
+    for i, rx in enumerate(_LABEL_DATE):
+        m = rx.search(label or "")
+        if not m:
+            continue
+        y, mo, d = (m.group(1), m.group(2), m.group(3)) if i == 0 else (m.group(3), m.group(2), m.group(1))
+        try:
+            return datetime.date(int(y if len(y) == 4 else "20" + y), int(mo), int(d)).isoformat()
+        except ValueError:
+            continue
+    return None
+
+
 def committees(run):
     """The Senate committees' actas, every year from 2026 to this one."""
     pe_store.ensure_schema(run.conn)
@@ -773,9 +796,9 @@ def committees(run):
                 run.gap("the Senate committee {0}'s sittings are unreadable: {1}".format(slug, str(exc)[:100]))
                 continue
             for doc, label in committee_actas(page):
-                doc_id = "senado/comision/" + doc
-                version, status = cs.read_state(run.conn, CC, doc_id)
-                if status == "read" and (version or "").startswith(COMMITTEE_READER):
+                copy_id = "senado/comision/" + doc
+                version, status = cs.read_state(run.conn, CC, copy_id)
+                if status == "read" and (version or "").startswith(COMMITTEE_READERS):
                     continue
                 if run.out_of_time("committee actas", done):
                     return
@@ -787,6 +810,14 @@ def committees(run):
                     continue
                 done += 1
                 date, committee, said = acta_parts(text)
+                date = date or label_date(label)
+                doc_id = "senado/comision/{0}/{1}".format(slug, date) if date else copy_id
+                if doc_id != copy_id:
+                    version, status = cs.read_state(run.conn, CC, doc_id)
+                    if status == "read":                 # the same sitting's acta, listed again
+                        run.read(copy_id, "committees", date, COMMITTEE_READER, 0, 0, 0, "read")
+                        run.conn.commit()
+                        continue
                 if not date:
                     run.gap("the Senate committee acta {0} ({1}) has no date".format(doc, label), permanent=True)
                 where = proper(committee) if committee else proper(slug.replace("-", " "))
@@ -805,6 +836,8 @@ def committees(run):
                                 "role": "member", "person_id": hit[0] if hit else None,
                                 "text": para, "url": pdf, "title_areas": none.areas}, m)
                 run.read(doc_id, "committees", date, COMMITTEE_READER, len(said), matched, chars, "read")
+                if doc_id != copy_id:
+                    run.read(copy_id, "committees", date, COMMITTEE_READER, 0, 0, 0, "read")
                 run.conn.commit()
                 run.log("  [comisiones] {0} {1} ({2}): {3} turn(s), {4} on our ground".format(
                     date or "undated", where, label, len(said), matched))
