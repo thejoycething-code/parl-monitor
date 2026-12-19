@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (700)
+## Votes on our ground (367)
 
-Recorded positions (700): “mission” 288, “absent” 156, “secret” 101, “no” 81, “aye” 53, “abstain” 21.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 99, “absent” 92, “no” 17, “aye” 11, “abstain” 5; sex-based rights: “mission” 217, “absent” 61, “no” 33, “aye” 14, “abstain” 6; parental rights and education: “no” 2, “aye” 1; free speech and civil liberties: “abstain” 5, “aye” 1; religious freedom: “mission” 8, “aye” 7, “no” 3; marriage and family: “mission” 58; prostitution and trafficking: “no” 22, “aye” 13, “abstain” 5, “mission” 5, “absent” 3, “secret” 2; organ donation: “aye” 3.
+Recorded positions (367): “mission” 288, “absent” 59, “no” 15, “aye” 5.
+By area (every vote): sex-based rights: “mission” 217, “absent” 59, “no” 15, “aye” 5; religious freedom: “mission” 8; marriage and family: “mission” 58; prostitution and trafficking: “mission” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 20 vote(s): with their party's majority 20, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | mission | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | mission | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-680 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

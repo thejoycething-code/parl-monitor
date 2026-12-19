@@ -29,11 +29,11 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (810)
+## Votes on our ground (967)
 
-Recorded positions (810): “no” 416, “aye” 348, “absent” 32, “secret” 9, “abstain” 5.
-By area (every vote): abortion: “no” 9, “aye” 6, “abstain” 1; assisted dying: “no” 19, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 237, “no” 169, “absent” 13, “secret” 7, “abstain” 3; parental rights and education: “no” 77, “absent” 15, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 27, “aye” 6, “absent” 2; religious freedom: “aye” 33, “no” 2; marriage and family: “no” 94, “aye” 48, “absent” 2, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 6; prostitution and trafficking: “no” 16, “aye” 11, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 764 vote(s): with their party's majority 763, against it 1.
+Recorded positions (967): “no” 451, “aye” 432, “absent” 57, “secret” 21, “abstain” 6.
+By area (every vote): abortion: “no” 9, “aye” 6, “abstain” 1; assisted dying: “aye” 77, “no” 54, “secret” 12, “absent” 2, “abstain” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 245, “no” 169, “absent” 36, “secret” 7, “abstain” 3; parental rights and education: “no” 77, “absent” 15, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 27, “aye” 6, “absent” 2; religious freedom: “aye” 33, “no” 2; marriage and family: “no” 94, “aye” 48, “absent” 2, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 6; prostitution and trafficking: “no” 16, “aye” 11, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 883 vote(s): with their party's majority 882, against it 1.
 With us or against us, on the 147 recorded vote(s) with a verdict: with us 121, against us 26 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | absent | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | no | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-790 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+947 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 5099 of 5484 recorded vote(s) (385 absent), 2025-12-02 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 4809 of 5176 recorded vote(s) (367 absent), 2025-12-17 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

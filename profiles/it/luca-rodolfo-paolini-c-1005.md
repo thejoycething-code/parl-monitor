@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (700)
+## Votes on our ground (367)
 
-Recorded positions (700): “aye” 292, “no” 202, “secret” 166, “abstain” 23, “absent” 17.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 157, “no” 43, “aye” 20, “absent” 4; sex-based rights: “aye” 202, “no” 107, “abstain” 11, “secret” 7, “absent” 4; parental rights and education: “no” 2, “aye” 1; free speech and civil liberties: “abstain” 5, “aye” 1; religious freedom: “aye” 15, “no” 3; marriage and family: “aye” 30, “no” 24, “absent” 4; prostitution and trafficking: “no” 19, “aye” 17, “abstain” 7, “absent” 5, “secret” 2; organ donation: “aye” 3.
+Recorded positions (367): “aye” 235, “no” 113, “absent” 8, “secret” 7, “abstain” 4.
+By area (every vote): sex-based rights: “aye” 192, “no” 89, “secret” 7, “absent” 4, “abstain” 4; religious freedom: “aye” 8; marriage and family: “aye” 30, “no” 24, “absent” 4; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 348 vote(s): with their party's majority 348, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-680 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

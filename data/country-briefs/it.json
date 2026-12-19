@@ -1,4 +1,15 @@
 {
+ "it-audizioni-informali-nell-ambito-dell-esame-della-comm-3503-2026-12-22-1": {
+  "changelog": [
+   "2026-12-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "dbd97b843ef1cc76e49c0904fc3917667668e3dc900c21141fdc60a1a97d786d",
+  "generated": "2026-12-19",
+  "key": "comm-3503-2026-12-22-1",
+  "ready": false,
+  "sha": "c4bbdac6906e98299e96cb110fdaaf33b89e23e7829aac7e9b6a22f52d7da7f6",
+  "title": "Audizioni informali, nell’ambito dell’esame della Relazione sulle iniziative finanziate con le risorse del fondo destinato a interventi di sostegno alle popolazioni appartenenti a minoranze cristiane oggetto di persecuzioni nelle aree di crisi, riferita all'anno 2025 ( Doc. LXXXI, n. 5 ), di:"
+ },
  "it-delega-al-governo-per-l-introduzione-dell-educaz-19-s-1334": {
   "changelog": [
    "2026-10-17 tools/country_briefs.py drafted every cell",
@@ -110,6 +121,17 @@
   "ready": false,
   "sha": "674f9529238760c40922c13d2d433b7d5cee419e8af98cb6136fddc948bdd7a0",
   "title": "Disposizioni per agevolare l'accesso alle prestazioni sanitarie di crioconservazione degli ovociti a scopo precauzionale"
+ },
+ "it-disposizioni-per-l-introduzione-del-congedo-pari-19-s-2121": {
+  "changelog": [
+   "2026-12-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "c28fe206c62b4d2b5fb866f3f2e0fcb0e0c0f44e46dd5059f2d6dfc623297386",
+  "generated": "2026-12-19",
+  "key": "19/S.2121",
+  "ready": false,
+  "sha": "9061dc4a555d785d97c5a6d53718e667f9d777501c1c811b51daa3f680a1eac4",
+  "title": "Disposizioni per l'introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell'infanzia"
  },
  "it-disposizioni-per-la-promozione-dell-accesso-alle-19-c-3084": {
   "changelog": [
@@ -271,13 +293,14 @@
   "changelog": [
    "2026-11-28 tools/country_briefs.py drafted every cell",
    "2026-12-05 tools/country_briefs.py refreshed by the builder",
-   "2026-12-15 tools/country_briefs.py refreshed by the builder"
+   "2026-12-15 tools/country_briefs.py refreshed by the builder",
+   "2026-12-19 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "61b07affda9e1d506b38b0a3cd138c3f282f4677e4e4e72d8a1c4ef0c1e83e84",
+  "content": "9880e7b2f1b583d3a553d8fdb9bcf376afcce1c5a28b6f829136aea95aeca566",
   "generated": "2026-11-28",
   "key": "19/S.2101",
   "ready": false,
-  "sha": "c4cf06491c15727370cbb134ef3421864d9047ce1b6214d6e36c63696a135488",
+  "sha": "ae3574b27764da380011c0aa921ead18f0d2785045aeba9af0afea126413007e",
   "title": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita"
  },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {

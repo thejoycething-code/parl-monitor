@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: M5S (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “aye” 391, “no” 391, “absent” 255, “abstain” 99, “secret” 8.
-By area (every vote): assisted dying: “no” 79, “aye” 56, “absent” 52, “abstain” 3; sex-based rights: “no” 235, “aye” 196, “absent” 109, “abstain” 40, “secret” 7; parental rights and education: “absent” 19, “aye” 1; free speech and civil liberties: “absent” 12, “abstain” 7, “aye” 5, “no” 1; religious freedom: “aye” 48, “abstain” 21, “absent” 20, “no” 9, “secret” 1; marriage and family: “no” 61, “aye” 56, “abstain” 19, “absent” 12; surrogacy and embryology: “aye” 11, “abstain” 9, “no” 4; prostitution and trafficking: “aye” 18, “absent” 8, “no” 2; organ donation: “absent” 23.
+Recorded positions (367): “no” 230, “aye” 69, “absent” 60, “secret” 7, “abstain” 1.
+By area (every vote): sex-based rights: “no” 191, “absent” 51, “aye” 46, “secret” 7, “abstain” 1; religious freedom: “aye” 7, “absent” 1; marriage and family: “no” 39, “aye” 15, “absent” 4; prostitution and trafficking: “absent” 4, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 299 vote(s): with their party's majority 297, against it 2.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | no | M5S (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | M5S (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

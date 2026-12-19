@@ -15,14 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- PdL: 19 March 2013 to 14 November 2013 (the Senate's group spells)
-- NCD: 15 November 2013 to 20 December 2015 (the Senate's group spells)
-- GAL (GS, PpI, FV, M, MBI, Id): 21 December 2015 to 24 May 2016 (the Senate's group spells)
-- CoR: 25 May 2016 to 1 April 2017 (the Senate's group spells)
-- Misto: 2 April 2017 to 11 April 2017 (the Senate's group spells)
-- GAL (GS, PpI, M, Id, E-E, MPL, RI): 12 April 2017 to 24 May 2017 (the Senate's group spells)
-- FL (Id-PL, PLI): 25 May 2017 to 22 March 2018 (the Senate's group spells)
 - FdI: 18 October 2022 to 28 April 2023 (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 24 March 2009, last 11 October 2013); NCD (first 19 March 2014, last 8 September 2015); GAL (GS, PpI, FV, M, MBI, Id) (first 10 February 2016, last 10 February 2016); CoR (first 13 October 2016, last 13 October 2016); FL (Id-PL, PLI) (first 12 December 2017, last 21 December 2017); FdI (first 24 November 2022, last 1 February 2023).
 

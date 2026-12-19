@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “no” 734, “aye” 333, “abstain” 35, “absent” 32, “secret” 10.
-By area (every vote): assisted dying: “no” 146, “aye” 44; sex-based rights: “no” 382, “aye” 153, “abstain” 26, “absent” 17, “secret” 9; parental rights and education: “aye” 19, “no” 1; free speech and civil liberties: “no” 18, “aye” 7; religious freedom: “aye” 52, “no” 33, “absent” 8, “abstain” 5, “secret” 1; marriage and family: “no” 103, “aye” 40, “absent” 5; surrogacy and embryology: “no” 15, “aye” 5, “abstain” 4; prostitution and trafficking: “no” 22, “aye” 6; organ donation: “no” 14, “aye” 7, “absent” 2.
+Recorded positions (367): “no” 211, “aye” 118, “abstain” 26, “secret” 7, “absent” 5.
+By area (every vote): sex-based rights: “no” 169, “aye” 90, “abstain” 26, “secret” 7, “absent” 4; religious freedom: “aye” 8; marriage and family: “no” 42, “aye” 15, “absent” 1; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 329 vote(s): with their party's majority 329, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

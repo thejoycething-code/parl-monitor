@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
-- L-SP: 20 June 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to 24 February 2025 (the Senate's group spells)
 - LSP-PSd'Az: 25 February 2025 to now (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 24 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
@@ -57,9 +55,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 585 of 724 recorded vote(s) (105 excused or on leave, 34 present, not voting), 2025-12-03 to 2026-11-24.
+- **Plenary votes** (derived): cast a vote in 574 of 713 recorded vote(s) (105 excused or on leave, 34 present, not voting), 2025-12-17 to 2026-11-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

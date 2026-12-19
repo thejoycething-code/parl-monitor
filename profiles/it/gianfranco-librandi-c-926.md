@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 14 May 2019); IV (first 21 July 2020, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “absent” 426, “no” 412, “aye” 267, “abstain” 34, “secret” 5.
-By area (every vote): assisted dying: “absent” 154, “no” 24, “aye” 12; sex-based rights: “no” 224, “absent” 211, “aye” 121, “abstain” 27, “secret” 4; parental rights and education: “aye” 18, “absent” 1, “no” 1; free speech and civil liberties: “no” 17, “aye” 7, “absent” 1; religious freedom: “aye” 54, “no” 34, “absent” 10, “secret” 1; marriage and family: “no” 103, “aye” 41, “absent” 4; surrogacy and embryology: “aye” 9, “no” 8, “abstain” 7; prostitution and trafficking: “absent” 22, “aye” 5, “no” 1; organ donation: “absent” 23.
+Recorded positions (367): “absent” 127, “no” 116, “aye” 94, “abstain” 27, “secret” 3.
+By area (every vote): sex-based rights: “absent” 126, “no” 75, “aye” 65, “abstain” 27, “secret” 3; religious freedom: “aye” 8; marriage and family: “no” 41, “aye” 16, “absent” 1; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 210, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | no | IV (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | IV (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

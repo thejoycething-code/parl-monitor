@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- IV-PSI: 18 September 2019 to 12 October 2022 (the Senate's group spells)
 - IV-CR: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 27 November 2018, last 13 August 2019); PD (first 29 April 2019, last 29 April 2019); IV-PSI (first 14 July 2021, last 27 October 2021); IV-CR (first 24 November 2022, last 19 November 2026).
 
@@ -56,7 +54,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 13 of 47 recorded vote(s) (34 present, not voting), 2025-12-23 to 2026-11-19.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

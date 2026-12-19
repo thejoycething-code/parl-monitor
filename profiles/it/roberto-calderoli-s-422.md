@@ -16,10 +16,6 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
-- LNP: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- LN-Aut: 19 March 2013 to 29 October 2017 (the Senate's group spells)
-- Misto: 30 October 2017 to 22 March 2018 (the Senate's group spells)
-- L-SP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: LNP (first 24 March 2009, last 22 November 2012); LN-Aut (first 19 June 2013, last 13 October 2016); Misto (first 13 December 2017, last 21 December 2017); LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP (first 17 July 2019, last 27 October 2021).
 
@@ -59,9 +55,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 274 of 784 recorded vote(s) (510 excused or on leave), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 272 of 773 recorded vote(s) (501 excused or on leave), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

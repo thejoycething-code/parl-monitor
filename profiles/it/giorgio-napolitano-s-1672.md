@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 19 January 2015 to 22 March 2018 (the Senate's group spells)
-- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 18 October 2022 to 22 September 2023 (the Senate's group spells)
 - Recorded at votes in the store: Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 11 March 2015, last 21 December 2017); Aut (SVP-PATT, Cb) (first 20 November 2018, last 1 February 2023); Aut (SVP-PATT, UV) (first 29 April 2019, last 27 October 2021).
 

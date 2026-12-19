@@ -15,12 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- LN-Aut: 19 March 2013 to 19 March 2013 (the Senate's group spells)
-- GAL: 20 March 2013 to 7 May 2013 (the Senate's group spells)
-- LN-Aut: 8 May 2013 to 7 July 2014 (the Senate's group spells)
-- LN-Aut: 8 July 2014 to 22 March 2018 (the Senate's group spells)
-- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
-- L-SP: 20 June 2018 to 12 October 2022 (the Senate's group spells)
 - LSP-PSd'Az: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: LN-Aut (first 19 June 2013, last 21 December 2017); LSP-PSd'Az (first 20 November 2018, last 26 November 2026); L-SP (first 29 April 2019, last 27 October 2021).
 
@@ -61,7 +55,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 70 of 119 recorded vote(s) (31 excused or on leave, 18 present, not voting), 2025-12-22 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

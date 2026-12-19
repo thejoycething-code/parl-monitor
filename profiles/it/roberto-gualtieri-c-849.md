@@ -17,38 +17,38 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 21 July 2020, last 20 May 2021).
 
-## Votes on our ground (227)
+## Votes on our ground (250)
 
-Recorded positions (227): “mission” 219, “aye” 8.
-By area (every vote): sex-based rights: “mission” 191; religious freedom: “aye” 8; marriage and family: “mission” 28.
+Recorded positions (250): “mission” 219, “absent” 23, “aye” 8.
+By area (every vote): sex-based rights: “mission” 191, “absent” 23; religious freedom: “aye” 8; marriage and family: “mission” 28.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Apr 2021 | aye | PD (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) | religious freedom, tier 2 |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 7 - Votazione Articolo 7 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 6 - Votazione Articolo 6 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 5 - Votazione Articolo 5 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 4 - Votazione Articolo 4 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 4 Nov 2020 | mission | PD (at the vote) | [Misure di prevenzione e contrasto della discriminazione e della violenza per motivi legati al sesso, al genere, all&amp;#39;orientamento se…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) | sex-based rights, tier 2 |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/37 FRASSINETTI PAOLA (FDI) - Votazione Ordine del giorno 9/T.U. 107/37 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/36 DI MURO FLAVIO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/36 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/35 TOCCALINI LUCA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/35 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/34 GIACOMETTI ANTONIETTA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/34 PDL n. 0107; on: Misure di prev…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/33 CAVANDOLI LAURA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/33 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/32 FONTANA LORENZO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/32 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/31 BELOTTI DANIELE (LEGA) - Votazione Ordine del giorno 9/T.U. 107/31 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/30 PAGANO ALESSANDRO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/30 PDL n. 0107; on: Misure di prevenzi…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/29 FURGIUELE DOMENICO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/29 PDL n. 0107; on: Misure di prevenz…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - voto finale; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 5; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 5.200; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 6; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 6.101; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 6.100; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 5.100; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 5.500; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 4; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 4.500; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 4.100; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 3; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.500; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.109; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.108; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.105; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.104; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.103 rif.; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.100; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
+| 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 2; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
 
-207 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

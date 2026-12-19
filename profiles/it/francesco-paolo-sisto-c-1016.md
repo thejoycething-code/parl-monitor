@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1477)
+## Votes on our ground (367)
 
-Recorded positions (1477): “absent” 411, “aye” 405, “mission” 262, “no” 252, “secret” 109, “abstain” 38.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “aye” 112, “secret” 103, “absent” 95, “no” 68, “mission” 27, “abstain” 9; sex-based rights: “absent” 197, “aye” 151, “mission” 132, “no” 127, “abstain” 9, “secret” 6; parental rights and education: “mission” 20, “no” 2, “aye” 1; free speech and civil liberties: “aye” 16, “no” 9, “abstain” 5, “absent” 1; religious freedom: “absent” 48, “aye” 34, “mission” 10, “abstain” 9, “no” 8; marriage and family: “mission” 66, “aye” 34, “absent” 29, “no” 15, “abstain” 4; surrogacy and embryology: “aye” 11, “mission” 7, “no” 5, “abstain” 1; prostitution and trafficking: “absent” 38, “aye” 20, “no” 14, “abstain” 1; organ donation: “aye” 23, “absent” 3.
+Recorded positions (367): “mission” 168, “aye” 136, “no” 30, “absent” 17, “abstain” 10, “secret” 6.
+By area (every vote): sex-based rights: “mission” 132, “aye” 107, “no” 30, “absent” 15, “abstain” 6, “secret” 6; religious freedom: “mission” 8; marriage and family: “mission” 28, “aye” 25, “abstain” 4, “absent” 1; prostitution and trafficking: “aye” 4, “absent” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 166, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | aye | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | aye | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

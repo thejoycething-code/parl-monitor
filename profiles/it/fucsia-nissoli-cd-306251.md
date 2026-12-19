@@ -14,37 +14,37 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
-## Votes on our ground (777)
+## Votes on our ground (934)
 
-Recorded positions (777): “no” 345, “aye” 271, “absent” 145, “abstain” 13, “secret” 3.
-By area (every vote): assisted dying: “aye” 97, “no” 49, “absent” 44; sex-based rights: “no” 181, “aye” 66, “absent” 40, “abstain” 2, “secret” 2; parental rights and education: “aye” 17, “absent” 2, “no” 1; free speech and civil liberties: “absent” 11, “no” 9, “aye” 5; religious freedom: “aye” 52, “no” 19, “absent” 10, “abstain” 9, “secret” 1; marriage and family: “no” 57, “aye” 25, “absent” 8; surrogacy and embryology: “aye” 8, “absent” 7, “no” 7, “abstain” 2; prostitution and trafficking: “no” 22, “aye” 1; organ donation: “absent” 23.
+Recorded positions (934): “no” 378, “aye” 358, “absent” 169, “secret” 15, “abstain” 14.
+By area (every vote): assisted dying: “aye” 176, “no” 82, “absent” 45, “secret” 12, “abstain” 1; sex-based rights: “no” 181, “aye” 74, “absent” 63, “abstain” 2, “secret” 2; parental rights and education: “aye” 17, “absent” 2, “no” 1; free speech and civil liberties: “absent” 11, “no” 9, “aye” 5; religious freedom: “aye” 52, “no” 19, “absent” 10, “abstain” 9, “secret” 1; marriage and family: “no” 57, “aye” 25, “absent” 8; surrogacy and embryology: “aye” 8, “absent” 7, “no” 7, “abstain” 2; prostitution and trafficking: “no” 22, “aye” 1; organ donation: “absent” 23.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Nov 2017 | absent | not known (as listed, not at the vote) | [Pdl 2976-A e a. - Quest. preg. n.1; on: Istituzione del Registro pubblico delle moschee e dell'Albo nazionale degli imam](https://www.camera.it/leg17/126?leg=17&idDocumento=2976) · bill's areas | religious freedom |
-| 18 Jul 2017 | no | not known (as listed, not at the vote) | [Pdl 3558-A - voto finale; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/24; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/23; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/21; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/19; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/18 n.f.; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/17; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/13; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/12; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [odg 9/3558-A/6; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | abstain | not known (as listed, not at the vote) | [Pdl 3558-A - art. agg. 11.0100; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | no | not known (as listed, not at the vote) | [Pdl 3558-A - articolo 11; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - em. 11.6; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | abstain | not known (as listed, not at the vote) | [Pdl 3558-A - em. 11.51; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | abstain | not known (as listed, not at the vote) | [Pdl 3558-A - em. 11.60; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - em. 11.1; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | no | not known (as listed, not at the vote) | [Pdl 3558-A - articolo 10; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | no | not known (as listed, not at the vote) | [Pdl 3558-A - em. 10.60; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - em. 10.50 rif.; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [pdl 2805 - voto finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 10 Mar 2022 | no | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.122, 9.126, 9.141; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.104; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.22; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.120; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.109; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.18; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-757 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+914 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

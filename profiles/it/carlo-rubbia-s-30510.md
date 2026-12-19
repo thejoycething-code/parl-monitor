@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Misto: 4 September 2013 to 26 November 2013 (the Senate's group spells)
-- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 27 November 2013 to 22 March 2018 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 9 November 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 11 February 2015, last 21 December 2017); Aut (SVP-PATT, Cb) (first 24 November 2022, last 26 November 2026).
 
@@ -55,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 795 recorded vote(s) (795 excused or on leave), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 0 of 784 recorded vote(s) (784 excused or on leave), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

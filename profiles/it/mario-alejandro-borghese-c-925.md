@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “absent” 746, “aye” 169, “mission” 140, “no” 74, “abstain” 15.
-By area (every vote): assisted dying: “absent” 127, “aye” 59, “abstain” 2, “no” 2; sex-based rights: “absent” 385, “mission” 105, “aye” 53, “no” 44; parental rights and education: “aye” 18, “absent” 2; free speech and civil liberties: “absent” 15, “no” 8, “abstain” 2; religious freedom: “absent” 88, “aye” 8, “abstain” 2, “no” 1; marriage and family: “absent” 66, “aye” 31, “mission” 30, “no” 12, “abstain” 9; surrogacy and embryology: “absent” 17, “no” 7; prostitution and trafficking: “absent” 23, “mission” 5; organ donation: “absent” 23.
+Recorded positions (367): “absent” 227, “mission” 140.
+By area (every vote): sex-based rights: “absent” 191, “mission” 105; religious freedom: “absent” 8; marriage and family: “mission” 30, “absent” 28; prostitution and trafficking: “mission” 5.
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 4 Nov 2020 | absent | MISTO (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | absent | MISTO (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

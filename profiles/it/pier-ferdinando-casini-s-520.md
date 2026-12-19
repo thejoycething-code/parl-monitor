@@ -15,9 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- SCpI: 19 March 2013 to 15 December 2014 (the Senate's group spells)
-- AP (NCD-UDC): 16 December 2014 to 22 March 2018 (the Senate's group spells)
-- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: SCpI (first 19 June 2013, last 20 March 2014); AP (NCD-UDC) (first 11 February 2015, last 21 December 2017); Aut (SVP-PATT, Cb) (first 20 November 2018, last 13 September 2022); Aut (SVP-PATT, UV) (first 29 April 2019, last 27 October 2021); PD-IDP (first 24 November 2022, last 26 November 2026).
 
@@ -63,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 531 of 766 recorded vote(s) (117 excused or on leave, 118 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 521 of 755 recorded vote(s) (117 excused or on leave, 117 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

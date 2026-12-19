@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PD: 19 March 2013 to 22 March 2018 (the Senate's group spells)
-- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: PD (first 19 June 2013, last 27 October 2021); PD-IDP (first 20 November 2018, last 26 November 2026).
 
@@ -62,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 570 of 757 recorded vote(s) (148 excused or on leave, 39 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 562 of 746 recorded vote(s) (145 excused or on leave, 39 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

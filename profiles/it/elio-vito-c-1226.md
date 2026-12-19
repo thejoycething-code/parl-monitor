@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1477)
+## Votes on our ground (367)
 
-Recorded positions (1477): “absent” 522, “mission” 367, “aye” 313, “no” 199, “abstain” 43, “secret” 33.
-By area (every vote): abortion: “mission” 7; assisted dying: “absent” 226, “mission” 76, “aye” 51, “no” 33, “secret” 26, “abstain” 2; sex-based rights: “absent” 203, “aye” 158, “mission” 134, “no” 117, “secret” 6, “abstain” 4; parental rights and education: “aye” 17, “mission” 5, “no” 1; free speech and civil liberties: “absent” 12, “no” 8, “mission” 6, “aye” 5; religious freedom: “aye” 37, “absent” 35, “mission” 18, “no” 10, “abstain” 9; marriage and family: “mission” 70, “absent” 29, “abstain” 27, “no” 15, “aye” 7; surrogacy and embryology: “absent” 17, “mission” 7; prostitution and trafficking: “mission” 44, “no” 15, “aye” 12, “abstain” 1, “secret” 1; organ donation: “aye” 26.
+Recorded positions (367): “absent” 165, “aye” 101, “mission” 68, “no” 27, “secret” 4, “abstain” 2.
+By area (every vote): sex-based rights: “absent” 137, “aye” 101, “no” 27, “mission” 25, “secret” 4, “abstain” 2; religious freedom: “mission” 8; marriage and family: “mission” 30, “absent” 28; prostitution and trafficking: “mission” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 128 vote(s): with their party's majority 128, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | aye | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | aye | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

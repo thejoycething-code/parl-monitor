@@ -21,11 +21,11 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (828)
+## Votes on our ground (985)
 
-Recorded positions (828): “mission” 526, “absent” 179, “aye” 113, “secret” 5, “no” 4, “abstain” 1.
-By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “mission” 15, “aye” 13, “absent” 5; gender medicine and children: “mission” 1; sex-based rights: “mission” 236, “absent” 96, “aye” 87, “secret” 5, “no” 4, “abstain” 1; parental rights and education: “mission” 80, “absent” 20; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27, “aye” 8; marriage and family: “mission” 110, “absent” 35; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 23, “absent” 5, “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 112, against it 0.
+Recorded positions (985): “mission” 526, “absent” 329, “aye” 120, “secret” 5, “no” 4, “abstain” 1.
+By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “absent” 131, “mission” 15, “aye” 13; gender medicine and children: “mission” 1; sex-based rights: “mission” 236, “absent” 120, “aye” 94, “secret” 5, “no” 4, “abstain” 1; parental rights and education: “mission” 80, “absent” 20; free speech and civil liberties: “absent” 21, “mission” 14; religious freedom: “mission” 27, “aye” 8; marriage and family: “mission” 110, “absent” 35; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 23, “absent” 5, “aye” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 13 Oct 2026 | absent | LEGA (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | LEGA (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-808 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+965 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -62,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 84 of 5484 recorded vote(s) (2906 absent, 2494 excused or on leave), 2025-12-02 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 84 of 5176 recorded vote(s) (2639 absent, 2453 excused or on leave), 2025-12-17 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1477)
+## Votes on our ground (367)
 
-Recorded positions (1477): “no” 698, “aye” 389, “absent” 169, “secret” 161, “abstain” 60.
-By area (every vote): abortion: “aye” 4, “abstain” 3; assisted dying: “secret” 151, “no” 149, “aye” 84, “absent” 21, “abstain” 9; sex-based rights: “no” 364, “aye” 169, “absent” 48, “abstain” 32, “secret” 9; parental rights and education: “aye” 18, “absent” 4, “no” 1; free speech and civil liberties: “no” 17, “aye” 9, “abstain” 4, “absent” 1; religious freedom: “aye” 54, “no” 33, “absent” 13, “abstain” 8, “secret” 1; marriage and family: “no” 95, “aye” 31, “absent” 22; surrogacy and embryology: “absent” 9, “no” 8, “abstain” 4, “aye” 3; prostitution and trafficking: “absent” 45, “no” 19, “aye” 9; organ donation: “no” 12, “aye” 8, “absent” 6.
+Recorded positions (367): “no” 194, “aye” 110, “absent” 30, “abstain” 26, “secret” 7.
+By area (every vote): sex-based rights: “no” 154, “aye” 87, “abstain” 26, “absent” 22, “secret” 7; religious freedom: “aye” 8; marriage and family: “no” 40, “aye” 15, “absent” 3; prostitution and trafficking: “absent” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 304 vote(s): with their party's majority 303, against it 1.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

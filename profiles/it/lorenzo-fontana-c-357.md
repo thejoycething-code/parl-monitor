@@ -20,11 +20,11 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
 
-## Votes on our ground (756)
+## Votes on our ground (913)
 
-Recorded positions (756): “absent” 511, “mission” 140, “aye” 90, “no” 6, “secret” 4, “present” 3, “abstain” 2.
-By area (every vote): abortion: “absent” 13; assisted dying: “absent” 16; gender medicine and children: “absent” 1; sex-based rights: “absent” 255, “mission” 105, “aye” 54, “no” 6, “secret” 4, “abstain” 2; parental rights and education: “absent” 81, “present” 1; free speech and civil liberties: “absent” 13, “present” 1; religious freedom: “absent” 27, “aye” 8; marriage and family: “absent” 79, “mission” 30, “aye” 28, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 16, “mission” 5, “present” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
+Recorded positions (913): “absent” 549, “aye” 163, “mission” 140, “no” 40, “secret” 15, “abstain” 3, “present” 3.
+By area (every vote): abortion: “absent” 13; assisted dying: “aye” 72, “no” 34, “absent” 24, “secret” 11, “abstain” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 285, “mission” 105, “aye” 55, “no” 6, “secret” 4, “abstain” 2; parental rights and education: “absent” 81, “present” 1; free speech and civil liberties: “absent” 13, “present” 1; religious freedom: “absent” 27, “aye” 8; marriage and family: “absent” 79, “mission” 30, “aye” 28, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 16, “mission” 5, “present” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 202, against it 1.
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-736 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+893 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -62,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 2559 recorded vote(s) (2534 absent, 25 present, not voting), 2025-12-02 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 0 of 2518 recorded vote(s) (2493 absent, 25 present, not voting), 2026-02-12 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

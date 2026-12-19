@@ -19,11 +19,6 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
-- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- PdL: 19 March 2013 to 22 March 2018 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 10 April 2018 (the Senate's group spells)
-- FI-BP: 11 April 2018 to 18 July 2021 (the Senate's group spells)
-- FdI: 19 July 2021 to 12 October 2022 (the Senate's group spells)
 - FdI: 18 October 2022 to 8 November 2022 (the Senate's group spells)
 - FdI: 9 November 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 24 March 2009, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 8 July 2021); FI-BP (first 29 April 2019, last 14 July 2021); FdI (first 22 July 2021, last 26 November 2026).
@@ -70,9 +65,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 707 of 709 recorded vote(s) (2 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 696 of 698 recorded vote(s) (2 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

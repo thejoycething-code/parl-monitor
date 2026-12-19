@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (671)
+## Votes on our ground (367)
 
-Recorded positions (671): “absent” 223, “aye” 163, “secret” 161, “no” 77, “mission” 39, “abstain” 8.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 159, “no” 42, “aye” 21, “absent” 2; sex-based rights: “absent” 198, “aye” 75, “no” 27, “abstain” 4, “secret” 1; parental rights and education: “absent” 3; free speech and civil liberties: “abstain” 3, “aye” 2, “no” 1; religious freedom: “aye” 15, “no” 3; marriage and family: “aye” 37, “absent” 20, “abstain” 1; prostitution and trafficking: “mission” 39, “aye” 10, “secret” 1.
+Recorded positions (367): “absent” 218, “aye” 116, “no” 27, “abstain” 5, “secret” 1.
+By area (every vote): sex-based rights: “absent” 198, “aye” 66, “no” 27, “abstain” 4, “secret” 1; religious freedom: “aye” 8; marriage and family: “aye” 37, “absent” 20, “abstain” 1; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 143, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | absent | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | absent | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-651 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -17,38 +17,38 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (367)
+## Votes on our ground (524)
 
-Recorded positions (367): “aye” 219, “no” 109, “absent” 31, “secret” 6, “abstain” 2.
-By area (every vote): sex-based rights: “aye” 173, “no” 85, “absent” 30, “secret” 6, “abstain” 2; religious freedom: “aye” 7, “absent” 1; marriage and family: “aye” 34, “no” 24; prostitution and trafficking: “aye” 5.
+Recorded positions (524): “aye” 235, “absent” 168, “no” 113, “secret” 6, “abstain” 2.
+By area (every vote): assisted dying: “absent” 126; sex-based rights: “aye” 189, “no” 89, “absent” 41, “secret” 6, “abstain” 2; religious freedom: “aye” 7, “absent” 1; marriage and family: “aye” 34, “no” 24; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 328 vote(s): with their party's majority 328, against it 0.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) | religious freedom, tier 2 |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 7 - Votazione Articolo 7 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 6 - Votazione Articolo 6 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 5 - Votazione Articolo 5 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 4 - Votazione Articolo 4 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | LEGA (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 4 Nov 2020 | secret | LEGA (at the vote) | [Misure di prevenzione e contrasto della discriminazione e della violenza per motivi legati al sesso, al genere, all&amp;#39;orientamento se…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) | sex-based rights, tier 2 |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/37 FRASSINETTI PAOLA (FDI) - Votazione Ordine del giorno 9/T.U. 107/37 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/36 DI MURO FLAVIO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/36 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/35 TOCCALINI LUCA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/35 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/34 GIACOMETTI ANTONIETTA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/34 PDL n. 0107; on: Misure di prev…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/33 CAVANDOLI LAURA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/33 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/32 FONTANA LORENZO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/32 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/31 BELOTTI DANIELE (LEGA) - Votazione Ordine del giorno 9/T.U. 107/31 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/30 PAGANO ALESSANDRO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/30 PDL n. 0107; on: Misure di prevenzi…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/29 FURGIUELE DOMENICO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/29 PDL n. 0107; on: Misure di prevenz…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [pdl 2805 - voto finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | LEGA (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.122, 9.126, 9.141; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.104; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.22; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.120; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.109; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.18; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

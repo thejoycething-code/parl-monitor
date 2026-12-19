@@ -28,11 +28,11 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (1587)
+## Votes on our ground (1744)
 
-Recorded positions (1587): “aye” 547, “no” 505, “absent” 476, “abstain” 50, “secret” 9.
-By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “no” 89, “absent” 79, “aye” 41, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “no” 322, “aye” 236, “absent” 126, “abstain” 27, “secret” 9; parental rights and education: “aye” 89, “absent” 25, “no” 5, “abstain” 1; free speech and civil liberties: “aye” 28, “no” 18, “absent” 14; religious freedom: “absent” 63, “aye” 48, “no” 8, “abstain” 7; marriage and family: “absent” 121, “aye” 60, “no” 39, “abstain” 15; surrogacy and embryology: “aye” 40, “absent” 26, “no” 3; prostitution and trafficking: “aye” 25, “no” 21, “absent” 4, “abstain” 1; organ donation: “absent” 17, “aye” 5, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1052 vote(s): with their party's majority 1052, against it 0.
+Recorded positions (1744): “no” 593, “aye” 579, “absent” 501, “abstain” 50, “secret” 21.
+By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “no” 177, “absent” 82, “aye” 64, “secret” 12, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “no” 322, “aye” 245, “absent” 148, “abstain” 27, “secret” 9; parental rights and education: “aye” 89, “absent” 25, “no” 5, “abstain” 1; free speech and civil liberties: “aye” 28, “no” 18, “absent” 14; religious freedom: “absent” 63, “aye” 48, “no” 8, “abstain” 7; marriage and family: “absent” 121, “aye” 60, “no” 39, “abstain” 15; surrogacy and embryology: “aye” 40, “absent” 26, “no” 3; prostitution and trafficking: “aye” 25, “no” 21, “absent” 4, “abstain” 1; organ donation: “absent” 17, “aye” 5, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1172 vote(s): with their party's majority 1172, against it 0.
 With us or against us, on the 125 recorded vote(s) with a verdict: with us 23, against us 102 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -60,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1724 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4316 of 5484 recorded vote(s) (1168 absent), 2025-12-02 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 4128 of 5176 recorded vote(s) (1048 absent), 2025-12-17 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

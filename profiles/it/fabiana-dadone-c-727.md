@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: M5S (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “mission” 378, “aye” 341, “no” 300, “abstain” 62, “absent” 60, “secret” 3.
-By area (every vote): assisted dying: “no” 111, “aye” 66, “absent” 10, “abstain” 3; sex-based rights: “mission” 307, “aye” 136, “no” 116, “abstain” 20, “absent” 6, “secret” 2; parental rights and education: “aye” 17, “abstain” 2, “no” 1; free speech and civil liberties: “aye” 14, “abstain” 10, “no” 1; religious freedom: “absent” 44, “aye” 17, “mission” 14, “no” 12, “abstain” 11, “secret” 1; marriage and family: “no” 49, “aye” 43, “mission” 40, “abstain” 16; surrogacy and embryology: “mission” 17, “no” 4, “aye” 3; prostitution and trafficking: “aye” 26, “no” 2; organ donation: “aye” 19, “no” 4.
+Recorded positions (367): “mission” 227, “no” 99, “aye” 40, “secret” 1.
+By area (every vote): sex-based rights: “mission” 191, “no” 75, “aye” 29, “secret” 1; religious freedom: “mission” 8; marriage and family: “mission” 28, “no” 24, “aye” 6; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 139 vote(s): with their party's majority 139, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | mission | M5S (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | mission | M5S (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

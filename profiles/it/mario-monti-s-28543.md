@@ -15,11 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Misto: 17 November 2011 to 14 March 2013 (the Senate's group spells)
-- SCpI: 19 March 2013 to 9 December 2013 (the Senate's group spells)
-- SCMpI: 10 December 2013 to 25 February 2015 (the Senate's group spells)
-- Misto: 26 February 2015 to 22 March 2018 (the Senate's group spells)
-- Misto: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Misto: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: Misto (first 15 May 2012, last 26 November 2026); SCpI (first 19 June 2013, last 11 October 2013); SCMpI (first 19 March 2014, last 11 February 2015).
 
@@ -58,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 7 of 769 recorded vote(s) (762 excused or on leave), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 7 of 758 recorded vote(s) (751 excused or on leave), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

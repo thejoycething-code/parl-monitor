@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PD: 19 March 2013 to 22 March 2018 (the Senate's group spells)
-- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to 3 March 2023 (the Senate's group spells)
 - Recorded at votes in the store: PD (first 19 June 2013, last 27 October 2021); PD-IDP (first 20 November 2018, last 1 February 2023).
 

@@ -17,24 +17,38 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 14 April 2021, last 20 May 2021).
 
-## Votes on our ground (8)
+## Votes on our ground (165)
 
-Recorded positions (8): “aye” 8.
-By area (every vote): religious freedom: “aye” 8.
+Recorded positions (165): “no” 92, “aye” 48, “absent” 13, “secret” 12.
+By area (every vote): assisted dying: “no” 88, “aye” 21, “secret” 12, “absent” 5; sex-based rights: “aye” 19, “absent” 8, “no” 4; religious freedom: “aye” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Apr 2021 | aye | PD (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) | religious freedom, tier 2 |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 7 - Votazione Articolo 7 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 6 - Votazione Articolo 6 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 5 - Votazione Articolo 5 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 4 - Votazione Articolo 4 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [pdl 2805 - voto finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | absent | PD (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 10 Mar 2022 | aye | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | PD (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.122, 9.126, 9.141; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.104; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.22; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.120; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.109; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.18; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | no | PD (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+
+145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

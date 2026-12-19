@@ -7345,11 +7345,22 @@
       "sha256": "76d8c7cb9c43ac5f56d4f36f75bd3bead82581de23e6ab00f6c8214bd574e99c"
     },
     "2026-12-19": {
-      "bytes": 206331528,
+      "bytes": 213352946,
       "feeds": [
         "ar-wayback-diarios",
         "au-act-wayback",
         "au-states",
+        "it-agenda",
+        "it-chamber",
+        "it-courts",
+        "it-govdocs",
+        "it-petitions",
+        "it-pq-answers",
+        "it-regional-agenda",
+        "it-regions",
+        "it-rollcalls",
+        "it-secleg",
+        "it-senato-amendments",
         "mx-senate",
         "pe-chamber",
         "pl-chamber",
@@ -7357,11 +7368,11 @@
         "undl",
         "undocs"
       ],
-      "files": 2364,
-      "parts": 11,
+      "files": 2821,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-19T01:33:53Z",
-      "sha256": "ccd1d6f7e4a9fc60f0c32445f8dbe95b1c5423028063fdff149140bcaa559efe"
+      "published_utc": "2026-12-19T01:37:35Z",
+      "sha256": "8a9bb27b782107fae8cbe6ddad2cda474cb2a25a18ba494d43dbed2c7a5833a2"
     },
     "captions": {
       "bytes": 2035476,

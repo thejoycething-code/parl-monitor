@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (700)
+## Votes on our ground (367)
 
-Recorded positions (700): “aye” 247, “no” 226, “secret” 150, “abstain” 59, “absent” 18.
-By area (every vote): abortion: “absent” 7; assisted dying: “secret” 141, “aye” 58, “abstain” 15, “absent” 6, “no” 4; sex-based rights: “no” 174, “aye” 113, “abstain” 33, “secret” 7, “absent” 4; parental rights and education: “abstain” 2, “aye” 1; free speech and civil liberties: “abstain” 3, “aye” 2, “no” 1; religious freedom: “aye” 17, “no” 1; marriage and family: “no” 42, “aye” 15, “absent” 1; prostitution and trafficking: “aye” 38, “abstain” 6, “no” 4, “secret” 2; organ donation: “aye” 3.
+Recorded positions (367): “no” 215, “aye” 117, “abstain” 27, “secret” 7, “absent” 1.
+By area (every vote): sex-based rights: “no” 173, “aye” 89, “abstain” 27, “secret” 7; religious freedom: “aye” 8; marriage and family: “no” 42, “aye” 15, “absent” 1; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 331 vote(s): with their party's majority 329, against it 2.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-680 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

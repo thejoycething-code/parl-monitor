@@ -29,11 +29,11 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 - Recorded at votes in the store: LEGA (first 27 February 2019, last 4 December 2025).
 
-## Votes on our ground (738)
+## Votes on our ground (895)
 
-Recorded positions (738): “absent” 214, “no” 189, “aye” 172, “mission” 155, “secret” 5, “abstain” 3.
-By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “mission” 8, “no” 7, “absent” 2; gender medicine and children: “absent” 1; sex-based rights: “absent” 165, “aye” 108, “no” 100, “mission” 46, “secret” 5, “abstain” 2; parental rights and education: “mission” 58, “no” 18, “absent” 7, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 7, “absent” 5, “aye” 4, “mission” 1; religious freedom: “aye” 11, “absent” 3, “mission” 1; marriage and family: “mission” 46, “aye” 38, “no” 34, “absent” 11, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “absent” 7, “mission” 7, “aye” 6, “no” 4, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 361 vote(s): with their party's majority 361, against it 0.
+Recorded positions (895): “aye” 259, “absent” 246, “no” 225, “mission” 155, “secret” 6, “abstain” 4.
+By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “aye” 70, “no” 39, “absent” 24, “mission” 8, “abstain” 1, “secret” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 175, “aye” 125, “no” 104, “mission” 46, “secret” 5, “abstain” 2; parental rights and education: “mission” 58, “no” 18, “absent” 7, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 7, “absent” 5, “aye” 4, “mission” 1; religious freedom: “aye” 11, “absent” 3, “mission” 1; marriage and family: “mission” 46, “aye” 38, “no” 34, “absent” 11, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “absent” 7, “mission” 7, “aye” 6, “no” 4, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 484 vote(s): with their party's majority 483, against it 1.
 With us or against us, on the 45 recorded vote(s) with a verdict: with us 39, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -61,13 +61,7 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 
-718 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 0 of 145 recorded vote(s) (104 absent, 41 excused or on leave), 2025-12-02 to 2025-12-04.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+875 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -15,8 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Misto: 4 September 2013 to 17 March 2015 (the Senate's group spells)
-- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 18 March 2015 to 22 March 2018 (the Senate's group spells)
 - Misto: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: Misto (first 19 March 2014, last 17 March 2015); Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 18 March 2015, last 21 December 2017).
 

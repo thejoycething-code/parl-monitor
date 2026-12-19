@@ -15,12 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- SCpI: 19 March 2013 to 13 May 2013 (the Senate's group spells)
-- SCpI: 14 May 2013 to 15 December 2014 (the Senate's group spells)
-- AP (NCD-UDC): 16 December 2014 to 9 February 2017 (the Senate's group spells)
-- Misto: 10 February 2017 to 20 December 2017 (the Senate's group spells)
-- GAL-UDC: 21 December 2017 to 22 March 2018 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 18 October 2022 to 28 March 2023 (the Senate's group spells)
 - Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN: 29 March 2023 to now (the Senate's group spells)
 - Recorded at votes in the store: SCpI (first 19 June 2013, last 20 March 2014); AP (NCD-UDC) (first 11 February 2015, last 13 October 2016); Misto (first 12 December 2017, last 14 December 2017); GAL-UDC (first 21 December 2017, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 13 September 2022); FI-BP (first 29 April 2019, last 27 October 2021); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP (first 24 November 2022, last 19 November 2026); Cd'I-UDC-NM (NcI, CI, IaC)-MAIE-CP-SCN (first 11 December 2024, last 26 November 2026).
@@ -61,9 +55,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 320 of 730 recorded vote(s) (347 excused or on leave, 63 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 318 of 719 recorded vote(s) (338 excused or on leave, 63 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

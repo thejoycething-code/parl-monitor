@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-19T01:35:35+00:00",
+ "source": "country_vote_briefs",
+ "text": ":ballot_box_with_ballot: *Vote briefs after the Italy collection: 1 vote brief*\n\n:flag-it: *Italy, 10 Dec: Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile*\n2 distinct terms · parental rights and education, marriage and family\n• _ODG 9/3159-A/R/42_: Tally: 104 for, 152 against, 2 abstaining (electronic vote, Camera); result as recorded: “Respinta”\n  Meaning: *Favorevole* = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190…”; *Contrario* = against adopting it. _(by rule, from the vote's wording and the bill)_\n  Member positions not published yet; nobody can be named.\n5CA: no 5CA reading for this vote yet (config/it_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/it-votes-2026-12-10-19-C.3159.md\nRecord: https://www.camera.it/leg19/126?leg=19&idDocumento=3159",
+ "job": "it-weekly"
+}

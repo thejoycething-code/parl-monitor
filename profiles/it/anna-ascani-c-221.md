@@ -23,10 +23,10 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 22
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (1587)
+## Votes on our ground (1744)
 
-Recorded positions (1587): “mission” 570, “no” 513, “aye” 232, “absent” 186, “present” 46, “abstain” 37, “secret” 3.
-By area (every vote): abortion: “present” 8, “mission” 5, “absent” 3; assisted dying: “no” 139, “aye” 43, “absent” 13, “mission” 13, “present” 2; gender medicine and children: “aye” 1; sex-based rights: “mission” 320, “no” 209, “aye” 102, “absent” 64, “abstain” 23, “secret” 2; parental rights and education: “mission” 81, “absent” 17, “aye” 13, “present” 7, “no” 2; free speech and civil liberties: “absent” 20, “no” 18, “mission” 11, “aye” 10, “present” 1; religious freedom: “aye” 40, “mission” 35, “no” 30, “absent” 13, “abstain” 7, “secret” 1; marriage and family: “mission” 102, “no” 81, “absent” 28, “aye” 19, “present” 5; surrogacy and embryology: “present” 24, “mission” 20, “no” 12, “abstain” 7, “aye” 4, “absent” 2; prostitution and trafficking: “no” 22, “mission” 18, “absent” 10, “aye” 1; organ donation: “absent” 22, “aye” 1.
+Recorded positions (1744): “mission” 727, “no” 513, “aye” 232, “absent” 186, “present” 46, “abstain” 37, “secret” 3.
+By area (every vote): abortion: “present” 8, “mission” 5, “absent” 3; assisted dying: “mission” 139, “no” 139, “aye” 43, “absent” 13, “present” 2; gender medicine and children: “aye” 1; sex-based rights: “mission” 351, “no” 209, “aye” 102, “absent” 64, “abstain” 23, “secret” 2; parental rights and education: “mission” 81, “absent” 17, “aye” 13, “present” 7, “no” 2; free speech and civil liberties: “absent” 20, “no” 18, “mission” 11, “aye” 10, “present” 1; religious freedom: “aye” 40, “mission” 35, “no” 30, “absent” 13, “abstain” 7, “secret” 1; marriage and family: “mission” 102, “no” 81, “absent” 28, “aye” 19, “present” 5; surrogacy and embryology: “present” 24, “mission” 20, “no” 12, “abstain” 7, “aye” 4, “absent” 2; prostitution and trafficking: “no” 22, “mission” 18, “absent” 10, “aye” 1; organ donation: “absent” 22, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 745 vote(s): with their party's majority 742, against it 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -55,7 +55,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | present | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-1567 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1724 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -66,9 +66,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 254 of 5484 recorded vote(s) (2877 absent, 1714 excused or on leave, 639 present, not voting), 2025-12-02 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 247 of 5176 recorded vote(s) (2611 absent, 1679 excused or on leave, 639 present, not voting), 2025-12-17 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

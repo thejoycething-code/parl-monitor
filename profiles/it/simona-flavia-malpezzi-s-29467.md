@@ -18,10 +18,6 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
-- PD: 27 March 2018 to 1 May 2018 (the Senate's group spells)
-- PD: 2 May 2018 to 12 February 2020 (the Senate's group spells)
-- PD: 13 February 2020 to 24 March 2021 (the Senate's group spells)
-- PD: 25 March 2021 to 12 October 2022 (the Senate's group spells)
 - PD-IDP: 18 October 2022 to 27 March 2023 (the Senate's group spells)
 - PD-IDP: 28 March 2023 to now (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 20 November 2018, last 25 November 2026); PD (first 29 April 2019, last 27 October 2021).
@@ -62,9 +58,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 393 of 773 recorded vote(s) (259 excused or on leave, 121 present, not voting), 2025-12-03 to 2026-11-25.
+- **Plenary votes** (derived): cast a vote in 391 of 762 recorded vote(s) (250 excused or on leave, 121 present, not voting), 2025-12-17 to 2026-11-25.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

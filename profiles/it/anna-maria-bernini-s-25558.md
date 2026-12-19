@@ -15,9 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 19 March 2013 to 24 November 2013 (the Senate's group spells)
-- FI-PdL XVII: 25 November 2013 to 22 March 2018 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 19 June 2013, last 11 October 2013); FI-PdL XVII (first 19 March 2014, last 21 December 2017); FI-BP-PPE (first 27 November 2018, last 26 November 2026); FI-BP (first 29 April 2019, last 27 October 2021).
 
@@ -56,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 64 of 791 recorded vote(s) (727 excused or on leave), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 55 of 780 recorded vote(s) (725 excused or on leave), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

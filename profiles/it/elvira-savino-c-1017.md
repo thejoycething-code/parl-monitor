@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1477)
+## Votes on our ground (367)
 
-Recorded positions (1477): “absent” 574, “aye” 452, “no” 265, “secret” 160, “abstain” 26.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 153, “absent” 126, “aye” 66, “no” 60, “abstain” 9; sex-based rights: “aye” 253, “absent” 230, “no” 128, “abstain” 6, “secret” 5; parental rights and education: “absent” 20, “aye” 3; free speech and civil liberties: “absent” 18, “no” 8, “aye” 5; religious freedom: “absent” 61, “aye” 31, “no” 13, “abstain” 3, “secret” 1; marriage and family: “aye” 75, “absent” 40, “no” 26, “abstain” 7; surrogacy and embryology: “absent” 24; prostitution and trafficking: “absent” 30, “no” 26, “aye” 15, “abstain” 1, “secret” 1; organ donation: “absent” 25, “aye” 1.
+Recorded positions (367): “aye” 218, “absent” 106, “no” 33, “abstain” 5, “secret” 5.
+By area (every vote): sex-based rights: “aye” 177, “absent” 77, “no” 33, “secret” 5, “abstain” 4; religious freedom: “aye” 7, “absent” 1; marriage and family: “aye” 29, “absent” 28, “abstain” 1; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 251 vote(s): with their party's majority 249, against it 2.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | absent | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | absent | FI (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

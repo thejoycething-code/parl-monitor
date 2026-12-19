@@ -15,7 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FI-BP-PPE: 18 October 2022 to 7 November 2022 (the Senate's group spells)
 - FI-BP-PPE: 8 November 2022 to 30 March 2026 (the Senate's group spells)
 - FI-BP-PPE: 31 March 2026 to now (the Senate's group spells)
@@ -63,9 +62,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 573 of 753 recorded vote(s) (140 excused or on leave, 40 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 571 of 742 recorded vote(s) (131 excused or on leave, 40 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

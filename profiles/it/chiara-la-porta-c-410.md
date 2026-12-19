@@ -62,12 +62,6 @@ The latest 20:
 
 349 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 39 of 80 recorded vote(s) (41 absent), 2025-12-02 to 2025-12-03.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
-
 ## Notes
 
 - Party: The group the vote record names at each vote; the Senate's group spells where dati.senato.it gives them.

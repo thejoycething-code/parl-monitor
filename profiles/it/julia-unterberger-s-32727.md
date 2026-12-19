@@ -19,7 +19,6 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## Party history
 
-- Aut (SVP-PATT, UV): 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Aut (SVP-PATT, Cb): 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: Aut (SVP-PATT, Cb) (first 27 November 2018, last 26 November 2026); Aut (SVP-PATT, UV) (first 17 July 2019, last 27 October 2021).
 
@@ -65,9 +64,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 672 of 779 recorded vote(s) (39 excused or on leave, 68 present, not voting), 2025-12-03 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 663 of 768 recorded vote(s) (37 excused or on leave, 68 present, not voting), 2025-12-17 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-02. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

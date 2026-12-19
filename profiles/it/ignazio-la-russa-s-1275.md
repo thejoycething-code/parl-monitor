@@ -15,7 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- FdI: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - FdI: 18 October 2022 to now (the Senate's group spells)
 - Recorded at votes in the store: FdI (first 27 November 2018, last 13 September 2022).
 

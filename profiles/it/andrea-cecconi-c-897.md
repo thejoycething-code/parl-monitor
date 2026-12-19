@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “no” 412, “aye” 382, “absent” 249, “abstain” 96, “secret” 5.
-By area (every vote): assisted dying: “no” 77, “absent” 74, “aye” 37, “abstain” 2; sex-based rights: “no” 253, “aye” 173, “absent” 118, “abstain” 38, “secret” 5; parental rights and education: “aye” 15, “absent” 3, “abstain” 2; free speech and civil liberties: “aye” 13, “abstain” 9, “absent” 2, “no” 1; religious freedom: “absent” 40, “aye” 37, “abstain” 16, “no” 6; marriage and family: “no” 64, “aye” 59, “abstain” 22, “absent” 3; surrogacy and embryology: “aye” 12, “abstain” 7, “no” 5; prostitution and trafficking: “aye” 20, “absent” 6, “no” 2; organ donation: “aye” 16, “no” 4, “absent” 3.
+Recorded positions (367): “no” 252, “aye” 73, “absent” 36, “secret” 5, “abstain” 1.
+By area (every vote): sex-based rights: “no” 211, “aye” 46, “absent” 33, “secret” 5, “abstain” 1; religious freedom: “aye” 7, “absent” 1; marriage and family: “no” 41, “aye” 15, “absent” 2; prostitution and trafficking: “aye” 5.
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 4 Nov 2020 | no | MISTO (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | no | MISTO (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

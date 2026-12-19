@@ -17,10 +17,10 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021).
 
-## Votes on our ground (1144)
+## Votes on our ground (367)
 
-Recorded positions (1144): “no” 482, “absent” 314, “aye” 245, “mission” 65, “abstain” 36, “secret” 2.
-By area (every vote): assisted dying: “no” 99, “absent” 57, “aye” 34; sex-based rights: “no” 213, “absent” 167, “aye” 115, “mission” 65, “abstain” 25, “secret” 2; parental rights and education: “aye” 19, “no” 1; free speech and civil liberties: “no” 18, “aye” 7; religious freedom: “absent” 77, “aye” 14, “abstain” 7, “no” 1; marriage and family: “no” 101, “aye” 38, “absent” 9; surrogacy and embryology: “no” 15, “aye” 5, “abstain” 4; prostitution and trafficking: “no” 22, “aye” 6; organ donation: “no” 12, “aye” 7, “absent” 4.
+Recorded positions (367): “absent” 149, “aye” 83, “mission” 65, “no” 44, “abstain” 25, “secret” 1.
+By area (every vote): sex-based rights: “absent” 141, “mission” 65, “aye” 57, “abstain” 25, “no” 7, “secret” 1; religious freedom: “aye” 8; marriage and family: “no” 37, “aye” 13, “absent” 8; prostitution and trafficking: “aye” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 127, against it 0.
 
 The latest 20:
@@ -48,7 +48,7 @@ The latest 20:
 | 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 | 4 Nov 2020 | mission | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
 
-1124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

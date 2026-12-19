@@ -33,13 +33,13 @@ Life
 
 ### 🔒 Background / Context
 
-What: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita. Who: Popolare. The decision lies with the Camera dei deputati. Where it stands: da assegn. a commis. (last recorded event: 2026-11-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
+What: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita. Who: Popolare. The decision lies with the Camera dei deputati. Where it stands: assegnato (no esame) (last recorded event: 2026-11-16). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
 Path to victory: 213 with us, 137 against, 542 undecided or with no record (Camera dei deputati). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita (19/S.2101)
 - Who: Popolare; Camera dei deputati
-- Stage: da assegn. a commis. (2026-11-16)
+- Stage: assegnato (no esame) (2026-11-16)
 - Next date: none published
 - 5CA summary: 213 with us, 137 against, 542 undecided or with no record (Camera dei deputati).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
@@ -97,7 +97,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 857; al
 
 ### 🔒 What is happening that we are responding to?
 
-2026-11-16: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita, stage 'da assegn. a commis.'.
+2026-11-16: Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita, stage 'assegnato (no esame)'.
 [CAMPAIGNER: the storytelling line, once CitizenGO's position on this bill is confirmed]
 
 ### ✏️ What is the key point of injustice that is at stake here?
@@ -177,3 +177,4 @@ Changelog:
 - 2026-11-28 tools/country_briefs.py drafted every cell
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
 - 2026-12-15 tools/country_briefs.py refreshed by the builder
+- 2026-12-19 tools/country_briefs.py refreshed by the builder
