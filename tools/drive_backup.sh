@@ -5,10 +5,13 @@
 #   tools/drive_backup.sh             settle on the NAS, then back up to Drive
 #   tools/drive_backup.sh --dry-run   say what it would do; change nothing
 #
-# 1. Settle: any pack clips folder (data/packs/<pack>/clips/, gitignored) or
-#    video-studio folder that is still a real folder on this laptop is copied
-#    to the NAS, checked (same file count and bytes), removed here and
-#    replaced by a link to the NAS copy, so tools and Blender keep their paths.
+# 1. Settle: any pack clips folder (data/packs/<pack>/clips/, gitignored)
+#    that is still a real folder on this laptop is copied to the NAS, checked
+#    (same file count and bytes), removed here and replaced by a link to the
+#    NAS copy, so the pack tools keep their paths.
+#    video-studio stays a real folder here (the working copy: it holds
+#    symlinks, a Python venv and node_modules, which the NAS share cannot
+#    store) and is copied to the NAS without them (copy only, never a link).
 # 2. Back up: the NAS copies go to the work Drive's backup folder (copy only:
 #    a file deleted on the NAS stays in the backup).
 # 3. Trim: while the backup is over DRIVE_BACKUP_CAP_GB (default 700, decimal
@@ -46,7 +49,7 @@ settle() {  # settle LOCAL NAS_COPY
   echo "== settle $here -> $there"
   [ -n "$DRY" ] && return 0
   mkdir -p "$there"
-  rsync -rlt "$here/" "$there/"
+  rsync -rlt --delete "$here/" "$there/"   # mirror: drop leftovers of a dropped copy
   if [ "$(count_bytes "$here")" != "$(count_bytes "$there")" ]; then
     echo "   copy differs from $here; left it in place" >&2; return 1
   fi
@@ -56,7 +59,13 @@ settle() {  # settle LOCAL NAS_COPY
 for clips in data/packs/*/clips; do
   settle "$clips" "$NAS/pack-clips/$(basename "$(dirname "$clips")")"
 done
-settle "$STUDIO" "$NAS/video-studio"
+# video-studio: copy (never move) to the NAS, without what the share cannot
+# hold or what can be rebuilt.
+STUDIO_EXCLUDES=(--exclude '.DS_Store' --exclude '.venv*' --exclude 'node_modules' --exclude '.claude/skills')
+if [ -d "$STUDIO" ] && [ ! -L "$STUDIO" ]; then
+  echo "== copy $STUDIO -> $NAS/video-studio"
+  rsync -rt $DRY --stats "${STUDIO_EXCLUDES[@]}" "$STUDIO/" "$NAS/video-studio/" | grep -E 'files transferred' || true
+fi
 
 [ -n "$DRY" ] || mkdir -p "$DEST/pack-clips"
 for pack in "$NAS"/pack-clips/*/; do
@@ -65,7 +74,7 @@ for pack in "$NAS"/pack-clips/*/; do
   rsync -rt $DRY --stats "$NAS/pack-clips/$pack/" "$DEST/pack-clips/$pack/" | grep -E 'files transferred' || true
 done
 echo "== backup video-studio"
-rsync -rt $DRY --stats --exclude '.DS_Store' "$NAS/video-studio/" "$DEST/video-studio/" | grep -E 'files transferred' || true
+rsync -rt $DRY --stats "${STUDIO_EXCLUDES[@]}" "$NAS/video-studio/" "$DEST/video-studio/" | grep -E 'files transferred' || true
 
 [ -d "$DEST" ] || exit 0
 bytes_of() { count_bytes "$1" | awk '{print $2}'; }  # logical sizes: cloud-only files take no local blocks
