@@ -66,5 +66,26 @@ class StepTests(unittest.TestCase):
                                  "Comisión de Hacienda del Senado, informe, boletín 18524-05", "Macaya", "member")])
 
 
+    def test_given_names_printed_first(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        cl.cs.ensure_schema(conn, "cl")
+        roll = cl.Roll(conn)
+        roll.cache[("camara", "2026-07")] = [("D-1", "Sebastián Cristoffanini Medina", "Masculino", "IND")]
+        client = mock.Mock()
+        client.get_json.return_value = {"results": {"bindings": [{
+            "d": {"value": "x/710720"}, "date": {"value": "2026-07-20"},
+            "who": {"value": "x/camara-de-diputados"}, "com": {"value": "x/comision-de-familia"}}]}}
+        client.get_bytes.return_value = REPORT.replace(
+            "La Diputada Bello realizó algunas apreciaciones sobre la ley SBAP.".encode("utf-8"),
+            "El diputado Sebastián Cristoffanini señaló que el aborto no es salud.".encode("utf-8"))
+        run = cl.cs.Run("cl", conn, client, "2026-12-19", "2026-01-01", drain.Budget(600),
+                        cl.cs.load_taxonomies("cl"), log=lambda *a: None)
+        run.until = "2026-12-12"
+        with mock.patch.object(cl, "Roll", return_value=roll):
+            cl.committees(run)
+        self.assertIn(("Sebastián Cristoffanini Medina", "D-1", "IND"), conn.execute(
+            "SELECT speaker, person_id, party FROM cl_speeches").fetchall())
+
+
 if __name__ == "__main__":
     unittest.main()

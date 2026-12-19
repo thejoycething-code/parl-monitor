@@ -597,7 +597,12 @@ def committees(run):
         for j, t in enumerate(said, 1):
             chars += len(t["text"])
             house = t["house"]
-            hit = resolve(t["name"], "", roll.near(house, date), t["woman"])
+            # 'Macaya' / 'Sebastián Cristoffanini': the given names first, where printed
+            words, people, hit = t["name"].split(), roll.near(house, date), None
+            for k in range(len(words)):
+                hit = resolve(" ".join(words[k:]), " ".join(words[:k]), people, t["woman"])
+                if hit:
+                    break
             named += hit is not None
             m = cs.classify_speech(run.taxes, t["text"], about)
             if not m:
