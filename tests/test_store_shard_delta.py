@@ -61,7 +61,7 @@ class DeltaTests(unittest.TestCase):
         self.change("UPDATE it_votes SET vote='no' WHERE id=3")
         delta = self.roundtrip("it")
         conn = sqlite3.connect(delta)
-        n = conn.execute("SELECT ins FROM _delta_tables").fetchall()
+        n = conn.execute("SELECT ins FROM _sd_tables").fetchall()
         rows = conn.execute("SELECT COUNT(*) FROM " + n[0][0]).fetchone()[0]
         conn.close()
         self.assertEqual(rows, 1)

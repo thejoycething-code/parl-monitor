@@ -567,14 +567,14 @@ def make_delta(base, new, dest):
         if _schema_rows(conn, "b") != _schema_rows(conn, "n"):
             return False
         conn.execute("BEGIN")
-        conn.execute("CREATE TABLE _delta_meta (k TEXT PRIMARY KEY, v TEXT)")
-        conn.execute("CREATE TABLE _delta_tables (name TEXT PRIMARY KEY, ins TEXT, del TEXT)")
-        conn.execute("CREATE TABLE _delta_seq (name TEXT PRIMARY KEY, seq INTEGER)")
-        conn.executemany("INSERT INTO _delta_meta VALUES (?, ?)", [
+        conn.execute("CREATE TABLE _sd_meta (k TEXT PRIMARY KEY, v TEXT)")
+        conn.execute("CREATE TABLE _sd_tables (name TEXT PRIMARY KEY, ins TEXT, del TEXT)")
+        conn.execute("CREATE TABLE _sd_seq (name TEXT PRIMARY KEY, seq INTEGER)")
+        conn.executemany("INSERT INTO _sd_meta VALUES (?, ?)", [
             ("format", DELTA_FORMAT),
             ("user_version", str(conn.execute("PRAGMA n.user_version").fetchone()[0]))])
         try:
-            conn.execute("INSERT INTO _delta_seq SELECT name, seq FROM n.sqlite_sequence")
+            conn.execute("INSERT INTO _sd_seq SELECT name, seq FROM n.sqlite_sequence")
         except sqlite3.Error:
             pass
         for i, (table, sql) in enumerate(_tables(conn, "n")):
@@ -611,7 +611,7 @@ def make_delta(base, new, dest):
             n_ins = conn.execute("SELECT COUNT(*) FROM {0}".format(ins)).fetchone()[0]
             n_del = conn.execute("SELECT COUNT(*) FROM {0}".format(dele)).fetchone()[0]
             if n_ins or n_del:
-                conn.execute("INSERT INTO _delta_tables VALUES (?, ?, ?)", (table, ins, dele))
+                conn.execute("INSERT INTO _sd_tables VALUES (?, ?, ?)", (table, ins, dele))
             else:
                 conn.execute("DROP TABLE {0}".format(ins))
                 conn.execute("DROP TABLE {0}".format(dele))
@@ -632,7 +632,7 @@ def apply_delta(path, delta):
     try:
         _fast(conn)
         conn.execute("ATTACH DATABASE ? AS d", (uri(delta, "ro"),))
-        meta = dict(conn.execute("SELECT k, v FROM d._delta_meta").fetchall())
+        meta = dict(conn.execute("SELECT k, v FROM d._sd_meta").fetchall())
         if meta.get("format") != DELTA_FORMAT:
             raise ValueError("delta format {0!r} not understood".format(meta.get("format")))
         conn.execute("BEGIN")
@@ -641,7 +641,7 @@ def apply_delta(path, delta):
         for name, _sql in triggers:
             conn.execute("DROP TRIGGER main.{0}".format(q(name)))
         for table, ins, dele in conn.execute(
-                "SELECT name, ins, del FROM d._delta_tables ORDER BY name").fetchall():
+                "SELECT name, ins, del FROM d._sd_tables ORDER BY name").fetchall():
             cols, has_rowid, _alias, _order = _columns(conn, "main", table)
             keys = _keys(conn, "main", table, has_rowid)
             kcs = ", ".join(_kc(j) for j in range(len(keys)))
@@ -656,7 +656,7 @@ def apply_delta(path, delta):
                 conn.execute("INSERT OR REPLACE INTO main.{t} ({c}) SELECT {c} FROM d.{i}".format(
                     t=q(table), i=q(ins), c=listing))
         try:
-            seqs = conn.execute("SELECT name, seq FROM d._delta_seq").fetchall()
+            seqs = conn.execute("SELECT name, seq FROM d._sd_seq").fetchall()
             conn.execute("DELETE FROM main.sqlite_sequence")
             conn.executemany("INSERT INTO main.sqlite_sequence (name, seq) VALUES (?, ?)", seqs)
         except sqlite3.Error:

@@ -1952,6 +1952,14 @@ conditional requests where they pay, four lanes, no empty publishes).
   unanswered two requests in a row (timeouts, connection errors) is closed for
   the run, as a refusing host is (`src/http.py` DOWN_TO_CLOSE_DAILY;
   `PM_DOWN_TO_CLOSE=N`, 0 for off). The weekly still waits them out.
+- **Delta shards** (19 December 2026): a changed store shard whose last full
+  upload (its base) is on the release goes up as ONE small delta against that
+  base (tools/store_shards.py make_delta/apply_delta; tools/db_state.py
+  try_delta), proved before upload by rebuilding the shard's exact bytes. A
+  pull fetches base + delta. Each publish remakes the delta from the base;
+  past 25% of the base, or on a schema change, the shard goes up whole and
+  becomes the new base. Measured on the Mini: nl, pl, it, hu changes of a
+  day were 26 MB of deltas against 600 MB whole. `SHARD_DELTAS=0` turns it off.
 
 ## Where files live (18 December 2026)
 
