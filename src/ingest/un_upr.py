@@ -89,7 +89,7 @@ def report_date(text):
 # sentence; failing that, the one named by the heading or sentence that
 # introduced its list. A sentence naming two statuses decides nothing.
 ANSWER = re.compile(r"(?m)^\s*(\d{2,3}\.\d{1,3})\.?\s+(Supported|Noted|Accepted|Partially supported|"
-                    r"Supported in part|Not supported|Already implemented)\b", re.I)
+                    r"Supported in part|Not supported|Already implemented)\b(?!\s*/)", re.I)
 ANSWER_STATUS = {"supported": "supported", "accepted": "supported", "already implemented": "supported",
                  "partially supported": "partly supported", "supported in part": "partly supported",
                  "noted": "noted", "not supported": "noted"}
@@ -150,8 +150,8 @@ SHORT_STATUS = {"not accepted": "noted", "not supported": "noted", "rejected": "
                 "accepted": "supported", "supported": "supported"}
 
 
-STATUS_LINE = re.compile(r"\s*(Approved|Accepted|Supported|Noted|Not accepted|Not supported|Rejected|"
-                         r"Partially (?:accepted|supported)|(?:Accepted|Supported) in part)\s*$", re.I)
+STATUS_START = re.compile(r"\s*(Approved|Accepted|Supported|Noted|Not accepted|Not supported|Rejected|"
+                          r"Partially (?:accepted|supported)|(?:Accepted|Supported) in part)(?:\s*$|\s+(?=[A-Z]))")
 
 
 def _split_forms(word):
@@ -182,17 +182,41 @@ def answers(text, prefix=None):
         for n, word in short:
             key = "{0}.{1}".format(prefix, int(n))
             found.setdefault(key, SHORT_STATUS.get(word.lower(), "partly supported"))
-    row = None                                   # a table whose status sits on its own line under
-    for line in text.splitlines():               # the recommendation (Kyrgyzstan, A/HRC/29/4/Add.1)
-        m = re.match(r"\s*" + re.escape(prefix) + r"\.(\d{1,3})\b", line)
+    # Table rows: one or more leading numbers ("135.6; 135.7 Noted"), maybe
+    # running over lines, with the status after them on the same line or on
+    # a line of its own under the recommendation's text (Kyrgyzstan
+    # A/HRC/29/4/Add.1, Latvia A/HRC/63/15/Add.1).
+    lead = re.compile(r"\s*((?:" + re.escape(prefix) + r"\.\d{1,3}\b[\s;,.]*(?:and\s+)?)+)(.*)$")
+    # A bare list closed by a full stop and followed by a status line is a
+    # list under a heading ("Accepted / 133.1, ..., 133.237. / Noted / ...",
+    # A/HRC/57/12/Add.1): the status after it heads the next list.
+    pending, open_list, closed = [], False, False
+    for line in text.splitlines():
+        m = lead.match(line)
         if m:
-            row = "{0}.{1}".format(prefix, int(m.group(1)))
-        alone = STATUS_LINE.match(line)
-        if alone and row:
-            st = _answer_status(alone.group(1))
-            if st and st != "ambiguous":
-                found.setdefault(row, st)
-            row = None
+            nums = _numbers(m.group(1), prefix)
+            pending = pending + nums if open_list else nums
+            rest = m.group(2)
+            open_list = not rest.strip()
+            closed = open_list and line.rstrip().endswith(".")
+            if re.match(r"\s*\w+\s*/", rest):    # "135.8 Supported/noted": split answers, left to the text
+                pending, open_list = [], False
+                continue
+            st = STATUS_START.match(rest)
+            if st:
+                for n in pending:
+                    found.setdefault(n, _answer_status(st.group(1)))
+                pending, open_list = [], False
+            continue
+        if not line.strip():
+            continue
+        st = STATUS_START.match(line)
+        if st and pending and not (open_list and closed):
+            for n in pending:
+                found.setdefault(n, _answer_status(st.group(1)))
+        if st:
+            pending = []
+        open_list = closed = False
     carried, current, last = {}, None, []
     for line in text.splitlines():               # a table row: number, maybe a state, status
         nums = _numbers(line, prefix)
@@ -200,7 +224,8 @@ def answers(text, prefix=None):
             st = _answer_status(line.split(nums[0].split(".")[1], 1)[-1])
             if st and st != "ambiguous":
                 found[nums[0]] = st
-    for unit in UNIT.split(text):
+    previous = ""
+    for previous, unit in zip([""] + UNIT.split(text), UNIT.split(text)):
         nums = _numbers(unit, prefix)
         st = _answer_status(unit)
         if st and st != "ambiguous" and THIS_SECTION.search(unit) and (
@@ -228,6 +253,8 @@ def answers(text, prefix=None):
                         for n in group:
                             found.setdefault(n, part)
                     pos = g.end()
+        elif st and not nums and re.fullmatch(r"\s*[IVX]+\.\s*", previous) and re.fullmatch(r"[A-Za-z ]{4,30}", unit.strip()):
+            current = st          # "III. Noted" (China, A/HRC/56/6/Add.1), split after the numeral
         elif st and not nums and RECOMMENDATION.search(unit) and (
                 re.match(r"\s*[IVX]+\.\s", unit) or re.search(r":\s*\d*\s*$", unit)
                 or (len(unit.strip()) <= 160 and not unit.rstrip().endswith("."))):

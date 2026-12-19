@@ -170,3 +170,20 @@ def test_row_numbers_clauses_approved_and_status_lines():
              "119.13  Refrain from adopting the bill (Canada)\nNoted\n")
     got = un_upr.answers(table, prefix="119")
     assert got["119.12"] == "supported" and got["119.13"] == "noted"
+
+
+def test_lists_over_lines_headings_and_lists_under_headings():
+    singapore = ("30.95; 30.96 \nSupported  \n30.109; 30.110; \n30.187; 30.255 \nSupported  \n"
+                 "30.111; 30.112 Noted Freedom of religion is guaranteed.\n135.8 x\n")
+    got = un_upr.answers(singapore, prefix="30")
+    assert {k: got[k] for k in ("30.95", "30.187", "30.255", "30.111")} == {
+        "30.95": "supported", "30.187": "supported", "30.255": "supported", "30.111": "noted"}
+    burkina = ("  Recommendations \n  Accepted \n 133.1, 133.2, \n133.3, 133.7. \n  Noted \n 133.8, 133.9. \n")
+    got = un_upr.answers(burkina, prefix="133")
+    assert got["133.1"] == got["133.7"] == "supported" and got["133.8"] == "noted"
+    china = ("14. 22.309: China will place emphasis on control.\n III. Noted \n"
+             "15. 22.1-22.3, 22.6: The date depends on conditions.\n17. 22.51: Decisions are made by countries.\n")
+    got = un_upr.answers(china, prefix="22")
+    assert got["22.2"] == got["22.6"] == got["22.51"] == "noted"
+    latvia = "135.8 Supported/noted Noted: Ratify the protocol. \nSupported: Maintain efforts.\n"
+    assert "135.8" not in un_upr.answers(latvia, prefix="135")
