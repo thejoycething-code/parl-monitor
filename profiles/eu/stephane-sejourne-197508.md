@@ -17,18 +17,19 @@ Group spells, as the source dates them: Renew (2 July 2019 to 11 January 2024).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (690)
+## Votes on our ground (1085)
 
-Recorded positions (690): “favor” 415, “against” 273, “abstention” 2.
-By area (every vote): abortion: “favor” 129, “against” 22; assisted dying: “favor” 1; sex-based rights: “favor” 91, “against” 85, “abstention” 1; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 147, “against” 134, “abstention” 1; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 31, “against” 10; organ donation: “against” 2, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 688 vote(s): with their party's majority 683, against it 5.
+Recorded positions (1085): “favor” 677, “against” 400, “abstention” 8.
+By area (every vote): abortion: “favor” 191, “against” 49, “abstention” 1; assisted dying: “favor” 6, “against” 3; conversion practices: “against” 2, “favor” 2; sex-based rights: “favor” 175, “against” 119, “abstention” 4; parental rights and education: “favor” 24, “against” 2; free speech and civil liberties: “favor” 349, “against” 240, “abstention” 7; religious freedom: “favor” 29, “against” 26, “abstention” 2; marriage and family: “against” 24, “favor” 23; surrogacy and embryology: “favor” 14, “against” 1; prostitution and trafficking: “favor” 49, “against” 12; organ donation: “favor” 6, “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1077 vote(s): with their party's majority 1068, against it 9.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Dec 2023 | favor | Renew (on the day, dated spells) | [Attempt of coup d’Etat in Guatemala - RC-B9-0526/2023 - § 5](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | free speech and civil liberties |
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
@@ -48,9 +49,8 @@ The latest 20:
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
 | 14 Dec 2023 | against | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
-| 14 Dec 2023 | favor | Renew (on the day, dated spells) | [REPORT on the proposal for a Council regulation on jurisdiction, applicable law, recognition of decisions and acceptance of authentic instr…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-12-14-RCV_EN.html) | marriage and family, tier 1 |
 
-670 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1065 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

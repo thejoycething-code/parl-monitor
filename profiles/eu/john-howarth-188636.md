@@ -17,13 +17,13 @@ Group spells, as the source dates them: S&D (30 June 2017 to 31 January 2020).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (32)
+## Votes on our ground (208)
 
-Recorded positions (32): “favor” 26, “against” 6.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 22, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+Recorded positions (208): “favor” 109, “against” 95, “abstention” 4.
+By area (every vote): abortion: “favor” 5, “against” 1; sex-based rights: “favor” 23, “against” 10; parental rights and education: “favor” 5; free speech and civil liberties: “favor” 86, “against” 83, “abstention” 4; religious freedom: “favor” 6; marriage and family: “favor” 4, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 204, against it 0.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Nov 2019 | favor | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 | 28 Nov 2019 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+188 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

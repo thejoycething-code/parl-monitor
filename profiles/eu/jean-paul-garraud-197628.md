@@ -21,13 +21,13 @@ Party spells, as the source dates them: Rassemblement national (RN) (16 July 202
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1619)
+## Votes on our ground (3640)
 
-Recorded positions (1619): “favor” 875, “against” 556, “abstention” 188.
-By area (every vote): abortion: “favor” 155, “against” 106, “abstention” 65; assisted dying: “against” 2, “favor” 2; conversion practices: “favor” 25, “against” 15, “abstention” 14; sex-based rights: “favor” 141, “against” 118, “abstention” 42; parental rights and education: “favor” 38, “abstention” 20, “against” 19; free speech and civil liberties: “favor” 604, “against” 347, “abstention” 105; religious freedom: “favor” 142, “against” 47, “abstention” 19; marriage and family: “favor” 30, “against” 13, “abstention” 1; surrogacy and embryology: “against” 3, “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 25, “against” 13, “abstention” 5; organ donation: “favor” 14, “against” 6, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1426 vote(s): with their party's majority 1340, against it 86.
+Recorded positions (3640): “favor” 1852, “against” 1280, “abstention” 508.
+By area (every vote): abortion: “favor” 345, “against” 303, “abstention” 157; assisted dying: “favor” 73, “against” 23, “abstention” 14; gender medicine and children: “against” 26, “abstention” 8, “favor” 5; conversion practices: “favor” 59, “against” 31, “abstention” 19; sex-based rights: “favor” 463, “against” 373, “abstention” 156; parental rights and education: “favor” 111, “against” 52, “abstention” 37; free speech and civil liberties: “favor” 1461, “against” 929, “abstention” 360; religious freedom: “favor” 344, “against” 179, “abstention” 71; marriage and family: “favor” 78, “against” 64, “abstention” 21; surrogacy and embryology: “against” 56, “favor” 53, “abstention” 18; prostitution and trafficking: “favor” 122, “against” 48, “abstention” 27; organ donation: “against” 62, “favor” 48, “abstention” 20.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3124 vote(s): with their party's majority 2961, against it 163.
 With us or against us, on the 95 recorded vote(s) with a verdict: with us 73, against us 22 (86 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,12 +55,14 @@ The latest 20:
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PfE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1599 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3620 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (15)
+## Questions on our ground (17)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 23 Sep 2025 | [‘Chat control’ regulation - risk of blanket surveillance of private communications in the proposal for a Regulation to prevent and combat c…](https://www.europarl.europa.eu/doceo/document/E-10-2025-003690_EN.html) | E-10-2025-003690 | written question | parental rights and education, free speech and civil liberties |
+| 18 Oct 2024 | [Financial support to Member States to protect themselves from uncontrolled immigration, Islamist terrorism and cross-border crime](https://www.europarl.europa.eu/doceo/document/E-10-2024-002170_EN.html) | E-10-2024-002170 | written question | free speech and civil liberties |
 | 22 Nov 2023 | [Islamist infiltration within the EU institutions](https://www.europarl.europa.eu/doceo/document/E-9-2023-003440_EN.html) | E-9-2023-003440 | written question | free speech and civil liberties |
 | 22 Nov 2023 | [Islamist infiltration within the Council](https://www.europarl.europa.eu/doceo/document/E-9-2023-003438_EN.html) | E-9-2023-003438 | written question | free speech and civil liberties |
 | 31 Oct 2023 | [Does the Commission recognise the link between immigration from outside Europe and recent Islamist attacks?](https://www.europarl.europa.eu/doceo/document/E-9-2023-003240_EN.html) | E-9-2023-003240 | written question | free speech and civil liberties |

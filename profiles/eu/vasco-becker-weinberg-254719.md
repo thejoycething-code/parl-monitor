@@ -18,20 +18,22 @@ Group spells, as the source dates them: PPE (26 March 2024 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (7 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (32)
+## Votes on our ground (101)
 
-Recorded positions (32): “against” 30, “favor” 2.
-By area (every vote): abortion: “against” 30; parental rights and education: “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 29, against it 3.
+Recorded positions (101): “against” 67, “favor” 34.
+By area (every vote): abortion: “against” 35, “favor” 4; sex-based rights: “favor” 1; parental rights and education: “favor” 1; free speech and civil liberties: “against” 27, “favor” 27; surrogacy and embryology: “against” 10, “favor” 4; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 101 vote(s): with their party's majority 97, against it 4.
 With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I - A9-0285/2023 - Mali…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Payment services in the internal market and amending Regulation (EU) No 1093/2010 ∗∗∗I - A9-0052/2024 - Marek Belka - Commission proposal a…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I ∗∗∗I - A9-0285/2023 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Payment services and electronic money services in the Internal Market ∗∗∗I - A9-0046/2024 - Ondřej Kovařík - Commission proposal and amendm…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Motion for a resolution (as a whole); on: Inclu…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital U; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital T; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
@@ -49,10 +51,8 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 11 - Am 9; on: Inclusion of the right t…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 11; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

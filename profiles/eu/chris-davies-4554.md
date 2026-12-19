@@ -17,13 +17,13 @@ Group spells, as the source dates them: ELDR (20 July 1999 to 19 July 2004); ALD
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (32)
+## Votes on our ground (58)
 
-Recorded positions (32): “favor” 26, “against” 6.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 22, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 31, against it 1.
+Recorded positions (58): “favor” 39, “against” 19.
+By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 22, “against” 2; prostitution and trafficking: “against” 13, “favor” 13.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 58 vote(s): with their party's majority 57, against it 1.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Nov 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 | 28 Nov 2019 | against | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+38 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

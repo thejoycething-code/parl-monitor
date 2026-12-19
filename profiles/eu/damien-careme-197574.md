@@ -21,13 +21,13 @@ Party spells, as the source dates them: La France Insoumise (LFI) (16 July 2024 
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (26 with, 53 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 4 of 7 earlier votes with; the column still follows the whole record.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1441)
+## Votes on our ground (3502)
 
-Recorded positions (1441): “favor” 796, “against” 577, “abstention” 68.
-By area (every vote): abortion: “favor” 243, “against” 73, “abstention” 6; assisted dying: “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 145, “against” 126, “abstention” 23; parental rights and education: “favor” 16, “against” 7, “abstention” 1; free speech and civil liberties: “favor” 389, “against” 366, “abstention” 54; religious freedom: “against” 100, “favor” 68, “abstention” 19; marriage and family: “against” 26, “favor” 17; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 24, “against” 17, “abstention” 2; organ donation: “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1373 vote(s): with their party's majority 1358, against it 15.
+Recorded positions (3502): “favor” 1877, “against” 1452, “abstention” 173.
+By area (every vote): abortion: “favor” 541, “against” 275, “abstention” 33; assisted dying: “against” 65, “favor” 38, “abstention” 4; gender medicine and children: “favor” 51, “against” 4; conversion practices: “against” 38, “favor” 16, “abstention” 3; sex-based rights: “favor” 531, “against” 426, “abstention” 55; parental rights and education: “against” 72, “favor” 67, “abstention” 7; free speech and civil liberties: “favor” 1234, “against” 1162, “abstention” 136; religious freedom: “against” 274, “favor” 253, “abstention” 38; marriage and family: “favor” 106, “against” 95, “abstention” 3; surrogacy and embryology: “favor” 88, “against” 54, “abstention” 2; prostitution and trafficking: “against” 111, “favor” 68, “abstention” 14; organ donation: “against” 66, “favor” 44.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3323 vote(s): with their party's majority 3249, against it 74.
 With us or against us, on the 87 recorded vote(s) with a verdict: with us 30, against us 57 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 7 Oct 2026 | abstention | The Left (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, après le point aw - Am 22; on: Recommendation on EU-…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 7 Oct 2026 | against | The Left (on the day, dated spells) | [Recommendation on EU-China political relations - A10-0237/2026 - Hilde Vautmans - § 1, point au/3: "ainsi qu’en mettant en œuvre une réform…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-10-07-RCV_EN.html) | free speech and civil liberties, religious freedom |
 
-1421 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3482 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

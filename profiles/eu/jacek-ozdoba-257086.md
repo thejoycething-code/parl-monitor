@@ -21,13 +21,13 @@ Party spells, as the source dates them: Sovereign Poland (SP) (16 July 2024 to 1
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: NOT A CHAMPION: ++ needs 3 speeches, questions or motions/bills of their own on our side; this member has 0, so +; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group); with us AGAINST their group on ePrivacy derogation: final rejection proposal (Rule 68(4)) (28 of 58 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (930)
+## Votes on our ground (2305)
 
-Recorded positions (930): “favor” 467, “against” 396, “abstention” 67.
-By area (every vote): abortion: “against” 120, “favor” 59, “abstention” 21; assisted dying: “abstention” 1, “favor” 1; conversion practices: “against” 43, “favor” 6, “abstention” 3; sex-based rights: “favor” 66, “against” 63, “abstention” 20; parental rights and education: “against” 62, “favor” 16, “abstention” 4; free speech and civil liberties: “favor” 360, “against” 285, “abstention” 50; religious freedom: “favor” 121, “against” 70, “abstention” 18; marriage and family: “against” 8, “favor” 7; surrogacy and embryology: “favor” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 17, “abstention” 4, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 862 vote(s): with their party's majority 826, against it 36.
+Recorded positions (2305): “favor” 1160, “against” 960, “abstention” 185.
+By area (every vote): abortion: “against” 302, “favor” 226, “abstention” 50; assisted dying: “favor” 37, “against” 26, “abstention” 9; gender medicine and children: “against” 47, “favor” 4, “abstention” 3; conversion practices: “against” 53, “favor” 38, “abstention” 7; sex-based rights: “against” 347, “favor” 322, “abstention” 63; parental rights and education: “against” 77, “favor” 58, “abstention” 9; free speech and civil liberties: “favor” 939, “against” 718, “abstention” 144; religious freedom: “favor” 262, “against” 193, “abstention” 46; marriage and family: “against” 71, “favor” 27, “abstention” 5; surrogacy and embryology: “against” 63, “favor” 21, “abstention” 5; prostitution and trafficking: “favor” 74, “against” 28, “abstention” 4; organ donation: “favor” 17, “abstention” 4, “against” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2117 vote(s): with their party's majority 2037, against it 80.
 With us or against us, on the 91 recorded vote(s) with a verdict: with us 75, against us 16 (81 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-910 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2285 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 4 Mar 2025 | [Freedom of speech and the Commission’s actions against the X platform](https://www.europarl.europa.eu/doceo/document/E-10-2025-000900_EN.html) | E-10-2025-000900 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

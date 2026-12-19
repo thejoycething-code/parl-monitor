@@ -20,13 +20,13 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (2 July 2
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (5 with, 5 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (727)
+## Votes on our ground (1427)
 
-Recorded positions (727): “favor” 415, “against” 289, “abstention” 23.
-By area (every vote): abortion: “favor” 109, “against” 35; sex-based rights: “favor” 98, “against” 77, “abstention” 12; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 171, “against” 167, “abstention” 10; religious freedom: “against” 3, “favor” 3; surrogacy and embryology: “abstention” 1, “favor” 1; prostitution and trafficking: “favor” 32, “against” 9.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 704 vote(s): with their party's majority 671, against it 33.
+Recorded positions (1427): “favor” 839, “against” 549, “abstention” 39.
+By area (every vote): abortion: “favor” 218, “against” 114, “abstention” 4; assisted dying: “against” 21, “favor” 8, “abstention” 3; conversion practices: “favor” 4, “against” 2; sex-based rights: “favor” 213, “against” 153, “abstention” 17; parental rights and education: “favor” 29, “against” 20, “abstention” 3; free speech and civil liberties: “favor” 513, “against” 392, “abstention” 25; religious freedom: “against” 39, “favor” 38, “abstention” 4; marriage and family: “against” 45, “favor” 20, “abstention” 4; surrogacy and embryology: “against” 29, “favor” 18, “abstention” 5; prostitution and trafficking: “favor” 50, “against” 30, “abstention” 3; organ donation: “favor” 55, “against” 46, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1388 vote(s): with their party's majority 1290, against it 98.
 With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/1: ‘Urges the Member States to fully decrim…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-707 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1407 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (5)
 

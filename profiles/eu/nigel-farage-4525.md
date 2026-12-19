@@ -17,15 +17,15 @@ Group spells, as the source dates them: EDD (20 July 1999 to 19 July 2004); IND/
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (19)
+## Votes on our ground (68)
 
-Recorded positions (19): “abstention” 13, “against” 5, “favor” 1.
-By area (every vote): free speech and civil liberties: “abstention” 13, “against” 5, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Recorded positions (68): “abstention” 33, “against” 32, “favor” 3.
+By area (every vote): abortion: “abstention” 4, “against” 1; sex-based rights: “against” 14, “abstention” 9; parental rights and education: “abstention” 4, “against” 1; free speech and civil liberties: “abstention” 20, “against” 14, “favor” 3; religious freedom: “abstention” 4, “against” 1; marriage and family: “against” 1; prostitution and trafficking: “abstention” 8, “against” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 19, against it 7.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,9 @@ Every vote:
 | 10 Oct 2019 | against | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | against | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | against | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 12 Mar 2019 | against | EFDD (on the day, dated spells) | [State of EU-Russia political relations - A8-0073/2019 - Sandra Kalniete - Vote: résolution AFET 12/03/2019 13:01:58.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-12-RCV_EN.html) | free speech and civil liberties |
+
+48 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

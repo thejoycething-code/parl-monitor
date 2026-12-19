@@ -20,19 +20,26 @@ Party spells, as the source dates them: Partit Nazzjonalista (PN) (16 July 2024 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (384)
+## Votes on our ground (776)
 
-Recorded positions (384): “favor” 210, “against” 171, “abstention” 3.
-By area (every vote): abortion: “favor” 68, “against” 53, “abstention” 1; sex-based rights: “against” 67, “favor” 47, “abstention” 2; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 64, “against” 39; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 29, “against” 11.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 381 vote(s): with their party's majority 358, against it 23.
+Recorded positions (776): “favor” 438, “against” 334, “abstention” 4.
+By area (every vote): abortion: “favor” 94, “against” 61, “abstention” 1; assisted dying: “against” 1, “favor” 1; sex-based rights: “favor” 107, “against” 102, “abstention” 2; parental rights and education: “favor” 15, “against” 5; free speech and civil liberties: “favor” 191, “against” 164, “abstention” 1; religious freedom: “favor” 35, “against” 8; marriage and family: “favor” 6, “against” 4; surrogacy and embryology: “favor” 5, “against” 1; prostitution and trafficking: “favor” 68, “against” 22.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 772 vote(s): with their party's majority 719, against it 53.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Dec 2021 | favor | PPE (on the day, dated spells) | [MeToo and harassment - the consequences for the EU institutions - B9-0587/2021 - Proposal for a resolution (whole text)](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-16-RCV_EN.html) | sex-based rights |
+| 16 Dec 2021 | favor | PPE (on the day, dated spells) | [MeToo and harassment - the consequences for the EU institutions - B9-0587/2021 - § 8, point b](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-16-RCV_EN.html) | sex-based rights |
+| 15 Dec 2021 | favor | PPE (on the day, dated spells) | [Equality between women and men in the European Union in 2018-2020 - A9-0315/2021 - Sandra Pereira - Proposal for a resolution (whole text](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-15-RCV_EN.html) | abortion, sex-based rights, prostitution and trafficking |
+| 15 Dec 2021 | favor | PPE (on the day, dated spells) | [Digital Markets Act - A9-0332/2021 - Andreas Schwab - Commission proposal](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-15-RCV_EN.html) | free speech and civil liberties |
 | 14 Dec 2021 | favor | PPE (on the day, dated spells) | [Combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrionidi, Sylwia Spurek - Proposal for a resolution (wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | sex-based rights, tier 2 |
+| 14 Dec 2021 | favor | PPE (on the day, dated spells) | [Equality between women and men in the European Union in 2018-2020 - A9-0315/2021 - Sandra Pereira - § 1/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | abortion, sex-based rights, prostitution and trafficking |
+| 14 Dec 2021 | favor | PPE (on the day, dated spells) | [Digital Markets Act - A9-0332/2021 - Andreas Schwab - Amendments by the committee responsible - block vote - Am 1-21 24-79 81-103 105-109 1…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Dec 2021 | favor | PPE (on the day, dated spells) | [Equality between women and men in the European Union in 2018-2020 - A9-0315/2021 - Sandra Pereira - § 1 - Am 3](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | abortion, sex-based rights, prostitution and trafficking |
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
@@ -45,15 +52,8 @@ The latest 20:
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
-| 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
-| 13 Dec 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
-| 13 Dec 2021 | against | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Nov 2021 | against | PPE (on the day, dated spells) | [The first anniversary of the de facto abortion ban in Poland - B9-0543/2021 - § 11 - Am 5](https://www.europarl.europa.eu/doceo/document/PV-10-2021-11-11-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | against | PPE (on the day, dated spells) | [The state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Motion for a resolution (as a whole)](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | against | PPE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital U/2](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | against | PPE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital U/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
 
-364 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+756 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

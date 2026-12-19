@@ -17,19 +17,22 @@ Group spells, as the source dates them: Verts/ALE (14 July 2009 to 15 December 2
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (324)
+## Votes on our ground (714)
 
-Recorded positions (324): “favor” 190, “against” 128, “abstention” 6.
-By area (every vote): abortion: “favor” 44, “against” 8, “abstention” 1; sex-based rights: “against” 74, “favor” 51, “abstention” 3; parental rights and education: “against” 1; free speech and civil liberties: “favor” 71, “against” 31, “abstention” 1; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 23, “against” 13, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 318 vote(s): with their party's majority 316, against it 2.
+Recorded positions (714): “favor” 441, “against” 233, “abstention” 40.
+By area (every vote): abortion: “favor” 67, “against” 14, “abstention” 2; assisted dying: “favor” 2; sex-based rights: “favor” 119, “against” 96, “abstention” 4; parental rights and education: “favor” 12, “against” 2; free speech and civil liberties: “favor” 231, “against” 96, “abstention” 32; religious freedom: “favor” 22, “against” 14, “abstention” 2; marriage and family: “favor” 7, “against” 2, “abstention” 1; surrogacy and embryology: “favor” 5; prostitution and trafficking: “favor” 49, “against” 29, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 674 vote(s): with their party's majority 667, against it 7.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 14 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [Combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrionidi, Sylwia Spurek - Proposal for a resolution (wh…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | sex-based rights, tier 2 |
+| 14 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [Equality between women and men in the European Union in 2018-2020 - A9-0315/2021 - Sandra Pereira - § 1/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | abortion, sex-based rights, prostitution and trafficking |
+| 14 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [Digital Markets Act - A9-0332/2021 - Andreas Schwab - Amendments by the committee responsible - block vote - Am 1-21 24-79 81-103 105-109 1…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Dec 2021 | against | Verts/ALE (on the day, dated spells) | [Equality between women and men in the European Union in 2018-2020 - A9-0315/2021 - Sandra Pereira - § 1 - Am 3](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-14-RCV_EN.html) | abortion, sex-based rights, prostitution and trafficking |
 | 13 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
@@ -44,13 +47,10 @@ The latest 20:
 | 13 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | favor | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
 | 13 Dec 2021 | against | Verts/ALE (on the day, dated spells) | [REPORT with recommendations to the Commission on combating gender-based violence: cyberviolence - A9-0338/2021 - Elissavet Vozemberg-Vrioni…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-12-13-RCV_EN.html) | sex-based rights, tier 2 |
-| 7 Oct 2021 | favor | Verts/ALE (on the day, dated spells) | [The state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Motion for a resolution (as a whole)](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | favor | Verts/ALE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital U/2](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | favor | Verts/ALE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital U/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | favor | Verts/ALE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital F/3](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
-| 7 Oct 2021 | favor | Verts/ALE (on the day, dated spells) | [JOINT MOTION FOR A RESOLUTION on the state law relating to abortion in Texas, USA - RC-B9-0490/2021 - Recital F/2](https://www.europarl.europa.eu/doceo/document/PV-10-2021-10-07-RCV_EN.html) | abortion, tier 1 |
+| 25 Nov 2021 | favor | Verts/ALE (on the day, dated spells) | [Introduction of a European social security pass for improving the digital enforcement of social security rights and fair mobility - B9-0551…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-11-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Nov 2021 | favor | Verts/ALE (on the day, dated spells) | [Situation in Somalia - RC-B9-0554/2021 - § 1/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-11-25-RCV_EN.html) | free speech and civil liberties |
 
-304 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+694 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

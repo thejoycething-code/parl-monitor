@@ -21,13 +21,13 @@ Party spells, as the source dates them: Bündnis Sahra Wagenknecht - Vernunft un
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (38 with, 38 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only; MIXED RECORD: with us on ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report; against us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3), Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2), Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Split evenly, so 0: read the acts, not the column; SHIFTING? their most recent vote (2026-09-17) went against us, after 5 of 9 earlier votes with; the column still follows the whole record; against us, defying their group, on SDG resolution (2026 High-Level Political Forum); against us, defying their group, on Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1017)
+## Votes on our ground (2249)
 
-Recorded positions (1017): “favor” 520, “abstention” 255, “against” 242.
-By area (every vote): abortion: “favor” 116, “abstention” 51, “against” 32; assisted dying: “abstention” 1, “against” 1, “favor” 1; conversion practices: “favor” 27, “abstention” 17, “against” 8; sex-based rights: “favor” 72, “abstention” 56, “against” 26; parental rights and education: “favor” 42, “abstention” 20, “against” 11; free speech and civil liberties: “favor” 387, “abstention” 211, “against” 196; religious freedom: “favor” 94, “against” 71, “abstention” 47; marriage and family: “favor” 8, “abstention” 3, “against” 3; surrogacy and embryology: “against” 1; prostitution and trafficking: “favor” 1; organ donation: “favor” 19, “against” 3, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 739 vote(s): with their party's majority 654, against it 85.
+Recorded positions (2249): “favor” 1029, “abstention” 667, “against” 553.
+By area (every vote): abortion: “favor” 248, “abstention” 140, “against” 110; assisted dying: “favor” 34, “abstention” 20, “against” 18; gender medicine and children: “favor” 27, “abstention” 25, “against” 3; conversion practices: “favor” 44, “abstention” 32, “against” 22; sex-based rights: “favor” 298, “abstention” 206, “against” 131; parental rights and education: “favor” 68, “abstention” 43, “against” 26; free speech and civil liberties: “favor” 812, “abstention” 585, “against” 465; religious freedom: “favor” 221, “against” 147, “abstention” 134; marriage and family: “favor” 54, “abstention” 32, “against” 17; surrogacy and embryology: “favor” 46, “abstention” 29, “against” 15; prostitution and trafficking: “against” 50, “favor” 33, “abstention” 26; organ donation: “favor” 19, “against” 3, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1544 vote(s): with their party's majority 1385, against it 159.
 With us or against us, on the 86 recorded vote(s) with a verdict: with us 43, against us 43 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,14 @@ The latest 20:
 | 25 Nov 2026 | against | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-997 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 30 Jul 2025 | [Impact of EU sanctions against individuals on democracy and freedom of speech](https://www.europarl.europa.eu/doceo/document/E-10-2025-003133_EN.html) | E-10-2025-003133 | written question | free speech and civil liberties |
+| 30 Jul 2025 | [Impact of EU sanctions against individuals on democracy and freedom of speech](https://www.europarl.europa.eu/doceo/document/E-10-2025-003132_EN.html) | E-10-2025-003132 | written question | free speech and civil liberties |
 
 ## Committees and groups (1)
 

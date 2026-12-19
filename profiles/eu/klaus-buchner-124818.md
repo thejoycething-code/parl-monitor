@@ -17,13 +17,13 @@ Group spells, as the source dates them: Verts/ALE (1 July 2014 to 15 July 2020).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (48)
+## Votes on our ground (288)
 
-Recorded positions (48): “favor” 28, “against” 17, “abstention” 3.
-By area (every vote): sex-based rights: “favor” 5, “against” 3; free speech and civil liberties: “favor” 23, “against” 14, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 41, against it 4.
+Recorded positions (288): “favor” 171, “against” 72, “abstention” 45.
+By area (every vote): abortion: “favor” 4, “against” 1; sex-based rights: “favor” 30, “against” 17, “abstention” 8; parental rights and education: “favor” 5, “against” 1; free speech and civil liberties: “favor” 109, “against” 48, “abstention” 36; religious freedom: “favor” 18, “against” 4; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “favor” 17, “against” 4, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 215, against it 27.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 16 Jan 2020 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on ongoing hearings under Article 7(1) of the TEU regarding Poland and Hungary - B9-0032/2020 - Am 2](https://www.europarl.europa.eu/doceo/document/PV-10-2020-01-16-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 16 Jan 2020 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on ongoing hearings under Article 7(1) of the TEU regarding Poland and Hungary - B9-0032/2020 - § 2](https://www.europarl.europa.eu/doceo/document/PV-10-2020-01-16-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+268 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 

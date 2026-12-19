@@ -17,13 +17,13 @@ Group spells, as the source dates them: PSE (20 July 1999 to 13 July 2009); S&D 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (32)
+## Votes on our ground (267)
 
-Recorded positions (32): “favor” 26, “against” 6.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 22, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+Recorded positions (267): “favor” 151, “against” 111, “abstention” 5.
+By area (every vote): abortion: “favor” 5, “against” 1; sex-based rights: “favor” 47, “against” 11; parental rights and education: “favor” 6; free speech and civil liberties: “against” 81, “favor” 77; religious freedom: “favor” 13, “against” 7; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “favor” 19, “against” 10, “abstention” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 256, against it 6.
 
 The latest 20:
 
@@ -50,7 +50,13 @@ The latest 20:
 | 28 Nov 2019 | favor | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 | 28 Nov 2019 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-12 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 6 Feb 2018 | [Freedom of speech in Cyprus - the Afrika newspaper case](https://www.europarl.europa.eu/doceo/document/P-8-2018-000702_EN.html) | P-8-2018-000702 | priority question | free speech and civil liberties |
 
 ## Notes
 

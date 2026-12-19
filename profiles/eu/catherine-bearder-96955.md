@@ -17,13 +17,13 @@ Group spells, as the source dates them: ALDE (14 July 2009 to 1 July 2019); Rene
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (24)
+## Votes on our ground (288)
 
-Recorded positions (24): “favor” 22, “against” 2.
-By area (every vote): free speech and civil liberties: “favor” 22, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 23, against it 1.
+Recorded positions (288): “favor” 163, “against” 125.
+By area (every vote): abortion: “favor” 5; sex-based rights: “favor” 44, “against” 5; parental rights and education: “favor” 6; free speech and civil liberties: “against” 103, “favor” 70; religious freedom: “against” 11, “favor” 11; marriage and family: “favor” 3, “against” 2; prostitution and trafficking: “favor” 44, “against” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 262, against it 26.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Oct 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+268 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

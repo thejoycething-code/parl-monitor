@@ -18,13 +18,13 @@ Group spells, as the source dates them: PPE (2 April 2024 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (5 with, 2 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (35)
+## Votes on our ground (105)
 
-Recorded positions (35): “against” 25, “abstention” 5, “favor” 5.
-By area (every vote): abortion: “against” 21, “abstention” 5, “favor” 2; parental rights and education: “favor” 1; free speech and civil liberties: “against” 4, “favor” 1; prostitution and trafficking: “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 28, against it 2.
+Recorded positions (105): “against” 62, “favor” 38, “abstention” 5.
+By area (every vote): abortion: “against” 26, “favor” 6, “abstention” 5; sex-based rights: “favor” 1; parental rights and education: “favor” 1; free speech and civil liberties: “against” 31, “favor” 29; surrogacy and embryology: “against” 10, “favor” 4; prostitution and trafficking: “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 100 vote(s): with their party's majority 97, against it 3.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -36,7 +36,9 @@ The latest 20:
 | 24 Apr 2024 | favor | PPE (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 8…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 24 Apr 2024 | against | PPE (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 8…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 24 Apr 2024 | against | PPE (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 1…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I - A9-0285/2023 - Mali…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Payment services in the internal market and amending Regulation (EU) No 1093/2010 ∗∗∗I - A9-0052/2024 - Marek Belka - Commission proposal a…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I ∗∗∗I - A9-0285/2023 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 23 Apr 2024 | favor | PPE (on the day, dated spells) | [Payment services and electronic money services in the Internal Market ∗∗∗I - A9-0046/2024 - Ondřej Kovařík - Commission proposal and amendm…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Motion for a resolution (as a whole); on: Inclu…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | abstention | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital U; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital T; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
@@ -49,10 +51,8 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 10; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Citations - Am 3; on: Inclusion of the right to…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 11 - Am 9; on: Inclusion of the right t…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+85 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

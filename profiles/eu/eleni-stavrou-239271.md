@@ -18,13 +18,13 @@ Group spells, as the source dates them: PPE (2 November 2022 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (1 with, 6 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (77)
+## Votes on our ground (235)
 
-Recorded positions (77): “against” 51, “favor” 22, “abstention” 4.
-By area (every vote): abortion: “against” 15, “favor” 12, “abstention” 4; assisted dying: “favor” 1; parental rights and education: “favor” 2; free speech and civil liberties: “against” 35, “favor” 5; surrogacy and embryology: “favor” 2, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 64, against it 9.
+Recorded positions (235): “against” 116, “favor” 114, “abstention” 5.
+By area (every vote): abortion: “favor” 28, “against” 22, “abstention” 5; assisted dying: “abstention” 1, “favor” 1; conversion practices: “against” 2, “abstention” 1, “favor” 1; sex-based rights: “favor” 16, “against” 7, “abstention” 1; parental rights and education: “favor” 5, “against” 2; free speech and civil liberties: “against” 89, “favor” 79, “abstention” 1; religious freedom: “favor” 5, “against” 2; marriage and family: “favor” 4, “against” 2, “abstention” 1; surrogacy and embryology: “against” 11, “favor” 8; prostitution and trafficking: “favor” 3, “against” 1; organ donation: “favor” 2, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 212, against it 18.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,7 +52,7 @@ The latest 20:
 | 11 Apr 2024 | against | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | PPE (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-57 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

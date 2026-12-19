@@ -17,13 +17,13 @@ Group spells, as the source dates them: ECR (14 July 2009 to 30 June 2014); ECR 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (229)
+## Votes on our ground (276)
 
-Recorded positions (229): “against” 88, “abstention” 76, “favor” 65.
-By area (every vote): abortion: “against” 18, “abstention” 12, “favor” 5; sex-based rights: “abstention” 25, “favor” 18, “against” 11; free speech and civil liberties: “against” 49, “abstention” 28, “favor” 23; prostitution and trafficking: “favor” 19, “abstention” 11, “against” 10.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 102, against it 51.
+Recorded positions (276): “against” 101, “abstention” 92, “favor” 83.
+By area (every vote): abortion: “against” 20, “abstention” 13, “favor” 6; sex-based rights: “abstention” 32, “favor” 26, “against” 22; parental rights and education: “abstention” 3, “against” 2, “favor” 1; free speech and civil liberties: “against” 60, “abstention” 41, “favor” 32; religious freedom: “abstention” 3, “against” 2; surrogacy and embryology: “favor” 2, “abstention” 1, “against” 1; prostitution and trafficking: “favor” 24, “abstention” 12, “against” 11.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 183 vote(s): with their party's majority 120, against it 63.
 
 The latest 20:
 
@@ -41,16 +41,16 @@ The latest 20:
 | 24 Mar 2021 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the application of Regulation (EU, Euratom) 2020/2092, the rule-of-law conditionality mechanism - B9-0208/2021 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-24-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 24 Mar 2021 | against | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the application of Regulation (EU, Euratom) 2020/2092, the rule-of-law conditionality mechanism - B9-0208/2021 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-24-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 24 Mar 2021 | favor | ECR (on the day, dated spells) | [Application du règlement (UE, Euratom) 2020/2092, le mécanisme de conditionnalité liée à l'état de droit - Application of Regulation (EC) 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [Children's Rights - B9-0164/2021 - Motion for a resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, parental rights and education, free speech and civil liberties |
 | 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [Declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Motion for a resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Recital N/2](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | against | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Recital N/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | against | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Am 42S](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
-| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Am 41S](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Am 40S](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Am 39S](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, tier 2 |
-| 11 Mar 2021 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the declaration of the EU as an LGBTIQ Freedom Zone - B9-0166/2021 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 2 |
+| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [The mass trials against opposition and civil society in Cambodia - RC-B9-0183/2021 - Motion for a resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | free speech and civil liberties |
+| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [The human rights situation in the Kingdom of Bahrain, in particular the cases of death row inmates and human rights defenders - RC-B9-0190/…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | free speech and civil liberties |
+| 11 Mar 2021 | against | ECR (on the day, dated spells) | [European Semester: employment and social aspects in the annual sustainable growth strategy 2021 - A9-0026/2021 - Gálvez Muñoz - Motion for…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | parental rights and education |
+| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [The mass trials against opposition and civil society in Cambodia - RC-B9-0183/2021 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | free speech and civil liberties |
+| 11 Mar 2021 | favor | ECR (on the day, dated spells) | [The human rights situation in the Kingdom of Bahrain, in particular the cases of death row inmates and human rights defenders - RC-B9-0190/…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | free speech and civil liberties |
+| 11 Mar 2021 | abstention | ECR (on the day, dated spells) | [Children's Rights - B9-0164/2021 - § 2/1](https://www.europarl.europa.eu/doceo/document/PV-10-2021-03-11-RCV_EN.html) | sex-based rights, parental rights and education, free speech and civil liberties |
 
-209 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+256 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

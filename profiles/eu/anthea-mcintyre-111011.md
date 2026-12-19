@@ -17,15 +17,15 @@ Group spells, as the source dates them: ECR (1 December 2011 to 31 January 2020)
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (19)
+## Votes on our ground (259)
 
-Recorded positions (19): “abstention” 10, “favor” 7, “against” 2.
-By area (every vote): sex-based rights: “abstention” 4, “favor” 3, “against” 1; free speech and civil liberties: “abstention” 6, “favor” 4, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 6, against it 3.
+Recorded positions (259): “favor” 105, “against” 91, “abstention” 63.
+By area (every vote): abortion: “abstention” 2, “favor” 2, “against” 1; sex-based rights: “against” 26, “favor” 24, “abstention” 8; parental rights and education: “favor” 3, “abstention” 2, “against” 1; free speech and civil liberties: “against” 54, “abstention” 50, “favor” 42; religious freedom: “favor” 19, “abstention” 2, “against” 1; marriage and family: “abstention” 1; prostitution and trafficking: “favor” 23, “against” 12, “abstention” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 196 vote(s): with their party's majority 173, against it 23.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,9 @@ Every vote:
 | 10 Oct 2019 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | abstention | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 28 Mar 2019 | abstention | ECR (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Proposition de la Commission 28/03/2019 12:05:08.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+
+239 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

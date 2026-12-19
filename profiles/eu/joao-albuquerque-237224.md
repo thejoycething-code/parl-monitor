@@ -18,13 +18,13 @@ Group spells, as the source dates them: S&D (13 September 2022 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (2 with, 9 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (171)
+## Votes on our ground (685)
 
-Recorded positions (171): “against” 91, “favor” 80.
-By area (every vote): abortion: “favor” 21, “against” 16; assisted dying: “favor” 1; sex-based rights: “favor” 6, “against” 4; parental rights and education: “favor” 2; free speech and civil liberties: “against” 51, “favor” 35; religious freedom: “against” 2, “favor” 1; marriage and family: “against” 20, “favor” 9; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 171 vote(s): with their party's majority 171, against it 0.
+Recorded positions (685): “favor” 347, “against” 333, “abstention” 5.
+By area (every vote): abortion: “favor” 93, “against” 89; assisted dying: “against” 21, “favor” 8; conversion practices: “favor” 4, “against” 1; sex-based rights: “favor” 72, “against” 62; parental rights and education: “against” 20, “favor” 12; free speech and civil liberties: “against” 261, “favor” 253, “abstention” 5; religious freedom: “against” 26, “favor” 12, “abstention” 1; marriage and family: “against” 65, “favor” 27; surrogacy and embryology: “against” 28, “favor” 18; prostitution and trafficking: “against” 20, “favor” 13; organ donation: “against” 58, “favor” 45.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 680 vote(s): with their party's majority 676, against it 4.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -39,8 +39,10 @@ The latest 20:
 | 24 Apr 2024 | against | S&D (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 5…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 24 Apr 2024 | favor | S&D (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 3…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 24 Apr 2024 | against | S&D (on the day, dated spells) | [Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications - B9-0223/2024 - § 1…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 24 Apr 2024 | favor | S&D (on the day, dated spells) | [Standards of quality and safety for substances of human origin intended for human application ∗∗∗I - A9-0250/2023 - Nathalie Colin-Oesterlé…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | surrogacy and embryology, tier 2 |
-| 23 Apr 2024 | favor | S&D (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I - A9-0285/2023 - Mali…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 24 Apr 2024 | favor | S&D (on the day, dated spells) | [Standards of quality and safety for substances of human origin intended for human application ∗∗∗I ∗∗∗I - A9-0250/2023 - Nathalie Colin-Oes…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-24-RCV_EN.html) | surrogacy and embryology, tier 2 |
+| 23 Apr 2024 | favor | S&D (on the day, dated spells) | [Payment services in the internal market and amending Regulation (EU) No 1093/2010 ∗∗∗I - A9-0052/2024 - Marek Belka - Commission proposal a…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
+| 23 Apr 2024 | favor | S&D (on the day, dated spells) | [Amending Directive 2011/36/EU on preventing and combating trafficking in human beings and protecting its victims ∗∗∗I ∗∗∗I - A9-0285/2023 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
+| 23 Apr 2024 | favor | S&D (on the day, dated spells) | [Payment services and electronic money services in the Internal Market ∗∗∗I - A9-0046/2024 - Ondřej Kovařík - Commission proposal and amendm…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Motion for a resolution (as a whole); on: Inclu…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital U; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital T; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
@@ -49,10 +51,8 @@ The latest 20:
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital Q/1: the text without the words ‘for fi…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital P; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital B/2: the words ‘and all persons who can…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-151 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+665 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

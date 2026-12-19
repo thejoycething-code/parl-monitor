@@ -21,19 +21,20 @@ Party spells, as the source dates them: Tisztelet és Szabadság Párt (TISZA) (
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (0 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (19)
+## Votes on our ground (338)
 
-Recorded positions (19): “favor” 17, “abstention” 1, “against” 1.
-By area (every vote): parental rights and education: “favor” 7; free speech and civil liberties: “favor” 11, “abstention” 1, “against” 1; religious freedom: “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
+Recorded positions (338): “against” 174, “favor” 126, “abstention” 38.
+By area (every vote): abortion: “against” 9, “favor” 6, “abstention” 1; assisted dying: “against” 16, “favor” 8; sex-based rights: “against” 71, “favor” 42, “abstention” 20; parental rights and education: “favor” 7; free speech and civil liberties: “against” 145, “favor” 103, “abstention” 31; religious freedom: “against” 44, “favor” 26, “abstention” 6; prostitution and trafficking: “against” 10, “favor” 10, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 270, against it 30.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 20 Jan 2026 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the murder of Mehdi Kessaci: urgent need for ambitious European action against drug trafficking - B10-0057/2026…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-01-20-RCV_EN.html) | free speech and civil liberties |
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 9 Jul 2025 | abstention | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
@@ -45,14 +46,16 @@ Every vote:
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 9 Jul 2025 | favor | PPE (on the day, dated spells) | [Implementation and delivery of the Sustainable Development Goals in view of the 2025 High-Level Political Forum - A10-0125/2025 - Robert Bi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, free speech and civil liberties, tier 1 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 17 Jun 2025 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 200…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-06-17-RCV_EN.html) | parental rights and education, tier 2 |
-| 13 Feb 2025 | against | PPE (on the day, dated spells) | [Continuing detention and risk of the death penalty for individuals in Nigeria charged with blasphemy, notably the case of Yahaya Sharif-Ami…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-02-13-RCV_EN.html) | free speech and civil liberties, religious freedom, tier 1 |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [The human cost of Russia’s war against Ukraine and the urgent need to end Russian aggression: the situation of illegally detained civilians…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | religious freedom |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [The human cost of Russia’s war against Ukraine and the urgent need to end Russian aggression: the situation of illegally detained civilians…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | religious freedom |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [The human cost of Russia’s war against Ukraine and the urgent need to end Russian aggression: the situation of illegally detained civilians…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | religious freedom |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [The human cost of Russia’s war against Ukraine and the urgent need to end Russian aggression: the situation of illegally detained civilians…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | religious freedom |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [The human cost of Russia’s war against Ukraine and the urgent need to end Russian aggression: the situation of illegally detained civilians…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | religious freedom |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [2023 and 2024 reports on Georgia - A10-0110/2025 - Rasa Juknevičienė - § 23 - Am 4; on: 2023 and 2024 reports on Georgia](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [2023 and 2024 reports on Georgia - A10-0110/2025 - Rasa Juknevičienė - § 8 - Am 20; on: 2023 and 2024 reports on Georgia](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 9 Jul 2025 | against | PPE (on the day, dated spells) | [2023 and 2024 reports on Georgia - A10-0110/2025 - Rasa Juknevičienė - § 7 - Am 19; on: 2023 and 2024 reports on Georgia](https://www.europarl.europa.eu/doceo/document/PV-10-2025-07-09-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+
+318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

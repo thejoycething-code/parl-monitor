@@ -17,13 +17,13 @@ Group spells, as the source dates them: ECR (8 September 2017 to 31 January 2020
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (28)
+## Votes on our ground (169)
 
-Recorded positions (28): “abstention” 15, “favor” 11, “against” 2.
-By area (every vote): sex-based rights: “abstention” 4, “favor” 3, “against” 1; free speech and civil liberties: “abstention” 11, “favor” 8, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 7, against it 6.
+Recorded positions (169): “favor” 62, “abstention” 55, “against” 52.
+By area (every vote): abortion: “favor” 5, “against” 1; sex-based rights: “favor” 18, “against” 11, “abstention” 4; parental rights and education: “favor” 4, “against” 1; free speech and civil liberties: “abstention” 50, “favor” 46, “against” 42; religious freedom: “favor” 5, “against” 1; marriage and family: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 88, against it 26.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Nov 2019 | favor | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) · **against their party's majority** (derived from the roll call) | sex-based rights, tier 1 |
 | 28 Nov 2019 | abstention | ECR (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

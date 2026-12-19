@@ -17,13 +17,13 @@ Group spells, as the source dates them: S&D (1 July 2014 to 31 January 2020).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (31)
+## Votes on our ground (274)
 
-Recorded positions (31): “favor” 25, “against” 6.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 21, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
+Recorded positions (274): “favor” 164, “against” 106, “abstention” 4.
+By area (every vote): abortion: “favor” 5, “against” 1; sex-based rights: “favor” 44, “against” 11; parental rights and education: “favor” 6; free speech and civil liberties: “favor” 91, “against” 83, “abstention” 4; religious freedom: “favor” 13, “against” 9; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “favor” 21, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 270 vote(s): with their party's majority 267, against it 3.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Nov 2019 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 | 28 Nov 2019 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+254 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

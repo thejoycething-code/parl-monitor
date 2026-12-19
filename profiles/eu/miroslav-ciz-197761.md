@@ -17,13 +17,13 @@ Group spells, as the source dates them: S&D (2 July 2019 to 29 December 2022).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (477)
+## Votes on our ground (618)
 
-Recorded positions (477): “favor” 268, “against” 185, “abstention” 24.
-By area (every vote): abortion: “favor” 100, “against” 15, “abstention” 1; sex-based rights: “against” 53, “favor” 33, “abstention” 9; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 108, “against” 104, “abstention” 12; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 25, “against” 12, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 453 vote(s): with their party's majority 441, against it 12.
+Recorded positions (618): “favor” 364, “against” 223, “abstention” 31.
+By area (every vote): abortion: “favor” 116, “against” 22, “abstention” 4; assisted dying: “favor” 2; sex-based rights: “against” 72, “favor” 55, “abstention” 11; parental rights and education: “favor” 11, “abstention” 1, “against” 1; free speech and civil liberties: “favor” 188, “against” 135, “abstention” 17; religious freedom: “favor” 16, “against” 3, “abstention” 1; marriage and family: “favor” 4, “against” 1; surrogacy and embryology: “favor” 5, “against” 1; prostitution and trafficking: “favor” 30, “against” 13, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 587 vote(s): with their party's majority 569, against it 18.
 
 The latest 20:
 
@@ -31,6 +31,11 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Digital Services Act - A9-0356/2021 - Christel Schaldemose - Referral (Rule 59(4)](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Digital Services Act - A9-0356/2021 - Christel Schaldemose - Commission proposal](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Political crisis in Sudan - RC-B9-0068/2022 - Proposal for a resolution (text as a whole)](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties |
+| 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Situation in Kazakhstan - RC-B9-0065/2022 - Proposal for a resolution (text as a whole)](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties |
+| 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Political crisis in Sudan - RC-B9-0068/2022 - § 12/1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties |
+| 20 Jan 2022 | against | S&D (on the day, dated spells) | [Situation in Kazakhstan - RC-B9-0065/2022 - § 26 - Am 2](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties |
+| 20 Jan 2022 | favor | S&D (on the day, dated spells) | [Violations of fundamental freedoms in Hong Kong - RC-B9-0067/2022 - § 14 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-20-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -41,16 +46,11 @@ The latest 20:
 | 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 1 |
-| 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | against | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 19 Jan 2022 | favor | S&D (on the day, dated spells) | [REPORT on the proposal for a regulation of the European Parliament and of the Council on a Single Market For Digital Services (Digital Serv…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-01-19-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-457 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+598 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

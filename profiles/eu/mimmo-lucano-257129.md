@@ -21,13 +21,13 @@ Party spells, as the source dates them: Alleanza Verdi e Sinistra (AVS) (16 July
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (8 with, 16 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (301)
+## Votes on our ground (951)
 
-Recorded positions (301): “against” 152, “favor” 134, “abstention” 15.
-By area (every vote): abortion: “favor” 42, “against” 33, “abstention” 2; assisted dying: “favor” 2, “against” 1; conversion practices: “favor” 2; sex-based rights: “against” 7, “abstention” 1, “favor” 1; parental rights and education: “favor” 12, “abstention” 1, “against” 1; free speech and civil liberties: “against” 118, “favor” 66, “abstention” 14; religious freedom: “against” 50, “favor” 38, “abstention” 2; organ donation: “favor” 20, “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 286 vote(s): with their party's majority 280, against it 6.
+Recorded positions (951): “against” 490, “favor” 424, “abstention” 37.
+By area (every vote): abortion: “against” 93, “favor” 88, “abstention” 6; assisted dying: “against” 36, “favor” 14, “abstention” 1; conversion practices: “against” 35, “favor” 14, “abstention” 1; sex-based rights: “favor” 80, “against” 78, “abstention” 8; parental rights and education: “against” 36, “favor” 24, “abstention” 2; free speech and civil liberties: “against” 453, “favor” 317, “abstention” 35; religious freedom: “against” 125, “favor” 84, “abstention” 7; organ donation: “favor” 20, “against” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 914 vote(s): with their party's majority 889, against it 25.
 With us or against us, on the 24 recorded vote(s) with a verdict: with us 8, against us 16 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 25 Nov 2026 | favor | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | The Left (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 8, al…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties |
 
-281 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+931 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Dec 2025 | [Freedom of expression and of activity of journalists in Lebanon](https://www.europarl.europa.eu/doceo/document/E-10-2025-005059_EN.html) | E-10-2025-005059 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

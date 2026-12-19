@@ -17,13 +17,13 @@ Group spells, as the source dates them: PPE-DE (18 April 2003 to 13 July 2009); 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (80)
+## Votes on our ground (303)
 
-Recorded positions (80): “favor” 47, “against” 32, “abstention” 1.
-By area (every vote): sex-based rights: “favor” 3, “against” 2, “abstention” 1; free speech and civil liberties: “favor” 44, “against” 30.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 70, against it 9.
+Recorded positions (303): “against” 151, “favor” 149, “abstention” 3.
+By area (every vote): abortion: “favor” 1; sex-based rights: “favor” 29, “against” 23, “abstention” 1; parental rights and education: “favor” 1; free speech and civil liberties: “against” 131, “favor” 71; religious freedom: “favor” 17; marriage and family: “favor” 3, “abstention” 2; prostitution and trafficking: “favor” 31, “against” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 291, against it 9.
 
 The latest 20:
 
@@ -33,7 +33,7 @@ The latest 20:
 | 24 Nov 2020 | against | PPE (on the day, dated spells) | [REPORT on strengthening media freedom: the protection of journalists in Europe, hate speech, disinformation and the role of platforms - A9-…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-11-24-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT on the Digital Services Act and fundamental rights issues posed - A9-0172/2020 - Kris Peeters - Resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on a Digital Services Act: adapting commercial and civil law rules for commercial entities op…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT on the implementation of the EU Association Agreement with the Republic of Moldova - A9-0166/2020 - Dragoş Tudorache - Resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | sex-based rights, free speech and civil liberties |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+283 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

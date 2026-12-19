@@ -21,13 +21,13 @@ Party spells, as the source dates them: GroenLinks (16 July 2024 to 12 February 
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (16 with, 23 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1011)
+## Votes on our ground (3420)
 
-Recorded positions (1011): “favor” 643, “against” 354, “abstention” 14.
-By area (every vote): abortion: “favor” 198, “against” 66, “abstention” 4; assisted dying: “favor” 1; conversion practices: “favor” 2; sex-based rights: “favor” 114, “against” 92, “abstention” 4; parental rights and education: “favor” 11, “against” 5; free speech and civil liberties: “favor” 298, “against” 187, “abstention” 5; religious freedom: “favor” 46, “against” 35, “abstention” 3; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 24, “against” 18, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 996 vote(s): with their party's majority 992, against it 4.
+Recorded positions (3420): “favor” 1969, “against” 1328, “abstention” 123.
+By area (every vote): abortion: “favor” 547, “against” 273, “abstention” 24; assisted dying: “against” 63, “favor” 39, “abstention” 4; gender medicine and children: “favor” 50, “against” 4; conversion practices: “against” 36, “favor” 16, “abstention” 4; sex-based rights: “favor” 613, “against” 401, “abstention” 32; parental rights and education: “against” 69, “favor” 69, “abstention” 4; free speech and civil liberties: “favor” 1266, “against” 1032, “abstention” 107; religious freedom: “favor” 222, “against” 211, “abstention” 35; marriage and family: “favor” 84, “against” 69, “abstention” 10; surrogacy and embryology: “favor” 80, “against” 52, “abstention” 9; prostitution and trafficking: “favor” 102, “against” 101, “abstention” 11; organ donation: “against” 59, “favor” 43.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3296 vote(s): with their party's majority 3279, against it 17.
 With us or against us, on the 39 recorded vote(s) with a verdict: with us 16, against us 23 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,7 @@ The latest 20:
 | 20 May 2026 | against | Verts/ALE (on the day, dated spells) | [Recommendation on the 81st session of the United Nations General Assembly - A10-0103/2026 - Andrey Kovatchev - § 1, point ap - Am 28; on: R…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-05-20-RCV_EN.html) | abortion, religious freedom |
 | 20 May 2026 | against | Verts/ALE (on the day, dated spells) | [Recommendation on the 81st session of the United Nations General Assembly - A10-0103/2026 - Andrey Kovatchev - § 1, point ag - Am 26; on: R…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-05-20-RCV_EN.html) | abortion, religious freedom |
 
-991 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3400 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

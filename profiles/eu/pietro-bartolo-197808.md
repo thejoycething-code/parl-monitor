@@ -18,19 +18,28 @@ Group spells, as the source dates them: S&D (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (1 with, 10 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (818)
+## Votes on our ground (1638)
 
-Recorded positions (818): “favor” 488, “against” 323, “abstention” 7.
-By area (every vote): abortion: “favor” 144, “against” 37; assisted dying: “favor” 1; sex-based rights: “favor” 110, “against” 82, “abstention” 7; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 186, “against” 172; religious freedom: “favor” 4, “against” 2; marriage and family: “against” 19, “favor” 9; surrogacy and embryology: “favor” 3; prostitution and trafficking: “favor” 31, “against” 9; organ donation: “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 811 vote(s): with their party's majority 801, against it 10.
+Recorded positions (1638): “favor” 1000, “against” 612, “abstention” 26.
+By area (every vote): abortion: “favor” 272, “against” 109, “abstention” 5; assisted dying: “against” 18, “favor” 17; conversion practices: “favor” 5, “against” 2; sex-based rights: “favor” 248, “against” 150, “abstention” 12; parental rights and education: “favor” 42, “against” 17; free speech and civil liberties: “favor” 593, “against” 433, “abstention” 13; religious freedom: “favor” 55, “against” 31, “abstention” 3; marriage and family: “against” 60, “favor” 42; surrogacy and embryology: “favor” 34, “against” 21; prostitution and trafficking: “favor” 59, “against” 27; organ donation: “against” 62, “favor” 46, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1612 vote(s): with their party's majority 1557, against it 55.
 With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 25 Apr 2024 | favor | S&D (on the day, dated spells) | [Attempts to reintroduce a foreign agent law in Georgia and its restrictions on civil society - RC-B9-0244/2024 - Proposition de résolution…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 25 Apr 2024 | favor | S&D (on the day, dated spells) | [Attempts to reintroduce a foreign agent law in Georgia and its restrictions on civil society - RC-B9-0244/2024 - Après le § 15 - Am 2= 5=;…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 25 Apr 2024 | favor | S&D (on the day, dated spells) | [Attempts to reintroduce a foreign agent law in Georgia and its restrictions on civil society - RC-B9-0244/2024 - Après le § 15 - Am 4; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 25 Apr 2024 | favor | S&D (on the day, dated spells) | [Attempts to reintroduce a foreign agent law in Georgia and its restrictions on civil society - RC-B9-0244/2024 - Après le § 14 - Am 1; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 25 Apr 2024 | against | S&D (on the day, dated spells) | [Attempts to reintroduce a foreign agent law in Georgia and its restrictions on civil society - RC-B9-0244/2024 - Après le § 12 - Am 3; on:…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | sex-based rights, free speech and civil liberties |
+| 25 Apr 2024 | favor | S&D (on the day, dated spells) | [Russia’s undemocratic presidential elections and their illegitimate extension to the occupied territories - RC-B9-0253/2024 - Proposition d…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Apr 2024 | against | S&D (on the day, dated spells) | [Russia’s undemocratic presidential elections and their illegitimate extension to the occupied territories - RC-B9-0253/2024 - Après le cons…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | free speech and civil liberties |
+| 25 Apr 2024 | against | S&D (on the day, dated spells) | [Russia’s undemocratic presidential elections and their illegitimate extension to the occupied territories - RC-B9-0253/2024 - Après le § 14…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-25-RCV_EN.html) | free speech and civil liberties |
+| 23 Apr 2024 | favor | S&D (on the day, dated spells) | [Payment services and electronic money services in the Internal Market ∗∗∗I - A9-0046/2024 - Ondřej Kovařík - Commission proposal and amendm…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-23-RCV_EN.html) | free speech and civil liberties |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Motion for a resolution (as a whole); on: Inclu…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital U; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital T; on: Inclusion of the right to aborti…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
@@ -42,17 +51,8 @@ The latest 20:
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 13; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 12; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 11; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After recital A - Am 10; on: Inclusion of the r…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Recital A/1: ‘whereas access to sexual and repr…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - Citations - Am 3; on: Inclusion of the right to…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 12 - Am 8; on: Inclusion of the right t…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 11 - Am 9; on: Inclusion of the right t…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
-| 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 11; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8; on: Inclusion of the right to abortion in…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | against | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 8 - Am 5; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
-| 11 Apr 2024 | favor | S&D (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 6/2: ‘calls on Poland and Malta to repeal the…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-798 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1618 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

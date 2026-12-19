@@ -17,13 +17,13 @@ Group spells, as the source dates them: ALDE (6 February 2012 to 30 June 2014); 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (31)
+## Votes on our ground (56)
 
-Recorded positions (31): “favor” 26, “against” 4, “abstention” 1.
-By area (every vote): sex-based rights: “favor” 4, “against” 3, “abstention” 1; free speech and civil liberties: “favor” 22, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+Recorded positions (56): “favor” 37, “against” 17, “abstention” 2.
+By area (every vote): sex-based rights: “favor” 6, “against” 3, “abstention” 2; free speech and civil liberties: “favor” 22, “against” 1; prostitution and trafficking: “against” 13, “favor” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 54 vote(s): with their party's majority 54, against it 0.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Nov 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 | 28 Nov 2019 | against | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the EU’s accession to the Istanbul Convention and other measures to combat gender-based violence - B9-0225/2019…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-11-28-RCV_EN.html) | sex-based rights, tier 1 |
 
-11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

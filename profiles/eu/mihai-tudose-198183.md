@@ -20,13 +20,13 @@ Party spells, as the source dates them: Partidul Social Democrat (PSD) (6 Januar
 ## 5CA placement
 
 - Column: **--** (against us, strongly): from the roll calls on our ground a named person signed off.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1377)
+## Votes on our ground (2804)
 
-Recorded positions (1377): “favor” 739, “against” 565, “abstention” 73.
-By area (every vote): abortion: “favor” 190, “against” 66, “abstention” 3; assisted dying: “favor” 3, “against” 1; conversion practices: “favor” 34, “abstention” 2; sex-based rights: “favor” 157, “against” 125, “abstention” 13; parental rights and education: “favor” 51, “against” 3, “abstention” 2; free speech and civil liberties: “favor” 426, “against” 409, “abstention” 54; religious freedom: “against” 88, “favor” 54, “abstention” 16; marriage and family: “against” 5, “favor” 5; surrogacy and embryology: “favor” 4; prostitution and trafficking: “favor” 33, “against” 9; organ donation: “against” 10, “favor” 7, “abstention” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1304 vote(s): with their party's majority 1244, against it 60.
+Recorded positions (2804): “favor” 1447, “against” 1237, “abstention” 120.
+By area (every vote): abortion: “favor” 368, “against” 211, “abstention” 10; assisted dying: “against” 28, “favor” 8; gender medicine and children: “favor” 7, “against” 3, “abstention” 1; conversion practices: “favor” 37, “abstention” 2, “against” 2; sex-based rights: “favor” 408, “against” 341, “abstention” 26; parental rights and education: “favor” 81, “against” 34, “abstention” 2; free speech and civil liberties: “against” 992, “favor” 962, “abstention” 94; religious freedom: “against” 255, “favor” 153, “abstention” 27; marriage and family: “against” 61, “favor” 33, “abstention” 1; surrogacy and embryology: “against” 62, “favor” 34, “abstention” 3; prostitution and trafficking: “favor” 93, “against” 76, “abstention” 3; organ donation: “favor” 62, “against” 60, “abstention” 6.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2684 vote(s): with their party's majority 2551, against it 133.
 With us or against us, on the 72 recorded vote(s) with a verdict: with us 18, against us 54 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -54,7 +54,7 @@ The latest 20:
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | S&D (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1357 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2784 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 

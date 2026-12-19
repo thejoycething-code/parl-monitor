@@ -17,13 +17,13 @@ Group spells, as the source dates them: EFDD (1 July 2014 to 15 October 2014); N
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (24)
+## Votes on our ground (240)
 
-Recorded positions (24): “against” 13, “abstention” 10, “favor” 1.
-By area (every vote): free speech and civil liberties: “against” 13, “abstention” 10, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 10, against it 4.
+Recorded positions (240): “against” 140, “abstention” 72, “favor” 28.
+By area (every vote): abortion: “against” 3, “abstention” 2, “favor” 1; sex-based rights: “against” 30, “abstention” 14, “favor” 3; parental rights and education: “abstention” 3, “against” 3; free speech and civil liberties: “against” 103, “abstention” 42, “favor” 22; religious freedom: “against” 4, “abstention” 3; marriage and family: “abstention” 2, “favor” 2, “against” 1; prostitution and trafficking: “abstention” 14, “against” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 92, against it 61.
 
 The latest 20:
 
@@ -50,7 +50,13 @@ The latest 20:
 | 10 Oct 2019 | against | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | abstention | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+220 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Oct 2018 | [VP/HR - Freedom of speech in Ukraine](https://www.europarl.europa.eu/doceo/document/P-8-2018-005431_EN.html) | P-8-2018-005431 | priority question | free speech and civil liberties |
 
 ## Notes
 

@@ -17,13 +17,13 @@ Group spells, as the source dates them: S&D (2 July 2019 to 4 April 2023).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (677)
+## Votes on our ground (961)
 
-Recorded positions (677): “favor” 411, “against” 258, “abstention” 8.
-By area (every vote): abortion: “favor” 123, “against” 22; sex-based rights: “favor” 104, “against” 78, “abstention” 7; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 151, “against” 145, “abstention” 1; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 31, “against” 9; organ donation: “against” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 669 vote(s): with their party's majority 653, against it 16.
+Recorded positions (961): “favor” 612, “against” 336, “abstention” 13.
+By area (every vote): abortion: “favor” 171, “against” 39; assisted dying: “favor” 5, “against” 2; conversion practices: “favor” 2, “against” 1; sex-based rights: “favor” 165, “against” 103, “abstention” 8; parental rights and education: “favor” 20, “against” 1; free speech and civil liberties: “favor” 308, “against” 213, “abstention” 6; religious freedom: “favor” 34, “against” 14; marriage and family: “favor” 9, “against” 3; surrogacy and embryology: “favor” 9, “against” 1; prostitution and trafficking: “favor” 44, “against” 12; organ donation: “against” 3, “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 948 vote(s): with their party's majority 923, against it 25.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 30 Mar 2023 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the 2022 Rule of Law Report - the rule of law situation in the European Union - B9-0189/2023 - Citation 22 - Am…](https://www.europarl.europa.eu/doceo/document/PV-10-2023-03-30-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 30 Mar 2023 | against | S&D (on the day, dated spells) | [MOTION FOR A RESOLUTION on the 2022 Rule of Law Report - the rule of law situation in the European Union - B9-0189/2023 - Citation 6 - Am 7D](https://www.europarl.europa.eu/doceo/document/PV-10-2023-03-30-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-657 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+941 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -17,15 +17,15 @@ Group spells, as the source dates them: NI (14 July 2009 to 31 January 2020).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (19)
+## Votes on our ground (234)
 
-Recorded positions (19): “abstention” 11, “favor” 7, “against” 1.
-By area (every vote): free speech and civil liberties: “abstention” 11, “favor” 7, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 4, against it 4.
+Recorded positions (234): “against” 123, “favor” 70, “abstention” 41.
+By area (every vote): abortion: “against” 3, “favor” 2; sex-based rights: “against” 30, “favor” 12, “abstention” 7; parental rights and education: “against” 3, “favor” 3; free speech and civil liberties: “against” 78, “favor” 39, “abstention” 30; religious freedom: “favor” 4, “against” 3; marriage and family: “against” 2, “favor” 2, “abstention” 1; prostitution and trafficking: “against” 16, “favor” 16, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 142, against it 43.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -48,6 +48,9 @@ Every vote:
 | 10 Oct 2019 | favor | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
+| 28 Mar 2019 | abstention | NI (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Proposition de la Commission 28/03/2019 12:05:08.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+
+214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

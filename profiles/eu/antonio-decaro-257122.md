@@ -21,19 +21,28 @@ Party spells, as the source dates them: Partito Democratico (PD) (16 July 2024 t
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (14 with, 12 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (134)
+## Votes on our ground (989)
 
-Recorded positions (134): “favor” 89, “against” 45.
-By area (every vote): abortion: “favor” 15, “against” 7; conversion practices: “favor” 2; sex-based rights: “favor” 1; parental rights and education: “favor” 12, “against” 2; free speech and civil liberties: “favor” 54, “against” 31; religious freedom: “against” 8, “favor” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 131, against it 3.
+Recorded positions (989): “against” 547, “favor” 418, “abstention” 24.
+By area (every vote): abortion: “against” 114, “favor” 100, “abstention” 2; assisted dying: “against” 45, “favor” 22, “abstention” 4; conversion practices: “against” 38, “favor” 10, “abstention” 1; sex-based rights: “against” 173, “favor” 111, “abstention” 2; parental rights and education: “against” 40, “favor” 20, “abstention” 1; free speech and civil liberties: “against” 482, “favor” 295, “abstention” 19; religious freedom: “against” 101, “favor” 52, “abstention” 3; prostitution and trafficking: “against” 20, “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 964 vote(s): with their party's majority 947, against it 17.
 With us or against us, on the 26 recorded vote(s) with a verdict: with us 14, against us 12 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
+| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [Digitalisation, artificial intelligence and algorithmic management in the workplace - shaping the future of work - A10-0244/2025 - Andrzej…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | free speech and civil liberties |
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Motion for a resolution (as a whole…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital S; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital R; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
@@ -45,17 +54,8 @@ The latest 20:
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital K; on: European Citizens’ I…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital J/2: that word; on: Europea…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
 | 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital J/1: the text without the w…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital E/2: the words ‘and how’; o…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | against | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - Recital E - Am 3; on: European Citi…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
-| 17 Dec 2025 | against | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - After recital B - Am 1; on: Europea…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 9; on: European Citizens’ Initiat…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 8; on: European Citizens’ Initiat…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 7; on: European Citizens’ Initiat…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | against | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 5 - Am 10; on: European Citizens’…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 2/2: ‘for anyone in the EU who st…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
-| 17 Dec 2025 | favor | S&D (on the day, dated spells) | [European Citizens’ Initiative ‘My voice, my choice: for safe and accessible abortion’ - B10-0558/2025 - § 2/1: ‘Calls on the Commission, in…](https://www.europarl.europa.eu/doceo/document/PV-10-2025-12-17-RCV_EN.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 
-114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+969 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

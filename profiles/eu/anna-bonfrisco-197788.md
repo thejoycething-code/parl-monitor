@@ -18,13 +18,13 @@ Group spells, as the source dates them: ID (2 July 2019 to 15 July 2024).
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (4 with, 1 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (671)
+## Votes on our ground (1322)
 
-Recorded positions (671): “favor” 347, “against” 169, “abstention” 155.
-By area (every vote): abortion: “favor” 85, “abstention” 47, “against” 21; assisted dying: “favor” 1; sex-based rights: “favor” 75, “abstention” 34, “against” 33; parental rights and education: “favor” 3; free speech and civil liberties: “favor” 154, “against” 105, “abstention” 70; religious freedom: “favor” 6; surrogacy and embryology: “abstention” 1, “against” 1, “favor” 1; prostitution and trafficking: “favor” 26, “against” 9, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 513 vote(s): with their party's majority 399, against it 114.
+Recorded positions (1322): “favor” 708, “against” 338, “abstention” 276.
+By area (every vote): abortion: “favor” 173, “abstention” 78, “against” 43; assisted dying: “favor” 26, “abstention” 5, “against” 3; conversion practices: “abstention” 2, “against” 2, “favor” 1; sex-based rights: “favor” 160, “abstention” 69, “against” 55; parental rights and education: “favor” 38, “abstention” 15, “against” 4; free speech and civil liberties: “favor” 452, “against” 258, “abstention” 165; religious freedom: “favor” 49, “abstention” 23, “against” 11; marriage and family: “favor” 25, “abstention” 10, “against” 6; surrogacy and embryology: “favor” 33, “abstention” 12, “against” 5; prostitution and trafficking: “favor” 56, “against” 13, “abstention” 10; organ donation: “favor” 51, “against” 49, “abstention” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1040 vote(s): with their party's majority 840, against it 200.
 With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -52,12 +52,13 @@ The latest 20:
 | 11 Apr 2024 | abstention | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - After § 3 - Am 7; on: Inclusion of the right to…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 | 11 Apr 2024 | favor | ID (on the day, dated spells) | [Inclusion of the right to abortion in the EU Charter of Fundamental Rights - B9-0205/2024 - § 3 - Am 4; on: Inclusion of the right to abort…](https://www.europarl.europa.eu/doceo/document/PV-10-2024-04-11-RCV_EN.html) | abortion, tier 1 |
 
-651 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1302 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (2)
+## Questions on our ground (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
+| 19 Apr 2024 | [The hybrid threat of islamisation: women and girls fenced into an enclosure for the end of Ramadan in Rome](https://www.europarl.europa.eu/doceo/document/E-9-2024-001166_EN.html) | E-9-2024-001166 | written question | free speech and civil liberties |
 | 10 Nov 2023 | [Impartiality of international organisation officials in the context of Hamas’ brutal attack on Israel and the dissemination of antisemitic…](https://www.europarl.europa.eu/doceo/document/E-9-2023-003338_EN.html) | E-9-2023-003338 | written question | free speech and civil liberties |
 | 28 Oct 2019 | [Chinese censorship of publishers in Hong Kong](https://www.europarl.europa.eu/doceo/document/E-9-2019-003484_EN.html) | E-9-2019-003484 | written question | free speech and civil liberties |
 

@@ -21,19 +21,20 @@ Party spells, as the source dates them: Partidul Naţional Liberal (PNL) (16 Jul
 
 - Column: **-** (against us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Cyprus 1974 resolution: Recital J, the Greek Orthodox Church as a societal actor, Nigeria: persecution of Christians resolution; against us on SDG resolution (2026 High-Level Political Forum), ePrivacy scanning derogation: fast-track request, ePrivacy derogation: rejection proposal (Left, Greens, ESN), ePrivacy derogation: exclude end-to-end encryption (Am 30), ePrivacy derogation: final rejection proposal (Rule 68(4)), European Democracy Shield: special committee report, Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2). Placed by the majority of votes; latest on that side Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2) (2026-09-17): read the acts, not the column.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1435)
+## Votes on our ground (3321)
 
-Recorded positions (1435): “against” 741, “favor” 618, “abstention” 76.
-By area (every vote): abortion: “favor” 94, “against” 66, “abstention” 39; assisted dying: “favor” 1; conversion practices: “favor” 26, “against” 11, “abstention” 4; sex-based rights: “against” 162, “favor” 128, “abstention” 24; parental rights and education: “favor” 52, “against” 16, “abstention” 4; free speech and civil liberties: “against” 531, “favor” 388, “abstention” 20; religious freedom: “against” 88, “favor” 33; marriage and family: “favor” 20, “against” 17, “abstention” 3; surrogacy and embryology: “favor” 3, “against” 1; prostitution and trafficking: “favor” 30, “against” 11; organ donation: “against” 16, “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1359 vote(s): with their party's majority 1304, against it 55.
+Recorded positions (3321): “against” 1746, “favor” 1467, “abstention” 108.
+By area (every vote): abortion: “favor” 321, “against” 300, “abstention” 57; assisted dying: “against” 52, “favor” 27, “abstention” 3; conversion practices: “against” 53, “favor” 35, “abstention” 7; sex-based rights: “against” 527, “favor” 443, “abstention” 46; parental rights and education: “favor” 101, “against” 76, “abstention” 9; free speech and civil liberties: “against” 1396, “favor” 1049, “abstention” 36; religious freedom: “against” 320, “favor” 172, “abstention” 3; marriage and family: “against” 81, “favor” 57, “abstention” 5; surrogacy and embryology: “against” 40, “favor” 32, “abstention” 1; prostitution and trafficking: “favor” 114, “against” 75, “abstention” 4; organ donation: “against” 65, “favor” 62.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3213 vote(s): with their party's majority 3136, against it 77.
 With us or against us, on the 80 recorded vote(s) with a verdict: with us 28, against us 52 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | favor | PPE (on the day, dated spells) | [Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast) ∗∗∗I ∗∗∗I - A10-0097/2025 - Jeroen…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-12-15-RCV_EN.html) | parental rights and education, tier 2 |
 | 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - Proposition de résolution (ensemble du…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 6 - Am 2; on: Case of Paata Burchulad…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
 | 26 Nov 2026 | favor | PPE (on the day, dated spells) | [Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 1 - Am 1; on: Case of Paata Burchulad…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-26-RCV_EN.html) | free speech and civil liberties |
@@ -53,9 +54,8 @@ The latest 20:
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
-| 25 Nov 2026 | against | PPE (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1415 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3301 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 

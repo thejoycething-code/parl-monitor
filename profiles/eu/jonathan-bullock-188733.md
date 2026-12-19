@@ -17,13 +17,13 @@ Group spells, as the source dates them: EFDD (1 August 2017 to 1 July 2019); NI 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (24)
+## Votes on our ground (198)
 
-Recorded positions (24): “abstention” 12, “against” 11, “favor” 1.
-By area (every vote): free speech and civil liberties: “abstention” 12, “against” 11, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 11, against it 1.
+Recorded positions (198): “against” 119, “abstention” 50, “favor” 29.
+By area (every vote): abortion: “abstention” 4, “against” 1, “favor” 1; sex-based rights: “against” 15, “abstention” 9, “favor” 1; parental rights and education: “abstention” 4, “against” 1; free speech and civil liberties: “against” 103, “abstention” 43, “favor” 26; religious freedom: “abstention” 4, “against” 2; marriage and family: “abstention” 2, “against” 1, “favor” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 96, against it 45.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Oct 2019 | against | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | abstention | NI (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+178 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

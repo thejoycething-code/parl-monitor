@@ -17,13 +17,13 @@ Group spells, as the source dates them: PPE (2 July 2019 to 11 January 2021).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (131)
+## Votes on our ground (145)
 
-Recorded positions (131): “favor” 94, “against” 36, “abstention” 1.
-By area (every vote): abortion: “favor” 30, “against” 4, “abstention” 1; sex-based rights: “against” 5, “favor” 3; free speech and civil liberties: “favor” 61, “against” 27.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 130 vote(s): with their party's majority 122, against it 8.
+Recorded positions (145): “favor” 98, “against” 46, “abstention” 1.
+By area (every vote): abortion: “favor” 30, “against” 4, “abstention” 1; sex-based rights: “against” 15, “favor” 7; free speech and civil liberties: “favor” 65, “against” 37.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 136, against it 8.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 26 Nov 2020 | against | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the de facto ban on the right to abortion in Poland - B9-0373/2020/rev - § 2/2](https://www.europarl.europa.eu/doceo/document/PV-10-2020-11-26-RCV_EN.html) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
 | 26 Nov 2020 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on the de facto ban on the right to abortion in Poland - B9-0373/2020/rev - § 2/1](https://www.europarl.europa.eu/doceo/document/PV-10-2020-11-26-RCV_EN.html) | abortion, tier 1 |
 
-111 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

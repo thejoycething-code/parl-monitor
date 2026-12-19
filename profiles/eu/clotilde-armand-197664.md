@@ -17,13 +17,13 @@ Group spells, as the source dates them: Renew (2 July 2019 to 3 November 2020).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (80)
+## Votes on our ground (94)
 
-Recorded positions (80): “favor” 52, “against” 28.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 48, “against” 24.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
+Recorded positions (94): “favor” 56, “against” 38.
+By area (every vote): sex-based rights: “against” 14, “favor” 8; free speech and civil liberties: “favor” 52, “against” 34.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 94, against it 0.
 
 The latest 20:
 
@@ -31,7 +31,7 @@ The latest 20:
 |---|---|---|---|---|
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT on the Digital Services Act and fundamental rights issues posed - A9-0172/2020 - Kris Peeters - Resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on a Digital Services Act: adapting commercial and civil law rules for commercial entities op…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
+| 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT on the implementation of the EU Association Agreement with the Republic of Moldova - A9-0166/2020 - Dragoş Tudorache - Resolution](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | sex-based rights, free speech and civil liberties |
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 | 20 Oct 2020 | favor | Renew (on the day, dated spells) | [REPORT with recommendations to the Commission on the Digital Services Act: Improving the functioning of the Single Market - A9-0181/2020 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2020-10-20-RCV_EN.html) | free speech and civil liberties, tier 1 |
 
-60 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

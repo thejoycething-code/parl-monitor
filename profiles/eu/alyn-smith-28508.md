@@ -17,15 +17,15 @@ Group spells, as the source dates them: Verts/ALE (20 July 2004 to 12 December 2
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (15)
+## Votes on our ground (184)
 
-Recorded positions (15): “favor” 11, “against” 4.
-By area (every vote): sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 15, against it 0.
+Recorded positions (184): “favor” 122, “against” 48, “abstention” 14.
+By area (every vote): abortion: “favor” 4, “against” 1; sex-based rights: “favor” 42, “against” 11; parental rights and education: “favor” 5, “against” 1; free speech and civil liberties: “favor” 57, “abstention” 12, “against” 10; religious freedom: “against” 11, “favor” 9, “abstention” 2; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “against” 17, “favor” 17.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 169, against it 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -44,6 +44,13 @@ Every vote:
 | 10 Oct 2019 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 28 Mar 2019 | favor | Verts/ALE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Proposition de la Commission 28/03/2019 12:05:08.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | Verts/ALE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 101/2 28/03/2019 12:03:06.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | Verts/ALE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 19/2 28/03/2019 12:02:36.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | against | Verts/ALE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 173 28/03/2019 12:02:15.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | Verts/ALE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 101/2](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+
+164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

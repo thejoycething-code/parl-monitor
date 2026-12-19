@@ -22,13 +22,13 @@ Party spells, as the source dates them: Junts i Lliures per Europa (JUNTS-UE) (2
 
 - Column: **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off.
 - The grid's comment: AUTOMATIC (5 with, 8 against), not signed off: placed by automatic verdicts from our settled positions only, at + or - only.
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (907)
+## Votes on our ground (1664)
 
-Recorded positions (907): “favor” 555, “against” 275, “abstention” 77.
-By area (every vote): abortion: “favor” 145, “against” 36; sex-based rights: “favor” 112, “against” 76, “abstention” 3; parental rights and education: “favor” 7, “against” 3, “abstention” 2; free speech and civil liberties: “favor” 260, “against” 145, “abstention” 50; religious freedom: “against” 12, “favor” 6, “abstention” 1; prostitution and trafficking: “favor” 24, “against” 14, “abstention” 3; organ donation: “abstention” 18, “favor” 6, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 487, against it 283.
+Recorded positions (1664): “favor” 1024, “against” 517, “abstention” 123.
+By area (every vote): abortion: “favor” 256, “against” 98, “abstention” 11; assisted dying: “against” 21, “favor” 10; conversion practices: “favor” 4, “against” 1; sex-based rights: “favor” 221, “against” 135, “abstention” 11; parental rights and education: “favor” 36, “against” 22, “abstention” 2; free speech and civil liberties: “favor” 640, “against” 365, “abstention” 86; religious freedom: “favor” 53, “against” 37, “abstention” 6; marriage and family: “against” 44, “favor” 20, “abstention” 5; surrogacy and embryology: “against” 26, “favor” 23; prostitution and trafficking: “favor” 46, “against” 36, “abstention” 3; organ donation: “against” 61, “favor” 51, “abstention” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1443 vote(s): with their party's majority 948, against it 495.
 With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -56,7 +56,7 @@ The latest 20:
 | 25 Nov 2026 | abstention | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | abstention | NI (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-887 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1644 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 

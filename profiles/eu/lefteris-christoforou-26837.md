@@ -17,13 +17,13 @@ Group spells, as the source dates them: PPE-DE (13 April 2004 to 19 July 2004); 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (638)
+## Votes on our ground (1048)
 
-Recorded positions (638): “favor” 373, “against” 254, “abstention” 11.
-By area (every vote): abortion: “favor” 116, “against” 22, “abstention” 3; sex-based rights: “against” 93, “favor” 91, “abstention” 6; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 132, “against” 127, “abstention” 2; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 31, “against” 9; organ donation: “against” 2, “favor” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 627 vote(s): with their party's majority 601, against it 26.
+Recorded positions (1048): “favor” 656, “against” 374, “abstention” 18.
+By area (every vote): abortion: “favor” 168, “against” 35, “abstention” 4; assisted dying: “favor” 5, “against” 2; conversion practices: “favor” 2, “against” 1; sex-based rights: “favor” 182, “against” 128, “abstention” 9; parental rights and education: “favor” 26, “against” 1; free speech and civil liberties: “favor” 307, “against” 219, “abstention” 6; religious freedom: “favor” 45, “against” 21; marriage and family: “favor” 14, “against” 3; surrogacy and embryology: “favor” 7, “against” 2; prostitution and trafficking: “favor” 58, “against” 17, “abstention” 1; organ donation: “favor” 3, “against” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1030 vote(s): with their party's majority 989, against it 41.
 
 The latest 20:
 
@@ -42,15 +42,15 @@ The latest 20:
 | 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
 | 20 Oct 2022 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on growing hate crimes against LGBTIQ+ people across Europe in light of the recent homophobic murder in Slovakia -…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
 | 20 Oct 2022 | favor | PPE (on the day, dated spells) | [Growing hate crimes against LGBTIQ people across Europe in light of the recent homophobic murder in Slovakia - B9-0477/2022 - § 6 - Am 1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | sex-based rights, tier 2 |
-| 15 Sep 2022 | favor | PPE (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 15 Sep 2022 | favor | PPE (on the day, dated spells) | [INTERIM REPORT on the proposal for a Council decision determining, pursuant to Article 7(1) of the Treaty on European Union, the existence…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-09-15-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 5 Jul 2022 | favor | PPE (on the day, dated spells) | [Digital Services Act - A9-0356/2021 - Christel Schaldemose - Provisional agreement - Am 564](https://www.europarl.europa.eu/doceo/document/PV-10-2022-07-05-RCV_EN.html) | free speech and civil liberties, tier 1 |
-| 23 Jun 2022 | favor | PPE (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals (SDGs) - A9-0174/2022 - Barry Andrews, Petros Kokkalis - Mot…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-06-23-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 23 Jun 2022 | favor | PPE (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals (SDGs) - A9-0174/2022 - Barry Andrews, Petros Kokkalis - § 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-06-23-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 23 Jun 2022 | against | PPE (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals (SDGs) - A9-0174/2022 - Barry Andrews, Petros Kokkalis - § 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-06-23-RCV_EN.html) | free speech and civil liberties, tier 2 |
-| 23 Jun 2022 | favor | PPE (on the day, dated spells) | [REPORT on the implementation and delivery of the Sustainable Development Goals (SDGs) - A9-0174/2022 - Barry Andrews, Petros Kokkalis - § 2…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-06-23-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 20 Oct 2022 | against | PPE (on the day, dated spells) | [The Rule of Law in Malta, five years after the assassination of Daphne Caruana Galizia - B9-0470/2022 - § 8 - Am 2](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-20-RCV_EN.html) | free speech and civil liberties |
+| 19 Oct 2022 | favor | PPE (on the day, dated spells) | [Sustainable maritime fuels (FuelEU Maritime Initiative) - A9-0233/2022 - Jörgen Warborn - Amendments by the committee responsible - vote sé…](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-19-RCV_EN.html) | surrogacy and embryology |
+| 6 Oct 2022 | favor | PPE (on the day, dated spells) | [The Media freedom crackdown in Myanmar, notably the cases of Htet Htet Khine, Sithu Aung Myint and Nyein Nyein Aye - RC-B9-0431/2022 - § 8/2](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-06-RCV_EN.html) | free speech and civil liberties |
+| 6 Oct 2022 | favor | PPE (on the day, dated spells) | [The death of Mahsa Amini and the repression of women's rights protesters in Iran - RC-B9-0434/2022 - § 18/2](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-06-RCV_EN.html) | free speech and civil liberties |
+| 6 Oct 2022 | favor | PPE (on the day, dated spells) | [The recent humanitarian and human rights situation in Tigray, Ethiopia, notably that of children - RC-B9-0429/2022 - § 9/1](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-06-RCV_EN.html) | abortion, sex-based rights, free speech and civil liberties, prostitution and trafficking |
+| 5 Oct 2022 | favor | PPE (on the day, dated spells) | [Key objectives for the CITES CoP19 meeting in Panama - B9-0414/2022 - § 39](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-05-RCV_EN.html) | free speech and civil liberties |
+| 5 Oct 2022 | against | PPE (on the day, dated spells) | [The EU’s strategic relationship and partnership with the Horn of Africa - A9-0207/2022 - Fabio Massimo Castaldo - § 1, point i) - Am 3](https://www.europarl.europa.eu/doceo/document/PV-10-2022-10-05-RCV_EN.html) | abortion, sex-based rights, free speech and civil liberties, marriage and family |
 
-618 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1028 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

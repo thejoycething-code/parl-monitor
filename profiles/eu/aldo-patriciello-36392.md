@@ -21,13 +21,13 @@ Party spells, as the source dates them: Lega (L) (16 July 2024 to now).
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on Social media and young people: the words ", including age-appropriate sexual education," (Recital AD, part 2), Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte); against us on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2). Placed by the majority of votes; latest on that side Islamist entryism / Muslim Brotherhood: Proposition de résolution (ensemble du texte) (2026-10-08): read the acts, not the column; against us, defying their group, on Social media and young people: the words "and rights" after "sexual and reproductive health" (§ 85, part 2).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1148)
+## Votes on our ground (2280)
 
-Recorded positions (1148): “favor” 509, “against” 489, “abstention” 150.
-By area (every vote): abortion: “favor” 134, “against” 116, “abstention” 80; assisted dying: “against” 2, “favor” 1; conversion practices: “against” 30, “abstention” 13, “favor” 10; sex-based rights: “against” 102, “favor” 82, “abstention” 58; parental rights and education: “against” 35, “favor” 21, “abstention” 15; free speech and civil liberties: “against” 313, “favor” 268, “abstention” 35; religious freedom: “favor” 95, “against” 50, “abstention” 8; surrogacy and embryology: “favor” 2, “against” 1; prostitution and trafficking: “favor” 26, “against” 12, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 479 vote(s): with their party's majority 456, against it 23.
+Recorded positions (2280): “favor” 1137, “against” 873, “abstention” 270.
+By area (every vote): abortion: “favor” 255, “against” 227, “abstention” 129; assisted dying: “favor” 38, “against” 15, “abstention” 3; gender medicine and children: “against” 39, “abstention” 10, “favor” 5; conversion practices: “against” 45, “favor” 45, “abstention” 15; sex-based rights: “favor” 314, “against” 264, “abstention” 122; parental rights and education: “favor” 69, “against” 49, “abstention” 18; free speech and civil liberties: “favor” 796, “against” 600, “abstention” 122; religious freedom: “favor” 218, “against” 112, “abstention” 24; marriage and family: “against” 46, “favor” 13, “abstention” 11; surrogacy and embryology: “against” 42, “favor” 12, “abstention” 10; prostitution and trafficking: “favor” 79, “against” 27, “abstention” 7; organ donation: “favor” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1272 vote(s): with their party's majority 1206, against it 66.
 With us or against us, on the 52 recorded vote(s) with a verdict: with us 43, against us 9 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,13 +55,14 @@ The latest 20:
 | 12 Nov 2026 | favor | PfE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 20; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 | 12 Nov 2026 | favor | PfE (on the day, dated spells) | [Europe’s Beating Cancer Plan - A10-0261/2026 - Vlad Vasile-Voiculescu - § 35 - Am 8D; on: Europe’s Beating Cancer Plan](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-12-RCV_EN.html) | free speech and civil liberties |
 
-1128 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2260 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Questions on our ground (1)
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 7 Apr 2026 | [Protection of religious freedom and possible discrimination in the field of European sports competitions](https://www.europarl.europa.eu/doceo/document/E-10-2026-001398_EN.html) | E-10-2026-001398 | written question | religious freedom |
+| 29 Dec 2025 | [European incentives to boost birth rates and combat depopulation](https://www.europarl.europa.eu/doceo/document/E-10-2025-005062_EN.html) | E-10-2025-005062 | written question | marriage and family |
 
 ## Committees and groups (5)
 

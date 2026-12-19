@@ -21,13 +21,13 @@ Party spells, as the source dates them: Prawo i Sprawiedliwość (PiS) (16 July 
 
 - Column: **+** (with us): from the roll calls on our ground a named person signed off.
 - The grid's comment: MIXED RECORD: with us on SDG resolution (2026 High-Level Political Forum), Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2), Nigeria: persecution of Christians resolution, ePrivacy derogation: exclude end-to-end encryption (Am 30); against us on Cyprus 1974 resolution: the words "safe and legal abortion" in the rape-survivors paragraph (Am 1/11, part 3). Placed by the majority of votes; latest on that side ePrivacy derogation: exclude end-to-end encryption (Am 30) (2026-07-09): read the acts, not the column; with us AGAINST their group on Cyprus 1974 resolution: the words "sexual and reproductive health and rights" in the rape-survivors paragraph (Am 1/11, part 2) (16 of 35 European Conservatives and Reformists Group).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (1338)
+## Votes on our ground (3104)
 
-Recorded positions (1338): “favor” 619, “against” 613, “abstention” 106.
-By area (every vote): abortion: “against” 193, “favor” 93, “abstention” 24; assisted dying: “abstention” 2, “favor” 1; sex-based rights: “favor” 138, “against” 115, “abstention” 41; parental rights and education: “favor” 4; free speech and civil liberties: “favor” 354, “against” 294, “abstention” 54; religious freedom: “favor” 126, “against” 73, “abstention” 16; marriage and family: “favor” 27, “against” 16; surrogacy and embryology: “abstention” 2, “against” 1, “favor” 1; prostitution and trafficking: “favor” 28, “against” 11, “abstention” 4; organ donation: “favor” 20, “abstention” 2, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1231 vote(s): with their party's majority 1202, against it 29.
+Recorded positions (3104): “favor” 1541, “against” 1276, “abstention” 287.
+By area (every vote): abortion: “against” 349, “favor” 286, “abstention” 75; assisted dying: “favor” 23, “against” 11, “abstention” 5; conversion practices: “against” 4, “abstention” 2, “favor” 1; sex-based rights: “favor” 422, “against” 362, “abstention” 110; parental rights and education: “favor” 43, “against” 24, “abstention” 10; free speech and civil liberties: “favor” 1132, “against” 822, “abstention” 183; religious freedom: “favor” 268, “against” 210, “abstention” 40; marriage and family: “favor” 86, “against” 48, “abstention” 9; surrogacy and embryology: “favor” 43, “against” 34, “abstention” 7; prostitution and trafficking: “favor” 126, “against” 50, “abstention” 16; organ donation: “favor” 75, “against” 50, “abstention” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2815 vote(s): with their party's majority 2754, against it 61.
 With us or against us, on the 50 recorded vote(s) with a verdict: with us 42, against us 8 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -55,7 +55,13 @@ The latest 20:
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 | 25 Nov 2026 | against | ECR (on the day, dated spells) | [Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ∗∗∗I ∗∗∗I - A10-0290/2026 - Emma Ytterell - Article 14, a…](https://www.europarl.europa.eu/doceo/document/PV-10-2026-11-25-RCV_EN.html) | free speech and civil liberties |
 
-1318 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+3084 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (1)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Jan 2026 | [British universities: UAE voices concern, Erasmus+ supports Islamism?](https://www.europarl.europa.eu/doceo/document/E-10-2026-000268_EN.html) | E-10-2026-000268 | written question | free speech and civil liberties |
 
 ## Committees and groups (2)
 

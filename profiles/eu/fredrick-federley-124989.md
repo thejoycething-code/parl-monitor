@@ -17,13 +17,13 @@ Group spells, as the source dates them: ALDE (1 July 2014 to 1 July 2019); Renew
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (130)
+## Votes on our ground (368)
 
-Recorded positions (130): “favor” 85, “against” 42, “abstention” 3.
-By area (every vote): abortion: “favor” 22, “against” 12; sex-based rights: “against” 4, “favor” 4; free speech and civil liberties: “favor” 59, “against” 26, “abstention” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 127, against it 0.
+Recorded positions (368): “favor” 181, “against” 177, “abstention” 10.
+By area (every vote): abortion: “favor” 27, “against” 13; sex-based rights: “favor” 40, “against” 22, “abstention” 7; parental rights and education: “favor” 6; free speech and civil liberties: “against” 138, “favor” 107, “abstention” 3; religious freedom: “against” 11, “favor” 11; marriage and family: “favor” 3, “against” 2; prostitution and trafficking: “favor” 11, “against” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 358 vote(s): with their party's majority 347, against it 11.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 26 Nov 2020 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the de facto ban on the right to abortion in Poland - B9-0373/2020/rev - § 2/1](https://www.europarl.europa.eu/doceo/document/PV-10-2020-11-26-RCV_EN.html) | abortion, tier 1 |
 | 26 Nov 2020 | against | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on the de facto ban on the right to abortion in Poland - B9-0373/2020/rev - Am 6](https://www.europarl.europa.eu/doceo/document/PV-10-2020-11-26-RCV_EN.html) | abortion, tier 1 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+348 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

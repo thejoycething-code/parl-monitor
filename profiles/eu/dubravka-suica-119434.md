@@ -18,15 +18,15 @@ Group spells, as the source dates them: PPE (1 July 2013 to 30 November 2019).
 
 - Column: **++** (with us, strongly): SPEECH READING, placed by the stance pass's automatic reading of their own words, not signed off.
 - The grid's comment: SPEECH READING: placed by a reading of a speech's matched passage (stance pass, automatic, not signed off), 2026-07-08; conflicting (1 item point the other way). 2026-07-08 SPEECH (passage) Ongoing persecution of Christians in Nigeria, notably the Ka: "Mr President, honourable Members, at the end of this debate, the European Union would like to expres" [stance pass +2: Condemns attacks on Christian communities and places of worship in Nigeria, expressing solidarity with victims of religi; automatic, not signed off]; 2023-10-05 SPEECH (passage) The new European strategy for a better internet for kids (BI: "Madam President, we heard a lot. I want to thank you for this rich debate. Let me comment on some of" [stance pass -1: Commission defends DSA tools against cyberbullying and age verification, leaning towards tighter online child protection; automatic, not signed off].
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (15)
+## Votes on our ground (211)
 
-Recorded positions (15): “against” 7, “favor” 7, “abstention” 1.
-By area (every vote): sex-based rights: “against” 5, “favor” 2, “abstention” 1; free speech and civil liberties: “favor” 5, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+Recorded positions (211): “against” 110, “favor” 96, “abstention” 5.
+By area (every vote): abortion: “favor” 4; sex-based rights: “favor” 8, “against” 6, “abstention” 1; parental rights and education: “favor” 4; free speech and civil liberties: “against” 96, “favor” 37, “abstention” 1; religious freedom: “favor” 19; marriage and family: “favor” 3, “abstention” 2; prostitution and trafficking: “favor” 33, “against” 8, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 206 vote(s): with their party's majority 205, against it 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -45,12 +45,20 @@ Every vote:
 | 10 Oct 2019 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | PPE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 28 Mar 2019 | favor | PPE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Proposition de la Commission 28/03/2019 12:05:08.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | PPE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 101/2 28/03/2019 12:03:06.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | PPE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 19/2 28/03/2019 12:02:36.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | PPE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 101/2](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
+| 28 Mar 2019 | favor | PPE (on the day, dated spells) | [Creative Europe programme 2021-2027 - A8-0156/2019 - Silvia Costa - Am 19/2](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-28-RCV_EN.html) | free speech and civil liberties |
 
-## Questions on our ground (1)
+191 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+
+## Questions on our ground (2)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 1 Apr 2019 | [Hate speech online](https://www.europarl.europa.eu/doceo/document/E-8-2019-001578_EN.html) | E-8-2019-001578 | written question | free speech and civil liberties |
+| 18 Oct 2018 | [EU progress towards Sustainable Development Goals](https://www.europarl.europa.eu/doceo/document/E-8-2018-005319_EN.html) | E-8-2018-005319 | written question | free speech and civil liberties |
 
 ## Notes
 

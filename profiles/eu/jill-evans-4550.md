@@ -17,13 +17,13 @@ Group spells, as the source dates them: Verts/ALE (20 July 1999 to 31 January 20
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (24)
+## Votes on our ground (267)
 
-Recorded positions (24): “favor” 23, “against” 1.
-By area (every vote): free speech and civil liberties: “favor” 23, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+Recorded positions (267): “favor” 170, “against” 67, “abstention” 30.
+By area (every vote): abortion: “favor” 4, “against” 2; sex-based rights: “favor” 42, “against” 8; parental rights and education: “favor” 5, “against” 1; free speech and civil liberties: “favor” 98, “against” 30, “abstention” 28; religious freedom: “against” 11, “favor” 9, “abstention” 2; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “favor” 24, “against” 18.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 237 vote(s): with their party's majority 235, against it 2.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Oct 2019 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | Verts/ALE (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

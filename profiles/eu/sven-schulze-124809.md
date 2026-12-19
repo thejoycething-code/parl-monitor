@@ -17,18 +17,22 @@ Group spells, as the source dates them: PPE (1 July 2014 to 28 September 2021).
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (370)
+## Votes on our ground (668)
 
-Recorded positions (370): “favor” 192, “against” 138, “abstention” 40.
-By area (every vote): abortion: “favor” 70, “abstention” 28, “against” 15; sex-based rights: “against” 72, “favor” 34, “abstention” 6; parental rights and education: “favor” 1; free speech and civil liberties: “favor” 58, “against” 39, “abstention” 5; religious freedom: “favor” 2, “against” 1; prostitution and trafficking: “favor” 28, “against” 11, “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 329, against it 1.
+Recorded positions (668): “favor” 335, “against” 286, “abstention” 47.
+By area (every vote): abortion: “favor” 84, “abstention” 29, “against” 19; assisted dying: “favor” 2; sex-based rights: “against” 105, “favor” 79, “abstention” 9; parental rights and education: “favor” 11, “against” 2; free speech and civil liberties: “against” 161, “favor” 138, “abstention” 7; religious freedom: “favor” 30, “against” 3; marriage and family: “favor” 7, “abstention” 2, “against” 1; surrogacy and embryology: “favor” 4, “against” 1; prostitution and trafficking: “favor” 39, “against” 14, “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 621 vote(s): with their party's majority 610, against it 11.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [Serious cross-border threats to health - A9-0247/2021 - Véronique Trillet-Lenoir - Commission proposal](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | free speech and civil liberties, surrogacy and embryology |
+| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [European Centre for Disease Prevention and Control - A9-0253/2021 - Joanna Kopcińska - Commission proposal](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | free speech and civil liberties |
+| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [Direction of EU-Russia political relations - A9-0259/2021 - Andrius Kubilius - Recommandation](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | abortion, sex-based rights, free speech and civil liberties |
+| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [A new EU-China strategy - A9-0252/2021 - Hilde Vautmans - Motion for a resolution (text as a whole)](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | free speech and civil liberties, religious freedom |
 | 15 Sep 2021 | against | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
 | 15 Sep 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
 | 15 Sep 2021 | against | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
@@ -45,12 +49,8 @@ The latest 20:
 | 15 Sep 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
 | 15 Sep 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
 | 15 Sep 2021 | abstention | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
-| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
-| 15 Sep 2021 | against | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
-| 15 Sep 2021 | favor | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
-| 15 Sep 2021 | against | PPE (on the day, dated spells) | [REPORT with recommendations to the Commission on identifying gender-based violence as a new area of crime listed in Article 83(1) TFEU - A9…](https://www.europarl.europa.eu/doceo/document/PV-10-2021-09-15-RCV_EN.html) | sex-based rights, tier 2 |
 
-350 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+648 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

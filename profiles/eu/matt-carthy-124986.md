@@ -17,15 +17,15 @@ Group spells, as the source dates them: GUE/NGL (1 July 2014 to 7 February 2020)
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (15)
+## Votes on our ground (228)
 
-Recorded positions (15): “favor” 11, “against” 4.
-By area (every vote): sex-based rights: “favor” 6, “against” 2; free speech and civil liberties: “favor” 5, “against” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 15 vote(s): with their party's majority 13, against it 2.
+Recorded positions (228): “favor” 177, “against” 41, “abstention” 10.
+By area (every vote): abortion: “favor” 3, “abstention” 1, “against” 1; sex-based rights: “favor” 40, “against” 9, “abstention” 2; parental rights and education: “favor” 3, “abstention” 2, “against” 1; free speech and civil liberties: “favor” 108, “against” 26, “abstention” 4; religious freedom: “favor” 14, “against” 4, “abstention” 3; marriage and family: “favor” 4, “against” 1; prostitution and trafficking: “favor” 17, “against” 3, “abstention” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 218 vote(s): with their party's majority 202, against it 16.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -44,6 +44,13 @@ Every vote:
 | 10 Oct 2019 | favor | GUE/NGL (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | against | GUE/NGL (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | GUE/NGL (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
+| 14 Mar 2019 | favor | GUE/NGL (on the day, dated spells) | [Guidelines for the 2020 budget - Section III - A8-0172/2019 - Monika Hohlmeier - Am 31/1 14/03/2019 12:28:01.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Mar 2019 | favor | GUE/NGL (on the day, dated spells) | [Guidelines for the 2020 budget - Section III - A8-0172/2019 - Monika Hohlmeier - Am 30 14/03/2019 12:27:49.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Mar 2019 | favor | GUE/NGL (on the day, dated spells) | [Guidelines for the 2020 budget - Section III - A8-0172/2019 - Monika Hohlmeier - Am 29 14/03/2019 12:27:35.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Mar 2019 | favor | GUE/NGL (on the day, dated spells) | [Guidelines for the 2020 budget - Section III - A8-0172/2019 - Monika Hohlmeier - Am 28 14/03/2019 12:27:18.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-14-RCV_EN.html) | free speech and civil liberties |
+| 14 Mar 2019 | against | GUE/NGL (on the day, dated spells) | [Guidelines for the 2020 budget - Section III - A8-0172/2019 - Monika Hohlmeier - Résolution 14/03/2019 12:36:53.000](https://www.europarl.europa.eu/doceo/document/PV-10-2019-03-14-RCV_EN.html) | free speech and civil liberties |
+
+208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

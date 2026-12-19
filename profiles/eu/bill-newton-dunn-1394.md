@@ -17,13 +17,13 @@ Group spells, as the source dates them: ED (17 July 1979 to 30 April 1992); PPE 
 ## 5CA placement
 
 - Column: **0** (not placed).
-- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 118 AUTOMATIC verdict(s).
+- From [the grid](../../briefs/eu-5ca.csv) over 13 signed reading(s) and 129 AUTOMATIC verdict(s).
 
-## Votes on our ground (23)
+## Votes on our ground (52)
 
-Recorded positions (23): “favor” 22, “against” 1.
-By area (every vote): free speech and civil liberties: “favor” 22, “against” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
+Recorded positions (52): “favor” 41, “against” 11.
+By area (every vote): sex-based rights: “favor” 3; free speech and civil liberties: “favor” 22, “against” 1; prostitution and trafficking: “favor” 16, “against” 10.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 49, against it 3.
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 10 Oct 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 | 10 Oct 2019 | favor | Renew (on the day, dated spells) | [MOTION FOR A RESOLUTION on foreign electoral interference and disinformation in national and European democratic processes - B9-0108/2019 -…](https://www.europarl.europa.eu/doceo/document/PV-10-2019-10-10-RCV_EN.html) | free speech and civil liberties, tier 2 |
 
-3 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
