@@ -7345,7 +7345,7 @@
       "sha256": "576b67175ff0ab0e8b2a52ef804452156ff2cddcea7af491637aba6753cd9504"
     },
     "2026-12-19": {
-      "bytes": 1070092838,
+      "bytes": 1070593986,
       "feeds": [
         "ar-wayback-diarios",
         "at-agenda",
@@ -7359,6 +7359,12 @@
         "at-ris",
         "at-rollcalls",
         "au-act-wayback",
+        "au-agenda",
+        "au-committees",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-secleg",
         "au-states",
         "be-agenda",
         "be-chamber",
@@ -7444,11 +7450,10 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 13828,
-      "parts": 32,
+      "files": 13905,
       "published_by": "local",
-      "published_utc": "2026-12-19T09:33:16Z",
-      "sha256": "89ec6b6b9cfdc5829d325e25cf84bdd6582fa1c91a59ca921819da1e92f199cd"
+      "published_utc": "2026-12-19T10:10:28Z",
+      "sha256": "8432d2fda93b826b99717ccf2e7132a1f6fdc29c7af69913c2dc803d39ed0e83"
     },
     "captions": {
       "bytes": 2035476,
