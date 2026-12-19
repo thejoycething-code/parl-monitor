@@ -1972,17 +1972,19 @@ works from those places even when it processes locally.
   `/Volumes/personal_folder` on the Mini and the laptops), folder
   `CitizenGO/`: the master copy of the big files. `pack-clips/<pack>/` (the
   debate packs' clips) and `video-studio/` (Blender scenes, assets, renders).
-  On a laptop, `data/packs/<pack>/clips` and `~/Projects/video-studio` are
-  links to these, so tools and Blender keep their paths; they work only while
-  the NAS is mounted. Render heavy jobs to a local folder, then copy to the NAS.
+  On a laptop, `data/packs/<pack>/clips` are links to the NAS copies, so the
+  pack tools keep their paths; they work only while the NAS is mounted.
+  `~/Projects/video-studio` stays a real folder on the laptop (the working
+  copy: it holds symlinks, a Python venv and node_modules, which the NAS
+  share cannot store), and the backup copies it to the NAS without those.
 - **Work Google Drive** (cjoyce@citizengo.net, Drive for desktop), folder
   "Video backup": the off-site copy of the NAS folder, kept under 700 GB.
 - **Proton Pass** (CitizenGO vault): every secret.
 - **Vercel**: the tracker site and its Blob store.
 
 `tools/drive_backup.sh`, run on a laptop after making clips or renders, moves
-any new local clips folder (or a fresh video-studio) to the NAS and leaves a
-link, then copies the NAS folder to the work Drive and trims the oldest
+any new local clips folder to the NAS and leaves a link, copies video-studio
+to the NAS, then copies the NAS folder to the work Drive and trims the oldest
 packs' clips from the backup (never from the NAS) once it passes 700 GB
 (`DRIVE_BACKUP_CAP_GB`). `--dry-run` shows what it would do.
 
