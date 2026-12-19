@@ -22,16 +22,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 7 rest on speech readings.
 
-## Votes on our ground (139)
+## Votes on our ground (140)
 
-Recorded positions (139): “yes” 89, “no” 50.
-By area (every vote): abortion: “yes” 6, “no” 4; assisted dying: “no” 15, “yes” 9; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 16, “yes” 16; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 30, “no” 6; surrogacy and embryology: “yes” 4, “no” 3; prostitution and trafficking: “yes” 10, “no” 2; organ donation: “yes” 5, “no” 3.
+Recorded positions (140): “yes” 90, “no” 50.
+By area (every vote): abortion: “yes” 7, “no” 4; assisted dying: “no” 15, “yes” 9; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “no” 16, “yes” 16; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “yes” 3, “no” 1; marriage and family: “yes” 30, “no” 6; surrogacy and embryology: “yes” 4, “no” 3; prostitution and trafficking: “yes” 10, “no” 2; organ donation: “yes” 5, “no” 3.
 With us or against us, on the 28 recorded vote(s) with a verdict: with us 14, against us 14 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 25 Jun 2026 | yes | MR (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
@@ -51,9 +52,8 @@ The latest 20:
 | 2 May 2024 | yes | MR (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 | 18 Apr 2024 | yes | MR (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | MR (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
-| 21 Mar 2024 | yes | MR (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 
-119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+120 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (36)
 

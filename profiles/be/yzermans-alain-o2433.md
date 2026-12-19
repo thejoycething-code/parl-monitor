@@ -18,16 +18,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (8)
+## Votes on our ground (9)
 
-Recorded positions (8): “yes” 5, “no” 3.
-By area (every vote): abortion: “yes” 1; assisted dying: “yes” 1; sex-based rights: “yes” 1; religious freedom: “no” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
+Recorded positions (9): “yes” 6, “no” 3.
+By area (every vote): abortion: “yes” 2; assisted dying: “yes” 1; sex-based rights: “yes” 1; religious freedom: “no” 1; marriage and family: “yes” 2, “no” 1; prostitution and trafficking: “no” 1.
 With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | Vooruit (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | yes | Vooruit (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | Vooruit (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
 | 11 Jun 2026 | no | Vooruit (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/56/ip127x.html) | marriage and family |

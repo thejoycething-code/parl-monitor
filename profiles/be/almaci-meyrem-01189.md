@@ -22,16 +22,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
 - From the sheets (data/5ca/be-5ca-*.csv): 2 of these 7 rest on speech readings.
 
-## Votes on our ground (119)
+## Votes on our ground (120)
 
-Recorded positions (119): “yes” 85, “no” 27, “abstain” 7.
-By area (every vote): abortion: “yes” 8, “no” 7; assisted dying: “yes” 18, “no” 11, “abstain” 2; gender medicine and children: “yes” 1; sex-based rights: “yes” 7, “no” 1; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 9, “no” 2, “abstain” 1; marriage and family: “yes” 33, “abstain” 3, “no” 3; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8, “no” 2; organ donation: “yes” 4, “abstain” 1.
+Recorded positions (120): “yes” 85, “no” 28, “abstain” 7.
+By area (every vote): abortion: “no” 8, “yes” 8; assisted dying: “yes” 18, “no” 11, “abstain” 2; gender medicine and children: “yes” 1; sex-based rights: “yes” 7, “no” 1; parental rights and education: “yes” 4, “no” 1; free speech and civil liberties: “yes” 2, “abstain” 1; religious freedom: “yes” 9, “no” 2, “abstain” 1; marriage and family: “yes” 33, “abstain” 3, “no” 3; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 8, “no” 2; organ donation: “yes” 4, “abstain” 1.
 With us or against us, on the 29 recorded vote(s) with a verdict: with us 18, against us 11 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
@@ -51,9 +52,8 @@ The latest 20:
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 25 Apr 2019 | yes | Ecolo-Groen (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 
-99 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (8)
 

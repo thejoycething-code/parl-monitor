@@ -21,16 +21,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 2 of these 6 rest on speech readings.
 
-## Votes on our ground (132)
+## Votes on our ground (133)
 
-Recorded positions (132): “yes” 64, “no” 44, “abstain” 24.
-By area (every vote): abortion: “no” 5, “yes” 5, “abstain” 1; assisted dying: “no” 18, “yes” 7; gender medicine and children: “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 14, “abstain” 8, “no” 7; parental rights and education: “abstain” 2, “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 2, “no” 1; religious freedom: “no” 2, “yes” 2; marriage and family: “yes” 22, “no” 4, “abstain” 3; surrogacy and embryology: “abstain” 6, “yes” 3; prostitution and trafficking: “yes” 6, “abstain” 2, “no” 1; organ donation: “no” 5, “yes” 5, “abstain” 4.
+Recorded positions (133): “yes” 65, “no” 44, “abstain” 24.
+By area (every vote): abortion: “yes” 6, “no” 5, “abstain” 1; assisted dying: “no” 18, “yes” 7; gender medicine and children: “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 14, “abstain” 8, “no” 7; parental rights and education: “abstain” 2, “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 2, “no” 1; religious freedom: “no” 2, “yes” 2; marriage and family: “yes” 22, “no” 4, “abstain” 3; surrogacy and embryology: “abstain” 6, “yes” 3; prostitution and trafficking: “yes” 6, “abstain” 2, “no” 1; organ donation: “no” 5, “yes” 5, “abstain” 4.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 6, against us 11 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | INDEP (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 15 Oct 2026 | yes | INDEP (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | INDEP (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | no | INDEP (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | assisted dying |
@@ -50,9 +51,8 @@ The latest 20:
 | 18 Apr 2024 | no | INDEP (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 14 Dec 2023 | abstain | INDEP (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 14 Dec 2023 | no | INDEP (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
-| 16 Nov 2023 | abstain | INDEP (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 
-112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+113 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

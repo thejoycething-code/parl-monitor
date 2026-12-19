@@ -21,16 +21,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 6 rest on speech readings.
 
-## Votes on our ground (60)
+## Votes on our ground (61)
 
-Recorded positions (60): “yes” 43, “no” 11, “abstain” 6.
-By area (every vote): abortion: “yes” 8, “abstain” 4, “no” 3; assisted dying: “yes” 9, “abstain” 1, “no” 1; gender medicine and children: “yes” 5; sex-based rights: “yes” 9, “no” 3; free speech and civil liberties: “yes” 2; religious freedom: “yes” 10, “abstain” 1, “no” 1; marriage and family: “yes” 11, “abstain” 1, “no” 1; prostitution and trafficking: “no” 2, “yes” 1; organ donation: “yes” 2.
+Recorded positions (61): “yes” 44, “no” 11, “abstain” 6.
+By area (every vote): abortion: “yes” 9, “abstain” 4, “no” 3; assisted dying: “yes” 9, “abstain” 1, “no” 1; gender medicine and children: “yes” 5; sex-based rights: “yes” 9, “no” 3; free speech and civil liberties: “yes” 2; religious freedom: “yes” 10, “abstain” 1, “no” 1; marriage and family: “yes” 11, “abstain” 1, “no” 1; prostitution and trafficking: “no” 2, “yes” 1; organ donation: “yes” 2.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 7, against us 5 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | Vooruit (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | yes | Vooruit (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | Vooruit (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | Vooruit (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
@@ -50,9 +51,8 @@ The latest 20:
 | 4 Dec 2025 | yes | Vooruit (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 25 Apr 2019 | yes | Vooruit (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | Vooruit (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 25 Apr 2019 | yes | Vooruit (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 
-40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 

@@ -25,16 +25,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/be-5ca-*.csv): 6 of these 10 rest on speech readings.
 
-## Votes on our ground (107)
+## Votes on our ground (108)
 
-Recorded positions (107): “yes” 59, “no” 47, “abstain” 1.
-By area (every vote): abortion: “yes” 7, “no” 4; assisted dying: “no” 16, “yes” 5, “abstain” 1; gender medicine and children: “yes” 2; sex-based rights: “yes” 14, “no” 13; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “no” 3, “yes” 3; marriage and family: “yes” 14, “no” 4; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 7, “no” 1; organ donation: “no” 3, “yes” 2.
+Recorded positions (108): “yes” 59, “no” 48, “abstain” 1.
+By area (every vote): abortion: “yes” 7, “no” 5; assisted dying: “no” 16, “yes” 5, “abstain” 1; gender medicine and children: “yes” 2; sex-based rights: “yes” 14, “no” 13; parental rights and education: “yes” 3, “no” 1; free speech and civil liberties: “yes” 4, “no” 2; religious freedom: “no” 3, “yes” 3; marriage and family: “yes” 14, “no” 4; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 7, “no” 1; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 15 recorded vote(s) with a verdict: with us 5, against us 10 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | no | PS (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | no | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | PS (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
@@ -54,9 +55,8 @@ The latest 20:
 | 21 Mar 2024 | yes | PS (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 | 1 Feb 2024 | yes | PS (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
 | 14 Dec 2023 | yes | PS (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 14 Dec 2023 | no | PS (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (21)
 

@@ -19,16 +19,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - religious freedom (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
 
-## Votes on our ground (15)
+## Votes on our ground (16)
 
-Recorded positions (15): “yes” 10, “no” 3, “abstain” 2.
-By area (every vote): assisted dying: “yes” 3; sex-based rights: “yes” 3, “abstain” 1, “no” 1; free speech and civil liberties: “yes” 1; religious freedom: “abstain” 1, “no” 1, “yes” 1; marriage and family: “yes” 2, “no” 1.
+Recorded positions (16): “yes” 11, “no” 3, “abstain” 2.
+By area (every vote): abortion: “yes” 1; assisted dying: “yes” 3; sex-based rights: “yes” 3, “abstain” 1, “no” 1; free speech and civil liberties: “yes” 1; religious freedom: “abstain” 1, “no” 1, “yes” 1; marriage and family: “yes” 2, “no” 1.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | abstain | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | VB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |

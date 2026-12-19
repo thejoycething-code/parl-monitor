@@ -20,16 +20,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (44)
+## Votes on our ground (45)
 
-Recorded positions (44): “yes” 25, “no” 17, “abstain” 2.
-By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; free speech and civil liberties: “yes” 1; religious freedom: “yes” 4, “no” 1; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 2; organ donation: “no” 3, “yes” 2.
+Recorded positions (45): “yes” 26, “no” 17, “abstain” 2.
+By area (every vote): abortion: “yes” 4, “no” 1; assisted dying: “yes” 5, “no” 2, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “no” 7, “yes” 5; free speech and civil liberties: “yes” 1; religious freedom: “yes” 4, “no” 1; marriage and family: “yes” 6, “abstain” 1, “no” 1; surrogacy and embryology: “no” 3, “yes” 3, “abstain” 1; prostitution and trafficking: “no” 2; organ donation: “no” 3, “yes” 2.
 With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
@@ -49,9 +50,8 @@ The latest 20:
 | 4 Dec 2025 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 17 Feb 2022 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gameten (nieuw opschrift) (112/11);…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
-| 17 Feb 2022 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende bepalingen betreffende menselijk lichaamsmateriaal en embryo's en gamet…](https://www.lachambre.be/doc/PCRI/html/55/ip164x.html) | surrogacy and embryology, organ donation |
 
-24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+25 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (10)
 

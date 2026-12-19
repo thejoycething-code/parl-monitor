@@ -533,5 +533,16 @@
   "ready": false,
   "sha": "9d39a895ff62eca1e1b33b8bbdfb3b9a2d5fbc07a2b097b8b44b685152879371",
   "title": "Wetsvoorstel (Sofie Merckx, Greet Daems, Nadia Moscufo, Ayse Yigit, Farah Jacquet, Natalie Eggermont, Annik Van den Bosch) tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren, nrs. 42/1 en 2. (Voortzetting, sluiting en stemmingen). (Rapporteur : mevrouw Caroline Désir)."
+ },
+ "be-wetsvoorstel-tot-wijziging-van-diverse-wetsbepal-56-42": {
+  "changelog": [
+   "2026-12-19 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "b15b1a57694c00fc57fc34596fe531228d80685f32c69d4a315367e2462ed57c",
+  "generated": "2026-12-19",
+  "key": "56/42",
+  "ready": false,
+  "sha": "33e5c61e75d22e1820e0976315d5f3d9b5de5c8ebafbaa8dc77f4582f2c23a4a",
+  "title": "Wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren."
  }
 }

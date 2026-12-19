@@ -39,6 +39,11 @@
   "last": "2026-12-18",
   "reason": "<urlopen error timed out>"
  },
+ "https://igvm-iefh.belgium.be": {
+  "first": "2026-12-19",
+  "last": "2026-12-19",
+  "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
  "https://legis-api-portal-prd.al.sp.gov.br": {
   "first": "2026-11-22",
   "last": "2026-11-22",
@@ -61,7 +66,7 @@
  },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
-  "last": "2026-12-19",
+  "last": "2026-12-18",
   "reason": "503"
  },
  "https://sistemas.asamblea.gob.pa": {
