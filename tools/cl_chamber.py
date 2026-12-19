@@ -505,12 +505,14 @@ def process(run, diary, roll):
 
 REPORT_READER = "cl-k1"
 REPORT_WEEKLY_MAX = 15
+NO_FILE = "/none"
 REPORTS = """PREFIX bcn: <http://datos.bcn.cl/ontologies/bcn-resources#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 SELECT ?d ?date ?who ?com ?bill WHERE {{
  ?d a bcn:InformeComisionLegislativa ; dc:date ?date ; bcn:tieneAutor ?who .
  OPTIONAL {{ ?d bcn:tieneComision ?com }}
  OPTIONAL {{ ?d bcn:tieneProyectoDeLey ?bill }}
+ OPTIONAL {{ ?d bcn:tieneDocumentoAkomaNtoso ?xml }}
  FILTER(str(?date) >= "{0}" && str(?date) <= "{1}")
 }}"""
 _TURN = re.compile(r"^(?P<woman>El|La)\s+(?:(?:[Hh]onorable|H\.)\s+)?(?P<office>[Ss]enador(?:a)?|[Dd]iputad[oa])\s+"
@@ -544,7 +546,7 @@ def report_turns(raw):
 
 
 def reports(run, since, until):
-    """[(id, date, chamber key, committee, bill)], newest first."""
+    """[(id, date, chamber key, committee, bill, has XML)], newest first."""
     url = SPARQL + "?" + urllib.parse.urlencode(
         {"query": REPORTS.format(since, until), "format": "application/sparql-results+json"})
     reply = run.client.get_json(url, FEED, "informes-{0}-{1}".format(since, until), archive=False, timeout=TIMEOUT)
@@ -554,7 +556,7 @@ def reports(run, since, until):
         n = b["d"]["value"].rsplit("/", 1)[-1]
         com = (b.get("com") or {}).get("value", "").rsplit("/", 1)[-1]
         bill = (b.get("bill") or {}).get("value", "").rsplit("/", 1)[-1]
-        out[n] = (n, b["date"]["value"][:10], who, com, bill)
+        out[n] = (n, b["date"]["value"][:10], who, com, bill, "xml" in b)
     return sorted(out.values(), key=lambda r: (r[1], r[0]), reverse=True)
 
 
@@ -575,16 +577,26 @@ def committees(run):
     except (FetchError, ValueError) as exc:
         run.gap("the BCN's committee reports from {0} to {1}: {2}".format(since, until, str(exc)[:120]))
         return
-    todo = [r for r in listed if not (cs.read_state(run.conn, CC, "bcn-informe/" + r[0])[1] == "read")]
+    # A report with no Akoma Ntoso file (its plain text answers 500 too, 19 December
+    # 2026) is marked once, NO_FILE, and asked again only when the library lists one.
+    todo = []
+    for r in listed:
+        version, status = cs.read_state(run.conn, CC, "bcn-informe/" + r[0])
+        if status != "read" or (version == REPORT_READER + NO_FILE and r[5]):
+            todo.append(r)
     run.log("  [informes] {0} committee report(s) listed {1} to {2}; {3} to read".format(
         len(listed), since, until, len(todo)))
     if not run.until:
         todo = todo[:REPORT_WEEKLY_MAX]
     roll = Roll(run.conn)
-    for i, (n, date, who, com, bill) in enumerate(todo):
+    for i, (n, date, who, com, bill, has_xml) in enumerate(todo):
         if run.out_of_time("committee reports", len(todo) - i):
             return
         doc_id = "bcn-informe/" + n
+        if not has_xml:
+            run.read(doc_id, "committees", date, REPORT_READER + NO_FILE, 0, 0, 0, "read")
+            run.conn.commit()
+            continue
         try:
             raw = run.client.get_bytes(DOC.format(n) + ".xml", FEED, "informe-" + n, archive=False, timeout=TIMEOUT)
             said = report_turns(raw)

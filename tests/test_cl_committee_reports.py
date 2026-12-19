@@ -50,7 +50,10 @@ class StepTests(unittest.TestCase):
             "d": {"value": "http://datos.bcn.cl/recurso/cl/documento/710716"}, "date": {"value": "2026-08-10"},
             "who": {"value": "http://datos.bcn.cl/recurso/cl/organismo/senado"},
             "com": {"value": "http://datos.bcn.cl/recurso/cl/organismo/comision-de-hacienda-del-senado"},
-            "bill": {"value": "http://datos.bcn.cl/recurso/cl/proyecto-de-ley/18524-05"}}]}}
+            "bill": {"value": "http://datos.bcn.cl/recurso/cl/proyecto-de-ley/18524-05"},
+            "xml": {"value": "http://datos.bcn.cl/recurso/cl/documento/710716.xml"}}, {
+            "d": {"value": "http://datos.bcn.cl/recurso/cl/documento/710830"}, "date": {"value": "2026-07-14"},
+            "who": {"value": "http://datos.bcn.cl/recurso/cl/organismo/camara-de-diputados"}}]}}
         client.get_bytes.return_value = REPORT
 
         def run_it():
@@ -60,7 +63,8 @@ class StepTests(unittest.TestCase):
             cl.committees(run)
         run_it()
         run_it()
-        self.assertEqual(client.get_bytes.call_count, 1)
+        self.assertEqual(client.get_bytes.call_count, 1)          # 710830 has no file: never asked, marked once
+        self.assertEqual(cl.cs.read_state(conn, "cl", "bcn-informe/710830"), ("cl-k1/none", "read"))
         rows = conn.execute("SELECT speech_id, date, chamber, debate, speaker, role FROM cl_speeches").fetchall()
         self.assertEqual(rows, [("bcn-informe/710716#1", "2026-08-10", "Senado",
                                  "Comisión de Hacienda del Senado, informe, boletín 18524-05", "Macaya", "member")])
@@ -74,7 +78,8 @@ class StepTests(unittest.TestCase):
         client = mock.Mock()
         client.get_json.return_value = {"results": {"bindings": [{
             "d": {"value": "x/710720"}, "date": {"value": "2026-07-20"},
-            "who": {"value": "x/camara-de-diputados"}, "com": {"value": "x/comision-de-familia"}}]}}
+            "who": {"value": "x/camara-de-diputados"}, "com": {"value": "x/comision-de-familia"},
+            "xml": {"value": "x/710720.xml"}}]}}
         client.get_bytes.return_value = REPORT.replace(
             "La Diputada Bello realizó algunas apreciaciones sobre la ley SBAP.".encode("utf-8"),
             "El diputado Sebastián Cristoffanini señaló que el aborto no es salud.".encode("utf-8"))
