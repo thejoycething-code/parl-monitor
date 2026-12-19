@@ -19,6 +19,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
  },
+ "https://dadosabertos.almg.gov.br": {
+  "first": "2026-12-19",
+  "last": "2026-12-19",
+  "reason": "<urlopen error timed out>"
+ },
  "https://data.niassembly.gov.uk": {
   "first": "2026-11-15",
   "last": "2026-12-18",
@@ -38,11 +43,6 @@
   "first": "2026-12-18",
   "last": "2026-12-18",
   "reason": "<urlopen error timed out>"
- },
- "https://legis-api-portal-prd.al.sp.gov.br": {
-  "first": "2026-11-22",
-  "last": "2026-11-22",
-  "reason": "500"
  },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
