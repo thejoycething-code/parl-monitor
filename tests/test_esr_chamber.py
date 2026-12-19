@@ -229,6 +229,15 @@ class Reader(unittest.TestCase):
         # after every plenary reader, so a short budget still reaches Catalonia and the Basque Country
         self.assertLess(list(ch.READERS).index("pv"), list(ch.READERS).index("an-com"))
 
+    def test_catalonia_committee_transcripts(self):
+        found = ch.parse_ct_committees(text("ct-committee-transcripts.html"))
+        self.assertGreaterEqual(len(found), 15)
+        self.assertIn(("436865157", "Comissió de l'Estatut dels Diputats, sessió núm. 9, del 15 de desembre de 2026"), found)
+        self.assertEqual(ch.ct_transcript_pdf(text("ct-committee-transcript.html")),
+                         "https://www.parlament.cat/document/trancripcio/458521166.pdf")
+        self.assertIn("ct-com-15", ch.PAST)
+        self.assertIn("ct-com", ch.READERS)
+
     def test_andalucia_committee_list(self):
         items = ch.parse_an_list(text("an-committees.html"))
         self.assertEqual(len(items), 85)

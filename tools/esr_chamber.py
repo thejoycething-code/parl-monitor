@@ -105,6 +105,10 @@ CT_HOST = "https://www.parlament.cat"
 CT_DOC = CT_HOST + "/api/siapcerca/v1/document?id_document={id}"
 CT_RECENT = CT_HOST + "/web/actualitat/transcripcions-ple/index.html"
 CT_SEED = os.path.join(ROOT, "config", "esr-ct-diaris.json")
+# The committees' transcripts before they are edited into the DSPC-C, newest first, about 20 a page; each
+# sitting's own page links its PDF (19 December 2026). The edited DSPC-C are only in siap-cerca.
+CT_COM_LIST = CT_HOST + "/web/documentacio/transcripcions/transcripcions-comissions/index.html?p_pagina={0}"
+CT_COM_PAGES = 40
 CT_SEED_14 = os.path.join(ROOT, "config", "esr-ct-diaris-14.json")
 GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
 GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
@@ -954,6 +958,56 @@ def catalonia(ctx):
     ct_read(ctx, items, names, more=seed["names"])
 
 
+def parse_ct_committees(page):
+    """[(p_id, title)] of one page of committee transcripts."""
+    return [(i, htmlmod.unescape(t).strip()) for i, t in re.findall(
+        r'href="[^"]*transcripcions-comissions/index\.html\?p_format=D&(?:amp;)?p_id=(\d+)"[^>]*>([^<]+)</a>', page or "")]
+
+
+def ct_transcript_pdf(page):
+    m = re.search(r'href="(/document/trancripcio/\d+\.pdf)"', page or "")
+    return CT_HOST + m.group(1) if m else None
+
+
+def catalonia_committees(ctx, pages=CT_COM_PAGES):
+    """The committees' transcripts. Their guests are on no list, so unknown speakers are not said as gaps:
+    the deputies' and ministers' words are what is kept."""
+    names = [r[0] for r in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-ct' AND current=1")]
+    if not names:
+        ctx.gap("ct: no Catalan deputies in esr_members to recognise the speakers by")
+        return
+    with open(CT_SEED, encoding="utf-8") as fh:
+        more = json.load(fh)["names"]
+    items, wanted = [], 0
+    for n in range(1, pages + 1):
+        try:
+            found = parse_ct_committees(ctx.client.get_text(CT_COM_LIST.format(n), FEED, "ct-comissions-{0}".format(n)))
+        except FetchError as e:
+            ctx.gap("ct: committee transcripts page {0} did not answer ({1})".format(n, str(e)[:120]))
+            continue
+        if not found:
+            break
+        for p_id, _ in found:
+            doc_id = "ct:com-" + p_id
+            if ctx.done(doc_id) or any(d == doc_id for d, _ in items):
+                continue
+            if wanted >= ctx.max_docs or ctx.budget.exhausted():
+                ctx.left += 1
+                continue
+            wanted += 1
+            try:
+                pdf = ct_transcript_pdf(ctx.client.get_text(CT_COM_LIST.format(1) + "&p_format=D&p_id=" + p_id,
+                                                            FEED, "ct-comissio-" + p_id))
+            except FetchError as e:
+                ctx.gap("ct {0}: {1}".format(doc_id, str(e)[:120]))
+                continue
+            if pdf:
+                items.append((doc_id, pdf))
+            else:
+                ctx.gap("ct {0}: its page links no transcript".format(doc_id))
+    ct_read(ctx, items, names, more=more, unknown=False)
+
+
 def catalonia_past(ctx):
     """The XIV from January 2022: its Diaris' ids and deputies are in a file, as neither changes."""
     with open(CT_SEED_14, encoding="utf-8") as fh:
@@ -974,7 +1028,7 @@ def ct_unknown(lines, names):
     return sorted(n for n, k in seen.items() if k > 1)
 
 
-def ct_read(ctx, items, names, anyone=False, more=()):
+def ct_read(ctx, items, names, anyone=False, more=(), unknown=True):
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -990,7 +1044,7 @@ def ct_read(ctx, items, names, anyone=False, more=()):
             continue
         store_doc(ctx, "ct", doc_id, cover_date(raw, lines), url, lines,
                   turns=catalan_turns(lines, names, anyone, more))
-        for name in [] if anyone else ct_unknown(lines, list(names) + list(more)):
+        for name in [] if anyone or not unknown else ct_unknown(lines, list(names) + list(more)):
             ctx.gap("ct {0}: {1} speaks but is on no list (config/esr-ct-diaris.json, names)".format(doc_id, name))
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
@@ -1085,13 +1139,14 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            # the committees' newest sittings each week, after every plenary reader (18 December 2026); the
            # backfills are the --only keys in PAST. Castilla y León's weekly reader reads both lists already.
            "an-com": lambda ctx: andalucia(ctx, AN_LEG, True), "ex-com": lambda ctx: extremadura(ctx, 2, 22),
-           "as-com": asturias_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True)}
+           "as-com": asturias_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True),
+           "ct-com": lambda ctx: catalonia_committees(ctx, 1)}
 
 # The legislature before this one, back to about January 2022 (the number is the first Diario of then): read only
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "an-com-13": lambda ctx: andalucia(ctx, 13, True), "an-com-12": lambda ctx: andalucia(ctx, 12, True),
-        "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
+        "ct-com-15": catalonia_committees, "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
         "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
