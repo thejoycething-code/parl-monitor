@@ -220,6 +220,23 @@ MOTION = _docx(["CONTENTS", "MOTION FOR A EUROPEAN PARLIAMENT RESOLUTION3", "EXP
                 "EXPLANATORY STATEMENT", "4.Not part of the motion."])
 
 
+def _docx_rows(paras):
+    """_docx, where an item that is a list is a one-row table."""
+    import io
+    import zipfile
+    from xml.sax.saxutils import escape
+    w = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+
+    def p(t):
+        return "<w:p><w:r><w:t>{0}</w:t></w:r></w:p>".format(escape(t))
+    body = "".join("<w:tbl><w:tr>{0}</w:tr></w:tbl>".format("".join("<w:tc>{0}</w:tc>".format(p(c)) for c in x))
+                   if isinstance(x, list) else p(x) for x in paras)
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", '<w:document xmlns:w="{0}"><w:body>{1}</w:body></w:document>'.format(w, body))
+    return buf.getvalue()
+
+
 class EPMotionTests(unittest.TestCase):
     """20 December 2026: the EP votes on a report's own paragraphs, recitals,
     citations and the text as a whole, whose words were never read."""
@@ -247,6 +264,12 @@ class EPMotionTests(unittest.TestCase):
                          ("A9-0377/2023", 4, None))
         self.assertEqual(eu.doc_id("A9-0377/2023"), "A-9-2023-0377")
         self.assertEqual(eu.parse_label("Abortion — B9-0205/2024 – § 6 – Am 6D"), ("B9-0205/2024", 6, None))
+        annex = "JOINT MOTION FOR A RESOLUTION on Israeli settler attacks - RC-B10-0579/2026 - § 4 - Am 20"
+        self.assertEqual(eu.parse_label(annex), ("RC-B10-0579/2026", 20, None))
+        self.assertEqual(eu.target(annex.replace(" - Am 20", "/1")), ("§", "4", None))
+        self.assertEqual(eu.parse_label("Omnibus — A10-0290/2026 - E Y - Article 8, alinéa 1, point a - Am 60cp2= 85="),
+                         ("A10-0290/2026", 60, None))
+        self.assertEqual(eu.parse_label("ePrivacy — X – Article 3 – Am 26 CP1= 31 CP1= 4 CP1="), None)
         self.assertTrue(eu.HEAD.match("Amendment 8 /rev"))
         self.assertTrue(eu.HEAD.match("Amendement 103"))
         self.assertFalse(eu.HEAD.match("Paragraph 4"))
@@ -263,6 +286,13 @@ class EPMotionTests(unittest.TestCase):
         self.assertEqual(eu.passage(mo, "Citation", "2"), "–having regard to the Charter,")
         self.assertEqual(eu.passage(mo, "Citation", "3"), "–having regard to the CRC,")
         self.assertIsNone(eu.passage(mo, "§", "9"))
+
+    def test_a_quotation_box_inside_a_paragraph_does_not_end_the_motion(self):
+        mo = eu.motion(_docx_rows(["–having regard to the Charter,", "A.whereas x;", "3.Urges a Convention:",
+                                   ["Article 3 Right to bodily autonomy"], "4.Condemns backsliding;",
+                                   ["Motion for a resolution", "Amendment"], "5.An opinion's text."]))
+        self.assertEqual(sorted(mo["paragraphs"]), [3, 4])
+        self.assertIn("bodily autonomy", mo["paragraphs"][3])
 
     def test_fetch_a_paragraph_and_the_whole(self):
         listing = {"data": [{"id": "eli/dl/doc/A-10-2025-0210", "is_realized_by": [
