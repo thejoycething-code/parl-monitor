@@ -243,3 +243,21 @@ def test_tennessee_reader_reads_headers_and_stores_the_floor_amendment():
     assert [o.key for o in out] == ["v-tn"]
     texts = conn.execute("SELECT texts FROM amendment_text WHERE division_key='v-tn'").fetchone()[0]
     assert "Amendment No. 2 by Bulso" in texts and "Floor text" in texts and "Committee text" not in texts
+
+
+def test_a_host_failing_three_reads_in_a_row_is_skipped_for_the_run():
+    class Down:
+        asked = []
+
+        def get_bytes(self, url, feed, slug, **kw):
+            self.asked.append(url)
+            raise TimeoutError("timed out")
+
+    client = Down()
+    r = amendtext_uss.UsStatesReader(client)
+    for i in range(5):
+        body, why = r._text(doc("d{0}".format(i), "Introduced", url="https://slow.test/{0}.pdf".format(i)))
+        assert body is None
+    assert len(client.asked) == 3 and "skipped this run" in why
+    r._text(doc("o", "Introduced", url="https://other.test/o.pdf"))
+    assert len(client.asked) == 4                  # other hosts still asked
