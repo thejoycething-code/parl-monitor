@@ -50,9 +50,10 @@ MAX_PUBLICATIONS = 40
 PURPOSE_TEXT = 350
 PURPOSE_JUSTIFICATION = 300
 
-_VOTE = re.compile(r"^Enmiendas?\s+(?:presentadas?|al articulado)\s+(?:por\s+)?(?:(?:el|del?)\s+)?"
+_VOTE = re.compile(r"^Enmiendas?\s+(?:(?:presentadas?|al articulado)\s+)?(?:por\s+)?(?:(?:el|del?)\s+)?"
                    r"(?P<group>Grupo Parlamentario.+?)\.?\s+Enmiendas?\s+(?:números?\s+|núms?\.\s*)?"
-                   r"(?P<nums>\d+(?:\s*(?:,|y)\s*\d+)*)\s*\.?\s*$", re.I)
+                   r"(?P<nums>\d+(?:\s*(?:,|y|a)\s*\d+)*)\s*\.?\s*$", re.I)
+MAX_RANGE = 60                  # "Enmiendas 102 a 104": a wider span is a misreading, not a range
 _BOCG = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/BOCG-(?P=leg)-(?P=ser)-(?P<num>\d+)-\d+\.PDF",
                    re.I)
 _ENMIENDA = re.compile(r"ENMIENDA\s+N[ÚU]M\.\s*(?P<n>\d+)\b")
@@ -66,7 +67,16 @@ def refs_of(row):
     m = _VOTE.match(sub)
     if not m or not row.get("initiative_key"):
         return []
-    nums = [str(int(x)) for x in re.split(r"\s*(?:,|y)\s*", m.group("nums")) if x.strip().isdigit()]
+    nums = []
+    for part in re.split(r"\s*(?:,|\by\b)\s*", m.group("nums")):
+        span = re.match(r"^(\d+)\s*a\s*(\d+)$", part.strip())
+        if span:
+            lo, hi = int(span.group(1)), int(span.group(2))
+            if not 0 < hi - lo <= MAX_RANGE:
+                return []
+            nums += [str(n) for n in range(lo, hi + 1)]
+        elif part.strip().isdigit():
+            nums.append(str(int(part)))
     return [row["initiative_key"], m.group("group").strip()] + nums
 
 
@@ -95,6 +105,163 @@ def purpose_of(block):
                                 (just.group(1)[:PURPOSE_JUSTIFICATION] if just else "")) if x)
 
 
+# -- any legislature, and the motions (20 December 2026) -----------------------------------
+#
+# The store's es_initiatives holds the XV legislature's legislative initiatives
+# only; the X, XII and XIV votes the judge held UNCLEAR for want of text name
+# initiatives it never read, and the motions (162 proposiciones no de ley, 173
+# mociones) are not legislative initiatives at all. Both are reached through the
+# initiative's own record page (the iniciativas portlet, mostrarDetalle, as
+# src/pq_answers_es.py reads it; probed 20 December 2026 from the laptop): its
+# "Boletines" list names every BOCG publication with its number, date, page
+# and label ("BOCG. Congreso de los Diputados Núm. D-569 de 17/07/2026 Pág.: 10
+# <br />Iniciativa", "Núm. A-105-2 de 04/11/2014 ... Enmiendas e índice de
+# enmiendas al articulado"). A legislative initiative's first publication (A-
+# or B-N-1) is its BOCG link, and its amendments are read as for the XV.
+#
+# A motion's Serie D issue prints many items, each opening with its expediente
+# ALONE ON ITS LINE ("162/000814"; the sumario prints it with its title on the
+# same line, and an amendment may cite another expediente inside a sentence),
+# and running to the next such line. The item carries the motion as tabled
+# ("«El Congreso de los Diputados insta al Gobierno a: 1. ... 2. ...»"), the
+# amendments ("A la Mesa ... presenta la siguiente enmienda ..."), and the
+# Pleno's outcome ("El Pleno ... rechazó", or "aprobó ... con el siguiente
+# texto"). A point voted separately is the n-th numbered paragraph of the
+# operative text: of the text approved when one is printed, else of the
+# motion as tabled. A point that cannot be found is a gap, never guessed.
+
+ISSUE_CACHE = 12                # Serie D issues kept in memory (a vote's issues are read together)
+MAX_MOTION_ISSUES = 4
+_LEGISLATIVE = ("(d.initiative_key LIKE '%/121/%' OR d.initiative_key LIKE '%/122/%' "
+                "OR d.initiative_key LIKE '%/123/%' OR d.initiative_key LIKE '%/124/%' "
+                "OR d.initiative_key LIKE '%/125/%')")
+_ROMAN = ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
+_BULLETIN = re.compile(r"N[úu]m\.\s*(?P<number>[A-Z]-[\d-]*\d)\s+de\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})"
+                       r"(?:\s*P[áa]g\.?\s*:?\s*(?P<page>\d+))?\s*(?:<br\s*/?>)?(?P<label>.*?)</div>", re.S | re.I)
+_ITEM_HEAD = re.compile(r"(?m)^[ \t]*(\d{3}/\d{6})[ \t]*$")
+_AMENDMENTS = re.compile(r"A la Mesa[^«]{0,600}?siguientes?\s+enmiendas?", re.I)
+_POINTS = re.compile(r"(?:\bpunto|\bpuntos)\s+(\d+(?:\s*(?:,|\by\b)\s*\d+)*)", re.I)
+
+
+def roman(n):
+    n, out = int(n), ""
+    for v, r in _ROMAN:
+        while n >= v:
+            out, n = out + r, n - v
+    return out
+
+
+def split_key(initiative_key):
+    """(legislature, expediente) from '10/173/000124', or (None, None)."""
+    m = re.match(r"^(\d+)/(\d{3}/\d{6})$", initiative_key or "")
+    return (int(m.group(1)), m.group(2)) if m else (None, None)
+
+
+def legislative(initiative_key):
+    return bool(re.match(r"^\d+/12[1-5]/\d{6}$", initiative_key or ""))
+
+
+def bulletins(page):
+    """[{number, date, page, label, url}] of a record page's Boletines (the
+    Congreso's own; the Senate's entries carry no 'Núm. X-' and are left out)."""
+    from src.pq_answers_es import _abs, _section, _text, iso
+    out = []
+    for li in re.findall(r"<li>(.*?)</li>", _section(page or "", "Boletines"), re.S):
+        head = _BULLETIN.search(li)
+        if not head:
+            continue
+        pdf = re.search(r'href="([^"]+\.PDF(?:#page=\d+)?)"', li, re.I)
+        out.append({"number": head.group("number"), "date": iso(head.group("date")),
+                    "page": int(head.group("page")) if head.group("page") else None,
+                    "label": _text(head.group("label")), "url": _abs(pdf.group(1)) if pdf else None})
+    return out
+
+
+def motion_refs(row):
+    """[initiative key, 'points' | 'whole', n ...] for a motion vote; [] for a
+    sub-vote this reader cannot name (an amendment, 'el resto')."""
+    if not split_key(row.get("initiative_key"))[0]:
+        return []
+    sub = " ".join((row.get("subgroup") or "").split())
+    if not sub:
+        return [row["initiative_key"], "whole"]
+    if re.search(r"separada\s+por\s+puntos", sub, re.I):
+        m = _POINTS.search(sub)
+        if not m or re.search(r"\bresto\b", sub, re.I):
+            return []
+        nums = [str(int(x)) for x in re.split(r"\s*(?:,|\by\b)\s*", m.group(1)) if x.strip().isdigit()]
+        return [row["initiative_key"], "points"] + nums
+    return []
+
+
+def _clean_d(text):
+    """A Serie D text without its running heads and page marks."""
+    t = re.sub(r"BOLET[ÍI]N OFICIAL DE LAS CORTES GENERALES\s*CONGRESO DE LOS DIPUTADOS\s*Serie D\s+N[úu]m\.\s*\d+"
+               r"[^\n]*\n?", "\n", text or "", flags=re.I)
+    t = re.sub(r"cve:\s*BOCG-[\w-]+", "\n", t)
+    return re.sub(r"=====PAGE", "\n", t)
+
+
+def motion_item(text, expediente):
+    """The item of a Serie D issue headed by `expediente` alone on its line,
+    to the next such heading (several items per issue: the first is used,
+    a reprint in the same issue being the same text), or None."""
+    t = _clean_d(text)
+    heads = list(_ITEM_HEAD.finditer(t))
+    for i, m in enumerate(heads):
+        if m.group(1) == expediente:
+            end = heads[i + 1].start() if i + 1 < len(heads) else len(t)
+            return t[m.end():end].strip()
+    return None
+
+
+def approved(item):
+    return bool(re.search(r"\baprob[óo]\b.{0,400}?(?:siguiente\s+texto|con\s+modificaciones|en\s+sus\s+propios\s+t[ée]rminos)",
+                          " ".join((item or "").split()), re.I))
+
+
+def operative_text(item):
+    """The operative part: from the first «El Congreso de los Diputados ...
+    before any amendment, up to its closing », or None. When the Pleno
+    approved a text, the outcome that prints it comes first."""
+    t = " ".join((item or "").split())
+    am = _AMENDMENTS.search(t)
+    head = t[:am.start()] if am else t          # never an amendment's own «El Congreso ...»
+    m = re.search(r"«\s*El Congreso de los Diputados", head)
+    if not m:
+        return None
+    end = t.find("»", m.start())
+    return t[m.start() + 1:end if end > 0 else len(t)].strip() or None
+
+
+def points(operative):
+    """{n: text} of the numbered paragraphs 1, 2, 3 ... of an operative text,
+    found in order (an 'artículo 150.2' or a date inside a point is not a new
+    point: only the next number in sequence, after a sentence end or a colon,
+    opens one)."""
+    t = operative or ""
+    out, pos, n, starts = {}, 0, 1, []
+    while True:
+        m = re.compile(r"(?:^|(?<=[:.;»”\"])\s*|\s)" + str(n) + r"\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])").search(t, pos)
+        if not m:
+            break
+        starts.append((n, m.start(), m.end()))
+        pos, n = m.end(), n + 1
+    for i, (k, _s, e) in enumerate(starts):
+        end = starts[i + 1][1] if i + 1 < len(starts) else len(t)
+        out[k] = t[e:end].strip()
+    return out
+
+
+def amendments_part(item):
+    """The amendments printed with a motion: from the first 'A la Mesa' after
+    the outcome or the motion, each 'presenta la siguiente enmienda'; '' if none."""
+    t = " ".join((item or "").split())
+    m = _AMENDMENTS.search(t)
+    return t[m.start():].strip() if m else ""
+
+
+
 class SpainReader(amendtext.Reader):
     cc, table, key_col = "es", "es_divisions", "division_key"
 
@@ -102,6 +269,8 @@ class SpainReader(amendtext.Reader):
         self.client = client
         self._tax = None
         self._pubs = {}
+        self._records = {}
+        self._issues = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -118,6 +287,26 @@ class SpainReader(amendtext.Reader):
         out = self._amendment_candidates(conn)
         seen = {r["key"] for r in out}
         out += [r for r in self._initiative_candidates(conn) if r["key"] not in seen]
+        seen = {r["key"] for r in out}
+        out += [r for r in self._motion_candidates(conn) if r["key"] not in seen]
+        return out
+
+    def _motion_candidates(self, conn):
+        """THE MOTIONS (20 December 2026: Chris, "work on scoring them"). A
+        proposición no de ley (162) or a moción consecuencia de interpelación
+        (173) put to the Pleno whole or point by point ("Votación separada por
+        puntos. Punto 3.") was offered to the judge by its title alone. Its
+        text is in the BOCG Serie D issues its record page lists."""
+        rows = conn.execute(
+            "SELECT d.division_key, d.date, d.title, d.subgroup, d.areas, d.initiative_key, d.legislature "
+            "FROM es_divisions d WHERE d.initiative_key LIKE '%/162/%' OR d.initiative_key LIKE '%/173/%' "
+            "ORDER BY d.date DESC, d.division_key DESC")
+        out = []
+        for r in rows:
+            d = dict(zip(("key", "date", "bill", "subgroup", "areas", "initiative_key", "legislature"), r))
+            d["title"] = "{0} {1}".format(d["bill"] or "", d["subgroup"] or "").strip()
+            d["motion"] = True
+            out.append(d)
         return out
 
     def _initiative_candidates(self, conn):
@@ -130,8 +319,9 @@ class SpainReader(amendtext.Reader):
         articulado), linked by the vote's initiative_key alone."""
         rows = conn.execute(
             "SELECT d.division_key, d.date, d.title, d.subgroup, d.areas, d.initiative_key, i.bocg "
-            "FROM es_divisions d JOIN es_initiatives i USING (initiative_key) "
-            "WHERE i.bocg IS NOT NULL AND (COALESCE(TRIM(d.subgroup), '') = '' "
+            "FROM es_divisions d LEFT JOIN es_initiatives i USING (initiative_key) "
+            "WHERE (i.bocg IS NOT NULL OR (i.initiative_key IS NULL AND " + _LEGISLATIVE + ")) "
+            "AND (COALESCE(TRIM(d.subgroup), '') = '' "
             "OR d.subgroup LIKE 'Votación del dictamen%' OR d.subgroup LIKE 'Votación de conjunto%' "
             "OR d.subgroup LIKE 'Votación final%') ORDER BY d.date DESC, d.division_key DESC")
         out = []
@@ -155,9 +345,116 @@ class SpainReader(amendtext.Reader):
         return out
 
     def refs(self, row):
+        if row.get("motion"):
+            return motion_refs(row)
         if row.get("whole"):
-            return [row["initiative_key"], "the initiative's text"] if _BOCG.search(row.get("bocg") or "") else []
+            if _BOCG.search(row.get("bocg") or "") or legislative(row.get("initiative_key")):
+                return [row["initiative_key"], "the initiative's text"]
+            return []
         return refs_of(row)
+
+    # -- the initiative's record page (any legislature) ----------------------------------
+
+    def _record(self, initiative_key):
+        """The Boletines of an initiative's record page on www.congreso.es
+        (src/pq_answers_es.record_url; asked through the guard), cached for the run."""
+        if initiative_key in self._records:
+            return self._records[initiative_key]
+        leg, exp = split_key(initiative_key)
+        if not leg:
+            raise ValueError("not an initiative key: {0}".format(initiative_key))
+        from src.pq_answers_es import record_url
+        page = self.client.get_text(record_url(roman(leg), exp), FEED,
+                                    "record-{0}-{1}".format(leg, exp.replace("/", "-")))
+        got = bulletins(page)
+        self._records[initiative_key] = got
+        return got
+
+    def _bocg(self, row):
+        """The initiative's first BOCG publication: the stored one (XV), else
+        the record page's Congreso Serie A or B publication numbered -1."""
+        if _BOCG.search(row.get("bocg") or ""):
+            return row["bocg"]
+        if not row.get("initiative_key"):
+            return None
+        for b in self._record(row["initiative_key"]):
+            if re.match(r"^[AB]-\d+-1$", b["number"]) and b.get("url") and _BOCG.search(b["url"]):
+                return b["url"]
+        return None
+
+    # -- the motions ---------------------------------------------------------------------
+
+    def _serie_d(self, url):
+        """The text of a Serie D issue, kept for the last few issues read."""
+        if url not in self._issues:
+            from src.prov_fetch import pdf_text
+            raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
+            if raw[:5] != b"%PDF-":
+                raise ValueError("not a PDF: {0}".format(url.rsplit("/", 1)[-1]))
+            self._issues[url] = pdf_text(raw)
+            while len(self._issues) > ISSUE_CACHE:
+                self._issues.pop(next(iter(self._issues)))
+        return self._issues[url]
+
+    def _fetch_motion(self, row, refs):
+        key = row["initiative_key"]
+        exp = split_key(key)[1]
+        try:
+            buls = [b for b in self._record(key) if b["number"].startswith("D-") and b.get("url")]
+        except Exception as exc:                        # noqa: BLE001 - fail loud
+            return amendtext.unreadable(refs, "record page of {0}: {1}".format(key, str(exc)[:140]))
+        urls = []
+        for b in buls:
+            u = b["url"].split("#")[0]
+            if u not in urls:
+                urls.append(u)
+        if not urls:
+            return amendtext.unreadable(refs, "no Serie D publication on the record page of {0}".format(key))
+        items = []
+        for u in urls[:MAX_MOTION_ISSUES]:
+            try:
+                text = self._serie_d(u)
+            except Exception as exc:                    # noqa: BLE001
+                return amendtext.unreadable(refs, "{0}: {1}".format(u.rsplit("/", 1)[-1], str(exc)[:140]))
+            item = motion_item(text, exp)
+            if item:
+                items.append((u, item))
+        if not items:
+            return amendtext.unreadable(refs, "{0} not printed as an item of its Serie D issue(s)".format(exp))
+        operative = None
+        for u, item in items:
+            op = operative_text(item)
+            if op and (operative is None or approved(item)):
+                operative = (u, op, approved(item))
+        texts, wanted = [], [int(n) for n in refs[2:]]
+        if operative:
+            u, op, was_approved = operative
+            issue = u.rsplit("/", 1)[-1][:-4]
+            what = "the text approved" if was_approved else "the motion as published"
+            if wanted:
+                pts = points(op)
+                missing = [n for n in wanted if n not in pts]
+                if missing:
+                    return amendtext.unreadable(refs, "point(s) {0} not found in {1} of {2} ({3})".format(
+                        ", ".join(str(n) for n in missing), what, exp, issue))
+                for n in wanted:
+                    texts.append(amendtext.entry("point {0} of {1} ({2})".format(n, what, issue), "point",
+                                                 "{0} punto {1}".format(key, n), u, pts[n], pts[n],
+                                                 purpose_chars=amendtext.OPERATIVE_CHARS))
+            texts.append(amendtext.entry("{0} ({1})".format(what, issue), "motion", key, u, op, op,
+                                         purpose_chars=amendtext.OPERATIVE_CHARS))
+        elif wanted:
+            return amendtext.unreadable(refs, "no operative text («El Congreso de los Diputados ...») "
+                                              "found for {0}".format(exp))
+        for u, item in items:
+            am = amendments_part(item)
+            if am:
+                # Review only: the amendments the groups put, not what the vote adopted.
+                texts.append(amendtext.entry("amendments tabled ({0})".format(u.rsplit("/", 1)[-1][:-4]),
+                                             "enmiendas", key, u, "", am))
+        if not texts:
+            return amendtext.unreadable(refs, "nothing readable in the Serie D item(s) of {0}".format(exp))
+        return amendtext.Lookup("ok", refs=list(refs), texts=texts)
 
     def _fetch_initiative(self, row, refs):
         m = _BOCG.search(row.get("bocg") or "")
@@ -208,11 +505,20 @@ class SpainReader(amendtext.Reader):
         return out
 
     def fetch(self, row, refs):
+        if row.get("motion"):
+            return self._fetch_motion(row, refs)
         if row.get("whole"):
+            try:
+                row = dict(row, bocg=self._bocg(row))
+            except Exception as exc:                    # noqa: BLE001 - fail loud
+                return amendtext.unreadable(refs, "record page of {0}: {1}".format(refs[0], str(exc)[:140]))
+            if not row["bocg"]:
+                return amendtext.unreadable(refs, "no first BOCG publication on the record page of {0}".format(
+                    refs[0]))
             return self._fetch_initiative(row, refs)
         key, group, nums = refs[0], refs[1], refs[2:]
         try:
-            pubs = self._amendment_pubs(row.get("bocg"))
+            pubs = self._amendment_pubs(self._bocg(row))
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "BOCG of {0}: {1}".format(key, str(exc)[:140]))
         if not pubs:
@@ -239,5 +545,10 @@ class SpainReader(amendtext.Reader):
         return lk
 
 
+ES_PACE_S = 3.0                 # the Congreso's own pages and PDFs, as src/pq_answers_es.py
+
+
 def make_reader(client):
+    if client is not None and hasattr(client, "set_host_throttle"):
+        client.set_host_throttle("www.congreso.es", ES_PACE_S)
     return SpainReader(client)
