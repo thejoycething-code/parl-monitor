@@ -201,6 +201,51 @@ def tn_match(key, headers):
     return hits[0] if len(hits) == 1 else None
 
 
+# South Carolina: the House prints a roll call's motion as "Table Amendment 5";
+# the amendment's words are only in that day's House Journal ("Rep. X proposed
+# the following Amendment No. 5 to H. 4760 (...), which was tabled: Amend the
+# bill, ..."). Linked by the bill and the number on the vote's own day only.
+SC_MOTION = re.compile(r"\bamendment\s+(\d{1,4})\b", re.I)
+
+
+def sc_motion_amendment(motion):
+    """The amendment number a South Carolina House motion names, or None."""
+    m = SC_MOTION.search(motion or "")
+    return int(m.group(1)) if m else None
+
+
+def sc_journal_url(chamber, vote_date):
+    """That day's House (or Senate) Journal page."""
+    y = int(vote_date[:4])
+    start = y if y % 2 else y - 1
+    return "https://www.scstatehouse.gov/sess{0}_{1}-{2}/{3}j{4:02d}/{5}.htm".format(
+        (start - 1999) // 2 + 113, start, start + 1, "h" if chamber == "lower" else "s", y % 100,
+        vote_date[:10].replace("-", ""))
+
+
+def sc_amendment_text(journal_html, bill_identifier, number):
+    """The words of Amendment No. `number` to the bill as that day's Journal
+    prints them, or None when it prints none or two different ones."""
+    t = " ".join(htmlmod.unescape(re.sub(r"<[^>]+>", " ", journal_html or "")).split())
+    m = re.match(r"([HS])\s*\.?\s*(\d+)", (bill_identifier or "").strip(), re.I)
+    if not m:
+        return None
+    head = re.compile(r"following Amendment No\.\s*{0}\s+to\s+{1}\.\s*{2}\b".format(
+        int(number), m.group(1).upper(), int(m.group(2))), re.I)
+    found = []
+    for h in head.finditer(t):
+        rest = t[h.end():h.end() + 20000]
+        start = rest.find("Amend the ")
+        if start < 0 or start > 400:
+            continue
+        body = rest[start:]
+        end = re.search(r"Amend title to conform\.|Renumber sections to conform\.(?! Amend title)", body)
+        body = body[:end.end()] if end else body[:3000]
+        found.append(body.strip())
+    found = list(dict.fromkeys(found))
+    return found[0] if len(found) == 1 else None
+
+
 # --- the bill's own words ------------------------------------------------------------------
 
 def _dated_on_or_before(docs, vote_date):

@@ -53,6 +53,7 @@ class UsStatesReader(amendtext.Reader):
         self._conn = conn
         self._host_fails = {}       # host -> failed reads in a row
         self._ca = ca_pubinfo.CaPubinfo(client)
+        self._journals = {}         # South Carolina Journal pages, as markup
 
     def taxonomy(self):
         if self._tax is None:
@@ -89,6 +90,8 @@ class UsStatesReader(amendtext.Reader):
         out = [d["doc_id"] for _, d in linked]
         if row["state"] == "tn" and ust.tn_motion_keys(row["motion"]):
             out += [d["doc_id"] for d in ust.tn_candidates(docs, row["chamber"])[:TN_MAX_READ]]
+        if row["state"] == "sc" and row["chamber"] == "lower" and ust.sc_motion_amendment(row["motion"]) is not None:
+            out.append("sc-hj-{0}-{1}".format((row["date"] or "")[:10], ust.sc_motion_amendment(row["motion"])))
         bill = ust.choose_digest(docs, row["date"]) or ust.choose_version(docs, row["date"])
         if bill is not None:
             out.append(bill["doc_id"])
@@ -116,6 +119,8 @@ class UsStatesReader(amendtext.Reader):
             try:
                 raw = self.client.get_bytes(url, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
                 self._texts[url] = (ust.document_text(raw, url, doc.get("media_type")), None)
+                if str(doc.get("doc_id", "")).startswith("sc-hj-"):
+                    self._journals[url] = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
                 self._host_fails[host] = 0
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 self._texts[url] = (None, "{0}: {1}".format(type(exc).__name__, str(exc)[:120]))
@@ -141,6 +146,20 @@ class UsStatesReader(amendtext.Reader):
                 linked.append((label, hit))
         return linked, missing
 
+    def _sc_amendment(self, row):
+        """(entry, None) for the South Carolina House amendment the motion
+        names, read from that day's House Journal; (None, why) when not."""
+        num = ust.sc_motion_amendment(row["motion"])
+        if num is None or not row.get("date"):
+            return None, None
+        url = ust.sc_journal_url("lower", row["date"])
+        body, why = self._text({"url": url, "doc_id": "sc-hj-" + row["date"][:10], "media_type": "text/html"})
+        words = ust.sc_amendment_text(self._journals.get(url) or "", row.get("identifier"), num)
+        if not words:
+            return None, "No. {0} ({1})".format(num, why or "not printed once in the House Journal of the day")
+        return amendtext.entry("Amendment No. {0}".format(num), "amendment", "sc-hj-{0}-{1}".format(
+            row["date"][:10], num), url, words, words[:BODY_CHARS], purpose_chars=AMEND_CHARS), None
+
     def fetch(self, row, refs):
         docs = {d["doc_id"]: d for d in self._docs.get(row["bill_id"]) or []}
         linked, missing = ust.link_amendments(row["state"], row["motion"], row["chamber"], row["date"],
@@ -148,6 +167,12 @@ class UsStatesReader(amendtext.Reader):
         if row["state"] == "tn":
             linked, missing = self._tn_link(row, list(docs.values()))
         texts, gaps = [], []
+        if row["state"] == "sc" and row["chamber"] == "lower":
+            got, why = self._sc_amendment(row)
+            if got:
+                texts.append(got)
+            elif why:
+                missing.append(why)
         for key, d in linked:
             body, why = self._text(d)
             if body and body.strip():

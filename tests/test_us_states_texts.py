@@ -261,3 +261,25 @@ def test_a_host_failing_three_reads_in_a_row_is_skipped_for_the_run():
     assert len(client.asked) == 3 and "skipped this run" in why
     r._text(doc("o", "Introduced", url="https://other.test/o.pdf"))
     assert len(client.asked) == 4                  # other hosts still asked
+
+
+# --- South Carolina: the House Journal of the day ------------------------------------------
+
+SC_JOURNAL = ("<html><body><p>Rep. HARRIS proposed the following Amendment No. 5 to H. 4760 (<a>Word version</a>) "
+              "(LC-4760.VR0025H), which was tabled:</p><p>Amend the bill, as and if amended, SECTION 1, by striking "
+              "Section 44-41-820(C) and inserting: (C) None of the following &amp; more.</p><p>Renumber sections to "
+              "conform.</p><p>Amend title to conform.</p><p>Rep. HARRIS explained the amendment.</p>"
+              "<p>Rep. JONES proposed the following Amendment No. 6 to H. 4760, which was adopted:</p>"
+              "<p>Amend the bill by adding a section.</p><p>Amend title to conform.</p></body></html>")
+
+
+def test_south_carolina_house_amendment_from_the_journal_of_the_day():
+    assert ust.sc_motion_amendment("Table Amendment 5") == 5
+    assert ust.sc_motion_amendment("Passage of Bill") is None
+    assert ust.sc_journal_url("lower", "2026-02-04") == "https://www.scstatehouse.gov/sess126_2025-2026/hj26/20260204.htm"
+    assert ust.sc_journal_url("lower", "2023-05-17") == "https://www.scstatehouse.gov/sess125_2023-2024/hj23/20230517.htm"
+    got = ust.sc_amendment_text(SC_JOURNAL, "H 4760", 5)
+    assert got.startswith("Amend the bill, as and if amended") and got.endswith("Amend title to conform.")
+    assert "& more" in got and "explained" not in got and "adding a section" not in got
+    assert ust.sc_amendment_text(SC_JOURNAL, "H 4760", 7) is None
+    assert ust.sc_amendment_text(SC_JOURNAL, "S 4760", 5) is None
