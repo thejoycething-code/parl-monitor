@@ -351,6 +351,9 @@ READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc"
 HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
                    "de-he", "it-lz", "it-ml", "br-go", "br-al",
                    "br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"}
+# channels whose captions exist but miss the chair's handovers (20 December 2026): a requested sitting is heard on the Mini
+# instead of read from YouTube's captions, as a sitting without captions is
+HEAR_INSTEAD = {"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
 # of the day at once, so one wait hears the whole sitting
@@ -1490,8 +1493,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     continue
             else:
                 try:
-                    heard = captions_fn(video, lang, folder)
-                    if cc in LATAM_CHANNELS and not heard:
+                    heard = None if cc in HEAR_INSTEAD and hear is not None else captions_fn(video, lang, folder)
+                    if cc in LATAM_CHANNELS and not heard and cc not in HEAR_INSTEAD:
                         silent.append((video, title))
                         continue
                 except CaptionsRefused:
@@ -1501,7 +1504,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                     refused = True
                 else:
                     refused = False
-                if not heard and (cc in HEAR_ON_REQUEST or refused) and hear is not None:
+                if not heard and (cc in HEAR_ON_REQUEST or cc in HEAR_INSTEAD or refused) and hear is not None:
                     if cc in HEAR_ALL:
                         from src import heard as hd
                         try:

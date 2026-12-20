@@ -1364,8 +1364,8 @@ One sitting each was read for the chair's handover, and the sittings picked out 
 - A member's title in the language of the request is dropped before the name ("clip deputada Fátima Canuto",
   "clip diputado ...", "clip députée ..."): Alagoas's request on 20 December was refused as "Whose speech?".
 - **Roraima, Durango, Morelos, Nayarit and Tabasco** (their own YouTube channels): YouTube's captions missed their chairs'
-  handovers on 16 December, so a requested sitting is now heard on the Mini first (HEAR_ON_REQUEST), as Alagoas's and
-  Goiás's are, and read for the chair's handover ("tiene el uso de la voz", "com a palavra"). Zacatecas is still left out (two
+  handovers on 16 December, so a requested sitting is now heard on the Mini instead of read from them (HEAR_INSTEAD; HEAR_ON_REQUEST, as for Alagoas
+  and Goiás, hears only a sitting with no captions), and read for the chair's handover ("tiene el uso de la voz", "com a palavra"). Zacatecas is still left out (two
   handovers in a four-hour sitting).
 - Retried once: Piemonte (cr.piemonte.it) and Ticino (ti.ch) still time out from here. RSI's full Ticino sittings stop in 2019;
   it carries them live only now. Illinois has no archive; Ohio has been read through the US route since 10 December.
