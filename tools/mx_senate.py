@@ -216,12 +216,27 @@ def parse_proposiciones(page):
         am = re.search(r"Aspectos Relevantes:.*?<font class='simpletextmayor2'>(.*?)</font>", block,
                        re.S | re.I)
         pm = re.search(r"href='([^']+\.pdf)'", block, re.I)
+        bm = re.search(r"Presentadora/Presentador:<br></font>(.*?)</td>", block, re.S | re.I)
+        lines = [clean(x) for x in re.split(r"<br>", bm.group(1), flags=re.I)] if bm else []
+        lines = [x for x in lines if x]
         out.append({"asunto": int(parts[i]), "title": clean(tm.group(1)) if tm else "",
                     "text": clean(am.group(1)) if am else "",
                     "presenters": [(k.capitalize(), clean(n), clean(pa))
                                    for k, n, pa in _PRESENTER.findall(block)],
-                    "pdf": pm.group(1) if pm else None})
+                    "pdf": pm.group(1) if pm else None, "by": by_body(lines)})
     return out
+
+
+def by_body(lines):
+    """A proposición no senator signs (20 December 2026): presented by a party
+    group (SIL prints the party alone: "PAN") or by Senate committees
+    ("Senado:", "Energía"). (asker, party) or (None, None)."""
+    if not lines or any(re.match(r"(Sen|Dip)\.\s", x) for x in lines):
+        return None, None
+    if len(lines) == 1 and len(lines[0]) <= 12 and ":" not in lines[0]:
+        return "Grupo Parlamentario del {0}".format(lines[0]), lines[0]
+    names = [x for x in lines if not x.endswith(":")]
+    return ("; ".join("Comisión de {0}".format(x) for x in names) or None), None
 
 
 _TAXES = []
@@ -263,8 +278,9 @@ def store_proposiciones(conn, leg, session, date, page, today):
         cs.store_question(conn, "mx", {
             "question_id": qid, "kind": "proposicion",
             "date": first, "title": prop["title"], "text": prop["text"],
-            "asker": "; ".join(names) or None,
-            "party": parties.pop() if len(parties) == 1 else None, "addressee": None,
+            "asker": "; ".join(names) or prop["by"][0],
+            "party": parties.pop() if len(parties) == 1 else (None if names else prop["by"][1]),
+            "addressee": None,
             "answered": "untracked", "url": url}, m, today)
         stored += 1
     return len(props), stored
