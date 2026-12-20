@@ -59,7 +59,12 @@ TAXONOMY = "config/taxonomy.yaml"
 # The 9th term's references have one digit ('A9-0377/2023'): 20 December 2026,
 # none of that term's amendments was ever read (the pattern wanted two). An
 # amendment to delete ('Am 6D') or replace ('Am 42S') is the same number.
-LABEL = re.compile(r"—\s*((?:RC-)?[AB]\d{1,2}-\d{4}/\d{4})(?:/REV\d*)?\b.*?[-–]\s*Am\s+(\d+)[DS]?(?:/(\d+))?\b")
+# The annex's own labels (RCV-...) join title and reference with " - ", not
+# "—" ("JOINT MOTION FOR A RESOLUTION on ... - RC-B10-0579/2026 - § 4 - Am 20"),
+# and a compromise amendment's part is "Am 60cp2=" or "Am 26 CP1=": the
+# reference is matched wherever it stands (20 December 2026).
+LABEL = re.compile(r"(?:^|[—\s])((?:RC-)?[AB]\d{1,2}-\d{4}/\d{4})(?:/REV\d*)?\b.*?[-–]\s*Am\s+(\d+)"
+                   r"(?:[DS]|\s?cp\d+=?)?(?:/(\d+))?(?=\W|$)", re.I)
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
 
@@ -257,7 +262,12 @@ def target(label):
     """What a label votes on, from the part after the title: ('§', '46', point
     or None), ('Recital', 'E', None), ('Citation', '4', None), ('whole', None,
     None), or None (an amendment, an insertion, a legislative article)."""
-    tail = (label or "").split("—", 1)[1] if "—" in (label or "") else ""
+    label = label or ""
+    if "—" in label:
+        tail = label.split("—", 1)[1]
+    else:                                         # an annex label: after its reference
+        m = ANY_REF.search(label)
+        tail = label[m.start():] if m else ""
     if not tail or re.search(r"\bAm\s+\d", tail):
         return None
     tail = tail.split(":", 1)[0]
@@ -296,8 +306,13 @@ def motion(docx):
     cur = None                                    # (kind, key) being read
     for k, v in rows[start:]:
         if k != "p":
-            if out["paragraphs"]:
+            cells = [c for c in v if c]
+            if out["paragraphs"] and any(c in HEADERS or c in AM_WORDS for c in cells):
                 break                             # an opinion's amendment tables: the motion is over
+            if cur and cur[0] == "§" and cells:
+                # A boxed quotation inside a paragraph (B9-0205/2024's § 3
+                # quotes the Charter article it proposes): part of it.
+                out["paragraphs"][cur[1]] += " " + " ".join(cells)
             continue
         if not v:
             continue
@@ -401,7 +416,7 @@ class EPReader(amendtext.Reader):
             head = label.split("—", 1)[0].strip()
             for ref in ANY_REF.findall(label):
                 titled.setdefault((date, head), set()).add(ref)
-            got = parse_label(label) if "Am " in label else None
+            got = parse_label(label) if re.search(r"\bAm\s", label) else None
             if got:
                 out.append({"key": key, "date": date, "title": label[:200], "areas": areas,
                             "kind": "am", "ref": got[0], "number": got[1], "part": got[2]})
@@ -412,7 +427,7 @@ class EPReader(amendtext.Reader):
             if tg:
                 motions.append({"key": key, "date": date, "title": label[:200], "areas": areas,
                                 "kind": "whole" if tg[0] == "whole" else "para", "target": tg,
-                                "head": head, "ref": (ANY_REF.findall(label.split("—", 1)[1]) or [None])[0]})
+                                "head": head, "ref": (ANY_REF.findall(label.split("—", 1)[-1]) or [None])[0]})
         for m in motions:
             if not m["ref"]:
                 refs = titled.get((m["date"], m.pop("head")), set())
