@@ -45,6 +45,8 @@ class PartsTests(unittest.TestCase):
                          ("Marek Suski", "PiS", "member"))
         self.assertEqual(pl.committee_speaker("Poseł Marcin Józefaciuk (niez.) - spoza składu Komisji"),
                          ("Marcin Józefaciuk", "niez.", "member"))
+        self.assertEqual(pl.first_last("Iwona Ewa Arent"), pl.first_last("Iwona Arent"))
+        self.assertEqual(pl.first_last("Arent"), "")
         office = "Podsekretarz stanu w Ministerstwie Zdrowia Marek Kos"
         self.assertEqual(pl.committee_speaker(office), (office, None, office))
 
