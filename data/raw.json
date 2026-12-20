@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 319014601,
+      "bytes": 319050447,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7650,6 +7650,7 @@
         "sk-rollcalls",
         "sk-slovlex",
         "stats",
+        "sv-rollcalls",
         "uk-courts",
         "un-people",
         "undl",
@@ -7661,11 +7662,11 @@
         "whatson",
         "wms"
       ],
-      "files": 17362,
-      "parts": 4,
+      "files": 17386,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-20T10:02:18Z",
-      "sha256": "00ce78ef646026b9f94f0b772d2cc995b272c4c13368b028280360ada946ce87"
+      "published_utc": "2026-12-20T10:04:19Z",
+      "sha256": "4300b855db70f988573f2f171764621911db52532c8927772ecac16f6953623d"
     },
     "captions": {
       "bytes": 2236753,

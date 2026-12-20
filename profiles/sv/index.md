@@ -1,6 +1,6 @@
 # El Salvador: member profiles
 
-Store read 13 December 2026. 594 member(s) listed (sitting, or with a record), 593 with a record on our ground (a profile each); 221 vote(s) on our ground in the store.
+Store read 20 December 2026. 594 member(s) listed (sitting, or with a record), 593 with a record on our ground (a profile each); 221 vote(s) on our ground in the store.
 8767 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |

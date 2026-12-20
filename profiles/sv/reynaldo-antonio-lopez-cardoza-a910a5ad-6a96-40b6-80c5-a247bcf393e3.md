@@ -9,7 +9,7 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: PCN (first 25 July 2017, last 22 January 2025); PCN (first 23 July 2025, last 2 December 2026).
+- Recorded at votes in the store: PCN (first 25 July 2017, last 22 January 2025); PCN (first 23 July 2025, last 17 December 2026).
 
 ## Votes on our ground (91)
 

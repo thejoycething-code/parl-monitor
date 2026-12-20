@@ -9,7 +9,7 @@ El Salvador, Asamblea Legislativa. From the parliamentary monitor's store; posit
 
 ## Party history
 
-- Recorded at votes in the store: ARENA (first 23 August 2018, last 22 January 2025); ARENA (first 23 July 2025, last 8 December 2026).
+- Recorded at votes in the store: ARENA (first 23 August 2018, last 22 January 2025); ARENA (first 23 July 2025, last 17 December 2026).
 
 ## Votes on our ground (117)
 
