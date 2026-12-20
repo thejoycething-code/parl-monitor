@@ -1374,5 +1374,12 @@ One sitting each was read for the chair's handover, and the sittings picked out 
   ("Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)" is Markus Maurer, SPÖ). Nothing is heard.
 - Retried once: Piemonte (cr.piemonte.it) and Ticino (ti.ch) still time out from here. RSI's full Ticino sittings stop in 2019;
   it carries them live only now. Illinois has no archive; Ohio has been read through the US route since 10 December.
+- A compound surname heard as one word counts ("Chantal Pythoud-Gaillard" heard as "Pitougaillard", Fribourg, 18 December
+  2026: src/sonomix.py), with the same first-name or title check as any name heard by ear.
+- Fribourg's sittings of 17 and 18 December (heard on the Mini, 25 minutes for the day) were the new legislature's opening:
+  elections validated cercle by cercle, the rapporteur given the floor as "Madame la rapporteure". Whisper drifted into other
+  languages in places ("grabbed", "ちょ"), so a test on a working sitting is still owed (Fribourg sits again in February).
+- Live test clips on the Mini: Graubünden (Sandra Maissen, 8 December: 1:14 of her budget speech) and Salzburg (Natalie
+  Hangöbl, 16 December: 1:21 from her opening words), both with nothing heard.
 - Test clips cut: Georgia's Senate committees (Kenya Wicks, Joint Study Committee on foster care, 17 November: 1:10) and
   Alagoas (Gabi Gonçalves, 18 December, from the chair's "Com a palavra deputada Gabi Gonçalves"; 1:14).

@@ -41,9 +41,11 @@ def turns(words, name, url=""):
     if not names:
         return []
     said, heard = list(words), {}
+    joined = "".join(names[1:]) if len(names) > 2 else ""     # "Pythoud-Gaillard" heard as one word, "Pitougaillard"
     for i, (t, w) in enumerate(words):
         word = lt.tokens(str(w))
-        if not word or word[-1] == names[-1] or lt.near(names[-1], word[-1]) < lt.NEAR:
+        if not word or word[-1] == names[-1] or lt.near(names[-1], word[-1]) < lt.NEAR and not (
+                joined and lt.near(joined, word[-1]) >= lt.NEAR):
             continue
         before = [x for _t, b in words[max(0, i - 3):i] for x in lt.tokens(str(b))]
         if any(lt.near(names[0], b) >= lt.NEAR for b in before) or len(names) == 1 and TITLES & set(before):
