@@ -1285,8 +1285,12 @@ SPEECHES += [
                                        ("1992-12-01", "1995-07-26", 360)))
          # The Senate committees' actas, from October 2026 (19 December 2026).
          + (Period("senado-comisiones", "2026-07-26", WEEKLIES_FROM,
-                   ("tools/pe_chamber.py", "--only", "committees", "--budget-seconds", B), 300),),
-         hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe")),
+                   ("tools/pe_chamber.py", "--only", "committees", "--budget-seconds", B), 300),
+            # The Cámara's committee minutes, from the session viewer (20 December 2026).
+            Period("diputados-comisiones", "2026-07-26", WEEKLIES_FROM,
+                   ("tools/pe_chamber.py", "--only", "camara-committees", "--budget-seconds", B), 700)),
+         hosts=("www2.congreso.gob.pe", "senado.congreso.gob.pe", "diputados.congreso.gob.pe",
+                "api.congreso.gob.pe")),
     Plan("hu", "speeches", "ready", "W-API felszólalások, a term at a time", "1990",
          "hu_chamber --term N (W-API token from ~/runner/env, never printed).",
          # 15 December 2026: the sitting term's first months (May to September 2026,

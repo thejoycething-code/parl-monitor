@@ -45,14 +45,17 @@ Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
 
 from __future__ import annotations
 
+import base64
 import datetime
 import html
+import json
 import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -426,6 +429,19 @@ def resolve(label, date, rolls):
     return hits[0] if len(hits) == 1 else None
 
 
+def resolve_name(name, date, rolls):
+    """resolve() of a name printed with or without its given names first
+    ('Karla Schaefer Cuculiza', 'Muñante Barrios'): the surnames are tried from
+    the whole name down to its last two words."""
+    words = (name or "").split()
+    for k in range(0, max(len(words) - 1, 1)):
+        label = " ".join(words[k:]).upper() + (", " + " ".join(words[:k]) if k else "")
+        hit = resolve(label, date, rolls)
+        if hit:
+            return hit
+    return None
+
+
 def person(hit):
     return "{0} {1}".format(proper(hit[2]), proper(hit[1])).strip()
 
@@ -704,7 +720,8 @@ _DOCUMENT = re.compile(r'href="/\?cco_documento=([0-9a-f-]{36})"[^>]*>(.*?)</a>'
 _ACTA_DATE = re.compile(r"Lima,\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
                         r"(\d{1,2})\s+de\s+([a-záéíóú]+)\s+(?:de|del)\s+(\d{4})", re.I)
 _ACTA_COMMITTEE = re.compile(r"(COMISI[ÓO]N\s+(?:DE\s+|ESPECIAL\s+|MULTIPARTIDARIA\s+)?[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,\n]{3,160}?)\s*\n\s*(?:\d{4}|Periodo|“)")
-_SENATOR = re.compile(r"^(?:(?:El|La)\s+(?:señora?\s+)?senadora?|Particip[óo]\s+(?:el|la)\s+(?:señora?\s+)?senadora?)\s+"
+_SENATOR = re.compile(r"^(?:(?:El|La)\s+(?:señora?\s+)?(?:senador|diputad[oa]|congresista)a?|"
+                      r"Particip[óo]\s+(?:el|la)\s+(?:señora?\s+)?(?:senador|diputad[oa]|congresista)a?)\s+"
                       r"(?P<name>[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+(?:\s+(?:de\s+la\s+|del\s+|de\s+)?[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+){1,4}?)"
                       r"\s*(?:\((?P<party>[^()\n]{1,15})\))?\s*,?\s+(?:quien\s+)?(?=[a-záéíóúñ])")
 _DAY_WORDS = {w: i for i, w in enumerate(
@@ -876,7 +893,7 @@ def committees(run):
                     if not m:
                         continue
                     matched += 1
-                    hit = resolve(name.upper(), date, members)
+                    hit = resolve_name(name, date, members)
                     run.speech({"speech_id": "{0}#{1}".format(doc_id, i), "doc_id": doc_id, "date": date,
                                 "chamber": "Senado", "debate_id": cs.short_id(doc_id),
                                 "debate": "{0}, acta ({1})".format(where, label)[:400],
@@ -890,5 +907,131 @@ def committees(run):
                 run.log("  [comisiones] {0} {1} ({2}): {3} turn(s), {4} on our ground".format(
                     date or "undated", where, label, len(said), matched))
 
+# THE CÁMARA DE DIPUTADOS' COMMITTEES (20 December 2026). The Cámara's own
+# committee pages list no documents; its sittings are in the Congress's session
+# viewer (wb2server.congreso.gob.pe/visor-sesiones), whose API answers 401 without
+# the Basic credentials the viewer's own script sends for every visitor. Chris
+# approved sending them (decision card, 20 December 2026): they are the public
+# page's, used here as the page uses them and nowhere else. If the API ever asks
+# for a real sign-in or a CAPTCHA, the step records a gap and stops.
+#   GET sesiones/criterios                   committees (codTipoParl D), annual periods
+#   GET sesiones/busqueda?...&comision=<id>  a committee's sittings in a period
+#   GET sesiones/<idSesion>                  the agenda: actasAnteriores, the minutes
+#                                            of earlier sittings, as files
+# Each minutes file is a PDF in reported speech ('La diputada Liliana Milagros
+# Takayama Jiménez, informó que ...'), read like the Senate's.
+VIEWER_API = "https://api.congreso.gob.pe/service-portal-publico/sesiones"
+VIEWER_LOGIN = "Basic " + base64.b64encode(b"userNamePortal:passwordPortal").decode("ascii")
+CAMARA_READER = "pe-dk1"
+CAMARA_TYPE = "D"
+_INTERNAL = ("https://api.congreso.net", "https://svr-appserver2.congreso.net")
+
+
+def viewer(run, path, slug):
+    raw = run.client.get_bytes("{0}/{1}".format(VIEWER_API, path), FEED, slug, timeout=TIMEOUT,
+                               headers={"Authorization": VIEWER_LOGIN, "Accept": "application/json"})
+    return json.loads(decode(raw)).get("result")
+
+
+def public_url(url):
+    """The file link as the viewer opens it: its internal host swapped for the public one."""
+    for host in _INTERNAL:
+        if (url or "").startswith(host):
+            return "https://api.congreso.gob.pe" + url[len(host):]
+    return url
+
+
+def camara_committees(run):
+    """The Cámara de Diputados' committee minutes, from the session viewer."""
+    pe_store.ensure_schema(run.conn)
+    members = chamber_roster(run.conn, "diputados")
+    none = cs.classify_title(run.taxes, "")
+    try:
+        crit = viewer(run, "criterios", "visor-criterios")
+    except (FetchError, ValueError) as exc:
+        run.gap("the session viewer's committee list is unreadable: {0}".format(str(exc)[:120]))
+        return
+    years = sorted({p["perLegId"] for p in crit.get("periodosAnuales") or []
+                    if p.get("perLegId") and "2026" <= str(p["perLegId"]) <= run.today[:4]
+                    and (p.get("fecIni") or "") <= run.today}, reverse=True)
+    comms = [c for c in crit.get("comisiones") or [] if c.get("codTipoParl") == CAMARA_TYPE and c.get("perParId")]
+    done = 0
+    for year in years:
+        for c in comms:
+            q = urllib.parse.urlencode({
+                "periodoParlamentario": c["perParId"], "codigoTipoParlamento": CAMARA_TYPE,
+                "periodoLegislativo": year, "tipoComision": c.get("tipoComisionId") or "",
+                "comision": c["comisionId"], "sesion": "", "descentralizada": "false", "conjunta": "false",
+                "continuada": "false", "fechaInicio": "", "fechaFin": "", "fecha": ""})
+            try:
+                sittings = viewer(run, "busqueda?" + q, "visor-comision-{0}-{1}".format(c["comisionId"], year)) or []
+            except (FetchError, ValueError) as exc:
+                run.gap("the Cámara committee {0}'s sittings of {1} are unreadable: {2}".format(
+                    c.get("nombreComision"), year, str(exc)[:100]))
+                continue
+            for sitting in sittings:
+                sid = sitting.get("idSesion")
+                state_id = "diputados/sesion/{0}".format(sid)
+                if cs.read_state(run.conn, CC, state_id)[1] == "read":
+                    continue
+                if run.out_of_time("Cámara committee minutes", done):
+                    return
+                try:
+                    agenda = (viewer(run, str(sid), "visor-sesion-{0}".format(sid)) or {}).get("agenda") or {}
+                except (FetchError, ValueError) as exc:
+                    run.gap("the Cámara sitting {0} is unreadable: {1}".format(sid, str(exc)[:100]))
+                    continue
+                for f in agenda.get("actasAnteriores") or []:
+                    done += camara_acta(run, c, f, members, none)
+                # a sitting is read for good once the next has listed its minutes; one still
+                # convened may list more, so only one more than three weeks old is marked
+                held = sitting.get("fecha") or ""
+                iso = "{2}-{1}-{0}".format(*held.split("/")) if held.count("/") == 2 else None
+                if iso and iso < (datetime.date.fromisoformat(run.today) - datetime.timedelta(days=21)).isoformat():
+                    run.read(state_id, "committees", iso, CAMARA_READER, 0, 0, 0, "read")
+                run.conn.commit()
+
+
+def camara_acta(run, committee, f, members, none):
+    """One minutes file. 1 when it was fetched, 0 when it was read before."""
+    url = public_url(f.get("idAlfresco") or "")
+    m = re.search(r"idDocument=([0-9a-f-]{36})", url)
+    label = f.get("nombreArchivo") or f.get("descripcion") or ""
+    if not m:
+        return 0
+    doc_id = "diputados/comision/" + m.group(1)
+    if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+        return 0
+    try:
+        text = pdf_text(run.client.get_bytes(url, FEED, "acta-" + m.group(1), timeout=TIMEOUT, archive=False))
+    except (FetchError, subprocess.SubprocessError) as exc:
+        run.gap("the Cámara committee minutes {0} ({1}) are unreadable: {2}".format(m.group(1), label, str(exc)[:100]))
+        return 1
+    date, _, said = acta_parts(text)
+    date = date or label_date(label)
+    where = "Comisión de {0}".format(committee.get("nombreComision") or "").strip()
+    if not date:
+        run.gap("the Cámara committee minutes {0} ({1}) have no date".format(m.group(1), label), permanent=True)
+    matched = chars = 0
+    for i, (name, party, para) in enumerate(said if date else (), 1):
+        chars += len(para)
+        hit_m = cs.classify_speech(run.taxes, para, none)
+        if not hit_m:
+            continue
+        matched += 1
+        hit = resolve_name(name, date, members)
+        run.speech({"speech_id": "{0}#{1}".format(doc_id, i), "doc_id": doc_id, "date": date,
+                    "chamber": "Cámara de Diputados", "debate_id": cs.short_id(doc_id),
+                    "debate": "{0}, acta ({1})".format(where, label)[:400],
+                    "speaker": person(hit) if hit else name, "party": party or (hit[3] if hit else None),
+                    "role": "member", "person_id": hit[0] if hit else None,
+                    "text": para, "url": url, "title_areas": none.areas}, hit_m)
+    run.read(doc_id, "committees", date, CAMARA_READER, len(said), matched, chars, "read")
+    run.conn.commit()
+    run.log("  [diputados-comisiones] {0} {1} ({2}): {3} turn(s), {4} on our ground".format(
+        date or "undated", where, label, len(said), matched))
+    return 1
+
+
 if __name__ == "__main__":
-    sys.exit(cs.main(CC, {"speeches": speeches, "committees": committees}, lookback_days=60, doc=__doc__, configure=configure))
+    sys.exit(cs.main(CC, {"speeches": speeches, "committees": committees, "camara-committees": camara_committees}, lookback_days=60, doc=__doc__, configure=configure))
