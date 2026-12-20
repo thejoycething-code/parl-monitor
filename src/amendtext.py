@@ -159,6 +159,16 @@ def on_ground(row):
         return False
 
 
+RETRY_DAYS = 6       # a daily sweep asks a missed vote again after this many days
+
+
+def _recent_cutoff(today=None, days=RETRY_DAYS):
+    """The tried_at at or after which a miss counts as recent."""
+    base = (datetime.datetime.fromisoformat(today + "T00:00:00+00:00") if today
+            else datetime.datetime.now(datetime.timezone.utc))
+    return (base - datetime.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def tries(conn, cc):
     """{division key: when its text was last asked for and could not be read}."""
     try:
@@ -337,6 +347,14 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     # the judge holds them UNCLEAR for want of exactly this text, and Hungary's
     # 17,900 amendment votes, newest first, kept 700 of them from the budget.
     tried = tries(conn, reader.cc)
+    # A DAILY SWEEP LEAVES A RECENT MISS ALONE (20 December 2026). A vote whose
+    # text could not be read, or whose source had none, was asked again every
+    # day: Ireland's 347 debate records (223 MB, all the same bytes as the day
+    # before), Hungary's 163 MB, Spain's 98 MB. The daily sweep now skips a vote
+    # missed within RETRY_DAYS; the weekly still asks every one.
+    from src import sweep
+    recent = _recent_cutoff(today) if sweep.daily() else None
+    waited = 0
     for row in sorted(reader.candidates(conn),
                       key=lambda r: (tried.get(str(r["key"]), ""), not on_ground(r))):
         refs = reader.refs(row)
@@ -344,6 +362,9 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
             continue
         key = str(row["key"])
         lk = cached(conn, reader.cc, key, reader.version)
+        if lk is None and recent and tried.get(key, "") >= recent:
+            waited += 1
+            continue
         if lk is None:
             over = budget_seconds is not None and clock() - start > budget_seconds
             if over or (limit is not None and fetched >= limit):
@@ -356,8 +377,9 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
                 lk = unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
             if lk.status == "ok":
                 store(conn, reader.cc, key, lk, today, reader.version)
-            if lk.status == "unreadable" or key in tried:
-                note_try(conn, reader.cc, key, lk.status != "unreadable")
+            if lk.status != "ok" or key in tried:
+                note_try(conn, reader.cc, key, lk.status == "ok",
+                         today + "T00:00:00Z" if today else None)
             if fetched % COMMIT_EVERY == 0:
                 conn.commit()             # a long first read keeps what it has read if it is stopped
         o = Outcome(key, row.get("date"), row.get("title"), lk.status, cached=lk.cached,
@@ -403,6 +425,9 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     if skipped:
         log("  {0}: {1} vote(s) left for the next run (budget/limit); read next week".format(
             reader.cc.upper(), skipped))
+    if waited:
+        log("  {0}: {1} vote(s) missed in the last {2} days not asked again today (daily sweep)".format(
+            reader.cc.upper(), waited, RETRY_DAYS))
     return out
 
 
