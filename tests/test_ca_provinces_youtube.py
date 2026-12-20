@@ -96,7 +96,9 @@ class NewSouthWales(unittest.TestCase):
     def test_named(self):
         self.assertEqual("au-nsw", fc.named_country("clip Mark Hodges in the NSW Parliament on 19 November"))
         self.assertEqual("au-vic", fc.named_country("clip Brad Battin in the Parliament of Victoria on 1 May"))
-        self.assertEqual("au-states", fc.named_country("clip Jeremy Rockliff in the Tasmanian Parliament on 1 May"))
+        self.assertEqual("au-tas", fc.named_country("clip Jeremy Rockliff in the Tasmanian Parliament on 1 May"))
+        self.assertEqual("au-act", fc.named_country("clip Andrew Barr in the ACT Legislative Assembly on 1 May"))
+        self.assertEqual("au-sa", fc.named_country("clip Peter Malinauskas in the South Australian House of Assembly on 1 May"))
 
 
 class FirstSpeeches(unittest.TestCase):
