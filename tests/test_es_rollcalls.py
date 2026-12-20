@@ -425,6 +425,47 @@ class Members(unittest.TestCase):
         self.assertIsNone(esr.discover(page, "diputados", "NoSuchFile"))
 
 
+class PastMembers(unittest.TestCase):
+    """20 December 2026: the members files list only the current legislature;
+    older ones are derived from their own vote files, and rows copied there
+    from a later file are removed."""
+
+    def _div(self, conn, key, leg, date):
+        conn.execute("INSERT INTO es_divisions (division_key, chamber, legislature, session, vote_number, "
+                     "date, first_seen, last_seen) VALUES (?, 'congreso', ?, 1, 1, ?, ?, ?)",
+                     (key, leg, date, date, date))
+
+    def test_derived_from_votes_and_copies_removed(self):
+        conn = store()
+        self._div(conn, "congreso-12-1-1", 12, "2017-03-01")
+        self._div(conn, "congreso-12-9-1", 12, "2018-11-20")
+        self._div(conn, "congreso-15-1-1", 15, "2024-02-01")
+        conn.executemany("INSERT INTO es_votes (division_key, name, grupo, position, seat) VALUES (?,?,?,?,?)", [
+            ("congreso-12-1-1", "Garzón Espinosa, Alberto", "GCUP-EC-EM", "Sí", "1"),
+            ("congreso-12-9-1", "Garzón Espinosa, Alberto", "GCUP-EC-EM", "No", "1"),
+            ("congreso-12-1-1", "Abascal Conde, Santiago", "GMx", "Sí", "2"),
+            ("congreso-15-1-1", "Abascal Conde, Santiago", "GVOX", "Sí", "2")])
+        # The XV's file, once stamped onto the XII (seat taken in 2023), and a
+        # member the official file wrote for the XII itself.
+        esr.store_member(conn, 12, {"name": "Abades Martínez, Cristina", "circunscripcion": "Lugo",
+                                    "formacion": "PP", "grupo": "GP", "alta": "2023-08-17", "baja": None},
+                         "2026-10-09")
+        esr.store_member(conn, 12, {"name": "Abascal Conde, Santiago", "circunscripcion": "Madrid",
+                                    "formacion": "VOX", "grupo": "GVOX", "alta": "2016-07-19", "baja": None},
+                         "2026-10-09")
+        added, removed = esr.derive_past_members(conn, "2026-12-20")
+        self.assertEqual((added, removed), (1, 1))
+        rows = {r[0]: r[1:] for r in conn.execute(
+            "SELECT name, grupo, alta, baja, circunscripcion FROM es_members WHERE legislature=12")}
+        self.assertNotIn("Abades Martínez, Cristina", rows)
+        self.assertEqual(rows["Garzón Espinosa, Alberto"], ("GCUP-EC-EM", "2017-03-01", "2018-11-20", None))
+        # an official row is never overwritten by a derived one
+        self.assertEqual(rows["Abascal Conde, Santiago"][3], "Madrid")
+        # the current legislature is left to the members files
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM es_members WHERE legislature=15").fetchone()[0], 0)
+        self.assertEqual(esr.derive_past_members(conn, "2026-12-20"), (0, 0))
+
+
 class Initiatives(unittest.TestCase):
     def test_parse_and_store(self):
         conn = store()

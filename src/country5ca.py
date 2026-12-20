@@ -686,10 +686,28 @@ _NO_DIVISIONS = ("SELECT NULL AS key, NULL AS chamber, NULL AS date, NULL AS que
 _NO_POSITIONS = ("SELECT NULL AS member_id, NULL AS name, NULL AS party, NULL AS position "
                  "WHERE 0 AND ? IS NULL")
 _WORDS_NOTE = "No member's vote is published: placed from the member's own words only (drafts)."
+_NAMED_NOTE = ("Few named roll calls are held (most votes are announced as totals): members are "
+               "placed mostly from their own words (drafts).")
 SPECS.update({
-    "uy": Spec("uy", "Uruguay", _NO_DIVISIONS, _NO_POSITIONS,
-               "SELECT name AS member_id, name, party, chamber, 1 AS sitting FROM uy_members",
-               (), (), watchlist=_latam_watchlist("uy"), note=_WORDS_NOTE,
+    # Uruguay and Honduras (20 December 2026): the store now holds their
+    # named roll calls (uy_named_* from the Diario de Sesiones, tools/uy_named
+    # votes; hn_* from the Congress's 2012-13 vote PDFs via the Wayback
+    # Machine), so their votes on our ground reach the verdicts and the sheet
+    # like every other country's. Members the current roster does not list are
+    # kept under the name the record prints, not sitting.
+    "uy": Spec("uy", "Uruguay",
+               "SELECT division_key AS key, chamber, date, "
+               "TRIM(COALESCE(section_title, '') || ': ' || COALESCE(question, '')) AS question, "
+               "section_title AS subject, areas, tier, carpeta, NULL AS result, yes, no, "
+               "NULL AS abstain FROM uy_named_divisions",
+               "SELECT name AS member_id, name, party, position FROM uy_named_votes "
+               "WHERE division_key=? AND position IS NOT NULL",
+               "SELECT name AS member_id, name, party, chamber, 1 AS sitting FROM uy_members "
+               "UNION ALL SELECT DISTINCT v.name, v.name, v.party, d.chamber, 0 FROM uy_named_votes v "
+               "JOIN uy_named_divisions d USING (division_key) WHERE v.name IS NOT NULL "
+               "AND v.name NOT IN (SELECT name FROM uy_members)",
+               ("Afirmativa",), ("Negativa",), refs=lambda r: [x for x in (r.get("carpeta"), r["key"]) if x],
+               labels=("Afirmativa", "Negativa"), watchlist=_latam_watchlist("uy"), note=_NAMED_NOTE,
                chambers={"representantes": "Cámara de Representantes", "senado": "Cámara de Senadores"}),
     "bo": Spec("bo", "Bolivia", _NO_DIVISIONS, _NO_POSITIONS,
                "SELECT member_key AS member_id, name, party, chamber, 1 AS sitting FROM bo_members",
@@ -699,12 +717,20 @@ SPECS.update({
                "SELECT CAST(member_id AS TEXT) AS member_id, name, party, 'asamblea' AS chamber, "
                "1 AS sitting FROM pa_members",
                (), (), watchlist=_latam_watchlist("pa"), note=_WORDS_NOTE),
-    "hn": Spec("hn", "Honduras", _NO_DIVISIONS, _NO_POSITIONS,
+    "hn": Spec("hn", "Honduras",
+               "SELECT division_key AS key, 'congreso' AS chamber, date, title AS question, "
+               "title AS subject, areas, tier, result, yes, no, abstain FROM hn_divisions",
+               "SELECT member_key AS member_id, name, party, position FROM hn_votes WHERE division_key=?",
                "SELECT CAST(user_id AS TEXT) AS member_id, display_name AS name, party, "
-               "'congreso' AS chamber, is_active AS sitting FROM hn_members",
-               (), (), watchlist=_latam_watchlist("hn"), note=_WORDS_NOTE),
+               "'congreso' AS chamber, is_active AS sitting FROM hn_members "
+               "UNION ALL SELECT member_key, MAX(name), MAX(party), 'congreso', 0 FROM hn_votes "
+               "GROUP BY member_key",
+               ("Sí", "Si"), ("No",), ("Abstención",), refs=lambda r: [r["key"]], labels=("Sí", "No"),
+               watchlist=_latam_watchlist("hn"), note=_NAMED_NOTE),
 })
-WORDS_ONLY = ("uy", "bo", "pa", "hn")
+WORDS_ONLY = ("bo", "pa")
+# Placed mostly from words, but with some named roll calls held (20 December 2026).
+FEW_VOTES = ("uy", "hn")
 
 COUNTRIES = tuple(SPECS)
 PARTY_GROUP = ("at", "pt", "nl")

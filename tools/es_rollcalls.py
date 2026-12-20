@@ -8,6 +8,7 @@ plenary votes and every deputy's position.
     python3 tools/es_rollcalls.py --reclassify         # re-derive areas, offline
     python3 tools/es_rollcalls.py --taxonomy x.yaml    # classify with a draft list
     python3 tools/es_rollcalls.py --db /tmp/es.db      # anywhere but the store
+    python3 tools/es_rollcalls.py --past-members       # offline: past legislatures' deputies
 
 PHASE 1 (9 October 2026); see docs/spain-scope.md. Every source is the
 Congreso's own open data, keyless, measured live:
@@ -534,6 +535,69 @@ def pull_members(conn, client, today, leg, log=print):
     return n, gaps
 
 
+# --- past legislatures' deputies (20 December 2026) -------------------------------
+#
+# The open-data members files (DiputadosActivos, DiputadosDeBaja) list the
+# CURRENT legislature's deputies only. Runs with --legislature N for an older
+# N used to stamp that list onto N, so the store held seven copies of the XV's
+# 412 deputies under legislatures IX to XV and none of the 818 deputies who sat
+# only before 2023: about 117,000 stored positions (56% on our ground) named
+# nobody the roster knew. Two fixes: the members files are read only for the
+# legislature the Congreso shows, and a past legislature's roster is DERIVED
+# from its own vote files (name and group as printed there, the first and last
+# vote as alta and baja; the Senado's es_senators are built the same way).
+
+# The day each legislature was dissolved (its last possible vote): IX to XV.
+LEG_END = {9: "2011-09-27", 10: "2015-10-27", 11: "2016-05-03", 12: "2019-03-05",
+           13: "2019-09-24", 14: "2023-05-30", 15: "2026-10-05"}
+
+
+def derive_past_members(conn, today, current=None, log=print):
+    """Rebuild the roster of every legislature before `current` (default: the
+    newest Congreso legislature with votes) from its stored vote files.
+    Rows copied there from a later legislature's members file (a seat taken
+    after the legislature was dissolved) are removed; derived rows never
+    overwrite what an official members file wrote. Returns (added, removed)."""
+    if current is None:
+        row = conn.execute("SELECT MAX(legislature) FROM es_divisions WHERE chamber='congreso'").fetchone()
+        current = row[0] if row and row[0] else None
+    if current is None:
+        return 0, 0
+    removed = 0
+    for leg, end in sorted(LEG_END.items()):
+        if leg >= current:
+            continue
+        cur = conn.execute("DELETE FROM es_members WHERE legislature=? AND alta > ?", (leg, end))
+        removed += cur.rowcount or 0
+    added = 0
+    rows = conn.execute(
+        "SELECT d.legislature, v.name, v.grupo, MIN(d.date), MAX(d.date), COUNT(*) "
+        "FROM es_votes v JOIN es_divisions d ON d.division_key = v.division_key "
+        "WHERE d.chamber='congreso' AND d.legislature < ? AND v.name IS NOT NULL AND v.name <> '' "
+        "GROUP BY d.legislature, v.name, v.grupo", (current,)).fetchall()
+    best = {}
+    for leg, name, grupo, first, last, n in rows:
+        k = (leg, name)
+        b = best.get(k)
+        if b is None:
+            best[k] = [grupo, first, last, n]
+        else:
+            if n > b[3]:
+                b[0], b[3] = grupo, n
+            b[1], b[2] = min(b[1], first), max(b[2], last)
+    for (leg, name), (grupo, first, last, _n) in sorted(best.items()):
+        cur = conn.execute(
+            "INSERT INTO es_members (legislature, name, circunscripcion, formacion, grupo, alta, baja, "
+            "first_seen, last_seen) VALUES (?,?,NULL,NULL,?,?,?,?,?) "
+            "ON CONFLICT(legislature, name) DO NOTHING",
+            (leg, name, grupo, first, last, today, today))
+        added += cur.rowcount or 0
+    conn.commit()
+    log("es-rollcalls: past legislatures' deputies: {0} derived from their votes, {1} copied "
+        "row(s) removed".format(added, removed))
+    return added, removed
+
+
 # --- legislative initiatives -------------------------------------------------------
 
 def parse_initiatives(records):
@@ -669,6 +733,8 @@ def main():
     ap.add_argument("--taxonomy", help="classify with this taxonomy file "
                                        "(default config/taxonomy-es.yaml when it exists)")
     ap.add_argument("--no-members", action="store_true")
+    ap.add_argument("--past-members", action="store_true",
+                    help="offline: derive older legislatures' deputies from their votes, drop copied rows")
     ap.add_argument("--no-initiatives", action="store_true")
     ap.add_argument("--no-votes", action="store_true")
     ap.add_argument("--index-only", action="store_true",
@@ -683,6 +749,11 @@ def main():
     conn = db.init_db(db.connect(args.db))
     if args.reclassify:
         reclassify(conn, tax)
+        summary(conn)
+        conn.close()
+        return 0
+    if args.past_members:
+        derive_past_members(conn, datetime.date.today().isoformat())
         summary(conn)
         conn.close()
         return 0
@@ -707,7 +778,12 @@ def main():
         gaps += g
         print("es-rollcalls: {0} day(s) read, {1} division(s) stored, {2} vote file(s) read, "
               "{3} gap(s)".format(nd, ns, nf, g))
-    if not args.no_members:
+    newest = conn.execute("SELECT MAX(legislature) FROM es_divisions WHERE chamber='congreso'").fetchone()[0]
+    if not args.no_members and args.legislature is not None and newest and args.legislature < newest:
+        # The members files list the current legislature only: never stamp
+        # them onto a named older one (20 December 2026).
+        derive_past_members(conn, today, newest)
+    elif not args.no_members:
         if leg is None:
             row = conn.execute("SELECT MAX(legislature) FROM es_divisions").fetchone()
             leg = row[0] if row and row[0] else None
