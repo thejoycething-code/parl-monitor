@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 506206441,
+      "bytes": 506852904,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7703,16 +7703,17 @@
         "undocs",
         "us-courts",
         "us-states-ks-votes",
+        "us-states-wy-votes",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 25577,
-      "parts": 29,
+      "files": 25650,
+      "parts": 30,
       "published_by": "local",
-      "published_utc": "2026-12-20T17:29:58Z",
-      "sha256": "8ffd89d89610e60c9e8725af57d97e148258a58cffaea21007df5e4a01685555"
+      "published_utc": "2026-12-20T18:26:40Z",
+      "sha256": "00aef4073664554c7be0d5da210b629e1964a8db04a7dfffb05fb103141a164c"
     },
     "captions": {
       "bytes": 2236753,
