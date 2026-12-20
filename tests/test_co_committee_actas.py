@@ -70,6 +70,13 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(co_chamber.committee_actas(notice), [(0, "SÉPTIMA DEL SENADO", None, "2025-09-09")])
         self.assertEqual(co_chamber.committee_actas(PAGE1 + " FECHA: martes 9 de septiembre de 2025")[0][2:], (44, "2025-05-06"))
 
+    def test_the_opening_line_dates_the_sitting(self):
+        text = ("ACTAS DE COMISIÓN N° R/S REPRESENTANTES/ SENADORES FILIACIÓN PRIMER LLAMADO\n"
+                "En Bogotá, D. C., siendo las 11:12 de la mañana del día martes primero de septiembre de 2026, "
+                "se reunieron las Comisiones Primeras Constitucionales Permanentes del Senado")
+        self.assertEqual(co_chamber.committee_actas(text)[0][2:], (None, "2026-09-01"))
+        self.assertEqual(co_chamber.committee_actas("del día jueves 3 de octubre de 2025 siendo las")[:1], [])
+
     def test_speaker_headings(self):
         self.assertEqual(co_chamber.committee_heads(BODY), [
             ("chair", None), ("member", "Ana Paola García Soto"),
@@ -129,4 +136,6 @@ class StepTests(unittest.TestCase):
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1", 16, 0, 900, "2026-12-19")
         self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d2", 16, 0, 900, "2026-12-19")
+        self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+        co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d3", 16, 0, 900, "2026-12-20")
         self.assertFalse(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))

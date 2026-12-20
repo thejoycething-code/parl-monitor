@@ -490,6 +490,17 @@ _NAMED = re.compile(r"Comisi[oó]n\s+((?:Primera|Segunda|Tercera|Cuarta|Quinta|S
                     r"\s+de\s+la\s+C[aá]mara(?:\s+de\s+Representantes)?)?)", re.I)
 
 
+# ... or only in its opening line: 'siendo las 11:12 de la mañana del día martes
+# primero de septiembre de 2026' (Gaceta 2026/1593, comisiones conjuntas).
+_SIENDO = re.compile(r"siendo\s+las\s+[^.]{1,80}?\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
+                     r"(\d{1,2}|[a-zA-Záéíóú]+)\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?(\d{4})", re.I)
+_DAY_WORDS = {w: i for i, w in enumerate(
+    "primero dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete "
+    "dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete "
+    "veintiocho veintinueve treinta treinta y uno".split(), 1)}
+_DAY_WORDS["uno"] = 1
+
+
 def committee_actas(text):
     """[(offset, committee or None, acta number, ISO date)] of every committee acta
     heading in the text; where there is none, the notice's date (acta number None)."""
@@ -505,12 +516,13 @@ def committee_actas(text):
         committee = " ".join((m.group("committee") or "").split()).strip(" ,") or None
         out.append((m.start(), committee, int(m.group("num")), date))
     if not out:
-        m = _FECHA.search(text or "")
+        m = _FECHA.search(text or "") or _SIENDO.search(text or "")
         month = gaceta.MONTHS.get(fold(m.group(2))) if m else None
         if month:
+            day = int(m.group(1)) if m.group(1).isdigit() else _DAY_WORDS.get(fold(m.group(1)).lower())
             try:
-                date = datetime.date(int(m.group(3)), month, int(m.group(1))).isoformat()
-            except ValueError:
+                date = datetime.date(int(m.group(3)), month, day).isoformat()
+            except (TypeError, ValueError):
                 return out
             named = _NAMED.search(text or "")
             out.append((0, " ".join(named.group(1).split()).upper() if named else None, None, date))
@@ -554,12 +566,13 @@ def committee_contributions(text, keep_all=False):
     return out
 
 
-UNDATED_AGAIN = "/d2"          # an acta k1 found no date in is read once more with the notice's date
+UNDATED_AGAIN = "/d3"          # an acta found with no date is read once more by each newer date reader
+                               # (/d2 the notice's date, 19 December; /d3 the opening line, 20 December)
 
 
 def committee_due(conn, doc_id):
     version, status = cs.read_state(conn, CC, doc_id)
-    if status == "read" and version == COMMITTEE_READER:
+    if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2"):
         row = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
         return not (row and row[0])
     return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
