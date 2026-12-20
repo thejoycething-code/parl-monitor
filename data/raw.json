@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 317535062,
+      "bytes": 319014587,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7655,16 +7655,17 @@
         "undl",
         "undocs",
         "us-courts",
+        "us-states-ks-votes",
         "uy-rollcalls",
         "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 17251,
-      "parts": 2,
+      "files": 17362,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-20T09:35:30Z",
-      "sha256": "0c759c90974065c831ab89ee49d3072430e1a8714a6bff7308b26aeb4dfae62f"
+      "published_utc": "2026-12-20T09:52:26Z",
+      "sha256": "37053ea7d86e96ea161ba66d74fd420446c021468a1325bde835bee77be141e1"
     },
     "captions": {
       "bytes": 2236753,

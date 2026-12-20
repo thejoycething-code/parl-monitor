@@ -1,8 +1,18 @@
 {
+ "http://webserver.rilegislature.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
+ },
  "https://N": {
   "first": "2026-11-17",
   "last": "2026-12-17",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ "https://alaleg.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
  },
  "https://alerjln1.alerj.rj.gov.br": {
   "first": "2026-12-12",
@@ -24,6 +34,11 @@
   "last": "2026-12-19",
   "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
  },
+ "https://capitol.tn.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error [Errno 61] Connection refused>"
+ },
  "https://dadosabertos.almg.gov.br": {
   "first": "2026-12-19",
   "last": "2026-12-19",
@@ -33,6 +48,11 @@
   "first": "2026-11-15",
   "last": "2026-12-20",
   "reason": "502"
+ },
+ "https://docs.legis.wisconsin.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
@@ -44,9 +64,24 @@
   "last": "2026-12-13",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
+ "https://ilga.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
  "https://legislacion.congresoedomex.gob.mx": {
   "first": "2026-11-21",
   "last": "2026-12-19",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://legislature.idaho.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://malegislature.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
   "reason": "<urlopen error timed out>"
  },
  "https://nautilus.parlement-wallon.be": {
@@ -54,19 +89,34 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
- "https://s-sil.camaradediputados.gob.do:8095": {
+ "https://nebraskalegislature.gov": {
   "first": "2026-12-20",
   "last": "2026-12-20",
-  "reason": "<urlopen error [Errno 51] Network is unreachable>"
+  "reason": "<urlopen error timed out>"
+ },
+ "https://olis.oregonlegislature.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
+ },
+ "https://pub.njleg.state.nj.us": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
  },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
   "last": "2026-12-19",
   "reason": "<urlopen error timed out>"
  },
+ "https://search-prod.lis.state.oh.us": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
+ },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
-  "last": "2026-12-20",
+  "last": "2026-12-18",
   "reason": "503"
  },
  "https://sistemas.asamblea.gob.pa": {
@@ -88,6 +138,11 @@
   "first": "2026-12-15",
   "last": "2026-12-15",
   "reason": "Remote end closed connection without response"
+ },
+ "https://www.cga.ct.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
@@ -123,5 +178,10 @@
   "first": "2026-12-17",
   "last": "2026-12-20",
   "reason": "999"
+ },
+ "https://www.legislature.ohio.gov": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error timed out>"
  }
 }
