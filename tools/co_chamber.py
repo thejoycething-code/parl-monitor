@@ -610,6 +610,7 @@ def committees(run):
                 run.conn.commit()
                 continue
             run.conn.execute("UPDATE co_gacetas SET kind='comision_acta' WHERE gaceta_key=?", (key,))
+            run.conn.commit()               # never hold a write across the next request
         try:
             text = issue_text(run, y, number)
         except (FetchError, ValueError) as exc:
