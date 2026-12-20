@@ -474,7 +474,7 @@ class PolandReader(amendtext.Reader):
         rows = conn.execute(
             "SELECT division_key, substr(voted_at, 1, 10), title, topic, print_numbers, areas, term, sitting "
             "FROM pl_divisions WHERE topic LIKE 'poprawk%' OR topic LIKE 'wnios%mniejszo%' "
-            "OR (term < 10 AND topic LIKE 'głosowanie nad %' AND (topic LIKE '%poprawk%' OR topic LIKE '%mniejszo%')) "
+            "OR (term < 10 AND topic LIKE 'głosowanie nad %' AND (topic LIKE '%poprawk%' OR topic LIKE '%poprawek%' OR topic LIKE '%mniejszo%')) "
             "ORDER BY (areas IS NULL OR areas IN ('', '[]')), voted_at DESC, division_key DESC")
         out = []
         for k, d, t, tp, pn, a, term, sitting in rows:
