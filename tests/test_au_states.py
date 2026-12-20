@@ -548,6 +548,14 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Mr Young", "Ms Wooldridge"])
         self.assertEqual(d["result"], "Reasoned amendment agreed to.")
 
+    def test_victoria_speakers_casting_note_ends_the_list(self):
+        paras = ["The House divided (the Speaker, Mrs Fyffe, in the Chair) —", "Ayes 2", "Mr Angus; Ms Asher",
+                 "Noes 2", "Ms Allan; Mr Andrews",
+                 "The Speaker announced that, as the program is long established, she casts her vote with the ayes.",
+                 "Question agreed to."]
+        d = V.parse_vic(paras)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Ms Allan", "Mr Andrews"])
+
     def test_victoria_votes_and_proceedings(self):
         divs = V.parse_vic(V.docx_paragraphs(fixture_bytes("vic_vp199.docx")))
         self.assertEqual(len(divs), 2)
