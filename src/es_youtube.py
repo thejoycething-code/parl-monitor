@@ -1023,6 +1023,33 @@ def mark_au_senator(words, i):
     return (0, 3)
 
 
+INVITED = re.compile(r"\b(would you like|give you a (chance|moment)|go ahead|any (questions|comments)|questions\?|the floor|"
+                     r"introduce yourself|you're up|your turn|please proceed)", re.I)
+
+
+INVITED_COMMITTEES = {"us-hi-sen"}      # committee videos read by `mark_invited`, each turn to the next ">>"
+
+
+def mark_invited(words, i):
+    """Hawaii's Senate committees (20 December 2026): no "recognize"; the chair invites a senator and the captions mark
+    the change of speaker: "So Senator Bass, would you like to uh introduce yourself ...? >> Aloha." The title and
+    name before the invitation, all since the last change of speaker, within 60 words of the ">>"."""
+    if words[i][1] != ">>":
+        return None
+    lo = max(0, i - 60)
+    for k in range(i - 1, lo - 1, -1):
+        if words[k][1] == ">>":
+            lo = k + 1
+            break
+    said = " ".join(w for _t, w in words[lo:i])
+    if not INVITED.search(said):
+        return None
+    for k in range(lo, i - 1):
+        if _w(words, k) in ("senator", "representative") and words[k + 1][1][:1].isupper():
+            return (i - k, 0)
+    return None
+
+
 def mark_change(words, i):
     """The European Parliament's chair: the member named just before the captions' change of speaker ("I give
     the floor to Mr Mincev. >>", "Thank you. Susanna Ceccardi. >>"), the speech after it."""
@@ -1497,6 +1524,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY, asked_only=cc in ASKED_ONLY,
                                      member_from=cc in MEMBER_FROM)
                    if cc in RIDING_CHANNELS
+                   else turns_en(heard, name, marker=mark_invited, one_voice=True)
+                   if cc in INVITED_COMMITTEES and not re.search(r"floor", title, re.I)
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en"
                    else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS

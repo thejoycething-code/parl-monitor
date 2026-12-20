@@ -831,3 +831,24 @@ class ArgentineProvincesFound(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HawaiiSenateCommittees(unittest.TestCase):
+    """The PRM briefing of 14 December 2026, as YouTube captioned it: the chair invites, ">>" changes speaker."""
+
+    WORDS = (said("we hope to hear today. So Senator Bass, would you like to uh introduce yourself and say a little bit "
+                  "about how this year's storms have affected your community?", 60.0)
+             + said(">> Aloha. Thank you all for being here today. My name is uh Senator Danielle Bass. I represent "
+                    "Mililani, Waikele and Kunia, so mainly Central Oahu. We can make our island more prepared. Mahalo.", 83.0)
+             + said(">> Okay, thank you very much. So with that, welcome Director Sniffen. >> Oh, sorry. Aloha, Chair "
+                    "Fukunaga, Vice Chair Bass. Ed Sniffen with the Department of Transportation.", 122.0))
+
+    def test_the_invited_senator_to_the_next_change_of_speaker(self):
+        got = yt.turns_en(self.WORDS, "Danielle Bass", marker=yt.mark_invited, one_voice=True)
+        self.assertEqual(1, len(got))
+        self.assertAlmostEqual(83.5, got[0][0], delta=1)
+        self.assertAlmostEqual(122.0, got[0][1], delta=1)
+
+    def test_a_greeting_by_a_witness_is_no_invitation(self):
+        self.assertEqual([], yt.turns_en(self.WORDS, "Sniffen", marker=yt.mark_invited, one_voice=True))
+        self.assertEqual([], yt.turns_en(self.WORDS[-20:], "Bass", marker=yt.mark_invited, one_voice=True))
