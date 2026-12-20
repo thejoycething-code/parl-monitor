@@ -149,6 +149,19 @@ class FirstResultsFixTests(unittest.TestCase):
                 "     Ayes 1\n     Mr Yan\n     Noes 1\n     Mr Brown\n\n   Motion passed.\n")
         self.assertEqual(votes.parse_nt_minutes(text)[0]["heading"], "Motion - Remote Housing")
 
+    def test_a_mark_over_one_name_and_a_lost_surname(self):
+        # 21 July 2026: 'Mr' with its surname lost before 'Noes 16', and a
+        # pen mark over 'Mr O'Gallagher' ("Mr0'(").
+        text = ("   Question, that the amendment be agreed to, put and the Assembly divided:\n"
+                " Ayes 3\n Mr Brown          J Davis          Mr\n"
+                " Noes 4\n Mr Howe           Mr Kerle\n"
+                " Mr0'(             Mr Patel        MrYan\n"
+                "Amendment not agreed to.\n")
+        d = votes.parse_nt_minutes(text)[0]
+        self.assertEqual([v[:2] for v in d["votes"]],
+                         [("Mr Brown", "aye"), ("J Davis", "aye"), ("Mr Howe", "no"), ("Mr Kerle", "no"),
+                          ("Mr Patel", "no"), ("Mr Yan", "no")])
+
     def test_misprinted_names_fold_into_the_member(self):
         conn = db.init_db(db.connect(":memory:"))
         rows = [("d{0}".format(k), "nt:name:j-davis", "no") for k in range(12)]
