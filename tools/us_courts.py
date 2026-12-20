@@ -66,6 +66,11 @@ ORDERS = BASE + "/orders/ordersofthecourt/{term}"
 # bound U.S. Reports; OT2020 answers with the current term's page): the web
 # archive's copy of the term's page from the December after it ended.
 WAYBACK_SLIP = "https://web.archive.org/web/{year}1231000000id_/" + SLIP
+# A past term whose own page starts late: once an opinion is in a preliminary
+# print the Court moves it off the term's page (OT2017's page, 20 December
+# 2026, lists only 21 March to 28 June 2018). The web archive's copy from the
+# March after the term opened still lists the earlier ones.
+WAYBACK_EARLY = "https://web.archive.org/web/{year}0315000000id_/" + SLIP
 DOCKET = BASE + "/docket/docketfiles/html/public/{docket}.html"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 THROTTLE_S = 1.0          # robots.txt: Crawl-delay: 1
@@ -349,6 +354,31 @@ def _get_bytes(client, url, slug):
     return data
 
 
+def starts_late(rows, term, today):
+    """A finished term whose page holds nothing decided before March of the
+    year after it opened."""
+    if not term.isdigit() or term >= current_term(today):
+        return False
+    first = min((r["decided"] for r in rows if r.get("decided")), default=None)
+    return bool(first) and first >= "{0}-03-01".format(2000 + int(term) + 1)
+
+
+def merge_early(rows, early, term):
+    """[(key, row)] for the early copy's opinions the page no longer lists,
+    matched by docket. An R-number the page already uses is keyed 'w<n>'."""
+    held = {r["docket"] for r in rows if r.get("docket")}
+    used = {r["rno"] for r in rows}
+    first = min(r["decided"] for r in rows if r.get("decided"))
+    out = []
+    for r in early:
+        if not r.get("docket") or r["docket"] in held or (r.get("decided") or "") >= first:
+            continue
+        held.add(r["docket"])
+        rno = r["rno"] if r["rno"] not in used else "w{0}".format(r["rno"])
+        out.append(("opinion/{0}/{1}".format(term, rno), r))
+    return out
+
+
 def pull_opinions(conn, client, today, terms, tax, wl, log=print):
     read = ours = gaps = 0
     for term in terms:
@@ -373,9 +403,22 @@ def pull_opinions(conn, client, today, terms, tax, wl, log=print):
                 db.record_gap(conn, FEED, "slip opinions OT20{0}: no page here or in the web "
                                           "archive".format(term), today)
                 gaps += 1
-        for row in rows:
+        keyed = [("opinion/{0}/{1}".format(term, r["rno"]), r) for r in rows]
+        if rows and starts_late(rows, term, today):
+            try:
+                early = parse_slip_page(_get_text(
+                    client, WAYBACK_EARLY.format(year=2000 + int(term) + 1, term=term),
+                    "slipopinion-wayback-early-" + term), term)
+            except Refused as exc:
+                db.record_gap(conn, FEED, "slip opinions OT20{0} before {1}: the web archive's "
+                                          "early copy failed: {2}".format(
+                                              term, min(r["decided"] for r in rows), exc), today)
+                gaps += 1
+                early = []
+            keyed += merge_early(rows, early, term)
+        for key, row in keyed:
             res = classify_case(tax, wl, row)
-            store_case(conn, "opinion/{0}/{1}".format(term, row["rno"]), "opinion", row, res, today)
+            store_case(conn, key, "opinion", row, res, today)
             read += 1
             ours += on_our_ground(res.issue_areas)
         conn.commit()

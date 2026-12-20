@@ -79,12 +79,30 @@ class OpinionTests(unittest.TestCase):
         client = Client()
         read, _ours, gaps = uc.pull_opinions(conn, client, "2026-12-16", ["24"], TAX, WL,
                                              log=lambda *a: None)
-        self.assertEqual((read, gaps, len(client.asked)), (5, 0, 1))
+        # The cut page starts in 2025 (after March), so the archive's early
+        # copy is asked too; it lists the same opinions, so nothing is added.
+        self.assertEqual((read, gaps, len(client.asked)), (5, 0, 2))
+        self.assertTrue(client.asked[1].startswith("https://web.archive.org/web/20250315000000id_/"))
         # Term 20 asks the site, gets another term's page, then the archive.
         read, _ours, gaps = uc.pull_opinions(conn, client, "2026-12-16", ["20"], TAX, WL,
                                              log=lambda *a: None)
         self.assertEqual((read, gaps), (0, 1))
         self.assertTrue(client.asked[-1].startswith("https://web.archive.org/web/20211231000000id_/"))
+
+    def test_a_term_page_that_starts_late_takes_the_early_copy(self):
+        # OT2017's page lists only 21 March to 28 June 2018: opinions in
+        # preliminary prints were moved off it.
+        page = [{"rno": 1, "docket": "16-1215", "decided": "2018-06-04"},
+                {"rno": 2, "docket": "16-1144", "decided": "2018-03-21"}]
+        early = [{"rno": 1, "docket": "15-1485", "decided": "2018-01-22"},
+                 {"rno": 5, "docket": "16-1144", "decided": "2018-03-21"},
+                 {"rno": 3, "docket": "16-460", "decided": "2017-11-08"}]
+        self.assertTrue(uc.starts_late(page, "17", "2026-12-20"))
+        self.assertFalse(uc.starts_late(early, "17", "2026-12-20"))
+        self.assertFalse(uc.starts_late(page, "26", "2026-12-20"))     # the current term
+        got = uc.merge_early(page, early, "17")
+        self.assertEqual([(k, r["docket"]) for k, r in got],
+                         [("opinion/17/w1", "15-1485"), ("opinion/17/3", "16-460")])
 
     def test_a_row_carries_the_courts_own_holding(self):
         r = self.rows[48]
