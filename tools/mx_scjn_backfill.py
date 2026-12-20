@@ -154,8 +154,7 @@ def main(argv=None):
         if page % 25 == 0:
             print("  page {0}: year {1}, {2} new so far".format(page, walk.year, new), flush=True)
     for g in gaps:
-        conn.execute("INSERT INTO gaps (edition, feed, detail) VALUES (?,?,?)",
-                     (today, "mx-courts", "comunicados backfill " + g))
+        db.record_gap(conn, "mx-courts", "comunicados backfill " + g, today)
     conn.commit()
     print("mx-scjn backfill: {0} page(s), {1} new release(s), {2} on our ground; per year {3}{4}"
           .format(pages, new, ours, dict(sorted(per_year.items())),

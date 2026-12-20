@@ -161,8 +161,7 @@ def main(argv=None):
             print("  {0}: {1} read so far, {2} on our ground stored".format(first[:4], read, new),
                   flush=True)
     for g in gaps:
-        conn.execute("INSERT INTO gaps (edition, feed, detail) VALUES (?,?,?)",
-                     (today, "br-courts", "STF acórdãos backfill " + g))
+        db.record_gap(conn, "br-courts", "STF acórdãos backfill " + g, today)
     conn.commit()
     print("br-stf backfill: {0} acórdão(s) read, {1} on our ground stored; per year {2}; "
           "{3} gap(s){4}".format(read, new, dict(sorted(per_year.items())), len(gaps),
