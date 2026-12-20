@@ -1311,7 +1311,22 @@ def parse_nt_minutes(text):
                 got = []
                 # A name is on the side its first letter is: a long name in
                 # the left column runs past the middle ('Mr Westra van Holthe').
-                for m in re.finditer(r"\S+(?: \S+)*", ln):
+                runs = list(re.finditer(r"\S+(?: \S+)*", ln))
+                for m in runs:
+                    # After a page break the two columns can close up to one
+                    # space ('Mr Kirby Mrs Hersey', 17 May 2023): a run that
+                    # splits into names is read as those names.
+                    parts = [c.strip() for c in NT_CELL_SPLIT.split(m.group(0)) if c.strip()]
+                    names = [nt_name(c) for c in parts]
+                    if len(parts) >= 2 and all(names):
+                        if len(runs) == 1 and len(parts) == 2:
+                            got += [(names[0][0], left, names[0][1]), (names[1][0], right, names[1][1])]
+                        else:
+                            at = m.start()
+                            for c, n in zip(parts, names):
+                                at = ln.index(c, at)
+                                got.append((n[0], left if at < split else right, n[1]))
+                        continue
                     n = nt_name(m.group(0))
                     if not n:
                         got = None

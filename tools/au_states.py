@@ -2353,7 +2353,7 @@ def _pdftotext_layout(raw):
 NT_TS_SEARCH = NT_TS + "/api/search"
 NT_DASH_UNTIL = "2016-09-01"     # the 12th Assembly's last sittings
 NT_DASH_PARSER = "2026-12-19"
-NT_MARKS_PARSER = "2026-12-21"   # 20 Dec: a row with a mark over one name keeps the rest
+NT_MARKS_PARSER = "2026-12-22"   # 20 Dec: marks over one name; side-by-side columns closed up after a page break
 
 
 def nt_minutes_handles(results):
