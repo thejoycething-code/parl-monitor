@@ -215,6 +215,11 @@ VIC_QUESTION = re.compile(r"[Qq]uestion\s*[—–-]?\s*(That\b.+?)\s*[—–]\s*
 # 2017 Council) ends a list too, as does a teller mark broken onto its own
 # line ('Mr Young. (' then 'Teller)').
 VIC_RESULT_ANY = re.compile(r"\b(agreed to|defeated|negatived|resolved in the (?:affirmative|negative))\.?\s*$", re.I)
+# The 2016 Council runs the result on after the noes' tellers in one
+# paragraph: '... Mr Young. (Tellers: Mr Melhem and Mr Ramsay) Question
+# negatived.' The names before it are still the list.
+VIC_RESULT_TAIL = re.compile(r"(?:(?<=[.)])|^)\s*((?:Question|Motion|(?:Reasoned )?[Aa]mendments?|Bill|Clause|Original question)"
+                             r"\b[^.]{0,80}?\b(?:agreed to|defeated|negatived|resolved in the (?:affirmative|negative))\.?)\s*$")
 VIC_TELLER_BIT = re.compile(r"^\(?\s*Tellers?\s*\)?\.?$", re.I)
 VIC_MOVED = re.compile(r"\bmoved,?\s*(?:by leave,\s*)?(That\b.+)")
 VIC_RESUMED = re.compile(r"\bon (?:the )?question,?\s*(?:—\s*)?(That\b.+?)(?:;|$)")
@@ -274,7 +279,14 @@ def parse_vic(paragraphs):
                 continue
             if VIC_TELLER_BIT.match(q):
                 continue
-            if (VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q)
+            tail = VIC_RESULT_TAIL.search(q) if side and not VIC_RESULT.match(q) else None
+            if tail and tail.start(1) > 0:
+                d["result"] = tail.group(1)
+                q = q[:tail.start(1)].strip()
+                tail = True
+            else:
+                tail = None
+            if not tail and (VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q)
                     or (side and VIC_RESULT_ANY.search(q))
                     # 'The Speaker announced that, as ... she casts her vote
                     # with the ayes.' (2014, a tied House): no name starts so.
@@ -289,6 +301,8 @@ def parse_vic(paragraphs):
                         d["votes"][same[0]] = (name, side, True)
                     else:
                         d["votes"].append((name, side, teller))
+            if tail:
+                break
         if both:
             if len(d["votes"]) == sum(both):
                 d["votes"] = [(n, "aye" if k < both[0] else "no", t)
