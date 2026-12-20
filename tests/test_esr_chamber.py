@@ -239,6 +239,7 @@ class Reader(unittest.TestCase):
             self.assertTrue(d["id"].isdigit())
         self.assertEqual(len({d["number"] for d in seed["15"]}), len(seed["15"]))
         self.assertIn("ct-dspcc-15", ch.PAST)
+        self.assertTrue(all(d["date"][-4:] in ("2022", "2023", "2024") for d in seed["14"]))
 
     def test_pais_vasco_committee_list(self):
         rows, complete = ch.parse_pv_list(text("pv-committees.html"), committees=True)
