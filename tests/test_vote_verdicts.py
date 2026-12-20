@@ -652,6 +652,18 @@ class BatchTests(FasterBase):
         self.assertIn("two WITH_US lines that differ", "\n".join(out))
         self.assertNotIn("pl-10-2-1", vv.stored(self.conn, "pl"))
 
+    def test_a_reworded_why_keeps_the_last(self):
+        path = os.path.join(self.tmp.name, "q.md")
+        vv.queue_out(self.conn, path, "2026-10-20", 0, ["pl"], log=QUIET, config_dir=self.cfg, everything=True)
+        g = self.group_of("pl-10-2-1")
+        self.fill(path, {g["id"]: ("NO", "medium", "9", "It removes the registration of cohabitation.")})
+        text = read(path).replace("WHY: It removes", "WHY: First try.\nWHY: It removes", 1)
+        with open(path, "w", encoding="utf-8") as h:
+            h.write(text)
+        vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=QUIET, config_dir=self.cfg)
+        st = vv.stored(self.conn, "pl")
+        self.assertIn("cohabitation", st["pl-10-2-1"]["reason"])
+
     def test_the_answers_file(self):
         g = self.group_of("pl-10-2-1")
         path = os.path.join(self.tmp.name, "answers.txt")

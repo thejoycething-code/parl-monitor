@@ -2233,7 +2233,11 @@ def read_queue(path, members=None):
                     # The same answer written twice (a group's answer repeated
                     # under its members; 20 December 2026) is one answer; two
                     # that differ are refused.
-                    if clean(cur[f]).lower() != clean(fm.group(1)).lower():
+                    # A second WHY that words the reason differently is a
+                    # rewrite, not a second answer: the last one stands.
+                    if f == "why":
+                        cur[f] = fm.group(1)
+                    elif clean(cur[f]).lower() != clean(fm.group(1)).lower():
                         cur["problem"] = cur["problem"] or "two {0} lines that differ".format(f.upper())
                 else:
                     cur[f] = fm.group(1)
