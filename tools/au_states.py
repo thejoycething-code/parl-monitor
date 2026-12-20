@@ -1931,8 +1931,24 @@ TAS_PHRASE = re.compile(r"IW_FIELD_ADVANCE_PHRASE=((?:Monday|Tuesday|Wednesday|T
 
 
 def parse_tas_sittings(text):
-    """{iso date: 'Thursday 10 September 2026'} from a year's sitting days."""
+    """{iso date: 'Thursday 10 September 2026'} from a year's sitting days.
+
+    Each table is a month (its caption) and each linked cell a day. The
+    link's own phrase can name another day (2017: the cell for 14 September
+    links 'Thursday 14 June 2017', the 20th 'Wednesday 20 August 2017'), so
+    the cell's caption and number decide the date and the phrase is built
+    from them (measured 20 December 2026)."""
     out = {}
+    for cap, table in re.findall(r"<caption>\s*([A-Z][a-z]+ \d{4})\s*</caption>(.*?)</table>",
+                                 text or "", re.S):
+        for day in re.findall(r'<td [Cc]lass="(?:HA|LC|Both)"[^>]*>\s*<a [^>]*>\s*(\d{1,2})\s*</a>', table):
+            try:
+                when = datetime.datetime.strptime("{0} {1}".format(day, cap), "%d %B %Y").date()
+            except ValueError:
+                continue
+            out[when.isoformat()] = "{0} {1} {2}".format(when.strftime("%A"), when.day, cap)
+    if out:
+        return out
     for m in TAS_PHRASE.findall(text or ""):
         phrase = urllib.parse.unquote_plus(m)
         date = votes.iso_dmy_words(phrase)

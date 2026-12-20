@@ -463,3 +463,19 @@ class SaLayoutFallback(unittest.TestCase):
             self.assertIs(S._sa_best(b"%PDF", bad), bad)
         finally:
             S._pdftotext_layout, S.votes.parse_sa = saved
+
+
+class TasSittingsTests(unittest.TestCase):
+    def test_cell_decides_the_date_not_the_link_phrase(self):
+        # The 2017 calendar: September's cells link phrases for June and August.
+        page = ('<table id="calendar"><caption>\nSeptember 2017\n</caption><tr><td>11</td>'
+                '<td Class="HA"><a href="https://search.parliament.tas.gov.au/Search/search/search?'
+                'IW_FIELD_ADVANCE_PHRASE=Thursday 14 June 2017&IW_DATABASE=Hansard">14</a></td>'
+                '<td Class="Both"><a href="x?IW_FIELD_ADVANCE_PHRASE=Wednesday 20 August 2017">20</a></td>'
+                '</tr></table>')
+        self.assertEqual(S.parse_tas_sittings(page), {"2017-09-14": "Thursday 14 September 2017",
+                                                      "2017-09-20": "Wednesday 20 September 2017"})
+
+    def test_links_alone_still_read(self):
+        page = '<a href="x?IW_FIELD_ADVANCE_PHRASE=Thursday%2010%20September%202026">10</a>'
+        self.assertEqual(S.parse_tas_sittings(page), {"2026-09-10": "Thursday 10 September 2026"})
