@@ -29,8 +29,9 @@ texts, each numbering its items as the votes do:
     without returning to committee there is no -A print, and the poprawki are
     the report's additional print "Do druku nr 1697 - poprawki zgłoszone w
     czasie drugiego czytania" (1697-001): measured, a scan of the signed
-    sheets with no text layer, so a gap ("scanned, no text layer"), never a
-    guess.
+    sheets with no text layer. Read by OCR on the Mini since 20 December
+    2026, taking only items that open as a change to a text does (items(scan=
+    True)); with no OCR it is a gap ("scanned, no text layer"), never a guess.
   * the Senate's resolution ("Uchwała Senatu w sprawie ustawy ...", druk
     2990): the Senate poprawki the Sejm votes on, as a Word file
     ("2990-uchwała.docx"; the PDF beside it is a scan). The Senate's
@@ -113,6 +114,56 @@ def numbers(topic):
     return sorted(set(out))
 
 
+# THE PAST TERMS' WORDING (6th-8th terms, 2007-2019; 20 December 2026). The
+# vote record says it in a sentence: "głosowanie nad przyjęciem 112. poprawki",
+# "... poprawki 9. wraz z konsekwencją", "... poprawek 19. i 20.", "... 1.
+# wniosku mniejszości", "... wniosków mniejszości od 3. do 5.", and the Senate's
+# "głosowanie nad odrzuceniem 22. poprawki Senatu". A vote on a lettered part
+# ("1. lit. c") or on a minority motion together with a poprawka names two
+# lists, so it is never read (a gap, no refs).
+_OLD_LEAD = re.compile(r"^\s*głosowanie\s+nad\s+(?P<how>przyjęciem|odrzuceniem)\s+(?:tożsam\w*\s+)?", re.I)
+_OLD_TAIL = re.compile(r",?\s*(?:wraz\s+z\s+konsekwencj\w*|łącznie\s+z\s+konsekwencj\w*)\s*\.?\s*$", re.I)
+_OLD_NUM = r"\d{1,3}\.?"
+_OLD_LIST = r"(?:od\s+\d{1,3}\.?\s+do\s+\d{1,3}\.?|" + _OLD_NUM + r"(?:\s*(?:,|i|oraz)\s*" + _OLD_NUM + r")*)"
+_OLD = re.compile(
+    r"^(?:(?P<pre>" + _OLD_LIST + r")\s+)?(?P<what>poprawk[aiey]|poprawek|wniosku\s+mniejszości|wniosków\s+mniejszości)"
+    r"(?:\s*:)?(?:\s+(?:nr\.?\s*)?(?P<post>" + _OLD_LIST + r"))?(?P<senat>\s+Senatu)?\s*\.?\s*$", re.I)
+
+
+def old_form(topic):
+    """(kind word, [numbers], 'Senatu' named, przyjęciem/odrzuceniem) of a past
+    term's vote topic, or None when it is not one plain list. A topic with no
+    number ("głosowanie nad przyjęciem poprawki") gives []."""
+    t = " ".join((topic or "").split())
+    m = _OLD_LEAD.match(t)
+    if not m:
+        return None
+    rest = _OLD_TAIL.sub("", t[m.end():])
+    o = _OLD.match(rest)
+    if not o or (o.group("pre") and o.group("post")):
+        return None
+    what = "mniejszosc" if "mniejszo" in o.group("what").lower() else "poprawka"
+    nums = _old_numbers(o.group("pre") or o.group("post") or "")
+    if nums is None:
+        return None
+    return what, nums, bool(o.group("senat")), m.group("how").lower()
+
+
+def _old_numbers(text):
+    text = text.strip()
+    if not text:
+        return []
+    r = re.match(r"^od\s+(\d+)\.?\s+do\s+(\d+)\.?$", text)
+    if r:
+        a, b = int(r.group(1)), int(r.group(2))
+        return list(range(a, b + 1)) if a < b <= a + 200 else None
+    out = [int(x) for x in re.findall(r"\d+", text)]
+    return sorted(set(out)) or None
+
+
+_SENAT_TITLE = re.compile(r"(?:stanowisk\w*|uchwa\w*|poprawk\w*)\s+Senatu", re.I)
+
+
 def kind_of(row):
     """'senat' / 'poprawka' / 'mniejszosc' / None."""
     topic = row.get("topic") or ""
@@ -120,7 +171,37 @@ def kind_of(row):
         return "mniejszosc"
     if _POPR.match(topic):
         return "senat" if _SENAT_VOTE.search(row.get("title") or "") else "poprawka"
+    old = old_form(topic)
+    if old:
+        what, _, senat, how = old
+        if what == "mniejszosc":
+            return "mniejszosc"
+        # The Sejm votes to REJECT a Senate poprawka; the title names the Senate.
+        if senat or (how == "odrzuceniem" and _SENAT_TITLE.search(row.get("title") or "")):
+            return "senat"
+        if how == "odrzuceniem":
+            return None                     # a rejection with no Senate named: not said which list
+        return "poprawka"
     return None
+
+
+def vote_numbers(row):
+    """The item numbers a vote names, either wording; [] = none or not plain."""
+    nums = numbers(row.get("topic"))
+    if nums:
+        return nums
+    old = old_form(row.get("topic"))
+    return old[1] if old else []
+
+
+def sole(row):
+    """A vote on "poprawka"/"głosowanie nad przyjęciem poprawki" with no number:
+    the list's only item, read only when the print has exactly one."""
+    t = " ".join((row.get("topic") or "").split()).rstrip(". ")
+    if re.match(r"^poprawka$", t, re.I):
+        return True
+    old = old_form(row.get("topic"))
+    return bool(old and old[1] == [])
 
 
 # A number the print's own OCR read as letters: "l)" for 1), "ll)" for 11).
@@ -227,6 +308,7 @@ def docx_styled(raw):
 
 
 _MARK = "OZNACZENIEPUNKTUWUCHWALESENACKIEJ"
+_SENAT_START = re.compile(r"następujące\s+poprawk\w*\s*:?|wprowadza\s+(?:do\s+jej\s+tekstu\s+)?(?:następujące\s+)?poprawk", re.I)
 _SENAT_END = re.compile(r"^\s*MARSZA[ŁL]EK\s+SENATU\b|^\s*uzasadnienie\s*$", re.I)
 
 
@@ -251,6 +333,108 @@ def senate_items(paras):
     return out
 
 
+# -- past terms ------------------------------------------------------------------
+#
+# PAST TERMS (6th-8th, 2007-2019; 20 December 2026). Their vote records name no
+# print: the title is the agenda item alone ("Pkt 7. porz. dzien. Sprawozdanie
+# Komisji o rządowym projekcie ustawy o zmianie ustawy - Prawo oświatowe ...").
+# The bill's own process record in the Sejm API (/sejm/term8/processes/2861)
+# names its prints by stage (the committee's report 2951, the additional
+# report 2951-A, the Senate's resolution 3031) and lists the sitting and title
+# of the votes taken on it at second and third reading. The 4,150 bills' records
+# of the three terms are closed and do not change, so they are read once
+# (tools/pl_past_processes.py) into data/pl-past-processes.json.
+#
+# THE LINK. A vote on poprawki or minority motions takes the prints of the
+# process whose recorded vote has its sitting and its title, word for word (the
+# votes on one agenda item share its title). A vote on a Senate poprawka
+# (these records rarely list one) takes the process whose Senate resolution was
+# considered at its sitting: the only one, or the one whose resolution's title
+# names the same act as the vote's title, word for word after "w sprawie
+# ustawy". Anything else, or two, is no print (a gap).
+
+INDEX = os.path.join(ROOT, "data", "pl-past-processes.json")
+
+
+def load_index(path=INDEX):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def _norm(text):
+    t = (text or "").replace("\u2013", "-").replace("\u2014", "-").replace("\u00a0", " ")
+    return " ".join(t.split()).strip(" .").lower()
+
+
+def act_name(title):
+    """The act a title names after "w sprawie ustawy"/"do ustawy", normalised."""
+    m = re.search(r"(?:w\s+sprawie|do)\s+ustaw[yi]\s+(.*)$", title or "", re.I | re.S)
+    return _norm(m.group(1)) if m else None
+
+
+def index_prints(index, term, sitting, title, kind):
+    """The prints a past term's vote links to, [] when none or not unique.
+    The titles _choose reads go with them ((number, title) pairs)."""
+    procs = (index.get(str(term)) or {}).get("processes") or []
+    if sitting is None or not procs:
+        return []
+    sitting = int(sitting)
+    if kind == "senat":
+        hit = [p for p in procs if sitting in (p.get("senate_sittings") or [])]
+        if len(hit) > 1:
+            name = act_name(title)
+            hit = [p for p in hit if name and act_name(p.get("senate_title")) == name]
+        if len(hit) != 1:
+            return []
+        return [[n, "Uchwała Senatu"] for n in hit[0].get("senate") or []]
+    want = _norm(title)
+    hit = [p for p in procs if any(v[0] == sitting and _norm(v[1]) == want for v in p.get("votes") or [])]
+    out = []
+    for p in hit:
+        for n in p.get("reports") or []:
+            pair = [n, "Dodatkowe sprawozdanie Komisji" if n.endswith("-A") else "Sprawozdanie Komisji"]
+            if pair not in out:
+                out.append(pair)
+    return out
+
+
+_PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
+
+
+def senate_pdf_items(text, scan=False):
+    """{n: poprawka text} of a Senate resolution's PDF (no Word file in the
+    template): after "wprowadza do jej tekstu następujące poprawki:", item n+1
+    opens with "n+1)" at a line's start once every quotation the items before
+    opened („) has closed (”), so the numbered points inside a quoted article
+    are never taken for poprawki. Ends at the signature or the uzasadnienie."""
+    lines = (text or "").replace("\r", "").split("\n")
+    pos = next((i for i, l in enumerate(lines) if _SENAT_START.search(l)), None)
+    if pos is None:
+        return {}
+    out, cur, buf, depth, expect = {}, None, [], 0, 1
+    for l in lines[pos + 1:]:
+        s = l.strip()
+        if not s or s.startswith("=====PAGE") or _PAGE_MARK.match(s):
+            continue
+        if _SENAT_END.match(s) or re.match(r"^\s*(?:wz\.\s*)?(?:Wice)?[Mm]arsza[łl]e?k\s+Senatu\s*$", s):
+            break
+        m = item_number(s, expect) if depth <= 0 else None
+        if m and (not scan or _INSTRUCTS.match(s[m.end():])):
+            if cur is not None:
+                out[cur] = " ".join(buf).strip()
+            cur, buf, expect, depth = expect, [], expect + 1, 0
+            s = s[m.end():]
+        if cur is not None:
+            buf.append(s)
+            depth += s.count("\u201e") - s.count("\u201d")
+    if cur is not None:
+        out[cur] = " ".join(buf).strip()
+    return out
+
+
 class Scanned(ValueError):
     """A print whose PDF is pictures of its pages."""
 
@@ -267,6 +451,7 @@ class PolandReader(amendtext.Reader):
         self._titles = {}
         self._past = {}
         self._ocr = set()
+        self._index = None
 
     def taxonomy(self):
         if self._tax is None:
@@ -280,15 +465,34 @@ class PolandReader(amendtext.Reader):
 
     def candidates(self, conn):
         self._titles = {n: t for n, t in conn.execute("SELECT number, title FROM pl_prints WHERE term=10")}
+        # "wnios%": the plural "wnioski mniejszości nr 2-15" was never asked
+        # for under 'wniose%' (20 December 2026). The past terms' sentences
+        # ("głosowanie nad przyjęciem 4. poprawki") hold the word inside.
+        # The votes on our ground first: a backlog of thousands is read for
+        # what the judge waits on before the rest.
         rows = conn.execute(
-            "SELECT division_key, substr(voted_at, 1, 10), title, topic, print_numbers, areas, term "
-            "FROM pl_divisions WHERE topic LIKE 'poprawk%' OR topic LIKE 'wniose%mniejszo%' "
-            "ORDER BY voted_at DESC, division_key DESC")
+            "SELECT division_key, substr(voted_at, 1, 10), title, topic, print_numbers, areas, term, sitting "
+            "FROM pl_divisions WHERE topic LIKE 'poprawk%' OR topic LIKE 'wnios%mniejszo%' "
+            "OR (term < 10 AND topic LIKE 'głosowanie nad %' AND (topic LIKE '%poprawk%' OR topic LIKE '%mniejszo%')) "
+            "ORDER BY (areas IS NULL OR areas IN ('', '[]')), voted_at DESC, division_key DESC")
         out = []
-        for k, d, t, tp, pn, a, term in rows:
+        for k, d, t, tp, pn, a, term, sitting in rows:
+            prints = json.loads(pn or "[]")
+            if not prints and term is not None and int(term) < 9:
+                pairs = self.past_prints(int(term), sitting, t, kind_of({"topic": tp, "title": t}))
+                self._past.update({(int(term), n): title for n, title in pairs})
+                prints = [n for n, _ in pairs]
             out.append({"key": k, "date": d, "title": "{0} | {1}".format(tp or "", t or ""), "vote_title": t,
-                        "topic": tp, "prints": json.loads(pn or "[]"), "areas": a, "term": term})
+                        "topic": tp, "prints": prints, "areas": a, "term": term, "sitting": sitting})
         return out
+
+    def past_prints(self, term, sitting, title, kind):
+        """The prints of a past term's vote, from the bill's own process record
+        (data/pl-past-processes.json, tools/pl_past_processes.py), [] when
+        none links. See PAST TERMS."""
+        if self._index is None:
+            self._index = load_index()
+        return index_prints(self._index, term, sitting, title, kind)
 
     def _choose(self, row, kind):
         """(print number, how) the vote's items are printed in, or (None, reason)."""
@@ -325,11 +529,12 @@ class PolandReader(amendtext.Reader):
 
     def refs(self, row):
         kind = kind_of(row)
-        nums = numbers(row.get("topic"))
-        if not kind or not nums:
+        nums = vote_numbers(row)
+        if not kind or not (nums or sole(row)):
             return []
         p, how = self._choose(row, kind)
-        return ["{0} {1}".format(kind, ",".join(str(n) for n in nums)), "druk {0}".format(p) if p else "?" + how]
+        return ["{0} {1}".format(kind, ",".join(str(n) for n in nums) or "sole"),
+                "druk {0}".format(p) if p else "?" + how]
 
     def _record(self, term, num):
         key = (term, num)
@@ -356,9 +561,9 @@ class PolandReader(amendtext.Reader):
 
     def fetch(self, row, refs):
         kind = kind_of(row)
-        nums = numbers(row.get("topic"))
+        nums = vote_numbers(row)
         term = row.get("term") or 10
-        if int(term) != 10:
+        if 9 <= int(term) < 10:
             try:
                 for q in row.get("prints") or []:
                     if not q.endswith("-A") and (int(term), q) not in self._past:
@@ -377,6 +582,11 @@ class PolandReader(amendtext.Reader):
             found, src_print, url = self._items[(term, num, how)]
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "print {0}: {1}".format(num, str(exc)[:140]))
+        if not nums:
+            # "poprawka" with no number: the list's only item, or a gap.
+            if len(found) != 1 or 1 not in found:
+                return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
+            nums = [1]
         missing = [n for n in nums if not found.get(n)]
         if missing:
             return amendtext.unreadable(refs, "{0} {1} not found in print {2} ({3} items read)".format(
@@ -385,7 +595,7 @@ class PolandReader(amendtext.Reader):
         texts = [amendtext.entry("{0} {1} (druk {2})".format(label_kind, n, src_print), kind, "{0}#{1}".format(src_print, n),
                                  url, found[n], found[n], purpose_chars=PURPOSE_CHARS) for n in nums]
         return amendtext.Lookup("ok", refs=refs + [src_print] + (
-            ["ocr:tesseract"] if (term, num) in self._ocr else []), texts=texts)
+            ["ocr:tesseract"] if {(term, num), (term, src_print)} & self._ocr else []), texts=texts)
 
     def _read(self, term, num, how):
         """({n: item}, the print they are in, its URL) for one print; raises
@@ -393,43 +603,90 @@ class PolandReader(amendtext.Reader):
         rec = self._record(term, num)
         if how == "senat":
             url, raw = self._attachment(term, num, rec, ".docx")
-            if raw is None:
-                raise ValueError("Senate resolution {0} has no Word file".format(num))
-            found = senate_items(docx_styled(raw))
+            found = senate_items(docx_styled(raw)) if raw is not None else {}
+            if not found:
+                # No Word file, or one not in the Senate's template (the past
+                # terms'): the resolution's PDF, "wprowadza do jej tekstu
+                # następujące poprawki: 1) ...", its text layer or OCR.
+                url, raw = self._attachment(term, num, rec, ".pdf")
+                if raw is None:
+                    raise ValueError("Senate resolution {0} has no Word file and no PDF".format(num))
+                text, scan = self._text(raw, term, num, _SENAT_START)
+                found = senate_pdf_items(text, scan=scan)
             src_print = num
         elif how == "second-reading":
             extra = [a for a in rec.get("additionalPrints") or []
                      if re.search(r"poprawki\s+zgłoszone\s+w\s+czasie\s+drugiego\s+czytania", a.get("title") or "", re.I)]
+            if not extra:
+                # The additional report the vote's title does not name (druk
+                # 2587-A beside "druki nr 2429 i 2587", 20 December 2026): its
+                # own record, when it says it is that report.
+                try:
+                    a = self._record(term, num + "-A")
+                except Exception:                       # noqa: BLE001 - none: the gap below
+                    a = {}
+                if re.match(r"\s*Dodatkowe\s+sprawozdanie", a.get("title") or "", re.I):
+                    url, raw = self._attachment(term, num + "-A", a, ".pdf")
+                    if raw is None:
+                        raise ValueError("print {0}-A has no PDF".format(num))
+                    text, scan = self._text(raw, term, num + "-A", _POPR_START)
+                    return items(text, _POPR_START, scan=scan), num + "-A", url
             if len(extra) != 1:
                 raise ValueError("report {0}: {1} print(s) of second-reading poprawki".format(num, len(extra)))
             src_print = extra[0]["number"]
             url, raw = self._attachment(term, src_print, extra[0], ".pdf")
             if raw is None:
                 raise ValueError("print {0} has no PDF".format(src_print))
-            found = items(self._pdf_text(raw))
+            text, scan = self._text(raw, term, src_print, None)
+            found = items(text, None, scan=scan)
+            if scan:
+                self._ocr.add((term, num))
         else:
             url, raw = self._attachment(term, num, rec, ".pdf")
             if raw is None:
                 raise ValueError("print {0} has no PDF".format(num))
             start = _MINORITY_START if how == "minority" else _POPR_START
-            try:
-                found = items(self._pdf_text(raw), start)
-            except Scanned as exc:
-                # A typed report that was scanned: OCR (Tesseract, the Mini's),
-                # and only items that open as a change to a text does.
-                # Rendered whole: a page's own images (stamp, letters) read one by
-                # one come out of order.
-                from src import ocr
-                if not ocr.available("pol"):
-                    raise ValueError("{0}; {1}".format(exc, ocr.why_not("pol")))
-                pages = ocr.rendered_pdf_text(raw, "pol")
-                if not pages:
-                    raise ValueError("{0}; OCR read nothing".format(exc))
-                text = "\n".join(t for _, t in pages).replace("\u2014", "\u2013")
-                found = items(text, start, scan=True)
-                self._ocr.add((term, num))
+            text, scan = self._text(raw, term, num, start)
+            found = items(text, start, scan=scan)
             src_print = num
         return found, src_print, url
+
+    def _text(self, raw, term, num, start):
+        """(text, scan) of a print's PDF: its text layer, else OCR (Tesseract,
+        the Mini's), and only items that open as a change to a text are then
+        taken (items(scan=True)). Rendered whole: a page's own images (stamp,
+        letters) read one by one come out of order.
+
+        A typed print whose COVER is a scan (druk 2175, 20 December 2026: the
+        report's two signed pages with the minority motions are pictures, the
+        bill after them is text): when the list's opening is not in the text
+        layer, its leading pages with no text are read by OCR and put in front
+        of the rest."""
+        from src import ocr
+        try:
+            text = self._pdf_text(raw)
+        except Scanned as exc:
+            if not ocr.available("pol"):
+                raise ValueError("{0}; {1}".format(exc, ocr.why_not("pol")))
+            pages = ocr.rendered_pdf_text(raw, "pol")
+            if not pages:
+                raise ValueError("{0}; OCR read nothing".format(exc))
+            self._ocr.add((term, num))
+            return "\n".join(t for _, t in pages).replace("\u2014", "\u2013"), True
+        if start is None or start.search(text):
+            return text, False
+        pages = text.split("=====PAGE")
+        lead = 0
+        while lead < len(pages) and len(pages[lead].strip()) < MIN_TEXT_PER_PAGE:
+            lead += 1
+        if not lead or not ocr.available("pol"):
+            return text, False
+        read = ocr.rendered_pdf_text(raw, "pol", max_pages=lead) or []
+        cover = "\n".join(t for _, t in read).replace("\u2014", "\u2013")
+        if not start.search(cover):
+            return text, False
+        self._ocr.add((term, num))
+        return cover + "\n=====PAGE\n" + "=====PAGE".join(pages[lead:]), True
 
 
 def make_reader(client):

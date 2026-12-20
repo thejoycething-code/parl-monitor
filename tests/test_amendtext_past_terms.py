@@ -97,3 +97,100 @@ class Poland(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PolandPastWording(unittest.TestCase):
+    """The 6th-8th terms' votes say it in a sentence; their prints come from
+    the bill's process record (20 December 2026)."""
+
+    def test_the_sentence_names_its_numbers(self):
+        f = pl.old_form
+        self.assertEqual(f("głosowanie nad przyjęciem 112. poprawki")[:2], ("poprawka", [112]))
+        self.assertEqual(f("głosowanie nad przyjęciem poprawek 19. i 20.")[:2], ("poprawka", [19, 20]))
+        self.assertEqual(f("głosowanie nad przyjęciem poprawek: 1., 4. i 12.")[:2], ("poprawka", [1, 4, 12]))
+        self.assertEqual(f("głosowanie nad przyjęciem poprawki 9. wraz z konsekwencją")[:2], ("poprawka", [9]))
+        self.assertEqual(f("głosowanie nad przyjęciem wniosków mniejszości od 3. do 5.")[:2], ("mniejszosc", [3, 4, 5]))
+        self.assertEqual(f("głosowanie nad odrzuceniem 22. poprawki Senatu"), ("poprawka", [22], True, "odrzuceniem"))
+        self.assertEqual(f("głosowanie nad przyjęciem poprawki")[:2], ("poprawka", []))
+        # two lists or a lettered part: never read
+        self.assertIsNone(f("głosowanie nad przyjęciem 1. wniosku mniejszości oraz 2. poprawki"))
+        self.assertIsNone(f("głosowanie nad przyjęciem poprawek: 1. lit. c, 4. lit. b, 12."))
+        self.assertIsNone(f("głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3786, "
+                            "wraz z przyjętymi poprawkami"))
+
+    def test_kinds(self):
+        senate = "Pkt 9. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o radiofonii"
+        self.assertEqual(pl.kind_of({"topic": "głosowanie nad odrzuceniem 2. poprawki", "title": senate}), "senat")
+        self.assertIsNone(pl.kind_of({"topic": "głosowanie nad odrzuceniem 2. poprawki", "title": "Pkt 3. inne"}))
+        self.assertEqual(pl.kind_of({"topic": "głosowanie nad przyjęciem 1. wniosku mniejszości", "title": "x"}),
+                         "mniejszosc")
+        self.assertEqual(pl.kind_of({"topic": "wnioski mniejszości nr 2-15", "title": "x"}), "mniejszosc")
+        self.assertEqual(pl.vote_numbers({"topic": "wnioski mniejszości nr 2-4"}), [2, 3, 4])
+
+    INDEX = {"8": {"processes": [
+        {"n": "2861", "votes": [[71, "Pkt 7. porz. dzien. Sprawozdanie Komisji o projekcie ustawy - Prawo oświatowe"]],
+         "reports": ["2951", "2951-A"], "senate": ["3031"], "senate_sittings": [72],
+         "senate_title": "Uchwała Senatu RP w sprawie ustawy - Prawo oświatowe."},
+        {"n": "2900", "votes": [[71, "Pkt 8. porz. dzien. Sprawozdanie Komisji o innym projekcie"]],
+         "reports": ["3000"], "senate": ["3040"], "senate_sittings": [72],
+         "senate_title": "Uchwała Senatu RP w sprawie ustawy o czymś innym."}]}}
+
+    def test_a_past_vote_links_by_its_bills_recorded_vote(self):
+        got = pl.index_prints(self.INDEX, 8, 71, "Pkt 7. porz. dzien. Sprawozdanie Komisji o projekcie "
+                              "ustawy  - Prawo oświatowe", "poprawka")
+        self.assertEqual(got, [["2951", "Sprawozdanie Komisji"], ["2951-A", "Dodatkowe sprawozdanie Komisji"]])
+        self.assertEqual(pl.index_prints(self.INDEX, 8, 70, "Pkt 7. porz. dzien. Sprawozdanie Komisji o projekcie "
+                                         "ustawy - Prawo oświatowe", "poprawka"), [])          # another sitting
+
+    def test_a_senate_vote_links_by_the_act_its_resolution_names(self):
+        title = "Pkt 9. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy – Prawo oświatowe"
+        self.assertEqual(pl.index_prints(self.INDEX, 8, 72, title, "senat"), [["3031", "Uchwała Senatu"]])
+        self.assertEqual(pl.index_prints(self.INDEX, 8, 72, "Pkt 9. o uchwale Senatu w sprawie ustawy o x", "senat"),
+                         [])                                                     # two at the sitting, neither named
+
+    def test_the_reader_reads_a_past_vote_through_the_index(self):
+        r = pl.PolandReader(None)
+        r._index = self.INDEX
+        seen = []
+        r._read = lambda term, num, how: (seen.append((term, num, how)) or ({4: "skreślić art. 2"}, num, "u"))
+        pairs = r.past_prints(8, 71, "Pkt 7. porz. dzien. Sprawozdanie Komisji o projekcie ustawy - Prawo oświatowe",
+                              "poprawka")
+        r._past.update({(8, n): t for n, t in pairs})
+        row = {"key": "pl-8-71-12", "term": 8, "topic": "głosowanie nad przyjęciem 4. poprawki", "title": "x",
+               "prints": [n for n, _ in pairs]}
+        out = r.fetch(row, r.refs(row))
+        self.assertEqual((out.status, seen), ("ok", [(8, "2951-A", "list")]))
+
+    def test_an_unnumbered_poprawka_is_the_lists_only_item(self):
+        r = pl.PolandReader(None)
+        r._titles = {"500": "Sprawozdanie Komisji"}
+        r._read = lambda term, num, how: ({1: "skreślić art. 2"}, num, "u")
+        row = {"key": "k", "term": 10, "topic": "poprawka", "title": "x", "prints": ["500", "500-A"]}
+        out = r.fetch(row, r.refs(row))
+        self.assertEqual((out.status, out.texts[0]["text"]), ("ok", "skreślić art. 2"))
+        r._items.clear()
+        r._read = lambda term, num, how: ({1: "a", 2: "b"}, num, "u")
+        self.assertEqual(r.fetch(row, r.refs(row)).status, "unreadable")          # two items: not said which
+
+    def test_a_scanned_cover_is_read_by_ocr_before_the_typed_bill(self):
+        from unittest import mock
+        from src import ocr
+        r = pl.PolandReader(None)
+        r._pdf_text = lambda raw: "\n=====PAGE\n\n=====PAGE\n" + "Projekt USTAWA art. 1 " * 20
+        cover = "Komisja wnosi:\nnastępujące wnioski mniejszości:\n1) w art. 1 skreślić pkt 2;\n– poseł X\n"
+        with mock.patch.object(ocr, "available", return_value=True), \
+                mock.patch.object(ocr, "rendered_pdf_text", return_value=[(1, cover), (2, "")]) as ren:
+            text, scan = r._text(b"%PDF-", 10, "2175", pl._MINORITY_START)
+        self.assertEqual(ren.call_args.kwargs.get("max_pages"), 2)
+        self.assertTrue(scan)
+        self.assertEqual(pl.items(text, pl._MINORITY_START, scan=True), {1: "w art. 1 skreślić pkt 2;"})
+
+    def test_a_senate_resolution_with_no_word_file_is_read_from_its_pdf(self):
+        r = pl.PolandReader(None)
+        r._prints = {(9, "3224"): {"attachments": ["3224.pdf"]}}
+        r._attachment = lambda term, num, rec, ext: (None, None) if ext == ".docx" else ("u", b"%PDF-")
+        r._pdf_text = lambda raw: ("Senat wprowadza do jej tekstu następujące poprawki:\n"
+                                   "1) w art. 1 skreśla się pkt 2;\n2) w art. 3 dodaje się ust. 4;\n"
+                                   "MARSZAŁEK SENATU\n")
+        found, src, url = r._read(9, "3224", "senat")
+        self.assertEqual(found, {1: "w art. 1 skreśla się pkt 2;", 2: "w art. 3 dodaje się ust. 4;"})
