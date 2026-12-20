@@ -575,7 +575,7 @@ def store_vote(conn, b, v, today):
          uss.dumps(v["motion_classification"]), v["result"], v["chamber"],
          c.get("yes", 0), c.get("no", 0),
          sum(n for o, n in c.items() if o not in ("yes", "no")), v["url"],
-         len(v["people"]), int(len(v["people"]) == sum(c.values())), today, today))
+         len(v["people"]), uss.positions_state(c, [p["option"] for p in v["people"]]), today, today))
     conn.execute("DELETE FROM uss_vote_people WHERE vote_id=?", (v["id"],))
     for i, p in enumerate(v["people"]):
         conn.execute("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
@@ -1307,6 +1307,7 @@ def main(argv=None):
         conn = db.init_db(db.connect(args.db))
         reclassify(conn)
         print("us-states: {0} position(s) linked by name".format(link_named_voters(conn)))
+        print("us-states: untrusted roll calls raised {0}".format(uss.recheck_positions(conn)))
         conn.commit()
         summary(conn)
         return 0
@@ -1417,6 +1418,10 @@ def main(argv=None):
     gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE edition=? AND feed=?",
                         (today, FEED)).fetchone()[0]
     linked = link_named_voters(conn)
+    raised = uss.recheck_positions(conn)
+    if raised:
+        print("us-states: roll calls now trusted (2 = every Yes and No named, 3 = one short): "
+              "{0}".format(raised))
     if linked:
         print("us-states: {0} position(s) linked to a legislator by exact first and last "
               "name".format(linked))
