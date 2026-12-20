@@ -216,7 +216,7 @@ TAS_SEARCH = TAS_SEARCH_BASE + "/Search/search/search?IW_FIELD_ADVANCE_PHRASE={p
 TAS_SEARCH_MORE = "&IW_BATCHSIZE=50"
 # Days whose Hansard was not found before the older file names were read
 # (18 December 2026) are searched again in a history read.
-TAS_NAMES_PARSER = "2026-12-19"
+TAS_NAMES_PARSER = "2026-12-21"  # 20 Dec: "Pair:" cells, placeholder lists
 TAS_HOUSES = (("HA", "House of Assembly"), ("LC", "Legislative Council"))
 # The ACT: the Assembly's Hansard site, each sitting day's PDF.
 ACT_HANSARD = "https://www.hansard.act.gov.au/hansard/{assembly}/{year}/debates(PDF).htm"

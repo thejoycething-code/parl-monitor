@@ -519,19 +519,22 @@ def parse_tas(body):
                 pairs = True
                 continue
             for c, cell in enumerate(row[:2]):
-                for part in TAS_CELL_SPLIT.split(cell or ""):
+                # 'Pair: Ms Armitage' | 'Pair: Ms Rattray' (2024 Council).
+                paired = bool(re.match(r"^\s*Pairs?\s*:", cell or "", re.I))
+                cell = re.sub(r"^\s*Pairs?\s*:\s*", "", cell or "", flags=re.I)
+                for part in TAS_CELL_SPLIT.split(cell):
                     got = clean_name(part)
                     if got:
-                        side = "pair" if pairs else ("aye" if c == 0 else "no")
+                        side = "pair" if (pairs or paired) else ("aye" if c == 0 else "no")
                         d["votes"].append((got[0], side, got[1]))
         # After the table: PAIRS given as paragraphs, then the result.
         in_pairs = False
         for kind2, val2 in body[k + 1:k + 16]:
             if kind2 != "p":
-                if kind2 == "tbl" and any("PAIRS" in " ".join(r).upper() for r in val2[:2]):
+                if kind2 == "tbl" and any(re.search(r"\bPAIRS?\b", " ".join(r).upper()) for r in val2[:2]):
                     for row in val2:
                         for cell in row[:2]:
-                            got = clean_name(cell)
+                            got = clean_name(re.sub(r"^\s*Pairs?\s*:\s*", "", cell or "", flags=re.I))
                             if got and "PAIRS" not in cell.upper():
                                 d["votes"].append((got[0], "pair", got[1]))
                 continue
@@ -550,6 +553,12 @@ def parse_tas(body):
                     d["votes"].append((got[0], "pair", got[1]))
                 continue
             break
+        # A draft whose lists are placeholders prints every member on both
+        # sides ('Mr Abetz' | 'Mr Abetz', '[TBC votes and proceedings]',
+        # 2024): keep the counts only.
+        ayes = {n for n, v, _t in d["votes"] if v == "aye"}
+        if ayes & {n for n, v, _t in d["votes"] if v == "no"}:
+            d["votes"] = []
         d["pairs"] = sum(1 for v in d["votes"] if v[1] == "pair") // 2
         for kind2, val2 in reversed(body[max(0, k - 30):k]):
             if kind2 == "p" and TAS_QUESTION.search(val2):
