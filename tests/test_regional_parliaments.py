@@ -307,3 +307,22 @@ class ArgentinaMisspelt(unittest.TestCase):          # Rocío's tag, 17 December
         self.assertEqual("ar", fc.named_country("clip Cecilia Moreau, Argentinian congress, 16 December"))
         self.assertEqual("us", fc.named_country("clip Nancy Pelosi in the US Congress yesterday"))
         self.assertEqual("us-ar-house", fc.named_country("clip Jane Doe in the Arkansas House on 3 May"))
+
+
+class HeardInsteadOfCaptions(unittest.TestCase):      # 20 December 2026: captions that miss the chair's handovers
+    def test_the_captions_are_not_read(self):
+        from src import heard as hd
+        asked = []
+
+        def captions(video, lang, folder=None):
+            raise AssertionError("captions read for %s" % video)
+
+        def hear(video, title, **kw):
+            asked.append(video)
+            raise hd.Queued("Queued: hearing it")
+        with self.assertRaises(hd.Queued):
+            yt.speeches("mx-dur", datetime.date(2026, 12, 15), "Sughey Torres",
+                        list_fn=lambda _c: [("2nX9wM9z5dQ", "🔴EnVivo #SesiónOrdinaria del 15 de diciembre del 2026,")],
+                        captions_fn=captions, facts_fn=lambda v, lang: ("", 3600.0), hear=hear)
+        self.assertEqual(["2nX9wM9z5dQ"], asked)
+        self.assertTrue({"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"} <= yt.HEAR_INSTEAD)
