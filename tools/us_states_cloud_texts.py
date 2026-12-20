@@ -3,7 +3,8 @@
 
 Nevada (www.leg.state.nv.us), North Carolina (www.ncleg.gov) and Tennessee (capitol.tn.gov) refuse the Mac
 Mini (HTTP 403, or port 443 closed) but answer a Claude cloud session, with no challenge. Chris, 20 December
-2026: "fecth from the cloud where needed". The cloud never writes the store (one writer: the Mini), so:
+2026: "fecth from the cloud where needed". New Jersey (pub.njleg.state.nj.us), Rhode Island, Oregon and Idaho time
+out from the Mini and answer the cloud too (added the same evening). The cloud never writes the store (one writer: the Mini), so:
 
     python3 tools/us_states_cloud_texts.py --fetch --states nv,nc,tn      # in the cloud, store read-only
         -> data/handoff/uss-texts-cloud.jsonl.gz, committed to main
@@ -30,7 +31,7 @@ sys.path.insert(0, ROOT)
 from src import amendtext, amendtext_uss, db  # noqa: E402
 
 HANDOFF = os.path.join(ROOT, "data", "handoff", "uss-texts-cloud.jsonl.gz")
-CLOUD_STATES = ("nv", "nc", "tn")
+CLOUD_STATES = ("nv", "nc", "tn", "nj", "ri", "or", "id")
 
 
 def read_handoff(path=HANDOFF):
