@@ -283,3 +283,17 @@ def test_south_carolina_house_amendment_from_the_journal_of_the_day():
     assert "& more" in got and "explained" not in got and "adding a section" not in got
     assert ust.sc_amendment_text(SC_JOURNAL, "H 4760", 7) is None
     assert ust.sc_amendment_text(SC_JOURNAL, "S 4760", 5) is None
+
+
+def test_plain_http_links_are_asked_over_https():
+    class Rec:
+        asked = []
+
+        def get_bytes(self, url, feed, slug, **kw):
+            self.asked.append(url)
+            return b"<html>SECTION 1. Text.</html>"
+
+    client = Rec()
+    r = amendtext_uss.UsStatesReader(client)
+    body, why = r._text(doc("d", "Introduced", url="http://www.capitol.tn.gov/Bills/111/Bill/HB1.pdf"))
+    assert client.asked == ["https://www.capitol.tn.gov/Bills/111/Bill/HB1.pdf"] and "SECTION 1" in body
