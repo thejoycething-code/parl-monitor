@@ -103,6 +103,9 @@ from urllib.parse import urlsplit, urlunsplit
 # 15 December 2026, one more: FNMT's new root "SERVIDORES SEGUROS G2R" is on no trust list yet, and Aragon's
 # bases.cortesaragon.es took a certificate under it the day before. This is FNMT's own cross-signed copy of it
 # (sede.fnmt.gob.es, "CRUZADO"), checked to verify against the AC RAIZ FNMT-RCM already trusted; valid to December 2029.
+# 20 December 2026, one more: Go Daddy Secure Certificate Authority - G2 (GoDaddy's own file from the leaf's
+# AIA, certificates.godaddy.com/repository/gdig2.crt; under Go Daddy Root G2, valid to 2031). The
+# Connecticut General Assembly's www.cga.ct.gov sends its leaf alone, so the US states texts reader failed there.
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
