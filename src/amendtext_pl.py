@@ -90,7 +90,9 @@ _UWAGA = re.compile(r"^\s*Uwaga\s*:?\s*$|^\s*Uwaga\s*:", re.I)
 # a mover and recommendation on one line, with no leading dash: "KP Razem – odrzucić"
 _MOVER_LINE = re.compile(r"[–-]\s*(?:przyj[ąa][ćc]|odrzuci[ćc])\s*$", re.I)
 _ITEM = re.compile(r"^\s*(\d{1,3})\s?\)\s*")
-_SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc|Przewodnicz\w*\s+Komisji)", re.I)
+# Case matters: "sprawozdawczym" inside a quoted article is not the signature
+# (druk 3403-A ended at poprawka 12 of 17, 20 December 2026).
+_SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc[ay]\b|Przewodnicz\w*\s+Komisji)")
 _MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:", re.I)
 _POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:i|zą)\s*:", re.I)
 

@@ -212,3 +212,9 @@ class PolandSingleChange(unittest.TestCase):
         text = ("raczy następujące poprawki:\nl) w art. l skreślić pkt 2;\n-KPKO\n-przyjąć\n"
                 "2) w projekcie ustawy: a) w art. 3 skreślić ust. 1;\n-KPKO\n-odrzucić\n")
         self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
+
+    def test_a_word_like_the_signature_inside_an_item_does_not_end_the_list(self):
+        text = ("raczy następujące poprawki:\n1) w art. 2 nadać brzmienie: „Art. 2. Organ składa\n"
+                "sprawozdawczym okresie raport.”;\n– KP PiS\n– przyjąć\n2) w art. 3 skreślić ust. 1;\n– KP PiS\n– odrzucić\n"
+                "Sprawozdawca\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
