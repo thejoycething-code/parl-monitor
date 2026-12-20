@@ -225,5 +225,22 @@ class EarlierBocgTests(unittest.TestCase):
         self.assertEqual(len(r.client.asked), 1)                     # the record page cached
 
 
+    def test_a_bill_the_record_page_does_not_list_is_guessed_and_checked(self):
+        a82 = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/A/BOCG-10-A-82-1.PDF"
+        a90 = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/A/BOCG-10-A-90-1.PDF"
+        pages = {record_url("X", "121/000082"): "<h3>Boletines</h3><h3>Diarios</h3>",
+                 record_url("X", "121/000090"): "<h3>Boletines</h3><h3>Diarios</h3>",
+                 record_url("X", "121/000091"): "<h3>Boletines</h3><h3>Diarios</h3>",
+                 record_url("X", "122/000082"): "<h3>Boletines</h3><h3>Diarios</h3>"}
+        r, (pf, orig) = reader(pages, {a82: "PROYECTOS DE LEY 121/000082 Proyecto de Ley ...",
+                                       a90: "PROYECTOS DE LEY 121/000089 Otro proyecto"})
+        try:
+            self.assertEqual(r._bocg({"initiative_key": "10/121/000082"}), a82)
+            self.assertIsNone(r._bocg({"initiative_key": "10/121/000090"}))     # prints another bill
+            self.assertIsNone(r._bocg({"initiative_key": "10/121/000091"}))     # no such file
+            self.assertIsNone(r._bocg({"initiative_key": "10/122/000082"}))     # Serie B: never guessed
+        finally:
+            pf.pdf_text = orig
+
 if __name__ == "__main__":
     unittest.main()
