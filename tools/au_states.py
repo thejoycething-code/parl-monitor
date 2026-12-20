@@ -2353,6 +2353,7 @@ def _pdftotext_layout(raw):
 NT_TS_SEARCH = NT_TS + "/api/search"
 NT_DASH_UNTIL = "2016-09-01"     # the 12th Assembly's last sittings
 NT_DASH_PARSER = "2026-12-19"
+NT_MARKS_PARSER = "2026-12-21"   # 20 Dec: a row with a mark over one name keeps the rest
 
 
 def nt_minutes_handles(results):
@@ -2415,7 +2416,7 @@ def pull_nt_votes(conn, client, today, tax, budget):
             "SELECT date FROM aus_hansard_days WHERE state='nt' AND date >= ? AND date < ? "
             "AND COALESCE(read_on, '') < ?", (HISTORY_SINCE, NT_DASH_UNTIL, NT_DASH_PARSER)).fetchall()]
         # Later days whose lists do not add up (a long name, a page break).
-        again += [d for d, _c in _short_days(conn, "nt", NT_DASH_PARSER) if d >= HISTORY_SINCE]
+        again += [d for d, _c in _short_days(conn, "nt", NT_MARKS_PARSER) if d >= HISTORY_SINCE]
         for d in sorted(set(again)):
             conn.execute("UPDATE aus_nt_records SET read_on=NULL WHERE kind='minutes' AND date=?", (d,))
             conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND date=?", (d,))

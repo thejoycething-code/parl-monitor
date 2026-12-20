@@ -1301,6 +1301,7 @@ def parse_nt_minutes(text):
                 continue
             m = NT_SIDE.match(ln)
             if m:
+                carry = None   # 'Ms Uibo  Mr' with the name lost, then 'Noes 16'
                 word = m.group(1).lower()
                 side = "aye" if word == "ayes" else "no" if word == "noes" else "pair"
                 if m.group(2) and side in ("aye", "no"):
@@ -1321,6 +1322,11 @@ def parse_nt_minutes(text):
             if cells and re.fullmatch(r"(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)", cells[-1].strip()):
                 carry = cells.pop().strip()   # 'Mr' at a line's end, the name on the next
             names = [nt_name(c) for c in cells]
+            if not all(names) and sum(1 for n in names if n) >= 2 and all(
+                    n or not re.search(r"[a-z]{3}", c) for n, c in zip(names, cells)):
+                # A mark over one name ("Mr0'(", the 2026 scans): keep the
+                # rest of the row, the lost name stays a gap.
+                names = [n for n in names if n]
             if not all(names):
                 if d["votes"]:
                     break      # prose after the lists with no result line
