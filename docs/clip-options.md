@@ -1363,5 +1363,11 @@ One sitting each was read for the chair's handover, and the sittings picked out 
   >> Thank you") are still missed.
 - A member's title in the language of the request is dropped before the name ("clip deputada Fátima Canuto",
   "clip diputado ...", "clip députée ..."): Alagoas's request on 20 December was refused as "Whose speech?".
+- **Roraima, Durango, Morelos, Nayarit and Tabasco** (their own YouTube channels): YouTube's captions missed their chairs'
+  handovers on 16 December, so a requested sitting is now heard on the Mini first (HEAR_ON_REQUEST), as Alagoas's and
+  Goiás's are, and read for the chair's handover ("tiene el uso de la voz", "com a palavra"). Zacatecas is still left out (two
+  handovers in a four-hour sitting).
+- Retried once: Piemonte (cr.piemonte.it) and Ticino (ti.ch) still time out from here. RSI's full Ticino sittings stop in 2019;
+  it carries them live only now. Illinois has no archive; Ohio has been read through the US route since 10 December.
 - Test clips cut: Georgia's Senate committees (Kenya Wicks, Joint Study Committee on foster care, 17 November: 1:10) and
   Alagoas (Gabi Gonçalves, 18 December, from the chair's "Com a palavra deputada Gabi Gonçalves"; 1:14).
