@@ -3,6 +3,7 @@ Baden-Württemberg, Sachsen-Anhalt and Nordrhein-Westfalen and the Assemblea of 
 read 7 December 2026 (Baden-Württemberg's and Sachsen-Anhalt's 8 December 2026, cut to the parts used)."""
 
 import datetime
+import json
 import os
 import re
 import unittest
@@ -335,3 +336,45 @@ class ByName(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Salzburg(unittest.TestCase):          # 20 December 2026: the Landtag's Kavedo player names and times every speaker
+    HLS = "//vie-media-1.kavedo.com/sbgltg-vod/mp4:16_12_2026_720p_0.mp4/playlist.m3u8"
+    ROWS = [
+        {"text": "Beginn der Übertragung", "option": "s", "start_sec": "0", "stop_sec": "16818", "empty": "false",
+         "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "Landtagspräsidentin Dr. Brigitta Pallauf (ÖVP)", "option": "s", "start_sec": "16", "stop_sec": "401",
+         "empty": "false", "streaming_urls": {"720p": HLS}, "link": ["https://www.salzburg.gv.at/pol/landtag/abgeordnete/pallauf-brigitta"]},
+        {"text": "3.2 Einlauf – Dringlicher Antrag der ÖVP", "option": "t", "start_sec": "421", "stop_sec": "2361",
+         "empty": "false", "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)", "option": "s", "start_sec": "1223",
+         "stop_sec": "1408", "empty": "false", "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "Zuweisungsdebatte Antrag Einforstungsrechtegesetz", "option": "t", "start_sec": "9000", "stop_sec": "9300",
+         "empty": "false", "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "Landeshauptfrau-Stellvertreterin Marlene Svazek BA (FPÖ)", "option": "s", "start_sec": "3000",
+         "stop_sec": "3400", "empty": "false", "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "walter", "option": "s", "start_sec": "4294", "stop_sec": "4297", "empty": "false",
+         "streaming_urls": {"720p": HLS}, "link": [""]},
+        {"text": "Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)", "option": "s", "start_sec": "5000",
+         "stop_sec": "5600", "empty": "false", "streaming_urls": {"720p": HLS}, "link": [""]},
+    ]
+
+    def get(self, url, data=None, **_):
+        self.assertEqual(rv.SB_INFO, url)
+        return json.dumps(self.ROWS) if data == {"date": "16_12_2026", "room": "plenar"} else "[]"
+
+    def test_names_and_parties_without_titles(self):
+        got = rv.sb_speeches(self.ROWS)
+        self.assertEqual([("Brigitta Pallauf", "ÖVP"), ("Markus Maurer", "SPÖ"), ("Marlene Svazek", "FPÖ"),
+                          ("Markus Maurer", "SPÖ")], [(s["name"], s["party"]) for s in got])
+        self.assertEqual("https:" + self.HLS, got[0]["url"])
+
+    def test_no_sitting(self):
+        self.assertIsNone(rv.sb_find("Maurer", datetime.date(2026, 12, 10), get=self.get))
+
+    def test_a_request(self):
+        req = fc.regional_floor({"text": "clip Markus Maurer in the Salzburger Landtag on 16 December 2026"}, None,
+                                today=datetime.date(2026, 12, 20), src={}, get=self.get)
+        self.assertEqual(("at-sb", "Markus Maurer", "SPÖ"), (req["country"], req["name"], req["member"]["party"]))
+        self.assertEqual((5000.0, 5600.0), (req["from_s"], req["to_s"]))
+        self.assertIn("2 speeches: the longest", req["found"])

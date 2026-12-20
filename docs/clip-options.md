@@ -1327,7 +1327,7 @@ Each names its channel on its own website and streams its sittings there; one si
   picture is a wide shot with no name.
 - On screen: the right name in Vorarlberg, Tirol, St. Gallen and Valais; no name is shown in Puglia, Geneva, Thurgau, Jura or
   Glarus, where the times are the archive's own.
-- Looked at and not built: Salzburg (the playlist is members' portraits of 2022; its plenary archive stops in 2022), Kärnten (the
+- Looked at and not built: Salzburg (built on 20 December 2026, below), Kärnten (the
   player's feed refuses a request without a Referer, which we don't fake), Steiermark (403), Burgenland (live only), Navarra
   and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Solothurn (live only). Graubünden was
   built on 20 December 2026 (below).
@@ -1367,6 +1367,11 @@ One sitting each was read for the chair's handover, and the sittings picked out 
   handovers on 16 December, so a requested sitting is now heard on the Mini instead of read from them (HEAR_INSTEAD; HEAR_ON_REQUEST, as for Alagoas
   and Goiás, hears only a sitting with no captions), and read for the chair's handover ("tiene el uso de la voz", "com a palavra"). Zacatecas is still left out (two
   handovers in a four-hour sitting).
+- **Salzburg** (src/regional_video.py sb_find; "clip Markus Maurer in the Salzburger Landtag on 16 December 2026"). The
+  salzburg.gv.at pages list plenary video for 2013 to 2022 only, but their player (sbgltg.kavedo.com) holds every sitting
+  since: its getinfo.php, given the day and the room "plenar", lists each speaker (option "s", with title and party) and
+  agenda item (option "t"), with start and stop seconds into the day's 720p HLS. Titles and degrees are dropped from the name
+  ("Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)" is Markus Maurer, SPÖ). Nothing is heard.
 - Retried once: Piemonte (cr.piemonte.it) and Ticino (ti.ch) still time out from here. RSI's full Ticino sittings stop in 2019;
   it carries them live only now. Illinois has no archive; Ohio has been read through the US route since 10 December.
 - Test clips cut: Georgia's Senate committees (Kenya Wicks, Joint Study Committee on foster care, 17 November: 1:10) and

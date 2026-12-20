@@ -1040,6 +1040,24 @@ at-vb:
     2026). Fair dealing, as for the other regional parliaments (Chris, 6
     December 2026): requested clips only, credited.
 
+at-sb:
+  name: Salzburger Landtag
+  # 20 December 2026: by name and day from the Landtag's Kavedo player (src/regional_video.py sb_find,
+  # src/file_clips.regional_floor), which names and times every speaker, with their party.
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Salzburger Landtag"
+  post_credit: "Video: Salzburger Landtag"
+  retention_days: 30
+  language: de
+  source: "Videoarchiv des Salzburger Landtags (sbgltg.kavedo.com)"
+  terms: >-
+    No reuse terms for its video found on the archive's own pages (20 December
+    2026). Fair dealing, as for the other regional parliaments (Chris, 6
+    December 2026): requested clips only, credited.
+
 at-ti:
   name: Tiroler Landtag
   # 16 December 2026: by name and day from its own video archive (src/regional_video.py ti_find,
