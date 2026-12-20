@@ -159,7 +159,7 @@ def make_client(raw_dir=None):
 # 2026) notes its reads "ok2". Every run forgets the days the first reader
 # noted "ok" (a run of it may save after this reader's first run), so they
 # are read again, and drops votes keyed on text that is not a member's name.
-READ_OK = "ok6"  # ok3: initials kept; ok4: two columns run together split; ok5: column cut fits the ayes count; ok6: one-fragment rows by column lengths (18 December 2026)
+READ_OK = "ok7"  # ok3: initials kept; ok4: two columns run together split; ok5: column cut fits the ayes count; ok6: one-fragment rows by column lengths (18 December 2026); ok7: 'Noe' + 's' fragments joined (20 December 2026)
 
 
 def _note_date(name):
@@ -190,7 +190,7 @@ def mend_first_reader(conn, today):
         "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0)")}
     if short:
         for (src,) in conn.execute("SELECT source FROM aus_reads WHERE source LIKE 'act-wayback:%' "
-                                   "AND status IN ('ok2', 'ok3', 'ok4', 'ok5')").fetchall():
+                                   "AND status IN ('ok2', 'ok3', 'ok4', 'ok5', 'ok6')").fetchall():
             d = _note_date(src[len("act-wayback:"):])
             if d in short:
                 conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
