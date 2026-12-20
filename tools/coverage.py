@@ -1941,6 +1941,9 @@ ON_DEMAND = {
     "Brazil STF backfill": "run by hand on the Mac Mini (jobs/br-stf-backfill.sh, "
                            "20 December 2026): the Supreme Court's acórdãos 2010 on from "
                            "its open jurisprudence search; no cadence is expected.",
+    "Argentina courts backfill": "run by hand on the Mac Mini (jobs/ar-courts-backfill.sh, "
+                                 "20 December 2026): the Supreme Court's rulings 2010 on, "
+                                 "the paged walk in a backfill lane; no cadence is expected.",
     "Mexico SCJN backfill": "run by hand on the Mac Mini (jobs/mx-scjn-backfill.sh, "
                             "20 December 2026): the Supreme Court's press releases back "
                             "to 2013; no cadence is expected.",
