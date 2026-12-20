@@ -904,6 +904,54 @@ def _asked_name(text):
     return " ".join(w for w in words if w.lower() not in ("eerste", "kamer"))
 
 
+def nl_dd_floor(tag, conn, today=None, src=None, find=None):
+    """A Tweede Kamer member's turn by name and day, in the plenary or a committee room, cut from Debat Direct's own
+    recording of the room (src/nl_debatdirect.py, 20 December 2026) -> the request, or None when the message isn't
+    about the Tweede Kamer or Debat Direct doesn't have the member that day (Debat Indirect's YouTube relay is
+    then tried, as before)."""
+    from src import clip_describe as cd
+    from src import nl_debatdirect as nd
+    text = tag.get("text") or ""
+    if named_country(text) != "nl" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
+        return None
+    name = _asked_name(text)
+    if not name or name.lower() in ("tweede", "dutch", "the"):
+        return None
+    first, last = cd.when(text, today or datetime.date.today())
+    if first != last:
+        return None
+    room = bool(re.search(r"\b(committee|commissie\w*|commissiedebat|rondetafelgesprek|hearing)\b", text, re.I))
+    try:
+        got = (find or nd.find)(last, name, committees_first=room)
+    except (OSError, ValueError) as e:
+        raise ValueError("Debat Direct didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got:
+        return None
+    best = max(got, key=lambda g: max((b - a).total_seconds() for a, b in g["turns"]))
+    d, person = best["debate"], best["person"]
+    a, b = max(best["turns"], key=lambda t: t[1] - t[0])
+    win = nd.window(d, a, b)
+    if not win:
+        raise ValueError("Debat Direct has no recording of %s (%s) yet." % (d.get("name"), last.strftime("%-d %B")))
+    url, lo, hi = win
+    cfg = (src if src is not None else sources()).get("nl") or {}
+    who = person.get("name") or name
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "the Tweede Kamer", "x": ""}
+    where = "plenary" if nd.plenary(d) else "%s, %s" % (d.get("debateType") or "committee", d.get("locationName"))
+    n = sum(len(g["turns"]) for g in got)
+    found = "%s in the Tweede Kamer (%s: %s), %s, %s to %s%s" % (
+        who, where, d.get("name"), last.strftime("%-d %B %Y"), a.strftime("%H:%M:%S"), b.strftime("%H:%M:%S"),
+        " (%d turns that day: the longest)" % n if n > 1 else "")
+    req = {"kind": "nl-dd", "country": "nl", "name": who, "member": member, "source": {"mp4": url},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("nl", cfg), "link": "https://debatdirect.tweedekamer.nl/%s/%s/%s/%s" % (
+               last.isoformat(), (d.get("categoryIds") or ["overig"])[0], d.get("locationId"), d.get("slug")),
+           "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
 def nl_ek_floor(tag, conn, today=None, src=None, get=None, days=7):
     """A request in words for an Eerste Kamer member's speech, fetched as its own file
     (src/nl_ek_video.py) -> the request, or None when the message isn't about the Eerste Kamer."""
@@ -3227,7 +3275,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
     return req
 
 
-FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "nl_dd_floor", "es_floor", "es_cb_floor", "es_reg_floor",
             "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 

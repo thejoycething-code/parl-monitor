@@ -1400,3 +1400,15 @@ shows some as "Ordinary Session" or "Regular Session") with no date, so the day 
 Colima. Its captions gave only two handovers in a four-hour sitting (16 December), so a requested sitting is transcribed on the
 Mini instead and read by the chair's "tiene el uso de la voz", as Durango's is. The channel also posts short excerpts under the
 same title; each one dated that day is queued with the sitting.
+
+## The Tweede Kamer's committees (and plenary) straight from Debat Direct (20 December 2026)
+
+Debat Direct's API (cdn.debatdirect.tweedekamer.nl/api) lists every debate of the day in every room, the plenary and the
+committee rooms alike, with each turn's wall-clock start and the politician's id (src/nl_debatdirect.py). The room's
+recording answered our client with an 11-segment "nomeeting" placeholder on 11 October because it was asked without a
+window: the player asks for one by UTC time (index.m3u8?...&start=2026-12-16T12:01:38Z&end=...Z), and so do we, a turn
+and twenty seconds either side, nothing more. A turn runs to the next speaker's (the chair's word and interruptions
+inside it are kept), held to fifteen minutes; the picture lags the clock by the debate's pdtOffset (two seconds).
+A request is looked for in the plenary first, then the committees; a committee named in the request is searched first.
+When Debat Direct hasn't the member that day, Debat Indirect's YouTube relay is tried as before. Live test: Habtamu de
+Hoop in the committee debate on road safety (Verkeersveiligheid), 16 December 2026, 13:49:55, his name plate in shot.

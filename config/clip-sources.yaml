@@ -40,7 +40,11 @@
 
 nl:
   status: manual
-  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Indirect's YouTube relay"
+  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Direct's own recording of the room"
+  # 20 December 2026: the plenary and every committee room by name and day straight from Debat Direct
+  # (src/nl_debatdirect.py). The room's HLS answers a window asked by UTC time (&start=...Z&end=...Z, as the
+  # player asks); without one it gives the 'nomeeting' placeholder measured on 11 October. Debat Indirect's
+  # relay below is still tried when Debat Direct doesn't have the member that day.
   # By name and day (6 December 2026, Chris: "Try and solve for all these now"): each debate as Debat
   # Indirect (a third party's YouTube channel, UCECxCBCfDJkutjatYK3dIXQ, not the Kamer's) relays it, the
   # chair's "het woord ... aan mevrouw Kreuger" in its automatic captions. The Kamer's licence terms below
