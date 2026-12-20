@@ -191,3 +191,55 @@ def test_tool_fills_only_sessions_with_held_votes():
     done, bills, links = tool.fill(conn, ZipClient(), log=lambda *a: None)
     assert (done, bills, links) == (1, 1, 3)
     assert tool.sessions_to_fill(conn) == []
+
+
+# --- Tennessee: linked by the printed header ----------------------------------------------
+
+TN_COMMITTEE = "House Health 1\nAmendment No. 1 to HB0533\n\nTerry\nSignature of Sponsor\nAMEND Senate Bill No. 449*\n\nby deleting all language and substituting: SECTION 1. Committee text.\n"
+TN_FLOOR = "Amendment No. 2 to HB0533\n\nBulso\nSignature of Sponsor\nAMEND Senate Bill No. 449*\n\nHouse Bill No. 533\n\nby deleting all language after the enacting clause and substituting: SECTION 1. Floor text.\n"
+TN_FLOOR_SENATE = "Amendment No. 2 to SB0449\n\nBulso\nSignature of Sponsor\nby adding a section.\n"
+
+
+def test_tennessee_motion_keys_and_headers():
+    assert ust.tn_motion_keys("MOTION TO ADOPT  AMENDMENT # 2 BY BULSO PASSAGE ON THIRD CONSIDERATION") == [(2, "BULSO")]
+    assert ust.tn_motion_keys("MOTION TO ADOPT AMENDMENT # 5 BY HILL M. PASSAGE") == [(5, "HILL")]
+    assert ust.tn_motion_keys("Recommended for passage with amendment/s") == []
+    assert ust.tn_header(TN_COMMITTEE) == (1, "TERRY", "House Health 1")
+    assert ust.tn_header(TN_FLOOR) == (2, "BULSO", None)
+    assert ust.tn_header("SECTION 1. No header here.\n") is None
+    assert ust.tn_body(TN_FLOOR).startswith("by deleting all language")
+
+
+def test_tennessee_links_only_one_floor_amendment_of_that_number_and_sponsor():
+    docs = [doc("HA0183", "Amendment HA0183"), doc("HA0312", "Amendment HA0312"), doc("SA0107", "Amendment SA0107"),
+            doc("cur", "Current Version")]
+    assert [d["doc_id"] for d in ust.tn_candidates(docs, "lower")] == ["HA0183", "HA0312"]
+    assert len(ust.tn_candidates(docs, None)) == 3
+    headers = [(docs[0], ust.tn_header(TN_COMMITTEE)), (docs[1], ust.tn_header(TN_FLOOR))]
+    assert ust.tn_match((2, "BULSO"), headers)["doc_id"] == "HA0312"
+    assert ust.tn_match((1, "TERRY"), headers) is None            # a committee's amendment, not the floor's
+    assert ust.tn_match((2, "BULSO"), headers + [(docs[2], ust.tn_header(TN_FLOOR_SENATE))]) is None   # two: none
+
+
+def test_tennessee_reader_reads_headers_and_stores_the_floor_amendment():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier, title, triage_score) "
+                 "VALUES ('ocd-bill/tn', 'TN/114/SB449', 'tn', '114', 'SB 449', 'Contraceptive protection', 3)")
+    conn.execute("INSERT INTO uss_votes (vote_id, bill_id, state, date, motion, chamber, positions_ok) VALUES "
+                 "('v-tn', 'ocd-bill/tn', 'tn', '2025-04-10', 'FLOOR VOTE: LAY ON THE TABLE MOTION TO ADOPT "
+                 "AMENDMENT # 2 BY BULSO PASSAGE ON THIRD CONSIDERATION', 'lower', 1)")
+    us_states.store_documents(conn, "ocd-bill/tn", [doc("HA0183", "Amendment HA0183", ord_=0),
+                                                    doc("HA0312", "Amendment HA0312", ord_=1)])
+
+    class TnClient:
+        def get_bytes(self, url, feed, slug, **kw):
+            return (TN_FLOOR if "HA0312" in url else TN_COMMITTEE).encode()
+
+    amendtext_uss.ust.pdf_text, saved = (lambda raw, run=None: raw.decode()), amendtext_uss.ust.pdf_text
+    try:
+        out = amendtext.run(conn, amendtext_uss.UsStatesReader(TnClient()), log=lambda *a: None)
+    finally:
+        amendtext_uss.ust.pdf_text = saved
+    assert [o.key for o in out] == ["v-tn"]
+    texts = conn.execute("SELECT texts FROM amendment_text WHERE division_key='v-tn'").fetchone()[0]
+    assert "Amendment No. 2 by Bulso" in texts and "Floor text" in texts and "Committee text" not in texts
