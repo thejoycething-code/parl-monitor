@@ -14,6 +14,11 @@
   "last": "2026-12-20",
   "reason": "Remote end closed connection without response"
  },
+ "https://archivo.asambleanacional.gob.ec": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "500"
+ },
  "https://bip.sejmik.kielce.pl": {
   "first": "2026-11-15",
   "last": "2026-12-13",
@@ -31,7 +36,7 @@
  },
  "https://data.niassembly.gov.uk": {
   "first": "2026-11-15",
-  "last": "2026-12-20",
+  "last": "2026-12-18",
   "reason": "502"
  },
  "https://documents.parliament.qld.gov.au": {
@@ -91,7 +96,7 @@
  },
  "https://www.cortsvalencianes.es": {
   "first": "2026-11-21",
-  "last": "2026-12-20",
+  "last": "2026-12-12",
   "reason": "<urlopen error timed out>"
  },
  "https://www.dannykruger.org.uk": {
@@ -111,12 +116,12 @@
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
-  "last": "2026-12-20",
+  "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
  },
  "https://www.legislation.act.gov.au": {
   "first": "2026-12-17",
-  "last": "2026-12-20",
+  "last": "2026-12-18",
   "reason": "999"
  }
 }

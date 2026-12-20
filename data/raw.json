@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 208989044,
+      "bytes": 244313081,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7546,6 +7546,7 @@
         "au-secleg",
         "au-states",
         "bills",
+        "ch-pq-answers",
         "committee",
         "committees",
         "consultation",
@@ -7567,10 +7568,13 @@
         "fr-senat-amendment-text",
         "govuk",
         "hansard",
+        "hu-felicitas",
+        "hu-wapi",
         "la",
         "members",
         "ministers",
         "mx-senate",
+        "pe-chamber",
         "pl-chamber",
         "pq",
         "pt-agenda",
@@ -7595,11 +7599,11 @@
         "whatson",
         "wms"
       ],
-      "files": 7303,
-      "parts": 20,
+      "files": 14442,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:24:02Z",
-      "sha256": "97ca8376c5939899ee1e1990b76a6265bf20a4ee75e9b19577dc9e9290ccd92e"
+      "published_utc": "2026-12-20T06:26:24Z",
+      "sha256": "6e50ebcfdda3e6f22b5b35206259d208e04fddc44c5aeb009e2b1529ab46492f"
     },
     "captions": {
       "bytes": 2236753,
