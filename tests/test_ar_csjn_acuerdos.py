@@ -81,6 +81,14 @@ class Tests(unittest.TestCase):
         row["title"] = "F., A. L. s/ medida autosatisfactiva (aborto no punible)"
         self.assertTrue(mod.maybe_ours(tax, row))
 
+    def test_procedural_subjects_need_a_strong_match(self):
+        row = {"formation": "Penal"}
+        self.assertFalse(mod.keep(row, [12], 2))
+        self.assertTrue(mod.keep(row, [12], 1))
+        self.assertFalse(mod.keep({"formation": "Competencia"}, [5], 2))
+        self.assertTrue(mod.keep({"formation": "Civil - Comercial"}, [7], 2))
+        self.assertFalse(mod.keep({"formation": "Civil - Comercial"}, [11], 1))
+
     def test_budget(self):
         t = [0.0]
         b = mod.Budget(10, clock=lambda: t[0])

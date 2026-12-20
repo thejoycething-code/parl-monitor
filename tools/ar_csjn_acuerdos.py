@@ -20,7 +20,8 @@ A day lists 100 to 700 rulings, nearly all routine (pensions, fees,
 jurisdiction). A listed ruling carries its case number, carátula (the
 parties and the action) and the Secretaría's subject (materiaSecretaria),
 no summary. Each is classified on those first; only a ruling they put on
-our ground has its summaries read (the voces and texto of each sumario) and
+our ground (a criminal appeal or a dispute over jurisdiction only on a
+strong, tier 1 match: PROCEDURAL) has its summaries read (the voces and texto of each sumario) and
 is classified again on them, so a sitting day costs its list calls plus a
 handful. Stored: only rulings on our ground after that, in the weekly
 read's row shape and key ('ar:' + codigo), so a ruling the weekly already
@@ -104,17 +105,30 @@ def summary_of(sumarios):
 NAMES = re.compile(r"relaciones\s+exteriores,?\s+(comercio\s+internacional\s+)?y\s+culto", re.I)
 
 
+# Subjects whose rulings are nearly all procedural for us: criminal appeals
+# (a carátula naming the offence, "s/ABUSO SEXUAL") and disputes over which
+# court hears a case ("s/VIOLENCIA DE GENERO - LEY 26485"). Kept only on a
+# strong (tier 1) match, as the Brazilian Turmas are (tools/br_stf_backfill.py).
+PROCEDURAL = {"penal", "competencia"}
+
+
 def looks(tax, row, *texts):
-    """(areas) on the carátula, subject and any further text, party names masked."""
-    areas, _terms, _tier = courts.classify(tax, NAMES.sub(" ", row["title"] or ""),
-                                           row.get("formation"),
-                                           *[NAMES.sub(" ", t) for t in texts if t])
-    return areas
+    """(areas, tier) on the carátula, subject and any further text, party names masked."""
+    areas, _terms, tier = courts.classify(tax, NAMES.sub(" ", row["title"] or ""),
+                                          row.get("formation"),
+                                          *[NAMES.sub(" ", t) for t in texts if t])
+    return areas, tier
+
+
+def keep(row, areas, tier):
+    if not courts.on_ground(areas):
+        return False
+    return tier == 1 or (row.get("formation") or "").strip().lower() not in PROCEDURAL
 
 
 def maybe_ours(tax, row):
     """The cheap first look: carátula, case and subject only."""
-    return courts.on_ground(looks(tax, row))
+    return keep(row, *looks(tax, row))
 
 
 class Budget:
@@ -193,7 +207,7 @@ def main(argv=None):
                     SUMARIOS.format(row["id_analisis"]), FEED, "acuerdo-sumarios", archive=False))
             except (FetchError, ValueError) as exc:
                 gaps.append("summaries of {0} unreadable: {1}".format(row["case_no"], str(exc)[:100]))
-            if not courts.on_ground(looks(tax, row, row.get("summary"))):
+            if not keep(row, *looks(tax, row, row.get("summary"))):
                 continue
             fresh, _ = courts.upsert(conn, CC, row, tax, today)
             new += fresh
