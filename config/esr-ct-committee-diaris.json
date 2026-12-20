@@ -1,5 +1,5 @@
 {
- "_note": "Parlament de Catalunya: the edited committee Diaris (DSPC-C) and their document ids, from the public search (siap-cerca, PUB_DSPCC, newest first) on 20 December 2026. The XV's list stops at 19/02/2025: the search dropped most requests that night, so the older ones are still to be added; the XIV's list came back empty and is still to be read. tools/esr_chamber.py --only ct-dspcc-15 / ct-dspcc-14.",
+ "_note": "Parlament de Catalunya: the edited committee Diaris (DSPC-C) and their document ids, from the public search (siap-cerca, PUB_DSPCC, newest first) on 20 December 2026. The XV's list stops at 19/09/2024: the search dropped most requests that night, so the older ones are still to be added; the XIV's list came back empty and is still to be read. tools/esr_chamber.py --only ct-dspcc-15 / ct-dspcc-14.",
  "15": [
   {
    "number": "DSPC-C 563",
@@ -2765,6 +2765,706 @@
    "committee": "Comissió de Territori i Habitatge",
    "sitting": "8.1, ordinària",
    "id": "3286180"
+  },
+  {
+   "number": "DSPC-C 134",
+   "date": "18/02/2025",
+   "committee": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "sitting": "6.1, ordinària",
+   "id": "3291372"
+  },
+  {
+   "number": "DSPC-C 135",
+   "date": "18/02/2025",
+   "committee": "Comissió d'Esports",
+   "sitting": "4.1, ordinària",
+   "id": "3290950"
+  },
+  {
+   "number": "DSPC-C 133",
+   "date": "17/02/2025",
+   "committee": "Comissió d'Igualtat i Feminisme",
+   "sitting": "6.1, ordinària",
+   "id": "3291358"
+  },
+  {
+   "number": "DSPC-C 132",
+   "date": "11/02/2025",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "8.1, ordinària",
+   "id": "3291122"
+  },
+  {
+   "number": "DSPC-C 131",
+   "date": "06/02/2025",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "7.1, ordinària",
+   "id": "3285700"
+  },
+  {
+   "number": "DSPC-C 127",
+   "date": "06/02/2025",
+   "committee": "Comissió de Salut",
+   "sitting": "8.1, ordinària",
+   "id": "3291422"
+  },
+  {
+   "number": "DSPC-C 128",
+   "date": "06/02/2025",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "8.1, ordinària",
+   "id": "3287914"
+  },
+  {
+   "number": "DSPC-C 129",
+   "date": "06/02/2025",
+   "committee": "Comissió de la Sindicatura de Comptes",
+   "sitting": "7.1, ordinària",
+   "id": "3291200"
+  },
+  {
+   "number": "DSPC-C 130",
+   "date": "06/02/2025",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "7.1, ordinària",
+   "id": "3286104"
+  },
+  {
+   "number": "DSPC-C 125",
+   "date": "05/02/2025",
+   "committee": "Comissió d'Interior i Seguretat Pública",
+   "sitting": "7.1, ordinària",
+   "id": "3285702"
+  },
+  {
+   "number": "DSPC-C 124",
+   "date": "05/02/2025",
+   "committee": "Comissió d'Economia i Finances",
+   "sitting": "4.1, ordinària",
+   "id": "3291494"
+  },
+  {
+   "number": "DSPC-C 123",
+   "date": "05/02/2025",
+   "committee": "Comissió de Política Lingüística",
+   "sitting": "5.1, ordinària",
+   "id": "3290976"
+  },
+  {
+   "number": "DSPC-C 126",
+   "date": "05/02/2025",
+   "committee": "Comissió de Transició Ecològica",
+   "sitting": "5.1, ordinària",
+   "id": "3291384"
+  },
+  {
+   "number": "DSPC-C 121",
+   "date": "05/02/2025",
+   "committee": "Comissió de Territori i Habitatge",
+   "sitting": "7.1, ordinària",
+   "id": "3290674"
+  },
+  {
+   "number": "DSPC-C 122",
+   "date": "05/02/2025",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "8.1, ordinària",
+   "id": "3286022"
+  },
+  {
+   "number": "DSPC-C 119",
+   "date": "04/02/2025",
+   "committee": "Comissió de Recerca i Universitats",
+   "sitting": "5.1, ordinària",
+   "id": "3286568"
+  },
+  {
+   "number": "DSPC-C 120",
+   "date": "04/02/2025",
+   "committee": "Comissió de la Infància",
+   "sitting": "3.1, ordinària",
+   "id": "3290924"
+  },
+  {
+   "number": "DSPC-C 118",
+   "date": "03/02/2025",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "5.1, ordinària",
+   "id": "3286904"
+  },
+  {
+   "number": "DSPC-C 117",
+   "date": "31/01/2025",
+   "committee": "Comissió de Control de l'Actuació de la Corporació Catalana de Mitjans Audiovisuals",
+   "sitting": "5.1, ordinària",
+   "id": "3286826"
+  },
+  {
+   "number": "DSPC-C 116",
+   "date": "28/01/2025",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "7.1, ordinària",
+   "id": "3290494"
+  },
+  {
+   "number": "DSPC-C 114",
+   "date": "23/01/2025",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "6.1, ordinària",
+   "id": "3286308"
+  },
+  {
+   "number": "DSPC-C 111",
+   "date": "23/01/2025",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "7.1, ordinària",
+   "id": "3290390"
+  },
+  {
+   "number": "DSPC-C 115",
+   "date": "23/01/2025",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "6.1, ordinària",
+   "id": "3290720"
+  },
+  {
+   "number": "DSPC-C 113",
+   "date": "23/01/2025",
+   "committee": "Comissió de Salut",
+   "sitting": "7.1, ordinària",
+   "id": "3285918"
+  },
+  {
+   "number": "DSPC-C 112",
+   "date": "23/01/2025",
+   "committee": "Comissió de Justícia i Qualitat Democràtica",
+   "sitting": "5.1, ordinària",
+   "id": "3286380"
+  },
+  {
+   "number": "DSPC-C 108",
+   "date": "22/01/2025",
+   "committee": "Comissió d'Interior i Seguretat Pública",
+   "sitting": "6.1, ordinària",
+   "id": "3286174"
+  },
+  {
+   "number": "DSPC-C 110",
+   "date": "22/01/2025",
+   "committee": "Comissió de Polítiques de Joventut",
+   "sitting": "3.1, ordinària",
+   "id": "3291424"
+  },
+  {
+   "number": "DSPC-C 106",
+   "date": "22/01/2025",
+   "committee": "Comissió de Territori i Habitatge",
+   "sitting": "6.1, ordinària",
+   "id": "3290972"
+  },
+  {
+   "number": "DSPC-C 109",
+   "date": "22/01/2025",
+   "committee": "Comissió de Cultura",
+   "sitting": "4.1, ordinària",
+   "id": "3291198"
+  },
+  {
+   "number": "DSPC-C 107",
+   "date": "22/01/2025",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "7.1, ordinària",
+   "id": "3286216"
+  },
+  {
+   "number": "DSPC-C 105",
+   "date": "21/01/2025",
+   "committee": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "sitting": "5.1, ordinària",
+   "id": "3290740"
+  },
+  {
+   "number": "DSPC-C 104",
+   "date": "20/01/2025",
+   "committee": "Comissió d'Igualtat i Feminisme",
+   "sitting": "5.1, ordinària",
+   "id": "3286262"
+  },
+  {
+   "number": "DSPC-C 099",
+   "date": "16/01/2025",
+   "committee": "Comissió de Salut",
+   "sitting": "6.1, ordinària",
+   "id": "3286582"
+  },
+  {
+   "number": "DSPC-C 103",
+   "date": "16/01/2025",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "5.1, ordinària",
+   "id": "3290278"
+  },
+  {
+   "number": "DSPC-C 102",
+   "date": "16/01/2025",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "5.1, ordinària",
+   "id": "3286266"
+  },
+  {
+   "number": "DSPC-C 101",
+   "date": "16/01/2025",
+   "committee": "Comissió de la Sindicatura de Comptes",
+   "sitting": "5.2, ordinària",
+   "id": "3286050"
+  },
+  {
+   "number": "DSPC-C 100",
+   "date": "16/01/2025",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "6.1, ordinària",
+   "id": "3286264"
+  },
+  {
+   "number": "DSPC-C 095",
+   "date": "15/01/2025",
+   "committee": "Comissió de Política Lingüística",
+   "sitting": "4.1, ordinària",
+   "id": "3286376"
+  },
+  {
+   "number": "DSPC-C 096",
+   "date": "15/01/2025",
+   "committee": "Comissió d'Economia i Finances",
+   "sitting": "3.1, ordinària",
+   "id": "3286936"
+  },
+  {
+   "number": "DSPC-C 097",
+   "date": "15/01/2025",
+   "committee": "Comissió d'Interior i Seguretat Pública",
+   "sitting": "5.1, ordinària",
+   "id": "3290864"
+  },
+  {
+   "number": "DSPC-C 093",
+   "date": "15/01/2025",
+   "committee": "Comissió de Territori i Habitatge",
+   "sitting": "5.1, ordinària",
+   "id": "3290600"
+  },
+  {
+   "number": "DSPC-C 094",
+   "date": "15/01/2025",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "6.1, ordinària",
+   "id": "3290434"
+  },
+  {
+   "number": "DSPC-C 098",
+   "date": "15/01/2025",
+   "committee": "Comissió de Transició Ecològica",
+   "sitting": "4.1, ordinària",
+   "id": "3286178"
+  },
+  {
+   "number": "DSPC-C 092",
+   "date": "17/12/2024",
+   "committee": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "sitting": "4.1, ordinària",
+   "id": "3286124"
+  },
+  {
+   "number": "DSPC-C 091",
+   "date": "17/12/2024",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "6.1, ordinària",
+   "id": "3285732"
+  },
+  {
+   "number": "DSPC-C 090",
+   "date": "16/12/2024",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "4.1, ordinària",
+   "id": "3286782"
+  },
+  {
+   "number": "DSPC-C 089",
+   "date": "12/12/2024",
+   "committee": "Comissió de l'Estatut dels Diputats",
+   "sitting": "4.1, ordinària",
+   "id": "3286780"
+  },
+  {
+   "number": "DSPC-C 088",
+   "date": "05/12/2024",
+   "committee": "Comissió de Salut",
+   "sitting": "5.1, ordinària",
+   "id": "3286378"
+  },
+  {
+   "number": "DSPC-C 086",
+   "date": "05/12/2024",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "5.1, ordinària",
+   "id": "3291402"
+  },
+  {
+   "number": "DSPC-C 087",
+   "date": "05/12/2024",
+   "committee": "Comissió de Justícia i Qualitat Democràtica",
+   "sitting": "4.1, ordinària",
+   "id": "3291246"
+  },
+  {
+   "number": "DSPC-C 085",
+   "date": "04/12/2024",
+   "committee": "Comissió de Cultura",
+   "sitting": "3.1, ordinària",
+   "id": "3286638"
+  },
+  {
+   "number": "DSPC-C 083",
+   "date": "04/12/2024",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "5.1, ordinària",
+   "id": "3291078"
+  },
+  {
+   "number": "DSPC-C 084",
+   "date": "04/12/2024",
+   "committee": "Comissió d'Interior i Seguretat Pública",
+   "sitting": "4.1, ordinària",
+   "id": "3291076"
+  },
+  {
+   "number": "DSPC-C 082",
+   "date": "04/12/2024",
+   "committee": "Comissió de Territori i Habitatge",
+   "sitting": "4.1, ordinària",
+   "id": "3286664"
+  },
+  {
+   "number": "DSPC-C 080",
+   "date": "03/12/2024",
+   "committee": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "sitting": "3.1, ordinària",
+   "id": "3291154"
+  },
+  {
+   "number": "DSPC-C 081",
+   "date": "03/12/2024",
+   "committee": "Comissió d'Esports",
+   "sitting": "3.1, ordinària",
+   "id": "3291048"
+  },
+  {
+   "number": "DSPC-C 079",
+   "date": "02/12/2024",
+   "committee": "Comissió d'Igualtat i Feminisme",
+   "sitting": "4.1, ordinària",
+   "id": "3290738"
+  },
+  {
+   "number": "DSPC-C 078",
+   "date": "29/11/2024",
+   "committee": "Comissió de Control de l'Actuació de la Corporació Catalana de Mitjans Audiovisuals",
+   "sitting": "4.1, ordinària",
+   "id": "3291328"
+  },
+  {
+   "number": "DSPC-C 077",
+   "date": "28/11/2024",
+   "committee": "Comissió de Peticions",
+   "sitting": "3.1, ordinària",
+   "id": "3290388"
+  },
+  {
+   "number": "DSPC-C 076",
+   "date": "26/11/2024",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "5.1, ordinària",
+   "id": "3286636"
+  },
+  {
+   "number": "DSPC-C 075",
+   "date": "21/11/2024",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "4.1, ordinària",
+   "id": "3291120"
+  },
+  {
+   "number": "DSPC-C 074",
+   "date": "21/11/2024",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "4.1, ordinària",
+   "id": "3286728"
+  },
+  {
+   "number": "DSPC-C 071",
+   "date": "21/11/2024",
+   "committee": "Comissió de Salut",
+   "sitting": "4.1, ordinària",
+   "id": "3287904"
+  },
+  {
+   "number": "DSPC-C 073",
+   "date": "21/11/2024",
+   "committee": "Comissió de la Sindicatura de Comptes",
+   "sitting": "4.2, ordinària",
+   "id": "3286806"
+  },
+  {
+   "number": "DSPC-C 070",
+   "date": "21/11/2024",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "4.1, ordinària",
+   "id": "3290798"
+  },
+  {
+   "number": "DSPC-C 072",
+   "date": "21/11/2024",
+   "committee": "Comissió de Justícia i Qualitat Democràtica",
+   "sitting": "3.1, ordinària",
+   "id": "3291382"
+  },
+  {
+   "number": "DSPC-C 069",
+   "date": "20/11/2024",
+   "committee": "Comissió de Transició Ecològica",
+   "sitting": "3.1, ordinària",
+   "id": "3285958"
+  },
+  {
+   "number": "DSPC-C 067",
+   "date": "20/11/2024",
+   "committee": "Comissió de Territori i Habitatge",
+   "sitting": "3.1, ordinària",
+   "id": "3291458"
+  },
+  {
+   "number": "DSPC-C 068",
+   "date": "20/11/2024",
+   "committee": "Comissió d'Interior i Seguretat Pública",
+   "sitting": "3.1, ordinària",
+   "id": "3286976"
+  },
+  {
+   "number": "DSPC-C 066",
+   "date": "20/11/2024",
+   "committee": "Comissió de Política Lingüística",
+   "sitting": "3.1, ordinària",
+   "id": "3286870"
+  },
+  {
+   "number": "DSPC-C 065",
+   "date": "20/11/2024",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "4.1, ordinària",
+   "id": "3286524"
+  },
+  {
+   "number": "DSPC-C 064",
+   "date": "19/11/2024",
+   "committee": "Comissió de la Infància",
+   "sitting": "2.1, ordinària",
+   "id": "3286824"
+  },
+  {
+   "number": "DSPC-C 063",
+   "date": "19/11/2024",
+   "committee": "Comissió de Recerca i Universitats",
+   "sitting": "4.1, ordinària",
+   "id": "3291516"
+  },
+  {
+   "number": "DSPC-C 062",
+   "date": "18/11/2024",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "3.1, ordinària",
+   "id": "3286322"
+  },
+  {
+   "number": "DSPC-C 061",
+   "date": "14/11/2024",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "3.1, ordinària",
+   "id": "3290386"
+  },
+  {
+   "number": "DSPC-C 060",
+   "date": "12/11/2024",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "4.1, ordinària",
+   "id": "3290668"
+  },
+  {
+   "number": "DSPC-C 059",
+   "date": "11/11/2024",
+   "committee": "Comissió d'Igualtat i Feminisme",
+   "sitting": "3.1, ordinària",
+   "id": "3286172"
+  },
+  {
+   "number": "DSPC-C 058",
+   "date": "07/11/2024",
+   "committee": "Comissió d'Afers Institucionals",
+   "sitting": "3.1, ordinària",
+   "id": "3291026"
+  },
+  {
+   "number": "DSPC-C 057",
+   "date": "05/11/2024",
+   "committee": "Comissió de Peticions",
+   "sitting": "2.1, ordinària",
+   "id": "3291542"
+  },
+  {
+   "number": "DSPC-C 056",
+   "date": "29/10/2024",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "3.1, ordinària",
+   "id": "3286192"
+  },
+  {
+   "number": "DSPC-C 055",
+   "date": "25/10/2024",
+   "committee": "Comissió de Control de l'Actuació de la Corporació Catalana de Mitjans Audiovisuals",
+   "sitting": "3.1, ordinària",
+   "id": "3290384"
+  },
+  {
+   "number": "DSPC-C 054",
+   "date": "24/10/2024",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "3.1, ordinària",
+   "id": "3291168"
+  },
+  {
+   "number": "DSPC-C 053",
+   "date": "24/10/2024",
+   "committee": "Comissió de la Sindicatura de Comptes",
+   "sitting": "2.2, ordinària",
+   "id": "3287012"
+  },
+  {
+   "number": "DSPC-C 052",
+   "date": "24/10/2024",
+   "committee": "Comissió de Salut",
+   "sitting": "3.1, ordinària",
+   "id": "3290670"
+  },
+  {
+   "number": "DSPC-C 051",
+   "date": "23/10/2024",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "3.1, ordinària",
+   "id": "3286698"
+  },
+  {
+   "number": "DSPC-C 050",
+   "date": "22/10/2024",
+   "committee": "Comissió de Recerca i Universitats",
+   "sitting": "3.1, ordinària",
+   "id": "3291356"
+  },
+  {
+   "number": "DSPC-C 049",
+   "date": "21/10/2024",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "2.1, ordinària",
+   "id": "3291244"
+  },
+  {
+   "number": "DSPC-C 048",
+   "date": "16/10/2024",
+   "committee": "Comissió de l'Estatut dels Diputats",
+   "sitting": "3.1, ordinària",
+   "id": "3291420"
+  },
+  {
+   "number": "DSPC-C 047",
+   "date": "08/10/2024",
+   "committee": "Comissió de la Sindicatura de Comptes",
+   "sitting": "3.1, ordinària",
+   "id": "3285760"
+  },
+  {
+   "number": "DSPC-C 046",
+   "date": "27/09/2024",
+   "committee": "Comissió de Control de l'Actuació de la Corporació Catalana de Mitjans Audiovisuals",
+   "sitting": "2.1, ordinària",
+   "id": "3290666"
+  },
+  {
+   "number": "DSPC-C 045",
+   "date": "27/09/2024",
+   "committee": "Comissió de Recerca i Universitats",
+   "sitting": "2.1, ordinària",
+   "id": "3290736"
+  },
+  {
+   "number": "DSPC-C 042",
+   "date": "26/09/2024",
+   "committee": "Comissió d'Esports",
+   "sitting": "2.1, ordinària",
+   "id": "3286510"
+  },
+  {
+   "number": "DSPC-C 044",
+   "date": "26/09/2024",
+   "committee": "Comissió de Política Lingüística",
+   "sitting": "2.1, ordinària",
+   "id": "3286696"
+  },
+  {
+   "number": "DSPC-C 043",
+   "date": "26/09/2024",
+   "committee": "Comissió de Cultura",
+   "sitting": "2.1, ordinària",
+   "id": "3290266"
+  },
+  {
+   "number": "DSPC-C 041",
+   "date": "25/09/2024",
+   "committee": "Comissió d'Agricultura, Ramaderia, Pesca i Alimentació",
+   "sitting": "2.1, ordinària",
+   "id": "3290382"
+  },
+  {
+   "number": "DSPC-C 039",
+   "date": "20/09/2024",
+   "committee": "Comissió d'Igualtat i Feminisme",
+   "sitting": "2.1, ordinària",
+   "id": "3291308"
+  },
+  {
+   "number": "DSPC-C 040",
+   "date": "20/09/2024",
+   "committee": "Comissió d'Unió Europea i Acció Exterior",
+   "sitting": "2.1, ordinària",
+   "id": "3290920"
+  },
+  {
+   "number": "DSPC-C 038",
+   "date": "19/09/2024",
+   "committee": "Comissió d'Empresa i Treball",
+   "sitting": "2.1, ordinària",
+   "id": "3290544"
+  },
+  {
+   "number": "DSPC-C 036",
+   "date": "19/09/2024",
+   "committee": "Comissió d'Educació i Formació Professional",
+   "sitting": "2.1, ordinària",
+   "id": "3287798"
+  },
+  {
+   "number": "DSPC-C 037",
+   "date": "19/09/2024",
+   "committee": "Comissió de Drets Socials i Inclusió",
+   "sitting": "2.1, ordinària",
+   "id": "3290264"
   }
  ],
  "14": []
