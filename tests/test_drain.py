@@ -89,6 +89,17 @@ class DrainClockTests(unittest.TestCase):
         self.assertEqual((new, client.details), (0, 0), "an exhausted clock fetches nothing")
         self.assertTrue(any("time budget" in l and "disclosed, not silent" in l for l in logged), logged)
 
+    def test_a_capped_question_drain_reports_what_is_left(self):
+        eup = _load("eu_pqs")
+        conn = sqlite3.connect(":memory:"); conn.row_factory = sqlite3.Row; db.init_db(conn)
+        client = Listing(["E-%06d/2026" % i for i in range(1, 6)])
+        eup.THROTTLE_S = 0
+        new, ours, gaps = eup.pull(conn, client, "2026-09-19", log=lambda *a: None, budget_s=600,
+                                   cap=2)
+        self.assertEqual((new, gaps), (2, 1), "a capped period is not done")
+        new, ours, gaps = eup.pull(conn, client, "2026-09-19", log=lambda *a: None, budget_s=600)
+        self.assertEqual((new, gaps), (3, 0))
+
     def test_with_time_the_question_drain_runs_as_before(self):
         eup = _load("eu_pqs")
         conn = sqlite3.connect(":memory:"); conn.row_factory = sqlite3.Row; db.init_db(conn)

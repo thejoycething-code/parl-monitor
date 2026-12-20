@@ -63,6 +63,7 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=FETCH
     # before history.
     stubs.sort(key=lambda s: s.get("identifier") or "", reverse=True)
     new = ours = 0
+    left = 0
     for s in stubs:
         ident = s.get("identifier") or ""
         if not ident or ident in known:
@@ -70,9 +71,11 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=FETCH
         if new >= cap:
             log("  fetch cap ({0}) reached; the rest drains on later runs "
                 "-- disclosed, not silent".format(cap))
+            left = 1
             break
         if budget.exhausted():
             log(budget.disclose("question fetches", new))
+            left = 1
             break
         new += 1
         time.sleep(THROTTLE_S)
@@ -108,7 +111,10 @@ def pull(conn, client, today, log=print, budget_s=BUDGET_S, year=None, cap=FETCH
         # October) (24 October 2026: Chris, 'fix the Ecuador lock issue now').
         conn.commit()
     conn.commit()
-    return new, ours, 0
+    # Questions left unread count as a gap (20 December 2026): the 2024
+    # history period stopped at its cap of 3,000, exited 0 and was marked
+    # done with about 250 of the 9th term's 2024 questions unread.
+    return new, ours, left
 
 
 def main():
