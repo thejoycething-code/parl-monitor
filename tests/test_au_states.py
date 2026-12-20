@@ -608,6 +608,18 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(d["heading"], "Voluntary Assisted Dying Amendment Bill 2025")
         self.assertEqual(d["question"], "That this Bill be now read a second time")
 
+    def test_victoria_result_run_on_after_the_tellers(self):
+        # The 2016 Council Minutes (11 October): the result follows the noes'
+        # tellers in the same paragraph.
+        paras = ["The Council divided on the question —", "AYES, 2",
+                 "Mr Davis; Ms Wooldridge. (Tellers: Mr Ondarchie and Mr Rich-Phillips)", "NOES, 3",
+                 "Mr Jennings; Mr Young. (Tellers: Mr Melhem and Mr Ramsay) Question negatived."]
+        d = V.parse_vic(paras)[0]
+        noes = [n for n, v, _t in d["votes"] if v == "no"]
+        self.assertEqual(len(noes), 4)
+        self.assertEqual((d["ayes"], d["noes"]), (2, 3))
+        self.assertEqual(d["result"], "Question negatived.")
+
     def test_south_australia_title_with_a_full_stop(self):
         text = ("House divided (No. 1):\nAyes, 3 Noes, 2\nS Andrews Mr Basham\nMr. Brown Mrs Hurn (Teller)\n"
                 "Mr Odenwalder (Teller)\nSo it was resolved in the affirmative.")
