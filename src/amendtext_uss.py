@@ -66,7 +66,7 @@ class UsStatesReader(amendtext.Reader):
                 {"doc_id": r[1], "kind": r[2], "ord": r[3], "note": r[4], "date": r[5], "url": r[6],
                  "media_type": r[7]})
         rows = conn.execute(
-            "SELECT v.vote_id, v.bill_id, v.state, v.date, v.motion, v.chamber, b.identifier, b.title "
+            "SELECT v.vote_id, v.bill_id, v.state, v.date, v.motion, v.chamber, b.identifier, b.title, b.areas "
             "FROM uss_votes v JOIN uss_bills b ON b.bill_id = v.bill_id "
             "LEFT JOIN vote_verdicts vv ON vv.cc = 'uss' AND vv.division_key = v.vote_id "
             "WHERE b.triage_score >= 2 AND v.positions_ok IN (1, 2, 3) "
@@ -74,7 +74,7 @@ class UsStatesReader(amendtext.Reader):
             "ORDER BY v.date DESC, v.vote_id").fetchall()
         return [{"key": r[0], "bill_id": r[1], "state": r[2], "date": r[3], "motion": r[4], "chamber": r[5],
                  "identifier": r[6], "title": "{0} {1} ({2})".format(r[6] or "", r[7] or "", r[4] or ""),
-                 "areas": "[]"} for r in rows]
+                 "areas": r[8] or "[]"} for r in rows]
 
     def refs(self, row):
         docs = self._docs.get(row["bill_id"]) or []
