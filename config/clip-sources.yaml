@@ -2392,7 +2392,31 @@ co:
   retention_days: 30
   language: es
 
+co-com:
+  name: "Cámara de Representantes de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCzescUFTh2jiZkYIx9uZtqA
+  credit: "Video: Cámara de Representantes de Colombia"
+  post_credit: "Video: Cámara de Representantes de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 co-sen:
+  name: "Senado de la República de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCJfKMFp7dtO8mpHT56X0kJQ
+  credit: "Video: Senado de la República de Colombia"
+  post_credit: "Video: Senado de la República de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+co-sen-com:
   name: "Senado de la República de Colombia"
   status: manual
   route: attached-file
@@ -2858,7 +2882,41 @@ ar-dip:
   retention_days: 30
   language: es
 
+ar-dip-com:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de la Nación (its own YouTube channel, UC5KfW9_wv4tqbIPgY8tMG-w)"
+  fetch: youtube
+  channel: UC5KfW9_wv4tqbIPgY8tMG-w
+  override: &ar_youtube_ar_dip_com >-
+    Chris, 5 December 2026: "Can we add Argentina and its provinces too", built as Spain's
+    chambers were (regardless of permission; the chamber's own YouTube channel). James Bot fetches
+    only the speaker's stretch, asked for by name and day or by a link with times; an attached file
+    works too.
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de la Nación"
+  post_credit: "Video: Cámara de Diputados de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 ar-sen:
+  status: manual
+  agreement: null
+  source: "Senado de la Nación (its own YouTube channel, UCStm2uvQKowSXrnCzTWAn6Q)"
+  fetch: youtube
+  channel: UCStm2uvQKowSXrnCzTWAn6Q
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de la Nación"
+  post_credit: "Video: Senado de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-sen-com:
   status: manual
   agreement: null
   source: "Senado de la Nación (its own YouTube channel, UCStm2uvQKowSXrnCzTWAn6Q)"

@@ -1445,9 +1445,12 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         return None                  # a YouTube link without times, not about these chambers
     name = _asked_name(text)
     if cc == "ar" and link is None:
-        cc = ("ar-sen" if _ar_party(conn, "ar-sen", name) or _ar_member(conn, "senado", name) else "ar-dip")
+        cc = ("ar-sen" if _ar_party(conn, "ar-sen", name) or _ar_member(conn, "senado", name)
+              or re.search(r"\b(senate|senado)\b", text, re.I) and not re.search(r"\bdiputad", text, re.I) else "ar-dip")
     if cc == "au" and link is None:     # the federal Parliament: the member's own chamber, by the roster
         cc = _au_chamber(conn, name, text)
+    if link is None and yt.committee_of(cc, text):
+        cc = yt.committee_of(cc, text)      # its committee streams on the same channel (20 December 2026)
     if link is None and cc not in yt.CHANNELS:
         return None
     from src import us_committees as uc

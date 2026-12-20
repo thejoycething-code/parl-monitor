@@ -1,0 +1,48 @@
+"""Committees that stream on their chamber's own YouTube channel (src/es_youtube.py COMMITTEE_OF, 20 December
+2026): the Argentine Senate and Chamber of Deputies and the Colombian Congress. A request naming a committee reads
+the day's committee streams, not the plenary."""
+
+import datetime
+import unittest
+
+from src import es_youtube as yt
+from src import file_clips as fc
+
+LISTED = [("plen1", "SESIÓN ESPECIAL 10-12-26"), ("com1", "COMISIÓN DE PRESUPUESTO 10-12-26"),
+          ("com2", "COMISIÓN: CONJUNTA - 2-12-26 - Reforma Electoral Integral - Diputados Argentina")]
+
+
+def said(text, at, step=0.4):
+    return [(at + i * step, w) for i, w in enumerate(text.split())]
+
+
+class Routing(unittest.TestCase):
+    def test_committee_named(self):
+        self.assertEqual("ar-sen-com", yt.committee_of("ar-sen", "clip X at the Senate budget committee on 10 December"))
+        self.assertEqual("co-com", yt.committee_of("co", "clip X en la Comisión Tercera, 4 de diciembre"))
+        self.assertIsNone(yt.committee_of("ar-sen", "clip X in the Argentine Senate on 10 December"))
+        self.assertIsNone(yt.committee_of("cl", "clip X at the Chilean committee"))
+
+    def test_the_days_committee_stream_only(self):
+        com = [v for v in LISTED if __import__("re").search(yt.SITTING["ar-sen-com"], v[1], 2)]
+        self.assertEqual([("com1", "COMISIÓN DE PRESUPUESTO 10-12-26")], yt.on_day(com, datetime.date(2026, 12, 10), "ar-sen-com"))
+        self.assertEqual(["com2"], [i for i, _t in yt.on_day(LISTED, datetime.date(2026, 12, 2), "ar-dip-com")])
+
+    def test_a_turn_from_the_committees_captions(self):
+        words = said("Gracias. Tiene la palabra la senadora Carolina Losada. " + "Señor presidente, el presupuesto " * 60, 300)
+        got = yt.speeches("ar-sen-com", datetime.date(2026, 12, 10), "Carolina Losada", list_fn=lambda _c: LISTED,
+                          captions_fn=lambda v, *a, **k: words if v == "com1" else [],
+                          facts_fn=lambda v, lang=None: (datetime.date(2026, 12, 10), 3600.0))
+        self.assertEqual("com1", got[0]["video"])
+        self.assertTrue(300 < got[0]["at"] < 310, got[0]["at"])
+
+    def test_the_request_goes_to_the_committee_route(self):
+        seen = []
+
+        def find(cc, day, name, **kw):
+            seen.append(cc)
+            return [{"video": "com1", "title": "COMISIÓN DE PRESUPUESTO 10-12-26", "at": 300.0, "end": 420.0}]
+        req = fc.es_yt_floor({"text": "clip Carolina Losada at the Argentine Senate budget committee on 10 December"},
+                             None, today=datetime.date(2026, 12, 20), speeches=find)
+        self.assertEqual(["ar-sen-com"], seen)
+        self.assertEqual("com1", req["source"]["youtube"] if "youtube" in req.get("source", {}) else req.get("video"))

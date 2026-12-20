@@ -1444,3 +1444,10 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   each an MP4 with no speaker index. A request naming a committee hears that day's meetings on the Mini (one to three
   a day) and finds the member by the chair's "tiene el uso de la voz". **Australia**'s committees are on ParlView,
   behind the Azure firewall that refuses the Mini and GitHub's runners alike: left alone.
+- **Argentina and Colombia** (src/es_youtube.py COMMITTEE_OF): the Argentine Senate's and Chamber's committees, and
+  the Colombian Congress's, stream on the chambers' own channels ("COMISIÓN DE PRESUPUESTO 10-12-26", "COMISIÓN:
+  CONJUNTA - 2-12-26 - Reforma Electoral Integral", "Comisiones Económicas Conjuntas: ... - 04/12/2026"). A request
+  naming a committee reads that day's committee streams (ar-sen-com, ar-dip-com, co-com, co-sen-com) by the chair's
+  "tiene la palabra" as a plenary is, heard on the Mini where there are no captions. An Argentine request that says
+  "Senate" or "Senado" now goes to the Senate when the store can't place the member. **Chile**'s two channels had no
+  committee among their latest 25 streams: not built.

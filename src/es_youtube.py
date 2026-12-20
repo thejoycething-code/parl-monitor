@@ -675,6 +675,8 @@ def date_forms(day, cc=""):
         return {"%d %d %d" % (day.day, day.month, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
+    if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
+        return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y")} | date_forms(day)
     if cc in ("br-senado", "br"):    # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
@@ -1641,3 +1643,25 @@ def fetch_stretch(video, lo, hi, out_path, ffmpeg, height=720, run=None, cut=Non
 def linked_quietly(text):
     """True when the message carries a YouTube link (times or not)."""
     return bool(re.search(r"https?://(?:www\.|m\.)?(?:youtube\.com/(?:watch\?v=|live/)|youtu\.be/)", text or ""))
+
+
+# Committees on the same channels (20 December 2026): a request that names a committee is read from that day's
+# committee streams instead of the plenary ("COMISIÓN DE PRESUPUESTO 10-12-26" on the Senado's, "COMISIÓN: CONJUNTA -
+# 2-12-26 - Reforma Electoral Integral" on the Diputados', "Comisiones Económicas Conjuntas: ... - 04/12/2026" on the
+# Colombian Chamber's), by the chair's "tiene la palabra" in the captions as a plenary is; heard on the Mini when
+# there are none. Chile's channels carried no committee in their latest 25 streams.
+COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com"}
+COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones)\b", re.I)
+for _base, _com in COMMITTEE_OF.items():
+    _ch, _house, _lang = CHANNELS[_base]
+    CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
+    SITTING[_com] = r"^\W*comisi[oó]n(es)?\b"
+    READ_AS_LATAM.add(_com)
+    HEAR_ON_REQUEST.add(_com)
+    if _base in MARKERS:
+        MARKERS[_com] = MARKERS[_base]
+
+
+def committee_of(cc, text):
+    """The committee route of a chamber whose committees stream on its own channel, when the request names one."""
+    return COMMITTEE_OF.get(cc) if COMMITTEE_ROOM.search(text or "") else None
