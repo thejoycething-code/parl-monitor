@@ -706,7 +706,7 @@ _BOLD = re.compile(r"(?is)<p(?:\s[^>]*)?>\s*<b>(.*?)</b>")
 _DEPUTY = re.compile(r"^(?:Poseł|Posłanka)(?:\s+sprawozdaw(?:ca|czyni))?\s+(.+?)\s*(?:\(([^()]+)\))?$")
 
 
-_OUTSIDE = re.compile(r"\s*[–—-]\s*(?:spoza\s+składu\s+[Kk]omisji|nie\s*będ[ąa]c[ay]\s+członki?(?:em|nią)\s+[Kk]omisji)\s*$")
+_OUTSIDE = re.compile(r"\s*(?:[–—-]\s*)?(?:spoza\s+skład(?:u|ów)\s+[Kk]omisji|nie\s*będ[ąa]c[ay]\s+członki?(?:em|nią)\s+[Kk]omisji)\s*$")
 
 
 def committee_sittings(run):
@@ -756,6 +756,10 @@ def first_last(name):
     return " ".join((words[0], words[-1])) if len(words) > 1 else ""
 
 
+MEP = "Poseł do Parlamentu Europejskiego"
+_MEP = re.compile(r"^(?:Poseł|Posłanka)\s+do\s+(?:PE|Parlamentu\s+Europejskiego)\s+(.+?)\s*(?:\(([^()]+)\))?$")
+
+
 def committee_speaker(head):
     """(name, club, role) of a heading; None for the chair."""
     if "przewodnicząc" in head.lower():
@@ -763,6 +767,11 @@ def committee_speaker(head):
     # 'Poseł Marek Suski (PiS) – spoza składu Komisji': a deputy who is not on the
     # committee; the note is not part of the name (20 December 2026, 115 unmatched)
     head = _OUTSIDE.sub("", head).strip()
+    # 'Poseł do Parlamentu Europejskiego Marek Jurek', 'Poseł do PE ...': a member of the
+    # European Parliament, not of the Sejm (20 December 2026)
+    m = _MEP.match(head)
+    if m:
+        return m.group(1).strip(), (m.group(2) or "").strip() or None, MEP
     m = _DEPUTY.match(head)
     if m:
         return m.group(1).strip(), (m.group(2) or "").strip() or None, "member"
@@ -855,13 +864,14 @@ def committee_rematch(run):
             who = committee_speaker("Poseł " + (speaker or ""))
             if not who:
                 continue
-            name, club, _role = who
-            ids = names.get(" ".join(name.split()).casefold()) or short.get(first_last(name), [])
+            name, club, role = who
+            ids = (names.get(" ".join(name.split()).casefold()) or short.get(first_last(name), [])
+                   if role == "member" else [])
             key = "{0}/{1}".format(term, ids[0]) if len(ids) == 1 else None
-            if not key and (name, club or party) == (speaker, party):
+            if not key and (name, club or party, role) == (speaker, party, "member"):
                 continue
-            run.conn.execute("UPDATE pl_speeches SET speaker=?, person_id=?, party=? WHERE speech_id=?",
-                             (name, key, (clubs.of(key, date) if key else None) or club or party, speech_id))
+            run.conn.execute("UPDATE pl_speeches SET speaker=?, person_id=?, party=?, role=? WHERE speech_id=?",
+                             (name, key, (clubs.of(key, date) if key else None) or club or party, role, speech_id))
             fixed += bool(key)
         run.conn.commit()
     run.log("  [komisje] rematch: {0} contribution(s) without a deputy, {1} now joined".format(seen, fixed))

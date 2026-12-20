@@ -47,6 +47,13 @@ class PartsTests(unittest.TestCase):
                          ("Marcin Józefaciuk", "niez.", "member"))
         self.assertEqual(pl.first_last("Iwona Ewa Arent"), pl.first_last("Iwona Arent"))
         self.assertEqual(pl.first_last("Arent"), "")
+        self.assertEqual(pl.committee_speaker("Poseł Czesław Sobierajski (PiS) spoza składu Komisji"),
+                         ("Czesław Sobierajski", "PiS", "member"))
+        self.assertEqual(pl.committee_speaker("Poseł Artur Ostrowski (SLD) – spoza składów komisji"),
+                         ("Artur Ostrowski", "SLD", "member"))
+        self.assertEqual(pl.committee_speaker("Poseł do Parlamentu Europejskiego Marek Jurek"),
+                         ("Marek Jurek", None, pl.MEP))
+        self.assertEqual(pl.committee_speaker("Poseł do PE Kazimierz Ujazdowski"), ("Kazimierz Ujazdowski", None, pl.MEP))
         office = "Podsekretarz stanu w Ministerstwie Zdrowia Marek Kos"
         self.assertEqual(pl.committee_speaker(office), (office, None, office))
 
@@ -59,7 +66,8 @@ class RematchTests(unittest.TestCase):
         conn.execute("INSERT INTO pl_members (mp_key, term, mp_id, name, club) VALUES ('10/5', 10, 5, 'Marek Suski', 'PiS')")
         for sid, doc, who, party in (("a", "komisja/7/SPC/1", "Iwona Arent", "PiS"),
                                      ("b", "komisja/10/ZDR/2", "Marek Suski (PiS) – spoza składu Komisji", None),
-                                     ("c", "komisja/10/ZDR/2", "Jan Nikt", "KO")):
+                                     ("c", "komisja/10/ZDR/2", "Jan Nikt", "KO"),
+                                     ("d", "komisja/7/SPC/1", "do PE Marek Jurek", None)):
             conn.execute("INSERT INTO pl_speeches (speech_id, doc_id, date, speaker, party, role, text) "
                          "VALUES (?, ?, '2025-01-01', ?, ?, 'member', 'x')", (sid, doc, who, party))
         run = pl.cs.Run("pl", conn, mock.Mock(), "2026-12-20", "2011-01-01", drain.Budget(60),
@@ -67,7 +75,8 @@ class RematchTests(unittest.TestCase):
         pl.committee_rematch(run)
         rows = conn.execute("SELECT speech_id, speaker, person_id, party FROM pl_speeches ORDER BY 1").fetchall()
         self.assertEqual([r[:3] for r in rows], [("a", "Iwona Arent", "7/9"), ("b", "Marek Suski", "10/5"),
-                                                ("c", "Jan Nikt", None)])
+                                                ("c", "Jan Nikt", None), ("d", "Marek Jurek", None)])
+        self.assertEqual(conn.execute("SELECT role FROM pl_speeches WHERE speech_id='d'").fetchone()[0], pl.MEP)
         self.assertEqual(rows[2][3], "KO")
         self.assertEqual(rows[1][3], "PiS")
 
