@@ -131,6 +131,44 @@ class HelperTests(unittest.TestCase):
         self.assertEqual(pts[3], "Informar.")
 
 
+class LayoutTests(unittest.TestCase):
+    """Layouts the laptop probe found on 20 December 2026 (D-426, D-535,
+    D-550, D-311), abridged."""
+
+    def test_a_quoted_word_inside_does_not_end_the_text(self):
+        item = ("La Comisión ... «El Congreso de los Diputados insta al Gobierno a: 1. Revisar la "
+                "llamada «perspectiva de género» en los planes. 2. Publicar los datos. "
+                "3. Informar a la Cámara.» Palacio del Congreso de los Diputados, 3 de marzo de 2025.")
+        op = es.operative_text(item)
+        self.assertEqual(sorted(es.points(op)), [1, 2, 3])
+        self.assertIn("«perspectiva de género» en los planes", op)
+
+    def test_dash_bullets_are_counted_as_points(self):
+        item = ("«El Congreso de los Diputados: — Acuerda reprobar al Ministro. — Insta al Gobierno a "
+                "retirar el proyecto. — Insta al Gobierno a comparecer.» Palacio del Congreso.")
+        pts = es.points(es.operative_text(item))
+        self.assertEqual(sorted(pts), [1, 2, 3])
+        self.assertTrue(pts[2].startswith("Insta al Gobierno a retirar"))
+
+    def test_por_todo_ello_and_the_approved_text_after_the_amendments(self):
+        item = ("Exposición de motivos ... Por todo ello se presenta la siguiente moción: «Por todo ello, "
+                "el Congreso de los Diputados insta al Gobierno a: 1. Bajar el IVA 2. Subir las pensiones.» "
+                "A la Mesa del Congreso de los Diputados El Grupo Parlamentario VOX presenta la siguiente "
+                "enmienda: «5. Nuevo punto. 5. Otro.» El Pleno del Congreso de los Diputados, en su sesión "
+                "del día de hoy, ha acordado lo siguiente: «El Congreso de los Diputados insta al Gobierno a: "
+                "1. Bajar el IVA de los alimentos. 2. Subir las pensiones conforme al IPC.» Palacio del Congreso.")
+        self.assertTrue(es.approved(item))
+        op = es.operative_text(item)
+        self.assertTrue(op.startswith("El Congreso de los Diputados insta"))
+        self.assertEqual(es.points(op)[2], "Subir las pensiones conforme al IPC.")
+
+    def test_por_todo_ello_as_tabled(self):
+        item = ("«Por todo ello, el Congreso de los Diputados insta al Gobierno a: 1. Bajar el IVA "
+                "2. Subir las pensiones.» A la Mesa ... presenta la siguiente enmienda: «El Congreso ...»")
+        self.assertFalse(es.approved(item))
+        self.assertEqual(es.points(es.operative_text(item)), {1: "Bajar el IVA", 2: "Subir las pensiones."})
+
+
 class MotionFetchTests(unittest.TestCase):
     def setUp(self):
         self.r, self.patch = reader({record_url("X", "173/000124"): PAGE_173},

@@ -234,30 +234,53 @@ def motion_item(text, expediente):
     return None
 
 
+_APPROVED_TEXT = re.compile(r"(?:ha\s+acordado\s+lo\s+siguiente|aprob[óo][^«]{0,300}?siguiente\s+texto)[^«]{0,160}«", re.I)
+_OPENS = re.compile(r"«(?=[^«»]{0,240}?\bel\s+Congreso\s+de\s+los\s+Diputados)", re.I)
+_DASH = re.compile(r"(?:^|(?<=[:.;»”\"])\s*)[—–-]\s*(?=[A-ZÁÉÍÓÚÑ«“\"])")
+
+
 def approved(item):
+    t = " ".join((item or "").split())
     return bool(re.search(r"\baprob[óo]\b.{0,400}?(?:siguiente\s+texto|con\s+modificaciones|en\s+sus\s+propios\s+t[ée]rminos)",
-                          " ".join((item or "").split()), re.I))
+                          t, re.I) or re.search(r"ha\s+acordado\s+lo\s+siguiente", t, re.I))
+
+
+def _quoted(t, start):
+    """The text from the « at `start` to the » that closes it (quotes inside,
+    a «género», are skipped by counting), or to the end."""
+    depth = 0
+    for i in range(start, len(t)):
+        if t[i] == "«":
+            depth += 1
+        elif t[i] == "»":
+            depth -= 1
+            if depth == 0:
+                return t[start + 1:i].strip()
+    return t[start + 1:].strip()
 
 
 def operative_text(item):
-    """The operative part: from the first «El Congreso de los Diputados ...
-    before any amendment, up to its closing », or None. When the Pleno
-    approved a text, the outcome that prints it comes first."""
+    """The operative part, or None: the text the Pleno approved where the
+    outcome prints it ('ha acordado lo siguiente: «...»', before or after the
+    amendments), else the first «... el Congreso de los Diputados ...» before
+    any amendment (never an amendment's own), up to its closing »."""
     t = " ".join((item or "").split())
+    ap = _APPROVED_TEXT.search(t)
+    if ap:
+        return _quoted(t, ap.end() - 1) or None
     am = _AMENDMENTS.search(t)
-    head = t[:am.start()] if am else t          # never an amendment's own «El Congreso ...»
-    m = re.search(r"«\s*El Congreso de los Diputados", head)
+    m = _OPENS.search(t, 0, am.start() if am else len(t))
     if not m:
         return None
-    end = t.find("»", m.start())
-    return t[m.start() + 1:end if end > 0 else len(t)].strip() or None
+    return _quoted(t, m.start()) or None
 
 
 def points(operative):
     """{n: text} of the numbered paragraphs 1, 2, 3 ... of an operative text,
     found in order (an 'artículo 150.2' or a date inside a point is not a new
     point: only the next number in sequence, after a sentence end or a colon,
-    opens one)."""
+    opens one). A motion set out in dashes ('— Acuerda ...') has its dashes
+    counted 1, 2, 3 ... as the Pleno numbers them for separate votes."""
     t = operative or ""
     out, pos, n, starts = {}, 0, 1, []
     while True:
@@ -266,6 +289,8 @@ def points(operative):
             break
         starts.append((n, m.start(), m.end()))
         pos, n = m.end(), n + 1
+    if not starts:
+        starts = [(k, m.start(), m.end()) for k, m in enumerate(_DASH.finditer(t), 1)]
     for i, (k, _s, e) in enumerate(starts):
         end = starts[i + 1][1] if i + 1 < len(starts) else len(t)
         out[k] = t[e:end].strip()
