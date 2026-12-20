@@ -230,6 +230,13 @@ class OldAnnexTests(unittest.TestCase):
             for lang in langs]} for langs in [("lt", "fr")]]}
         self.assertTrue(eu_rcv.best_xml(rec).endswith("/fr.xml"))
 
+    def test_a_list_of_paths_is_read(self):
+        """2025 annex records give is_exemplified_by as a list (rcv-2025 failed
+        on it, 20 December 2026)."""
+        rec = {"data": [{"is_realized_by": [{"id": "x/en", "is_embodied_by": [
+            {"is_exemplified_by": ["distribution/en.pdf", "distribution/en.xml"]}]}]}]}
+        self.assertTrue(eu_rcv.best_xml(rec).endswith("/en.xml"))
+
     def test_the_2019_meetings_date_shape(self):
         class M:
             def get_json(self, *a, **kw):

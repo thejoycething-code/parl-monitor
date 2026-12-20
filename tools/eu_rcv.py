@@ -120,9 +120,11 @@ def xml_urls(record):
         for expr in work.get("is_realized_by") or []:
             lang = str(expr.get("id", "")).rsplit("/", 1)[-1]
             for man in expr.get("is_embodied_by") or []:
-                path = man.get("is_exemplified_by") or ""
-                if path.endswith(".xml"):
-                    out.setdefault(lang, HOST + path.lstrip("/"))
+                paths = man.get("is_exemplified_by") or ""
+                # One path, or a list of them (2025 annexes, 20 December 2026).
+                for path in ([paths] if isinstance(paths, str) else paths):
+                    if isinstance(path, str) and path.endswith(".xml"):
+                        out.setdefault(lang, HOST + path.lstrip("/"))
     return out
 
 
