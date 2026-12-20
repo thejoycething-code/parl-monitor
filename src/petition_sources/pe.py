@@ -13,7 +13,7 @@ filed it is a proyecto de ley like any other, numbered with the suffix
 THE ROUTE. The Congress's bills service (api.congreso.gob.pe, the
 spley-portal JSON tools/pe_rollcalls.py reads weekly; robots.txt allows
 it): POST /spley-portal-service/proyecto-ley/lista-con-filtro with the
-parliamentary period and chamber code, 1,000 rows a page. The service
+parliamentary period and chamber code, 100 rows a page. The service
 returns no proponent id to filter on (proponenteId is null on every row),
 so the current period's bills are listed for the three chamber codes (the
 Senate S, the Chamber of Deputies D, and C for the unicameral Congress's
@@ -51,8 +51,9 @@ LIST = "https://api.congreso.gob.pe/spley-portal-service/proyecto-ley/lista-con-
 ITEM = "https://wb2server.congreso.gob.pe/spley-portal/#/expediente/{0}/{1}"
 PERIOD = 2026             # the bicameral Congress elected in April 2026
 CODES = ("S", "D", "C")
-PAGE_SIZE = 1000
-MAX_PAGES = 10            # per code; the 2021-2026 Congress filed about 15,000
+PAGE_SIZE = 100           # 10 December 2026: SPLey answers 400 to any page over 100 rows
+                          # (tools/pe_rollcalls.py); at 1,000 every read failed from then
+MAX_PAGES = 150           # per code; the 2021-2026 Congress filed about 15,000
 INITIATIVE_DAYS = 730
 CITIZENS = re.compile(r"(?i)iniciativas?\s+ciudadanas?")
 

@@ -287,6 +287,12 @@ class PeruParsers(unittest.TestCase):
         self.assertEqual(len(got.entries), 3)
         self.assertEqual(got.gaps, [])
 
+    def test_pages_are_100_rows_the_most_spley_answers(self):
+        # 10 December 2026: SPLey answers 400 to a page over 100 rows; at 1,000
+        # every weekly read of the citizens' initiatives failed.
+        import json as _json
+        self.assertEqual(_json.loads(pe.request(2026, "S", 0))["pageSize"], 100)
+
 
 def store_db():
     path = os.path.join(tempfile.mkdtemp(), "t.db")
