@@ -117,7 +117,10 @@ class UsStatesReader(amendtext.Reader):
             if self._host_fails.get(host, 0) >= HOST_FAILS_TO_SKIP:
                 return None, "{0} skipped this run after {1} failed reads in a row".format(host, HOST_FAILS_TO_SKIP)
             try:
-                raw = self.client.get_bytes(url, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
+                # The bulk files' older links are plain http; Tennessee answers
+                # those 403 and the same path over https 200 (20 December 2026).
+                ask = "https://" + url[len("http://"):] if url.startswith("http://") else url
+                raw = self.client.get_bytes(ask, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
                 self._texts[url] = (ust.document_text(raw, url, doc.get("media_type")), None)
                 if str(doc.get("doc_id", "")).startswith("sc-hj-"):
                     self._journals[url] = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else raw
