@@ -3101,6 +3101,57 @@ def pt_floor(tag, conn, today=None, src=None, get=None, **_):
 
 
 
+FR_AN = re.compile(r"\b(assembl[ée]e nationale|french (national )?assembly|national assembly of france)\b(?!\s+du qu[ée]bec)", re.I)
+FR_ROOM = re.compile(r"\b(committee|commission|commissions|table ronde|audition|hearing|inquiry)\b", re.I)
+
+
+def fr_an_com_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A deputy's turn in an Assemblée nationale committee by name and day, from the Assemblée's own video portal
+    (src/fr_an_committees.py, 20 December 2026): each speaker's chapter, timed to the millisecond, cut from the
+    meeting's MP4 -> the request. None when the message isn't about an Assemblée committee (the plenary is
+    clipped as before)."""
+    from src import clip_describe as cd
+    from src import fr_an_committees as fa
+    text = tag.get("text") or ""
+    if not FR_AN.search(text) or not FR_ROOM.search(text) or not re.search(r"\bclip\b", text, re.I):
+        return None
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the deputy (\"clip Pouria Amirshahi at the Assemblée nationale's "
+                         "commission des lois on 17 December\").")
+    first, last = cd.when(text, today or datetime.date.today())
+    if first != last:
+        raise ValueError("Which day? Give the meeting's date (\"clip %s at the Assemblée nationale's commission des "
+                         "lois on 17 December\")." % name)
+    try:
+        got = (find or fa.find)(last, name)
+    except (OSError, ValueError, SyntaxError) as e:
+        raise ValueError("The Assemblée's video portal didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    got = [g for g in got if g.get("mp4")]
+    if not got:
+        raise ValueError("I couldn't find %s in the Assemblée nationale's committee videos of %s. Send the video "
+                         "file instead." % (name, last.strftime("%-d %B")))
+    best = max(got, key=lambda g: max(b - a for a, b, _l in g["turns"]))
+    lo, hi, label = max(best["turns"], key=lambda t: t[1] - t[0])
+    who, role = fa.who(label)
+    cfg = (src if src is not None else sources()).get("fr") or {}
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "the Assemblée nationale", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    n = sum(len(g["turns"]) for g in got)
+    req = {"kind": "fr-an-com", "country": "fr", "name": who, "member": member, "source": {"mp4": best["mp4"]},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("fr", cfg),
+           "link": "%svideo.%s.%s?timecode=%d" % (fa.PORTAL, best["uid"], best["slug"], int(lo * 1000)),
+           "date": last.isoformat()}
+    req["found"] = "%s%s in the Assemblée nationale, %s (%s), %s to %s%s" % (
+        who, ", " + role if role else "", last.strftime("%-d %B %Y"), best["title"][:140], clock(lo), clock(hi),
+        " (%d turns that day: the longest)" % n if n > 1 else "") + warned(terms_warning(cfg))
+    req["found"] += (". The Assemblée's written consent of 12 October 2026 names plenary clips; this committee clip is "
+                     "cut on the same terms (trimmed only, its credit on screen and in the post)")
+    return req
+
+
 def fr_sen_floor(tag, conn, today=None, src=None, get=None, **_):
     """A senator's turn in the Sénat by name and day from the Sénat's own video site (src/senat_video.py): a
     tagged chapter (questions to the Government), start to end, from the sitting's MP4 -> the request. None
@@ -3276,7 +3327,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "nl_dd_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_an_com_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

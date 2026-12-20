@@ -1427,6 +1427,7 @@ FETCHED = {"sp-tv": ("Scottish Parliament TV", _fetch_holyrood), "us-house": ("H
            "consilium": ("the Council of the EU's video site", _fetch_consilium),
            "be-chamber": ("the Belgian Chamber's video archive", _fetch_be),
            "nl-dd": ("Debat Direct", _fetch_be),
+           "fr-an-com": ("the Assemblée nationale's video portal", _fetch_be),
            "it-camera": ("the Italian Chamber's WebTV", _fetch_be),
            "it-senato": ("Radio Radicale's recording of the Senate", _fetch_be),
            "us-ca-floor": ("the California Legislature's video archive", _fetch_be),

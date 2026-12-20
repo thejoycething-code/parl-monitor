@@ -1412,3 +1412,15 @@ inside it are kept), held to fifteen minutes; the picture lags the clock by the 
 A request is looked for in the plenary first, then the committees; a committee named in the request is searched first.
 When Debat Direct hasn't the member that day, Debat Indirect's YouTube relay is tried as before. Live test: Habtamu de
 Hoop in the committee debate on road safety (Verkeersveiligheid), 16 December 2026, 13:49:55, his name plate in shot.
+
+## The Assemblée nationale's committees, by name (20 December 2026)
+
+The Assemblée's video portal (videos.assemblee-nationale.fr, the same Vodalys system as the Sénat's) lists committee
+meetings newest first, nine to a page (/commissions, /commissions.p2, ...), each slug ending in its day. A video's
+data.nvs lists its chapters, one per speaker ("M. Pouria Amirshahi, rapporteur", type "Intervention"), and its
+finalplayer.nvs gives each chapter's timecode in milliseconds; the MP4 is the page's og:video, fetched over https
+(src/fr_an_committees.py). A turn runs from its chapter to the next. Only requests that name a committee
+("commission", "committee", "audition", "table ronde") come here; the plenary is clipped as before. The Assemblée's
+written consent of 12 October 2026 names plenary clips: committee clips are cut on the same terms (trim-only, the
+Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirshahi, rapporteur, Commission des lois,
+17 December 2026, 46:04 into the meeting (he is speaking, his "M. le rapporteur" placard in shot).
