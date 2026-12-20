@@ -510,6 +510,7 @@ class Run:
         self.conn, self.client, self.today, self.budget = conn, client, today, budget
         self.dry_run, self.log = dry_run, log
         self.gaps = self.votes = self.sessions = self.asked = self.skipped = self.props = 0
+        self.unreadable = set()         # asuntos whose vote pages failed this run
         self.stopped = self.refused = False
 
     def gap(self, detail):
@@ -590,6 +591,7 @@ def ask_item(run, leg, session, date, item):
         detalle = parse_detalle(run.get(detalle_url(a), "sil-detalle-{0}".format(a)))
     except FetchError as exc:
         run.gap("Senate asunto {0} ({1}): vote detail unreadable: {2}".format(a, date, str(exc)[:100]))
+        run.unreadable.add(a)
         return 0, 0
     for tramite in detalle["tramites"]:
         try:
@@ -597,6 +599,7 @@ def ask_item(run, leg, session, date, item):
         except FetchError as exc:
             run.gap("Senate vote {0}/{1} ({2}): list unreadable: {3}".format(
                 a, tramite, date, str(exc)[:100]))
+            run.unreadable.add(a)
             continue
         bad = check(detalle, rows)
         note = None
@@ -754,6 +757,25 @@ def queue_owed(conn, leg, session, date, page, today):
     return noted
 
 
+def reowe_unreadable(conn):
+    """Asuntos marked asked (nothing stored) by a run whose vote page failed to
+    download (before 20 December 2026 a failure was marked asked): owed again."""
+    back = 0
+    try:
+        conn.execute("SELECT 1 FROM gaps LIMIT 1")
+    except sqlite3.OperationalError:
+        return 0
+    for doc, in conn.execute("SELECT doc_id FROM mx_record_reads WHERE doc_id LIKE 'sen-ask/%' "
+                             "AND status = 'asked' AND COALESCE(matched, 0) = 0").fetchall():
+        a = doc.split("/")[2]
+        if conn.execute("SELECT 1 FROM gaps WHERE feed = ? AND (detail LIKE ? OR detail LIKE ?) "
+                        "LIMIT 1", (FEED, "Senate asunto {0} (%unreadable%".format(a),
+                                    "Senate vote {0}/%list unreadable%".format(a))).fetchone():
+            conn.execute("UPDATE mx_record_reads SET status = 'owed' WHERE doc_id = ?", (doc,))
+            back += 1
+    return back
+
+
 def ask_owed(run, legislatures):
     if run.conn is None:
         return
@@ -785,7 +807,7 @@ def _ask_rows(run, legislatures, rows):
         got, held = ask_item(run, leg, info["session"], date, item)
         run.asked += 1
         run.votes += got
-        if not run.dry_run and not run.stopped:
+        if not run.dry_run and not run.stopped and asunto not in run.unreadable:
             run.conn.execute("UPDATE mx_record_reads SET status = ?, matched = ?, read_on = ? "
                              "WHERE doc_id = ?", ("short" if held else "asked", got, run.today, doc))
             run.conn.commit()
@@ -816,6 +838,7 @@ def replay_raw(conn, raw_dir, today, log=print):
         sessions += 1
         seen += got[0]
         stored += got[1]
+    owed_n += reowe_unreadable(conn)
     conn.commit()
     log("mx-senate: replayed {0} session page(s) ({1} with no read date): {2} proposición(es), "
         "{3} on our ground stored; {4} asunto(s) noted as owed a roll-call look".format(

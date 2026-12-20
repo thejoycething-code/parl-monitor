@@ -6,6 +6,7 @@ through the guarded client on 25 November 2026 (feed mx-sil-probe): the LXI's
 session list, the session of 14 December 2010, and asunto 5146374's vote
 detail, senator list and trámites (the nacionalidad única reform, 86-42)."""
 
+import json
 import os
 import re
 import sqlite3
@@ -536,3 +537,34 @@ class TestProposicionesByBodies(unittest.TestCase):
         s.store_proposiciones(conn, 66, 1, "2026-06-01", pg, "2026-12-20")
         self.assertEqual(conn.execute("SELECT asker, party FROM mx_questions").fetchone(),
                          ("Grupo Parlamentario del PAN", "PAN"))
+
+
+class TestOwedSurvivesAFailedPage(unittest.TestCase):
+    def test_failed_download_stays_owed_and_old_marks_come_back(self):
+        from src import chamber_store as cs
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        cs.ensure_schema(conn, ("mx",))
+        conn.execute("CREATE TABLE gaps (edition TEXT, feed TEXT, detail TEXT)")
+        info = json.dumps({"session": 1, "heading": "Minuta", "title": "t", "tramite": "Túrnese al Ejecutivo"})
+        for a in (11, 12):
+            cs.mark_read(conn, "mx", "sen-ask/63/{0}".format(a), s.FEED, "2014-04-01", info, 0, 0, 0,
+                         "2026-12-20", status="owed")
+
+        def get_bytes(url, feed, slug, **_):
+            if "ClaveAsunto=11" in url:
+                raise FetchError(url, feed, slug, 4, "timed out")
+            return b"<html>no votacion nominal</html>"
+        with mock.patch.object(s.db, "record_gap"):
+            run = s.Run(conn, mock.Mock(get_bytes=mock.Mock(side_effect=get_bytes)), "2026-12-20",
+                        drain.Budget(600), log=lambda *a: None)
+            s.ask_owed(run, [63])
+        st = dict(conn.execute("SELECT doc_id, status FROM mx_record_reads").fetchall())
+        self.assertEqual(st, {"sen-ask/63/11": "owed", "sen-ask/63/12": "asked"})
+        # a failure marked asked by an older run is owed again
+        conn.execute("UPDATE mx_record_reads SET status = 'asked'")
+        conn.execute("INSERT INTO gaps VALUES ('2026-12-20', 'mx-senate', 'Senate asunto 11 "
+                     "(2014-04-01): vote detail unreadable: timed out')")
+        self.assertEqual(s.reowe_unreadable(conn), 1)
+        self.assertEqual(conn.execute("SELECT status FROM mx_record_reads WHERE doc_id = "
+                                      "'sen-ask/63/11'").fetchone()[0], "owed")
