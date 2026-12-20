@@ -208,6 +208,28 @@ class DroppedZeroTests(unittest.TestCase):
         self.assertEqual(r.fetch(row, r.refs(row)).status, "unreadable")
 
 
+class EighteenthLegislatureTests(unittest.TestCase):
+    """The XVIII (2018-2022) is read too (20 December 2026); the XIX's refs are unchanged."""
+
+    def test_refs_carry_the_legislature(self):
+        self.assertEqual(it.refs_of("Ordine del giorno n. 9/2727/282 X (PD) - Votazione Ordine del giorno",
+                                    "camera-vs18_439_167"), ["seduta 18/439", "odg 9/2727/282"])
+        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1866/11 BONETTI ELENA (APERRE) - Votazione",
+                                    "camera-vs19_551_078"), ["seduta 551", "odg 9/1866/11"])
+        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1/1 X - Votazione", "camera-vs17_100_001"), [])
+
+    def test_the_xviii_page_is_its_own(self):
+        r = it.ItalyReader(None)
+        r._pages = {s: {} for s in range(400, 440)}             # the XIX's sittings: never read for the XVIII
+        r._pages.update({(18, s): {} for s in range(400, 440)})
+        r._pages[(18, 439)] = {"eme 1.1 ac 2727": "Sopprimere l'articolo 1.\n1. 1. Rossi."}
+        row = {"key": "camera-vs18_439_001", "title": "Emendamento 1.1 ROSSI (PD) - Votazione Emendamento 1.1 "
+               "DDL n. 2727", "bill_key": "18/C.2727"}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("leg18", lk.texts[0]["url"])
+
+
 class OperativePartTests(unittest.TestCase):
     """The purpose is the operative part, whole (17 October 2026)."""
 

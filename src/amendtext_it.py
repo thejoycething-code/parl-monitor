@@ -110,6 +110,13 @@ from src import amendtext, filter as filt
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEGISLATURE = 19
+# The legislatures read (20 December 2026): the XVIII (2018-2022) prints the
+# same Allegato A ids and its vote titles take the same forms as the XIX; 681
+# of its votes on our ground had been judged "unclear" for want of their text.
+# The XVII and earlier title their votes otherwise ("Pdl 3558-A - subem
+# 0.5.201.1") and are not read. A sitting ref is "seduta <n>" in the XIX (as
+# stored since October) and "seduta <leg>/<n>" in another.
+LEGISLATURES = (18, 19)
 ALLEGATO = "https://documenti.camera.it/leg{leg}/resoconti/assemblea/html/sed{sed:04d}/allegato_a.htm"
 FEED = "it-amendment-text"
 LOOKBACK = 25            # earlier sittings searched for a bill's amendment texts
@@ -265,10 +272,12 @@ def context_acts(rows):
 def refs_of(title, key, bill_key=None, context_act=None):
     """The Camera identifiers a vote names: ['seduta 554', 'eme 7-bis.1 ac 2662'] etc., or []."""
     m = _KEY.match(key or "")
-    if not m or int(m.group("leg")) != LEGISLATURE:
+    if not m or int(m.group("leg")) not in LEGISLATURES:
         return []
     t = " ".join(expand_short(title, bill_key, context_act).split())
-    sed = "seduta {0}".format(int(m.group("sed")))
+    leg = int(m.group("leg"))
+    sed = "seduta {0}".format(int(m.group("sed"))) if leg == LEGISLATURE else \
+        "seduta {0}/{1}".format(leg, int(m.group("sed")))
     a = _AMEND.match(t)
     if a:
         num = a.group("num").lower()
@@ -766,32 +775,41 @@ class ItalyReader(amendtext.Reader):
         return refs_of(row.get("title"), row.get("key"), row.get("bill_key"), row.get("context_act"))
 
     def _page(self, sed):
-        if sed not in self._pages:
-            url = ALLEGATO.format(leg=LEGISLATURE, sed=sed)
+        leg = getattr(self, "_leg", LEGISLATURE)
+        cache = sed if leg == LEGISLATURE else (leg, sed)   # the XIX's pages keep their old keys
+        if cache not in self._pages:
+            url = ALLEGATO.format(leg=leg, sed=sed)
+            slug = "allegato-a-{0}".format(sed) if leg == LEGISLATURE else "allegato-a-{0}-{1}".format(leg, sed)
             try:
-                raw = self.client.get_bytes(url, FEED, "allegato-a-{0}".format(sed), archive=False)
-                self._pages[sed] = parse_allegato(raw.decode("utf-8", "replace"))
+                raw = self.client.get_bytes(url, FEED, slug, archive=False)
+                self._pages[cache] = parse_allegato(raw.decode("utf-8", "replace"))
             except Exception as exc:                    # noqa: BLE001 - a missing sitting is not fatal
                 if "404" in str(exc):
-                    self._pages[sed] = {}
+                    self._pages[cache] = {}
                 else:
                     raise
-        return self._pages[sed]
+        return self._pages[cache]
 
     def _sparql(self, ref):
         """(sitting, aic id, text, [(aic id, text)]) of the Camera act from SPARQL, or None."""
         import urllib.parse
-        url = "{0}?query={1}&format={2}".format(SPARQL, urllib.parse.quote(sparql_query(ref)),
+        leg = getattr(self, "_leg", LEGISLATURE)
+        url = "{0}?query={1}&format={2}".format(SPARQL, urllib.parse.quote(sparql_query(ref, leg)),
                                                 urllib.parse.quote("application/sparql-results+json"))
         reply = self.client.get_json(url, FEED, "sparql-{0}".format(re.sub(r"\W+", "-", ref)), archive=False)
-        hits = [h for h in parse_sparql(reply) if h[3]]
+        hits = [h for h in parse_sparql(reply, leg) if h[3]]
         if len(hits) != 1:
             return None
         aic, ident, sed, text = hits[0]
         return sed, ident, text, [(ident, text)]
 
     def fetch(self, row, refs):
-        sed = int(refs[0].split()[1])
+        where = refs[0].split()[1]
+        if "/" in where:
+            leg, sed = (int(x) for x in where.split("/"))
+        else:
+            leg, sed = LEGISLATURE, int(where)
+        self._leg = leg
         ref = refs[1]
         found = None
         try:
@@ -874,7 +892,7 @@ class ItalyReader(amendtext.Reader):
                                                           ", ".join(v for v, _ in versions)))
                 ident, text, items = chosen
                 purpose = " ".join(items[n] for n in sorted(items) if (n in nums) == (how == "items"))
-        url = (ALLEGATO.format(leg=LEGISLATURE, sed=s) + ("" if via else "#" + ident)) if s else ident
+        url = (ALLEGATO.format(leg=leg, sed=s) + ("" if via else "#" + ident)) if s else ident
         return amendtext.Lookup("ok", refs=refs + [ident], texts=[amendtext.entry(
             label, kind, ident, url, purpose, text, purpose_chars=limit)])
 
