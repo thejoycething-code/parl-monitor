@@ -16,10 +16,11 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - abortion (Sejm): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - marriage and family (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Sejm): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
+- prostitution and trafficking (Sejm): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - religious freedom (Sejm): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Sejm): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/pl-5ca-*.csv): 5 of these 6 rest on speech readings.
+- From the sheets (data/5ca/pl-5ca-*.csv): 6 of these 7 rest on speech readings.
 
 ## Party history
 

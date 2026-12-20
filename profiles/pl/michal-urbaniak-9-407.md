@@ -16,8 +16,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 - abortion (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
 - marriage and family (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Sejm): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-08-17; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Sejm): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
+- religious freedom (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
 - sex-based rights (Sejm): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
-- From the sheets (data/5ca/pl-5ca-*.csv): 3 of these 4 rest on speech readings.
+- From the sheets (data/5ca/pl-5ca-*.csv): 5 of these 6 rest on speech readings.
 
 ## Party history
 

@@ -14,13 +14,14 @@
   "changelog": [
    "2026-11-22 tools/country_briefs.py drafted every cell",
    "2026-11-29 tools/country_briefs.py refreshed by the builder",
-   "2026-12-06 tools/country_briefs.py refreshed by the builder"
+   "2026-12-06 tools/country_briefs.py refreshed by the builder",
+   "2026-12-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "2ae5e6256f7768edf20a63a248ed0ccfd83fcb744d1f5964c31e0b0c295ae4ae",
+  "content": "842f7bc7fff97bab67e2261334a1e0ed60489e22b4439cfc49caaf6f268492d8",
   "generated": "2026-11-22",
   "key": "10/3367",
   "ready": false,
-  "sha": "6361c2d2e437140abe4b140422d6bf1bad6992a57b5b4ccde61836dc0fb0220c",
+  "sha": "0c0bb43e4b432ebd108694efad87c18e117e3f46420690d5362d0f3bbca9642a",
   "title": "Poselski projekt ustawy o zmianie niektórych ustaw w celu likwidacji Funduszu Kościelnego"
  },
  "pl-poselski-projekt-ustawy-o-zmianie-ustawy-kodeks-10-611": {

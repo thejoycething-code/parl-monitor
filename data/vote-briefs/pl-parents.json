@@ -208,6 +208,8 @@
 "10/343": "10/343",
 "10/3440": "10/2697",
 "10/3452": "10/2621",
+"10/3481": "10/3481",
+"10/3508": "10/2621",
 "10/376": "10/319",
 "10/384": "10/384",
 "10/388": "10/311",
@@ -8270,6 +8272,28 @@
 "term": 10,
 "tier": 2,
 "title": "Rządowy projekt ustawy o zmianie niektórych ustaw w związku z rozwojem rejestrów publicznych prowadzonych z wykorzystaniem systemu rejestrów państwowych"
+},
+{
+"areas": "[8]",
+"document_type": "projekt uchwały",
+"matched_terms": "[\"Kościoł*\"]",
+"number": "3481",
+"process_key": "10/3481",
+"start_date": "2026-12-16",
+"term": 10,
+"tier": 2,
+"title": "Poselski projekt uchwały w sprawie roli polskich księży w odrodzeniu Kościoła Rzymskokatolickiego w państwach powstałych po rozpadzie Związku Sowieckiego"
+},
+{
+"areas": "[6]",
+"document_type": "informacja rządowa",
+"matched_terms": "[\"pieczy zastępcz*\", \"piecz* zastępcz*\"]",
+"number": "3526",
+"process_key": "10/3526",
+"start_date": "2026-12-15",
+"term": 10,
+"tier": 2,
+"title": "Informacja Rady Ministrów o realizacji w roku 2025 ustawy z dnia 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej"
 }
 ]
 }

@@ -15,9 +15,10 @@ Poland, Sejm. From the parliamentary monitor's store; positions are as the recor
 
 - abortion (Sejm): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (4 items)).
 - marriage and family (Sejm): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
+- religious freedom (Sejm): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - sex-based rights (Sejm): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - surrogacy and embryology (Sejm): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/pl-5ca-*.csv): 4 of these 4 rest on speech readings.
+- From the sheets (data/5ca/pl-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 

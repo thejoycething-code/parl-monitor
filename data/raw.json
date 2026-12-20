@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 244313081,
+      "bytes": 245942803,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7571,11 +7571,19 @@
         "hu-felicitas",
         "hu-wapi",
         "la",
+        "member-intel",
         "members",
         "ministers",
         "mx-senate",
         "pe-chamber",
+        "pl-agenda",
         "pl-chamber",
+        "pl-govdocs",
+        "pl-ministers",
+        "pl-petitions",
+        "pl-regional-agenda",
+        "pl-regions",
+        "pl-rollcalls",
         "pq",
         "pt-agenda",
         "pt-courts",
@@ -7599,11 +7607,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14442,
-      "parts": 21,
+      "files": 14634,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:26:24Z",
-      "sha256": "6e50ebcfdda3e6f22b5b35206259d208e04fddc44c5aeb009e2b1529ab46492f"
+      "published_utc": "2026-12-20T06:31:29Z",
+      "sha256": "b3f1995bffeccecfc093d9ee8e1de742cf617a9254b80e7a578500f222975a8f"
     },
     "captions": {
       "bytes": 2236753,
