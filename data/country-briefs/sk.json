@@ -112,13 +112,14 @@
   "changelog": [
    "2026-12-01 tools/country_briefs.py drafted every cell",
    "2026-12-08 tools/country_briefs.py refreshed by the builder",
-   "2026-12-15 tools/country_briefs.py refreshed by the builder"
+   "2026-12-15 tools/country_briefs.py refreshed by the builder",
+   "2026-12-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "fdddb24ea31ab38ca064dbfb47f9b0bb280dce140fe2718c7b8f37e60a051420",
+  "content": "7f8c4bd48530b5c1357969171e7a4cb044c410b8ff6f511eb631aba497c249e3",
   "generated": "2026-12-01",
   "key": "9/1439",
   "ready": false,
-  "sha": "f3109ff9ad39ac8f281e75cf74db058084d7e368f56e098888401f8177559bc1",
+  "sha": "722d463c5e7e55b0e2fc8b699d0c7260e9f68f568edbf7c5a48c744f3df2eb33",
   "title": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
  }
 }
