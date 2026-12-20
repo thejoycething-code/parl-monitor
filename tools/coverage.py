@@ -1938,6 +1938,9 @@ ON_DEMAND = {
     "EU CJEU backfill": "run by hand on the Mac Mini (jobs/eu-cjeu-backfill.sh, "
                         "16 December 2026): Court of Justice judgments 2010 on from "
                         "the Publications Office's open data; no cadence is expected.",
+    "Mexico SCJN backfill": "run by hand on the Mac Mini (jobs/mx-scjn-backfill.sh, "
+                            "20 December 2026): the Supreme Court's press releases back "
+                            "to 2013; no cadence is expected.",
     "Swiss BGer backfill": "run by hand on the Mac Mini (jobs/ch-bger-backfill.sh, "
                            "16 December 2026): the Federal Court's judgments May 2025 to "
                            "June 2026 from entscheidsuche.ch; no cadence is expected.",
