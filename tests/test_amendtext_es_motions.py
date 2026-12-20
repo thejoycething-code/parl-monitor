@@ -1,0 +1,182 @@
+"""Spain: motions, points and earlier legislatures (src/amendtext_es.py, 20 December 2026).
+
+Fixtures in tests/fixtures/amendtext/es, from a probe of www.congreso.es run
+from the laptop on 20 December 2026 (the Congreso refuses the cloud):
+  record-XV-162-000814.boletines.html   the Boletines section of the record page of
+                                        the XV's PNL 162/000814, verbatim
+  record-X-121-000105.boletines.html    the same for the X's 121/000105, abridged to
+                                        three entries (one the Senate's)
+  BOCG-10-D-380.excerpt.txt             pdf_text of the 173/000124 item, its points
+                                        3 to 6 abridged to one sentence each
+  BOCG-15-D-599.excerpt.txt             pdf_text of the 162/000814 item: the
+                                        rejection and Junts's amendment (the
+                                        motion itself is in D-569)
+"""
+
+import os
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import amendtext_es as es  # noqa: E402
+from src.pq_answers_es import record_url  # noqa: E402
+
+FIX = os.path.join(ROOT, "tests", "fixtures", "amendtext", "es")
+D380 = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/D/BOCG-10-D-380.PDF"
+D569 = "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-569.PDF"
+D599 = "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-599.PDF"
+
+
+def fixture(name):
+    with open(os.path.join(FIX, name), encoding="utf-8") as fh:
+        return fh.read()
+
+
+class FakeClient:
+    def __init__(self, pages, pdfs):
+        self.pages, self.pdfs, self.asked = pages, pdfs, []
+
+    def get_text(self, url, feed, slug):
+        self.asked.append(url)
+        if url not in self.pages:
+            raise RuntimeError("HTTP 404")
+        return self.pages[url]
+
+    def get_bytes(self, url, feed, slug, archive=True):
+        self.asked.append(url)
+        if url not in self.pdfs:
+            raise RuntimeError("HTTP 404")
+        return b"%PDF-" + url.encode()
+
+
+def reader(pages, texts):
+    r = es.SpainReader(FakeClient(pages, set(texts)))
+    import src.prov_fetch as pf
+    orig = pf.pdf_text
+    pf.pdf_text = lambda raw: texts[raw[5:].decode()]
+    return r, (pf, orig)
+
+
+MOTION = {"key": "congreso-10-150-3", "date": "2013-12-12", "initiative_key": "10/173/000124",
+          "subgroup": "Votación separada por puntos Puntos 1, 2 y 5", "motion": True}
+PAGE_173 = ('<h3>Boletines</h3><ul class="boletines"><li><div>BOCG. Congreso de los Diputados Núm. D-380 de '
+            '20/12/2013 Pág.: 25 <br />Iniciativa</div><div><a href="/public_oficiales/L10/CONG/BOCG/D/'
+            'BOCG-10-D-380.PDF#page=25" /> PDF</a></div></li><li><div>BOCG. Congreso de los Diputados Núm. '
+            'D-380 de 20/12/2013 Pág.: 25 <br />Rechazada</div><div><a href="/public_oficiales/L10/CONG/BOCG/'
+            'D/BOCG-10-D-380.PDF#page=25" /> PDF</a></div></li></ul><h3>Diarios</h3>')
+
+
+class HelperTests(unittest.TestCase):
+    def test_roman_and_keys(self):
+        self.assertEqual([es.roman(n) for n in (10, 12, 14, 15)], ["X", "XII", "XIV", "XV"])
+        self.assertEqual(es.split_key("10/173/000124"), (10, "173/000124"))
+        self.assertEqual(es.split_key("nonsense"), (None, None))
+        self.assertTrue(es.legislative("14/121/000001"))
+        self.assertFalse(es.legislative("15/162/000814"))
+
+    def test_bulletins(self):
+        got = es.bulletins(fixture("record-XV-162-000814.boletines.html"))
+        self.assertEqual([(b["number"], b["date"], b["page"], b["label"]) for b in got],
+                         [("D-569", "2026-07-17", 10, "Iniciativa"), ("D-599", "2026-10-08", 10, "Enmiendas"),
+                          ("D-599", "2026-10-08", 10, "Rechazada")])
+        self.assertEqual(got[0]["url"], D569 + "#page=10")
+        got = es.bulletins(fixture("record-X-121-000105.boletines.html"))
+        self.assertEqual([b["number"] for b in got], ["A-105-1", "A-105-2"])      # the Senate's is left out
+
+    def test_refs(self):
+        self.assertEqual(es.motion_refs(MOTION), ["10/173/000124", "points", "1", "2", "5"])
+        self.assertEqual(es.motion_refs(dict(MOTION, subgroup="Votación separada por puntos Punto 6")),
+                         ["10/173/000124", "points", "6"])
+        self.assertEqual(es.motion_refs(dict(MOTION, subgroup=None)), ["10/173/000124", "whole"])
+        self.assertEqual(es.motion_refs(dict(MOTION, subgroup="Votación separada por puntos Resto de puntos")), [])
+        self.assertEqual(es.motion_refs(dict(MOTION, subgroup="Enmienda transaccional")), [])
+
+    def test_amendment_votes_of_earlier_legislatures(self):
+        row = {"initiative_key": "10/121/000105",
+               "subgroup": "Enmiendas del Grupo Parlamentario de IU, ICV-EUiA, CHA: La Izquierda Plural "
+                           "Enmiendas 102 a 104, 111 y 135"}
+        self.assertEqual(es.refs_of(row), ["10/121/000105", "Grupo Parlamentario de IU, ICV-EUiA, CHA: La "
+                                           "Izquierda Plural", "102", "103", "104", "111", "135"])
+        row["subgroup"] = "Enmiendas del Grupo Parlamentario Catalán (Convergència i Unió) Enmienda 261"
+        self.assertEqual(es.refs_of(row)[2:], ["261"])
+        row["subgroup"] = "Enmiendas del Grupo Parlamentario Vasco (EAJ-PNV) Enmiendas 4 a 400"
+        self.assertEqual(es.refs_of(row), [])                                     # not a range
+
+    def test_item_points_and_operative(self):
+        item = es.motion_item(fixture("BOCG-10-D-380.excerpt.txt"), "173/000124")
+        self.assertTrue(item.startswith("El Pleno de la Cámara"))
+        self.assertNotIn("292/000032", item)
+        self.assertNotIn("BOLETÍN OFICIAL", item)
+        self.assertFalse(es.approved(item))
+        op = es.operative_text(item)
+        self.assertTrue(op.startswith("El Congreso de los Diputados:"))
+        pts = es.points(op)
+        self.assertEqual(sorted(pts), [1, 2, 3, 4, 5, 6])
+        self.assertTrue(pts[3].startswith("Insta al Gobierno a retirar"))
+        self.assertIn("consensuar la reforma", es.amendments_part(item))
+        self.assertNotIn("consensuar", op)
+
+    def test_an_amendment_is_never_the_motion(self):
+        item = es.motion_item(fixture("BOCG-15-D-599.excerpt.txt"), "162/000814")
+        self.assertIsNone(es.operative_text(item))                  # Junts's «El Congreso ...» is an amendment
+        self.assertIn("150.2", es.amendments_part(item))
+        self.assertIsNone(es.motion_item("162/000814 Proposición no de Ley ..... 10\n", "162/000814"))  # sumario
+
+    def test_points_in_sequence_only(self):
+        pts = es.points("El Congreso insta al Gobierno a: 1. Aplicar el artículo 150.2 de la Constitución. "
+                        "2. Publicar el informe del 3. trimestre. 3. Informar.")
+        self.assertEqual(sorted(pts), [1, 2, 3])
+        self.assertEqual(pts[3], "Informar.")
+
+
+class MotionFetchTests(unittest.TestCase):
+    def setUp(self):
+        self.r, self.patch = reader({record_url("X", "173/000124"): PAGE_173},
+                                    {D380: fixture("BOCG-10-D-380.excerpt.txt")})
+
+    def tearDown(self):
+        pf, orig = self.patch
+        pf.pdf_text = orig
+
+    def test_points_read(self):
+        refs = self.r.refs(MOTION)
+        lk = self.r.fetch(MOTION, refs)
+        self.assertEqual(lk.status, "ok")
+        labels = [t["label"] for t in lk.texts]
+        self.assertEqual(labels[:3], ["point 1 of the motion as published (BOCG-10-D-380)",
+                                      "point 2 of the motion as published (BOCG-10-D-380)",
+                                      "point 5 of the motion as published (BOCG-10-D-380)"])
+        self.assertTrue(lk.texts[2]["purpose"].startswith("Insta al Gobierno a garantizar"))
+        self.assertEqual(lk.texts[3]["kind"], "motion")
+        self.assertEqual(lk.texts[-1]["kind"], "enmiendas")
+        self.assertEqual(lk.texts[-1]["purpose"], "")                  # review only
+        self.assertEqual(self.r.client.asked.count(D380), 1)          # the issue read once, not per bulletin
+
+    def test_missing_point_is_a_gap(self):
+        row = dict(MOTION, subgroup="Votación separada por puntos Punto 9")
+        lk = self.r.fetch(row, self.r.refs(row))
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("point(s) 9 not found", lk.gap)
+
+    def test_no_record_page_is_a_gap(self):
+        row = dict(MOTION, initiative_key="10/173/000999")
+        lk = self.r.fetch(row, self.r.refs(row))
+        self.assertEqual(lk.status, "unreadable")
+        self.assertIn("record page of 10/173/000999", lk.gap)
+
+
+class EarlierBocgTests(unittest.TestCase):
+    def test_first_publication_from_the_record_page(self):
+        page = fixture("record-X-121-000105.boletines.html")
+        r = es.SpainReader(FakeClient({record_url("X", "121/000105"): page}, set()))
+        self.assertEqual(r._bocg({"initiative_key": "10/121/000105"}),
+                         "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/A/BOCG-10-A-105-1.PDF#page=1")
+        self.assertEqual(r._bocg({"initiative_key": "10/121/000105", "bocg": "x"}),
+                         "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/A/BOCG-10-A-105-1.PDF#page=1")
+        self.assertEqual(len(r.client.asked), 1)                     # the record page cached
+
+
+if __name__ == "__main__":
+    unittest.main()
