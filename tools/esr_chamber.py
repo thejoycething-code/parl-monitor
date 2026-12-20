@@ -109,6 +109,9 @@ CT_SEED = os.path.join(ROOT, "config", "esr-ct-diaris.json")
 # sitting's own page links its PDF (19 December 2026). The edited DSPC-C are only in siap-cerca.
 CT_COM_LIST = CT_HOST + "/web/documentacio/transcripcions/transcripcions-comissions/index.html?p_pagina={0}"
 CT_COM_PAGES = 40
+# The edited committee Diaris (DSPC-C) of the XV and XIV from 2022, with their document ids: from siap-cerca, which
+# timed out or dropped the connection most of 18 and 19 December 2026, so they are kept in a file.
+CT_COM_SEED = os.path.join(ROOT, "config", "esr-ct-committee-diaris.json")
 CT_SEED_14 = os.path.join(ROOT, "config", "esr-ct-diaris-14.json")
 GA_PREFIX = "parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D12"
 GA_HOSTS = ("www.parlamentodegalicia.es", "parlamentodegalicia.es", "www.parlamentodegalicia.gal",
@@ -1012,6 +1015,26 @@ def catalonia_committees(ctx, pages=CT_COM_PAGES):
                 ctx.gap("ct {0}: its page links no transcript".format(doc_id))
 
 
+def catalonia_committee_diaris(ctx, leg):
+    """The edited committee Diaris from the file. The XV's speakers are recognised by the roster and the plenary
+    file's names; the XIV's roster is gone, so anyone named is kept, as for its plenaries (catalonia_past)."""
+    with open(CT_COM_SEED, encoding="utf-8") as fh:
+        diaris = json.load(fh)[str(leg)]
+    prefix = "ct:" if leg == 15 else "ct:{0}-".format(leg)
+    items = [(prefix + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in diaris
+             if d["date"][-4:] >= "2022"]
+    if leg != 15:          # the XV is the current legislature
+        ct_read(ctx, items, [], anyone=True)
+        return
+    names = [r[0] for r in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-ct' AND current=1")]
+    if not names:
+        ctx.gap("ct: no Catalan deputies in esr_members to recognise the speakers by")
+        return
+    with open(CT_SEED, encoding="utf-8") as fh:
+        more = json.load(fh)["names"]
+    ct_read(ctx, items, names, more=more, unknown=False)
+
+
 def catalonia_past(ctx):
     """The XIV from January 2022: its Diaris' ids and deputies are in a file, as neither changes."""
     with open(CT_SEED_14, encoding="utf-8") as fh:
@@ -1160,7 +1183,8 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
 # when asked for by --only. Madrid, Navarra, Galicia and the Balears from the Wayback Machine's copies.
 PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "an-com-13": lambda ctx: andalucia(ctx, 13, True), "an-com-12": lambda ctx: andalucia(ctx, 12, True),
-        "ct-com-15": catalonia_committees, "pv-com-13": lambda ctx: pais_vasco(ctx, committees=True),
+        "ct-com-15": catalonia_committees, "ct-dspcc-15": lambda ctx: catalonia_committee_diaris(ctx, 15),
+        "ct-dspcc-14": lambda ctx: catalonia_committee_diaris(ctx, 14), "pv-com-13": lambda ctx: pais_vasco(ctx, committees=True),
         "pv-com-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024, committees=True), "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
         "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),

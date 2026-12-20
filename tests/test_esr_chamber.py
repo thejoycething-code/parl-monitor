@@ -229,6 +229,17 @@ class Reader(unittest.TestCase):
         # after every plenary reader, so a short budget still reaches Catalonia and the Basque Country
         self.assertLess(list(ch.READERS).index("pv"), list(ch.READERS).index("an-com"))
 
+    def test_catalonia_committee_diaris_file(self):
+        with open(ch.CT_COM_SEED, encoding="utf-8") as fh:
+            seed = json.load(fh)
+        self.assertGreater(len(seed["15"]), 100)
+        for d in seed["15"]:
+            self.assertRegex(d["number"], r"^DSPC-C \d+$")
+            self.assertRegex(d["date"], r"^\d\d/\d\d/20\d\d$")
+            self.assertTrue(d["id"].isdigit())
+        self.assertEqual(len({d["number"] for d in seed["15"]}), len(seed["15"]))
+        self.assertIn("ct-dspcc-15", ch.PAST)
+
     def test_pais_vasco_committee_list(self):
         rows, complete = ch.parse_pv_list(text("pv-committees.html"), committees=True)
         self.assertTrue(complete)
