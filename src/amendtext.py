@@ -147,6 +147,18 @@ def store(conn, cc, key, lk, today=None, version=None):
          today or datetime.date.today().isoformat(), None if version is None else str(version)))
 
 
+def on_ground(row):
+    """True when the candidate vote already carries an area (its `areas`, a
+    JSON list or a list): the votes the judge is shown."""
+    raw = row.get("areas")
+    if isinstance(raw, (list, tuple)):
+        return bool(raw)
+    try:
+        return bool(json.loads(raw or "[]"))
+    except (TypeError, ValueError):
+        return False
+
+
 def tries(conn, cc):
     """{division key: when its text was last asked for and could not be read}."""
     try:
@@ -321,8 +333,12 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     # country with thousands of scanned papers spent every run's whole budget
     # asking them again and never reached the votes behind (11 December 2026).
     # The rest keep the reader's own order (newest first); the sort is stable.
+    # Within each, the votes already on our ground go first (20 December 2026):
+    # the judge holds them UNCLEAR for want of exactly this text, and Hungary's
+    # 17,900 amendment votes, newest first, kept 700 of them from the budget.
     tried = tries(conn, reader.cc)
-    for row in sorted(reader.candidates(conn), key=lambda r: tried.get(str(r["key"]), "")):
+    for row in sorted(reader.candidates(conn),
+                      key=lambda r: (tried.get(str(r["key"]), ""), not on_ground(r))):
         refs = reader.refs(row)
         if not refs:
             continue
