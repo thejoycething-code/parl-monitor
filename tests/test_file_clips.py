@@ -88,7 +88,7 @@ class Request(unittest.TestCase):
             # the states under fair dealing since 5 December 2026 (Chris), still as broadcast
             req = fc.request({"text": "clip this from the Tasmanian Parliament", "files": [video(tmp)]}, store(),
                              today=TODAY, src=src)
-            self.assertEqual((req["country"], req["settings"]["edits"]), ("au-states", "playback"))
+            self.assertEqual((req["country"], req["settings"]["edits"]), ("au-tas", "playback"))
             self.assertFalse(req["settings"]["logo"])
 
     def test_belgium_and_any_needs_agreement_parliament_need_permission_first(self):
