@@ -70,6 +70,7 @@ class Request(Base):
         req = self.ask("clip Mario Rossi at the Italian Camera dei deputati transport committee on 16 December")
         self.assertEqual(("it-cam-com", "isilive"), (req["country"], req["kind"]))
         self.assertTrue(600 < req["from_s"] < 606, req["from_s"])
+        self.assertIn("the end may run into the next speaker", req["found"])
 
     def test_the_plenary_route_steps_aside(self):
         self.assertIsNone(fc.it_floor({"text": "clip Mario Rossi at the Italian Camera dei deputati transport committee on 16 December"}, None))

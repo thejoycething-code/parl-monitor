@@ -2701,6 +2701,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                  else _us_state_party(conn, cc, name) if conn is not None else "")
     except Exception:                                       # noqa: BLE001 - a store without the roster
         party = ""
+    if cc in ("it-cam-com", "pl-kom", "mx-com"):       # 20 December 2026: "la collega Pastorella, la collega Casu, ..."
+        note += ". In committee the chair often names several members at once and the next speaks without a handover, " \
+                "so the end may run into the next speaker: check it"
     if mod is uv and cc == "us-nc-house":
         note += ". Sound only: the House keeps no picture of it, so the clip shows the sound's waveform"
     member = {"id": "", "name": name, "party": party or "", "seat": "", "house": "the " + house, "x": ""}
