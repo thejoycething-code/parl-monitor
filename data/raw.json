@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 11658858,
+      "bytes": 31359739,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7541,6 +7541,7 @@
         "au-schedule",
         "au-secleg",
         "au-states",
+        "esr-chamber",
         "eu-rcv",
         "mx-senate",
         "pt-agenda",
@@ -7556,11 +7557,11 @@
         "sk-rollcalls",
         "sk-slovlex"
       ],
-      "files": 675,
-      "parts": 6,
+      "files": 740,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-20T01:20:01Z",
-      "sha256": "e64ebcb6a85f2ad255072830d79916ee857cad1e0b324a6326057e69ed021e2b"
+      "published_utc": "2026-12-20T01:26:47Z",
+      "sha256": "6ef540bb54c5e8b4b55b5edc4358b6acc925e334eca3144ad248d8fb371c7aa4"
     },
     "captions": {
       "bytes": 2236753,
