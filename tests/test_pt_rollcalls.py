@@ -182,7 +182,7 @@ class DiscoveryTests(unittest.TestCase):
         waits, ptr.PAGE_WAITS_S = ptr.PAGE_WAITS_S, (0, 0)
         try:
             with self.assertRaises(ValueError):
-                ptr.fetch_dataset(Client(), "initiatives", "XVII")
+                ptr.fetch_dataset(Client(), "initiatives", "XVI")      # no known link for the XVI
         finally:
             ptr.PAGE_WAITS_S = waits
 
@@ -304,6 +304,26 @@ class GapTests(unittest.TestCase):
 
         with self.assertRaises(FetchError):
             ptr.fetch_dataset(Client(), "members", "XVII")
+
+
+class KnownLinkTests(unittest.TestCase):
+    def test_a_refused_page_falls_back_to_the_known_link(self):
+        body = json.dumps([record("J", "479")]).encode("utf-8")
+        seen = []
+
+        class Client:
+            def get_text(self, url, feed, slug, archive=True, **kw):
+                raise FetchError(url, feed, slug, 3, OSError("HTTP 403"))
+
+            def get_bytes(self, url, feed, slug, **kw):
+                seen.append(url)
+                return body
+
+        data = ptr.fetch_dataset(Client(), "initiatives", "XVII")
+        self.assertEqual(data[0]["IniNr"], "479")
+        self.assertEqual(len(seen), 1)
+        self.assertTrue(seen[0].startswith("https://app.parlamento.pt/webutils/docs/doc.txt?path="))
+        self.assertTrue(seen[0].endswith("&fich=IniciativasXVII_json.txt"))
 
 
 class DerivedPositionsTests(unittest.TestCase):
