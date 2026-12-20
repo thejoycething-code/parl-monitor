@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 506852904,
+      "bytes": 506990927,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7709,11 +7709,11 @@
         "whatson",
         "wms"
       ],
-      "files": 25650,
-      "parts": 30,
+      "files": 25685,
+      "parts": 31,
       "published_by": "local",
-      "published_utc": "2026-12-20T18:26:40Z",
-      "sha256": "00aef4073664554c7be0d5da210b629e1964a8db04a7dfffb05fb103141a164c"
+      "published_utc": "2026-12-20T19:24:49Z",
+      "sha256": "21df1cf63fbd429ed8a99d1ea5f5543b0029eb31eeb71583ba5fb376b187bb2b"
     },
     "captions": {
       "bytes": 2236753,
