@@ -110,6 +110,21 @@ class WaybackEvidenceTests(unittest.TestCase):
         cdx = ("20110715035907 http://www.publications.parliament.uk/pa/jt201011/jtselect/jtrights/123/10121401.htm\n"
                "20110715035907 http://www.publications.parliament.uk/pa/jt201011/jtselect/jtrights/123/12302.htm\n")
         self.assertEqual(list(t.parse_cdx(cdx)), ["/pa/jt201011/jtselect/jtrights/123/101214.htm"])
+    def test_lords_committee(self):
+        page = ('<html><title>House of Lords - Constitution Committee - Minutes of Evidence</title><body>'
+                '<FONT size=+1><B> Examination of Witnesses (Questions 53-89)</B></FONT><BR><BR>\n<P>\n'
+                'Rt Hon Nick Clegg MP\n<P>\n13 O<FONT SIZE=-1>CTOBER</FONT> 2010<BR>\n<P>\n'
+                '&nbsp;&nbsp;Q53&nbsp;&nbsp;<B>The Chairman:</B> Good morning everyone.\n<P>\n'
+                '<B>Mr Clegg:</B> Thank you.\n<P>\nQ54&nbsp;&nbsp;<B>Lord Norton of Louth:</B> What about abortion?\n'
+                '<P>\n<B>Baroness Jay of Paddington:</B> And euthanasia?\n<P>\n<B>Lord Norton of Louth:</B> More.'
+                '\n<P>x<P>y</body></html>')
+        committee, _dated, named, paras = t.parse_page(page)
+        self.assertEqual(committee, "Constitution Committee")
+        self.assertEqual(named, [("Lord Norton of Louth", False), ("Baroness Jay of Paddington", False)])
+        got = turns(paras, set(t.keys_for(named)))
+        self.assertEqual([w for w, _ in got], ["lord norton of louth", "baroness jay of paddington",
+                                               "lord norton of louth"])
+        self.assertIsNone(t.parse_page("<html><title>House of Lords - Report</title><p>Conclusions</p></html>"))
 
 
 if __name__ == "__main__":
