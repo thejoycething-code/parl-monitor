@@ -89,6 +89,21 @@ class Tests(unittest.TestCase):
         self.assertTrue(mod.keep({"formation": "Civil - Comercial"}, [7], 2))
         self.assertFalse(mod.keep({"formation": "Civil - Comercial"}, [11], 1))
 
+    def test_a_failed_day_is_tried_once_more(self):
+        c = Fake()
+        calls = {"n": 0}
+        real = c.get_json
+
+        def flaky(url, *a, **kw):
+            if "paginarFallos" in url and calls["n"] == 0:
+                calls["n"] += 1
+                raise mod.FetchError(url, "ar-courts", "p", 3, "timed out")
+            return real(url, *a, **kw)
+        c.get_json = flaky
+        slept = []
+        rows, total = mod.read_day_twice(c, "10/03/2015", sleep=slept.append)
+        self.assertEqual((len(rows), slept), (10, [mod.RETRY_PAUSE]))
+
     def test_budget(self):
         t = [0.0]
         b = mod.Budget(10, clock=lambda: t[0])
