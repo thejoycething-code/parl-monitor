@@ -625,6 +625,12 @@ class VotesParserTests(unittest.TestCase):
                          ["Ms Duluk", "Hon. A Koutsantonis", "Hon J R Rau", "Mr Knoll"])
         self.assertEqual(V._sa_split("Mr G Brock Hon M J Atkinson"), ["Mr G Brock", "Hon M J Atkinson"])
 
+    def test_victoria_list_with_members_on_both_sides_keeps_counts(self):
+        paras = ["The Committee divided — The Deputy President in the Chair.", "AYES, 4",
+                 "Mr A; Mr B; Mr C; Mr D.", "NOES, 2", "Mr A; Mr B; Mr C; Mr E.", "Question agreed to."]
+        d = V.parse_vic(paras)[0]
+        self.assertEqual((d["ayes"], d["noes"], d["votes"]), (4, 2, []))
+
     def test_south_australia_title_with_a_full_stop(self):
         text = ("House divided (No. 1):\nAyes, 3 Noes, 2\nS Andrews Mr Basham\nMr. Brown Mrs Hurn (Teller)\n"
                 "Mr Odenwalder (Teller)\nSo it was resolved in the affirmative.")
