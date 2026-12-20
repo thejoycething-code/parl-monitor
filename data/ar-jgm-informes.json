@@ -2,6 +2,13 @@
  "about": "The Jefe de Gabinete's Informes read from the Camara de Diputados' copies by the scheduled Argentina weekly on the Mac Mini (tools/ar_jgm_informes.py; AR4). Built blind on 13 November 2026.",
  "history": [
   {
+   "date": "2026-12-20",
+   "index_status": "read",
+   "links": 146,
+   "newest": 146,
+   "requests": 2
+  },
+  {
    "date": "2026-12-19",
    "index_status": "read",
    "links": 146,
@@ -77,17 +84,10 @@
    "links": 0,
    "newest": null,
    "requests": 1
-  },
-  {
-   "date": "2026-11-28",
-   "index_status": null,
-   "links": 0,
-   "newest": null,
-   "requests": 1
   }
  ],
  "latest": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "gaps": [
    "informe N° 88 not at https://www.argentina.gob.ar/sites/default/files/2021/12/Informe%2088%20-%20Diputados.pdf (HTTP 404); skipped, the run goes on"
   ],

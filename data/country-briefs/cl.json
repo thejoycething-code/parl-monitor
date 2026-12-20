@@ -169,13 +169,14 @@
   "changelog": [
    "2026-11-19 tools/country_briefs.py drafted every cell",
    "2026-11-29 tools/country_briefs.py refreshed by the builder",
-   "2026-12-10 tools/country_briefs.py refreshed by the builder"
+   "2026-12-10 tools/country_briefs.py refreshed by the builder",
+   "2026-12-20 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "0361faaf323350fc5e00e46f196e70f691164af1d0d76f64715b9deac135f771",
+  "content": "3a6b5adfe80933a52a0036fc7a76f4b4079dda595484231ccac32612976ccc34",
   "generated": "2026-11-19",
   "key": "18875-07",
   "ready": false,
-  "sha": "798a0b35a10719cf3c01be8fb8d5f08b923f79d98d512eadf9f77dff976f77d7",
+  "sha": "ad96cc4f45b47222dda8b1ea3e180ac6be16d1a7ca08fa3aa2ab955fc6e94201",
   "title": "Tipifica como delito el acceso a material pornográfico infantil"
  }
 }
