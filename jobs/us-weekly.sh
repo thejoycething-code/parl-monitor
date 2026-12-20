@@ -334,6 +334,12 @@ python3 tools/us_states_direct.py --budget-seconds "$DIRECT_BUDGET" | tee "$LOG/
   || echo "  [gap] the state feeds step (KS, CA, TX) ended with gaps; Open States stands"
 python3 tools/us_states_legiscan.py --budget-seconds "$LEGISCAN_BUDGET" | tee "$LOG/us-states-legiscan.log" \
   || echo "  [gap] the LegiScan step ended with gaps; Open States stands"
+# Kansas's roll calls by name (20 December 2026, tools/us_states_ks_votes.py):
+# KLISS gives each final action's tally only; the Legislature's own vote pages
+# name every member. A vote takes the one listed vote of its bill, chamber,
+# day and tally; a few requests a week. Never the run's.
+python3 tools/us_states_ks_votes.py | tee "$LOG/us-states-ks-votes.log" \
+  || echo "  [gap] some Kansas roll calls were not matched to a vote page; their totals stand"
 # Other official routes (13 October 2026; Christopher: "Where states block
 # find other routes", and LegiScan dropped the same day: "Legiscan needs an
 # API for each state so look for other methods"). tools/us_states_routes.py:
@@ -364,6 +370,23 @@ case "$GH_STATES_MODE" in
     echo "  [gap] us-states-github: NJ, MA and MI not read from their legislatures this week; Open States stands" \
       | tee "$LOG/us-states-github.log" ;;
 esac
+
+# What a held state roll call was on (20 December 2026, tools/amendment_text.py
+# --cc uss, src/amendtext_uss.py): for each roll call on our ground the vote
+# judge has not given a side, the amendment its motion names (where the state
+# prints it as its own document) and the bill's digest or text current that
+# day, from the links the bulk files gave (uss_documents). Read once and
+# cached; the judge is offered the vote again when its text arrives. Mini
+# only (California's and Hawaii's sites refuse GitHub's runners and ours in
+# the cloud); at most 10 minutes, the rest next week. Never the run's.
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  r=0
+  python3 tools/amendment_text.py --cc uss --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    | tee "$LOG/us-states-texts.log" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the state texts step failed (exit $r); last week's reads stand"
+  fi
+fi
 
 # Forward regional agendas (tools/regional_agenda.py us, 16 October 2026):
 # the state legislatures' upcoming floor sessions and committee hearings into

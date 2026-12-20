@@ -86,10 +86,19 @@ PAUSE = 0.15                 # seconds between ranged reads (they bypass the cli
 PURPOSE_EXPOSE = 400         # characters of the expose sommaire the gate reads
 PURPOSE_DISPOSITIF = 250     # and of the dispositif
 MAX_POOL = 40                # same-numbered seance amendments read for one vote, at most
-MAX_POOL_LOCAL = 400         # the same with a local copy of the zip, where a read costs nothing
+MAX_POOL_LOCAL = 2000        # the same with a local copy of the zip, where a read costs nothing
+                             # (20 December 2026: 400 left 17 votes of 2012-20 whose scrutin names
+                             # no dossier unread, at 402-528 same-numbered amendments; the day,
+                             # article and author still have to leave exactly one)
 
-_NUM = re.compile(r"^(?:l'|le\s+|les\s+)(?P<kind>sous-amendements?|amendements?)(?:\s+de\s+suppression)?"
-                  r"\s+n[°o]\s*(?P<num>\d+)", re.I)
+# What may stand between "l'amendement" and its number, as the titles print
+# it: "identiques", "de suppression" (and its misspellings), "de redaction
+# globale", "de retablissement", "rectifie", "(rect.)" (20 December 2026: 131
+# scrutins of 2012-26 named their amendment so and were never read).
+_QUALIFIER = (r"(?:\s+(?:identiques|de|suppression|supp?r+ession|suprression|r[ée]daction|r[ée][ée]criture|"
+              r"globale|r[ée]tablissement|rectifi[ée]e?|\(rect\.?\)))*")
+_NUM = re.compile(r"^(?:l'|le\s+|les\s+)(?P<kind>sous-amendements?|amendements?)" + _QUALIFIER +
+                  r"\s*(?:n\s*[°o?]|°)?\s*(?P<num>\d+)\b", re.I)
 _MEMBER = re.compile(r"^json/(?P<dossier>[^/]+)/(?P<texte>[^/]+)/AMANR5L\d+(?P<organe>PO\d+)"
                      r"B(?P<tb>\w+?)P(?P<part>\d+)D\d+N(?P<numero>\d+)\.json$")
 

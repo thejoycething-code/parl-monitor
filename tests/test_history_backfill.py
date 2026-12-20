@@ -635,6 +635,22 @@ class AutoDrainTests(unittest.TestCase):
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("fr", "votes")])
         self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", skip=("fr", "pl")), [])
 
+    def test_a_plan_marked_auto_first_goes_before_every_other(self):
+        # 20 December 2026: Peru's bill pages (pe:bills) never got one of the
+        # twelve places the votes, speeches and questions plans fill each night.
+        tool = self._load_tool()
+        conn = sqlite3.connect(":memory:")
+        hb.ensure_schema(conn)
+        plans = self._plans()
+        ps = (hb.Period("a", "2015-01-01", "2016-01-01", ("tools/x.py",), 10),)
+        plans[("pe", "bills")] = hb.Plan("pe", "bills", "ready", "test", periods=ps, auto_first=True)
+        hb.record(conn, plans[("pe", "bills")], ps[0], "partial", 0, 1, "time budget reached")
+        lines = []
+        keys = tool.auto_keys(conn, plans, "2010-01-01", log=lines.append)
+        self.assertEqual(keys[0], ("pe", "bills"))
+        self.assertEqual(tool.auto_keys(conn, plans, "2010-01-01", limit=1), [("pe", "bills")])
+        self.assertTrue(any("pe:bills" in line and "first of all" in line for line in lines))
+
     def test_a_plan_left_waiting_for_two_days_goes_first(self):
         # 15 December 2026: twelve plans a night, votes first then the alphabet,
         # left later plans (uy speeches, every questions plan) waiting for days.

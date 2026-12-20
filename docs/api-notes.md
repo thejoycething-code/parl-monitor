@@ -2564,3 +2564,17 @@ real sign-in or a CAPTCHA, the step records a gap and stops; nothing is guessed.
 
 First trial, 20 December 2026: 138 sets of minutes in 7 minutes, 726 turns, 19 on our issues. 75 sets of minutes have no
 turns: they record attendance and votes, and name who took part without saying what each said.
+
+## European Parliament: totals-only votes are electronic votes, and paragraph votes have texts (20 December 2026)
+
+- The API's decisions with tallies and no per-member positions (397 on our ground, January 2024 to December 2026)
+  are electronic votes without a roll call. Checked sitting by sitting against the minutes' roll-call annex
+  (PV-<term>-<date>-RCV XML): the annex's `RollCallVote.Result Identifier` equals the decision's DEC number, and
+  none of the 397 is in it. The Parliament publishes no names for such votes anywhere; they stay totals only.
+- Amendment bundles first appear only in their tabling languages; some have no English DOCX when the vote is held
+  (B10-0424/2026 AM-103-110: French only). Revised amendments head "Amendment 8 /rev".
+- Separate and split votes on a report's own paragraphs ("— § 46", "— Recital E", "— Citation 4") and on the text
+  as a whole name the document; its English DOCX holds the motion between "MOTION FOR A EUROPEAN PARLIAMENT
+  RESOLUTION" (the contents line ends in a page number) and the next upper-case section. The API's own labels
+  often drop the reference ("Gender Equality Strategy 2025 — § 46"); the sitting's roll-call labels on the same
+  title print it. src/amendtext_eu.py reads both.

@@ -238,6 +238,12 @@ class Plan:
     # False: the nightly drain (HB_PLANS=auto) leaves the plan to its own job
     # (us:states, jobs/us-states-history.sh, 25 November 2026).
     auto: bool = True
+    # True: the nightly drain takes this plan before every other one it owes
+    # (20 December 2026): a long, paced, resumable read that must go on night
+    # after night (Peru's 17,795 bill pages at the register's pace) never got
+    # one of the drain's twelve places, which votes, speeches and questions
+    # plans owing something every night always filled first.
+    auto_first: bool = False
 
     def total_requests(self):
         return sum(p.est_requests for p in self.periods) or self.est_requests
