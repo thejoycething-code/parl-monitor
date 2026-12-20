@@ -2230,7 +2230,11 @@ def read_queue(path, members=None):
                 if cur is None:
                     refused.append(("line {0}".format(n), "an answer line before any item"))
                 elif cur[f] is not None:
-                    cur["problem"] = cur["problem"] or "two {0} lines".format(f.upper())
+                    # The same answer written twice (a group's answer repeated
+                    # under its members; 20 December 2026) is one answer; two
+                    # that differ are refused.
+                    if clean(cur[f]).lower() != clean(fm.group(1)).lower():
+                        cur["problem"] = cur["problem"] or "two {0} lines that differ".format(f.upper())
                 else:
                     cur[f] = fm.group(1)
                 break
@@ -2286,8 +2290,10 @@ def queue_in(conn, path, today, ccs=None, log=print, config_dir=None):
             refused.append((iid, "not a pending vote (already decided, signed or unknown)"))
             continue
         listed = members.get(iid) or [lead]
-        if others is not None and iid not in members:
-            # an answers file: the group must be the very one exported
+        if others is not None and (iid not in members or group_id(cc, [{"key": k} for k in listed]) != iid):
+            # An answers file, or a filled queue whose "- members:" line the
+            # session rewrote (20 December 2026: a round of EU groups refused
+            # whole): the group is the one its id names, the very one exported.
             gi = where.get((cc, lead))
             if gi is None or groups[gi]["id"] != iid:
                 refused.append((iid, "the group changed since it was exported; export again"))

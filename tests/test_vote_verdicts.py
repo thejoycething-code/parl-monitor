@@ -622,6 +622,36 @@ class BatchTests(FasterBase):
         self.assertEqual((st["pl-10-2-1"]["with_us_side"], st["pl-10-2-2"]["with_us_side"]), ("no", "no"))
         self.assertIn("one answer for 2 votes", st["pl-10-2-1"]["reason"])
 
+    def test_a_rewritten_members_line_and_a_repeated_answer(self):
+        """20 December 2026: a session rewrote a group's members line and
+        repeated its answer under it; the group is the one its id names, and
+        the same answer twice is one answer (two that differ are refused)."""
+        path = os.path.join(self.tmp.name, "q.md")
+        vv.queue_out(self.conn, path, "2026-10-20", 0, ["pl"], log=QUIET, config_dir=self.cfg, everything=True)
+        g = self.group_of("pl-10-2-1")
+        self.fill(path, {g["id"]: ("NO", "medium", "9", "It removes the registration of cohabitation.")})
+        text = read(path).replace("- members: pl-10-2-2 pl-10-2-1", "- members: pl-10-2-2, pl-10-2-1 (both)")
+        text = text.replace("WITH_US: NO\n", "WITH_US: NO\nWITH_US: no\n", 1)
+        with open(path, "w", encoding="utf-8") as h:
+            h.write(text)
+        got = vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=QUIET, config_dir=self.cfg)
+        self.assertEqual(got[:2], (1, 0))
+        st = vv.stored(self.conn, "pl")
+        self.assertEqual((st["pl-10-2-1"]["with_us_side"], st["pl-10-2-2"]["with_us_side"]), ("no", "no"))
+
+    def test_two_answers_that_differ_are_refused(self):
+        path = os.path.join(self.tmp.name, "q.md")
+        vv.queue_out(self.conn, path, "2026-10-20", 0, ["pl"], log=QUIET, config_dir=self.cfg, everything=True)
+        g = self.group_of("pl-10-2-1")
+        self.fill(path, {g["id"]: ("NO", "medium", "9", "It removes the registration of cohabitation.")})
+        text = read(path).replace("WITH_US: NO\n", "WITH_US: NO\nWITH_US: YES\n", 1)
+        with open(path, "w", encoding="utf-8") as h:
+            h.write(text)
+        out = []
+        vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=out.append, config_dir=self.cfg)
+        self.assertIn("two WITH_US lines that differ", "\n".join(out))
+        self.assertNotIn("pl-10-2-1", vv.stored(self.conn, "pl"))
+
     def test_the_answers_file(self):
         g = self.group_of("pl-10-2-1")
         path = os.path.join(self.tmp.name, "answers.txt")
