@@ -17,6 +17,9 @@
 #                          ie au us; the last four added 19 October 2026: Canada's
 #                          1,729 Commons and Senate votes at about 2 s each, an
 #                          hour; Ireland, Australia and the US minutes)
+#                          Hungary (hu) runs only from the Mini (its PDFs answer the
+#                          Mini's address, a CAPTCHA elsewhere); since 20 December
+#                          2026 every country reads the votes on our ground first
 #     AMENDTEXT_SECONDS=N  seconds at most for each country (default 3300);
 #                          keep JOB_TIMEOUT above it (11 December 2026: 30,106
 #                          Dutch and 24,588 Swiss votes were still unread)
