@@ -49,15 +49,35 @@ SURNAME_YEARS = 6                                           # a Senate term
 ASKED_IN = {"ar": (("S-", "sen"), ("D-", "diput")),
             # Mexico: senators' proposiciones from SIL (tools/mx_senate.py).
             "mx": (("S/", "senad"),)}
+# ONE LEGISLATURE'S MEMBERS (Mexico, 20 December 2026): the roster keys a
+# member once per legislature ("sen/65/ricardo-monreal-avila", "66/391"), so
+# a name matched against every legislature is ambiguous for anyone re-elected.
+# A question whose id names its legislature is matched among that
+# legislature's keys: (member key prefix tuple) from the id, or None.
+
+
+def _mx_scope(qid):
+    m = re.match(r"(S/|P/)?(\d{2})/", qid)
+    if not m:
+        return None
+    leg = m.group(2)
+    return ("sen/{0}/".format(leg),) if m.group(1) == "S/" else (
+        ("{0}/".format(leg), "sen/{0}/".format(leg)))
+
+
+SCOPED = {"mx": _mx_scope}
 # Several askers joined by a conjunction (Argentina: "Basualdo Y Negre De Alonso").
-JOINED = {"ar": r"\s+[Yy]\s+"}
+JOINED = {"ar": r"\s+[Yy]\s+",
+          # Mexico's Gaceta: "Laura Hernández García y Patricia Mercado Castro",
+          # "Jaime López Vela, Alma Rosa de la Vega Vargas y Gabino Morales Mendoza".
+          "mx": r",\s*|\s+y\s+"}
 
 # Titles and honorifics, folded, that are not part of a name. ("M." is
 # left as an initial: Dutch "M. Vondeling"; a French "M. Nicolas Meizonnet"
 # still matches on its two words.)
 STOP = frozenset("""
 mme mlle mr mrs ms miss dr hon rt sir dame
-sen senator senador senadora senatore senatrice dip diputado diputada deputado deputada
+sen senator senador senadora senadores senadoras senatore senatrice dip diputado diputada diputados diputadas deputado deputada
 deputato deputata on onorevole posel poslanka zastupnik zastupnica lid kamerlid
 """.split())
 # Particles a name keeps but never matches on alone.
@@ -93,6 +113,8 @@ def askers(raw, cc=None):
     parts = re.split(r";|\n", raw)
     if cc in JOINED:
         parts = [p for part in parts for p in re.split(JOINED[cc], part)]
+        parts = [re.sub(r"^(?:y\s+)?(?:la|el|las|los)\s+(?=senador|diputad)", "", p.strip(), flags=re.I)
+                 for p in parts]
     return [p.strip(" ,") for p in parts if p.strip(" ,")]
 
 
@@ -185,13 +207,19 @@ def by_member(conn, cc, members):
     # A surname alone is taken only on a question of the last SURNAME_YEARS:
     # an older one may be a former member's who shared it.
     since = "{0:04d}".format(datetime.date.today().year - SURNAME_YEARS)
-    out = {}
+    out, scoped = {}, {}
     for r in rows:
         r = dict(zip(("question_id", "kind", "date", "title", "asker", "addressee", "url", "areas"), r))
         if not _on_ground(r["areas"]):
             continue
         qid = str(r["question_id"] or "")
         m = next((per[p] for p in per if qid.startswith(p)), whole)
+        scope = SCOPED.get(cc) and SCOPED[cc](qid)
+        if scope:
+            if scope not in scoped:
+                scoped[scope] = Matcher([(k, n) for k, n, _c in members if str(k).startswith(scope)],
+                                        surname_only=cc in SURNAME_ONLY)
+            m = scoped[scope]
         recent = (r["date"] or "")[:10] >= since
         for name in askers(r["asker"], cc):
             got = m.match(name, surname=recent)

@@ -275,7 +275,10 @@ def parse_vic(paragraphs):
             if VIC_TELLER_BIT.match(q):
                 continue
             if (VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q)
-                    or (side and VIC_RESULT_ANY.search(q))):
+                    or (side and VIC_RESULT_ANY.search(q))
+                    # 'The Speaker announced that, as ... she casts her vote
+                    # with the ayes.' (2014, a tied House): no name starts so.
+                    or (side and re.match(r"The (?:Speaker|Deputy Speaker|Chair|Acting Speaker|President)\b", q))):
                 if VIC_RESULT.match(q) or VIC_RESULT_ANY.search(q):
                     d["result"] = q
                 break
@@ -340,7 +343,8 @@ SA_HONORIFIC = r"(?:The Hon\.?|Hon\.?|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss|Mx|Prof\.?)"
 SA_NAME_START = re.compile(r"^" + SA_HONORIFIC + r"\s|^[A-Z]\s[A-Z][a-z’']")
 # Two names on one line: split before an honorific, or before 'S Andrews'
 # (a member printed with an initial and no title) after a surname.
-SA_SPLIT = re.compile(r"\s+(?=(?:The Hon\.?|Hon\.?|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss|Mx|Prof\.?)\s)"
+# 'Hon. Dr S E Close' (2022) is one name: no split between 'Hon.' and a title.
+SA_SPLIT = re.compile(r"(?<!Hon\.)(?<!Hon)\s+(?=(?:The Hon\.?|Hon\.?|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss|Mx|Prof\.?)\s)"
                       r"|(?<=[a-z’'\)])(?<!Hon)\s+(?=[A-Z]\s[A-Z][a-z’'])")
 SA_ITEM = re.compile(r"^(\d{1,3})\s+([A-Z][^\n]{3,170})$")      # the Assembly's '3 Births ... Bill'
 SA_LC_ITEM = re.compile(r"^(\d{1,3})\.\s")                       # the Council's ' 27.  On the Order ...'

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Spain's regional parliaments' speeches on the Mac Mini (jobs/esr-chamber-backfill.sh): every
+     Saturday at 11:00 London, after the Spain weekly (08:30, about an hour). The weekly gives the
+     regional Diarios five minutes, and on 19 December 2026 that reached nine of its 23 readers: this
+     reads every reader (plenaries and committees) with up to 40 new Diarios each, for 70 minutes at
+     most, then publishes. A week with nothing new is a few list pages. Like every *-backfill it
+     yields the lock to any scheduled job waiting (src/drain.py). Mac Mini only: no GitHub workflow,
+     no mini-check gate.
+     Install: cp to ~/Library/LaunchAgents, then
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/net.citizengo.parlmonitor.esr-chamber-backfill.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>net.citizengo.parlmonitor.esr-chamber-backfill</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/christopherjoyce/runner/parl-monitor/tools/mini_run.sh</string>
+    <string>esr-chamber-backfill</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>ESRC_DOCS</key>
+    <string>40</string>
+    <key>ESRC_SECONDS</key>
+    <string>4200</string>
+    <key>JOB_TIMEOUT</key>
+    <string>5400</string>
+  </dict>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>11</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key>
+  <string>/Users/christopherjoyce/runner/logs/esr-chamber-backfill.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/christopherjoyce/runner/logs/esr-chamber-backfill.log</string>
+</dict>
+</plist>

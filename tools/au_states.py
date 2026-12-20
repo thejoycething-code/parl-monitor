@@ -1644,7 +1644,7 @@ def parse_vic_papers(data, since):
 # one name ('Mr Smith (Kew)', 'Mr Smith (Warrandyte)') were stored as one
 # vote. A history read reads again the days read before then whose lists do
 # not add up to the Clerk's counts.
-VIC_ELECTORATE_PARSER = "2026-12-19"
+VIC_ELECTORATE_PARSER = "2026-12-21"  # 20 Dec: the Speaker's casting note ends a list
 
 
 def _vic_drop_merged(conn, date, chamber, divs):
@@ -1851,7 +1851,7 @@ def sa_files(listing, since):
 # Until 18 December 2026 the Assembly's lists printed after the result
 # ('So it was resolved ...' then 'Ayes, 23 Noes, 21') were not read: a history
 # read reads again the days read before then with a division but no names.
-SA_RESULT_FIRST_PARSER = "2026-12-19"
+SA_RESULT_FIRST_PARSER = "2026-12-21"  # 20 Dec: "Hon. Dr S E Close" kept whole
 
 
 def pull_sa_votes(conn, client, today, tax, budget):

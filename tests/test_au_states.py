@@ -562,6 +562,14 @@ class VotesParserTests(unittest.TestCase):
         d = V.parse_tas(body)[0]
         self.assertEqual((d["ayes"], d["noes"], d["votes"]), (2, 1, []))
 
+    def test_victoria_speakers_casting_note_ends_the_list(self):
+        paras = ["The House divided (the Speaker, Mrs Fyffe, in the Chair) —", "Ayes 2", "Mr Angus; Ms Asher",
+                 "Noes 2", "Ms Allan; Mr Andrews",
+                 "The Speaker announced that, as the program is long established, she casts her vote with the ayes.",
+                 "Question agreed to."]
+        d = V.parse_vic(paras)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Ms Allan", "Mr Andrews"])
+
     def test_victoria_votes_and_proceedings(self):
         divs = V.parse_vic(V.docx_paragraphs(fixture_bytes("vic_vp199.docx")))
         self.assertEqual(len(divs), 2)
@@ -613,6 +621,12 @@ class VotesParserTests(unittest.TestCase):
         d = V.parse_sa(text)[0]
         self.assertEqual(sum(v == "aye" for _n, v, _t in d["votes"]), 2)
         self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 1)
+
+    def test_south_australia_hon_dr_is_one_name(self):
+        text = ("House divided (No. 4):\nAyes, 1 Noes, 2\nMr Basham Hon. Dr S E Close\nHon. N F Cook\n"
+                "So it passed in the negative.")
+        d = V.parse_sa(text)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Hon. Dr S E Close", "Hon. N F Cook"])
 
     def test_south_australia_two_columns(self):
         divs = V.parse_sa(pdf_text(fixture_bytes("sa_votes_011.pdf")))

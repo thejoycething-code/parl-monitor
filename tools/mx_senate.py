@@ -55,6 +55,7 @@ import html
 import json
 import os
 import re
+import sqlite3
 import ssl
 import sys
 import urllib.request
@@ -269,8 +270,31 @@ def store_proposiciones(conn, leg, session, date, page, today):
     return len(props), stored
 
 
+# VOTED ON FIRST READING (20 December 2026): the Senate often dispenses with
+# a dictamen's second reading and votes it the day it is first read. SIL then
+# keeps the heading "Dictamen de primera lectura / Declaratoria de
+# publicidad" but its last trámite is the outcome ("Túrnese al Ejecutivo
+# Federal", "Túrnese a la Cámara de Diputados", "Publíquese ..."): 28 such in
+# 95 LXVI sessions, none asked before. A ratification of an appointment or a
+# minuta that was settled on the floor is asked too.
+FINAL_TRAMITES = ("turnese al ejecutivo", "turnese a la camara", "turnese a los congresos",
+                  "publiquese", "se devuelve", "comuniquese", "toma de protesta")
+ALSO_VOTED = ("ratificacion de nombramiento", "minuta")
+
+
 def may_have_roll_call(item):
-    """A dictamen that was taken up: the only asuntos that can carry a roll call."""
+    """An asunto settled on the floor: the only asuntos that can carry a roll call."""
+    head = fold(item["heading"]).lower()
+    last = fold(item["tramite"]).lower()
+    if head.startswith(ALSO_VOTED) or (head.startswith("dictamen") and "primera lectura" in head):
+        return last.startswith(FINAL_TRAMITES)
+    if not head.startswith("dictamen"):
+        return False
+    return not last.startswith("no se abord") and not last.startswith("se turno")
+
+
+def asked_before_20_december(item):
+    """The rule above as it stood until 20 December 2026 (what earlier runs asked)."""
     head = fold(item["heading"]).lower()
     if not head.startswith("dictamen") or "primera lectura" in head:
         return False
@@ -295,6 +319,8 @@ def settled_without_roll_call(leg, item):
     roll call (the measured rule above), so its vote page is not asked."""
     if leg not in SKIP_TESTED_LEGISLATURES or item.get("intervenciones") is not None:
         return False
+    if not asked_before_20_december(item):
+        return False                    # measured on second-reading dictámenes only
     return fold(item["tramite"]).lower().startswith(SKIP_LAST_TRAMITES)
 
 
@@ -540,6 +566,38 @@ def store_vote(conn, leg, session, date, item, detalle, tramite, rows, today, no
     return key
 
 
+def ask_item(run, leg, session, date, item):
+    """One asunto's vote page and roll-call lists: (stored, held back)."""
+    stored = held = 0
+    a = item["asunto"]
+    try:
+        detalle = parse_detalle(run.get(detalle_url(a), "sil-detalle-{0}".format(a)))
+    except FetchError as exc:
+        run.gap("Senate asunto {0} ({1}): vote detail unreadable: {2}".format(a, date, str(exc)[:100]))
+        return 0, 0
+    for tramite in detalle["tramites"]:
+        try:
+            rows = parse_lista(run.get(lista_url(a, tramite), "sil-lista-{0}-{1}".format(a, tramite)))
+        except FetchError as exc:
+            run.gap("Senate vote {0}/{1} ({2}): list unreadable: {3}".format(
+                a, tramite, date, str(exc)[:100]))
+            continue
+        bad = check(detalle, rows)
+        note = None
+        if bad and one_unknown(detalle, rows):
+            note = partial_note(bad)
+            run.log("  mx-senate: vote {0}/{1} ({2}) stored with one senator unknown: {3}".format(
+                a, tramite, date, bad))
+        elif bad:
+            held += 1
+            run.gap("Senate vote {0}/{1} ({2}) not stored: {3}".format(a, tramite, date, bad))
+            continue
+        if not run.dry_run:
+            store_vote(run.conn, leg, session, date, item, detalle, tramite, rows, run.today, note)
+        stored += 1
+    return stored, held
+
+
 def read_session(run, leg, session, date):
     """Every dictamen of one session asked for its roll call. True when read to the end."""
     try:
@@ -562,33 +620,9 @@ def read_session(run, leg, session, date):
             run.stopped = True
             break
         asked += 1
-        a = item["asunto"]
-        try:
-            detalle = parse_detalle(run.get(detalle_url(a), "sil-detalle-{0}".format(a)))
-        except FetchError as exc:
-            run.gap("Senate asunto {0} ({1}): vote detail unreadable: {2}".format(a, date, str(exc)[:100]))
-            continue
-        for tramite in detalle["tramites"]:
-            try:
-                rows = parse_lista(run.get(lista_url(a, tramite), "sil-lista-{0}-{1}".format(a, tramite)))
-            except FetchError as exc:
-                run.gap("Senate vote {0}/{1} ({2}): list unreadable: {3}".format(
-                    a, tramite, date, str(exc)[:100]))
-                continue
-            bad = check(detalle, rows)
-            note = None
-            if bad and one_unknown(detalle, rows):
-                note = partial_note(bad)
-                run.log("  mx-senate: vote {0}/{1} ({2}) stored with one senator unknown: {3}".format(
-                    a, tramite, date, bad))
-            elif bad:
-                held += 1
-                run.gap("Senate vote {0}/{1} ({2}) not stored: {3}".format(a, tramite, date, bad))
-                continue
-            if not run.dry_run:
-                store_vote(run.conn, leg, session, date, item, detalle, tramite, rows, run.today,
-                           note)
-            stored += 1
+        got, bad = ask_item(run, leg, session, date, item)
+        stored += got
+        held += bad
     run.asked += asked
     run.votes += stored
     done = not run.stopped
@@ -668,10 +702,79 @@ def read_all(run, legislatures):
         else:
             later.append((leg, rechecks))
         read_sessions(run, leg, unread)
+    if not run.stopped:
+        ask_owed(run, legislatures)
     for leg, rechecks in later:
         if run.stopped:
             break
         read_sessions(run, leg, rechecks)
+
+
+# ASUNTOS OWED A LOOK (20 December 2026): the sessions read before the
+# first-reading rule (may_have_roll_call) are not read again; --replay-raw
+# finds, in their archived pages, the asuntos the rule now asks and notes each
+# in mx_record_reads ('sen-ask/<legislature>/<asunto>', status 'owed', the
+# session's details in version). Every run asks them after the unread
+# sessions, newest first, within its clock.
+ASK_DOC = "sen-ask/{0}/{1}"
+
+
+def queue_owed(conn, leg, session, date, page, today):
+    """Note the asuntos of an archived session page owed a look: count noted."""
+    noted = 0
+    for item in parse_asuntos(page):
+        if (not may_have_roll_call(item) or asked_before_20_december(item)
+                or settled_without_roll_call(leg, item)):
+            continue
+        doc = ASK_DOC.format(leg, item["asunto"])
+        if conn.execute("SELECT 1 FROM mx_record_reads WHERE doc_id = ?", (doc,)).fetchone():
+            continue
+        if conn.execute("SELECT 1 FROM mx_sen_divisions WHERE asunto = ?", (item["asunto"],)).fetchone():
+            continue
+        cs.mark_read(conn, "mx", doc, FEED, date, json.dumps(
+            {"session": session, "heading": item["heading"], "title": item["title"],
+             "tramite": item["tramite"]}, ensure_ascii=False), 0, 0, 0, today, status="owed")
+        noted += 1
+    return noted
+
+
+def ask_owed(run, legislatures):
+    if run.conn is None:
+        return
+    try:
+        rows = owed_rows(run.conn)
+    except sqlite3.OperationalError:
+        return                          # no mx_record_reads yet: nothing noted
+    _ask_rows(run, legislatures, rows)
+
+
+def owed_rows(conn):
+    return conn.execute("SELECT doc_id, date, version FROM mx_record_reads WHERE feed = ? "
+                            "AND status = 'owed' AND doc_id LIKE 'sen-ask/%' ORDER BY date DESC",
+                            (FEED,)).fetchall()
+
+
+def _ask_rows(run, legislatures, rows):
+    for doc, date, version in rows:
+        leg, asunto = (int(x) for x in doc.split("/")[1:3])
+        if leg not in legislatures:
+            continue
+        if run.budget.exhausted():
+            run.stopped = True
+        if run.stopped:
+            break
+        info = json.loads(version)
+        item = {"asunto": asunto, "heading": info["heading"], "title": info["title"],
+                "tramite": info["tramite"]}
+        got, held = ask_item(run, leg, info["session"], date, item)
+        run.asked += 1
+        run.votes += got
+        if not run.dry_run and not run.stopped:
+            run.conn.execute("UPDATE mx_record_reads SET status = ?, matched = ?, read_on = ? "
+                             "WHERE doc_id = ?", ("short" if held else "asked", got, run.today, doc))
+            run.conn.commit()
+        run.log("  mx-senate: owed asunto {0} ({1}, {2}): {3} roll call(s) stored".format(
+            asunto, date, info["heading"][:40], got))
 
 
 def replay_raw(conn, raw_dir, today, log=print):
@@ -683,7 +786,7 @@ def replay_raw(conn, raw_dir, today, log=print):
         m = re.search(r"sil-sesion-(\d+)-(\d+)\.json\.gz$", path)
         if m:
             pages[(int(m.group(1)), int(m.group(2)))] = path      # sorted: the latest folder wins
-    sessions = seen = stored = undated = 0
+    sessions = seen = stored = undated = owed_n = 0
     for (leg, session), path in sorted(pages.items()):
         row = conn.execute("SELECT date FROM mx_sen_reads WHERE session_key = ?",
                            ("sen-{0}-{1}".format(leg, session),)).fetchone()
@@ -691,13 +794,16 @@ def replay_raw(conn, raw_dir, today, log=print):
             undated += 1
             continue
         with gzip.open(path) as fh:
-            got = store_proposiciones(conn, leg, session, row[0], decode(fh.read()), today)
+            page = decode(fh.read())
+        got = store_proposiciones(conn, leg, session, row[0], page, today)
+        owed_n += queue_owed(conn, leg, session, row[0], page, today)
         sessions += 1
         seen += got[0]
         stored += got[1]
     conn.commit()
     log("mx-senate: replayed {0} session page(s) ({1} with no read date): {2} proposición(es), "
-        "{3} on our ground stored".format(sessions, undated, seen, stored))
+        "{3} on our ground stored; {4} asunto(s) noted as owed a roll-call look".format(
+            sessions, undated, seen, stored, owed_n))
     return sessions, seen, stored
 
 

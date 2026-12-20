@@ -7531,6 +7531,21 @@
       "published_utc": "2026-12-19T19:25:54Z",
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
+    "2026-12-20": {
+      "bytes": 1061364,
+      "feeds": [
+        "sk-agenda",
+        "sk-govdocs",
+        "sk-parlamentsr-export",
+        "sk-petitions",
+        "sk-rollcalls",
+        "sk-slovlex"
+      ],
+      "files": 161,
+      "published_by": "local",
+      "published_utc": "2026-12-20T00:17:31Z",
+      "sha256": "88cc5a37a414cdced4c10d4f6e4845d4718e282a1640fac39a363e5e06c564c1"
+    },
     "captions": {
       "bytes": 2236753,
       "feeds": [

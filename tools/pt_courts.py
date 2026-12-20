@@ -94,6 +94,32 @@ def url_of(year, number):
     return "{0}{1:04d}{2:04d}.html".format(BASE, int(year), int(number))
 
 
+def fix_year(date, year):
+    """The court's index misprints some years (0204, 0205, 2027, 2925, 3035
+    for rulings numbered in 2024 and 2025). A ruling is dated in the year it is
+    numbered in, or in early January of the next, so a printed year more than
+    one off the ruling's own takes the ruling's year."""
+    printed = int(date[:4])
+    if printed in (year, year + 1):
+        return date
+    return "{0:04d}{1}".format(year, date[4:])
+
+
+def repair_years(conn):
+    """Correct rulings stored with a misprinted year (fix_year) before it
+    existed. The ruling key carries the ruling's own year."""
+    n = 0
+    for k, date in conn.execute("SELECT ruling_key, date FROM pt_rulings WHERE date IS NOT NULL "
+                                "AND length(date)=10").fetchall():
+        good = fix_year(date, int(k.split("/")[0]))
+        if good != date:
+            conn.execute("UPDATE pt_rulings SET date=? WHERE ruling_key=?", (good, k))
+            n += 1
+    if n:
+        conn.commit()
+    return n
+
+
 def parse_list(page_html):
     """[{year, number, process, formation, especie, date, relator}] from the
     landing page or a hundred-index page: the link's own title carries every
@@ -111,7 +137,8 @@ def parse_list(page_html):
         if m:
             row.update(process=m.group(3).strip() or None, formation=m.group(4).strip(),
                        especie=m.group(5).strip(),
-                       date="{0}-{1}-{2}".format(m.group(8), m.group(7), m.group(6)),
+                       date=fix_year("{0}-{1}-{2}".format(m.group(8), m.group(7), m.group(6)),
+                                     int(year)),
                        relator=re.sub(r"\s+", " ", m.group(9)).strip())
         out.append(row)
     return out
@@ -157,7 +184,8 @@ def register(conn, entry, tax, today):
     """Store a listed acórdão without its text (or refresh its listing data)."""
     k = key(entry["year"], entry["number"])
     if conn.execute("SELECT 1 FROM pt_rulings WHERE ruling_key=?", (k,)).fetchone():
-        conn.execute("UPDATE pt_rulings SET last_seen=? WHERE ruling_key=?", (today, k))
+        conn.execute("UPDATE pt_rulings SET last_seen=?, date=COALESCE(?, date) "
+                     "WHERE ruling_key=?", (today, entry["date"], k))
         return False
     courts.upsert(conn, CC, {
         "ruling_key": k, "court": COURT, "kind": "ruling",
@@ -329,6 +357,9 @@ def main(argv=None):
     today = datetime.date.today().isoformat()
     tax = courts.load_taxonomy(CC)
     conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
+    fixed = repair_years(conn)
+    if fixed:
+        print("pt-courts: {0} misprinted year(s) corrected.".format(fixed))
     if args.reclassify:
         print("pt-courts: {0} ruling(s) reclassified".format(courts.reclassify(conn, CC, tax)))
         return 0

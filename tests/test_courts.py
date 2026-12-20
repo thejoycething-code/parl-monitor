@@ -301,6 +301,19 @@ class PortugalTests(unittest.TestCase):
         self.assertTrue(self.mod.readable("2ª Secção"))
         self.assertTrue(self.mod.readable("Plenário"))
 
+    def test_misprinted_years_take_the_rulings_year(self):
+        f = self.mod.fix_year
+        self.assertEqual(f("0204-12-11", 2024), "2024-12-11")
+        self.assertEqual(f("3035-02-20", 2025), "2025-02-20")
+        self.assertEqual(f("2027-07-30", 2025), "2025-07-30")
+        self.assertEqual(f("2026-01-05", 2025), "2026-01-05")     # early January: kept
+        conn = store()
+        conn.execute("INSERT INTO pt_rulings (ruling_key, court, kind, date, first_seen, last_seen) "
+                     "VALUES ('2025/163', 'TC', 'ruling', '3035-02-20', ?, ?)", (TODAY, TODAY))
+        self.assertEqual(self.mod.repair_years(conn), 1)
+        self.assertEqual(conn.execute("SELECT date FROM pt_rulings").fetchone()[0], "2025-02-20")
+        self.assertEqual(self.mod.repair_years(conn), 0)
+
     def test_euthanasia_ruling_parts(self):
         opening, disp = self.mod.parts(self.mod.page_text(read("pt_acordao_2023_5.html")))
         self.assertTrue(opening.startswith("ACÓRDÃO Nº 5/2023"))

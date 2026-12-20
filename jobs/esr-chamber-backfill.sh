@@ -2,7 +2,9 @@
 # Spain's regional parliaments' plenary speeches on our ground (tools/esr_chamber.py), BY HAND on
 # the Mac Mini (11 December 2026): every Diario of the current legislatures the readers reach.
 # Several hours: about two hundred PDFs and Canarias' 50 MB JSON, one request at a time.
-# The Spain weekly reads what is new every week after this (jobs/es-weekly.sh).
+# The Spain weekly reads what is new every week after this (jobs/es-weekly.sh), but in five minutes;
+# so this also runs every Saturday at 11:00 London with no ESRC_ONLY: every weekly reader, plenaries and
+# committees, up to 40 Diarios each (ops/launchd/net.citizengo.parlmonitor.esr-chamber-backfill.plist).
 #
 #   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh esr-chamber-backfill \
 #     >> ~/runner/logs/esr-chamber-backfill.log 2>&1 &
