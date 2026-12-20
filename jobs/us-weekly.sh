@@ -340,6 +340,11 @@ python3 tools/us_states_legiscan.py --budget-seconds "$LEGISCAN_BUDGET" | tee "$
 # day and tally; a few requests a week. Never the run's.
 python3 tools/us_states_ks_votes.py | tee "$LOG/us-states-ks-votes.log" \
   || echo "  [gap] some Kansas roll calls were not matched to a vote page; their totals stand"
+# Wyoming's names again from the Legislature (tools/us_states_wy_votes.py):
+# Open States splits "Larsen, Lloyd" into two voters, so its lists overrun the
+# tally. After the Open States step, which rewrites them each week.
+python3 tools/us_states_wy_votes.py | tee "$LOG/us-states-wy-votes.log" \
+  || echo "  [gap] some Wyoming roll calls were not re-read; they stay held"
 # Other official routes (13 October 2026; Christopher: "Where states block
 # find other routes", and LegiScan dropped the same day: "Legiscan needs an
 # API for each state so look for other methods"). tools/us_states_routes.py:

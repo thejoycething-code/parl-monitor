@@ -32,6 +32,10 @@ rc=0
 r=0
 python3 tools/us_states_ks_votes.py || r=$?
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
+# Wyoming's roll calls whose names overran the tally (tools/us_states_wy_votes.py).
+r=0
+python3 tools/us_states_wy_votes.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
 python3 tools/us_states_texts.py --docs --budget-seconds "$BUDGET" || rc=1
 # Texts the cloud read for the states that refuse the Mini (Nevada, North
 # Carolina, Tennessee; tools/us_states_cloud_texts.py), before reading the rest.
