@@ -1329,8 +1329,8 @@ Each names its channel on its own website and streams its sittings there; one si
   Glarus, where the times are the archive's own.
 - Looked at and not built: Salzburg (the playlist is members' portraits of 2022; its plenary archive stops in 2022), Kärnten (the
   player's feed refuses a request without a Referer, which we don't fake), Steiermark (403), Burgenland (live only), Navarra
-  and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Solothurn (live only), Graubünden (sessions
-  recorded since August 2026 on ris.gr.ch, marked by item only; would need hearing a whole session).
+  and Basel-Landschaft's own site (403), Piemonte and Ticino (no answer), Solothurn (live only). Graubünden was
+  built on 20 December 2026 (below).
 - The Câmara (Brazil) was read since 15 December in a way that took the chair's first handover and lost the second: "a palavra à
   deputada Soraia Santos. Antes da deputada Soraia Santos proferir seu parecer, solicito ... Deputada Soraia com a palavra".
   The clip was the chair's 24 seconds. A second handover to the same member within a minute is now where they start.
@@ -1347,3 +1347,27 @@ One sitting each was read for the chair's handover, and the sittings picked out 
 - Amapá, Campeche and Colima put no date in a title: the video's own date is used.
 - Looked at and not built: Roraima, Durango, Morelos, Nayarit and Tabasco (the chair's handovers can't be read from the captions),
   Zacatecas (two handovers in a four-hour sitting, every title "Sesión Ordinaria"), Rio de Janeiro (digests only).
+
+## Graubünden, Hawaii's Senate committees, and titles in other languages (20 December 2026)
+
+- **Graubünden** (src/gr_video.py; "clip Sandra Maissen in the Grosser Rat Graubünden on 8 December 2026"). ris.gr.ch's
+  video pages read the RIS app's own public API (execute-api.eu-central-1.amazonaws.com/prod): `sessions?name__like=WP_08.12.2026_%`
+  gives the half-days, `session/<id>/marks` the minute-takers' (Verbalix) record of every speaker with the moment they were
+  given the floor, and `livestreams?sessionId=<id>` the day's HLS recordings on CloudFront, one per channel ("o-ton" is the
+  room; the others are interpreters). A turn runs from the member's mark to the next mark, timed against the recording's
+  start. Nothing is heard on the Mini, and a member's full name comes with each mark. An afternoon session has no recording
+  of its own; the morning's runs on through it. Two members can share a surname (Sandra and Carmelia Maissen): a surname
+  alone is cut and flagged. Video since August 2026; before that the minutes only (cdws-staka-gr.gr.ch).
+- **Hawaii's Senate committees** (YouTube): the chair invites ("Senator Lee, would you like to ...?") and the senator's
+  turn runs to the next speaker change (">>"). Floor sessions are read as before; bare calls on the floor ("Senator Kanuha.
+  >> Thank you") are still missed.
+- A member's title in the language of the request is dropped before the name ("clip deputada Fátima Canuto",
+  "clip diputado ...", "clip députée ..."): Alagoas's request on 20 December was refused as "Whose speech?".
+- **Roraima, Durango, Morelos, Nayarit and Tabasco** (their own YouTube channels): YouTube's captions missed their chairs'
+  handovers on 16 December, so a requested sitting is now heard on the Mini first (HEAR_ON_REQUEST), as Alagoas's and
+  Goiás's are, and read for the chair's handover ("tiene el uso de la voz", "com a palavra"). Zacatecas is still left out (two
+  handovers in a four-hour sitting).
+- Retried once: Piemonte (cr.piemonte.it) and Ticino (ti.ch) still time out from here. RSI's full Ticino sittings stop in 2019;
+  it carries them live only now. Illinois has no archive; Ohio has been read through the US route since 10 December.
+- Test clips cut: Georgia's Senate committees (Kenya Wicks, Joint Study Committee on foster care, 17 November: 1:10) and
+  Alagoas (Gabi Gonçalves, 18 December, from the chair's "Com a palavra deputada Gabi Gonçalves"; 1:14).

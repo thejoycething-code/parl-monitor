@@ -1197,6 +1197,23 @@ ch-gl:
     2026). Fair dealing, as for Zürich and Bern (Chris, 7 December 2026):
     requested clips only, credited.
 
+ch-gr:
+  # 20 December 2026: the RIS's own video (src/gr_video.py): whole days on HLS, each speaker by the minute-takers' marks.
+  name: Grosser Rat des Kantons Graubünden
+  status: manual
+  route: attached-file
+  basis: fair-dealing
+  logo: true
+  credit: "Grosser Rat des Kantons Graubünden"
+  post_credit: "Video: Grosser Rat des Kantons Graubünden"
+  retention_days: 30
+  language: de
+  source: "Video (ris.gr.ch)"
+  terms: >-
+    No reuse terms for its video found on the RIS's own pages (20 December
+    2026). Fair dealing, as for Zürich, Bern and Zug (Chris, 7 December 2026):
+    requested clips only, credited.
+
 ch-zg:
   # 16 December 2026: the canton's own player (src/zg_video.py): whole half-days with German subtitles.
   name: Kantonsrat des Kantons Zug
@@ -5382,6 +5399,86 @@ mx-tla:
     2026 (fair dealing, requested clips only). Credit the parliament.
   credit: "Congreso del Estado de Tlaxcala"
   post_credit: "Video: Congreso del Estado de Tlaxcala (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+br-rr:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Roraima (its own YouTube channel, UCRdhKdx8sCyx6KTwGmMb78g)"
+  fetch: youtube
+  channel: UCRdhKdx8sCyx6KTwGmMb78g
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Roraima"
+  post_credit: "Video: Assembleia Legislativa de Roraima (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+mx-dur:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Durango (its own YouTube channel, UCBg9jumHVM-LYnNrpHCQMNA)"
+  fetch: youtube
+  channel: UCBg9jumHVM-LYnNrpHCQMNA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Durango"
+  post_credit: "Video: Congreso del Estado de Durango (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-mor:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Morelos (its own YouTube channel, UCPJUARLkGDwWu95UeQzl44w)"
+  fetch: youtube
+  channel: UCPJUARLkGDwWu95UeQzl44w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Morelos"
+  post_credit: "Video: Congreso del Estado de Morelos (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-nay:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Nayarit (its own YouTube channel, UCVIBHtnSmS7xgenf2fw5bRQ)"
+  fetch: youtube
+  channel: UCVIBHtnSmS7xgenf2fw5bRQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Nayarit"
+  post_credit: "Video: Congreso del Estado de Nayarit (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-tab:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Tabasco (its own YouTube channel, UC-ZYlVOcES9bFvJdu9ZSQgw)"
+  fetch: youtube
+  channel: UC-ZYlVOcES9bFvJdu9ZSQgw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Tabasco"
+  post_credit: "Video: Congreso del Estado de Tabasco (YouTube)"
   logo: true
   retention_days: 30
   language: es

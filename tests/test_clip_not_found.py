@@ -130,3 +130,12 @@ class HeardAt(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TitlesInOtherLanguages(unittest.TestCase):      # 20 December 2026: "clip deputada X ..." asked nobody
+    def test_a_title_before_the_name_is_dropped(self):
+        for text, name in (("clip deputada Fátima Canuto na Assembleia Legislativa de Alagoas on 18 December 2026", "Fátima Canuto"),
+                           ("clip diputado Germán Martínez on 16 December, Argentina", "Germán Martínez"),
+                           ("clip députée Sophie Michaud Gigon au Grand Conseil", "Sophie Michaud Gigon"),
+                           ("clip of Cecilia Moreau, Argentina", "Cecilia Moreau")):
+            self.assertEqual(name, fc._asked_name(text))

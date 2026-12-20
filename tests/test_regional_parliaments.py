@@ -176,6 +176,25 @@ class AddedEighthDecember(unittest.TestCase):
         self.assertNotEqual("mx-gro", fc.named_country("clip Xavier Guerrero on 9 December, Mexico's Chamber of Deputies"))
         self.assertIn("br-go", yt.HEAR_ON_REQUEST)
 
+    STATES_20_DECEMBER = (            # heard on the Mini: YouTube's captions miss their chairs' handovers
+            ('br-rr', 'the Assembleia Legislativa de Roraima', 'AO VIVO - SESSÃO EXTRAORDINÁRIA - 17/12/2026', (12, 17), 'AO VIVO - SOLENIDADE DE DIPLOMAÇÃO 2026 - 15/12/2026'),
+            ('mx-dur', 'the Congreso del Estado de Durango', '🔴EnVivo Cuarta #SesiónOrdinaria del 14 de diciembre del 2026.', (12, 14), 'Comisión de Hacienda, 14 de diciembre del 2026'),
+            ('mx-mor', 'the Congreso del Estado de Morelos', 'Sesión Ordinaria | Salon de Plenos | 15/12/26', (12, 15), 'Comisión de Hacienda | 15/12/26'),
+            ('mx-nay', 'the Congreso del Estado de Nayarit', '🌐 SEGUNDA SESIÓN PÚBLICA - Jueves, 17 de diciembre de 2026', (12, 17), '🌐 COMISIÓN DE EDUCACIÓN Y CULTURA - Jueves, 17 de diciembre de 2026'),
+            ('mx-tab', 'the Congreso del Estado de Tabasco', '#EnVivo | Sesión Ordinaria | 12 de Diciembre de 2026 | LXV Legislatura Congreso de Tabasco', (12, 12), '#EnVivo | Sesión Solmne | 15 de Diciembre de 2026 | LXV Legislatura Congreso de Tabasco'),
+    )
+
+    def test_five_more_heard_on_the_mini(self):
+        import datetime as dt
+        import re
+        for cc, house, title, md, other in self.STATES_20_DECEMBER:
+            self.assertEqual(cc, fc.named_country("clip Ana Ruiz in %s on 1 December" % house), cc)
+            self.assertIn(cc, yt.HEAR_ON_REQUEST)
+            self.assertIn(cc, yt.READ_AS_LATAM)
+            self.assertTrue(re.search(yt.SITTING[cc], title, re.I), cc)
+            self.assertFalse(re.search(yt.SITTING[cc], other, re.I), cc)
+            self.assertTrue(yt.on_day([("a", title)], dt.date(2026, *md), cc), cc)
+
     STATES_16_DECEMBER = (
             ('br-ma', 'the Assembleia Legislativa do Maranhão', 'Sessão Plenária - 15/12/2026', (12, 15), 'Sessão Solene 10/12/2026'),
             ('br-al', 'the Assembleia Legislativa de Alagoas', 'SESSÃO ORDINÁRIA 15/12/2026', (12, 15), 'SESSÃO ESPECIAL 07/12/2026'),
