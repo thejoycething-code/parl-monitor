@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 319050447,
+      "bytes": 320489882,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7559,6 +7559,9 @@
         "be-rollcalls",
         "be-senators",
         "bills",
+        "bo-chamber",
+        "bo-questions",
+        "bo-rollcalls",
         "ch-agenda",
         "ch-cantons",
         "ch-chamber",
@@ -7662,11 +7665,11 @@
         "whatson",
         "wms"
       ],
-      "files": 17386,
-      "parts": 5,
+      "files": 17462,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-20T10:04:19Z",
-      "sha256": "4300b855db70f988573f2f171764621911db52532c8927772ecac16f6953623d"
+      "published_utc": "2026-12-20T11:05:51Z",
+      "sha256": "55e54fb7815053fd225714fd907d0c40327966eba12dc641121debe3dab0e0da"
     },
     "captions": {
       "bytes": 2236753,
