@@ -517,3 +517,22 @@ class TestVotedOnFirstReading(unittest.TestCase):
         # a stored vote is never noted again
         conn.execute("DELETE FROM mx_record_reads")
         self.assertEqual(s.queue_owed(conn, 61, 2723536, "2010-12-14", pg, "2026-12-20"), 0)
+
+
+class TestProposicionesByBodies(unittest.TestCase):
+    def test_group_and_committees(self):
+        self.assertEqual(s.by_body(["PAN"]), ("Grupo Parlamentario del PAN", "PAN"))
+        self.assertEqual(s.by_body(["Senado:", "Reforma Agraria", "Senado:", "Energía"]),
+                         ("Comisión de Reforma Agraria; Comisión de Energía", None))
+        self.assertEqual(s.by_body(["Sen. Ana Pérez (PAN)"]), (None, None))
+        self.assertEqual(s.by_body([]), (None, None))
+
+    def test_stored_with_the_group(self):
+        conn = sqlite3.connect(":memory:")
+        pg = ("<b>ASUNTOS</b><A name='7'></A>Proposición con punto de acuerdo</td>"
+              "<td class='simpletextmayor2'  style='text-align:justify'><br>" + ON_GROUND + "</td>"
+              "<font class='simpletextmayor'>Presentadora/Presentador:<br></font>\n"
+              "<font class='simpletextmayor2'>\n   PAN<br>   </font></td><A name='9'></A>x</td>")
+        s.store_proposiciones(conn, 66, 1, "2026-06-01", pg, "2026-12-20")
+        self.assertEqual(conn.execute("SELECT asker, party FROM mx_questions").fetchone(),
+                         ("Grupo Parlamentario del PAN", "PAN"))
