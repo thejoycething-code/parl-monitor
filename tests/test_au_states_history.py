@@ -476,6 +476,12 @@ class TasSittingsTests(unittest.TestCase):
         self.assertEqual(S.parse_tas_sittings(page), {"2017-09-14": "Thursday 14 September 2017",
                                                       "2017-09-20": "Wednesday 20 September 2017"})
 
+    def test_cell_with_no_closing_link_tag(self):
+        # The 2025 calendar from September on: '<a href="...">23</td>'.
+        page = ('<table><caption>September 2025</caption><tr><td class="Both"><a href="x?'
+                'IW_FIELD_ADVANCE_PHRASE=Tuesday 23 September 2025">23</td></tr></table>')
+        self.assertEqual(S.parse_tas_sittings(page), {"2025-09-23": "Tuesday 23 September 2025"})
+
     def test_links_alone_still_read(self):
         page = '<a href="x?IW_FIELD_ADVANCE_PHRASE=Thursday%2010%20September%202026">10</a>'
         self.assertEqual(S.parse_tas_sittings(page), {"2026-09-10": "Thursday 10 September 2026"})
