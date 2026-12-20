@@ -17,7 +17,7 @@ Group spells, as the source dates them: PSD (5 April 2002 to 9 March 2005); PSD 
 
 ## 5CA placement
 
-- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Assembleia da República): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-21; weak (automatic verdict, not signed off)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-06-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).

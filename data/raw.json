@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 5720948,
+      "bytes": 11658858,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7543,9 +7543,12 @@
         "au-states",
         "eu-rcv",
         "mx-senate",
+        "pt-agenda",
+        "pt-courts",
         "pt-govdocs",
         "pt-ministers",
         "pt-regional-agenda",
+        "pt-rollcalls",
         "sk-agenda",
         "sk-govdocs",
         "sk-parlamentsr-export",
@@ -7553,11 +7556,11 @@
         "sk-rollcalls",
         "sk-slovlex"
       ],
-      "files": 670,
-      "parts": 5,
+      "files": 675,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-20T01:09:41Z",
-      "sha256": "d7aa6f611a9f18bbbbb509f9dd7cbfc0d1944e17b03c952afcee821283c94027"
+      "published_utc": "2026-12-20T01:20:01Z",
+      "sha256": "e64ebcb6a85f2ad255072830d79916ee857cad1e0b324a6326057e69ed021e2b"
     },
     "captions": {
       "bytes": 2236753,
@@ -7566,10 +7569,10 @@
         "pt/"
       ],
       "files": 19,
-      "parts": 4,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-20T00:45:04Z",
-      "sha256": "45e4b26ec06950a09e1500c67111e200592f2e9d9f899d0c4618ddb41a91b1dc"
+      "published_utc": "2026-12-20T01:20:01Z",
+      "sha256": "46c5e2ab413862f58305cf0c25f624c8f480bb8928fc2c5536c285fedc94ae1d"
     },
     "eu-probe-2026-09-01": {
       "bytes": 15724967,
