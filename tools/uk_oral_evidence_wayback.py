@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Commons select committee questioning on our ground, 2010 to autumn 2013,
+"""Commons, joint and Lords select committee questioning on our ground, 2010 to autumn 2013,
 from Internet Archive copies of the published oral evidence (18 December
 2026, thread "Fill all remaining UK gaps").
 
@@ -53,12 +53,16 @@ from tools.uk_oral_evidence import norm, paragraphs, turns  # noqa: E402
 FEED = "uk-oral-evidence"
 CDX = "https://web.archive.org/cdx/search/cdx"
 RAW = "https://web.archive.org/web/{ts}id_/{url}"
-SESSIONS = ("cm200910", "cm201011", "cm201012", "cm201213", "cm201314")
+SESSIONS = tuple(h + y for h in ("cm", "jt", "ld") for y in ("200910", "201011", "201012", "201213", "201314"))
 THROTTLE_S = 3
 FLOOR, CEILING = "2010-01-01", "2013-12-31"
 # 2012-13 on: one page a session (yymmdd.htm); before that a session runs over
 # numbered pages (yymmdd01.htm, yymmdd02.htm ...), read and joined in order.
-_PAGE = re.compile(r"/pa/(cm20\d{4})/cmselect/(cm[a-z]+)/(\d+[ivx]*)/(\d{6})(\d{2})?\.htm$", re.I)
+# Joint committees (/pa/jt.../jtselect/) and Lords committees (/pa/ld.../ldselect/)
+# publish their evidence the same way (20 December 2026).
+_PAGE = re.compile(r"/pa/((?:cm|jt|ld)20\d{4})/((?:cm|jt|ld)select)/((?:cm|jt|ld)[a-z]+)/(\d+[ivx]*)/(\d{6})(\d{2})?\.htm$",
+                   re.I)
+_PAPER = {"cm": "HC", "jt": "HL/HC", "ld": "HL"}
 _DATE = re.compile(r"\bon\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+"
                    r"(\d{1,2})\s+([A-Z][a-z]+)\s+(20\d\d)")
 _MONTHS = {m: i + 1 for i, m in enumerate(
@@ -77,17 +81,17 @@ def parse_cdx(text):
         m = _PAGE.search(urllib.parse.urlsplit(url).path)
         if not m:
             continue
-        ymd = m.group(4)
+        ymd = m.group(5)
         try:
             guess = datetime.date(2000 + int(ymd[:2]), int(ymd[2:4]), int(ymd[4:])).isoformat()
         except ValueError:
             continue        # a report page such as /1110/111002.htm, not a dated session
         if not (FLOOR <= guess <= CEILING):
             continue
-        folder = re.sub(r"[ivx]+$", "", m.group(3).lower())
+        folder = re.sub(r"[ivx]+$", "", m.group(4).lower())
         if len(ymd) == len(folder) + 2 and ymd.startswith(folder):
             continue        # the report's own page numbering (/1110/111002.htm)
-        path = "/pa/{0}/cmselect/{1}/{2}/{3}.htm".format(*[g.lower() for g in m.groups()[:4]])
+        path = "/pa/{0}/{1}/{2}/{3}/{4}.htm".format(*[g.lower() for g in m.groups()[:5]])
         out.setdefault(path, (guess, []))[1].append((ts, url))
     return {k: (d, sorted(set(c), reverse=True)) for k, (d, c) in out.items()}
 
@@ -136,7 +140,10 @@ def parse_page(page):
         if i >= 0 and 0 < end - i < 4000 and "<td" in page[i:end].lower():   # the old two-column table
             marked = re.findall(r"<td[^>]*>(.*?)</td>", page[i:end], re.S | re.I)
             present = [re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in marked]
-            present = [x for x in present if x]
+            # joint committees print the chair above the table ("Dr Hywel Francis (Chairman)")
+            lead = page[i + len("Members present"):i + page[i:end].lower().find("<t", len("Members present"))]
+            lead = re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", lead))).strip()
+            present = ([lead] if re.search(r"[A-Za-z]{2}", lead) and len(lead.split()) <= 8 else []) + [x for x in present if x]
     for p in ([] if marked else paras):
         if p.startswith("Members present"):
             on = True
@@ -151,7 +158,7 @@ def parse_page(page):
             present.append(p)
     named = []
     for p in present:
-        chair = "(Chair)" in p or "(in the Chair)" in p or p.endswith(", in the Chair")
+        chair = bool(re.search(r"\((?:in the )?Chair(?:man|woman)?\)", p)) or p.endswith(", in the Chair")
         name = re.sub(r"\s*\([^()]*\)\s*$|,\s*in the Chair$", "", p).strip()
         if name and len(name.split()) <= 6:
             named.append((name, chair))
@@ -189,7 +196,7 @@ class Mnis(object):
     def __init__(self, conn, client):
         self.client = client
         self.known = {}
-        for mid, name in conn.execute("SELECT id, name FROM members WHERE house IS NULL OR house LIKE '%ommons%'"):
+        for mid, name in conn.execute("SELECT id, name FROM members"):
             if name:
                 self.known.setdefault(norm(name), mid)
 
@@ -229,7 +236,7 @@ def main(argv=None):
     if not listings:
         for s in SESSIONS:
             for host in ("publications.parliament.uk", "www.publications.parliament.uk"):
-                q = urllib.parse.urlencode([("url", "{0}/pa/{1}/cmselect/".format(host, s)),
+                q = urllib.parse.urlencode([("url", "{0}/pa/{1}/{2}select/".format(host, s, s[:2])),
                                             ("matchType", "prefix"), ("filter", "statuscode:200"),
                                             ("filter", r"original:.*/[0-9]{6}([0-9]{2})?\.htm$"),
                                             ("collapse", "urlkey"), ("fl", "timestamp,original")])
@@ -292,7 +299,7 @@ def main(argv=None):
         keys = keys_for(named)
         chair = next((n for n, c in named if c), None)
         hc = path.split("/")[-2]
-        label = "Committee: {0} -- HC {1}".format(committee or path.split("/")[4], hc)
+        label = "Committee: {0} -- {1} {2}".format(committee or path.split("/")[4], _PAPER[path.split("/")[2][:2]], hc)
         key = hashlib.sha1(path.encode()).hexdigest()[:10]
         n = t = 0
         for k, (who, words) in enumerate(turns(paras, set(keys)), 1):

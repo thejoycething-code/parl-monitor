@@ -94,6 +94,23 @@ class WaybackEvidenceTests(unittest.TestCase):
         self.assertEqual(sorted(parts), ["01", "02"])
         self.assertEqual(parts["01"][0][0], "20110101000000")
 
+    def test_joint_committee(self):
+        page = ('<html><title>House of Lords - House of Commons - Joint Committee on Human Rights - Minutes of Evidence'
+                '</title><body><TABLE><TR><TD><CENTER>Oral Evidence</CENTER>\n<P>\n<CENTER>Taken before the Joint '
+                'Committee on Human\nRights</CENTER>\n<P>\n<CENTER>on Tuesday 14 December 2010</CENTER>\n<P>\n'
+                '<CENTER>Members present</CENTER>\n<P>\n<BR>\n<P>\n<CENTER>\n<P>\nDr Hywel Francis (Chairman)\n'
+                '<TABLE WIDTH="60%">\n<TR><TD VALIGN=TOP>Lord Bowness</TD><TD VALIGN=TOP>Mr Dominic Raab\n</TD></TR>\n'
+                '<TR><TD VALIGN=TOP>Lord Dubs</TD><TD VALIGN=TOP></TD></TR>\n</TABLE>\n<P>\n</CENTER>\n<P>x<P>y<P>z'
+                '<P>w<P>v</body></html>')
+        committee, dated, named, _paras = t.parse_page(page)
+        self.assertEqual(dated, "2010-12-14")
+        self.assertIn("Human Rights", committee)
+        self.assertEqual(named, [("Dr Hywel Francis", True), ("Lord Bowness", False), ("Mr Dominic Raab", False),
+                                 ("Lord Dubs", False)])
+        cdx = ("20110715035907 http://www.publications.parliament.uk/pa/jt201011/jtselect/jtrights/123/10121401.htm\n"
+               "20110715035907 http://www.publications.parliament.uk/pa/jt201011/jtselect/jtrights/123/12302.htm\n")
+        self.assertEqual(list(t.parse_cdx(cdx)), ["/pa/jt201011/jtselect/jtrights/123/101214.htm"])
+
 
 if __name__ == "__main__":
     unittest.main()
