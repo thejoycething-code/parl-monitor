@@ -631,6 +631,13 @@ class VotesParserTests(unittest.TestCase):
         d = V.parse_vic(paras)[0]
         self.assertEqual((d["ayes"], d["noes"], d["votes"]), (4, 2, []))
 
+    def test_act_head_split_mid_word(self):
+        # 8 May 2014: 'Noes' drawn as 'Noe' + 's '.
+        self.assertEqual(V._act_join([(105.0, 130.3, "Ayes "), (130.3, 135.9, "8"), (303.5, 321.86, "Noe"),
+                                      (321.886, 328.97, "s "), (328.97, 334.5, "9")]),
+                         [(105.0, 130.3, "Ayes "), (130.3, 135.9, "8"), (303.5, 328.97, "Noes "),
+                          (328.97, 334.5, "9")])
+
     def test_south_australia_title_with_a_full_stop(self):
         text = ("House divided (No. 1):\nAyes, 3 Noes, 2\nS Andrews Mr Basham\nMr. Brown Mrs Hurn (Teller)\n"
                 "Mr Odenwalder (Teller)\nSo it was resolved in the affirmative.")

@@ -863,6 +863,18 @@ def _act_rank_split(ranks, ayes, noes=None, names=None):
     return list(found)[0] if len(found) == 1 else None
 
 
+def _act_join(frags):
+    """Fragments that touch mid-word joined: 'Noe' + 's ' (8 May 2014) is
+    'Noes ', so the head is found and placed."""
+    out = []
+    for x0, x1, t in frags:
+        if out and x0 - out[-1][1] < 0.5 and out[-1][2] and not out[-1][2][-1].isspace():
+            out[-1] = (out[-1][0], x1, out[-1][2] + t)
+        else:
+            out.append((x0, x1, t))
+    return out
+
+
 def parse_act(rows, pages=None):
     """Divisions from the ACT Hansard pages read with positions
     (src/prov_fetch.pdf_rows on act_vote_pages; `pages` their numbers, so a
@@ -871,6 +883,7 @@ def parse_act(rows, pages=None):
     for n, page in enumerate(rows):
         number = pages[n] if pages and n < len(pages) else n
         for _y, frags in page:
+            frags = _act_join(frags)
             text = re.sub(r"\s+", " ", " ".join(t for _a, _b, t in frags)).strip()
             if not text or ACT_SKIP.search(text):
                 continue
