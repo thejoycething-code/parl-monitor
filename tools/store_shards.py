@@ -38,6 +38,7 @@ does the network side.
 
 from __future__ import annotations
 
+import concurrent.futures
 import gzip
 import hashlib
 import json
@@ -54,6 +55,8 @@ COUNTRY_SHARDS = (
     "hu", "ie", "it", "mx", "mxs", "nic", "nl", "pa", "pe", "pl", "plr", "prov",
     "pt", "sk", "sv", "us", "uss", "uy", "ve",
 )
+# Shards export() writes at once (20 December 2026); 1 = one after another.
+EXPORT_WORKERS = int(os.environ.get("SHARD_EXPORT_WORKERS") or 3)
 # Groups: several prefixes publish as one shard.
 GROUPS = {
     "uk": ("uk", "sp", "sd", "ni", "cv", "dv"),   # the devolved legislatures ride with the UK
@@ -243,10 +246,7 @@ def export(db, out_dir, log=None, only=None):
         user_version = src.execute("PRAGMA user_version").fetchone()[0]
     finally:
         src.close()
-    paths = {}
-    for shard in sorted(layout):
-        if only is not None and shard not in only:
-            continue
+    def one(shard):
         path = os.path.join(out_dir, shard + ".db")
         _fresh(path)
         conn = sqlite3.connect(uri(path), uri=True, isolation_level=None)
@@ -281,10 +281,21 @@ def export(db, out_dir, log=None, only=None):
             conn.execute("DETACH DATABASE src")
         finally:
             conn.close()
-        paths[shard] = path
         if log:
             log("  shard {0}: {1} table(s), {2:.1f} MB".format(
                 shard, len(layout[shard]), os.path.getsize(path) / 1e6))
+        return path
+
+    # Shards are written side by side (20 December 2026): each is its own
+    # file and connection, and SQLite lets go of the GIL while it copies, so
+    # a Europe save's 19 shards (115 s one after another) share the cores.
+    todo = [sh for sh in sorted(layout) if only is None or sh in only]
+    workers = max(1, min(EXPORT_WORKERS, len(todo)))
+    if workers == 1:
+        return {sh: one(sh) for sh in todo}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = {sh: pool.submit(one, sh) for sh in todo}
+        paths = {sh: futures[sh].result() for sh in todo}
     return paths
 
 

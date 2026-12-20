@@ -310,5 +310,33 @@ class MirrorTests(unittest.TestCase):
         tok.assert_not_called()
 
 
+class GhTokenTests(unittest.TestCase):
+    def setUp(self):
+        self.addCleanup(db_state._GH_TOKEN.clear)
+        db_state._GH_TOKEN.clear()
+
+    def test_the_gh_token_is_asked_once(self):
+        done = mock.Mock(returncode=0, stdout="tok123\n")
+        with mock.patch.object(db_state, "have_gh", return_value=True), \
+                mock.patch.object(db_state.subprocess, "run", return_value=done) as run:
+            self.assertEqual(db_state.gh_token(), "tok123")
+            self.assertEqual(db_state.gh_token(), "tok123")
+        self.assertEqual(run.call_count, 1)
+
+    def test_no_gh_no_token(self):
+        with mock.patch.object(db_state, "have_gh", return_value=False):
+            self.assertIsNone(db_state.gh_token())
+
+    def test_a_shard_download_uses_the_gh_token(self):
+        asset = {"name": "x.gz", "size": 10, "url": "https://api.github.com/a/1",
+                 "browser_download_url": "https://github.com/x.gz"}
+        with mock.patch.object(db_state, "gh_token", return_value="tok123"), \
+                mock.patch.object(db_state, "parallel_download",
+                                  side_effect=lambda locate, *a, **k: locate() or True), \
+                mock.patch.object(db_state, "asset_location", return_value="u") as loc:
+            db_state._fetch_asset(asset, os.devnull, None)
+        loc.assert_called_with(asset, "tok123")
+
+
 if __name__ == "__main__":
     unittest.main()
