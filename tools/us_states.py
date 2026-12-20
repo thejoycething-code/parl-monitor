@@ -610,13 +610,19 @@ def store_vote(conn, b, v, today):
         "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(vote_id) DO UPDATE SET "
         "date=excluded.date, motion=excluded.motion, result=excluded.result, "
         "yes=excluded.yes, no=excluded.no, other=excluded.other, "
-        "url=COALESCE(excluded.url, uss_votes.url), positions=excluded.positions, "
-        "positions_ok=excluded.positions_ok, last_seen=excluded.last_seen",
+        "url=COALESCE(excluded.url, uss_votes.url), "
+        # A source with totals only (Kansas's KLISS history) never wipes the
+        # names a legislature's own roll-call page gave (tools/us_states_ks_votes.py).
+        "positions=CASE WHEN excluded.positions = 0 THEN uss_votes.positions ELSE excluded.positions END, "
+        "positions_ok=CASE WHEN excluded.positions = 0 AND COALESCE(uss_votes.positions, 0) > 0 "
+        "THEN uss_votes.positions_ok ELSE excluded.positions_ok END, last_seen=excluded.last_seen",
         (v["id"], b["id"], b["state"], b["session"], v["date"], v["motion"],
          uss.dumps(v["motion_classification"]), v["result"], v["chamber"],
          c.get("yes", 0), c.get("no", 0),
          sum(n for o, n in c.items() if o not in ("yes", "no")), v["url"],
          len(v["people"]), uss.positions_state(c, [p["option"] for p in v["people"]]), today, today))
+    if not v["people"]:
+        return
     conn.execute("DELETE FROM uss_vote_people WHERE vote_id=?", (v["id"],))
     for i, p in enumerate(v["people"]):
         conn.execute("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
