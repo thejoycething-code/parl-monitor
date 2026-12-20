@@ -23,13 +23,31 @@ def asked(text):
     return bool(ROOM.search(text or ""))
 
 
-def sitting(cc, day, get=_get):
-    """The day's committee meetings on the Canal -> [(mp4, seconds, title)], in the Canal's order."""
+BY_TEXT = True
+AS_ASKED = {"budget": "presupuesto", "finance": "hacienda", "treasury": "hacienda", "health": "salud",
+            "education": "educacion", "justice": "justicia", "constitutional": "constitucionales", "security": "seguridad",
+            "defence": "defensa", "defense": "defensa", "foreign": "exteriores", "energy": "energia", "women": "igualdad",
+            "permanent": "permanente", "standing": "permanente", "labour": "trabajo", "labor": "trabajo"}
+COMMON = {"comision", "comisiones", "committee", "reunion", "ordinaria", "sesion", "camara", "diputados", "chamber",
+          "deputies", "mexico", "mexican", "congress", "congreso", "parte", "december", "diciembre"}
+
+
+def _words(text):
+    from src import es_video as ev
+    ws = set(re.findall(r"[a-z]{5,}", ev.fold(text or "")))
+    return (ws | {AS_ASKED[w] for w in ws if w in AS_ASKED}) - COMMON
+
+
+def sitting(cc, day, get=_get, text=""):
+    """The day's committee meetings on the Canal -> [(mp4, seconds, title)], in the Canal's order; only those of the
+    committee the request names when it names one of them (20 December 2026)."""
     body = get(mxc.API + "/videos")
     items = json.loads(body.decode("utf-8") if isinstance(body, bytes) else body)
     got = [v for v in items if v.get("customCreatedAt") == day.isoformat()
            and re.search(r"\bcomisi[oó]n\b", v.get("title") or "", re.I) and v.get("allowDownload") is not False]
     got.sort(key=lambda v: v["id"])
+    named = [v for v in got if _words(text) & _words(v.get("title"))]
+    got = named or got
     return [(mxc.stream(v["id"]), mxc.seconds(v.get("duration")) or None, " ".join(v["title"].split())) for v in got]
 
 

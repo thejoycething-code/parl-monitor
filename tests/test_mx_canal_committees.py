@@ -60,4 +60,7 @@ class Request(unittest.TestCase):
         with self.assertRaises(heard.Queued):
             self.ask("clip Merilyn Gómez Pozos at Mexico's Chamber of Deputies budget committee on 15 December",
                      words=None, ask=lambda k, *a, **kw: asked.append(k) or (_ for _ in ()).throw(heard.Queued("q")))
-        self.assertEqual(3, len(asked))
+        self.assertEqual(["mx-com-3927"], asked)          # the budget committee, not the Comisión Permanente
+
+    def test_no_committee_named_hears_the_days_meetings(self):
+        self.assertEqual(3, len(mk.sitting("mx-com", DAY, get=get, text="at Mexico's committee")))
