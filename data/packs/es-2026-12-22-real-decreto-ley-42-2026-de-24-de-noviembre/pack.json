@@ -1,0 +1,49 @@
+{
+ "cc": "es",
+ "date": "2026-12-22",
+ "built": "2026-12-20",
+ "sample": false,
+ "subject": "15/130/000073",
+ "title": "Real Decreto -ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto B ásico del Empleado P úblico, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor. (B.O.E. núm. 293, de 25 de noviembre de 2026).",
+ "ids": [
+  "15/130/000073",
+  "agenda:pleno-13-1"
+ ],
+ "areas": [
+  2
+ ],
+ "chamber": null,
+ "bill_votes": [],
+ "decisive": [],
+ "topic_votes": [
+  "congreso-15-185-42",
+  "congreso-14-85-12",
+  "congreso-14-69-13",
+  "congreso-14-69-12",
+  "congreso-14-69-11",
+  "congreso-14-69-10"
+ ],
+ "own_votes": [],
+ "agenda": [
+  "pleno-13-1"
+ ],
+ "agenda_state": "collected",
+ "confirmed_readings": 1,
+ "members": 576,
+ "watch": [
+  "Oramas González-Moro, Ana María",
+  "Quevedo Iturbe, Pedro",
+  "Catalán Higueras, Alberto",
+  "Montesinos de Miguel, Macarena",
+  "Requejo Novoa, Pedro Jesús",
+  "Vera Ruíz-Herrera, Noelia"
+ ],
+ "speakers": [],
+ "attendance": [],
+ "auto": {
+  "reason": "plenary_unread",
+  "score": null,
+  "where": "CONGRESO",
+  "matched_by": "15/130/000073"
+ }
+}

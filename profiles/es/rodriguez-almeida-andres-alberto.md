@@ -32,14 +32,14 @@ Group spells, as the source dates them: Grupo Parlamentario VOX (4 December 2019
 
 ## Party history
 
-- Recorded at votes in the store: GP-EC-EM (first 15 March 2016, last 28 April 2016); GCUP-EC-EM (first 27 September 2016, last 28 February 2019); GCUP-EC-GC (first 10 September 2019, last 21 October 2021); GVOX (first 4 February 2020, last 30 September 2026).
+- Recorded at votes in the store: GVOX (first 4 February 2020, last 30 September 2026).
 
-## Votes on our ground (549)
+## Votes on our ground (418)
 
-Recorded positions (549): “No” 268, “Sí” 203, “Abstención” 53, “No vota” 25.
-By area (every vote): abortion: “No” 35, “Sí” 22, “Abstención” 8; assisted dying: “No” 28, “Sí” 16, “No vota” 1; gender medicine and children: “Sí” 1; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 159, “Sí” 97, “Abstención” 31, “No vota” 24; parental rights and education: “Sí” 16, “No” 5; free speech and civil liberties: “No” 30, “Sí” 28, “Abstención” 5; religious freedom: “Sí” 4, “No” 2; marriage and family: “Sí” 11, “No” 10, “Abstención” 2; surrogacy and embryology: “No” 1; prostitution and trafficking: “No” 22, “Sí” 15, “Abstención” 13, “No vota” 3; organ donation: “Abstención” 2, “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 471 vote(s): with their party's majority 471, against it 0.
-With us or against us, on the 78 recorded vote(s) with a verdict: with us 56, against us 22 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (418): “No” 226, “Sí” 125, “Abstención” 43, “No vota” 24.
+By area (every vote): abortion: “No” 35, “Sí” 17, “Abstención” 8; assisted dying: “No” 16, “Sí” 6; conversion practices: “No” 7, “Sí” 3; sex-based rights: “No” 145, “Sí” 53, “Abstención” 24, “No vota” 24; parental rights and education: “Sí” 16, “No” 3; free speech and civil liberties: “No” 20, “Sí” 13, “Abstención” 3; religious freedom: “No” 2, “Sí” 2; marriage and family: “Sí” 8, “No” 7, “Abstención” 2; surrogacy and embryology: “No” 1; prostitution and trafficking: “No” 21, “Sí” 14, “Abstención” 12, “No vota” 3; organ donation: “Abstención” 2, “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 351 vote(s): with their party's majority 351, against it 0.
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 42, against us 6 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 | 28 Apr 2026 | Sí | GVOX (at the vote) | [Proposición de Ley del Grupo Parlamentario VOX, de modificación del Código Civil, para la protección de los menores tutelados en situación…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=28/04/2026) · bill's areas · their vote meant: voting Yes agreed to take into consideration the VOX bill amending the Civil Code to protect children under guardianship in abandonment, letting it proceed (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 22 Apr 2026 | No | GVOX (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, para impulsar la erradicación del matrimonio forzado a nivel global.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XV&targetDate=22/04/2026) · **against us** (confirmed reading) · their vote meant: rejects the Socialist group's non-binding motion urging action to end forced marriage worldwide (read by the free session judge) | marriage and family, prostitution and trafficking, tier 1 |
 
-529 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+398 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

@@ -1,1 +1,13 @@
-{}
+{
+ "es-real-decreto-ley-42-2026-de-24-de-noviembre-por-pleno-13-1": {
+  "changelog": [
+   "2026-12-20 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "38799285dfd18cccb5e9799a15166f3fe878b87f5760e1efdfdac369b6c43123",
+  "generated": "2026-12-20",
+  "key": "pleno-13-1",
+  "ready": false,
+  "sha": "27c24fd0b9fff6e32841c9e7103726fc67d8b08c4e54af8525f2af91bd0b1580",
+  "title": "Real Decreto -ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto B ásico del Empleado P úblico, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor. (B.O.E. núm. 293, de 25 de noviembre de 2026)."
+ }
+}

@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 180676964,
+      "bytes": 187670713,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7552,7 +7552,16 @@
         "division",
         "ec",
         "edm",
+        "es-agenda",
+        "es-govdocs",
+        "es-ministers",
+        "es-pq-answers",
+        "es-regional-agenda",
+        "es-regions",
+        "es-rollcalls",
         "esr-chamber",
+        "esr-members",
+        "esr-questions",
         "eu-rcv",
         "govuk",
         "hansard",
@@ -7583,11 +7592,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5727,
-      "parts": 17,
+      "files": 6152,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-20T03:55:05Z",
-      "sha256": "bf60d4ed0f02558cf980312e54ce051bfccceeb786f61f2e4db1ca48ebeffdd7"
+      "published_utc": "2026-12-20T06:12:33Z",
+      "sha256": "d77ef83ae81ba5133e4e4a865aab7d8cb4c24b66682568fc94cdbf293856041c"
     },
     "captions": {
       "bytes": 2236753,
