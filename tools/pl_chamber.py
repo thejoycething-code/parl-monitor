@@ -749,6 +749,13 @@ def committee_parts(page):
     return out
 
 
+def first_last(name):
+    """'iwona arent' of 'Iwona Ewa Arent': the roll of the 7th term prints the middle
+    name, the committee records leave it out (20 December 2026)."""
+    words = (name or "").casefold().split()
+    return " ".join((words[0], words[-1])) if len(words) > 1 else ""
+
+
 def committee_speaker(head):
     """(name, club, role) of a heading; None for the chair."""
     if "przewodnicząc" in head.lower():
@@ -764,9 +771,10 @@ def committee_speaker(head):
 
 def committees(run):
     term = term_of(run)
-    names = {}
+    names, short = {}, {}
     for mid, (name, _club) in members(run.conn, term).items():
         names.setdefault(" ".join((name or "").split()).casefold(), []).append(mid)
+        short.setdefault(first_last(name), []).append(mid)
     clubs = DayClubs(run.conn)
     try:
         sittings = committee_sittings(run)
@@ -813,7 +821,8 @@ def committees(run):
                 continue
             matched += 1
             name, club, role = who
-            ids = names.get(" ".join(name.split()).casefold(), []) if role == "member" else []
+            ids = (names.get(" ".join(name.split()).casefold()) or short.get(first_last(name), [])
+                   if role == "member" else [])
             key = "{0}/{1}".format(term, ids[0]) if len(ids) == 1 else None
             run.speech({"speech_id": "{0}#{1}".format(doc_id, i), "doc_id": doc_id, "date": date,
                         "chamber": None, "debate_id": cs.short_id(doc_id), "debate": debate,
