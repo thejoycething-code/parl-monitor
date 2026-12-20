@@ -31,7 +31,7 @@
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "reason": "504"
  },
  "https://edziennik.gdansk.uw.gov.pl": {
@@ -111,7 +111,7 @@
  },
  "https://www.legislation.act.gov.au": {
   "first": "2026-12-17",
-  "last": "2026-12-18",
+  "last": "2026-12-20",
   "reason": "999"
  }
 }
