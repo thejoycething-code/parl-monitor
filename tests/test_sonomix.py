@@ -47,6 +47,14 @@ class Vaud(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "couldn't hear"):
             self.ask("Pierre Vogel")
 
+    def test_a_compound_surname_heard_as_one_word(self):          # Fribourg, 18 December 2026: "Pythoud-Gaillard"
+        words = said("Je donne la parole à la rapporteure de la commission spéciale de validation, Chantal Pitougaillard, "
+                     "vous avez la parole. " + "Merci Monsieur le Président chers collègues " * 40, 3024)
+        req = self.ask("Chantal Pythoud-Gaillard", words=words)
+        self.assertIn('heard as "Pitougaillard"', req["found"])
+        with self.assertRaisesRegex(ValueError, "couldn't hear"):
+            self.ask("Chantal Pythoud-Rossier", words=words)
+
     def test_unheard_is_queued(self):
         asked = []
 
