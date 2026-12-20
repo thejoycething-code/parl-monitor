@@ -1,6 +1,6 @@
 # Chile 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 112 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 109 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 117 readings waiting in `config/cl_stance.yaml` (1 proposed, 2 procedural, 114 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-cl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -251,17 +251,17 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (8 waiting): #16 `senado-v4658` 2012-04-04, 45 pts; #19 `camara-22067` 2021-04-20, 42 pts; #72 `senado-v6668` 2017-01-25, 20 pts
+- **abortion** (9 waiting): #16 `senado-v4658` 2012-04-04, 45 pts; #19 `camara-22067` 2021-04-20, 42 pts; #36 `camara-33566` 2024-03-19, 33 pts
 - **assisted dying** (50 waiting): #13 `camara-22050` 2021-04-20, 45 pts; #14 `camara-22079` 2021-04-20, 45 pts; #17 `camara-36089` 2021-09-09, 43 pts
 - **gender medicine and children** (6 waiting): #7 `camara-91201` 2026-11-12, 46 pts; #8 `camara-91229` 2026-11-12, 45 pts; #11 `camara-86384` 2025-11-18, 45 pts
 - **sex-based rights** (18 waiting): #2 `senado-v8421` 2021-08-03, 63 pts; #4 `senado-v8418` 2021-08-03, 53 pts; #5 `senado-v8419` 2021-08-03, 53 pts
-- **parental rights and education** (6 waiting): #3 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #11 `camara-86384` 2025-11-18, 45 pts; #49 `senado-v4418` 2011-10-04, 33 pts
-- **free speech and civil liberties** (10 waiting): #9 `camara-90141` 2026-09-23, 45 pts; #59 `camara-25809` 2019-01-16, 28 pts; #60 `camara-86440` 2025-11-18, 26 pts
-- **religious freedom** (6 waiting): #19 `camara-22067` 2021-04-20, 42 pts; #67 `senado-v4599` 2012-01-11, 23 pts; #70 `camara-52745` 2025-03-04, 20 pts
-- **marriage and family** (13 waiting): #1 `camara-91055` 2026-11-11, 65 pts; #15 `senado-v7885` 2020-07-01, 45 pts; #52 `camara-89307` 2026-07-07, 31 pts
-- **surrogacy and embryology** (2 waiting): #3 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #104 `senado-v9068` 2023-03-22, -10 pts
+- **parental rights and education** (6 waiting): #3 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #11 `camara-86384` 2025-11-18, 45 pts; #50 `senado-v4418` 2011-10-04, 33 pts
+- **free speech and civil liberties** (12 waiting): #9 `camara-90141` 2026-09-23, 45 pts; #57 `camara-38811` 2024-05-07, 29 pts; #61 `camara-25809` 2019-01-16, 28 pts
+- **religious freedom** (7 waiting): #19 `camara-22067` 2021-04-20, 42 pts; #69 `senado-v4599` 2012-01-11, 23 pts; #72 `camara-52745` 2025-03-04, 20 pts
+- **marriage and family** (13 waiting): #1 `camara-91055` 2026-11-11, 65 pts; #15 `senado-v7885` 2020-07-01, 45 pts; #53 `camara-89307` 2026-07-07, 31 pts
+- **surrogacy and embryology** (3 waiting): #3 `senado-16709-f5b00dd9443e` 2025-01-29, 60 pts; #107 `camara-24919` 2024-01-17, -4 pts; #109 `senado-v9068` 2023-03-22, -10 pts
 - **migration** (13 waiting): #1 `camara-91055` 2026-11-11, 65 pts; #2 `senado-v8421` 2021-08-03, 63 pts; #4 `senado-v8418` 2021-08-03, 53 pts
-- **prostitution and trafficking** (6 waiting): #69 `camara-25821` 2019-01-16, 22 pts; #92 `camara-36038` 2019-04-23, 12 pts; #102 `camara-28746` 2022-10-24, 0 pts
+- **prostitution and trafficking** (6 waiting): #71 `camara-25821` 2019-01-16, 22 pts; #95 `camara-36038` 2019-04-23, 12 pts; #105 `camara-28746` 2022-10-24, 0 pts
 
 ## How the points work
 

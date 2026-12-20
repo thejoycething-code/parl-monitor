@@ -10,7 +10,7 @@ _Congreso de los Diputados. Edition 13, covering 13 December 2026 to 20 December
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 22 Dec | CONGRESO | [Real Decreto -ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre](https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf), plenary | assisted dying |
+| Tue 22 Dec | CONGRESO | [Real Decreto -ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre](https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf), plenary. *Plenary sitting of the Congress of Deputies on a royal decree-law amending the Workers' Statute and the Public Employees' Basic Statute, including a benefit for assistance in dying, which bears on assisted dying.* | assisted dying |
 
 ## Further afield · Mon 28 December to 21 February
 
@@ -49,7 +49,7 @@ _Congreso de los Diputados. Edition 13, covering 13 December 2026 to 20 December
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 21 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
 - Secondary legislation: BOE reales decretos and órdenes; draft reales decretos and órdenes in audiencia pública (mirrored from gov docs): read 2026-12-20, 6 in the window, 6 on our ground; Reales decretos-leyes: the Congreso's convalidation votes (mirrored): read 2026-12-20, 22 in the window, 0 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
 
 ### Regional parliaments

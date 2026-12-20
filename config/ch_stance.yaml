@@ -6319,3 +6319,64 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 25.4226: CitizenGO's position on 'Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 9 (marriage and family). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "nr-39377"
+    status: needs_reading
+    title: "Anhang 4 - Aufenthaltsrechte Statistik"
+    "on": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»"
+    dated: "2026-12-15"
+    chamber: "NR"
+    areas: [11]
+    tier: 1
+    result: "Ja 62, Nein 130"
+    lobbies: "Ja: V 62. Nein: S 41, M-E 31, RL 26, G 23, GL 9"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Anhang 4 - Aufenthaltsrechte Statistik'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "nr-39382"
+    status: needs_reading
+    title: "Anhang 4 - Familiennachzug Voraussetzungen"
+    "on": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»"
+    dated: "2026-12-15"
+    chamber: "NR"
+    areas: [11]
+    tier: 1
+    result: "Ja 63, Nein 130"
+    lobbies: "Ja: V 63. Nein: S 41, M-E 30, RL 27, G 23, GL 9"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Anhang 4 - Familiennachzug Voraussetzungen'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "nr-39385"
+    status: needs_reading
+    title: "Anhang 4 - Aufenthaltsrechte Informationsaustausch"
+    "on": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»"
+    dated: "2026-12-15"
+    chamber: "NR"
+    areas: [11]
+    tier: 1
+    result: "Ja 62, Nein 131, Abstain 1"
+    lobbies: "Ja: V 62. Nein: S 41, M-E 31, RL 27, G 23, GL 9. Abstain: V 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Anhang 4 - Aufenthaltsrechte Informationsaustausch'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "nr-39509"
+    status: needs_reading
+    title: "(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527)"
+    "on": "Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden"
+    dated: "2026-12-18"
+    chamber: "NR"
+    areas: [5, 7]
+    tier: 1
+    result: "Ja 131, Nein 63, Abstain 1"
+    lobbies: "Ja: S 40, M-E 30, RL 26, G 23, GL 9, V 3. Nein: V 63. Abstain: RL 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527)'): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

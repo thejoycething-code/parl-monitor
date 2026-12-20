@@ -6,7 +6,19 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc pl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/pl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirmed (105 automatically). 43 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 23 procedural (evidence only), 145 need reading, 206 confirmed (105 automatically). 46 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+
+## Proposed readings
+
+### [ ] `pl-10-72-95` głosowanie nad całością projektu.
+
+- **When / result:** 2026-12-18; Sejm; Za 419, Przeciw 0, Abstain 8
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Lobbies:** Za: KO 148, PiS 129, RozwojPlus 40, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, niez. 7, Konfederacja 7, Razem 4, Konfederacja_KP 3, Demokracja 2. Abstain: Konfederacja 8
+- Meaning: **Za** = to pass 10/2697 (age verification by digital service providers) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed direction:** Za +2 (Voted Za on 10/2697 (Government bill on protecting minors from online pornography: age verification by digital ): for passing it, with CitizenGO's position.); Przeciw -2 (Voted Przeciw on 10/2697 (Government bill on protecting minors from online pornography: age verification by digital ): against passing it, against CitizenGO's position.)
+- **Reasoning:** Area 6 (parental rights and education), 7 (free speech and civil liberties). Bill direction on file for 10/2697 (a draft): passing it is WITH us -- Government bill on protecting minors from online pornography: age verification by digital service providers. This vote is a vote on the whole text or the motion itself, so Za is with us.
+- **Auto-check:** left for a person: not placeable (unanimous (Za 419, Przeciw 0): it tells nobody apart)
 
 ## Procedural (evidence only once confirmed)
 
@@ -150,10 +162,51 @@ Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirm
 
 ## Needs reading (no box: write the values first)
 
+- `pl-10-72-94` 2026-12-18 poprawka 23 [amendment]: An amendment, an article or one point ('poprawka 23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 23 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-93` 2026-12-18 poprawka 22 [amendment]: An amendment, an article or one point ('poprawka 22'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 22 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-92` 2026-12-18 poprawka 21 [amendment]: An amendment, an article or one point ('poprawka 21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 21 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-91` 2026-12-18 poprawka 19 [amendment]: An amendment, an article or one point ('poprawka 19'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 19 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-90` 2026-12-18 poprawka 18 [amendment]: An amendment, an article or one point ('poprawka 18'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 18 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-89` 2026-12-18 poprawka 17 [amendment]: An amendment, an article or one point ('poprawka 17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 17 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-88` 2026-12-18 poprawka 15 [amendment]: An amendment, an article or one point ('poprawka 15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 15 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-87` 2026-12-18 poprawka 14 [amendment]: An amendment, an article or one point ('poprawka 14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 14 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-86` 2026-12-18 poprawki nr 11-13 i 16 [amendment]: An amendment, an article or one point ('poprawki nr 11-13 i 16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 11 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-85` 2026-12-18 poprawka 10 [amendment]: An amendment, an article or one point ('poprawka 10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 10 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-84` 2026-12-18 poprawka 9 [amendment]: An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 9 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-83` 2026-12-18 poprawka 8 [amendment]: An amendment, an article or one point ('poprawka 8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 8 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-82` 2026-12-18 poprawka 7 [amendment]: An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 7 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-81` 2026-12-18 poprawka 6 [amendment]: An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 6 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-80` 2026-12-18 poprawka 5 [amendment]: An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 5 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-79` 2026-12-18 poprawki nr 4 i 20 [amendment]: An amendment, an article or one point ('poprawki nr 4 i 20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendments 4 and 20 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-78` 2026-12-18 wniosek mniejszości 1 [amendment]: An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the committee minority's motion to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-77` 2026-12-18 poprawka 3 [amendment]: An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 3 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-76` 2026-12-18 poprawka 2 [amendment]: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 2 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- `pl-10-72-75` 2026-12-18 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt amendment 1 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-71-22` 2026-12-04 wniosek mniejszości 2 [amendment]: An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = to adopt the committee minority's motion to the text “Pkt. 2 Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2027 (druki nr…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-69-91` 2026-11-19 poprawki nr 2-3, 12-14, 19, 23-24 i 29 [amendment]: An amendment, an article or one point ('poprawki nr 2-3, 12-14, 19, 23-24 i 29'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = a Yes voted to accept Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act; **Przeciw** = a No voted to reject those Senate amendments 2-3, 12-14, 19, 23-24 and 29 to the bill amending the public health care funding act. _(read by the free session judge)_
+- `pl-10-40-40` 2025-09-12 wnioski mniejszości nr 5-6 [other]: The kind of vote could not be read from its wording ('wnioski mniejszości nr 5-6'): read the question put, then write yea/nay.
 - `pl-10-39-132` 2025-08-05 poprawka 1 [amendment]: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = to adopt amendment 1 to the text “Pkt. 59 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-10-22-89` 2024-11-21 poprawka 9 [amendment]: An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -315,6 +368,8 @@ Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirm
   - Meaning: **Za** = a Yes voted to adopt amendment 26 to the bill on infertility treatment and the law on cell, tissue and organ donation; **Przeciw** = a No voted against adopting amendment 26, leaving the bill's text as it stood. _(read by the free session judge)_
 - `pl-7-95-14` 2015-06-25 głosowanie nad przyjęciem 14. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 14. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = a Yes voted to adopt amendment 14 to the bill on infertility treatment and the law on cell, tissue and organ donation; **Przeciw** = a No voted against adopting amendment 14, leaving the bill's text as it stood. _(read by the free session judge)_
+- `pl-7-95-136` 2015-06-25 głosowanie nad odrzuceniem 1. poprawki Senatu [amendment]: An amendment, an article or one point ('głosowanie nad odrzuceniem 1. poprawki Senatu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad odrzuceniem 1. poprawki Senatu”) on the text “Pkt 30. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-7-95-13` 2015-06-25 głosowanie nad przyjęciem 13. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 13. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = a Yes voted to adopt amendment 13 to the bill on infertility treatment and the law on cell, tissue and organ donation; **Przeciw** = a No voted against adopting amendment 13, leaving the bill's text as it stood. _(read by the free session judge)_
 - `pl-7-95-12` 2015-06-25 głosowanie nad przyjęciem 9. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 9. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -335,6 +390,8 @@ Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirm
   - Meaning: **Za** = a Yes vote adopted the second amendment to the committee report on ratifying the Istanbul Convention on violence against women; **Przeciw** = a No vote rejected the second amendment, so the report's text stayed as it was. _(read by the free session judge)_
 - `pl-7-86-38` 2015-02-06 głosowanie nad przyjęciem 1. poprawki [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 1. poprawki'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Za** = a Yes vote adopted the first amendment to the committee report on ratifying the Istanbul Convention on violence against women; **Przeciw** = a No vote rejected the first amendment, so the report's text stayed as it was. _(read by the free session judge)_
+- `pl-7-84-122` 2015-01-15 głosowanie nad przyjęciem 14. poprawki wraz z konsekwencją [amendment]: An amendment, an article or one point ('głosowanie nad przyjęciem 14. poprawki wraz z konsekwencją'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Za** = to adopt the amendment or part put to the vote (“głosowanie nad przyjęciem 14. poprawki wraz z konsekwencją”) on the text “Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o…”; **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
 - `pl-7-75-39` 2014-09-26 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
   - Meaning: **Za** = a Yes vote backed rejecting, at first reading, the MPs' bill amending the Penal Code, which would stop it going further; **Przeciw** = a No vote opposed rejecting the MPs' Penal Code amendment bill at first reading, so it could move on to further stages. _(read by the free session judge)_
 - `pl-7-69-52` 2014-06-10 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta [other]: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy Kodeks '): read the question put, then write yea/nay.
@@ -1428,6 +1485,8 @@ Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirm
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `pl-10-72-53` 2026-12-18 głosowanie nad całością projektu.
+- `pl-10-72-52` 2026-12-18 poprawka 1
 - `pl-10-29-64` 2025-02-21 poprawka 12
 - `pl-10-29-38` 2025-02-21 poprawka 1
 - `pl-9-73-156` 2023-03-09 poprawki nr 1 i 23
@@ -1465,6 +1524,7 @@ Counts: 0 proposed, 23 procedural (evidence only), 122 need reading, 206 confirm
 - `pl-8-36-23` 2017-02-24 głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 1284
 - `pl-7-90-37` 2015-04-09 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta
 - `pl-7-63-36` 2014-03-14 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rzecząpospolitą Polską a Republ
+- `pl-7-56-15` 2013-12-12 głosowanie nad odrzuceniem 9. poprawki Senatu
 - `pl-7-10-7` 2012-03-16 głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Umowy między Rządem Rzeczypospolitej Polskie
 - `pl-6-77-94` 2010-10-29 głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie usta
 - `pl-6-46-135` 2009-07-17 głosowanie nad odrzuceniem 3. poprawki Senatu

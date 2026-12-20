@@ -1,12 +1,29 @@
 # Poland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 145 readings waiting in `config/pl_stance.yaml` (0 proposed, 23 procedural, 122 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 169 readings waiting in `config/pl_stance.yaml` (1 proposed, 23 procedural, 145 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-pl-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
+**All the proposed ones below in one go**, once each is read and agreed (leave out any you do not accept):
+
+    python3 tools/country_5ca.py --cc pl --confirm pl-10-72-95 --by 'Christopher Joyce'
+
 ## Top 20
 
-### 1. `pl-9-40-16` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 1. `pl-10-72-95` głosowanie nad całością projektu.
+
+- **Why first (90 points):** a vote on the whole text; the last such vote on its bill; watched bill 10/2697; values proposed: one tick to sign; near-unanimous (419-0, lower); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 419, Przeciw 0, Abstain 8
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: KO 148, PiS 129, RozwojPlus 40, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, niez. 7, Konfederacja 7, Razem 4, Konfederacja_KP 3, Demokracja 2. Abstain: Konfederacja 8
+- Meaning: **Za** = to pass 10/2697 (age verification by digital service providers) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** Za +2, Przeciw -2
+  - Voted Za on 10/2697 (Government bill on protecting minors from online pornography: age verification by digital ): for passing it, with CitizenGO's position.
+- **Auto-check:** left for a person: not placeable (unanimous (Za 419, Przeciw 0): it tells nobody apart)
+- **Sign:** `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-95 --by 'Christopher Joyce'`
+
+### 2. `pl-9-40-16` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (72 points):** a motion to reject the text; the last such vote on its bill; tier 1; close-ish: 203-235; split KP, Konfederacja (4 against their group); meaning line ready.
 - **When / result:** 2021-10-29; Sejm; Za 203, Przeciw 235, Abstain 1
@@ -18,7 +35,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1607: CitizenGO's position on 'Pkt. 11 Pierwsze ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-40-16` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-40-16 --by 'Christopher Joyce'`
 
-### 2. `pl-9-69-1` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 3. `pl-9-69-1` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (71 points):** a motion to reject the text; the last such vote on its bill; tier 1; close-ish: 192-233; split Konfederacja, niez. (3 against their group); meaning line ready.
 - **When / result:** 2022-12-15; Sejm; Za 192, Przeciw 233, Abstain 23
@@ -30,7 +47,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2756: CitizenGO's position on 'Pkt. 1 Pierwsze c))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-69-1` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-69-1 --by 'Christopher Joyce'`
 
-### 3. `pl-9-38-172` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 4. `pl-9-38-172` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (70 points):** a motion to reject the text; the last such vote on its bill; tier 1; split KO, Kukiz15, Lewica, PiS and 1 more (10 against their group); meaning line ready.
 - **When / result:** 2021-10-01; Sejm; Za 51, Przeciw 384, Abstain 10
@@ -42,7 +59,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1504: CitizenGO's position on 'Pkt. 34 Pierwsze ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-38-172` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-38-172 --by 'Christopher Joyce'`
 
-### 4. `pl-9-73-6` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 5. `pl-9-73-6` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (69 points):** a motion to reject the text; the last such vote on its bill; tier 1; split PS, PiS, Wolnościowcy (90 against their group); meaning line ready.
 - **When / result:** 2023-03-07; Sejm; Za 300, Przeciw 99, Abstain 27
@@ -54,7 +71,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/3008: CitizenGO's position on 'Pkt. 9 Pierwsze c))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-73-6` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-73-6 --by 'Christopher Joyce'`
 
-### 5. `pl-9-43-20` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 6. `pl-9-43-20` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (69 points):** a motion to reject the text; the last such vote on its bill; tier 1; split Konfederacja, PiS, niez. (45 against their group); meaning line ready.
 - **When / result:** 2021-12-02; Sejm; Za 361, Przeciw 48, Abstain 12
@@ -66,7 +83,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/1693: CitizenGO's position on 'Pkt. 16 Pierwsze ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-43-20` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-43-20 --by 'Christopher Joyce'`
 
-### 6. `pl-9-57-39` wniosek o odrzucenie projektu w pierwszym czytaniu.
+### 7. `pl-9-57-39` wniosek o odrzucenie projektu w pierwszym czytaniu.
 
 - **Why first (64 points):** a motion to reject the text; the last such vote on its bill; tier 1; split KO, Kukiz15, PiS, Polska2050 (5 against their group); meaning line ready.
 - **When / result:** 2022-06-23; Sejm; Za 265, Przeciw 175, Abstain 4
@@ -78,7 +95,115 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A motion to reject the text (the sides are swapped), but no bill direction is on file for 9/2298: CitizenGO's position on 'Pkt. 11 Pierwsze ))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-57-39` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-57-39 --by 'Christopher Joyce'`
 
-### 7. `pl-9-40-84` głosowanie nad całością projektu.
+### 8. `pl-10-72-75` poprawka 1
+
+- **Why first (62 points):** amendment-level (lower); watched bill 10/2697; close-ish: 190-230; split RozwojPlus, niez. (4 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 190, Przeciw 230, Abstain 5
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 128, RozwojPlus 39, Konfederacja 15, niez. 3, Konfederacja_KP 3, Demokracja 2. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 12, niez. 3, RozwojPlus 1. Abstain: Razem 4, niez. 1
+- Meaning: **Za** = to adopt amendment 1 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-75` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-75 --by 'Christopher Joyce'`
+
+### 9. `pl-10-72-83` poprawka 8
+
+- **Why first (58 points):** amendment-level (lower); watched bill 10/2697; close-ish: 190-230; split niez. (3 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 190, Przeciw 230
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 127, RozwojPlus 36, Konfederacja 15, Razem 4, niez. 3, Konfederacja_KP 3, Demokracja 2. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4
+- Meaning: **Za** = to adopt amendment 8 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 8'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-83` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-83 --by 'Christopher Joyce'`
+
+### 10. `pl-10-72-86` poprawki nr 11-13 i 16
+
+- **Why first (58 points):** amendment-level (lower); watched bill 10/2697; close-ish: 193-233; split niez. (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 193, Przeciw 233
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 128, RozwojPlus 40, Konfederacja 15, Razem 3, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 5
+- Meaning: **Za** = to adopt amendment 11 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawki nr 11-13 i 16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawki nr 11-13 i 16'): which side is ours depends on its text, which the store does not hold. Rea))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-86` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-86 --by 'Christopher Joyce'`
+
+### 11. `pl-10-72-78` wniosek mniejszości 1
+
+- **Why first (55 points):** amendment-level (lower); watched bill 10/2697; contested: 187-235; split KO, niez. (3 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 187, Przeciw 235, Abstain 1
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 127, RozwojPlus 38, Konfederacja 14, Konfederacja_KP 3, niez. 2, Demokracja 2, KO 1. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, Razem 4, niez. 4. Abstain: niez. 1
+- Meaning: **Za** = to adopt the committee minority's motion to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-78` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-78 --by 'Christopher Joyce'`
+
+### 12. `pl-10-72-76` poprawka 2
+
+- **Why first (52 points):** amendment-level (lower); watched bill 10/2697; contested: 172-236; split niez. (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 172, Przeciw 236, Abstain 19
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 129, RozwojPlus 39, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, Razem 4, niez. 4. Abstain: Konfederacja 15, Konfederacja_KP 3, niez. 1
+- Meaning: **Za** = to adopt amendment 2 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-76` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-76 --by 'Christopher Joyce'`
+
+### 13. `pl-10-72-80` poprawka 5
+
+- **Why first (52 points):** amendment-level (lower); watched bill 10/2697; contested: 189-232; split niez. (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 189, Przeciw 232, Abstain 5
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 127, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 4, niez. 1
+- Meaning: **Za** = to adopt amendment 5 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-80` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-80 --by 'Christopher Joyce'`
+
+### 14. `pl-10-72-89` poprawka 17
+
+- **Why first (52 points):** amendment-level (lower); watched bill 10/2697; contested: 189-232; split niez. (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 189, Przeciw 232, Abstain 5
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 129, RozwojPlus 39, Konfederacja 14, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 4, niez. 1
+- Meaning: **Za** = to adopt amendment 17 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 17'): which side is ours depends on its text, which the store does not hold. Read it, then ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-89` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-89 --by 'Christopher Joyce'`
+
+### 15. `pl-10-72-92` poprawka 21
+
+- **Why first (52 points):** amendment-level (lower); watched bill 10/2697; contested: 234-169; split KO (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 234, Przeciw 169, Abstain 19
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: KO 144, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 4. Przeciw: PiS 128, RozwojPlus 37, KO 2, Demokracja 2. Abstain: Konfederacja 14, Konfederacja_KP 3, RozwojPlus 1, niez. 1
+- Meaning: **Za** = to adopt amendment 21 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 21'): which side is ours depends on its text, which the store does not hold. Read it, then ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-92` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-92 --by 'Christopher Joyce'`
+
+### 16. `pl-10-72-93` poprawka 22
+
+- **Why first (52 points):** amendment-level (lower); watched bill 10/2697; contested: 168-231; split PiS (2 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 168, Przeciw 231, Abstain 25
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 127, RozwojPlus 39, Demokracja 2. Przeciw: KO 145, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, niez. 5, PiS 2. Abstain: Konfederacja 15, Razem 4, Konfederacja_KP 3, niez. 2, RozwojPlus 1
+- Meaning: **Za** = to adopt amendment 22 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 22'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 22'): which side is ours depends on its text, which the store does not hold. Read it, then ))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-93` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-93 --by 'Christopher Joyce'`
+
+### 17. `pl-9-40-84` głosowanie nad całością projektu.
 
 - **Why first (52 points):** a vote on the whole text; the last such vote on its bill; tier 1; near-unanimous (390-18, lower); split Lewica, PS, PiS (6 against their group); meaning line ready.
 - **When / result:** 2021-10-29; Sejm; Za 390, Przeciw 18, Abstain 27
@@ -90,173 +215,56 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for 9/1504: CitizenGO's position on 'Pkt. 4 Sprawozdanie Kom))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-9-40-84` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-9-40-84 --by 'Christopher Joyce'`
 
-### 8. `pl-7-23-19` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochro
+### 18. `pl-10-72-77` poprawka 3
 
-- **Why first (51 points):** tier 1; close: 189-207; split PO, PSL (45 against their group); meaning line ready.
-- **When / result:** 2012-10-10; Sejm; Za 189, Przeciw 207, Abstain 30
-- **On:** Pkt 16. porz. dzien. Głosowanie nad wnioskiem o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności
-- **Area:** abortion
-- **Lobbies:** Za: PO 126, RP 37, SLD 21, PSL 5. Przeciw: PiS 127, PO 40, SP 19, PSL 19, niez. 2. Abstain: PO 28, PSL 2
-- Meaning: **Za** = yes meant backing the motion to reject, at first reading, the bill amending Poland's family planning and abortion law (druk 670); **Przeciw** = no meant opposing that rejection, so the bill amending Poland's family planning and abortion law would continue through the legislative process. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zmianie ustawy o plano'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-23-19` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-23-19 --by 'Christopher Joyce'`
+- **Why first (51 points):** amendment-level (lower); watched bill 10/2697; contested: 188-235; split niez. (1 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 188, Przeciw 235
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 128, RozwojPlus 40, Konfederacja 15, Demokracja 2, Konfederacja_KP 2, niez. 1. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 3
+- Meaning: **Za** = to adopt amendment 3 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-77` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-77 --by 'Christopher Joyce'`
 
-### 9. `pl-6-77-95` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk
+### 19. `pl-10-72-79` poprawki nr 4 i 20
 
-- **Why first (51 points):** tier 1; close-ish: 180-211; split PO, PiS, SLD, niez. (44 against their group); meaning line ready.
-- **When / result:** 2010-10-29; Sejm; Za 180, Przeciw 211, Abstain 13
-- **On:** Pkt 44. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego oraz
-- **Area:** surrogacy and embryology
-- Meaning: **Za** = voting to reject at first reading the MPs' bill on protecting the human genome and embryo and creating a Polish Bioethics Council; **Przeciw** = voting against rejecting that bill at first reading. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o ochronie genomu ludzki'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-95` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-95 --by 'Christopher Joyce'`
+- **Why first (51 points):** amendment-level (lower); watched bill 10/2697; contested: 190-236; split niez. (1 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 190, Przeciw 236
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 129, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, Demokracja 2, niez. 1. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 4
+- Meaning: **Za** = to adopt amendments 4 and 20 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawki nr 4 i 20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawki nr 4 i 20'): which side is ours depends on its text, which the store does not hold. Read it))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-79` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-79 --by 'Christopher Joyce'`
 
-### 10. `pl-6-77-99` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapłodnienia pozaustrojowego i man
+### 20. `pl-10-72-81` poprawka 6
 
-- **Why first (51 points):** tier 1; close-ish: 201-175; split PO, PSL, PiS, niez. (33 against their group); meaning line ready.
-- **When / result:** 2010-10-29; Sejm; Za 201, Przeciw 175, Abstain 17
-- **On:** Pkt 42. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o zakazie zapłodnienia pozaustrojowego i manipulacji l
-- **Area:** surrogacy and embryology
-- Meaning: **Za** = voting to reject at first reading the MPs' bill banning in vitro fertilisation and the manipulation of human genetic information; **Przeciw** = voting against rejecting that bill at first reading. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o zakazie zapłodnienia p'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-99` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-99 --by 'Christopher Joyce'`
-
-### 11. `pl-6-99-170` głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i w
-
-- **Why first (49 points):** tier 1; close: 191-186; split PO, niez. (17 against their group); meaning line ready.
-- **When / result:** 2011-08-31; Sejm; Za 191, Przeciw 186, Abstain 5
-- **On:** Pkt 28. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży oraz niektórych innych ustaw
-- **Area:** abortion
-- **Lobbies:** Za: PO 160, SLD 27, niez. 2, SDPL 2. Przeciw: PiS 136, PSL 22, PO 15, PJN 11, niez. 2. Abstain: PO 2, PJN 1, niez. 1, PSL 1
-- Meaning: **Za** = voting yes would have rejected, as a whole, the bill amending the abortion and family planning law (print 4222); **Przeciw** = voting no kept that bill amending the abortion and family planning law (print 4222) under consideration. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w całości projektu ustawy o zmianie ust))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-99-170` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-99-170 --by 'Christopher Joyce'`
-
-### 12. `pl-7-55-23` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu płci, zawartego w druku nr 146
-
-- **Why first (48 points):** tier 1; close-ish: 198-224; split PO, PiS, niez. (20 against their group); meaning line ready.
-- **When / result:** 2013-12-06; Sejm; Za 198, Przeciw 224, Abstain 16
-- **On:** Pkt 6. porz. dzien. Pierwsze czytanie poselskiego projektu ustawy o uzgodnieniu płci
-- **Area:** gender medicine and children, sex-based rights
-- **Lobbies:** Za: PiS 132, PSL 28, PO 17, SP 16, niez. 5. Przeciw: PO 160, TR 33, SLD 26, ID 2, niez. 2, PiS 1. Abstain: PO 14, niez. 1, PSL 1
-- Meaning: **Za** = a Yes vote backed rejecting, at first reading, the MPs' bill on legal gender recognition, which would stop it going further; **Przeciw** = a No vote opposed rejecting the MPs' legal gender recognition bill at first reading, so it could move on to further stages. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o uzgodnieniu płci, zawa'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-55-23` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-55-23 --by 'Christopher Joyce'`
-
-### 13. `pl-7-32-49` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związku partnerskiego, zawartego w 
-
-- **Why first (48 points):** tier 1; close: 228-211; split PO (46 against their group); meaning line ready.
-- **When / result:** 2013-01-25; Sejm; Za 228, Przeciw 211, Abstain 10
-- **On:** Pkt 21. porz. dzien. Pierwsze czytanie poselskiego projektu ustawy o umowie związku partnerskiego
-- **Area:** marriage and family
-- **Lobbies:** Za: PiS 137, PO 46, PSL 27, SP 17, niez. 1. Przeciw: PO 146, RP 42, SLD 23. Abstain: PO 8, PSL 2
-- Meaning: **Za** = yes meant backing the motion to reject, at first reading, the bill on civil partnership agreements (druk 825); **Przeciw** = no meant opposing that rejection, so the civil partnership agreements bill would continue through the legislative process. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projektu ustawy o umowie związku partner'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu poselskiego projek))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-32-49` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-32-49 --by 'Christopher Joyce'`
-
-### 14. `pl-7-99-98` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806
-
-- **Why first (47 points):** tier 1; close-ish: 206-178; split PO, PSL, niez. (18 against their group); meaning line ready.
-- **When / result:** 2015-09-11; Sejm; Za 206, Przeciw 178, Abstain 10
-- **On:** Pkt 39. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy o zmianie ustawy o planowaniu rodziny, ochronie płodu ludzkiego i warunkach dopuszczalności przerywania ciąży oraz niektórych inny
-- **Area:** abortion, parental rights and education
-- **Lobbies:** Za: PO 159, SLD 24, RP 9, niez. 8, PSL 3, BC 3. Przeciw: PiS 130, PSL 19, ZP 14, niez. 8, PO 7. Abstain: PO 4, PSL 3, niez. 2, RP 1
-- Meaning: **Za** = a Yes vote backed rejecting, at first reading, the citizens' bill amending the abortion law; **Przeciw** = a No vote opposed rejecting, at first reading, the citizens' bill amending the abortion law. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 3806'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-99-98` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-99-98 --by 'Christopher Joyce'`
-
-### 15. `pl-8-26-17` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830
-
-- **Why first (45 points):** tier 1; contested: 230-173; split Kukiz15, N, PO, PiS (63 against their group); meaning line ready.
-- **When / result:** 2016-09-23; Sejm; Za 230, Przeciw 173, Abstain 15
-- **On:** Pkt 17. porz. dzien. Pierwsze czytanie obywatelskiego projektu ustawy o prawach kobiet i świadomym rodzicielstwie
-- **Area:** parental rights and education, marriage and family
-- **Lobbies:** Za: PiS 176, Kukiz15 22, PO 13, PSL 11, niez. 3, WiS 3, N 2. Przeciw: PO 98, PiS 43, N 23, Kukiz15 5, ED 4. Abstain: PiS 7, Kukiz15 4, PSL 2, PO 1, niez. 1
-- Meaning: **Za** = a Yes vote rejected, at first reading, the citizens' bill on women's rights and conscious parenthood; **Przeciw** = a No vote refused to reject that citizens' bill at first reading, so it was not dismissed at this stage. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 830'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-8-26-17` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-8-26-17 --by 'Christopher Joyce'`
-
-### 16. `pl-6-77-98` głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego, zawartego w dr
-
-- **Why first (45 points):** tier 1; contested: 162-236; split PO, PSL, PiS, niez. (23 against their group); meaning line ready.
-- **When / result:** 2010-10-29; Sejm; Za 162, Przeciw 236, Abstain 5
-- **On:** Pkt 43. porz. dzien. Głosowania nad wnioskami o odrzucenie w pierwszym czytaniu oraz w sprawie skierowania do komisji poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzkiego (druk
-- **Area:** surrogacy and embryology
-- Meaning: **Za** = voting to send the MPs' bill on protecting the human genome and embryo (print 3466) to a special committee; **Przeciw** = voting against sending that bill to a special committee. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie genomu ludzkiego i embrionu ludzk'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o skierowanie poselskiego projektu ustawy o ochronie))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-6-77-98` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-6-77-98 --by 'Christopher Joyce'`
-
-### 17. `pl-8-26-18` głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525
-
-- **Why first (42 points):** tier 1; contested: 170-252; split Kukiz15, PO, PSL (21 against their group); meaning line ready.
-- **When / result:** 2016-09-23; Sejm; Za 170, Przeciw 252, Abstain 14
-- **On:** Pkt 18. porz. dzien. Pierwsze czytanie poselskiego projektu ustawy w obronie życia i zdrowia nienarodzonych dzieci poczętych in vitro, o zmianie ustawy z dnia 25 czerwca 2015 r. o leczeniu niepłodnośc
-- **Area:** abortion, marriage and family, surrogacy and embryology
-- **Lobbies:** Za: PO 116, N 28, Kukiz15 17, PSL 5, ED 4. Przeciw: PiS 225, Kukiz15 14, PO 5, niez. 3, WiS 3, PSL 2. Abstain: PSL 6, PiS 4, N 2, niez. 1, Kukiz15 1
-- Meaning: **Za** = a Yes vote rejected, at first reading, the members' bill protecting the life and health of unborn children conceived through IVF, which would amend infertility, penal and family laws; **Przeciw** = a No vote refused to reject that members' bill at first reading, so it was not dismissed at this stage. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy zawartego w druku nr 525'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem wniosku o odrzucenie w pierwszym czytaniu projektu ustawy za))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-8-26-18` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-8-26-18 --by 'Christopher Joyce'`
-
-### 18. `pl-7-95-17` głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470
-
-- **Why first (42 points):** tier 1; contested: 261-176; split PO, PSL, niez. (32 against their group); meaning line ready.
-- **When / result:** 2015-06-25; Sejm; Za 261, Przeciw 176, Abstain 6
-- **On:** Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu niepłodności, - poselskim projekcie ustawy o zmianie ustawy o pobieraniu, przechowywaniu i przeszczepianiu komórek,
-- **Area:** surrogacy and embryology, organ donation
-- **Lobbies:** Za: PO 190, SLD 31, PSL 17, niez. 14, RP 9. Przeciw: PiS 130, PSL 16, ZP 14, niez. 11, PO 5. Abstain: PSL 4, PO 2
-- Meaning: **Za** = a Yes vote adopted the infertility treatment bill as a whole at third reading, in the text of print 3470; **Przeciw** = a No vote opposed adopting the infertility treatment bill as a whole at third reading, in the text of print 3470. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy w brzmieniu z druku nr 3470'): rea))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-95-17` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-95-17 --by 'Christopher Joyce'`
-
-### 19. `pl-7-95-7` głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.
-
-- **Why first (42 points):** tier 1; contested: 181-257; split PO, PSL, niez. (37 against their group); meaning line ready.
-- **When / result:** 2015-06-25; Sejm; Za 181, Przeciw 257, Abstain 7
-- **On:** Pkt 33. porz. dzien. Sprawozdanie Komisji o: - rządowym projekcie ustawy o leczeniu niepłodności, - poselskim projekcie ustawy o zmianie ustawy o pobieraniu, przechowywaniu i przeszczepianiu komórek,
-- **Area:** surrogacy and embryology, organ donation
-- **Lobbies:** Za: PiS 130, PSL 16, ZP 14, PO 11, niez. 10. Przeciw: PO 185, SLD 31, PSL 18, niez. 14, RP 9. Abstain: PSL 3, PO 3, niez. 1
-- Meaning: **Za** = a Yes vote adopted amendments 2, 5, 8, 10 to 12 and 15 to 25 to the infertility treatment bill; **Przeciw** = a No vote opposed adopting those amendments to the infertility treatment bill. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem poprawek 2., 5., 8., od 10. do 12. oraz od 15. do 25.'): rea))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-95-7` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-95-7 --by 'Christopher Joyce'`
-
-### 20. `pl-7-86-40` głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i 
-
-- **Why first (42 points):** tier 1; contested: 254-175; split PO, PSL, niez. (22 against their group); meaning line ready.
-- **When / result:** 2015-02-06; Sejm; Za 254, Przeciw 175, Abstain 8
-- **On:** Pkt 27. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu przemocy wobec kobiet i przemocy domowej, sporządzonej w Stambule
-- **Area:** sex-based rights
-- **Lobbies:** Za: PO 187, SLD 32, TR 13, PSL 11, niez. 8, BiG 3. Przeciw: PiS 127, PSL 19, KPSP 15, niez. 11, PO 3. Abstain: PO 5, PSL 3
-- Meaning: **Za** = a Yes vote adopted, at third reading, the bill ratifying the Istanbul Convention on violence against women; **Przeciw** = a No vote opposed adopting, at third reading, the bill ratifying the Istanbul Convention on violence against women. _(read by the free session judge)_
-- **Proposed:** nothing: The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europy o zapobieganiu i zwalczaniu prze'): read the question put, then write yea/nay.
-- **Auto-check:** left for a person: needs reading (no values proposed (The kind of vote could not be read from its wording ('głosowanie nad przyjęciem w całości projektu ustawy o ratyfikacji Konwencji Rady Europ))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-7-86-40` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-7-86-40 --by 'Christopher Joyce'`
+- **Why first (51 points):** amendment-level (lower); watched bill 10/2697; contested: 184-232; split niez. (1 against their group); meaning line ready; feeds brief pl-rzadowy-projekt-ustawy-o-ochronie-maloletnich-pr-10-2697 (NOT READY until signed); recent.
+- **When / result:** 2026-12-18; Sejm; Za 184, Przeciw 232, Abstain 5
+- **On:** Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )
+- **Area:** parental rights and education, free speech and civil liberties
+- **Lobbies:** Za: PiS 123, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, Demokracja 2, niez. 1. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 3, niez. 2
+- Meaning: **Za** = to adopt amendment 6 to 10/2697 (age verification by digital service providers); **Przeciw** = against adopting it, leaving the text as it stood. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+- **Auto-check:** left for a person: needs reading (no values proposed (An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then w))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `pl-10-72-81` in config/pl_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc pl --confirm pl-10-72-81 --by 'Christopher Joyce'`
 
 ## By area (rank in the whole list)
 
-- **abortion** (28 waiting): #4 `pl-9-73-6` 2023-03-07, 69 pts; #5 `pl-9-43-20` 2021-12-02, 69 pts; #6 `pl-9-57-39` 2022-06-23, 64 pts
-- **gender medicine and children** (11 waiting): #12 `pl-7-55-23` 2013-12-06, 48 pts; #26 `pl-7-99-52` 2015-09-10, 38 pts; #43 `pl-7-97-17` 2015-07-23, 32 pts
-- **conversion practices** (4 waiting): #47 `pl-7-69-52` 2014-06-10, 31 pts; #52 `pl-7-15-20` 2012-05-25, 30 pts; #61 `pl-7-15-19` 2012-05-25, 28 pts
-- **sex-based rights** (21 waiting): #1 `pl-9-40-16` 2021-10-29, 72 pts; #12 `pl-7-55-23` 2013-12-06, 48 pts; #20 `pl-7-86-40` 2015-02-06, 42 pts
-- **parental rights and education** (12 waiting): #14 `pl-7-99-98` 2015-09-11, 47 pts; #15 `pl-8-26-17` 2016-09-23, 45 pts; #51 `pl-7-66-44` 2014-04-24, 30 pts
-- **free speech and civil liberties** (2 waiting): #72 `pl-8-34-1` 2017-01-26, 23 pts; #87 `pl-8-57-12` 2018-01-26, 19 pts
-- **religious freedom** (16 waiting): #2 `pl-9-69-1` 2022-12-15, 71 pts; #31 `pl-10-71-22` 2026-12-04, 36 pts; #52 `pl-7-15-20` 2012-05-25, 30 pts
-- **marriage and family** (40 waiting): #3 `pl-9-38-172` 2021-10-01, 70 pts; #7 `pl-9-40-84` 2021-10-29, 52 pts; #13 `pl-7-32-49` 2013-01-25, 48 pts
-- **surrogacy and embryology** (29 waiting): #9 `pl-6-77-95` 2010-10-29, 51 pts; #10 `pl-6-77-99` 2010-10-29, 51 pts; #16 `pl-6-77-98` 2010-10-29, 45 pts
-- **migration** (5 waiting): #58 `pl-7-32-46` 2013-01-25, 28 pts; #75 `pl-9-52-111` 2022-04-08, 22 pts; #107 `pl-7-98-1` 2015-08-04, 4 pts
-- **prostitution and trafficking** (1 waiting): #53 `pl-9-70-38` 2023-01-13, 29 pts
-- **organ donation** (13 waiting): #18 `pl-7-95-17` 2015-06-25, 42 pts; #19 `pl-7-95-7` 2015-06-25, 42 pts; #44 `pl-7-95-10` 2015-06-25, 32 pts
+- **abortion** (29 waiting): #5 `pl-9-73-6` 2023-03-07, 69 pts; #6 `pl-9-43-20` 2021-12-02, 69 pts; #7 `pl-9-57-39` 2022-06-23, 64 pts
+- **gender medicine and children** (11 waiting): #27 `pl-7-55-23` 2013-12-06, 48 pts; #43 `pl-7-99-52` 2015-09-10, 38 pts; #61 `pl-7-97-17` 2015-07-23, 32 pts
+- **conversion practices** (4 waiting): #65 `pl-7-69-52` 2014-06-10, 31 pts; #71 `pl-7-15-20` 2012-05-25, 30 pts; #82 `pl-7-15-19` 2012-05-25, 28 pts
+- **sex-based rights** (21 waiting): #2 `pl-9-40-16` 2021-10-29, 72 pts; #27 `pl-7-55-23` 2013-12-06, 48 pts; #37 `pl-7-86-40` 2015-02-06, 42 pts
+- **parental rights and education** (35 waiting): #1 `pl-10-72-95` 2026-12-18, 90 pts; #8 `pl-10-72-75` 2026-12-18, 62 pts; #9 `pl-10-72-83` 2026-12-18, 58 pts
+- **free speech and civil liberties** (24 waiting): #1 `pl-10-72-95` 2026-12-18, 90 pts; #8 `pl-10-72-75` 2026-12-18, 62 pts; #9 `pl-10-72-83` 2026-12-18, 58 pts
+- **religious freedom** (16 waiting): #3 `pl-9-69-1` 2022-12-15, 71 pts; #48 `pl-10-71-22` 2026-12-04, 36 pts; #71 `pl-7-15-20` 2012-05-25, 30 pts
+- **marriage and family** (42 waiting): #4 `pl-9-38-172` 2021-10-01, 70 pts; #17 `pl-9-40-84` 2021-10-29, 52 pts; #28 `pl-7-32-49` 2013-01-25, 48 pts
+- **surrogacy and embryology** (29 waiting): #24 `pl-6-77-95` 2010-10-29, 51 pts; #25 `pl-6-77-99` 2010-10-29, 51 pts; #32 `pl-6-77-98` 2010-10-29, 45 pts
+- **migration** (6 waiting): #52 `pl-10-40-40` 2025-09-12, 34 pts; #79 `pl-7-32-46` 2013-01-25, 28 pts; #97 `pl-9-52-111` 2022-04-08, 22 pts
+- **prostitution and trafficking** (1 waiting): #73 `pl-9-70-38` 2023-01-13, 29 pts
+- **organ donation** (13 waiting): #35 `pl-7-95-17` 2015-06-25, 42 pts; #36 `pl-7-95-7` 2015-06-25, 42 pts; #62 `pl-7-95-10` 2015-06-25, 32 pts
 
 ## How the points work
 

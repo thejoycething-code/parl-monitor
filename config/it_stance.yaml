@@ -13119,3 +13119,85 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 18/C.2727: CitizenGO's position on 'Conversione in legge, con modificazioni, del decreto-legge 21 ottobre 2020, n. 130, recante disposizioni urgenti in materia di immigrazione,' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camera-vs19_759_001"
+    status: needs_reading
+    title: "RIS 6-309 NO CPV 1 E 21 DISP"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [11]
+    tier: 1
+    result: "Respinta; Favorevole 115, Contrario 200, Abstain 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-309 NO CPV 1 E 21 DISP'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camera-vs19_759_006"
+    status: needs_reading
+    title: "RIS 6-311"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 10, Contrario 298, Abstain 13"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-311'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camera-vs19_759_012"
+    status: needs_reading
+    title: "RIS 6-315"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [9, 11]
+    tier: 1
+    result: "Respinta; Favorevole 8, Contrario 313"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('RIS 6-315'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camera-vs19_759_044"
+    status: needs_reading
+    title: "ODG 9/3159-A/R/42"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [6, 9]
+    tier: 1
+    result: "Respinta; Favorevole 104, Contrario 152, Abstain 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3159-A/R/42'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camera-vs19_759_058"
+    status: needs_reading
+    title: "ODG 9/3159-A/R/58"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [7]
+    tier: 1
+    result: "Respinta; Favorevole 78, Contrario 138, Abstain 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3159-A/R/58'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camera-vs19_759_064"
+    status: needs_reading
+    title: "ODG 9/3159-A/R/64"
+    "on": "Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190, recante disposizioni urgenti in materia di sicurezza pubblica e contrasto alla criminalità minorile"
+    dated: "2026-12-10"
+    chamber: "camera"
+    areas: [6]
+    tier: 1
+    result: "Respinta; Favorevole 77, Contrario 140, Abstain 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('ODG 9/3159-A/R/64'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

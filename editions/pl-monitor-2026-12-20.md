@@ -20,9 +20,9 @@ _Sejm. Edition 13, covering 14 December 2026 to 20 December 2026. Weekly, to Chr
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Mon 14 Dec | SEJM | [I 10/21690](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21690), Katarzyna Ueberhan (Lewica): *Interpelacja w sprawie podjęcia działań na rzecz przystąpienia Polski do UN LGBTI Core Group* | to minister spraw zagranicznych; no answer yet, due 4 Jan |
-| Mon 14 Dec | SEJM | [I 10/21699](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21699), Piotr Głowski and 6 other(s) (KO): *Interpelacja w sprawie możliwości skutecznego blokowania dostępu do kont rosyjskich ośrodków propagandowych w Internecie wobec dwukrotnego weta prezydenta RP* | to minister cyfryzacji; no answer yet, due 4 Jan |
-| Fri 11 Dec | SEJM | [I 10/21659](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21659), Tomasz Rzymkowski (Konfederacja): *Interpelacja w sprawie liczby zabiegów przerwania ciąży przeprowadzonych w Polsce na podstawie przesłanki zagrożenia zdrowia psychicznego kobiety ciężarnej* | to minister zdrowia |
+| Mon 14 Dec | SEJM | [I 10/21690](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21690), Katarzyna Ueberhan (Lewica): *Interpelacja w sprawie podjęcia działań na rzecz przystąpienia Polski do UN LGBTI Core Group* | Katarzyna Ueberhan (Lewica) asked the Minister of Foreign Affairs about action towards Poland's accession to the UN LGBTI Core Group, a grouping of states at the United Nations, and no answer is recorded yet. It bears on sex-based rights. |
+| Mon 14 Dec | SEJM | [I 10/21699](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21699), Piotr Głowski and 6 other(s) (KO): *Interpelacja w sprawie możliwości skutecznego blokowania dostępu do kont rosyjskich ośrodków propagandowych w Internecie wobec dwukrotnego weta prezydenta RP* | to minister cyfryzacji; no answer yet, due 4 Jan; Interpellation asks how to block Russian propaganda accounts after two presidential vetoes of Digital Services Act laws. Online-speech regulation is contested; watch the reply. |
+| Fri 11 Dec | SEJM | [I 10/21659](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21659), Tomasz Rzymkowski (Konfederacja): *Interpelacja w sprawie liczby zabiegów przerwania ciąży przeprowadzonych w Polsce na podstawie przesłanki zagrożenia zdrowia psychicznego kobiety ciężarnej* | Tomasz Rzymkowski (Konfederacja) asked the Minister of Health about the number of abortions carried out in Poland on the ground of a threat to a pregnant woman's mental health, and no answer is recorded yet. It bears on abortion. |
 | Mon 30 Nov | SEJM | [I 10/21351](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21351), Wioleta Tomczak (Polska2050): *Interpelacja w sprawie dostępności świadczeń opieki zdrowotnej dla osób transpłciowych oraz systemowych barier w dostępie do leczenia* | On 30 November Wioleta Tomczak (Polska2050) asked the health minister, by interpellation, about the availability of health services for transgender people and systemic barriers to treatment; no answer is recorded. The question bears on gender medicine and sex-based rights. |
 | Thu 19 Nov | SEJM | [I 10/21174](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21174), Dorota Olko (Lewica): *Interpelacja w sprawie wspólnego rozliczania par jednopłciowych, które zawarły małżeństwo poza UE* | Dorota Olko (Lewica) submitted an interpellation to the minister of finance and economy on joint tax filing for same-sex couples who married outside the EU. No answer is recorded yet, and the question concerns how such marriages are treated for tax purposes, which bears on marriage and family policy. |
 | Tue 10 Nov | SEJM | [I 10/20994](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=20994), Waldemar Andzel and 34 other(s) (PiS): *Interpelacja w sprawie rzeczywistego stanu, struktury demograficznej oraz prognoz zapotrzebowania na kadry medyczne w Polsce* | to minister zdrowia; answered 7 Dec by Ministerstwo Zdrowia: “Proszę o przedstawienie pełnego wykazu dla wszystkich zawodów medycznych, w tym w szczególności dla:  Lekarzy- z podziałem na lekarzy bez specjalizacji oraz specjalistów, ze szczegółowym wyodrębnieniem wszystkich funkcjonujących w...” |
@@ -42,7 +42,7 @@ _Sejm. Edition 13, covering 14 December 2026 to 20 December 2026. Weekly, to Chr
 
 *45 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/pl/bills.html).*
 
-> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 1 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Poland store, classified by taxonomy-pl v0.3 (approved without a native read, X4) and config/watchlist-pl.yaml. 25 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Polish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Every deputy's position on every vote is stored, with the club at the vote. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-pl.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -59,6 +59,7 @@ Leading:
 - **21 recorded votes on one item** · 18 Dec to 18 Dec · parental rights and education, free speech and civil liberties · **watched**
   *Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )*
   Watched: Government bill on protecting minors from online pornography: age verification by digital service providers.
+  _Judge 3/3: Recorded vote on amendments 4 and 20 to the age-verification bill for online pornography split the Sejm 190 to 236; track PiS and KO positions before third reading._
   - **Decisive vote** (18 Dec): *głosowanie nad całością projektu.*
     Sejm vote 95 at sitting 72, on process 10/2697
     Meaning: **Za** = to pass 10/2697 (age verification by digital service providers) as a whole; **Przeciw** = against passing it. _(by rule, from the vote's wording and the bill)_
@@ -112,6 +113,7 @@ Leading:
 - **Stage move** · 10/2697 · 18 Dec · parental rights and education, free speech and civil liberties · tier 2 · **watched**
   *Rządowy projekt ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie*
   Legislative process 10/2697, projekt ustawy; passed; latest stage on 18 December 2026. Status: “III czytanie na posiedzeniu Sejmu”. Watched: Government bill on protecting minors from online pornography: age verification by digital service providers.
+  _Judge 3/3: The government's age-verification bill for online pornography is at third reading in the Sejm, the last Sejm vote before the Senate, so contact members now._
   [Source](https://www.sejm.gov.pl/Sejm10.nsf/PrzebiegProc.xsp?nr=2697)
 - **Stage move** · 10/3267 · 17 Dec · marriage and family · tier 2
   *Rządowy projekt ustawy o zmianie ustawy o pomocy państwa w wychowywaniu dzieci*
@@ -128,11 +130,13 @@ Leading:
 - **Question** · I 10/21690 · 14 Dec · sex-based rights · tier 1
   *Interpelacja w sprawie podjęcia działań na rzecz przystąpienia Polski do UN LGBTI Core Group*
   Interpellation from Katarzyna Ueberhan (Lewica) to minister spraw zagranicznych; no answer recorded yet.
+  _Judge 2/3: This interpellation asks Poland to join the UN LGBTI Core Group; the foreign minister's reply will set the government's position on UN gender language, so monitor it._
   No answer yet (due 4 Jan).
   [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21690)
 - **Question** · I 10/21699 · 14 Dec · free speech and civil liberties · tier 1
   *Interpelacja w sprawie możliwości skutecznego blokowania dostępu do kont rosyjskich ośrodków propagandowych w Internecie wobec dwukrotnego weta prezydenta RP Karola Nawrockiego do ustaw dotyczących stosowania aktu o usługach cyfrowych*
   Interpellation from Piotr Głowski and 6 other(s) (KO) to minister cyfryzacji; no answer recorded yet.
+  _Judge 2/3: Interpellation asks how to block Russian propaganda accounts after two presidential vetoes of Digital Services Act laws. Online-speech regulation is contested; watch the reply._
   No answer yet (due 4 Jan).
   [Source](https://sejm.gov.pl/sejm10.nsf/interpelacja.xsp?typ=int&nr=21699)
 - **Question** · I 10/21855 · 17 Dec · sex-based rights, parental rights and education · tier 2

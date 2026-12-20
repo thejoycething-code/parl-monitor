@@ -5,6 +5,14 @@
 
 *Sitting this week:* House: no plenary on the published agenda this week · Senate: no plenary on the published agenda this week, next plenary Tue 2 Feb
 
+## Big dates
+
+> **BIG DATE** · **Tuesday 2 February** · SENATE · assisted dying · parental rights and education
+>
+> **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/117op_2027-02-02-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter.
+>
+> *Context:* On 2 February 2027 the Senate's Order Paper lists resumed second-reading debate on Bill S-231, amending the Criminal Code on medical assistance in dying; the bill may be called but is not scheduled.
+
 ## This week · Thu 17 to Sun 27 December
 
 *Nothing on our issues in the published agendas this week.*
@@ -13,7 +21,7 @@
 
 | When | Where | What | Issue |
 |---|---|---|---|
-| Tue 2 Feb | SENATE | [Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/117op_2027-02-02-e), Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter. *Watched: Senate MAID bill.* | assisted dying · parental rights and education |
+| **Tue 2 Feb · BIG DATE** | SENATE | **[Resuming debate on the motion of the Honourable Senator Wallin, seconded by the Honourable Senator Quinn, for the second reading of Bill S-231, An Act to amend the Criminal Code. -](https://sencanada.ca/en/content/sen/chamber/451/orderpaper/117op_2027-02-02-e)**, Senate (Order Paper); also on the agenda: Second reading of Bill S-240, An Act to amend the Criminal Code of the Charter. *On 2 February 2027 the Senate's Order Paper lists resumed second-reading debate on Bill S-231, amending the Criminal Code on medical assistance in dying; the bill may be called but is not scheduled.* | assisted dying · parental rights and education |
 
 ## Petitions (1 on our ground this week, 1 distinct texts)
 
@@ -55,7 +63,7 @@
 
 - **2027-03-17** (90 days): MAID for mental illness as the sole underlying condition comes into force, under the delay C-62 enacted in 2024, unless Parliament acts again.
 - **2029-10-15** (1033 days): The fixed date of the next general election (Canada Elections Act s.56.1: the third Monday of October in the fourth calendar year after the 2025 election), earlier if the House is dissolved first. Every bill not given Royal Assent dies at the dissolution. **10 live bill(s) on our ground today.**
-- *Sittings:* Week ahead (the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper): read 17 December 2026, 44 point(s), 2 on our ground or watched; the agenda reaches 2 February 2027. House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-18; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called. The last House sitting read is 2026-12-09, the last Senate sitting 2026-12-16.
+- *Sittings:* Week ahead (the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper): read 20 December 2026, 44 point(s), 2 on our ground or watched; the agenda reaches 2 February 2027. House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-21; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called. The last House sitting read is 2026-12-09, the last Senate sitting 2026-12-16.
 - *Prorogation and dissolution:* At a prorogation, government bills die unless the House reinstates them by motion, and private members' bills carry over at their stage (Standing Order 86.1); at a dissolution every bill dies. The edition treats a bill of an earlier session without Royal Assent as fallen, whatever its status says.
 
 ### Bills that moved this week (0)
@@ -97,17 +105,23 @@
 
 ### Debate on our ground (2 speeches, 2 debates)
 
-*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted.*
+*One line per debate and day, with a link to the day's record; never the text. A speech is activity, not a stance: who speaks on these issues, for or against. Scored by the free session judge where it has read the debate; one it scored 0 is held back and counted. Under a debate, one line per member says what they argued, where the free session judge has read the speech.*
 
 - **Senate**, [2026-12-14](https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e): Tributes - The Late Right Honourable Paul Martin, P.C., C.C., K.C.. 1 speech(es) by Hon. Lucie Moncion (ISG 1). *Areas: Marriage family.*
+  - Hon. Lucie Moncion (ISG): Lucie Moncion paid tribute to the late Paul Martin, citing his work restoring Canada's public finances as finance minister, early learning and child care, and marriage equality legislation.
 - **Senate**, [2026-12-16](https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e): The Senate - Motion for Adjournment, to Authorize Committees to Meet During Adjournment o…. 1 speech(es) by Hon. Patti LaBoucane-Benson (GRO 1). *Areas: Assisted dying.*
+  - Hon. Patti LaBoucane-Benson (GRO): LaBoucane-Benson moved a motion authorising Senate committees to meet during the adjournment, including a study of Bill C-41 on medical assistance in dying by the Legal and Constitutional Affairs Committee.
 
-### Committees: witnesses on our ground (none this week; last 30 days: 260 testimony)
+### Committees: witnesses on our ground (none this week; last 30 days: 300 testimony)
 
 *Who testified, for whom, with a link to the evidence; never the text. 0 committee meeting(s) read this week, 0 member intervention(s) on our ground in them.*
 
+- **JUST** [meeting 50](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence), 2026-12-03: Bill C-29; Bill C-41. Witnesses: Jim Mann (As an Individual); Neil Belanger (Indigenous Disability Canada); Claire Hafner (Alzheimer Society of Canada). *Areas: Assisted dying.*
+- **CHPC** [meeting 58](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-58/evidence), 2026-12-03: Bill C-34, Safe Social Media Act. Witnesses: Daniel Santoro (Charter Advocates Canada); Natalie Dunleavy Campbell (Internet Society); Baroness Beeban Kidron (As an Individual); Arturo Béjar (As an Individual); Jim Killock (Open Rights Group); Carl Burke (Harry Burke Foundation). *Areas: Free speech, privacy and civil liberties, Freedom of religion.*
 - **FEWO** [meeting 60](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-60/evidence), 2026-12-02: State of Fertility in Canada. Witnesses: Dr. Marjorie Dixon (Anova Fertility and Reproductive Health); Carolynn Dubé (Fertility Matters Canada); Chelsea Henman (Aide Grossesse Québec); Amanda Therrien (National Association of Women and the Law); Marcy Amendt (Aide Grossesse Québec). *Areas: Abortion, Assisted dying, Surrogacy embryology.*
+- **HESA** [meeting 48](https://www.ourcommons.ca/DocumentViewer/en/45-1/HESA/meeting-48/evidence), 2026-12-02: Supplementary Estimates (B), 2026-27; Briefing with the Minister of Health. Witnesses: Shalene Curtis-Micallef (Department of Health). *Areas: Organ donation and transplant ethics.*
 - **HUMA** [meeting 59](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/evidence), 2026-12-01: Bill S-209. Witnesses: Philippe Dufresne (Offices of the Information and Privacy Commissione…; Holly Wood (Defend Dignity); Tobias Schmid (Media Authority of North Rhine-Westphalia); Julie Dawson (Yoti Ltd.). *Areas: Free speech, privacy and civil liberties, Prostitution, trafficking and sexual exploitation.*
+- **CHPC** [meeting 57](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/evidence), 2026-12-01: Bill C-34, Safe Social Media Act. Witnesses: Michael Geist (As an Individual); Emily Laidlaw (As an Individual); Toby Murray (As an Individual). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
 - **Senate RIDR** [meeting 32](https://sencanada.ca/en/content/sen/committee/451/ridr/32ev-58016-e), 2026-11-30: Examine and report on Canada’s Black Justice Strategy. Witnesses: Wesley Crichlow (As an Individual). *Areas: Conversion practices, Prostitution, trafficking and sexual exploitation.*
 - **JUST** [meeting 49](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence), 2026-11-30: Bill C-41. Witnesses: Isabel Grant (As an Individual); Trudo Lemmens (As an Individual); Dr. Jitender Sareen (As an Individual); Dr. Laurent Boisvert (Association québécoise pour le droit de mourir…; Elianne Gendron (Association québécoise pour le droit de mourir dans…; Dr. Konia Trouton (Canadian Association of MAiD Assessors and Provide…. *Areas: Abortion, Assisted dying.*
 - **FEWO** [meeting 59](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-59/evidence), 2026-11-30: State of Fertility in Canada. Witnesses: Shawn Winsor (As an Individual); Kassandra Churcher (Vanier Institute of the Family); Matthew Lynch (Department of Health); Sonia Corrent (Department of Health). *Areas: Abortion, Surrogacy embryology.*
@@ -167,12 +181,12 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 1 row(s) on our ground or watched to Sun 21 Feb; agenda read Thu 17 Dec (agenda run 2026-12-17), 44 point(s), 2 on our ground or watched.
-- The agenda's own state: House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-18; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 1 row(s) on our ground or watched to Sun 21 Feb; agenda read Sun 20 Dec (agenda run 2026-12-20), 44 point(s), 2 on our ground or watched.
+- The agenda's own state: House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-21; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called.
 - Left out of the tables: 1 item the judge scored 0.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-17, 523 in the window, 14 on our ground.
-- **Collected:** 4199 House and 570 Senate divisions (164 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1201 Senate sittings read, 4693 committee meetings read, House and Senate (10459 witness testimonies on our ground; 880 committee reports), 6573 petitions (1705 judged), 1535 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-17.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-20, 480 in the window, 12 on our ground.
+- **Collected:** 4199 House and 570 Senate divisions (164 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1201 Senate sittings read, 4697 committee meetings read, House and Senate (10499 witness testimonies on our ground; 880 committee reports), 6573 petitions (1705 judged), 1535 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-20.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).

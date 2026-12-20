@@ -1,6 +1,6 @@
 # Italy 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 110 readings waiting in `config/it_stance.yaml` (2 proposed, 13 procedural, 95 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-it-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 115 readings waiting in `config/it_stance.yaml` (2 proposed, 13 procedural, 100 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-it-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -241,17 +241,17 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (7 waiting): #28 `camera-vs16_203_007` 2009-07-15, 25 pts; #57 `camera-vs16_203_006` 2009-07-15, 13 pts; #89 `camera-vs16_203_004` 2009-07-15, 5 pts
-- **assisted dying** (9 waiting): #4 `camera-vs19_726_173` 2026-10-13, 34 pts; #34 `camera-vs19_748_004` 2026-11-18, 20 pts; #41 `camera-vs19_336_081` 2024-07-30, 17 pts
-- **gender medicine and children** (1 waiting): #40 `camera-vs19_353_039` 2024-09-24, 17 pts
-- **sex-based rights** (7 waiting): #31 `camera-vs19_747_003` 2026-11-17, 23 pts; #33 `camera-vs19_185_036` 2023-10-26, 23 pts; #37 `camera-vs19_185_037` 2023-10-26, 20 pts
-- **parental rights and education** (30 waiting): #1 `camera-vs19_563_004` 2025-11-11, 80 pts; #2 `camera-vs19_563_003` 2025-11-11, 70 pts; #3 `camera-vs19_576_018` 2025-12-02, 35 pts
-- **free speech and civil liberties** (16 waiting): #8 `camera-vs19_747_051` 2026-11-17, 31 pts; #10 `camera-vs19_734_029` 2026-10-27, 31 pts; #13 `camera-vs19_735_007` 2026-10-28, 28 pts
-- **religious freedom** (2 waiting): #104 `camera-vs17_255_002` 2014-07-02, -10 pts; #105 `camera-vs17_255_003` 2014-07-02, -10 pts
-- **marriage and family** (27 waiting): #5 `camera-vs18_175_111` 2019-05-14, 33 pts; #33 `camera-vs19_185_036` 2023-10-26, 23 pts; #35 `camera-vs19_726_020` 2026-10-13, 20 pts
-- **surrogacy and embryology** (17 waiting): #27 `camera-vs17_619_099` 2016-05-04, 25 pts; #55 `camera-vs17_619_082` 2016-05-04, 13 pts; #56 `camera-vs17_619_085` 2016-05-04, 13 pts
-- **migration** (1 waiting): #46 `camera-vs19_344_031` 2024-09-11, 16 pts
-- **prostitution and trafficking** (3 waiting): #6 `camera-vs19_752_001` 2026-11-25, 31 pts; #53 `camera-vs19_384_002` 2024-11-20, 13 pts; #59 `camera-vs19_185_043` 2023-10-26, 9 pts
+- **abortion** (7 waiting): #28 `camera-vs16_203_007` 2009-07-15, 25 pts; #60 `camera-vs16_203_006` 2009-07-15, 13 pts; #94 `camera-vs16_203_004` 2009-07-15, 5 pts
+- **assisted dying** (9 waiting): #4 `camera-vs19_726_173` 2026-10-13, 34 pts; #35 `camera-vs19_748_004` 2026-11-18, 20 pts; #42 `camera-vs19_336_081` 2024-07-30, 17 pts
+- **gender medicine and children** (1 waiting): #41 `camera-vs19_353_039` 2024-09-24, 17 pts
+- **sex-based rights** (7 waiting): #31 `camera-vs19_747_003` 2026-11-17, 23 pts; #33 `camera-vs19_185_036` 2023-10-26, 23 pts; #38 `camera-vs19_185_037` 2023-10-26, 20 pts
+- **parental rights and education** (32 waiting): #1 `camera-vs19_563_004` 2025-11-11, 80 pts; #2 `camera-vs19_563_003` 2025-11-11, 70 pts; #3 `camera-vs19_576_018` 2025-12-02, 35 pts
+- **free speech and civil liberties** (18 waiting): #8 `camera-vs19_747_051` 2026-11-17, 31 pts; #10 `camera-vs19_734_029` 2026-10-27, 31 pts; #13 `camera-vs19_735_007` 2026-10-28, 28 pts
+- **religious freedom** (2 waiting): #109 `camera-vs17_255_002` 2014-07-02, -10 pts; #110 `camera-vs17_255_003` 2014-07-02, -10 pts
+- **marriage and family** (29 waiting): #5 `camera-vs18_175_111` 2019-05-14, 33 pts; #33 `camera-vs19_185_036` 2023-10-26, 23 pts; #34 `camera-vs19_759_044` 2026-12-10, 21 pts
+- **surrogacy and embryology** (17 waiting): #27 `camera-vs17_619_099` 2016-05-04, 25 pts; #58 `camera-vs17_619_082` 2016-05-04, 13 pts; #59 `camera-vs17_619_085` 2016-05-04, 13 pts
+- **migration** (2 waiting): #47 `camera-vs19_344_031` 2024-09-11, 16 pts; #67 `camera-vs19_759_012` 2026-12-10, 5 pts
+- **prostitution and trafficking** (3 waiting): #6 `camera-vs19_752_001` 2026-11-25, 31 pts; #56 `camera-vs19_384_002` 2024-11-20, 13 pts; #62 `camera-vs19_185_043` 2023-10-26, 9 pts
 
 ## How the points work
 

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc it --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/it_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 2 proposed, 13 procedural (evidence only), 95 need reading, 547 confirmed (106 automatically). 82 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 2 proposed, 13 procedural (evidence only), 100 need reading, 547 confirmed (106 automatically). 83 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -110,6 +110,14 @@ Counts: 2 proposed, 13 procedural (evidence only), 95 need reading, 547 confirme
 
 ## Needs reading (no box: write the values first)
 
+- `camera-vs19_759_064` 2026-12-10 ODG 9/3159-A/R/64 [amendment]: An amendment, an article or one point ('ODG 9/3159-A/R/64'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_759_058` 2026-12-10 ODG 9/3159-A/R/58 [amendment]: An amendment, an article or one point ('ODG 9/3159-A/R/58'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_759_044` 2026-12-10 ODG 9/3159-A/R/42 [amendment]: An amendment, an article or one point ('ODG 9/3159-A/R/42'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
+  - Meaning: **Favorevole** = to adopt the order of the day 9 (a non-binding motion) on the text “Conversione in legge, con modificazioni, del decreto-legge 22 ottobre 2026, n. 190…”; **Contrario** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camera-vs19_759_012` 2026-12-10 RIS 6-315 [other]: The kind of vote could not be read from its wording ('RIS 6-315'): read the question put, then write yea/nay.
+- `camera-vs19_759_006` 2026-12-10 RIS 6-311 [other]: The kind of vote could not be read from its wording ('RIS 6-311'): read the question put, then write yea/nay.
 - `camera-vs19_752_110` 2026-11-25 ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114 [amendment]: An amendment, an article or one point ('ODG 9/3189/114 - Votazione Ordine del giorno 9/3189/114'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
   - Meaning: **Favorevole** = a Yes voted to adopt order of the day 9/3189/114, a non-binding request attached to the decree on the 2026/2027 school year start and PNRR measures; **Contrario** = a No voted against order of the day 9/3189/114, so that non-binding request was not adopted. _(read by the free session judge)_
 - `camera-vs19_752_087` 2026-11-25 ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88 [amendment]: An amendment, an article or one point ('ODG 9/3189/88 - Votazione Ordine del giorno 9/3189/88'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay.
@@ -2879,6 +2887,7 @@ Counts: 2 proposed, 13 procedural (evidence only), 95 need reading, 547 confirme
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `camera-vs19_759_001` 2026-12-10 RIS 6-309 NO CPV 1 E 21 DISP
 - `camera-vs19_743_062` 2026-11-11 ODG 9/3121-A/29 - Votazione Ordine del giorno 9/3121-A/29
 - `camera-vs19_743_057` 2026-11-11 ODG 9/3121-A/23 - Votazione Ordine del giorno 9/3121-A/23
 - `camera-vs19_743_053` 2026-11-11 ODG 9/3121-A/17 - Votazione Ordine del giorno 9/3121-A/17

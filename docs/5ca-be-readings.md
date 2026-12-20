@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc be --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/be_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 3 confirmed (2 automatically).
+Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 4 confirmed (3 automatically).
 
 ## Needs reading (no box: write the values first)
 
@@ -15,6 +15,11 @@ Counts: 0 proposed, 0 procedural (evidence only), 1 need reading, 3 confirmed (2
   - Meaning: **Ja / Oui** = to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)); **Nee / Non** = against adopting it. _(by rule, from the vote's wording and the bill)_
 
 ## Confirmed
+
+### [x] `56/159/40` Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige 
+
+- Ja / Oui +2 / Nee / Non -2; confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-12-20 (auto-checks v1 (2026-10-11))
+- Meaning: **Ja / Oui** = to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject); **Nee / Non** = against rejecting it, so it goes on. _(by rule, from the vote's wording and the bill)_
 
 ### [x] `56/143/5` Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van palliatief verlof (nieuw op
 

@@ -8,3 +8,19 @@
 bill_directions: []
 
 divisions:
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "uy-rep-4422-1"
+    status: needs_reading
+    title: "Eutanasia. (Regulación): Si no se hace uso de la palabra, se va a votar si se pasa a la discusión particular."
+    "on": "Eutanasia. (Regulación)"
+    dated: "2022-10-05"
+    chamber: "representantes"
+    areas: [2]
+    tier: 1
+    result: "Afirmativa 57, Negativa 39"
+    lobbies: "Afirmativa: Frente Amplio 41, Partido Colorado 8, Partido Nacional 6, Partido Independiente 1, Partido de la Gente 1. Negativa: Partido Nacional 22, Cabildo Abierto 11, Partido Colorado 5, Partido Ecologista Radical Intransigente 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Eutanasia. (Regulación): Si no se hace uso de la palabra, se va a votar si se pasa a la discusión particular.'): read the question put, then write yea/nay."
+    reasoning: "Area 2 (assisted dying). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

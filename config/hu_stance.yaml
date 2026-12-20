@@ -9475,3 +9475,2299 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizenegyedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area no area stamped. Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "2010.06.14.17:42:26"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-14"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elutasítva; Igen 54, Nem 320"
+    lobbies: "Igen: MSZP 52, Fidesz 2. Nem: Fidesz 222, Jobbik 47, KDNP 36, LMP 15"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2010.06.14.17:43:03"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-14"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 279, Nem 84"
+    lobbies: "Igen: Fidesz 196, Jobbik 47, KDNP 34, MSZP 2. Nem: MSZP 48, Fidesz 20, LMP 15, KDNP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2010.06.14.17:44:29"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-14"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 368, Nem 3"
+    lobbies: "Igen: Fidesz 224, MSZP 51, Jobbik 43, KDNP 36, LMP 14. Nem: Jobbik 2, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2010.06.14.17:45:53"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-14"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elutasítva; Igen 65, Nem 309"
+    lobbies: "Igen: MSZP 51, LMP 14. Nem: Fidesz 225, Jobbik 47, KDNP 36, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2010.06.28.18:38:33"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-28"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elutasítva; Igen 65, Nem 304"
+    lobbies: "Igen: MSZP 50, LMP 13, Fidesz 2. Nem: Fidesz 221, Jobbik 45, KDNP 36, független 1, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2010.06.28.18:40:11"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a tankötelezettség teljesítésével összefüggő mó"
+    dated: "2010-06-28"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elutasítva; Igen 66, Nem 304"
+    lobbies: "Igen: MSZP 50, LMP 13, Fidesz 3. Nem: Fidesz 222, Jobbik 45, KDNP 36, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.03.07.17:25:29"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állampolgárságról szóló 1993. évi LV. törvény és az anyakönyvi eljárásról szóló 2010. évi I. törvé"
+    dated: "2011-03-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 316, Nem 46"
+    lobbies: "Igen: Fidesz 223, Jobbik 41, KDNP 37, LMP 10, független 4, MSZP 1. Nem: MSZP 46"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.03.07.17:26:01"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A polgárok személyi adatainak és lakcímének nyilvántartásáról szóló 1992. évi LXVI. törvény, a magyar állampolgárságról szóló 1993. évi LV. törvény és az anyakönyvi eljárásról szóló 2010. évi I. törvé"
+    dated: "2011-03-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 317, Nem 46"
+    lobbies: "Igen: Fidesz 224, Jobbik 41, KDNP 37, LMP 10, független 4, MSZP 1. Nem: MSZP 46"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:24:53"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 297, Nem 62"
+    lobbies: "Igen: Fidesz 220, Jobbik 40, KDNP 36, független 1. Nem: MSZP 38, független 12, LMP 12"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:27:27"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 45, Nem 303, Abstain 12"
+    lobbies: "Igen: MSZP 34, független 7, Fidesz 2, LMP 1, KDNP 1. Nem: Fidesz 219, Jobbik 40, KDNP 35, független 5, MSZP 3, LMP 1. Abstain: LMP 10, MSZP 1, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:27:59"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 57, Nem 303"
+    lobbies: "Igen: MSZP 36, LMP 12, független 9. Nem: Fidesz 221, Jobbik 40, KDNP 36, független 4, MSZP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:29:25"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 47, Nem 259, Abstain 53"
+    lobbies: "Igen: MSZP 38, független 9. Nem: Fidesz 220, KDNP 36, független 3. Abstain: Jobbik 39, LMP 12, Fidesz 1, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:29:52"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 61, Nem 299"
+    lobbies: "Igen: MSZP 37, LMP 12, független 10, Fidesz 2. Nem: Fidesz 220, Jobbik 40, KDNP 36, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:31:48"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 60, Nem 300"
+    lobbies: "Igen: MSZP 38, LMP 11, független 10, Fidesz 1. Nem: Fidesz 220, Jobbik 40, KDNP 36, független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.19.17:32:15"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-19"
+    chamber: "ogy"
+    areas: [1, 9]
+    tier: 1
+    result: "Elutasítva; Igen 82, Nem 277, Abstain 1"
+    lobbies: "Igen: Jobbik 40, MSZP 38, független 3, Fidesz 1. Nem: Fidesz 220, KDNP 35, LMP 12, független 10. Abstain: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2011.12.23.14:25:33"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A családok védelméről"
+    dated: "2011-12-23"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 298, Nem 0"
+    lobbies: "Igen: Fidesz 223, Jobbik 39, KDNP 35, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2012.05.18.09:59:29"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "A médiaszolgáltatásokkal és a sajtótermékekkel összefüggő egyes törvények módosításáról"
+    dated: "2012-05-18"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elfogadva; Igen 263, Nem 35, Abstain 31"
+    lobbies: "Igen: Fidesz 216, KDNP 34, LMP 12, független 1. Nem: MSZP 29, független 5, Jobbik 1. Abstain: Jobbik 31"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.05.21.17:18:54"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek az elektronikus anyakönyv kialakításával összefüggésben szükséges módosításáról"
+    dated: "2013-05-21"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 254, Nem 31, Abstain 37"
+    lobbies: "Igen: Fidesz 206, KDNP 34, független 12, MSZP 2. Nem: MSZP 27, független 4. Abstain: Jobbik 32, független 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.05.21.17:20:47"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek az elektronikus anyakönyv kialakításával összefüggésben szükséges módosításáról"
+    dated: "2013-05-21"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 11, Nem 305"
+    lobbies: "Igen: független 8, MSZP 3. Nem: Fidesz 201, Jobbik 33, KDNP 32, MSZP 27, független 12"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.09.30.19:10:23"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a szociális és gyermekvédelmi ellátások országos nyilvántartásával összefüggő módosításáról"
+    dated: "2013-09-30"
+    chamber: "ogy"
+    areas: [6, 11]
+    tier: 1
+    result: "Elfogadva; Igen 281, Nem 6, Abstain 36"
+    lobbies: "Igen: Fidesz 205, Jobbik 37, KDNP 34, független 4, MSZP 1. Nem: független 6. Abstain: MSZP 27, LMP 5, független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.11.18.17:42:37"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Az egyes civil szervezetekkel kapcsolatos törvényeknek a Polgári Törvénykönyvről szóló 2013. évi V. törvény hatálybalépésével összefüggő, valamint egyéb célú módosításáról"
+    dated: "2013-11-18"
+    chamber: "ogy"
+    areas: [7, 8]
+    tier: 1
+    result: "Elutasítva; Igen 56, Nem 248, Abstain 34"
+    lobbies: "Igen: MSZP 34, független 15, LMP 6, Fidesz 1. Nem: Fidesz 210, KDNP 34, független 4. Abstain: Jobbik 33, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:26:42"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 312, Nem 0, Abstain 19"
+    lobbies: "Igen: Fidesz 205, Jobbik 36, MSZP 35, KDNP 33, független 3. Abstain: független 14, LMP 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:27:31"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 229, Nem 88, Abstain 11"
+    lobbies: "Igen: Fidesz 195, KDNP 32, független 2. Nem: MSZP 34, Jobbik 33, Fidesz 11, LMP 5, független 4, KDNP 1. Abstain: független 11"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:29:14"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 55, Nem 240, Abstain 35"
+    lobbies: "Igen: MSZP 34, független 13, LMP 5, Fidesz 3. Nem: Fidesz 201, KDNP 31, független 4, Jobbik 3, MSZP 1. Abstain: Jobbik 35"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:29:47"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 279, Nem 8, Abstain 40"
+    lobbies: "Igen: Fidesz 201, MSZP 34, KDNP 32, független 7, LMP 5. Nem: független 8. Abstain: Jobbik 37, független 2, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:30:37"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 84, Nem 242"
+    lobbies: "Igen: Jobbik 37, MSZP 32, független 6, LMP 5, Fidesz 4. Nem: Fidesz 197, KDNP 32, független 11, MSZP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:32:16"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 85, Nem 244"
+    lobbies: "Igen: Jobbik 36, MSZP 31, független 13, LMP 5. Nem: Fidesz 205, KDNP 33, független 4, Jobbik 1, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:32:54"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 44, Nem 284, Abstain 1"
+    lobbies: "Igen: Jobbik 38, független 6. Nem: Fidesz 201, MSZP 35, KDNP 33, független 10, LMP 5. Abstain: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:34:11"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 52, Nem 239, Abstain 38"
+    lobbies: "Igen: MSZP 34, független 12, LMP 5, Fidesz 1. Nem: Fidesz 202, KDNP 33, független 4. Abstain: Jobbik 38"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2013.12.02.19:34:49"
+    status: needs_reading
+    title: "Határozathozatal módosítókról"
+    "on": "Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megfizetése alóli kedvezmény bővítésével összefüggő módosításáról"
+    dated: "2013-12-02"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 70, Nem 249, Abstain 2"
+    lobbies: "Igen: Jobbik 35, MSZP 26, LMP 5, független 4. Nem: Fidesz 198, KDNP 32, független 11, MSZP 8. Abstain: független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Határozathozatal módosítókról'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2015.04.14.12:06:58"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni nemzetközi fellépésben való részvételéről"
+    dated: "2015-04-14"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 137, Nem 56"
+    lobbies: "Igen: Fidesz 113, KDNP 16, független 8. Nem: MSZP 26, Jobbik 23, LMP 5, Fidesz 1, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2015.06.30.10:25:48"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes törvények módosításáról"
+    dated: "2015-06-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 120, Nem 38, Abstain 24"
+    lobbies: "Igen: Fidesz 101, KDNP 15, LMP 4. Nem: MSZP 27, független 10, Fidesz 1. Abstain: Jobbik 23, MSZP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2016.12.13.14:28:31"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes szociális és gyermekvédelmi tárgyú törvények módosításáról"
+    dated: "2016-12-13"
+    chamber: "ogy"
+    areas: [6]
+    tier: 1
+    result: "Elutasítva; Igen 35, Nem 122, Abstain 24"
+    lobbies: "Igen: MSZP 27, független 5, LMP 3. Nem: Fidesz 108, KDNP 14. Abstain: Jobbik 24"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2018.12.12.13:15:05"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A 2021. évi népszámlálásról"
+    dated: "2018-12-12"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 0, Nem 122, Abstain 1"
+    lobbies: "Nem: Fidesz 110, KDNP 12. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2018.12.12.13:34:36"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról"
+    dated: "2018-12-12"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 132, Nem 0"
+    lobbies: "Igen: Fidesz 116, KDNP 15, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.04.01.16:17:25"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról"
+    dated: "2019-04-01"
+    chamber: "ogy"
+    areas: [7, 11]
+    tier: 1
+    result: "Elfogadva; Igen 165, Nem 0, Abstain 27"
+    lobbies: "Igen: Fidesz 116, Jobbik 22, KDNP 17, Párbeszéd 5, független 4, Nemzetiségi képviselő 1. Abstain: MSZP 11, DK 7, LMP 6, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.04.01.16:18:13"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról"
+    dated: "2019-04-01"
+    chamber: "ogy"
+    areas: [7, 11]
+    tier: 1
+    result: "Elfogadva; Igen 160, Nem 0, Abstain 32"
+    lobbies: "Igen: Fidesz 116, Jobbik 22, KDNP 17, független 4, Nemzetiségi képviselő 1. Abstain: MSZP 11, DK 7, LMP 6, Párbeszéd 5, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.04.01.16:19:03"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elutasítva"
+    "on": "Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról"
+    dated: "2019-04-01"
+    chamber: "ogy"
+    areas: [7, 11]
+    tier: 1
+    result: "Elutasítva; Igen 26, Nem 134, Abstain 32"
+    lobbies: "Igen: Jobbik 22, független 4. Nem: Fidesz 116, KDNP 17, Nemzetiségi képviselő 1. Abstain: MSZP 11, DK 7, LMP 6, Párbeszéd 5, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.04.01.16:19:47"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az Európai Unió adatvédelmi reformjának végrehajtása érdekében szükséges törvénymódosításokról"
+    dated: "2019-04-01"
+    chamber: "ogy"
+    areas: [7, 11]
+    tier: 1
+    result: "Elfogadva; Igen 157, Nem 7, Abstain 28"
+    lobbies: "Igen: Fidesz 116, Jobbik 22, KDNP 17, Nemzetiségi képviselő 1, független 1. Nem: DK 6, független 1. Abstain: MSZP 11, LMP 6, független 5, Párbeszéd 5, DK 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.07.02.10:32:09"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellátásáról szóló 2013. évi CCXXXII. törvény hatályon kívül helyezéséről"
+    dated: "2019-07-02"
+    chamber: "ogy"
+    areas: [6]
+    tier: 1
+    result: "Elutasítva; Igen 56, Nem 130"
+    lobbies: "Igen: Jobbik 19, MSZP 14, DK 6, független 6, LMP 6, Párbeszéd 5. Nem: Fidesz 112, KDNP 17, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.07.08.14:39:03"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2020. évi központi költségvetéséről"
+    dated: "2019-07-08"
+    chamber: "ogy"
+    areas: [10]
+    tier: 1
+    result: "Elutasítva; Igen 53, Nem 114"
+    lobbies: "Igen: Jobbik 20, MSZP 13, DK 7, Párbeszéd 5, LMP 5, független 2, Fidesz 1. Nem: Fidesz 99, KDNP 15"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.07.08.14:50:22"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2020. évi központi költségvetéséről"
+    dated: "2019-07-08"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 52, Nem 116"
+    lobbies: "Igen: Jobbik 20, MSZP 13, DK 7, Párbeszéd 5, LMP 5, független 2. Nem: Fidesz 101, KDNP 15"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.07.08.14:51:45"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Magyarország 2020. évi központi költségvetéséről"
+    dated: "2019-07-08"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 117, Nem 52"
+    lobbies: "Igen: Fidesz 102, KDNP 15. Nem: Jobbik 20, MSZP 13, DK 7, Párbeszéd 5, LMP 5, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.07.12.11:31:23"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az egyes adótörvények és más kapcsolódó törvények módosításáról"
+    dated: "2019-07-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 128, Nem 48, Abstain 11"
+    lobbies: "Igen: Fidesz 111, KDNP 16, Nemzetiségi képviselő 1. Nem: Jobbik 22, DK 8, független 8, Párbeszéd 5, LMP 5. Abstain: MSZP 11"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.11.19.10:19:41"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Magyarország 2018. évi központi költségvetéséről szóló 2017. évi C. törvény végrehajtásáról"
+    dated: "2019-11-19"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 117, Nem 54"
+    lobbies: "Igen: Fidesz 100, KDNP 16, Nemzetiségi képviselő 1. Nem: Jobbik 21, MSZP 10, DK 6, független 6, LMP 6, Párbeszéd 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.10.10:47:32"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes eljárások egyszerűsítése és elektronizálása érdekében szükséges törvénymódosításokról"
+    dated: "2019-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 180, Nem 8"
+    lobbies: "Igen: Fidesz 116, Jobbik 19, KDNP 17, MSZP 14, független 5, Párbeszéd 4, LMP 4, Nemzetiségi képviselő 1. Nem: DK 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.10.10:48:15"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Egyes eljárások egyszerűsítése és elektronizálása érdekében szükséges törvénymódosításokról"
+    dated: "2019-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 181, Nem 8"
+    lobbies: "Igen: Fidesz 116, Jobbik 19, KDNP 17, MSZP 14, független 5, Párbeszéd 5, LMP 4, Nemzetiségi képviselő 1. Nem: DK 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.10.10:49:03"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elutasítva"
+    "on": "Egyes eljárások egyszerűsítése és elektronizálása érdekében szükséges törvénymódosításokról"
+    dated: "2019-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 47, Nem 141"
+    lobbies: "Igen: Jobbik 18, MSZP 13, Párbeszéd 5, független 4, LMP 4, Fidesz 1, KDNP 1, Nemzetiségi képviselő 1. Nem: Fidesz 115, KDNP 16, DK 8, Jobbik 1, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.10.10:49:42"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes eljárások egyszerűsítése és elektronizálása érdekében szükséges törvénymódosításokról"
+    dated: "2019-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 180, Nem 8"
+    lobbies: "Igen: Fidesz 116, Jobbik 19, KDNP 17, MSZP 13, független 5, Párbeszéd 5, LMP 4, Nemzetiségi képviselő 1. Nem: DK 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.11.11:07:58"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A temesvári népfelkelésről való megemlékezésről"
+    dated: "2019-12-11"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 167, Nem 0"
+    lobbies: "Igen: Fidesz 96, Jobbik 20, KDNP 14, MSZP 13, DK 7, független 7, Párbeszéd 5, LMP 4, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2019.12.11.11:22:09"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A társadalombiztosítás ellátásaira jogosultakról, valamint ezen ellátások fedezetéről"
+    dated: "2019-12-11"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 113, Nem 20, Abstain 37"
+    lobbies: "Igen: Fidesz 98, KDNP 14, Nemzetiségi képviselő 1. Nem: DK 8, Párbeszéd 5, LMP 5, független 2. Abstain: Jobbik 20, MSZP 13, független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.03.30.14:55:33"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Pázmány Péter Katolikus Egyetem által ellátott oktatási feladatok elősegítése céljából, a Magyar Katolikus Püspöki Konferencia részére történő ingyenes vagyonjuttatásról"
+    dated: "2020-03-30"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 158, Nem 19, Abstain 17"
+    lobbies: "Igen: Fidesz 116, Jobbik 18, KDNP 17, független 6, Nemzetiségi képviselő 1. Nem: DK 9, Párbeszéd 5, független 4, MSZP 1. Abstain: MSZP 14, LMP 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.03.30.14:56:16"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Pázmány Péter Katolikus Egyetem által ellátott oktatási feladatok elősegítése céljából, a Magyar Katolikus Püspöki Konferencia részére történő ingyenes vagyonjuttatásról"
+    dated: "2020-03-30"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 157, Nem 17, Abstain 18"
+    lobbies: "Igen: Fidesz 115, Jobbik 18, KDNP 17, független 6, Nemzetiségi képviselő 1. Nem: DK 9, Párbeszéd 5, független 3. Abstain: MSZP 15, LMP 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.05.19.14:18:37"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról"
+    dated: "2020-05-19"
+    chamber: "ogy"
+    areas: [12]
+    tier: 1
+    result: "Elfogadva; Igen 137, Nem 37, Abstain 21"
+    lobbies: "Igen: Fidesz 115, KDNP 17, független 4, Nemzetiségi képviselő 1. Nem: MSZP 15, DK 9, Párbeszéd 5, LMP 5, független 3. Abstain: Jobbik 18, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.05.19.14:19:14"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról"
+    dated: "2020-05-19"
+    chamber: "ogy"
+    areas: [12]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 37, Abstain 23"
+    lobbies: "Igen: Fidesz 115, KDNP 17, Nemzetiségi képviselő 1, független 1. Nem: MSZP 15, DK 9, Párbeszéd 5, LMP 5, független 3. Abstain: Jobbik 18, független 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.05.19.14:45:15"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes közigazgatási tárgyú törvények módosításáról, valamint ingyenes vagyonjuttatásról"
+    dated: "2020-05-19"
+    chamber: "ogy"
+    areas: [5]
+    tier: 1
+    result: "Elutasítva; Igen 39, Nem 135, Abstain 20"
+    lobbies: "Igen: MSZP 15, DK 8, független 5, Párbeszéd 5, LMP 5, Fidesz 1. Nem: Fidesz 114, KDNP 17, független 4. Abstain: Jobbik 18, független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.06.03.10:33:04"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes jogállási tárgyú és egyéb honvédelmi kérdésekkel foglalkozó törvények módosításáról"
+    dated: "2020-06-03"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 116, Nem 49, Abstain 8"
+    lobbies: "Igen: Fidesz 101, KDNP 14, Nemzetiségi képviselő 1. Nem: Jobbik 14, MSZP 13, DK 8, Párbeszéd 5, LMP 5, független 4. Abstain: független 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.06.16.12:15:40"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A veszélyhelyzet megszűnésével összefüggő átmeneti szabályokról és az egészségügyi készenlétről"
+    dated: "2020-06-16"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 60, Nem 132, Abstain 1"
+    lobbies: "Igen: Jobbik 16, MSZP 15, független 10, DK 9, Párbeszéd 5, LMP 5. Nem: Fidesz 115, KDNP 17. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.06.29.18:00:41"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2021. évi központi költségvetéséről"
+    dated: "2020-06-29"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 47, Nem 119, Abstain 4"
+    lobbies: "Igen: Jobbik 16, MSZP 12, DK 6, független 5, Párbeszéd 4, LMP 3, Fidesz 1. Nem: Fidesz 101, KDNP 17, független 1. Abstain: független 3, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.07.03.11:35:39"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes közlekedési tárgyú törvények módosításáról"
+    dated: "2020-07-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 22, Abstain 38"
+    lobbies: "Igen: Fidesz 115, KDNP 17, Nemzetiségi képviselő 1, független 1. Nem: Jobbik 17, független 5. Abstain: MSZP 15, DK 9, LMP 6, független 4, Párbeszéd 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.07.03.12:14:27"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A magyar jelnyelvről és a magyar jelnyelv használatáról szóló 2009. évi CXXV. törvény módosításáról"
+    dated: "2020-07-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 193, Nem 0"
+    lobbies: "Igen: Fidesz 115, Jobbik 17, KDNP 16, MSZP 14, független 10, DK 9, LMP 6, Párbeszéd 5, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.12.01.10:31:10"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes törvényeknek az otthonteremtési akcióterv bevezetése érdekében szükséges módosításáról"
+    dated: "2020-12-01"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 170, Nem 0, Abstain 2"
+    lobbies: "Igen: Fidesz 98, Jobbik 17, KDNP 15, MSZP 14, független 12, DK 8, LMP 3, Párbeszéd 2, Nemzetiségi képviselő 1. Abstain: LMP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.12.15.11:28:50"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Az egyes igazságügyi tárgyú törvények módosításáról"
+    dated: "2020-12-15"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 57, Nem 134, Abstain 3"
+    lobbies: "Igen: Jobbik 16, MSZP 14, DK 8, független 7, LMP 6, Párbeszéd 5, KDNP 1. Nem: Fidesz 115, KDNP 15, független 4. Abstain: független 2, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2020.12.16.11:01:34"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az anyakönyvi eljárások egyszerűsítéséről és elektronizálásáról, valamint egyes kapcsolódó törvények módosításáról"
+    dated: "2020-12-16"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 143, Nem 0, Abstain 24"
+    lobbies: "Igen: Fidesz 98, KDNP 15, Jobbik 14, független 7, LMP 6, Párbeszéd 2, Nemzetiségi képviselő 1. Abstain: MSZP 14, DK 8, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.04.28.11:09:59"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A személyi jövedelemadóról szóló 1995. évi CXVII. törvény, valamint az adózás rendjéről szóló 2017. évi CL. törvény módosításáról"
+    dated: "2021-04-28"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 166, Nem 1"
+    lobbies: "Igen: Fidesz 102, Jobbik 15, MSZP 13, KDNP 13, DK 8, független 8, Párbeszéd 4, LMP 2, Nemzetiségi képviselő 1. Nem: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.05.18.10:38:52"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A közélet befolyásolására alkalmas tevékenységet végző civil szervezetek átláthatóságáról és az ezzel összefüggő egyes törvények módosításáról"
+    dated: "2021-05-18"
+    chamber: "ogy"
+    areas: [7, 8]
+    tier: 1
+    result: "Elfogadva; Igen 136, Nem 29, Abstain 30"
+    lobbies: "Igen: Fidesz 115, KDNP 17, független 3, Nemzetiségi képviselő 1. Nem: független 9, DK 8, LMP 6, Párbeszéd 5, MSZP 1. Abstain: Jobbik 16, MSZP 14"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.05.18.10:39:26"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A közélet befolyásolására alkalmas tevékenységet végző civil szervezetek átláthatóságáról és az ezzel összefüggő egyes törvények módosításáról"
+    dated: "2021-05-18"
+    chamber: "ogy"
+    areas: [7, 8]
+    tier: 1
+    result: "Elfogadva; Igen 136, Nem 29, Abstain 29"
+    lobbies: "Igen: Fidesz 115, KDNP 17, független 3, Nemzetiségi képviselő 1. Nem: független 9, DK 8, LMP 6, Párbeszéd 5, MSZP 1. Abstain: Jobbik 16, MSZP 13"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.05.18.10:47:11"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények módosításáról"
+    dated: "2021-05-18"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 137, Nem 53, Abstain 4"
+    lobbies: "Igen: Fidesz 115, KDNP 17, független 4, Nemzetiségi képviselő 1. Nem: Jobbik 15, MSZP 15, DK 8, LMP 6, Párbeszéd 5, független 4. Abstain: független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.05.18.10:47:47"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények módosításáról"
+    dated: "2021-05-18"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 137, Nem 53, Abstain 4"
+    lobbies: "Igen: Fidesz 115, KDNP 17, független 4, Nemzetiségi képviselő 1. Nem: Jobbik 15, MSZP 15, DK 8, LMP 6, Párbeszéd 5, független 4. Abstain: független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.05.18.10:48:17"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A nemzeti felsőoktatásról szóló 2011. évi CCIV. törvény és egyes kapcsolódó törvények módosításáról"
+    dated: "2021-05-18"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 136, Nem 53, Abstain 4"
+    lobbies: "Igen: Fidesz 114, KDNP 17, független 4, Nemzetiségi képviselő 1. Nem: Jobbik 15, MSZP 15, DK 8, LMP 6, Párbeszéd 5, független 4. Abstain: független 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.06.08.10:35:17"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2022. évi központi költségvetéséről"
+    dated: "2021-06-08"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 54, Nem 118, Abstain 8"
+    lobbies: "Igen: Jobbik 17, MSZP 15, DK 8, Párbeszéd 5, LMP 5, független 4. Nem: Fidesz 101, KDNP 16, független 1. Abstain: független 7, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.06.08.10:36:40"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2022. évi központi költségvetéséről"
+    dated: "2021-06-08"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 51, Nem 116, Abstain 9"
+    lobbies: "Igen: Jobbik 16, MSZP 14, DK 8, Párbeszéd 5, független 4, LMP 4. Nem: Fidesz 99, KDNP 16, független 1. Abstain: független 7, LMP 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.06.08.10:44:39"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Egyes adótörvények módosításáról"
+    dated: "2021-06-08"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 121, Nem 60"
+    lobbies: "Igen: Fidesz 102, KDNP 16, független 2, Nemzetiségi képviselő 1. Nem: Jobbik 17, MSZP 15, független 10, DK 8, Párbeszéd 5, LMP 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.06.08.10:45:14"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes adótörvények módosításáról"
+    dated: "2021-06-08"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 120, Nem 61"
+    lobbies: "Igen: Fidesz 102, KDNP 15, független 2, Nemzetiségi képviselő 1. Nem: Jobbik 17, MSZP 15, független 10, DK 8, Párbeszéd 5, LMP 5, KDNP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.06.15.15:04:44"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes törvényeknek a kisgyermekkel otthon lévők szövetkezete létrehozásával összefüggő módosításáról"
+    dated: "2021-06-15"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 128, Nem 0, Abstain 16"
+    lobbies: "Igen: Fidesz 106, KDNP 15, független 6, Nemzetiségi képviselő 1. Abstain: Jobbik 16"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.11.09.13:38:47"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A TAKUBA alkalmi harci kötelékben történő magyar katonai szerepvállalásról"
+    dated: "2021-11-09"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 153, Nem 2, Abstain 30"
+    lobbies: "Igen: Fidesz 113, KDNP 17, Jobbik 15, független 7, Nemzetiségi képviselő 1. Nem: független 2. Abstain: MSZP 11, DK 7, Párbeszéd 5, LMP 5, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.11.30.12:13:35"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes egészségügyi, egészségbiztosítási és gyógyszerészeti tárgyú, valamint kapcsolódó törvények jogharmonizációs és egyéb célú módosításáról"
+    dated: "2021-11-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 122, Nem 0, Abstain 48"
+    lobbies: "Igen: Fidesz 105, KDNP 14, független 2, Nemzetiségi képviselő 1. Abstain: MSZP 14, Jobbik 12, független 9, DK 5, LMP 5, Párbeszéd 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.12.14.12:51:50"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes agrártárgyú törvények módosításáról"
+    dated: "2021-12-14"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elutasítva; Igen 6, Nem 130, Abstain 2"
+    lobbies: "Igen: független 6. Nem: Fidesz 112, KDNP 17, független 1. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.12.14.13:08:31"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "Az egyes képzéseket és a foglalkoztatást érintő törvények módosításáról"
+    dated: "2021-12-14"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 135, Nem 0, Abstain 5"
+    lobbies: "Igen: Fidesz 114, KDNP 17, független 3, Nemzetiségi képviselő 1. Abstain: független 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2021.12.14.13:09:04"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "Az egyes képzéseket és a foglalkoztatást érintő törvények módosításáról"
+    dated: "2021-12-14"
+    chamber: "ogy"
+    areas: [8]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 0, Abstain 5"
+    lobbies: "Igen: Fidesz 114, KDNP 16, független 3, Nemzetiségi képviselő 1. Abstain: független 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.07.12.15:02:47"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2023. évi központi költségvetéséről"
+    dated: "2022-07-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 59, Nem 118, Abstain 1"
+    lobbies: "Igen: DK 14, Jobbik 10, Momentum 9, MSZP 8, Mi Hazánk 6, LMP 5, Párbeszéd 5, Fidesz 2. Nem: Fidesz 100, KDNP 18. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.07.12.15:08:52"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2023. évi központi költségvetéséről"
+    dated: "2022-07-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 51, Nem 120, Abstain 7"
+    lobbies: "Igen: DK 14, Jobbik 10, Momentum 9, MSZP 8, LMP 5, Párbeszéd 5. Nem: Fidesz 102, KDNP 18. Abstain: Mi Hazánk 6, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.10.04.12:14:19"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az európai uniós költségvetési források felhasználásának ellenőrzésével összefüggő egyes törvények módosításáról"
+    dated: "2022-10-04"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 151, Nem 12, Abstain 19"
+    lobbies: "Igen: Fidesz 113, KDNP 19, Momentum 10, Jobbik 8, Nemzetiségi képviselő 1. Nem: DK 11, független 1. Abstain: MSZP 8, Mi Hazánk 6, Párbeszéd 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.16:26:52"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Az egyes törvények bürokráciacsökkentéssel és jogharmonizációval összefüggő módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 136, Nem 11, Abstain 44"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Nemzetiségi képviselő 1. Nem: MSZP 9, Párbeszéd 2. Abstain: DK 12, Jobbik 9, Momentum 8, Mi Hazánk 5, LMP 5, Párbeszéd 3, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.16:57:38"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes foglalkoztatási tárgyú törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 57, Nem 132, Abstain 2"
+    lobbies: "Igen: DK 12, Jobbik 9, Momentum 8, MSZP 8, Párbeszéd 6, Mi Hazánk 5, LMP 5, Fidesz 2, KDNP 1, független 1. Nem: Fidesz 113, KDNP 18, MSZP 1. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.16:58:46"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes foglalkoztatási tárgyú törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 56, Nem 135, Abstain 2"
+    lobbies: "Igen: DK 12, MSZP 10, Jobbik 9, Momentum 8, Párbeszéd 6, Mi Hazánk 5, LMP 5, független 1. Nem: Fidesz 116, KDNP 19. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.16:59:21"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes foglalkoztatási tárgyú törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 56, Nem 135, Abstain 2"
+    lobbies: "Igen: DK 12, MSZP 10, Jobbik 9, Momentum 8, Párbeszéd 6, Mi Hazánk 5, LMP 5, független 1. Nem: Fidesz 116, KDNP 19. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.16:59:53"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Egyes foglalkoztatási tárgyú törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 56, Nem 135, Abstain 2"
+    lobbies: "Igen: DK 12, MSZP 10, Jobbik 9, Momentum 8, Párbeszéd 6, Mi Hazánk 5, LMP 5, független 1. Nem: Fidesz 116, KDNP 19. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:31:49"
+    status: needs_reading
+    title: "túlterjeszkedő módosító javaslat szabályszerű"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 148, Nem 33, Abstain 9"
+    lobbies: "Igen: Fidesz 115, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: DK 12, Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('túlterjeszkedő módosító javaslat szabályszerű'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:32:44"
+    status: needs_reading
+    title: "bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 149, Nem 33, Abstain 9"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: DK 12, Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:33:37"
+    status: needs_reading
+    title: "túlterjeszkedő módosító javaslat elfogadva"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 149, Nem 21, Abstain 21"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: DK 12, MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('túlterjeszkedő módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:34:44"
+    status: needs_reading
+    title: "túlterjeszkedő módosító javaslat szabályszerű"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 149, Nem 33, Abstain 9"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: DK 12, Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('túlterjeszkedő módosító javaslat szabályszerű'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:35:37"
+    status: needs_reading
+    title: "bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 149, Nem 33, Abstain 9"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: DK 12, Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('bizottsági javaslat túlterjeszkedő módosító javaslat tárgyalására elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.17:36:10"
+    status: needs_reading
+    title: "túlterjeszkedő módosító javaslat elfogadva"
+    "on": "Egyes büntetőjogi tárgyú és ehhez kapcsolódóan egyéb törvények módosításáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 149, Nem 21, Abstain 21"
+    lobbies: "Igen: Fidesz 116, KDNP 19, Jobbik 9, LMP 4, Nemzetiségi képviselő 1. Nem: Momentum 8, Párbeszéd 6, Mi Hazánk 5, MSZP 2. Abstain: DK 12, MSZP 8, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('túlterjeszkedő módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2022.12.07.19:41:18"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Magyarország 2021. évi központi költségvetéséről szóló 2020. évi XC. törvény végrehajtásáról"
+    dated: "2022-12-07"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 129, Nem 50, Abstain 1"
+    lobbies: "Igen: Fidesz 109, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 8, Momentum 8, MSZP 8, Mi Hazánk 5, LMP 4, Párbeszéd 4. Abstain: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.03.31.11:19:35"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Az orosz-ukrán háború egyéves évfordulójáról"
+    dated: "2023-03-31"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 50, Nem 135, Abstain 1"
+    lobbies: "Igen: DK 13, Momentum 10, MSZP 9, Jobbik 8, Párbeszéd 6, LMP 2, független 2. Nem: Fidesz 112, KDNP 18, Mi Hazánk 5. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.03.31.11:20:39"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Az orosz-ukrán háború egyéves évfordulójáról"
+    dated: "2023-03-31"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 42, Nem 134, Abstain 1"
+    lobbies: "Igen: DK 13, Momentum 10, Jobbik 8, Párbeszéd 6, LMP 2, független 2, Fidesz 1. Nem: Fidesz 111, KDNP 18, Mi Hazánk 5. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.04.11.17:53:31"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A panaszokról, a közérdekű bejelentésekről, valamint a visszaélések bejelentésével összefüggő szabályokról"
+    dated: "2023-04-11"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elutasítva; Igen 47, Nem 115, Abstain 1"
+    lobbies: "Igen: DK 11, MSZP 8, Jobbik 7, Momentum 7, Mi Hazánk 6, LMP 3, Párbeszéd 2, független 2, Fidesz 1. Nem: Fidesz 99, KDNP 16. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.04.11.17:54:00"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A panaszokról, a közérdekű bejelentésekről, valamint a visszaélések bejelentésével összefüggő szabályokról"
+    dated: "2023-04-11"
+    chamber: "ogy"
+    areas: [5, 6, 9]
+    tier: 1
+    result: "Elutasítva; Igen 33, Nem 129, Abstain 1"
+    lobbies: "Igen: DK 10, MSZP 8, Momentum 7, LMP 3, Párbeszéd 2, független 2, Fidesz 1. Nem: Fidesz 98, KDNP 16, Jobbik 8, Mi Hazánk 6, DK 1. Abstain: Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.05.03.11:18:20"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes törvényeknek a közigazgatás fejlesztésével összefüggő módosításáról"
+    dated: "2023-05-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 132, Nem 17, Abstain 41"
+    lobbies: "Igen: Fidesz 113, KDNP 18, Nemzetiségi képviselő 1. Nem: DK 15, független 2. Abstain: Momentum 10, Jobbik 7, MSZP 7, Mi Hazánk 6, Párbeszéd 6, LMP 4, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.05.23.11:20:49"
+    status: needs_reading
+    title: "elfogadott, de ki nem hirdetett törvényhez benyújtott módosító javaslat elfogadva"
+    "on": "A panaszokról, a közérdekű bejelentésekről, valamint a visszaélések bejelentésével összefüggő szabályokról"
+    dated: "2023-05-23"
+    chamber: "ogy"
+    areas: [5, 6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 157, Nem 1, Abstain 27"
+    lobbies: "Igen: Fidesz 109, KDNP 19, DK 13, MSZP 9, Párbeszéd 4, független 2, Nemzetiségi képviselő 1. Nem: Fidesz 1. Abstain: Jobbik 8, Momentum 8, Mi Hazánk 6, LMP 4, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('elfogadott, de ki nem hirdetett törvényhez benyújtott módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.05.23.11:22:31"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A családok ügyintézésének egyszerűsítésével összefüggő egyes törvények módosításáról"
+    dated: "2023-05-23"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 158, Nem 0, Abstain 26"
+    lobbies: "Igen: Fidesz 109, KDNP 19, MSZP 9, Jobbik 8, Mi Hazánk 6, LMP 5, Párbeszéd 1, Nemzetiségi képviselő 1. Abstain: DK 12, Momentum 8, független 3, Párbeszéd 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.06.13.10:59:45"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "A hivatásos szolgálati jogviszonnyal összefüggő, valamint a nyilvántartásokkal kapcsolatos egyes törvények módosításáról"
+    dated: "2023-06-13"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 141, Nem 43, Abstain 8"
+    lobbies: "Igen: Fidesz 115, KDNP 19, Mi Hazánk 6, Nemzetiségi képviselő 1. Nem: DK 15, MSZP 9, Momentum 6, Párbeszéd 6, LMP 5, független 2. Abstain: Jobbik 7, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.06.13.11:00:13"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A hivatásos szolgálati jogviszonnyal összefüggő, valamint a nyilvántartásokkal kapcsolatos egyes törvények módosításáról"
+    dated: "2023-06-13"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 140, Nem 39, Abstain 11"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Mi Hazánk 6, Nemzetiségi képviselő 1. Nem: DK 15, MSZP 9, Momentum 6, Párbeszéd 6, független 2, LMP 1. Abstain: Jobbik 6, LMP 4, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.06.13.11:06:09"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A gazdaság versenyképességének növelése érdekében történő törvénymódosításokról"
+    dated: "2023-06-13"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 135, Nem 28, Abstain 28"
+    lobbies: "Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 14, Mi Hazánk 6, Párbeszéd 6, független 2. Abstain: MSZP 9, Jobbik 7, Momentum 6, LMP 5, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.06.13.11:06:41"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A gazdaság versenyképességének növelése érdekében történő törvénymódosításokról"
+    dated: "2023-06-13"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 29, Abstain 28"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 15, Mi Hazánk 6, Párbeszéd 6, független 2. Abstain: MSZP 9, Jobbik 7, Momentum 6, LMP 5, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.07.03.16:39:42"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2024. évi központi költségvetéséről"
+    dated: "2023-07-03"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 39, Nem 123, Abstain 10"
+    lobbies: "Igen: DK 13, Momentum 9, MSZP 7, LMP 4, Párbeszéd 4, független 2. Nem: Fidesz 102, KDNP 18, Mi Hazánk 3. Abstain: Jobbik 8, független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.18:31:42"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "Egyes agrártárgyú törvények deregulációs szempontú módosításáról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 166, Nem 0, Abstain 26"
+    lobbies: "Igen: Fidesz 115, KDNP 19, MSZP 10, Momentum 9, Mi Hazánk 6, Jobbik 6, Nemzetiségi képviselő 1. Abstain: DK 14, Párbeszéd 6, LMP 4, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.18:32:16"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "Egyes agrártárgyú törvények deregulációs szempontú módosításáról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 165, Nem 1, Abstain 25"
+    lobbies: "Igen: Fidesz 114, KDNP 19, MSZP 10, Momentum 9, Mi Hazánk 6, Jobbik 6, Nemzetiségi képviselő 1. Nem: DK 1. Abstain: DK 13, Párbeszéd 6, LMP 4, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.19:03:09"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A harmadik országbeli állampolgárok beutazására és tartózkodására vonatkozó általános szabályokról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 13, Nem 146, Abstain 22"
+    lobbies: "Igen: Mi Hazánk 6, Jobbik 6, LMP 1. Nem: Fidesz 115, KDNP 19, Momentum 9, LMP 3. Abstain: DK 13, Párbeszéd 6, független 2, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.19:15:35"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A Magyar Honvédség iraki szerepvállalásáról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [8, 11]
+    tier: 1
+    result: "Elfogadva; Igen 166, Nem 23"
+    lobbies: "Igen: Fidesz 115, KDNP 19, MSZP 10, Momentum 9, Jobbik 6, Párbeszéd 6, Nemzetiségi képviselő 1. Nem: DK 13, Mi Hazánk 6, független 2, LMP 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.19:37:08"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A hazai gazdasági szereplők versenyképességének erősítésével és a közigazgatás hatékonyságának növelésével összefüggő egyes törvények módosításáról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 135, Nem 42, Abstain 12"
+    lobbies: "Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, MSZP 10, Momentum 9, Párbeszéd 6, független 2, LMP 2. Abstain: Mi Hazánk 6, Jobbik 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2023.12.12.19:37:44"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A hazai gazdasági szereplők versenyképességének erősítésével és a közigazgatás hatékonyságának növelésével összefüggő egyes törvények módosításáról"
+    dated: "2023-12-12"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 40, Abstain 13"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Momentum 9, MSZP 9, Párbeszéd 6, független 2, LMP 1. Abstain: Mi Hazánk 6, Jobbik 6, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.04.30.11:31:37"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes anyakönyvezéssel összefüggő törvények módosításáról"
+    dated: "2024-04-30"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 151, Nem 1, Abstain 27"
+    lobbies: "Igen: Fidesz 112, KDNP 18, MSZP 9, Momentum 8, LMP 2, Párbeszéd 2. Nem: Párbeszéd 1. Abstain: DK 13, Mi Hazánk 6, Jobbik 5, Párbeszéd 2, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.06.11.13:25:15"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A gyermekek védelme érdekében egyes törvények módosításáról"
+    dated: "2024-06-11"
+    chamber: "ogy"
+    areas: [6, 12]
+    tier: 1
+    result: "Elutasítva; Igen 45, Nem 135"
+    lobbies: "Igen: DK 12, MSZP 9, Jobbik 7, Mi Hazánk 5, LMP 4, Párbeszéd 4, független 3, Fidesz 1. Nem: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.06.11.13:26:08"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A gyermekek védelme érdekében egyes törvények módosításáról"
+    dated: "2024-06-11"
+    chamber: "ogy"
+    areas: [6]
+    tier: 1
+    result: "Elutasítva; Igen 40, Nem 135, Abstain 5"
+    lobbies: "Igen: DK 12, MSZP 9, Jobbik 7, LMP 4, Párbeszéd 4, független 3, Fidesz 1. Nem: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Abstain: Mi Hazánk 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.11.05.10:40:01"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A gyermekek védelme érdekében az internetes pornográf tartalmak elérhetőségének korlátozásáról, valamint egyes elektronikus kereskedelmi szolgáltatással és reklámtevékenységgel összefüggő törvények mó"
+    dated: "2024-11-05"
+    chamber: "ogy"
+    areas: [6, 7, 12]
+    tier: 1
+    result: "Elfogadva; Igen 163, Nem 0"
+    lobbies: "Igen: Fidesz 95, KDNP 17, DK 12, Momentum 9, Jobbik 8, MSZP 7, Párbeszéd 5, LMP 4, Mi Hazánk 3, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.11.25.15:57:34"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A munkaügyet érintő rendelkezésekről"
+    dated: "2024-11-25"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 153, Nem 7, Abstain 18"
+    lobbies: "Igen: Fidesz 111, KDNP 18, Jobbik 8, MSZP 7, Mi Hazánk 5, LMP 2, Párbeszéd 1, Nemzetiségi képviselő 1. Nem: Momentum 7. Abstain: DK 12, független 3, LMP 2, Párbeszéd 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.16.16:04:33"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2025. évi központi költségvetéséről"
+    dated: "2024-12-16"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 46, Nem 124, Abstain 6"
+    lobbies: "Igen: DK 13, MSZP 9, Momentum 8, Jobbik 6, Párbeszéd 4, LMP 3, független 2, KDNP 1. Nem: Fidesz 106, KDNP 18. Abstain: Mi Hazánk 5, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.16.16:06:56"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2025. évi központi költségvetéséről"
+    dated: "2024-12-16"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 46, Nem 126, Abstain 7"
+    lobbies: "Igen: DK 11, MSZP 9, Jobbik 8, Momentum 8, Párbeszéd 5, LMP 3, független 2. Nem: Fidesz 107, KDNP 19. Abstain: Mi Hazánk 6, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.17.16:25:21"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elutasítva"
+    "on": "Az internetes agresszió visszaszorításáról"
+    dated: "2024-12-17"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elutasítva; Igen 19, Nem 139, Abstain 27"
+    lobbies: "Igen: Jobbik 8, Mi Hazánk 5, LMP 4, Párbeszéd 2. Nem: Fidesz 114, KDNP 18, Momentum 6, független 1. Abstain: DK 14, MSZP 8, független 2, Párbeszéd 2, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.17.16:25:59"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elutasítva"
+    "on": "Az internetes agresszió visszaszorításáról"
+    dated: "2024-12-17"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elutasítva; Igen 21, Nem 140, Abstain 28"
+    lobbies: "Igen: Jobbik 8, Mi Hazánk 5, LMP 4, Párbeszéd 3, Fidesz 1. Nem: Fidesz 114, KDNP 19, Momentum 6, független 1. Abstain: DK 14, MSZP 8, független 2, Párbeszéd 2, Nemzetiségi képviselő 1, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.17.16:26:36"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elutasítva"
+    "on": "Az internetes agresszió visszaszorításáról"
+    dated: "2024-12-17"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elutasítva; Igen 11, Nem 139, Abstain 37"
+    lobbies: "Igen: Jobbik 7, LMP 3, Fidesz 1. Nem: Fidesz 113, KDNP 19, Momentum 6, független 1. Abstain: DK 14, MSZP 8, Mi Hazánk 5, Párbeszéd 5, független 2, Nemzetiségi képviselő 1, Jobbik 1, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.17.16:27:21"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "Az internetes agresszió visszaszorításáról"
+    dated: "2024-12-17"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 24, Abstain 29"
+    lobbies: "Igen: Fidesz 113, KDNP 18, LMP 2, Nemzetiségi képviselő 1. Nem: DK 14, Mi Hazánk 5, független 2, KDNP 1, Fidesz 1, LMP 1. Abstain: Jobbik 8, MSZP 8, Momentum 6, Párbeszéd 5, független 1, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2024.12.17.16:28:01"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "Az internetes agresszió visszaszorításáról"
+    dated: "2024-12-17"
+    chamber: "ogy"
+    areas: [7]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 23, Abstain 29"
+    lobbies: "Igen: Fidesz 114, KDNP 17, LMP 2, Nemzetiségi képviselő 1. Nem: DK 14, Mi Hazánk 5, független 2, KDNP 1, LMP 1. Abstain: Jobbik 8, MSZP 8, Momentum 6, Párbeszéd 5, független 1, LMP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.03.18.14:06:15"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A hadigondozásról és a bűnügyi együttműködéssel összefüggő törvények módosításáról"
+    dated: "2025-03-18"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 152, Nem 0, Abstain 18"
+    lobbies: "Igen: Fidesz 104, KDNP 17, Jobbik 7, MSZP 7, Mi Hazánk 6, független 6, Momentum 5. Abstain: DK 12, Párbeszéd 4, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.04.29.10:54:09"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A három gyermeket nevelő anyák kedvezményéről"
+    dated: "2025-04-29"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 29, Nem 127, Abstain 16"
+    lobbies: "Igen: DK 13, Párbeszéd 6, független 5, Momentum 3, Fidesz 2. Nem: Fidesz 108, KDNP 19. Abstain: MSZP 8, Mi Hazánk 5, Jobbik 2, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.04.29.10:56:37"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes törvényeknek az ügyvédi tevékenységgel összefüggő módosításáról"
+    dated: "2025-04-29"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 158, Nem 5, Abstain 10"
+    lobbies: "Igen: Fidesz 109, KDNP 19, DK 13, MSZP 8, független 5, Párbeszéd 3, Nemzetiségi képviselő 1. Nem: Mi Hazánk 5. Abstain: Párbeszéd 3, Momentum 3, Jobbik 2, független 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.04.29.10:59:31"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A két gyermeket nevelő anyák kedvezményéről"
+    dated: "2025-04-29"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 40, Nem 124, Abstain 7"
+    lobbies: "Igen: DK 13, MSZP 8, független 6, Párbeszéd 5, Momentum 3, Jobbik 2, Fidesz 2, KDNP 1. Nem: Fidesz 106, KDNP 18. Abstain: Mi Hazánk 5, Nemzetiségi képviselő 1, Párbeszéd 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.04.29.10:59:57"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "A két gyermeket nevelő anyák kedvezményéről"
+    dated: "2025-04-29"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 30, Nem 125, Abstain 16"
+    lobbies: "Igen: DK 13, független 6, Párbeszéd 6, Momentum 3, Fidesz 2. Nem: Fidesz 106, KDNP 19. Abstain: MSZP 8, Mi Hazánk 5, Jobbik 2, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.05.20.10:06:06"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A digitális államhoz kapcsolódó egyes törvények módosításáról"
+    dated: "2025-05-20"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 135, Nem 43, Abstain 8"
+    lobbies: "Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 14, MSZP 9, Jobbik 7, Mi Hazánk 5, független 4, Párbeszéd 4. Abstain: Momentum 4, független 3, Párbeszéd 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.05.20.10:25:28"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A TB-kiskönyv megszüntetéséről, valamint a köznevelési, szociális, gyermekvédelmi és fogyatékosságügyi területet érintő egyes törvények módosításáról"
+    dated: "2025-05-20"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 164, Nem 11, Abstain 8"
+    lobbies: "Igen: Fidesz 113, KDNP 19, DK 14, MSZP 9, független 6, Párbeszéd 2, Nemzetiségi képviselő 1. Nem: Jobbik 7, Momentum 4. Abstain: Mi Hazánk 4, Párbeszéd 3, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.10.17:08:14"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2026. évi központi költségvetéséről"
+    dated: "2025-06-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elutasítva; Igen 37, Nem 120, Abstain 3"
+    lobbies: "Igen: DK 13, MSZP 8, Jobbik 6, független 6, Párbeszéd 4. Nem: Fidesz 102, KDNP 17, Nemzetiségi képviselő 1. Abstain: Mi Hazánk 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.11.12:24:24"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Magyarország 2026. évi központi költségvetésének megalapozásáról"
+    dated: "2025-06-11"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 185, Nem 1"
+    lobbies: "Igen: Fidesz 112, KDNP 19, DK 13, MSZP 8, Jobbik 7, független 7, Momentum 7, Párbeszéd 6, Mi Hazánk 5, Nemzetiségi képviselő 1. Nem: Fidesz 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.11.12:24:55"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Magyarország 2026. évi központi költségvetésének megalapozásáról"
+    dated: "2025-06-11"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 174, Nem 0, Abstain 13"
+    lobbies: "Igen: Fidesz 114, KDNP 19, DK 12, MSZP 9, Momentum 7, független 6, Párbeszéd 6, Nemzetiségi képviselő 1. Abstain: Jobbik 7, Mi Hazánk 5, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.11.12:26:06"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "Magyarország 2026. évi központi költségvetésének megalapozásáról"
+    dated: "2025-06-11"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 133, Nem 48, Abstain 6"
+    lobbies: "Igen: Fidesz 113, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, MSZP 9, független 7, Momentum 7, Párbeszéd 6, Mi Hazánk 5, Jobbik 1. Abstain: Jobbik 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.11.12:26:39"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "Magyarország 2026. évi központi költségvetésének megalapozásáról"
+    dated: "2025-06-11"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 47, Abstain 7"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, MSZP 9, független 7, Momentum 7, Párbeszéd 6, Mi Hazánk 5. Abstain: Jobbik 7"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.06.11.13:00:43"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "Egyes adókötelezettségekről és egyes adótörvények módosításáról"
+    dated: "2025-06-11"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 129, Nem 45, Abstain 8"
+    lobbies: "Igen: Fidesz 109, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, MSZP 9, Momentum 7, Párbeszéd 6, Mi Hazánk 5, független 5. Abstain: Jobbik 7, független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.10.21.10:44:02"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "A rendészeti feladatellátás hatékonyságát támogató törvények módosításáról"
+    dated: "2025-10-21"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 180, Nem 0, Abstain 2"
+    lobbies: "Igen: Fidesz 107, KDNP 18, DK 13, Momentum 10, MSZP 9, Mi Hazánk 6, független 6, Jobbik 5, Párbeszéd 5, Nemzetiségi képviselő 1. Abstain: független 1, Párbeszéd 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.10.21.10:44:27"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A rendészeti feladatellátás hatékonyságát támogató törvények módosításáról"
+    dated: "2025-10-21"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 125, Nem 5, Abstain 51"
+    lobbies: "Igen: Fidesz 107, KDNP 17, Nemzetiségi képviselő 1. Nem: Jobbik 5. Abstain: DK 13, Momentum 10, MSZP 9, független 7, Mi Hazánk 6, Párbeszéd 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.11.18.13:09:03"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról"
+    dated: "2025-11-18"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 118, Nem 50, Abstain 1"
+    lobbies: "Igen: Fidesz 97, KDNP 16, Mi Hazánk 4, Nemzetiségi képviselő 1. Nem: DK 13, MSZP 10, független 9, Momentum 8, Jobbik 7, Párbeszéd 3. Abstain: Párbeszéd 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:33:45"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 178, Nem 0, Abstain 5"
+    lobbies: "Igen: Fidesz 112, KDNP 19, DK 13, független 8, MSZP 8, Jobbik 7, Momentum 6, Párbeszéd 4, Nemzetiségi képviselő 1. Abstain: Mi Hazánk 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:34:21"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 185, Nem 0"
+    lobbies: "Igen: Fidesz 114, KDNP 19, DK 13, független 8, MSZP 8, Jobbik 7, Momentum 6, Mi Hazánk 5, Párbeszéd 4, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:40:27"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény nemzetbiztonsági ellenőrzéssel összefüggő módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 141, Nem 32, Abstain 12"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Jobbik 7, Nemzetiségi képviselő 1. Nem: DK 13, Mi Hazánk 5, független 5, Momentum 5, Párbeszéd 4. Abstain: MSZP 8, független 3, Momentum 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:41:00"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "A nemzetbiztonsági szolgálatokról szóló 1995. évi CXXV. törvény nemzetbiztonsági ellenőrzéssel összefüggő módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elfogadva; Igen 140, Nem 33, Abstain 11"
+    lobbies: "Igen: Fidesz 114, KDNP 18, Jobbik 7, Nemzetiségi képviselő 1. Nem: DK 13, Momentum 6, Mi Hazánk 5, független 5, Párbeszéd 4. Abstain: MSZP 8, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:51:45"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Felsőoktatási, kulturális és kapcsolódó törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 181, Nem 0, Abstain 2"
+    lobbies: "Igen: Fidesz 114, KDNP 18, DK 13, MSZP 8, Jobbik 7, független 6, Momentum 6, Mi Hazánk 5, Párbeszéd 4. Abstain: független 1, Nemzetiségi képviselő 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:52:13"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Felsőoktatási, kulturális és kapcsolódó törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 183, Nem 0, Abstain 1"
+    lobbies: "Igen: Fidesz 114, KDNP 19, DK 12, MSZP 8, Jobbik 7, független 7, Momentum 6, Mi Hazánk 5, Párbeszéd 4, Nemzetiségi képviselő 1. Abstain: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:52:40"
+    status: needs_reading
+    title: "összegző módosító javaslat külön szavazásra kért pontja elfogadva"
+    "on": "Felsőoktatási, kulturális és kapcsolódó törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 181, Nem 0, Abstain 1"
+    lobbies: "Igen: Fidesz 111, KDNP 19, DK 13, MSZP 8, Jobbik 7, független 7, Momentum 6, Mi Hazánk 5, Párbeszéd 4, Nemzetiségi képviselő 1. Abstain: független 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat külön szavazásra kért pontja elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:53:34"
+    status: needs_reading
+    title: "összegző módosító javaslat minősített többséget igénylő része elfogadva"
+    "on": "Felsőoktatási, kulturális és kapcsolódó törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 136, Nem 21, Abstain 28"
+    lobbies: "Igen: Fidesz 114, KDNP 19, független 2, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 7, független 1. Abstain: MSZP 8, Momentum 6, Mi Hazánk 5, független 5, Párbeszéd 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat minősített többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.10:54:06"
+    status: needs_reading
+    title: "összegző módosító javaslat egyszerű többséget igénylő része elfogadva"
+    "on": "Felsőoktatási, kulturális és kapcsolódó törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [6, 9]
+    tier: 1
+    result: "Elfogadva; Igen 134, Nem 21, Abstain 30"
+    lobbies: "Igen: Fidesz 114, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 7, független 1. Abstain: MSZP 8, független 7, Momentum 6, Mi Hazánk 5, Párbeszéd 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat egyszerű többséget igénylő része elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2025.12.10.12:31:01"
+    status: needs_reading
+    title: "összegző módosító javaslat elfogadva"
+    "on": "A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvények módosításáról"
+    dated: "2025-12-10"
+    chamber: "ogy"
+    areas: [9]
+    tier: 1
+    result: "Elfogadva; Igen 163, Nem 0, Abstain 12"
+    lobbies: "Igen: Fidesz 110, KDNP 19, DK 12, MSZP 8, Jobbik 5, Mi Hazánk 4, független 3, Párbeszéd 1, Nemzetiségi képviselő 1. Abstain: Momentum 6, Párbeszéd 3, független 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('összegző módosító javaslat elfogadva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2026.12.07.19:43:16"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2027. évi központi költségvetéséről"
+    dated: "2026-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 49, Nem 128, Abstain 1"
+    lobbies: "Igen: Fidesz 38, Mi Hazánk 6, KDNP 5. Nem: TISZA 128. Abstain: Fidesz 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "2026.12.07.19:47:27"
+    status: needs_reading
+    title: "módosító javaslat fenntartása elutasítva"
+    "on": "Magyarország 2027. évi központi költségvetéséről"
+    dated: "2026-12-07"
+    chamber: "ogy"
+    areas: [11]
+    tier: 1
+    result: "Elutasítva; Igen 50, Nem 128"
+    lobbies: "Igen: Fidesz 39, Mi Hazánk 6, KDNP 5. Nem: TISZA 128"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('módosító javaslat fenntartása elutasítva'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

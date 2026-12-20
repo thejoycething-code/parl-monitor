@@ -1,6 +1,6 @@
 # Switzerland 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 215 readings waiting in `config/ch_stance.yaml` (0 proposed, 0 procedural, 215 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 216 readings waiting in `config/ch_stance.yaml` (0 proposed, 0 procedural, 216 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-ch-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -249,18 +249,18 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 ## By area (rank in the whole list)
 
 - **abortion** (20 waiting): #7 `nr-13322` 2013-09-27, 74 pts; #28 `nr-9127` 2011-04-12, 65 pts; #30 `nr-28655` 2022-05-11, 64 pts
-- **assisted dying** (4 waiting): #10 `nr-36105` 2026-04-29, 71 pts; #145 `nr-11875` 2012-09-26, 25 pts; #150 `nr-13433` 2013-12-03, 23 pts
+- **assisted dying** (4 waiting): #10 `nr-36105` 2026-04-29, 71 pts; #146 `nr-11875` 2012-09-26, 25 pts; #151 `nr-13433` 2013-12-03, 23 pts
 - **gender medicine and children** (2 waiting): #2 `nr-9126` 2011-04-12, 82 pts; #25 `nr-29669` 2022-12-12, 65 pts
 - **conversion practices** (12 waiting): #25 `nr-29669` 2022-12-12, 65 pts; #43 `nr-25923` 2020-12-18, 61 pts; #44 `nr-24348` 2020-06-11, 61 pts
-- **sex-based rights** (57 waiting): #1 `nr-35758` 2026-03-11, 90 pts; #3 `nr-31082` 2023-09-14, 79 pts; #8 `nr-38765` 2026-09-22, 73 pts
-- **parental rights and education** (3 waiting): #29 `nr-36415` 2026-06-16, 64 pts; #31 `nr-36075` 2026-04-29, 63 pts; #170 `nr-29293` 2022-09-22, 16 pts
-- **free speech and civil liberties** (28 waiting): #35 `nr-31289` 2023-09-25, 62 pts; #36 `nr-25392` 2020-10-30, 62 pts; #46 `nr-14190` 2014-06-17, 61 pts
+- **sex-based rights** (58 waiting): #1 `nr-35758` 2026-03-11, 90 pts; #3 `nr-31082` 2023-09-14, 79 pts; #8 `nr-38765` 2026-09-22, 73 pts
+- **parental rights and education** (3 waiting): #29 `nr-36415` 2026-06-16, 64 pts; #31 `nr-36075` 2026-04-29, 63 pts; #171 `nr-29293` 2022-09-22, 16 pts
+- **free speech and civil liberties** (29 waiting): #35 `nr-31289` 2023-09-25, 62 pts; #36 `nr-25392` 2020-10-30, 62 pts; #46 `nr-14190` 2014-06-17, 61 pts
 - **religious freedom** (20 waiting): #9 `nr-17545` 2016-09-13, 72 pts; #11 `nr-7280` 2010-03-03, 71 pts; #18 `nr-24486` 2020-06-19, 68 pts
 - **marriage and family** (73 waiting): #4 `nr-28828` 2022-06-08, 77 pts; #6 `nr-34047` 2025-03-10, 74 pts; #12 `sr-723` 2015-03-18, 70 pts
 - **surrogacy and embryology** (28 waiting): #4 `nr-28828` 2022-06-08, 77 pts; #13 `nr-15050` 2014-12-12, 70 pts; #14 `nr-15051` 2014-12-12, 70 pts
 - **migration** (32 waiting): #6 `nr-34047` 2025-03-10, 74 pts; #8 `nr-38765` 2026-09-22, 73 pts; #16 `nr-36346` 2026-06-11, 69 pts
 - **prostitution and trafficking** (48 waiting): #3 `nr-31082` 2023-09-14, 79 pts; #5 `nr-6082` 2009-05-28, 77 pts; #23 `nr-25717` 2020-12-09, 67 pts
-- **organ donation** (1 waiting): #84 `nr-6209` 2009-06-03, 50 pts
+- **organ donation** (1 waiting): #83 `nr-6209` 2009-06-03, 50 pts
 
 ## How the points work
 

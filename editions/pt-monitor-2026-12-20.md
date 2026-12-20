@@ -6,9 +6,7 @@ _Assembleia da República. Edition 13, covering 13 December 2026 to 20 December 
 
 ## This week · Sun 20 to Sun 27 December
 
-| When | Where | What | Issue |
-|---|---|---|---|
-| Tue 22 Dec | ASSEMBLEIA DA REPÚBLICA | [Apreciação e votação do relatório final relativo à Petição - 196/XVII/1.ª - Pela estabilidade profissional e pela valorização das condições de trabalho dos Coordenadores, Adjuntos](https://agenda.parlamento.pt/), Comissão de Negócios Estrangeiros e Comunidades Portuguesas Reunião n.º 53 | assisted dying |
+*Nothing on our issues in the published agendas this week.*
 
 ## Further afield · Mon 28 December to 21 February
 
@@ -87,9 +85,10 @@ None of the 45 watched item(s) moved in this edition's period.
 
 ### Coverage
 
-- Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 21 Feb; the collector reads 63 days ahead where the source publishes that far.
+- Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 21 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Secondary legislation: Apreciação parlamentar requests on decree-laws (mirrored): read 2026-12-20, 19 in the window, 0 on our ground; Diário da República portarias and regulations; draft decrees on ConsultaLEX (mirrored from gov docs): read 2026-12-20, 3 in the window, 3 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Left out of the tables: 1 item the judge scored 0.
+- Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Store last read 20 December 2026.
 - Initiatives, votes and deputies come from the Assembleia's open data (Iniciativas and InformacaoBase, XVII legislature).
 - Constitutional court: the Tribunal Constitucional's acórdãos of the Plenário and the Secções, read slowly (it rate-limits), on their opening and dispositivo.

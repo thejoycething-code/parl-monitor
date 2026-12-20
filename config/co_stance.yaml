@@ -238,3 +238,173 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('A la proposición modificativa al artículo 15 presentada por la honorable Senadora Karina Espinosa Oliver al Proyecto de '): read the question put, then write yea/nay."
     reasoning: "Area 9 (marriage and family). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-2023-06-16-789f4f5ca5"
+    status: needs_reading
+    title: "PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN"
+    "on": "REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, se cambia la denominación del Ministerio de Cultura, se modifica el término de “economía naranja” y se dictan otras disposici"
+    dated: "2023-06-16"
+    chamber: "camara"
+    areas: [1]
+    tier: 1
+    result: "Sí 99, No 0"
+    lobbies: "Sí: ? 74, PACTO HISTÓRICO 5, PARTIDO LIBERAL 5, CONSERVADOR 4, ALIANZA VERDE 3, PARTIDO DE LA U 2, CENTRO DEMOCRÁTICO 2, CITREP 16 YO SOY URABÁ 1, CAMBIO RADICAL 1, CITREP 12 -ASOCIACIÓN PAZ ES VIDA 1, CITREP 11- CONSEJO COMUNITARIO LOS ANDES 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senado-2023-11-08-9fd8e3a0a1"
+    status: needs_reading
+    title: "A la proposición de archivo presentada por el honorable Senador Óscar Mauricio Giraldo Hernández, al Proyecto de Ley número 64 de 2023 Senado por medio de la cual se permite el divorcio por la sola voluntad de cualquiera de los dos cónyuges"
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2023-11-08"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    watched: "senado/2023/64"
+    result: "Sí 19, No 40"
+    lobbies: "Sí: ? 19. No: ? 40"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la proposición de archivo presentada por el honorable Senador Óscar Mauricio Giraldo Hernández, al Proyecto de Ley núm'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senado-2023-11-15-b19e56fd12"
+    status: needs_reading
+    title: "A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023 Senado por medio de la cual se permite el divorcio por la sola voluntad de cualquiera de los dos cónyuges y se dictan otras disposicione"
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2023-11-15"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    watched: "senado/2023/64"
+    result: "Sí 44, No 12"
+    lobbies: "Sí: ? 44. No: ? 12"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023 Senado por medio'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senado-2023-11-21-99bc964557"
+    status: needs_reading
+    title: "A la eliminación del artículo 2° presentada por el honorable Senador Óscar Mauricio Giraldo Hernández al Proyecto de Ley número 64 de 2023 Senado por medio de la cual se permite el divorcio por la sola voluntad de cualquiera de los dos cóny"
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2023-11-21"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    watched: "senado/2023/64"
+    result: "Sí 18, No 42"
+    lobbies: "Sí: ? 18. No: ? 42"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la eliminación del artículo 2° presentada por el honorable Senador Óscar Mauricio Giraldo Hernández al Proyecto de Ley'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senado-2023-11-21-c1d9fd1ed1"
+    status: needs_reading
+    title: "A la Proposición Modificativa al Artículo 5° Presentado por el honorable Senador Juan Diego Echeverría Sánchez al Proyecto de ley número 64 de 2023 Senado por medio de la cual se permite el divorcio por la sola voluntad de cualquiera de los"
+    "on": "DIVORCIO POR MEDIO DE LA CUAL SE PERMITE EL DIVORCIO POR LA SOLA VOLUNTAD DE CUALQUIERA DE LOS DOS CONYUGES Y SE DICTAN OTRAS DISPOSICIONES"
+    dated: "2023-11-21"
+    chamber: "senado"
+    areas: [9]
+    tier: 1
+    watched: "senado/2023/64"
+    result: "Sí 15, No 51"
+    lobbies: "Sí: ? 15. No: ? 51"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('A la Proposición Modificativa al Artículo 5° Presentado por el honorable Senador Juan Diego Echeverría Sánchez al Proyec'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-19-7e39d9566b"
+    status: needs_reading
+    title: "PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-19"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 43, No 65"
+    lobbies: "Sí: ? 29, CONSERVADOR 5, CENTRO DEMOCRÁTICO 4, PARTIDO DE LA U 3, CAMBIO RADICAL 1, CITREP 8 -ASOMONTEMARIA 1. No: ? 48, PACTO HISTÓRICO 7, PARTIDO LIBERAL 4, ALIANZA VERDE 3, CAMBIO RADICAL 2, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-20-4fcf44aa7a"
+    status: needs_reading
+    title: "PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 45, No 87"
+    lobbies: "Sí: ? 31, CONSERVADOR 7, CENTRO DEMOCRÁTICO 4, CAMBIO RADICAL 2, CITREP 12 -ASOCIACIÓN PAZ ES VIDA 1. No: ? 66, PACTO HISTÓRICO 6, PARTIDO LIBERAL 5, PARTIDO DE LA U 2, CAMBIO RADICAL 2, ALIANZA VERDE 2, CONSERVADOR 1, CITREP 16 YO SOY URABÁ 1, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-20-53852c8d68"
+    status: needs_reading
+    title: "PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 69, No 42"
+    lobbies: "Sí: ? 55, PACTO HISTÓRICO 5, PARTIDO LIBERAL 4, ALIANZA VERDE 2, PARTIDO DE LA U 1, CITREP 16 YO SOY URABÁ 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. No: ? 28, CONSERVADOR 6, CENTRO DEMOCRÁTICO 4, CAMBIO RADICAL 2, PARTIDO DE LA U 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-20-5d59b464e2"
+    status: needs_reading
+    title: "PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 91, No 4"
+    lobbies: "Sí: ? 70, PACTO HISTÓRICO 8, PARTIDO LIBERAL 7, ALIANZA VERDE 3, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, CENTRO DEMOCRÁTICO 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. No: ? 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-20-629fa71973"
+    status: needs_reading
+    title: "PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 86, No 21"
+    lobbies: "Sí: ? 62, PARTIDO LIBERAL 7, PACTO HISTÓRICO 6, CONSERVADOR 4, ALIANZA VERDE 2, CENTRO DEMOCRÁTICO 1, CAMBIO RADICAL 1, CITREP 6-CONSEJO COMUNITARIO MAYOR DE NÓVITA - COCOMAN 1, PARTIDO DE LA U 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. No: ? 19, PACTO HISTÓRICO 1, PARTIDO DE LA U 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-2024-03-20-d9f1db4799"
+    status: needs_reading
+    title: "PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA"
+    "on": "INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUAL E IDENTIDAD Y EXPRESIÓN DE GÉNERO (ECOSIEG) EN EL TERRITORIO NACIONAL Y SE PROMUEVE LA NO DISCRIMINACIÓN POR"
+    dated: "2024-03-20"
+    chamber: "camara"
+    areas: [4, 5]
+    tier: 1
+    result: "Sí 76, No 11"
+    lobbies: "Sí: ? 60, PACTO HISTÓRICO 6, PARTIDO LIBERAL 6, ALIANZA VERDE 2, PARTIDO DE LA U 1, CITREP 13 -ASOCIACIÓN DE PRODUCTORES DE CACAO APROCASUR 1. No: ? 7, CENTRO DEMOCRÁTICO 2, CAMBIO RADICAL 1, PARTIDO DE LA U 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA'): read the question put, then write yea/nay."
+    reasoning: "Area 4 (conversion practices), 5 (sex-based rights). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

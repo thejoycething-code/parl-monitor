@@ -294,3 +294,25 @@ divisions:
     reasoning: "Area 2 (assisted dying). Bill direction on file for 56/1338 (a draft): passing it is AGAINST us -- Bereavement leave around 'planned euthanasia' (and palliative leave). Adopted 8 October 2026, 134-0-1 (division 56/143/5): it treats euthanasia as a scheduled event in employment law. This vote is a vote on the whole text or the motion itself, so Ja / Oui is against us."
     flag: "On the bill's direction: Adopted 134-0-1: a near-unanimous vote tells few members apart."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-10-10"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "56/159/40"
+    status: confirmed
+    confirmed_by: "auto-check on delegation (Chris Joyce, 11 Oct 2026)"
+    confirmed_on: "2026-12-20"
+    auto_checks: "auto-checks v1 (2026-10-11)"
+    title: "Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren (42/1-3)"
+    "on": "Wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige zwangerschapsafbreking te actualiseren."
+    dated: "2026-12-17"
+    chamber: "kamer"
+    areas: [1]
+    watched: "56/42"
+    result: "adopted; Ja / Oui 97, Nee / Non 48"
+    lobbies: "Ja / Oui: N-VA 23, VB 19, MR 17, Les Engagés 14, Vooruit 12, cd&v 11, INDEP 1. Nee / Non: PS 16, PVDA-PTB 14, Ecolo-Groen 9, Anders. 7, DéFI 1, Vooruit 1"
+    vote_kind: "reject"
+    yea: 2
+    why_yea: "Voted Ja / Oui on 56/42 (Private member's bill 'updating' the abortion law): for rejecting it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Nee / Non on 56/42 (Private member's bill 'updating' the abortion law): against rejecting it, against CitizenGO's position."
+    reasoning: "Area 1 (abortion). Bill direction on file for 56/42 (a draft): passing it is AGAINST us -- Private member's bill 'updating' the abortion law. This vote is a motion to reject the text (the sides are swapped), so Ja / Oui is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

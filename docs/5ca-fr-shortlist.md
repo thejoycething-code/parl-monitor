@@ -1,6 +1,6 @@
 # France 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 636 readings waiting in `config/fr_stance.yaml` (12 proposed, 81 procedural, 543 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-fr-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 653 readings waiting in `config/fr_stance.yaml` (12 proposed, 81 procedural, 560 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-fr-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -249,19 +249,19 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (53 waiting): #3 `an-15-4414` 2022-02-23, 80 pts; #5 `an-16-3289` 2024-01-30, 77 pts; #6 `an-16-629` 2022-11-24, 77 pts
-- **assisted dying** (132 waiting): #14 `senat-2025-328` 2026-07-07, 67 pts; #15 `an-17-5728` 2026-02-25, 65 pts; #20 `an-17-5492` 2026-02-18, 61 pts
-- **gender medicine and children** (6 waiting): #267 `senat-2023-201` 2024-05-28, 19 pts; #268 `senat-2023-202` 2024-05-28, 19 pts; #280 `senat-2023-203` 2024-05-28, 18 pts
-- **conversion practices** (1 waiting): #400 `senat-2021-55` 2021-12-07, 11 pts
-- **sex-based rights** (1 waiting): #504 `an-15-1440` 2018-11-21, 1 pts
-- **parental rights and education** (17 waiting): #105 `an-17-8667` 2026-10-09, 32 pts; #132 `an-15-1516` 2018-11-29, 30 pts; #327 `an-17-7216` 2026-06-01, 15 pts
-- **free speech and civil liberties** (63 waiting): #10 `an-15-2742` 2020-05-13, 73 pts; #30 `an-17-5190` 2026-01-26, 55 pts; #33 `an-17-5180` 2026-01-26, 54 pts
-- **religious freedom** (41 waiting): #7 `senat-2019-19` 2019-10-29, 76 pts; #29 `senat-2022-271` 2023-04-11, 56 pts; #49 `senat-2020-112` 2021-04-12, 49 pts
-- **marriage and family** (105 waiting): #48 `an-15-4410` 2022-02-21, 49 pts; #61 `an-15-4419` 2022-02-24, 43 pts; #117 `senat-2019-72` 2020-01-23, 31 pts
+- **abortion** (57 waiting): #3 `an-15-4414` 2022-02-23, 80 pts; #5 `an-16-3289` 2024-01-30, 77 pts; #6 `an-16-629` 2022-11-24, 77 pts
+- **assisted dying** (133 waiting): #14 `senat-2025-328` 2026-07-07, 67 pts; #15 `an-17-5728` 2026-02-25, 65 pts; #20 `an-17-5492` 2026-02-18, 61 pts
+- **gender medicine and children** (6 waiting): #276 `senat-2023-201` 2024-05-28, 19 pts; #277 `senat-2023-202` 2024-05-28, 19 pts; #289 `senat-2023-203` 2024-05-28, 18 pts
+- **conversion practices** (1 waiting): #411 `senat-2021-55` 2021-12-07, 11 pts
+- **sex-based rights** (1 waiting): #520 `an-15-1440` 2018-11-21, 1 pts
+- **parental rights and education** (18 waiting): #106 `an-17-8667` 2026-10-09, 32 pts; #133 `an-15-1516` 2018-11-29, 30 pts; #338 `an-17-7216` 2026-06-01, 15 pts
+- **free speech and civil liberties** (66 waiting): #10 `an-15-2742` 2020-05-13, 73 pts; #30 `an-17-5190` 2026-01-26, 55 pts; #32 `an-17-5180` 2026-01-26, 54 pts
+- **religious freedom** (43 waiting): #7 `senat-2019-19` 2019-10-29, 76 pts; #29 `senat-2022-271` 2023-04-11, 56 pts; #50 `senat-2020-112` 2021-04-12, 49 pts
+- **marriage and family** (110 waiting): #49 `an-15-4410` 2022-02-21, 49 pts; #61 `an-15-4419` 2022-02-24, 43 pts; #118 `senat-2019-72` 2020-01-23, 31 pts
 - **surrogacy and embryology** (218 waiting): #1 `an-17-10285` 2026-12-02, 83 pts; #2 `senat-2019-89` 2020-02-04, 83 pts; #4 `an-15-3855` 2021-06-29, 80 pts
-- **migration** (1 waiting): #204 `senat-2007-8` 2007-10-03, 24 pts
-- **prostitution and trafficking** (26 waiting): #24 `an-17-1725` 2025-05-15, 60 pts; #26 `senat-2015-174` 2016-03-10, 60 pts; #32 `an-14-1265` 2016-04-06, 55 pts
-- **organ donation** (1 waiting): #417 `an-16-4064` 2024-06-06, 9 pts
+- **migration** (1 waiting): #211 `senat-2007-8` 2007-10-03, 24 pts
+- **prostitution and trafficking** (27 waiting): #24 `an-17-1725` 2025-05-15, 60 pts; #26 `senat-2015-174` 2016-03-10, 60 pts; #31 `an-14-1265` 2016-04-06, 55 pts
+- **organ donation** (1 waiting): #430 `an-16-4064` 2024-06-06, 9 pts
 
 ## How the points work
 

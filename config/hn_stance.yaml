@@ -8,3 +8,200 @@
 bill_directions: []
 
 divisions:
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "hn-2012-04-24-1649-1b2229"
+    status: needs_reading
+    title: "Art.4 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-24"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 53, No 0"
+    lobbies: "Sí: Partido Nacional 27, Partido Liberal 20, Partido Innovación y Unidad PINU 2, Democracia Cristiana DC 2, Partido Unificación Democrática UD 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.4 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-24-1741-63a889"
+    status: needs_reading
+    title: "Art.11 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-24"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 69, No 0"
+    lobbies: "Sí: Partido Nacional 39, Partido Liberal 22, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 3, Partido Unificación Democrática UD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.11 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1200-22a275"
+    status: needs_reading
+    title: "Art.24 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 53, No 0, Abstain 1"
+    lobbies: "Sí: Partido Nacional 30, Partido Liberal 21, Partido Unificación Democrática UD 1, Democracia Cristiana DC 1. Abstain: Partido Liberal 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.24 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1203-655f81"
+    status: needs_reading
+    title: "Art.26 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 50, No 0"
+    lobbies: "Sí: Partido Nacional 28, Partido Liberal 20, Partido Unificación Democrática UD 1, Democracia Cristiana DC 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.26 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1225-3bda5a"
+    status: needs_reading
+    title: "Art.41 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 57, No 0"
+    lobbies: "Sí: Partido Nacional 30, Partido Liberal 22, Partido Unificación Democrática UD 2, Democracia Cristiana DC 2, Partido Innovación y Unidad PINU 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.41 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1726-8f8be5"
+    status: needs_reading
+    title: "Art.46 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 52, No 0"
+    lobbies: "Sí: Partido Liberal 26, Partido Nacional 16, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 3, Partido Unificación Democrática UD 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.46 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1735-39d386"
+    status: needs_reading
+    title: "Art.50 Dict. LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 60, No 0"
+    lobbies: "Sí: Partido Nacional 32, Partido Liberal 21, Democracia Cristiana DC 3, Partido Innovación y Unidad PINU 2, Partido Unificación Democrática UD 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.50 Dict. LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-04-25-1916-9529f6"
+    status: needs_reading
+    title: "Art.54 Dict.LEY CONTRA LA TRATA DE PERSONAS"
+    dated: "2012-04-25"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Moción aprobada; Sí 68, No 0, Abstain 2"
+    lobbies: "Sí: Partido Nacional 42, Partido Liberal 20, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 1, Partido Unificación Democrática UD 1. Abstain: Partido Nacional 1, Partido Liberal 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.54 Dict.LEY CONTRA LA TRATA DE PERSONAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-06-19-1949-ae29cf"
+    status: needs_reading
+    title: "Art.1 Dict.ACUERDO 21-DGTC QUE CONTIENE LA CONVENCION SOBRE EL ESATTUTO DE LOS APATRIDAS"
+    dated: "2012-06-19"
+    chamber: "congreso"
+    areas: [7, 11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 96, No 0, Abstain 5"
+    lobbies: "Sí: Partido Nacional 65, Partido Liberal 23, Partido Innovación y Unidad PINU 3, Democracia Cristiana DC 3, Partido Unificación Democrática UD 2. Abstain: Partido Liberal 4, Partido Unificación Democrática UD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.1 Dict.ACUERDO 21-DGTC QUE CONTIENE LA CONVENCION SOBRE EL ESATTUTO DE LOS APATRIDAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-06-19-1950-754d1f"
+    status: needs_reading
+    title: "Art.2 Dict..ACUERDO 21-DGTC QUE CONTIENE LA CONVENCION SOBRE EL ESATTUTO DE LOS APATRIDAS"
+    dated: "2012-06-19"
+    chamber: "congreso"
+    areas: [7, 11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 97, No 0, Abstain 5"
+    lobbies: "Sí: Partido Nacional 63, Partido Liberal 25, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 3, Partido Unificación Democrática UD 2. Abstain: Partido Liberal 4, Partido Unificación Democrática UD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.2 Dict..ACUERDO 21-DGTC QUE CONTIENE LA CONVENCION SOBRE EL ESATTUTO DE LOS APATRIDAS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-07-24-1802-716ed5"
+    status: needs_reading
+    title: "Art.1 Dict.ACUERDO N.22-DGTC CONVENCION PARA REDUCIR LOS CASOS DE APATRIDA"
+    dated: "2012-07-24"
+    chamber: "congreso"
+    areas: [7, 11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 41, No 2, Abstain 2"
+    lobbies: "Sí: Partido Nacional 30, Partido Liberal 9, Partido Unificación Democrática UD 1, Democracia Cristiana DC 1. No: Partido Liberal 2. Abstain: Partido Liberal 1, Partido Unificación Democrática UD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.1 Dict.ACUERDO N.22-DGTC CONVENCION PARA REDUCIR LOS CASOS DE APATRIDA'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2012-07-24-1803-4aae80"
+    status: needs_reading
+    title: "Art.2 Dict.ACUERDO N.22-DGTC CONVENCION PARA REDUCIR LOS CASOS DE APATRIDA"
+    dated: "2012-07-24"
+    chamber: "congreso"
+    areas: [7, 11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 33, No 3"
+    lobbies: "Sí: Partido Nacional 21, Partido Liberal 10, Partido Innovación y Unidad PINU 1, Democracia Cristiana DC 1. No: Partido Liberal 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.2 Dict.ACUERDO N.22-DGTC CONVENCION PARA REDUCIR LOS CASOS DE APATRIDA'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2013-02-19-1732-18b3d5"
+    status: needs_reading
+    title: "APROBAR MOCION DISP.DICT.APROBAR ACUERDO 28-DGTC ESTATUTO REFUGIADOS"
+    dated: "2013-02-19"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 56, No 0, Abstain 5"
+    lobbies: "Sí: Partido Nacional 39, Partido Liberal 10, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 2, Partido Unificación Democrática UD 1. Abstain: Partido Liberal 4, Partido Unificación Democrática UD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('APROBAR MOCION DISP.DICT.APROBAR ACUERDO 28-DGTC ESTATUTO REFUGIADOS'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "hn-2013-02-19-1733-a25837"
+    status: needs_reading
+    title: "Art.2 Dict.APROBAR ACUERDO 28-DGTC ESTATUTO REFUGIADOS"
+    dated: "2013-02-19"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "ARTICULO APROBADO; Sí 59, No 0, Abstain 7"
+    lobbies: "Sí: Partido Nacional 42, Partido Liberal 11, Democracia Cristiana DC 4, Partido Innovación y Unidad PINU 2. Abstain: Partido Liberal 5, Partido Nacional 1, Partido Unificación Democrática UD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Art.2 Dict.APROBAR ACUERDO 28-DGTC ESTATUTO REFUGIADOS'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

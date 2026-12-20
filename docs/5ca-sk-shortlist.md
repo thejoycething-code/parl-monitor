@@ -1,6 +1,6 @@
 # Slovakia 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 142 readings waiting in `config/sk_stance.yaml` (0 proposed, 16 procedural, 126 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 150 readings waiting in `config/sk_stance.yaml` (0 proposed, 16 procedural, 134 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-sk-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -246,13 +246,14 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (20 waiting): #1 `42996` 2019-09-25, 86 pts; #2 `50540` 2023-06-15, 83 pts; #3 `46134` 2021-06-29, 78 pts
+- **abortion** (23 waiting): #1 `42996` 2019-09-25, 86 pts; #2 `50540` 2023-06-15, 83 pts; #3 `46134` 2021-06-29, 78 pts
 - **sex-based rights** (7 waiting): #30 `43453` 2019-11-28, 58 pts; #36 `48666` 2022-10-18, 55 pts; #71 `48664` 2022-10-18, 24 pts
-- **parental rights and education** (14 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #55 `36390` 2015-09-29, 40 pts
-- **religious freedom** (26 waiting): #8 `49722` 2023-03-17, 69 pts; #25 `38194` 2017-01-31, 62 pts; #33 `38074` 2016-11-30, 58 pts
-- **marriage and family** (90 waiting): #6 `58641` 2026-12-02, 75 pts; #12 `30255` 2012-06-28, 67 pts; #13 `50560` 2023-06-15, 66 pts
-- **surrogacy and embryology** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58630` 2026-12-02, 25 pts
-- **migration** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58630` 2026-12-02, 25 pts
+- **parental rights and education** (15 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #55 `36390` 2015-09-29, 40 pts
+- **free speech and civil liberties** (1 waiting): #119 `48152` 2022-06-16, -2 pts
+- **religious freedom** (27 waiting): #8 `49722` 2023-03-17, 69 pts; #25 `38194` 2017-01-31, 62 pts; #33 `38074` 2016-11-30, 58 pts
+- **marriage and family** (92 waiting): #6 `58641` 2026-12-02, 75 pts; #12 `30255` 2012-06-28, 67 pts; #13 `50560` 2023-06-15, 66 pts
+- **surrogacy and embryology** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58631` 2026-12-02, 28 pts
+- **migration** (13 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #68 `58631` 2026-12-02, 28 pts
 - **prostitution and trafficking** (14 waiting): #6 `58641` 2026-12-02, 75 pts; #15 `58530` 2026-11-11, 65 pts; #55 `36390` 2015-09-29, 40 pts
 
 ## How the points work

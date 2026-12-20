@@ -783,18 +783,6 @@ divisions:
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
 
-  - key: "congreso/13448-18073-02072"
-    status: needs_reading
-    title: "PROY. 1931; LEY QUE FORTALECE LA IMPLEMENTACIÓN DE ESPACIOS DE ACOGIDA TEMPORAL PARA VÍCTIMAS DE TRATA DE PERSONAS"
-    dated: "2019-03-07"
-    chamber: "congreso"
-    areas: [12]
-    tier: 1
-    result: "Sí 87, No 0"
-    vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('PROY. 1931; LEY QUE FORTALECE LA IMPLEMENTACIÓN DE ESPACIOS DE ACOGIDA TEMPORAL PARA VÍCTIMAS DE TRATA DE PERSONAS'): read the question put, then write yea/nay."
-    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
-    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
 
   - key: "congreso/13448-18074-02073"
     status: needs_reading
@@ -917,18 +905,6 @@ divisions:
     reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
 
-  - key: "congreso/17629-25142-02768"
-    status: needs_reading
-    title: "PROYS. 2481, 2949, 4415, 5050, 5556 Y 5557; LEY QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL Y LA LEY 28950, LEY CONTRA LA TRATA DE PERSONAS Y EL TRÁFICO ILÍCITO DE MIGRANTES, CON LA FINALIDAD DE SISTEMATIZAR LOS ARTÍCULOS REFERID"
-    dated: "2021-02-18"
-    chamber: "congreso"
-    areas: [11, 12]
-    tier: 1
-    result: "Sí 93, No 0"
-    vote_kind: "other"
-    read_first: "The kind of vote could not be read from its wording ('PROYS. 2481, 2949, 4415, 5050, 5556 Y 5557; LEY QUE MODIFICA EL CÓDIGO PENAL, EL CÓDIGO PROCESAL PENAL Y LA LEY 28950, L'): read the question put, then write yea/nay."
-    reasoning: "Area 11 (migration), 12 (prostitution and trafficking). Nothing proposed."
-    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
 
   - key: "congreso/17629-25143-02769"
     status: needs_reading
@@ -2508,3 +2484,242 @@ divisions:
     reason: "Procedural (EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3783 Y 13935, QUE PROPONE PRORROGAR LA): it decides the timetable or the handling, not the substance, so neither lobby tells members apart on our ground."
     reasoning: "Area 11 (migration). The wording reads as procedure (the timetable or the handling)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "congreso/13448-18077-02075"
+    status: needs_reading
+    title: "PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITOS CONEXOS, CON ESPECIAL ÉNF ASIS A LAS NIÑAS, NIÑOS, ADOLESCENTES Y MUJERES"
+    dated: "2019-03-07"
+    chamber: "congreso"
+    areas: [12]
+    tier: 1
+    result: "Sí 84, No 0, Abstain 1"
+    lobbies: "Sí: GPFP 36, FA 7, PPK 7, APP 5, GPEP 5, GPC 4, NA 4, UPR 4, NP 4, CPA 3, AP 3, BL 2. Abstain: GPFP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES '): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2020-05-07-0000-p3"
+    status: needs_reading
+    title: "PROYECTO DE RESOLUCIÓN LEGISLATIVA 4523; QUE APRUEBA EL ACUERDO DE SEDE ENTRE LA REPÚBLICA DEL PERÚ Y LA OFICINA DEL ALTO COMISIONADO DE LAS NACIONES UNIDAS PARA LOS REFUGIADOS (ACNUR)"
+    dated: "2020-05-07"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 109, No 5, Abstain 14"
+    lobbies: "Sí: APP 22, AP 19, FP 15, FREPAP 15, SP 11, PP 9, PM 9, FA 8, NA 1. No: UPP 3, AP 2. Abstain: UPP 10, AP 3, PP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('PROYECTO DE RESOLUCIÓN LEGISLATIVA 4523; QUE APRUEBA EL ACUERDO DE SEDE ENTRE LA REPÚBLICA DEL PERÚ Y LA OFICINA DEL ALT'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2020-08-24-0000-p2"
+    status: needs_reading
+    title: "Moción 11865 (Admisión a debate), que propone censurar al Presidente del Congreso de la República, señor Manuel Merino De Lama, por vulnerar los artículos 3” (autonomía del Congreso) y 32* (obligación de dirigir los debates y las votaciones"
+    dated: "2020-08-24"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 1, No 123"
+    lobbies: "Sí: UPP 1. No: AP 23, APP 22, FREPAP 13, FP 12, SP 10, PP 10, UPP 9, PM 8, FA 6, WPP 1, ? 1, UPE 1, PREPAP 1, AR 1, NA 1, DS 1, EP 1, PR 1, DA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moción 11865 (Admisión a debate), que propone censurar al Presidente del Congreso de la República, señor Manuel Merino D'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2020-09-15-1056-p2"
+    status: needs_reading
+    title: "Moción 12125 (Admisión a debate), que propone censurar al Presidente del Congreso, Manuel Arturo Merino De Lama."
+    dated: "2020-09-15"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 10, No 93, Abstain 21"
+    lobbies: "Sí: FA 7, PM 3. No: AP 22, APP 21, FP 14, PP 11, SP 10, UPP 9, UUPP 2, NA 2, AD 1, Y 1. Abstain: FREPAP 15, PM 5, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moción 12125 (Admisión a debate), que propone censurar al Presidente del Congreso, Manuel Arturo Merino De Lama.'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2020-09-15-1635-p3"
+    status: needs_reading
+    title: "Moción 12073, mediante la cual se propone censurar a ta señorita ministra de Economía y Finanzas, María Antonieta Alva Luperdi, de acuerdo a los fundamentos expresados en la referida moción; y, exhortar al señor presidente de la República y"
+    dated: "2020-09-15"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 46, No 73, Abstain 3"
+    lobbies: "Sí: FREPAP 15, PP 10, UPP 8, FA 7, AP 2, UP 2, DE 1, SP 1. No: APP 20, AP 20, FP 10, SP 9, PM 6, NA 3, PRA 2, DY 1, EP 1, FR 1. Abstain: FP 1, AP 1, UP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moción 12073, mediante la cual se propone censurar a ta señorita ministra de Economía y Finanzas, María Antonieta Alva L'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/22003-32799-05476"
+    status: needs_reading
+    title: "TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 3011, QUE PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1350, DECRETO _ LEGISLATIVO DE MIGRACIONES, A FIN DE ESTABLECER LA VIGENCIA DEL PASAPORTE ELECTRÓNICO ORDINARIO POR 10 ANOS"
+    dated: "2022-12-28"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 101, No 0"
+    lobbies: "Sí: FP 20, PL 12, AP 11, APP 10, BM 8, NA 7, RP 7, PB 6, AP-PIS 6, SP 4, PD 4, ? 3, CD-JPP 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 3011, QUE PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1350, DECRETO _ LEGISLATIVO DE'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2022-12-28-2211-p48"
+    status: needs_reading
+    title: "EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 3011, QUE PROPONE MODIFICAR EL DECRETO LEGISLATIVO 1350, DECRETO LEGISLATIVO DE MIGRACIONES, A FIN DE ESTABLECER LA VIGENCIA DEL PASAPORTE ELECTRONICO ORDINARIO P"
+    dated: "2022-12-28"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 96, No 0"
+    lobbies: "Sí: FP 20, PL 11, AP 11, APP 10, BM 8, RP 7, NA 6, PB 5, AP-PIS 5, SP 4, PD 4, ? 2, CD-JPP 2, ID 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 3011, QUE PROPONE MODIFICAR EL DECRETO LEG'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/22021-33008-05632"
+    status: needs_reading
+    title: "ACLARACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA, RECAÍDA EN LOS PROYECTOS DE LEY 74, 773, 1280, 1309, 1354, 1432, 1476 Y 1714, QUE MODIFICA LOS ARTÍCULOS 10, 45, 61 Y 63 DEL DECRETO LEGISLATIVO"
+    dated: "2023-01-26"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 103, No 10, Abstain 2"
+    lobbies: "Sí: FP 23, PL 13, AP 13, APP 11, RP 9, BM 8, NA 7, AP-PIS 6, PB 6, SP 3, PP 3, CD-JPP 1. No: CD-JPP 4, PD 4, AP-PIS 1, PP 1. Abstain: PD 1, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('ACLARACIÓN DE LA INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA, RECAÍDA EN LOS PROYECTOS'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/23048-34241-05815"
+    status: needs_reading
+    title: "CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO"
+    dated: "2023-03-23"
+    chamber: "congreso"
+    areas: [1]
+    tier: 1
+    result: "Sí 41, No 61, Abstain 2"
+    lobbies: "Sí: CD-JPP 9, APP 7, NA 5, BM 5, PP 4, PB 3, PL 3, FP 2, AP 1, PE 1, SP 1. No: FP 16, PL 9, AP 9, RP 9, AP-PIS 8, NA 3, SP 3, APP 2, BM 2. Abstain: PB 1, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CUESTIÓN PREVIA PARA QUE PASE A LA COMISIÓN DE SALUD EL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/23048-34243-05814"
+    status: needs_reading
+    title: "CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO"
+    dated: "2023-03-23"
+    chamber: "congreso"
+    areas: [1]
+    tier: 1
+    result: "Sí 48, Abstain 4"
+    lobbies: "Sí: CD-JPP 9, APP 7, FP 6, NA 6, PB 5, BM 5, AP 4, PP 3, PL 3. No: FP 12, PL 8, AP-PIS 8, RP 7, AP 6, SP 3, NA 2, APP 2, BM 2, PP 1. Abstain: PB 1, SP 1, PL 1, AP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('CUESTIÓN PREVIA PARA QUE RETORNE A LA COMISIÓN DE JUSTICIA EL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CON'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/23048-34244-05816"
+    status: needs_reading
+    title: "TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO"
+    dated: "2023-03-23"
+    chamber: "congreso"
+    areas: [1]
+    tier: 1
+    result: "Sí 58, No 27, Abstain 19"
+    lobbies: "Sí: FP 15, PL 8, AP-PIS 8, RP 8, AP 5, APP 5, NA 4, SP 2, BM 2, CD-JPP 1. No: CD-JPP 7, NA 5, PP 4, PB 4, PL 3, AP 2, APP 2. Abstain: BM 4, FP 3, AP 3, APP 2, PB 2, SP 2, RP 1, CD-JPP 1, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/23050-34289-05858"
+    status: needs_reading
+    title: "TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3580 Y 3633, QUE PROPONE MODIFICAR LA LEY 30001, LEY DE REINSERCIÓN ECONOMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    dated: "2023-03-29"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 78, No 11, Abstain 9"
+    lobbies: "Sí: FP 18, PL 11, AP 9, APP 8, RP 8, AP-PIS 7, NA 6, SP 4, BM 4, PP 2, PB 1. No: CD-JPP 9, NA 1, PB 1. Abstain: BM 3, PB 2, APP 1, PP 1, PL 1, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3580 Y 3633, QUE PROPONE MODIFICAR LA LEY 30001, LEY DE REINSERCIÓN ECONOMICA'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2023-03-29-2214-p40"
+    status: needs_reading
+    title: "EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3580 Y 3633, QUE PROPONE MODIFICAR LA LEY 30001, LEY DE REINSERCIÓN ECONOMICA Y SOCIAL PARA EL MIGRANTE RETORNADO"
+    dated: "2023-03-29"
+    chamber: "congreso"
+    areas: [11]
+    tier: 1
+    result: "Sí 76, No 10, Abstain 10"
+    lobbies: "Sí: FP 17, PL 10, AP 9, APP 8, RP 8, AP-PIS 7, NA 6, SP 3, PP 3, BM 3, PB 2. No: CD-JPP 7, CO 1, NA 1, PB 1. Abstain: BM 4, PL 2, PB 1, APP 1, SP 1, NA 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 3580 Y 3633, QUE PROPONE MODIFICAR LA '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2026-02-17-1355-p9"
+    status: needs_reading
+    title: "Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de que correspondía la vacancia y no la censura del presidente del Congreso encargado de la Presidencia de la República"
+    dated: "2026-02-17"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 34, No 71, Abstain 1"
+    lobbies: "Sí: FP 18, SP 5, AvP 4, AP 3, APP 1, NA 1, PP 1, HD 1. No: APP 12, RP 11, PL 8, PP 8, AP 5, BDP 5, JP-VP-BM 5, BS 5, HD 4, NA 4, AvP 2, SP 2. Abstain: AP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Cuestión de orden presentada par la congresista Zegarra Saboya en el sentido de que correspondía la vacancia y no la cen'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2026-02-17-1412-p10"
+    status: needs_reading
+    title: "Cuestión previa para finalizar el debate de las mociones de censura acumuladas y pasar a la votación"
+    dated: "2026-02-17"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 87, No 14, Abstain 1"
+    lobbies: "Sí: FP 9, AP 7, PP 7, APR 6, PL 6, ? 5, APP 4, RP 4, AF 3, FL 2, FR 2, ARE 2, EP 2, HA 2, BCR 1, PR 1, FE 1, AFP 1, EF 1, MÍ 1, EL 1, FP-WPF-EM 1, IP-YF-BM 1, LA 1, HP 1, DE 1, JP 1, AR 1, MA 1, SF 1, BP 1, BS 1, ARR 1, P-YP-EM 1, BE 1, ALO 1, PA 1, ENEEA 1, BL 1, FA 1. No: AP 4, HO 2, ? 2, LL 1, P 1, HD 1, FP 1, FEP-YP-BM 1, ANP 1. Abstain: AP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Cuestión previa para finalizar el debate de las mociones de censura acumuladas y pasar a la votación'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2026-02-17-1425-p11"
+    status: needs_reading
+    title: "Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 21284 (acumuladas), que propone censurar al actual presidente de la Mesa Directiva, señor José Enrique Jeri Oré (presidente del Congreso/presidente de la Repúblic"
+    dated: "2026-02-17"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 76, No 24, Abstain 3"
+    lobbies: "Sí: AP 9, PL 5, PP 5, APP 5, ? 5, RP 4, AFP 3, APR 3, FL 2, PR 2, AYP 2, AF 2, BS 2, HO 1, BP 1, FP 1, HE 1, IP-WF-BRA 1, AS 1, HD 1, IF-WF-EH 1, RR 1, PE 1, PA 1, AGP 1, AE 1, EF 1, AO 1, MA 1, ML 1, HA 1, PF 1, JIA 1, BI 1, JP-WYP-EM 1, BOP 1, P-YP-EMA 1, JP-YP-EL 1, JP 1, AB 1. No: FP 7, FR 2, DE 2, LP 2, AP 1, OP 1, FF 1, EP 1, FA 1, FE 1, ? 1, HP 1, ER 1, HO 1, PF 1. Abstain: MA 1, AR 1, AP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Texto sustitutorio de las mociones 21240, 21241, 21247, 21251, 21256, 21257 y 21284 (acumuladas), que propone censurar a'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "congreso/sicr-2076-02-17-1147-p5"
+    status: needs_reading
+    title: "Moción 21251, mediante la cual proponen que el Congreso de la República censura al congresista José Enrique Jer Oré, en su condición de presidente del Congreso de la República, por no contar con la idoneldad politica e institucional necesar"
+    dated: "2026-02-17"
+    chamber: "congreso"
+    areas: [7]
+    tier: 1
+    result: "Sí 76, No 21"
+    lobbies: "Sí: ? 8, APP 8, AP 7, PL 6, PP 6, FP 3, BOP 2, APR 2, EP 2, RF 2, MA 2, HO 2, PE 2, BS 2, HG 1, HA 1, LA 1, AY 1, AR 1, PJ 1, JP-YP-E 1, IP-YRP-B 1, PS 1, SE 1, PR 1, AFE 1, HE 1, AE 1, NA 1, AVRP 1, BRP 1, JPAP-AS 1, AF 1, JP-YP-HA 1, IPEH 1, RP 1. No: FP 11, ? 4, DA 1, MA 1, FF 1, AA 1, FR 1, LP 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Moción 21251, mediante la cual proponen que el Congreso de la República censura al congresista José Enrique Jer Oré, en '): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

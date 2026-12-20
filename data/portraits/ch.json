@@ -640,6 +640,22 @@
    "sha256": "ad5a68c05167053a83a807b2e4b3145674e454fa7f1cb4a687d732c8391dbf26",
    "bytes": 4173
   },
+  "18118": {
+   "file": "d9d63d57c0e22373.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18118.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18118.jpg",
+   "fetched": "2026-12-20",
+   "sha256": "962aa5a6b44b5714948f9270a6a1db8d4dd5227f290c399d4ff41da13b9d88e7",
+   "bytes": 3363
+  },
+  "18120": {
+   "file": "e2701a01f86141c5.jpg",
+   "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18120.jpg",
+   "page_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/18120.jpg",
+   "fetched": "2026-12-20",
+   "sha256": "6b3eb34781d994c28ff0712c441f7653f1d2072dd8675bca6685e596bc2e73dc",
+   "bytes": 6733
+  },
   "4049": {
    "file": "b1d49039967f7fd4.jpg",
    "image_url": "https://www.parlament.ch/SiteCollectionImages/profil/portrait-260/4049.jpg",

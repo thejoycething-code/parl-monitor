@@ -1,6 +1,6 @@
 # Mexico 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 38 readings waiting in `config/mx_stance.yaml` (1 proposed, 5 procedural, 32 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-mx-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 51 readings waiting in `config/mx_stance.yaml` (1 proposed, 5 procedural, 45 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-mx-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -233,14 +233,15 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (2 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #21 `dip-65-527` 2023-10-31, 9 pts
-- **sex-based rights** (10 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #13 `dip-66-200` 2025-12-02, 23 pts; #15 `dip-65-518` 2023-10-25, 23 pts
+- **abortion** (3 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #22 `dip-65-527` 2023-10-31, 9 pts; #23 `sen-63-3686227-3686608` 2018-03-22, 9 pts
+- **sex-based rights** (11 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #13 `dip-66-200` 2025-12-02, 23 pts; #15 `dip-65-518` 2023-10-25, 23 pts
 - **parental rights and education** (1 waiting): #5 `dip-66-280` 2026-04-29, 40 pts
-- **free speech and civil liberties** (2 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #9 `dip-61-311124` 2011-10-25, 30 pts
-- **religious freedom** (3 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #21 `dip-65-527` 2023-10-31, 9 pts; #27 `dip-61-212120` 2011-04-29, 0 pts
+- **free speech and civil liberties** (5 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #9 `dip-61-311124` 2011-10-25, 30 pts; #40 `sen-63-3652901-3652913` 2017-12-14, -10 pts
+- **religious freedom** (6 waiting): #4 `dip-65-526` 2023-10-31, 45 pts; #21 `sen-61-2737775-2738633` 2011-02-22, 11 pts; #22 `dip-65-527` 2023-10-31, 9 pts
 - **marriage and family** (5 waiting): #5 `dip-66-280` 2026-04-29, 40 pts; #7 `dip-64-158` 2019-04-30, 33 pts; #8 `dip-64-23` 2018-11-28, 30 pts
-- **migration** (7 waiting): #13 `dip-66-200` 2025-12-02, 23 pts; #16 `dip-65-202` 2022-09-08, 23 pts; #22 `dip-66-199` 2025-12-02, 5 pts
-- **prostitution and trafficking** (24 waiting): #1 `dip-66-234` 2026-03-03, 55 pts; #2 `dip-62-112064` 2013-03-20, 53 pts; #3 `dip-66-316` 2026-10-20, 45 pts
+- **surrogacy and embryology** (1 waiting): #32 `sen-63-3375219-3378099` 2016-04-28, -7 pts
+- **migration** (10 waiting): #13 `dip-66-200` 2025-12-02, 23 pts; #16 `dip-65-202` 2022-09-08, 23 pts; #21 `sen-61-2737775-2738633` 2011-02-22, 11 pts
+- **prostitution and trafficking** (30 waiting): #1 `dip-66-234` 2026-03-03, 55 pts; #2 `dip-62-112064` 2013-03-20, 53 pts; #3 `dip-66-316` 2026-10-20, 45 pts
 
 ## How the points work
 

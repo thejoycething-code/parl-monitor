@@ -22,379 +22,122 @@ th{color:#20242a;font-weight:500}
 .kind.agenda{background:#55B159} .kind.vote{background:#2f6fe0} .kind.end{background:#52575C}
 .kind.stage{background:#8a6d1f}
 small{color:#8a9097}
-</style><style>.side, .cgo-burger { --blue:#4285f4; --blue-d:#2F6FDB; --ink:#52575C; --head:#2B2F33; --bg:#F4F7FC; --card:#FFFFFF; --line:#EEF1F6;
-        --red:#DB544F; --green:#55B159; --green-d:#2E8B3A; --amber:#FFEBAD; --amber-d:#B07F00; --violet:#7B61C9; --side:#FFFFFF; }
-/* ---------- sidebar ---------- */
-.side { background:var(--side); border-right:1px solid #E3E8F0; position:sticky; top:0; height:100vh; overflow-y:auto; display:flex; flex-direction:column; }
-.logo { display:flex; align-items:center; gap:.55rem; padding:1.1rem 1.2rem .8rem; }
-a.logo { color:inherit; text-decoration:none; } a.logo:hover { text-decoration:none; opacity:.85; }
-.logo i { width:2rem; height:2rem; border-radius:9px; background:var(--blue); display:flex; align-items:center; justify-content:center; color:#fff; font-style:normal; font-weight:900; font-size:.95rem; }
-.logo b { font-weight:900; color:var(--head); font-size:1.02rem; line-height:1.1; } .logo small { display:block; font-weight:500; font-size:.72rem; color:var(--ink); opacity:.8; }
-.edition { margin:.2rem .9rem .8rem; position:relative; }
-.edition summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:.6rem; background:#EEF4FF; border:1px solid #D6E4FD; border-radius:12px; padding:.6rem .75rem; }
-.edition summary::-webkit-details-marker { display:none; }
-.edition summary .flag { font-size:1.35rem; line-height:1; }
-.edition summary b { display:block; color:var(--head); font-size:.92rem; } .edition summary small { font-size:.72rem; color:var(--green-d); font-weight:700; }
-.edition summary .car { margin-left:auto; color:var(--blue); font-size:.8rem; }
-.edition[open] summary { border-color:var(--blue); }
-.menu { position:absolute; left:0; right:0; top:calc(100% + .35rem); background:#fff; border:1px solid #E3E8F0; border-radius:12px; box-shadow:0 12px 30px #2B2F3326; z-index:30; padding:.5rem; max-height:26rem; overflow-y:auto; }
-.menu h6 { margin:.5rem .5rem .25rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.menu a { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:var(--head); font-size:.86rem; }
-.menu a:hover { background:#F4F7FC; text-decoration:none; }
-.menu a .st { margin-left:auto; font-size:.64rem; font-weight:700; border-radius:999px; padding:.05rem .45rem; }
-.st.live { background:#E6F4EA; color:var(--green-d); } .st.dev { background:#FFF6D6; color:var(--amber-d); } .st.plan { background:#EEF1F6; color:#8A9097; }
-.menu a.dim { color:#8A9097; }
-.menu a.cur { background:#EEF4FF; font-weight:700; } .menu a.cur::after { content:"\2713"; color:var(--blue); margin-left:.3rem; }
-.nav { padding:.2rem .7rem 1rem; }
-.nav h6 { margin:1rem .55rem .3rem; font-size:.64rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; font-weight:700; }
-.nav a { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; border-radius:10px; color:var(--head); font-size:.9rem; }
-.nav a:hover { background:#F4F7FC; text-decoration:none; }
-.nav a.on { background:var(--blue); color:#fff; font-weight:700; }
-.nav a .nic { width:1.4rem; text-align:center; font-size:.95rem; }
-.nav a .n { margin-left:auto; font-size:.7rem; font-weight:700; background:#EEF1F6; color:var(--ink); border-radius:999px; padding:0 .45rem; }
-.nav a.on .n { background:#ffffff33; color:#fff; }
-.nav a .soon { margin-left:auto; font-size:.6rem; font-weight:700; color:#8A9097; border:1px solid #E3E8F0; border-radius:999px; padding:0 .4rem; }
-.side .foot { margin-top:auto; padding:.8rem 1.2rem 1rem; font-size:.75rem; color:#8A9097; border-top:1px solid var(--line); }
-.side .foot a { display:inline !important; color:inherit !important; text-decoration:underline; text-underline-offset:2px; padding:0 !important; } .side .foot a:hover { color:#2F6FE0 !important; }
-
-
-.cgo-app { display:grid; grid-template-columns:17rem minmax(0,1fr); min-height:100vh; }
-/* A host page's own generic rules must not restyle the sidebar (the MP vote
-   page styles .logo as its old top-bar lockup). */
-.side { font:15px/1.5 Roboto, -apple-system, "Segoe UI", sans-serif; color:var(--ink); text-align:left; }
-.side .logo { font-size:15px; font-weight:400; letter-spacing:normal; text-transform:none; color:var(--head); }
-.side .logo b { text-transform:none; letter-spacing:normal; }
-.side a { text-decoration:none; }
-.cgo-main { min-width:0; }
-.cgo-burger { display:none; position:fixed; top:10px; left:10px; z-index:55; background:var(--blue); color:#fff;
-  border:0; border-radius:10px; width:40px; height:40px; font-size:1.2rem; cursor:pointer; box-shadow:0 4px 12px #0003; }
-.menu span.dim, .menu a.dim { display:flex; align-items:center; gap:.5rem; padding:.35rem .5rem; border-radius:8px; color:#8A9097; font-size:.86rem; }
-.nav span.off { display:flex; align-items:center; gap:.65rem; padding:.42rem .55rem; color:#8A9097; font-size:.9rem; }
-
-@media (max-width: 980px) {
-  .cgo-app { grid-template-columns:minmax(0,1fr) !important; }
-  .side { position:fixed; inset:0 auto 0 0; width:17rem; z-index:60; transform:translateX(-100%); transition:transform .2s; }
-  .side.open { transform:none; box-shadow:0 0 0 100vmax #0006; }
-  .cgo-burger { display:block !important; }
-  /* C1 phone pass (22 November 2026): the search bar (z-index 60) covered
-     the menu button and the open sidebar on every wrapped page. */
-  .side { z-index:80 !important; }
-  .cgo-burger { z-index:85 !important; box-shadow:none !important; }
-  .side.open ~ .cgo-burger { display:none !important; }
-}
-/* A page wrapped in the shell (tools/wrap_site.py): its own centred body
-   becomes a centred column beside the sidebar. */
-body[data-cgo] { max-width:none !important; margin:0 !important; padding:0 !important; }
-body[data-cgo] .masthead { display:none; }      /* the old partner lockup: the sidebar carries the name now */
-.cgo-page { max-width:68rem; margin:0 auto; padding:1rem 1.5rem 3rem; }
-@media (max-width: 980px) { .cgo-page { padding:3.4rem 1rem 2rem; } }
-</style></head><body data-cgo><div class="cgo-app"><nav class="side" id="side" aria-label="Main">
-  <a class="logo" href="/" title="Home"><i>GO</i><span><b>Parliamentary Monitor</b><small>CitizenGO staff edition</small></span></a>
-  <details class="edition">
-    <summary><span class="flag">🇬🇧</span><span><b>United Kingdom</b><small>&#9679; Live edition</small></span><span class="car">&#9662;</span></summary>
-    <div class="menu"><h6>Full monitor</h6><a href="/" class="cur" aria-current="page">🇬🇧 United Kingdom <span class="st live">LIVE</span></a><a href="/eu/" class="">🇪🇺 European Union <span class="st live">LIVE</span></a><a href="/ie/" class="">🇮🇪 Ireland <span class="st live">LIVE</span></a><a href="/us/" class="">🇺🇸 United States <span class="st live">LIVE</span></a><a href="/au/" class="">🇦🇺 Australia <span class="st live">LIVE</span></a><a href="/ca/" class="">🇨🇦 Canada <span class="st live">LIVE</span></a><a href="/de/" class="">🇩🇪 Germany <span class="st live">LIVE</span></a><a href="/fr/" class="">🇫🇷 France <span class="st live">LIVE</span></a><a href="/es/" class="">🇪🇸 Spain <span class="st live">LIVE</span></a><a href="/it/" class="">🇮🇹 Italy <span class="st live">LIVE</span></a><a href="/pl/" class="">🇵🇱 Poland <span class="st live">LIVE</span></a><a href="/pt/" class="">🇵🇹 Portugal <span class="st live">LIVE</span></a><a href="/nl/" class="">🇳🇱 Netherlands <span class="st live">LIVE</span></a><a href="/be/" class="">🇧🇪 Belgium <span class="st live">LIVE</span></a><a href="/at/" class="">🇦🇹 Austria <span class="st live">LIVE</span></a><a href="/ch/" class="">🇨🇭 Switzerland <span class="st live">LIVE</span></a><a href="/hr/" class="">🇭🇷 Croatia <span class="st live">LIVE</span></a><a href="/hu/" class="">🇭🇺 Hungary <span class="st live">LIVE</span></a><a href="/sk/" class="">🇸🇰 Slovakia <span class="st live">LIVE</span></a><a href="/mx/" class="">🇲🇽 Mexico <span class="st live">LIVE</span></a><a href="/br/" class="">🇧🇷 Brazil <span class="st live">LIVE</span></a><a href="/ar/" class="">🇦🇷 Argentina <span class="st live">LIVE</span></a><a href="/latam/" class="">🌎 Rest of Latin America <span class="st live">LIVE</span></a><h6>Planned</h6><span class="dim">🇺🇳 United Nations <span class="st plan">PLANNED</span></span><span class="dim">🌍 Africa <span class="st plan">PLANNED</span></span></div>
-  </details>
-  <div class="nav">
-    <a href="/" class=""><span class="nic">◉</span>Home</a><a href="/today.html" class=""><span class="nic">☀</span>Today</a><a href="/tracker/#calendar" class=""><span class="nic">▦</span>Calendar</a>
-    <h6>Tools</h6><a href="/politicians.html" class=""><span class="nic">✓</span>Politician Profiles</a><a href="/constituencies.html" class=""><span class="nic">⌂</span>Constituencies &amp; Councils</a><a href="/elections.html" class=""><span class="nic">☑</span>Elections</a><a href="/5ca.html" class=""><span class="nic">◐</span>5CA</a><a href="/petitions.html" class=""><span class="nic">✎</span>Petitions</a><a href="/questions.html" class=""><span class="nic">?</span>Questions and answers</a><a href="/vote-briefs.html" class=""><span class="nic">⚑</span>Vote briefs</a><a href="/vote-forecast.html" class=""><span class="nic">⚖</span>Vote forecast</a><a href="/campaign-briefs.html" class=""><span class="nic">✪</span>Campaign briefs</a><a href="/debate-packs.html" class=""><span class="nic">✦</span>Debate packs</a><h6>Parliament &amp; Government</h6><a href="/bills.html" class=""><span class="nic">§</span>Bills</a><a href="/committees.html" class=""><span class="nic">▤</span>Committees</a><a href="/consultations.html" class=""><span class="nic">✉</span>Consultations</a><a href="/edms.html" class=""><span class="nic">✍</span>Early day motions</a><a href="/statements.html" class=""><span class="nic">❝</span>Statements &amp; publications</a><a href="/ministers.html" class=""><span class="nic">♔</span>Ministers &amp; departments</a><a href="/courts.html" class=""><span class="nic">⚖</span>Courts &amp; judgments</a><a href="/sittings.html" class=""><span class="nic">▥</span>Sitting calendar</a>
-  </div>
-  <script>
-(function(){
-  if (window.cgoCopy) return;
-  window.cgoCopy = function(text, btn){
-    function done(){ if (btn) { var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1400); } }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
-    function fallback(){ var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
-      try { document.execCommand('copy'); done(); } catch (e) {} a.remove(); }
-  };
-  document.addEventListener('DOMContentLoaded', function(){
-    if (!/^\/(([a-z]{2})\/)?(bills|vote-briefs|campaign-briefs|debate-packs|politicians|constituencies|petitions)\/./.test(location.pathname)) return;
-    var h = document.querySelector('.cgo-main h1'); if (!h || h.querySelector('.cgo-copy')) return;
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'cgo-copy'; b.textContent = 'Copy as a message';
-    b.style.cssText = 'margin-left:.6rem;vertical-align:middle;font:700 .74rem Roboto,sans-serif;border:1.5px solid #D6E4FD;background:#fff;color:#2F6FE0;border-radius:999px;padding:.3rem .7rem;cursor:pointer';
-    b.onclick = function(){ var t = h.cloneNode(true); var c = t.querySelector('.cgo-copy'); if (c) c.remove();
-      window.cgoCopy('*' + t.textContent.replace(/\s+/g, ' ').trim() + '*\n' + location.origin + location.pathname, b); };
-    h.appendChild(b);
-  });
-})();
-</script><div class="foot"><a href="/site-index.html">Index</a> · <a href="/coverage.html">Data health</a> · <a href="/jobs.html">Jobs</a> · <a href="/photo-credits.html">Photo credits</a> · Staff only</div><script>window.PK_TODAY_CSS = "\n.pk-today { position:relative; z-index:21; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:1rem; align-items:center; background:#fff; border:2px solid #4285f4; border-radius:16px; padding:.9rem 1.1rem; margin:0 0 1rem; font-family:Roboto,-apple-system,sans-serif; box-shadow:0 1px 3px #2B2F3314; }\n.pk-today .k { display:flex; align-items:center; gap:.4rem; font:700 .7rem Roboto, sans-serif; letter-spacing:.1em; text-transform:uppercase; color:#B80000; }\n.pk-today .k::before { content:\"\"; width:.5rem; height:.5rem; border-radius:50%; background:#B80000; }\n.pk-today b { display:block; font:900 1.15rem/1.25 Roboto, sans-serif; color:#20242a; margin:.2rem 0; }\n.pk-today small { color:#5F6670; font-size:.8rem; }\n.pk-today .pr { display:flex; flex-wrap:wrap; gap:.3rem; margin-top:.5rem; }\n.pk-today .pr span { font:700 .68rem/1 Roboto, sans-serif; padding:.32rem .5rem; border-radius:999px; background:#EEF1F6; color:#5F6670; }\n.pk-today .pr .ok { background:#DFF3E5; color:#1E6B34; } .pk-today .pr .to { background:#FFF3CD; color:#7A5B00; }\n.pk-today .bt { display:grid; gap:.4rem; }\n.pk-today .bt a { text-align:center; font:700 .82rem Roboto, sans-serif; border-radius:999px; padding:.6rem 1rem; text-decoration:none; white-space:nowrap; }\n.pk-today .b1 { background:#4285f4; color:#fff; } .pk-today .b2 { color:#4285f4; border:1.5px solid #4285f4; }\n@media (max-width: 640px) { .pk-today { grid-template-columns:1fr; } }\n";
-(function(){
-  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-  function today(){ try { return new Date().toLocaleDateString('en-CA', {timeZone: 'Europe/London'}); } catch (e) { return new Date().toISOString().slice(0, 10); } }
-  window.pkToday = function(where, data){
-    function run(d){
-      if (!d) return;
-      var t = today(), ev = (d.events || []).filter(function(e){ return e.dates.indexOf(t) >= 0; }),
-          pk = (d.packs || []).filter(function(p){ return p.date === t; });
-      var n = pk.length || ev.length;
-      if (!n) return;
-      var link = document.querySelector('#side a[href="/debate-packs.html"]');
-      if (link && !link.querySelector('.tdy')) link.insertAdjacentHTML('beforeend', '<span class="tdy" style="margin-left:auto;font:700 .62rem/1 Roboto,sans-serif;background:#B80000;color:#fff;border-radius:999px;padding:.2rem .45rem">' + n + ' today</span>');
-      if (!where || document.getElementById('pk-today')) return;
-      var html;
-      if (pk.length) {
-        var p = pk[0];
-        html = '<div class="k">Key debate today &middot; ' + esc(p.place) + '</div><b>' + esc(p.title) + '</b><small>' + p.speakers + ' speakers &middot; pack ready</small>' +
-          '<div class="pr"><span class="ok">&#10003; Round-up</span><span class="ok">' + p.yes + ' onside</span>' +
-          (p.parts.indexOf('Quotes') >= 0 ? '<span class="ok">&#10003; Quotes</span>' : '<span>Quotes to come</span>') +
-          (p.parts.indexOf('Videos') >= 0 ? '<span class="ok">&#10003; Clips</span>' : '<span>Clips to come</span>') + '</div>';
-        html = '<div>' + html + '</div><div class="bt"><a class="b1" href="/debate-packs/' + esc(p.slug) + '.html">Open the pack</a><a class="b2" href="/debate-packs/' + esc(p.slug) + '.html#who">Who spoke</a></div>';
-      } else {
-        var e = ev[0];
-        html = '<div><div class="k">Key debate today &middot; ' + esc(e.where) + '</div><b>' + esc(e.title) + '</b><small>' + (e.lead ? 'Led by ' + esc(e.lead) + ' &middot; ' : '') + esc(e.areas.join(', ')) +
-          (ev.length > 1 ? ' &middot; +' + (ev.length - 1) + ' more today' : '') + '</small><div class="pr"><span>The pack is made the evening after the debate</span></div></div>' +
-          '<div class="bt"><a class="b1" href="/debate-packs/today.html">Follow it live</a><a class="b2" href="/debate-packs.html#coming">Prep sheet</a></div>';
-      }
-      if (!document.getElementById('pk-today-css')) { var st = document.createElement('style'); st.id = 'pk-today-css'; st.textContent = window.PK_TODAY_CSS || ''; document.head.appendChild(st); }
-      var box = document.createElement('div');
-      box.id = 'pk-today'; box.className = 'pk-today'; box.innerHTML = html;
-      // On This week the cards are pulled up over the blue header (.wrap has a
-      // negative top margin), so the box goes first inside .wrap, not after
-      // the header, or it lands on top of This week (21 October 2026).
-      if (where.classList && where.classList.contains('wrap')) where.insertBefore(box, where.firstChild);
-      else where.parentNode.insertBefore(box, where.nextSibling);
-    }
-    if (data) run(data); else fetch('/debate-today.json', {credentials: 'same-origin'}).then(function(r){ return r.ok ? r.json() : null; }).then(run).catch(function(){});
-  };
-})();
-(function(){ function go(){ pkToday(/^\/(index\.html|home\.html)?$/.test(location.pathname) ? document.querySelector('.hero ~ .wrap') : null); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();</script>
-</nav><button class="cgo-burger" aria-label="Menu" onclick="document.getElementById('side').classList.toggle('open')">&#9776;</button><div class="cgo-main"><!--gbar--><style>
-.gbar { position:relative; z-index:60; display:flex; align-items:center; gap:.8rem; padding:.55rem 2rem; background:#4285f4;
-  font-family:Roboto,-apple-system,"Segoe UI",sans-serif; }
-.gbar .gs { position:relative; flex:1; max-width:40rem; margin:0 auto; }
-.gbar .gs input { width:100%; border:0; border-radius:999px; padding:.5rem 1rem .5rem 2.2rem; font:inherit; font-size:.9rem; color:#2B2F33;
-  background:#fff; }
-.gbar .gs::before { content:"\2315"; position:absolute; left:.85rem; top:50%; transform:translateY(-52%); color:#8A9097; font-size:1rem; pointer-events:none; z-index:1; }
-.gbar .gs input:focus { outline:3px solid #ffffff80; }
-.gbar .home { flex:none; display:inline-flex; align-items:center; gap:.35rem; color:#fff; text-decoration:none; font-size:.84rem; font-weight:700;
-  border:1px solid #ffffff73; background:#ffffff1f; border-radius:999px; padding:.38rem .9rem; }
-.gbar .home:hover { background:#ffffff38; text-decoration:none; }
-.gres { position:absolute; left:0; right:0; top:calc(100% + .4rem); background:#fff; border-radius:14px; box-shadow:0 16px 40px #2B2F3340;
-  max-height:70vh; overflow:auto; padding:.4rem; color:#52575C; text-align:left; }
-.gres h6 { margin:.5rem .6rem .2rem; font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:#8A9097; }
-.gres a { display:block; padding:.45rem .6rem; border-radius:9px; color:#2B2F33; text-decoration:none; }
-.gres a:hover, .gres a.on { background:#EEF4FF; text-decoration:none; }
-.gres a b { font-weight:500; } .gres a mark { background:#FFE58F; color:inherit; border-radius:2px; }
-.gres a small { display:block; font-size:.74rem; color:#8A9097; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-.gres .none { padding:.7rem; font-size:.86rem; color:#8A9097; }
-.gres .chips { display:flex; flex-wrap:wrap; gap:.3rem; padding:.3rem .4rem .45rem; border-bottom:1px solid #EEF1F6; margin-bottom:.2rem; }
-.gres .chips button { font:600 .72rem Roboto, sans-serif; border:1px solid #D6E4FD; background:#fff; color:#52575C; border-radius:999px; padding:.22rem .6rem; cursor:pointer; }
-.gres .chips button.on { background:#4285f4; border-color:#4285f4; color:#fff; }
-.gres .chips i { width:1px; background:#E4E8EE; margin:0 .15rem; }
-.gres .all { display:block; text-align:center; font-size:.8rem; font-weight:700; color:#4285f4; border-top:1px solid #EEF1F6; margin-top:.3rem; }
-@media (max-width: 980px) { .gbar { padding:.5rem .8rem .5rem 3.6rem; } .gbar .home span { display:none; } }</style><div class="gbar" role="search"><div class="gs"><input id="gq" type="search" autocomplete="off" data-index="/search.json" data-codes="eu ie us au ca de fr es it pl pt nl be at ch hr hu sk mx br ar latam un africa" placeholder="Search questions, Bills, MPs, peers, petitions, issues, or a postcode …" aria-label="Search the monitor"><div class="gres" id="gres" hidden></div></div></div><script>(function () {
-  const box = document.getElementById('gq'), res = document.getElementById('gres');
-  if (!box) return;
-  const INDEX = box.dataset.index;
-  let rows = null, sel = -1;
-  const ORDER = ["MP", "Seat", "Council", "Peer", "Bill", "Issue", "Question", "Petition", "Event", "Statement", "Amendment", "Vote", "SI", "Consultation", "Evidence call", "Report", "Judgment", "EDM"];
-  const fold = s => (s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const mark = (s, ws) => { let o = esc(s); ws.forEach(w => { if (w.length > 1) o = o.replace(new RegExp("(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>"); }); return o; };
-  const load = () => rows ? Promise.resolve(rows) : fetch(INDEX).then(r => r.json()).then(d => { rows = d.map(x => Object.assign(x, {f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || ""))})); return rows; });
-  // A postcode (S1, 25 October 2026): the seat from postcodes.io (ONS data), then
-  // its MP and seat page from the index, and the Holyrood seat in Scotland.
-  const PC = /^[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}$/i;
-  // A postcode district on its own (BB1) or half-typed (BB1 7): the seats it covers.
-  const OUT = /^([A-Z]{1,2}\d[A-Z\d]?)(\s+\d[A-Z]?)?$/i;
-  let pcGo = false;
-  function district(q) {
-    Promise.all([load(), fetch('https://api.postcodes.io/outcodes/' + encodeURIComponent(q.match(OUT)[1])).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No postcode district “' + esc(q.toUpperCase()) + '”.</div>'; res.hidden = false; return; }
-      let n = 0;
-      res.innerHTML = '<h6>Seats in ' + esc(r.outcode) + '</h6>' + (r.parliamentary_constituency || []).map(seat => {
-        const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat));
-        return page ? '<a href="' + esc(page.u) + '" data-n="' + (n++) + '"><b>' + esc(seat) + '</b><small>Constituency page</small></a>' : '';
-      }).join('');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; });
-  }
-  function postcode(q) {
-    res.innerHTML = '<div class="none">Looking up ' + esc(q.toUpperCase()) + '…</div>'; res.hidden = false;
-    Promise.all([load(), fetch('https://api.postcodes.io/postcodes/' + encodeURIComponent(q)).then(r => r.json())]).then(([all, j]) => {
-      const r = j && j.result;
-      if (!r) { res.innerHTML = '<div class="none">No seat found for “' + esc(q) + '”.</div>'; res.hidden = false; pcGo = false; return; }
-      const seat = r.parliamentary_constituency_2024 || r.parliamentary_constituency || '';
-      const page = all.find(x => x.k === 'Seat' && fold(x.t) === fold(seat)), mp = all.find(x => x.k === 'MP' && fold(x.s).endsWith(fold(seat)));
-      let h = '<h6>' + esc(seat || 'Your seat') + '</h6>';
-      if (mp) h += '<a href="' + esc(mp.u) + '" data-n="0"><b>' + esc(mp.t) + '</b><small>MP · ' + esc(mp.s) + '</small></a>';
-      if (page) h += '<a href="' + esc(page.u) + '" data-n="1"><b>' + esc(page.t) + '</b><small>Constituency page</small></a>';
-      if (r.scottish_parliamentary_constituency) h += '<a href="/politicians.html#msps" data-n="2"><b>MSPs for ' + esc(r.scottish_parliamentary_constituency) + '</b><small>Holyrood constituency and region</small></a>';
-      if (r.country === 'Northern Ireland' && page) h += '<a href="' + esc(page.u) + '" data-n="3"><b>MLAs for ' + esc(seat) + '</b><small>NI Assembly, listed on the seat page</small></a>';
-      if (r.country === 'Wales') h += '<a href="/politicians.html#ms" data-n="4"><b>Senedd members</b><small>Senedd constituency for this area</small></a>';
-      res.innerHTML = h; res.hidden = false;
-      if (pcGo && page) location.href = page.u;      // Enter pressed before the lookup came back: go to the seat
-      pcGo = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Postcode lookup is unavailable right now.</div>'; res.hidden = false; pcGo = false; });
-  }
-  // C3 (22 November 2026): chips for type, date and country over the grouped
-  // results. Type narrows to one group (and shows up to 30 of it); date reads
-  // a row's "d" (the item's own date, where the index has one); "All
-  // countries" adds every country edition's own index to this one.
-  let fType = '', fDate = '', fAll = false, others = null;
-  const CODES = (box.dataset.codes || '').split(' ').filter(Boolean);
-  const loadAll = () => others ? Promise.resolve(others) : Promise.all(CODES.map(c => fetch('/' + c + '/search.json').then(r => r.ok ? r.json() : []).then(d => d.map(x => Object.assign(x, {c: c, f: fold(x.t + " " + x.s + " " + x.k + " " + (x.x || "") + " " + c)}))).catch(() => []))).then(ls => (others = [].concat(...ls)));
-  const since = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.toISOString().slice(0, 10); };
-  function chips(kinds) {
-    const b = (attr, v, label, on) => '<button type="button" data-' + attr + '="' + esc(v) + '" class="' + (on ? 'on' : '') + '">' + esc(label) + '</button>';
-    return '<div class="chips">' + b('type', '', 'All', !fType) + kinds.map(k => b('type', k, k + (k.endsWith('s') ? '' : 's'), fType === k)).join('') +
-      '<i></i>' + b('date', '', 'Any time', !fDate) + b('date', '31', 'Past month', fDate === '31') + b('date', '366', 'Past year', fDate === '366') +
-      (CODES.length ? '<i></i>' + b('all', '', 'This edition', !fAll) + b('all', '1', 'All countries', fAll) : '') + '</div>';
-  }
-  res.addEventListener('mousedown', e => { const c = e.target.closest('.chips button'); if (!c) return; e.preventDefault();
-    if ('type' in c.dataset) fType = c.dataset.type; else if ('date' in c.dataset) fDate = c.dataset.date; else fAll = !!c.dataset.all;
-    run(); box.focus(); });
-  function run() {
-    const q = box.value.trim(), ws = fold(q).split(/\s+/).filter(Boolean);
-    if (!ws.length) { res.hidden = true; return; }
-    if (PC.test(q)) { postcode(q); return; }
-    if (OUT.test(q) && /\d/.test(q) && !/^\d/.test(q)) { district(q); return; }
-    Promise.all([load(), fAll ? loadAll() : Promise.resolve([])]).then(([own, more]) => {
-      const all = own.concat(more);
-      const matched = all.filter(x => ws.every(w => x.f.includes(w)));
-      const kinds = ORDER.filter(k => matched.some(x => x.k === k)).concat([...new Set(matched.map(x => x.k))].filter(k => ORDER.indexOf(k) < 0));
-      const cut = fDate ? since(+fDate) : '';
-      const hits = matched.filter(x => (!fType || x.k === fType) && (!cut || (x.d && x.d >= cut)))
-        .sort((a, b) => (ORDER.indexOf(a.k) - ORDER.indexOf(b.k)) || (fold(b.t).startsWith(ws[0]) - fold(a.t).startsWith(ws[0])) || ((b.d || '') > (a.d || '') ? 1 : -1));
-      const g = {}; hits.slice(0, fType ? 60 : 40).forEach(x => (g[x.k] = g[x.k] || []).push(x));
-      let n = 0; sel = -1;
-      const tag = x => x.c ? '<small>' + esc(x.c.toUpperCase()) + ' edition</small>' : '';
-      res.innerHTML = (matched.length ? chips(kinds) : '') + (hits.length ? Object.entries(g).map(([k, xs]) => '<h6>' + esc(k) + (k.endsWith("s") ? "" : "s") + '</h6>' +
-          xs.slice(0, fType ? 30 : 6).map(x => '<a href="' + esc(x.u) + '" data-n="' + (n++) + '"><b>' + mark(x.t, ws) + '</b><small>' + mark(x.s, ws) + (x.d ? ' · ' + esc(x.d) : '') + '</small>' + tag(x) + '</a>').join("")).join("")
-        : '<div class="none">Nothing matches “' + esc(q) + '”' + (fType || fDate ? ' with these filters' : '') + '.</div>');
-      res.hidden = false;
-    }).catch(() => { res.innerHTML = '<div class="none">Search is unavailable right now.</div>'; res.hidden = false; });
-  }
-  box.addEventListener('input', run);
-  box.addEventListener('focus', () => { load(); if (box.value.trim()) run(); });
-  box.addEventListener('keydown', e => {
-    const ls = [...res.querySelectorAll('a[data-n]')];
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = Math.max(0, Math.min(ls.length - 1, sel + (e.key === 'ArrowDown' ? 1 : -1)));
-      ls.forEach((a, i) => a.classList.toggle('on', i === sel)); if (ls[sel]) ls[sel].scrollIntoView({block: 'nearest'}); }
-    else if (e.key === 'Enter') { const a = ls[sel >= 0 ? sel : 0]; if (a && !/Looking up/.test(res.textContent)) location.href = a.href; else if (PC.test(box.value.trim())) pcGo = true; }
-    else if (e.key === 'Escape') { res.hidden = true; box.blur(); }
-  });
-  document.addEventListener('click', e => { if (!box.parentNode.contains(e.target)) res.hidden = true; });
-  document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== box && !/input|textarea|select/i.test(document.activeElement.tagName)) { e.preventDefault(); box.focus(); } });
-})();</script><!--/gbar--><div class="cgo-page">
+</style></head><body>
 <p><a href="/">Tracker</a> | <a href="/edition.html">Partner edition</a> | <a href="/votes-countries.html">Votes in other countries</a> | <a href="/bill-timelines.html">Bill timelines</a></p>
 
 <h1>Votes on our ground in other countries</h1>
-<p class="note">How parliamentarians in 28 countries voted on our issues, from the parliamentary monitor's store as read on 13 December 2026. Every position is the record's own word; titles are verbatim. <b>No page says which way a vote cut for CitizenGO</b>: each reading is a signed judgement, and until a named person confirms it the page says "awaiting sign-off". Party-group countries show member positions DERIVED from the group's vote (X5); where the record names no party, the party shown is as listed, not party at the vote (X6).</p>
+<p class="note">How parliamentarians in 28 countries voted on our issues, from the parliamentary monitor's store as read on 20 December 2026. Every position is the record's own word; titles are verbatim. <b>No page says which way a vote cut for CitizenGO</b>: each reading is a signed judgement, and until a named person confirms it the page says "awaiting sign-off". Party-group countries show member positions DERIVED from the group's vote (X5); where the record names no party, the party shown is as listed, not party at the vote (X6).</p>
 <table><tr><th>Country</th><th>Votes on our ground</th><th>Latest</th><th>Chambers</th><th>Members</th><th>Member positions</th><th>Readings</th></tr>
-<tr><td><a href="/ar-votes.html">Argentina</a></td><td>80</td><td>21 August 2025</td><td>Diputados, Senado</td><td>1652</td><td>recorded per member, party at the vote</td><td>2 confirmed, 28 awaiting sign-off</td></tr>
-<tr><td><a href="/au-votes.html">Australia</a></td><td>315</td><td>26 November 2026</td><td>House, Senate</td><td>538</td><td>recorded per member, party at the vote</td><td>9 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/ar-votes.html">Argentina</a></td><td>156</td><td>21 August 2025</td><td>Diputados, Senado</td><td>1756</td><td>recorded per member, party at the vote</td><td>2 confirmed, 48 awaiting sign-off</td></tr>
+<tr><td><a href="/au-votes.html">Australia</a></td><td>319</td><td>26 November 2026</td><td>House, Senate</td><td>538</td><td>recorded per member, party at the vote</td><td>9 confirmed, 0 awaiting sign-off</td></tr>
 <tr><td><a href="/at-votes.html">Austria</a></td><td>486 (300 latest listed), 8 watched</td><td>10 December 2026</td><td>Bundesrat, Nationalrat</td><td>243</td><td>group votes, member positions DERIVED (X5)</td><td>19 confirmed, 170 awaiting sign-off</td></tr>
-<tr><td><a href="/be-votes.html">Belgium</a></td><td>223, 4 watched</td><td>19 November 2026</td><td>Kamer</td><td>537</td><td>recorded per member, party as listed (X6)</td><td>3 confirmed, 1 awaiting sign-off</td></tr>
-<tr><td><a href="/br-votes.html">Brazil</a></td><td>218, 34 watched</td><td>1 July 2026</td><td>Câmara, Senado</td><td>1845</td><td>recorded per member, party at the vote</td><td>6 confirmed, 39 awaiting sign-off</td></tr>
-<tr><td><a href="/ca-votes.html">Canada</a></td><td>161, 89 watched</td><td>2 December 2026</td><td>House of Commons, Senate</td><td>1185</td><td>recorded per member, party at the vote</td><td>89 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/cl-votes.html">Chile</a></td><td>780 (300 latest listed), 48 watched</td><td>24 November 2026</td><td>Cámara, Senado</td><td>393</td><td>recorded per member, party at the vote</td><td>0 confirmed, 232 awaiting sign-off</td></tr>
-<tr><td><a href="/co-votes.html">Colombia</a></td><td>35, 3 watched</td><td>15 December 2025</td><td>Cámara, Senado</td><td>351</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 12 awaiting sign-off</td></tr>
-<tr><td><a href="/hr-votes.html">Croatia</a></td><td>95, 4 watched</td><td>25 September 2026</td><td>Sabor</td><td>658</td><td>recorded per member, party as listed (X6)</td><td>2 confirmed, 29 awaiting sign-off</td></tr>
+<tr><td><a href="/be-votes.html">Belgium</a></td><td>226, 5 watched</td><td>17 December 2026</td><td>Kamer</td><td>537</td><td>recorded per member, party as listed (X6)</td><td>4 confirmed, 1 awaiting sign-off</td></tr>
+<tr><td><a href="/br-votes.html">Brazil</a></td><td>219, 34 watched</td><td>16 December 2026</td><td>Câmara, Senado</td><td>1850</td><td>recorded per member, party at the vote</td><td>6 confirmed, 39 awaiting sign-off</td></tr>
+<tr><td><a href="/ca-votes.html">Canada</a></td><td>164, 92 watched</td><td>2 December 2026</td><td>House of Commons, Senate</td><td>1186</td><td>recorded per member, party at the vote</td><td>90 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/cl-votes.html">Chile</a></td><td>790 (300 latest listed), 48 watched</td><td>15 December 2026</td><td>Cámara, Senado</td><td>393</td><td>recorded per member, party at the vote</td><td>0 confirmed, 237 awaiting sign-off</td></tr>
+<tr><td><a href="/co-votes.html">Colombia</a></td><td>52, 7 watched</td><td>15 December 2025</td><td>Cámara, Senado</td><td>403</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 23 awaiting sign-off</td></tr>
+<tr><td><a href="/hr-votes.html">Croatia</a></td><td>97, 4 watched</td><td>15 December 2026</td><td>Sabor</td><td>658</td><td>recorded per member, party as listed (X6)</td><td>2 confirmed, 29 awaiting sign-off</td></tr>
 <tr><td><a href="/do-votes.html">Dominican Republic</a></td><td>564 (300 latest listed), 100 watched</td><td>3 November 2026</td><td>Cámara de Diputados, Senado</td><td>224</td><td>recorded per member, party at the vote</td><td>6 confirmed, 204 awaiting sign-off</td></tr>
-<tr><td><a href="/ec-votes.html">Ecuador</a></td><td>146, 9 watched</td><td>20 October 2026</td><td>asamblea</td><td>1105</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 117 awaiting sign-off</td></tr>
+<tr><td><a href="/ec-votes.html">Ecuador</a></td><td>147, 9 watched</td><td>17 December 2026</td><td>asamblea</td><td>1112</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 117 awaiting sign-off</td></tr>
 <tr><td><a href="/sv-votes.html">El Salvador</a></td><td>221</td><td>24 November 2026</td><td>al</td><td>593</td><td>recorded per member, party at the vote</td><td>0 confirmed, 37 awaiting sign-off</td></tr>
-<tr><td><a href="/fr-votes.html">France</a></td><td>2214 (300 latest listed), 1087 watched</td><td>2 December 2026</td><td>Assemblée nationale, Sénat</td><td>932</td><td>recorded per member, party at the vote</td><td>981 confirmed, 649 awaiting sign-off</td></tr>
-<tr><td><a href="/de-votes.html">Germany</a></td><td>30</td><td>8 October 2026</td><td>Bundestag</td><td>630</td><td>recorded per member, party at the vote</td><td>15 confirmed, 6 awaiting sign-off</td></tr>
+<tr><td><a href="/fr-votes.html">France</a></td><td>2226 (300 latest listed), 1087 watched</td><td>15 December 2026</td><td>Assemblée nationale, Sénat</td><td>999</td><td>recorded per member, party at the vote</td><td>981 confirmed, 667 awaiting sign-off</td></tr>
+<tr><td><a href="/de-votes.html">Germany</a></td><td>32</td><td>9 December 2026</td><td>Bundestag</td><td>630</td><td>recorded per member, party at the vote</td><td>15 confirmed, 8 awaiting sign-off</td></tr>
 <tr><td><a href="/gt-votes.html">Guatemala</a></td><td>146, 22 watched</td><td>25 August 2026</td><td>congreso</td><td>164</td><td>recorded per member, party as listed (X6)</td><td>1 confirmed, 22 awaiting sign-off</td></tr>
-<tr><td><a href="/hu-votes.html">Hungary</a></td><td>1425 (300 latest listed), 102 watched</td><td>7 December 2026</td><td>Országgyűlés</td><td>430</td><td>recorded per member, party at the vote</td><td>9 confirmed, 596 awaiting sign-off</td></tr>
+<tr><td><a href="/hu-votes.html">Hungary</a></td><td>1523 (300 latest listed), 102 watched</td><td>16 December 2026</td><td>Országgyűlés</td><td>427</td><td>recorded per member, party at the vote</td><td>9 confirmed, 749 awaiting sign-off</td></tr>
 <tr><td><a href="/ie-votes.html">Ireland</a></td><td>187</td><td>21 October 2026</td><td>Dáil, Dáil committee, Seanad</td><td>567</td><td>recorded per member, party at the vote</td><td>12 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/it-votes.html">Italy</a></td><td>3576 (300 latest listed), 128 watched</td><td>25 November 2026</td><td>Camera, Senato</td><td>615</td><td>recorded per member, party at the vote</td><td>161 confirmed, 192 awaiting sign-off</td></tr>
-<tr><td><a href="/mx-votes.html">Mexico</a></td><td>198</td><td>20 October 2026</td><td>Cámara de Diputados</td><td>3719</td><td>recorded per member, party at the vote</td><td>0 confirmed, 116 awaiting sign-off</td></tr>
-<tr><td><a href="/nl-votes.html">Netherlands</a></td><td>1592 (300 latest listed), 62 watched</td><td>1 December 2026</td><td>Tweede Kamer</td><td>247</td><td>group votes, member positions DERIVED (X5)</td><td>72 confirmed, 1492 awaiting sign-off</td></tr>
-<tr><td><a href="/pe-votes.html">Peru</a></td><td>257</td><td>10 December 2026</td><td>Cámara de Diputados, congreso</td><td>814</td><td>recorded per member, party at the vote</td><td>0 confirmed, 178 awaiting sign-off</td></tr>
-<tr><td><a href="/pl-votes.html">Poland</a></td><td>1623 (300 latest listed), 178 watched</td><td>4 December 2026</td><td>Sejm</td><td>465</td><td>recorded per member, party at the vote</td><td>112 confirmed, 188 awaiting sign-off</td></tr>
-<tr><td><a href="/pt-votes.html">Portugal</a></td><td>928 (300 latest listed), 81 watched</td><td>10 December 2026</td><td>Assembleia da República</td><td>474</td><td>group votes, member positions DERIVED (X5)</td><td>44 confirmed, 107 awaiting sign-off</td></tr>
-<tr><td><a href="/sk-votes.html">Slovakia</a></td><td>1433 (300 latest listed), 25 watched</td><td>2 December 2026</td><td>Národná rada</td><td>161</td><td>recorded per member, party at the vote</td><td>16 confirmed, 157 awaiting sign-off</td></tr>
-<tr><td><a href="/es-votes.html">Spain</a></td><td>599 (300 latest listed), 1 watched</td><td>30 September 2026</td><td>Congreso, Senado</td><td>860</td><td>recorded per member, party at the vote</td><td>25 confirmed, 72 awaiting sign-off</td></tr>
-<tr><td><a href="/ch-votes.html">Switzerland</a></td><td>1268 (300 latest listed), 32 watched</td><td>1 October 2026</td><td>Nationalrat, Ständerat</td><td>266</td><td>recorded per member, party at the vote</td><td>21 confirmed, 322 awaiting sign-off</td></tr>
-<tr><td><a href="/us-votes.html">United States</a></td><td>235</td><td>15 September 2026</td><td>House, Senate</td><td>1259</td><td>recorded per member, party at the vote</td><td>44 confirmed, 0 awaiting sign-off</td></tr>
-<tr><td><a href="/eu-votes.html">the European Union</a></td><td>1990 (300 latest listed)</td><td>26 November 2026</td><td></td><td>713</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/it-votes.html">Italy</a></td><td>3738 (300 latest listed), 128 watched</td><td>10 December 2026</td><td>Camera, Senato</td><td>615</td><td>recorded per member, party at the vote</td><td>161 confirmed, 198 awaiting sign-off</td></tr>
+<tr><td><a href="/mx-votes.html">Mexico</a></td><td>199</td><td>9 December 2026</td><td>Cámara de Diputados</td><td>3721</td><td>recorded per member, party at the vote</td><td>0 confirmed, 149 awaiting sign-off</td></tr>
+<tr><td><a href="/nl-votes.html">Netherlands</a></td><td>1624 (300 latest listed), 62 watched</td><td>17 December 2026</td><td>Tweede Kamer</td><td>242</td><td>group votes, member positions DERIVED (X5)</td><td>72 confirmed, 1561 awaiting sign-off</td></tr>
+<tr><td><a href="/pe-votes.html">Peru</a></td><td>370 (300 latest listed)</td><td>10 December 2026</td><td>Cámara de Diputados, congreso</td><td>585</td><td>recorded per member, party at the vote</td><td>0 confirmed, 193 awaiting sign-off</td></tr>
+<tr><td><a href="/pl-votes.html">Poland</a></td><td>1646 (300 latest listed), 199 watched</td><td>18 December 2026</td><td>Sejm</td><td>461</td><td>recorded per member, party at the vote</td><td>112 confirmed, 215 awaiting sign-off</td></tr>
+<tr><td><a href="/pt-votes.html">Portugal</a></td><td>981 (300 latest listed), 81 watched</td><td>10 December 2026</td><td>Assembleia da República</td><td>465</td><td>group votes, member positions DERIVED (X5)</td><td>44 confirmed, 107 awaiting sign-off</td></tr>
+<tr><td><a href="/sk-votes.html">Slovakia</a></td><td>1466 (300 latest listed), 25 watched</td><td>10 December 2026</td><td>Národná rada</td><td>161</td><td>recorded per member, party at the vote</td><td>16 confirmed, 167 awaiting sign-off</td></tr>
+<tr><td><a href="/es-votes.html">Spain</a></td><td>639 (300 latest listed), 1 watched</td><td>30 September 2026</td><td>Congreso, Senado</td><td>860</td><td>recorded per member, party at the vote</td><td>25 confirmed, 72 awaiting sign-off</td></tr>
+<tr><td><a href="/ch-votes.html">Switzerland</a></td><td>1270 (300 latest listed), 32 watched</td><td>18 December 2026</td><td>Nationalrat, Ständerat</td><td>268</td><td>recorded per member, party at the vote</td><td>21 confirmed, 326 awaiting sign-off</td></tr>
+<tr><td><a href="/us-votes.html">United States</a></td><td>238</td><td>11 December 2026</td><td>House, Senate</td><td>1259</td><td>recorded per member, party at the vote</td><td>44 confirmed, 0 awaiting sign-off</td></tr>
+<tr><td><a href="/eu-votes.html">the European Union</a></td><td>5644 (300 latest listed)</td><td>17 December 2026</td><td></td><td>711</td><td>recorded per member, party as listed (X6)</td><td>0 confirmed, 0 awaiting sign-off</td></tr>
 </table>
 <h2>The latest votes, all countries (90 days)</h2>
 <table><tr><th>Date</th><th>Country</th><th>Vote</th><th>Tally</th><th>Result</th><th>Reading</th></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193470"><i>Votação final global</i></a></td><td>tally not in the store</td><td>Aprovado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193461"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Rejeitado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193460"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Aprovado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193458"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Rejeitado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193457"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Rejeitado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193456"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Aprovado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193455"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Aprovado</td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Peru</td><td><a href="/pe-votes.html#v=diputados/41064-58678-10154"><i>PROPOSICIONES LEGISLATIVAS 94, 480 y 559, LEY QUE MODIFICA EL CÓDIGO PENAL, DECRETO LEGISLATIVO 635, Y EL CÓDIGO DE RESPONSABILIDAD PENAL DE ADOLESCENTES, DECR…</i></a></td><td>Sí 110, No 0, abstentions 0</td><td></td><td>no reading drafted</td></tr>
-<tr><td>10 December 2026</td><td>Austria</td><td><a href="/at-votes.html#v=XXVIII/UEA/241@NR/2026-12-10#1"><i>Unselbständiger Entschließungsantrag</i></a></td><td>tally not in the store</td><td>abgelehnt</td><td>awaiting sign-off</td></tr>
-<tr><td>7 December 2026</td><td>Hungary</td><td><a href="/hu-votes.html#v=2026.12.07.19:51:07"><i>önálló indítvány egyszerű többséget igénylő része elfogadva</i></a></td><td>Igen 128, Nem 50, abstentions 0</td><td>Elfogadva</td><td>no reading drafted</td></tr>
-<tr><td>7 December 2026</td><td>Hungary</td><td><a href="/hu-votes.html#v=2026.12.07.19:50:34"><i>önálló indítvány minősített többséget igénylő része elfogadva</i></a></td><td>Igen 129, Nem 49, abstentions 0</td><td>Elfogadva</td><td>no reading drafted</td></tr>
-<tr><td>7 December 2026</td><td>Hungary</td><td><a href="/hu-votes.html#v=2026.12.07.19:49:44"><i>összegző módosító javaslat elfogadva</i></a></td><td>Igen 128, Nem 44, abstentions 6</td><td>Elfogadva</td><td>no reading drafted</td></tr>
-<tr><td>4 December 2026</td><td>Portugal</td><td><a href="/pt-votes.html#v=XVII/193360"><i>Votação na generalidade</i></a></td><td>tally not in the store</td><td>Aprovado</td><td>no reading drafted</td></tr>
-<tr><td>4 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-71-22"><i>wniosek mniejszości 2</i></a></td><td>Za 33, Przeciw 402, abstentions 2</td><td></td><td>awaiting sign-off</td></tr>
-<tr><td>3 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-70-29"><i>głosowanie nad całością projektu.</i></a></td><td>Za 439, Przeciw 0, abstentions 0</td><td></td><td>no reading drafted</td></tr>
-<tr><td>3 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-70-28"><i>wniosek mniejszości 1</i></a></td><td>Za 151, Przeciw 266, abstentions 18</td><td></td><td>no reading drafted</td></tr>
-<tr><td>3 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-70-27"><i>poprawka 1</i></a></td><td>Za 175, Przeciw 229, abstentions 6</td><td></td><td>no reading drafted</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58641"><i>Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a kt…</i></a></td><td>Za 76, Proti 0, abstentions 0</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58640"><i>Hlasovanie o 2. procedurálnom návrhu predsedu NR SR R. Rašiho.</i></a></td><td>Za 75, Proti 0, abstentions 1</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58639"><i>Hlasovanie o pristúpení k tretiemu čítaniu ihneď. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších pred…</i></a></td><td>Za 76, Proti 0, abstentions 0</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58638"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Grendel. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný por…</i></a></td><td>Za 0, Proti 75, abstentions 1</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58637"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Matejičková. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný…</i></a></td><td>Za 75, Proti 0, abstentions 1</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58636"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková, 4. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z.…</i></a></td><td>Za 0, Proti 1, abstentions 75</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58635"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková, 3. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z.…</i></a></td><td>Za 0, Proti 2, abstentions 74</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58634"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z.…</i></a></td><td>Za 0, Proti 75, abstentions 1</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58633"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Plaváková, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z.…</i></a></td><td>Za 0, Proti 75, abstentions 1</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58632"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Lučanský. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný po…</i></a></td><td>Za 74, Proti 0, abstentions 0</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58631"><i>Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 35 a 40. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný po…</i></a></td><td>Za 1, Proti 39, abstentions 35</td><td>Návrh neprešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Slovakia</td><td><span class="tag w">watched</span><a href="/sk-votes.html#v=58630"><i>Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 8, 10 až 34 a 36 až 39. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2…</i></a></td><td>Za 75, Proti 0, abstentions 0</td><td>Návrh prešiel</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10285"><i>l&#x27;ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans…</i></a></td><td>Pour 121, Contre 26, abstentions 8</td><td>adopté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10284"><i>l&#x27;article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dan…</i></a></td><td>Pour 99, Contre 23, abstentions 3</td><td>adopté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10283"><i>l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagé…</i></a></td><td>Pour 99, Contre 27, abstentions 4</td><td>adopté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10282"><i>l&#x27;amendement n° 2 de Mme Gruet et l&#x27;amendement identique suivant à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des ane…</i></a></td><td>Pour 43, Contre 48, abstentions 3</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10281"><i>l&#x27;amendement n° 95 de M. Hetzel à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples…</i></a></td><td>Pour 43, Contre 48, abstentions 4</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10280"><i>l&#x27;amendement n° 4 de Mme Gruet à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples,…</i></a></td><td>Pour 46, Contre 47, abstentions 2</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10279"><i>l&#x27;amendement n° 81 de Mme Lorho à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples…</i></a></td><td>Pour 8, Contre 54, abstentions 14</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10278"><i>l&#x27;amendement n° 7 de M. Simion et l&#x27;amendement identique suivant à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des ane…</i></a></td><td>Pour 26, Contre 24, abstentions 24</td><td>adopté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10277"><i>l&#x27;amendement n° 32 de Mme Blin et les amendements identiques suivants à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire de…</i></a></td><td>Pour 43, Contre 66, abstentions 6</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10276"><i>l&#x27;amendement n° 78 de Mme Lorho à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples…</i></a></td><td>Pour 26, Contre 84, abstentions 12</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10275"><i>l&#x27;amendement n° 129 de M. Bernhardt à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des cou…</i></a></td><td>Pour 37, Contre 79, abstentions 6</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10274"><i>l&#x27;amendement n° 30 de Mme Blin à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples,…</i></a></td><td>Pour 26, Contre 90, abstentions 9</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10273"><i>l&#x27;amendement n° 125 de M. Bazin à l&#x27;article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples…</i></a></td><td>Pour 27, Contre 92, abstentions 7</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>France</td><td><a href="/fr-votes.html#v=an-17-10272"><i>l&#x27;amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l&#x27;article premier de la proposition de loi autorisant le diagnostic pré…</i></a></td><td>Pour 24, Contre 110, abstentions 9</td><td>rejeté</td><td>awaiting sign-off</td></tr>
-<tr><td>2 December 2026</td><td>Canada</td><td><span class="tag w">watched</span><a href="/ca-votes.html#v=commons-45-1-233"><i>2nd reading of Bill C-255, An Act to amend the Criminal Code (mischief - religious property)</i></a></td><td>Yea 129, Nay 194</td><td>Negatived</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58620"><i>Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 305/2005 Z. z. o sociálnoprávnej ochrane detí a o sociálnej kurat…</i></a></td><td>Za 79, Proti 0, abstentions 71</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58618"><i>Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 5. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 305/2005 Z. z. o sociálnop…</i></a></td><td>Za 79, Proti 0, abstentions 71</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58617"><i>Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č.…</i></a></td><td>Za 80, Proti 67, abstentions 0</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58616"><i>Hlasovanie o 4. procedurálnom návrhu predsedu NR SR R. Rašiho.</i></a></td><td>Za 79, Proti 62, abstentions 1</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58614"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Laššákovej. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o prídav…</i></a></td><td>Za 79, Proti 0, abstentions 71</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58613"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 1 a 3. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2…</i></a></td><td>Za 68, Proti 0, abstentions 81</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58612"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 4 až 8 a 11 až 13. Vládny návrh zákona, ktorým sa mení a dopĺňa zá…</i></a></td><td>Za 68, Proti 0, abstentions 81</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58611"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 2 až 14. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600…</i></a></td><td>Za 69, Proti 0, abstentions 79</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58610"><i>Hlasovanie o námietke posl. Kosová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č. 461…</i></a></td><td>Za 71, Proti 76, abstentions 3</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58609"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o…</i></a></td><td>Za 71, Proti 0, abstentions 79</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58608"><i>Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Škopová, body 1, 3 a 5 až 10. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2…</i></a></td><td>Za 70, Proti 1, abstentions 78</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58607"><i>Hlasovanie o námietke posl. Škopová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č. 46…</i></a></td><td>Za 71, Proti 75, abstentions 3</td><td>Návrh neprešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Slovakia</td><td><a href="/sk-votes.html#v=58606"><i>Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 3. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 600/2003 Z. z. o prídavku…</i></a></td><td>Za 80, Proti 45, abstentions 25</td><td>Návrh prešiel</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=f6e58975-487c-4d65-9dc2-46b6734eb820"><i>Motie van het lid Vondeling over het toevoegen van Hamas en Hezbollah aan de lijst met terroristische organisaties op basis waarvan het Nederlanderschap kan wo…</i></a></td><td>Voor 49, Tegen 100</td><td>Verworpen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=e867ccb5-13d8-4936-b16d-a72df6d0b3f0"><i>Motie van het lid Diederik van Dijk over de toepassing van de bevoegdheid tot intrekking van het Nederlanderschap bij uitreizigers die zich hebben aangesloten…</i></a></td><td>Voor 94, Tegen 55</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=e1e81132-c205-4a0d-9cc2-9d27e8be56fa"><i>Motie van het lid Diederik van Dijk c.s. over de lijst van terroristische organisaties periodiek doorlichten en laten aansluiten bij de nationale sanctielijst…</i></a></td><td>Voor 87, Tegen 62</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=db0133da-2b15-4d43-ba2b-d00108e30e69"><i>Motie van het lid Moorman over op International Coming Out Day de regenboogvlag hijsen voor het Kamergebouw</i></a></td><td>Voor 94, Tegen 55</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=d32ca20f-cb22-4a32-85e7-9b1be0757848"><i>Motie van het lid Podt over het effectiever aanpakken van misleidende websites die lhbti+-jongeren ontmoedigen om professionele hulp te zoeken</i></a></td><td>Voor 97, Tegen 52</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=c67a9ee7-8e71-4911-a864-2319b7a7cc1a"><i>Motie van het lid El Abassi over inzicht in de beschikbare instrumenten tegen dreigingen buiten de reikwijdte van de intrekkingsbevoegdheid</i></a></td><td>Voor 81, Tegen 68</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=91bac52b-fd59-46fa-9af5-14d3166c6a68"><i>Motie van het lid El Abassi over afzien van permanentmaking van de intrekkingsbevoegdheid</i></a></td><td>Voor 29, Tegen 120</td><td>Verworpen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=8bdb316d-7dd1-4c08-921f-b738a0989875"><i>Gewijzigde motie van het lid Moorman c.s. over bij provincies aandacht vragen voor de ondersteuning van burgerinitiatieven gericht op de veiligheid en emancipa…</i></a></td><td>Voor 82, Tegen 67</td><td>Aangenomen.</td><td>no reading drafted</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=46dd524c-fcd6-49ce-a946-f75405a5e47a"><i>Motie van het lid Lammers over onderzoeken hoe persoonlijke, religieuze aandenkens uitgezonderd kunnen worden van het verbod op import van goederen uit de West…</i></a></td><td>Voor 42, Tegen 107</td><td>Verworpen.</td><td>awaiting sign-off</td></tr>
-<tr><td>1 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=052c0e50-6960-47c5-9acf-4d39ba520110"><i>Motie van het lid El Abassi over onafhankelijk onderzoek naar de effectiviteit van de intrekkingsbevoegdheid</i></a></td><td>Voor 32, Tegen 117</td><td>Verworpen.</td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201496"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201492"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 6 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201491"><i>Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime - B10-0516/2026 - § 1 - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201490"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201489"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 4 - Am 2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-26-DEC-201488"><i>Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao - B10-0521/2026 - § 3 - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>26 November 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=de791734-896b-4c9d-b7cc-9cd85b380b28"><i>Motie van het lid Zwinkels over het toezicht op zeer grote onlineplatforms versterken</i></a></td><td>Voor 101, Tegen 48</td><td>Aangenomen.</td><td>awaiting sign-off</td></tr>
-<tr><td>26 November 2026</td><td>Australia</td><td><a href="/au-votes.html#v=senate-2026-11-26-4"><i>Environment and Communications References Committee; Reference</i></a></td><td>Aye 28, No 31</td><td></td><td>no reading drafted</td></tr>
-<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201446"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201445"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Proposition de la Commission</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201444"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Après le considérant 37 - Am 120</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201436"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Considérant 34 - Am 82/2: the wor…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
-<tr><td>25 November 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-11-25-DEC-201435"><i>Speeding-up environmental assessments (Omnibus VIII on environmental legislation) ***I ***I - A10-0290/2026 - Emma Ytterell - Considérant 34 - Am 82/1: the tex…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>18 December 2026</td><td>Switzerland</td><td><a href="/ch-votes.html#v=nr-39509"><i>(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527)</i></a></td><td>Ja 131, Nein 63, abstentions 1</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-95"><i>głosowanie nad całością projektu.</i></a></td><td>Za 419, Przeciw 0, abstentions 8</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-94"><i>poprawka 23</i></a></td><td>Za 417, Przeciw 2, abstentions 6</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-93"><i>poprawka 22</i></a></td><td>Za 168, Przeciw 231, abstentions 25</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-92"><i>poprawka 21</i></a></td><td>Za 234, Przeciw 169, abstentions 19</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-91"><i>poprawka 19</i></a></td><td>Za 274, Przeciw 12, abstentions 142</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-90"><i>poprawka 18</i></a></td><td>Za 175, Przeciw 239, abstentions 9</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-89"><i>poprawka 17</i></a></td><td>Za 189, Przeciw 232, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-88"><i>poprawka 15</i></a></td><td>Za 148, Przeciw 231, abstentions 45</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-87"><i>poprawka 14</i></a></td><td>Za 162, Przeciw 231, abstentions 30</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-86"><i>poprawki nr 11-13 i 16</i></a></td><td>Za 193, Przeciw 233, abstentions 0</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-85"><i>poprawka 10</i></a></td><td>Za 19, Przeciw 397, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-84"><i>poprawka 9</i></a></td><td>Za 424, Przeciw 0, abstentions 0</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-83"><i>poprawka 8</i></a></td><td>Za 190, Przeciw 230, abstentions 0</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-82"><i>poprawka 7</i></a></td><td>Za 151, Przeciw 271, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-81"><i>poprawka 6</i></a></td><td>Za 184, Przeciw 232, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-80"><i>poprawka 5</i></a></td><td>Za 189, Przeciw 232, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-79"><i>poprawki nr 4 i 20</i></a></td><td>Za 190, Przeciw 236, abstentions 0</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-78"><i>wniosek mniejszości 1</i></a></td><td>Za 187, Przeciw 235, abstentions 1</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-77"><i>poprawka 3</i></a></td><td>Za 188, Przeciw 235, abstentions 0</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-76"><i>poprawka 2</i></a></td><td>Za 172, Przeciw 236, abstentions 19</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><span class="tag w">watched</span><a href="/pl-votes.html#v=pl-10-72-75"><i>poprawka 1</i></a></td><td>Za 190, Przeciw 230, abstentions 5</td><td></td><td>awaiting sign-off</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-72-101"><i>poprawka 2</i></a></td><td>Za 0, Przeciw 418, abstentions 0</td><td></td><td>no reading drafted</td></tr>
+<tr><td>18 December 2026</td><td>Poland</td><td><a href="/pl-votes.html#v=pl-10-72-100"><i>poprawka 1</i></a></td><td>Za 3, Przeciw 414, abstentions 0</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203345"><i>JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the applicat…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203343"><i>JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the applicat…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203342"><i>JOINT MOTION FOR A RESOLUTION on the continued restriction of women’s rights and the institutionalisation of child marriage in Afghanistan through the applicat…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203337"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Proposition de…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203333"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Considérant E…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203332"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le consi…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203331"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le consi…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203330"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203329"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203328"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203327"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203325"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 6/1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203323"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 6 - Am 21</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203315"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 4 - Am 20</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203314"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 3 -…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203313"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 2/2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203312"><i>JOINT MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 2/1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203310"><i>JOINT MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mo…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=RCV-10-2026-12-17-203309"><i>JOINT MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mo…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203345"><i>The continued restriction of women&#x27;s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/20…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203344"><i>The continued restriction of women&#x27;s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203343"><i>The continued restriction of women&#x27;s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/20…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203342"><i>The continued restriction of women&#x27;s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 - RC-B10-0585/20…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203341"><i>The continued restriction of women&#x27;s rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203338"><i>The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mo…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203337"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203336"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203333"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Considérant E - Am 19</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203332"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le considérant C - Am 18</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203331"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le considérant C - Am 17</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203330"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 - Am 12</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203329"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 - Am 11</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203328"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 - Am 10</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203327"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 6 - Am 5</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203325"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 6/1: &quot;demande que les colons soient exclus de…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203323"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 6 - Am 21</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203315"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 4 - Am 20</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203314"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - Après le § 3 - Am 8</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203313"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 2/2: ce terme</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203312"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion - RC-B10-0579/2026 - § 2/1: ensemble du texte à l&#x27;exclusion du terme…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203310"><i>The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mo…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203309"><i>The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mo…</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203296"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203295"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-17-DEC-203283"><i>Israeli settler attacks on churches in the West Bank and violations of freedom of religion</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>Netherlands</td><td><a href="/nl-votes.html#v=d89b97a4-36ac-423b-9b48-7a9436401cf6"><i>Motie van het lid Vervuurt c.s. over routes uitwerken voor het verhogen van het aantal stamceldonoren</i></a></td><td>Voor 142, Tegen 8</td><td>Aangenomen.</td><td>awaiting sign-off</td></tr>
+<tr><td>17 December 2026</td><td>Ecuador</td><td><a href="/ec-votes.html#v=ec-1005212"><i>Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal para Combatir la Impuni…</i></a></td><td>Sí 60, No 76, abstentions 5</td><td></td><td>no reading drafted</td></tr>
+<tr><td>17 December 2026</td><td>Belgium</td><td><span class="tag w">watched</span><a href="/be-votes.html#v=56/159/40"><i>Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgeving inzake vrijwillige…</i></a></td><td>Ja / Oui 97, Nee / Non 48, abstentions 0</td><td>adopted</td><td>confirmed by auto-check on delegation (Chris Joyce, 11 Oct 2026) on 2026-12-20</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203176"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Après le § 30 - Am 9</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203153"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Proposition de résolution (ensemble du texte)</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203152"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Après le considérant O - Am 6</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203151"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Considérant N</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203150"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Considérant N - Am 10</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203149"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Considérant N - Am 1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203148"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Considérant D/2</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
+<tr><td>16 December 2026</td><td>the European Union</td><td><a href="/eu-votes.html#v=MTG-PL-2026-12-16-DEC-203147"><i>The International Court of Justice’s judgment on Myanmar - RC-B10-0553/2026 - Considérant D/1</i></a></td><td>tally not in the store</td><td></td><td>no reading drafted</td></tr>
 </table>
-<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></div></div></div><script>
-document.addEventListener('click', e => { const d = document.querySelector('.edition'); if (d && d.open && !d.contains(e.target)) d.open = false; });
-</script></body></html>
+<p><small>Generated by tools/make_country_votes.py from the store each week; do not edit by hand.</small></p></body></html>

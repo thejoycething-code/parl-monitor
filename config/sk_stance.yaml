@@ -3308,3 +3308,153 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 9/1439: CitizenGO's position on 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺň' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 6 (parental rights and education), 9 (marriage and family), 10 (surrogacy and embryology), 11 (migration), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-08"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "41001"
+    status: needs_reading
+    title: "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k dokumentu OSN Globálny pakt o bezpečnej, riadenej a legálnej migrácii (tlač 1233). Hlasovanie o pozmeňujúcich a doplňujúci"
+    "on": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k dokumentu OSN Globálny pakt o bezpečnej, riadenej a legálnej migrácii"
+    dated: "2018-11-29"
+    chamber: "nrsr"
+    areas: [11]
+    tier: 1
+    result: "Návrh prešiel; Za 89, Proti 12, Abstain 36"
+    lobbies: "Za: SMER - SD 48, SNS 15, MOST - HÍD 12, ? 7, SME RODINA 7. Proti: ? 6, OĽANO 4, SaS 2. Abstain: SaS 18, ĽS Naše Slovensko 13, ? 3, MOST - HÍD 1, OĽANO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady Slovenskej republiky k do'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "43124"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1612) - druhé"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺň"
+    dated: "2019-10-16"
+    chamber: "nrsr"
+    areas: [13]
+    tier: 1
+    result: "Návrh prešiel; Za 99, Proti 0, Abstain 42"
+    lobbies: "Za: SMER - SD 48, SNS 14, MOST - HÍD 11, SaS 10, ? 8, ĽS Naše Slovensko 8. Abstain: ? 15, SaS 10, SME RODINA 9, OĽANO 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 362/2011 Z. z. o liekoch a zdravotníckych pomôckach a o zmene a do'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "43335"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 131/2010 Z. z. o pohrebníctve a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1611) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Verešová, bo"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 131/2010 Z. z. o pohrebníctve a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2019-10-28"
+    chamber: "nrsr"
+    areas: [1]
+    tier: 1
+    result: "Návrh neprešiel; Za 52, Proti 1, Abstain 76"
+    lobbies: "Za: ? 19, OĽANO 9, ĽS Naše Slovensko 9, SME RODINA 8, SNS 6, MOST - HÍD 1. Proti: SMER - SD 1. Abstain: SMER - SD 45, SaS 10, MOST - HÍD 7, SNS 7, ? 6, ĽS Naše Slovensko 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 131/2010 Z. z. o pohrebníctve a ktorým sa menia a dopĺňajú niektor'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "46854"
+    status: needs_reading
+    title: "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o pomoci tehotným ženám (tlač 665) - druhé čítanie. Hlasovanie o pozmeňujúcom a doplňujúcom návrhu z rozpravy - posl. Bittó Cigánikovej, návrh č. 5. o bode č. 12."
+    "on": "Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o pomoci tehotným ženám"
+    dated: "2021-11-11"
+    chamber: "nrsr"
+    areas: [1]
+    tier: 1
+    result: "Návrh neprešiel; Za 42, Proti 50, Abstain 40"
+    lobbies: "Za: SaS 18, ? 11, SMER - SD 8, SME RODINA 5. Proti: OĽANO 25, ? 10, ĽS Naše Slovensko 8, SME RODINA 5, SMER - SD 2. Abstain: OĽANO 19, SMER - SD 10, SME RODINA 6, ? 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie zákona o pomoci tehotným ženám (tlač 665) - druhé '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "47156"
+    status: needs_reading
+    title: "Návrh poslankýň Národnej rady Slovenskej republiky Jany ŽITŇANSKEJ, Zuzany ŠEBOVEJ, Márie ŠOFRANKO a Jany BITTÓ CIGÁNIKOVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a dopln"
+    "on": "Návrh poslankýň Národnej rady Slovenskej republiky Jany ŽITŇANSKEJ, Zuzany ŠEBOVEJ, Márie ŠOFRANKO a Jany BITTÓ CIGÁNIKOVEJ na vydanie zákona, ktorým sa dopĺňa zákon č. 245/2008 Z. z. o výchove a vzde"
+    dated: "2021-12-10"
+    chamber: "nrsr"
+    areas: [6]
+    tier: 1
+    result: "Návrh prešiel; Za 89, Proti 11, Abstain 30"
+    lobbies: "Za: OĽANO 49, SaS 17, SME RODINA 17, ? 5, SMER - SD 1. Proti: ĽS Naše Slovensko 7, ? 4. Abstain: SMER - SD 20, ? 10"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Návrh poslankýň Národnej rady Slovenskej republiky Jany ŽITŇANSKEJ, Zuzany ŠEBOVEJ, Márie ŠOFRANKO a Jany BITTÓ CIGÁNIKO'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "48152"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšovaním podnikateľského prostredia (Navrhovatelia požiadali listom z 26. 4. 2022 o zaradenie ich návrhu zákona do programu schôdze Národnej rady Slovenskej"
+    "on": "Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšovaním podnikateľského prostredia"
+    dated: "2022-06-16"
+    chamber: "nrsr"
+    areas: [7]
+    tier: 1
+    result: "Návrh prešiel; Za 88, Proti 13, Abstain 33"
+    lobbies: "Za: OĽANO 45, SaS 19, SME RODINA 16, ? 8. Proti: ? 11, SMER - SD 2. Abstain: SMER - SD 21, ? 12"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so zlepšovaním podnikateľského prostredia ('): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "48573"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 311/2001 Z. z. Zákonník práce v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1039) - druhé čítanie. Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 311/2001 Z. z. Zákonník práce v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+    dated: "2022-10-04"
+    chamber: "nrsr"
+    areas: [8]
+    tier: 1
+    result: "Návrh prešiel; Za 108, Proti 0, Abstain 21"
+    lobbies: "Za: OĽANO 44, ? 24, SMER - SD 21, SME RODINA 19. Abstain: SaS 18, ? 2, SMER - SD 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 311/2001 Z. z. Zákonník práce v znení neskorších predpisov a ktorý'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "48910"
+    status: needs_reading
+    title: "Návrh poslancov Národnej rady Slovenskej republiky Lukáša KYSELICU, Jany MAJOROVEJ GARSTKOVEJ, Petra VONSA a Kristiána ČEKOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon Národnej rady Slovenskej republiky č. 300/1993 Z. z. o mene a"
+    "on": "Návrh poslancov Národnej rady Slovenskej republiky Lukáša KYSELICU, Jany MAJOROVEJ GARSTKOVEJ, Petra VONSA a Kristiána ČEKOVSKÉHO na vydanie zákona, ktorým sa mení a dopĺňa zákon Národnej rady Slovens"
+    dated: "2022-11-08"
+    chamber: "nrsr"
+    areas: [9]
+    tier: 1
+    result: "Návrh prešiel; Za 91, Proti 12, Abstain 29"
+    lobbies: "Za: OĽANO 45, SME RODINA 20, SaS 15, ? 11. Proti: ? 12. Abstain: SMER - SD 23, SaS 4, ? 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Návrh poslancov Národnej rady Slovenskej republiky Lukáša KYSELICU, Jany MAJOROVEJ GARSTKOVEJ, Petra VONSA a Kristiána Č'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "49718"
+    status: needs_reading
+    title: "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (tlač 1263) - druhé čítanie. Hlasovani"
+    "on": "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákon"
+    dated: "2023-03-17"
+    chamber: "nrsr"
+    areas: [1]
+    tier: 1
+    result: "Návrh neprešiel; Za 56, Proti 26, Abstain 41"
+    lobbies: "Za: OĽANO 33, ? 12, SME RODINA 8, SMER - SD 3. Proti: SaS 19, ? 3, SMER - SD 2, SME RODINA 2. Abstain: ? 18, SMER - SD 17, SME RODINA 6"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 87/2018 Z. z. o radiačnej ochrane a o zmene a doplnení niektorých '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "58808"
+    status: needs_reading
+    title: "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v znení neskorších predpisov a ktorým sa m"
+    "on": "Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍKA na vydanie zákona, ktorým sa mení a dopĺňa zákon č. 36/2005 Z. z. o rodine v"
+    dated: "2026-12-08"
+    chamber: "nrsr"
+    areas: [9]
+    tier: 1
+    result: "Návrh neprešiel; Za 58, Proti 0, Abstain 75"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Návrh poslancov Národnej rady Slovenskej republiky Beáty JURÍK, Zuzany ŠTEVULOVEJ, Lucie PLAVÁKOVEJ a Ondreja PROSTREDNÍ'): read the question put, then write yea/nay."
+    reasoning: "Area 9 (marriage and family). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

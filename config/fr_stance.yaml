@@ -36175,3 +36175,258 @@ divisions:
     read_first: "An amendment, an article or one point ('sur l'amendement n° II-80 rectifié, présenté par Mme Mathilde Ollivier et les membres du groupe Écologiste - Solidarité '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 6 (parental rights and education)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "senat-2007-102"
+    status: needs_reading
+    title: "sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline, Robert Badinter et les membres du groupe socialiste, apparentés et rattachés, tendant à insérer un article additionnel après l'article 1er du projet de loi"
+    dated: "2008-06-19"
+    chamber: "senat"
+    areas: [7]
+    tier: 1
+    result: "Pour 155, Contre 171, Abstain 1"
+    lobbies: "Pour: SER 95, UCI 30, CRCE-K 22, RDSE 8. Contre: Les Républicains 158, RDSE 8, NI 5. Abstain: NI 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline, Robert Badinter et les membres du gr'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2012-136"
+    status: needs_reading
+    title: "sur l'amendement n° 5 rectifié bis présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populaire, M. Philippe Darniche et M. Jean-François Husson et sur l'amendement n° 170 rectifié ter présenté par M. François Zoc"
+    dated: "2013-04-09"
+    chamber: "senat"
+    areas: [9]
+    tier: 1
+    result: "Pour 157, Contre 179, Abstain 6"
+    lobbies: "Pour: Les Républicains 122, UCI 27, NI 7, RDSE 1. Contre: SER 128, CRCE-K 20, RDSE 13, ECO 12, Les Républicains 5, UCI 1. Abstain: Les Républicains 3, UCI 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 5 rectifié bis présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populai'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2012-137"
+    status: needs_reading
+    title: "sur l'amendement n° 9 rectifié bis présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populaire, MM. Philippe Darniche et Jean-François Husson à l'article 1er du projet de loi, adopté par l'Assemblée nationale, ou"
+    dated: "2013-04-09"
+    chamber: "senat"
+    areas: [9]
+    tier: 1
+    result: "Pour 157, Contre 179, Abstain 6"
+    lobbies: "Pour: Les Républicains 122, UCI 27, NI 7, RDSE 1. Contre: SER 128, CRCE-K 20, RDSE 13, ECO 12, Les Républicains 5, UCI 1. Abstain: Les Républicains 3, UCI 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 9 rectifié bis présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populai'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2012-138"
+    status: needs_reading
+    title: "sur l'amendement n° 10 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe Darniche et Jean-François Husson, à l'article 1er du projet de loi, adopté par l'Assemblée nationale,"
+    dated: "2013-04-09"
+    chamber: "senat"
+    areas: [9]
+    tier: 1
+    result: "Pour 156, Contre 179, Abstain 6"
+    lobbies: "Pour: Les Républicains 122, UCI 27, NI 6, RDSE 1. Contre: SER 128, CRCE-K 20, RDSE 13, ECO 12, Les Républicains 5, UCI 1. Abstain: Les Républicains 3, UCI 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 10 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement popul'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2012-143"
+    status: needs_reading
+    title: "sur l'amendement n° 12 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un mouvement populaire, et MM. Philippe Darniche et Jean-François Husson, à l'article 1er du projet de loi, adopté par l'Assemblée nationa"
+    dated: "2013-04-09"
+    chamber: "senat"
+    areas: [9]
+    tier: 1
+    result: "Pour 156, Contre 179, Abstain 6"
+    lobbies: "Pour: Les Républicains 122, UCI 27, NI 6, RDSE 1. Contre: SER 128, CRCE-K 20, RDSE 13, ECO 12, Les Républicains 5, UCI 1. Abstain: Les Républicains 3, UCI 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 12 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un mouvement popul'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2012-147"
+    status: needs_reading
+    title: "sur l'amendement n° 15 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe Darniche et Jean-François Husson à l'article 1er du projet de loi, adopté par l'Assemblée nationale,"
+    dated: "2013-04-09"
+    chamber: "senat"
+    areas: [9]
+    tier: 1
+    result: "Pour 157, Contre 178, Abstain 5"
+    lobbies: "Pour: Les Républicains 123, UCI 27, NI 6, RDSE 1. Contre: SER 128, CRCE-K 20, RDSE 13, ECO 12, Les Républicains 4, UCI 1. Abstain: UCI 3, Les Républicains 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 15 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement popul'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2013-167"
+    status: needs_reading
+    title: "sur l'amendement n° 13 rectifié quater, présenté par M. Jean-Jacques Hyest et plusieurs de ses collègues, tendant à supprimer l'article 5 quinquies C du projet de loi, modifié par l'Assemblée nationale, pour l'égalité réelle entre les femme"
+    dated: "2014-04-17"
+    chamber: "senat"
+    areas: [1]
+    tier: 1
+    result: "Pour 109, Contre 189, Abstain 8"
+    lobbies: "Pour: Les Républicains 92, UCI 12, NI 3, RDSE 1, SER 1. Contre: SER 123, CRCE-K 20, RDSE 18, UCI 13, ECO 12, Les Républicains 3. Abstain: UCI 6, Les Républicains 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 13 rectifié quater, présenté par M. Jean-Jacques Hyest et plusieurs de ses collègues, tendant à supp'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2014-87"
+    status: needs_reading
+    title: "sur l'amendement n°33 rectifié ter, présenté par M. Alain Milon et plusieurs de ses collègues, tendant à rétablir l'article 12 de la proposition de loi relative à la protection de l'enfant"
+    "on": "Famille : protection de l'enfant"
+    dated: "2015-01-28"
+    chamber: "senat"
+    areas: [6]
+    tier: 1
+    result: "Pour 3, Contre 310, Abstain 19"
+    lobbies: "Pour: Les Républicains 2, RDSE 1. Contre: Les Républicains 139, SER 111, UCI 43, RDSE 12, NI 5. Abstain: CRCE-K 19"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n°33 rectifié ter, présenté par M. Alain Milon et plusieurs de ses collègues, tendant à rétablir l'arti'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2014-257"
+    status: needs_reading
+    title: "sur l'amendement n° 5 rectifié quater, présenté par Mme Françoise Laborde et plusieurs de ses collègues, sur l'amendement n° 468, présenté par Mme Catherine Génisson et les membres du Groupe socialiste et républicain, sur l'amendement n° 64"
+    dated: "2015-09-18"
+    chamber: "senat"
+    areas: [1]
+    tier: 1
+    result: "Pour 177, Contre 151"
+    lobbies: "Pour: SER 110, UCI 22, CRCE-K 19, RDSE 16, ECO 10. Contre: Les Républicains 143, UCI 4, NI 3, RDSE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 5 rectifié quater, présenté par Mme Françoise Laborde et plusieurs de ses collègues, sur l'amendemen'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2015-1"
+    status: needs_reading
+    title: "sur l'amendement n° 1258 présenté par le Gouvernement, tendant à rétablir l'article 46 ter du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, de modernisation de notre système de santé"
+    dated: "2015-10-01"
+    chamber: "senat"
+    areas: [13]
+    tier: 1
+    result: "Pour 138, Contre 188, Abstain 16"
+    lobbies: "Pour: SER 110, CRCE-K 19, ECO 8, UCI 1. Contre: Les Républicains 141, UCI 41, NI 3, ECO 2, RDSE 1. Abstain: RDSE 16"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 1258 présenté par le Gouvernement, tendant à rétablir l'article 46 ter du projet de loi, adopté par '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 13 (organ donation)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2015-34"
+    status: needs_reading
+    title: "sur l'amendement n° 1 rectifié, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article 3 de la proposition de loi, adoptée avec modifications par l'Assemblée nationale, créant de nouveaux droits en faveur des malades et de"
+    dated: "2015-10-29"
+    chamber: "senat"
+    areas: [2]
+    tier: 1
+    result: "Pour 52, Contre 258, Abstain 7"
+    lobbies: "Pour: SER 26, ECO 9, UCI 8, CRCE-K 8, Les Républicains 1. Contre: Les Républicains 141, SER 84, UCI 19, CRCE-K 11, NI 3. Abstain: UCI 6, ECO 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 1 rectifié, présenté par M. Olivier Cadic et plusieurs de ses collègues, à l'article 3 de la proposi'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 2 (assisted dying)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2016-26"
+    status: needs_reading
+    title: "sur l'amendement n° 676, présenté par le Gouvernement, à l'article 37 du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure accélérée, relatif à l'égalité et à la citoyenneté"
+    dated: "2016-10-12"
+    chamber: "senat"
+    areas: [7]
+    tier: 1
+    result: "Pour 146, Contre 191, Abstain 5"
+    lobbies: "Pour: SER 109, CRCE-K 20, ECO 10, RDSE 6, Les Républicains 1. Contre: Les Républicains 139, UCI 39, RDSE 10, NI 3. Abstain: UCI 3, Les Républicains 1, RDSE 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 676, présenté par le Gouvernement, à l'article 37 du projet de loi, adopté par l'Assemblée nationale'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2017-197"
+    status: needs_reading
+    title: "sur l'amendement n° 106 rectifié, présenté par Mme Laurence Cohen et plusieurs de ses collègues, tendant à insérer un article additionnel après l'article 2 du projet de loi, adopté par l'Assemblée nationale après engagement de la procédure"
+    dated: "2018-07-05"
+    chamber: "senat"
+    areas: [12]
+    tier: 1
+    result: "Pour 101, Contre 211, Abstain 20"
+    lobbies: "Pour: SER 77, CRCE-K 14, UCI 6, RDSE 2, NI 2. Contre: Les Républicains 144, UCI 43, RDPI 21, NI 3. Abstain: RDSE 19, CRCE-K 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 106 rectifié, présenté par Mme Laurence Cohen et plusieurs de ses collègues, tendant à insérer un ar'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2017-201"
+    status: needs_reading
+    title: "sur l'amendement n° 62 rectifié, présenté par Mme Marie-Pierre de la Gontrie et les membres du groupe socialiste et républicain, tendant à insérer un article additionnel après l'article 4 du projet de loi, adopté par l'Assemblée nationale a"
+    dated: "2018-07-05"
+    chamber: "senat"
+    areas: [8]
+    tier: 1
+    result: "Pour 164, Contre 165"
+    lobbies: "Pour: SER 77, UCI 26, RDSE 22, RDPI 21, CRCE-K 15, Les Républicains 3. Contre: Les Républicains 142, UCI 20, NI 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 62 rectifié, présenté par Mme Marie-Pierre de la Gontrie et les membres du groupe socialiste et répu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2018-100"
+    status: needs_reading
+    title: "sur l'amendement n° 100 rectifié quater, présenté par M. Jérôme Bascher et plusieurs de ses collègues, tendant à insérer un article additionnel après l'article 1er bis G du projet de loi, adopté par l'Assemblée nationale après engagement de"
+    dated: "2019-05-15"
+    chamber: "senat"
+    areas: [8]
+    tier: 1
+    result: "Pour 184, Contre 100, Abstain 59"
+    lobbies: "Pour: Les Républicains 140, RDSE 17, Les Indépendants 13, UCI 12, NI 2. Contre: SER 71, RDPI 23, RDSE 3, UCI 2, Les Républicains 1. Abstain: UCI 37, CRCE-K 16, Les Républicains 2, SER 2, RDSE 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 100 rectifié quater, présenté par M. Jérôme Bascher et plusieurs de ses collègues, tendant à insérer'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 8 (religious freedom)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2018-145"
+    status: needs_reading
+    title: "sur l'amendement n° 349, présenté par Mme Laurence Cohen et les membres du groupe communiste citoyen républicain et écologiste, tendant à insérer un article additionnel après l'article 27 du projet de loi, adopté par l'Assemblée nationale a"
+    dated: "2019-06-07"
+    chamber: "senat"
+    areas: [1]
+    tier: 1
+    result: "Pour 92, Contre 247, Abstain 3"
+    lobbies: "Pour: SER 72, CRCE-K 16, RDSE 4. Contre: Les Républicains 143, UCI 51, RDPI 23, RDSE 16, Les Indépendants 13, NI 1. Abstain: RDSE 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 349, présenté par Mme Laurence Cohen et les membres du groupe communiste citoyen républicain et écol'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2018-146"
+    status: needs_reading
+    title: "sur l'amendement n° 629 rectifié, présenté par Mme Laurence Rossignol et plusieurs de ses collègues, tendant à insérer un article additionnel après l'article 27 du projet de loi, adopté par l'Assemblée nationale après engagement de la procé"
+    dated: "2019-06-07"
+    chamber: "senat"
+    areas: [1]
+    tier: 1
+    result: "Pour 89, Contre 230, Abstain 23"
+    lobbies: "Pour: SER 72, CRCE-K 16, UCI 1. Contre: Les Républicains 143, UCI 50, RDPI 23, Les Indépendants 13, NI 1. Abstain: RDSE 23"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 629 rectifié, présenté par Mme Laurence Rossignol et plusieurs de ses collègues, tendant à insérer u'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "senat-2026-272"
+    status: needs_reading
+    title: "sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme"
+    "on": "Projet de loi de cohésion républicaine par la lutte contre le racisme et l’antisémitisme"
+    dated: "2026-12-15"
+    chamber: "senat"
+    areas: [7]
+    tier: 1
+    result: "Pour 31, Contre 218, Abstain 97"
+    lobbies: "Pour: UNT 15, GEST 15, NI 1. Contre: Les Républicains 122, UCI 63, RDPI 16, Les Indépendants 14, NI 2, RDSE 1. Abstain: SER 62, CRCE-K 18, RDSE 17"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lut'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

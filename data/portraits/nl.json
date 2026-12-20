@@ -24,6 +24,14 @@
    "sha256": "187959ef7f13ab65615e906459913681a05b284b4fc2a88b202f11db99764d01",
    "bytes": 8491
   },
+  "01171131-e4e6-4495-8e57-81259eee8f38": {
+   "file": "52a895a4aebb83f7.jpg",
+   "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01171131-e4e6-4495-8e57-81259eee8f38)/resource",
+   "page_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(01171131-e4e6-4495-8e57-81259eee8f38)",
+   "fetched": "2026-12-20",
+   "sha256": "c9c3c94a7d5525e97d0cffeb7ad75882513977e85cc571f6da72e17ae570979e",
+   "bytes": 3107
+  },
   "0137f25d-849f-428a-b69b-822301b2274e": {
    "file": "75f53da0807dd21b.jpg",
    "image_url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Persoon(0137f25d-849f-428a-b69b-822301b2274e)/resource",

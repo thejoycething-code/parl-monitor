@@ -6,10 +6,12 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc ch --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/ch_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 0 proposed, 0 procedural (evidence only), 215 need reading, 69 confirmed (14 automatically). 107 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 0 proposed, 0 procedural (evidence only), 216 need reading, 69 confirmed (14 automatically). 110 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Needs reading (no box: write the values first)
 
+- `nr-39509` 2026-12-18 (gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527) [other]: The kind of vote could not be read from its wording ('(gilt auch für die gleichlautenden Pa. Iv. 21.514, 21.515, 21.516 und 21.527)'): read the question put, then write yea/nay.
+  - Meaning: **Ja** = for the committee majority's proposal (Fristverlängerung um 2 Jahre) on the text “Aufrufe zu Hass und Gewalt aufgrund des Geschlechts müssen strafbar werden”; **Nein** = for the committee minority's proposal (Abschreibung). _(by rule, from the vote's wording and the bill)_
 - `nr-38765` 2026-09-22 Proposition de la majorité et du CF (Adopter la motion) [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 25.4557: CitizenGO's position on 'Klare Integrationspflichten gegen häusliche Gewalt im Asyl-, Ausländer- und Bürgerrecht' needs a human
   - Meaning: **Ja** = voting Yes backed adopting the motion on clear integration duties against domestic violence in asylum, foreigners' and citizenship law; **Nein** = voting No backed rejecting that motion on clear integration duties against domestic violence in asylum, foreigners' and citizenship law. _(read by the free session judge)_
 - `nr-36415` 2026-06-16 Adopter le postulat [final]: A vote on the whole text or the motion itself, but no bill direction is on file for 25.4226: CitizenGO's position on 'Berücksichtigung von Gewalt in der elterlichen Paarbeziehung bei Entscheidungen über die Elternrechte'
@@ -791,6 +793,9 @@ Counts: 0 proposed, 0 procedural (evidence only), 215 need reading, 69 confirmed
 
 ## Collated only (an area excluded from the 5CA; places nobody, needs no one)
 
+- `nr-39385` 2026-12-15 Anhang 4 - Aufenthaltsrechte Informationsaustausch
+- `nr-39382` 2026-12-15 Anhang 4 - Familiennachzug Voraussetzungen
+- `nr-39377` 2026-12-15 Anhang 4 - Aufenthaltsrechte Statistik
 - `nr-38908` 2026-10-01 Point 6
 - `nr-38907` 2026-10-01 Point 5
 - `nr-38906` 2026-10-01 Point 4

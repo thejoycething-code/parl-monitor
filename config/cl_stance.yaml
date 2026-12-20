@@ -3578,3 +3578,74 @@ divisions:
     read_first: "The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que concede la nacionalidad por gracia a la escritora señora Gioconda'): read the question put, then write yea/nay."
     reasoning: "Area 11 (migration). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "camara-32875"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 939"
+    dated: "2024-01-09"
+    chamber: "camara"
+    areas: [7]
+    tier: 1
+    result: "Aprobado; Afirmativo 79, En contra 52, Abstain 9"
+    lobbies: "Afirmativo: IND 21, RN 18, UDI 17, PREP 9, PR 2, PSC 2, DEM 2, EVOP 2, PH 1, DC 1, AMA 1, PRI 1, PDG 1, FRVS 1. En contra: PS 12, PC 11, IND 9, PCS 7, RD 4, LIBERAL 3, PAH 2, COMUNES 2, PEV 1, DC 1. Abstain: IND 3, PDG 2, PS 1, DEM 1, PPD 1, DC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 939'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-24919"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 989"
+    dated: "2024-01-17"
+    chamber: "camara"
+    areas: [10]
+    tier: 1
+    result: "Aprobado; Afirmativo 113, En contra 2, Abstain 20"
+    lobbies: "Afirmativo: IND 25, RN 18, UDI 12, PS 10, PC 9, PCS 7, RD 6, DC 4, DEM 3, PDG 3, LIBERAL 2, PAH 2, PPD 2, PR 2, COMUNES 2, EVOP 2, PSC 2, PEV 1, PRI 1. En contra: PREP 1, UDI 1. Abstain: IND 7, UDI 6, PREP 6, PSC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 989'): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-27554"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 992"
+    dated: "2024-03-05"
+    chamber: "camara"
+    areas: [8]
+    tier: 1
+    result: "Aprobado; Afirmativo 137, En contra 0, Abstain 1"
+    lobbies: "Afirmativo: IND 35, UDI 17, RN 17, PS 11, PC 11, PREP 8, PCS 7, RD 4, DC 4, LIBERAL 3, PSC 3, DEM 3, PAH 2, PR 2, COMUNES 2, EVOP 2, PEV 1, PH 1, PPD 1, PRI 1, PDG 1, FRVS 1. Abstain: RD 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 992'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-33566"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1027"
+    dated: "2024-03-19"
+    chamber: "camara"
+    areas: [1]
+    tier: 1
+    result: "Aprobado; Afirmativo 66, En contra 44, Abstain 16"
+    lobbies: "Afirmativo: IND 16, PS 10, PC 10, RD 6, PCS 6, LIBERAL 2, PAH 2, PR 2, COMUNES 2, PPD 2, EVOP 2, PEV 1, PH 1, RN 1, DEM 1, DC 1, PDG 1. En contra: UDI 13, RN 12, PREP 8, IND 7, DC 1, PSC 1, AMA 1, DEM 1. Abstain: UDI 6, IND 4, RN 3, PDG 2, DEM 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1027'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "camara-38811"
+    status: needs_reading
+    title: "Proyecto de Resolución N° 1073"
+    dated: "2024-05-07"
+    chamber: "camara"
+    areas: [7]
+    tier: 1
+    result: "Aprobado; Afirmativo 66, En contra 52, Abstain 8"
+    lobbies: "Afirmativo: IND 16, PS 13, PC 10, RD 5, PCS 5, PPD 3, COMUNES 2, DEM 2, DC 2, PEV 1, PAH 1, PH 1, PR 1, AMA 1, LIBERAL 1, RN 1, FRVS 1. En contra: UDI 15, IND 14, RN 13, PREP 8, EVOP 2. Abstain: PSC 3, IND 3, RN 1, PDG 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1073'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

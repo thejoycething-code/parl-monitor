@@ -7426,3 +7426,433 @@ divisions:
     read_first: "An amendment, an article or one point ('wniosek mniejszości 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
     reasoning: "Area 8 (religious freedom)."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "pl-7-56-15"
+    status: needs_reading
+    title: "głosowanie nad odrzuceniem 9. poprawki Senatu"
+    "on": "Pkt 9. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o cudzoziemcach"
+    dated: "2013-12-12"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 0, Przeciw 434"
+    lobbies: "Przeciw: PO 199, PiS 124, TR 33, PSL 30, SLD 25, SP 15, niez. 8"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('głosowanie nad odrzuceniem 9. poprawki Senatu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-7-84-122"
+    status: needs_reading
+    title: "głosowanie nad przyjęciem 14. poprawki wraz z konsekwencją"
+    "on": "Pkt 14. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o systemie oświaty oraz niektórych innych ustaw"
+    dated: "2015-01-15"
+    chamber: "sejm"
+    areas: [1, 6]
+    tier: 1
+    result: "Za 162, Przeciw 282, Abstain 5"
+    lobbies: "Za: PiS 129, KPSP 15, niez. 11, SLD 4, PSL 1, BiG 1, TR 1. Przeciw: PO 198, PSL 31, SLD 29, TR 13, niez. 9, BiG 2. Abstain: PSL 4, PiS 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('głosowanie nad przyjęciem 14. poprawki wraz z konsekwencją'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 1 (abortion), 6 (parental rights and education)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-7-95-136"
+    status: needs_reading
+    title: "głosowanie nad odrzuceniem 1. poprawki Senatu"
+    "on": "Pkt 30. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks rodzinny i opiekuńczy oraz ustawy - Kodeks postępowania cywilnego"
+    dated: "2015-06-25"
+    chamber: "sejm"
+    areas: [6, 9]
+    tier: 1
+    result: "Za 0, Przeciw 419, Abstain 1"
+    lobbies: "Przeciw: PO 193, PiS 125, PSL 33, SLD 29, niez. 20, ZP 12, RP 7. Abstain: niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('głosowanie nad odrzuceniem 1. poprawki Senatu'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 9 (marriage and family)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-40-40"
+    status: needs_reading
+    title: "wnioski mniejszości nr 5-6"
+    "on": "Pkt. 46 Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie niektórych ustaw w celu weryfikacji prawa do świadczeń na rzecz rodziny dla cudzoziemców oraz o warunkach pomocy obywatelom Ukrainy w"
+    dated: "2025-09-12"
+    chamber: "sejm"
+    areas: [7, 9, 11]
+    tier: 1
+    result: "Za 197, Przeciw 225"
+    lobbies: "Za: PiS 175, Konfederacja 14, Republikanie 3, Konfederacja_KP 3, PSL-TD 1, niez. 1. Przeciw: KO 146, Polska2050-TD 29, PSL-TD 27, Lewica 19, niez. 3, Konfederacja 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('wnioski mniejszości nr 5-6'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 9 (marriage and family), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-52"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy o udziale Rzeczypospolitej Polskiej w europejskim systemie informacji o podróży oraz zezwoleń na podróż (ETIAS) (druki nr 3371, 3471 i 3471-A)"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 190, Przeciw 231, Abstain 5"
+    lobbies: "Za: PiS 129, RozwojPlus 39, Konfederacja 15, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 11 (migration)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-53"
+    status: needs_reading
+    title: "głosowanie nad całością projektu."
+    "on": "Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy o udziale Rzeczypospolitej Polskiej w europejskim systemie informacji o podróży oraz zezwoleń na podróż (ETIAS) (druki nr 3371, 3471 i 3471-A)"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [11]
+    tier: 1
+    result: "Za 288, Przeciw 3, Abstain 133"
+    lobbies: "Za: KO 148, RozwojPlus 38, PSL-TD 30, Lewica 19, Konfederacja 15, Centrum 14, Polska2050 13, niez. 7, Razem 4. Przeciw: Lewica 2, PSL-TD 1. Abstain: PiS 128, Konfederacja_KP 3, Demokracja 2"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 10/3371: CitizenGO's position on 'Pkt. 5 Sprawozdanie Komisji o rządowym projekcie ustawy o udziale Rzeczypospolitej Polskiej w europejskim systemie informacji o podróży oraz' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-75"
+    status: needs_reading
+    title: "poprawka 1"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 190, Przeciw 230, Abstain 5"
+    lobbies: "Za: PiS 128, RozwojPlus 39, Konfederacja 15, niez. 3, Konfederacja_KP 3, Demokracja 2. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 12, niez. 3, RozwojPlus 1. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-76"
+    status: needs_reading
+    title: "poprawka 2"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 172, Przeciw 236, Abstain 19"
+    lobbies: "Za: PiS 129, RozwojPlus 39, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, Razem 4, niez. 4. Abstain: Konfederacja 15, Konfederacja_KP 3, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 2'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-77"
+    status: needs_reading
+    title: "poprawka 3"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 188, Przeciw 235"
+    lobbies: "Za: PiS 128, RozwojPlus 40, Konfederacja 15, Demokracja 2, Konfederacja_KP 2, niez. 1. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 3"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 3'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-78"
+    status: needs_reading
+    title: "wniosek mniejszości 1"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 187, Przeciw 235, Abstain 1"
+    lobbies: "Za: PiS 127, RozwojPlus 38, Konfederacja 14, Konfederacja_KP 3, niez. 2, Demokracja 2, KO 1. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, Razem 4, niez. 4. Abstain: niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('wniosek mniejszości 1'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-79"
+    status: needs_reading
+    title: "poprawki nr 4 i 20"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 1
+    watched: "10/2697"
+    result: "Za 190, Przeciw 236"
+    lobbies: "Za: PiS 129, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, Demokracja 2, niez. 1. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 4 i 20'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-80"
+    status: needs_reading
+    title: "poprawka 5"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 1
+    watched: "10/2697"
+    result: "Za 189, Przeciw 232, Abstain 5"
+    lobbies: "Za: PiS 127, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 5'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-81"
+    status: needs_reading
+    title: "poprawka 6"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 184, Przeciw 232, Abstain 5"
+    lobbies: "Za: PiS 123, RozwojPlus 40, Konfederacja 15, Konfederacja_KP 3, Demokracja 2, niez. 1. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 3, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 6'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-82"
+    status: needs_reading
+    title: "poprawka 7"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 151, Przeciw 271, Abstain 5"
+    lobbies: "Za: PiS 129, Konfederacja 15, Konfederacja_KP 3, Demokracja 2, niez. 1, RozwojPlus 1. Przeciw: KO 148, RozwojPlus 39, PSL-TD 32, Lewica 20, Centrum 14, Polska2050 13, niez. 5. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 7'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-83"
+    status: needs_reading
+    title: "poprawka 8"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 1
+    watched: "10/2697"
+    result: "Za 190, Przeciw 230"
+    lobbies: "Za: PiS 127, RozwojPlus 36, Konfederacja 15, Razem 4, niez. 3, Konfederacja_KP 3, Demokracja 2. Przeciw: KO 146, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 8'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-84"
+    status: needs_reading
+    title: "poprawka 9"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 424, Przeciw 0"
+    lobbies: "Za: KO 148, PiS 126, RozwojPlus 39, PSL-TD 32, Lewica 21, Konfederacja 15, Centrum 14, Polska2050 13, niez. 7, Razem 4, Konfederacja_KP 3, Demokracja 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 9'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-85"
+    status: needs_reading
+    title: "poprawka 10"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 19, Przeciw 397, Abstain 5"
+    lobbies: "Za: Konfederacja 15, Konfederacja_KP 3, niez. 1. Przeciw: KO 146, PiS 129, RozwojPlus 39, PSL-TD 31, Lewica 21, Polska2050 13, Centrum 12, niez. 4, Demokracja 2. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 10'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-86"
+    status: needs_reading
+    title: "poprawki nr 11-13 i 16"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 193, Przeciw 233"
+    lobbies: "Za: PiS 128, RozwojPlus 40, Konfederacja 15, Razem 3, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 5"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawki nr 11-13 i 16'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-87"
+    status: needs_reading
+    title: "poprawka 14"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 162, Przeciw 231, Abstain 30"
+    lobbies: "Za: PiS 127, RozwojPlus 32, Demokracja 2, niez. 1. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 12, niez. 5. Abstain: Konfederacja 15, RozwojPlus 7, Razem 4, Konfederacja_KP 3, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 14'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-88"
+    status: needs_reading
+    title: "poprawka 15"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 148, Przeciw 231, Abstain 45"
+    lobbies: "Za: PiS 128, Konfederacja 14, Konfederacja_KP 3, Demokracja 2, niez. 1. Przeciw: KO 147, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: RozwojPlus 39, Razem 4, niez. 2"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 15'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-89"
+    status: needs_reading
+    title: "poprawka 17"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 189, Przeciw 232, Abstain 5"
+    lobbies: "Za: PiS 129, RozwojPlus 39, Konfederacja 14, Konfederacja_KP 3, niez. 2, Demokracja 2. Przeciw: KO 148, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 4. Abstain: Razem 4, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 17'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-90"
+    status: needs_reading
+    title: "poprawka 18"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 175, Przeciw 239, Abstain 9"
+    lobbies: "Za: PiS 129, RozwojPlus 39, Razem 4, Demokracja 2, niez. 1. Przeciw: KO 148, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, Konfederacja 8, niez. 4. Abstain: Konfederacja 7, niez. 1, Konfederacja_KP 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 18'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-91"
+    status: needs_reading
+    title: "poprawka 19"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 274, Przeciw 12, Abstain 142"
+    lobbies: "Za: KO 144, RozwojPlus 39, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 4, PiS 1. Przeciw: Konfederacja 8, KO 4. Abstain: PiS 128, Konfederacja 7, Konfederacja_KP 3, Demokracja 2, niez. 1, RozwojPlus 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 19'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-92"
+    status: needs_reading
+    title: "poprawka 21"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 234, Przeciw 169, Abstain 19"
+    lobbies: "Za: KO 144, PSL-TD 32, Lewica 21, Centrum 14, Polska2050 13, niez. 6, Razem 4. Przeciw: PiS 128, RozwojPlus 37, KO 2, Demokracja 2. Abstain: Konfederacja 14, Konfederacja_KP 3, RozwojPlus 1, niez. 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 21'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-93"
+    status: needs_reading
+    title: "poprawka 22"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 168, Przeciw 231, Abstain 25"
+    lobbies: "Za: PiS 127, RozwojPlus 39, Demokracja 2. Przeciw: KO 145, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, niez. 5, PiS 2. Abstain: Konfederacja 15, Razem 4, Konfederacja_KP 3, niez. 2, RozwojPlus 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 22'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-94"
+    status: needs_reading
+    title: "poprawka 23"
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 417, Przeciw 2, Abstain 6"
+    lobbies: "Za: KO 145, PiS 129, RozwojPlus 39, PSL-TD 32, Lewica 21, Centrum 14, Konfederacja 14, Polska2050 13, niez. 5, Konfederacja_KP 3, Demokracja 2. Przeciw: KO 2. Abstain: Razem 4, niez. 1, Konfederacja 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('poprawka 23'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). The bill's direction (10/2697: with) does not settle an amendment's."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "pl-10-72-95"
+    status: draft
+    title: "głosowanie nad całością projektu."
+    "on": "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy o ochronie małoletnich przed dostępem do treści pornograficznych w internecie (druki nr 2697, 3440 i )"
+    dated: "2026-12-18"
+    chamber: "sejm"
+    areas: [6, 7]
+    tier: 2
+    watched: "10/2697"
+    result: "Za 419, Przeciw 0, Abstain 8"
+    lobbies: "Za: KO 148, PiS 129, RozwojPlus 40, PSL-TD 31, Lewica 21, Centrum 14, Polska2050 13, niez. 7, Konfederacja 7, Razem 4, Konfederacja_KP 3, Demokracja 2. Abstain: Konfederacja 8"
+    vote_kind: "final"
+    yea: 2
+    why_yea: "Voted Za on 10/2697 (Government bill on protecting minors from online pornography: age verification by digital ): for passing it, with CitizenGO's position."
+    nay: -2
+    why_nay: "Voted Przeciw on 10/2697 (Government bill on protecting minors from online pornography: age verification by digital ): against passing it, against CitizenGO's position."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties). Bill direction on file for 10/2697 (a draft): passing it is WITH us -- Government bill on protecting minors from online pornography: age verification by digital service providers. This vote is a vote on the whole text or the motion itself, so Za is with us."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

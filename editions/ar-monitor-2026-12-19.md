@@ -19,7 +19,7 @@ _Senado and Cámara de Diputados de la Nación. Edition 15, covering 16 December
 
 *19 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/ar/bills.html).*
 
-> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Argentina store, classified by taxonomy-es v0.6 (approved without a native read, X4) and config/watchlist-ar.yaml. 2 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Spanish, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Senate roll calls carry every senator's position and bloc at the vote; Diputados roll calls are not collected (votaciones.hcdn.gob.ar refuses our clients), so Diputados appears through its register of expedientes only. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-ar.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
@@ -27,23 +27,25 @@ _Senado and Cámara de Diputados de la Nación. Edition 15, covering 16 December
 
 ### Said in the chamber
 
-- **Debate** · debate-c353428d86b4 · 17 Dec · sex-based rights, prostitution and trafficking · tier 1
-  *Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027*
-  2 speeches on our ground (Senado), each matched in its own words: MONTEVERDE, AGUSTÍN ANÍBAL, OROZCO, MARÍA EMILIA.
-  MONTEVERDE, AGUSTÍN ANÍBAL (LA LIBERTAD AVANZA): “...Si bien esto puede ser atribuido a un éxito de nuestra batalla cultural en ese aspecto, es cierto que ese éxito ha obligado a travesti rse de ortodoxos a algunos. Pero, rápidamente, se les nota que están travestidos. Varios señores senadores.- ¡¿Qué?!”
-  OROZCO, MARÍA EMILIA (LA LIBERTAD AVANZA): “...de una provincia limítrofe donde existe el narcotráfico, el crimen organizado y la trata de personas. No necesitamos ver una serie de Netflix ni la de Pablo Escobar para ver qué es lo que pasa. Necesitamos combatir estos flagelos enormes que están...”
-  [Source](https://www.senado.gob.ar/parlamentario/sesiones/17-12-2026/16/downloadTac)
 - **Debate** · debate-ebe72527a58e · 16 Dec · assisted dying, parental rights and education, free speech and civil liberties, prostitution and trafficking · tier 1
   *Sesión del 2026-12-16*
   13 speeches on our ground (Diputados), each matched in its own words: SNOPEK, GUILLERMO, MOLINA, JUAN CARLOS, GIUDICI, SILVANA, PROPATO, AGUSTINA LUCRECIA, BRUGGE, JUAN FERNANDO, BREGMAN, MYRIAM, PAULON, ESTEBAN, MUKDISE, JORGE and others.
-  SNOPEK, GUILLERMO (UNIN POR LA PATRIA): “En Jujuy, desde que no está Morales, vivimos cierto aire de libertad política y de libertad de expresión. Y eso es lo que vamos a defender hoy acá, en este recinto. (Aplausos.)”
-  MOLINA, JUAN CARLOS (UNIN POR LA PATRIA): “Fallaron las alertas tempranas, fallaron los protocolos de convivencia escolar, fallaron los protocolos de prevención del suicidio; fueron letra muerta, con programas totalmente desaparecidos por el Ministerio de Educación de la provincia del Chaco:...”
-  GIUDICI, SILVANA (LA LIBERTAD AVANZA): “...ninguna duda - , este Título VII que fue modificado de ninguna manera afecta la libertad de expresión. Está claro en la Orden del Día, y pido permiso para leer: “En ningún caso constituye campaña de injerencia extranjera la actividad diplomática...”
-  PROPATO, AGUSTINA LUCRECIA (UNIN POR LA PATRIA): “...h izo exactamente lo contrario. Ahí empieza lo que yo llamo una campaña de desinformación masiva oficial. En mi pueblo dirían que hizo como el tero, gritó “Malvinas” por un lado y blanqueó a las petroleras por el otro. Desde el vamos, este...”
-  BRUGGE, JUAN FERNANDO: “...a los derechos, garantías y libertades de los argentinos. No solamente la libertad de expresión está en juego, sino también el derecho a la intimidad. Es p or eso que al establecer tipos penales abiertos, inciertos, restricciones a la...”
-  BREGMAN, MYRIAM (PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD): “...ni nada, porque podrían calificarlo como un delito y terminar en la cárcel. Eso es censura y persecución. Así que eso me parece muy importante: todo lo que está a partir del artículo 127 - incluyendo el 129 - es interesantísimo. Una cosa más que se...”
+  _Judge 2/3: Thirteen deputies spoke on school protocols, expression and a modified Title VII in one session. Check what Title VII now covers and whether the chamber voted it through._
+  SNOPEK, GUILLERMO (UNIN POR LA PATRIA): Snopek argued that Morales is conditioning political decisions in Jujuy, risking the province's stability, and warned that the electoral reform could let the justice system be misused (“En Jujuy, desde que no está Morales, vivimos cierto aire de libertad política y de libertad de expresión. Y eso es lo q…”)
+  MOLINA, JUAN CARLOS (UNIN POR LA PATRIA): Molina argued that school safeguards and suicide-prevention protocols failed a teenager who died after bullying in Chaco, reflecting a wider state neglect he linked to the national executive (“Fallaron las alertas tempranas, fallaron los protocolos de convivencia escolar, fallaron los protocolos de prevención d…”)
+  GIUDICI, SILVANA (LA LIBERTAD AVANZA): Giudici argued that the bill reaffirms Argentina's constitutional sovereignty over the Malvinas Islands and the South Atlantic, and that its Title VII does not affect freedom of expression (“...ninguna duda - , este Título VII que fue modificado de ninguna manera afecta la libertad de expresión. Está claro en…”)
+  PROPATO, AGUSTINA LUCRECIA (UNIN POR LA PATRIA): Propato argued that the omnibus bill, under a title unrelated to its content, grants amnesty and impunity to companies exploiting resources in the Malvinas Islands (“...h izo exactamente lo contrario. Ahí empieza lo que yo llamo una campaña de desinformación masiva oficial. En mi pueb…”)
+  BRUGGE, JUAN FERNANDO: Brugge argued that the bill goes beyond the Malvinas cause, affecting freedom of expression and privacy, and that an administrative council it creates cannot judge people under the Constitution (“...a los derechos, garantías y libertades de los argentinos. No solamente la libertad de expresión está en juego, sino…”)
+  BREGMAN, MYRIAM (PTS-FRENTE DE IZQUIERDA Y DE TRABAJADORES UNIDAD): Bregman argued that the bill was drafted in the United States, does not name the United Kingdom as the occupying power, and that some provisions amount to censorship (“...ni nada, porque podrían calificarlo como un delito y terminar en la cárcel. Eso es censura y persecución. Así que es…”)
   And 7 more speech(es) on our ground in this debate, in the store.
   [Source](https://www3.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-144/diario_2026121613.pdf)
+- **Debate** · debate-c353428d86b4 · 17 Dec · sex-based rights, prostitution and trafficking · tier 1
+  *Presupuesto General de la Administración Nacional para el Ejercicio Fiscal 2027*
+  2 speeches on our ground (Senado), each matched in its own words: MONTEVERDE, AGUSTÍN ANÍBAL, OROZCO, MARÍA EMILIA.
+  _Judge 1/3: The 2027 budget debate matched our terms only incidentally, in speeches about other matters; no campaign action is needed, so keep it as background._
+  MONTEVERDE, AGUSTÍN ANÍBAL (LA LIBERTAD AVANZA): On the 2027 general budget, the member argued that resources are finite, so socially sensitive spending would mean cutting other areas (“...Si bien esto puede ser atribuido a un éxito de nuestra batalla cultural en ese aspecto, es cierto que ese éxito ha o…”)
+  OROZCO, MARÍA EMILIA (LA LIBERTAD AVANZA): The member argued that investment in security and defence forces should be a priority, citing the gendarmes who died in 2015 (“...de una provincia limítrofe donde existe el narcotráfico, el crimen organizado y la trata de personas. No necesitamos…”)
+  [Source](https://www.senado.gob.ar/parlamentario/sesiones/17-12-2026/16/downloadTac)
 
 ### Nearing lapse (Ley 13.640)
 
@@ -116,9 +118,9 @@ Headlines on our ground from Parlamentario.com, a parliamentary news site, while
 
 Provincial coverage:
 
-- Laws of all 24 jurisdictions through SAIJ (failed: failed: SAIJ search unreadable: fetch failed after 1 attempt(s) for ar-regions/saij-0: https://www.saij.gob.ar/busqueda?o=0&p=50) and Buenos Aires province's normative system (read 19 Dec): 0 law(s) from 0 province(s) new to the store in this period. SAIJ lists a law one to three weeks after its Boletín Oficial.
-- Bills, from the legislatures' own lists: Cámara de Diputados de la Provincia de Buenos Aires (read 19 Dec); Legislatura de la Ciudad Autónoma de Buenos Aires (read 19 Dec); Legislatura de la Provincia de Córdoba (read 19 Dec); Cámara de Senadores de Entre Ríos (read 19 Dec); Legislatura de Río Negro (read 19 Dec); Legislatura del Chubut (read 19 Dec); Legislatura de Jujuy (read 19 Dec); Cámara de Diputados de Corrientes (read 19 Dec); Cámara de Diputados de Santa Fe (read 19 Dec); Cámara de Senadores de Salta (read 19 Dec); Cámara de Diputados de Salta (read 19 Dec).
-- No bills are read from the other 14 jurisdictions, nor from the Senates of Buenos Aires, Corrientes, Catamarca, San Luis, Santa Fe and Mendoza or the Diputados of Entre Ríos (a reCAPTCHA, refusals, timeouts, PDF-only or no list to read, or not yet built): their laws arrive through SAIJ ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/argentina-regions-scope.md)). Salta's Diputados are read through their approved lists and their Asuntos Entrados PDFs (read 19 Dec). No provincial legislature publishes roll calls in a form we read.
+- Laws of all 24 jurisdictions through SAIJ (failed: failed: SAIJ search unreadable: fetch failed after 1 attempt(s) for ar-regions/saij-0: https://www.saij.gob.ar/busqueda?o=0&p=50) and Buenos Aires province's normative system (read 20 Dec): 0 law(s) from 0 province(s) new to the store in this period. SAIJ lists a law one to three weeks after its Boletín Oficial.
+- Bills, from the legislatures' own lists: Cámara de Diputados de la Provincia de Buenos Aires (read 20 Dec); Legislatura de la Ciudad Autónoma de Buenos Aires (read 20 Dec); Legislatura de la Provincia de Córdoba (read 20 Dec); Cámara de Senadores de Entre Ríos (read 20 Dec); Legislatura de Río Negro (read 20 Dec); Legislatura del Chubut (read 20 Dec); Legislatura de Jujuy (read 20 Dec); Cámara de Diputados de Corrientes (read 20 Dec); Cámara de Diputados de Santa Fe (read 20 Dec); Cámara de Senadores de Salta (read 20 Dec); Cámara de Diputados de Salta (read 20 Dec).
+- No bills are read from the other 14 jurisdictions, nor from the Senates of Buenos Aires, Corrientes, Catamarca, San Luis, Santa Fe and Mendoza or the Diputados of Entre Ríos (a reCAPTCHA, refusals, timeouts, PDF-only or no list to read, or not yet built): their laws arrive through SAIJ ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/argentina-regions-scope.md)). Salta's Diputados are read through their approved lists and their Asuntos Entrados PDFs (read 20 Dec). No provincial legislature publishes roll calls in a form we read.
 
 ### Watchlist
 
@@ -128,10 +130,10 @@ None of the 19 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 0 row(s) on our ground or watched to Sun 21 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Secondary legislation: Decrees under Ley 26.122: the Comisión Bicameral's dictámenes (HCDN open data) and the Houses' record: read 2026-12-19, 2 in the window, 1 on our ground (gap: HCDN dictámenes of the Comisión Bicameral unreadable: fetch failed after 1 attempt(s) for ar-secleg/hcdn-dictamenes-bicameral: https://datos.hcdn.gob.ar/api/3/action/datastore_search_sql?sql=SEL); Boletín Oficial decretos, decisiones administrativas and resoluciones (mirrored from gov docs): read 2026-12-19, 0 in the window, 0 on our ground (gov docs last read 2026-12-19: bo 169 listed, 0 on our ground; cp 6 listed, 0 on our ground).
+- Secondary legislation: Decrees under Ley 26.122: the Comisión Bicameral's dictámenes (HCDN open data) and the Houses' record: read 2026-12-20, 2 in the window, 1 on our ground (gap: HCDN dictámenes of the Comisión Bicameral unreadable: fetch failed after 1 attempt(s) for ar-secleg/hcdn-dictamenes-bicameral: https://datos.hcdn.gob.ar/api/3/action/datastore_search_sql?sql=SEL); Boletín Oficial decretos, decisiones administrativas and resoluciones (mirrored from gov docs): read 2026-12-20, 0 in the window, 0 on our ground (gov docs last read 2026-12-19: bo 169 listed, 0 on our ground; cp 6 listed, 0 on our ground).
 - Big dates are rows the free session judge scored 3 (0 of 0 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - Key questions: none on our ground scored 2 or 3 (or tier 1 while unread) in the last three weeks.
-- Store last read 19 December 2026.
+- Store last read 20 December 2026.
 - Collected: Senate roll calls with every position, the Senate expedientes they name, and the Diputados register of expedientes, read gently (one month a request, a few requests a run) because datos.hcdn.gob.ar turns clients away.
 - Blocked: Diputados roll calls (AR2: to be tried from the Mini).
 - Not yet collected: the full Senate register and committee dictámenes.
@@ -141,7 +143,7 @@ None of the 19 watched item(s) moved in this edition's period.
 - Said in the chamber: 2 report(s) read in the window, 593 speeches in them, 16 on our ground (each speech matched in its own words, never the whole sitting).
 - Questions: 1 batch(es) read in the window, 4 questions in them, 0 on our ground.
 - Petitions and consultations: national public consultations (consultapublica): read 19 December 2026, 3 listed, 0 on our ground (20 consultations on the site, 3 open or just closed).
-- Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 19 December 2026, 1 point(s), 0 on our ground or watched; the agenda reaches 21 December 2026.
+- Week ahead (the Senate's agenda of activities and the Diputados committee agenda): read 20 December 2026, 1 point(s), 0 on our ground or watched; the agenda reaches 21 December 2026.
 - **Left out by the noise filters** (config/edition-noise-ar.yaml, config/edition-mute-ar.yaml; never a watched item): nothing.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

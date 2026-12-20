@@ -1767,3 +1767,466 @@ divisions:
     read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for 65/1151: CitizenGO's position on 'DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DEL ARTÍCULO 3 DE LA LEY DE MIGRACIÓN (EN LO GENERAL Y EN LO PARTICULAR) 10-Abril-2024' needs a human reading. Add a `bill_directions` line or write yea/nay here."
     reasoning: "Area 11 (migration). Direction unclear from the store: nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-13"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sen-61-2664108-2664160"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes; de la Ley General de"
+    dated: "2010-04-29"
+    chamber: "senado"
+    areas: [8]
+    tier: 1
+    result: "A favor 92, En contra 0"
+    lobbies: "A favor: PAN 41, PRI 22, PRD 18, Convergencia 4, PVEM 3, PT 2, Ind. 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona diversas disposiciones del Código Penal Federal; del Código Federal de Pr'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2721461-2722541"
+    status: needs_reading
+    title: "Que expide la Ley sobre Refugiados y Protección Complementaria y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Población."
+    dated: "2010-12-09"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 76, En contra 0"
+    lobbies: "A favor: PAN 37, PRI 17, PRD 11, PT 3, Convergencia 3, Ind. 3, PVEM 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que expide la Ley sobre Refugiados y Protección Complementaria y se reforman, adicionan y derogan diversas disposiciones'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2737775-2738633"
+    status: needs_reading
+    title: "Que expide la Ley de Migración y se reforma, deroga y adiciona diversas disposiciones de la Ley General de Población, del Código Penal Federal, del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizad"
+    dated: "2011-02-22"
+    chamber: "senado"
+    areas: [8, 11]
+    tier: 1
+    result: "A favor 83, En contra 15"
+    lobbies: "A favor: PAN 41, PRI 24, PRD 6, Convergencia 5, PVEM 4, Ind. 3. En contra: PRD 13, PT 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que expide la Ley de Migración y se reforma, deroga y adiciona diversas disposiciones de la Ley General de Población, de'): read the question put, then write yea/nay."
+    reasoning: "Area 8 (religious freedom), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2765084-2766443"
+    status: needs_reading
+    title: "Que adiciona diversas disposiciones a los artículos 5 y 13 de la Ley para Prevenir y Sancionar la Trata de Personas."
+    dated: "2011-04-14"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 67, En contra 0"
+    lobbies: "A favor: PAN 27, PRI 17, PRD 15, PVEM 3, Convergencia 2, PT 1, Panal 1, Ind. 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que adiciona diversas disposiciones a los artículos 5 y 13 de la Ley para Prevenir y Sancionar la Trata de Personas.'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2810897-2811764"
+    status: needs_reading
+    title: "Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de donación de órganos."
+    dated: "2011-10-25"
+    chamber: "senado"
+    areas: [13]
+    tier: 1
+    result: "A favor 87, En contra 0"
+    lobbies: "A favor: PAN 39, PRI 22, PRD 16, MC 3, PVEM 3, Panal 2, PT 1, Ind. 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma y adiciona diversas disposiciones de la Ley General de Salud, en materia de donación de órganos.'): read the question put, then write yea/nay."
+    reasoning: "Area 13 (organ donation). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2829308-2830623"
+    status: needs_reading
+    title: "Que reforma el artículo 112 de la Ley de Migración."
+    dated: "2011-12-08"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 70, En contra 0"
+    lobbies: "A favor: PAN 32, PRI 22, PRD 9, PVEM 4, MC 1, Ind. 1, Panal 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma el artículo 112 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2858897-2859553"
+    status: needs_reading
+    title: "Que modifica la fracción V del artículo 3 de la Ley de Nacionalidad y la fracción IV del artículo 36 de la Ley de Migración."
+    dated: "2012-03-08"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 84, En contra 0"
+    lobbies: "A favor: PAN 41, PRI 22, PRD 12, PVEM 4, PT 3, MC 1, Ind. 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que modifica la fracción V del artículo 3 de la Ley de Nacionalidad y la fracción IV del artículo 36 de la Ley de Migrac'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2858901-2859560"
+    status: needs_reading
+    title: "Que adiciona un segundo párrafo al inciso a) de la fracción I del artículo 20 de la Ley de Nacionalidad."
+    dated: "2012-03-08"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 82, En contra 0"
+    lobbies: "A favor: PAN 39, PRI 22, PRD 12, PVEM 4, PT 3, MC 1, Ind. 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que adiciona un segundo párrafo al inciso a) de la fracción I del artículo 20 de la Ley de Nacionalidad.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2876675-2876738"
+    status: needs_reading
+    title: "Que expide la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos; abroga la Ley para prevenir y sancionar la Trata de Personas; y re"
+    dated: "2012-04-24"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 77, En contra 0"
+    lobbies: "A favor: PAN 33, PRI 19, PRD 14, PVEM 4, MC 3, PT 2, Ind. 1, Panal 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que expide la Ley General para prevenir, sancionar y erradicar los Delitos en materia de Trata de Personas y para la Pro'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-61-2875647-2878280"
+    status: needs_reading
+    title: "Que reforma los artículos 3 y 25 de la Ley de Migración."
+    dated: "2012-04-25"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 75, En contra 0"
+    lobbies: "A favor: PAN 35, PRI 21, PRD 13, MC 3, PVEM 2, PT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma los artículos 3 y 25 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-2974284-2975213"
+    status: needs_reading
+    title: "Que reforma y adiciona el artículo 112 de la Ley de Migración."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 86, En contra 0"
+    lobbies: "A favor: PRI 37, PAN 28, PRD 12, PVEM 4, PT 4, MC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma y adiciona el artículo 112 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-2978898-2979675"
+    status: needs_reading
+    title: "Que reforma y adiciona diversas disposiciones, así como la denominación de la Ley sobre Refugiados y Protección Complementaria; y reforma y adiciona diversos artículos de la Ley de Migración."
+    dated: "2013-04-29"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 100, En contra 0"
+    lobbies: "A favor: PRI 48, PAN 27, PRD 17, PT 4, PVEM 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma y adiciona diversas disposiciones, así como la denominación de la Ley sobre Refugiados y Protección Compleme'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-3035536-3035900"
+    status: needs_reading
+    title: "En relación con el proyecto de adición de un Título Vigésimo Séptimo al Código Penal Federal, denominado -De los delitos cometidos contra la libertad de expresión-."
+    dated: "2013-11-07"
+    chamber: "senado"
+    areas: [7]
+    tier: 1
+    result: "A favor 89, En contra 0"
+    lobbies: "A favor: PRI 39, PAN 26, PRD 14, PVEM 5, PT 4, Panal 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('En relación con el proyecto de adición de un Título Vigésimo Séptimo al Código Penal Federal, denominado -De los delitos'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-3064322-3064719"
+    status: needs_reading
+    title: "Que aprueba el retiro de la reserva expresa al artículo 32 de la Convención sobre el Estatuto de los Refugiados, por lo que se refiere a la aplicación del artículo 33 de la Constitución Política de los Estados Unidos Mexicanos, formulada po"
+    dated: "2014-02-06"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 93, En contra 0"
+    lobbies: "A favor: PRI 42, PAN 28, PRD 16, PVEM 3, PT 3, MC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que aprueba el retiro de la reserva expresa al artículo 32 de la Convención sobre el Estatuto de los Refugiados, por lo '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-3064327-3064724"
+    status: needs_reading
+    title: "Que aprueba el retiro de la reserva expresa al artículo 31 de la Convención sobre el Estatuto de los Apátridas, que se refiere a la aplicación del artículo 33 de la Constitución Política de los Estados Unidos Mexicanos, formulada por el gob"
+    dated: "2014-02-06"
+    chamber: "senado"
+    areas: [7, 11]
+    tier: 1
+    result: "A favor 91, En contra 0"
+    lobbies: "A favor: PRI 41, PAN 28, PRD 15, PVEM 3, PT 3, MC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que aprueba el retiro de la reserva expresa al artículo 31 de la Convención sobre el Estatuto de los Apátridas, que se r'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-3065165-3065661"
+    status: needs_reading
+    title: "Que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos."
+    dated: "2014-02-11"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 106, En contra 0"
+    lobbies: "A favor: PRI 51, PAN 30, PRD 18, PT 4, PVEM 3"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley General para Prevenir, Sancionar y Erradicar '): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-62-3066501-3066656"
+    status: needs_reading
+    title: "Que reforma, adiciona y deroga diversos ordenamientos de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos."
+    dated: "2014-02-12"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 102, En contra 0"
+    lobbies: "A favor: PRI 46, PAN 31, PRD 16, PVEM 4, PT 4, MC 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma, adiciona y deroga diversos ordenamientos de la Ley General para Prevenir, Sancionar y Erradicar los Delitos'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3312040-3313009"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que se reforma la fracción II del Apartado A) del artículo 30 de la Constitución Política de los Estados Unidos Mexicanos, en materia de adquisición por nacimiento de la nacionalidad mexicana."
+    dated: "2015-12-08"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 85, En contra 0"
+    lobbies: "A favor: PRI 36, PAN 24, PRD 14, PVEM 6, PT 4, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que se reforma la fracción II del Apartado A) del artículo 30 de la Constitución Política'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3348732-3349037"
+    status: needs_reading
+    title: "Con proyecto de decreto que adiciona una fracción VI al artículo 48 de la Ley de Migración."
+    dated: "2016-03-16"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 79, En contra 0"
+    lobbies: "A favor: PRI 39, PAN 21, PRD 11, PT 5, PVEM 2, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona una fracción VI al artículo 48 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3348740-3349046"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona los artículos 2 y 28 de la Ley de Migración."
+    dated: "2016-03-16"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 81, En contra 0"
+    lobbies: "A favor: PRI 39, PAN 22, PRD 10, PT 6, PVEM 3, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona los artículos 2 y 28 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3348748-3349067"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma y adiciona los artículos 20, 25, 69 y 107 de la Ley de Migración."
+    dated: "2016-03-16"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 83, En contra 0"
+    lobbies: "A favor: PRI 38, PAN 24, PRD 11, PT 6, PVEM 3, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma y adiciona los artículos 20, 25, 69 y 107 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3355878-3355912"
+    status: needs_reading
+    title: "Con proyecto de decreto que adiciona un tercer párrafo al artículo 11 y se reforma el primer párrafo y la fracción II y se adiciona una fracción IV, recorriéndose en su orden la actual y la subsecuente del artículo 29 de la Ley de Migración"
+    dated: "2016-04-05"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 75, En contra 0"
+    lobbies: "A favor: PRI 40, PAN 21, PRD 5, PVEM 5, PT 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona un tercer párrafo al artículo 11 y se reforma el primer párrafo y la fracción II y '): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3368875-3368919"
+    status: needs_reading
+    title: "Que reforma el párrafo XX del artículo 11 de la Constitución Política de los Estados Unidos Mexicanos, en materia de condición de refugiado y asilo."
+    dated: "2016-04-21"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 85, En contra 0"
+    lobbies: "A favor: PRI 40, PAN 26, PRD 9, PT 4, PVEM 4, Panal 1, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Que reforma el párrafo XX del artículo 11 de la Constitución Política de los Estados Unidos Mexicanos, en materia de con'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3375219-3378099"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que se reforman y adicionan diversas disposiciones a la Ley General de Salud, en materia de reproducción asistida."
+    dated: "2016-04-28"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "A favor 80, En contra 1, Abstain 5"
+    lobbies: "A favor: PRI 35, PAN 19, PRD 18, PVEM 6, Sin Partido 2. En contra: PAN 1. Abstain: PT 4, PAN 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que se reforman y adicionan diversas disposiciones a la Ley General de Salud, en materia '): read the question put, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3420506-3421137"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma el artículo 111 de la Ley de Migración."
+    dated: "2016-10-06"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 84, En contra 0"
+    lobbies: "A favor: PRI 41, PAN 26, PRD 9, PVEM 3, PT 3, Sin Partido 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el artículo 111 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3426316-3426940"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que se reforman el primer párrafo y las fracciones I, II y III del artículo 112 de la Ley de Migración."
+    dated: "2016-10-13"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 86, En contra 0"
+    lobbies: "A favor: PRI 43, PAN 22, PRD 11, PVEM 5, PT 3, Sin Partido 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que se reforman el primer párrafo y las fracciones I, II y III del artículo 112 de la Ley'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3434892-3435559"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delit"
+    dated: "2016-10-27"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "A favor 95, En contra 0, Abstain 2"
+    lobbies: "A favor: PRI 43, PAN 29, PRD 15, PVEM 5, PT 3. Abstain: PT 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma, adiciona y deroga diversas disposiciones de la Ley General para Prevenir, Sancionar'): read the question put, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3518520-3519414"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que se reforma la fracción III del artículo 52 de la Ley de Migración."
+    dated: "2017-04-06"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 80, En contra 0, Abstain 1"
+    lobbies: "A favor: PRI 36, PAN 24, PT 8, PRD 5, PVEM 5, Sin Partido 2. Abstain: PT 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que se reforma la fracción III del artículo 52 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3652901-3652913"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma el Código Penal Federal, en materia de pornografía infantil."
+    dated: "2017-12-14"
+    chamber: "senado"
+    areas: [7, 12]
+    tier: 1
+    result: "A favor 103, En contra 0"
+    lobbies: "A favor: PRI 52, PAN 25, PT 14, PRD 5, PVEM 5, Sin Partido 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma el Código Penal Federal, en materia de pornografía infantil.'): read the question put, then write yea/nay."
+    reasoning: "Area 7 (free speech and civil liberties), 12 (prostitution and trafficking). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3686227-3686608"
+    status: needs_reading
+    title: "Con proyecto de decreto que adiciona un artículo 10 Bis a la Ley General de Salud, en materia de objeción de conciencia."
+    dated: "2018-03-22"
+    chamber: "senado"
+    areas: [1, 8]
+    tier: 1
+    result: "A favor 53, En contra 16, Abstain 1"
+    lobbies: "A favor: PRI 27, PAN 19, PVEM 4, Sin Partido 3. En contra: PT 9, PRD 4, Sin Partido 3. Abstain: Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que adiciona un artículo 10 Bis a la Ley General de Salud, en materia de objeción de conciencia.'): read the question put, then write yea/nay."
+    reasoning: "Area 1 (abortion), 8 (religious freedom). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3699421-3699441"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma la Ley de Migración y la Ley sobre Refugiados, Protección Complementaria y Asilo Político, en materia de infancia migrante."
+    dated: "2018-04-17"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 70, En contra 0"
+    lobbies: "A favor: PRI 30, PAN 19, PT 10, PRD 5, Sin Partido 4, PVEM 2"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma la Ley de Migración y la Ley sobre Refugiados, Protección Complementaria y Asilo Pol'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-63-3709241-3710026"
+    status: needs_reading
+    title: "Con proyecto de decreto que reforma los artículos 3 y 111 de la Ley de Migración."
+    dated: "2018-04-26"
+    chamber: "senado"
+    areas: [11]
+    tier: 1
+    result: "A favor 81, En contra 0"
+    lobbies: "A favor: PRI 30, PAN 24, PT 13, PRD 5, Sin Partido 5, PVEM 4"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto que reforma los artículos 3 y 111 de la Ley de Migración.'): read the question put, then write yea/nay."
+    reasoning: "Area 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-66-4995977-4998490"
+    status: needs_reading
+    title: "Con proyecto de decreto por el que reforma, adiciona y deroga diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia; del Código Nacional d"
+    dated: "2025-12-09"
+    chamber: "senado"
+    areas: [5, 11]
+    tier: 1
+    result: "A favor 107, En contra 0"
+    lobbies: "A favor: Morena 54, PAN 17, PVEM 13, PRI 12, PT 5, MC 5, Sin Partido 1"
+    vote_kind: "other"
+    read_first: "The kind of vote could not be read from its wording ('Con proyecto de decreto por el que reforma, adiciona y deroga diversas disposiciones de la Ley General para la Igualdad '): read the question put, then write yea/nay."
+    reasoning: "Area 5 (sex-based rights), 11 (migration). Nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

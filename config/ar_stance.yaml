@@ -563,3 +563,304 @@ divisions:
     read_first: "The kind of vote could not be read from its wording (': OD 265 - Ley de Promoción Acceso al Empleo Formal para Pers Travestis, Transexuales y TransgENERO'): read the question put, then write yea/nay."
     reasoning: "Area 5 (sex-based rights). Nothing proposed."
     drafted: "tools/country_5ca.py (rules, no AI), 2026-12-06"
+
+  # --- drafted 2026-12-20 by tools/country_5ca.py (rules, no AI) ---
+  - key: "sen-acta-628"
+    status: needs_reading
+    title: "EN GENERAL: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 60, Negativo 2"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 28, UCR - UNIÓN CÍVICA RADICAL 12, NUEVO ENCUENTRO 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, JUSTICIALISTA SAN LUIS 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE DE TODOS 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1. Negativo: JUSTICIALISTA SAN LUIS 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/28-CD-2012, sen/16-S-2011, sen/1026-S-2011, sen/1070-S-2011, sen/1316-S-2011, sen/1442-S-2011, sen/1529-S-2011, sen/1104-S-2012, sen/1436-S-2012, sen/2201-S-2012: CitizenGO's position on 'PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-629"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 61, Negativo 2"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 28, UCR - UNIÓN CÍVICA RADICAL 12, NUEVO ENCUENTRO 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, JUSTICIALISTA SAN LUIS 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE DE TODOS 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1. Negativo: JUSTICIALISTA SAN LUIS 1, FRENTE CÍVICO Y SOCIAL"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-630"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "NEGATIVO; Afirmativo 26, Negativo 37"
+    lobbies: "Afirmativo: UCR - UNIÓN CÍVICA RADICAL 12, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, JUSTICIALISTA SAN LUIS 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1. Negativo: PJ FRENTE PARA LA VICTORIA 28, NUEVO ENCUENTRO 2, PARTIDO JUSTICIALISTA LA PAMPA 2, JUSTICIALISTA SAN LUIS 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, FR"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-631"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 38, Negativo 25"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 28, NUEVO ENCUENTRO 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE DE TODOS 1, ? 1. Negativo: UCR - UNIÓN CÍVICA RADICAL 12, JUSTICIALISTA SAN LUIS 2, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, PRODUCCIÓN Y TRABAJO 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, TRABAJO Y DIGNIDAD 1, GEN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-632"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 51, Negativo 12"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 20, UCR - UNIÓN CÍVICA RADICAL 12, NUEVO ENCUENTRO 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, JUSTICIALISTA SAN LUIS 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, FRENTE DE TODOS 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1. Negativo: PJ FRENTE PARA LA VICTORIA 8, JUSTICIALISTA SAN LUIS 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO POR SANT"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-633"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 60, Negativo 3"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 28, UCR - UNIÓN CÍVICA RADICAL 12, NUEVO ENCUENTRO 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, JUSTICIALISTA SAN LUIS 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE DE TODOS 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1. Negativo: JUSTICIALISTA SAN LUIS 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO Y SOCIAL"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-634"
+    status: needs_reading
+    title: "EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    "on": "PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTENCIALES DE REPRODUCCION MEDICAMENTE ASISTIDA ."
+    dated: "2013-04-24"
+    chamber: "senado"
+    areas: [10]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 37, Negativo 26"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 28, NUEVO ENCUENTRO 2, PARTIDO JUSTICIALISTA LA PAMPA 2, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, FRENTE CÍVICO POR SANTIAGO 1, FRENTE DE TODOS 1, ? 1. Negativo: UCR - UNIÓN CÍVICA RADICAL 12, JUSTICIALISTA SAN LUIS 2, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 2, FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 2, SANTA FE FEDERAL 1, PRODUCCIÓN Y TRABAJO 1, ALIANZA COALICIÓN CÍVICA 1, PROYECTO BUENOS AIRES FEDERAL 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, TRABAJO Y DIGNIDAD 1, GEN 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: PROYECTO DE LEY EN REVISION GARANTIZANDO EL ACCESO INTEGRAL A LOS PROCEDIMIENTOS Y TECNICAS MEDICO ASISTE'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 10 (surrogacy and embryology)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-727"
+    status: needs_reading
+    title: "EN GENERAL: DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVICIOS DE LAS VICTIMAS DE TRATA DE PERSONAS, CON CONOCIMIENTO DE ESA CONDICION."
+    "on": "DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVICIOS DE LAS VICTIMAS DE TRATA DE PERSONAS, CON CONOCIMIENTO D"
+    dated: "2013-09-12"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 40, Negativo 0, Abstain 1"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 26, JUSTICIALISTA SAN LUIS 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, PRODUCCIÓN Y TRABAJO 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, FRENTE CÍVICO POR SANTIAGO 1, NUEVO ENCUENTRO 1, FRENTE DE TODOS 1, TRABAJO Y DIGNIDAD 1, ? 1. Abstain: FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN GENERAL: DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS '): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-728"
+    status: needs_reading
+    title: "EN PARTICULAR: DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVICIOS DE LAS VICTIMAS DE TRATA DE PERSONAS, CON CONOCIMIENTO DE ESA CONDICION."
+    "on": "DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA LAS PERSONAS QUE UTILICEN LOS SERVICIOS DE LAS VICTIMAS DE TRATA DE PERSONAS, CON CONOCIMIENTO D"
+    dated: "2013-09-12"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 33, Negativo 7, Abstain 1"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 26, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, FRENTE CÍVICO POR SANTIAGO 1, NUEVO ENCUENTRO 1, FRENTE DE TODOS 1, ? 1. Negativo: JUSTICIALISTA SAN LUIS 2, JUSTICIALISTA 8 DE OCTUBRE 1, PRODUCCIÓN Y TRABAJO 1, MOVIMIENTO POPULAR NEUQUINO 1, PARTIDO RENOVADOR DE SALTA 1, TRABAJO Y DIGNIDAD 1. Abstain: FRENTE CIVICO DE LA PROVINCIA DE CORDOBA 1"
+    vote_kind: "amendment"
+    read_first: "An amendment, an article or one point ('EN PARTICULAR: DI PERNA: PROYECTO DE LEY INCORPORANDO EL ART. 145 QUATER AL CODIGO PENAL, EN RELACION A LAS PENAS PARA L'): which side is ours depends on its text, which the store does not hold. Read it, then write yea/nay."
+    reasoning: "Area 12 (prostitution and trafficking)."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-711"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA DEL GROOMING, REFERENTE A LA UTILIZACION DE MEDIOS ELECTRONICOS DESTINADOS A EJERCER INFLUENCIA SOBRE UN MENOR PARA QUE REALI"
+    "on": "HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA DEL GROOMING, REFERENTE A LA UTILIZACION DE MEDIOS ELECTRONICOS DESTINADOS A EJERCER INFLUENCIA SOBRE UN MENOR PA"
+    dated: "2013-11-13"
+    chamber: "senado"
+    areas: [6, 7, 12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 42, Negativo 0"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 22, UCR - UNIÓN CÍVICA RADICAL 6, NUEVO ENCUENTRO 2, PARTIDO JUSTICIALISTA LA PAMPA 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, PARTIDO SOCIALISTA 1, PRODUCCIÓN Y TRABAJO 1, MOVIMIENTO POPULAR NEUQUINO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, TRABAJO Y DIGNIDAD 1, GEN 1, ? 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/2174-S-2011: CitizenGO's position on 'HIGONET Y VERNA: PROYECTO DE LEY INCORPORANDO AL CODIGO PENAL EL DELITO DE LA PRACTICA DEL GROOMING, REFERENTE A LA UTILIZACION DE MEDIOS EL' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-722"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO- SOBRE LA LIBERTAD DE EXPRESION DEL TRABAJADOR EN SU AMBITO LABORAL."
+    "on": "PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO- SOBRE LA LIBERTAD DE EXPRESION DEL TRABAJADOR EN SU AMBITO LABORAL."
+    dated: "2013-11-13"
+    chamber: "senado"
+    areas: [7]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 37, Negativo 0"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 21, UCR - UNIÓN CÍVICA RADICAL 6, NUEVO ENCUENTRO 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, FEDERALISMO SANTAFESINO 1, PRODUCCIÓN Y TRABAJO 1, FRENTE CÍVICO POR SANTIAGO 1, TRABAJO Y DIGNIDAD 1, PARTIDO JUSTICIALISTA LA PAMPA 1, GEN 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/43-CD-2012, dip/1123-D-2012: CitizenGO's position on 'PROYECTO DE LEY EN REVISION MODIFICANDO EL ART. 73 DE LA LEY 20.744 -CONTRATO DE TRABAJO- SOBRE LA LIBERTAD DE EXPRESION DEL TRABAJADOR EN S' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 7 (free speech and civil liberties). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-226"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: RIOFRIO Y ABAL MEDINA: PROYECTO DE LEY INCORPORANDO EL ART. 700 BIS AL CODIGO CIVIL Y COMERCIAL DE LA NACION, ESTABLECIENDO LA PRIVACION DE LA RESPONSABILIDAD PARENTAL AL FEMICIDA."
+    "on": "RIOFRIO Y ABAL MEDINA: PROYECTO DE LEY INCORPORANDO EL ART. 700 BIS AL CODIGO CIVIL Y COMERCIAL DE LA NACION, ESTABLECIENDO LA PRIVACION DE LA RESPONSABILIDAD PARENTAL AL FEMICIDA."
+    dated: "2017-05-31"
+    chamber: "senado"
+    areas: [6]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 47, Negativo 0"
+    lobbies: "Afirmativo: PJ FRENTE PARA LA VICTORIA 13, FRENTE DE TODOS 11, UCR - UNIÓN CÍVICA RADICAL 6, FRENTE PRO 4, JUSTICIALISTA 3, FRENTE PARA LA VICTORIA - PJ 2, PRODUCCIÓN Y TRABAJO 1, FRENTE CÍVICO POR SANTIAGO 1, GEN 1, ? 1, MOVIMIENTO POPULAR NEUQUINO 1, RIO - FRENTE PROGRESISTA 1, FRENTE POPULAR 1, MOVIMIENTO POPULAR FUEGUINO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/3685-S-2015: CitizenGO's position on 'RIOFRIO Y ABAL MEDINA: PROYECTO DE LEY INCORPORANDO EL ART. 700 BIS AL CODIGO CIVIL Y COMERCIAL DE LA NACION, ESTABLECIENDO LA PRIVACION DE ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-348"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: MARINO: PROYECTO DE LEY QUE MODIFICA SU SIMILAR 24.193 (TRASPLANTES DE ORGANOS Y MATERIALES ANATOMICOS) RESPECTO DEL PROCESO DE DONACION Y ABLACION DE ORGANOS."
+    "on": "MARINO: PROYECTO DE LEY QUE MODIFICA SU SIMILAR 24.193 (TRASPLANTES DE ORGANOS Y MATERIALES ANATOMICOS) RESPECTO DEL PROCESO DE DONACION Y ABLACION DE ORGANOS."
+    dated: "2018-05-30"
+    chamber: "senado"
+    areas: [10, 13]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 68, Negativo 0"
+    lobbies: "Afirmativo: FRENTE DE TODOS 15, UCR - UNIÓN CÍVICA RADICAL 11, FRENTE PRO 8, JUSTICIALISTA 7, FRENTE NACIONAL Y POPULAR 5, FRENTE PARA LA VICTORIA - PJ 4, MOVIMIENTO POPULAR NEUQUINO 2, UNIDAD FEDERAL 2, SANTA FE FEDERAL 1, PERONISMO REPUBLICANO RIO NEGRO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, JUSTICIALISTA 8 DE OCTUBRE 1, PRODUCCIÓN Y TRABAJO 1, FRENTE CÍVICO POR SANTIAGO 1, PROYECTO SUR-UNEN 1, RIO - FRENTE PROGRESISTA 1, PARES 1, FRENTE POPULAR 1, MOVIMIENTO POPULAR FUEGUINO 1, MISIONES 1, AVANZAR SAN LUIS 1, UNIDAD CIUDADANA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/1002-S-2018, sen/1694-S-2018, sen/453-S-2017, sen/621-S-2017: CitizenGO's position on 'MARINO: PROYECTO DE LEY QUE MODIFICA SU SIMILAR 24.193 (TRASPLANTES DE ORGANOS Y MATERIALES ANATOMICOS) RESPECTO DEL PROCESO DE DONACION Y A' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 10 (surrogacy and embryology), 13 (organ donation). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-361"
+    status: needs_reading
+    title: "EN GENERAL: PROYECTO DE LEY EN REVISION SOBRE REGIMEN DE INTERRUPCION VOLUNTARIA DEL EMBARAZO."
+    "on": "PROYECTO DE LEY EN REVISION SOBRE REGIMEN DE INTERRUPCION VOLUNTARIA DEL EMBARAZO."
+    dated: "2018-08-08"
+    chamber: "senado"
+    areas: [1]
+    tier: 1
+    result: "NEGATIVO; Afirmativo 31, Negativo 38, Abstain 2"
+    lobbies: "Afirmativo: FRENTE DE TODOS 10, JUSTICIALISTA 5, FRENTE PRO 4, FRENTE PARA LA VICTORIA - PJ 3, UCR - UNIÓN CÍVICA RADICAL 3, PERONISMO REPUBLICANO RIO NEGRO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PROYECTO SUR-UNEN 1, MOVIMIENTO POPULAR NEUQUINO 1, RIO - FRENTE PROGRESISTA 1, UNIDAD CIUDADANA 1. Negativo: UCR - UNIÓN CÍVICA RADICAL 9, FRENTE NACIONAL Y POPULAR 6, FRENTE DE TODOS 5, FRENTE PRO 5, FRENTE CÍVICO POR SANTIAGO 2, SANTA FE FEDERAL 1, JUSTICIALISTA 8 DE OCTUBRE 1, PRODUCCIÓN Y TRABAJO 1, FRENTE PARA LA VICTORIA - PJ 1, JUSTICIALISTA 1, PARES 1, FRENTE POPULAR 1, MOVIMIENTO POPULAR"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/22-CD-2018: CitizenGO's position on 'PROYECTO DE LEY EN REVISION SOBRE REGIMEN DE INTERRUPCION VOLUNTARIA DEL EMBARAZO.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-390"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: PINEDO Y SCHIAVONI: PROYECTO DE LEY DE EXTINCION DE DOMINIO DE BIENES VINCULADOS AL NARCOTRAFICO, TERRORISMO, TRATA DE PERSONAS Y DELITOS DE CORRUPCION."
+    "on": "PINEDO Y SCHIAVONI: PROYECTO DE LEY DE EXTINCION DE DOMINIO DE BIENES VINCULADOS AL NARCOTRAFICO, TERRORISMO, TRATA DE PERSONAS Y DELITOS DE CORRUPCION."
+    dated: "2018-08-22"
+    chamber: "senado"
+    areas: [12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 40, Negativo 26"
+    lobbies: "Afirmativo: FRENTE DE TODOS 12, JUSTICIALISTA 7, FRENTE NACIONAL Y POPULAR 6, FRENTE PARA LA VICTORIA - PJ 4, PERONISMO REPUBLICANO RIO NEGRO 1, JUSTICIALISTA 8 DE OCTUBRE 1, FRENTE CÍVICO POR SANTIAGO 1, PROYECTO SUR-UNEN 1, MOVIMIENTO POPULAR NEUQUINO 1, RIO - FRENTE PROGRESISTA 1, PARES 1, FRENTE POPULAR 1, UNIDAD FEDERAL 1, MISIONES 1, UNIDAD CIUDADANA 1. Negativo: UCR - UNIÓN CÍVICA RADICAL 12, FRENTE PRO 9, SANTA FE FEDERAL 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, MOVIMIENTO POPULAR FUEGUINO 1, AVANZAR SAN LUIS 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/31-CD-2016, sen/1824-S-2018, sen/2275-S-2018, sen/2469-S-2018: CitizenGO's position on 'PINEDO Y SCHIAVONI: PROYECTO DE LEY DE EXTINCION DE DOMINIO DE BIENES VINCULADOS AL NARCOTRAFICO, TERRORISMO, TRATA DE PERSONAS Y DELITOS DE' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-406"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: PROYECTO DE LEY EN REVISION SOBRE CAPACITACION OBLIGATORIA EN LA TEMATICA DE GENERO Y VIOLENCIA CONTRA LAS MUJERES, PARA TODAS LAS PERSONAS QUE INTEGRAN LOS TRES PODERES DEL ESTADO - LEY MICAELA -."
+    "on": "PROYECTO DE LEY EN REVISION SOBRE CAPACITACION OBLIGATORIA EN LA TEMATICA DE GENERO Y VIOLENCIA CONTRA LAS MUJERES, PARA TODAS LAS PERSONAS QUE INTEGRAN LOS TRES PODERES DEL ESTADO - LEY MICAELA -."
+    dated: "2018-12-19"
+    chamber: "senado"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 59, Negativo 0"
+    lobbies: "Afirmativo: FRENTE DE TODOS 14, UCR - UNIÓN CÍVICA RADICAL 9, FRENTE PRO 8, JUSTICIALISTA 7, FRENTE PARA LA VICTORIA - PJ 4, FRENTE NACIONAL Y POPULAR 3, FRENTE CÍVICO POR SANTIAGO 2, SANTA FE FEDERAL 1, PERONISMO REPUBLICANO RIO NEGRO 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, PROYECTO SUR-UNEN 1, MOVIMIENTO POPULAR NEUQUINO 1, RIO - FRENTE PROGRESISTA 1, FRENTE POPULAR 1, MISIONES 1, UNIDAD FEDERAL 1, AVANZAR SAN LUIS 1, UNIDAD CIUDADANA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/60-CD-2018: CitizenGO's position on 'PROYECTO DE LEY EN REVISION SOBRE CAPACITACION OBLIGATORIA EN LA TEMATICA DE GENERO Y VIOLENCIA CONTRA LAS MUJERES, PARA TODAS LAS PERSONAS ' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-1116"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: Ley de Educación Nacional modificación sobre el fortalecimiento de la Educación Igualitaria con enfoque de género y prevención de la violencia"
+    "on": "Ley de Educación Nacional modificación sobre el fortalecimiento de la Educación Igualitaria con enfoque de género y prevención de la violencia"
+    dated: "2019-07-17"
+    chamber: "senado"
+    areas: [5, 6]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 40, Negativo 0, Abstain 1"
+    lobbies: "Afirmativo: FRENTE DE TODOS 9, UCR - UNIÓN CÍVICA RADICAL 6, JUSTICIALISTA 5, FRENTE PRO 5, FRENTE NACIONAL Y POPULAR 4, FRENTE CÍVICO POR SANTIAGO 2, MOVIMIENTO POPULAR NEUQUINO 2, JUSTICIALISTA 8 DE OCTUBRE 1, PRODUCCIÓN Y TRABAJO 1, PROYECTO SUR-UNEN 1, FRENTE PARA LA VICTORIA - PJ 1, RIO - FRENTE PROGRESISTA 1, UNIDAD FEDERAL 1, UNIDAD CIUDADANA 1. Abstain: PARES 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/2-S-2018, sen/258-S-2019: CitizenGO's position on 'Ley de Educación Nacional modificación sobre el fortalecimiento de la Educación Igualitaria con enfoque de género y prevención de la violenc' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights), 6 (parental rights and education). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-1205"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: Programa Nacional de Concientización del Grooming o Ciberacoso contra Niñas, Niños y Adolescentes. ("
+    "on": "Programa Nacional de Concientización del Grooming o Ciberacoso contra Niñas, Niños y Adolescentes. ("
+    dated: "2020-09-03"
+    chamber: "senado"
+    areas: [6, 7, 12]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 69, Negativo 0"
+    lobbies: "Afirmativo: FRENTE DE TODOS 15, UCR - UNIÓN CÍVICA RADICAL 14, FRENTE NACIONAL Y POPULAR 10, UNIDAD CIUDADANA 9, FRENTE PRO 8, UNIDAD FEDERAL 3, SANTA FE FEDERAL 1, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, PRODUCCIÓN Y TRABAJO 1, MOVIMIENTO NEUQUINO 1, MISIONES 1, AVANZAR SAN LUIS 1, ? 1, JUNTOS SOMOS RÍO NEGRO 1, SIN ESPECIFICAR 1, HAY FUTURO ARGENTINA 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/398-S-2020, sen/1046-S-2020, sen/1394-S-2020, sen/977-S-2019, sen/1369-S-2020: CitizenGO's position on 'Programa Nacional de Concientización del Grooming o Ciberacoso contra Niñas, Niños y Adolescentes. (' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 6 (parental rights and education), 7 (free speech and civil liberties), 12 (prostitution and trafficking). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-1260"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: Interrupción voluntaria del embarazo."
+    "on": "Interrupción voluntaria del embarazo."
+    dated: "2020-12-29"
+    chamber: "senado"
+    areas: [1]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 38, Negativo 29, Abstain 1"
+    lobbies: "Afirmativo: FRENTE DE TODOS 12, UNIDAD CIUDADANA 9, UCR - UNIÓN CÍVICA RADICAL 5, FRENTE PRO 5, UNIDAD FEDERAL 2, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, FRENTE NACIONAL Y POPULAR 1, MOVIMIENTO NEUQUINO 1, ? 1, JUNTOS SOMOS RÍO NEGRO 1. Negativo: UCR - UNIÓN CÍVICA RADICAL 9, FRENTE NACIONAL Y POPULAR 8, FRENTE DE TODOS 3, FRENTE PRO 3, SANTA FE FEDERAL 1, CAMBIO FEDERAL 1, PRODUCCIÓN Y TRABAJO 1, MISIONES 1, AVANZAR SAN LUIS 1, SIN ESPECIFICAR 1. Abstain: UNIDAD FEDERAL 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/53-CD-2020, dip/11-PE-2020: CitizenGO's position on 'Interrupción voluntaria del embarazo.' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 1 (abortion). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"
+
+  - key: "sen-acta-1304"
+    status: needs_reading
+    title: "EN GENERAL Y EN PARTICULAR: Ley de promoción del acceso al empleo formal para personas travestis, transexuales y transgénero \"Diana Sacayán-Lohana Berkins\"."
+    "on": "Ley de promoción del acceso al empleo formal para personas travestis, transexuales y transgénero \"Diana Sacayán-Lohana Berkins\"."
+    dated: "2021-06-24"
+    chamber: "senado"
+    areas: [5]
+    tier: 1
+    result: "AFIRMATIVO; Afirmativo 55, Negativo 1, Abstain 6"
+    lobbies: "Afirmativo: FRENTE DE TODOS 13, FRENTE NACIONAL Y POPULAR 11, UCR - UNIÓN CÍVICA RADICAL 10, UNIDAD CIUDADANA 9, FRENTE PRO 3, UNIDAD FEDERAL 2, FRENTE CÍVICO Y SOCIAL DE CATAMARCA 1, MOVIMIENTO NEUQUINO 1, MISIONES 1, AVANZAR SAN LUIS 1, ? 1, JUNTOS SOMOS RÍO NEGRO 1, SIN ESPECIFICAR 1. Negativo: FRENTE PRO 1. Abstain: UCR - UNIÓN CÍVICA RADICAL 3, FRENTE PRO 2, PRODUCCIÓN Y TRABAJO 1"
+    vote_kind: "final"
+    read_first: "A vote on the whole text or the motion itself, but no bill direction is on file for sen/14-CD-2021, dip/4032-D-2019: CitizenGO's position on 'Ley de promoción del acceso al empleo formal para personas travestis, transexuales y transgénero \"Diana Sacayán-Lohana Berkins\".' needs a human reading. Add a `bill_directions` line or write yea/nay here."
+    reasoning: "Area 5 (sex-based rights). Direction unclear from the store: nothing proposed."
+    drafted: "tools/country_5ca.py (rules, no AI), 2026-12-20"

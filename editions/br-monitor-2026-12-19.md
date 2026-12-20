@@ -20,11 +20,9 @@ _Câmara dos Deputados and Senado Federal. Edition 13, covering 13 December 2026
 
 | Date | Where | Question | Asked / why it matters |
 |---|---|---|---|
-| Mon 21 Sep | CÂMARA | [RIC 2649/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646841), Adriana Ventura and 1 other(s) (NOVO): *Requer informações ao Ministro de Estado da Fazenda, Sr. Dario Carnevalli Durigan, em complemento ao RIC nº 1776/2026* | to Ministro de Estado da Fazenda; answered 14 Dec by Ministério da Fazenda: “Dario Carnevalli Durigan, em complemento ao RIC nº 1776/2026, sobre o cronograma de divulgação dos processos administrati vos de autorização de empresas de apostas de quota fixa, o comprovante de pagamento das outorgas, a ex istência de...” |
 | Thu 17 Sep | CÂMARA | [RIC 2634/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646568), Adriana Ventura and 1 other(s) (NOVO): *Requer informações complementares ao Ministro de Estado Chefe do Gabinete de Segurança Institucional da Presidência da República* | to Ministro de Estado Chefe do Gabinete de Segurança Institucional da Presidência da República; answered 11 Dec by Gabinete de Segurança Institucional da Presidência da República: “Ao Senhor Carlos Veras Deputado Federal - Primeiro-Secretário Assunto: Resposta RIC nº 2634 1. Expediente versando sobre resposta ao Requerimento de Informação Complementar nº 2634, da Sra Adriana Ventura e outros, sobre a cadeia de...” |
-| Wed 9 Sep | CÂMARA | [RIC 2590/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646287), Gustavo Gayer (PL): *Solicita informações ao Senhor Ministro de Estado da Justiça e Segurança Pública, acerca do crescimento dos pedidos de refúgio formulados por cidadãos cubanos* | to Ministro de Estado da Justiça e Segurança Pública; answered 11 Dec by Ministério da Justiça e Segurança Pública: “4. Para consultar os dados requeridos de: a) Solicitações de reconhecimento da condição de refugiado apresentadas por nacionais cubanos no Brasil (2023-2026) ou outro recorte temporal.” |
-| Fri 4 Sep | CÂMARA | [RIC 2564/2026, RIC 2565/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645991), Gustavo Gayer (PL): *Solicita informações ao Sr. Ministro da Fazenda, acerca dos procedimentos de análise de idoneidade, indeferimento*; *Solicita informações ao Senhor Ministro de Estado da Justiça e Segurança Pública* | to Ministro da Fazenda; answered 14 Dec by Ministério da Fazenda: “Ministro d a Fazenda, acerca dos procedimentos de análise de ido neidade, indeferimento, revisão e posterior autoriz ação de empresas operadoras de apostas de quota fixa que , segundo documentos administrativos divulgados pel a própria...” |
-| Wed 26 Aug | CÂMARA | [RIC 2508/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644667), Dr. Frederico (PL): *Requer informações atualizadas ao Exmo. Sr. Ministro de Estado da Fazenda sobre os resultados alcançados pela Secretaria de Prêmios e Apostas na regulação* | to Ministro de Estado da Fazenda; answered 14 Dec by Ministério da Fazenda: “Ministro de Estado da Fazenda sobre os re sultados alcançados pela Secretaria de Prêmios e Apostas (SPA) na regulação, na fiscalização e na garantia da integridade do mercado de apostas de quota fixa e de jogos on-line, em complemento...” |
+| Wed 9 Sep | CÂMARA | [RIC 2590/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646287), Gustavo Gayer (PL): *Solicita informações ao Senhor Ministro de Estado da Justiça e Segurança Pública, acerca do crescimento dos pedidos de refúgio formulados por cidadãos cubanos* | Gustavo Gayer of the PL asked the justice and public security minister for information on the rise in refugee applications by Cuban citizens; no answer is recorded. The request is filed under prostitution and trafficking, but the record gives no detail on how the two connect. |
+| Fri 4 Sep | CÂMARA | [RIC 2565/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645992), Gustavo Gayer (PL): *Solicita informações ao Senhor Ministro de Estado da Justiça e Segurança Pública* | to Ministro de Estado da Justiça e Segurança Pública; answered 11 Dec by Ministério da Justiça e Segurança Pública: “Referência: OFÍCIO Nº 571/2026/ASSESSORIA-SAL/GAB-S AL/SAL/MJ - Processo SEI-MJSP nº 08027.001416/2026-04 Senhora Assessora, 1. Em atenção ao Ofício em referência, relativo ao Requerimento de Informação Parlamentar - RIC nº 2565/2026...” |
 | Wed 5 Aug | CÂMARA | [RIC 2311/2026](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642007), Capitão Alberto Neto (PL): *Requer do Excelentíssimo Ministro da Justiça e Segurança Pública, informações sobre os dados* | to Ministro da Justiça e Segurança Pública; answered 11 Dec by Ministério da Justiça e Segurança Pública: “7. Qual o orçamento destinado, em 2025 e 2026, às açõ es de enfrentamento ao tráﬁco de pessoas e contraban do de migrantes, e qual o percentual efetivamente executado? (grifo nosso) 2. Nesse contexto, e de acordo com as competências...” |
 
 ## Petitions
@@ -57,18 +55,15 @@ _Câmara dos Deputados and Senado Federal. Edition 13, covering 13 December 2026
 
 *13 more entries, no change: [the full table on the site](https://parliamentary-monitor.vercel.app/br/bills.html).*
 
-> **How to read this edition.** Items come from the Brazil store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-br.yaml. The AI judge is off (X16): nothing has been read for relevance by a model, items are ordered by tier (watched and tier 1 first), and a tier-2 match can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Positions are stored for every nominal vote, with each member's party at the vote; most decisions in both houses are symbolic votes, which record no position and are not in the store. A Senate secret ballot records only who voted. A renumbered bill shows both numbers. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-br.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
+> **How to read this edition.** Items come from the Brazil store, classified by taxonomy-pt v0.2 (approved without a native read, X4) and config/watchlist-br.yaml. 4 item(s) here were read for relevance by the free session judge (Claude Code on the Mac Mini, on the plan allowance; the paid API judge stays off, X16): each shows its score [0-3] and why-line, an unwatched item it scored 0 is left out (counted under Coverage), and the scores order the items. The rest are ordered by tier (watched and tier 1 first), and a tier-2 match among them can still be noise. Titles are the source's own Portuguese, verbatim; the English around them is ours. Tallies, results and splits are the record; whether a vote helped or hurt is a human call and is never made here. Positions are stored for every nominal vote, with each member's party at the vote; most decisions in both houses are symbolic votes, which record no position and are not in the store. A Senate secret ballot records only who voted. A renumbered bill shows both numbers. Migration is matched and stored but not shown. Procedural votes, the patterns in config/edition-noise-br.yaml and Chris's mutes are left out (counted under Coverage); a watched item never is.
 
 ### In brief
 
-**8 item(s) on our ground**: 1 recorded vote, 4 questions, 3 debates; none watched.
+**8 item(s) on our ground**: 1 recorded vote, 3 court rulings, 1 question, 3 debates; none watched.
 
 Leading:
 - Debate: *PL 896/2023: Altera a Lei nº 7.716, de 5 de janeiro de 1989, para incluir os crimes praticados em razão de misoginia.* (abortion, sex-based rights, free speech and civil liberties, religious freedom)
-- Debate: *Breves Comunicações, sessão 209.2026* (free speech and civil liberties)
-- Question: *Requer informações ao Ministro de Estado da Fazenda, Sr. Dario Carnevalli Durigan, em complemento ao RIC nº 1776/2026,…* (gambling and betting)
-- Question: *Solicita informações ao Sr. Ministro da Fazenda, acerca dos procedimentos de análise de idoneidade, indeferimento, revi…* (gambling and betting)
-- Question: *Requer informações atualizadas ao Exmo. Sr. Ministro de Estado da Fazenda sobre os resultados alcançados pela Secretari…* (gambling and betting)
+- Court ruling: *Rcl 101363 AgR: Ag.Reg. Na Reclamação* (free speech and civil liberties)
 
 ### Recorded votes
 
@@ -81,23 +76,27 @@ Leading:
   81 member positions stored. Against their group's majority: Carlos Fávaro (PSD), Jader Barbalho (MDB), Leany Lemos (PSB), Otto Alencar (PSD), Paulo Paim (PT), Zenaide Maia (PSD).
   [Source](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921)
 
+### Court rulings
+
+- **Court ruling** · br:stf:sjur581960 · 16 Dec · free speech and civil liberties · tier 1
+  *Rcl 101363 AgR: Ag.Reg. Na Reclamação*
+  Ruling of the Supremo Tribunal Federal, case Rcl 101363 AgR, Segunda Turma.
+  _Judge 2/3: The STF Second Panel unanimously rejected an internal appeal in Rcl 101363, holding that a procedural defect caused no prejudice. The challenged act ordered removal of online content._
+  Decision as the court words it: “A Turma, por unanimidade, negou provimento ao agravo regimental, nos termos do voto do Relator, Ministro Gilmar Mendes'. 'Falou, pelo agravante, o Dr. Ricardo Ferreira Valente Filho. Segunda Turma, Sessão Virtual de 4.12.2026 a 15.12.2026.”
+  [Source](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803796196)
+- **Court ruling** · br:stf:repercussao-geral15968 · 15 Dec · sex-based rights · tier 2
+  *RE 1632856 RG: Repercussão Geral No Recurso Extraordinário*
+  Ruling of the Supremo Tribunal Federal, case RE 1632856 RG, Tribunal Pleno.
+  Decision as the court words it: “Decisão: O Tribunal, por unanimidade, reputou constitucional a questão. O Tribunal, por unanimidade, reconheceu a existência de repercussão geral da questão constitucional suscitada. No mérito, o Tribunal, por unanimidade, reafirmou a jurisprudência dominante sobre a matéria.”
+  [Source](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803802439)
+- **Court ruling** · br:stf:repercussao-geral15969 · 15 Dec · sex-based rights · tier 2
+  *ARE 1601941 RG: Repercussão Geral No Recurso Extraordinário Com Agravo*
+  Ruling of the Supremo Tribunal Federal, case ARE 1601941 RG, Tribunal Pleno.
+  Decision as the court words it: “Decisão: O Tribunal, por unanimidade, reputou constitucional a questão. O Tribunal, por unanimidade, reconheceu a existência de repercussão geral da questão constitucional suscitada. No mérito, o Tribunal, por unanimidade, reafirmou a jurisprudência dominante sobre a matéria.”
+  [Source](https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=803802418)
+
 ### Questions
 
-- **Question** · RIC 2649/2026 · 21 Sep · gambling and betting · tier 1
-  *Requer informações ao Ministro de Estado da Fazenda, Sr. Dario Carnevalli Durigan, em complemento ao RIC nº 1776/2026, sobre o cronograma de divulgação dos processos administrativos de autorização de empresas de apostas de quota fixa, o comprovante de pagamento das outorgas, a existência de investigação por lavagem de dinheiro contra empresas autorizadas e a situação cadastral da empresa DEFY LTD…*
-  Request for information from Adriana Ventura and 1 other(s) (NOVO) to Ministro de Estado da Fazenda.
-  Answered on 14 Dec by Ministério da Fazenda: “Dario Carnevalli Durigan, em complemento ao RIC nº 1776/2026, sobre o cronograma de divulgação dos processos administrati vos de autorização de empresas de apostas de quota fixa, o comprovante de pagamento das outorgas, a ex istência de...”
-  [Source](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646841)
-- **Question** · RIC 2564/2026 · 4 Sep · gambling and betting · tier 1
-  *Solicita informações ao Sr. Ministro da Fazenda, acerca dos procedimentos de análise de idoneidade, indeferimento, revisão e posterior autorização de empresas operadoras de apostas de quota fixa que, segundo documentos administrativos divulgados pela própria Secretaria de Prêmios e Apostas, haviam sido objeto de alertas ou informações encaminhadas pela Polícia Federal.*
-  Request for information from Gustavo Gayer (PL) to Ministro da Fazenda.
-  Answered on 14 Dec by Ministério da Fazenda: “Ministro d a Fazenda, acerca dos procedimentos de análise de ido neidade, indeferimento, revisão e posterior autoriz ação de empresas operadoras de apostas de quota fixa que , segundo documentos administrativos divulgados pel a própria...”
-  [Source](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645991)
-- **Question** · RIC 2508/2026 · 26 Aug · gambling and betting · tier 1
-  *Requer informações atualizadas ao Exmo. Sr. Ministro de Estado da Fazenda sobre os resultados alcançados pela Secretaria de Prêmios e Apostas (SPA) na regulação, na fiscalização e na garantia da integridade do mercado de apostas de quota fixa e de jogos on-line, em complemento às informações prestadas em resposta ao Requerimento de Informação n.º 8.163, de 2025.*
-  Request for information from Dr. Frederico (PL) to Ministro de Estado da Fazenda.
-  Answered on 14 Dec by Ministério da Fazenda: “Ministro de Estado da Fazenda sobre os re sultados alcançados pela Secretaria de Prêmios e Apostas (SPA) na regulação, na fiscalização e na garantia da integridade do mercado de apostas de quota fixa e de jogos on-line, em complemento...”
-  [Source](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644667)
 - **Question** · RIC 3255/2026 · 15 Dec · sex-based rights · tier 2
   *Solicita informações ao Ministro de Estado da Agricultura e Pecuária acerca da criação de comitê permanente para promover a “equidade de gênero” no agronegócio e executar o Plano Nacional de Mulheres do Agro.*
   Request for information from Nikolas Ferreira (PL) to Ministro de Estado da Agricultura e Pecuária.
@@ -109,23 +108,26 @@ Leading:
 - **Debate** · debate-865c788d2ffd · 15 Dec · abortion, sex-based rights, free speech and civil liberties, religious freedom · tier 1
   *PL 896/2023: Altera a Lei nº 7.716, de 5 de janeiro de 1989, para incluir os crimes praticados em razão de misoginia.*
   7 speeches on our ground (Câmara dos Deputados) on 14 Dec, 15 Dec, each matched in its own words: Clarissa Tércio, Luiz Gastão, Tarcísio Motta, Sargento Fahur, Dandara, Dr. Jaziel.
-  Clarissa Tércio (PP) (14 Dec): “Então, minha gente, atenção: esse projeto fere a nossa liberdade religiosa, fere a nossa liberdade de expressão. Muito cuidado, olhos abertos!”
-  Luiz Gastão (PSD) (14 Dec): “Como Frente Parlamentar Católica, nós estamos solicitando a retirada deste projeto da pauta de hoje para que possamos discutir um texto que proteja a mulher e, acima de tudo, garanta a liberdade católica, a liberdade de expressão e de manifestação.”
-  Tarcísio Motta (PSOL) (14 Dec): “...semana, o orgulho que tenho da Presidenta Erika Hilton, que exerce a Presidência daquela Comissão, assim como já a exerceu a minha companheira Deputada Célia Xakriabá. Historicamente, é do PSOL a primeira mulher trans que preside a Comissão da Mulher.”
-  Sargento Fahur (PL) (14 Dec): “...pensam igual a ele - e está certo. Eu vou contratar uma pessoa que pensa de forma diferente, para ficar me infernizando o dia inteiro no meu gabinete, dizendo que bandido é vítima da sociedade, que droga é legal, que aborto é direito, isso e aquilo?”
-  Dandara (PT) (15 Dec): “Até quando as mulheres brasileiras terão que esperar? Nós já temos em nosso País o racismo como crime, a LGBTfobia como crime, mas a misoginia, que é o ódio contra a mulher, ainda não está criminalizada.”
+  _Judge 3/3: The misogyny bill drew Catholic and religious freedom objections on 14 and 15 December, with a request to pull it from the agenda. Mobilise against any text that restricts religious and speech freedom._
+  Clarissa Tércio (PP) (14 Dec): Clarissa Tércio argued that the misogyny bill is vague and subjective, leaving religious freedom and free expression to interpretation, with penalties of up to five years in prison (“Então, minha gente, atenção: esse projeto fere a nossa liberdade religiosa, fere a nossa liberdade de expressão. Muito…”)
+  Luiz Gastão (PSD) (14 Dec): Luiz Gastão, president of the Catholic Parliamentary Front, asked for the misogyny bill to be withdrawn from the agenda, arguing that priests advising women with Christian doctrine could be criminalised (“Como Frente Parlamentar Católica, nós estamos solicitando a retirada deste projeto da pauta de hoje para que possamos d…”)
+  Tarcísio Motta (PSOL) (14 Dec): Tarcísio Motta argued that those who tried to block Erika Hilton from chairing the women's committee acted with misogyny, noting that she is the first trans woman to chair it (“...semana, o orgulho que tenho da Presidenta Erika Hilton, que exerce a Presidência daquela Comissão, assim como já a e…”)
+  Sargento Fahur (PL) (14 Dec): Sargento Fahur argued that freedom of expression has suffered, blaming Federal Supreme Court excesses for deputies being prosecuted over speeches and one deputy's three-month suspension (“...pensam igual a ele - e está certo. Eu vou contratar uma pessoa que pensa de forma diferente, para ficar me inferniza…”)
+  Dandara (PT) (15 Dec): Dandara argued that misogyny must be made a crime, because hatred of women underlies domestic violence and femicide, and freedom of expression does not extend to discrimination (“Até quando as mulheres brasileiras terão que esperar? Nós já temos em nosso País o racismo como crime, a LGBTfobia como…”)
   Dr. Jaziel (PL) (15 Dec): “...explicar o que é isso. Se um pastor ou um padre vai orientar uma mulher sobre aborto, se um pastor ou um padre está na igreja explicando a Palavra, e se houver mulheres na plateia, uma delas pode dizer: "Eu fui agredida". É uma violência...”
   And 1 more speech(es) on our ground in this debate, in the store.
   [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=210.2026&nuQuarto=5664718&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=15/12/2026)
 - **Debate** · debate-ae17341fbf69 · 15 Dec · religious freedom · tier 1
   *Breves Comunicações, sessão 210.2026*
   1 speech on our ground (Câmara dos Deputados), each matched in its own words: Julio Cesar Ribeiro.
-  Julio Cesar Ribeiro (REPUBLICANOS): “...buscou aperfeiçoar o texto, inclusive acrescentando uma garantia expressa à liberdade religiosa. Contudo, entendo que essa alteração ainda não resolve a insegurança jurídica presente na proposta. Como cristão e defensor das liberdades...”
+  _Judge 2/3: A deputy says the added religious freedom guarantee does not cure the bill's legal uncertainty. Identify the bill and track the opposition it signals._
+  Julio Cesar Ribeiro (REPUBLICANOS): Julio Cesar Ribeiro argued against the misogyny bill, saying its subjective terms, such as 'degrading hostility to women', could lead to prison for opinions, while condemning violence against women (“...buscou aperfeiçoar o texto, inclusive acrescentando uma garantia expressa à liberdade religiosa. Contudo, entendo qu…”)
   [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=210.2026&nuQuarto=5668641&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=15/12/2026)
 - **Debate** · debate-f11b8f1ce945 · 14 Dec · free speech and civil liberties · tier 1
   *Breves Comunicações, sessão 209.2026*
   1 speech on our ground (Câmara dos Deputados), each matched in its own words: Sargento Fahur.
-  Sargento Fahur (PL): “...Lima: "Não tragam as brigas de Brasília para o Paraná" . As brigas de Brasília são as brigas do Brasil e atingem também o Paraná. A liberdade de expressão do povo paranaense e do povo brasileiro não está à venda. Censura, não; liberdade de expressão!”
+  _Judge 1/3: A single floor speech on free speech and censorship, tied to a Brasília-Paraná political row with no bill attached, so note only._
+  Sargento Fahur (PL): Sargento Fahur argued that the problem with AI regulation is how it is carried out and by whom, and called a Paraná police rule on officers' social media use censorship (“...Lima: "Não tragam as brigas de Brasília para o Paraná" . As brigas de Brasília são as brigas do Brasil e atingem tam…”)
   [Source](https://www.camara.leg.br/internet/sitaqweb/TextoHTML.asp?etapa=5&nuSessao=209.2026&nuQuarto=5661247&nuOrador=1&nuInsercao=1&sgFaseSessao=BC&Data=14/12/2026)
 
 ### State assemblies
@@ -219,7 +221,7 @@ Leading:
   Projeto de Lei Ordinária in the ALEAM (Amazonas) from Rozenha. Status: “Proposição autuada e cumprindo prazo de pauta”.
   [Source](https://sapl.al.am.leg.br/materia/185415)
 
-_Read cleanly (14 of 27, last 19 December 2026): ALEAC, ALE-AL, ALEAM, ALECE, ALEGO (adopted laws only), ALEPA, ALEPE, ALEPI, ALEP (adopted laws only), ALEP (bills via open data, unencrypted), ALRN, ALERO, ALESC, ALETO. Read with gaps: ALMG (<urlopen error timed out>; ALMG: time budget reached in the PLC list; ALMG: tim…), ALPB (more than 300 bills updated since 2026-12-16; the rest next run). Tried, not read this run: ALEMA (<urlopen error timed out>), ALERJ (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate…), ALE-RR (Forbidden), ALESP (proposituras: HTTP Error 503: Service Unavailable). Not read: ALRS (no answer from outside Brazil); CLDF (no answer from outside Brazil); ALES (no answer from outside Brazil); ALMT (its SAPL holds nothing recent; bill report answers GitHub only); ALEMS (bill search behind a proof-of-work captcha); ALAP (no answer from outside Brazil); ALESE (no list of bills found); ALBA (own list stale since July 2025; laws portal disallowed by robots.txt) ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/brazil-regions-scope.md)). Left out by the noise filters: 4 excluded titles._
+_Read cleanly (14 of 27, last 20 December 2026): ALEAC, ALE-AL, ALEAM, ALECE, ALEGO (adopted laws only), ALEPA, ALPB, ALEPE, ALEPI, ALEP (adopted laws only), ALEP (bills via open data, unencrypted), ALRN, ALESC, ALETO. Tried, not read this run: ALEMA (no answer to 2 request(s) in a row (<urlopen error timed ou…), ALMG (no answer to 2 request(s) in a row (<urlopen error timed ou…), ALERJ (no answer to 2 request(s) in a row (<urlopen error [SSL: CE…), ALERO (Service Temporarily Unavailable), ALE-RR (Forbidden), ALESP (proposituras: HTTP Error 503: Service Unavailable). Not read: ALRS (no answer from outside Brazil); CLDF (no answer from outside Brazil); ALES (no answer from outside Brazil); ALMT (its SAPL holds nothing recent; bill report answers GitHub only); ALEMS (bill search behind a proof-of-work captcha); ALAP (no answer from outside Brazil); ALESE (no list of bills found); ALBA (own list stale since July 2025; laws portal disallowed by robots.txt) ([scope](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/brazil-regions-scope.md)). Left out by the noise filters: 4 excluded titles._
 
 ### Watchlist
 
@@ -229,9 +231,9 @@ None of the 13 watched item(s) moved in this edition's period.
 
 - Countdown: the tables read the latest agenda run (country_agenda), 1 row(s) on our ground or watched to Sun 21 Feb; the collector reads 63 days ahead where the source publishes that far.
 - Government publications (gov_docs): nothing on our ground in the window.
-- Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-12-19, 1 in the window, 1 on our ground.
-- Big dates are rows the free session judge scored 3 (0 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- Store last read 19 December 2026.
+- Secondary legislation: Federal decrees from the Senado's legislation open data (mirrored from gov docs): read 2026-12-20, 1 in the window, 1 on our ground.
+- Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
+- Store last read 20 December 2026.
 - Collected: every nominal vote of both houses with positions, the Câmara leaders' orientations, and the proposições those votes name (tools/br_rollcalls.py, phase 1).
 - Not yet collected: the bill register (phase 2), so a bill filed but never voted is not seen; tramitação steps (phase 3).
 - State assemblies: the readable Assembleias (São Paulo, Minas Gerais, Rio de Janeiro and the SAPL houses) in their own section below; the coverage line under it names the ones not read and why.
@@ -240,7 +242,7 @@ None of the 13 watched item(s) moved in this edition's period.
 - Said in the chamber: 2 report(s) read in the window, 298 speeches in them, 8 on our ground (each speech matched in its own words, never the whole sitting).
 - Questions: 3 batch(es) read in the window, 418 questions in them, 5 on our ground.
 - Petitions and consultations: e-Cidadania public vote on bills (Senate): read 19 December 2026, 300 listed, 17 on our ground (the 300 most-voted bills); e-Cidadania ideas (Senate): read 19 December 2026, 0 listed, 0 on our ground (the 0 best-supported open ideas).
-- Week ahead (the Câmara's eventos and pauta, the Senado's plenary agenda): read 19 December 2026, 22 point(s), 1 on our ground or watched; the agenda reaches 21 December 2026; next sitting 21 December 2026.
-- **Left out by the noise filters** (config/edition-noise-br.yaml, config/edition-mute-br.yaml; never a watched item): 2 votes on excluded bills only.
+- Week ahead (the Câmara's eventos and pauta, the Senado's plenary agenda): read 20 December 2026, 22 point(s), 1 on our ground or watched; the agenda reaches 21 December 2026; next sitting 21 December 2026.
+- **Left out by the noise filters** (config/edition-noise-br.yaml, config/edition-mute-br.yaml; never a watched item): 3 items the judge scored 0, 2 votes on excluded bills only.
 - Decisions: [docs/country-decisions-2026-10-10.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/country-decisions-2026-10-10.md).
 

@@ -6,7 +6,7 @@ Drafted by `tools/country_5ca.py` (src/country5ca.py) from the store's watched a
 
 **How to sign.** Tick `[x]` on each reading you accept as drafted, then run `python3 tools/country_5ca.py --cc cl --sign-from-doc --by NAME` (it sets `status: confirmed` with `confirmed_by` and `confirmed_on` in `config/cl_stance.yaml`). To change a value, edit the stance file first. A reading that needs reading has no box: write `yea:`/`nay:` in the stance file, set `status: draft`, then confirm it.
 
-Counts: 1 proposed, 2 procedural (evidence only), 109 need reading, 0 confirmed (0 automatically). 120 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
+Counts: 1 proposed, 2 procedural (evidence only), 114 need reading, 0 confirmed (0 automatically). 120 more are collated only (an area excluded from the 5CA, e.g. migration): they place nobody and need no one.
 
 ## Proposed readings
 
@@ -65,6 +65,16 @@ Counts: 1 proposed, 2 procedural (evidence only), 109 need reading, 0 confirmed 
   - Meaning: **Afirmativo** = a Yes vote added a budget note stopping the Health Ministry from funding puberty blockers or cross-sex hormones for minors with gender dysphoria, in the 2025 Budget Law; **En contra** = a No vote opposed adding the budget note stopping the Health Ministry from funding puberty blockers or cross-sex hormones for minors with gender dysphoria. _(read by the free session judge)_
 - `camara-41979` 2024-07-24 Proyecto de Resolución N° 1167 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1167'): read the question put, then write yea/nay.
   - Meaning: **Afirmativo** = yes voted to approve Chamber resolution No. 1167; the record does not describe its subject; **En contra** = no voted against approving Chamber resolution No. 1167. _(read by the free session judge)_
+- `camara-38811` 2024-05-07 Proyecto de Resolución N° 1073 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1073'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1073”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camara-33566` 2024-03-19 Proyecto de Resolución N° 1027 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 1027'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 1027”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camara-27554` 2024-03-05 Proyecto de Resolución N° 992 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 992'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 992”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camara-24919` 2024-01-17 Proyecto de Resolución N° 989 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 989'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 989”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
+- `camara-32875` 2024-01-09 Proyecto de Resolución N° 939 [other]: The kind of vote could not be read from its wording ('Proyecto de Resolución N° 939'): read the question put, then write yea/nay.
+  - Meaning: **Afirmativo** = to adopt the resolution or decision “Proyecto de Resolución N° 939”; **En contra** = against adopting it. _(by rule, from the vote's wording and the bill)_
 - `senado-v9068` 2023-03-22 Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación cient [other]: The kind of vote could not be read from its wording ('Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en e'): read the question put, then write yea/nay.
 - `camara-28746` 2022-10-24 Boletín N° 14440-07 Observaciones de S.E. el Presidente de la República al proyecto de ley, originado en mensa [other]: The kind of vote could not be read from its wording ('Boletín N° 14440-07 Observaciones de S.E. el Presidente de la República al proyecto de ley, originado en mensaje, que “I'): read the question put, then write yea/nay.
   - Meaning: **Afirmativo** = a Yes vote approved the President's suggested changes to the bill adding Penal Code offences on pimping, commercial sexual exploitation and child pornography; **En contra** = a No vote opposed the President's suggested changes to the bill adding Penal Code offences on pimping, commercial sexual exploitation and child pornography. _(read by the free session judge)_

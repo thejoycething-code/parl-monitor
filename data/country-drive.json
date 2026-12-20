@@ -14,6 +14,13 @@
    "sha": "3ef5b1d62e7e2448",
    "title": "2026-10 AT Brief DRAFT: Verschärfung des Schutzes vor Zwangsverschleierung und Anpassung des Anti-Gesichtsverhüllungsgesetzes nach internationalem Vorbild (FPÖ)"
   },
+  "eu-2027-eu-justice-scoreboard": {
+   "cc": "eu",
+   "id": "1cSLNAdBAhY91gTGxmRBJMIazjr0mNwcLPdfBMm4dfv4",
+   "month": "2026-12",
+   "sha": "d254c9a6bfb57bdb",
+   "title": "2026-12 EU Brief DRAFT: 2027 EU Justice Scoreboard"
+  },
   "eu-digital-services-act-advertising-repository-guidelines": {
    "id": "1gl4iGu08dZqw_OC28X-VCsYDLvQDgyVxNcWOiEHAe2s",
    "month": "2026-11",
@@ -120,6 +127,18 @@
    "folder_id": "1mWi9Z60W4DxWlI_VeoiMRtmpIEBZoTQJ",
    "url": "https://drive.google.com/drive/folders/1mWi9Z60W4DxWlI_VeoiMRtmpIEBZoTQJ"
   },
+  "be-2026-12-16-wetsvoorstel-nahima-lanjri-nathalie-muylle-s": {
+   "cc": "be",
+   "files": {
+    "README.md": "bd5ca7643fd66a951a0f4fcbf32bc60a",
+    "checklist.md": "e7afc81764e4417b7c874038a160763a",
+    "members.csv": "6d485799b40127efbdb34dc7466fba48",
+    "pack.md": "868906d682f2e7afcfc92560f45916eb",
+    "summary.md": "b95c5c24fe7bd79e29da278472b4dae2"
+   },
+   "folder_id": "1Fy8nPFB8MIz9W9aI9gPjLyF98o_2LtwN",
+   "url": "https://drive.google.com/drive/folders/1Fy8nPFB8MIz9W9aI9gPjLyF98o_2LtwN"
+  },
   "br-2026-12-14-altera-os-arts-75-121-e-129-do-decreto-lei-n": {
    "cc": "br",
    "files": {
@@ -131,6 +150,18 @@
    },
    "folder_id": "16GSAr_cYauNFipyHmMcJJpoAfvmIen57",
    "url": "https://drive.google.com/drive/folders/16GSAr_cYauNFipyHmMcJJpoAfvmIen57"
+  },
+  "br-2026-12-21-institui-o-dia-nacional-do-nascituro-a-ser-c": {
+   "cc": "br",
+   "files": {
+    "README.md": "0ad6fcbb2ac21c8f960e13ce40fb1539",
+    "checklist.md": "95fa88d606ae527a1e2fd1094a67dd45",
+    "members.csv": "3671739fbf96d7b91db588990b2732a2",
+    "pack.md": "fa8bb242d59042f58af709bd9fceb798",
+    "summary.md": "79d46c86aa3bad9c7fd459cd5df8bb99"
+   },
+   "folder_id": "16I0DqK169pqCOERjr3gHDLwOfGcJWXO2",
+   "url": "https://drive.google.com/drive/folders/16I0DqK169pqCOERjr3gHDLwOfGcJWXO2"
   },
   "ca-2026-10-20-resuming-debate-on-the-motion-of-the-honoura": {
    "cc": "ca",
@@ -336,6 +367,18 @@
    "folder_id": "1iMkYn5Bjgy1cjWrNjpCnX8k3QX8vUGBF",
    "url": "https://drive.google.com/drive/folders/1iMkYn5Bjgy1cjWrNjpCnX8k3QX8vUGBF"
   },
+  "ca-2026-12-15-resuming-debate-on-the-motion-of-the-honoura": {
+   "cc": "ca",
+   "files": {
+    "README.md": "9a9d7d1ffd7aae83b9a53269460c449c",
+    "checklist.md": "028610974208868a91102e477b3dda75",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "db65f347eb8e61d7398cabd19c901c75",
+    "summary.md": "dcd98a3a5fbfbf8d178b988b4a2fa1fc"
+   },
+   "folder_id": "14xQv1bhkNbqHgZcizPZLI13ZbopB6IhO",
+   "url": "https://drive.google.com/drive/folders/14xQv1bhkNbqHgZcizPZLI13ZbopB6IhO"
+  },
   "de-2026-11-05-top-14-beratung-der-beschlussempfehlung-und": {
    "cc": "de",
    "files": {
@@ -359,6 +402,30 @@
    },
    "folder_id": "1Mw9Be24qrjrVfD413yiqvCC7on6yh7RT",
    "url": "https://drive.google.com/drive/folders/1Mw9Be24qrjrVfD413yiqvCC7on6yh7RT"
+  },
+  "de-2026-12-18-top-29-entwurf-eines-gesetzes-zur-aenderung": {
+   "cc": "de",
+   "files": {
+    "README.md": "83e3e2877278334193cae93ffb3caae7",
+    "checklist.md": "d1c1910fb84f31fb513b853f8ddaf811",
+    "members.csv": "257b3cc80f72de9303b8eb55a9bb77bd",
+    "pack.md": "c81f5b00b57caf54d9550968198b1015",
+    "summary.md": "6e31f587202f6664a112672ca22d2dcd"
+   },
+   "folder_id": "1sxFO0AQoLPCbuL-dmskIwItTWggkR7FV",
+   "url": "https://drive.google.com/drive/folders/1sxFO0AQoLPCbuL-dmskIwItTWggkR7FV"
+  },
+  "es-2026-12-22-real-decreto-ley-42-2026-de-24-de-noviembre": {
+   "cc": "es",
+   "files": {
+    "README.md": "a9007b71ab6e3f4b7d1f35c44e3bb025",
+    "checklist.md": "5e4a66f17ff1f1368c1d5bce71be7970",
+    "members.csv": "25973251443a0270aa66213431b919ed",
+    "pack.md": "711e97612babd61b37920632da505cdc",
+    "summary.md": "abfae65c0d0b67e3751e78608004c13c"
+   },
+   "folder_id": "1GSpYb6bt7-e9VAixTF_-3LWvhI6svvWR",
+   "url": "https://drive.google.com/drive/folders/1GSpYb6bt7-e9VAixTF_-3LWvhI6svvWR"
   },
   "eu-2026-12-14-combating-the-sexual-abuse-and-sexual-exploi": {
    "cc": "eu",
@@ -503,6 +570,18 @@
    },
    "folder_id": "1iVleoEopaq-wntSkyw8rv8ZXuOeAFX8Q",
    "url": "https://drive.google.com/drive/folders/1iVleoEopaq-wntSkyw8rv8ZXuOeAFX8Q"
+  },
+  "mx-2026-12-15-que-reforma-el-articulo-85-de-la-ley-general": {
+   "cc": "mx",
+   "files": {
+    "README.md": "1c1f2c0a1e6798966f74a93c24674d4f",
+    "checklist.md": "3db620db2acfd1c5099de27a63f0528b",
+    "members.csv": "5787a450b85acf0e5ad058a37d9ce114",
+    "pack.md": "79c8d6d96f60c4b217553107c2aef27f",
+    "summary.md": "906b0292e18d72ae57805c3c904db2fb"
+   },
+   "folder_id": "1qCSDQb9a6iPoDyOeTrEIBPi7n40YMyv5",
+   "url": "https://drive.google.com/drive/folders/1qCSDQb9a6iPoDyOeTrEIBPi7n40YMyv5"
   },
   "nl-2026-10-27-moties-ingediend-bij-het-tweeminutendebat-ma": {
    "cc": "nl",

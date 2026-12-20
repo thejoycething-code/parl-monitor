@@ -1,6 +1,6 @@
 # Hungary 5CA: sign these first
 
-Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-13, by rules, no AI call. **This list confirms nothing.** It ranks the 456 readings waiting in `config/hu_stance.yaml` (0 proposed, 5 procedural, 451 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-hu-readings.md`), then run its command. The full rules are at the end.
+Written by `tools/country_5ca.py --shortlist` (src/shortlist5ca.py) on 2026-12-20, by rules, no AI call. **This list confirms nothing.** It ranks the 583 readings waiting in `config/hu_stance.yaml` (0 proposed, 5 procedural, 578 need reading) so a signer starts with the votes that matter most: the decisive votes on watched bills, close margins, split groups, votes with a meaning line, votes feeding a campaign or a brief, recent first; procedural, near-unanimous and amendment-level votes sink. Read each item (the full reading is in `docs/5ca-hu-readings.md`), then run its command. The full rules are at the end.
 
 The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named in `config/stance_signers.yaml` (Chris signs for every country) and any reading that still needs reading.
 
@@ -111,18 +111,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/8404: CitizenGO's position on 'Magyarország Alaptörvén))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2012.10.29.17:45:55` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2012.10.29.17:45:55 --by 'Christopher Joyce'`
 
-### 10. `2024.12.17.16:53:55` önálló indítvány minősített többséget igénylő része elfogadva
-
-- **Why first (60 points):** a vote on the whole text; watched bill HU4; meaning line ready.
-- **When / result:** 2024-12-17; Országgyűlés; Elfogadva; Igen 135, Nem 53
-- **On:** Magyarország Alaptörvényének tizennegyedik módosítása
-- **Lobbies:** Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 8, MSZP 8, Momentum 6, Mi Hazánk 5, LMP 5, Párbeszéd 5, független 3
-- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
-- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizennegyedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
-- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptör))
-- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2024.12.17.16:53:55` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2024.12.17.16:53:55 --by 'Christopher Joyce'`
-
-### 11. `2019.04.01.16:15:30` önálló indítvány elfogadva
+### 10. `2019.04.01.16:15:30` önálló indítvány elfogadva
 
 - **Why first (59 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line ready.
 - **When / result:** 2019-04-01; Országgyűlés; Elfogadva; Igen 160, Nem 26, Abstain 6
@@ -134,7 +123,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for H/4819: CitizenGO's position on 'Az egyes házszabályi re))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2019.04.01.16:15:30` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2019.04.01.16:15:30 --by 'Christopher Joyce'`
 
-### 12. `2013.09.16.18:24:40` önálló indítvány elfogadva
+### 11. `2013.09.16.18:24:40` önálló indítvány elfogadva
 
 - **Why first (59 points):** a vote on the whole text; watched bill HU4; split független (3 against their group); meaning line ready.
 - **When / result:** 2013-09-16; Országgyűlés; Elfogadva; Igen 260, Nem 41, Abstain 35
@@ -145,7 +134,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/12015: CitizenGO's position on 'Magyarország Alaptörvé))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.09.16.18:24:40` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.09.16.18:24:40 --by 'Christopher Joyce'`
 
-### 13. `2013.07.05.10:17:38` önálló indítvány elfogadva
+### 12. `2013.07.05.10:17:38` önálló indítvány elfogadva
 
 - **Why first (59 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line ready.
 - **When / result:** 2013-07-05; Országgyűlés; Elfogadva; Igen 255, Nem 57
@@ -157,7 +146,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/10750: CitizenGO's position on 'A vallási közösségek j))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.07.05.10:17:38` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.07.05.10:17:38 --by 'Christopher Joyce'`
 
-### 14. `2013.03.25.18:19:02` önálló indítvány elfogadva
+### 13. `2013.03.25.18:19:02` önálló indítvány elfogadva
 
 - **Why first (59 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (3 against their group); meaning line ready.
 - **When / result:** 2013-03-25; Országgyűlés; Elfogadva; Igen 259, Nem 42, Abstain 50
@@ -169,7 +158,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/10051: CitizenGO's position on 'A sajtószabadságról és))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2013.03.25.18:19:02` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2013.03.25.18:19:02 --by 'Christopher Joyce'`
 
-### 15. `2020.12.15.11:44:03` önálló indítvány elfogadva
+### 14. `2020.12.15.11:44:03` önálló indítvány elfogadva
 
 - **Why first (58 points):** a vote on the whole text; watched bill HU4; split független (1 against their group); meaning line ready.
 - **When / result:** 2020-12-15; Országgyűlés; Elfogadva; Igen 134, Nem 45, Abstain 5
@@ -180,7 +169,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/13647: CitizenGO's position on 'Magyarország Alaptörvé))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2020.12.15.11:44:03` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2020.12.15.11:44:03 --by 'Christopher Joyce'`
 
-### 16. `2012.06.04.14:16:47` önálló indítvány elfogadva
+### 15. `2012.06.04.14:16:47` önálló indítvány elfogadva
 
 - **Why first (58 points):** a vote on the whole text; watched bill HU4; split független (1 against their group); meaning line ready.
 - **When / result:** 2012-06-04; Országgyűlés; Elfogadva; Igen 261, Nem 79
@@ -191,7 +180,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/6817: CitizenGO's position on 'Magyarország Alaptörvén))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2012.06.04.14:16:47` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2012.06.04.14:16:47 --by 'Christopher Joyce'`
 
-### 17. `2010.12.23.12:28:08` önálló indítvány elfogadva
+### 16. `2010.12.23.12:28:08` önálló indítvány elfogadva
 
 - **Why first (58 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (1 against their group); meaning line ready.
 - **When / result:** 2010-12-23; Országgyűlés; Elfogadva; Igen 254, Nem 69, Abstain 43
@@ -203,7 +192,7 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/1813: CitizenGO's position on 'Egyes szociális, gyerme))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2010.12.23.12:28:08` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2010.12.23.12:28:08 --by 'Christopher Joyce'`
 
-### 18. `2010.11.02.17:53:38` önálló indítvány elfogadva
+### 17. `2010.11.02.17:53:38` önálló indítvány elfogadva
 
 - **Why first (58 points):** a vote on the whole text; the last such vote on its bill; tier 1; split független (1 against their group); meaning line ready.
 - **When / result:** 2010-11-02; Országgyűlés; Elfogadva; Igen 253, Nem 90
@@ -214,6 +203,17 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 - **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for T/363: CitizenGO's position on 'A sajtószabadságról és a médiatartalmak alapvető szabályairól' needs a human reading. Add a `bill_directions` line or write yea/nay here.
 - **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for T/363: CitizenGO's position on 'A sajtószabadságról és a))
 - **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2010.11.02.17:53:38` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2010.11.02.17:53:38 --by 'Christopher Joyce'`
+
+### 18. `2024.12.17.16:53:55` önálló indítvány minősített többséget igénylő része elfogadva
+
+- **Why first (55 points):** a vote on the whole text; watched bill HU4; meaning line ready.
+- **When / result:** 2024-12-17; Országgyűlés; Elfogadva; Igen 135, Nem 53
+- **On:** Magyarország Alaptörvényének tizennegyedik módosítása
+- **Lobbies:** Igen: Fidesz 115, KDNP 19, Nemzetiségi képviselő 1. Nem: DK 13, Jobbik 8, MSZP 8, Momentum 6, Mi Hazánk 5, LMP 5, Párbeszéd 5, független 3
+- Meaning: **Igen** = to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole; **Nem** = against passing it. _(by rule, from the vote's wording and the bill)_
+- **Proposed:** nothing: A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptörvényének tizennegyedik módosítása' needs a human reading. Add a `bill_directions` line or write yea/nay here.
+- **Auto-check:** left for a person: needs reading (no values proposed (A vote on the whole text or the motion itself, but no bill direction is on file for this item: CitizenGO's position on 'Magyarország Alaptör))
+- **Sign:** first write `yea:`/`nay:` and the why lines (or `placeable: false` and a `reason:`) under `2024.12.17.16:53:55` in config/hu_stance.yaml and set `status: draft`, then `python3 tools/country_5ca.py --cc hu --confirm 2024.12.17.16:53:55 --by 'Christopher Joyce'`
 
 ### 19. `2023.12.13.13:36:48` önálló indítvány elfogadva
 
@@ -241,15 +241,16 @@ The commands sign as **Christopher Joyce**. `--confirm` refuses anyone not named
 
 ## By area (rank in the whole list)
 
-- **abortion** (1 waiting): #135 `2014.02.13.15:12:38` 2014-02-13, 18 pts
-- **assisted dying** (1 waiting): #165 `2024.02.26.16:35:44` 2024-02-26, 15 pts
-- **sex-based rights** (11 waiting): #6 `2020.05.05.10:28:06` 2020-05-05, 62 pts; #111 `2016.06.13.11:52:54` 2016-06-13, 21 pts; #122 `2013.10.14.14:35:02` 2013-10-14, 19 pts
-- **parental rights and education** (55 waiting): #4 `2025.03.18.14:11:07` 2025-03-18, 67 pts; #17 `2010.12.23.12:28:08` 2010-12-23, 58 pts; #42 `2021.06.15.13:32:44` 2021-06-15, 43 pts
-- **free speech and civil liberties** (101 waiting): #2 `2026.10.13.10:15:42` 2026-10-13, 70 pts; #4 `2025.03.18.14:11:07` 2025-03-18, 67 pts; #14 `2013.03.25.18:19:02` 2013-03-25, 59 pts
-- **religious freedom** (112 waiting): #11 `2019.04.01.16:15:30` 2019-04-01, 59 pts; #13 `2013.07.05.10:17:38` 2013-07-05, 59 pts; #20 `2023.12.13.13:41:22` 2023-12-13, 55 pts
-- **marriage and family** (105 waiting): #1 `2007.12.17.21:43:00` 2007-12-17, 78 pts; #5 `2009.04.20.18:20:47` 2009-04-20, 63 pts; #7 `2019.04.01.16:14:01` 2019-04-01, 62 pts
-- **surrogacy and embryology** (1 waiting): #187 `2017.10.30.15:53:07` 2017-10-30, 15 pts
-- **prostitution and trafficking** (34 waiting): #42 `2021.06.15.13:32:44` 2021-06-15, 43 pts; #49 `2020.03.10.14:08:12` 2020-03-10, 40 pts; #60 `2015.06.23.10:07:47` 2015-06-23, 40 pts
+- **abortion** (2 waiting): #139 `2014.02.13.15:12:38` 2014-02-13, 18 pts; #303 `2011.12.19.17:32:15` 2011-12-19, 6 pts
+- **assisted dying** (1 waiting): #171 `2024.02.26.16:35:44` 2024-02-26, 15 pts
+- **sex-based rights** (14 waiting): #6 `2020.05.05.10:28:06` 2020-05-05, 62 pts; #113 `2016.06.13.11:52:54` 2016-06-13, 21 pts; #125 `2013.10.14.14:35:02` 2013-10-14, 19 pts
+- **parental rights and education** (78 waiting): #4 `2025.03.18.14:11:07` 2025-03-18, 67 pts; #16 `2010.12.23.12:28:08` 2010-12-23, 58 pts; #42 `2021.06.15.13:32:44` 2021-06-15, 43 pts
+- **free speech and civil liberties** (116 waiting): #2 `2026.10.13.10:15:42` 2026-10-13, 70 pts; #4 `2025.03.18.14:11:07` 2025-03-18, 67 pts; #13 `2013.03.25.18:19:02` 2013-03-25, 59 pts
+- **religious freedom** (124 waiting): #10 `2019.04.01.16:15:30` 2019-04-01, 59 pts; #12 `2013.07.05.10:17:38` 2013-07-05, 59 pts; #20 `2023.12.13.13:41:22` 2023-12-13, 55 pts
+- **marriage and family** (199 waiting): #1 `2007.12.17.21:43:00` 2007-12-17, 78 pts; #5 `2009.04.20.18:20:47` 2009-04-20, 63 pts; #7 `2019.04.01.16:14:01` 2019-04-01, 62 pts
+- **surrogacy and embryology** (2 waiting): #193 `2017.10.30.15:53:07` 2017-10-30, 15 pts; #369 `2019.07.08.14:39:03` 2019-07-08, 1 pts
+- **migration** (6 waiting): #408 `2023.12.12.19:15:35` 2023-12-12, -2 pts; #430 `2019.04.01.16:19:03` 2019-04-01, -2 pts; #488 `2013.09.30.19:10:23` 2013-09-30, -12 pts
+- **prostitution and trafficking** (38 waiting): #42 `2021.06.15.13:32:44` 2021-06-15, 43 pts; #49 `2020.03.10.14:08:12` 2020-03-10, 40 pts; #60 `2015.06.23.10:07:47` 2015-06-23, 40 pts
 
 ## How the points work
 
