@@ -59,6 +59,12 @@ def asked(text):
 
 
 def items(xml):
+    """The service's answer, as XML (what curl gets) or JSON (what urllib gets: 20 December 2026)."""
+    if xml.lstrip().startswith("{"):
+        rows = json.loads(xml).get("list") or []
+        return [{"id": str(r.get("id") or ""), "title": " ".join((r.get("titolo") or "").split()),
+                 "at": r.get("dataora_evento") or "", "end": r.get("dataora_fine") or "",
+                 "section": r.get("sezione") or "", "thumb": r.get("thumb") or ""} for r in rows if r.get("id")]
     out = []
     for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
         f = lambda tag: (re.search(r"<%s>([^<]*)</%s>" % (tag, tag), it) or [None, ""])[1]
