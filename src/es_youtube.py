@@ -676,7 +676,9 @@ def date_forms(day, cc=""):
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
     if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
-        return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y")} | date_forms(day)
+        mes = MESES[day.month - 1]           # and Colombia's Senate's "DICIEMBRE 10 de 2026", "DICIEMBRE 11 DE 2026"
+        return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y"),
+                "%s %d de %d" % (mes, day.day, day.year), "%s %02d de %d" % (mes, day.day, day.year)} | date_forms(day)
     if cc in ("br-senado", "br"):    # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
@@ -1650,12 +1652,14 @@ def linked_quietly(text):
 # 2-12-26 - Reforma Electoral Integral" on the Diputados', "Comisiones Económicas Conjuntas: ... - 04/12/2026" on the
 # Colombian Chamber's), by the chair's "tiene la palabra" in the captions as a plenary is; heard on the Mini when
 # there are none. Chile's channels carried no committee in their latest 25 streams.
-COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com"}
+COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com",
+                "cl-sen": "cl-sen-com"}     # the Chilean Senate's: "Comisión de Hacienda - 14 de diciembre de 2026"
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
     _ch, _house, _lang = CHANNELS[_plen]
     CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
-    SITTING[_com] = r"^\W*comisi[oó]n(es)?\b"
+    # "AUDIENCIA PÚBLICA COMISIÓN CUARTA DE SENADO" too; not the Chilean Senate's "Comisiones en 1 minuto" reel
+    SITTING[_com] = r"^(?!.*\ben \d+ minutos?\b).*\bcomisi[oó]n(es)?\b"
     READ_AS_LATAM.add(_com)
     HEAR_ON_REQUEST.add(_com)
     if _plen in MARKERS:
@@ -1667,7 +1671,7 @@ def committee_of(cc, text):
     return COMMITTEE_OF.get(cc) if COMMITTEE_ROOM.search(text or "") else None
 
 
-AS_ASKED = {"foreign": "exteriores", "budget": "presupuesto", "health": "salud",
+AS_ASKED = {"foreign": "exteriores", "finance": "hacienda", "treasury": "hacienda", "budget": "presupuesto", "health": "salud",
             "education": "educacion", "justice": "justicia", "constitutional": "constitucional", "defence": "defensa",
             "defense": "defensa", "labour": "trabajo", "labor": "trabajo", "economy": "economia", "energy": "energia",
             "women": "mujer", "family": "familia", "agriculture": "agricultura", "security": "seguridad"}
