@@ -2267,6 +2267,46 @@ mx:
   retention_days: 30
   language: es
 
+mx-com:
+  status: manual          # the debate-pack tool needs --video; James Bot fetches a speech asked for by name
+  fetch: canal
+  decision: >-
+    Chris, 4 December 2026: "Yes build Mexico". A tag like "clip Laura
+    Hernández García on 19 November, Mexico" is found in mx_speeches, placed
+    in the session by its turn in the Crónica, heard in the Canal's video and
+    cut (src/mx_canal.py).
+  source: "Canal del Congreso VOD (vod.canaldelcongreso.gob.mx): the committees' meetings, heard on the Mini (20 December 2026)"
+  how: >-
+    vod.canaldelcongreso.gob.mx is a keyless JSON API (/api/videos: every
+    plenary of the Cámara and the Senado, allowDownload: true) whose /stream
+    answers byte ranges, so only the speech's stretch is fetched. Whole
+    sessions only, no speaker index: a stored speech's place in the Crónica's
+    text gives its rough place in the video (19 November: three minutes out
+    over a three-hour session); half an hour of low-resolution sound around
+    it is heard with a fast model to find the opening words, then the speech
+    alone is fetched at 720p. Senate speeches are not stored, so the Senado
+    is by attached file. The VOD host has no robots rules (the main
+    www.canaldelcongreso.gob.mx disallows /api/ on itself).
+  terms: >-
+    Reglamento del Canal de Televisión del Congreso General, art. 6, read in
+    the DOF of 18 May 2005 (sil.gobernacion.gob.mx) on 4 December 2026: "La
+    señal y los contenidos del Canal serán públicos. Podrán ser empleados por
+    cualquier medio de comunicación, mencionando la fuente y respetando el
+    logotipo del Canal", except third parties' programmes. No limit on
+    political use. The 8 March 2017 consolidation is quoted the same in search
+    results; its official copies (diputados.gob.mx, the Canal's own PDF,
+    tabasco.gob.mx) time out or 404 from the UK and the Mini.
+  credit: "Fuente: Canal del Congreso"
+  post_credit: "Video: Canal del Congreso (fuente), its logo kept on screen."
+  logo: true
+  # Filled like every other country (Chris, 4 December 2026: letterboxing "isn't like the
+  # others"). The Canal's mark (the "DIPUTADOS 45.1" block with its logo, lower left on every
+  # frame of the session) would fall outside the narrow shapes' centre crop, so it is copied,
+  # unaltered, into their top right; the 16:9 shape shows the whole picture, mark included.
+  keep_mark: [64, 866, 336, 120]
+  retention_days: 30
+  language: es
+
 do:
   name: Cámara de Diputados de la República Dominicana
   # built without asking (Chris's standing rule, 4 December 2026): by name and day (5 December 2026), the

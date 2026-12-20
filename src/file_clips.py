@@ -805,6 +805,9 @@ def mx_floor(tag, conn, today=None, find_member=None, src=None, get=None, place=
     text = tag.get("text") or ""
     if named_country(text) != "mx":
         return None
+    from src import mx_canal_committees as mk
+    if mk.asked(text):
+        return None                     # a committee: heard on the Mini (us_heard_floor, 20 December 2026)
     today = today or datetime.date.today()
     member = (find_member or cd.find_member)(text, _speaker_people(conn, "mx_speeches"))
     if not member:
@@ -2503,17 +2506,20 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import us_floor_video as uv
     from src import us_places as up
     from src import gr_video as gr
+    from src import mx_canal_committees as mk
     from src import pl_sejm_committees as pk
     from src import zg_video as zg
     text = tag.get("text") or ""
     cc = named_country(text)
     if cc == "pl" and pk.asked(text):
         cc = "pl-kom"                   # the Sejm's committees, heard on the Mini (20 December 2026)
+    if cc == "mx" and mk.asked(text):
+        cc = "mx-com"                   # the Mexican Congress's committees on the Canal, heard on the Mini
     other = cc in uc.ELSEWHERE and uc.asked(text)    # their floors are other lanes'
-    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
+    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and cc not in mk.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
             or yt.linked_quietly(text):
         return None
-    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
+    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else mk if cc in mk.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
     lang = getattr(mod, "LANG", "en")
     house = uc.ELSEWHERE[cc] if other else mod.HOUSES[cc]
     today = today or datetime.date.today()

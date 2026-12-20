@@ -1439,3 +1439,8 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
 - **Italian Chamber**: webtv.camera.it/commissioni lists each committee meeting's MP4 (/download/flash_7/...), but
   its speaker index ("Interventi") is hidden and empty for committees, and nothing names the committee's members in
   the page: to do, heard on the Mini once a request can be narrowed to one meeting.
+- **Mexico** (src/mx_canal_committees.py): the Canal del Congreso's VOD API lists the committees' meetings with the
+  plenaries ("Comisión de Presupuesto y Cuenta Pública. XXVI Reunión ordinaria", "Sesión de la Comisión Permanente"),
+  each an MP4 with no speaker index. A request naming a committee hears that day's meetings on the Mini (one to three
+  a day) and finds the member by the chair's "tiene el uso de la voz". **Australia**'s committees are on ParlView,
+  behind the Azure firewall that refuses the Mini and GitHub's runners alike: left alone.
