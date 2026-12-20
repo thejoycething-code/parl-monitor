@@ -1530,6 +1530,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                     break
         if not got:
             raise ValueError(not_found_reply(name, house, tried, notes))
+        if cc in yt.COMMITTEE_OF.values():      # the committee named, where the day had several
+            got = yt.committee_first(got, text)
         turn = got[0]
         # from a second after "tiene la palabra": the president's handover is not the deputy's speech
         video, lo, hi, title = turn["video"], turn["at"], turn["end"] + (0 if turn.get("whole_video") else 2), turn["title"]

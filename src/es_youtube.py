@@ -1665,3 +1665,17 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
 def committee_of(cc, text):
     """The committee route of a chamber whose committees stream on its own channel, when the request names one."""
     return COMMITTEE_OF.get(cc) if COMMITTEE_ROOM.search(text or "") else None
+
+
+AS_ASKED = {"foreign": "exteriores", "budget": "presupuesto", "health": "salud",
+            "education": "educacion", "justice": "justicia", "constitutional": "constitucional", "defence": "defensa",
+            "defense": "defensa", "labour": "trabajo", "labor": "trabajo", "economy": "economia", "energy": "energia",
+            "women": "mujer", "family": "familia", "agriculture": "agricultura", "security": "seguridad"}
+
+
+def committee_first(turns, text):
+    """A committee route's turns with those in the committee the request names first ("the foreign affairs committee"
+    -> "COMISIÓN DE RELACIONES EXTERIORES"), each group longest first as before."""
+    asked = {w for w in re.findall(r"\w{5,}", ev.fold(text))} - {"comision", "comisiones", "committee", "senado", "senate"}
+    asked |= {AS_ASKED[w] for w in list(asked) if w in AS_ASKED}
+    return sorted(turns, key=lambda t: 0 if asked & set(re.findall(r"\w{5,}", ev.fold(t.get("title") or ""))) else 1)
