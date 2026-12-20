@@ -220,3 +220,18 @@ class PolandSingleChange(unittest.TestCase):
                 "sprawozdawczym okresie raport.”;\n– KP PiS\n– przyjąć\n2) w art. 3 skreślić ust. 1;\n– KP PiS\n– odrzucić\n"
                 "Sprawozdawca\n")
         self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
+
+    def test_an_opening_broken_over_two_lines(self):
+        text = ("przedstawiają na żądanie wnioskodawcy, następujące wnioski\nmniejszości:\n"
+                "1) skreślić art. 142;\n– posłowie A. Gomoła\n2) w art. 146 skreślić pkt 4;\n– posłowie A. Gomoła\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
+
+    def test_a_single_second_reading_poprawka_print_is_found(self):
+        r = pl.PolandReader(None)
+        r._prints = {(9, "1215"): {"additionalPrints": [
+            {"number": "1215-001", "title": "Do druku nr 1215 - poprawka zgłoszona w drugim czytaniu",
+             "attachments": ["1215-001.pdf"]}]}}
+        r._attachment = lambda term, num, rec, ext: ("u", b"%PDF-")
+        r._pdf_text = lambda raw: "1) w art. 2 skreślić ust. 3;\n– KP X\n"
+        found, src, url = r._read(9, "1215", "second-reading")
+        self.assertEqual((src, sorted(found)), ("1215-001", [1]))
