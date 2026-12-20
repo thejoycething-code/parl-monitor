@@ -9,26 +9,28 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68980`
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “no\_show” 4, “no” 2.
-By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1; organ donation: “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 1, against it 1.
+Recorded positions (7): “no\_show” 4, “no” 3.
+By area (every vote): abortion: “no\_show” 2; free speech and civil liberties: “no” 1, “no\_show” 1; marriage and family: “no\_show” 1; organ donation: “no” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 1, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Dec 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against their party's majority** (derived from the roll call) | organ donation, tier 1 |
+| 9 Dec 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende (Zweite Lesung)](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation, tier 1 |
+| 9 Dec 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation, tier 1 |
 | 12 Nov 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) | marriage and family, tier 2 |
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 29 Jan 2026 | no | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Streichung des Straftatbestandes der Politikerbeleidigung](https://dserver.bundestag.de/btd/21/006/2100652.pdf) | free speech and civil liberties, tier 1 |
 | 6 Nov 2025 | no\_show | CDU/CSU (the Fraktion at the member's latest recorded vote, X6) | [Änderung der internationalen Gesundheitsvorschriften](https://dserver.bundestag.de/btd/21/015/2101508.pdf) · **watched** | free speech and civil liberties |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
+- **Committees:** Ausschuss für Arbeit und Soziales (stellvertretendes Mitglied); Ausschuss für Sport und Ehrenamt (stellvertretendes Mitglied); Verteidigungsausschuss (stellvertretendes Mitglied).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

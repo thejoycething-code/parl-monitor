@@ -9,18 +9,19 @@ Germany, Bundestag. From the parliamentary monitor's store; positions are as the
 - **Status:** sitting, on the source's current list
 - **Source id:** `68858`
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “yes” 5, “no” 1.
-By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1; organ donation: “yes” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (7): “yes” 6, “no” 1.
+By area (every vote): abortion: “yes” 2; free speech and civil liberties: “no” 1, “yes” 1; marriage and family: “yes” 1; organ donation: “yes” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 9 Dec 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) | organ donation, tier 1 |
+| 9 Dec 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende (Zweite Lesung)](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation, tier 1 |
+| 9 Dec 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Einführung der Widerspruchslösung bei der Organspende](https://dserver.bundestag.de/btd/21/075/2107570.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | organ donation, tier 1 |
 | 12 Nov 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Kindergeld beim Unterhaltsvorschuss nur zur Hälfte anrechnen](https://dserver.bundestag.de/btd/21/090/2109070.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Bisherigen Umfang der NIPT-Kassenleistung erhalten (Änderungsantrag)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
 | 8 Oct 2026 | yes | Die Linke (the Fraktion at the member's latest recorded vote, X6) | [Monitoring der Kassenzulassung des nicht-invasiven Pränataltests (NIPT)](https://dserver.bundestag.de/btd/21/038/2103873.pdf) | abortion, tier 1 |
@@ -46,7 +47,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (4)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -54,8 +55,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 |  | Mitglied des Beirates der Green Culture Anlaufstelle (08.10.2025 bis 31.08.2026), Delta1 gemeinnützige GmbH |  |  |  |
 |  | Mitglied des Kuratoriums (ab 24.06.2025), Stiftung Haus der Geschichte der Bundesrepublik Deutschland |  |  |  |
 |  | Mitglied des Kuratoriums des Amateurmusikfonds (ab 25.06.2025), Bundesmusikverband Chor und Orchester e.V. |  |  |  |
+|  | Mitglied des Stiftungsrates (ab 09.07.2026), Bundesstiftung zur Aufarbeitung der SED-Diktatur |  |  |  |
 
-Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 1 October 2026.
+Nebentätigkeiten as the Bundestag publishes them, compiled by abgeordnetenwatch.de (CC0); latest change recorded 16 December 2026.
 
 The register's own words; nothing here is a judgement of the interest.
 

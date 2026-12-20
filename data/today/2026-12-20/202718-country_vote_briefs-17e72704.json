@@ -1,0 +1,6 @@
+{
+ "at": "2026-12-20T20:27:18+00:00",
+ "source": "country_vote_briefs",
+ "text": ":ballot_box_with_ballot: *Vote briefs after the Germany collection: 1 vote brief*\n\n:flag-de: *Germany, 9 Dec: Einführung der Widerspruchslösung bei der Organspende (Zweite Lesung)*\ntier-1 term in the title · organ donation\n• Tally: 356 for, 225 against, 10 abstaining (namentliche Abstimmung); result as recorded: “angenommen”\n  Broke from their group (101): Alexis Giersch (AfD); Anja Karliczek (CDU/CSU); Armin Laschet (CDU/CSU); Ates Gürpinar (Die Linke); Axel Knoerig (CDU/CSU); Benedikt Büdenbender (CDU/CSU); Cansu Özdemir (Die Linke); Carina Schießl (AfD); Caroline Bosbach (CDU/CSU); Carsten Körber (CDU/CSU); Charlotte Neuhäuser (Die Linke); Christian Hirte (CDU/CSU); and 89 more (in the brief).\n5CA: no 5CA reading for this vote yet (config/de_stance.yaml has no entry).\nBrief: https://github.com/thejoycething-code/parl-monitor/blob/main/data/briefs/de-votes-2026-12-09-6826.md\nRecord: https://dserver.bundestag.de/btd/21/075/2107570.pdf",
+ "job": "de-weekly"
+}
