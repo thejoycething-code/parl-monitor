@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 208956162,
+      "bytes": 208989044,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7591,14 +7591,15 @@
         "un-people",
         "undl",
         "undocs",
+        "us-courts",
         "whatson",
         "wms"
       ],
-      "files": 7301,
-      "parts": 19,
+      "files": 7303,
+      "parts": 20,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:20:02Z",
-      "sha256": "cbc10a3b2d62f549afb5d16f04a10df461a8c67f4cf54e253841d0b898f2ffb7"
+      "published_utc": "2026-12-20T06:24:02Z",
+      "sha256": "97ca8376c5939899ee1e1990b76a6265bf20a4ee75e9b19577dc9e9290ccd92e"
     },
     "captions": {
       "bytes": 2236753,
