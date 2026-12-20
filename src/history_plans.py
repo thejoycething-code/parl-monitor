@@ -1247,7 +1247,10 @@ SPEECHES += [
                         ("tools/pl_chamber.py", "--only", "committees", "--term", str(t),
                          "--since", s0, "--until", e0, "--budget-seconds", B), 8000)
                  for t, s0, e0 in ((10, "2023-11-13", WEEKLIES_FROM), (9, "2019-11-12", "2023-11-12"),
-                                   (8, "2015-11-12", "2019-11-11"), (7, "2011-11-08", "2015-11-11"))),
+                                   (8, "2015-11-12", "2019-11-11"), (7, "2011-11-08", "2015-11-11")))
+         # Stored committee contributions joined to their deputy again (20 December 2026).
+         + (Period("committees-rematch", "2011-11-08", WEEKLIES_FROM,
+                   ("tools/pl_chamber.py", "--only", "committee-rematch", "--budget-seconds", B), 30),),
          hosts=("api.sejm.gov.pl",)),
     Plan("do", "speeches", "ready", "SIL session documents: Debates, then Actas", "2020",
          "do_chamber: each sitting's transcript (the Acta replaces the Debates once published), "

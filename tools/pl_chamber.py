@@ -833,6 +833,40 @@ def committees(run):
         run.log("  [komisja] {0} {1}: {2} contribution(s), {3} on our ground".format(
             doc_id, date, len(parts), matched))
 
+def committee_rematch(run):
+    """Join the committee contributions stored without a deputy (20 December 2026):
+    headings read before the 'spoza składu Komisji' note was cut (PR 1841) kept the
+    note in the name, and names the roll prints with a middle name went unmatched
+    (PR 1844). No request is made; each term is one transaction, committed."""
+    clubs = DayClubs(run.conn)
+    fixed = seen = 0
+    for term in sorted({int(r[0]) for r in run.conn.execute(
+            "SELECT DISTINCT substr(doc_id, 9, instr(substr(doc_id, 9), '/') - 1) FROM pl_speeches "
+            "WHERE doc_id LIKE 'komisja/%' AND person_id IS NULL AND role='member'") if str(r[0]).isdigit()}):
+        names, short = {}, {}
+        for mid, (name, _club) in members(run.conn, term).items():
+            names.setdefault(" ".join((name or "").split()).casefold(), []).append(mid)
+            short.setdefault(first_last(name), []).append(mid)
+        rows = run.conn.execute(
+            "SELECT speech_id, date, speaker, party FROM pl_speeches WHERE doc_id LIKE ? "
+            "AND person_id IS NULL AND role='member'", ("komisja/{0}/%".format(term),)).fetchall()
+        for speech_id, date, speaker, party in rows:
+            seen += 1
+            who = committee_speaker("Poseł " + (speaker or ""))
+            if not who:
+                continue
+            name, club, _role = who
+            ids = names.get(" ".join(name.split()).casefold()) or short.get(first_last(name), [])
+            key = "{0}/{1}".format(term, ids[0]) if len(ids) == 1 else None
+            if not key and (name, club or party) == (speaker, party):
+                continue
+            run.conn.execute("UPDATE pl_speeches SET speaker=?, person_id=?, party=? WHERE speech_id=?",
+                             (name, key, (clubs.of(key, date) if key else None) or club or party, speech_id))
+            fixed += bool(key)
+        run.conn.commit()
+    run.log("  [komisje] rematch: {0} contribution(s) without a deputy, {1} now joined".format(seen, fixed))
+
+
 if __name__ == "__main__":
     sys.exit(cs.main(CC, {"questions": questions, "speeches": speeches,
-                                  "committees": committees}, doc=__doc__))
+                                  "committees": committees, "committee-rematch": committee_rematch}, doc=__doc__))

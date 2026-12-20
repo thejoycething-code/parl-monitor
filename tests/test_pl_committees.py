@@ -51,6 +51,27 @@ class PartsTests(unittest.TestCase):
         self.assertEqual(pl.committee_speaker(office), (office, None, office))
 
 
+class RematchTests(unittest.TestCase):
+    def test_stored_contributions_are_joined(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        pl.cs.ensure_schema(conn, "pl")
+        conn.execute("INSERT INTO pl_members (mp_key, term, mp_id, name, club) VALUES ('7/9', 7, 9, 'Iwona Ewa Arent', 'PiS')")
+        conn.execute("INSERT INTO pl_members (mp_key, term, mp_id, name, club) VALUES ('10/5', 10, 5, 'Marek Suski', 'PiS')")
+        for sid, doc, who, party in (("a", "komisja/7/SPC/1", "Iwona Arent", "PiS"),
+                                     ("b", "komisja/10/ZDR/2", "Marek Suski (PiS) – spoza składu Komisji", None),
+                                     ("c", "komisja/10/ZDR/2", "Jan Nikt", "KO")):
+            conn.execute("INSERT INTO pl_speeches (speech_id, doc_id, date, speaker, party, role, text) "
+                         "VALUES (?, ?, '2025-01-01', ?, ?, 'member', 'x')", (sid, doc, who, party))
+        run = pl.cs.Run("pl", conn, mock.Mock(), "2026-12-20", "2011-01-01", drain.Budget(60),
+                        {}, log=lambda *a: None)
+        pl.committee_rematch(run)
+        rows = conn.execute("SELECT speech_id, speaker, person_id, party FROM pl_speeches ORDER BY 1").fetchall()
+        self.assertEqual([r[:3] for r in rows], [("a", "Iwona Arent", "7/9"), ("b", "Marek Suski", "10/5"),
+                                                ("c", "Jan Nikt", None)])
+        self.assertEqual(rows[2][3], "KO")
+        self.assertEqual(rows[1][3], "PiS")
+
+
 class StepTests(unittest.TestCase):
     def setUp(self):
         self.conn = db.init_db(sqlite3.connect(":memory:"))
