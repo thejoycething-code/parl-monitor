@@ -424,7 +424,29 @@ class SpainReader(amendtext.Reader):
         for b in self._record(row["initiative_key"]):
             if re.match(r"^[AB]-\d+-1$", b["number"]) and bocg_base(b.get("url")):
                 return b["url"]
-        return None
+        return self._guessed_bocg(row["initiative_key"])
+
+    def _guessed_bocg(self, initiative_key):
+        """A Government bill (121) whose record page lists no first publication:
+        Serie A numbers it as the expediente from the X legislature on, so the
+        A-N-1 file is asked for and kept only if it prints that expediente (a
+        Serie B number never follows the expediente and is not guessed)."""
+        leg, exp = split_key(initiative_key)
+        if not leg or leg < 10 or not exp.startswith("121/"):
+            return None
+        url = "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/A/BOCG-{0}-A-{1}-1.PDF".format(
+            leg, int(exp.split("/")[1]))
+        if url not in self._pubs:
+            from src.prov_fetch import pdf_text
+            try:
+                raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
+            except Exception as exc:                    # noqa: BLE001
+                if "404" in str(exc):
+                    raw = b""
+                else:
+                    raise
+            self._pubs[url] = pdf_text(raw) if raw[:5] == b"%PDF-" else ""
+        return url if exp in (self._pubs[url] or "") else None
 
     # -- the motions ---------------------------------------------------------------------
 
