@@ -130,7 +130,7 @@ def acts_made(conn, today):
 
 
 def divisions(conn, since, today):
-    rows = _rows(conn, "SELECT * FROM aus_divisions WHERE date > ? AND date <= ? "
+    rows = _rows(conn, "SELECT * FROM aus_divisions WHERE superseded IS NULL AND date > ? AND date <= ? "
                        "ORDER BY date DESC, division_key", (since, today))
     return _ours(rows)
 
