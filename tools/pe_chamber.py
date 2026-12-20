@@ -805,12 +805,16 @@ def acta_parts(text):
 
 
 _LABEL_DATE = (re.compile(r"(?<!\d)(20\d\d)-(\d\d)-(\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)-(\d\d)-(20\d\d)(?!\d)"),
+               re.compile(r"(?<!\d)(\d\d)\.(\d\d)\.(20\d\d|\d\d)(?!\d)"),                    # '15.09.26', '04.09.2026'
                re.compile(r"(?<!\d)(\d\d)(\d\d)(20\d\d)(?!\d)"), re.compile(r"(?<!\d)(\d\d)(\d\d)(\d\d)(?!\d)"))
 
 
 _LABEL_MONTH = re.compile(r"(?<!\d)(\d{1,2})\s*(ene|feb|mar|abr|may|jun|jul|ago|sept?|set|oct|nov|dic)[a-z]*\.?\s*(20\d\d|\d\d)(?!\d)", re.I)
 _MONTH3 = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "sept": 9,
            "set": 9, "oct": 10, "nov": 11, "dic": 12}
+
+
+_LABEL_WORDS = re.compile(r"(?<!\d)(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de(?:l)?\s+(20\d\d)", re.I)
 
 
 def label_date(label):
@@ -825,6 +829,14 @@ def label_date(label):
             return datetime.date(int(y if len(y) == 4 else "20" + y), int(mo), int(d)).isoformat()
         except ValueError:
             continue
+    m = _LABEL_WORDS.search(label or "")          # 'celebrada el 25 de noviembre de 2026', 'setiembres'
+    if m:
+        month = next((n for name, n in MONTHS.items() if fold(m.group(2)).lower().startswith(name)), None)
+        if month:
+            try:
+                return datetime.date(int(m.group(3)), month, int(m.group(1))).isoformat()
+            except ValueError:
+                pass
     m = _LABEL_MONTH.search(label or "")
     if m:
         y = m.group(3) if len(m.group(3)) == 4 else "20" + m.group(3)
@@ -931,7 +943,8 @@ def committees(run):
 # Takayama Jiménez, informó que ...'), read like the Senate's.
 VIEWER_API = "https://api.congreso.gob.pe/service-portal-publico/sesiones"
 VIEWER_LOGIN = "Basic " + base64.b64encode(b"userNamePortal:passwordPortal").decode("ascii")
-CAMARA_READER = "pe-dk2"       # dk2: the date as a heading line; minutes dk1 found undated are read again
+CAMARA_READER = "pe-dk3"       # dk2: the date as a heading line; dk3: more label forms, minutes only.
+                               # Minutes an earlier reader found undated are read again.
 CAMARA_TYPE = "D"
 _INTERNAL = ("https://api.congreso.net", "https://svr-appserver2.congreso.net")
 
@@ -1006,11 +1019,11 @@ def camara_acta(run, committee, f, members, none):
     url = public_url(f.get("idAlfresco") or "")
     m = re.search(r"idDocument=([0-9a-f-]{36})", url)
     label = f.get("nombreArchivo") or f.get("descripcion") or ""
-    if not m:
-        return 0
+    if not m or not re.search(r"(?i)\bacta", label):
+        return 0                # the agenda also links bills, work plans and lists of letters
     doc_id = "diputados/comision/" + m.group(1)
     version, status = cs.read_state(run.conn, CC, doc_id)
-    if status == "read" and not (version == "pe-dk1" and not run.conn.execute(
+    if status == "read" and not (version != CAMARA_READER and not run.conn.execute(
             "SELECT date FROM pe_record_reads WHERE doc_id=?", (doc_id,)).fetchone()[0]):
         return 0
     try:
