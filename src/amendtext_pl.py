@@ -259,6 +259,13 @@ def items(text, start=None, scan=False):
                 pos = i
                 break
         if pos is None:
+            # The opening broken over two lines ("następujące wnioski\nmniejszości:",
+            # druk 2093): the list starts after the second.
+            for i in range(len(lines) - 1):
+                if start.search(lines[i] + " " + lines[i + 1]):
+                    pos = i + 1
+                    break
+        if pos is None:
             return {}
         i0 = pos + 1
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
@@ -669,7 +676,7 @@ class PolandReader(amendtext.Reader):
             src_print = num
         elif how == "second-reading":
             extra = [a for a in rec.get("additionalPrints") or []
-                     if re.search(r"poprawki\s+zgłoszone\s+w\s+czasie\s+drugiego\s+czytania", a.get("title") or "", re.I)]
+                     if re.search(r"poprawk\w*\s+zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani", a.get("title") or "", re.I)]
             if not extra:
                 # The additional report the vote's title does not name (druk
                 # 2587-A beside "druki nr 2429 i 2587", 20 December 2026): its
