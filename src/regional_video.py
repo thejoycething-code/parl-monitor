@@ -75,7 +75,7 @@ GE_YEAR = GE_BASE + "/grandconseil/sessions/videos/{year}/"
 GE_VIDEO = "https://www.grandconseil-ge.ch/video/{key}.m4v"
 TN_PAGE = "https://www25.consiglio.provincia.tn.it/attivita/filmati/pagine/scheda-filmato?id={id}&app=vod"   # Trento: see tn_find
 TN_KNOWN = 1069                                          # 15 December 2026's sitting, where the search starts
-CREDITS = {"it-tn": "Consiglio della Provincia autonoma di Trento", "ch-ge": "Grand Conseil de la République et canton de Genève", "at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
+CREDITS = {"it-tn": "Consiglio della Provincia autonoma di Trento", "at-sb": "Salzburger Landtag", "ch-ge": "Grand Conseil de la République et canton de Genève", "at-vb": "Landtag Vorarlberg", "at-ti": "Tiroler Landtag", "it-pu": "Consiglio regionale della Puglia", "de-sn": "Sächsischer Landtag", "pt-az": "Assembleia Legislativa da Região Autónoma dos Açores", "de-nw": "Landtag Nordrhein-Westfalen", "it-er": "Assemblea legislativa dell'Emilia-Romagna", "de-br": "Bundesrat", "de-hh": "Hamburgische Bürgerschaft",
            "pt-ma": "Assembleia Legislativa da Região Autónoma da Madeira", "de-bw": "Landtag von Baden-Württemberg",
            "de-st": "Landtag von Sachsen-Anhalt"}
 
@@ -634,6 +634,62 @@ def vb_find(asked, day, get=_fetch):
     got = pick(got, asked)
     sound = {u: with_sound(get(u), u) for u in {s["url"] for s in got}}
     return [dict(s, url=sound[s["url"]]) for s in got], VB_PAGE.format(key=keys[0])
+
+
+# -- Salzburg -----------------------------------------------------------------------------------------------
+# The Landtag's video is Kavedo's (sbgltg.kavedo.com, the player linked from salzburg.gv.at's "Videoarchiv"): its
+# getinfo.php, given a day ("16_12_2026") and the room ("plenar"), lists the agenda items and every speaker with
+# their title and party ("Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)"), each with its start and stop
+# in seconds into the day's recording, whose 720p HLS it names. 2013 to now (20 December 2026: the salzburg.gv.at
+# pages list only 2013-2022, but the player holds every sitting since).
+
+SB_INFO = "https://sbgltg.kavedo.com/getinfo.php"
+SB_PAGE = "https://sbgltg.kavedo.com/local.html?d={d}&r=plenar"
+_SB_ROLE = {"labg", "abg", "klubvorsitzender", "klubvorsitzende", "klubobmann", "klubobfrau", "hofrat", "hofrätin",
+            "kommerzialrat", "kommerzialrätin", "landtagspräsident", "landtagspräsidentin", "zweiter", "zweite", "dritter",
+            "dritte", "präsident", "präsidentin", "landeshauptmann", "landeshauptfrau", "landesrat", "landesrätin",
+            "landeshauptmann-stellvertreter", "landeshauptmann-stellvertreterin", "landesstatthalter", "ökonomierat",
+            "bürgermeister", "bürgermeisterin", "regierungsrat", "schulrat", "oberschulrat", "professor", "prof",
+            "landeshauptfrau-stellvertreter", "landeshauptfrau-stellvertreterin", "landeshauptmann-stv", "dritte"}
+_SB_DEGREE = re.compile(r"^(BA|MA|MBA|BEd|MEd|BSc|MSc|MAS|PhD|MPA|LL\.?M\.?|DI|DDr|MMag|Bakk|MBL|MLS|MSD|MIM|MMSc|BEng|MEng|MBA|MSc|MA|BSc)$")
+
+
+def sb_name(text):
+    """("Markus Maurer", "SPÖ") from "Klubvorsitzender LAbg. Hofrat Dr. Markus Maurer MBA (SPÖ)"."""
+    m = re.search(r"\(([^)]+)\)\s*$", text or "")
+    party = m.group(1).strip() if m else ""
+    bare = (text or "")[:m.start()] if m else (text or "")
+    words = [w.strip(",") for w in bare.split()]
+    words = [w for w in words if w and not w.endswith(".") and w.lower() not in _SB_ROLE and not _SB_DEGREE.match(w)]
+    return " ".join(words), party
+
+
+def sb_speeches(rows):
+    """[{name, party, url, from_s, to_s}] of the day's list: the speakers, not the agenda items."""
+    out = []
+    for r in rows or []:
+        text = (r.get("text") or "").strip()
+        url = ((r.get("streaming_urls") or {}).get("720p") or (r.get("streaming_urls") or {}).get("m3u8") or "")
+        if not text or not url or re.match(r"^\d", text) or text.startswith("Beginn der") or r.get("empty") == "true":
+            continue
+        if r.get("option") not in ("s", None) or r.get("option") is None and not (r.get("link") or "(" in text):
+            continue                                        # "t": an agenda item, not a speaker
+        name, party = sb_name(text)
+        lo, hi = float(r.get("start_sec") or 0), float(r.get("stop_sec") or 0)
+        if not name or len(name.split()) < 2 or hi - lo < 5:
+            continue
+        out.append({"name": name, "party": party, "url": "https:" + url if url.startswith("//") else url,
+                    "from_s": lo, "to_s": hi})
+    return out
+
+
+def sb_find(asked, day, get=_fetch):
+    """(the asked member's speeches on `day`, the day's player) or None when the Landtag sat on no such day."""
+    raw = get(SB_INFO, {"date": day.strftime("%d_%m_%Y"), "room": "plenar"})
+    rows = json.loads(raw) if raw and raw.strip()[:1] == "[" else []
+    if not rows:
+        return None
+    return pick(sb_speeches(rows), asked), SB_PAGE.format(d=day.strftime("%d_%m_%Y"))
 
 
 # -- Tirol --------------------------------------------------------------------------------------------------
