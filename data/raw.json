@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 315862230,
+      "bytes": 317535062,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7569,6 +7569,12 @@
         "committees",
         "consultation",
         "division",
+        "do-agenda",
+        "do-amendment-text",
+        "do-chamber",
+        "do-govdocs",
+        "do-rollcalls",
+        "do-senate-actas",
         "ec",
         "edm",
         "es-agenda",
@@ -7654,10 +7660,11 @@
         "whatson",
         "wms"
       ],
-      "files": 16448,
+      "files": 17251,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-20T09:29:59Z",
-      "sha256": "10c0e282931894194c90757f03b0f38a0be3110c85196655dcdc79cf77cb44d7"
+      "published_utc": "2026-12-20T09:35:30Z",
+      "sha256": "0c759c90974065c831ab89ee49d3072430e1a8714a6bff7308b26aeb4dfae62f"
     },
     "captions": {
       "bytes": 2236753,

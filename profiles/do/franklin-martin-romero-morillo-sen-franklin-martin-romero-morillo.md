@@ -10,12 +10,12 @@ Dominican Republic, Senador. From the parliamentary monitor's store; positions a
 - **Terms in the source:** 2020-2024 (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the current period on the SIL's member list only; earlier periods are not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
-## Votes on our ground (14)
+## Votes on our ground (204)
 
-Recorded positions (14): “Sí (tablero de votación)” 7, “No (tablero de votación)” 4, “Sí (deducido del acta)” 3.
-By area (every vote): abortion: “No (tablero de votación)” 4, “Sí (tablero de votación)” 3, “Sí (deducido del acta)” 2; sex-based rights: “Sí (deducido del acta)” 1; free speech and civil liberties: “No (tablero de votación)” 2; religious freedom: “Sí (tablero de votación)” 3; marriage and family: “No (tablero de votación)” 1, “Sí (tablero de votación)” 1.
+Recorded positions (204): “Sí (tablero de votación)” 123, “Sí (tablero de votación, sin confirmar)” 41, “No (tablero de votación)” 36, “No (tablero de votación, sin confirmar)” 4.
+By area (every vote): abortion: “Sí (tablero de votación)” 96, “Sí (tablero de votación, sin confirmar)” 35, “No (tablero de votación)” 34, “No (tablero de votación, sin confirmar)” 4; assisted dying: “Sí (tablero de votación)” 2; sex-based rights: “Sí (tablero de votación)” 12, “No (tablero de votación)” 4, “Sí (tablero de votación, sin confirmar)” 3; parental rights and education: “Sí (tablero de votación)” 3, “No (tablero de votación)” 1; free speech and civil liberties: “Sí (tablero de votación)” 6, “No (tablero de votación)” 3, “Sí (tablero de votación, sin confirmar)” 1; religious freedom: “Sí (tablero de votación)” 8, “Sí (tablero de votación, sin confirmar)” 5; marriage and family: “Sí (tablero de votación)” 11, “No (tablero de votación)” 2; prostitution and trafficking: “Sí (tablero de votación)” 6, “Sí (tablero de votación, sin confirmar)” 3; organ donation: “Sí (tablero de votación)” 1.
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -30,15 +30,23 @@ Every vote:
 | 18 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
 | 11 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 01357-202, Proyecto de ley que declara la Procesión de la Divina Pastora como patrimonio cultural in… | religious freedom, tier 2 |
 | 11 Mar 2026 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
-| 22 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Pedro Manuel Catrain Bonilla con respecto a la Iniciativa 00218-2024, que modi… | sex-based rights, tier 1 |
-| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación senador Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné y Milciad… | abortion, tier 2 |
-| 21 Jul 2025 | Sí (deducido del acta) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación de los senadores Cristóbal Venerado Antonio Castillo Liriano, María Mercedes Ortiz Diloné… | abortion, tier 2 |
+| 4 Nov 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de la senadora María Mercedes Ortiz Diloné, para desapoderar de la Comisión de Justicia y Derechos Humanos… | sex-based rights, tier 2 |
+| 30 Sep 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta del senador presidente, Ricardo De Los Santos Polanco, para liberar de lectura las siguientes iniciativas:… | religious freedom, tier 2 |
+| 31 Jul 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la Iniciativa núm. 00437-2025, Título modificado: Ley Orgánica que Instituye el Código Penal de la República Dominicana… | abortion, tier 2 |
+| 22 Jul 2025 | Sí (tablero de votación, sin confirmar) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo respecto a la Iniciativa 00218- 2024, 16.- Modificar e… | abortion, prostitution and trafficking, tier 1 |
+| 22 Jul 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Andrés Guillermo Lama Pérez con respecto a la Iniciativa 00218-2024, del Códig… | free speech and civil liberties, tier 1 |
+| 22 Jul 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Pedro Manuel Catrain Bonilla con respecto a la Iniciativa 00218-2024, que modi… | sex-based rights, tier 1 |
+| 21 Jul 2025 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Cristóbal Venerado Antonio Castillo Liriano a la Iniciativa núm. 00894-2025, P… | marriage and family, tier 1 |
+| 21 Jul 2025 | Sí (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación en segunda discusión con las modificaciones aprobadas la Iniciativa núm. 00437-2025, Título modificado: Ley orgánica qu… | abortion, tier 2 |
+| 21 Jul 2025 | No (tablero de votación) | not known (as listed, not at the vote) | Sometida a votación la propuesta de modificación del senador Rafael Barón Duluc Rijo a la Iniciativa núm. 00437- 2025, Título modificado: L… | abortion, tier 2 |
+
+184 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 282 of 282 recorded vote(s), 2025-12-09 to 2026-08-16.
+- **Plenary votes** (derived): cast a vote in 303 of 303 recorded vote(s), 2025-12-16 to 2026-08-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-09. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-15. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

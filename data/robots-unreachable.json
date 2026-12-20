@@ -54,6 +54,11 @@
   "last": "2026-12-12",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
+ "https://s-sil.camaradediputados.gob.do:8095": {
+  "first": "2026-12-20",
+  "last": "2026-12-20",
+  "reason": "<urlopen error [Errno 51] Network is unreachable>"
+ },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
   "last": "2026-12-19",

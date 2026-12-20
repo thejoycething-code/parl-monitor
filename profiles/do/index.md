@@ -1,6 +1,6 @@
 # Dominican Republic: member profiles
 
-Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 347 with a record on our ground (a profile each); 564 vote(s) on our ground in the store.
+Store read 20 December 2026. 396 member(s) listed (sitting, or with a record), 360 with a record on our ground (a profile each); 564 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions |
 |---|---|---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Aldoneris Rafael Adón Duarte](aldoneris-rafael-adon-duarte-cd-3643.md) | PRM | Diputado | Santo Domingo, Circunscripción 5 | in the source: 2024-2028 | 145 |  |  |
 | [Alexander Javier Cuevas](alexander-javier-cuevas-cd-3565.md) | PRM | Diputado | Santo Domingo, Circunscripción 5 | in the source: 2024-2028 | 247 |  |  |
 | Alexis Victoria Yeb | PRM | Senador | María Trinidad Sánchez, n/a | in the source: 2024-2028 |  |  |  |
-| [Alexis Victoria Yeb](alexis-victoria-yeb-sen-alexis-victoria-yeb.md) |  | Senador |  | in the source: 2020-2024 | 14 |  |  |
+| [Alexis Victoria Yeb](alexis-victoria-yeb-sen-alexis-victoria-yeb.md) |  | Senador |  | in the source: 2020-2024 | 175 |  |  |
 | [Alfredo Pacheco Osoria](alfredo-pacheco-osoria-cd-3435.md) | PRM | Diputado | Distrito Nacional, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | [Altagracia de los Santos](altagracia-de-los-santos-cd-3640.md) | PRM | Diputada | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
 | [Amado Antonio Díaz Jiménez](amado-antonio-diaz-jimenez-cd-3395.md) | PRM | Diputado | Santo Domingo, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
@@ -25,7 +25,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Ana Adalgiza del Carmen Abreu Polanco](ana-adalgiza-del-carmen-abreu-polanco-cd-3358.md) | PRM | Diputada | Santo Domingo, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | [Ana Miledy Cuevas](ana-miledy-cuevas-cd-2785.md) | PRM | Diputada | San Cristóbal, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | Andrés Guillermo Lama Pérez | PRM | Senador | Bahoruco, n/a | in the source: 2024-2028 |  |  |  |
-| [Andrés Guillermo Lama Pérez](andres-guillermo-lama-perez-sen-andres-guillermo-lama-peres.md) |  | Senador |  | in the source: 2024-2028 | 18 |  |  |
+| [Andrés Guillermo Lama Pérez](andres-guillermo-lama-perez-sen-andres-guillermo-lama-peres.md) |  | Senador |  | in the source: 2024-2028 | 214 |  |  |
 | [Ángel del Rosario Robles](angel-del-rosario-robles-cd-3701.md) | PRM | Diputado | La Altagracia, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Ángel María Sánchez Pujols](angel-maria-sanchez-pujols-cd-3612.md) | PRM | Diputado | San José de Ocoa, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Ángela Maruja Gregorina Pérez Díaz](angela-maruja-gregorina-perez-diaz-cd-3700.md) | PRM | Diputada | Azua, n/a | in the source: 2024-2028 | 145 |  |  |
@@ -34,21 +34,21 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Antonio Brito Rodríguez](antonio-brito-rodriguez-cd-3702.md) | FP | Diputado | San Cristóbal, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
 | [ANTONIO CRUZ ESTEBAN](antonio-cruz-esteban-cd-3549.md) | PLD |  |  |  | 102 |  |  |
 | Antonio Manuel Taveras Guzmán | PRM | Senador | Santo Domingo, n/a | in the source: 2024-2028 |  |  |  |
-| [Antonio Manuel Taveras Guzmán](antonio-manuel-taveras-guzman-sen-antonio-manuel-taveras-gusman.md) |  | Senador |  | in the source: 2020-2024 | 18 |  |  |
+| [Antonio Manuel Taveras Guzmán](antonio-manuel-taveras-guzman-sen-antonio-manuel-taveras-gusman.md) |  | Senador |  | in the source: 2020-2024 | 203 |  |  |
 | [Aquiles Leonel Ledesma Alcántara](aquiles-leonel-ledesma-alcantara-cd-1432.md) | PRM | Diputado | Barahona, n/a | in the source: 2024-2028 | 145 |  |  |
 | [AQUINO MONTERO JUAN ALBERTO](aquino-montero-juan-alberto-cd-3498.md) | PLD |  |  |  | 102 |  |  |
 | Aracelis Villanueva Figueroa | PRM | Senadora | San Pedro de Macorís, n/a | in the source: 2024-2028 |  |  |  |
-| [Aracelis Villanueva Figueroa](aracelis-villanueva-figueroa-sen-aracelis-villanueva-figueroa.md) |  | Senador |  | in the source: 2024-2028 | 17 |  |  |
-| [Aris Yván Lorenzo Suero](aris-yvan-lorenzo-suero-sen-aris-yvan-lorenso-suero.md) |  | Senador |  | in the source: 2020-2024 | 3 |  |  |
+| [Aracelis Villanueva Figueroa](aracelis-villanueva-figueroa-sen-aracelis-villanueva-figueroa.md) |  | Senador |  | in the source: 2024-2028 | 212 |  |  |
+| [Aris Yván Lorenzo Suero](aris-yvan-lorenzo-suero-sen-aris-yvan-lorenso-suero.md) |  | Senador |  | in the source: 2020-2024 | 35 |  |  |
 | [ARROYO PERDOMO NELSON DE JESÚS](arroyo-perdomo-nelson-de-jesus-cd-1535.md) | PRM |  |  |  | 2 |  |  |
 | [AYALA PÉREZ MOISÉS](ayala-perez-moises-cd-3475.md) | PRM |  |  |  | 102 |  |  |
 | [AYBAR DIONISIO LOURDES JOSEFINA](aybar-dionisio-lourdes-josefina-cd-3446.md) | IND |  |  |  | 102 |  |  |
 | [BÁEZ DE LOS SANTOS ELÍAS](baez-de-los-santos-elias-cd-3370.md) | PRM |  |  |  | 102 |  |  |
 | [BÁEZ MEJÍA MANUEL ELPIDIO](baez-mejia-manuel-elpidio-cd-1488.md) | PLD |  |  |  | 102 |  |  |
 | [BALBUENA ARIAS GILBERTO ANTONIO](balbuena-arias-gilberto-antonio-cd-3493.md) | PRM |  |  |  | 102 |  |  |
-| Bautista Antonio Rojas Gómez |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Bautista Antonio Rojas Gómez](bautista-antonio-rojas-gomez-sen-bautista-antonio-rojas-gomes.md) |  | Senador |  | in the source: 2020-2024 | 25 |  |  |
 | Bernardo Alemán Rodríguez | PRM | Senador | Montecristi, n/a | in the source: 2024-2028 |  |  |  |
-| [Bernardo Alemán Rodríguez](bernardo-aleman-rodriguez-sen-bernardo-aleman-rodrigues.md) |  | Senador |  | in the source: 2024-2028 | 4 |  |  |
+| [Bernardo Alemán Rodríguez](bernardo-aleman-rodriguez-sen-bernardo-aleman-rodrigues.md) |  | Senador |  | in the source: 2024-2028 | 12 |  |  |
 | [Bolívar Ernesto Valera Ariza](bolivar-ernesto-valera-ariza-cd-3546.md) | PRM | Diputado | Santo Domingo, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | [BOTELLO SOLIMÁN PEDRO TOMÁS](botello-soliman-pedro-tomas-cd-2772.md) | PRSC |  |  |  | 102 |  |  |
 | [Brailyn Miguel Vargas Núñez](brailyn-miguel-vargas-nunez-cd-3703.md) | PLD | Diputado | Santiago, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
@@ -67,7 +67,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Carlos de Pérez Juan](carlos-de-perez-juan-cd-3613.md) | FP | Diputado | La Romana, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Carlos José Gil Rodríguez](carlos-jose-gil-rodriguez-cd-3455.md) | FP | Diputado | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | Carlos Manuel Gómez Ureña | PRM | Senador | Espaillat, n/a | in the source: 2024-2028 |  |  |  |
-| [Carlos Manuel Gómez Ureña](carlos-manuel-gomez-urena-sen-carlos-manuel-gomes-urena.md) |  | Senador |  | in the source: 2020-2024 | 15 |  |  |
+| [Carlos Manuel Gómez Ureña](carlos-manuel-gomez-urena-sen-carlos-manuel-gomes-urena.md) |  | Senador |  | in the source: 2020-2024 | 185 |  |  |
 | [Carlos Morillo Valdez](carlos-morillo-valdez-cd-3685.md) | PRM | Diputado | San Juan, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Carlos Sánchez Quezada](carlos-sanchez-quezada-cd-3486.md) | PRM | Diputado | Distrito Nacional, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [Carmen Aurelia de la Rosa Pérez](carmen-aurelia-de-la-rosa-perez-cd-3656.md) | PRM | Diputada | La Altagracia, n/a | in the source: 2024-2028 | 145 |  |  |
@@ -77,7 +77,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Carolin Mercedes de la Cruz](carolin-mercedes-de-la-cruz-cd-3658.md) | PRM | Diputada | La Vega, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [CASANOVA JIMÉNEZ GERARDO ALFREDO](casanova-jimenez-gerardo-alfredo-cd-3524.md) | PLD |  |  |  | 102 |  |  |
 | Casimiro Antonio Marte Familia | PPG | Senador | Santiago Rodríguez, n/a | in the source: 2024-2028 |  |  |  |
-| [Casimiro Antonio Marte Familia](casimiro-antonio-marte-familia-sen-casimiro-antonio-marte-familia.md) |  | Senador |  | in the source: 2020-2024 | 18 |  |  |
+| [Casimiro Antonio Marte Familia](casimiro-antonio-marte-familia-sen-casimiro-antonio-marte-familia.md) |  | Senador |  | in the source: 2020-2024 | 253 |  |  |
 | [CASTILLO RODRÍGUEZ FÉLIX ANTONIO](castillo-rodriguez-felix-antonio-cd-1548.md) | PLD |  |  |  | 102 |  |  |
 | [CASTILLO RODRÍGUEZ JOSEFA AQUILINA](castillo-rodriguez-josefa-aquilina-cd-1549.md) | PRM |  |  |  | 2 |  |  |
 | [CASTRO MÁXIMO](castro-maximo-cd-1494.md) | PRSC |  |  |  | 102 |  |  |
@@ -92,17 +92,17 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [CONTRERAS DE JESÚS VERÓNICA MARÍA](contreras-de-jesus-veronica-maria-cd-3563.md) | PLD |  |  |  | 102 |  |  |
 | [CORPORÁN SEGURA GADDIS ENRIQUE](corporan-segura-gaddis-enrique-cd-3462.md) | IND |  |  |  | 102 |  |  |
 | Cristóbal Venerado Antonio Castillo Liriano | PRM | Senador | Hato Mayor, n/a | in the source: 2024-2028 |  |  |  |
-| [Cristóbal Venerado Antonio Castillo Liriano](cristobal-venerado-antonio-castillo-liriano-sen-cristobal-venerado-antonio-castillo.md) |  | Senador |  | in the source: 2020-2024 | 18 |  |  |
+| [Cristóbal Venerado Antonio Castillo Liriano](cristobal-venerado-antonio-castillo-liriano-sen-cristobal-venerado-antonio-castillo.md) |  | Senador |  | in the source: 2020-2024 | 262 |  |  |
 | Cristóbal Venerado Castillo Liriano |  | Senador |  | in the source: 2024-2028 |  |  |  |
 | [CUEVAS JIMÉNEZ RAFAEL](cuevas-jimenez-rafael-cd-3480.md) | PLD |  |  |  | 102 |  |  |
 | Dagoberto Rodríguez Adames | PRM | Senador | Independencia, n/a | in the source: 2024-2028 |  |  |  |
-| [Dagoberto Rodríguez Adames](dagoberto-rodriguez-adames-sen-dagoberto-rodrigues-adames.md) |  | Senador |  | in the source: 2024-2028 | 15 |  |  |
+| [Dagoberto Rodríguez Adames](dagoberto-rodriguez-adames-sen-dagoberto-rodrigues-adames.md) |  | Senador |  | in the source: 2024-2028 | 42 |  |  |
 | [Damarys Vásquez Castillo](damarys-vasquez-castillo-cd-3426.md) | PLD | Diputada | Santo Domingo, Circunscripción 6 | in the source: 2024-2028 | 247 |  |  |
 | Daniel Enrique de Jesús Rivera Reyes | PRM | Senador | Santiago, n/a | in the source: 2024-2028 |  |  |  |
-| [Daniel Enrique de Jesús Rivera Reyes](daniel-enrique-de-jesus-rivera-reyes-sen-daniel-enrique-de-jesus-rivera-reyes.md) |  | Senador |  | in the source: 2024-2028 | 18 |  |  |
+| [Daniel Enrique de Jesús Rivera Reyes](daniel-enrique-de-jesus-rivera-reyes-sen-daniel-enrique-de-jesus-rivera-reyes.md) |  | Senador |  | in the source: 2024-2028 | 208 |  |  |
 | [Danilo Darío Díaz Vizcaíno](danilo-dario-diaz-vizcaino-cd-3616.md) | PLD | Diputado | Nacional, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Daritza Felicidad Zapata Díaz](daritza-felicidad-zapata-diaz-cd-3617.md) | PRM | Diputada | Dajabón, n/a | in the source: 2024-2028 | 145 |  |  |
-| David Rafael Sosa Cerda |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [David Rafael Sosa Cerda](david-rafael-sosa-cerda-sen-david-rafael-sosa-cerda.md) |  | Senador |  | in the source: 2020-2024 | 40 |  |  |
 | [DE JESÚS VERAS CARLOS HIGINIO](de-jesus-veras-carlos-higinio-cd-3485.md) | PRM |  |  |  | 102 |  |  |
 | [DE LA CRUZ JAVIER YSABEL](de-la-cruz-javier-ysabel-cd-1553.md) | PLD |  |  |  | 102 |  |  |
 | [DE LOS SANTOS FIGUEROA MIGUEL ÁNGEL](de-los-santos-figueroa-miguel-angel-cd-3474.md) | PQDC-MODA |  |  |  | 102 |  |  |
@@ -113,13 +113,13 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [DÍAZ SANTOS MANUEL ANTONIO](diaz-santos-manuel-antonio-cd-1486.md) | PLD |  |  |  | 102 |  |  |
 | [Dilenia Altagracia Santos Muñoz](dilenia-altagracia-santos-munoz-cd-3662.md) | PRM | Diputada | Santiago, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
 | [Diómedes Omar Rojas](diomedes-omar-rojas-cd-3518.md) | PRM | Diputado | Santo Domingo, Circunscripción 6 | in the source: 2024-2028 | 247 |  |  |
-| [Dionis Alfonso Sánchez Carrasco](dionis-alfonso-sanchez-carrasco-sen-dionis-alfonso-sanches-carrasco.md) |  | Senador |  | in the source: 2020-2024 | 1 |  |  |
+| [Dionis Alfonso Sánchez Carrasco](dionis-alfonso-sanchez-carrasco-sen-dionis-alfonso-sanches-carrasco.md) |  | Senador |  | in the source: 2020-2024 | 36 |  |  |
 | [Domingo Eusebio de León Mascaró](domingo-eusebio-de-leon-mascaro-cd-3389.md) | FP | Diputado | Santo Domingo, Circunscripción 5 | in the source: 2024-2028 | 247 |  |  |
 | [Dorina Yajaira Rodríguez Salazar](dorina-yajaira-rodriguez-salazar-cd-3605.md) | PRM | Diputada | Duarte, n/a | in the source: 2024-2028 | 245 |  |  |
 | [DORREJO CALVO RAMÓN ALBERTO](dorrejo-calvo-ramon-alberto-cd-3508.md) | PLD |  |  |  | 102 |  |  |
 | [D´OLEO AGÜERO PRISCILA CELVIA](d-oleo-aguero-priscila-celvia-cd-3537.md) | PLD |  |  |  | 102 |  |  |
 | Eduard Alexis Espiritusanto Castillo | FP | Senador | La Romana, n/a | in the source: 2024-2028 |  |  |  |
-| [Eduard Alexis Espiritusanto Castillo](eduard-alexis-espiritusanto-castillo-sen-eduard-alexis-espiritusanto-castillo.md) |  | Senador |  | in the source: 2024-2028 | 17 |  |  |
+| [Eduard Alexis Espiritusanto Castillo](eduard-alexis-espiritusanto-castillo-sen-eduard-alexis-espiritusanto-castillo.md) |  | Senador |  | in the source: 2024-2028 | 211 |  |  |
 | [Eduviges María Bautista Gomera](eduviges-maria-bautista-gomera-cd-3487.md) | PRM | Diputada | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 247 |  |  |
 | [Edward Enrique Cruz Asunción](edward-enrique-cruz-asuncion-cd-3689.md) | PRM | Diputado | En el Exterior, Circunscripción 2 | in the source: 2024-2028 | 145 |  |  |
 | [Elías Wessin Chávez](elias-wessin-chavez-cd-3460.md) | PQDC | Diputado | Nacional, n/a | in the source: 2024-2028 | 247 |  |  |
@@ -138,12 +138,12 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [FADUL LANTIGUA VÍCTOR MANUEL](fadul-lantigua-victor-manuel-cd-3401.md) | PLD |  |  |  | 102 |  |  |
 | [FAMILIA ECHABARRÍA SERVIA AUGUSTA](familia-echabarria-servia-augusta-cd-3542.md) | PRM |  |  |  | 102 |  |  |
 | [Fanny Selinés Méndez Simonó](fanny-selines-mendez-simono-cd-3665.md) | FP | Diputada | Distrito Nacional, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
-| [Faride Virginia Raful Soriano](faride-virginia-raful-soriano-sen-faride-virginia-raful-soriano.md) |  | Senador |  | in the source: 2020-2024 | 3 |  |  |
+| [Faride Virginia Raful Soriano](faride-virginia-raful-soriano-sen-faride-virginia-raful-soriano.md) |  | Senador |  | in the source: 2020-2024 | 33 |  |  |
 | [Faustina Guerrero Cabrera](faustina-guerrero-cabrera-cd-3490.md) | PRM | Diputada | El Seibo, n/a | in the source: 2024-2028 | 247 |  |  |
 | [Félix Manuel Encarnación Montero](felix-manuel-encarnacion-montero-cd-3690.md) | PRM | Diputado | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 145 |  |  |
 | [Félix Michell Rodríguez Morel](felix-michell-rodriguez-morel-cd-3519.md) | FP | Diputado | Santiago, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | Félix Ramón Bautista Rosario | FP | Senador | San Juan, n/a | in the source: 2024-2028 |  |  |  |
-| [Félix Ramón Bautista Rosario](felix-ramon-bautista-rosario-sen-felix-ramon-bautista-rosario.md) |  | Senador |  | in the source: 2020-2024 | 11 |  |  |
+| [Félix Ramón Bautista Rosario](felix-ramon-bautista-rosario-sen-felix-ramon-bautista-rosario.md) |  | Senador |  | in the source: 2020-2024 | 150 |  |  |
 | [Félix Santiago Hiciano Almánzar](felix-santiago-hiciano-almanzar-cd-3520.md) | PRM | Diputado | Hermanas Mirabal, n/a | in the source: 2024-2028 | 247 |  |  |
 | [FÉLIZ FÉLIZ HÉCTOR DARÍO](feliz-feliz-hector-dario-cd-2793.md) | PRD |  |  |  | 102 |  |  |
 | [FERMÍN BELTRÁN DE DURÁN DOLORES EMILIA](fermin-beltran-de-duran-dolores-emilia-cd-3458.md) | PLD |  |  |  | 102 |  |  |
@@ -156,12 +156,12 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Francisco Alberto Díaz García](francisco-alberto-diaz-garcia-cd-3521.md) | PRM | Diputado | Santiago, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | [Francisco Javier Paulino](francisco-javier-paulino-cd-3436.md) | PRM | Diputado | San Cristóbal, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | [Francisco Rodolfo Villegas Pérez](francisco-rodolfo-villegas-perez-cd-3491.md) | PRM | Diputado | La Altagracia, n/a | in the source: 2024-2028 | 247 |  |  |
-| Franklin Alberto Rodríguez Garabitos |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Franklin Alberto Rodríguez Garabitos](franklin-alberto-rodriguez-garabitos-sen-franklin-alberto-rodrigues-garabitos.md) |  | Senador |  | in the source: 2020-2024 | 32 |  |  |
 | Franklin Martín Romero Morillo | PRM | Senador | Duarte, n/a | in the source: 2024-2028 |  |  |  |
-| [Franklin Martín Romero Morillo](franklin-martin-romero-morillo-sen-franklin-martin-romero-morillo.md) |  | Senador |  | in the source: 2020-2024 | 14 |  |  |
+| [Franklin Martín Romero Morillo](franklin-martin-romero-morillo-sen-franklin-martin-romero-morillo.md) |  | Senador |  | in the source: 2020-2024 | 204 |  |  |
 | [Franklin Martínez](franklin-martinez-cd-3492.md) | PLD | Diputado | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [Franklin Ramírez de los Santos](franklin-ramirez-de-los-santos-cd-3461.md) | PRM | Diputado | San Juan, n/a | in the source: 2024-2028 | 247 |  |  |
-| Franklin Ysaías Peña Villalona |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Franklin Ysaías Peña Villalona](franklin-ysaias-pena-villalona-sen-franklin-ysaias-pena-villalona.md) |  | Senador |  | in the source: 2020-2024 | 25 |  |  |
 | [FRÍAS JORGE](frias-jorge-cd-1466.md) | PRM |  |  |  | 135 |  |  |
 | [FRUCTUOSO DIPRE JOSÉ DE LOS SANTOS](fructuoso-dipre-jose-de-los-santos-cd-3610.md) | PRM |  |  |  | 11 |  |  |
 | [FULCAR ENCARNACIÓN JULITO](fulcar-encarnacion-julito-cd-3404.md) | PRM |  |  |  | 102 |  |  |
@@ -172,18 +172,18 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [GERÓNIMO SANTANA BETTY](geronimo-santana-betty-cd-3454.md) | PRM |  |  |  | 91 |  |  |
 | [Gilda Mercedes Moronta Guzmán](gilda-mercedes-moronta-guzman-cd-1587.md) | FP | Diputada | La Vega, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | Ginnette Altagracia Bournigal Socías de Jiménez | PRM | Senadora | Puerto Plata, n/a | in the source: 2024-2028 |  |  |  |
-| [Ginnette Altagracia Bournigal Socías de Jiménez](ginnette-altagracia-bournigal-socias-de-jimenez-sen-ginnette-altagracia-bournigal-socias.md) |  | Senador |  | in the source: 2020-2024 | 16 |  |  |
+| [Ginnette Altagracia Bournigal Socías de Jiménez](ginnette-altagracia-bournigal-socias-de-jimenez-sen-ginnette-altagracia-bournigal-socias.md) |  | Senador |  | in the source: 2020-2024 | 202 |  |  |
 | [Gregoria Monserrat Santana Silfa](gregoria-monserrat-santana-silfa-cd-3620.md) | PRM | Diputada | San Cristóbal, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [Gregorio Domínguez Domínguez](gregorio-dominguez-dominguez-cd-3463.md) | PRM | Diputado | Santiago, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | [GRULLÓN LUGO JEFRY JOSÉ](grullon-lugo-jefry-jose-cd-3495.md) | PRM |  |  |  | 102 |  |  |
 | [GUERRERO MATEO FRANK JUNIOR](guerrero-mateo-frank-junior-cd-3456.md) | PRM |  |  |  | 102 |  |  |
 | [Gustavo Antonio Sánchez García](gustavo-antonio-sanchez-garcia-cd-1611.md) | PLD | Diputado | Distrito Nacional, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | Gustavo Lara Salazar | PRM | Senador | San Cristóbal, n/a | in the source: 2024-2028 |  |  |  |
-| [Gustavo Lara Salazar](gustavo-lara-salazar-sen-gustavo-lara-salasar.md) |  | Senador |  | in the source: 2024-2028 | 11 |  |  |
+| [Gustavo Lara Salazar](gustavo-lara-salazar-sen-gustavo-lara-salasar.md) |  | Senador |  | in the source: 2024-2028 | 194 |  |  |
 | [GUTIÉRREZ DÍAZ MIGUEL ANDRÉS](gutierrez-diaz-miguel-andres-cd-3473.md) | PRM |  |  |  | 91 |  |  |
 | [GUZMÁN ROSARIO DANNY RAFAEL](guzman-rosario-danny-rafael-cd-3517.md) | PLD |  |  |  | 102 |  |  |
 | Héctor Elpidio Acosta Restituyo | PRM | Senador | Monseñor Nouel, n/a | in the source: 2024-2028 |  |  |  |
-| [Héctor Elpidio Acosta Restituyo](hector-elpidio-acosta-restituyo-sen-hector-elpidio-acosta-restituyo.md) |  | Senador |  | in the source: 2020-2024 | 5 |  |  |
+| [Héctor Elpidio Acosta Restituyo](hector-elpidio-acosta-restituyo-sen-hector-elpidio-acosta-restituyo.md) |  | Senador |  | in the source: 2020-2024 | 178 |  |  |
 | [Héctor Fodil Rosa Mercedes](hector-fodil-rosa-mercedes-cd-3694.md) | PRM | Diputado | Hato Mayor, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Heidy María Musa Kunhardt](heidy-maria-musa-kunhardt-cd-3695.md) | PLD | Diputada | Puerto Plata, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [HENRÍQUEZ BEATO LUIS MANUEL](henriquez-beato-luis-manuel-cd-3399.md) | PLD |  |  |  | 102 |  |  |
@@ -194,7 +194,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [HIDALGO ABREU EDUARDO](hidalgo-abreu-eduardo-cd-2808.md) | PLD |  |  |  | 102 |  |  |
 | [Ignacio Aracena](ignacio-aracena-cd-3465.md) | PRM | Diputado | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 247 |  |  |
 | [Indhira Shary de Jesús de Morla](indhira-shary-de-jesus-de-morla-cd-3621.md) | PRM | Diputada | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 145 |  |  |
-| Iván José Silva Fernández |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Iván José Silva Fernández](ivan-jose-silva-fernandez-sen-ivan-jose-silva-fernandes.md) |  | Senador |  | in the source: 2020-2024 | 28 |  |  |
 | [Jacobo Ramos Crispín](jacobo-ramos-crispin-cd-3668.md) | PRM | Diputado | San Pedro de Macorís, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Jacqueline Fernández Brito](jacqueline-fernandez-brito-cd-3669.md) | PRM | Diputada | La Romana, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Jacqueline Montero](jacqueline-montero-cd-3429.md) | PRM | Diputada | San Cristóbal, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
@@ -207,7 +207,7 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [JIMÉNEZ DÍAZ TULIO](jimenez-diaz-tulio-cd-1574.md) | PLD |  |  |  | 102 |  |  |
 | [JIMÉNEZ GONZÁLEZ ALEXIS ISAAC](jimenez-gonzalez-alexis-isaac-cd-2816.md) | PRM |  |  |  | 102 |  |  |
 | [Johanny Margarita Martínez Gómez](johanny-margarita-martinez-gomez-cd-3673.md) | PRM | Diputada | Montecristi, n/a | in the source: 2024-2028 | 145 |  |  |
-| [Johnson Encarnación Díaz](johnson-encarnacion-diaz-sen-johnson-encarnacion-dias.md) |  | Senador |  | in the source: 2024-2028 | 19 |  |  |
+| [Johnson Encarnación Díaz](johnson-encarnacion-diaz-sen-johnson-encarnacion-dias.md) |  | Senador |  | in the source: 2024-2028 | 220 |  |  |
 | Jonhson Encarnación Díaz | PRM | Senador | Elías Piña, n/a | in the source: 2024-2028 |  |  |  |
 | [Jorge Hugo Cavoli Balbuena](jorge-hugo-cavoli-balbuena-cd-3496.md) | PRM | Diputado | María Trinidad Sánchez, n/a | in the source: 2024-2028 | 247 |  |  |
 | [Jorge Leonardo Tavárez Valdez](jorge-leonardo-tavarez-valdez-cd-3623.md) | FP | Diputado | La Altagracia, n/a | in the source: 2024-2028 | 145 |  |  |
@@ -215,14 +215,14 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [JORGE VILLEGAS ORLANDO SALVADOR](jorge-villegas-orlando-salvador-cd-3476.md) | PRM |  |  |  | 102 |  |  |
 | [José Alberto Jiménez Santos](jose-alberto-jimenez-santos-cd-3696.md) | FP | Diputado | Sánchez Ramírez, n/a | in the source: 2024-2028 | 145 |  |  |
 | [José Altagracia Valenzuela Arias](jose-altagracia-valenzuela-arias-cd-3697.md) | PRM | Diputado | Valverde, n/a | in the source: 2024-2028 | 145 |  |  |
-| José Antonio Castillo Casado |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [José Antonio Castillo Casado](jose-antonio-castillo-casado-sen-jose-antonio-castillo-casado.md) |  | Senador |  | in the source: 2020-2024 | 29 |  |  |
 | [José Antonio Fabián Beltré](jose-antonio-fabian-beltre-cd-1468.md) | FP | Diputado | Monseñor Nouel, n/a | in the source: 2024-2028 | 145 |  |  |
 | [José David Báez Reinoso](jose-david-baez-reinoso-cd-3625.md) | FP | Diputado | Santiago, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [José del Carmen Montero Arias](jose-del-carmen-montero-arias-cd-3626.md) | PRM | Diputado | Barahona, n/a | in the source: 2024-2028 | 145 |  |  |
 | [José Luis Abreu Veloz](jose-luis-abreu-veloz-cd-3627.md) | PRM | Diputado | La Vega, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [José Luis Rodríguez Hiciano](jose-luis-rodriguez-hiciano-cd-3386.md) | PRM | Diputado | Duarte, n/a | in the source: 2024-2028 | 247 |  |  |
 | [José Manuel Caraballo Gómez](jose-manuel-caraballo-gomez-cd-3644.md) | PRM | Diputado | Distrito Nacional, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
-| [José Manuel del Castillo Saviñón](jose-manuel-del-castillo-savinon-sen-jose-manuel-del-castillo-savinon.md) |  | Senador |  | in the source: 2020-2024 | 1 |  |  |
+| [José Manuel del Castillo Saviñón](jose-manuel-del-castillo-savinon-sen-jose-manuel-del-castillo-savinon.md) |  | Senador |  | in the source: 2020-2024 | 39 |  |  |
 | [José Miguel Ferreiras Torres](jose-miguel-ferreiras-torres-cd-3526.md) | PRM | Diputado | Espaillat, n/a | in the source: 2024-2028 | 247 |  |  |
 | [José Moisés Ortiz López](jose-moises-ortiz-lopez-cd-3527.md) | PRM | Diputado | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [Juan Agustín Medina Santos](juan-agustin-medina-santos-cd-3425.md) | PRM | Diputado | Puerto Plata, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
@@ -234,15 +234,15 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Julio César López Peña](julio-cesar-lopez-pena-cd-3559.md) | PRM | Diputado | En el Exterior, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [Julio Emil Durán Rodríguez](julio-emil-duran-rodriguez-cd-3528.md) | PRM | Diputado | Puerto Plata, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | Julito Fulcar Encarnación | PRM | Senador | Peravia, n/a | in the source: 2024-2028 |  |  |  |
-| [Julito Fulcar Encarnación](julito-fulcar-encarnacion-sen-julito-fulcar-encarnacion.md) |  | Senador |  | in the source: 2024-2028 | 19 |  |  |
+| [Julito Fulcar Encarnación](julito-fulcar-encarnacion-sen-julito-fulcar-encarnacion.md) |  | Senador |  | in the source: 2024-2028 | 213 |  |  |
 | Julito Furcal Encarnación |  | Senador |  | in the source: 2024-2028 |  |  |  |
 | [Junior Muñoz Olivo](junior-munoz-olivo-cd-3628.md) | PRM | Diputado | Santo Domingo, Circunscripción 6 | in the source: 2024-2028 | 145 |  |  |
 | [Kenia Felicia Bidó Parra de Dell´Aquila](kenia-felicia-bido-parra-de-dell-aquila-cd-3560.md) | PRM | Diputada | En el Exterior, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | [Kinsberly Taveras Duarte](kinsberly-taveras-duarte-cd-3629.md) | PRM | Diputada | Santo Domingo, Circunscripción 5 | in the source: 2024-2028 | 145 |  |  |
 | [LARA SALAZAR GUSTAVO](lara-salazar-gustavo-cd-3525.md) | PRM |  |  |  | 102 |  |  |
-| Lenin Valdez López |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Lenin Valdez López](lenin-valdez-lopez-sen-lenin-valdes-lopes.md) |  | Senador |  | in the source: 2020-2024 | 44 |  |  |
 | Lía Ynocencia Díaz Santana | PRM | Senadora | Azua, n/a | in the source: 2024-2028 |  |  |  |
-| [Lía Ynocencia Díaz Santana de Díaz](lia-ynocencia-diaz-santana-de-diaz-sen-lia-ynocencia-dias-santana-de-dias.md) |  | Senador |  | in the source: 2020-2024 | 17 |  |  |
+| [Lía Ynocencia Díaz Santana de Díaz](lia-ynocencia-diaz-santana-de-diaz-sen-lia-ynocencia-dias-santana-de-dias.md) |  | Senador |  | in the source: 2020-2024 | 252 |  |  |
 | [Lidia Esther Pérez de Taveras](lidia-esther-perez-de-taveras-cd-3645.md) | PRM | Diputada | Puerto Plata, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [Liz Adriana Mieses Díaz](liz-adriana-mieses-diaz-cd-3646.md) | PRM | Diputada | Distrito Nacional, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [Llanelis Matos Cuevas](llanelis-matos-cuevas-cd-3470.md) | PRM | Diputado | Independencia, n/a | in the source: 2024-2028 | 247 |  |  |
@@ -261,21 +261,21 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [MAÑÓN ALCÁNTARA ISRAEL PORFIRIO BIENVENIDO](manon-alcantara-israel-porfirio-bienvenido-cd-3552.md) | PRM |  |  |  | 102 |  |  |
 | [Manuel de Jesús Núñez Guerrero](manuel-de-jesus-nunez-guerrero-cd-3648.md) | PRM | Diputado | Distrito Nacional, Circunscripción 2 | in the source: 2024-2028 | 145 |  |  |
 | Manuel María Rodríguez Ortega | PRM | Senador | Dajabón, n/a | in the source: 2024-2028 |  |  |  |
-| [Manuel María Rodríguez Ortega](manuel-maria-rodriguez-ortega-sen-manuel-maria-rodrigues-ortega.md) |  | Senador |  | in the source: 2024-2028 | 13 |  |  |
+| [Manuel María Rodríguez Ortega](manuel-maria-rodriguez-ortega-sen-manuel-maria-rodrigues-ortega.md) |  | Senador |  | in the source: 2024-2028 | 206 |  |  |
 | [Margarita Tejeda de la Rosa](margarita-tejeda-de-la-rosa-cd-3530.md) | PRM | Diputada | San Cristóbal, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [María de los Ángeles Rodríguez Bonseñor](maria-de-los-angeles-rodriguez-bonsenor-cd-3630.md) | PRM | Diputada | Valverde, n/a | in the source: 2024-2028 | 145 |  |  |
 | [María Elisa Suárez Alcalá](maria-elisa-suarez-alcala-cd-3531.md) | PRM | Diputada | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [MARÍA MÉNDEZ RUDY](maria-mendez-rudy-cd-1583.md) | PLD |  |  |  | 102 |  |  |
 | María Mercedes Ortiz Diloné | PRM | Senadora | Hermanas Mirabal, n/a | in the source: 2024-2028 |  |  |  |
-| [María Mercedes Ortiz Diloné](maria-mercedes-ortiz-dilone-sen-maria-mercedes-ortis-dilone.md) |  | Senador |  | in the source: 2024-2028 | 19 |  |  |
+| [María Mercedes Ortiz Diloné](maria-mercedes-ortiz-dilone-sen-maria-mercedes-ortis-dilone.md) |  | Senador |  | in the source: 2024-2028 | 178 |  |  |
 | [Maribel Altagracia Almánzar de Ogando](maribel-altagracia-almanzar-de-ogando-cd-3631.md) | PRM | Diputada | Distrito Nacional, Circunscripción 2 | in the source: 2024-2028 | 145 |  |  |
 | [Marleni Altagracia Jiménez Muñoz](marleni-altagracia-jimenez-munoz-cd-3641.md) | PRM | Diputada | Espaillat, n/a | in the source: 2024-2028 | 145 |  |  |
-| Martín Edilberto Nolasco Vargas |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Martín Edilberto Nolasco Vargas](martin-edilberto-nolasco-vargas-sen-martin-edilberto-nolasco-vargas.md) |  | Senador |  | in the source: 2020-2024 | 44 |  |  |
 | [MARTÍNEZ ALBERTY JESÚS](martinez-alberty-jesus-cd-1578.md) | PLD |  |  |  | 102 |  |  |
 | [Mateo Evangelista Espaillat Tavárez](mateo-evangelista-espaillat-tavarez-cd-3501.md) | DXC | Diputado | Santiago, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | [MEJÍA ABREU CARLOS MÁXIMO](mejia-abreu-carlos-maximo-cd-3515.md) | PLD |  |  |  | 102 |  |  |
 | [MEJÍA MACEA JOSEFA ALTAGRACIA](mejia-macea-josefa-altagracia-cd-3556.md) | FP |  |  |  | 102 |  |  |
-| [Melania Salvador Jiménez](melania-salvador-jimenez-sen-melania-salvador-jimenes.md) |  | Senador |  | in the source: 2020-2024 | 1 |  |  |
+| [Melania Salvador Jiménez](melania-salvador-jimenez-sen-melania-salvador-jimenes.md) |  | Senador |  | in the source: 2020-2024 | 45 |  |  |
 | [Mélido Mercedes Castillo](melido-mercedes-castillo-cd-3502.md) | FP | Diputado | San Juan, n/a | in the source: 2024-2028 | 247 |  |  |
 | [Melvin Alexis Lara Melo](melvin-alexis-lara-melo-cd-3407.md) | PRM | Diputado | Santo Domingo, Circunscripción 6 | in the source: 2024-2028 | 247 |  |  |
 | [Mery Antonia Mercado García de Contreras](mery-antonia-mercado-garcia-de-contreras-cd-3677.md) | PRM | Diputada | Pedernales, n/a | in the source: 2024-2028 | 145 |  |  |
@@ -284,13 +284,13 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Miguel Eduardo Espinal Muñoz](miguel-eduardo-espinal-munoz-cd-2791.md) | FP | Diputado | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 145 |  |  |
 | Milciades Aneudi Ortíz Sajiun |  | Senador |  | in the source: 2024-2028 |  |  |  |
 | Milcíades Aneudy Ortiz Sajiun | PRM | Senador | San José de Ocoa, n/a | in the source: 2024-2028 |  |  |  |
-| [Milciades Aneudy Ortiz Sajiun](milciades-aneudy-ortiz-sajiun-sen-milciades-aneudy-ortis-sajiun.md) |  | Senador |  | in the source: 2024-2028 | 16 |  |  |
-| Milcíades Marino Franjul Pimentel |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Milciades Aneudy Ortiz Sajiun](milciades-aneudy-ortiz-sajiun-sen-milciades-aneudy-ortis-sajiun.md) |  | Senador |  | in the source: 2024-2028 | 210 |  |  |
+| [Milcíades Marino Franjul Pimentel](milciades-marino-franjul-pimentel-sen-milciades-marino-franjul-pimentel.md) |  | Senador |  | in the source: 2020-2024 | 46 |  |  |
 | [Millys Johanna Martínez Morillo](millys-johanna-martinez-morillo-cd-3633.md) | PRM | Diputada | Elías Piña, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Minerva Claudel Frías Ogando](minerva-claudel-frias-ogando-cd-3744.md) | PRM | Diputada | Santo Domingo, Circunscripción 2 | in the source: 2024-2028 | 9 |  |  |
 | [Mirna Josefina López Francisco de Matos](mirna-josefina-lopez-francisco-de-matos-cd-3634.md) | PRM | Diputada | Santiago, Circunscripción 2 | in the source: 2024-2028 | 145 |  |  |
 | Moisés Ayala Pérez | PRM | Senador | Barahona, n/a | in the source: 2024-2028 |  |  |  |
-| [Moisés Ayala Pérez](moises-ayala-perez-sen-moises-ayala-peres.md) |  | Senador |  | in the source: 2024-2028 | 19 |  |  |
+| [Moisés Ayala Pérez](moises-ayala-perez-sen-moises-ayala-peres.md) |  | Senador |  | in the source: 2024-2028 | 219 |  |  |
 | [MONTÁS GUERRERO EDDY OSCAR](montas-guerrero-eddy-oscar-cd-3547.md) | IND |  |  |  | 102 |  |  |
 | [MORALES PAULINO EMMANUEL](morales-paulino-emmanuel-cd-3488.md) | PLD |  |  |  | 102 |  |  |
 | [MOTA PACHECO PEDRO CÉSAR](mota-pacheco-pedro-cesar-cd-3506.md) | PLD |  |  |  | 102 |  |  |
@@ -306,12 +306,12 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [NÚÑEZ ROSARIO LUPE](nunez-rosario-lupe-cd-1589.md) | IND |  |  |  | 102 |  |  |
 | [Nurca Nieves Luciano Jiménez de Galván](nurca-nieves-luciano-jimenez-de-galvan-cd-3635.md) | FP | Diputada | Azua, n/a | in the source: 2024-2028 | 145 |  |  |
 | Odalis Rafael Rodríguez Rodríguez | PRM | Senador | Valverde, n/a | in the source: 2024-2028 |  |  |  |
-| [Odalís Rafael Rodríguez Rodríguez](odalis-rafael-rodriguez-rodriguez-sen-odalis-rafael-rodrigues-rodrigues.md) |  | Senador |  | in the source: 2024-2028 | 19 |  |  |
+| [Odalís Rafael Rodríguez Rodríguez](odalis-rafael-rodriguez-rodriguez-sen-odalis-rafael-rodrigues-rodrigues.md) |  | Senador |  | in the source: 2024-2028 | 221 |  |  |
 | [OGANDO GIL JESÚS BIENVENIDO](ogando-gil-jesus-bienvenido-cd-3466.md) | PRM |  |  |  | 102 |  |  |
 | [OLEA MEJÍA RAMÓN ANÍBAL](olea-mejia-ramon-anibal-cd-3509.md) | PRM |  |  |  | 102 |  |  |
 | [Olfanny Yuverka Méndez Matos](olfanny-yuverka-mendez-matos-cd-3535.md) | PRM | Diputada | Bahoruco, n/a | in the source: 2024-2028 | 247 |  |  |
 | Omar Leonel Fernández Domínguez | FP | Senador | Distrito Nacional, n/a | in the source: 2024-2028 |  |  |  |
-| [Omar Leonel Fernández Domínguez](omar-leonel-fernandez-dominguez-sen-omar-leonel-fernandes-domingues.md) |  | Senador |  | in the source: 2024-2028 | 16 |  |  |
+| [Omar Leonel Fernández Domínguez](omar-leonel-fernandez-dominguez-sen-omar-leonel-fernandes-domingues.md) |  | Senador |  | in the source: 2024-2028 | 204 |  |  |
 | [Onavel Andrés Aristy Cedeño](onavel-andres-aristy-cedeno-cd-3636.md) | PLR | Diputado | La Altagracia, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Orlando Antonio Martínez Peña](orlando-antonio-martinez-pena-cd-3420.md) | PRM | Diputado | Monseñor Nouel, n/a | in the source: 2024-2028 | 247 |  |  |
 | [ORTIZ FLORES ISABEL JACQUELINE](ortiz-flores-isabel-jacqueline-cd-3434.md) | PLD |  |  |  | 102 |  |  |
@@ -320,10 +320,10 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Patricia Alexandra Núñez Rivera](patricia-alexandra-nunez-rivera-cd-3679.md) | PRM | Diputada | Santo Domingo, Circunscripción 6 | in the source: 2024-2028 | 145 |  |  |
 | [Pedro Antonio Martínez Moronta](pedro-antonio-martinez-moronta-cd-3478.md) | ALPAIS | Diputado | Nacional, n/a | in the source: 2024-2028 | 247 |  |  |
 | Pedro Antonio Tineo Núñez | PRM | Senador | Monte Plata , n/a | in the source: 2024-2028 |  |  |  |
-| [Pedro Antonio Tineo Núñez](pedro-antonio-tineo-nunez-sen-pedro-antonio-tineo-nunes.md) |  | Senador |  | in the source: 2024-2028 | 15 |  |  |
+| [Pedro Antonio Tineo Núñez](pedro-antonio-tineo-nunez-sen-pedro-antonio-tineo-nunes.md) |  | Senador |  | in the source: 2024-2028 | 200 |  |  |
 | [Pedro Julio Alcántara](pedro-julio-alcantara-cd-3507.md) | PRM | Diputado | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | Pedro Manuel Catrain Bonilla | PRM | Senador | Samaná, n/a | in the source: 2024-2028 |  |  |  |
-| [Pedro Manuel Catrain Bonilla](pedro-manuel-catrain-bonilla-sen-pedro-manuel-catrain-bonilla.md) |  | Senador |  | in the source: 2020-2024 | 12 |  |  |
+| [Pedro Manuel Catrain Bonilla](pedro-manuel-catrain-bonilla-sen-pedro-manuel-catrain-bonilla.md) |  | Senador |  | in the source: 2020-2024 | 229 |  |  |
 | [PEGUERO VARELA FIOR DALIZA](peguero-varela-fior-daliza-cd-3551.md) | PLD |  |  |  | 102 |  |  |
 | [PEÑA RAPOSO ANA MARÍA](pena-raposo-ana-maria-cd-3438.md) | PLD |  |  |  | 102 |  |  |
 | [PÉREZ LORENZO SÓCRATES](perez-lorenzo-socrates-cd-3543.md) | PLD |  |  |  | 102 |  |  |
@@ -335,22 +335,22 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [Rafael Antonio Pérez Gómez](rafael-antonio-perez-gomez-cd-3637.md) | PRM | Diputado | Pedernales, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Rafael Augusto Castillo Casado](rafael-augusto-castillo-casado-cd-3479.md) | FP | Diputado | Santo Domingo, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | Rafael Barón Duluc Rijo | PRM | Senador | La Altagracia, n/a | in the source: 2024-2028 |  |  |  |
-| [Rafael Barón Duluc Rijo](rafael-baron-duluc-rijo-sen-rafael-baron-duluc-rijo.md) |  | Senador |  | in the source: 2024-2028 | 12 |  |  |
-| Rafael Eduardo Estrella Virella |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Rafael Barón Duluc Rijo](rafael-baron-duluc-rijo-sen-rafael-baron-duluc-rijo.md) |  | Senador |  | in the source: 2024-2028 | 212 |  |  |
+| [Rafael Eduardo Estrella Virella](rafael-eduardo-estrella-virella-sen-rafael-eduardo-estrella-virella.md) |  | Senador |  | in the source: 2020-2024 | 40 |  |  |
 | [Rafael Tobías Crespo Pérez](rafael-tobias-crespo-perez-cd-2784.md) | FP | Diputado | Distrito Nacional, Circunscripción 2 | in the source: 2024-2028 | 247 |  |  |
 | [Rafaela González González](rafaela-gonzalez-gonzalez-cd-3681.md) | FP | Diputada | Santo Domingo, Circunscripción 5 | in the source: 2024-2028 | 145 |  |  |
 | [RAMÍREZ BIDO HÉCTOR BIENVENIDO](ramirez-bido-hector-bienvenido-cd-3494.md) | PLD |  |  |  | 102 |  |  |
 | [RAMÍREZ CABRAL GETRUDE](ramirez-cabral-getrude-cd-2836.md) | PLD |  |  |  | 102 |  |  |
 | [RAMÍREZ FILPO CARLOS ALBERTO](ramirez-filpo-carlos-alberto-cd-3514.md) | PRM |  |  |  | 102 |  |  |
 | [Ramón Antonio Bueno Patiño](ramon-antonio-bueno-patino-cd-1509.md) | PRM | Diputado | Distrito Nacional, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
-| Ramón Antonio Pimentel Gómez |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Ramón Antonio Pimentel Gómez](ramon-antonio-pimentel-gomez-sen-ramon-antonio-pimentel-gomes.md) |  | Senador |  | in the source: 2020-2024 | 37 |  |  |
 | Ramón Antonio Pimientel Gómez |  | Senador |  | in the source: 2020-2024 |  |  |  |
 | [Ramón Antonio Raposo Rodríguez](ramon-antonio-raposo-rodriguez-cd-3638.md) | PRD | Diputado | Nacional, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Ramón Mayobanex Martínez Durán](ramon-mayobanex-martinez-duran-cd-3540.md) | PLD | Diputado | Santiago, Circunscripción 1 | in the source: 2024-2028 | 247 |  |  |
 | Ramón Rogelio Genao Durán | PRSC | Senador | La Vega, n/a | in the source: 2024-2028 |  |  |  |
-| [Ramón Rogelio Genao Durán](ramon-rogelio-genao-duran-sen-ramon-rogelio-genao-duran.md) |  | Senador |  | in the source: 2020-2024 | 18 |  |  |
+| [Ramón Rogelio Genao Durán](ramon-rogelio-genao-duran-sen-ramon-rogelio-genao-duran.md) |  | Senador |  | in the source: 2020-2024 | 202 |  |  |
 | Ricardo de los Santos Polanco | PRM | Senador | Sánchez Ramírez, n/a | in the source: 2024-2028 |  |  |  |
-| [Ricardo de los Santos Polanco](ricardo-de-los-santos-polanco-sen-ricardo-de-los-santos-polanco.md) |  | Senador |  | in the source: 2020-2024 | 19 |  |  |
+| [Ricardo de los Santos Polanco](ricardo-de-los-santos-polanco-sen-ricardo-de-los-santos-polanco.md) |  | Senador |  | in the source: 2020-2024 | 261 |  |  |
 | [RIVERA NÚÑEZ IVANNIA](rivera-nunez-ivannia-cd-3369.md) | FP |  |  |  | 102 |  |  |
 | [Robinson Antonio Santos Rodríguez](robinson-antonio-santos-rodriguez-cd-3639.md) | PRM | Diputado | Espaillat, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Robinson de Jesús Díaz Mejía](robinson-de-jesus-diaz-mejia-cd-3396.md) | PRM | Diputado | Santiago, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
@@ -371,9 +371,9 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [SANTANA LEYBA LUCRECIA](santana-leyba-lucrecia-cd-3529.md) | PRM |  |  |  | 102 |  |  |
 | [SANTANA SURIEL JOSÉ FRANCISCO A. A.](santana-suriel-jose-francisco-a-a-cd-1616.md) | PRM |  |  |  | 102 |  |  |
 | Santiago José Zorrilla | PRM | Senador | El Seibo, n/a | in the source: 2024-2028 |  |  |  |
-| [Santiago José Zorrilla](santiago-jose-zorrilla-sen-santiago-jose-sorrilla.md) |  | Senador |  | in the source: 2020-2024 | 15 |  |  |
+| [Santiago José Zorrilla](santiago-jose-zorrilla-sen-santiago-jose-sorrilla.md) |  | Senador |  | in the source: 2020-2024 | 144 |  |  |
 | [Sara Penélope Féliz Díaz](sara-penelope-feliz-diaz-cd-3650.md) | PRM | Diputada | Barahona, n/a | in the source: 2024-2028 | 145 |  |  |
-| [Secundino Velásquez Pimentel](secundino-velasquez-pimentel-sen-secundino-velasques-pimentel.md) |  | Senador |  | in the source: 2024-2028 | 13 |  |  |
+| [Secundino Velásquez Pimentel](secundino-velasquez-pimentel-sen-secundino-velasques-pimentel.md) |  | Senador |  | in the source: 2024-2028 | 203 |  |  |
 | Secundino Velázquez Pimentel | PRM | Senador | Pedernales, n/a | in the source: 2024-2028 |  |  |  |
 | [Sergio Moya de la Cruz](sergio-moya-de-la-cruz-cd-3430.md) | PRM | Diputado | Distrito Nacional, Circunscripción 3 | in the source: 2024-2028 | 247 |  |  |
 | [SERRATA UCETA AQUILINO](serrata-uceta-aquilino-cd-2848.md) | FP |  |  |  | 102 |  |  |
@@ -385,14 +385,14 @@ Store read 13 December 2026. 396 member(s) listed (sitting, or with a record), 3
 | [TAPIA VALENZUELA FABIANA](tapia-valenzuela-fabiana-cd-3550.md) | PRM |  |  |  | 102 |  |  |
 | [Tayluma Monserrat Calderón Fortuna](tayluma-monserrat-calderon-fortuna-cd-3682.md) | FP | Diputada | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
 | [TINEO NÚÑEZ PEDRO ANTONIO](tineo-nunez-pedro-antonio-cd-3440.md) | PRM |  |  |  | 102 |  |  |
-| Valentín Medrano Pérez |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Valentín Medrano Pérez](valentin-medrano-perez-sen-valentin-medrano-peres.md) |  | Senador |  | in the source: 2020-2024 | 30 |  |  |
 | [Valerio Leonardo Palacio](valerio-leonardo-palacio-cd-3651.md) | PRM | Diputado | El Seibo, n/a | in the source: 2024-2028 | 145 |  |  |
 | [VARGAS RAMÍREZ LUIS ANTONIO](vargas-ramirez-luis-antonio-cd-3424.md) | PLD |  |  |  | 102 |  |  |
 | [Vicente Arturo Sánchez Henríquez](vicente-arturo-sanchez-henriquez-cd-3652.md) | PRM | Diputado | Distrito Nacional, Circunscripción 1 | in the source: 2024-2028 | 145 |  |  |
 | [Víctor Virgilio Jiménez](victor-virgilio-jimenez-cd-3683.md) | FP | Diputado | Santo Domingo, Circunscripción 4 | in the source: 2024-2028 | 145 |  |  |
 | [Vilma Hortencia Morillo Vásquez](vilma-hortencia-morillo-vasquez-cd-3743.md) | PRM | Diputada | La Vega, Circunscripción 1 | in the source: 2024-2028 | 65 |  |  |
 | [VILORIO LIZARDO SANTIAGO](vilorio-lizardo-santiago-cd-1517.md) | PRM |  |  |  | 102 |  |  |
-| Virgilio Cedano Cedano |  | Senador |  | in the source: 2020-2024 |  |  |  |
+| [Virgilio Cedano Cedano](virgilio-cedano-cedano-sen-virgilio-cedano-cedano.md) |  | Senador |  | in the source: 2020-2024 | 38 |  |  |
 | [Wandy Modesto Batista Gómez](wandy-modesto-batista-gomez-cd-3363.md) | PRM | Diputado | La Romana, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Willy Enrique Sánchez González](willy-enrique-sanchez-gonzalez-cd-3709.md) | PRM | Diputado | Peravia, n/a | in the source: 2024-2028 | 145 |  |  |
 | [Yancarlos Simanca Ferreras](yancarlos-simanca-ferreras-cd-3653.md) | PRM | Diputado | Santo Domingo, Circunscripción 3 | in the source: 2024-2028 | 145 |  |  |
@@ -676,6 +676,6 @@ DERIVED from each roll call, as the UK's whip lists are read: a party's line is 
 - Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-do.yaml (which wins); it is what the vote did, never whose side it was on.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yes or No took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yes or No the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; do-roster read 13 December 2026: the current period on the SIL's member list only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-09. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; do-roster read 20 December 2026: the current period on the SIL's member list only; earlier periods are not read). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Attendance: plenary vote participation derived from the stored vote records, which list the members who did not vote (the Chamber's records list AU (absent for this vote) and SV (present, no vote)); the 365 days to 2026-12-15. Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.
