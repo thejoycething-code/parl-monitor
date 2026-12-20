@@ -449,3 +449,25 @@ class TestSenateProposiciones(unittest.TestCase):
                              .encode("latin-1"))
             self.assertEqual(s.replay_raw(conn, raw, "2026-12-18", log=lambda *a: None), (1, 1, 1))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM mx_questions").fetchone()[0], 1)
+
+
+class TestMexicoAskersByLegislature(unittest.TestCase):
+    def test_re_elected_members_match_in_their_legislature(self):
+        from src import chamber_store as cs
+        from src import member_questions as mq
+        conn = sqlite3.connect(":memory:")
+        cs.ensure_schema(conn, ("mx",))
+        s.store_proposiciones(conn, 65, 1, "2022-03-01", "<b>ASUNTOS</b>" + _prop_block(
+            5, ON_GROUND, ["Sen. Ricardo Monreal Ávila (MORENA)"]) + "<A name='9'></A>x</td>",
+            "2026-12-18")
+        conn.execute("INSERT INTO mx_questions (question_id, kind, date, title, asker, areas) VALUES "
+                     "('66/prop/x#1', 'proposicion', '2026-01-01', 't', "
+                     "'Laura Hernández García y la senadora Ana Ruiz Soto', '[1]')")
+        members = [("sen/64/ricardo-monreal-avila", "Ricardo Monreal Ávila", "Senado"),
+                   ("sen/65/ricardo-monreal-avila", "Ricardo Monreal Ávila", "Senado"),
+                   ("65/9", "Monreal Ávila Ricardo", "Cámara de Diputados"),
+                   ("66/1", "Hernández García Laura", "Cámara de Diputados"),
+                   ("65/1", "Hernández García Laura", "Cámara de Diputados"),
+                   ("sen/66/ana-ruiz-soto", "Ana Ruiz Soto", "Senado")]
+        got, _stats = mq.by_member(conn, "mx", members)
+        self.assertEqual(sorted(got), ["66/1", "sen/65/ricardo-monreal-avila", "sen/66/ana-ruiz-soto"])
