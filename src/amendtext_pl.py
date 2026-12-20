@@ -210,7 +210,7 @@ _ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 _INSTRUCTS = re.compile(r"(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
-                        r"u[żz]yt|w\s+ca[łl]|nada[ćj]", re.I)
+                        r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s", re.I)
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
 
@@ -290,7 +290,29 @@ def items(text, start=None, scan=False):
             buf.append(s)
     if cur is not None and cur not in out:
         out[cur] = " ".join(buf).strip()
+    if not out and start is not None:
+        out = _single(lines[i0:])
     return out
+
+
+def _single(lines):
+    """A report with ONE change ("raczy następującą poprawkę:", druk 67-A;
+    "raczy poprawkę:", 3490-A) prints it with no number: its text, from the
+    opening to the mover or recommendation, is item 1 when it opens as a
+    change to a text does."""
+    buf = []
+    for l in lines:
+        s = l.strip()
+        if not s or s.startswith("=====PAGE"):
+            continue
+        if _SECTION_END.match(s) or _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80):
+            break
+        if not buf and (_POPR_START.search(s) or _MINORITY_START.search(s) or re.search(r"S\s?e\s?j\s?m", s)):
+            continue                    # "wnosi:" then "Wysoki Sejm raczy poprawkę:"
+        if not buf and not _INSTRUCTS.match(s):
+            return {}
+        buf.append(s)
+    return {1: " ".join(buf).strip()} if buf else {}
 
 
 def docx_styled(raw):

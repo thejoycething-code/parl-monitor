@@ -197,3 +197,18 @@ class PolandPastWording(unittest.TestCase):
                                    "MARSZAŁEK SENATU\n")
         found, src, url = r._read(9, "3224", "senat")
         self.assertEqual(found, {1: "w art. 1 skreśla się pkt 2;", 2: "w art. 3 dodaje się ust. 4;"})
+
+
+class PolandSingleChange(unittest.TestCase):
+    def test_a_report_with_one_unnumbered_poprawka(self):
+        text = ("Komisja wnosi:\nW y s o k i S e j m raczy następującą poprawkę:\n"
+                "w art. 1 w pkt 2 ust. 3 nadać brzmienie: „3. Zakaz obowiązuje.”.\n"
+                "– KP Polska 2050\n– przyjąć\nWarszawa, dnia 28 listopada 2023 r.\n")
+        self.assertEqual(pl.items(text, pl._POPR_START),
+                         {1: "w art. 1 w pkt 2 ust. 3 nadać brzmienie: „3. Zakaz obowiązuje.”."})
+        self.assertEqual(pl.items(text.replace("w art. 1 w pkt 2", "Komisja dziękuje; art. 1"), pl._POPR_START), {})
+
+    def test_an_ocr_item_on_the_bill_as_a_whole_opens(self):
+        text = ("raczy następujące poprawki:\nl) w art. l skreślić pkt 2;\n-KPKO\n-przyjąć\n"
+                "2) w projekcie ustawy: a) w art. 3 skreślić ust. 1;\n-KPKO\n-odrzucić\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
