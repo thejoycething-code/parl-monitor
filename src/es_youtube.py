@@ -1652,14 +1652,14 @@ def linked_quietly(text):
 # there are none. Chile's channels carried no committee in their latest 25 streams.
 COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com"}
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones)\b", re.I)
-for _base, _com in COMMITTEE_OF.items():
-    _ch, _house, _lang = CHANNELS[_base]
+for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
+    _ch, _house, _lang = CHANNELS[_plen]
     CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
     SITTING[_com] = r"^\W*comisi[oó]n(es)?\b"
     READ_AS_LATAM.add(_com)
     HEAR_ON_REQUEST.add(_com)
-    if _base in MARKERS:
-        MARKERS[_com] = MARKERS[_base]
+    if _plen in MARKERS:
+        MARKERS[_com] = MARKERS[_plen]
 
 
 def committee_of(cc, text):
