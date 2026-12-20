@@ -403,5 +403,25 @@ class FortnightlyTests(unittest.TestCase):
         self.assertNotEqual(res.returncode, 0)   # gh refused: the job fails loudly
 
 
+class PositionsOrder(unittest.TestCase):
+    """20 December 2026: votes on our ground are read first, then newest first."""
+
+    def test_ground_first_then_newest(self):
+        conn = store()
+        rows = [("gt-1", "1", "10", "2016-02-01", "[]"), ("gt-2", "2", "11", "2023-03-01", "[]"),
+                ("gt-3", "3", "12", "2017-05-01", "[1]"), ("gt-4", "4", "13", "2019-05-01", "[11]")]
+        for key, qid, sid, date, areas in rows:
+            conn.execute("INSERT INTO gt_divisions (division_key, session_id, question_id, date, areas, "
+                         "first_seen, last_seen) VALUES (?,?,?,?,?,?,?)", (key, sid, qid, date, areas, date, date))
+        seen = []
+
+        class Client:
+            def get_text(self, url, feed, slug):
+                seen.append(slug)
+                return "<html></html>"
+        gtr.pull_positions(conn, Client(), "2026-12-20", since="2010-01-01", log=lambda *a: None)
+        self.assertEqual(seen, ["vote-3", "vote-2", "vote-4", "vote-1"])
+
+
 if __name__ == "__main__":
     unittest.main()

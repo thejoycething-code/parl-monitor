@@ -455,9 +455,15 @@ def pull_positions(conn, client, today, since=SINCE, log=print, budget=None, lim
     """Every stored vote since `since` whose positions are not stored yet.
     Returns (vote pages read, gaps)."""
     pages = gaps = 0
+    # Votes on our ground first, then newest first (20 December 2026): the
+    # history run reads about 600 vote pages a week, and 2016-2023 (about
+    # 8,000 pages, 106 on our ground) were waiting behind older procedural
+    # votes. Newer votes are the ones today's deputies cast.
     pending = conn.execute(
         "SELECT division_key, question_id, session_id FROM gt_divisions "
-        "WHERE positions IS NULL AND date >= ? ORDER BY date, CAST(question_id AS INTEGER)",
+        "WHERE positions IS NULL AND date >= ? ORDER BY "
+        "CASE WHEN areas IS NOT NULL AND areas NOT IN ('', '[]', '[11]') THEN 0 ELSE 1 END, "
+        "date DESC, CAST(question_id AS INTEGER)",
         (since,)).fetchall()
     for key, qid, sid in pending:
         if limit is not None and pages >= limit:
