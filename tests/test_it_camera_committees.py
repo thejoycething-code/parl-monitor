@@ -80,3 +80,13 @@ class Request(Base):
             self.ask("clip Mario Rossi at the Italian Camera dei deputati transport committee on 16 December", words=None,
                      ask=lambda k, *a, **kw: asked.append(k) or (_ for _ in ()).throw(heard.Queued("q")))
         self.assertEqual(["it-cam-com-33220"], asked)
+
+
+class Json(Base):
+    def test_the_json_answer_reads_as_the_xml(self):
+        with open(os.path.join(HERE, "archivio-1.json"), encoding="utf-8") as fh:
+            js = icc.items(fh.read())
+        with open(os.path.join(HERE, "archivio-1.xml"), encoding="utf-8") as fh:
+            xml = icc.items(fh.read())
+        self.assertEqual(sorted((r["id"], r["at"], r["section"], icc.mp4(r)) for r in xml),
+                         sorted((r["id"], r["at"], r["section"], icc.mp4(r)) for r in js))
