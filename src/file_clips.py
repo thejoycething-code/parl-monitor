@@ -2666,6 +2666,11 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
                     note += ". The name was heard as \"%s\": check it's the right member" % by_ear
     else:
         turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, name, marker=marker)]
+        if not turns and cc == "mx-com" and len(name.split()) >= 3:
+            # a Mexican chair gives the first surname alone: "la diputada Laura Hernández" for Laura Hernández García,
+            # "la diputada Cristina Márquez" for Laura Cristina Márquez Alcalá (20 December 2026)
+            short = " ".join(name.split()[:-1])
+            turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, short, marker=marker)]
     if mod is uv and cc == "us-tx-house" and not given:
         places = [uv.txh_place(words, name, t[0]) for _n, _u, words, t in turns]
         told = sorted({p for p in places if p})
