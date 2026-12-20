@@ -508,7 +508,7 @@ REPORT_WEEKLY_MAX = 15
 NO_FILE = "/none"
 REPORTS = """PREFIX bcn: <http://datos.bcn.cl/ontologies/bcn-resources#>
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
-SELECT ?d ?date ?who ?com ?bill WHERE {{
+SELECT ?d ?date ?who ?com ?bill ?xml WHERE {{
  ?d a bcn:InformeComisionLegislativa ; dc:date ?date ; bcn:tieneAutor ?who .
  OPTIONAL {{ ?d bcn:tieneComision ?com }}
  OPTIONAL {{ ?d bcn:tieneProyectoDeLey ?bill }}
