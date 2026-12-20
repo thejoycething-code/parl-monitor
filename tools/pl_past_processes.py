@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,16 +50,18 @@ def summary(rec):
             if typ == "SenatePositionConsideration" and st.get("sittingNum") is not None:
                 if int(st["sittingNum"]) not in senate_sittings:
                     senate_sittings.append(int(st["sittingNum"]))
-            if typ == "SenatePosition" and st.get("printNumber"):
-                if st["printNumber"] not in senate:
-                    senate.append(st["printNumber"])
+            pn = "".join((st.get("printNumber") or "").split())        # "2796- A" -> "2796-A"
+            if typ == "SenatePosition" and pn:
+                if pn not in senate:
+                    senate.append(pn)
             # A committee's report on the bill, not its report on the Senate's
-            # resolution (that one only says which poprawki to accept).
-            if typ == "CommitteeReport" and st.get("printNumber") and parent != "SenateWork":
-                if st["printNumber"] not in reports:
-                    reports.append(st["printNumber"])
+            # resolution (that one only says which poprawki to accept) or on
+            # the President's veto.
+            if typ == "CommitteeReport" and pn and parent != "SenateWork":
+                if pn not in reports:
+                    reports.append(pn)
             ctx = parent
-            if typ == "CommitteeWork" and "Senatu" in (st.get("stageName") or ""):
+            if typ == "CommitteeWork" and re.search(r"Senatu|Prezydenta", st.get("stageName") or ""):
                 ctx = "SenateWork"
             elif typ in ("SenatePositionConsideration",):
                 ctx = typ
@@ -66,6 +69,8 @@ def summary(rec):
 
     walk(rec.get("stages"))
     out = {"n": rec.get("number"), "votes": votes}
+    if senate:
+        out["title"] = rec.get("title") or ""
     if reports:
         out["reports"] = reports
     if senate:
@@ -79,6 +84,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--terms", nargs="+", type=int, default=[6, 7, 8])
     ap.add_argument("--cache", help="directory of records already fetched (p<term>/<number>.json)")
+    ap.add_argument("--cache-only", action="store_true",
+                    help="build from the cached records alone (the reader links nothing to a bill not in the file)")
+    ap.add_argument("--no-senate-titles", action="store_true",
+                    help="skip the Senate resolutions' own titles (the bill's title is the link then)")
+    ap.add_argument("--db", help="the store: fetch Senate titles only for the sittings whose Senate-poprawka "
+                                 "votes are on our ground (the rest on a later run without --db)")
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "pl-past-processes.json"))
     args = ap.parse_args(argv)
     from src.http import HttpClient
@@ -89,9 +100,23 @@ def main(argv=None):
     except (OSError, ValueError):
         index = {}
     failed = 0
+    wanted = None
+    if args.db:
+        import sqlite3
+        conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
+        wanted = {(t, s) for t, s in conn.execute(
+            "SELECT DISTINCT term, sitting FROM pl_divisions WHERE term < 9 AND topic LIKE '%poprawk%' "
+            "AND title LIKE '%Senat%' AND areas IS NOT NULL AND areas NOT IN ('', '[]')")}
+    old = {str(t): {p["n"]: p.get("senate_title") for p in (index.get(str(t)) or {}).get("processes") or []
+                    if p.get("senate_title")} for t in args.terms}
     for term in args.terms:
         base = API.format(term)
-        listing = client.get_json(base + "/processes?limit=5000", FEED, "list-{0}".format(term))
+        cached = os.path.join(args.cache, "list{0}.json".format(term)) if args.cache else None
+        if cached and os.path.exists(cached):
+            with open(cached, encoding="utf-8") as fh:
+                listing = json.load(fh)
+        else:
+            listing = client.get_json(base + "/processes?limit=5000", FEED, "list-{0}".format(term))
         procs = []
         for item in listing or []:
             if item.get("documentTypeEnum") != "BILL":
@@ -102,6 +127,8 @@ def main(argv=None):
             if path and os.path.exists(path):
                 with open(path, encoding="utf-8") as fh:
                     rec = json.load(fh)
+            if not rec and args.cache_only:
+                continue
             if not rec:
                 try:
                     rec = client.get_json("{0}/processes/{1}".format(base, num), FEED,
@@ -120,6 +147,12 @@ def main(argv=None):
         # The Senate resolution's own title names the act as passed: the link
         # for a vote on its poprawki when two were considered at one sitting.
         for s in procs:
+            if old[str(term)].get(s["n"]):
+                s["senate_title"] = old[str(term)][s["n"]]
+        for s in ([] if args.no_senate_titles else procs):
+            if s.get("senate_title") or (wanted is not None and not any(
+                    (term, x) in wanted for x in s.get("senate_sittings") or [])):
+                continue
             for n in s.get("senate") or []:
                 try:
                     rec = client.get_json("{0}/prints/{1}".format(base, n), FEED, "print-{0}-{1}".format(term, n),
@@ -129,7 +162,7 @@ def main(argv=None):
                     failed += 1
                     continue
                 s.setdefault("senate_title", rec.get("title") or "")
-        index[str(term)] = {"processes": procs}
+        index[str(term)] = {"processes": sorted(procs, key=lambda p: int(re.sub(r"\D", "", p["n"]) or 0))}
         print("term {0}: {1} bills with votes or a Senate resolution".format(term, len(procs)))
     with open(args.out, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, separators=(",", ":"), sort_keys=True)

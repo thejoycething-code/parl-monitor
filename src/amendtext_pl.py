@@ -349,9 +349,11 @@ def senate_items(paras):
 # process whose recorded vote has its sitting and its title, word for word (the
 # votes on one agenda item share its title). A vote on a Senate poprawka
 # (these records rarely list one) takes the process whose Senate resolution was
-# considered at its sitting: the only one, or the one whose resolution's title
-# names the same act as the vote's title, word for word after "w sprawie
-# ustawy". Anything else, or two, is no print (a gap).
+# considered at its sitting AND whose resolution's title (or the bill's own,
+# "Rządowy projekt ustawy ...") names the same act as the vote's title, word
+# for word after "w sprawie ustawy" (never "the only one
+# at the sitting": the file may not hold every bill yet). Anything else, or
+# two, is no print (a gap). A bill missing from the file links no vote.
 
 INDEX = os.path.join(ROOT, "data", "pl-past-processes.json")
 
@@ -371,7 +373,7 @@ def _norm(text):
 
 def act_name(title):
     """The act a title names after "w sprawie ustawy"/"do ustawy", normalised."""
-    m = re.search(r"(?:w\s+sprawie|do)\s+ustaw[yi]\s+(.*)$", title or "", re.I | re.S)
+    m = re.search(r"(?:w\s+sprawie|\bdo|projekt\w*)\s+ustaw[yi]\s+(.*)$", title or "", re.I | re.S)
     return _norm(m.group(1)) if m else None
 
 
@@ -383,10 +385,9 @@ def index_prints(index, term, sitting, title, kind):
         return []
     sitting = int(sitting)
     if kind == "senat":
-        hit = [p for p in procs if sitting in (p.get("senate_sittings") or [])]
-        if len(hit) > 1:
-            name = act_name(title)
-            hit = [p for p in hit if name and act_name(p.get("senate_title")) == name]
+        name = act_name(title)
+        hit = [p for p in procs if sitting in (p.get("senate_sittings") or [])
+               and name and name in (act_name(p.get("senate_title")), act_name(p.get("title")))]
         if len(hit) != 1:
             return []
         return [[n, "Uchwała Senatu"] for n in hit[0].get("senate") or []]
@@ -572,10 +573,19 @@ class PolandReader(amendtext.Reader):
                 return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
             q, how = self._choose(row, kind)
             refs = [refs[0], "druk {0}".format(q) if q else "?" + how]
+        if refs[1].startswith("?") and kind == "mniejszosc" and nums:
+            # Two or three reports (a joint item, or a bill sent back to
+            # committee): the one that holds every motion the vote names,
+            # when only one does (20 December 2026).
+            q = self._minority_among(row, nums)
+            if q:
+                refs = [refs[0], "druk {0}".format(q)]
         if refs[1].startswith("?"):
             return amendtext.unreadable(refs, refs[1][1:])
         num = refs[1].split(" ", 1)[1]
         p, how = self._choose(row, kind)
+        if p is None and kind == "mniejszosc":
+            how = "minority"
         try:
             if (term, num, how) not in self._items:
                 self._items[(term, num, how)] = self._read(term, num, how)
@@ -596,6 +606,24 @@ class PolandReader(amendtext.Reader):
                                  url, found[n], found[n], purpose_chars=PURPOSE_CHARS) for n in nums]
         return amendtext.Lookup("ok", refs=refs + [src_print] + (
             ["ocr:tesseract"] if {(term, num), (term, src_print)} & self._ocr else []), texts=texts)
+
+    def _minority_among(self, row, nums):
+        term = int(row.get("term") or 10)
+        reports = [p for p in row.get("prints") or [] if not p.endswith("-A") and re.match(
+            r"\s*Sprawozdanie\s+Komisji", (self._titles.get(p) if term == 10 else self._past.get((term, p))) or "", re.I)]
+        if not 2 <= len(reports) <= 3:
+            return None
+        holds = []
+        for p in reports:
+            try:
+                if (term, p, "minority") not in self._items:
+                    self._items[(term, p, "minority")] = self._read(term, p, "minority")
+            except Exception:                           # noqa: BLE001 - that print holds none
+                continue
+            found = self._items[(term, p, "minority")][0]
+            if all(found.get(n) for n in nums):
+                holds.append(p)
+        return holds[0] if len(holds) == 1 else None
 
     def _read(self, term, num, how):
         """({n: item}, the print they are in, its URL) for one print; raises

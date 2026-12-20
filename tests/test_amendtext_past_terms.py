@@ -147,6 +147,9 @@ class PolandPastWording(unittest.TestCase):
         self.assertEqual(pl.index_prints(self.INDEX, 8, 72, title, "senat"), [["3031", "Uchwała Senatu"]])
         self.assertEqual(pl.index_prints(self.INDEX, 8, 72, "Pkt 9. o uchwale Senatu w sprawie ustawy o x", "senat"),
                          [])                                                     # two at the sitting, neither named
+        one = {"8": {"processes": self.INDEX["8"]["processes"][:1]}}
+        self.assertEqual(pl.index_prints(one, 8, 72, "Pkt 9. o uchwale Senatu w sprawie ustawy o x", "senat"),
+                         [])                                       # the only one at the sitting, but another act
 
     def test_the_reader_reads_a_past_vote_through_the_index(self):
         r = pl.PolandReader(None)
