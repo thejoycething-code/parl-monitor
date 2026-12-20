@@ -45,6 +45,9 @@ rc=0
 # The third argument keeps 300 s for the regional step below and 300 for
 # the forward regional agendas.
 python3 tools/es_rollcalls.py --budget-seconds "$(bash tools/collector_budget.sh 2700 "$SECONDS" 600)" || rc=$?
+# Past legislatures' deputies from their own votes (offline, idempotent; 20
+# December 2026): the open-data members files list the current one only.
+python3 tools/es_rollcalls.py --past-members || rc=$?
 # The regional layer (tools/es_regions.py, docs/spain-regions-scope.md): the
 # seventeen communities' laws from the BOE's open-data summaries and the bills
 # in passage that Andalucía, Canarias, La Rioja, Cantabria and the Corts
