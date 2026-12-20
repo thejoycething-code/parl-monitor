@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 512690796,
+      "bytes": 513010816,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7596,6 +7596,7 @@
         "cl-resolutions",
         "cl-rollcalls",
         "co-agenda",
+        "co-gaceta",
         "co-rollcalls",
         "committee",
         "committees",
@@ -7712,11 +7713,10 @@
         "whatson",
         "wms"
       ],
-      "files": 25835,
-      "parts": 32,
+      "files": 25836,
       "published_by": "local",
-      "published_utc": "2026-12-20T20:28:02Z",
-      "sha256": "09ccfea10410f742431d810b34d8f8cae13b038ad2146a3f54d7201c42ee58c6"
+      "published_utc": "2026-12-20T20:48:57Z",
+      "sha256": "7f24e09679f323dc4c1f9ab63a63ad60ab6fc531b1c9930fe30b3544a0a5af13"
     },
     "captions": {
       "bytes": 2236753,
