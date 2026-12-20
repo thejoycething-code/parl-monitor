@@ -805,6 +805,9 @@ def mx_floor(tag, conn, today=None, find_member=None, src=None, get=None, place=
     text = tag.get("text") or ""
     if named_country(text) != "mx":
         return None
+    from src import mx_canal_committees as mk
+    if mk.asked(text):
+        return None                     # a committee: heard on the Mini (us_heard_floor, 20 December 2026)
     today = today or datetime.date.today()
     member = (find_member or cd.find_member)(text, _speaker_people(conn, "mx_speeches"))
     if not member:
@@ -844,6 +847,9 @@ def pl_floor(tag, conn, today=None, find_member=None, src=None, get=None):
     text = tag.get("text") or ""
     if named_country(text) != "pl":
         return None
+    from src import pl_sejm_committees as pk
+    if pk.asked(text):
+        return None                     # a committee: heard on the Mini (us_heard_floor, 20 December 2026)
     today = today or datetime.date.today()
     people_pl = [{"id": r[0], "name": r[1], "party": r[2] or "", "seat": r[3] or "", "house": "Sejm", "x": ""}
                  for r in conn.execute("SELECT mp_key, name, club, district FROM pl_members WHERE active = 1").fetchall()]
@@ -902,6 +908,54 @@ def _asked_name(text):
     while words and words[-1].lower() in ("van", "de", "der", "den", "ten", "ter", "het", "eerste", "kamer"):
         words.pop()
     return " ".join(w for w in words if w.lower() not in ("eerste", "kamer"))
+
+
+def nl_dd_floor(tag, conn, today=None, src=None, find=None):
+    """A Tweede Kamer member's turn by name and day, in the plenary or a committee room, cut from Debat Direct's own
+    recording of the room (src/nl_debatdirect.py, 20 December 2026) -> the request, or None when the message isn't
+    about the Tweede Kamer or Debat Direct doesn't have the member that day (Debat Indirect's YouTube relay is
+    then tried, as before)."""
+    from src import clip_describe as cd
+    from src import nl_debatdirect as nd
+    text = tag.get("text") or ""
+    if named_country(text) != "nl" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I):
+        return None
+    name = _asked_name(text)
+    if not name or name.lower() in ("tweede", "dutch", "the"):
+        return None
+    first, last = cd.when(text, today or datetime.date.today())
+    if first != last:
+        return None
+    room = bool(re.search(r"\b(committee|commissie\w*|commissiedebat|rondetafelgesprek|hearing)\b", text, re.I))
+    try:
+        got = (find or nd.find)(last, name, committees_first=room)
+    except (OSError, ValueError) as e:
+        raise ValueError("Debat Direct didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    if not got:
+        return None
+    best = max(got, key=lambda g: max((b - a).total_seconds() for a, b in g["turns"]))
+    d, person = best["debate"], best["person"]
+    a, b = max(best["turns"], key=lambda t: t[1] - t[0])
+    win = nd.window(d, a, b)
+    if not win:
+        raise ValueError("Debat Direct has no recording of %s (%s) yet." % (d.get("name"), last.strftime("%-d %B")))
+    url, lo, hi = win
+    cfg = (src if src is not None else sources()).get("nl") or {}
+    who = person.get("name") or name
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "the Tweede Kamer", "x": ""}
+    where = "plenary" if nd.plenary(d) else "%s, %s" % (d.get("debateType") or "committee", d.get("locationName"))
+    n = sum(len(g["turns"]) for g in got)
+    found = "%s in the Tweede Kamer (%s: %s), %s, %s to %s%s" % (
+        who, where, d.get("name"), last.strftime("%-d %B %Y"), a.strftime("%H:%M:%S"), b.strftime("%H:%M:%S"),
+        " (%d turns that day: the longest)" % n if n > 1 else "")
+    req = {"kind": "nl-dd", "country": "nl", "name": who, "member": member, "source": {"mp4": url},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("nl", cfg), "link": "https://debatdirect.tweedekamer.nl/%s/%s/%s/%s" % (
+               last.isoformat(), (d.get("categoryIds") or ["overig"])[0], d.get("locationId"), d.get("slug")),
+           "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
 
 
 def nl_ek_floor(tag, conn, today=None, src=None, get=None, days=7):
@@ -1391,9 +1445,12 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         return None                  # a YouTube link without times, not about these chambers
     name = _asked_name(text)
     if cc == "ar" and link is None:
-        cc = ("ar-sen" if _ar_party(conn, "ar-sen", name) or _ar_member(conn, "senado", name) else "ar-dip")
+        cc = ("ar-sen" if _ar_party(conn, "ar-sen", name) or _ar_member(conn, "senado", name)
+              or re.search(r"\b(senate|senado)\b", text, re.I) and not re.search(r"\bdiputad", text, re.I) else "ar-dip")
     if cc == "au" and link is None:     # the federal Parliament: the member's own chamber, by the roster
         cc = _au_chamber(conn, name, text)
+    if link is None and yt.committee_of(cc, text):
+        cc = yt.committee_of(cc, text)      # its committee streams on the same channel (20 December 2026)
     if link is None and cc not in yt.CHANNELS:
         return None
     from src import us_committees as uc
@@ -2452,14 +2509,20 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import us_floor_video as uv
     from src import us_places as up
     from src import gr_video as gr
+    from src import mx_canal_committees as mk
+    from src import pl_sejm_committees as pk
     from src import zg_video as zg
     text = tag.get("text") or ""
     cc = named_country(text)
+    if cc == "pl" and pk.asked(text):
+        cc = "pl-kom"                   # the Sejm's committees, heard on the Mini (20 December 2026)
+    if cc == "mx" and mk.asked(text):
+        cc = "mx-com"                   # the Mexican Congress's committees on the Canal, heard on the Mini
     other = cc in uc.ELSEWHERE and uc.asked(text)    # their floors are other lanes'
-    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
+    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and cc not in mk.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
             or yt.linked_quietly(text):
         return None
-    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
+    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else mk if cc in mk.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
     lang = getattr(mod, "LANG", "en")
     house = uc.ELSEWHERE[cc] if other else mod.HOUSES[cc]
     today = today or datetime.date.today()
@@ -2487,7 +2550,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         elif room:
             committee, code, parts = uc.sitting(cc, last, text.replace(name, " "), get or uv._get)
         else:
-            parts = mod.sitting(cc, last, get=get or mod._get)
+            parts = mod.sitting(cc, last, get=get or mod._get, **({"asked": name} if getattr(mod, "BY_MEMBER", False) else {}))
     except OSError as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
     except uv.Told:
@@ -2509,7 +2572,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         label += " (hour %d)" % hour
     heard_all, queued = [], None
     for n, (url, secs, _title) in enumerate([] if given else parts):
-        k = mod.key(cc + ("-" + code if committee else ""), last, n) + ("-h%d" % hour if hour else "")
+        k = (mod.key_of(cc, url) if hasattr(mod, "key_of") else mod.key(cc + ("-" + code if committee else ""), last, n)) + (
+            "-h%d" % hour if hour else "")
         words = uc.CAPTIONED.get(url) or (heard_words or heard.words)(k)
         if words is None:
             try:
@@ -3053,6 +3117,57 @@ def pt_floor(tag, conn, today=None, src=None, get=None, **_):
 
 
 
+FR_AN = re.compile(r"\b(assembl[ée]e nationale|french (national )?assembly|national assembly of france)\b(?!\s+du qu[ée]bec)", re.I)
+FR_ROOM = re.compile(r"\b(committee|commission|commissions|table ronde|audition|hearing|inquiry)\b", re.I)
+
+
+def fr_an_com_floor(tag, conn, today=None, src=None, find=None, **_):
+    """A deputy's turn in an Assemblée nationale committee by name and day, from the Assemblée's own video portal
+    (src/fr_an_committees.py, 20 December 2026): each speaker's chapter, timed to the millisecond, cut from the
+    meeting's MP4 -> the request. None when the message isn't about an Assemblée committee (the plenary is
+    clipped as before)."""
+    from src import clip_describe as cd
+    from src import fr_an_committees as fa
+    text = tag.get("text") or ""
+    if not FR_AN.search(text) or not FR_ROOM.search(text) or not re.search(r"\bclip\b", text, re.I):
+        return None
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the deputy (\"clip Pouria Amirshahi at the Assemblée nationale's "
+                         "commission des lois on 17 December\").")
+    first, last = cd.when(text, today or datetime.date.today())
+    if first != last:
+        raise ValueError("Which day? Give the meeting's date (\"clip %s at the Assemblée nationale's commission des "
+                         "lois on 17 December\")." % name)
+    try:
+        got = (find or fa.find)(last, name)
+    except (OSError, ValueError, SyntaxError) as e:
+        raise ValueError("The Assemblée's video portal didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
+    got = [g for g in got if g.get("mp4")]
+    if not got:
+        raise ValueError("I couldn't find %s in the Assemblée nationale's committee videos of %s. Send the video "
+                         "file instead." % (name, last.strftime("%-d %B")))
+    best = max(got, key=lambda g: max(b - a for a, b, _l in g["turns"]))
+    lo, hi, label = max(best["turns"], key=lambda t: t[1] - t[0])
+    who, role = fa.who(label)
+    cfg = (src if src is not None else sources()).get("fr") or {}
+    member = {"id": "", "name": who, "party": "", "seat": "", "house": "the Assemblée nationale", "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    n = sum(len(g["turns"]) for g in got)
+    req = {"kind": "fr-an-com", "country": "fr", "name": who, "member": member, "source": {"mp4": best["mp4"]},
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("fr", cfg),
+           "link": "%svideo.%s.%s?timecode=%d" % (fa.PORTAL, best["uid"], best["slug"], int(lo * 1000)),
+           "date": last.isoformat()}
+    req["found"] = "%s%s in the Assemblée nationale, %s (%s), %s to %s%s" % (
+        who, ", " + role if role else "", last.strftime("%-d %B %Y"), best["title"][:140], clock(lo), clock(hi),
+        " (%d turns that day: the longest)" % n if n > 1 else "") + warned(terms_warning(cfg))
+    req["found"] += (". The Assemblée's written consent of 12 October 2026 names plenary clips; this committee clip is "
+                     "cut on the same terms (trimmed only, its credit on screen and in the post)")
+    return req
+
+
 def fr_sen_floor(tag, conn, today=None, src=None, get=None, **_):
     """A senator's turn in the Sénat by name and day from the Sénat's own video site (src/senat_video.py): a
     tagged chapter (questions to the Government), start to end, from the sitting's MP4 -> the request. None
@@ -3227,8 +3342,8 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
     return req
 
 
-FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "nl_dd_floor", "es_floor", "es_cb_floor", "es_reg_floor",
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_an_com_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

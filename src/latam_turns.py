@@ -477,3 +477,8 @@ def heard_at(words, name, limit=6):
         if len(out) >= limit:
             break
     return out
+
+
+for _c in ("ar-sen", "ar-dip", "co", "co-sen"):        # their committees, read against the same rosters (20 December 2026)
+    if _c in ROSTERS:
+        ROSTERS[_c + "-com"] = ROSTERS[_c]

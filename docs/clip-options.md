@@ -1400,3 +1400,54 @@ shows some as "Ordinary Session" or "Regular Session") with no date, so the day 
 Colima. Its captions gave only two handovers in a four-hour sitting (16 December), so a requested sitting is transcribed on the
 Mini instead and read by the chair's "tiene el uso de la voz", as Durango's is. The channel also posts short excerpts under the
 same title; each one dated that day is queued with the sitting.
+
+## The Tweede Kamer's committees (and plenary) straight from Debat Direct (20 December 2026)
+
+Debat Direct's API (cdn.debatdirect.tweedekamer.nl/api) lists every debate of the day in every room, the plenary and the
+committee rooms alike, with each turn's wall-clock start and the politician's id (src/nl_debatdirect.py). The room's
+recording answered our client with an 11-segment "nomeeting" placeholder on 11 October because it was asked without a
+window: the player asks for one by UTC time (index.m3u8?...&start=2026-12-16T12:01:38Z&end=...Z), and so do we, a turn
+and twenty seconds either side, nothing more. A turn runs to the next speaker's (the chair's word and interruptions
+inside it are kept), held to fifteen minutes; the picture lags the clock by the debate's pdtOffset (two seconds).
+A request is looked for in the plenary first, then the committees; a committee named in the request is searched first.
+When Debat Direct hasn't the member that day, Debat Indirect's YouTube relay is tried as before. Live test: Habtamu de
+Hoop in the committee debate on road safety (Verkeersveiligheid), 16 December 2026, 13:49:55, his name plate in shot.
+
+## The Assemblée nationale's committees, by name (20 December 2026)
+
+The Assemblée's video portal (videos.assemblee-nationale.fr, the same Vodalys system as the Sénat's) lists committee
+meetings newest first, nine to a page (/commissions, /commissions.p2, ...), each slug ending in its day. A video's
+data.nvs lists its chapters, one per speaker ("M. Pouria Amirshahi, rapporteur", type "Intervention"), and its
+finalplayer.nvs gives each chapter's timecode in milliseconds; the MP4 is the page's og:video, fetched over https
+(src/fr_an_committees.py). A turn runs from its chapter to the next. Only requests that name a committee
+("commission", "committee", "audition", "table ronde") come here; the plenary is clipped as before. The Assemblée's
+written consent of 12 October 2026 names plenary clips: committee clips are cut on the same terms (trim-only, the
+Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirshahi, rapporteur, Commission des lois,
+17 December 2026, 46:04 into the meeting (he is speaking, his "M. le rapporteur" placard in shot).
+
+## The Sénat's committees (already covered) and the Sejm's, heard on the Mini (20 December 2026)
+
+- **Sénat**: videos.senat.fr tags committee hearings speaker by speaker as it does questions to the Government, and its
+  speaker search by day returns them, so src/senat_video.py already clips them by name (checked: Marie Mercier,
+  hearing of academics on the "loi intégrale", 16 December 2026, 1:14:55 in).
+- **Sejm** (src/pl_sejm_committees.py): the API's /videos lists each day's committee and subcommittee recordings with
+  their committee codes and an HLS by time window. No speaker marks come with them (sejm.gov.pl's player page sits
+  behind an Imperva redirect, left alone), so the meeting is heard on the Mini and the member found by the chair's
+  handover ("Proszę, pani poseł Sójka", "Głos ma pan poseł", "udzielam głosu"). Only the meetings of committees the
+  member sits on (/committees/<code> members) are heard. A request naming a committee ("Sejm health committee",
+  "Komisja Zdrowia") comes here; the plenary keeps its own route.
+- **Italian Chamber**: webtv.camera.it/commissioni lists each committee meeting's MP4 (/download/flash_7/...), but
+  its speaker index ("Interventi") is hidden and empty for committees, and nothing names the committee's members in
+  the page: to do, heard on the Mini once a request can be narrowed to one meeting.
+- **Mexico** (src/mx_canal_committees.py): the Canal del Congreso's VOD API lists the committees' meetings with the
+  plenaries ("Comisión de Presupuesto y Cuenta Pública. XXVI Reunión ordinaria", "Sesión de la Comisión Permanente"),
+  each an MP4 with no speaker index. A request naming a committee hears that day's meetings on the Mini (one to three
+  a day) and finds the member by the chair's "tiene el uso de la voz". **Australia**'s committees are on ParlView,
+  behind the Azure firewall that refuses the Mini and GitHub's runners alike: left alone.
+- **Argentina and Colombia** (src/es_youtube.py COMMITTEE_OF): the Argentine Senate's and Chamber's committees, and
+  the Colombian Congress's, stream on the chambers' own channels ("COMISIÓN DE PRESUPUESTO 10-12-26", "COMISIÓN:
+  CONJUNTA - 2-12-26 - Reforma Electoral Integral", "Comisiones Económicas Conjuntas: ... - 04/12/2026"). A request
+  naming a committee reads that day's committee streams (ar-sen-com, ar-dip-com, co-com, co-sen-com) by the chair's
+  "tiene la palabra" as a plenary is, heard on the Mini where there are no captions. An Argentine request that says
+  "Senate" or "Senado" now goes to the Senate when the store can't place the member. **Chile**'s two channels had no
+  committee among their latest 25 streams: not built.

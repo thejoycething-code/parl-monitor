@@ -1,0 +1,382 @@
+<?xml version="1.0"?>
+<data id="19888620" interfaceid="19888628" interfaceuid="19888620_6b23efb6af103" lang="" status="vod" mediatitle="Commission des lois : Travaux d&#x2019;enqu&#xEA;te men&#xE9;s sur les &#xE9;v&#xE8;nements li&#xE9;s aux manifestations du 17 octobre 2026 :  Organisations syndicales de la police &#10;&#10;">
+  <chapters>
+    <chapter id="19888645" label="Table ronde, dans le cadre des travaux d&#x2019;enqu&#xEA;te men&#xE9;s sur les &#xE9;v&#xE9;nements li&#xE9;s aux manifestations du 17 octobre 2026 (article 5 ter de l&#x2019;ordonnance n&#xB0; 58-1100 du 17 novembre 1958), regroupant les organisations syndicales de la police ">
+      <type key="23" value="Texte"/>
+      <chapter id="19888647" label="M. Vincent Caure, pr&#xE9;sident">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888639"/>
+      </chapter>
+      <chapter id="19888649" label="M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adj. Alliance Police nationale ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888640"/>
+      </chapter>
+      <chapter id="19888651" label="M. Gr&#xE9;gory Joron, secr&#xE9;taire g&#xE9;n&#xE9;ral UN1TE ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888641"/>
+      </chapter>
+      <chapter id="19888748" label="Mme Ingrid Lecoq, secr&#xE9;taire nationale Unsa Police (pole province)">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888753"/>
+      </chapter>
+      <chapter id="19888653" label="Mme Ga&#xEB;lle James, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. Synergie-Officiers ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888642"/>
+      </chapter>
+      <chapter id="19888655" label="Mme Anouck Fourmigue, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. Syndicat des commissaires de police nationale (SCPN) ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888643"/>
+      </chapter>
+      <chapter id="19888657" label="M. Tristan Coudert, secr&#xE9;taire g&#xE9;n&#xE9;ral  Syndicat ind&#xE9;pendant des commissaires de police (SICP) ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888644"/>
+      </chapter>
+      <chapter id="19888659" label="M. Pouria Amirshahi, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888714"/>
+      </chapter>
+      <chapter id="19888712" label="M. Roger Vicot, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888715"/>
+      </chapter>
+      <chapter id="19888669" label="M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adj. Alliance Police nationale ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888640"/>
+      </chapter>
+      <chapter id="19889024" label="M. Pouria Amirshahi, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888714"/>
+      </chapter>
+      <chapter id="19889027" label="M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adj. Alliance Police nationale ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888640"/>
+      </chapter>
+      <chapter id="19889048" label="M. Gr&#xE9;gory Joron, secr&#xE9;taire g&#xE9;n&#xE9;ral UN1TE ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888641"/>
+      </chapter>
+      <chapter id="19889053" label="Mme Ingrid Lecoq, secr&#xE9;taire nationale Unsa Police">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888753"/>
+      </chapter>
+      <chapter id="19889077" label="M. Pouria Amirshahi, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888714"/>
+      </chapter>
+      <chapter id="19889055" label="Mme Ga&#xEB;lle James, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. Synergie-Officiers ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888642"/>
+      </chapter>
+      <chapter id="19889057" label="Mme Anouck Fourmigue, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. SCPN">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888643"/>
+      </chapter>
+      <chapter id="19889104" label="M. Pouria Amirshahi, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888714"/>
+      </chapter>
+      <chapter id="19889123" label="Mme Anouck Fourmigue, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. SCPN">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888643"/>
+      </chapter>
+      <chapter id="19889059" label="M. Tristan Coudert, secr&#xE9;taire g&#xE9;n&#xE9;ral SICP">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888644"/>
+      </chapter>
+      <chapter id="19888679" label="Questions des d&#xE9;put&#xE9;s">
+        <type key="46" value="Questions des d&#xE9;put&#xE9;s"/>
+        <chapter id="19889131" label="M. Ugo Bernalicis">
+          <type key="7" value="Intervention"/>
+          <speaker id="19888809"/>
+        </chapter>
+        <chapter id="19889141" label="M. Vincent Caure, pr&#xE9;sident">
+          <type key="7" value="Intervention"/>
+          <speaker id="19888639"/>
+        </chapter>
+        <chapter id="19889154" label="M. Gr&#xE9;gory Joron, secr&#xE9;taire g&#xE9;n&#xE9;ral UN1TE ">
+          <type key="7" value="Intervention"/>
+          <speaker id="19888641"/>
+        </chapter>
+        <chapter id="19889188" label="M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adj. Alliance Police nationale ">
+          <type key="7" value="Intervention"/>
+          <speaker id="19888640"/>
+        </chapter>
+        <chapter id="19889221" label="Mme Anouck Fourmigue, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. SCPN">
+          <type key="7" value="Intervention"/>
+          <speaker id="19888643"/>
+        </chapter>
+      </chapter>
+      <chapter id="19889225" label="M. Pouria Amirshahi, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888714"/>
+      </chapter>
+      <chapter id="19889231" label="Mme Ga&#xEB;lle James, secr&#xE9;taire g&#xE9;n&#xE9;rale adj. Synergie-Officiers ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888642"/>
+      </chapter>
+      <chapter id="19889246" label="Mme &#xC9;lisa Martin">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888814"/>
+      </chapter>
+      <chapter id="19889258" label="M. Roger Vicot, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888715"/>
+      </chapter>
+      <chapter id="19889256" label="M. Vincent Caure, pr&#xE9;sident">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888639"/>
+      </chapter>
+      <chapter id="19889270" label="M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adj. Alliance Police nationale ">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888640"/>
+      </chapter>
+      <chapter id="19889275" label="M. Roger Vicot, rapporteur">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888715"/>
+      </chapter>
+      <chapter id="19889282" label="Echange de vues">
+        <type key="47" value="Echange de vues"/>
+      </chapter>
+      <chapter id="19888701" label="M. Vincent Caure, pr&#xE9;sident">
+        <type key="7" value="Intervention"/>
+        <speaker id="19888639"/>
+      </chapter>
+    </chapter>
+  </chapters>
+  <files>
+    <file id="19889324" title="archive" url="serverfiles://data9/domain1/2026/12/lama_20261217152039_2.mp4"/>
+    <file id="19889384" title="audio" url="serverfiles://data9/domain1/2026/12/lama_20261217152039.mp3"/>
+    <file id="19888629" title="live" url="http://anorigin.vodalys.com/live/live39/index39_19888620.m3u8?DVR"/>
+    <file id="19889323" title="source" url="serverfiles://data9/domain1/2026/12/lama_20261217152039_1.mp4"/>
+    <file id="19889325" title="vod" url="rtmp://vipwowza.yacast.net/assembleenationale/mp4/ida/mp4:domain1/2026/12/lama_20261217152039_1.mp4"/>
+  </files>
+  <metadatas>
+    <metadata name="date" value="1797517238"/>
+    <metadata name="description" value="- Table ronde, dans le cadre des travaux d&#x2019;enqu&#xEA;te men&#xE9;s sur les &#xE9;v&#xE9;nements li&#xE9;s aux manifestations du 17 octobre 2026 (article 5 ter de l&#x2019;ordonnance n&#xB0; 58-1100 du 17 novembre 1958), regroupant les organisations syndicales de la police suivants:&lt;br&gt;- Alliance Police (M. Lo&#xEF;c Travers, secr&#xE9;taire g&#xE9;n&#xE9;ral adjoint) ;&lt;br&gt;- UN1TE (M. Gr&#xE9;gory Joron, secr&#xE9;taire g&#xE9;n&#xE9;ral) ;&lt;br&gt;- Synergie-Officiers (Mme Ga&#xEB;lle James, secr&#xE9;taire g&#xE9;n&#xE9;rale) ;&lt;br&gt;- Syndicat des commissaires de police nationale (Mme Anouck Fourmigue, secr&#xE9;taire g&#xE9;n&#xE9;rale adjointe) ;&lt;br&gt;- Syndicat ind&#xE9;pendant des commissaires de police (M. Tristan Coudert, secr&#xE9;taire g&#xE9;n&#xE9;ral) ;&lt;br&gt;- UNSA Police (Mme Ingrid Lecoq, secr&#xE9;taire nationale en charge du p&#xF4;le Province).&lt;br&gt;"/>
+    <metadata name="visibility" value="2" label="intranet et internet"/>
+    <metadata name="video_type" value="C" label="Commission"/>
+    <metadata name="place" value="Salle Lamartine"/>
+    <metadata name="stream" value="lama" label="ida39"/>
+    <metadata name="legislature" value="17" label="XVIIe l&#xE9;gislature"/>
+    <metadata name="session" value="20262" label="Session ordinaire 2026-2027"/>
+    <metadata name="unpublishing" value="auto"/>
+    <metadata name="commission" value="CION_LOIS" label="Lois (commission)"/>
+    <metadata name="meeting_id" value="RUANR5L17S2027IDC462077"/>
+    <metadata name="Thumbnail" value="mediafiles://this/Lois jeudi 15h30.jpg"/>
+    <metadata name="status" value="ML/PA"/>
+  </metadatas>
+  <medias zone="1"/>
+  <medias zone="2"/>
+  <speakers>
+    <speaker id="19888639">
+      <name>M. Vincent Caure</name>
+      <role/>
+      <url>842311</url>
+    </speaker>
+    <speaker id="19888640">
+      <name>M. Lo&#xEF;c Travers</name>
+      <role/>
+    </speaker>
+    <speaker id="19888641">
+      <name>M. Gr&#xE9;gory Joron</name>
+      <role/>
+    </speaker>
+    <speaker id="19888642">
+      <name>Mme Ga&#xEB;lle James</name>
+      <role/>
+    </speaker>
+    <speaker id="19888643">
+      <name>Mme Anouck Fourmigue</name>
+      <role/>
+    </speaker>
+    <speaker id="19888644">
+      <name>M. Tristan Coudert</name>
+      <role/>
+    </speaker>
+    <speaker id="19888714">
+      <name>M. Pouria Amirshahi</name>
+      <role/>
+      <url>610968</url>
+    </speaker>
+    <speaker id="19888715">
+      <name>M. Roger Vicot</name>
+      <role/>
+      <url>794494</url>
+    </speaker>
+    <speaker id="19888753">
+      <name>Mme Ingrid Lecoq</name>
+      <role/>
+    </speaker>
+    <speaker id="19888809">
+      <name>M. Ugo Bernalicis</name>
+      <role/>
+      <url>720430</url>
+    </speaker>
+    <speaker id="19888814">
+      <name>Mme &#xC9;lisa Martin</name>
+      <role/>
+      <url>342384</url>
+    </speaker>
+  </speakers>
+  <thumbnails>
+    <thumbnail id="1988862000000" url="./files/storyboard/0.jpg"/>
+    <thumbnail id="1988862000060" url="./files/storyboard/60.jpg"/>
+    <thumbnail id="1988862000120" url="./files/storyboard/120.jpg"/>
+    <thumbnail id="1988862000180" url="./files/storyboard/180.jpg"/>
+    <thumbnail id="1988862000240" url="./files/storyboard/240.jpg"/>
+    <thumbnail id="1988862000300" url="./files/storyboard/300.jpg"/>
+    <thumbnail id="1988862000360" url="./files/storyboard/360.jpg"/>
+    <thumbnail id="1988862000420" url="./files/storyboard/420.jpg"/>
+    <thumbnail id="1988862000480" url="./files/storyboard/480.jpg"/>
+    <thumbnail id="1988862000540" url="./files/storyboard/540.jpg"/>
+    <thumbnail id="1988862000600" url="./files/storyboard/600.jpg"/>
+    <thumbnail id="1988862000660" url="./files/storyboard/660.jpg"/>
+    <thumbnail id="1988862000720" url="./files/storyboard/720.jpg"/>
+    <thumbnail id="1988862000780" url="./files/storyboard/780.jpg"/>
+    <thumbnail id="1988862000840" url="./files/storyboard/840.jpg"/>
+    <thumbnail id="1988862000900" url="./files/storyboard/900.jpg"/>
+    <thumbnail id="1988862000960" url="./files/storyboard/960.jpg"/>
+    <thumbnail id="1988862001020" url="./files/storyboard/1020.jpg"/>
+    <thumbnail id="1988862001080" url="./files/storyboard/1080.jpg"/>
+    <thumbnail id="1988862001140" url="./files/storyboard/1140.jpg"/>
+    <thumbnail id="1988862001200" url="./files/storyboard/1200.jpg"/>
+    <thumbnail id="1988862001260" url="./files/storyboard/1260.jpg"/>
+    <thumbnail id="1988862001320" url="./files/storyboard/1320.jpg"/>
+    <thumbnail id="1988862001380" url="./files/storyboard/1380.jpg"/>
+    <thumbnail id="1988862001440" url="./files/storyboard/1440.jpg"/>
+    <thumbnail id="1988862001500" url="./files/storyboard/1500.jpg"/>
+    <thumbnail id="1988862001560" url="./files/storyboard/1560.jpg"/>
+    <thumbnail id="1988862001620" url="./files/storyboard/1620.jpg"/>
+    <thumbnail id="1988862001680" url="./files/storyboard/1680.jpg"/>
+    <thumbnail id="1988862001740" url="./files/storyboard/1740.jpg"/>
+    <thumbnail id="1988862001800" url="./files/storyboard/1800.jpg"/>
+    <thumbnail id="1988862001860" url="./files/storyboard/1860.jpg"/>
+    <thumbnail id="1988862001920" url="./files/storyboard/1920.jpg"/>
+    <thumbnail id="1988862001980" url="./files/storyboard/1980.jpg"/>
+    <thumbnail id="1988862002040" url="./files/storyboard/2040.jpg"/>
+    <thumbnail id="1988862002100" url="./files/storyboard/2100.jpg"/>
+    <thumbnail id="1988862002160" url="./files/storyboard/2160.jpg"/>
+    <thumbnail id="1988862002220" url="./files/storyboard/2220.jpg"/>
+    <thumbnail id="1988862002280" url="./files/storyboard/2280.jpg"/>
+    <thumbnail id="1988862002340" url="./files/storyboard/2340.jpg"/>
+    <thumbnail id="1988862002400" url="./files/storyboard/2400.jpg"/>
+    <thumbnail id="1988862002460" url="./files/storyboard/2460.jpg"/>
+    <thumbnail id="1988862002520" url="./files/storyboard/2520.jpg"/>
+    <thumbnail id="1988862002580" url="./files/storyboard/2580.jpg"/>
+    <thumbnail id="1988862002640" url="./files/storyboard/2640.jpg"/>
+    <thumbnail id="1988862002700" url="./files/storyboard/2700.jpg"/>
+    <thumbnail id="1988862002760" url="./files/storyboard/2760.jpg"/>
+    <thumbnail id="1988862002820" url="./files/storyboard/2820.jpg"/>
+    <thumbnail id="1988862002880" url="./files/storyboard/2880.jpg"/>
+    <thumbnail id="1988862002940" url="./files/storyboard/2940.jpg"/>
+    <thumbnail id="1988862003000" url="./files/storyboard/3000.jpg"/>
+    <thumbnail id="1988862003060" url="./files/storyboard/3060.jpg"/>
+    <thumbnail id="1988862003120" url="./files/storyboard/3120.jpg"/>
+    <thumbnail id="1988862003180" url="./files/storyboard/3180.jpg"/>
+    <thumbnail id="1988862003240" url="./files/storyboard/3240.jpg"/>
+    <thumbnail id="1988862003300" url="./files/storyboard/3300.jpg"/>
+    <thumbnail id="1988862003360" url="./files/storyboard/3360.jpg"/>
+    <thumbnail id="1988862003420" url="./files/storyboard/3420.jpg"/>
+    <thumbnail id="1988862003480" url="./files/storyboard/3480.jpg"/>
+    <thumbnail id="1988862003540" url="./files/storyboard/3540.jpg"/>
+    <thumbnail id="1988862003600" url="./files/storyboard/3600.jpg"/>
+    <thumbnail id="1988862003660" url="./files/storyboard/3660.jpg"/>
+    <thumbnail id="1988862003720" url="./files/storyboard/3720.jpg"/>
+    <thumbnail id="1988862003780" url="./files/storyboard/3780.jpg"/>
+    <thumbnail id="1988862003840" url="./files/storyboard/3840.jpg"/>
+    <thumbnail id="1988862003900" url="./files/storyboard/3900.jpg"/>
+    <thumbnail id="1988862003960" url="./files/storyboard/3960.jpg"/>
+    <thumbnail id="1988862004020" url="./files/storyboard/4020.jpg"/>
+    <thumbnail id="1988862004080" url="./files/storyboard/4080.jpg"/>
+    <thumbnail id="1988862004140" url="./files/storyboard/4140.jpg"/>
+    <thumbnail id="1988862004200" url="./files/storyboard/4200.jpg"/>
+    <thumbnail id="1988862004260" url="./files/storyboard/4260.jpg"/>
+    <thumbnail id="1988862004320" url="./files/storyboard/4320.jpg"/>
+    <thumbnail id="1988862004380" url="./files/storyboard/4380.jpg"/>
+    <thumbnail id="1988862004440" url="./files/storyboard/4440.jpg"/>
+    <thumbnail id="1988862004500" url="./files/storyboard/4500.jpg"/>
+    <thumbnail id="1988862004560" url="./files/storyboard/4560.jpg"/>
+    <thumbnail id="1988862004620" url="./files/storyboard/4620.jpg"/>
+    <thumbnail id="1988862004680" url="./files/storyboard/4680.jpg"/>
+    <thumbnail id="1988862004740" url="./files/storyboard/4740.jpg"/>
+    <thumbnail id="1988862004800" url="./files/storyboard/4800.jpg"/>
+    <thumbnail id="1988862004860" url="./files/storyboard/4860.jpg"/>
+    <thumbnail id="1988862004920" url="./files/storyboard/4920.jpg"/>
+    <thumbnail id="1988862004980" url="./files/storyboard/4980.jpg"/>
+    <thumbnail id="1988862005040" url="./files/storyboard/5040.jpg"/>
+    <thumbnail id="1988862005100" url="./files/storyboard/5100.jpg"/>
+    <thumbnail id="1988862005160" url="./files/storyboard/5160.jpg"/>
+    <thumbnail id="1988862005220" url="./files/storyboard/5220.jpg"/>
+    <thumbnail id="1988862005280" url="./files/storyboard/5280.jpg"/>
+    <thumbnail id="1988862005340" url="./files/storyboard/5340.jpg"/>
+    <thumbnail id="1988862005400" url="./files/storyboard/5400.jpg"/>
+    <thumbnail id="1988862005460" url="./files/storyboard/5460.jpg"/>
+    <thumbnail id="1988862005520" url="./files/storyboard/5520.jpg"/>
+    <thumbnail id="1988862005580" url="./files/storyboard/5580.jpg"/>
+    <thumbnail id="1988862005640" url="./files/storyboard/5640.jpg"/>
+    <thumbnail id="1988862005700" url="./files/storyboard/5700.jpg"/>
+    <thumbnail id="1988862005760" url="./files/storyboard/5760.jpg"/>
+    <thumbnail id="1988862005820" url="./files/storyboard/5820.jpg"/>
+    <thumbnail id="1988862005880" url="./files/storyboard/5880.jpg"/>
+    <thumbnail id="1988862005940" url="./files/storyboard/5940.jpg"/>
+    <thumbnail id="1988862006000" url="./files/storyboard/6000.jpg"/>
+    <thumbnail id="1988862006060" url="./files/storyboard/6060.jpg"/>
+    <thumbnail id="1988862006120" url="./files/storyboard/6120.jpg"/>
+    <thumbnail id="1988862006180" url="./files/storyboard/6180.jpg"/>
+    <thumbnail id="1988862006240" url="./files/storyboard/6240.jpg"/>
+    <thumbnail id="1988862006300" url="./files/storyboard/6300.jpg"/>
+    <thumbnail id="1988862006360" url="./files/storyboard/6360.jpg"/>
+    <thumbnail id="1988862006420" url="./files/storyboard/6420.jpg"/>
+    <thumbnail id="1988862006480" url="./files/storyboard/6480.jpg"/>
+    <thumbnail id="1988862006540" url="./files/storyboard/6540.jpg"/>
+    <thumbnail id="1988862006600" url="./files/storyboard/6600.jpg"/>
+    <thumbnail id="1988862006660" url="./files/storyboard/6660.jpg"/>
+    <thumbnail id="1988862006720" url="./files/storyboard/6720.jpg"/>
+    <thumbnail id="1988862006780" url="./files/storyboard/6780.jpg"/>
+    <thumbnail id="1988862006840" url="./files/storyboard/6840.jpg"/>
+    <thumbnail id="1988862006900" url="./files/storyboard/6900.jpg"/>
+    <thumbnail id="1988862006960" url="./files/storyboard/6960.jpg"/>
+    <thumbnail id="1988862007020" url="./files/storyboard/7020.jpg"/>
+    <thumbnail id="1988862007080" url="./files/storyboard/7080.jpg"/>
+    <thumbnail id="1988862007140" url="./files/storyboard/7140.jpg"/>
+    <thumbnail id="1988862007200" url="./files/storyboard/7200.jpg"/>
+    <thumbnail id="1988862007260" url="./files/storyboard/7260.jpg"/>
+    <thumbnail id="1988862007320" url="./files/storyboard/7320.jpg"/>
+    <thumbnail id="1988862007380" url="./files/storyboard/7380.jpg"/>
+    <thumbnail id="1988862007440" url="./files/storyboard/7440.jpg"/>
+    <thumbnail id="1988862007500" url="./files/storyboard/7500.jpg"/>
+    <thumbnail id="1988862007560" url="./files/storyboard/7560.jpg"/>
+    <thumbnail id="1988862007620" url="./files/storyboard/7620.jpg"/>
+    <thumbnail id="1988862007680" url="./files/storyboard/7680.jpg"/>
+    <thumbnail id="1988862007740" url="./files/storyboard/7740.jpg"/>
+    <thumbnail id="1988862007800" url="./files/storyboard/7800.jpg"/>
+    <thumbnail id="1988862007860" url="./files/storyboard/7860.jpg"/>
+    <thumbnail id="1988862007920" url="./files/storyboard/7920.jpg"/>
+    <thumbnail id="1988862007980" url="./files/storyboard/7980.jpg"/>
+    <thumbnail id="1988862008040" url="./files/storyboard/8040.jpg"/>
+    <thumbnail id="1988862008100" url="./files/storyboard/8100.jpg"/>
+    <thumbnail id="1988862008160" url="./files/storyboard/8160.jpg"/>
+    <thumbnail id="1988862008220" url="./files/storyboard/8220.jpg"/>
+    <thumbnail id="1988862008280" url="./files/storyboard/8280.jpg"/>
+    <thumbnail id="1988862008340" url="./files/storyboard/8340.jpg"/>
+    <thumbnail id="1988862008400" url="./files/storyboard/8400.jpg"/>
+    <thumbnail id="1988862008460" url="./files/storyboard/8460.jpg"/>
+    <thumbnail id="1988862008520" url="./files/storyboard/8520.jpg"/>
+    <thumbnail id="1988862008580" url="./files/storyboard/8580.jpg"/>
+    <thumbnail id="1988862008640" url="./files/storyboard/8640.jpg"/>
+    <thumbnail id="1988862008700" url="./files/storyboard/8700.jpg"/>
+    <thumbnail id="1988862008760" url="./files/storyboard/8760.jpg"/>
+    <thumbnail id="1988862008820" url="./files/storyboard/8820.jpg"/>
+    <thumbnail id="1988862008880" url="./files/storyboard/8880.jpg"/>
+    <thumbnail id="1988862008940" url="./files/storyboard/8940.jpg"/>
+    <thumbnail id="1988862009000" url="./files/storyboard/9000.jpg"/>
+    <thumbnail id="1988862009060" url="./files/storyboard/9060.jpg"/>
+    <thumbnail id="1988862009120" url="./files/storyboard/9120.jpg"/>
+    <thumbnail id="1988862009180" url="./files/storyboard/9180.jpg"/>
+    <thumbnail id="1988862009240" url="./files/storyboard/9240.jpg"/>
+    <thumbnail id="1988862009300" url="./files/storyboard/9300.jpg"/>
+    <thumbnail id="1988862009360" url="./files/storyboard/9360.jpg"/>
+    <thumbnail id="1988862009420" url="./files/storyboard/9420.jpg"/>
+  </thumbnails>
+  <texts/>
+</data>

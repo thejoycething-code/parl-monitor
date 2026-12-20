@@ -40,7 +40,11 @@
 
 nl:
   status: manual
-  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Indirect's YouTube relay"
+  source: "Debat Direct (debatdirect.tweedekamer.nl); by name and day from Debat Direct's own recording of the room"
+  # 20 December 2026: the plenary and every committee room by name and day straight from Debat Direct
+  # (src/nl_debatdirect.py). The room's HLS answers a window asked by UTC time (&start=...Z&end=...Z, as the
+  # player asks); without one it gives the 'nomeeting' placeholder measured on 11 October. Debat Indirect's
+  # relay below is still tried when Debat Direct doesn't have the member that day.
   # By name and day (6 December 2026, Chris: "Try and solve for all these now"): each debate as Debat
   # Indirect (a third party's YouTube channel, UCECxCBCfDJkutjatYK3dIXQ, not the Kamer's) relays it, the
   # chair's "het woord ... aan mevrouw Kreuger" in its automatic captions. The Kamer's licence terms below
@@ -1646,6 +1650,37 @@ pl:
   retention_days: 30
   language: pl
 
+pl-kom:
+  status: needs-agreement
+  agreement: null
+  source: "Sejm committee recordings: api.sejm.gov.pl/sejm/term10/videos (komisja, podkomisja) and HLS on sejm.c.blueonline.tv, heard on the Mini (20 December 2026)"
+  how: >-
+    The best-placed collector of all, once allowed: the API's
+    /proceedings/<n>/<date>/transcripts gives every statement's start and end
+    to the second, and the HLS playlist takes a start time
+    (playlist.m3u8?start=<epoch ms>). api.sejm.gov.pl allows every robot;
+    sejm.c.blueonline.tv has no robots.txt; www.sejm.gov.pl sits behind an
+    Imperva challenge (not needed). Speeches are collected from 11 October
+    2026 (tools/pl_chamber.py).
+  terms: >-
+    No reuse terms for the video found (4 December 2026). Article 4 of the
+    copyright act excludes official documents and materials; whether a
+    broadcast counts is unsettled. Ask the Centrum Informacyjne Sejmu (ul.
+    Wiejska 4/6/8, 00-902 Warszawa) before the first clip; if granted this
+    becomes open. docs/clip-options.md (research, 4 December 2026).
+  fetch: sejm
+  override: >-
+    Chris, 4 December 2026: "Email for permission but build regardless. This
+    is democracy." James Bot fetches a speech asked for by name ("clip Łukasz
+    Mejza on 19 November, Sejm"), exactly from the API's timings, in house
+    style (src/pl_sejm_video.py); the debate-pack tool still waits for the
+    agreement. The Centrum Informacyjne Sejmu is being asked.
+  credit: "Video: Sejm RP"
+  post_credit: "Video: Kancelaria Sejmu (sejm.gov.pl)"
+  logo: true
+  retention_days: 30
+  language: pl
+
 hr:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
@@ -2232,6 +2267,46 @@ mx:
   retention_days: 30
   language: es
 
+mx-com:
+  status: manual          # the debate-pack tool needs --video; James Bot fetches a speech asked for by name
+  fetch: canal
+  decision: >-
+    Chris, 4 December 2026: "Yes build Mexico". A tag like "clip Laura
+    Hernández García on 19 November, Mexico" is found in mx_speeches, placed
+    in the session by its turn in the Crónica, heard in the Canal's video and
+    cut (src/mx_canal.py).
+  source: "Canal del Congreso VOD (vod.canaldelcongreso.gob.mx): the committees' meetings, heard on the Mini (20 December 2026)"
+  how: >-
+    vod.canaldelcongreso.gob.mx is a keyless JSON API (/api/videos: every
+    plenary of the Cámara and the Senado, allowDownload: true) whose /stream
+    answers byte ranges, so only the speech's stretch is fetched. Whole
+    sessions only, no speaker index: a stored speech's place in the Crónica's
+    text gives its rough place in the video (19 November: three minutes out
+    over a three-hour session); half an hour of low-resolution sound around
+    it is heard with a fast model to find the opening words, then the speech
+    alone is fetched at 720p. Senate speeches are not stored, so the Senado
+    is by attached file. The VOD host has no robots rules (the main
+    www.canaldelcongreso.gob.mx disallows /api/ on itself).
+  terms: >-
+    Reglamento del Canal de Televisión del Congreso General, art. 6, read in
+    the DOF of 18 May 2005 (sil.gobernacion.gob.mx) on 4 December 2026: "La
+    señal y los contenidos del Canal serán públicos. Podrán ser empleados por
+    cualquier medio de comunicación, mencionando la fuente y respetando el
+    logotipo del Canal", except third parties' programmes. No limit on
+    political use. The 8 March 2017 consolidation is quoted the same in search
+    results; its official copies (diputados.gob.mx, the Canal's own PDF,
+    tabasco.gob.mx) time out or 404 from the UK and the Mini.
+  credit: "Fuente: Canal del Congreso"
+  post_credit: "Video: Canal del Congreso (fuente), its logo kept on screen."
+  logo: true
+  # Filled like every other country (Chris, 4 December 2026: letterboxing "isn't like the
+  # others"). The Canal's mark (the "DIPUTADOS 45.1" block with its logo, lower left on every
+  # frame of the session) would fall outside the narrow shapes' centre crop, so it is copied,
+  # unaltered, into their top right; the 16:9 shape shows the whole picture, mark included.
+  keep_mark: [64, 866, 336, 120]
+  retention_days: 30
+  language: es
+
 do:
   name: Cámara de Diputados de la República Dominicana
   # built without asking (Chris's standing rule, 4 December 2026): by name and day (5 December 2026), the
@@ -2317,7 +2392,31 @@ co:
   retention_days: 30
   language: es
 
+co-com:
+  name: "Cámara de Representantes de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCzescUFTh2jiZkYIx9uZtqA
+  credit: "Video: Cámara de Representantes de Colombia"
+  post_credit: "Video: Cámara de Representantes de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 co-sen:
+  name: "Senado de la República de Colombia"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCJfKMFp7dtO8mpHT56X0kJQ
+  credit: "Video: Senado de la República de Colombia"
+  post_credit: "Video: Senado de la República de Colombia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+co-sen-com:
   name: "Senado de la República de Colombia"
   status: manual
   route: attached-file
@@ -2783,7 +2882,41 @@ ar-dip:
   retention_days: 30
   language: es
 
+ar-dip-com:
+  status: manual
+  agreement: null
+  source: "Cámara de Diputados de la Nación (its own YouTube channel, UC5KfW9_wv4tqbIPgY8tMG-w)"
+  fetch: youtube
+  channel: UC5KfW9_wv4tqbIPgY8tMG-w
+  override: &ar_youtube_ar_dip_com >-
+    Chris, 5 December 2026: "Can we add Argentina and its provinces too", built as Spain's
+    chambers were (regardless of permission; the chamber's own YouTube channel). James Bot fetches
+    only the speaker's stretch, asked for by name and day or by a link with times; an attached file
+    works too.
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Cámara de Diputados de la Nación"
+  post_credit: "Video: Cámara de Diputados de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 ar-sen:
+  status: manual
+  agreement: null
+  source: "Senado de la Nación (its own YouTube channel, UCStm2uvQKowSXrnCzTWAn6Q)"
+  fetch: youtube
+  channel: UCStm2uvQKowSXrnCzTWAn6Q
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Senado de la Nación"
+  post_credit: "Video: Senado de la Nación (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+ar-sen-com:
   status: manual
   agreement: null
   source: "Senado de la Nación (its own YouTube channel, UCStm2uvQKowSXrnCzTWAn6Q)"
