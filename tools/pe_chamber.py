@@ -239,6 +239,21 @@ def pdf_text(raw):
                               timeout=300).stdout.decode("utf-8", "replace")
 
 
+def acta_text(raw):
+    """A committee's minutes as text: the text layer, or Tesseract's reading when the
+    file is a scan with none ('Microsoft: Print To PDF' of a scanned page; 20 December
+    2026). OCR on the Mini is Chris's go of 10 October 2026 (src/ocr.py); where
+    Tesseract is missing the empty text stands and the minutes stay undated."""
+    text = pdf_text(raw)
+    if len(text.strip()) >= SCAN_BELOW:
+        return text
+    from src import ocr
+    return ocr.scan_text(raw, "spa") or text
+
+
+SCAN_BELOW = 200              # characters: under this a file is taken for a scan
+
+
 # Who is heard without a seat: the accused's lawyer, the Fiscal de la Nación, the
 # Defensor del Pueblo, a former minister. Until 15 December 2026 they stood as members.
 GUEST = re.compile(r"(ABOGAD[OA] DEFENSOR|EX ?(MINISTR|PRESIDENT|VOCAL|JUEZ)|FISCAL (DE|SUPREM)|DEFENSORA? DEL PUEBLO|CONTRALORA? |"
@@ -714,8 +729,8 @@ SENATE_COMMITTEES = SENATE + "/comisiones/{0}/"
 # pe-k2 (19 December 2026): a sitting's acta is listed twice, once under the sitting
 # and once under the next one for approval, under two document ids: it is now kept
 # as the committee's acta of that day, so the second copy is the same record.
-COMMITTEE_READER = "pe-k3"
-COMMITTEE_READERS = ("pe-k1", "pe-k2", "pe-k3")
+COMMITTEE_READER = "pe-k4"     # k4: scans read by OCR (20 December 2026)
+COMMITTEE_READERS = ("pe-k1", "pe-k2", "pe-k3", "pe-k4")
 # pe-k3 (19 December 2026): the turn as other committees write it ('El senador
 # Muñante Barrios señaló ...', 'Participó la senadora Karla Schaefer Cuculiza quien
 # señaló ...', no party), and the date in words ('jueves veintinueve de octubre').
@@ -733,7 +748,7 @@ _DAY_WORDS = {w: i for i, w in enumerate(
     "uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete "
     "dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete "
     "veintiocho veintinueve treinta treintaiuno".split(), 1)}
-_WORD_DATE = re.compile(r"(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s+(?:(\d{1,2})|([a-záéíóúñ]+))\s+"
+_WORD_DATE = re.compile(r"(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo|Lima,\s+el)\s+(?:(\d{1,2})|([a-záéíóúñ]+))\s+"
                         r"de\s+([a-záéíóú]+)(?:\s+(?:de|del)\s+(\d{4}))?", re.I)
 _NARRATION = re.compile(r"^(?:(?:El|La)\s+señora?\b|Seguido|Acto\s+seguido|Siendo\s+las|A\s+continuaci[oó]n|Luego|"
                         r"Finalmente|Al\s+no\s+haber|Sometid[oa]|Se\s+(?:aprob|dio|levant|registr)|[IVX]+\.\s|"
@@ -888,7 +903,7 @@ def committees(run):
                     return
                 pdf = "{0}/?cco_documento={1}".format(SENATE, doc)
                 try:
-                    text = pdf_text(run.client.get_bytes(pdf, FEED, "acta-" + doc, timeout=TIMEOUT, archive=False))
+                    text = acta_text(run.client.get_bytes(pdf, FEED, "acta-" + doc, timeout=TIMEOUT, archive=False))
                 except (FetchError, subprocess.SubprocessError) as exc:
                     run.gap("the Senate committee acta {0} ({1}) is unreadable: {2}".format(doc, label, str(exc)[:100]))
                     continue
@@ -948,7 +963,8 @@ def committees(run):
 # Takayama Jiménez, informó que ...'), read like the Senate's.
 VIEWER_API = "https://api.congreso.gob.pe/service-portal-publico/sesiones"
 VIEWER_LOGIN = "Basic " + base64.b64encode(b"userNamePortal:passwordPortal").decode("ascii")
-CAMARA_READER = "pe-dk3"       # dk2: the date as a heading line; dk3: more label forms, minutes only.
+CAMARA_READER = "pe-dk4"       # dk2: the date as a heading line; dk3: more label forms, minutes only;
+                               # dk4: scans read by OCR.
                                # Minutes an earlier reader found undated are read again.
 CAMARA_TYPE = "D"
 _INTERNAL = ("https://api.congreso.net", "https://svr-appserver2.congreso.net")
@@ -1032,7 +1048,7 @@ def camara_acta(run, committee, f, members, none):
             "SELECT date FROM pe_record_reads WHERE doc_id=?", (doc_id,)).fetchone()[0]):
         return 0
     try:
-        text = pdf_text(run.client.get_bytes(url, FEED, "acta-" + m.group(1), timeout=TIMEOUT, archive=False))
+        text = acta_text(run.client.get_bytes(url, FEED, "acta-" + m.group(1), timeout=TIMEOUT, archive=False))
     except (FetchError, subprocess.SubprocessError) as exc:
         run.gap("the Cámara committee minutes {0} ({1}) are unreadable: {2}".format(m.group(1), label, str(exc)[:100]))
         return 1

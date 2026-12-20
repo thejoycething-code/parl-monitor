@@ -63,6 +63,16 @@ class PartsTests(unittest.TestCase):
         self.assertTrue(pe.public_url(AGENDA["result"]["agenda"]["actasAnteriores"][0]["idAlfresco"])
                         .startswith("https://api.congreso.gob.pe/service-alfresco/"))
 
+    def test_a_scan_is_read_by_ocr(self):
+        with mock.patch.object(pe, "pdf_text", return_value="\f\f"), \
+                mock.patch("src.ocr.scan_text", return_value="En Lima, el catorce de agosto de 2026, ...") as scan:
+            self.assertTrue(pe.acta_text(b"%PDF").startswith("En Lima"))
+        scan.assert_called_once_with(b"%PDF", "spa")
+        self.assertEqual(pe.acta_parts("En Lima, el catorce de agosto de 2026, siendo las dos")[0], "2026-08-14")
+        with mock.patch.object(pe, "pdf_text", return_value=ACTA), mock.patch("src.ocr.scan_text") as scan:
+            self.assertEqual(pe.acta_text(b"%PDF"), ACTA)
+        scan.assert_not_called()
+
     def test_the_login_is_the_viewers_own(self):
         self.assertEqual(base64.b64decode(pe.VIEWER_LOGIN.split()[1]), b"userNamePortal:passwordPortal")
 
