@@ -182,6 +182,7 @@ class AddedEighthDecember(unittest.TestCase):
             ('mx-mor', 'the Congreso del Estado de Morelos', 'Sesión Ordinaria | Salon de Plenos | 15/12/26', (12, 15), 'Comisión de Hacienda | 15/12/26'),
             ('mx-nay', 'the Congreso del Estado de Nayarit', '🌐 SEGUNDA SESIÓN PÚBLICA - Jueves, 17 de diciembre de 2026', (12, 17), '🌐 COMISIÓN DE EDUCACIÓN Y CULTURA - Jueves, 17 de diciembre de 2026'),
             ('mx-tab', 'the Congreso del Estado de Tabasco', '#EnVivo | Sesión Ordinaria | 12 de Diciembre de 2026 | LXV Legislatura Congreso de Tabasco', (12, 12), '#EnVivo | Sesión Solmne | 15 de Diciembre de 2026 | LXV Legislatura Congreso de Tabasco'),
+            ('mx-zac', 'the Legislatura del Estado de Zacatecas', 'Sesión Ordinaria', None, 'Conferencia'),
     )
 
     def test_five_more_heard_on_the_mini(self):
@@ -193,7 +194,10 @@ class AddedEighthDecember(unittest.TestCase):
             self.assertIn(cc, yt.READ_AS_LATAM)
             self.assertTrue(re.search(yt.SITTING[cc], title, re.I), cc)
             self.assertFalse(re.search(yt.SITTING[cc], other, re.I), cc)
-            self.assertTrue(yt.on_day([("a", title)], dt.date(2026, *md), cc), cc)
+            if md:
+                self.assertTrue(yt.on_day([("a", title)], dt.date(2026, *md), cc), cc)
+            else:                                   # undated (Zacatecas): the video's own date
+                self.assertIn(cc, yt.UNDATED)
 
     STATES_16_DECEMBER = (
             ('br-ma', 'the Assembleia Legislativa do Maranhão', 'Sessão Plenária - 15/12/2026', (12, 15), 'Sessão Solene 10/12/2026'),
@@ -325,4 +329,4 @@ class HeardInsteadOfCaptions(unittest.TestCase):      # 20 December 2026: captio
                         list_fn=lambda _c: [("2nX9wM9z5dQ", "🔴EnVivo #SesiónOrdinaria del 15 de diciembre del 2026,")],
                         captions_fn=captions, facts_fn=lambda v, lang: ("", 3600.0), hear=hear)
         self.assertEqual(["2nX9wM9z5dQ"], asked)
-        self.assertTrue({"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"} <= yt.HEAR_INSTEAD)
+        self.assertTrue({"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab", "mx-zac"} <= yt.HEAR_INSTEAD)

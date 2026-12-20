@@ -5437,6 +5437,22 @@ br-rr:
   retention_days: 30
   language: pt
 
+mx-zac:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Legislatura del Estado de Zacatecas (its own YouTube channel, UCj_n4Lk_XrVkCCkimcgV0LA)"
+  fetch: youtube
+  channel: UCj_n4Lk_XrVkCCkimcgV0LA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Legislatura del Estado de Zacatecas"
+  post_credit: "Video: Legislatura del Estado de Zacatecas (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 mx-dur:
   status: manual
   agreement: null
