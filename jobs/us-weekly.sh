@@ -380,6 +380,9 @@ esac
 # only (California's and Hawaii's sites refuse GitHub's runners and ours in
 # the cloud); at most 10 minutes, the rest next week. Never the run's.
 if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  # Texts read in the cloud for the states that refuse the Mini
+  # (tools/us_states_cloud_texts.py; Nevada, North Carolina, Tennessee).
+  python3 tools/us_states_cloud_texts.py --import || echo "  [gap] the cloud texts import failed"
   r=0
   python3 tools/amendment_text.py --cc uss --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
     | tee "$LOG/us-states-texts.log" || r=$?
