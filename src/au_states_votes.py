@@ -309,6 +309,14 @@ def parse_vic(paragraphs):
                               for k, (n, _, t) in enumerate(d["votes"])]
             else:  # the list does not split by the counts: keep the counts only
                 d["votes"] = []
+        # A list printed with members on both sides (the Council of 16 August
+        # 2016 names 15 members as both ayes and noes): keep the counts only.
+        sides = {}
+        for n, v, _t in d["votes"]:
+            if v in ("aye", "no"):
+                sides.setdefault(n, set()).add(v)
+        if sum(1 for x in sides.values() if len(x) == 2) >= 3:
+            d["votes"] = []
         n_pair = sum(1 for v in d["votes"] if v[1] == "pair")
         d["pairs"] = n_pair // 2
         if d["ayes"] is None:

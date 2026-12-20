@@ -1644,7 +1644,7 @@ def parse_vic_papers(data, since):
 # one name ('Mr Smith (Kew)', 'Mr Smith (Warrandyte)') were stored as one
 # vote. A history read reads again the days read before then whose lists do
 # not add up to the Clerk's counts.
-VIC_ELECTORATE_PARSER = "2026-12-22"  # 20 Dec: a result run on after the tellers ends a list (names kept)
+VIC_ELECTORATE_PARSER = "2026-12-23"  # 20 Dec: lists naming members on both sides keep counts only
 
 
 def _vic_drop_merged(conn, date, chamber, divs):
