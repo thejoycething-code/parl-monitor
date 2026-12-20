@@ -70,6 +70,11 @@ class StepTests(unittest.TestCase):
                                  "Comisión de Hacienda del Senado, informe, boletín 18524-05", "Macaya", "member")])
 
 
+    def test_the_listing_selects_the_file(self):
+        # 19 December 2026: ?xml was matched but not selected, so every report read as having no file
+        head = cl.REPORTS.split("WHERE")[0]
+        self.assertIn("?xml", head)
+
     def test_given_names_printed_first(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         cl.cs.ensure_schema(conn, "cl")
