@@ -493,8 +493,13 @@ VOTES = [
          # texts-2026 (17 December 2026): eu_texts held nothing of January to
          # April 2026 (the weekly looks back weeks only), so the annex roll
          # calls of those months had no text to inherit from.
+         # texts-2014..2018 (20 December 2026): the 8th term's roll calls (from
+         # Parltrack) had no text to inherit from, so 2014-18 held 21 to 133 a
+         # year on our ground. The API lists the 8th term's texts (none of the
+         # 7th's: 2010 answers 204, 2013 lists one); 2014-16 have no .docx, so
+         # the body is read from the .html beside it.
          periods=years("eu_texts.py", lambda y, s0, e0: ["--year", str(y), "--bodies", "900"],
-                       first=2019, last=2026, per=300, prefix="texts-")
+                       first=2014, last=2026, per=300, prefix="texts-")
          + years("eu_rcv.py", lambda y, s0, e0: ["--year", str(y), "--budget-seconds", B],
                        first=2019, last=2026, per=250, prefix="rcv-")
          # The sitting year too (14 December 2026): the weekly looks back 60
