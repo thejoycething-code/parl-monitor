@@ -420,6 +420,14 @@ class FranceReader(pq_answers.Reader):
         return pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, kind, date, title, areas, url FROM fr_questions")
 
+    def recheck(self, row):
+        """An earlier legislature's questions lapsed when it ended, and its dumps
+        are archived: re-checking one re-downloaded a dump of up to 134 MB a run
+        (fr-weekly spent 824 s on pq-answers in the daily sweep, 20 December
+        2026, most of it on the 14th's dump)."""
+        m = KEY.match(str(row["key"]))
+        return not (m and m.group(2) and int(m.group(2)) < LEGISLATURE)
+
     def fetch(self, row):
         sm = SENATE_KEY.match(str(row["key"]))
         if sm:

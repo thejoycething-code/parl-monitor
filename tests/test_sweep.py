@@ -144,6 +144,22 @@ class RegionRunTests(unittest.TestCase):
         # each member's output is whole, between its own two lines
         self.assertRegex(text, r"== b-weekly\nb\n== b-weekly: exit 3 in \d+s")
 
+    def test_a_member_budgets_from_its_own_limit_not_the_sweeps(self):
+        # 20 Dec 2026: fr-weekly inherited the sweep's JOB_TIMEOUT of 10800 s,
+        # so collector_budget.sh gave every collector its full cap.
+        shutil.copytree(os.path.join(ROOT, "tools"), os.path.join(self.tmp, "tools"))
+        self.job("a-weekly", 'echo "t=$JOB_TIMEOUT b=$(bash tools/collector_budget.sh 2700 0 600)"\n')
+        out = io.StringIO()
+        sweep_region.sweep(["a-weekly"], env=dict(os.environ, JOB_TIMEOUT="10800",
+                                                  COLLECT_PHASE="collect"),
+                           timeout=3600, out=out, root=self.tmp)
+        self.assertIn("t=3600 b=2700", out.getvalue())
+        out = io.StringIO()
+        sweep_region.sweep(["a-weekly"], env=dict(os.environ, JOB_TIMEOUT="10800",
+                                                  COLLECT_PHASE="collect"),
+                           timeout=1800, out=out, root=self.tmp)
+        self.assertIn("t=1800 b=900", out.getvalue())
+
     def test_a_member_past_its_limit_is_stopped(self):
         self.job("slow-weekly", "sleep 30\n")
         out = io.StringIO()

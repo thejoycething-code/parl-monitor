@@ -133,6 +133,16 @@ class RunTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT status FROM pq_answers WHERE question_key='2026Z001'")
                          .fetchone()[0], "answered")
 
+    def test_a_frozen_question_is_not_asked_again(self):
+        conn = store()
+        reader = FakeReader({"2026Z001": pa.Answer("unanswered", question_text="Abortus?"),
+                             "2026Z002": ANSWERED})
+        reader.recheck = lambda row: False
+        pa.run(conn, reader, today="2026-10-12")
+        reader.fetched = []
+        pa.run(conn, reader, today="2026-10-30")
+        self.assertEqual(reader.fetched, [])
+
     def test_a_failure_is_a_gap_and_keeps_the_last_good_read(self):
         conn = store()
         reader = FakeReader({"2026Z001": pa.Answer("unanswered", question_text="Abortus?"),
