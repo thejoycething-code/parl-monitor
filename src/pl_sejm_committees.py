@@ -18,6 +18,19 @@ API = "https://api.sejm.gov.pl/sejm/term10"
 HOUSES = {"pl-kom": "Sejm committee"}
 LANG = "pl"
 BY_MEMBER = True
+BY_TEXT = True                  # and only the committee named, where the request names one (20 December 2026)
+AS_ASKED = {"health": "zdrowia", "finance": "finansow", "budget": "finansow", "justice": "sprawiedliwosci",
+            "foreign": "zagranicznych", "defence": "obrony", "defense": "obrony", "education": "edukacji",
+            "culture": "kultury", "environment": "srodowiska", "infrastructure": "infrastruktury",
+            "agriculture": "rolnictwa", "energy": "energii", "family": "rodziny", "social": "spolecznej",
+            "petitions": "petycji", "administration": "administracji", "digital": "cyfryzacji", "economy": "gospodarki",
+            "legislative": "ustawodawcza", "children": "dzieci", "sport": "sportu", "european": "europejskiej"}
+COMMON = {"komisja", "komisji", "committee", "sejm", "polish", "poland", "spraw", "stala", "podkomisja"}
+
+
+def _words(text):
+    ws = set(re.findall(r"[a-z]{4,}", fold(text)))
+    return (ws | {AS_ASKED[w] for w in ws if w in AS_ASKED}) - COMMON
 RAW = os.path.join("data", "raw", "pl-sejm-committees")
 ROOM = re.compile(r"\b(committee|committees|komisj\w*|podkomisj\w*|subcommittee)\b", re.I)
 TITLES = {"pan", "pani", "posel", "poslanka", "posla", "poslanki", "panie", "pania", "przewodniczacy",
@@ -77,16 +90,16 @@ def codes_of(row):
     return [c.strip() for c in (row.get("committee") or "").split(",") if c.strip()]
 
 
-def sitting(cc, day, get=_get, asked=None):
+def sitting(cc, day, get=_get, asked=None, text=""):
     """The day's meetings of the asked member's committees -> [(hls, seconds, title)]."""
     rows = recordings(day, get)
     if not asked:
         return []
     mine, _who = committees_of(asked, {c for r in rows for c in codes_of(r)}, day, get)
+    rows = [r for r in rows if set(codes_of(r)) & set(mine)]
+    named = [r for r in rows if _words(text) & _words(r.get("title"))]
     out = []
-    for r in rows:
-        if not set(codes_of(r)) & set(mine):
-            continue
+    for r in named or rows:
         a = datetime.datetime.fromisoformat(r["startDateTime"])
         b = datetime.datetime.fromisoformat(r["endDateTime"]) if r.get("endDateTime") else None
         secs = (b - a).total_seconds() if b else None
