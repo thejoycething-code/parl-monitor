@@ -439,7 +439,7 @@ def changed(new, old):
                   or not (old.get(s) or {}).get("asset"))
 
 
-def describe(paths, old=None, out_dir=None, log=None):
+def describe(paths, old=None, out_dir=None, log=None, compress_changed=True):
     """{shard: {sha256, bytes, gz_sha256, gz_bytes, asset}} for exported
     shard files. A shard whose sha matches the last publish keeps that
     publish's gz and asset (nothing to compress or upload); a changed one
@@ -451,6 +451,11 @@ def describe(paths, old=None, out_dir=None, log=None):
         prev = old.get(shard) or {}
         if prev.get("sha256") == digest and prev.get("asset"):
             out[shard] = dict(prev)          # a delta shard keeps its base and delta
+            continue
+        if not compress_changed:
+            # The caller compresses it only if it goes up whole (a delta
+            # shard never needs its own gz; db_state._publish_shards).
+            out[shard] = {"sha256": digest, "bytes": size}
             continue
         gz_sha, gz_size = compress(paths[shard], paths[shard] + ".gz")
         out[shard] = {"sha256": digest, "bytes": size, "gz_sha256": gz_sha,

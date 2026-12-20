@@ -512,6 +512,7 @@ def apply(conn, path, log=print):
     return summary
 
 
+KEY_LOOKUP_MAX = 200000   # more changed keys than this: the whole table, as before
 ROW_KEY = "cc"      # tools/store_shards.ROW_KEY: a shared table is split by country
 
 
@@ -525,12 +526,50 @@ def _countries(conn, n, name, mode, cols, key, hung, store):
     cols, key = json.loads(cols), json.loads(key)
     if store is None or name in hung:
         return None
-    if not ((mode == "keyed" and ROW_KEY in key) or (mode == "nokey" and ROW_KEY in cols)):
+    by_key = mode == "keyed" and ROW_KEY not in key and ROW_KEY in cols and key
+    if not ((mode == "keyed" and ROW_KEY in key) or (mode == "nokey" and ROW_KEY in cols)
+            or by_key):
         return None
     if not set(cols) <= {r[1] for r in store.execute("PRAGMA main.table_info({0})".format(q(name)))}:
         return None
-    return {r[0] for t in ("up_{0}".format(n), "del_{0}".format(n))
-            for r in conn.execute("SELECT DISTINCT {0} FROM {1}".format(q(ROW_KEY), q(t)))}
+    out = set()
+    for t in ("up_{0}".format(n), "del_{0}".format(n)):
+        have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(q(t)))}
+        if ROW_KEY in have:
+            out |= {r[0] for r in conn.execute("SELECT DISTINCT {0} FROM {1}".format(q(ROW_KEY), q(t)))}
+    if by_key:
+        # 20 December 2026: a table keyed on something else that has a cc
+        # column (regional_agenda, keyed on its own 'key') made every daily
+        # sweep's save export the shards of every country it spans. Its
+        # changed rows' countries are their own cc and the cc the store holds
+        # for the same keys now (a row may move country).
+        keys = []
+        for t in ("up_{0}".format(n), "del_{0}".format(n)):
+            have = {r[1] for r in conn.execute("PRAGMA table_info({0})".format(q(t)))}
+            if not set(key) <= have:
+                return None
+            keys += conn.execute("SELECT {0} FROM {1}".format(
+                ", ".join(q(k) for k in key), q(t))).fetchall()
+            if len(keys) > KEY_LOOKUP_MAX:
+                return None
+        if keys:
+            was_open = store.in_transaction
+            store.execute("CREATE TEMP TABLE IF NOT EXISTS _touch_keys_{0} ({1})".format(
+                len(key), ", ".join("k{0}".format(i) for i in range(len(key)))))
+            tmp = "temp._touch_keys_{0}".format(len(key))
+            try:
+                store.execute("DELETE FROM {0}".format(tmp))
+                store.executemany("INSERT INTO {0} VALUES ({1})".format(
+                    tmp, ", ".join("?" * len(key))), keys)
+                on = " AND ".join("x.{0} = k.k{1}".format(q(c), i) for i, c in enumerate(key))
+                out |= {r[0] for r in store.execute(
+                    "SELECT DISTINCT x.{0} FROM main.{1} x JOIN {2} k ON {3}".format(
+                        q(ROW_KEY), q(name), tmp, on))}
+            finally:
+                store.execute("DELETE FROM {0}".format(tmp))
+                if not was_open and store.in_transaction:
+                    store.commit()          # only the temp table was written
+    return out
 
 
 def touched(path, store=None):
