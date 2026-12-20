@@ -121,7 +121,10 @@ SCHEMA = (
         url          TEXT,
         positions    INTEGER,            -- positions listed in uss_vote_people
         positions_ok INTEGER,            -- 1 when they account for yes + no + other
-                                         -- exactly; 0 is stored, never "fixed"
+                                         -- exactly; 2 when every Yes and No is named
+                                         -- and only the other tallies differ; 3 when
+                                         -- one Yes or one No is unnamed (trusted, *;
+                                         -- positions_state); 0 is stored, never "fixed"
         first_seen   TEXT,
         last_seen    TEXT
     ) WITHOUT ROWID""",
@@ -225,6 +228,25 @@ SCHEMA = (
         last_at      TEXT,
         PRIMARY KEY (source, period)
     )""",
+    # The bill's printed versions and documents as Open States' bulk files
+    # list them (20 December 2026, Chris: "work on scoring them"): each
+    # version of the text, each amendment a state prints as its own document
+    # (Iowa H-1027, Colorado L.001, Wyoming SF0099H3001, Illinois House
+    # Amendment 001, Louisiana #2260), each digest, analysis or summary. Links
+    # only: src/amendtext_uss.py reads the texts a held vote needs and caches
+    # them in amendment_text. Rewritten whole when the bill is read from a
+    # bulk file; an API read leaves them as they are.
+    """CREATE TABLE IF NOT EXISTS uss_documents (
+        bill_id      TEXT NOT NULL,
+        doc_id       TEXT NOT NULL,      -- Open States' own id of the version or document
+        kind         TEXT NOT NULL,      -- 'version' / 'document'
+        ord          INTEGER,            -- the bulk file's order within the bill
+        note         TEXT,               -- 'Amendment H-1027', 'Digest of HB484 Engrossed', 'Introduced'
+        date         TEXT,               -- ISO date, where given (many states give none)
+        url          TEXT,               -- one link: HTML first, then PDF, then any
+        media_type   TEXT,
+        PRIMARY KEY (bill_id, doc_id)
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS uss_bill_sources_key ON uss_bill_sources (bill_key)",
     "CREATE INDEX IF NOT EXISTS uss_bills_key ON uss_bills (bill_key)",
     "CREATE INDEX IF NOT EXISTS uss_bills_state ON uss_bills (state, session)",
@@ -235,7 +257,7 @@ SCHEMA = (
 
 TABLES = ("uss_sessions", "uss_bills", "uss_actions", "uss_sponsors", "uss_votes",
           "uss_vote_people", "uss_people", "uss_people_past", "uss_vote_links", "uss_api_ledger", "uss_bill_sources",
-          "uss_source_ledger")
+          "uss_source_ledger", "uss_documents")
 
 # Sources other than Open States (13 October 2026), as the edition names them.
 SOURCE_NAMES = {
@@ -374,3 +396,62 @@ def session_for(conn, state, year_start, year_end=None, special=False):
 
 def dumps(values):
     return json.dumps(values or [])
+
+
+# --- whether a roll call's names can be trusted (20 December 2026) ----------------------
+#
+# A roll call counts for a legislator only when its names account for its
+# tally. Until 20 December 2026 that meant every option exactly (1), which
+# held back 355 roll calls on our ground whose Yes and No names were all
+# there: South Carolina lists the excused separately from its "not voting"
+# tally, Texas counts the absent apart, and South Carolina's Speaker or
+# President often votes without being named (one short). Chris's rule for
+# every parliament (15 November 2026): a vote one name short of the Clerk's
+# count is trusted, the missing member unknown, the division asterisked.
+# 2 and 3 are trusted; 0 is not, and a row is never moved down.
+POS_EXACT, POS_SIDES, POS_ONE_SHORT = 1, 2, 3
+TRUSTED = (POS_EXACT, POS_SIDES, POS_ONE_SHORT)
+ONE_SHORT_NOTE = "* one Yes or No voter on this roll call is not named; the names listed are trusted"
+
+
+def positions_state(counts, options):
+    """1, 2, 3 or 0 (the uss_votes.positions_ok codes) for a roll call whose
+    tally is `counts` ({option: n}) and whose named positions are `options`."""
+    counts = {str(k).lower(): int(v or 0) for k, v in (counts or {}).items()}
+    named = {}
+    for o in options or []:
+        o = str(o or "").lower()
+        named[o] = named.get(o, 0) + 1
+    total = sum(named.values())
+    if not total:
+        return 0
+    if total == sum(counts.values()):
+        return POS_EXACT
+    yes, no = counts.get("yes", 0), counts.get("no", 0)
+    ny, nn = named.get("yes", 0), named.get("no", 0)
+    if not (yes or no):
+        return 0
+    if (ny, nn) == (yes, no):
+        return POS_SIDES
+    if (yes - ny, no - nn) in ((1, 0), (0, 1)):
+        return POS_ONE_SHORT
+    return 0
+
+
+def recheck_positions(conn):
+    """Re-read every untrusted roll call's stored names against its tally
+    (offline): {code: rows raised}. Only 0 rows are looked at."""
+    raised = {}
+    rows = conn.execute(
+        "SELECT v.vote_id, v.yes, v.no, v.other, "
+        "(SELECT COUNT(*) FROM uss_vote_people p WHERE p.vote_id = v.vote_id AND lower(p.option) = 'yes'), "
+        "(SELECT COUNT(*) FROM uss_vote_people p WHERE p.vote_id = v.vote_id AND lower(p.option) = 'no'), "
+        "(SELECT COUNT(*) FROM uss_vote_people p WHERE p.vote_id = v.vote_id) "
+        "FROM uss_votes v WHERE COALESCE(v.positions_ok, 0) = 0").fetchall()
+    for vote_id, yes, no, other, ny, nn, total in rows:
+        options = ["yes"] * ny + ["no"] * nn + ["other"] * (total - ny - nn)
+        code = positions_state({"yes": yes, "no": no, "other": other}, options)
+        if code:
+            conn.execute("UPDATE uss_votes SET positions_ok = ? WHERE vote_id = ?", (code, vote_id))
+            raised[code] = raised.get(code, 0) + 1
+    return raised

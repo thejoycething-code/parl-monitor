@@ -475,7 +475,46 @@ def bills_from_bulk(raw, keep, since=None):
                                 "option": r["option"]})
     for v in votes.values():
         kept[v["bill_id"]]["votes"].append(v)
+    for bid, docs in documents_from_zip(z, kept).items():
+        kept[bid]["documents"] = docs
     return len(bills), list(kept.values())
+
+
+def documents_from_zip(z, ids):
+    """{bill id: [document]} for the bills in `ids`: every version and
+    document the bulk file lists, with one link each (HTML first, then PDF;
+    src/us_states_texts.MEDIA_RANK). 20 December 2026: what a held vote was
+    on (uss_documents, src/amendtext_uss.py)."""
+    from src import us_states_texts as ust
+    out = {}
+    for kind, table, links, id_col in (("version", "bill_versions", "bill_version_links", "version_id"),
+                                       ("document", "bill_documents", "bill_document_links", "document_id")):
+        best = {}
+        for r in _rows(z, links):
+            if not r.get("url"):
+                continue
+            rank = ust.MEDIA_RANK.get((r.get("media_type") or "").lower(), 2)
+            if r[id_col] not in best or rank < best[r[id_col]][0]:
+                best[r[id_col]] = (rank, r["url"], r.get("media_type") or None)
+        for r in _rows(z, table):
+            if r["bill_id"] not in ids:
+                continue
+            got = out.setdefault(r["bill_id"], [])
+            link = best.get(r["id"])
+            got.append({"doc_id": r["id"], "kind": kind, "ord": len(got), "note": r.get("note") or None,
+                        "date": iso(r.get("date")) if r.get("date") else None,
+                        "url": link[1] if link else None, "media_type": link[2] if link else None})
+    return out
+
+
+def store_documents(conn, bill_id, docs):
+    """Rewrite one bill's versions and documents (a bulk read lists them all)."""
+    conn.execute("DELETE FROM uss_documents WHERE bill_id=?", (bill_id,))
+    conn.executemany(
+        "INSERT OR REPLACE INTO uss_documents (bill_id, doc_id, kind, ord, note, date, url, media_type) "
+        "VALUES (?,?,?,?,?,?,?,?)",
+        [(bill_id, d["doc_id"], d["kind"], d["ord"], d["note"], d["date"], d["url"], d["media_type"])
+         for d in docs])
 
 
 # --- classify and store ---------------------------------------------------------
@@ -554,6 +593,8 @@ def store_bill(conn, b, res, today):
                       s["classification"]))
     for v in b["votes"]:
         store_vote(conn, b, v, today)
+    if "documents" in b:        # a bulk read; an API read does not list them
+        store_documents(conn, b["id"], b["documents"])
     if (b["id"] or "").startswith("ocd-bill/"):
         supersede_foreign(conn, b)
     return key
@@ -569,13 +610,19 @@ def store_vote(conn, b, v, today):
         "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(vote_id) DO UPDATE SET "
         "date=excluded.date, motion=excluded.motion, result=excluded.result, "
         "yes=excluded.yes, no=excluded.no, other=excluded.other, "
-        "url=COALESCE(excluded.url, uss_votes.url), positions=excluded.positions, "
-        "positions_ok=excluded.positions_ok, last_seen=excluded.last_seen",
+        "url=COALESCE(excluded.url, uss_votes.url), "
+        # A source with totals only (Kansas's KLISS history) never wipes the
+        # names a legislature's own roll-call page gave (tools/us_states_ks_votes.py).
+        "positions=CASE WHEN excluded.positions = 0 THEN uss_votes.positions ELSE excluded.positions END, "
+        "positions_ok=CASE WHEN excluded.positions = 0 AND COALESCE(uss_votes.positions, 0) > 0 "
+        "THEN uss_votes.positions_ok ELSE excluded.positions_ok END, last_seen=excluded.last_seen",
         (v["id"], b["id"], b["state"], b["session"], v["date"], v["motion"],
          uss.dumps(v["motion_classification"]), v["result"], v["chamber"],
          c.get("yes", 0), c.get("no", 0),
          sum(n for o, n in c.items() if o not in ("yes", "no")), v["url"],
-         len(v["people"]), int(len(v["people"]) == sum(c.values())), today, today))
+         len(v["people"]), uss.positions_state(c, [p["option"] for p in v["people"]]), today, today))
+    if not v["people"]:
+        return
     conn.execute("DELETE FROM uss_vote_people WHERE vote_id=?", (v["id"],))
     for i, p in enumerate(v["people"]):
         conn.execute("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
@@ -1307,6 +1354,7 @@ def main(argv=None):
         conn = db.init_db(db.connect(args.db))
         reclassify(conn)
         print("us-states: {0} position(s) linked by name".format(link_named_voters(conn)))
+        print("us-states: untrusted roll calls raised {0}".format(uss.recheck_positions(conn)))
         conn.commit()
         summary(conn)
         return 0
@@ -1417,6 +1465,10 @@ def main(argv=None):
     gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE edition=? AND feed=?",
                         (today, FEED)).fetchone()[0]
     linked = link_named_voters(conn)
+    raised = uss.recheck_positions(conn)
+    if raised:
+        print("us-states: roll calls now trusted (2 = every Yes and No named, 3 = one short): "
+              "{0}".format(raised))
     if linked:
         print("us-states: {0} position(s) linked to a legislator by exact first and last "
               "name".format(linked))

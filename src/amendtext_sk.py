@@ -59,6 +59,7 @@ import os
 import re
 
 from src import amendtext
+from src.amendtext_sk_floor import FloorMixin
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROCESS_PAGE = ("https://www.nrsr.sk/web/Default.aspx?sid=zakony/zakon&ZakZborID=13"
@@ -178,7 +179,7 @@ def operative(block):
     return "\n".join(out)
 
 
-class SlovakiaReader(amendtext.Reader):
+class SlovakiaReader(FloorMixin, amendtext.Reader):
     cc, table, key_col = "sk", "sk_divisions", "voting_id"
     version = "1"
 
@@ -186,6 +187,7 @@ class SlovakiaReader(amendtext.Reader):
         self.client = client
         self._tax = None
         self._reports = {}
+        self._floor = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -201,9 +203,14 @@ class SlovakiaReader(amendtext.Reader):
         rows = conn.execute(
             "SELECT voting_id, substr(date, 1, 10), name, bill_key, areas FROM sk_divisions "
             "WHERE name LIKE '%spoločnej správ%' AND bill_key IS NOT NULL ORDER BY date DESC, voting_id DESC")
-        return [dict(zip(("key", "date", "title", "bill_key", "areas"), r)) for r in rows]
+        out = [dict(zip(("key", "date", "title", "bill_key", "areas"), r)) for r in rows]
+        # The MPs' own amendments from the debate, as read out (20 December 2026,
+        # src/amendtext_sk_floor.py).
+        return out + self.floor_candidates(conn)
 
     def refs(self, row):
+        if row.get("floor"):
+            return self.floor_refs(row)
         pts = points_named(row.get("title"))
         if not pts or not row.get("bill_key"):
             return []
@@ -232,6 +239,8 @@ class SlovakiaReader(amendtext.Reader):
         return self._reports[bill_key]
 
     def fetch(self, row, refs):
+        if row.get("floor"):
+            return self.floor_fetch(row, refs)
         rep = self._report(row["bill_key"])
         if isinstance(rep, Exception):
             return amendtext.unreadable(refs, "print {0}: {1}".format(row["bill_key"], str(rep)[:140]))

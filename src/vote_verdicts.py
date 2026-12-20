@@ -891,7 +891,8 @@ class UsStatesSource(OwnSource):
     """The fifty US state legislatures (uss_votes, uss_vote_people, Open
     States; src/us_states_store.py). 19 November 2026, Chris: "do all
     four", the state legislators' pages getting a with-us verdict. Only roll
-    calls whose positions account for the printed totals (positions_ok = 1),
+    calls whose positions account for the printed totals (positions_ok = 1,
+    or 2 and 3 since 20 December 2026: every Yes and No named, or one short),
     and a bill's areas only once the judge has scored it squarely ours (2 or
     3, tools/us_triage.py): a raw keyword hit never reaches the judge's
     queue (CLAUDE.md). Signed readings, when there are any, go in
@@ -906,7 +907,7 @@ class UsStatesSource(OwnSource):
             "AS question, b.title AS subject, v.motion AS stage, "
             "CASE WHEN b.triage_score >= 2 THEN b.areas ELSE '[]' END AS areas, NULL AS tier, b.bill_key, "
             "v.result, v.yes, v.no, v.other AS abstain FROM uss_votes v JOIN uss_bills b ON b.bill_id = v.bill_id "
-            "WHERE v.positions_ok = 1",
+            "WHERE v.positions_ok IN (1, 2, 3)",
             "SELECT p.person_id AS member_id, COALESCE(m.name, p.voter_name) AS name, m.party, p.option AS position "
             "FROM uss_vote_people p LEFT JOIN uss_people m ON m.person_id = p.person_id "
             "WHERE p.vote_id = ? AND p.person_id IS NOT NULL",

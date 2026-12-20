@@ -67,10 +67,13 @@ class EPTests(unittest.TestCase):
         self.assertEqual(lk.status, "ok")
         self.assertIn("B-10-2026-0423-AM-001-004", lk.refs)
         self.assertTrue(lk.texts[0]["purpose"].startswith("19a.Calls"))
-        # Amendment 6 is in a range with no English version yet: a gap.
+        # Amendment 6 is in a range with no English version yet: its first
+        # other language is read (20 December 2026); this fake serves the
+        # English 1-4 bundle for every file, so no block 6 is found: a gap.
         lk = r.fetch(dict(row, number=6), r.refs(dict(row, number=6)))
         self.assertEqual(lk.status, "unreadable")
-        self.assertIn("no English version", lk.gap)
+        self.assertIn("B-10-2026-0423-AM-005-008", lk.gap)
+        self.assertTrue(any(u.endswith("_nl.docx") or "AM-005-008" in u for u in r.client.asked))
         # No range holds 40: a gap, never a guess.
         lk = r.fetch(dict(row, number=40), r.refs(dict(row, number=40)))
         self.assertIn("0 amendment document(s)", lk.gap)
@@ -191,3 +194,134 @@ class Registered(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def _docx(paras):
+    """A minimal DOCX whose body is these paragraphs."""
+    import io
+    import zipfile
+    from xml.sax.saxutils import escape
+    w = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+    body = "".join("<w:p><w:r><w:t>{0}</w:t></w:r></w:p>".format(escape(p)) for p in paras)
+    xml = '<w:document xmlns:w="{0}"><w:body>{1}</w:body></w:document>'.format(w, body)
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", xml)
+    return buf.getvalue()
+
+
+MOTION = _docx(["CONTENTS", "MOTION FOR A EUROPEAN PARLIAMENT RESOLUTION3", "EXPLANATORY STATEMENT42",
+                "MOTION FOR A EUROPEAN PARLIAMENT RESOLUTION", "on the Gender Equality Strategy 2025",
+                "The European Parliament,", "–having regard to Article 2 TEU,",
+                "–having regard to the Charter,–having regard to the CRC,", "A.whereas the rights to equal treatment are fundamental;",
+                "B.whereas abortion care is health care;", "1.Calls on the Commission to act;",
+                "Gender-based violence", "2.Calls on the Commission to:", "(a)fund shelters;",
+                "(b)protect the unborn child;", "3.Instructs its President to forward this resolution.",
+                "EXPLANATORY STATEMENT", "4.Not part of the motion."])
+
+
+def _docx_rows(paras):
+    """_docx, where an item that is a list is a one-row table."""
+    import io
+    import zipfile
+    from xml.sax.saxutils import escape
+    w = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
+
+    def p(t):
+        return "<w:p><w:r><w:t>{0}</w:t></w:r></w:p>".format(escape(t))
+    body = "".join("<w:tbl><w:tr>{0}</w:tr></w:tbl>".format("".join("<w:tc>{0}</w:tc>".format(p(c)) for c in x))
+                   if isinstance(x, list) else p(x) for x in paras)
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", '<w:document xmlns:w="{0}"><w:body>{1}</w:body></w:document>'.format(w, body))
+    return buf.getvalue()
+
+
+class EPMotionTests(unittest.TestCase):
+    """20 December 2026: the EP votes on a report's own paragraphs, recitals,
+    citations and the text as a whole, whose words were never read."""
+
+    def test_targets(self):
+        self.assertEqual(eu.target("Gender Equality Strategy 2025 — § 46"), ("§", "46", None))
+        self.assertEqual(eu.target("Rule of Law — A9-0025/2024 - Sophia in 't Veld - § 67/3: ‘believes - that’"),
+                         ("§", "67", None))
+        self.assertEqual(eu.target("X — A10-0261/2026 – Vlad Vasile-Voiculescu – § 4, point aj/2: ‘a’"),
+                         ("§", "4", "aj"))
+        self.assertEqual(eu.target("X — B10-0423/2026 - Considérant D/2"), ("Recital", "D", None))
+        self.assertEqual(eu.target("X — Recital AC"), ("Recital", "AC", None))
+        self.assertEqual(eu.target("X — A9-0030/2024 – José Gusmão – Citation 4"), ("Citation", "4", None))
+        self.assertEqual(eu.target("X — A9-0030/2024 – J G – Motion for a resolution (text as a whole)"),
+                         ("whole", None, None))
+        self.assertEqual(eu.target("X — B9-0223/2024 - Proposition de résolution (ensemble du texte)"),
+                         ("whole", None, None))
+        self.assertIsNone(eu.target("X — After § 4"))                   # a new text, not identified
+        self.assertIsNone(eu.target("X — A10-0278/2026 – N L – § 4 – Am 17"))
+        self.assertIsNone(eu.target("X — A10-0290/2026 - E Y - Article 14, après le § 2"))
+        self.assertIsNone(eu.target("Recommendation on EU-China political relations"))
+
+    def test_ninth_term_and_revised_amendments(self):
+        self.assertEqual(eu.parse_label("Hate speech — A9-0377/2023 – Maite Pagazaurtundúa – After § 1 – Am 4"),
+                         ("A9-0377/2023", 4, None))
+        self.assertEqual(eu.doc_id("A9-0377/2023"), "A-9-2023-0377")
+        self.assertEqual(eu.parse_label("Abortion — B9-0205/2024 – § 6 – Am 6D"), ("B9-0205/2024", 6, None))
+        annex = "JOINT MOTION FOR A RESOLUTION on Israeli settler attacks - RC-B10-0579/2026 - § 4 - Am 20"
+        self.assertEqual(eu.parse_label(annex), ("RC-B10-0579/2026", 20, None))
+        self.assertEqual(eu.target(annex.replace(" - Am 20", "/1")), ("§", "4", None))
+        self.assertEqual(eu.parse_label("Omnibus — A10-0290/2026 - E Y - Article 8, alinéa 1, point a - Am 60cp2= 85="),
+                         ("A10-0290/2026", 60, None))
+        self.assertEqual(eu.parse_label("ePrivacy — X – Article 3 – Am 26 CP1= 31 CP1= 4 CP1="), None)
+        self.assertTrue(eu.HEAD.match("Amendment 8 /rev"))
+        self.assertTrue(eu.HEAD.match("Amendement 103"))
+        self.assertFalse(eu.HEAD.match("Paragraph 4"))
+
+    def test_the_motion_between_its_head_and_the_next_section(self):
+        mo = eu.motion(MOTION)
+        self.assertEqual(len(mo["citations"]), 3)                      # two shared a paragraph
+        self.assertEqual(sorted(mo["recitals"]), ["A", "B"])
+        self.assertEqual(sorted(mo["paragraphs"]), [1, 2, 3])          # 4 is after the motion
+        self.assertNotIn("Gender-based violence", mo["paragraphs"][1])  # a sub-heading
+        self.assertIn("(b)protect the unborn child;", mo["paragraphs"][2])
+        self.assertEqual(eu.passage(mo, "§", "2", "b"), "(b)protect the unborn child;")
+        self.assertEqual(eu.passage(mo, "Recital", "B"), "B.whereas abortion care is health care;")
+        self.assertEqual(eu.passage(mo, "Citation", "2"), "–having regard to the Charter,")
+        self.assertEqual(eu.passage(mo, "Citation", "3"), "–having regard to the CRC,")
+        self.assertIsNone(eu.passage(mo, "§", "9"))
+
+    def test_a_quotation_box_inside_a_paragraph_does_not_end_the_motion(self):
+        mo = eu.motion(_docx_rows(["–having regard to the Charter,", "A.whereas x;", "3.Urges a Convention:",
+                                   ["Article 3 Right to bodily autonomy"], "4.Condemns backsliding;",
+                                   ["Motion for a resolution", "Amendment"], "5.An opinion's text."]))
+        self.assertEqual(sorted(mo["paragraphs"]), [3, 4])
+        self.assertIn("bodily autonomy", mo["paragraphs"][3])
+
+    def test_fetch_a_paragraph_and_the_whole(self):
+        listing = {"data": [{"id": "eli/dl/doc/A-10-2025-0210", "is_realized_by": [
+            {"id": "eli/dl/doc/A-10-2025-0210/en", "is_embodied_by": [
+                {"id": "eli/dl/doc/A-10-2025-0210/en/docx",
+                 "is_exemplified_by": "distribution/x/A-10-2025-0210_en.docx"}]}]}]}
+        r = eu.EPReader(FakeClient(listing=listing, docx=MOTION))
+        row = {"key": "MTG-2", "kind": "para", "ref": "A10-0210/2025", "target": ("Recital", "B", None)}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("abortion care", lk.texts[0]["purpose"])
+        whole = {"key": "MTG-3", "kind": "whole", "ref": "A10-0210/2025", "target": ("whole", None, None)}
+        lk = r.fetch(whole, r.refs(whole))
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("Recital B", lk.texts[0]["purpose"])              # the parts on our ground
+        self.assertNotIn("Instructs its President", lk.texts[0]["purpose"])
+        lk = r.fetch(dict(row, target=("§", "9", None)), ["A10-0210/2025", "§ 9"])
+        self.assertIn("no § 9", lk.gap)
+
+    def test_candidates_take_the_sittings_one_reference(self):
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE eu_divisions (vote_id TEXT, date TEXT, label TEXT, areas TEXT)")
+        conn.executemany("INSERT INTO eu_divisions VALUES (?, ?, ?, ?)", [
+            ("a", "2025-11-13", "Gender Equality Strategy 2025 — § 46", '[3]'),
+            ("b", "2025-11-13", "Gender Equality Strategy 2025 — A10-0210/2025 – Marko Vešligaj – § 64", '[]'),
+            ("c", "2025-11-13", "Other — § 2", '[3]'),
+            ("d", "2025-11-13", "Off ground — A10-0001/2025 – § 2", '[]')])
+        got = {c["key"]: c for c in eu.EPReader(FakeClient()).candidates(conn)}
+        self.assertEqual(got["a"]["ref"], "A10-0210/2025")
+        self.assertIsNone(got["c"]["ref"])                              # no reference that sitting: a gap
+        self.assertNotIn("b", got)                                       # not on our ground
+        self.assertNotIn("d", got)

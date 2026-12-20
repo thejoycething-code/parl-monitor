@@ -104,6 +104,28 @@ class RefsTests(unittest.TestCase):
         self.assertEqual(fr.refs_of("l’amendement n° 750 de Mme Blin à l’article 4"), ["amendement 750"])
         self.assertEqual(fr.refs_of(ROWS[6][3]), [])          # an article vote is the bill's own text
 
+    def test_qualified_titles(self):
+        # 20 December 2026: these forms were never read
+        for title, want in (
+                ("les amendements identiques n° 7 de M. Larrivé et n° 10 de M. Laurent", "amendement 7"),
+                ("les amendements identiques de suppression n° 1 de Mme Fraysse", "amendement 1"),
+                ("l'amendement de rédaction globale n° 12 de M. X à l'article 2", "amendement 12"),
+                ("l'amendement de réécriture globale n° 13 du Gouvernement", "amendement 13"),
+                ("l'amendement de rétablissement n° 14 (rect.) de Mme Y", "amendement 14"),
+                ("l'amendement de supression n°15 de M. Z", "amendement 15"),
+                ("l'amendement de suppression° 16 de M. Z", "amendement 16"),
+                ("l'amendement rectifié n° 17 de M. Z", "amendement 17"),
+                ("l'amendement (rect.) n° 18 de Mme W", "amendement 18"),
+                ("l'amendement 376 du Gouvernement à l'article 5", "amendement 376"),
+                ("l'amendement n ° 19 du Gouvernement", "amendement 19"),
+                ("les amendements 20 et 21 de M. V", "amendement 20")):
+            self.assertEqual(fr.refs_of(title), [want], title)
+        for title in ("les amendements de suppression de l'article 2 du projet de loi",
+                      "les amendements de suppression à l'article 10 de la proposition de loi",
+                      "l'amendement n° XXX de M. XXX à l'article 2",
+                      "les amendements identiques avant l'article premier"):
+            self.assertEqual(fr.refs_of(title), [], title)
+
 
 class FranceReaderTests(unittest.TestCase):
     @classmethod

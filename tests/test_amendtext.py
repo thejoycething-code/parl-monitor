@@ -126,7 +126,7 @@ class AmendTextTests(unittest.TestCase):
         conn = store()
         r = FakeReader({})
         keys = [str(x["key"]) for x in r.candidates(conn) if r.refs(x)]
-        asked, bad = [], keys[0]
+        asked, bad = [], "v2"                            # on our ground: asked first
 
         def fetch(row, refs):
             asked.append(str(row["key"]))
@@ -141,6 +141,27 @@ class AmendTextTests(unittest.TestCase):
         self.assertIn(bad, at.tries(conn, r.cc))
         at.note_try(conn, r.cc, bad, True)               # read at last
         self.assertNotIn(bad, at.tries(conn, r.cc))
+
+    def test_votes_on_our_ground_are_asked_first(self):
+        from unittest import mock
+        conn = store()
+        r = FakeReader({})
+        asked = []
+
+        def fetch(row, refs):
+            asked.append(str(row["key"]))
+            return at.unreadable(refs, "a scan")
+        with mock.patch.object(r, "fetch", side_effect=fetch):
+            at.run(conn, r, log=lambda *_: None)
+        self.assertEqual(asked, ["v2", "v1", "v3"])      # v2 has an area; the rest keep their order
+
+    def test_on_ground(self):
+        self.assertTrue(at.on_ground({"areas": "[3]"}))
+        self.assertTrue(at.on_ground({"areas": [3]}))
+        self.assertFalse(at.on_ground({"areas": "[]"}))
+        self.assertFalse(at.on_ground({"areas": None}))
+        self.assertFalse(at.on_ground({}))
+        self.assertFalse(at.on_ground({"areas": "not json"}))
 
     def test_reapply_after_collector_reset(self):
         self.run_once()

@@ -45,6 +45,13 @@ class PartsTests(unittest.TestCase):
                 "PERIODO ANUAL DE SESIONES 2026-2027\n19 DE AGOSTO DE 2026\nSUMARIO\n")
         self.assertEqual(pe.acta_parts(text)[0], "2026-08-19")
 
+    def test_dates_in_labels(self):
+        for label, want in (("ACTA SO-03 (15.09.26).pdf", "2026-09-15"), ("Acta 1a S.O. 04.09.2026.pdf", "2026-09-04"),
+                            ("Acta de la Octava Sesión Ordinaria, celebrada el 25 de noviembre de 2026..pdf", "2026-11-25"),
+                            ("Acta de la Segunda Sesión Ordinaria, realizada el 9 de setiembres de 2026..pdf", "2026-09-09"),
+                            ("SO-10-ACTA-24-11-2026.pdf", "2026-11-24")):
+            self.assertEqual(pe.label_date(label), want, label)
+
     def test_the_name_with_or_without_its_given_names(self):
         rows = [("diputados/takayama-jimenez-liliana-milagros", "Takayama Jimenez", "Liliana Milagros", "fuerza-popular")]
         for name in ("Liliana Milagros Takayama Jiménez", "Takayama Jiménez"):
