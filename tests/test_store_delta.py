@@ -177,7 +177,23 @@ class NoKeyCountryTests(Base):
         conn.executescript("""
             CREATE TABLE groups_all (cc TEXT NOT NULL, member TEXT, grp TEXT);
             INSERT INTO groups_all VALUES ('nl', 'a', 'x'), ('at', 'b', 'y'), ('de', 'c', 'z');
+            CREATE TABLE agenda (key TEXT PRIMARY KEY, cc TEXT, body TEXT);
+            INSERT INTO agenda VALUES ('k1', 'nl', 'a'), ('k2', 'at', 'b'), ('k3', 'us', 'c');
         """)
+
+    def test_a_table_keyed_without_cc_names_its_countries(self):
+        """20 December 2026: regional_agenda made every sweep export every shard."""
+        self.mine.execute("UPDATE agenda SET body='z' WHERE key='k1'")
+        self.mine.execute("UPDATE agenda SET cc='de' WHERE key='k2'")
+        out, _ = self.merge()
+        self.assertEqual([n for n in out["names"] if n.startswith("agenda")],
+                         ["agenda#at", "agenda#de", "agenda#nl"])
+        self.assertEqual(self.rows("SELECT cc FROM agenda WHERE key='k2'"), [("de",)])
+
+    def test_a_deleted_keyed_row_names_the_country_it_had(self):
+        self.mine.execute("DELETE FROM agenda WHERE key='k3'")
+        out, _ = self.merge()
+        self.assertEqual([n for n in out["names"] if n.startswith("agenda")], ["agenda#us"])
 
     def test_rows_and_deletes_name_their_countries(self):
         self.mine.execute("DELETE FROM groups_all WHERE cc='at'")

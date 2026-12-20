@@ -2031,6 +2031,9 @@ def skipped_moved(store_shards, only, side, counts):
 # changed shard whose base is on the release goes up as one small delta
 # against that base, proved before it is sent; SHARD_DELTAS=0 turns it off
 # (every changed shard whole, as before).
+DELTA_WORKERS = int(os.environ.get("SHARD_DELTA_WORKERS", "3") or 3)
+
+
 def _deltas_on():
     return os.environ.get("SHARD_DELTAS", "1").strip() != "0"
 
@@ -2153,7 +2156,7 @@ def _publish_shards(tok, counts, digest, size, log=print):
                     ", ".join(moved[:5])))
                 only = None
                 paths = store_shards.export(DB, work)
-        shards = store_shards.describe(paths, old)
+        shards = store_shards.describe(paths, old, compress_changed=False)
         if only is not None:
             # Untouched: the published shard stands as it is.
             for shard in old:
@@ -2161,18 +2164,33 @@ def _publish_shards(tok, counts, digest, size, log=print):
                     shards[shard] = dict(old[shard])
         fresh = store_shards.changed(shards, old)
         _ensure_release(tok)
+        # Deltas first, side by side (each shard has files of its own in
+        # work/; SQLite and gzip run outside the GIL), then the shards that
+        # go up whole are compressed, also side by side (19 December 2026).
+        import concurrent.futures
         if fresh and _deltas_on():
             by_name = _release_by_name(tok) or {}
             delta_started = time.time()
-            for shard in fresh:
-                if shard not in paths:
-                    continue
-                got = try_delta(store_shards, shard, shards[shard], old.get(shard),
-                                paths[shard], work, by_name, tok, log=log)
+            todo = [s for s in fresh if s in paths]
+            with concurrent.futures.ThreadPoolExecutor(max_workers=DELTA_WORKERS) as pool:
+                made = dict(zip(todo, pool.map(
+                    lambda shard: try_delta(store_shards, shard, shards[shard], old.get(shard),
+                                            paths[shard], work, by_name, tok, log=log), todo)))
+            for shard, got in made.items():
                 if got:
                     shards[shard] = got
-            if any(shards[s].get("delta") for s in fresh):
+            if any(made.values()):
                 log("  deltas made in {0:.0f}s".format(time.time() - delta_started))
+        whole = [s for s in sorted(shards) if "gz_sha256" not in shards[s]]
+        if whole:
+            def _whole(shard):
+                gz_sha, gz_size = store_shards.compress(paths[shard], paths[shard] + ".gz")
+                shards[shard].update(gz_sha256=gz_sha, gz_bytes=gz_size,
+                                     asset=store_shards.asset_name(shard, gz_sha))
+                log("  shard {0} changed: {1:.1f} MB, {2:.1f} MB compressed".format(
+                    shard, shards[shard]["bytes"] / 1e6, gz_size / 1e6))
+            with concurrent.futures.ThreadPoolExecutor(max_workers=DELTA_WORKERS) as pool:
+                list(pool.map(_whole, whole))
         gz_total = sum(m["gz_bytes"] for m in shards.values())
         sending = sum((shards[s]["delta"]["gz_bytes"] if shards[s].get("delta")
                        and shards[s]["asset"] == (old.get(s) or {}).get("asset")
