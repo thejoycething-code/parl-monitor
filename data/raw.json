@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 180280572,
+      "bytes": 180676964,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7583,11 +7583,11 @@
         "whatson",
         "wms"
       ],
-      "files": 5629,
-      "parts": 16,
+      "files": 5727,
+      "parts": 17,
       "published_by": "local",
-      "published_utc": "2026-12-20T03:45:57Z",
-      "sha256": "4f429c966517a5c9786c20f6808ec91365503fb19062e11cbfbf076d8247ee9f"
+      "published_utc": "2026-12-20T03:55:05Z",
+      "sha256": "bf60d4ed0f02558cf980312e54ce051bfccceeb786f61f2e4db1ca48ebeffdd7"
     },
     "captions": {
       "bytes": 2236753,
