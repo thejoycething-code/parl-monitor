@@ -56,6 +56,7 @@ class PartsTests(unittest.TestCase):
         rows = [("diputados/takayama-jimenez-liliana-milagros", "Takayama Jimenez", "Liliana Milagros", "fuerza-popular")]
         for name in ("Liliana Milagros Takayama Jiménez", "Takayama Jiménez"):
             self.assertEqual(pe.resolve_name(name, "2026-11-24", rows)[0], rows[0][0])
+        self.assertEqual(pe.resolve_name("Takayama Jiménez Liliana Milagros", "2026-11-24", rows)[0], rows[0][0])
         self.assertIsNone(pe.resolve_name("Bravo Quispe", "2026-11-24", rows))
 
     def test_the_internal_host_is_swapped(self):

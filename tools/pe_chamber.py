@@ -439,6 +439,11 @@ def resolve_name(name, date, rolls):
         hit = resolve(label, date, rolls)
         if hit:
             return hit
+    for j in (2, 3):                    # 'Alayza Maccera Rossana Herminia': the surnames first
+        if len(words) > j:
+            hit = resolve(" ".join(words[:j]).upper() + ", " + " ".join(words[j:]), date, rolls)
+            if hit:
+                return hit
     return None
 
 
