@@ -1449,5 +1449,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   CONJUNTA - 2-12-26 - Reforma Electoral Integral", "Comisiones Económicas Conjuntas: ... - 04/12/2026"). A request
   naming a committee reads that day's committee streams (ar-sen-com, ar-dip-com, co-com, co-sen-com) by the chair's
   "tiene la palabra" as a plenary is, heard on the Mini where there are no captions. An Argentine request that says
-  "Senate" or "Senado" now goes to the Senate when the store can't place the member. **Chile**'s two channels had no
-  committee among their latest 25 streams: not built.
+  "Senate" or "Senado" now goes to the Senate when the store can't place the member. **Chile**: the Senate's channel streams its
+  committees ("Comisión de Hacienda - 14 de diciembre de 2026"; cl-sen-com, not its "Comisiones en 1 minuto" reel);
+  the Chamber's latest streams had none. A request naming a committee ("the finance committee") takes that
+  committee's turns first where the day had several (es_youtube.committee_first).

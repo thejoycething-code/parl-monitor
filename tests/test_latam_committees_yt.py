@@ -58,3 +58,21 @@ class Module(unittest.TestCase):
         self.assertEqual(1, yt.committee_first(turns, "clip José Mayans at the Argentine Senate foreign affairs committee")[0]["at"])
         self.assertEqual(0, yt.committee_first(turns, "clip José Mayans at the Argentine Senate budget committee")[0]["at"])
         self.assertEqual(0, yt.committee_first(turns, "clip José Mayans at an Argentine Senate committee")[0]["at"])
+
+
+class Chile(unittest.TestCase):
+    def test_the_senates_committees_not_its_reel(self):
+        import re
+        listed = [("a", "Comisión de Hacienda - 14 de diciembre de 2026"), ("b", "Comisiones en 1 minuto - 14 de diciembre de 2026"),
+                  ("c", "Sesión de Sala - 14 de diciembre de 2026")]
+        com = [v for v in listed if re.search(yt.SITTING["cl-sen-com"], v[1], re.I)]
+        self.assertEqual(["a"], [i for i, _t in yt.on_day(com, datetime.date(2026, 12, 14), "cl-sen-com")])
+
+    def test_colombias_senate_dates(self):
+        for t, d in (("COMISIÓN LEGAL PARA LA EQUIDAD DE LA MUJER - DICIEMBRE 10  de 2026", 10),
+                     ("AUDIENCIA PÚBLICA COMISIÓN CUARTA DE SENADO -  VIOLENCIA CONTRA LAS MUJERES DICIEMBRE 11 DE 2026", 11)):
+            self.assertTrue(yt.on_day([("a", t)], datetime.date(2026, 12, d), "co-sen-com"), t)
+
+    def test_finance_is_hacienda(self):
+        turns = [{"title": "Comisión de Economía - 14 de diciembre de 2026", "at": 0}, {"title": "Comisión de Hacienda - 14 de diciembre de 2026", "at": 1}]
+        self.assertEqual(1, yt.committee_first(turns, "clip Matías Walker at the Chilean Senate finance committee")[0]["at"])

@@ -2380,6 +2380,18 @@ cl-sen:
   retention_days: 30
   language: es
 
+cl-sen-com:
+  name: "Senado de Chile"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC4GJ43VNn4AYfiYa0RBCHQg
+  credit: "Video: Senado de Chile"
+  post_credit: "Video: Senado de Chile (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 co:
   name: "Cámara de Representantes de Colombia"
   status: manual
