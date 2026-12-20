@@ -1772,6 +1772,8 @@ def be_floor(tag, conn, today=None, src=None, find=None):
     cfg = (src if src is not None else sources()).get("be") or {}
     sett = settings("be", cfg)
     who = bv.speaker_name(label)
+    if sorted(bv.fold(who).split()) == sorted(bv.fold(name).split()):
+        who = name                      # a committee's table gives the surname first ("Dillen Marijke")
     member = {"id": "", "name": who, "party": party, "seat": "", "house": "the Belgian Chamber", "x": ""}
     found = "%s in the Chamber's %s, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the sitting%s" % (
         who, where, last.strftime("%-d %B %Y"), bv.title(m) or m.get("key"), int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,

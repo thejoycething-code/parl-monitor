@@ -142,6 +142,9 @@ class Committees(Base):         # 20 December 2026
                           today=datetime.date(2026, 12, 20), find=self.find)
         self.assertEqual("https://www1.lachambre.be/broadcast_lq_x/56/020660-U2335.mp4", req["source"]["mp4"])
         self.assertIn("in the Chamber's committee, 16 December 2026 (Justice -  Questions orales)", req["found"])
+        req = fc.be_floor({"text": "clip Marijke Dillen in the Belgian Chamber on 16 December"}, None,
+                          today=datetime.date(2026, 12, 20), find=self.find)
+        self.assertEqual("Marijke Dillen", req["name"])          # the table's "Dillen Marijke", as asked
 
     def test_a_committee_asked_for_is_searched_first(self):
         asked = []

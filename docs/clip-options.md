@@ -1391,7 +1391,7 @@ The Chamber's archive API (media.lachambre.be/api/archive), already read for the
 meeting's MP4, the name given surname first ("Dillen Marijke") and the chair as "président". A request is looked for in the
 day's plenary first, then its committees; a committee named in the request ("at the Chamber's justice committee") is searched
 first. The listing is read newest first and now stops at the first page that reaches past the day. Tested on the Justice
-committee of 16 December 2026 (Arthur Orlians).
+committee of 16 December 2026 (Arthur Orlians; live: Marijke Dillen, 1:14:20 into the meeting).
 
 ## Zacatecas, transcribed on the Mini (20 December 2026)
 
