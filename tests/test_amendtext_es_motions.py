@@ -168,6 +168,15 @@ class MotionFetchTests(unittest.TestCase):
 
 
 class EarlierBocgTests(unittest.TestCase):
+    def test_old_file_names(self):
+        old = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/B/B_002-01.PDF#page=1"
+        self.assertEqual(es.bocg_base(old).format(3),
+                         "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/B/B_002-03.PDF")
+        new = "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/A/BOCG-14-A-89-1.PDF#page=1"
+        self.assertEqual(es.bocg_base(new).format(3),
+                         "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/A/BOCG-14-A-89-3.PDF")
+        self.assertIsNone(es.bocg_base("https://www.congreso.es/public_oficiales/L10/SEN/BOCG/2015/x.PDF"))
+
     def test_first_publication_from_the_record_page(self):
         page = fixture("record-X-121-000105.boletines.html")
         r = es.SpainReader(FakeClient({record_url("X", "121/000105"): page}, set()))

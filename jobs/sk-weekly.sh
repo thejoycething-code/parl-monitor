@@ -119,6 +119,13 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
     echo "  [gap] the positions mirror step failed (exit $r)"
   fi
 fi
+# Slovak floor amendments after SloPal's end (src/amendtext_sk_floor.py): the
+# Mini's copy of the NR SR stenographic record (jobs/sk-steno-backfill.sh).
+SK_STENO_DIR="${RUNNER_HOME:-$HOME/runner}"
+if [ -s "$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet" ]; then
+  export SK_STENO_PARQUET="$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet"
+  export SK_STENO_PYLIB="$SK_STENO_DIR/pylib/sk-steno"      # pyarrow, for that read only
+fi
 # What a vote is ON, not just its title (19 October 2026, tools/amendment_text.py):
 # for votes that only name an amendment, minority proposal or motion, the committees' joint report (spoločná správa) of the print (src/amendtext_sk.py),
 # matched with the country's taxonomy; a tier-1 term in the text's purpose adds its
