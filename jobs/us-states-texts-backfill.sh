@@ -27,6 +27,11 @@ export PYTHONUNBUFFERED=1
 BUDGET="${TEXTS_BUDGET:-10800}"
 python3 tools/raw_state.py --pull || exit 1
 rc=0
+# Kansas's totals-only roll calls by name first (tools/us_states_ks_votes.py,
+# a few dozen requests; the weekly does it too): exit 3 is a gap, not a failure.
+r=0
+python3 tools/us_states_ks_votes.py || r=$?
+if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
 python3 tools/us_states_texts.py --docs --budget-seconds "$BUDGET" || rc=1
 r=0
 python3 tools/amendment_text.py --cc uss --budget-seconds "$BUDGET" || r=$?
