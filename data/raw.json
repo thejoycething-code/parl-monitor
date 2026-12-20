@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 31359739,
+      "bytes": 31761782,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7557,11 +7557,11 @@
         "sk-rollcalls",
         "sk-slovlex"
       ],
-      "files": 740,
-      "parts": 7,
+      "files": 836,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-20T01:26:47Z",
-      "sha256": "6ef540bb54c5e8b4b55b5edc4358b6acc925e334eca3144ad248d8fb371c7aa4"
+      "published_utc": "2026-12-20T01:30:10Z",
+      "sha256": "29cd6db9e30c8b6a988d363ff8c96caca6c32d2427a613790455a21c5c292ae4"
     },
     "captions": {
       "bytes": 2236753,
