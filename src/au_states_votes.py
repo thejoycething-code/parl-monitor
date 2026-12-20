@@ -394,6 +394,9 @@ def _sa_lines(text):
         s = re.sub(r"\s+", " ", line.replace("\xa0", " ")).strip()
         s = re.sub(r"\b(Mr|Mrs|Ms|Dr)\.(?=\s)", r"\1", s)   # 'Mr. Brown' (2022) is 'Mr Brown'
         s = re.sub(r"\bHon,(?=\s)", "Hon.", s)              # 'Hon, M J Atkinson' (2016) is 'Hon. M J Atkinson'
+        s = re.sub(r"\b(MR|MRS|MS|DR)(?= [A-Z][a-z])", lambda m: m.group(1).title(), s)  # 'MS Duluk' (2015)
+        s = re.sub(r"\bHo\.n(?=\s)", "Hon.", s)            # 'Ho.n A Koutsantonis' (2012)
+        s = re.sub(r"\bJon(?= [A-Z] [A-Z] [A-Z][a-z])", "Hon", s)  # 'Jon J R Rau' (2016)
         if not s or s == "=====PAGE" or re.fullmatch(r"\d{1,4}", s):
             continue
         out.append(s)
