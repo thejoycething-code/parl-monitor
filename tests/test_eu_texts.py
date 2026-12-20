@@ -168,5 +168,35 @@ class TextsTests(unittest.TestCase):
         self.assertIsNone(eudoc.older_url_for("A-9-2022-0001"))
 
 
+    def test_an_8th_term_text_with_no_docx_is_read_from_its_html(self):
+        # 2014-16 adopted texts carry .doc, .html, .pdf and .xml, no .docx.
+        with open(os.path.join(ROOT, "tests", "fixtures", "eu", "ta8_text.html"), "rb") as fh:
+            page = fh.read()
+        body = eudoc.body_text(page, html=True)
+        self.assertIn("safe and legal abortion", body)
+        with self.assertRaises(ValueError):          # a bot-wall page is never a text
+            eudoc.body_text(b"<html><body>Request blocked</body></html>", html=True)
+
+        class Client:
+            asked = []
+
+            def get_bytes(self, url, feed, slug):
+                self.asked.append(url)
+                if url.endswith(".html"):
+                    return page
+                raise FetchError(url, feed, slug, 1, "HTTP Error 404")
+
+        conn = store()
+        conn.execute("INSERT INTO eu_texts (identifier, date, title, areas, first_seen, last_seen) "
+                     "VALUES ('TA-8-2015-0034', '2015-02-11', 'Sexual and reproductive health "
+                     "and rights', '[]', '2026-12-20', '2026-12-20')")
+        client = Client()
+        read, gained, failed = eut.read_bodies(conn, client, "2026-12-20", log=lambda *a: None)
+        self.assertEqual((read, failed), (1, 0))
+        self.assertTrue(client.asked[-1].endswith("TA-8-2015-0034-FNL_en.html"))
+        areas = json.loads(conn.execute("SELECT areas FROM eu_texts").fetchone()[0])
+        self.assertTrue(areas)
+
+
 if __name__ == "__main__":
     unittest.main()

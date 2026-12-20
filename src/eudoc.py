@@ -130,11 +130,29 @@ def paragraphs(blob):
     return out
 
 
-def body_text(blob, min_paragraph=MIN_PARAGRAPH, drop_citations=True):
+def html_paragraphs(blob):
+    """The paragraphs of a distribution .html (the 8th term's adopted texts of
+    2014-16 have .doc, .html, .pdf and .xml, no .docx; 20 December 2026).
+    Raises unless the page carries the adopted text's own markup (Word's
+    exported class names), so a bot-wall page is never read as a text."""
+    html = blob.decode("utf-8", "replace") if isinstance(blob, bytes) else blob
+    if "Normal-P" not in html and "-P\"" not in html:
+        raise ValueError("not an exported adopted text")
+    html = re.sub(r"(?is)<(style|script)\b.*?</\1>", " ", html)
+    html = re.sub(r"(?i)</(p|div|tr|li|h\d)>|<br\s*/?>", "\n", html)
+    text = re.sub(r"<[^>]+>", "", html)
+    import html as htmllib
+    text = htmllib.unescape(text).replace("\xa0", " ")
+    text = re.sub(r"[ \t]+", " ", text)
+    return [p.strip() for p in text.split("\n") if p.strip()]
+
+
+def body_text(blob, min_paragraph=MIN_PARAGRAPH, drop_citations=True, html=False):
     """The document's prose as one string: short structural lines dropped, and
-    the preamble's "having regard to" citations with them."""
+    the preamble's "having regard to" citations with them. html=True reads a
+    distribution .html instead of a .docx."""
     out = []
-    for p in paragraphs(blob):
+    for p in (html_paragraphs(blob) if html else paragraphs(blob)):
         if len(p) < min_paragraph:
             continue
         if drop_citations and CITATION.match(p):

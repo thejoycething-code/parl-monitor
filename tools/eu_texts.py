@@ -157,14 +157,21 @@ def read_bodies(conn, client, today, log=print, limit=BODY_LIMIT):
     for r in rows:
         ident = r["identifier"]
         try:
+            html = False
             try:
                 blob = client.get_bytes(eudoc.url_for(ident), "eu-texts", "doc-" + ident)
             except FetchError:
                 older = eudoc.older_url_for(ident)
                 if not older:
                     raise
-                blob = client.get_bytes(older, "eu-texts", "doc-" + ident)
-            body = eudoc.body_text(blob)
+                try:
+                    blob = client.get_bytes(older, "eu-texts", "doc-" + ident)
+                except FetchError:
+                    # 2014-16: no .docx on the shelf, an .html beside it.
+                    blob = client.get_bytes(eudoc.older_url_for(ident, "html"), "eu-texts",
+                                            "html-" + ident)
+                    html = True
+            body = eudoc.body_text(blob, html=html)
         except Exception as exc:                            # noqa: BLE001
             log("  [body] {0}: unreadable ({1})".format(ident, str(exc)[:60]))
             conn.execute("UPDATE eu_texts SET body_read = ? WHERE identifier = ?",
