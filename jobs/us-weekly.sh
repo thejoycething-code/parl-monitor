@@ -334,6 +334,12 @@ python3 tools/us_states_direct.py --budget-seconds "$DIRECT_BUDGET" | tee "$LOG/
   || echo "  [gap] the state feeds step (KS, CA, TX) ended with gaps; Open States stands"
 python3 tools/us_states_legiscan.py --budget-seconds "$LEGISCAN_BUDGET" | tee "$LOG/us-states-legiscan.log" \
   || echo "  [gap] the LegiScan step ended with gaps; Open States stands"
+# Kansas's roll calls by name (20 December 2026, tools/us_states_ks_votes.py):
+# KLISS gives each final action's tally only; the Legislature's own vote pages
+# name every member. A vote takes the one listed vote of its bill, chamber,
+# day and tally; a few requests a week. Never the run's.
+python3 tools/us_states_ks_votes.py | tee "$LOG/us-states-ks-votes.log" \
+  || echo "  [gap] some Kansas roll calls were not matched to a vote page; their totals stand"
 # Other official routes (13 October 2026; Christopher: "Where states block
 # find other routes", and LegiScan dropped the same day: "Legiscan needs an
 # API for each state so look for other methods"). tools/us_states_routes.py:
