@@ -64,3 +64,9 @@ class Request(unittest.TestCase):
 
     def test_no_committee_named_hears_the_days_meetings(self):
         self.assertEqual(3, len(mk.sitting("mx-com", DAY, get=get, text="at Mexico's committee")))
+
+    def test_the_first_surname_alone(self):
+        words = said("Gracias. Se concede el uso de la voz a la diputada Laura Hernández del partido Morena. "
+                     + "Compañeras y compañeros " * 40, 500)
+        req = self.ask("clip Laura Hernández García at Mexico's Chamber of Deputies budget committee on 15 December", words=words)
+        self.assertTrue(500 < req["from_s"] < 510, req["from_s"])
