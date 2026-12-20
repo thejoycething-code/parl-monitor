@@ -157,7 +157,22 @@ def read_day(client, day, log=print):
     return rows, total or 0
 
 
-def main(argv=None):
+# The site has slow spells (20 December 2026: five big days failed in a row at
+# 15:35, and read cleanly at 22:35): a day that fails is tried once more after
+# RETRY_PAUSE seconds, and the run stops only after STOP_AFTER days in a row fail.
+RETRY_PAUSE = 60
+STOP_AFTER = 5
+
+
+def read_day_twice(client, day, sleep=time.sleep):
+    try:
+        return read_day(client, day)
+    except (FetchError, ValueError):
+        sleep(RETRY_PAUSE)
+        return read_day(client, day)
+
+
+def main(argv=None, sleep=time.sleep):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--raw-dir", default=os.path.join(ROOT, "data", "raw"))
@@ -180,20 +195,26 @@ def main(argv=None):
         conn.commit()
         return 3
     listed = looked = new = 0
-    per_year, gaps, done = {}, [], 0
+    per_year, gaps, done, failed_in_a_row = {}, [], 0, 0
     for day in days:
         if budget.spent():
             gaps.append("budget spent with {0} sitting day(s) left, the newest left {1}; "
                         "rerun with --until {2}".format(len(days) - done, day, ar.iso(day)))
             break
         try:
-            rows, total = read_day(client, day)
+            rows, total = read_day_twice(client, day, sleep)
         except (FetchError, ValueError) as exc:
-            gaps.append("sitting day {0} unreadable: {1}".format(day, str(exc)[:140]))
-            if len(gaps) >= 5:
-                break
+            # The cause, not the URL: the URL is the same on every list call.
+            gaps.append("sitting day {0} unreadable: {1}".format(
+                day, str(getattr(exc, "cause", exc))[:200]))
+            failed_in_a_row += 1
             done += 1
+            if failed_in_a_row >= STOP_AFTER:
+                gaps.append("stopped after {0} sitting days in a row failed; rerun with --until {1}"
+                            .format(STOP_AFTER, ar.iso(day)))
+                break
             continue
+        failed_in_a_row = 0
         listed += total
         for row in rows:
             if not maybe_ours(tax, row):
