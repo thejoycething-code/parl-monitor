@@ -83,3 +83,16 @@ class Request(Base):
 
     def test_the_plenary_is_left_to_its_own_route(self):
         self.assertIsNone(fc.pl_floor({"text": "clip Katarzyna Sójka at the Sejm health committee on 16 December"}, None))
+
+
+class Named(Base):
+    def test_only_the_committee_named(self):
+        rows = [{"type": "komisja", "videoLink": "https://x/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/p.m3u8", "committee": "ZDR",
+                 "startDateTime": "2026-12-16T09:00:00", "endDateTime": "2026-12-16T10:00:00", "title": "Komisja Zdrowia (ZDR)"},
+                {"type": "komisja", "videoLink": "https://x/BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB/p.m3u8", "committee": "ZDR, FPB",
+                 "startDateTime": "2026-12-16T11:00:00", "endDateTime": "2026-12-16T12:00:00",
+                 "title": "Komisja Finansów Publicznych (FPB)"}]
+        with mock.patch.object(pk, "recordings", lambda day, get: rows), \
+                mock.patch.object(pk, "committees_of", lambda name, codes, day, get: (["ZDR"], (name, ""))):
+            self.assertEqual(["Komisja Zdrowia (ZDR)"], [t for _u, _s, t in pk.sitting("pl-kom", DAY, asked="X", text="the health committee")])
+            self.assertEqual(2, len(pk.sitting("pl-kom", DAY, asked="X", text="a Sejm committee")))

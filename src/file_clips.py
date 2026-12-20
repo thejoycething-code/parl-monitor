@@ -2559,8 +2559,9 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         elif room:
             committee, code, parts = uc.sitting(cc, last, text.replace(name, " "), get or uv._get)
         else:
-            parts = mod.sitting(cc, last, get=get or mod._get, **({"asked": name} if getattr(mod, "BY_MEMBER", False) else
-                                                                  {"text": text.replace(name, " ")} if getattr(mod, "BY_TEXT", False) else {}))
+            parts = mod.sitting(cc, last, get=get or mod._get, **dict(
+                {"asked": name} if getattr(mod, "BY_MEMBER", False) else {},
+                **({"text": text.replace(name, " ")} if getattr(mod, "BY_TEXT", False) else {})))
     except OSError as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
     except uv.Told:
