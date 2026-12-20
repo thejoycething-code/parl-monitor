@@ -1453,3 +1453,10 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   committees ("Comisión de Hacienda - 14 de diciembre de 2026"; cl-sen-com, not its "Comisiones en 1 minuto" reel);
   the Chamber's latest streams had none. A request naming a committee ("the finance committee") takes that
   committee's turns first where the day had several (es_youtube.committee_first).
+- **The Italian Chamber's committees** (src/it_camera_committees.py): webtv.camera.it's archive service (POST
+  /ws/archivio, what its /archivio page calls) lists the committee recordings newest first with their committee
+  ("V Bilancio", "Covid"); each MP4 is named as its thumbnail. Committee speeches have no speaker index, so the
+  request must name the committee (James Bot lists the day's committees when it doesn't); that day's meetings of it are
+  heard on the Mini and the deputy found by "ha la parola" / "ne ha facoltà". The sign-language copies ("Versione
+  lis") are left out. The Senato's committees are not reached: webtv.senato.it answers a bot check, and Radio
+  Radicale's pages came back as script shells.

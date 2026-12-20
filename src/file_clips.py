@@ -1657,10 +1657,11 @@ def it_floor(tag, conn, today=None, src=None, find=None):
     about the Chamber (the Senate is sent as a file)."""
     from src import clip_describe as cd
     from src import it_camera as ic
+    from src import it_camera_committees as icc
     text = tag.get("text") or ""
     if (named_country(text) != "it" or not re.search(r"\bclip\b", text, re.I) or re.search(ELSEWHERE, text, re.I)
-            or re.search(r"\bsenat", text, re.I)):
-        return None
+            or re.search(r"\bsenat", text, re.I) or icc.asked(text)):
+        return None                     # a committee of the Chamber: us_heard_floor (20 December 2026)
     today = today or datetime.date.today()
     name = _asked_name(text)
     if not name or name.lower() in ("italy", "italian", "the"):
@@ -2511,6 +2512,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import us_floor_video as uv
     from src import us_places as up
     from src import gr_video as gr
+    from src import it_camera_committees as icc
     from src import mx_canal_committees as mk
     from src import pl_sejm_committees as pk
     from src import zg_video as zg
@@ -2518,13 +2520,15 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     cc = named_country(text)
     if cc == "pl" and pk.asked(text):
         cc = "pl-kom"                   # the Sejm's committees, heard on the Mini (20 December 2026)
+    if cc == "it" and icc.asked(text) and not re.search(r"\bsenat", text, re.I):
+        cc = "it-cam-com"               # the Chamber's committees, heard on the Mini (20 December 2026)
     if cc == "mx" and mk.asked(text):
         cc = "mx-com"                   # the Mexican Congress's committees on the Canal, heard on the Mini
     other = cc in uc.ELSEWHERE and uc.asked(text)    # their floors are other lanes'
-    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and cc not in mk.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
+    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and cc not in mk.HOUSES and cc not in icc.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
             or yt.linked_quietly(text):
         return None
-    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else mk if cc in mk.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
+    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else mk if cc in mk.HOUSES else icc if cc in icc.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
     lang = getattr(mod, "LANG", "en")
     house = uc.ELSEWHERE[cc] if other else mod.HOUSES[cc]
     today = today or datetime.date.today()
@@ -2552,7 +2556,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         elif room:
             committee, code, parts = uc.sitting(cc, last, text.replace(name, " "), get or uv._get)
         else:
-            parts = mod.sitting(cc, last, get=get or mod._get, **({"asked": name} if getattr(mod, "BY_MEMBER", False) else {}))
+            parts = mod.sitting(cc, last, get=get or mod._get, **({"asked": name} if getattr(mod, "BY_MEMBER", False) else
+                                                                  {"text": text.replace(name, " ")} if getattr(mod, "BY_TEXT", False) else {}))
     except OSError as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
     except uv.Told:
