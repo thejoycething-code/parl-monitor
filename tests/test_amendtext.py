@@ -121,6 +121,19 @@ class AmendTextTests(unittest.TestCase):
         rows = self.conn.execute("SELECT edition FROM gaps WHERE feed='xx-amendment-text'").fetchall()
         self.assertEqual([r[0] for r in rows], ["2026-11-14"])  # but not recorded again
 
+    def test_a_daily_sweep_leaves_a_recent_miss_for_later(self):
+        """20 December 2026: a daily sweep re-asked every miss every day."""
+        from unittest import mock
+        self.run_once(today="2026-12-14")                 # weekly: v3 missed
+        calls = self.reader.calls
+        with mock.patch.dict(os.environ, {"SWEEP_MODE": "daily"}):
+            self.run_once(today="2026-12-16")
+            self.assertEqual(self.reader.calls, calls)    # missed 2 days ago: left
+            self.run_once(today="2026-12-21")
+            self.assertEqual(self.reader.calls, calls + 1)  # 7 days on: asked again
+        self.run_once(today="2026-12-21")                 # the weekly asks every miss
+        self.assertEqual(self.reader.calls, calls + 2)
+
     def test_votes_never_asked_come_before_the_unreadable(self):
         from unittest import mock
         conn = store()
