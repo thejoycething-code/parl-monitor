@@ -160,9 +160,32 @@ def _dataset_page(client, name, page_path):
     raise ValueError("{0}: {1} lists no legislature's folder ({2})".format(name, page_path, what))
 
 
+# A file's link as the dataset page last gave it. From 19 December 2026
+# www.parlamento.pt answers 403 to every client (GitHub's runners and a browser
+# agent too), but app.parlamento.pt still serves the files themselves, and the
+# path= token has not changed since 9 October. When the page cannot be read the
+# known link is used, and only then (docs/api-notes.md, 20 December 2026).
+KNOWN_FILES = {
+    ("initiatives", "XVII"): "https://app.parlamento.pt/webutils/docs/doc.txt?path=LsW%2fnwMJdz7i3ih5gwa8K7%2bHlvRUQGy2r0c5tDvx2JwKCMadMK8m%2brWz4n%2fswty9S%2b9JUtfdIb9r1WWZJthjv2us%2fxX0%2f9AjBh8QbHUHI6jpH5WQLO13iz5SEXv3DjWXBD%2ff3VnHd9st7P2iZxytJkz8L67gYthGX8LsGzog0CGBoKs1T5uraPxpePcv3JG0iNNc1Sa5IeNzlnqQOoFPt5xsWDfeurIhSAfW7zHoKMewhDH3mjcrtEyXkQk3fYB3tvKu3tD%2bUqND%2ffh41gEDGztgg%2bVn8WCXvD8XvjmmOXYZjqwjZQS%2f0LJzXMtgKhipo0%2bEAuK0CYlXrcm%2bRQ47iWSnbbaKV0Ran%2fePtJkY40c%3d&fich=IniciativasXVII_json.txt",
+}
+
+
 def fetch_dataset(client, name, leg):
     """The parsed JSON of one dataset for one legislature. Raises FetchError
     or ValueError (a page that no longer links what it did)."""
+    try:
+        return _fetch_dataset(client, name, leg)
+    except (FetchError, ValueError) as exc:
+        url = KNOWN_FILES.get((name, leg))
+        if not url:
+            raise
+        print("  {0} {1}: the dataset page could not be read ({2}); using the file's known link".format(
+            name, leg, str(exc)[:80]))
+        raw = client.get_bytes(url, FEED, "{0}-{1}".format(name, leg), timeout=300)
+        return json.loads(raw.decode("utf-8-sig"))
+
+
+def _fetch_dataset(client, name, leg):
     page_path, stem = DATASETS[name]
     folder = folder_link(_dataset_page(client, name, page_path), leg)
     if not folder:
