@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 314031064,
+      "bytes": 314429748,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7607,6 +7607,7 @@
         "it-rollcalls",
         "it-secleg",
         "la",
+        "latam-ministers",
         "legislation-gov-uk",
         "member-intel",
         "members",
@@ -7648,14 +7649,16 @@
         "undl",
         "undocs",
         "us-courts",
+        "uy-rollcalls",
+        "uy-secleg",
         "whatson",
         "wms"
       ],
-      "files": 16223,
-      "parts": 30,
+      "files": 16247,
+      "parts": 31,
       "published_by": "local",
-      "published_utc": "2026-12-20T07:30:07Z",
-      "sha256": "694aafa78b3f21908c64984398b3734efaf3f6986bbbf0fde33dd8b47b1ad97e"
+      "published_utc": "2026-12-20T08:05:05Z",
+      "sha256": "b75fd398f0868dee225217b8f2846d2b943d70bafc92e179ae4a8e68590b3ab7"
     },
     "captions": {
       "bytes": 2236753,

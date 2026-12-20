@@ -1,6 +1,6 @@
 # Uruguay: member profiles
 
-Store read 13 December 2026. 355 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
+Store read 20 December 2026. 358 member(s) listed (sitting, or with a record), 21 with a record on our ground (a profile each); 0 vote(s) on our ground in the store.
 1 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Votes | Authored | Questions |
@@ -33,6 +33,7 @@ Store read 13 December 2026. 355 member(s) listed (sitting, or with a record), 2
 | AUERSPERG KOSENKOV, MARIA FERNANDA | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | AZNÁREZ BIANCHI, GERVASIO | Nacional | Cámara de Representantes | Colonia |  |  |  |
 | BADÍN VIDAL, CECILIA PASCUALA | Frente Amplio | Cámara de Representantes | Colonia |  |  |  |
+| BAEZ RODRÍGUEZ, ROBERTO JUAN | Nacional | Cámara de Representantes | Salto |  |  |  |
 | BALCARCEL NICOLETTI, ADRIANA | Nacional | Cámara de Representantes | Montevideo |  |  |  |
 | BAROFFIO ABADIE SANTOS, MARÍA SARA | Colorado | Cámara de Representantes | Maldonado |  |  |  |
 | BARRERA MALRECHAUFFE, GRACIELA HAYDÉE | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
@@ -41,6 +42,7 @@ Store read 13 December 2026. 355 member(s) listed (sitting, or with a record), 2
 | BECK GONÇALVES, PAULO CÉSAR | Frente Amplio | Cámara de Representantes | Cerro Largo |  |  |  |
 | BELTRÁN ALFONZO, FERNANDO MAURICIO | Colorado | Cámara de Representantes | San José |  |  |  |
 | BENECH RODRÍGUEZ, CAROLINA | Colorado | Cámara de Representantes | Montevideo |  |  |  |
+| BENGASI CASTILLO, FRANCO MATEO | Frente Amplio | Cámara de Representantes | Canelones |  |  |  |
 | BENITEZ DE CUADRO, MARÍA ROSA | Identidad Soberana | Cámara de Representantes | Canelones |  |  |  |
 | BENITEZ NEIRA, CAMILO SANTIAGO | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | BEROIS HERNÁNDEZ, ROXANA VIRGINIA | Nacional | Cámara de Representantes | Montevideo |  |  |  |
@@ -66,6 +68,7 @@ Store read 13 December 2026. 355 member(s) listed (sitting, or with a record), 2
 | CAMARÁN CAWEN, ZULMA SUSANA | Frente Amplio | Cámara de Representantes | Montevideo |  |  |  |
 | CAMPO SILVEIRA, MAXIMILIANO | Colorado | Cámara de Representantes | Tacuarembó |  |  |  |
 | CANTERA LEGUIZAMO, MARTÍN MIGUEL | Colorado | Cámara de Representantes | Tacuarembó |  |  |  |
+| CAPORALE REBELLA, CARLOS MARCELO | Colorado | Cámara de Representantes | Montevideo |  |  |  |
 | CARABALLO ZEBALLOS, DIEGO NICOLÁS | Frente Amplio | Cámara de Representantes | Maldonado |  |  |  |
 | CARRO ALE, ALEJANDRA GABRIELA | Identidad Soberana | Cámara de Representantes | Montevideo |  |  |  |
 | CASARETTO ELHORDOY, TOMÁS | Nacional | Cámara de Representantes | Río Negro |  |  |  |
