@@ -286,10 +286,12 @@ def readings_page(conn, today, watch=None):
     from src import us_states_store as uss
     bills, read = ours(conn, watch), verdicts(conn)
     rows = []
-    for vote_id, bill_id, state, date, motion, chamber, result, yes, no in conn.execute(
-            "SELECT vote_id, bill_id, state, date, motion, chamber, result, yes, no FROM uss_votes"):
+    for vote_id, bill_id, state, date, motion, chamber, result, yes, no, pok in conn.execute(
+            "SELECT vote_id, bill_id, state, date, motion, chamber, result, yes, no, positions_ok FROM uss_votes"):
         v, b = read.get(vote_id), bills.get(bill_id)
         if v and b:
+            if pok == uss.POS_ONE_SHORT:      # 20 December 2026: one voter unnamed, trusted
+                motion = "{0} *".format(motion or "vote")
             rows.append((uss.STATES.get(state, state.upper()), (date or "")[:10], b, motion, chamber, result, yes, no, v, vote_id))
     rows.sort(key=lambda r: (r[0], r[1]), reverse=False)
     pending = 0
@@ -302,7 +304,8 @@ def readings_page(conn, today, watch=None):
             '<p class="note">Each state roll call on our issues whose side has been read, {0} in all, read {1}. '
             '"Ours" is the side CitizenGO was on. A reading marked <b>automatic</b> is the judge\'s, counted on the '
             'state pages with a *, until it is signed or changed; tell Claude in the project which to sign or change '
-            '(by the code at the end of the row). {2} more on our ground wait for the judge.</p>'
+            '(by the code at the end of the row). {2} more on our ground wait for the judge. A roll call marked * '
+            'names every voter but one; the names listed are trusted.</p>'
             '<p class="note"><a href="/us/{3}.html">State legislators</a></p>').format(
         len(rows), e(_day(str(today))), pending, FOLDER)
     last = None

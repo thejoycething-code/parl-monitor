@@ -73,6 +73,9 @@ COUNTRIES += ("hu",)
 # Senate's Orden del Día, never HCDN). Croatia has none: the Sabor does not
 # vote amendments by roll call (docs/croatia-scope.md).
 COUNTRIES += ("eu", "ar")
+# The fifty US state legislatures (20 December 2026): src/amendtext_uss.py,
+# the amendment a held roll call names and its bill's digest or text.
+COUNTRIES += ("uss",)
 
 
 def report(outcomes, cc, names=None, out=sys.stdout):

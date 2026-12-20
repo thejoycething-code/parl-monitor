@@ -2969,6 +2969,8 @@ TABLES = (
     # states' own feeds, same module.
     "uss_bill_sources",
     "uss_source_ledger",
+    # The bills' printed versions, amendments and digests (20 December 2026).
+    "uss_documents",
     # Ireland, the Oireachtas (tools/ie_rollcalls.py), created by
     # src/ie_store.ensure_schema -- declared from day one.
     "ie_members",

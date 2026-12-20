@@ -1981,6 +1981,10 @@ ON_DEMAND = {
                                 "found missing (US 118th House, AU Senate 46th and "
                                 "47th, NL since 2021, FR Senat 2023-24, AT XXVII, "
                                 "CL Camara since July 2024); no cadence is expected.",
+    "US states texts backfill": "Mac Mini only, by hand (jobs/us-states-texts-backfill.sh, 20 "
+                                "December 2026): the held state roll calls' amendments and bill "
+                                "digests, links from Open States' bulk files and texts from the "
+                                "states' sites; no cadence is expected.",
     "US states voter links": "Mac Mini only, by hand (jobs/us-states-voter-link-backfill.sh, 25 "
                              "November 2026): state positions named without an id linked to "
                              "past legislators from Open States' people repository; no cadence "
