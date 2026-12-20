@@ -372,6 +372,10 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(issues, [(119, "2026-10-19")])
         self.assertEqual([r["date"] for r in rows], ["2026-09-09", "2026-09-09"])
         self.assertTrue(hr.operative(text("hr_article.html")).startswith("ODLUKU I. Ustavne tužbe se usvajaju"))
+        # A decision dated before its case was filed is a misprint: the gazette's date.
+        rows, _ = hr.parse_issue(text("hr_issue.html").replace(
+            "U-IIIA-79/2025 od 9. rujna 2026", "U-IIIA-79/2025 od 9. rujna 2016"))
+        self.assertEqual([r["date"] for r in rows], ["2026-10-19", "2026-09-09"])
 
     def test_ch_day_list(self):
         from src.court_sources import ch
