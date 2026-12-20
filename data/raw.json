@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 245942803,
+      "bytes": 250171346,
       "feeds": [
         "au-agenda",
         "au-committees",
@@ -7554,6 +7554,7 @@
         "ec",
         "edm",
         "es-agenda",
+        "es-amendment-text",
         "es-govdocs",
         "es-ministers",
         "es-pq-answers",
@@ -7607,11 +7608,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14634,
-      "parts": 22,
+      "files": 14843,
+      "parts": 23,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:31:29Z",
-      "sha256": "b3f1995bffeccecfc093d9ee8e1de742cf617a9254b80e7a578500f222975a8f"
+      "published_utc": "2026-12-20T06:34:48Z",
+      "sha256": "213fdf2490c3a3c2f52d6c6e1150743175c35ecd4f1b04d4c35e9cc26fc0d261"
     },
     "captions": {
       "bytes": 2236753,
