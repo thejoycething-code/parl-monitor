@@ -149,7 +149,12 @@ def auto_keys(conn, plans, since, limit=AUTO_LIMIT, max_runs=AUTO_MAX_RUNS, now=
     if starved and log:
         log("auto: first, owing and not run for {0} hours: {1}".format(
             STARVED_HOURS, " ".join("{0}:{1}".format(*k) for k, _l in starved)))
-    return ([k for k, _l in starved] + rest)[:limit]
+    ordered = [k for k, _l in starved] + rest
+    first = [k for k in ordered if plans[k].auto_first]
+    if first and log:
+        log("auto: first of all, a plan that reads on night after night: {0}".format(
+            " ".join("{0}:{1}".format(*k) for k in first)))
+    return (first + [k for k in ordered if k not in first])[:limit]
 
 
 def status_lines(conn, plans, since):

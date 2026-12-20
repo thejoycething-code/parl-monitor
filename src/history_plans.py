@@ -1587,7 +1587,9 @@ OTHER = [with_plan(cc, "bills", "the votes plan reads the term's bills ({0})".fo
              for year, start, end, n in ((2016, "2016-07-27", "2021-07-26", 8104),
                                          (2011, "2011-07-27", "2016-07-27", 5420),
                                          (2006, "2006-07-27", "2011-07-27", 4714))),
-         hosts=("api.congreso.gob.pe", "www2.congreso.gob.pe")),
+         hosts=("api.congreso.gob.pe", "www2.congreso.gob.pe"),
+         # the bill pages take days at the register's pace: first every night
+         auto_first=True),
     Plan("ca", "bills", "ready", "openparliament.ca API: bills by session", "1994",
          "Detail for the bills on our ground, as the weekly.",
          periods=openparl("bills", 300), hosts=("api.openparliament.ca",)),
