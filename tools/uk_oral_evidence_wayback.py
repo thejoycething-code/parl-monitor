@@ -48,7 +48,7 @@ sys.path.insert(0, ROOT)
 
 from src import db, filter as filt, intel, members  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
-from tools.uk_oral_evidence import norm, paragraphs, turns  # noqa: E402
+from tools.uk_oral_evidence import _LABEL, norm, paragraphs, turns  # noqa: E402
 
 FEED = "uk-oral-evidence"
 CDX = "https://web.archive.org/cdx/search/cdx"
@@ -65,6 +65,8 @@ _PAGE = re.compile(r"/pa/((?:cm|jt|ld)20\d{4})/((?:cm|jt|ld)select)/((?:cm|jt|ld
 _PAPER = {"cm": "HC", "jt": "HL/HC", "ld": "HL"}
 _DATE = re.compile(r"\bon\s+(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s+"
                    r"(\d{1,2})\s+([A-Z][a-z]+)\s+(20\d\d)")
+_PEER = re.compile(r"^(?:The\s+)?(?:Lord|Baroness|Lady|Earl|Countess|Viscount|Viscountess|Marquess|Duke|"
+                   r"(?:Lord\s+)?Bishop)\b(?!\s*Chair)")
 _MONTHS = {m: i + 1 for i, m in enumerate(
     ("january", "february", "march", "april", "may", "june", "july",
      "august", "september", "october", "november", "december"))}
@@ -107,7 +109,11 @@ def parts_of(caps):
 
 def parse_page(page):
     """(committee, iso date, [(name, is_chair)], paragraphs) or None when not oral evidence."""
-    if "Members present" not in page:
+    # Lords committee pages list no Members present: the questioners are the
+    # peers named in the turn labels ("Lord Norton of Louth:"); the chair's
+    # turns ("The Chairman:") can't be placed and are left out.
+    lords = "Members present" not in page
+    if lords and not ("Examination of Witness" in page and "House of Lords" in page):
         return None
     title = re.search(r"<title>(.*?)</title>", page, re.S)
     committee = ""
@@ -156,6 +162,13 @@ def parse_page(page):
                     re.match(r"^(?:Q\d+\s)", p) or len(p) > 80:
                 break
             present.append(p)
+    if lords:
+        seen = []
+        for p in paras:
+            m = _LABEL.match(p)
+            if m and _PEER.match(m.group(1).strip()) and m.group(1).strip() not in seen:
+                seen.append(m.group(1).strip())
+        present = seen
     named = []
     for p in present:
         chair = bool(re.search(r"\((?:in the )?Chair(?:man|woman)?\)", p)) or p.endswith(", in the Chair")
