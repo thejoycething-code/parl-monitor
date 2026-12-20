@@ -35,6 +35,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 FEED = "uss-amendment-text"
 AMEND_CHARS, BESIDE_CHARS, ALONE_CHARS = 800, 700, 1400
+TN_MAX_READ = 40         # printed amendments read per Tennessee bill for their headers
 BODY_CHARS = 3000        # each text's body as stored (amendtext caps at 20,000; thousands of votes)
 
 
@@ -82,6 +83,8 @@ class UsStatesReader(amendtext.Reader):
             return []
         linked, _ = ust.link_amendments(row["state"], row["motion"], row["chamber"], row["date"], docs)
         out = [d["doc_id"] for _, d in linked]
+        if row["state"] == "tn" and ust.tn_motion_keys(row["motion"]):
+            out += [d["doc_id"] for d in ust.tn_candidates(docs, row["chamber"])[:TN_MAX_READ]]
         bill = ust.choose_digest(docs, row["date"]) or ust.choose_version(docs, row["date"])
         if bill is not None:
             out.append(bill["doc_id"])
@@ -97,14 +100,37 @@ class UsStatesReader(amendtext.Reader):
                 self._texts[url] = (None, "{0}: {1}".format(type(exc).__name__, str(exc)[:120]))
         return self._texts[url]
 
+    def _tn_link(self, row, docs):
+        """Tennessee floor amendments, linked by reading the printed headers."""
+        keys = ust.tn_motion_keys(row["motion"])
+        if not keys:
+            return [], []
+        headers = []
+        for d in ust.tn_candidates(docs, row["chamber"])[:TN_MAX_READ]:
+            body, _ = self._text(d)
+            headers.append((d, ust.tn_header(body)))
+        linked, missing = [], []
+        for k in keys:
+            label = "No. {0} by {1}".format(k[0], k[1].title())
+            hit = ust.tn_match(k, headers)
+            if hit is None:
+                missing.append(label)
+            else:
+                linked.append((label, hit))
+        return linked, missing
+
     def fetch(self, row, refs):
         docs = {d["doc_id"]: d for d in self._docs.get(row["bill_id"]) or []}
         linked, missing = ust.link_amendments(row["state"], row["motion"], row["chamber"], row["date"],
                                               list(docs.values()))
+        if row["state"] == "tn":
+            linked, missing = self._tn_link(row, list(docs.values()))
         texts, gaps = [], []
         for key, d in linked:
             body, why = self._text(d)
             if body and body.strip():
+                if row["state"] == "tn":
+                    body = ust.tn_body(body)
                 purpose = ust.summary_of(body, AMEND_CHARS) if row["state"] == "la" else " ".join(body.split())
                 texts.append(amendtext.entry("Amendment {0}".format(key), "amendment", d["doc_id"], d["url"],
                                              purpose, body[:BODY_CHARS], purpose_chars=AMEND_CHARS))

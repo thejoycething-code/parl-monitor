@@ -146,6 +146,61 @@ def link_amendments(state, motion, chamber, vote_date, docs):
     return linked, missing
 
 
+# Tennessee: floor motions name an amendment by its order on the bill and its
+# sponsor ("MOTION TO ADOPT AMENDMENT # 2 BY BULSO"); the bulk file lists the
+# printed amendments only by their filing number (HA0312). The printed page's
+# own header says which it is ("Amendment No. 2 to HB0533 / Bulso"), and a
+# committee's amendment carries the committee's name above it. So: read the
+# headers, and link only one floor amendment of that number and sponsor.
+TN_MOTION = re.compile(r"\bAMENDMENT\s*#\s*(\d{1,3})\s+BY\s+([A-Z][A-Za-z'\-]+)", re.I)
+TN_NOTE = re.compile(r"^\s*amendment\s+([HS])A\d{3,5}\b", re.I)
+TN_HEADER = re.compile(r"^(?:(.+?)\n)?\s*Amendment No\.\s*(\d{1,3})\s+to\s+([HS])B0*(\d+)\s*\n\s*([^\n]+?)\s*\n",
+                       re.I)
+TN_PREFIX = {"lower": "H", "upper": "S"}
+
+
+def tn_motion_keys(motion):
+    """[(number, surname)] for the floor amendments a Tennessee motion names."""
+    return list(dict.fromkeys((int(m.group(1)), m.group(2).upper()) for m in TN_MOTION.finditer(motion or "")))
+
+
+def tn_candidates(docs, chamber=None):
+    """The bill's printed amendments of the vote's chamber (both when unknown)."""
+    want = TN_PREFIX.get(chamber)
+    out = []
+    for d in docs:
+        m = TN_NOTE.search(d.get("note") or "")
+        if m and (want is None or m.group(1).upper() == want):
+            out.append(d)
+    return out
+
+
+def tn_header(text):
+    """(number, sponsor surname, committee or None) from a printed amendment's
+    first lines, or None when it doesn't read as one."""
+    m = TN_HEADER.search((text or "").lstrip()[:400])
+    if not m:
+        return None
+    committee = (m.group(1) or "").strip() or None
+    sponsor = m.group(5).split()[0].upper() if m.group(5).split() else ""
+    return int(m.group(2)), sponsor, committee
+
+
+def tn_body(text):
+    """A printed amendment from its instructions on ("by deleting ..."), the
+    header and signature block dropped; the whole text when none is found."""
+    m = re.search(r"(?im)^\s*by\s", text or "")
+    return text[m.start():].lstrip() if m and m.start() < 600 else (text or "")
+
+
+def tn_match(key, headers):
+    """The one floor amendment (doc) matching key=(number, surname) among
+    [(doc, header)], or None when none or several do."""
+    num, surname = key
+    hits = [d for d, h in headers if h and h[0] == num and h[1] == surname and not h[2]]
+    return hits[0] if len(hits) == 1 else None
+
+
 # --- the bill's own words ------------------------------------------------------------------
 
 def _dated_on_or_before(docs, vote_date):
