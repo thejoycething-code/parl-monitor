@@ -1650,6 +1650,37 @@ pl:
   retention_days: 30
   language: pl
 
+pl-kom:
+  status: needs-agreement
+  agreement: null
+  source: "Sejm committee recordings: api.sejm.gov.pl/sejm/term10/videos (komisja, podkomisja) and HLS on sejm.c.blueonline.tv, heard on the Mini (20 December 2026)"
+  how: >-
+    The best-placed collector of all, once allowed: the API's
+    /proceedings/<n>/<date>/transcripts gives every statement's start and end
+    to the second, and the HLS playlist takes a start time
+    (playlist.m3u8?start=<epoch ms>). api.sejm.gov.pl allows every robot;
+    sejm.c.blueonline.tv has no robots.txt; www.sejm.gov.pl sits behind an
+    Imperva challenge (not needed). Speeches are collected from 11 October
+    2026 (tools/pl_chamber.py).
+  terms: >-
+    No reuse terms for the video found (4 December 2026). Article 4 of the
+    copyright act excludes official documents and materials; whether a
+    broadcast counts is unsettled. Ask the Centrum Informacyjne Sejmu (ul.
+    Wiejska 4/6/8, 00-902 Warszawa) before the first clip; if granted this
+    becomes open. docs/clip-options.md (research, 4 December 2026).
+  fetch: sejm
+  override: >-
+    Chris, 4 December 2026: "Email for permission but build regardless. This
+    is democracy." James Bot fetches a speech asked for by name ("clip Łukasz
+    Mejza on 19 November, Sejm"), exactly from the API's timings, in house
+    style (src/pl_sejm_video.py); the debate-pack tool still waits for the
+    agreement. The Centrum Informacyjne Sejmu is being asked.
+  credit: "Video: Sejm RP"
+  post_credit: "Video: Kancelaria Sejmu (sejm.gov.pl)"
+  logo: true
+  retention_days: 30
+  language: pl
+
 hr:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
   # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:

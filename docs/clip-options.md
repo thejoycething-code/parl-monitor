@@ -1424,3 +1424,18 @@ finalplayer.nvs gives each chapter's timecode in milliseconds; the MP4 is the pa
 written consent of 12 October 2026 names plenary clips: committee clips are cut on the same terms (trim-only, the
 Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirshahi, rapporteur, Commission des lois,
 17 December 2026, 46:04 into the meeting (he is speaking, his "M. le rapporteur" placard in shot).
+
+## The Sénat's committees (already covered) and the Sejm's, heard on the Mini (20 December 2026)
+
+- **Sénat**: videos.senat.fr tags committee hearings speaker by speaker as it does questions to the Government, and its
+  speaker search by day returns them, so src/senat_video.py already clips them by name (checked: Marie Mercier,
+  hearing of academics on the "loi intégrale", 16 December 2026, 1:14:55 in).
+- **Sejm** (src/pl_sejm_committees.py): the API's /videos lists each day's committee and subcommittee recordings with
+  their committee codes and an HLS by time window. No speaker marks come with them (sejm.gov.pl's player page sits
+  behind an Imperva redirect, left alone), so the meeting is heard on the Mini and the member found by the chair's
+  handover ("Proszę, pani poseł Sójka", "Głos ma pan poseł", "udzielam głosu"). Only the meetings of committees the
+  member sits on (/committees/<code> members) are heard. A request naming a committee ("Sejm health committee",
+  "Komisja Zdrowia") comes here; the plenary keeps its own route.
+- **Italian Chamber**: webtv.camera.it/commissioni lists each committee meeting's MP4 (/download/flash_7/...), but
+  its speaker index ("Interventi") is hidden and empty for committees, and nothing names the committee's members in
+  the page: to do, heard on the Mini once a request can be narrowed to one meeting.

@@ -844,6 +844,9 @@ def pl_floor(tag, conn, today=None, find_member=None, src=None, get=None):
     text = tag.get("text") or ""
     if named_country(text) != "pl":
         return None
+    from src import pl_sejm_committees as pk
+    if pk.asked(text):
+        return None                     # a committee: heard on the Mini (us_heard_floor, 20 December 2026)
     today = today or datetime.date.today()
     people_pl = [{"id": r[0], "name": r[1], "party": r[2] or "", "seat": r[3] or "", "house": "Sejm", "x": ""}
                  for r in conn.execute("SELECT mp_key, name, club, district FROM pl_members WHERE active = 1").fetchall()]
@@ -2500,14 +2503,17 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
     from src import us_floor_video as uv
     from src import us_places as up
     from src import gr_video as gr
+    from src import pl_sejm_committees as pk
     from src import zg_video as zg
     text = tag.get("text") or ""
     cc = named_country(text)
+    if cc == "pl" and pk.asked(text):
+        cc = "pl-kom"                   # the Sejm's committees, heard on the Mini (20 December 2026)
     other = cc in uc.ELSEWHERE and uc.asked(text)    # their floors are other lanes'
-    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
+    if cc not in uv.HOUSES and cc not in av.HOUSES and cc not in sx.HOUSES and cc not in zg.HOUSES and cc not in gr.HOUSES and cc not in pk.HOUSES and not other or not re.search(r"\bclip\b", text, re.I) \
             or yt.linked_quietly(text):
         return None
-    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
+    mod = av if cc in av.HOUSES else sx if cc in sx.HOUSES else zg if cc in zg.HOUSES else gr if cc in gr.HOUSES else pk if cc in pk.HOUSES else uv     # Zug; Graubünden by its minute-takers' marks; Vaud, Fribourg, Neuchâtel; or the Sicilian Assembly's own archive (src/ars_video.py), in Italian
     lang = getattr(mod, "LANG", "en")
     house = uc.ELSEWHERE[cc] if other else mod.HOUSES[cc]
     today = today or datetime.date.today()
@@ -2535,7 +2541,7 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         elif room:
             committee, code, parts = uc.sitting(cc, last, text.replace(name, " "), get or uv._get)
         else:
-            parts = mod.sitting(cc, last, get=get or mod._get)
+            parts = mod.sitting(cc, last, get=get or mod._get, **({"asked": name} if getattr(mod, "BY_MEMBER", False) else {}))
     except OSError as e:
         raise ValueError("The %s's video archive didn't answer (%s)." % (house, e))
     except uv.Told:
@@ -2557,7 +2563,8 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
         label += " (hour %d)" % hour
     heard_all, queued = [], None
     for n, (url, secs, _title) in enumerate([] if given else parts):
-        k = mod.key(cc + ("-" + code if committee else ""), last, n) + ("-h%d" % hour if hour else "")
+        k = (mod.key_of(cc, url) if hasattr(mod, "key_of") else mod.key(cc + ("-" + code if committee else ""), last, n)) + (
+            "-h%d" % hour if hour else "")
         words = uc.CAPTIONED.get(url) or (heard_words or heard.words)(k)
         if words is None:
             try:
