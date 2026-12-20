@@ -28,6 +28,7 @@ a refused host) is a gap, asked again next run.
 from __future__ import annotations
 
 import os
+from urllib.parse import urlsplit
 
 from src import amendtext, filter as filt, us_states_texts as ust
 
@@ -35,6 +36,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 FEED = "uss-amendment-text"
 AMEND_CHARS, BESIDE_CHARS, ALONE_CHARS = 800, 700, 1400
+HOST_FAILS_TO_SKIP = 3   # a host failing this many reads in a row is not asked again this run
 TN_MAX_READ = 40         # printed amendments read per Tennessee bill for their headers
 BODY_CHARS = 3000        # each text's body as stored (amendtext caps at 20,000; thousands of votes)
 
@@ -49,6 +51,7 @@ class UsStatesReader(amendtext.Reader):
         self._docs = {}
         self._texts = {}
         self._conn = conn
+        self._host_fails = {}       # host -> failed reads in a row
 
     def taxonomy(self):
         if self._tax is None:
@@ -93,11 +96,20 @@ class UsStatesReader(amendtext.Reader):
     def _text(self, doc):
         url = doc["url"]
         if url not in self._texts:
+            # A state site that times out on the Mini (20 December 2026: Ohio,
+            # New Jersey, Rhode Island, Illinois) cost minutes a document for
+            # thousands of documents: after HOST_FAILS_TO_SKIP failures in a
+            # row its documents are gaps for the rest of the run.
+            host = urlsplit(url).netloc.lower()
+            if self._host_fails.get(host, 0) >= HOST_FAILS_TO_SKIP:
+                return None, "{0} skipped this run after {1} failed reads in a row".format(host, HOST_FAILS_TO_SKIP)
             try:
                 raw = self.client.get_bytes(url, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
                 self._texts[url] = (ust.document_text(raw, url, doc.get("media_type")), None)
+                self._host_fails[host] = 0
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 self._texts[url] = (None, "{0}: {1}".format(type(exc).__name__, str(exc)[:120]))
+                self._host_fails[host] = self._host_fails.get(host, 0) + 1
         return self._texts[url]
 
     def _tn_link(self, row, docs):
