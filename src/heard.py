@@ -90,7 +90,7 @@ def minutes(seconds, ahead=0.0, source=None):
     return max(5, int(round(((ahead + (seconds or 3 * 3600)) * (SPEED[engine()] + fetch) + 300) / 60.0 / 5.0)) * 5)
 
 
-def ask(key, source, label, tag=None, seconds=None, folder=None, start=None, now=time.time):
+def ask(key, source, label, tag=None, seconds=None, folder=None, start=None, now=time.time, reason="has no captions"):
     """Queues the sitting (once; a second request joins the first) and raises Queued with the reply.
     `source`: {"url": a media URL ffmpeg reads} or {"youtube": video id}, with "lang" (a Whisper language)."""
     folder = folder or FOLDER
@@ -111,9 +111,9 @@ def ask(key, source, label, tag=None, seconds=None, folder=None, start=None, now
         json.dump(job, fh, ensure_ascii=False)
     os.replace(path + ".part", path)
     (start or start_hearer)()
-    raise Queued("Queued: %s has no captions, so I'm transcribing it on the Mini first (about %d minutes%s). "
+    raise Queued("Queued: %s %s, so I'm transcribing it on the Mini first (about %d minutes%s). "
                  "I'll cut the clip here as soon as it's heard."
-                 % (label, minutes(seconds, ahead, source), ", after %d other sitting%s" % (len(jobs), "" if len(jobs) == 1 else "s")
+                 % (label, reason, minutes(seconds, ahead, source), ", after %d other sitting%s" % (len(jobs), "" if len(jobs) == 1 else "s")
                     if [j for j in jobs if j["key"] != key] else ""))
 
 

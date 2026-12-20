@@ -93,3 +93,16 @@ class YouTubeSound(unittest.TestCase):
             self.assertNotIn("-g", calls[0])
             self.assertNotIn("-user_agent", sp.call_args[0][0])      # ffmpeg refuses it for a local file
             self.assertEqual(os.path.join(d, "source.webm"), sp.call_args[0][0][sp.call_args[0][0].index("-i") + 1])
+
+
+class SaysWhy(unittest.TestCase):          # 20 December 2026: Durango's sittings have captions, heard all the same
+    def test_the_reason_given(self):
+        import tempfile
+        d = tempfile.mkdtemp()
+        with self.assertRaises(heard.Queued) as got:
+            heard.ask("yt-x", {"youtube": "x", "lang": "es"}, "the sitting", folder=d, start=lambda: None,
+                      reason="has captions that miss the chair's handovers")
+        self.assertIn("the sitting has captions that miss the chair's handovers, so", str(got.exception))
+        with self.assertRaises(heard.Queued) as got:
+            heard.ask("yt-y", {"youtube": "y", "lang": "es"}, "the sitting", folder=d, start=lambda: None)
+        self.assertIn("the sitting has no captions, so", str(got.exception))

@@ -1441,7 +1441,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             from src import heard as hd
             extra["hear"] = lambda video, title, seconds=None: hd.words("yt-" + video) or hd.ask(
                 "yt-" + video, {"youtube": video, "lang": yt.CHANNELS[cc][2]},
-                "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds)
+                "the %s's sitting (%s)" % (yt.CHANNELS[cc][1], title), tag=tag, seconds=seconds,
+                **({"reason": "has captions that miss the chair's handovers"} if cc in yt.HEAR_INSTEAD else {}))
         find = speeches or yt.speeches
         notes = {} if "notes" in inspect.signature(find).parameters else None
         asked_day, said_day = last, stated_day(text, last)
