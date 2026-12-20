@@ -1552,6 +1552,21 @@ def bill_index(conn, state):
     return out
 
 
+def mark_superseded(conn, today):
+    """Mark (never delete) the divisions an older read stored that a later
+    read of their day did not write again: a re-read stores every division it
+    finds with today's fragment_read, so one left with an older date is no
+    longer in the record (Tasmania's misdated Wayback files of 2 December
+    2026 put 2018 divisions on 2017 days). NSW is left alone: its
+    fragment_read is the topic's, read separately. Returns how many."""
+    cur = conn.execute(
+        "UPDATE aus_divisions SET superseded=? WHERE superseded IS NULL AND state != 'nsw' "
+        "AND EXISTS (SELECT 1 FROM aus_hansard_days h WHERE h.state=aus_divisions.state "
+        "AND h.date=aus_divisions.date AND h.chamber=aus_divisions.chamber "
+        "AND h.read_on > COALESCE(aus_divisions.fragment_read, ''))", (today,))
+    return cur.rowcount
+
+
 def store_vote_division(conn, tax, state, date, chamber, n, d, url, today, bills=None):
     """Store one division parsed from an official record; returns 1 when it
     is on our ground. The key is '<state>:<date>:<house>:<n>', n the
@@ -1668,6 +1683,7 @@ def _short_days(conn, state, before, empty=False):
     return set(tuple(r) for r in conn.execute(
         "SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state "
         "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state=? AND COALESCE(h.read_on, '') < ? "
+        "AND d.superseded IS NULL "
         "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
         "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
         "AND (? OR EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key))",
@@ -2730,6 +2746,9 @@ def main(argv=None):
                args.nsw_years.split(",") if args.nsw_years else None)
     if HISTORY_SINCE and budget.exhausted():
         gaps += 1    # a history read the budget cut: exit 3 so the drain runs it again
+    n = mark_superseded(conn, today)
+    if n:
+        print("au-states: {0} division(s) marked superseded by a later read of their day".format(n))
     conn.commit()
     summary(conn)
     conn.close()

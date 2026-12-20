@@ -150,7 +150,8 @@ SCHEMA = (
         own_areas     TEXT,               -- its own words' match only
         matched_terms TEXT,
         fragment_read TEXT,               -- ISO date the fragment was read (NULL: not yet)
-        first_seen    TEXT
+        first_seen    TEXT,
+        superseded    TEXT                -- ISO date a re-read of its day left it out (kept, not counted)
     )""",
     """CREATE TABLE IF NOT EXISTS aus_votes (
         division_key TEXT NOT NULL,
@@ -209,6 +210,11 @@ TABLES = ("aus_bills", "aus_bill_events", "aus_acts", "aus_divisions", "aus_vote
 def ensure_schema(conn):
     for stmt in SCHEMA:
         conn.execute(stmt)
+    # 20 December 2026 (Chris: "Mark superseded, keep them"): a division an
+    # older read stored that a re-read of its day no longer finds is marked,
+    # never deleted, and left out of verdicts, editions and audits.
+    if "superseded" not in {r[1] for r in conn.execute("PRAGMA table_info(aus_divisions)")}:
+        conn.execute("ALTER TABLE aus_divisions ADD COLUMN superseded TEXT")
     conn.commit()
     return conn
 

@@ -876,7 +876,7 @@ class AusStatesSource(OwnSource):
             "SELECT division_key AS key, upper(state) || ' ' || COALESCE(chamber, '') AS chamber, date, "
             "TRIM(COALESCE(heading, '') || ' (' || COALESCE(stage, '') || '): ' || COALESCE(question, '')) "
             "AS question, heading AS subject, stage, areas, NULL AS tier, bill_keys AS bill_ids, result, "
-            "ayes AS yes, noes AS no, NULL AS abstain FROM aus_divisions",
+            "ayes AS yes, noes AS no, NULL AS abstain FROM aus_divisions WHERE superseded IS NULL",
             "SELECT v.member_key AS member_id, m.name, NULL AS party, v.vote AS position "
             "FROM aus_votes v LEFT JOIN aus_members m ON m.member_key = v.member_key "
             "WHERE v.division_key = ?",

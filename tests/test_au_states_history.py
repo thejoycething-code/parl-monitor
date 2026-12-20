@@ -485,3 +485,25 @@ class TasSittingsTests(unittest.TestCase):
     def test_links_alone_still_read(self):
         page = '<a href="x?IW_FIELD_ADVANCE_PHRASE=Thursday%2010%20September%202026">10</a>'
         self.assertEqual(S.parse_tas_sittings(page), {"2026-09-10": "Thursday 10 September 2026"})
+
+
+class SupersededTests(unittest.TestCase):
+    def test_a_division_a_reread_did_not_write_is_marked_not_deleted(self):
+        conn = db.init_db(db.connect(":memory:"))
+        for k, read in ((1, "2026-12-20"), (3, "2026-12-02")):
+            conn.execute("INSERT INTO aus_divisions (division_key, state, chamber, date, ayes, noes, fragment_read) "
+                         "VALUES (?, 'tas', 'House of Assembly', '2017-10-31', 3, 21, ?)",
+                         ("tas:2017-10-31:ha:{0}".format(k), read))
+        conn.execute("INSERT INTO aus_divisions (division_key, state, chamber, date, ayes, noes, fragment_read) "
+                     "VALUES ('nsw:2017-10-31:la:1', 'nsw', 'Legislative Assembly', '2017-10-31', 3, 21, NULL)")
+        conn.execute("INSERT INTO aus_votes (division_key, member_key, vote, teller) "
+                     "VALUES ('tas:2017-10-31:ha:3', 'tas:name:mr-x', 'aye', 0)")
+        for st, ch in (("tas", "House of Assembly"), ("nsw", "Legislative Assembly")):
+            conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, read_on) VALUES (?, '2017-10-31', ?, "
+                         "'2026-12-20')", (st, ch))
+        self.assertEqual(S.mark_superseded(conn, "2026-12-20"), 1)
+        got = dict(conn.execute("SELECT division_key, superseded FROM aus_divisions").fetchall())
+        self.assertEqual(got, {"tas:2017-10-31:ha:1": None, "tas:2017-10-31:ha:3": "2026-12-20",
+                               "nsw:2017-10-31:la:1": None})
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_votes").fetchone()[0], 1)
+        self.assertEqual(S.mark_superseded(conn, "2026-12-21"), 0)
