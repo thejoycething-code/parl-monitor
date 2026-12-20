@@ -7532,8 +7532,9 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 250171346,
+      "bytes": 250377927,
       "feeds": [
+        "ar-courts",
         "au-agenda",
         "au-committees",
         "au-elections",
@@ -7608,11 +7609,11 @@
         "whatson",
         "wms"
       ],
-      "files": 14843,
-      "parts": 23,
+      "files": 14867,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:34:48Z",
-      "sha256": "213fdf2490c3a3c2f52d6c6e1150743175c35ecd4f1b04d4c35e9cc26fc0d261"
+      "published_utc": "2026-12-20T06:37:34Z",
+      "sha256": "013e0d629704ba561b0d3496181a16f25a2401c5e7806b4f3d31fa48ac3d15c2"
     },
     "captions": {
       "bytes": 2236753,
