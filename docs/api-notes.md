@@ -2532,3 +2532,13 @@ refused us since 19 November, so the history plan's senato-18 period now reads t
   shipped to every visitor, so the reader is not built. It is Chris's decision.
 - **Peru, Senate Defensa Nacional.** This committee's actas list who attended and who
   "intervinieron", but not what each said. They hold no turns to store.
+
+## Tasmania and ACT sitting video (20 December 2026)
+
+- parliament.tas.gov.au (Chamber Proceedings pages) and broadcast.parliament.act.gov.au answer programs only with a
+  challenge (Cloudflare; Azure WAF JavaScript), from the UK and from an Australian Tor exit alike. Not passed.
+- Tasmania's player files sit on media.parliament.tas.gov.au, which answers plainly with byte ranges and a quick 404
+  for a missing file: `/havod/<yyyy>/<ddmmyyyy>/<dd-mm-yyyy>-HA-P<n>.mp4` (House of Assembly) and `/lcvod/.../-LC-P<n>.mp4`
+  (Legislative Council), checked back to 2018. src/au_tas_video.py finds a day's parts by HEAD, no page read.
+- The ACT's recordings are HLS on parlactprod.streaming.mediamist.io (with English captions, `subs/offset.m3u8`),
+  which answers plainly, but each sitting's stream id is only on the challenged player page; no public index found.

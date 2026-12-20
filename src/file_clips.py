@@ -2349,6 +2349,72 @@ def us_la_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask
     return req
 
 
+def tas_floor(tag, conn, today=None, src=None, exists=None, heard_words=None, ask=None, **_):
+    """A member's speech in the Parliament of Tasmania by name and day: the House's own MP4s on its media host
+    (src/au_tas_video.py; the Chamber Proceedings pages sit behind a challenge we never pass), heard on the Mini
+    on first request (src/heard.py) and read for the chair's call by name -> the request, or raises heard.Queued
+    while the sitting is being heard; None when the message isn't about Tasmania. "Council" or "Legislative
+    Council" in the message means the Council, otherwise the House of Assembly."""
+    from src import au_tas_video as tv
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    text = tag.get("text") or ""
+    if named_country(text) != "au-tas" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text):
+        return None
+    house = "lc" if re.search(r"\b(legislative )?council\b|\bmlc\b", text, re.I) else "ha"
+    label_house = tv.HOUSES[house][0]
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name or name.lower() in ("tasmania", "tasmanian", "the"):
+        raise ValueError("Whose speech? Name the member (\"clip Rosalie Woodruff in the Tasmanian House of "
+                         "Assembly on 26 November\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the sitting's date (\"clip %s in the Tasmanian %s on 26 November\")."
+                         % (name, label_house))
+    try:
+        parts = tv.sitting(house, last, exists=exists)
+    except OSError as e:
+        raise ValueError("The Parliament of Tasmania's video host didn't answer (%s)." % e)
+    if not parts:
+        raise ValueError("The %s has no video for %s (it didn't sit, or the video isn't up yet)."
+                         % (label_house, last.strftime("%-d %B")))
+    label = "the Tasmanian %s's sitting of %s" % (label_house, last.strftime("%-d %B"))
+    heard_all, queued = [], None
+    for n, mp4 in enumerate(parts):
+        k = tv.key(house, last, n)
+        words = (heard_words or heard.words)(k)
+        if words is None:
+            try:
+                (ask or heard.ask)(k, {"url": mp4, "lang": "en"},
+                                   label + (" (part %d)" % (n + 1) if len(parts) > 1 else ""), tag=tag, seconds=None)
+            except heard.Queued as e:       # every unheard part queued at once; the first message answers
+                queued = queued or e
+            continue
+        heard_all.append((mp4, words))
+    if queued:
+        raise queued
+    got = [(t[1] - t[0], t, mp4) for mp4, words in heard_all for t in yt.turns_en(words, name, marker=tv.mark_called)]
+    if not got:
+        raise ValueError("I couldn't hear %s called in %s. Send the times instead (\"from 1:02:10 to "
+                         "1:05:00\")." % (name, label))
+    _n, (lo, hi), mp4 = max(got, key=lambda g: g[0])
+    cfg = (src if src is not None else sources()).get("au-tas") or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": "the Tasmanian " + label_house, "x": ""}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    part = parts.index(mp4)
+    req = {"kind": "isilive", "country": "au-tas", "name": name, "member": member,
+           "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("au-tas", cfg), "link": mp4, "date": last.isoformat()}
+    req["found"] = "%s in the Tasmanian %s, %s, %s to %s into the %s%s" % (
+        name, label_house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+        "sitting" if len(parts) == 1 else "sitting's part %d" % (part + 1),
+        " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
+    return req
+
+
 def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, **_):
     """A member's speech on a US state chamber's floor from its own video archive (src/us_floor_video.py:
     Colorado's House and Senate on Sliq, the Texas Senate's archive) by name and day: the session's HLS, heard on
@@ -3138,7 +3204,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):

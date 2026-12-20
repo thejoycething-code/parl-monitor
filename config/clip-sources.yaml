@@ -345,12 +345,13 @@ au-vic:
 au-tas:
   # Chris, 20 December 2026: "Build Act and Tasmania collectors and clipping." Liz Clark (House of Assembly,
   # 17 December 2026): each sitting day's broadcast is on its Chamber Proceedings page (back to 2018) and can be
-  # downloaded. The site answers our programs only with a Cloudflare challenge, from the UK and from an Australian
-  # Tor exit alike (probe on the Air, 20 December 2026), which we never pass: a person downloads it. Clips rest on
-  # UK fair dealing (Chris, 5 December 2026, for the Australian states), played as broadcast.
+  # downloaded. Those pages answer programs only with a Cloudflare challenge (from an Australian Tor exit too),
+  # which we never pass; the player's files sit on a separate media host that answers plainly (20 December 2026).
+  # Clips rest on UK fair dealing (Chris, 5 December 2026, for the Australian states), played as broadcast.
   status: manual
   basis: fair-dealing
   route: attached-file
+  fetch: au-tas-video
   name: Parliament of Tasmania
   edits: playback
   logo: false
@@ -359,11 +360,13 @@ au-tas:
   post_credit: "Video: Parliament of Tasmania (its Chamber Proceedings broadcast), played as broadcast, used for reporting and comment."
   retention_days: 30
   language: en
-  source: "The Chamber Proceedings page of each sitting day, House of Assembly and Legislative Council, with its video (since 2018)"
+  source: "Each sitting day's MP4s on media.parliament.tas.gov.au (havod/ House of Assembly, lcvod/ Legislative Council), parts P1, P2, ..."
+  host: media.parliament.tas.gov.au, found by date with no page read (src/au_tas_video.py); heard on the Mini on request
+    and found by the chair's call by name ("I call the member for Clark, Ms Haddad")
   how: >-
-    Attach the file: open the day's page (https://www.parliament.tas.gov.au/house-of-assembly/chamber-proceedings,
-    then the year, month and day; the Legislative Council's under /legislative-council/), download the video from
-    its tab and send it with the member's name and the time.
+    By name and day ("clip Rosalie Woodruff in the Tasmanian House of Assembly on 26 November"; say "Legislative
+    Council" for the Council). The first request for a sitting is queued while the Mini hears it. A member the
+    chair doesn't name aloud: send the times, or attach the file.
   terms: >-
     The Clerk's office (Liz Clark, 17 December 2026): "footage must not be altered or used in any way that
     misrepresents proceedings as this would be considered a breach of the privilege of the House."
