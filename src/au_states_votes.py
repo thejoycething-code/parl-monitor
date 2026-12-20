@@ -275,7 +275,10 @@ def parse_vic(paragraphs):
             if VIC_TELLER_BIT.match(q):
                 continue
             if (VIC_RESULT.match(q) or VIC_ITEM.match(q) or VIC_DIVIDED.match(q)
-                    or (side and VIC_RESULT_ANY.search(q))):
+                    or (side and VIC_RESULT_ANY.search(q))
+                    # 'The Speaker announced that, as ... she casts her vote
+                    # with the ayes.' (2014, a tied House): no name starts so.
+                    or (side and re.match(r"The (?:Speaker|Deputy Speaker|Chair|Acting Speaker|President)\b", q))):
                 if VIC_RESULT.match(q) or VIC_RESULT_ANY.search(q):
                     d["result"] = q
                 break
