@@ -27,6 +27,8 @@ routes:
   - {host: legebiltzarra.eus, country: es}        # Parlamento Vasco: no answer from the UK, real pages from a Spanish exit (10 Dec 2026)
   # Italy
   - {host: consiglio.regione.abruzzo.it, country: it}
+  # Australia
+  - {host: www.hansard.act.gov.au, country: au}  # ACT Hansard: plain 403 from the UK and a UK exit, the real pages from an AU exit, no challenge (20 Dec 2026; the Assembly: restricted from outside Australia)
 
 # US sites that refuse the UK and Tor's US exits but answer GitHub's US runners
 # (11 December 2026): their session lists are read by one short GitHub run per

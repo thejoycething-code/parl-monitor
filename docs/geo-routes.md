@@ -53,6 +53,13 @@ refusal like any other: the fetcher records the gap and stops.
 
 ## Probe results (10 December 2026, the Air)
 
+**20 December 2026 (the Air):** www.hansard.act.gov.au is "geo" (plain IIS 403 from
+the UK and a UK exit, the 2026 Debates (PDF) index from an AU exit, no challenge; the
+Assembly told us on 17 December it restricts access from outside Australia), so it is
+routed. www.parliament.act.gov.au (Cloudflare), broadcast., questions. and epetitions.
+(Azure WAF JavaScript check, also from Sydney) stay challenges, as do Tasmania's
+www.parliament.tas.gov.au pages (Cloudflare on every route).
+
 Routed (geo): Illinois (ilga.gov), the Ohio Channel, Ohio House, Ohio Senate,
 Michigan Legislature, www.senate.gov (Akamai "Access Denied" from both UK
 routes, the real page from a US exit: a country rule, not a challenge),
