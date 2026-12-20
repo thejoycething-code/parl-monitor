@@ -706,6 +706,9 @@ _BOLD = re.compile(r"(?is)<p(?:\s[^>]*)?>\s*<b>(.*?)</b>")
 _DEPUTY = re.compile(r"^(?:Poseł|Posłanka)(?:\s+sprawozdaw(?:ca|czyni))?\s+(.+?)\s*(?:\(([^()]+)\))?$")
 
 
+_OUTSIDE = re.compile(r"\s*[–—-]\s*(?:spoza\s+składu\s+[Kk]omisji|nie\s*będ[ąa]c[ay]\s+członki?(?:em|nią)\s+[Kk]omisji)\s*$")
+
+
 def committee_sittings(run):
     """[(code, committee name, sitting number, ISO date, agenda)] of the term's open
     committee sittings from --since to --until (or today), newest first."""
@@ -750,6 +753,9 @@ def committee_speaker(head):
     """(name, club, role) of a heading; None for the chair."""
     if "przewodnicząc" in head.lower():
         return None
+    # 'Poseł Marek Suski (PiS) – spoza składu Komisji': a deputy who is not on the
+    # committee; the note is not part of the name (20 December 2026, 115 unmatched)
+    head = _OUTSIDE.sub("", head).strip()
     m = _DEPUTY.match(head)
     if m:
         return m.group(1).strip(), (m.group(2) or "").strip() or None, "member"
