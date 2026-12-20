@@ -81,7 +81,7 @@ import time
 import urllib.error
 import urllib.request
 import weakref
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit
 
 # Intermediate certificates that some servers leave out of their chain
 # (browsers fetch them from the CA; Python does not). Each one is the CA's
@@ -869,6 +869,26 @@ def _guard_hop(client_ref, req, new):
     return new
 
 
+def drop_default_port(url):
+    """'https://app.parlamento.pt:443/x' -> 'https://app.parlamento.pt/x'. A
+    redirect that names the scheme's own port is the same host: without this the
+    client paced it, and asked its robots.txt, as a second host (Portugal's file
+    host, 20 December 2026, whose ':443' robots.txt drops the connection)."""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return url
+    default = {"https": 443, "http": 80}.get(parts.scheme)
+    try:
+        port = parts.port
+    except ValueError:
+        return url
+    if default is None or port != default:
+        return url
+    host = parts.netloc.rsplit(":", 1)[0]
+    return urlunsplit((parts.scheme, host, parts.path, parts.query, parts.fragment))
+
+
 class _RedirectHandler(urllib.request.HTTPRedirectHandler):
     """urllib's redirect handler, asking the client's redirect guards first."""
 
@@ -876,7 +896,7 @@ class _RedirectHandler(urllib.request.HTTPRedirectHandler):
         self._client_ref = weakref.ref(client)
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        new = super().redirect_request(req, fp, code, msg, headers, drop_default_port(newurl))
         return _guard_hop(self._client_ref, req, new)
 
 
@@ -894,7 +914,7 @@ def _install_redirect_check(opener, client):
             plain = handler.redirect_request
 
             def guarded(req, fp, code, msg, headers, newurl, _plain=plain, _ref=ref):
-                return _guard_hop(_ref, req, _plain(req, fp, code, msg, headers, newurl))
+                return _guard_hop(_ref, req, _plain(req, fp, code, msg, headers, drop_default_port(newurl)))
 
             handler.redirect_request = guarded
             handler._pm_guarded = True

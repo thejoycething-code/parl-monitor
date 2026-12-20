@@ -181,7 +181,8 @@ def fetch_dataset(client, name, leg):
             raise
         print("  {0} {1}: the dataset page could not be read ({2}); using the file's known link".format(
             name, leg, str(exc)[:80]))
-        raw = client.get_bytes(url, FEED, "{0}-{1}".format(name, leg), timeout=300)
+        # the file host was slow on 20 December (30 MB in 300 s): a whole file or none
+        raw = client.get_bytes(url, FEED, "{0}-{1}".format(name, leg), timeout=1200)
         return json.loads(raw.decode("utf-8-sig"))
 
 
