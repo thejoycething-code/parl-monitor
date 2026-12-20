@@ -162,6 +162,19 @@ class FirstResultsFixTests(unittest.TestCase):
                          [("Mr Brown", "aye"), ("J Davis", "aye"), ("Mr Howe", "no"), ("Mr Kerle", "no"),
                           ("Mr Patel", "no"), ("Mr Yan", "no")])
 
+    def test_side_by_side_columns_closed_up_after_a_page_break(self):
+        text = ("    The Assembly divided:\n"
+                "      Ayes 3               Noes 3\n"
+                "      Ms Ah Kit             Ms Boothby\n"
+                "      Mr Bowden             Mr Burgoyne\n\n"
+                "                  MINUTES OF PROCEEDINGS: Wednesday 17 May 2023\n\n"
+                "      Mr Kirby Mrs Hersey\n"
+                "    Motion agreed to.\n")
+        d = votes.parse_nt_minutes(text)[0]
+        self.assertEqual([v[:2] for v in d["votes"]],
+                         [("Ms Ah Kit", "aye"), ("Ms Boothby", "no"), ("Mr Bowden", "aye"), ("Mr Burgoyne", "no"),
+                          ("Mr Kirby", "aye"), ("Mrs Hersey", "no")])
+
     def test_misprinted_names_fold_into_the_member(self):
         conn = db.init_db(db.connect(":memory:"))
         rows = [("d{0}".format(k), "nt:name:j-davis", "no") for k in range(12)]
