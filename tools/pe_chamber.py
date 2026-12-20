@@ -734,6 +734,7 @@ _NARRATION = re.compile(r"^(?:(?:El|La)\s+señora?\b|Seguido|Acto\s+seguido|Sien
                         r"Finalmente|Al\s+no\s+haber|Sometid[oa]|Se\s+(?:aprob|dio|levant|registr)|[IVX]+\.\s|"
                         r"Concluid[oa]|No\s+habiendo)")
 _PAGE = re.compile(r"Pág\.\s*\d+\s+de\s+\d+")
+_HEADING_DATE = re.compile(r"^\s*(\d{1,2})\s+DE\s+([A-ZÁÉÍÓÚ]+)\s+DE(?:L)?\s+(\d{4})\s*$", re.M)
 MONTHS = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5, "junio": 6, "julio": 7, "agosto": 8,
           "septiembre": 9, "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12}
 
@@ -773,6 +774,14 @@ def acta_parts(text):
         if day and year:
             try:
                 date = datetime.date(int(year), month, day).isoformat()
+            except ValueError:
+                date = None
+    if not date:
+        h = _HEADING_DATE.search(text)         # '19 DE AGOSTO DE 2026', a heading line of its own
+        month = MONTHS.get(fold(h.group(2)).lower()) if h else None
+        if month:
+            try:
+                date = datetime.date(int(h.group(3)), month, int(h.group(1))).isoformat()
             except ValueError:
                 date = None
     c = _ACTA_COMMITTEE.search(text)
@@ -922,7 +931,7 @@ def committees(run):
 # Takayama Jiménez, informó que ...'), read like the Senate's.
 VIEWER_API = "https://api.congreso.gob.pe/service-portal-publico/sesiones"
 VIEWER_LOGIN = "Basic " + base64.b64encode(b"userNamePortal:passwordPortal").decode("ascii")
-CAMARA_READER = "pe-dk1"
+CAMARA_READER = "pe-dk2"       # dk2: the date as a heading line; minutes dk1 found undated are read again
 CAMARA_TYPE = "D"
 _INTERNAL = ("https://api.congreso.net", "https://svr-appserver2.congreso.net")
 
@@ -972,8 +981,8 @@ def camara_committees(run):
             for sitting in sittings:
                 sid = sitting.get("idSesion")
                 state_id = "diputados/sesion/{0}".format(sid)
-                if cs.read_state(run.conn, CC, state_id)[1] == "read":
-                    continue
+                if cs.read_state(run.conn, CC, state_id) == (CAMARA_READER, "read"):
+                    continue                    # a newer reader visits each sitting once more
                 if run.out_of_time("Cámara committee minutes", done):
                     return
                 try:
@@ -1000,7 +1009,9 @@ def camara_acta(run, committee, f, members, none):
     if not m:
         return 0
     doc_id = "diputados/comision/" + m.group(1)
-    if cs.read_state(run.conn, CC, doc_id)[1] == "read":
+    version, status = cs.read_state(run.conn, CC, doc_id)
+    if status == "read" and not (version == "pe-dk1" and not run.conn.execute(
+            "SELECT date FROM pe_record_reads WHERE doc_id=?", (doc_id,)).fetchone()[0]):
         return 0
     try:
         text = pdf_text(run.client.get_bytes(url, FEED, "acta-" + m.group(1), timeout=TIMEOUT, archive=False))

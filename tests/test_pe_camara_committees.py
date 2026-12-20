@@ -40,6 +40,11 @@ class PartsTests(unittest.TestCase):
         _, _, said = pe.acta_parts(ACTA)
         self.assertEqual([n for n, _p, _t in said], ["Liliana Milagros Takayama Jiménez", "Aldo Antonio Bravo Quispe"])
 
+    def test_a_heading_date(self):
+        text = ("COMISIÓN DE CONSTITUCIÓN, REGLAMENTO\nY RELACIONES EXTERIORES\n\nACTA\n"
+                "PERIODO ANUAL DE SESIONES 2026-2027\n19 DE AGOSTO DE 2026\nSUMARIO\n")
+        self.assertEqual(pe.acta_parts(text)[0], "2026-08-19")
+
     def test_the_name_with_or_without_its_given_names(self):
         rows = [("diputados/takayama-jimenez-liliana-milagros", "Takayama Jimenez", "Liliana Milagros", "fuerza-popular")]
         for name in ("Liliana Milagros Takayama Jiménez", "Takayama Jiménez"):
