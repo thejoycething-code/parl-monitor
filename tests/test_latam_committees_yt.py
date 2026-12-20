@@ -52,3 +52,9 @@ class Module(unittest.TestCase):
     def test_the_command_builder_is_still_a_function(self):
         # 20 December 2026: the committee loop's `_base` overwrote it, and every YouTube route failed on the Mini
         self.assertTrue(callable(yt._base))
+
+    def test_the_committee_named_comes_first(self):
+        turns = [{"title": "COMISIÓN DE PRESUPUESTO 10-12-26", "at": 0}, {"title": "COMISIÓN DE RELACIONES EXTERIORES 10-12-26", "at": 1}]
+        self.assertEqual(1, yt.committee_first(turns, "clip José Mayans at the Argentine Senate foreign affairs committee")[0]["at"])
+        self.assertEqual(0, yt.committee_first(turns, "clip José Mayans at the Argentine Senate budget committee")[0]["at"])
+        self.assertEqual(0, yt.committee_first(turns, "clip José Mayans at an Argentine Senate committee")[0]["at"])
