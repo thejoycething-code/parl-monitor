@@ -365,6 +365,23 @@ case "$GH_STATES_MODE" in
       | tee "$LOG/us-states-github.log" ;;
 esac
 
+# What a held state roll call was on (20 December 2026, tools/amendment_text.py
+# --cc uss, src/amendtext_uss.py): for each roll call on our ground the vote
+# judge has not given a side, the amendment its motion names (where the state
+# prints it as its own document) and the bill's digest or text current that
+# day, from the links the bulk files gave (uss_documents). Read once and
+# cached; the judge is offered the vote again when its text arrives. Mini
+# only (California's and Hawaii's sites refuse GitHub's runners and ours in
+# the cloud); at most 10 minutes, the rest next week. Never the run's.
+if [ -z "${GITHUB_ACTIONS:-}" ]; then
+  r=0
+  python3 tools/amendment_text.py --cc uss --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    | tee "$LOG/us-states-texts.log" || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
+    echo "  [gap] the state texts step failed (exit $r); last week's reads stand"
+  fi
+fi
+
 # Forward regional agendas (tools/regional_agenda.py us, 16 October 2026):
 # the state legislatures' upcoming floor sessions and committee hearings into
 # regional_agenda, for the countdown, after the state readers. Never the

@@ -228,6 +228,25 @@ SCHEMA = (
         last_at      TEXT,
         PRIMARY KEY (source, period)
     )""",
+    # The bill's printed versions and documents as Open States' bulk files
+    # list them (20 December 2026, Chris: "work on scoring them"): each
+    # version of the text, each amendment a state prints as its own document
+    # (Iowa H-1027, Colorado L.001, Wyoming SF0099H3001, Illinois House
+    # Amendment 001, Louisiana #2260), each digest, analysis or summary. Links
+    # only: src/amendtext_uss.py reads the texts a held vote needs and caches
+    # them in amendment_text. Rewritten whole when the bill is read from a
+    # bulk file; an API read leaves them as they are.
+    """CREATE TABLE IF NOT EXISTS uss_documents (
+        bill_id      TEXT NOT NULL,
+        doc_id       TEXT NOT NULL,      -- Open States' own id of the version or document
+        kind         TEXT NOT NULL,      -- 'version' / 'document'
+        ord          INTEGER,            -- the bulk file's order within the bill
+        note         TEXT,               -- 'Amendment H-1027', 'Digest of HB484 Engrossed', 'Introduced'
+        date         TEXT,               -- ISO date, where given (many states give none)
+        url          TEXT,               -- one link: HTML first, then PDF, then any
+        media_type   TEXT,
+        PRIMARY KEY (bill_id, doc_id)
+    ) WITHOUT ROWID""",
     "CREATE INDEX IF NOT EXISTS uss_bill_sources_key ON uss_bill_sources (bill_key)",
     "CREATE INDEX IF NOT EXISTS uss_bills_key ON uss_bills (bill_key)",
     "CREATE INDEX IF NOT EXISTS uss_bills_state ON uss_bills (state, session)",
@@ -238,7 +257,7 @@ SCHEMA = (
 
 TABLES = ("uss_sessions", "uss_bills", "uss_actions", "uss_sponsors", "uss_votes",
           "uss_vote_people", "uss_people", "uss_people_past", "uss_vote_links", "uss_api_ledger", "uss_bill_sources",
-          "uss_source_ledger")
+          "uss_source_ledger", "uss_documents")
 
 # Sources other than Open States (13 October 2026), as the edition names them.
 SOURCE_NAMES = {

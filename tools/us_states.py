@@ -475,7 +475,46 @@ def bills_from_bulk(raw, keep, since=None):
                                 "option": r["option"]})
     for v in votes.values():
         kept[v["bill_id"]]["votes"].append(v)
+    for bid, docs in documents_from_zip(z, kept).items():
+        kept[bid]["documents"] = docs
     return len(bills), list(kept.values())
+
+
+def documents_from_zip(z, ids):
+    """{bill id: [document]} for the bills in `ids`: every version and
+    document the bulk file lists, with one link each (HTML first, then PDF;
+    src/us_states_texts.MEDIA_RANK). 20 December 2026: what a held vote was
+    on (uss_documents, src/amendtext_uss.py)."""
+    from src import us_states_texts as ust
+    out = {}
+    for kind, table, links, id_col in (("version", "bill_versions", "bill_version_links", "version_id"),
+                                       ("document", "bill_documents", "bill_document_links", "document_id")):
+        best = {}
+        for r in _rows(z, links):
+            if not r.get("url"):
+                continue
+            rank = ust.MEDIA_RANK.get((r.get("media_type") or "").lower(), 2)
+            if r[id_col] not in best or rank < best[r[id_col]][0]:
+                best[r[id_col]] = (rank, r["url"], r.get("media_type") or None)
+        for r in _rows(z, table):
+            if r["bill_id"] not in ids:
+                continue
+            got = out.setdefault(r["bill_id"], [])
+            link = best.get(r["id"])
+            got.append({"doc_id": r["id"], "kind": kind, "ord": len(got), "note": r.get("note") or None,
+                        "date": iso(r.get("date")) if r.get("date") else None,
+                        "url": link[1] if link else None, "media_type": link[2] if link else None})
+    return out
+
+
+def store_documents(conn, bill_id, docs):
+    """Rewrite one bill's versions and documents (a bulk read lists them all)."""
+    conn.execute("DELETE FROM uss_documents WHERE bill_id=?", (bill_id,))
+    conn.executemany(
+        "INSERT OR REPLACE INTO uss_documents (bill_id, doc_id, kind, ord, note, date, url, media_type) "
+        "VALUES (?,?,?,?,?,?,?,?)",
+        [(bill_id, d["doc_id"], d["kind"], d["ord"], d["note"], d["date"], d["url"], d["media_type"])
+         for d in docs])
 
 
 # --- classify and store ---------------------------------------------------------
@@ -554,6 +593,8 @@ def store_bill(conn, b, res, today):
                       s["classification"]))
     for v in b["votes"]:
         store_vote(conn, b, v, today)
+    if "documents" in b:        # a bulk read; an API read does not list them
+        store_documents(conn, b["id"], b["documents"])
     if (b["id"] or "").startswith("ocd-bill/"):
         supersede_foreign(conn, b)
     return key

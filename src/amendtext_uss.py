@@ -1,0 +1,154 @@
+"""The fifty state legislatures: what a held roll call was on (20 December 2026).
+
+src/amendtext.py is the design; src/us_states_texts.py chooses the texts and
+pulls the plain-English part out of each. The links come from Open States'
+bulk files (uss_documents, kept by tools/us_states.py and filled back by
+tools/us_states_texts.py --docs); the texts from the states' own sites.
+
+WHICH VOTES. Roll calls on our ground (the bill's judge score 2 or 3) whose
+names are trusted (positions_ok 1, 2 or 3) and which the vote judge has not
+given a side: never judged, or judged UNCLEAR. A vote the judge has read
+keeps its reading; when its text arrives later the judge is offered it
+again on its own (src/vote_verdicts.inputs_hash).
+
+WHAT IS STORED per vote (amendment_text, cc 'uss', keyed by the vote id):
+the amendment the motion names, when the state prints it as a document of
+its own and the motion's identifier finds exactly one (its first 800
+characters as the purpose); and the bill's digest, analysis or summary, or
+failing one its printed text current on the vote's date (its plain-English
+part as the purpose, 700 characters beside an amendment, 1,400 alone). The
+judge reads 1,500 characters of it (src/vote_verdicts.TEXT_CHARS).
+
+NO AREAS ARE APPLIED: a state roll call takes its areas from its bill's
+judge score (src/vote_verdicts.UsStatesSource), so `apply` does nothing and
+the match is kept for review only. A text that cannot be read (a Word file,
+a refused host) is a gap, asked again next run.
+"""
+
+from __future__ import annotations
+
+import os
+
+from src import amendtext, filter as filt, us_states_texts as ust
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
+FEED = "uss-amendment-text"
+AMEND_CHARS, BESIDE_CHARS, ALONE_CHARS = 800, 700, 1400
+BODY_CHARS = 3000        # each text's body as stored (amendtext caps at 20,000; thousands of votes)
+
+
+class UsStatesReader(amendtext.Reader):
+    cc, table, key_col = "uss", "uss_votes", "vote_id"
+    version = "1"         # bump when the link or summary rule changes: cached reads are redone
+
+    def __init__(self, client, conn=None):
+        self.client = client
+        self._tax = None
+        self._docs = {}
+        self._texts = {}
+        self._conn = conn
+
+    def taxonomy(self):
+        if self._tax is None:
+            # The states' own taxonomy view (tools/us_states.py load_taxonomy).
+            self._tax = (filt.load_taxonomy(TAXONOMY, country="us-states"),
+                         filt.Watchlist(entities=[], bill_titles=[], act_shorts=[]), None)
+        return self._tax
+
+    def candidates(self, conn):
+        self._conn = conn
+        self._docs = {}
+        for r in conn.execute(
+                "SELECT d.bill_id, d.doc_id, d.kind, d.ord, d.note, d.date, d.url, d.media_type "
+                "FROM uss_documents d WHERE d.bill_id IN (SELECT bill_id FROM uss_bills WHERE triage_score >= 2)"):
+            self._docs.setdefault(r[0], []).append(
+                {"doc_id": r[1], "kind": r[2], "ord": r[3], "note": r[4], "date": r[5], "url": r[6],
+                 "media_type": r[7]})
+        rows = conn.execute(
+            "SELECT v.vote_id, v.bill_id, v.state, v.date, v.motion, v.chamber, b.identifier, b.title "
+            "FROM uss_votes v JOIN uss_bills b ON b.bill_id = v.bill_id "
+            "LEFT JOIN vote_verdicts vv ON vv.cc = 'uss' AND vv.division_key = v.vote_id "
+            "WHERE b.triage_score >= 2 AND v.positions_ok IN (1, 2, 3) "
+            "AND (vv.division_key IS NULL OR vv.with_us_side IS NULL) "
+            "ORDER BY v.date DESC, v.vote_id").fetchall()
+        return [{"key": r[0], "bill_id": r[1], "state": r[2], "date": r[3], "motion": r[4], "chamber": r[5],
+                 "identifier": r[6], "title": "{0} {1} ({2})".format(r[6] or "", r[7] or "", r[4] or ""),
+                 "areas": "[]"} for r in rows]
+
+    def refs(self, row):
+        docs = self._docs.get(row["bill_id"]) or []
+        if not docs:
+            return []
+        linked, _ = ust.link_amendments(row["state"], row["motion"], row["chamber"], row["date"], docs)
+        out = [d["doc_id"] for _, d in linked]
+        bill = ust.choose_digest(docs, row["date"]) or ust.choose_version(docs, row["date"])
+        if bill is not None:
+            out.append(bill["doc_id"])
+        return out
+
+    def _text(self, doc):
+        url = doc["url"]
+        if url not in self._texts:
+            try:
+                raw = self.client.get_bytes(url, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
+                self._texts[url] = (ust.document_text(raw, url, doc.get("media_type")), None)
+            except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
+                self._texts[url] = (None, "{0}: {1}".format(type(exc).__name__, str(exc)[:120]))
+        return self._texts[url]
+
+    def fetch(self, row, refs):
+        docs = {d["doc_id"]: d for d in self._docs.get(row["bill_id"]) or []}
+        linked, missing = ust.link_amendments(row["state"], row["motion"], row["chamber"], row["date"],
+                                              list(docs.values()))
+        texts, gaps = [], []
+        for key, d in linked:
+            body, why = self._text(d)
+            if body and body.strip():
+                purpose = ust.summary_of(body, AMEND_CHARS) if row["state"] == "la" else " ".join(body.split())
+                texts.append(amendtext.entry("Amendment {0}".format(key), "amendment", d["doc_id"], d["url"],
+                                             purpose, body[:BODY_CHARS], purpose_chars=AMEND_CHARS))
+            else:
+                gaps.append("amendment {0}: {1}".format(key, why or "empty"))
+        bill = ust.choose_digest(list(docs.values()), row["date"])
+        kind = "digest"
+        if bill is None:
+            bill, kind = ust.choose_version(list(docs.values()), row["date"]), "bill text"
+        if bill is not None:
+            body, why = self._text(bill)
+            if (not body or not body.strip()) and kind == "digest":
+                bill, kind = ust.choose_version(list(docs.values()), row["date"]), "bill text"
+                body, why = self._text(bill) if bill is not None else (None, "no version")
+            if body and body.strip():
+                chars = BESIDE_CHARS if texts else ALONE_CHARS
+                purpose, found = ust.find_summary(body, chars)
+                if not found and kind == "bill text":
+                    # The version on the day prints no summary: the first
+                    # printing usually does (Colorado's Bill Summary, Iowa's
+                    # Explanation before a reprint drops it).
+                    for other in ust.other_versions(list(docs.values()), bill):
+                        obody, _ = self._text(other)
+                        got, ok = ust.find_summary(obody or "", chars)
+                        if ok:
+                            bill, body, purpose = other, obody, got
+                            break
+                label = "{0} {1} ({2})".format(row.get("identifier") or "the bill",
+                                              "digest" if kind == "digest" else "text",
+                                              " ".join((bill.get("note") or kind).split())[:60])
+                texts.append(amendtext.entry(label, kind, bill["doc_id"], bill["url"],
+                                             purpose, body[:BODY_CHARS], purpose_chars=chars))
+            else:
+                gaps.append("the bill's {0}: {1}".format(kind, why or "empty"))
+        if not texts:
+            return amendtext.unreadable(refs, "; ".join(gaps) or "nothing linked")
+        lk = amendtext.Lookup("ok", refs=list(refs), texts=texts)
+        if gaps or missing:
+            lk.reason = "; ".join(gaps + ["amendment {0} not printed as one document".format(k) for k in missing])
+        return lk
+
+    def apply(self, conn, row, result):
+        return False            # a state vote's areas are its bill's (see the docstring)
+
+
+def make_reader(client):
+    return UsStatesReader(client)
