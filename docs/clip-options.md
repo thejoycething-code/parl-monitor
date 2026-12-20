@@ -1460,3 +1460,10 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   heard on the Mini and the deputy found by "ha la parola" / "ne ha facoltà". The sign-language copies ("Versione
   lis") are left out. The Senato's committees are not reached: webtv.senato.it answers a bot check, and Radio
   Radicale's pages came back as script shells.
+- **Portugal's committees** (src/pt_artv_committees.py, 20 December 2026): av.parlamento.pt holds the plenary only, but
+  ARTV's site reads every committee recording from artvapi.livextend.cloud (POST /videos, category 3, by day), each
+  with its committee and a Wowza HLS. The request names the committee (James Bot lists the day's otherwise); that day's
+  recordings of it are heard on the Mini and the deputy found by "Tem a palavra o Sr. Deputado ...".
+- **Chile's Chamber** (20 December 2026): camara.cl answers a Cloudflare captcha from the laptop and the Mini, and
+  cdtv.cl does not answer: no committee route. **YouTube** asked the Mini to sign in ("confirm you're not a bot") that
+  evening, so the Colombian Chamber's committee route waits for YouTube to answer again.
