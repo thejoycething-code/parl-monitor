@@ -138,4 +138,16 @@ class StepTests(unittest.TestCase):
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d2", 16, 0, 900, "2026-12-19")
         self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d3", 16, 0, 900, "2026-12-20")
+        self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+        co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d4", 16, 0, 900, "2026-12-20")
         self.assertFalse(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+
+    def test_headings_with_the_chamber_or_a_name_between(self):
+        a = co_chamber.committee_actas("CÁMARA DE REPRESENTANTES\nACTA NÚMERO 04 DE 2025 CÁMARA\n(abril 1°)\nEn la ciudad")
+        self.assertEqual([(n, d) for _o, _c, n, d in a], [(4, "2025-04-01")])
+        a = co_chamber.committee_actas("COMISIÓN SÉPTIMA CONSTITUCIONAL\nPERMANENTE\nForero Molina Andrés Eduardo\n"
+                                       "ACTA NÚMERO 12 DE 2025\nLondoño Barrera Juan Camilo\n(octubre 1°)\nLopera")
+        self.assertEqual([(n, d) for _o, _c, n, d in a], [(12, "2025-10-01")])
+        a = co_chamber.committee_actas("En la ciudad de Bogotá, D. C., Siendo las 11:00\nhoras del día martes primero (01) "
+                                       "de abril de dos mil\nveinticinco (2025), se reunieron")
+        self.assertEqual([d for _o, _c, _n, d in a], ["2025-04-01"])

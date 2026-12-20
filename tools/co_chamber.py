@@ -465,8 +465,11 @@ PROBED = "p1"
 MAX_COMMITTEE_ISSUES = 6         # committee actas a weekly run reads, at most
 _COMMITTEE_ACTA = re.compile(
     r"(?:COMISI[OÓ]N\s+(?!COMISI)(?P<committee>[A-ZÁÉÍÓÚÑÜ][A-ZÁÉÍÓÚÑÜ ,\n]{2,220}?)\s+)?"
-    r"(?:ACTA|AUDIENCIA\s+P[UÚ]BLICA)\s+N[UÚ]MERO\s+(?P<num>\d+)\s+DE\s+(?P<year>\d{4})\s*"
-    r"\(\s*(?P<month>[A-Za-záéíóú]+)\s+(?P<day>\d{1,2})\s*\)")
+    r"(?:ACTA(?:\s+CONJUNTA)?|AUDIENCIA\s+P[UÚ]BLICA)\s+N[UÚ]MERO\s+(?P<num>\d+)\s+DE\s+(?P<year>\d{4})"
+    # 'ACTA NÚMERO 04 DE 2025 CÁMARA (abril 1°)'; a member's name from the list beside
+    # it may fall between the number and the date (20 December 2026)
+    r"(?:\s+(?:C[AÁ]MARA|SENADO))?\s*(?:[^\n()]{1,60}\n\s*)?"
+    r"\(\s*(?P<month>[A-Za-záéíóú]+)\s+(?P<day>\d{1,2})\s*[°º]?\s*\)")
 _MEMBER_HEAD = re.compile(
     r"^(?:(?P<lead>La\s+Presidencia\s+(?:le\s+)?concede\s+el\s+uso\s+de\s+la\s+palabra\s+(?:al|a\s+la|a)\s+)|"
     r"(?P<chair>(?:Presidente|Presidenta|Vicepresident[ea])\s*[;,]\s*)|"
@@ -493,7 +496,8 @@ _NAMED = re.compile(r"Comisi[oó]n\s+((?:Primera|Segunda|Tercera|Cuarta|Quinta|S
 # ... or only in its opening line: 'siendo las 11:12 de la mañana del día martes
 # primero de septiembre de 2026' (Gaceta 2026/1593, comisiones conjuntas).
 _SIENDO = re.compile(r"siendo\s+las\s+[^.]{1,80}?\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
-                     r"(\d{1,2}|[a-zA-Záéíóú]+)\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?(\d{4})", re.I)
+                     r"(\d{1,2}|[a-zA-Záéíóú]+)\s*[°º]?\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?"
+                     r"(?:[a-zA-Záéíóú\s]{3,40}\(\s*)?(\d{4})", re.I)   # 'de dos mil veinticinco (2025)'
 _DAY_WORDS = {w: i for i, w in enumerate(
     "primero dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete "
     "dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete "
@@ -566,13 +570,13 @@ def committee_contributions(text, keep_all=False):
     return out
 
 
-UNDATED_AGAIN = "/d3"          # an acta found with no date is read once more by each newer date reader
+UNDATED_AGAIN = "/d4"          # an acta found with no date is read once more by each newer date reader
                                # (/d2 the notice's date, 19 December; /d3 the opening line, 20 December)
 
 
 def committee_due(conn, doc_id):
     version, status = cs.read_state(conn, CC, doc_id)
-    if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2"):
+    if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2", COMMITTEE_READER + "/d3"):
         row = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
         return not (row and row[0])
     return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
