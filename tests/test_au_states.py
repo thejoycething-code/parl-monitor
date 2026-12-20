@@ -608,6 +608,12 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual(sum(v == "aye" for _n, v, _t in d["votes"]), 2)
         self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 1)
 
+    def test_south_australia_hon_dr_is_one_name(self):
+        text = ("House divided (No. 4):\nAyes, 1 Noes, 2\nMr Basham Hon. Dr S E Close\nHon. N F Cook\n"
+                "So it passed in the negative.")
+        d = V.parse_sa(text)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Hon. Dr S E Close", "Hon. N F Cook"])
+
     def test_south_australia_two_columns(self):
         divs = V.parse_sa(pdf_text(fixture_bytes("sa_votes_011.pdf")))
         self.assertEqual([(d["ayes"], d["noes"]) for d in divs], [(33, 8), (28, 11), (9, 36)])
