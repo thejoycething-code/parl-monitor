@@ -1941,7 +1941,7 @@ def parse_tas_sittings(text):
     out = {}
     for cap, table in re.findall(r"<caption>\s*([A-Z][a-z]+ \d{4})\s*</caption>(.*?)</table>",
                                  text or "", re.S):
-        for day in re.findall(r'<td [Cc]lass="(?:HA|LC|Both)"[^>]*>\s*<a [^>]*>\s*(\d{1,2})\s*</a>', table):
+        for day in re.findall(r'<td [Cc]lass="(?:HA|LC|Both)"[^>]*>\s*<a [^>]*>\s*(\d{1,2})\s*(?:</a>|</td>)', table):
             try:
                 when = datetime.datetime.strptime("{0} {1}".format(day, cap), "%d %B %Y").date()
             except ValueError:

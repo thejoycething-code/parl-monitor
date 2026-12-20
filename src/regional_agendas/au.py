@@ -251,7 +251,7 @@ def parse_tas_sittings(page):
     for cap, table in re.findall(r"<caption>\s*([A-Z][a-z]+ \d{4})\s*</caption>(.*?)</table>",
                                  page or "", re.S):
         mon, year = cap.split()
-        for cls, day in re.findall(r'<td [Cc]lass="(HA|LC|Both)"[^>]*>\s*<a [^>]*>\s*(\d{1,2})\s*</a>',
+        for cls, day in re.findall(r'<td [Cc]lass="(HA|LC|Both)"[^>]*>\s*<a [^>]*>\s*(\d{1,2})\s*(?:</a>|</td>)',
                                    table):
             d = ra.iso(day, mon, year)
             if d:
