@@ -140,7 +140,8 @@ class SettledWithoutRollCall(unittest.TestCase):
                     drain.Budget(600), log=lambda *a: None)
         s.read_session(run, 65, 2723536, "2010-12-14")
         self.assertEqual(run.skipped, 1)
-        self.assertEqual(run.asked, 4)
+        # 4 second-reading dictámenes + 3 voted on first reading (20 December 2026)
+        self.assertEqual(run.asked, 7)
         self.assertFalse(any("ClaveAsunto=2725726" in u for u in urls))
 
 
@@ -471,3 +472,48 @@ class TestMexicoAskersByLegislature(unittest.TestCase):
                    ("sen/66/ana-ruiz-soto", "Ana Ruiz Soto", "Senado")]
         got, _stats = mq.by_member(conn, "mx", members)
         self.assertEqual(sorted(got), ["66/1", "sen/65/ricardo-monreal-avila", "sen/66/ana-ruiz-soto"])
+
+
+class TestVotedOnFirstReading(unittest.TestCase):
+    def item(self, heading, tramite, asunto=2725319):
+        return {"asunto": asunto, "heading": heading, "title": "Que reforma la Ley X.",
+                "tramite": tramite, "intervenciones": None}
+
+    def test_rule(self):
+        first = "Dictamen de primera lectura / Declaratoria de publicidad"
+        self.assertTrue(s.may_have_roll_call(self.item(first, "Túrnese al Ejecutivo Federal: para sus efectos")))
+        self.assertTrue(s.may_have_roll_call(self.item(first, "Túrnese a la Cámara de Diputados para sus efectos")))
+        self.assertFalse(s.may_have_roll_call(self.item(first, "Queda de primera lectura / Se emite declaratoria")))
+        self.assertTrue(s.may_have_roll_call(self.item("Ratificación de nombramientos", "Toma de protesta: de X")))
+        self.assertFalse(s.may_have_roll_call(self.item("Ratificación de nombramientos", "No se abordó")))
+        self.assertFalse(s.may_have_roll_call(self.item("Minuta", "Se turnó a Comisiones Unidas: X")))
+        self.assertTrue(s.may_have_roll_call(self.item("Dictamen a discusión", "Comuníquese")))
+        self.assertFalse(s.may_have_roll_call(self.item("Iniciativa", "Túrnese al Ejecutivo Federal")))
+        # the measured skip rule stays on second-reading dictámenes
+        self.assertFalse(s.settled_without_roll_call(66, self.item("Ratificación de nombramientos", "Comuníquese")))
+        self.assertTrue(s.settled_without_roll_call(66, self.item("Dictamen a discusión", "Comuníquese")))
+
+    def test_owed_from_archived_page_then_asked(self):
+        conn = sqlite3.connect(":memory:")
+        mx_store.ensure_schema(conn)
+        from src import chamber_store as cs
+        cs.ensure_schema(conn, ("mx",))
+        pg = ("<b>ASUNTOS</b><A name='2725319'></A>Dictamen de primera lectura / Declaratoria de "
+              "publicidad</td><td class='simpletextmayor2'  style='text-align:justify'><br>Que reforma "
+              "la Ley de la Propiedad Industrial.</td>&Uacute;ltimo Tr&aacute;mite:<br></font>"
+              "<font class='x'>Túrnese a la Cámara de Diputados para sus efectos</font>"
+              "<A name='2725320'></A>Dictamen a discusión</td>&Uacute;ltimo Tr&aacute;mite:<br></font>"
+              "<font class='x'>Túrnese a la Cámara de Diputados</font><A name='9'></A>x</td>")
+        self.assertEqual(s.queue_owed(conn, 61, 2723536, "2010-12-14", pg, "2026-12-20"), 1)
+        self.assertEqual(s.queue_owed(conn, 61, 2723536, "2010-12-14", pg, "2026-12-20"), 0)
+        with mock.patch.object(s.db, "record_gap"):
+            run = s.Run(conn, Walk().client(), "2026-12-20", drain.Budget(600), log=lambda *a: None)
+            s.ask_owed(run, [66, 61])
+        self.assertEqual(run.votes, 1)
+        self.assertEqual(conn.execute("SELECT kind, date, session FROM mx_sen_divisions").fetchone(),
+                         ("Dictamen de primera lectura / Declaratoria de publicidad", "2010-12-14", 2723536))
+        self.assertEqual(conn.execute("SELECT status, matched FROM mx_record_reads WHERE doc_id = "
+                                      "'sen-ask/61/2725319'").fetchone(), ("asked", 1))
+        # a stored vote is never noted again
+        conn.execute("DELETE FROM mx_record_reads")
+        self.assertEqual(s.queue_owed(conn, 61, 2723536, "2010-12-14", pg, "2026-12-20"), 0)
