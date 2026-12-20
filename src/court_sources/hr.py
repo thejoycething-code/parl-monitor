@@ -85,6 +85,12 @@ def parse_issue(page_html):
         month = MONTHS.get(t.group(4).lower())
         date = "{0}-{1:02d}-{2:02d}".format(int(t.group(5)), month, int(t.group(3))) if month else pub
         case = t.group(2).strip().rstrip(".")
+        # A decision dated before its own case was filed, or after the
+        # gazette printed it, is a misprint (U-III-350/2007 "od 9. ožujka
+        # 2001", NN 36/2011): the gazette's date stands in.
+        filed = re.search(r"/(\d{4})\b", case)
+        if date > pub or (filed and date[:4] < filed.group(1)):
+            date = pub
         rows.append({
             "ruling_key": "hr:NN{0}/{1}-{2}".format(num, year, act),
             "kind": "ruling",
