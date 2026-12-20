@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 296464847,
+      "bytes": 296383964,
       "feeds": [
         "ar-courts",
         "au-agenda",
@@ -7610,10 +7610,10 @@
         "wms"
       ],
       "files": 15101,
-      "parts": 26,
+      "parts": 27,
       "published_by": "local",
-      "published_utc": "2026-12-20T06:47:13Z",
-      "sha256": "af9d5cf145f7752122790536134a79ac633228764315d94300a513c62fcaf8e4"
+      "published_utc": "2026-12-20T06:53:39Z",
+      "sha256": "1c12feed348420509c4ea430d8b7b4861c8d70f25c1f5afa07661777e4fe249f"
     },
     "captions": {
       "bytes": 2236753,
