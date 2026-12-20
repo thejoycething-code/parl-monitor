@@ -447,9 +447,10 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     for row in rows:
         key = str(row["key"])
         a, checked, version = cached(conn, reader.cc, key)
+        due = a is not None and _due_for_recheck(checked, today) and reader.recheck(row)
         stale = a is not None and (str(version) != str(reader.version) or (
-            a.status in ("unanswered", "partial") and _due_for_recheck(checked, today)) or (
-            a.status == "answered" and not a.answer_text and _due_for_recheck(checked, today)))
+            a.status in ("unanswered", "partial") and due) or (
+            a.status == "answered" and not a.answer_text and due))
         if a is None or stale:
             over = budget_seconds is not None and clock() - start > budget_seconds
             if offline or over or (limit is not None and fetched >= limit):
@@ -513,6 +514,12 @@ class Reader:
 
     def candidates(self, conn):
         raise NotImplementedError
+
+    def recheck(self, row):
+        """Whether an unanswered question may still change. False for a closed
+        term whose source is frozen, so a run never re-downloads it to learn
+        nothing (20 December 2026)."""
+        return True
 
     def fetch(self, row):
         raise NotImplementedError

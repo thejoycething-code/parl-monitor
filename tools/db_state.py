@@ -222,6 +222,28 @@ def have_gh():
     return shutil.which("gh") is not None
 
 
+_GH_TOKEN = []
+
+
+def gh_token():
+    """The gh CLI's own token, for a download where no token was configured
+    (20 December 2026). The repository is private, so its assets' public
+    download URLs answer 404 without one; the Mini, signed in to gh but with
+    no GH_TOKEN, tried that for every shard and fell back to one stream. The
+    token goes only to api.github.com (asset_location). Asked once a run."""
+    if not _GH_TOKEN:
+        tok = None
+        if have_gh():
+            try:
+                out = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True,
+                                     timeout=20)
+                tok = out.stdout.strip() if out.returncode == 0 else None
+            except (OSError, subprocess.SubprocessError):
+                tok = None
+        _GH_TOKEN.append(tok or None)
+    return _GH_TOKEN[0]
+
+
 def _request(path, tok, data=None, headers=None, method=None):
     req = urllib.request.Request(
         path if path.startswith("http") else API + path, data=data,
@@ -1730,6 +1752,7 @@ def _release_by_name(tok):
 def _fetch_asset(asset, dest, tok):
     """Download one release asset to dest."""
     size = asset.get("size") or 0
+    tok = tok or gh_token()
     if size and (asset.get("url") or asset.get("browser_download_url")):
         try:
             return parallel_download(lambda: asset_location(asset, tok), size, dest,

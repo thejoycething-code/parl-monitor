@@ -67,10 +67,16 @@ def _on_signal(signum, _frame):
     sys.exit(128 + signum)
 
 
-def member_env(env=None):
+def member_env(env=None, timeout=MEMBER_TIMEOUT):
+    """A member's environment. JOB_TIMEOUT is the member's own limit (20 December
+    2026): tools/collector_budget.sh budgets each collector from JOB_TIMEOUT, and
+    a member inherited the whole sweep's (10800 s), so its collectors were given
+    their full caps and fr-weekly ran past its 3600 s and was killed before its
+    later steps ran."""
     env = dict(os.environ if env is None else env)
     env.pop("GITHUB_WORKFLOW", None)
     env.update(SWEEP_MODE="daily", MINI_CHAIN_DEFER="1", PM_COMMIT_BEFORE_FETCH="1",
+               JOB_TIMEOUT=str(int(timeout)),
                BASH_ENV=os.path.join(ROOT, "tools", "sweep_env.sh"))
     return env
 
@@ -113,7 +119,7 @@ def run_member(job, env, timeout=MEMBER_TIMEOUT, out=None, root=ROOT):
 
 def sweep(jobs, parallel=DEFAULT_PARALLEL, env=None, timeout=MEMBER_TIMEOUT, out=None, root=ROOT):
     """{job: exit code}."""
-    env = member_env(env)
+    env = member_env(env, timeout)
     with ThreadPoolExecutor(max_workers=max(1, parallel)) as pool:
         futures = {job: pool.submit(run_member, job, env, timeout, out, root) for job in jobs}
         return {job: f.result() for job, f in futures.items()}

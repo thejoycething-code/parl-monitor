@@ -230,6 +230,15 @@ class ReaderTest(unittest.TestCase):
         self.assertTrue(row[2])
 
 
+class RecheckTest(unittest.TestCase):
+    def test_only_the_current_legislature_is_rechecked(self):
+        r = fr.FranceReader(None)
+        self.assertTrue(r.recheck({"key": "QE 123"}))
+        self.assertTrue(r.recheck({"key": "QG 17/5"}))
+        self.assertFalse(r.recheck({"key": "QE 14/123"}))
+        self.assertFalse(r.recheck({"key": "QE 16/9"}))
+
+
 class BoldTurnsTest(unittest.TestCase):
     """The 14th legislature's questions au gouvernement of 2012-13 open each
     turn in <b>, not <strong>: 1,214 read as no minister speaking."""

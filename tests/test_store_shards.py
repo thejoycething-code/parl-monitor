@@ -135,6 +135,16 @@ class ExportRebuildTests(Base):
         two = ss.export(self.db, self.p("two"))
         self.assertEqual({s: sha(p) for s, p in one.items()}, {s: sha(p) for s, p in two.items()})
 
+    def test_side_by_side_export_matches_one_at_a_time(self):
+        old = ss.EXPORT_WORKERS
+        self.addCleanup(setattr, ss, "EXPORT_WORKERS", old)
+        ss.EXPORT_WORKERS = 1
+        one = ss.export(self.db, self.p("one"))
+        ss.EXPORT_WORKERS = 4
+        many = ss.export(self.db, self.p("many"))
+        self.assertGreater(len(one), 1)
+        self.assertEqual({s: sha(p) for s, p in one.items()}, {s: sha(p) for s, p in many.items()})
+
     def test_a_change_to_one_country_changes_only_its_shard(self):
         before = ss.describe(ss.export(self.db, self.p("one")))
         conn = sqlite3.connect(self.db)

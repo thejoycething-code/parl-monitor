@@ -261,7 +261,7 @@ class InterpellationAnswerTests(unittest.TestCase):
         read once a route opens; the stored row is the same shape."""
         from src import pq_answers
         src = open(pq_answers.__file__, encoding="utf-8").read()
-        self.assertIn('a.status == "answered" and not a.answer_text and _due_for_recheck', src)
+        self.assertIn('a.status == "answered" and not a.answer_text and due', src)
 
     def test_the_edition_line_says_answered_by_whom(self):
         conn = db.init_db(db.connect(":memory:"))
