@@ -548,6 +548,20 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Mr Young", "Ms Wooldridge"])
         self.assertEqual(d["result"], "Reasoned amendment agreed to.")
 
+    def test_tasmania_pair_cells_and_placeholder_lists(self):
+        body = [("p", "The Council divided -"),
+                ("tbl", [["AYES 2", "NOES 2"], ["Mr Duigan", "Ms Forrest"], ["Ms Thomas", "Ms Webb"],
+                         ["Pair: Ms Armitage", "Pair: Ms Rattray"]]),
+                ("p", "Motion agreed to.")]
+        d = V.parse_tas(body)[0]
+        self.assertEqual(sum(v == "aye" for _n, v, _t in d["votes"]), 2)
+        self.assertEqual(sum(v == "no" for _n, v, _t in d["votes"]), 2)
+        self.assertEqual(d["pairs"], 1)
+        body = [("tbl", [["AYES 2", "NOES 1"], ["Mr Abetz", "Mr Abetz"], ["Ms Badger", "Ms Badger"]]),
+                ("p", "[TBC votes and proceedings]")]
+        d = V.parse_tas(body)[0]
+        self.assertEqual((d["ayes"], d["noes"], d["votes"]), (2, 1, []))
+
     def test_victoria_speakers_casting_note_ends_the_list(self):
         paras = ["The House divided (the Speaker, Mrs Fyffe, in the Chair) —", "Ayes 2", "Mr Angus; Ms Asher",
                  "Noes 2", "Ms Allan; Mr Andrews",
