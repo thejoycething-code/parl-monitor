@@ -620,6 +620,11 @@ class VotesParserTests(unittest.TestCase):
         self.assertEqual((d["ayes"], d["noes"]), (2, 3))
         self.assertEqual(d["result"], "Question negatived.")
 
+    def test_south_australia_misprinted_titles(self):
+        self.assertEqual(V._sa_lines("MS Duluk\nHo.n A Koutsantonis\nJon J R Rau\nMR Knoll"),
+                         ["Ms Duluk", "Hon. A Koutsantonis", "Hon J R Rau", "Mr Knoll"])
+        self.assertEqual(V._sa_split("Mr G Brock Hon M J Atkinson"), ["Mr G Brock", "Hon M J Atkinson"])
+
     def test_south_australia_title_with_a_full_stop(self):
         text = ("House divided (No. 1):\nAyes, 3 Noes, 2\nS Andrews Mr Basham\nMr. Brown Mrs Hurn (Teller)\n"
                 "Mr Odenwalder (Teller)\nSo it was resolved in the affirmative.")
