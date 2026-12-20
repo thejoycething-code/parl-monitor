@@ -2542,3 +2542,25 @@ refused us since 19 November, so the history plan's senato-18 period now reads t
   (Legislative Council), checked back to 2018. src/au_tas_video.py finds a day's parts by HEAD, no page read.
 - The ACT's recordings are HLS on parlactprod.streaming.mediamist.io (with English captions, `subs/offset.m3u8`),
   which answers plainly, but each sitting's stream id is only on the challenged player page; no public index found.
+
+## Peru: the Cámara de Diputados' committee minutes, through the session viewer's public login (20 December 2026)
+
+The Cámara's committee pages list no documents. Its sittings sit in the Congress's session viewer
+(wb2server.congreso.gob.pe/visor-sesiones). The viewer's API (`api.congreso.gob.pe/service-portal-publico/sesiones`)
+answers 401 without a Basic header. The viewer's own script builds that header and sends it for every visitor:
+`userNamePortal:passwordPortal`. Those are public credentials shipped with the page, and Chris approved sending them
+(decision card, 20 December 2026). They are used only here, only as the page uses them. If the API ever asks for a
+real sign-in or a CAPTCHA, the step records a gap and stops; nothing is guessed.
+
+- `sesiones/criterios` lists the committees (`codTipoParl` D for the Cámara, S for the Senate, C for the 2021-2026
+  Congress) and the annual periods.
+- `sesiones/busqueda?periodoParlamentario=2026&codigoTipoParlamento=D&periodoLegislativo=2026&tipoComision=..&comision=..&sesion=&descentralizada=false&conjunta=false&continuada=false&fechaInicio=&fechaFin=&fecha=`
+  lists one committee's sittings. Leaving out any of these parameters, or using `busqueda-comision`, gives a 500 SQL error.
+- `sesiones/<idSesion>` gives the agenda. Its `actasAnteriores` are the minutes of earlier sittings, each a link on
+  the internal host api.congreso.net, which the viewer swaps for api.congreso.gob.pe. The service-alfresco preview
+  serves the PDF with a key that is also in the page's script; it needs no header.
+- The minutes are in reported speech: "La diputada Liliana Milagros Takayama Jiménez, informó que ...". The given
+  names usually come first, so the reader tries the surnames from the whole name down to the last two words.
+
+First trial, 20 December 2026: 138 sets of minutes in 7 minutes, 726 turns, 19 on our issues. 75 sets of minutes have no
+turns: they record attendance and votes, and name who took part without saying what each said.
