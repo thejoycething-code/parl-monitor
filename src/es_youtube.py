@@ -296,6 +296,7 @@ REGIONAL_CHANNELS = {
     "mx-dur": ("UCBg9jumHVM-LYnNrpHCQMNA", "Congreso del Estado de Durango", "es"),       # e.g. "🔴EnVivo #SesiónOrdinaria del 15 de diciembre del 2026,"; read from YouTube's captions it failed (16 December), so heard on the Mini on request (20 December 2026)
     "mx-mor": ("UCPJUARLkGDwWu95UeQzl44w", "Congreso del Estado de Morelos", "es"),       # e.g. "Sesión Ordinaria | Salon de Plenos | 15/12/26"; read from YouTube's captions it failed (16 December), so heard on the Mini on request (20 December 2026)
     "mx-nay": ("UCVIBHtnSmS7xgenf2fw5bRQ", "Congreso del Estado de Nayarit", "es"),       # e.g. "🌐 SESIÓN PÚBLICA - Jueves, 17 de diciembre de 2026"; read from YouTube's captions it failed (16 December), so heard on the Mini on request (20 December 2026)
+    "mx-zac": ("UCj_n4Lk_XrVkCCkimcgV0LA", "Legislatura del Estado de Zacatecas", "es"),       # every sitting "Sesión Ordinaria" (YouTube shows some as "Ordinary Session"), undated: the video's date; its captions gave two handovers in four hours (16 December), so heard on the Mini on request (20 December 2026)
     "mx-tab": ("UC-ZYlVOcES9bFvJdu9ZSQgw", "Congreso del Estado de Tabasco", "es"),       # e.g. "#EnVivo | Sesión Ordinaria | 12 de Diciembre de 2026 | LXV Legislatura Congreso de Tabasco"; read from YouTube's captions it failed (16 December), so heard on the Mini on request (20 December 2026)
     "mx-bc": ("UCIS57Yr5az3TVOZkLH0n_cw", "Congreso del Estado de Baja California", "es"),       # e.g. "Sesión Ordinaria Nov 26 2026"; 32 handovers heard (15 December 2026)
 }
@@ -347,13 +348,13 @@ HEARD_OVERNIGHT = set(HR_CHANNELS)
 # their chairs are read by src/latam_turns.py, as the national ones' are (the states added on 15 December 2026)
 READ_AS_LATAM = {"br", "br-senado", "br-go", "br-pb", "br-ro", "br-pe", "mx-yuc", "mx-gro", "mx-bc",
                  "br-ma", "br-al", "br-ac", "br-ap", "br-rn", "br-sc", "br-se", "mx-agu", "mx-bcs", "mx-cam", "mx-chp", "mx-coa", "mx-col", "mx-mex", "mx-pue", "mx-roo", "mx-slp", "mx-son", "mx-tla",
-                 "br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"}
+                 "br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab", "mx-zac"}
 HEAR_ON_REQUEST = {"au-vic", "be-fwb", "it-tc", "br-to", "mx-nle", "br-ba", "br-rs", "br-df", "br-pr", "br-mg", "br-am", "br-sp", "br-pi", "be-bru",
                    "de-he", "it-lz", "it-ml", "br-go", "br-al",
-                   "br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"}
+                   "br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab", "mx-zac"}
 # channels whose captions exist but miss the chair's handovers (20 December 2026): a requested sitting is heard on the Mini
 # instead of read from YouTube's captions, as a sitting without captions is
-HEAR_INSTEAD = {"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab"}
+HEAR_INSTEAD = {"br-rr", "mx-dur", "mx-mor", "mx-nay", "mx-tab", "mx-zac"}
 # channels that post a sitting as one video per agenda item, uncaptioned (8 December 2026: the Hessischer
 # Landtag, "Änderung der Hessischen Bauordnung - 12.11.2026 - 81. Plenarsitzung"): a request queues every item
 # of the day at once, so one wait hears the whole sitting
@@ -542,6 +543,7 @@ SITTING.update({
     "mx-mor": r"^sesi[oó]n (ordinaria|extraordinaria)",
     "mx-nay": r"^\W*(\w+ )?sesi[oó]n p[uú]blica",
     "mx-tab": r"^(?!.*(solemne|solmne|comisi[oó]n)).*sesi[oó]n (ordinaria|extraordinaria)",
+    "mx-zac": r"^(sesi[oó]n (ordinaria|extraordinaria)|(ordinary|regular|extraordinary) session)$",
     "mx-bc": r"^(?!.*comisi[oó]n).*sesi[oó]n (ordinaria|extraordinaria|de (clausura|instalaci[oó]n))",
     "mx-chh": r"^(?!.*comisi[oó]n)(?!.*comparecencia).*sesi[oó]n (p[uú]blica )?(ordinaria|extraordinaria)",
 })
@@ -554,7 +556,7 @@ RECOGNISED = re.compile(r"recogni[sz](e|ed|es|ing)$")
 # channels whose sitting titles carry no date ("19ª Sesión Ordinaria"): the day is the video's own date
 UNDATED = {"pace", "oscepa", "ca-nt", "us-nc-house", "us-nc-sen", "us-al-sen", "us-al-house", "ar-k-dip", "ar-h", "ar-w-dip", "ar-w-sen", "ar-e-sen", "ar-f", "ar-z", "ar-s-sen", "ar-a-dip", "ar-a-sen",
            "ar-c", "ar-b-sen", "bo-sen", "ar-l", "ar-k-sen", "ar-e-dip",
-            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga", "br-ap", "mx-cam", "mx-col"}
+            "de-by", "de-th", "it-bs", "mx-hid", "mx-que", "mx-oax", "fr-senat", "br", "es-ga", "br-ap", "mx-cam", "mx-col", "mx-zac"}
 UNDATED_LOOKS = 8                   # newest sitting videos whose own date is asked for
 NOT_THEM = {"presidente", "presidenta", "president", "consejero", "consejera", "conseller", "consellera",
             "vicepresidente", "vicepresidenta", "vicepresident", "vicepresidenta", "ministro", "ministra"}
@@ -1079,7 +1081,7 @@ MARKERS = {"hr": mark_izvolite, "eu": mark_change, "gb-lon": mark_assembly_membe
            "nl": mark_woord, "au-sen": mark_au_senator,
            "be-fwb": mark_parole, "it-tc": mark_parola, "br-to": mark_palavra, "mx-nle": mark_voz,
            "br-ba": mark_palavra, "br-rs": mark_palavra, "br-df": mark_palavra, "br-pr": mark_palavra, "br-mg": mark_palavra, "br-am": mark_palavra, "br-sp": mark_palavra, "br-pi": mark_palavra, "br-go": mark_palavra, "br-pb": mark_palavra, "br-ro": mark_palavra, "br-pe": mark_palavra, "mx-yuc": mark_voz, "mx-gro": mark_voz, "mx-bc": mark_voz,
-           "br-ma": mark_palavra, "br-al": mark_palavra, "br-ac": mark_palavra, "br-ap": mark_palavra, "br-rn": mark_palavra, "br-sc": mark_palavra, "br-se": mark_palavra, "mx-agu": mark_voz, "mx-bcs": mark_voz, "mx-cam": mark_voz, "mx-chp": mark_voz, "mx-coa": mark_voz, "mx-col": mark_voz, "mx-mex": mark_voz, "mx-pue": mark_voz, "mx-roo": mark_voz, "mx-slp": mark_voz, "mx-son": mark_voz, "mx-tla": mark_voz, "br-rr": mark_palavra, "mx-dur": mark_voz, "mx-mor": mark_voz, "mx-nay": mark_voz, "mx-tab": mark_voz,
+           "br-ma": mark_palavra, "br-al": mark_palavra, "br-ac": mark_palavra, "br-ap": mark_palavra, "br-rn": mark_palavra, "br-sc": mark_palavra, "br-se": mark_palavra, "mx-agu": mark_voz, "mx-bcs": mark_voz, "mx-cam": mark_voz, "mx-chp": mark_voz, "mx-coa": mark_voz, "mx-col": mark_voz, "mx-mex": mark_voz, "mx-pue": mark_voz, "mx-roo": mark_voz, "mx-slp": mark_voz, "mx-son": mark_voz, "mx-tla": mark_voz, "br-rr": mark_palavra, "mx-dur": mark_voz, "mx-mor": mark_voz, "mx-nay": mark_voz, "mx-tab": mark_voz, "mx-zac": mark_voz,
            "be-bru": mark_parole_woord}
 ONE_VOICE = {"gb-lon"}             # the Mayor answers a member without the Chair's handover
 CALLED = set(MARKERS)              # their chairs name the member around a handover word of their own

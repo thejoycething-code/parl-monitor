@@ -1392,3 +1392,11 @@ meeting's MP4, the name given surname first ("Dillen Marijke") and the chair as 
 day's plenary first, then its committees; a committee named in the request ("at the Chamber's justice committee") is searched
 first. The listing is read newest first and now stops at the first page that reaches past the day. Tested on the Justice
 committee of 16 December 2026 (Arthur Orlians).
+
+## Zacatecas, transcribed on the Mini (20 December 2026)
+
+The Legislatura del Estado de Zacatecas (YouTube channel UCj_n4Lk_XrVkCCkimcgV0LA) titles every sitting "Sesión Ordinaria" (YouTube
+shows some as "Ordinary Session" or "Regular Session") with no date, so the day is the video's own date, as for Campeche and
+Colima. Its captions gave only two handovers in a four-hour sitting (16 December), so a requested sitting is transcribed on the
+Mini instead and read by the chair's "tiene el uso de la voz", as Durango's is. The channel also posts short excerpts under the
+same title; each one dated that day is queued with the sitting.
