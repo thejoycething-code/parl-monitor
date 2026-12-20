@@ -2511,3 +2511,24 @@ refused us since 19 November, so the history plan's senato-18 period now reads t
   pages list no documents; its sittings sit in an Angular viewer
   (`wb2server.congreso.gob.pe/visor-sesiones`, API base
   `api.congreso.gob.pe/service-portal-publico`) whose calls are not mapped yet.
+
+## Portugal's www.parlamento.pt refuses every client; Peru's Cámara committee viewer needs a login (20 December 2026)
+
+- **www.parlamento.pt** answers `403 Forbidden` ("Access denied", 75 bytes) to every
+  request, robots.txt included. That holds for the Mini, for the laptop on the same
+  address, with a browser user agent, and for GitHub's runners (probe-hosts.yml, run
+  50558605447). So it is not an address block. The Portugal weekly of 19 December
+  failed on it (HostClosed after three 403s; pt-rollcalls exit 1). The open-data dataset
+  pages are on that host, so initiatives, votes and questions wait until it answers.
+  app.parlamento.pt, which serves the files themselves, answers 200, but its download
+  tokens are found through the dataset pages. Nothing is routed round the refusal.
+  debates.parlamento.pt still shows its browser check (8 December above).
+- **Peru, Cámara de Diputados committees.** The committee pages on
+  diputados.congreso.gob.pe list no documents. Their sittings sit in an Angular viewer
+  (wb2server.congreso.gob.pe/visor-sesiones). Its data calls
+  (`api.congreso.gob.pe/service-portal-publico/sesiones/{id}`, `/sesiones/busqueda`,
+  `/sesiones/{id}/reporte`) answer `401 {"apiException":{"message":"no autorizado"}}`
+  without the Basic credentials the page's script sends. That is a login, even one
+  shipped to every visitor, so the reader is not built. It is Chris's decision.
+- **Peru, Senate Defensa Nacional.** This committee's actas list who attended and who
+  "intervinieron", but not what each said. They hold no turns to store.
