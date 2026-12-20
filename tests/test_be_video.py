@@ -64,7 +64,7 @@ class Request(Base):
     def test_a_member_by_day(self):
         tag = {"text": "<@U0CLE85KQEQ> clip Wouter Vermeersch in the Belgian Chamber on 3 December"}
         req = fc.be_floor(tag, None, today=datetime.date(2026, 12, 5),
-                          find=lambda d, n: bv.find(d, n, get=chamber, sleep=lambda _s: None))
+                          find=lambda d, n, **kw: bv.find(d, n, get=chamber, sleep=lambda _s: None, **kw))
         self.assertEqual((req["kind"], req["country"], req["date"]), ("be-chamber", "be", "2026-12-03"))
         self.assertEqual(req["source"]["mp4"], "https://www1.lachambre.be/broadcast_lq_x/56/020590-P153.mp4")
         self.assertEqual((req["from_s"], req["to_s"]), (7177.0, 8077.0))
@@ -74,7 +74,7 @@ class Request(Base):
     def test_not_found_says_so(self):
         tag = {"text": "clip Wouter Vermeersch in the Belgian Chamber on 4 December"}
         with self.assertRaises(ValueError):
-            fc.be_floor(tag, None, today=datetime.date(2026, 12, 5), find=lambda d, n: [])
+            fc.be_floor(tag, None, today=datetime.date(2026, 12, 5), find=lambda d, n, **kw: [])
 
     def test_not_belgium(self):
         self.assertIsNone(fc.be_floor({"text": "clip Kemi Badenoch at PMQs yesterday"}, None))
@@ -109,3 +109,42 @@ class Fetch(unittest.TestCase):
                 mock.patch("shutil.which", return_value="/sys/ffmpeg"), mock.patch("os.path.exists", return_value=True):
             with self.assertRaises(subprocess.CalledProcessError):
                 bv.fetch_stretch("https://x/y.mp4", 0, 10, "/tmp/x.mp4", "/bundled/ffmpeg")
+
+
+def chamber_20(url):            # the listing of 20 December 2026, the Justice committee of 16 December (56-020660-U2335)
+    if url == bv.API + "?limit=50":
+        return _read("archive-20261220.json")
+    if url == bv.API + "/56-020660-U2335":
+        return _read("meeting-56-020660-U2335.json")
+    if url.startswith(bv.API + "/"):
+        return b'{"eventTable": {"topics": []}, "stream": "x.mp4"}'       # the day's other meetings: nobody asked spoke
+    raise AssertionError("not fetched in these tests: %s" % url)
+
+
+class Committees(Base):         # 20 December 2026
+    DAY = datetime.date(2026, 12, 16)
+
+    def find(self, d, n, **kw):
+        return bv.find(d, n, get=chamber_20, sleep=lambda _s: None, **kw)
+
+    def test_the_days_committees(self):
+        got = bv.plenaries(self.DAY, chamber_20, lambda _s: None, kinds=("U",))
+        self.assertIn("56-020660-U2335", [m["key"] for m in got])
+        self.assertNotIn("56-020675-P158", [m["key"] for m in got])
+
+    def test_a_name_given_surname_first_and_the_chair_left_out(self):
+        m = bv.meeting("56-020660-U2335", self.DAY, chamber_20)
+        self.assertEqual(13 * 60 + 43, bv.turns(m, "Arthur Orlians")[0][0])
+        self.assertEqual([], bv.turns(m, "président"))
+
+    def test_a_committee_after_the_plenary(self):
+        req = fc.be_floor({"text": "clip Arthur Orlians in the Belgian Chamber on 16 December"}, None,
+                          today=datetime.date(2026, 12, 20), find=self.find)
+        self.assertEqual("https://www1.lachambre.be/broadcast_lq_x/56/020660-U2335.mp4", req["source"]["mp4"])
+        self.assertIn("in the Chamber's committee, 16 December 2026 (Justice -  Questions orales)", req["found"])
+
+    def test_a_committee_asked_for_is_searched_first(self):
+        asked = []
+        fc.be_floor({"text": "clip Arthur Orlians at the Belgian Chamber's justice committee on 16 December"}, None,
+                    today=datetime.date(2026, 12, 20), find=lambda d, n, **kw: asked.append(kw["kinds"]) or self.find(d, n, **kw))
+        self.assertEqual([("U",)], asked)

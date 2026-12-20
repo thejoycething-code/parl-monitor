@@ -43,8 +43,9 @@ def _archived(url, day, name, get):
     return body
 
 
-def plenaries(day, get=_get, sleep=time.sleep, pages=6):
-    """The Chamber's plenary meetings that day (institution 1, type P), earliest first."""
+def plenaries(day, get=_get, sleep=time.sleep, pages=6, kinds=("P",)):
+    """The Chamber's meetings that day of the kinds asked (P: plenary; U: a committee, 20 December 2026), earliest
+    first."""
     out, cont = [], None
     for n in range(pages):
         if n:
@@ -53,11 +54,11 @@ def plenaries(day, get=_get, sleep=time.sleep, pages=6):
         listing = json.loads(_archived(url, day, "archive-%d.json" % n, get))
         items = listing.get("items") or []
         for m in items:
-            if m.get("meetingType") == "P" and (m.get("startTime") or "")[:10] == day.isoformat():
+            if m.get("meetingType") in kinds and (m.get("startTime") or "")[:10] == day.isoformat():
                 out.append(m)
         cont = listing.get("continueKey")
-        if not cont or not items or all((m.get("startTime") or "")[:10] < day.isoformat() for m in items):
-            break
+        if not cont or not items or any((m.get("startTime") or "")[:10] < day.isoformat() for m in items):
+            break                   # newest first: a page reaching past the day holds all of it
     return sorted(out, key=lambda m: m.get("startTime") or "")
 
 
@@ -87,19 +88,21 @@ def turns(meeting_, name):
     for i, e in enumerate(events):
         label = e.get("speaker") or ""
         got = set(fold(speaker_name(label)).split())
-        if not want or not got or CHAIR.search(label) or not (want <= got or (len(want & got) >= 2)):
+        if not want or not got or CHAIR.search(fold(label)) or not (want <= got or (len(want & got) >= 2)):
             continue
         a = _secs(e["time"])
         # the next event is marked as that speaker reaches the rostrum, a few seconds after this one stops
         b = _secs(events[i + 1]["time"]) - LAG if i + 1 < len(events) else a + LONGEST
-        out.append((a, min(b, a + LONGEST), label, e.get("party") or ""))
+        if min(b, a + LONGEST) > a:         # a committee's chair can be marked a second before the speaker
+            out.append((a, min(b, a + LONGEST), label, e.get("party") or ""))
     return out
 
 
-def find(day, name, get=_get, sleep=time.sleep):
-    """[{meeting, turns}] for each plenary that day where `name` spoke."""
+def find(day, name, get=_get, sleep=time.sleep, kinds=("P",)):
+    """[{meeting, turns}] for each meeting that day of the kinds asked where `name` spoke. A committee's table
+    gives "Dillen Marijke" and the chair as "président"."""
     out = []
-    for m in plenaries(day, get, sleep):
+    for m in plenaries(day, get, sleep, kinds=kinds):
         sleep(PAUSE)
         full = meeting(m["key"], day, get)
         ts = turns(full, name)

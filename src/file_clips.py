@@ -1752,21 +1752,28 @@ def be_floor(tag, conn, today=None, src=None, find=None):
     if first != last:
         raise ValueError("Which day? Give the sitting's date (\"clip %s in the Belgian Chamber on 3 December\")."
                          % name)
-    try:
-        got = (find or bv.find)(last, name)
+    room = bool(re.search(r"\b(committee|commission|commissie|comit[eé])\b", text, re.I))
+    try:                # the plenary first, then that day's committees (20 December 2026); a committee asked for first
+        got = []
+        for kinds in ((("U",), ("P",)) if room else (("P",), ("U",))):
+            got = (find or bv.find)(last, name, kinds=kinds)
+            if got:
+                break
     except (OSError, ValueError) as e:
         raise ValueError("The Chamber's video archive didn't answer for %s (%s)." % (last.strftime("%-d %B"), e))
     if not got:
-        raise ValueError("I couldn't find %s in the Chamber's plenary video on %s. Send the video file instead."
-                         % (name, last.strftime("%-d %B")))
-    m, ts = got[0]["meeting"], got[0]["turns"]
+        raise ValueError("I couldn't find %s in the Chamber's plenary or committee video on %s. Send the video file "
+                         "instead." % (name, last.strftime("%-d %B")))
+    best = max(got, key=lambda g: max(t[1] - t[0] for t in g["turns"]))
+    m, ts = best["meeting"], best["turns"]
     lo, hi, label, party = max(ts, key=lambda t: t[1] - t[0])
+    where = "plenary" if m.get("meetingType", "P") == "P" else "committee"
     cfg = (src if src is not None else sources()).get("be") or {}
     sett = settings("be", cfg)
     who = bv.speaker_name(label)
     member = {"id": "", "name": who, "party": party, "seat": "", "house": "the Belgian Chamber", "x": ""}
-    found = "%s in the Chamber's plenary, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the sitting%s" % (
-        who, last.strftime("%-d %B %Y"), bv.title(m) or m.get("key"), int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,
+    found = "%s in the Chamber's %s, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the sitting%s" % (
+        who, where, last.strftime("%-d %B %Y"), bv.title(m) or m.get("key"), int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,
         int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60, " (%d turns: the longest)" % len(ts) if len(ts) > 1 else "")
     req = {"kind": "be-chamber", "country": "be", "name": who, "member": member,
            "source": {"mp4": bv.MP4 % m["stream"]}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,

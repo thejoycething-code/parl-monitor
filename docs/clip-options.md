@@ -1383,3 +1383,12 @@ One sitting each was read for the chair's handover, and the sittings picked out 
   Hangöbl, 16 December: 1:21 from her opening words), both with nothing heard.
 - Test clips cut: Georgia's Senate committees (Kenya Wicks, Joint Study Committee on foster care, 17 November: 1:10) and
   Alagoas (Gabi Gonçalves, 18 December, from the chair's "Com a palavra deputada Gabi Gonçalves"; 1:14).
+
+## The Belgian Chamber's committees, by name (20 December 2026)
+
+The Chamber's archive API (media.lachambre.be/api/archive), already read for the plenary, lists its committee meetings too
+(meetingType "U", "Justitie - Mondelinge vragen"), each with the same event table: every speaker's turn as an offset into the
+meeting's MP4, the name given surname first ("Dillen Marijke") and the chair as "président". A request is looked for in the
+day's plenary first, then its committees; a committee named in the request ("at the Chamber's justice committee") is searched
+first. The listing is read newest first and now stops at the first page that reaches past the day. Tested on the Justice
+committee of 16 December 2026 (Arthur Orlians).
