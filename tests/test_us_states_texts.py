@@ -297,3 +297,18 @@ def test_plain_http_links_are_asked_over_https():
     r = amendtext_uss.UsStatesReader(client)
     body, why = r._text(doc("d", "Introduced", url="http://www.capitol.tn.gov/Bills/111/Bill/HB1.pdf"))
     assert client.asked == ["https://www.capitol.tn.gov/Bills/111/Bill/HB1.pdf"] and "SECTION 1" in body
+
+
+def test_hawaii_documents_come_from_the_data_host_and_read_as_windows_1252():
+    class Rec:
+        asked = []
+
+        def get_bytes(self, url, feed, slug, **kw):
+            self.asked.append(url)
+            return "<html><body>SECTION 1. The purpose of this Act is to protect women\u2019s health.</body></html>".encode("cp1252")
+
+    client = Rec()
+    r = amendtext_uss.UsStatesReader(client)
+    body, _ = r._text(doc("d", "SB1", url="https://www.capitol.hawaii.gov/session2017/bills/SB501_.HTM"))
+    assert client.asked == ["https://data.capitol.hawaii.gov/session2017/bills/SB501_.HTM"]
+    assert "women\u2019s health" in body

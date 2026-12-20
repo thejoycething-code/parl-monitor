@@ -28,6 +28,7 @@ a refused host) is a gap, asked again next run.
 from __future__ import annotations
 
 import os
+import re
 from urllib.parse import urlsplit
 
 from src import amendtext, ca_pubinfo, filter as filt, us_states_texts as ust
@@ -36,6 +37,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
 FEED = "uss-amendment-text"
 AMEND_CHARS, BESIDE_CHARS, ALONE_CHARS = 800, 700, 1400
+# Hawaii's capitol.hawaii.gov answers us with Cloudflare's block page (20 December 2026, the Mini and the
+# cloud alike); the Legislature serves the same files, same paths, from data.capitol.hawaii.gov, no challenge.
+HAWAII = re.compile(r"^https://(?:www\.)?capitol\.hawaii\.gov/", re.I)
 HOST_FAILS_TO_SKIP = 3   # a host failing this many reads in a row is not asked again this run
 TN_MAX_READ = 40         # printed amendments read per Tennessee bill for their headers
 BODY_CHARS = 3000        # each text's body as stored (amendtext caps at 20,000; thousands of votes)
@@ -120,6 +124,7 @@ class UsStatesReader(amendtext.Reader):
                 # The bulk files' older links are plain http; Tennessee answers
                 # those 403 and the same path over https 200 (20 December 2026).
                 ask = "https://" + url[len("http://"):] if url.startswith("http://") else url
+                ask = HAWAII.sub("https://data.capitol.hawaii.gov/", ask)
                 raw = self.client.get_bytes(ask, FEED, "uss-doc-{0}".format(doc["doc_id"]), archive=False)
                 self._texts[url] = (ust.document_text(raw, url, doc.get("media_type")), None)
                 if str(doc.get("doc_id", "")).startswith("sc-hj-"):
