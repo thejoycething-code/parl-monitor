@@ -375,7 +375,11 @@ def document_text(raw, url="", media_type=""):
         return pdf_text(raw)
     if raw[:2] == b"PK":
         raise ValueError("a Word or zip file, not read")
-    text = raw.decode("utf-8", "replace")
+    try:
+        text = raw.decode("utf-8")
+    except UnicodeDecodeError:
+        # Word's "Save as HTML" (Hawaii's bills) is windows-1252.
+        text = raw.decode("cp1252", "replace")
     if re.search(r"(?i)<html|<body|<p\b|<div\b|<pre\b", text[:5000]):
         return page_text(text)
     return text
