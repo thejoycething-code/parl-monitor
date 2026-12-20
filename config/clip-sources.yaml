@@ -1763,6 +1763,30 @@ it:
     authorisation. A captioned excerpt is a changed work: ask first.
   terms_url: "https://comunicazione.camera.it/policy/en_avvisolegale"
 
+it-cam-com:
+  # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: The Australian states, Croatia, Slovakia,
+  # Italy, Portugal, Hungary and Belgium". Chris's decision: clips rest on UK fair dealing (CDPA s.30:
+  # criticism or review, and reporting current events, with sufficient acknowledgement): short, in context,
+  # credited, for reporting and comment. The terms below are kept as read.
+  status: manual
+  basis: fair-dealing
+  route: attached-file
+  name: Italian Parliament
+  credit: "Video: Camera dei deputati / Senato della Repubblica"
+  post_credit: "Video: Camera dei deputati / Senato della Repubblica (webtv), used for reporting and comment."
+  logo: true
+  retention_days: 30
+  language: it
+  source: "webtv.camera.it's archive (/ws/archivio): the Chamber's committee meetings, heard on the Mini (20 December 2026)"
+  terms: >-
+    Camera legal notice (comunicazione.camera.it/policy/en_avvisolegale, read
+    3 December 2026): non-commercial use under CC BY-NC-ND 4.0; content "may
+    not be changed or used to create derivative works, without a prior
+    written authorisation of the Chamber", and items are reproduced in their
+    entirety. Senato (search summary): CC BY, derivative works need written
+    authorisation. A captioned excerpt is a changed work: ask first.
+  terms_url: "https://comunicazione.camera.it/policy/en_avvisolegale"
+
 it-sen:
   # Chris, 5 December 2026 (11:42): "Clip all under fair dealing: ... Italy"; (17:36): "Try and solve ways
   # around ... the Italian Senate". Fair dealing (CDPA s.30), as for the Chamber: short, in context, credited.

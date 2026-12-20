@@ -938,8 +938,8 @@ def mark_parola(words, i):
     if _w(words, i - 2) in ("chiedo", "chiede", "chiesto"):
         return None
     nxt = _w(words, i + 1)
-    if nxt in ("il", "la", "al", "alla", "all", "allo", "ai", "a", "per", "l", "lei"):
-        return (0, 10)
+    if nxt in ("il", "la", "al", "alla", "all", "allo", "ai", "a", "per", "l", "lei") or re.match(r"(l|all|dell)[\s'’]\w", nxt):
+        return (0, 10)                  # and "Ha la parola l'onorevole Rossi", one word in a transcript (20 December 2026)
     return (8, 0) if _w(words, i - 2) in ("ha", "prego") else (6, 8)
 
 
