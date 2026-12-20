@@ -469,7 +469,10 @@ _COMMITTEE_ACTA = re.compile(
     # 'ACTA NÚMERO 04 DE 2025 CÁMARA (abril 1°)'; a member's name from the list beside
     # it may fall between the number and the date (20 December 2026)
     r"(?:\s+(?:C[AÁ]MARA|SENADO))?\s*(?:[^\n()]{1,60}\n\s*)?"
-    r"\(\s*(?P<month>[A-Za-záéíóú]+)\s+(?P<day>\d{1,2})\s*[°º]?\s*\)")
+    r"\(\s*(?:(?P<month>[A-Za-záéíóú]+)\s+(?P<day>\d{1,2})\s*[°º]?|"
+    # '(miércoles, 15 de abril de 2026)': the sitting's own year, not the acta's
+    r"(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
+    r"(?P<day2>\d{1,2})\s*[°º]?\s+de\s+(?P<month2>[A-Za-záéíóú]+)\s+de(?:l)?\s+(?P<year2>\d{4}))\s*\)")
 _MEMBER_HEAD = re.compile(
     r"^(?:(?P<lead>La\s+Presidencia\s+(?:le\s+)?concede\s+el\s+uso\s+de\s+la\s+palabra\s+(?:al|a\s+la|a)\s+)|"
     r"(?P<chair>(?:Presidente|Presidenta|Vicepresident[ea])\s*[;,]\s*)|"
@@ -495,7 +498,7 @@ _NAMED = re.compile(r"Comisi[oó]n\s+((?:Primera|Segunda|Tercera|Cuarta|Quinta|S
 
 # ... or only in its opening line: 'siendo las 11:12 de la mañana del día martes
 # primero de septiembre de 2026' (Gaceta 2026/1593, comisiones conjuntas).
-_SIENDO = re.compile(r"siendo\s+las\s+[^.]{1,80}?\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
+_SIENDO = re.compile(r"siendo\s+las\s+(?:[^.]|\.(?=\s*m\.)|(?<=\bm)\.){1,80}?\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
                      r"(\d{1,2}|[a-zA-Záéíóú]+)\s*[°º]?\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?"
                      r"(?:[a-zA-Záéíóú\s]{3,40}\(\s*)?(\d{4})", re.I)   # 'de dos mil veinticinco (2025)'
 _DAY_WORDS = {w: i for i, w in enumerate(
@@ -510,11 +513,13 @@ def committee_actas(text):
     heading in the text; where there is none, the notice's date (acta number None)."""
     out = []
     for m in _COMMITTEE_ACTA.finditer(text or ""):
-        month = gaceta.MONTHS.get(fold(m.group("month")))
+        long_form = m.group("day2") is not None
+        month = gaceta.MONTHS.get(fold(m.group("month2" if long_form else "month")))
         if not month:
             continue
         try:
-            date = datetime.date(int(m.group("year")), month, int(m.group("day"))).isoformat()
+            date = datetime.date(int(m.group("year2" if long_form else "year")), month,
+                                 int(m.group("day2" if long_form else "day"))).isoformat()
         except ValueError:
             continue
         committee = " ".join((m.group("committee") or "").split()).strip(" ,") or None
@@ -570,13 +575,14 @@ def committee_contributions(text, keep_all=False):
     return out
 
 
-UNDATED_AGAIN = "/d4"          # an acta found with no date is read once more by each newer date reader
+UNDATED_AGAIN = "/d5"          # an acta found with no date is read once more by each newer date reader
                                # (/d2 the notice's date, 19 December; /d3 the opening line, 20 December)
 
 
 def committee_due(conn, doc_id):
     version, status = cs.read_state(conn, CC, doc_id)
-    if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2", COMMITTEE_READER + "/d3"):
+    if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2", COMMITTEE_READER + "/d3",
+                                                 COMMITTEE_READER + "/d4"):
         row = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
         return not (row and row[0])
     return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
