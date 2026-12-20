@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 315476121,
+      "bytes": 315862230,
       "feeds": [
         "ar-courts",
         "at-agenda",
@@ -7654,11 +7654,10 @@
         "whatson",
         "wms"
       ],
-      "files": 16352,
-      "parts": 32,
+      "files": 16448,
       "published_by": "local",
-      "published_utc": "2026-12-20T08:13:02Z",
-      "sha256": "6e7cfa4b2e21d10fa38b42e675e4c1d324c87c3c2dd9f0dd86c63c510f9a1f7e"
+      "published_utc": "2026-12-20T09:29:59Z",
+      "sha256": "10c0e282931894194c90757f03b0f38a0be3110c85196655dcdc79cf77cb44d7"
     },
     "captions": {
       "bytes": 2236753,
