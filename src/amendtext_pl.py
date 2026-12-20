@@ -412,7 +412,8 @@ def index_prints(index, term, sitting, title, kind):
         name = act_name(title)
         hit = [p for p in procs if sitting in (p.get("senate_sittings") or [])
                and name and name in (act_name(p.get("senate_title")), act_name(p.get("title")))]
-        if len(hit) != 1:
+        # Several bills joined into one act share its resolution: one print.
+        if len({tuple(p.get("senate") or []) for p in hit}) != 1:
             return []
         return [[n, "Uchwała Senatu"] for n in hit[0].get("senate") or []]
     want = _norm(title)
