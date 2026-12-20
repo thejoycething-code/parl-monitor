@@ -46,3 +46,9 @@ class Routing(unittest.TestCase):
                              None, today=datetime.date(2026, 12, 20), speeches=find)
         self.assertEqual(["ar-sen-com"], seen)
         self.assertEqual("com1", req["source"]["youtube"] if "youtube" in req.get("source", {}) else req.get("video"))
+
+
+class Module(unittest.TestCase):
+    def test_the_command_builder_is_still_a_function(self):
+        # 20 December 2026: the committee loop's `_base` overwrote it, and every YouTube route failed on the Mini
+        self.assertTrue(callable(yt._base))
