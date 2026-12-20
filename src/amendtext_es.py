@@ -56,6 +56,25 @@ _VOTE = re.compile(r"^Enmiendas?\s+(?:(?:presentadas?|al articulado)\s+)?(?:por\
 MAX_RANGE = 60                  # "Enmiendas 102 a 104": a wider span is a misreading, not a range
 _BOCG = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/BOCG-(?P=leg)-(?P=ser)-(?P<num>\d+)-\d+\.PDF",
                    re.I)
+# The X legislature's first years name the files the old way: B_002-01.PDF is
+# BOCG-10-B-2-1 (seen on 122/000002's record page, 20 December 2026).
+_BOCG_OLD = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/(?P=ser)_(?P<num>\d+)-\d+\.PDF", re.I)
+
+
+def bocg_base(url):
+    """The URL template of an initiative's BOCG publications, '{0}' standing
+    for the publication's number (1, 2, 3 ...), from any one of them; None."""
+    m = _BOCG.search(url or "")
+    if m:
+        return "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/BOCG-{0}-{1}-{2}-{{0}}.PDF".format(
+            m.group("leg"), m.group("ser").upper(), m.group("num"))
+    m = _BOCG_OLD.search(url or "")
+    if m:
+        return "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/{1}_{2}-{{0:02d}}.PDF".format(
+            m.group("leg"), m.group("ser").upper(), m.group("num"))
+    return None
+
+
 _ENMIENDA = re.compile(r"ENMIENDA\s+N[ÚU]M\.\s*(?P<n>\d+)\b")
 _HEADER = re.compile(r"BOLETÍN OFICIAL DE LAS CORTES GENERALES\s*\n?CONGRESO DE LOS DIPUTADOS\s*\n?Serie [A-Z] "
                      r"Núm\. [\d-]+ [^\n]*\n?cve: BOCG-[\w-]+\s*|=====PAGE\s*", re.I)
@@ -348,7 +367,7 @@ class SpainReader(amendtext.Reader):
         if row.get("motion"):
             return motion_refs(row)
         if row.get("whole"):
-            if _BOCG.search(row.get("bocg") or "") or legislative(row.get("initiative_key")):
+            if bocg_base(row.get("bocg")) or legislative(row.get("initiative_key")):
                 return [row["initiative_key"], "the initiative's text"]
             return []
         return refs_of(row)
@@ -373,12 +392,12 @@ class SpainReader(amendtext.Reader):
     def _bocg(self, row):
         """The initiative's first BOCG publication: the stored one (XV), else
         the record page's Congreso Serie A or B publication numbered -1."""
-        if _BOCG.search(row.get("bocg") or ""):
+        if bocg_base(row.get("bocg")):
             return row["bocg"]
         if not row.get("initiative_key"):
             return None
         for b in self._record(row["initiative_key"]):
-            if re.match(r"^[AB]-\d+-1$", b["number"]) and b.get("url") and _BOCG.search(b["url"]):
+            if re.match(r"^[AB]-\d+-1$", b["number"]) and bocg_base(b.get("url")):
                 return b["url"]
         return None
 
@@ -457,9 +476,7 @@ class SpainReader(amendtext.Reader):
         return amendtext.Lookup("ok", refs=list(refs), texts=texts)
 
     def _fetch_initiative(self, row, refs):
-        m = _BOCG.search(row.get("bocg") or "")
-        url = "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/BOCG-{0}-{1}-{2}-1.PDF".format(
-            m.group("leg"), m.group("ser").upper(), m.group("num"))
+        url = bocg_base(row.get("bocg")).format(1)
         try:
             if url not in self._pubs:
                 from src.prov_fetch import pdf_text
@@ -479,11 +496,9 @@ class SpainReader(amendtext.Reader):
     def _amendment_pubs(self, bocg):
         """[(url, {number: [block]})] for the amendments publications of the
         initiative whose first publication is `bocg`."""
-        m = _BOCG.search(bocg or "")
-        if not m:
+        base = bocg_base(bocg)
+        if not base:
             raise ValueError("no BOCG publication recorded for the initiative")
-        base = "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/BOCG-{0}-{1}-{2}-{{0}}.PDF".format(
-            m.group("leg"), m.group("ser").upper(), m.group("num"))
         if base in self._pubs:
             return self._pubs[base]
         from src.prov_fetch import pdf_text

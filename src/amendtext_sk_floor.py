@@ -51,6 +51,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import os
 import re
 import unicodedata
 from urllib.parse import urlencode
@@ -60,6 +61,8 @@ from src import amendtext
 FILTER = "https://datasets-server.huggingface.co/filter?"
 DATASET = "NaiveNeuron/SloPal"
 CREDIT = "SloPal / NaiveNeuron, CC BY 4.0"
+STENO_CREDIT = "NR SR stenographic record, via PiotrSty/nrsr-steno-slovak"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLOPAL_END = "2024-11-30"           # the corpus's last sitting (tools/sk_slopal.py)
 WINDOW_DAYS = 90                    # a second reading's debate, before its votes
 PAGE = 100
@@ -223,21 +226,70 @@ class FloorMixin:
             self._floor[key] = rows
         return self._floor[key]
 
+    def _steno(self, date, stem):
+        """After SloPal: the mover's speeches holding a proposal heading in the
+        NR SR's stenographic record as the Mini keeps it (the Hugging Face
+        dataset PiotrSty/nrsr-steno-slovak, downloaded by
+        jobs/sk-steno-backfill.sh into ~/runner/cache/sk-steno/; the dataset
+        has since gone private, so no other copy is read). SK_STENO_PARQUET
+        names the file; pyarrow comes from the job's own folder. The record
+        gives the sitting date but no meeting number, so the window alone
+        bounds it. None when there is no copy here."""
+        if self._steno_rows is None:
+            path = os.environ.get("SK_STENO_PARQUET")
+            if not path or not os.path.exists(path):
+                self._steno_rows = False
+            else:
+                import importlib.util
+                import sys
+                lib = os.environ.get("SK_STENO_PYLIB")
+                if lib and lib not in sys.path:
+                    sys.path.append(lib)            # last: it never shadows the Mini's own modules
+                spec = importlib.util.spec_from_file_location("sk_steno_hf_for_amendtext",
+                                                              os.path.join(ROOT, "tools", "sk_steno_hf.py"))
+                st = importlib.util.module_from_spec(spec)
+                spec.loader.exec_module(st)
+                rows = []
+                for rec in st.parquet_records(path):
+                    text = rec.get("text") or ""
+                    if str(rec.get("created") or "")[:10] > SLOPAL_END and _HEADING.search(text):
+                        rows.append({"transcript": text, "speaker": rec.get("author"), "id": rec.get("id"),
+                                     "snapshot": str(rec.get("created"))[:10], "segment_num": 0,
+                                     "last_name": (rec.get("author") or "").split(",")[0].strip()})
+                rows.sort(key=lambda r: (r["snapshot"], str(r["id"])))
+                self._steno_rows = rows
+        if self._steno_rows is False:
+            return None
+        until = date[:10]
+        since = (datetime.date.fromisoformat(until) - datetime.timedelta(days=WINDOW_DAYS)).isoformat()
+        f = fold(stem)
+        return [r for r in self._steno_rows
+                if since <= r["snapshot"] <= until and fold(r["last_name"]).startswith(f)]
+
     def floor_fetch(self, row, refs):
         ref = floor_ref(row.get("title"))
+        credit = CREDIT
         if row["date"] > SLOPAL_END:
-            return amendtext.unreadable(refs, "SloPal ends {0}; the debate record after it is not read "
-                                              "(nrsr.sk: /opendata/ only)".format(SLOPAL_END))
+            speeches = self._steno(row["date"], ref["stem"])
+            if speeches is None:
+                return amendtext.unreadable(refs, "SloPal ends {0}; the NR SR record after it is read only from "
+                                                  "the Mini's copy (SK_STENO_PARQUET)".format(SLOPAL_END))
+            credit = STENO_CREDIT
+            return self._from_speeches(row, refs, ref, speeches, credit, "steno")
         try:
             speeches = self._speeches(row["meeting"], row["date"], ref["stem"])
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "SloPal: {0}".format(str(exc)[:160]))
+        return self._from_speeches(row, refs, ref, speeches, credit, "slopal")
+
+    def _from_speeches(self, row, refs, ref, speeches, credit, prefix):
         tlac = row["bill_key"].split("/", 1)[-1]
         props = proposals(speeches, row.get("bill_title") or "", tlac)
         if not props:
-            return amendtext.unreadable(refs, "no proposal by {0} to print {1} in SloPal's record of meeting {2} "
-                                              "({3} speech(es) with a heading)".format(ref["mover"], tlac,
-                                                                                      row["meeting"], len(speeches)))
+            return amendtext.unreadable(refs, "no proposal by {0} to print {1} in the {2} record of meeting {3} "
+                                              "({4} speech(es) with a heading)".format(
+                                                  ref["mover"], tlac, "SloPal" if prefix == "slopal" else "steno",
+                                                  row["meeting"], len(speeches)))
         n = ref["ordinal"]
         if n is None and len(props) != 1:
             return amendtext.unreadable(refs, "the vote numbers no proposal and {0} made {1} to print {2}".format(
@@ -247,8 +299,8 @@ class FloorMixin:
                 n, len(props), ref["mover"], tlac))
         sp, start, end = props[(n or 1) - 1]
         text = (sp.get("transcript") or "")[start:end]
-        when = "{0}, {1} {2}".format(sp.get("speaker") or ref["mover"], sp.get("snapshot"), CREDIT)
-        src_id = "slopal/{0}".format(sp.get("id"))
+        when = "{0}, {1} {2}".format(sp.get("speaker") or ref["mover"], sp.get("snapshot"), credit)
+        src_id = "{0}/{1}".format(prefix if prefix == "slopal" else "nrsr-steno-hf", sp.get("id"))
         what = "proposal {0} of {1} (read out {2})".format(n or 1, sp.get("speaker") or ref["mover"],
                                                            sp.get("snapshot"))
         texts = []

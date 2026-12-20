@@ -107,6 +107,19 @@ class FetchTests(unittest.TestCase):
         self.assertIn("SloPal ends", lk.gap)
         self.assertEqual(self.reader.client.urls, [])
 
+    def test_after_the_corpus_the_minis_steno_copy(self):
+        with open(FIX, encoding="utf-8") as fh:
+            sp = json.load(fh)["rows"][0]["row"]
+        self.reader._steno_rows = [{"transcript": sp["transcript"], "speaker": "Galko, Ľubomír, poslanec",
+                                    "id": "abc", "snapshot": "2026-05-20", "segment_num": 0, "last_name": "Galko"}]
+        r = dict(row("1. návrh - bod 2"), date="2026-06-02")
+        lk = self.reader.fetch(r, self.reader.refs(r))
+        self.assertEqual(lk.status, "ok")
+        self.assertIn("nrsr-steno-hf/abc", lk.refs)
+        self.assertIn("nrsr-steno-slovak", lk.texts[-1]["text"])
+        r = dict(row("1. návrh - bod 2"), date="2026-12-02")            # outside the window
+        self.assertEqual(self.reader.fetch(r, self.reader.refs(r)).status, "unreadable")
+
     def test_speeches_read_once_per_mover_and_meeting(self):
         for tail in ("1. návrh - bod 2", "1. návrh - bod 3"):
             r = row(tail)

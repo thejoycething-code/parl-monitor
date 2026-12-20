@@ -36,6 +36,13 @@ cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Amendment text backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
+# Slovak floor amendments after SloPal's end (src/amendtext_sk_floor.py): the
+# Mini's copy of the NR SR stenographic record (jobs/sk-steno-backfill.sh).
+SK_STENO_DIR="${RUNNER_HOME:-$HOME/runner}"
+if [ -s "$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet" ]; then
+  export SK_STENO_PARQUET="$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet"
+  export SK_STENO_PYLIB="$SK_STENO_DIR/pylib/sk-steno"      # pyarrow, for that read only
+fi
 rc=0
 for cc in ${AMENDTEXT_CC:-nl fr it de pt es ca ie au us}; do
   r=0

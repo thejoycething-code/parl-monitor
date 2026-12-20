@@ -188,6 +188,7 @@ class SlovakiaReader(FloorMixin, amendtext.Reader):
         self._tax = None
         self._reports = {}
         self._floor = {}
+        self._steno_rows = None
 
     def taxonomy(self):
         if self._tax is None:
