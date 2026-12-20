@@ -30,7 +30,7 @@ from __future__ import annotations
 import os
 from urllib.parse import urlsplit
 
-from src import amendtext, filter as filt, us_states_texts as ust
+from src import amendtext, ca_pubinfo, filter as filt, us_states_texts as ust
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy.yaml")
@@ -52,6 +52,7 @@ class UsStatesReader(amendtext.Reader):
         self._texts = {}
         self._conn = conn
         self._host_fails = {}       # host -> failed reads in a row
+        self._ca = ca_pubinfo.CaPubinfo(client)
 
     def taxonomy(self):
         if self._tax is None:
@@ -100,6 +101,15 @@ class UsStatesReader(amendtext.Reader):
             # New Jersey, Rhode Island, Illinois) cost minutes a document for
             # thousands of documents: after HOST_FAILS_TO_SKIP failures in a
             # row its documents are gaps for the rest of the run.
+            vid = ca_pubinfo.version_id(url)
+            if vid:
+                # California's leginfo refuses us; the same version from the
+                # Legislature's bulk download (src/ca_pubinfo.py).
+                try:
+                    self._texts[url] = (self._ca.text(vid), None)
+                except Exception as exc:                # noqa: BLE001 - a gap, never fatal
+                    self._texts[url] = (None, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
+                return self._texts[url]
             host = urlsplit(url).netloc.lower()
             if self._host_fails.get(host, 0) >= HOST_FAILS_TO_SKIP:
                 return None, "{0} skipped this run after {1} failed reads in a row".format(host, HOST_FAILS_TO_SKIP)
