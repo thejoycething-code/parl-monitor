@@ -3,4 +3,14 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:at-row-9dfd38c9ab-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Date: Antrag der Abgeordneten Andreas Minnich\, Petra Bayr\, MA MLS\, Dr. Nikolaus Scherak\, MA\, David Stögmüller\, Kolleginnen und Kollegen betreffend Einsatz für Meinungs-\, Presse- und Vereinigungsfreiheit
+CATEGORIES:Sex based rights
+DESCRIPTION:On 13 January the foreign affairs committee takes a motion on freedom of opinion\, press and association\, LGBTIQ rights and European Court of Human Rights judgments in Turkey\, which bears on sex-based rights.
+URL:https://www.parlament.gv.at/dokument/XXVIII/A-AU/1/00918/TO_17000529.html
+END:VEVENT
 END:VCALENDAR

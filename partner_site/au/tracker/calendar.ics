@@ -3,4 +3,64 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:au-row-dca5753d54-20270209@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Date: Adjourned debate on motion of the Hon. M. Selwood - That this Council - I. Notes that: Hazaras have continued to experience persecution\, systemic discrimination\, religious oppression\, targeted violence
+CATEGORIES:Gender medicine children\,Freedom of religion
+DESCRIPTION:On 9 February 2027 the South Australian Legislative Council resumes debate on a motion by Hon M. Selwood noting persecution and religious oppression of Hazaras in Afghanistan\, which bears on religious freedom.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-df6ab1229c-20270209@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Date: Adjourned debate on motion of the Hon. R. J. Hewett - That this Council - I. Acknowledges the importance of protecting Australians\, particularly children and vulnerable users
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:On 9 February 2027 the South Australian Legislative Council resumes debate on a motion condemning the federal Online Safety Amendment (Digital Duty of Care) Bill 2026\, which bears on online harms and free speech.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-22621fa775-20270210@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Date: Education and Children’s Services (Sex Education) Amendment Bill (No 45) (Mrs Thomas) - adjourned debate on second reading
+CATEGORIES:Parental rights education
+DESCRIPTION:On 10 February 2027 the House of Assembly resumes the second-reading debate on the Education and Children's Services (Sex Education) Amendment Bill (No 45) in Mrs Thomas's name\, which bears on school sex education.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-3e21f3d045-20270210@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Date: Foster and Kinship Carer Week Adjourned debate on the motion of the Minister for Child Protection - That this House - acknowledges Foster and Kinship Carer Week\; values the commitment and dedication of foster
+CATEGORIES:Parental rights education
+DESCRIPTION:On 10 February 2027 the House of Assembly resumes debate on a Minister for Child Protection's motion acknowledging Foster and Kinship Carer Week\, which bears on foster and kinship care for children.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-fd9317e00d-20270210@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Date: Mr Ben to move - That this House - recognises the atrocities committed against the Hazara people since the 1890s and their lasting impact on Hazara communities in Afghanistan
+CATEGORIES:Freedom of religion
+DESCRIPTION:On 10 February 2027 the South Australian House of Assembly is due to debate a motion by Mr Ben recognising atrocities against the Hazara people and their continuing persecution\, which bears on religious freedom.
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:au-row-b0d8164c17-20270210@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Date: The Hon. N. J. Centofanti to move - That a Message be sent to the House of Assembly requesting that House to give leave to the Premier\, the Minister for Infrastructure and Transport and the Minister
+CATEGORIES:Parental rights education
+DESCRIPTION:Committee evidence\, legislative council
+URL:https://www.parliament.sa.gov.au/
+END:VEVENT
 END:VCALENDAR

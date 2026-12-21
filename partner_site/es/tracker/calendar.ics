@@ -4,13 +4,13 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:es-row-963d0e4f18-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: ProposiciÃ³ de llei de modificaciÃ³ de la Llei 13/2026\, de 3 d'agost\, de modificaciÃ³ del Codi civil de Catalunya en matÃ¨ria de suports a l'exercici de la capacitat jurÃ­dica de les persones
+UID:es-row-52bc3ae3f9-20261222@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Date: Real Decreto -ley 42/2026\, de 24 de noviembre\, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores\, aprobado por el Real Decreto Legislativo 2/2015\, de 23 de octubre
 CATEGORIES:Assisted dying
-DESCRIPTION:Catalan bill on capacity supports and advance-directive formalities does not legalise assisted dying. Note it for the Spanish edition\; no action is needed this week.
-URL:https://www.parlament.cat/web/actualitat/ordre-dia/index.html?p_od0=0004615064
+DESCRIPTION:Plenary sitting of the Congress of Deputies on a royal decree-law amending the Workers' Statute and the Public Employees' Basic Statute\, including a benefit for assistance in dying\, which bears on assisted dying.
+URL:https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf
 END:VEVENT
 END:VCALENDAR

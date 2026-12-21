@@ -4,18 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:hr-row-cb01919675-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: PRIJEDLOG ODRŽAVANJA TEMATSKE SJEDNICE ODBORA NA TEMU: „FUNKCIONIRANJE ŽUPANIJSKIH POVJERENSTAVA ZA RAVNOPRAVNOST SPOLOVA: IZAZOVI\, INSTITUCIONALNA PODRŠKA I MOGUĆNOSTI UNAPREĐENJA RADA“
-CATEGORIES:Sex based rights
-DESCRIPTION:Routine committee session on county gender-equality commissions\, with no bill or vote attached. Note it for the record\; no campaign action is needed this week.
-URL:https://www.sabor.hr/hr/press/46-sjednica-odbora-za-ravnopravnost-spolova
-END:VEVENT
-BEGIN:VEVENT
 UID:hr-doc-76ea1de125-20270305@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Closes: Prijedlog Plana i programa vježbeničkog staža u području palijativne skrbi

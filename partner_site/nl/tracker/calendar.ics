@@ -4,77 +4,106 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:nl-36390-20270111@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
-SUMMARY:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk : 36390
+UID:nl-36663-20270211@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-a: Wet terugdringen schoolverzuim
+CATEGORIES:Parental rights education
+DESCRIPTION:vaste commissie voor Onderwijs\, Cultuur en Wetenschap: RSJ-advies Strafrechtelij
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-36390-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:vaste commissie voor Justitie en Veiligheid: Wijziging van B: 36390
 CATEGORIES:Marriage family\,Surrogacy embryology
 DESCRIPTION:Plenary: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige and
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-afa1ea2349-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Fiche: Aanbeveling gemeenschappelijk kader leeftijdsverificatie
-CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties
-DESCRIPTION:The Dutch digital affairs committee debates social media and children's rights on 16 December\, with an EU recommendation on a common framework for age verification among the papers listed.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=912b437f-423f-477a-b45a-23cea56e7f5a
+UID:nl-row-1d866f5f28-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Date: Uitvoering motie van het lid Kostić c.s. over oplossingen voor het op korte termijn verkorten van de wachtlijsten in de transgenderzorg (Kamerstuk 36800-XVI-137)
+CATEGORIES:Assisted dying\,Gender medicine children\,Sex based rights\,Surrogacy embryology
+DESCRIPTION:On 13 January the health committee holds a procedural meeting on the implementation of a motion on ways to shorten waiting lists in transgender care\, which bears on gender medicine and children.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=c6864baa-344b-4af6-932c-94951ee4463c
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-0c0a9de020-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Uitbreiding mandaat Nationaal Rapporteur Mensenhandel en Seksueel Geweld Tegen Kinderen naar de BES eilanden
-CATEGORIES:Free speech\, privacy and civil liberties\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Committee procedural meeting on extending the trafficking and child-abuse rapporteur's mandate to Caribbean Netherlands\; background only\, but watch trafficking reporting on the BES islands.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=1c104ca2-7170-43a0-8148-6bbc597726d3
+UID:nl-row-abeda8e4ef-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Date: Reactie op verzoek commissie over de brand brief van Privacy First over verplichtstelling Europese digitale identiteit bij banken
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:A reply on mandatory European digital identity for banking is a civil liberties and privacy matter\, but it sits in an anti-money-laundering debate and is only background for our free speech work.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=c112058f-31cd-4c95-b157-11d87d7625d6
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-d8b03228fd-20261217@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Date: Plan tegen huwelijkse gevangenschap van Nederlanders in het buitenland
-CATEGORIES:Marriage family
-DESCRIPTION:The Dutch foreign affairs committee debates the state of consular affairs on 18 November\, with a plan against Dutch nationals being held in marriages abroad on the agenda.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=f1132a7a-9555-4002-a50c-02419b2c6a87
+UID:nl-row-6b3afd4d4e-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Date: Wijziging van de Wet veiligheid en kwaliteit lichaamsmateriaal\, de Wet op de orgaandonatie en enkele andere wetten
+CATEGORIES:Organ donation and transplant ethics
+DESCRIPTION:On 13 January 2027 the health committee takes members' contributions to its report on a bill implementing EU Regulation 2024/1938 on human body materials\, which amends the Organ Donation Act.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=9ef2252f-be42-444d-b445-c1414163ed13
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-1a31747482-20261217@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Date: Toestemming voor deelname aan technische briefing over strategie online kinderrechten op 3 december 2026
-CATEGORIES:Parental rights education
-DESCRIPTION:Procedural meeting on permission for a technical briefing on the children's online rights strategy\; no campaign position is engaged yet.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=ecafdcf7-359d-4c4d-9e6a-377660312cfb
-END:VEVENT
-BEGIN:VEVENT
-UID:nl-row-948815d3af-20270111@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+UID:nl-row-ee6273e11c-20270113@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
 SUMMARY:Big date: Wijziging van Boek 1 en Boek 10 van het Burgerlijk Wetboek en enige andere wetten in verband met de introductie van onder meer een regeling voor draagmoederschap en de versterking van het recht van het kind op
-CATEGORIES:Marriage family\,Surrogacy embryology
-DESCRIPTION:Plenary debate on the Child\, Surrogacy and Parentage Act\, which would amend the Civil Code to introduce a surrogacy arrangement and strengthen a child's right to know its origins.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=614ef65e-7b65-4dc5-aeee-4ad0089c3d3a
+CATEGORIES:Parental rights education\,Marriage family\,Surrogacy embryology
+DESCRIPTION:Procedural meeting of the Justice and Security Committee on the Child\, Surrogacy and Parentage Bill\, which bears on surrogacy\, parental rights and a child's right to know its origins.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=7f41174e-8481-46f7-8acd-ccc3667c39c8
 END:VEVENT
 BEGIN:VEVENT
-UID:nl-row-fb69251512-20270114@parl-monitor
-DTSTAMP:20261214T060000Z
+UID:nl-row-b05ec56b9a-20270114@parl-monitor
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Big date: Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen
+SUMMARY:Date: Academische vrijheid en pluriformiteit in de wetenschap
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:On 14 January the Home Affairs committee takes up members' input to a report on a bill by Flach and Eerdmans limiting amplified calls to prayer\, a matter bearing on free speech and civil liberties.
-URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2f9c78f1-6de7-447f-b4c5-34a29d6763eb
+DESCRIPTION:On 14 January 2027 the education\, culture and science committee holds a procedural meeting on academic freedom and pluriformity in science\, which bears on free speech and civil liberties.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=00e1b9ce-aec1-41f4-987e-89f99af4344f
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-55be86731c-20270114@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Big date: Wijziging van de Algemene wet gelijke behandeling en het Wetboek van Strafrecht in verband met de vervanging van de term «hetero- of homoseksuele gerichtheid» door «seksuele gerichtheid» en explicitering
+CATEGORIES:Sex based rights\,Free speech\, privacy and civil liberties
+DESCRIPTION:Procedural meeting\, Home Affairs Committee\, on a bill replacing "hetero- or homosexual orientation" with "sexual orientation" and naming gender identity\, gender expression and sex characteristics as grounds of discrimination\; it bears on sex-based rights.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=8358c4c3-6a21-4f89-86ba-60f16633e376
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-b3c31cecd2-20270118@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Date: Wijziging van de Wet gelijke behandeling van mannen en vrouwen en enige andere wetten in verband met de implementatie van Richtlijn 2023/970 ter versterking van de toepassing van het beginsel van gelijke beloning van
+CATEGORIES:Sex based rights
+DESCRIPTION:The Tweede Kamer holds a plenary debate on 7 December on a bill implementing EU Directive 2023/970\, which sets pay transparency and enforcement rules for equal pay for men and women.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=191480ec-f235-4721-94a2-724374fc5d32
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-8e080b43ba-20270120@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Big date: Antwoorden op vragen commissie over de Kabinetsreactie op mededeling Europese Commissie inzake abortuszorg (Kamerstuk 32 279-292)
+CATEGORIES:Abortion\,Assisted dying\,Gender medicine children\,Sex based rights\,Surrogacy embryology\,Organ donation and transplant ethics
+DESCRIPTION:Health Committee debate on medical ethics and organ donation\, which also covers answers to questions on the cabinet's response to a European Commission communication on abortion care\, bearing on abortion policy.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=d8bdb873-99ff-431f-b066-92246066b02d
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-565f8af680-20270121@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Date: Verbetering van de voorlichting over het levenseinde en euthanasie
@@ -84,12 +113,52 @@ URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/detai
 END:VEVENT
 BEGIN:VEVENT
 UID:nl-row-da50059335-20270125@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:Big date: Voorstel van de vaste commissie voor Volksgezondheid\, Welzijn en Sport voor het behandelen van het burgerinitiatief “Levenseinderegie"
+SUMMARY:Date: Voorstel van de vaste commissie voor Volksgezondheid\, Welzijn en Sport voor het behandelen van het burgerinitiatief “Levenseinderegie"
 CATEGORIES:Assisted dying
 DESCRIPTION:On Monday 25 January the Tweede Kamer plenary takes up the committee's proposal for handling the citizens' initiative 'Levenseinderegie'\, which concerns end-of-life regulation.
 URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=df42e3df-6ea1-4318-8944-b4d752953ba6
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-b909e77895-20270210@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Date: Afspraken over het verscherpen van de aanspraak\, een passende behandelduur en het verbeteren van het inzicht in de wachttijden met betrekking tot geestelijke gezondheidszorg (GGZ)
+CATEGORIES:Assisted dying
+DESCRIPTION:On 10 February 2027 the health committee holds a debate on mental health care and suicide prevention\, covering treatment entitlement and waiting times\, which bears on assisted dying.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=7433d15a-875b-485c-af5c-29e07d3d437f
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-cd392f74d8-20270211@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Date: RSJ-advies Strafrechtelijke aanpak van schoolverzuim
+CATEGORIES:Parental rights education
+DESCRIPTION:On 11 February 2027 the education committee holds a debate on Passend onderwijs\, with RSJ advice on criminal enforcement of school truancy\, bearing on compulsory schooling and home education.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=1ee9cc8b-1b40-4cff-9fa8-5863730124c9
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-a0a79db11a-20270211@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Date: Voorstel van wet van de leden Flach en Eerdmans tot wijziging van de Wet openbare manifestaties in verband met het beperken van versterkte gebedsoproepen
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:On 11 February 2027 the Interior committee takes members' contributions to its report on a bill by Flach and Eerdmans limiting amplified calls to prayer\, bearing on religious freedom and civil liberties.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2f9c78f1-6de7-447f-b4c5-34a29d6763eb
+END:VEVENT
+BEGIN:VEVENT
+UID:nl-row-849cc54b64-20270217@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Date: Maatregelen tegen ongewenste buitenlandse beïnvloeding in onze democratie
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:On 17 February 2027 the Interior committee holds a debate on disinformation and foreign interference\, covering measures against undesirable foreign influence in democracy\, which bears on free speech and civil liberties.
+URL:https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=9dbf27b4-d1be-4fa0-a80c-6642e09d1a34
 END:VEVENT
 END:VCALENDAR

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
 UID:us-row-d3c6e87ede-20270104@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Closes: Removing Gender Ideology From National Standards To Prevent\, Detect\, and Respond to Prison Rape

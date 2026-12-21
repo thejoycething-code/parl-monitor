@@ -4,8 +4,18 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
+UID:it-row-fab7f5906c-20261222@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Date: Audizioni informali\, nell’ambito dell’esame della Relazione sulle iniziative finanziate con le risorse del fondo destinato a interventi di sostegno alle popolazioni appartenenti a minoranze cristiane oggetto di
+CATEGORIES:Freedom of religion
+DESCRIPTION:Informal hearings in the Chamber of Deputies Foreign and EU Affairs Committee on the report on initiatives funded by a fund for Christian minorities persecuted in crisis areas\, covering 2025\, bearing on religious freedom.
+URL:https://www.camera.it/leg19/1099?submit1=invia&slAnnoMese=202612&slGiorno=22&shadow_organo_parlamentare=3503
+END:VEVENT
+BEGIN:VEVENT
 UID:it-row-ddd8f20888-20270118@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Closes: Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza
@@ -15,7 +25,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300006
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-09f4339bdf-20270119@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Closes: ABROGAZIONE della LEGGE 2 dicembre 2025 \, n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. )
@@ -25,7 +35,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300010
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-71e15e0ec4-20270119@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Closes: IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà
@@ -35,7 +45,7 @@ URL:https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/7300020
 END:VEVENT
 BEGIN:VEVENT
 UID:it-row-f768e15422-20270120@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Closes: Norme in materia di tutela della bigenitorialità e diritto di famiglia

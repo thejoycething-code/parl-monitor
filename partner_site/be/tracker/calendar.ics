@@ -4,92 +4,73 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:be-56-170-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Commissie voor Sociale Zaken\, Werk en Pensioenen: Wetsvoorst: Proposition de loi modifiant diverses dispositions en vue d'améliorer la reconnaissance et le soutien des parents d'enfants nés sans vie et d'allonger le congé de deuil en cas de perte d'
-CATEGORIES:Abortion
-DESCRIPTION:PENDANT CHAMBRE
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-df2449d8fa-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: Voorstel tot instelling van een parlementaire onderzoekscommissie belast met onderzoek naar de gestructureerde illegale interlandelijke adoptie vanuit de Republiek Korea
+UID:be-row-402efa976d-20270105@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Date: Vraag om uitleg van Eva De Bleeker aan Caroline Gennez\, Vlaams minister van Welzijn en Armoedebestrijding\, Cultuur en Gelijke Kansen\, over het onderzoek naar de maatschappelijke aanvaarding van non-binaire personen
 CATEGORIES:Sex based rights\,Marriage family
-DESCRIPTION:Foreign Affairs committee begins work on a proposal to set up a parliamentary inquiry into illegal intercountry adoptions from South Korea between 1960 and 2005\, bearing on the right to identity and origins.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-12-15
+DESCRIPTION:On 5 January the welfare committee takes Eva De Bleeker's question to the Flemish minister Caroline Gennez on research into the social acceptance of non-binary people\, which bears on sex-based rights and marriage and family.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2100501
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-e9ad7a4cf1-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: Vraag van Els Van Hoof (cd&v) over "De leeftijdsgrens bij spermadonaties" (56021738C)
-CATEGORIES:Assisted dying\,Surrogacy embryology
-DESCRIPTION:A question on the age limit for sperm donors\, answered in committee\; a fertility-access detail with no bill attached. Monitor only.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K224&status=final&number=1&date=2026-12-15
+UID:be-row-2bb263c1a7-20270105@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Date: Vraag om uitleg van Paul Van Miert aan Hilde Crevits\, viceminister-president van de Vlaamse Regering\, Vlaams minister van Binnenland\, Steden- en Plattelandsbeleid\, Samenleven\, Integratie en Inburgering\, Bestuurszaken
+CATEGORIES:Marriage family
+DESCRIPTION:On 5 January the internal affairs committee hears Paul Van Miert's question to Hilde Crevits\, Flemish minister\, on free marriage services and local autonomy\, which bears on marriage and family.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2098212
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-ebc020cf15-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: Wetsvoorstel tot wijziging van het Wetboek van economisch recht en de wet van 29 februari 2024 tot invoering van boek II van het Strafwetboek teneinde de bescherming van digitale gelijkenissen van natuurlijke personen
+UID:be-row-c7969cf3c0-20270106@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Date: Wetsvoorstel (Leentje Grillaert\, Steven Matheï) tot wijziging van het Wetboek van economisch recht voor wat betreft de bescherming tegen deepfakes\, nrs. 1728/1 en 2.
 CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Economy committee appoints a rapporteur and hears an introductory presentation on a bill to strengthen protection of people's digital likenesses against deepfakes and synthetic manipulation\, bearing on free speech and civil liberties.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K222&status=final&number=2&date=2026-12-15
+DESCRIPTION:On 6 January the justice committee takes a bill by Leentje Grillaert and Steven Matheï amending the Code of Economic Law to protect against deepfakes\, which bears on free speech and civil liberties.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2027-01-06
 END:VEVENT
 BEGIN:VEVENT
-UID:be-row-fc049e0c34-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Wetsvoorstel tot wijziging van diverse bepalingen teneinde de erkenning en ondersteuning van ouders van levenloos geboren kinderen te verbeteren en tot uitbreiding van het rouwverlof bij het verlies van een kind
-CATEGORIES:Abortion
-DESCRIPTION:Social Affairs\, Work and Pensions committee considers a bill by Nahima Lanjri and others to improve recognition and support for parents of stillborn children and extend bereavement leave\, bearing on abortion.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K219&status=final&number=1&date=2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-ddfdf50830-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Voorstel van resolutie waarbij wordt gevraagd de strijd tegen seksisme in de openbare ruimte op te voeren wat de praktische dimensie ervan betreft\, nr. 1688/1.
-CATEGORIES:Sex based rights
-DESCRIPTION:Justice committee takes a resolution proposal by Carmen Ramlot and others to step up the fight against sexism in public space in its practical dimension\, bearing on sex-based rights.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=1&date=2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-ee1b1390ac-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Big date: Vraag van Kjell Vander Elst (Anders.) over "Het standpunt van België over Chat Control met het oog op de trialoog" (56021559C)
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Committee on Internal Affairs\, Security\, Migration and Administration takes questions from Kjell Vander Elst and Matti Vandemaele on Belgium's position on Chat Control before the trilogue\, bearing on free speech and civil liberties.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K221&status=final&number=1&date=2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-cdb090f926-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Samengevoegde vragen:
-CATEGORIES:Abortion\,Sex based rights\,Freedom of religion\,Marriage family
-DESCRIPTION:Foreign Affairs committee takes joint questions from Ellen Samyn on slavery and persecution of Christians in Sudan and on the safety of Christians in Syria\, bearing on religious freedom.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K010&status=final&number=1&date=2026-12-16
-END:VEVENT
-BEGIN:VEVENT
-UID:be-row-3aad71d826-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+UID:be-row-15d1fa4d84-20270106@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 SUMMARY:Date: Vraag van Alexander Van Hoecke (VB) over "Chat Control" (56021566C)
 CATEGORIES:Parental rights education\,Free speech\, privacy and civil liberties\,Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Justice committee takes a question from Alexander Van Hoecke on Chat Control\, bearing on free speech and civil liberties.
-URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2026-12-16
+DESCRIPTION:On 6 January the justice committee takes Alexander Van Hoecke's (VB) question on "Chat Control"\, which bears on free speech and civil liberties\, parental rights and education\, and prostitution and trafficking.
+URL:https://www.lachambre.be/emeeting/?organ=comm_K009&status=final&number=2&date=2027-01-06
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-82b3e95cb0-20270106@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Date: Vraag om uitleg van Frederik Sioen aan Annick De Ridder\, Vlaams minister van Mobiliteit\, Openbare Werken\, Havens en Sport\, over de Gentse samenwerkingen in de vrouwensport
+CATEGORIES:Sex based rights
+DESCRIPTION:On 6 January the culture committee takes Frederik Sioen's question to the Flemish minister Annick De Ridder on Ghent collaborations in women's sport\, which bears on sex-based rights.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2106033
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-7cfaf1ab88-20270107@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Date: Wetsvoorstel (Nahima Lanjri) tot wijziging van de herstelwet van 22 januari 1985 houdende sociale bepalingen voor wat betreft de versoepeling van de anciënniteitsvoorwaarde bij ouderschapsverlof\, nr. 1975/1.
+CATEGORIES:Marriage family
+DESCRIPTION:On 7 January the plenary takes a bill by Nahima Lanjri to ease the seniority requirement for parental leave in the 1985 Recovery Act on social provisions\, which bears on marriage and family.
+URL:https://www.lachambre.be/emeeting/?organ=plen&status=final&number=1&date=2027-01-07
+END:VEVENT
+BEGIN:VEVENT
+UID:be-row-31acd8c5bc-20270107@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Date: Vraag om uitleg van Fourat Ben Chikha aan Zuhal Demir\, Vlaams minister van Onderwijs\, Justitie en Werk\, over de plaats van relationele en seksuele vorming en lgbtqi+-thema's
+CATEGORIES:Parental rights education
+DESCRIPTION:On 7 January the education committee takes Fourat Ben Chikha's question to the Flemish minister Zuhal Demir on LGBTQI+ themes and relationship and sexual education in secondary minimum objectives\, bearing on parental rights and education.
+URL:https://www.vlaamsparlement.be/nl/parlementair-werk/commissies/commissievergaderingen/2100559
 END:VEVENT
 END:VCALENDAR

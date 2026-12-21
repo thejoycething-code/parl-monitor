@@ -3,4 +3,44 @@ VERSION:2.0
 PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
+BEGIN:VEVENT
+UID:sk-row-5785ae4d28-20261228@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Closes: Aktualizácia strednodobých cieľov a strategických opatrení na napĺňanie Národnej stratégie deinštitucionalizácie systému sociálnych služieb a náhradnej starostlivosti
+CATEGORIES:Marriage family
+DESCRIPTION:Consultation on updating the medium-term goals and strategic measures of the national strategy for deinstitutionalising social services and alternative care closes on 28 December\; it bears on marriage and family as it covers alternative care.
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/695
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-row-3d73baeaa1-20261228@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Closes: Národná koncepcia ochrany detí v digitálnom priestore (2027 - 2032) a Akčný plán k Národnej koncepcii ochrany detí v digitálnom priestore na roky 2027 - 2028
+CATEGORIES:Parental rights education
+DESCRIPTION:Consultation on the national concept and action plan for protecting children in the digital space closes on 28 December\; it bears on parental rights and education\, as it sets out online child protection.
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/693
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-doc-711fbdfcca-20261228@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Closes: Aktualizácia strednodobých cieľov a strategických opatrení na napĺňanie Národnej stratégie deinštitucionalizácie systému sociálnych služieb a náhradnej starostlivosti
+CATEGORIES:Marriage family
+DESCRIPTION:Open
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/695
+END:VEVENT
+BEGIN:VEVENT
+UID:sk-doc-95692c00cc-20261228@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Closes: Národná koncepcia ochrany detí v digitálnom priestore (2027 - 2032) a Akčný plán k Národnej koncepcii ochrany detí v digitálnom priestore na roky 2027 - 2028
+CATEGORIES:Parental rights education
+DESCRIPTION:Open
+URL:https://www.slov-lex.sk/elegislativa/legislativne-procesy/SK/LP/2026/693
+END:VEVENT
 END:VCALENDAR

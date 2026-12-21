@@ -4,13 +4,32 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:ca-doc-aab6e05877-20261218@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Closes: Public Consultation on Sustainable Development Goals for Canada's 2027 Voluntary National Review
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Open
-URL:https://www.canada.ca/en/employment-social-development/programs/sustainable-development-goals/2026-vnr-consultation.html
+UID:ca-45-1-S-240-20270202@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Senate (Order Paper): Second reading of Bill S-240\, An Act t: An Act to amend the Criminal Code (declaration of exception pursuant to subsection 33(1) of the Charter for mandatory minimum sentences for child sexual abuse and exploitation material of
+CATEGORIES:Parental rights education
+DESCRIPTION:At second reading in the Senate
+URL:https://www.parl.ca/legisinfo/en/bill/45-1/s-240
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-45-1-S-231-20270202@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Senate (Order Paper): Resuming debate on the motion of the H: An Act to amend the Criminal Code (medical assistance in dying)
+CATEGORIES:Assisted dying
+DESCRIPTION:At second reading in the Senate
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-row-cee8fd3e4b-20270202@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Big date: Resuming debate on the motion of the Honourable Senator Wallin\, seconded by the Honourable Senator Quinn\, for the second reading of Bill S-231\, An Act to amend the Criminal Code. -
+CATEGORIES:Assisted dying\,Parental rights education
+DESCRIPTION:On 2 February 2027 the Senate's Order Paper lists resumed second-reading debate on Bill S-231\, amending the Criminal Code on medical assistance in dying\; the bill may be called but is not scheduled.
+URL:https://sencanada.ca/en/content/sen/chamber/451/orderpaper/117op_2027-02-02-e
 END:VEVENT
 END:VCALENDAR

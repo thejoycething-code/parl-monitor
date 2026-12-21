@@ -343,3 +343,31 @@ watches:
   note: 'Immigration and Asylum Bill: 2nd reading (bill 4254)'
   source: bill
   bill: 4254
+- date: '2027-01-11'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Report stage (bill 4124)'
+  source: bill
+  bill: 4124
+- date: '2027-01-13'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Report stage (bill 4124)'
+  source: bill
+  bill: 4124
+- date: '2027-01-18'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Report stage (bill 4124)'
+  source: bill
+  bill: 4124
+- date: '2027-01-20'
+  house: Lords
+  term: Health Bill
+  area: 3
+  note: 'gender medicine and single-sex: Report stage (bill 4124)'
+  source: bill
+  bill: 4124

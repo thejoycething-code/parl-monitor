@@ -4,33 +4,33 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:fr-row-170c9e803f-20261214@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Date: Vote sur la motion de censure déposée par M. Vallaud et 60 députés
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Séance publique\; also on the agenda: vote sur la motion de censure déposée par mme panot\, mme chatelain\, m. peu et 113 députés
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31165
-END:VEVENT
-BEGIN:VEVENT
-UID:fr-row-dde3526c10-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: audition de M. Martin Ajdari\, président de l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom)\, sur le rapport d’activité 2025 de l’Arcom et sur les sujets d’actualité.
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:The Culture and Education Committee of the National Assembly hears Martin Ajdari\, president of the audiovisual and digital communication regulator Arcom\, on its 2025 activity report and current topics\, relevant to free speech.
-URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDC461917
-END:VEVENT
-BEGIN:VEVENT
 UID:fr-row-b4e7253220-20270106@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Date: Débat sur la liberté d’expression\, le pluralisme et la régulation des médias
 CATEGORIES:Free speech\, privacy and civil liberties
 DESCRIPTION:National Assembly public sitting on 6 January 2027 holds a debate on freedom of expression\, media pluralism and media regulation\, relevant to free speech and civil liberties.
 URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31145
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-c036c92504-20270118@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Big date: Sous réserve de son dépôt\, discussion du projet de loi encadrant l’accès des mineurs aux réseaux sociaux
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Public sitting of the National Assembly\, subject to tabling\, to debate the bill regulating minors' access to social networks\, a question bearing on free speech and civil liberties.
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31172
+END:VEVENT
+BEGIN:VEVENT
+UID:fr-row-fef94c1e6f-20270119@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Big date: Suite de la discussion\, sous réserve de son dépôt\, du projet de loi encadrant l’accès des mineurs aux réseaux sociaux
+CATEGORIES:Free speech\, privacy and civil liberties
+DESCRIPTION:Continued debate\, subject to tabling\, on the bill regulating minors' access to social networks\, a question bearing on free speech and civil liberties.
+URL:https://www.assemblee-nationale.fr/dyn/17/agendas/RUANR5L17S2027IDS31173
 END:VEVENT
 END:VCALENDAR

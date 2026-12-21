@@ -4,68 +4,8 @@ PRODID:-//CitizenGO//Parliamentary Monitor//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Parliamentary Monitor
 BEGIN:VEVENT
-UID:de-row-b9da410715-20261215@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Date: Digitale Gewalt ganzheitlich bekämpfen - Anlaufstellen stärken\, Deepfakes regulieren\, Plattformen in die Verantwortung nehmen Antrag der Fraktion der SPD Drucksache 18/19794
-CATEGORIES:Free speech\, privacy and civil liberties
-DESCRIPTION:Motion\, ausschuss für kultur und medien
-URL:https://www.landtag.nrw.de/home/der-landtag/tagesordnungen/WP18/2000/E18-2014.html
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-85c6370161-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Antrag auf Feststellung der Verfassungswidrigkeit der § 4 Abs. 2 Satz 1 Nr. 3 und § 23 des Jugendmedienschutz- Staatsvertrags vom 13. September 2002\, zuletzt geändert durch Art. 2 des Vertrags vom 14. …
-CATEGORIES:Parental rights education
-DESCRIPTION:Bill stage\, plenum\; also on the agenda: schreiben des bayerischen verfassungsgerichtshofs vom 28. september 2023 betreffend
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-49e6acbb1f-20261216@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Date: Antrag der Abgeordneten Katharina Schulze\, Johannes Becher\, Ludwig Hartmann u.a. und Fraktion Bayerischen Sonderweg beim Elterngeld beenden - Anschluss an „ElterngeldDigital“ jetzt umsetzen! Drs. 19/13815
-CATEGORIES:Marriage family
-DESCRIPTION:Motion\, plenum
-URL:https://www.bayern.landtag.de/webangebot3/views/tagesordnungdirektanzeige/tagesordnungdirektanzeige.xhtml?gremium=PL&sitzungsdatum=15.12.2026&sitzungsnr=95&nachtragsnr=0&typ=pdf&wp=19
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-e7c385fa2c-20261217@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Date: Erlass zur aufenthaltsrechtlichen Lage von Opfern vorurteilsmotivierter Gewalt\, von Zwangsprostitution und Menschenhandel
-CATEGORIES:Prostitution\, trafficking and sexual exploitation
-DESCRIPTION:Committee business\, staatliche deputation für inneres
-URL:https://sd.bremische-buergerschaft.de/tops/?__=UGhVM0hpd2NXNFdFcExjZXjE3qaFuRoXl-VDqujEHFk
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-d0524ad4a7-20261217@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Date: Erste Beratung Ablösung der Staatsleistungen an die Kirchen Antrag der Fraktion der AfD - Drs. 19/12278
-CATEGORIES:Freedom of religion
-DESCRIPTION:Motion\, plenum
-URL:https://www.landtag-niedersachsen.de/parlamentsdokumente/tagesordnungen_plenum/19_wp/TA-19-39.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:de-row-51ef7b37cb-20261218@parl-monitor
-DTSTAMP:20261214T060000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Date: TOP 29: Entwurf eines Gesetzes zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des Mutterschutzgesetzes
-CATEGORIES:Abortion\,Marriage family\,Organ donation and transplant ethics
-DESCRIPTION:Bundesrat\; also on the agenda: top 51: viertes gesetz zur änderung des transplantationsgesetzes\; top 4: gesetz zur änderung des gesetzes zur errichtung einer stiftung "mutter und kind
-URL:https://www.bundesrat.de/SharedDocs/TO/1071/tagesordnung-1071.html#top-29
-END:VEVENT
-BEGIN:VEVENT
 UID:de-row-206d5823f7-20261229@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Dauerhaft stärker finanzielle Entlastungen für Familien mit Kindern
@@ -75,7 +15,7 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_17/Petition_209356.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-8fd5dc4efb-20261229@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Einführung einer verbindlichen Kinder- und Familienfolgenabschätzung
@@ -85,7 +25,7 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_09/_11/Petition_208880.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-06d5008918-20261229@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Closes: Änderung des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit
@@ -95,12 +35,22 @@ URL:https://epetitionen.bundestag.de/petitionen/_2026/_10/_07/Petition_210832.nc
 END:VEVENT
 BEGIN:VEVENT
 UID:de-row-de69f2badd-20270112@parl-monitor
-DTSTAMP:20261214T060000Z
+DTSTAMP:20261221T060000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Date: Drs. 23/4645 Bestellung der Beauftragten für jüdisches Leben und die Bekämpfung und Prävention von Antisemitismus (Antisemitismusbeauftragte) (Senatsmitteilung)
 CATEGORIES:Freedom of religion
 DESCRIPTION:A routine appointment of an antisemitism commissioner\, handled in committee. It touches religious-freedom debates only indirectly\, so it is background.
 URL:https://www.hamburgische-buergerschaft.de/resource/blob/1210032/664927f1638696c0d6cfcd542d9804c8/270112-dl-data.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:de-row-2a5732f168-20270114@parl-monitor
+DTSTAMP:20261221T060000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Date: TOP 8 a: Erste Beratung des von der Bundesregierung eingebrachten Entwurfs eines Gesetzes zur Änderung des Bundeselterngeld- und Elternzeitgesetzes zur Weiterentwicklung und Vereinfachung des Elterngeldes sowie des
+CATEGORIES:Marriage family
+DESCRIPTION:On 14 January 2027 the Bundestag holds the first reading of a government bill amending parental allowance\, parental leave and maternity protection law\, which concerns family policy.
+URL:https://www.bundestag.de/resource/blob/473450/Tagesordnung-komplett-kommende-Woche.pdf
 END:VEVENT
 END:VCALENDAR
