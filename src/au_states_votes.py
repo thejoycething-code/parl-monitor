@@ -1240,6 +1240,10 @@ def nt_cells(line):
     return out
 
 
+# A line opening on a word the OCR split ('A nd so', 'M o tion negatived').
+NT_OCR_LEAD = re.compile(r"^(\s*)(A ?nd|T ?h ?e|T ?h ?at|M ?o ?t ?i ?o ?n|Q ?u ?e ?s ?t ?i ?o ?n)\b(?<! )")
+
+
 def _nt_name_ocr(m):
     """Join a name the OCR split round a lone letter ('P a dgham-Purich')."""
     out, prev_single, joined = [], False, False
@@ -1260,8 +1264,7 @@ def _nt_ocr(line):
     'Mrs P a dgham-Purich', 'Mr T i p iloura', 'A nd so it was resolved',
     and a title set apart from its name in a column ('Mr   Collins')."""
     line = re.sub(r"\b(M) (rs?|s)\b", r"\1\2", line)
-    line = re.sub(r"^(\s*)(A) (nd)\b|^(\s*)(T) (he|hat)\b",
-                  lambda m: (m.group(1) or m.group(4) or "") + (m.group(2) or m.group(5)) + (m.group(3) or m.group(6)), line)
+    line = NT_OCR_LEAD.sub(lambda m: m.group(1) + m.group(2).replace(" ", ""), line)
     # The spaces taken out go after the name, so the columns keep their place.
     line = re.sub(r"\b(Mrs|Miss|Mr|Ms|Dr)( {2,})([A-Z][A-Za-z\u2019'-]*)",
                   lambda m: m.group(1) + " " + m.group(3) + " " * (len(m.group(2)) - 1), line)

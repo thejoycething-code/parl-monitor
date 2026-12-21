@@ -181,8 +181,14 @@ class FirstResultsFixTests(unittest.TestCase):
                 "                AYES, 2                                       NOES, 2\n\n"
                 "            Mr   Collins                               Mr Bailey\n"
                 "            M r Hatton                                 Mrs P a dgham-Purich\n\n"
-                "     A nd so it was resolved in the affirmative.\n")
-        d = votes.parse_nt_minutes(text)[0]
+                "     A nd so it was resolved in the affirmative.\n"
+                "\n      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"
+                "                AYES, 1                                       NOES, 1\n\n"
+                "            Mr Bailey                                  Mr Hatton\n\n"
+                "     M o tion negatived accordingly.\n")
+        divs = votes.parse_nt_minutes(text)
+        self.assertEqual([v[:2] for v in divs[-1]["votes"]], [("Mr Bailey", "aye"), ("Mr Hatton", "no")])
+        d = divs[0]
         self.assertEqual([v[:2] for v in d["votes"]],
                          [("Mr Collins", "aye"), ("Mr Bailey", "no"), ("Mr Hatton", "aye"),
                           ("Mrs Padgham-Purich", "no")])
