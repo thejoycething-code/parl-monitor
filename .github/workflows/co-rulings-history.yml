@@ -1,0 +1,138 @@
+name: Colombia rulings history
+# The Corte Constitucional's rulings since 2010 by the Court's own subject
+# headings (tools/co_rulings.py). On GitHub because the Court's Azure
+# Application Gateway answers the Mac Mini's address 403 (a bare gateway
+# refusal, no challenge; 13-21 December 2026) while GitHub's runners and the
+# cloud read every page. Chris, 21 December 2026: "Use github this month"
+# (the same route he kept for Switzerland's Federal Court on 16 December).
+#
+# No schedule. The Mini dispatches it (tools/mini_run.sh
+# co-rulings-github-backfill -> jobs/co-rulings-github-backfill.sh) through
+# tools/github_half.sh, by hand, until the history is read: about 12,000
+# rulings, a few runs of up to five and a half hours each.
+on:
+  workflow_dispatch:
+    inputs:
+      stage_only:
+        # The Mini's lane asking (tools/github_half.sh): collect on a copy
+        # with change capture on and hand the change back as the artifact
+        # "half-stage"; publish and commit nothing. The Mini's save merges it
+        # under its lock. Never by hand.
+        description: "Stage the change for the Mini's save; publish nothing"
+        type: boolean
+        default: false
+      seconds:
+        description: "The collector's clock"
+        type: string
+        default: "18000"
+      since:
+        description: "Read rulings from this ISO date"
+        type: string
+        default: "2010-01-01"
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash -eo pipefail {0}
+
+# Same group as everything that commits data/: one writer at a time.
+concurrency:
+  group: parl-monitor-state
+  cancel-in-progress: false
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: ./.github/actions/free-disk
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install pyyaml
+      - name: Fetch the store
+        id: fetch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/db_state.py --pull
+      - name: Fetch the raw archive
+        # Today's folder and member-photos (the shared pull rule).
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/raw_state.py --pull --since-days 1 --include member-photos
+      - name: Change capture (the Mini's lane asked)
+        if: inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py begin
+      - name: Rulings since 2010
+        if: steps.fetch.outcome == 'success'
+        env:
+          CO_SECONDS: ${{ inputs.seconds }}
+          CO_SINCE: ${{ inputs.since }}
+          COLLECT_PHASE: ${{ inputs.stage_only == true && 'collect' || '' }}
+        run: |
+          [[ "$CO_SINCE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "since must be YYYY-MM-DD"; exit 2; }
+          [[ "$CO_SECONDS" =~ ^[0-9]+$ ]] || { echo "seconds must be a number"; exit 2; }
+          r=0
+          python3 tools/co_rulings.py --since "$CO_SINCE" --max 20000 --budget-seconds "$CO_SECONDS" \
+            2>&1 | tee /tmp/co-rulings.log || r=$?
+          if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then exit "$r"; fi
+      - name: Stage the change for the Mini's save
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        run: python3 tools/collect_stage.py stage --job co-rulings-github-backfill --stage "$RUNNER_TEMP/half-stage"
+      - uses: actions/upload-artifact@v4
+        if: always() && inputs.stage_only == true && steps.fetch.outcome == 'success'
+        with:
+          name: half-stage
+          path: ${{ runner.temp }}/half-stage
+          retention-days: 3
+          include-hidden-files: true
+      - name: Health summary
+        if: always()
+        run: |
+          {
+            echo "## Colombia rulings history"
+            echo '```'
+            grep -hE "co-rulings|store:|\[gap\]" /tmp/co-rulings.log 2>/dev/null | tail -40 || echo "(no summary lines)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish the raw archive
+        # Before the store: a store that cites payloads the archive lacks is
+        # the worse of the two failures. Merges, never clobbers.
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/raw_state.py --push
+      - name: Publish the store
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/db_state.py --push
+      - name: Commit state
+        if: always() && steps.fetch.outcome == 'success' && inputs.stage_only != true
+        run: |
+          git config user.name "parl-monitor bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Colombia rulings history: $(date -u +%Y-%m-%dT%H:%M)Z"
+          for attempt in 1 2 3 4 5 6; do
+            if git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)"; then
+              git push && break
+            else
+              git rebase --abort || true
+              echo "rebase conflict (attempt $attempt)"
+            fi
+            echo "push not landed (attempt $attempt); retrying"
+            sleep $(( attempt * 10 + RANDOM % 10 ))
+          done
+          git fetch -q origin "$(git rev-parse --abbrev-ref HEAD)"
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+            echo "the sidecar commit never reached origin"; exit 1
+          fi
