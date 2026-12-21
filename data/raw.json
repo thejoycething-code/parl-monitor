@@ -7720,7 +7720,7 @@
       "sha256": "e83a894fb5362ae72f614c8563bbc9e8add0a8184504d6eb08a8262f8c66529c"
     },
     "2026-12-21": {
-      "bytes": 252646265,
+      "bytes": 252862711,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -7810,13 +7810,15 @@
         "sk-rollcalls",
         "sk-slovlex",
         "uncal",
+        "us-states-ks-votes",
+        "us-states-wy-votes",
         "whatson"
       ],
-      "files": 16736,
-      "parts": 3,
+      "files": 16762,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-21T10:05:27Z",
-      "sha256": "5f93b7fcf6eae3048876ba7586f5f0a49e5153a87859da54946d01e1124dea96"
+      "published_utc": "2026-12-21T12:05:20Z",
+      "sha256": "08265bd7228141ddcc34374d998cb9f2ba640d11efbc1af86e45e4ea469caeb1"
     },
     "captions": {
       "bytes": 2236753,
