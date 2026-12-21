@@ -2123,7 +2123,12 @@ def queue_text(conn, today, items, pos=None, config_dir=None):
     return "\n".join(blocks)
 
 
-_ITEM = re.compile(r"^### item:\s*(\S+)\s*$")
+# The whole rest of the line (20 December 2026): the European Parliament's
+# older vote keys hold a space ("PT-2019-03-28 00:00:00-8."), and with \S+
+# their header never matched, so every answer under it was refused as "before
+# any item" or credited to the item above ("two WHY lines", "members do not
+# match"): the refusals that stalled the Air's bulk run on EU groups.
+_ITEM = re.compile(r"^### item:\s*(.+?)\s*$")
 _MEMBERS = re.compile(r"^- members:\s*(.*)$")
 _FIELDS = {"with_us": re.compile(r"^WITH_US:(.*)$"), "confidence": re.compile(r"^CONFIDENCE:(.*)$"),
            "position": re.compile(r"^POSITION:(.*)$"), "why": re.compile(r"^WHY:(.*)$")}
