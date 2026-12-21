@@ -260,7 +260,7 @@ class QueueTests(Base):
         lines = read(path).split("\n")
         cur = None
         for i, line in enumerate(lines):
-            m = re.match(r"^### item:\s*(\S+)", line)
+            m = re.match(r"^### item:\s*(.+?)\s*$", line)
             if m:
                 cur = m.group(1)
                 continue
@@ -663,6 +663,22 @@ class BatchTests(FasterBase):
         vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=QUIET, config_dir=self.cfg)
         st = vv.stored(self.conn, "pl")
         self.assertIn("cohabitation", st["pl-10-2-1"]["reason"])
+
+    def test_an_id_with_a_space(self):
+        """20 December 2026: the European Parliament's older vote keys hold a
+        space ("PT-2019-03-28 00:00:00-8."); their header must still be read."""
+        self.conn.execute("UPDATE pl_divisions SET division_key='pl 10-2-4 00:00:00-8.' "
+                          "WHERE division_key='pl-10-2-4'")
+        self.conn.commit()
+        path = os.path.join(self.tmp.name, "q.md")
+        vv.queue_out(self.conn, path, "2026-10-20", 0, ["pl"], log=QUIET, config_dir=self.cfg, everything=True)
+        iid = self.group_of("pl 10-2-4 00:00:00-8.")["id"]
+        self.assertIn("### item: " + iid + "\n", read(path))
+        self.fill(path, {iid: ("NO", "medium", "9", "It removes the registration of cohabitation.")})
+        out = []
+        got = vv.queue_in(self.conn, path, "2026-10-20", ["pl"], log=out.append, config_dir=self.cfg)
+        self.assertEqual(got[:2], (1, 0), "\n".join(out))
+        self.assertEqual(vv.stored(self.conn, "pl")["pl 10-2-4 00:00:00-8."]["with_us_side"], "no")
 
     def test_the_answers_file(self):
         g = self.group_of("pl-10-2-1")
