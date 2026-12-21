@@ -95,6 +95,7 @@ class SpanishSenate(unittest.TestCase):
     def test_read_as_the_plenary(self):
         self.assertNotIn("es-senado-com", yt.READ_AS_LATAM)
         self.assertIn("es-senado-com", yt.BOTH_WAYS)
+        self.assertNotIn("es-senado-com", yt.HEAR_ON_REQUEST)     # 21 December 2026: queued the wrong committee
 
     def test_a_turn(self):
         words = said("Gracias. Tiene la palabra el senador Fernando de Rosa. " + "Señor presidente, la justicia " * 60, 300)
