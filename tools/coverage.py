@@ -1655,6 +1655,11 @@ ON_DEMAND = {
                       "the Chamber of Deputies' LXV and LXIV, on GitHub because "
                       "diputados.gob.mx refuses UK addresses; runs only when "
                       "Chris asks, so no cadence is expected.",
+    "Colombia rulings history": "dispatched by the Mac Mini by hand (jobs/co-rulings-github-backfill.sh "
+                                "-> .github/workflows/co-rulings-history.yml, 21 December 2026: Chris, "
+                                "\"Use github this month\"): the Corte Constitucional's rulings since 2010, "
+                                "on GitHub because the Court's gateway refuses the Mini; runs only "
+                                "until the history is read, so no cadence is expected.",
     "Guatemala history": "dispatched by the Mac Mini weekly, Thursdays 14:00 London "
                          "(jobs/gt-history-backfill.sh -> .github/workflows/gt-history.yml, "
                          "15 November 2026: Chris, \"Once a week\"): the Congreso's sessions "
