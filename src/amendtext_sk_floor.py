@@ -73,6 +73,14 @@ _INITIAL = re.compile(r"^(?:[A-ZÁ-Ž][a-zá-ž]?\.\s*)+")
 _ORDINAL = re.compile(r"(?:(?P<a>\d+)\.\s*návrh(?!ov)|návrh\w*\s*č\.\s*(?P<b>\d+))", re.I)
 _POINTS = re.compile(r"\bbod\w*\s*(?:č\.\s*)?(?P<nums>\d+(?:\s*(?:,|\ba\b|až|-|–)\s*\d+)*)", re.I)
 _HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*\s+(?:a\s+doplňujúc\w*\s+)?návrh\w*\s+poslan\w*", re.I)
+# An MP who reads a proposal out without its formal heading: "Preto by som
+# teraz prečítala môj návrh. V čl. I sa ..." (the proposal text must start
+# within a few words, with the usual opening of an amendment).
+_INFORMAL = re.compile(r"(?:preč[ií]ta\w*|predkladám|podávam)\s+(?:\w+\s+){0,3}?(?:pozme\w+\s+(?:a\s+doplňujúc\w*\s+)?)?"
+                       r"návrh\w*[.:]?\s+(?:(?:ktorý|ktorým|ktoré)\s+znie[:.]?\s+)?(?=(?:V\s+čl\.|V\s+článku|V\s+§|Čl\.|Článok|"
+                       r"\d\.\s+V\s|1\.\s))", re.I)
+_TITLE_STOP = {"ktorym", "meni", "dopla", "zakon", "zakona", "zmene", "doplneni", "niektorych", "zakonov",
+               "neskorsich", "predpisov", "zneni", "vladny", "navrh", "ktorou", "ustavny", "ustavneho"}
 _OPENER = r"(?:V\s|Za\s|Čl\.|Čl\s|Článok|Doterajš|Príloh|Názov|Vypúšťa|Nad\s|Pod\s|Zákon\s|Slová|Text\s|Poznámk)"
 _NOT_A_POINT = re.compile(r"(?:\bbod\w*|ods\.|písm\.|§|čl\.|č\.|\bbodu)\s*$", re.I)
 
@@ -128,7 +136,9 @@ def _is_given(word):
 
 def filter_url(meeting, since, until, stem, offset=0):
     where = ('"session_num"={0} AND "snapshot">=\'{1}\' AND "snapshot"<=\'{2}\' AND "last_name" LIKE \'{3}%\' '
-             'AND "transcript" LIKE \'%návrh poslan%\'').format(int(meeting), since, until, stem.replace("'", "''"))
+             'AND ("transcript" LIKE \'%návrh poslan%\' OR "transcript" LIKE \'%prečít%návrh%\' '
+             'OR "transcript" LIKE \'%návrh%prečít%\' OR "transcript" LIKE \'%predkladám%návrh%\' '
+             'OR "transcript" LIKE \'%podávam%návrh%\')').format(int(meeting), since, until, stem.replace("'", "''"))
     return FILTER + urlencode({"dataset": DATASET, "config": "default", "split": "train", "where": where,
                                "offset": offset, "length": PAGE})
 
@@ -143,6 +153,20 @@ def same_bill(window, title, tlac):
         return any(re.search(r"c\.\s*{0}\b".format(re.escape(x)), w) for x in laws[:1])
     words = [x for x in re.findall(r"\w{5,}", fold(re.sub(r"^.*?návrh\w*\s+zákona", "", title or "", flags=re.I)))][:8]
     return bool(words) and sum(1 for x in words if x in w) >= max(3, len(words) * 3 // 4)
+
+
+def about_bill(text, title, tlac):
+    """True when a whole speech is on this bill: it names the print or the
+    law, or most of the title's distinctive words (at least two)."""
+    w = fold(text)
+    if tlac and re.search(r"tla\w*\s+(?:c\.\s*)?{0}\b".format(re.escape(str(tlac))), w):
+        return True
+    laws = re.findall(r"č\.\s*(\d+/\d{4})", title or "")
+    if laws and re.search(r"c\.\s*{0}\b".format(re.escape(laws[0])), w):
+        return True
+    words = [x for x in re.findall(r"\w{5,}", fold(re.sub(r"^.*?návrh\w*\s+zákona", "", title or "", flags=re.I)))
+             if x not in _TITLE_STOP][:6]
+    return len(words) >= 2 and sum(1 for x in words if x in w) >= max(2, -(-len(words) * 2 // 3))
 
 
 def proposals(speeches, title, tlac):
@@ -162,6 +186,11 @@ def proposals(speeches, title, tlac):
             end = kept[i + 1] if i + 1 < len(kept) else len(text)
             if same_bill(text[h:h + 600], title, tlac):
                 out.append((sp, h, end))
+        if not kept:
+            # no formal heading: one proposal read out informally, in a speech on this bill
+            informal = list(_INFORMAL.finditer(text))
+            if len(informal) == 1 and about_bill(text, title, tlac):
+                out.append((sp, informal[0].start(), len(text)))
     return out
 
 
