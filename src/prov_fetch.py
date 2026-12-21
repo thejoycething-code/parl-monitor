@@ -67,6 +67,20 @@ AUTO = object()                # cache_dir: data/robots-cache beside data/raw
 DISALLOW_ALL = "User-agent: *\nDisallow: /\n"
 
 
+def _bad_certificate(exc):
+    """True for a TLS certificate fault (expired, self-signed, unknown issuer),
+    however deep it sits under URLError reasons and causes."""
+    import ssl
+    seen = 0
+    while exc is not None and seen < 5:
+        if isinstance(exc, ssl.SSLCertVerificationError) or "CERTIFICATE_VERIFY_FAILED" in str(exc):
+            return True
+        if not isinstance(exc, BaseException):
+            return False
+        exc = getattr(exc, "reason", None) or getattr(exc, "cause", None) or exc.__cause__
+        seen += 1
+    return False
+
 def _status(exc):
     """The HTTP status a FetchError carries, or None (timeout, no answer)."""
     cause = getattr(exc, "cause", None)
@@ -309,6 +323,13 @@ def read_robots(client, scheme, host, feed, log=print, budget=None, cache_dir=AU
                         "retries".format(host, attempts, code))
                     break
                 wait = ROBOTS_5XX_WAIT
+            elif _bad_certificate(last):
+                # An expired or unverifiable certificate does not mend in 20
+                # seconds (21 December 2026: Panama's and Rio's hosts cost every
+                # sweep two waits each): no retry.
+                log("  {0}: robots.txt attempt {1} failed ({2}); a certificate "
+                    "fault, no retry".format(host, attempts, last))
+                break
             else:
                 if attempts - fivexx >= ROBOTS_ATTEMPTS:
                     log("  {0}: robots.txt attempt {1} failed ({2}); no more "
