@@ -1181,7 +1181,7 @@ def _yt_party(conn, cc, name):
             return None
     if cc == "gb-nir":
         return _ni_party(conn, name)
-    if cc in ("br", "br-senado"):
+    if cc in ("br", "br-senado", "br-com", "br-senado-com"):
         from src import latam_turns as lt
         return lt.party_of(lt.roster(conn, cc, None), name)
     if cc == "de":
@@ -1557,7 +1557,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
         found += day_note(text, asked_day, said_day, last, len(got))
         found += off_topic(text, name, turn, (notes or {}).get("vocab", {}).get(turn["video"]), len(got))
     house = yt.CHANNELS[cc][1]
-    party = au_party if cc in yt.LATAM_CHANNELS or cc in ("br", "br-senado") or cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
+    party = au_party if cc in yt.LATAM_CHANNELS or cc in ("br", "br-senado", "br-com", "br-senado-com") or cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
     member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}
     req = {"kind": "es-youtube", "country": cc, "name": name, "member": member, "video": video,
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,

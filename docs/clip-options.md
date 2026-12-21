@@ -1467,3 +1467,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
 - **Chile's Chamber** (20 December 2026): camara.cl answers a Cloudflare captcha from the laptop and the Mini, and
   cdtv.cl does not answer: no committee route. **YouTube** asked the Mini to sign in ("confirm you're not a bot") that
   evening, so the Colombian Chamber's committee route waits for YouTube to answer again.
+- **Brazil's committees** (src/es_youtube.py COMMITTEE_OF, 21 December 2026): the Chamber's and TV Senado's own
+  YouTube channels post their committee meetings ("Comissão de Agricultura avalia ... – 16/12/26"). A request naming a
+  committee reads that day's committee streams, the one named first, with the plenary's terms (the Chamber's CC BY
+  mark kept on screen; TV Senado's no-propaganda warning).

@@ -675,6 +675,8 @@ def date_forms(day, cc=""):
         return {"%d %d %d" % (day.day, day.month, day.year)}
     if cc == "pt":                   # "2026 12 04 - Reunião Plenária"
         return {day.strftime("%Y %m %d")}
+    if cc in ("br-com", "br-senado-com"):
+        cc = cc[:-4]                 # Brazil's committees are dated as its plenary: "– 16/12/26"
     if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
         mes = MESES[day.month - 1]           # and Colombia's Senate's "DICIEMBRE 10 de 2026", "DICIEMBRE 11 DE 2026"
         return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y"),
@@ -1653,13 +1655,17 @@ def linked_quietly(text):
 # Colombian Chamber's), by the chair's "tiene la palabra" in the captions as a plenary is; heard on the Mini when
 # there are none. Chile's channels carried no committee in their latest 25 streams.
 COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com",
-                "cl-sen": "cl-sen-com"}     # the Chilean Senate's: "Comisión de Hacienda - 14 de diciembre de 2026"
-COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones)\b", re.I)
+                "cl-sen": "cl-sen-com",     # the Chilean Senate's: "Comisión de Hacienda - 14 de diciembre de 2026"
+                "br": "br-com", "br-senado": "br-senado-com"}  # "Comissão de Educação ... – 16/12/26" (21 December 2026)
+COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
     _ch, _house, _lang = CHANNELS[_plen]
     CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
     # "AUDIENCIA PÚBLICA COMISIÓN CUARTA DE SENADO" too; not the Chilean Senate's "Comisiones en 1 minuto" reel
     SITTING[_com] = r"^(?!.*\ben \d+ minutos?\b).*\bcomisi[oó]n(es)?\b"
+    if _lang == "pt":               # "Comissão de Agricultura avalia ...", "Subcomissão debate ...", "CPMI ..."
+        CHANNELS[_com] = (_ch, "%s (comissões)" % _house, _lang)
+        SITTING[_com] = r"\b(sub)?comiss[aã]o\b|\bcomiss[oõ]es\b|\bcpmi\b|\bcpi\b"
     READ_AS_LATAM.add(_com)
     HEAR_ON_REQUEST.add(_com)
     if _plen in MARKERS:
@@ -1675,11 +1681,18 @@ AS_ASKED = {"foreign": "exteriores", "finance": "hacienda", "treasury": "haciend
             "education": "educacion", "justice": "justicia", "constitutional": "constitucional", "defence": "defensa",
             "defense": "defensa", "labour": "trabajo", "labor": "trabajo", "economy": "economia", "energy": "energia",
             "women": "mujer", "family": "familia", "agriculture": "agricultura", "security": "seguridad"}
+AS_ASKED_PT = {"foreign": "exteriores", "finance": "financas", "budget": "orcamento", "health": "saude", "education": "educacao",
+               "justice": "justica", "constitutional": "constituicao", "defence": "defesa", "defense": "defesa",
+               "labour": "trabalho", "labor": "trabalho", "economy": "economicos", "energy": "energia", "women": "mulher",
+               "family": "familia", "agriculture": "agricultura", "security": "seguranca", "rights": "direitos",
+               "human": "humanos", "infrastructure": "infraestrutura", "environment": "ambiente", "culture": "cultura"}
 
 
 def committee_first(turns, text):
     """A committee route's turns with those in the committee the request names first ("the foreign affairs committee"
     -> "COMISIÓN DE RELACIONES EXTERIORES"), each group longest first as before."""
-    asked = {w for w in re.findall(r"\w{5,}", ev.fold(text))} - {"comision", "comisiones", "committee", "senado", "senate"}
-    asked |= {AS_ASKED[w] for w in list(asked) if w in AS_ASKED}
+    asked = {w for w in re.findall(r"\w{5,}", ev.fold(text))} - {"comision", "comisiones", "committee", "senado", "senate",
+                                                                  "comissao", "comissoes", "federal", "camara", "chamber",
+                                                                  "deputies", "deputados", "brazil", "brazilian"}
+    asked |= {AS_ASKED[w] for w in list(asked) if w in AS_ASKED} | {AS_ASKED_PT[w] for w in list(asked) if w in AS_ASKED_PT}
     return sorted(turns, key=lambda t: 0 if asked & set(re.findall(r"\w{5,}", ev.fold(t.get("title") or ""))) else 1)

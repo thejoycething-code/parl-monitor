@@ -1595,6 +1595,32 @@ br:
   retention_days: 30
   language: pt
 
+br-com:
+  status: manual
+  source: "Camara dos Deputados (WebCamara, TV Camara, YouTube); its committees on the same channel (21 December 2026)"
+  how: >-
+    Plenary transmissions only, by name and day from the Camara's own YouTube
+    channel (6 December 2026: the chair's "concedo a palavra a deputada ..." in
+    its automatic captions); camara.leg.br itself is not fetched (it reset the
+    research connections on 3 December 2026). A file attached to a James Bot
+    message saying "Brazil" still works.
+  fetch: youtube
+  channel: UC-ZkSRh-7UEuwXJQ9UMCFJA
+  post_credit: "Vídeo: Câmara dos Deputados (CC BY 4.0, YouTube)"
+  terms: >-
+    Videos of legislative transmissions are CC BY 4.0, and "A remoção da
+    marca d'água é vedada": every shape keeps the whole picture, letterboxed,
+    so the Camara's mark stays on screen, and our logo stays off the
+    landscape picture (crop: false). TV Camara's other programmes are
+    CC BY-NC-ND: not these. Clips can also be asked of
+    bancodeconteudo@camara.leg.br.
+  terms_url: "https://www2.camara.leg.br/a-camara/documentos-e-pesquisa/arquivo/acervo-por-tipo/videos"
+  credit: "Vídeo: Câmara dos Deputados (CC BY 4.0)"
+  crop: false
+  logo: true
+  retention_days: 30
+  language: pt
+
 br-senado:
   name: Senado Federal
   status: manual
@@ -1613,6 +1639,30 @@ br-senado:
   advocacy: banned
   advocacy_quote: 'TV Senado content may not be used for "propaganda política, ideológica, comercial"'
   source: "Senado Federal (TV Senado; YouTube UCLgti7NuK0RuW9wty-fxPjQ)"
+  terms: >-
+    senado.leg.br use policy (search summary; the page did not load): TV
+    Senado content may not be used for "propaganda política, ideológica,
+    comercial" or any transmission not expressly authorised
+    (seacer@senado.leg.br). Ask first.
+
+br-senado-com:
+  name: Senado Federal
+  status: manual
+  agreement: null
+  route: attached-file
+  # built without asking (Chris's standing rule): by name and day (5 December 2026), the session on TV
+  # Senado's YouTube channel, the chair's "concedo a palavra ao Senador ..." in its captions. Every reply
+  # carries the warning: the use policy bars political propaganda.
+  fetch: youtube
+  channel: UCLgti7NuK0RuW9wty-fxPjQ
+  credit: "Vídeo: TV Senado"
+  post_credit: "Vídeo: TV Senado (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+  advocacy: banned
+  advocacy_quote: 'TV Senado content may not be used for "propaganda política, ideológica, comercial"'
+  source: "Senado Federal (TV Senado; YouTube UCLgti7NuK0RuW9wty-fxPjQ); its committees on the same channel (21 December 2026)"
   terms: >-
     senado.leg.br use policy (search summary; the page did not load): TV
     Senado content may not be used for "propaganda política, ideológica,
