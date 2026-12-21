@@ -228,6 +228,11 @@ VIC_RESUMED = re.compile(r"\bon (?:the )?question,?\s*(?:—\s*)?(That\b.+?)(?:;
 VIC_ELECTORATE = re.compile(r"^[A-Z][A-Za-z\u2019'-]+(?: [A-Z][A-Za-z\u2019'-]+){0,3}$")
 
 
+VIC_TITLE_INSIDE = re.compile(r"(?<=[a-z\u2019'])\s+(?=(?:Mrs|Mr|Ms|Miss|Dr)\s+[A-Z])")
+# 'Tellers: Dr Ratnam and the Clerk' (a one-member side, Council 2019).
+VIC_NOT_NAME = re.compile(r"\bClerk\b")
+
+
 def _vic_names(text):
     out = []
     # '(Recorded by Clerks-at-the-Table, ...)' trails the Council's lists; an
@@ -244,9 +249,13 @@ def _vic_names(text):
         # '(Tellers: Mr Ramsay and Ms Springle)' in the 2015 Minutes.
         chunk = chunk.strip(" ()") if k == 1 else chunk.lstrip(" (")
         for part in re.split(r"[;,]|\s+and\s+" if k == 1 else r"[;,]", chunk):
-            got = clean_name(part.strip().rstrip("( ."))
-            if got:
-                out.append((got[0], got[1] or k == 1))
+            # A semicolon left out: 'Mr Bourman Ms Crozier' (Council, 19 June 2018).
+            for bit in VIC_TITLE_INSIDE.split(part):
+                if VIC_NOT_NAME.search(bit):
+                    continue
+                got = clean_name(bit.strip().rstrip("( ."))
+                if got:
+                    out.append((got[0], got[1] or k == 1))
     return out
 
 
@@ -264,7 +273,9 @@ def parse_vic(paragraphs):
         while j < len(paras) and j < i + 200:
             q = paras[j].strip()
             j += 1
-            if not q or (q.startswith("(") and q.endswith(")") and "Teller" not in q):
+            # '(Recorded by ...)', and '[There being one member on the side of
+            # the Ayes, ... the Clerk act as a second teller ...]' (2019).
+            if not q or (q.startswith("(") and q.endswith(")") and "Teller" not in q) or q.startswith("["):
                 continue
             b = VIC_BOTH.match(q)
             if b and not d["votes"]:

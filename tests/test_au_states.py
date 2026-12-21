@@ -570,6 +570,19 @@ class VotesParserTests(unittest.TestCase):
         d = V.parse_vic(paras)[0]
         self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Ms Allan", "Mr Andrews"])
 
+    def test_victoria_council_missing_semicolon_and_one_member_side(self):
+        # Council, 5 March 2019: 'Ms Maxwell Mrs McArthur' with no semicolon, and a
+        # side of one with the Clerk as second teller and a bracketed note.
+        paras = ["The Committee divided — The Deputy President in the Chair.", "AYES, 1",
+                 "Dr Ratnam. (Tellers: Dr Ratnam and the Clerk)",
+                 "[There being one member on the side of the Ayes, the Deputy President directed that the "
+                 "Clerk act as a second teller for the Ayes, pursuant to Standing Order 16.04(2)]",
+                 "NOES, 3", "Ms\xa0Lovell; Ms\xa0Maxwell Mrs\xa0McArthur. (Tellers: Ms Lovell and Mrs McArthur)",
+                 "Question negatived."]
+        d = V.parse_vic(paras)[0]
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "aye"], ["Dr Ratnam"])
+        self.assertEqual([n for n, v, _t in d["votes"] if v == "no"], ["Ms Lovell", "Ms Maxwell", "Mrs McArthur"])
+
     def test_victoria_votes_and_proceedings(self):
         divs = V.parse_vic(V.docx_paragraphs(fixture_bytes("vic_vp199.docx")))
         self.assertEqual(len(divs), 2)
