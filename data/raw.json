@@ -7720,7 +7720,7 @@
       "sha256": "e83a894fb5362ae72f614c8563bbc9e8add0a8184504d6eb08a8262f8c66529c"
     },
     "2026-12-21": {
-      "bytes": 95731855,
+      "bytes": 115947549,
       "feeds": [
         "au-states",
         "bills",
@@ -7735,11 +7735,11 @@
         "scotland",
         "whatson"
       ],
-      "files": 10127,
-      "parts": 7,
+      "files": 11054,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-21T04:25:38Z",
-      "sha256": "867de434b39e293c14661c8598314c120d61c268396f1ee9fff9e61d9481a869"
+      "published_utc": "2026-12-21T05:10:18Z",
+      "sha256": "521c11c5755758070f0ec07b6c5a1c348c71758bffebb41ef2640a264185c2d0"
     },
     "captions": {
       "bytes": 2236753,
