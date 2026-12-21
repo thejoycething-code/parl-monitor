@@ -94,7 +94,7 @@ def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_r
         # A backfill from 2010 (15 December 2026): the readers that walk back a
         # listing page by page stop at a weekly cap (Poland 6 pages, Argentina 15,
         # Brazil 20 editions); the walk still ends at `since`.
-        for attr in ("MAX_PAGES", "MAX_EDITIONS", "MAX_ISSUES"):
+        for attr in ("MAX_PAGES", "MAX_EDITIONS", "MAX_ISSUES", "MAX_DETAIL"):
             if hasattr(mod, attr):
                 setattr(mod, attr, int(cap))
     for host, seconds in getattr(mod, "THROTTLE", {}).items():

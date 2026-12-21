@@ -366,6 +366,28 @@ class ReaderTests(unittest.TestCase):
         self.assertTrue(all(r["case_no"].startswith("PL. ÚS") for r in rows))
         self.assertEqual(sk.operative(text("sk_text.html")), "Konanie zastavuje.")
 
+    def test_sk_titles_without_case_or_date(self):
+        # 2015-18 register titles print neither the case nor the date, and
+        # pre-2012 ones only "z <date>": both were skipped (2016-17 held none).
+        from src.court_sources import sk
+        page = (
+            '<td>186/2016&nbsp;Z.&nbsp;z.</td> <td><a href="186/">Nález Ústavného súdu Slovenskej '
+            'republiky vo veci vyslovenia nesúladu § 7 ods. 1 zákona č. 2/1991 Zb.</a>'
+            '<td>290/2010&nbsp;Z.&nbsp;z.</td> <td><a href="290/">Nález Ústavného súdu Slovenskej '
+            'republiky z 18. mája 2010 vo veci vyslovenia nesúladu ustanovení</a>'
+            '<td>3/2021&nbsp;Z.&nbsp;z.</td> <td><a href="3/">Rozhodnutie pléna Ústavného súdu '
+            'Slovenskej republiky zo 17. marca 2021, ktorým sa mení a dopĺňa Spravovací a rokovací '
+            'poriadok</a>')
+        rows = {r["ruling_key"]: r for r in sk.parse_register(page)}
+        self.assertEqual(sorted(rows), ["sk:186/2016", "sk:290/2010"])
+        self.assertEqual(rows["sk:290/2010"]["date"], "2010-05-18")
+        r = rows["sk:186/2016"]
+        self.assertIsNone(r["date"])
+        sk.fill_from_text(r, "Typ: Nález Dátum schválenia: 16.03.2016 Dátum vyhlásenia: 30.05.2016 "
+                             "NÁLEZ Ústavného súdu Slovenskej republiky sp. zn. PL. ÚS 31/2015 zo 16. marca")
+        self.assertEqual(r["date"], "2016-03-16")
+        self.assertEqual(r["case_no"], "PL. ÚS 31/2015, 186/2016 Z. z.")
+
     def test_hr_issue_and_article(self):
         from src.court_sources import hr
         rows, issues = hr.parse_issue(text("hr_issue.html"))
