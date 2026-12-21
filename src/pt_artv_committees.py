@@ -102,6 +102,28 @@ def key(cc, day, n):
     return "%s-%s-%d" % (cc, day.isoformat(), n)
 
 
-def marker(cc):
+def _w(words, k):
+    return fold(str(words[k][1])).strip(".,;:!?'\"") if 0 <= k < len(words) else ""
+
+
+HAND = {"passava", "passaria", "passo", "passamos", "seguimos", "segue", "seguia", "dou", "daria", "dava", "com"}
+
+
+def mark_deputado(words, i):
+    """A Portuguese committee chair (read 21 December 2026): "Passava de imediato ao Partido de Chega com a Sra. Deputada
+    Cláudia Estevam, por favor" (the name after "Sra. Deputada" / "Sr. Deputado", a handing-over word a few words
+    before); "tem a palavra o Sr. Deputado ..." as the plenary's. "Muito obrigada, Sra. Deputada." is thanks, none."""
     from src import es_youtube as yt
-    return yt.mark_palavra
+    got = yt.mark_palavra(words, i)
+    if got and _w(words, i - 2) not in ("passar", "dar", "pedir", "usar", "tomar", "deixar"):
+        return got                      # not a speaker's own "para passar a palavra do quanto ..." (10 December 2026)
+    if _w(words, i) not in ("deputada", "deputado") or _w(words, i - 1) not in ("sra", "sr", "senhora", "senhor"):
+        return None
+    before = {_w(words, k) for k in range(i - 8, i - 1)}
+    if any(w.startswith("obrigad") for w in before if w) and not before & HAND:
+        return None
+    return (0, 4) if before & HAND else None
+
+
+def marker(cc):
+    return mark_deputado
