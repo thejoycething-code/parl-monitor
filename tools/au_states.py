@@ -2431,8 +2431,10 @@ def pull_nt_votes(conn, client, today, tax, budget):
         again = [d for (d,) in conn.execute(
             "SELECT date FROM aus_hansard_days WHERE state='nt' AND date >= ? AND date < ? "
             "AND COALESCE(read_on, '') < ?", (HISTORY_SINCE, NT_DASH_UNTIL, NT_DASH_PARSER)).fetchall()]
-        # Later days whose lists do not add up (a long name, a page break).
-        again += [d for d, _c in _short_days(conn, "nt", NT_MARKS_PARSER) if d >= HISTORY_SINCE]
+        # Days whose lists do not add up (a long name, a page break, the 1990s
+        # scans' OCR spacing), whatever their year: the days before HISTORY_SINCE
+        # were stored by earlier reads and their records are already known.
+        again += [d for d, _c in _short_days(conn, "nt", NT_MARKS_PARSER)]
         for d in sorted(set(again)):
             conn.execute("UPDATE aus_nt_records SET read_on=NULL WHERE kind='minutes' AND date=?", (d,))
             conn.execute("DELETE FROM aus_hansard_days WHERE state='nt' AND date=?", (d,))
