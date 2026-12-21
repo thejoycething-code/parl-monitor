@@ -3,6 +3,18 @@
  "history": [
   {
    "actas_listed": 0,
+   "date": "2026-12-21",
+   "divisions_stored": 0,
+   "formats": {},
+   "listing_status": "on votaciones (not asked)",
+   "member_by_member": null,
+   "newest_date": null,
+   "requests": 3,
+   "run_at": "2026-12-21T12:32Z",
+   "verdict": "actas-on-votaciones"
+  },
+  {
+   "actas_listed": 0,
    "date": "2026-12-20",
    "divisions_stored": 0,
    "formats": {},
@@ -132,18 +144,6 @@
    "requests": 0,
    "run_at": "2026-11-14T18:43Z",
    "verdict": "blocked"
-  },
-  {
-   "actas_listed": 0,
-   "date": "2026-11-07",
-   "divisions_stored": 0,
-   "formats": {},
-   "listing_status": "no listing link",
-   "member_by_member": null,
-   "newest_date": null,
-   "requests": 3,
-   "run_at": "2026-11-07T18:32Z",
-   "verdict": "not-found"
   }
  ],
  "latest": {
@@ -157,7 +157,7 @@
    "with_subject": 1
   },
   "candidates": [],
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "divisions_stored": 0,
   "doc_hosts": {},
   "documents": [],
@@ -193,7 +193,7 @@
     "disallows_for_us": []
    }
   },
-  "run_at": "2026-12-20T12:30Z",
+  "run_at": "2026-12-21T12:32Z",
   "sesiones_links": [
    {
     "label": "Diario de Sesiones (Versiones Taquigráficas)",
