@@ -78,3 +78,24 @@ class Request(Base):
             self.ask("clip Joana Mortágua at the Portuguese parliament health committee on 10 December", words=None,
                      ask=lambda k, *a, **kw: asked.append(k) or (_ for _ in ()).throw(heard.Queued("q")))
         self.assertEqual(["pt-com-2026_12_10_14_53_02_s1_17-09-cs"], asked)
+
+
+class Handover(unittest.TestCase):
+    def test_the_committee_chairs_handover(self):
+        ws = said("Muito obrigada, Sra. Deputada. Passava de imediato ao Partido de Chega com a Sra. Deputada Cláudia "
+                  "Estevam, por favor. Muito obrigada, Sra. Deputada Coordenadora.", 0)
+        hits = [i for i in range(len(ws)) if ptc.mark_deputado(ws, i)]
+        self.assertEqual([14], hits, [ws[i] for i in hits])
+
+    def test_a_turn_after_it(self):
+        words = (said("Partido Social Democrata com a Sra. Deputada Sofia Machado Fernandes. Obrigada Presidente. "
+                      + "A dádiva de sangue " * 40, 683)
+                 + said("Muito obrigada, Sra. Deputada. Passava ao Partido de Chega com a Sra. Deputada Cláudia Estevam, por favor. "
+                        + "Obrigada " * 20, 1000))
+        from src import es_youtube as yt
+        got = yt.turns_en(words, "Sofia Machado Fernandes", marker=ptc.mark_deputado)
+        self.assertTrue(got and 683 < got[0][0] < 690 and 1000 < got[0][1] < 1010, got)
+
+    def test_a_speakers_own_words_are_no_handover(self):
+        ws = said("todos enquanto sociedade, para passar a palavra do quanto o voluntariado", 0)
+        self.assertEqual([], [i for i in range(len(ws)) if ptc.mark_deputado(ws, i)])
