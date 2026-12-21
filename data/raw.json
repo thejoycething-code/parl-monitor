@@ -7532,7 +7532,7 @@
       "sha256": "d352497f8eb39a3b919dee29cd5d1ace3378903b182944839ac24ef259004e11"
     },
     "2026-12-20": {
-      "bytes": 571548837,
+      "bytes": 571560227,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -7713,23 +7713,24 @@
         "whatson",
         "wms"
       ],
-      "files": 26920,
-      "parts": 7,
+      "files": 26921,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-21T00:12:50Z",
-      "sha256": "e327d94905e1b9933c3192e2d79a12765de66bdeca3a22c203a4bec44a08652b"
+      "published_utc": "2026-12-21T01:40:12Z",
+      "sha256": "e83a894fb5362ae72f614c8563bbc9e8add0a8184504d6eb08a8262f8c66529c"
     },
     "2026-12-21": {
-      "bytes": 851110,
+      "bytes": 31185514,
       "feeds": [
         "au-states",
-        "mx-senate"
+        "mx-senate",
+        "pl-chamber"
       ],
-      "files": 57,
-      "parts": 2,
+      "files": 1374,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-21T01:24:49Z",
-      "sha256": "d582122a330fb7819e368984b79c7cc465e22abe168e8b549fea4a265e43c5be"
+      "published_utc": "2026-12-21T01:40:12Z",
+      "sha256": "800c4082faef948225330cf5b469a47a7d9c50a7cf980ddad9627cbf9e6f6de4"
     },
     "captions": {
       "bytes": 2236753,
