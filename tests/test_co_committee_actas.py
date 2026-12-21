@@ -144,7 +144,17 @@ class StepTests(unittest.TestCase):
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d5", 16, 0, 900, "2026-12-20")
         self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
         co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d6", 16, 0, 900, "2026-12-21")
+        self.assertTrue(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+        co_chamber.cs.mark_read(self.conn, "co", "gaceta/2025/0766", "committees", None, "k1/d7", 16, 0, 900, "2026-12-21")
         self.assertFalse(co_chamber.committee_due(self.conn, "gaceta/2025/0766"))
+
+    def test_virtual_hearings(self):
+        a = co_chamber.committee_actas("COMISIÓN QUINTA CONSTITUCIONAL\nPERMANENTE\nCÁMARA DE REPRESENTANTES\n"
+                                       "AUDIENCIA PÚBLICA VIRTUAL DE 2020\n(junio 5)\nPresidente")
+        self.assertEqual([(n, d) for _o, _c, n, d in a], [(None, "2020-06-05")])
+        a = co_chamber.committee_actas("AUDIENCIA PÚBLICA – VIRTUAL DE 2021\nSecretario; Jaír José Ebratt Díaz:\n"
+                                       "Siendo las 8:16 de la mañana de hoy viernes 29\nde enero de 2021, entonces")
+        self.assertEqual([d for _o, _c, _n, d in a], ["2021-01-29"])
 
     def test_the_date_before_the_hour(self):
         a = co_chamber.committee_actas("COMISIÓN PRIMERA CONSTITUCIONAL\nPERMANENTE\nACTA NÚMERO 42 DE 2023\n"
