@@ -1716,6 +1716,8 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
     if first != last:
         raise ValueError("Which day? Give the sitting's date (\"clip %s in the Hungarian Parliament on 2 December\")."
                          % name)
+    if hv.asked(text):
+        return _hu_committee(tag, text, name, last, src, find)
     try:
         got = find(last, name) if find else hv.find(last, name, captions_fn=lambda v: hv.captions(v, tag=tag))
     except heard.Queued:
@@ -1747,6 +1749,41 @@ def hu_floor(tag, conn, today=None, src=None, find=None, speaker=None):
            "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
            "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": sett,
            "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (turn["video"], int(lo)), "date": last.isoformat()}
+    req["found"] = found + warned(terms_warning(cfg))
+    return req
+
+
+def _hu_committee(tag, text, name, day, src, find=None):
+    """A deputy's turn in one of the Assembly's committees that day, from its stream on the Assembly's channel, by the
+    chair's handover in the captions (src/hu_video.committee_find, 21 December 2026)."""
+    from src import clip_describe as cd
+    from src import heard
+    from src import hu_video as hv
+    try:
+        got, titles = (find or (lambda d, n, t: hv.committee_find(d, n, t, captions_fn=lambda v: hv.captions(v, tag=tag))))(
+            day, name, text)
+    except heard.Queued:
+        raise
+    except (OSError, ValueError) as e:
+        raise ValueError("The Assembly's YouTube channel didn't answer for %s (%s)." % (day.strftime("%-d %B"), e))
+    if not titles:
+        raise ValueError("The Assembly's channel has no committee stream on %s." % day.strftime("%-d %B"))
+    if not got:
+        raise ValueError("I couldn't hear %s given the floor in the Assembly's committees on %s (%s). Send the times "
+                         "instead (\"from 1:02:10 to 1:05:00\")." % (name, day.strftime("%-d %B"), "; ".join(titles)))
+    turn = got[0]
+    lo, hi = turn["from"], turn["to"]
+    cfg = (src if src is not None else sources()).get("hu") or {}
+    member = {"id": "", "name": name, "party": "", "seat": "", "house": "the Hungarian National Assembly", "x": ""}
+    found = ("%s, the Országgyűlés committee, %s (%s), %d:%02d:%02d to %d:%02d:%02d into the stream%s. In committee the "
+             "chair often names several members at once and the next speaks without a handover, so the end may run "
+             "into the next speaker: check it") % (
+        name, day.strftime("%-d %B %Y"), turn["title"], int(lo) // 3600, int(lo) % 3600 // 60, int(lo) % 60,
+        int(hi) // 3600, int(hi) % 3600 // 60, int(hi) % 60, " (%d turns that day: the longest)" % len(got) if len(got) > 1 else "")
+    req = {"kind": "es-youtube", "country": "hu", "name": name, "member": member, "video": turn["video"],
+           "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0, "topics": cd.topic_words(text),
+           "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text), "settings": settings("hu", cfg),
+           "link": "https://www.youtube.com/watch?v=%s&t=%ds" % (turn["video"], int(lo)), "date": day.isoformat()}
     req["found"] = found + warned(terms_warning(cfg))
     return req
 

@@ -223,3 +223,75 @@ def find(day, name, post=_post, list_fn=None, captions_fn=captions):
         if not mine:
             break
     return sorted(out, key=lambda o: -o["secs"])
+
+
+# The Assembly's committees, on the same channel (21 December 2026): "2026. december 17. - A Törvényalkotási Bizottság
+# ülése", "... Vizsgálóbizottság ülése". No open data gives their speeches' lengths, so the deputy is found by the
+# chair's handover in the captions: "Megadom a szót Héjj Dávid képviselő úr részére" (the name after), "Héjj képviselő
+# úr, parancsoljon" (before); the turn runs to the next handover.
+ROOM = re.compile(r"\b(committees?|bizotts[aá]g\w*|vizsg[aá]l[oó]bizotts[aá]g\w*)\b", re.I)
+AS_ASKED = {"legislative": "torvenyalkotasi", "budget": "koltsegvetesi", "finance": "penzugyi", "inquiry": "vizsgalobizottsag",
+            "justice": "igazsagugyi", "foreign": "kulugyi", "defence": "honvedelmi", "defense": "honvedelmi",
+            "welfare": "nepjoleti", "culture": "kulturalis", "economy": "gazdasagi", "economic": "gazdasagi",
+            "european": "europai", "security": "nemzetbiztonsagi", "agriculture": "mezogazdasagi",
+            "immunity": "mentelmi", "education": "oktatasi", "health": "egeszsegugyi"}
+COMMON = {"bizottsag", "bizottsagi", "committee", "committees", "hungarian", "hungary", "parliament", "assembly",
+          "orszaggyules", "national", "ulese", "elo", "kozvetitese"}
+MEMBER = ("kepviselo", "kepviselotars", "kepviselotarsam", "kepviselotarsunk")
+
+
+def asked(text):
+    return bool(ROOM.search(text or ""))
+
+
+def _words(text):
+    ws = set(re.findall(r"[a-z]{4,}", fold(text)))
+    return (ws | {AS_ASKED[w] for w in ws if w in AS_ASKED}) - COMMON
+
+
+def committee_videos(day, text="", list_fn=None):
+    """[(id, title)] of the day's committee streams, earliest first: those of the committee the request names where
+    it names one of them -> (streams, every committee's title that day)."""
+    want = date_title(day)
+    rows = [(i, t) for i, t in (list_fn or listing)() if want in t and re.search(r"izotts[aá]g", t, re.I)
+            and not re.search(r"Országgyűlés ülés", t)]
+    rows = list(reversed(rows))
+    asked_for = _words(text)
+    named = [(i, t) for i, t in rows if asked_for & _words(t)]
+    return named or rows, [t for _i, t in rows]
+
+
+def _plain(words, k):
+    return re.sub(r"[^a-z]", "", fold(words[k][1])) if 0 <= k < len(words) else ""
+
+
+def mark_szot(words, i):
+    """A committee chair's handover -> (words back, words ahead) to find the name in, or None."""
+    from src import es_youtube as yt
+    f = _plain(words, i)
+    if f == "szot" and _plain(words, i - 1) == "a" and {"megadom", "adom", "atadom"} & {_plain(words, k) for k in range(i - 3, i)}:
+        nxt = words[i + 1][1] if i + 1 < len(words) else ""
+        if nxt[:1].isupper() and nxt != ">>" and _plain(words, i + 1) not in ("tessek", "parancsoljon"):
+            return (0, yt._to_change(words, i, 8))
+        # "Gulyás képviselő úrnak adom meg a szót" (before); a bare "Megadom a szót." names nobody, but ends the turn
+        return (8, 0) if any(_plain(words, k).startswith(MEMBER) for k in range(i - 6, i)) else (0, 0)
+    if f == "parancsoljon" and any(_plain(words, k).startswith(MEMBER) for k in range(i - 4, i)):
+        return (6, 0)
+    return None
+
+
+def committee_find(day, name, text="", list_fn=None, captions_fn=captions):
+    """The member's turns in the day's committee streams, longest first: [{video, title, from, to}] -> (turns, the
+    day's committees)."""
+    from src import es_youtube as yt
+    videos, titles = committee_videos(day, text, list_fn)
+    names = [name] + ([" ".join(reversed(name.split()))] if len(name.split()) > 1 else [])
+    out = []
+    for video, title in videos:
+        words = captions_fn(video) or []
+        for asked_as in names:
+            got = yt.turns_en(words, asked_as, marker=mark_szot)
+            if got:
+                out += [{"video": video, "title": title, "from": a, "to": b} for a, b in got]
+                break
+    return sorted(out, key=lambda o: o["from"] - o["to"]), titles

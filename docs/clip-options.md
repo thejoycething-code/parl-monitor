@@ -1475,3 +1475,10 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   them ("Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"), once with the room's sound and once
   interpreted; the room's copy is skipped. Read as the plenary is (either side of "tiene la palabra"), trim-only.
   senado.es itself still answers Akamai's 403. The Cortes were dissolved, so the newest committee video is from October.
+- **Hungary's committees** (src/hu_video.committee_find, 21 December 2026): the Assembly's channel streams its committees
+  too (60 of its last 80 streams: "2026. december 17. - A Törvényalkotási Bizottság ülése"). No open data gives their
+  speeches' lengths, so the deputy is found by the chair's handover in the captions ("Megadom a szót Gulyás Gergely
+  képviselő úrnak"; "Gulyás képviselő úr, parancsoljon"), the name tried in either order. Tested: Gulyás Gergely and
+  Tóth Norbert, Legislative Committee, 17 December 2026.
+- **The Belgian Senate** (21 December 2026): senate.be answers a Cloudflare challenge, and no Senate channel was found
+  elsewhere: blocked.
