@@ -7720,7 +7720,7 @@
       "sha256": "e83a894fb5362ae72f614c8563bbc9e8add0a8184504d6eb08a8262f8c66529c"
     },
     "2026-12-21": {
-      "bytes": 222451525,
+      "bytes": 222476296,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -7741,6 +7741,7 @@
         "ch-pq-answers",
         "ch-regional-agenda",
         "ch-rollcalls",
+        "consultation",
         "de-agenda",
         "es-agenda",
         "es-amendment-text",
@@ -7754,6 +7755,7 @@
         "fr-agenda",
         "fr-pq-answers",
         "fr-rollcalls",
+        "hansard",
         "holyrood",
         "hr-agenda",
         "hr-pq-answers",
@@ -7792,6 +7794,7 @@
         "pt-regional-agenda",
         "pt-rollcalls",
         "scotland",
+        "si",
         "sk-agenda",
         "sk-parlamentsr-export",
         "sk-pq-answers",
@@ -7799,11 +7802,11 @@
         "sk-slovlex",
         "whatson"
       ],
-      "files": 15197,
-      "parts": 12,
+      "files": 15206,
+      "parts": 13,
       "published_by": "local",
-      "published_utc": "2026-12-21T07:07:00Z",
-      "sha256": "60bcd1685b59a2e2b35d9736295bdc3a1eb3f4b0bb7231d1d8b1fd8a2607ae67"
+      "published_utc": "2026-12-21T07:21:30Z",
+      "sha256": "80533377ec88673baa8da54dbde908945c1c559b09b5e5b74af79fd3933902d6"
     },
     "captions": {
       "bytes": 2236753,
