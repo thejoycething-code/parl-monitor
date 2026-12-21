@@ -235,3 +235,60 @@ class PolandSingleChange(unittest.TestCase):
         r._pdf_text = lambda raw: "1) w art. 2 skreślić ust. 3;\n– KP X\n"
         found, src, url = r._read(9, "1215", "second-reading")
         self.assertEqual((src, sorted(found)), ("1215-001", [1]))
+
+
+class PolandPastWordingMore(unittest.TestCase):
+    def test_lists_with_ranges_and_the_senate_named_first(self):
+        f = pl.old_form
+        self.assertEqual(f("głosowanie nad przyjęciem poprawek: 1., 4. oraz od 13. do 15. i 26.")[1], [1, 4, 13, 14, 15, 26])
+        self.assertEqual(f("głosowanie nad odrzuceniem poprawek Senatu 4. i 10."), ("poprawka", [4, 10], True, "odrzuceniem"))
+
+    def test_a_motion_and_its_identical_poprawka_read_as_the_motion(self):
+        f = pl.old_form
+        self.assertEqual(f("głosowanie nad przyjęciem 9. wniosku mniejszości oraz tożsamej poprawki 24.")[:2],
+                         ("mniejszosc", [9]))
+        self.assertIsNone(f("głosowanie nad przyjęciem 1. wniosku mniejszości oraz 2. poprawki"))   # not identical
+
+
+class PolandOldPrintLayouts(unittest.TestCase):
+    """Text layers and scans of 2008-2025 prints (21 December 2026)."""
+
+    def test_a_2008_resolution_with_split_words_and_straight_quotes(self):
+        text = ("Senat ... państwowe, wprowadza do jej tekstu nast ępujące \npoprawki: \n"
+                "1)  tytuł ustawy otrzymuje brzmienie: \n\"o zmianie ustawy\"; \n"
+                "2)  po art. 1 dodaje się art. 1a w brzmieniu: \n\"Art. 1a. W ustawie wprowadza się zmiany: \n"
+                "1) art. 3 otrzymuje brzmienie: \n\"Art. 3. Treść.\"; \n2) art. 4 skreśla się;\"; \n"
+                "3)  skreśla się art. 2. \n MARSZAŁEK SENATU \n")
+        found = pl.senate_pdf_items(text)
+        self.assertEqual(sorted(found), [1, 2, 3])
+        self.assertIn("Art. 3. Treść", found[2])
+        self.assertEqual(found[3], "skreśla się art. 2.")
+
+    def test_one_unnumbered_senate_poprawka(self):
+        text = ("Polskiej, wprowadza do jej tekstu następującą poprawkę: \n \n"
+                "- w art. 2 wyrazy \"23 maja\" zastępuje się wyrazami \n\"17 maja\". \n \n MARSZAŁEK SENATU \n")
+        self.assertEqual(pl.senate_pdf_items(text), {1: 'w art. 2 wyrazy "23 maja" zastępuje się wyrazami "17 maja".'})
+
+    def test_a_scanned_resolution_drops_the_item_before_a_misread_number(self):
+        text = ("innych ustaw, wprowadza do jej tekstu następujące poprawki:\n"
+                "1) w art. 1 pkt 1 otrzymuje brzmienie:\n„„2. Po przeprowadzeniu wywiadu.”,\n"
+                "2) w art. 1 w pkt 8 dodaje się dwukropek;\n4 w art. 1 w pkt 17 skreśla się wyrazy;\n"
+                "5) wart. 1 w pkt 18 wyraz „wydatki” zastępuje się wyrazem „koszty”;\n"
+                "6) dodaje się art. 5a w brzmieniu:\n„Art. 5a. Treść.”;\n")
+        found = pl.senate_pdf_items(text, scan=True)
+        self.assertEqual(sorted(found), [1, 5, 6])       # 2 held 4's text: left out
+        self.assertIn("Po przeprowadzeniu", found[1])
+
+    def test_a_scanned_second_reading_sheet_headed_by_its_date(self):
+        text = ("Do druku nr 376\nWarszawa, dnia 15 maja 2024 r.\nPoprawki\nzgłoszone w czasie drugiego czytania\n"
+                "1) wart. 27 w ust. 3 wyraz „zeznań” zastąpić wyrazem „oświadczeń”;\n– KPKO\n"
+                "2) art. 57 nadać brzmienie:\n„Art. 57. Treść.”;\n– KPKO\n")
+        found = pl.items(text, None, scan=True)
+        self.assertEqual(sorted(found), [1, 2])
+
+    def test_ocr_spaced_wart_opens_an_item(self):
+        text = ("Sejm raczy uchwalić następujące poprawki:\nl) w art. l w pkt l nadać brzmienie: \"x\";\n-KPKO\n-przyjąć\n"
+                "2) wa rt. l w pkt 4 skreślić wyrazy \"art. 2l e,\";\n-KPKO\n-przyjąć\n"
+                "lO) wa rt. l w pkt 4 wyrazy zastąpić;\n")
+        found = pl.items(text, None, scan=True)
+        self.assertIn(2, found)

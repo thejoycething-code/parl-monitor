@@ -125,11 +125,14 @@ def numbers(topic):
 # lists, so it is never read (a gap, no refs).
 _OLD_LEAD = re.compile(r"^\s*głosowanie\s+nad\s+(?P<how>przyjęciem|odrzuceniem)\s+(?:tożsam\w*\s+)?", re.I)
 _OLD_TAIL = re.compile(r",?\s*(?:wraz\s+z\s+konsekwencj\w*|łącznie\s+z\s+konsekwencj\w*)\s*\.?\s*$", re.I)
+_OLD_SAME = re.compile(r"(?<=mniejszości)(.*?)\s*,?\s*(?:oraz|i)\s+tożsam\w*\s+(?:\d{1,3}\.\s+)?poprawk\w*"
+                       r"(?:\s+(?:nr\.?\s*)?\d{1,3}\.?)?\s*\.?\s*$", re.I)
 _OLD_NUM = r"\d{1,3}\.?"
-_OLD_LIST = r"(?:od\s+\d{1,3}\.?\s+do\s+\d{1,3}\.?|" + _OLD_NUM + r"(?:\s*(?:,|i|oraz)\s*" + _OLD_NUM + r")*)"
+_OLD_ONE = r"(?:od\s+\d{1,3}\.?\s+do\s+\d{1,3}\.?|" + _OLD_NUM + r")"
+_OLD_LIST = _OLD_ONE + r"(?:\s*(?:,|i|oraz)\s*" + _OLD_ONE + r")*"
 _OLD = re.compile(
     r"^(?:(?P<pre>" + _OLD_LIST + r")\s+)?(?P<what>poprawk[aiey]|poprawek|wniosku\s+mniejszości|wniosków\s+mniejszości)"
-    r"(?:\s*:)?(?:\s+(?:nr\.?\s*)?(?P<post>" + _OLD_LIST + r"))?(?P<senat>\s+Senatu)?\s*\.?\s*$", re.I)
+    r"(?P<senat0>\s+Senatu)?(?:\s*:)?(?:\s+(?:nr\.?\s*)?(?P<post>" + _OLD_LIST + r"))?(?P<senat>\s+Senatu)?\s*\.?\s*$", re.I)
 
 
 def old_form(topic):
@@ -140,7 +143,10 @@ def old_form(topic):
     m = _OLD_LEAD.match(t)
     if not m:
         return None
-    rest = _OLD_TAIL.sub("", t[m.end():])
+    # "1. wniosku mniejszości oraz tożsamej poprawki 1.": the poprawka is the
+    # motion's own words again (tożsama, identical), so the motion is read.
+    rest = _OLD_SAME.sub("", t[m.end():])
+    rest = _OLD_TAIL.sub("", _OLD_TAIL.sub("", rest))
     o = _OLD.match(rest)
     if not o or (o.group("pre") and o.group("post")):
         return None
@@ -148,18 +154,20 @@ def old_form(topic):
     nums = _old_numbers(o.group("pre") or o.group("post") or "")
     if nums is None:
         return None
-    return what, nums, bool(o.group("senat")), m.group("how").lower()
+    return what, nums, bool(o.group("senat") or o.group("senat0")), m.group("how").lower()
 
 
 def _old_numbers(text):
     text = text.strip()
     if not text:
         return []
-    r = re.match(r"^od\s+(\d+)\.?\s+do\s+(\d+)\.?$", text)
-    if r:
+    out = []
+    for r in re.finditer(r"od\s+(\d+)\.?\s+do\s+(\d+)\.?", text):
         a, b = int(r.group(1)), int(r.group(2))
-        return list(range(a, b + 1)) if a < b <= a + 200 else None
-    out = [int(x) for x in re.findall(r"\d+", text)]
+        if not a < b <= a + 200:
+            return None
+        out.extend(range(a, b + 1))
+    out += [int(x) for x in re.findall(r"\d+", re.sub(r"od\s+\d+\.?\s+do\s+\d+\.?", " ", text))]
     return sorted(set(out)) or None
 
 
@@ -211,7 +219,7 @@ _ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
 # In such a print the margin's marks fall out of place among the lines, so a
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
-_INSTRUCTS = re.compile(r"(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
+_INSTRUCTS = re.compile(r"wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s", re.I)
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -273,8 +281,8 @@ def items(text, start=None, scan=False):
         s = l.strip()
         if not s or s.startswith("=====PAGE"):
             continue
-        if _SECTION_END.match(s):
-            break
+        if _SECTION_END.match(s) and cur is not None:
+            break               # a sheet's own date heads it (druk 376-001)
         m = item_number(s, expect) if closed else None
         if scan and closed and not m and cur is not None:
             for n in range(expect + 1, expect + 1 + SKIP):
@@ -340,6 +348,7 @@ def docx_styled(raw):
 
 _MARK = "OZNACZENIEPUNKTUWUCHWALESENACKIEJ"
 _SENAT_START = re.compile(r"następujące\s+poprawk\w*\s*:?|wprowadza\s+(?:do\s+jej\s+tekstu\s+)?(?:następujące\s+)?poprawk", re.I)
+_SENAT_START_LOOSE = re.compile(r"wprowadza\s+(?:do\s+jej\s+tekstu\s+)?nast\s?ępując\w*\s+poprawk", re.I)
 _SENAT_END = re.compile(r"^\s*MARSZA[ŁL]EK\s+SENATU\b|^\s*uzasadnienie\s*$", re.I)
 
 
@@ -446,26 +455,63 @@ def senate_pdf_items(text, scan=False):
     lines = (text or "").replace("\r", "").split("\n")
     pos = next((i for i, l in enumerate(lines) if _SENAT_START.search(l)), None)
     if pos is None:
-        return {}
-    out, cur, buf, depth, expect = {}, None, [], 0, 1
+        # 2008-era text layers split words ("nast ępujące") and the opening
+        # over two lines (druk 1161, 21 December 2026).
+        m = _SENAT_START_LOOSE.search("\n".join(lines))
+        if m is None:
+            return {}
+        pos = "\n".join(lines)[:m.end()].count("\n")
+    out, cur, buf, depth, expect, lone = {}, None, [], 0, 1, []
+    single = re.search(r"następującą\s+poprawkę|ępującą\s+poprawk", " ".join(lines[max(0, pos - 1):pos + 1]))
     for l in lines[pos + 1:]:
         s = l.strip()
         if not s or s.startswith("=====PAGE") or _PAGE_MARK.match(s):
             continue
+        if single and cur is None and not re.match(r"\d+\)", s):
+            if _SENAT_END.match(s) or re.match(r"^\s*(?:wz\.\s*)?(?:Wice)?[Mm]arsza[łl]e?k\s+Senatu\s*$", s):
+                break
+            lone.append(s)
+            continue
         if _SENAT_END.match(s) or re.match(r"^\s*(?:wz\.\s*)?(?:Wice)?[Mm]arsza[łl]e?k\s+Senatu\s*$", s):
             break
-        m = item_number(s, expect) if depth <= 0 else None
-        if m and (not scan or _INSTRUCTS.match(s[m.end():])):
-            if cur is not None:
+        # OCR's quotation marks are unreliable („„2." opens twice, druk 7/313):
+        # in a scan an item opens as a change does, up to SKIP misread on.
+        m, at = None, expect
+        if scan:
+            for at in range(expect, expect + SKIP + 1):
+                m = item_number(s, at)
+                if m and _INSTRUCTS.match(s[m.end():].lstrip(",.|; ")):
+                    break
+                m = None
+        elif depth <= 0:
+            m = item_number(s, expect)
+        if m:
+            # The item before a misread number holds the missed item's text
+            # too: left out rather than stored wrong.
+            if cur is not None and at == expect:
                 out[cur] = " ".join(buf).strip()
-            cur, buf, expect, depth = expect, [], expect + 1, 0
+            cur, buf, expect, depth = at, [], at + 1, 0
             s = s[m.end():]
         if cur is not None:
             buf.append(s)
-            depth += s.count("\u201e") - s.count("\u201d")
+            depth += quote_depth(s)
     if cur is not None:
         out[cur] = " ".join(buf).strip()
+    elif lone:
+        # One unnumbered poprawka ("następującą poprawkę: - w art. 2 ...",
+        # druk 6/2531): the list's only item.
+        out[1] = " ".join(lone).strip().lstrip("-\u2013\u2212 ").strip()
     return out
+
+
+def quote_depth(s):
+    """Quotations a line opens less those it closes: „ and ”, or a straight
+    " that opens after a space or at the line's start and closes otherwise
+    (the 2008 prints type them straight, druk 1161)."""
+    n = s.count("\u201e") - s.count("\u201d")
+    for m in re.finditer(r'"', s):
+        n += 1 if (m.start() == 0 or s[m.start() - 1] in " \t(") else -1
+    return n
 
 
 class Scanned(ValueError):
@@ -735,18 +781,20 @@ class PolandReader(amendtext.Reader):
             return "\n".join(t for _, t in pages).replace("\u2014", "\u2013"), True
         if start is None or start.search(text):
             return text, False
+        # The pages with no text, wherever they are: a scanned cover (druk
+        # 2175) or the resolution scanned behind a typed letter (druk 7/313,
+        # 21 December 2026).
         pages = text.split("=====PAGE")
-        lead = 0
-        while lead < len(pages) and len(pages[lead].strip()) < MIN_TEXT_PER_PAGE:
-            lead += 1
-        if not lead or not ocr.available("pol"):
+        empty = [i for i, p in enumerate(pages) if len(p.strip()) < MIN_TEXT_PER_PAGE]
+        if not empty or not ocr.available("pol"):
             return text, False
-        read = ocr.rendered_pdf_text(raw, "pol", max_pages=lead) or []
-        cover = "\n".join(t for _, t in read).replace("\u2014", "\u2013")
-        if not start.search(cover):
+        read = dict(ocr.rendered_pdf_text(raw, "pol", max_pages=max(empty) + 1) or [])
+        for i in empty:
+            pages[i] = "\n" + (read.get(i + 1) or "").replace("\u2014", "\u2013") + "\n"
+        if not any(start.search(pages[i]) for i in empty):
             return text, False
         self._ocr.add((term, num))
-        return cover + "\n=====PAGE\n" + "=====PAGE".join(pages[lead:]), True
+        return "=====PAGE".join(pages), True
 
 
 def make_reader(client):
