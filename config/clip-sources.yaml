@@ -2889,6 +2889,28 @@ es-senado:
     read (search summary only). Treat as trim-only like the Congreso until
     they are.
 
+es-senado-com:
+  status: manual
+  route: attached-file
+  # by name and day (6 December 2026, Chris: "Try and solve for all these now"): the plenary on the
+  # Senado's own YouTube channel ("Sesion Plenaria - 30/09/2026 - 9 h - castellano"), the chair's "tiene la
+  # palabra" in its automatic captions; senado.es is not fetched. Trim-only until the reuse terms are read.
+  fetch: youtube
+  channel: UCvux6CMNQuTBRZn3aaoTH7w
+  credit: "Vídeo: Senado de España"
+  post_credit: "Vídeo: Senado de España (YouTube)"
+  retention_days: 30
+  language: es
+  edits: trim-only
+  logo: false
+  source: "Senado de España (senado.es video; YouTube ElSenadoTV); its committees on the same channel (21 December 2026)"
+  brand: hazteoir
+  terms: >-
+    senado.es answers 403 (Akamai) even for robots.txt: blocked. Its aviso
+    jurídico points to separate "condiciones de reutilización" that were not
+    read (search summary only). Treat as trim-only like the Congreso until
+    they are.
+
 pl-senat:
   name: Senat RP
   status: manual

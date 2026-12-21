@@ -1471,3 +1471,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   YouTube channels post their committee meetings ("Comissão de Agricultura avalia ... – 16/12/26"). A request naming a
   committee reads that day's committee streams, the one named first, with the plenary's terms (the Chamber's CC BY
   mark kept on screen; TV Senado's no-propaganda warning).
+- **The Spanish Senado's committees** (src/es_youtube.py COMMITTEE_OF, 21 December 2026): its own YouTube channel posts
+  them ("Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"), once with the room's sound and once
+  interpreted; the room's copy is skipped. Read as the plenary is (either side of "tiene la palabra"), trim-only.
+  senado.es itself still answers Akamai's 403. The Cortes were dissolved, so the newest committee video is from October.

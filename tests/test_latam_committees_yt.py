@@ -76,3 +76,30 @@ class Chile(unittest.TestCase):
     def test_finance_is_hacienda(self):
         turns = [{"title": "Comisión de Economía - 14 de diciembre de 2026", "at": 0}, {"title": "Comisión de Hacienda - 14 de diciembre de 2026", "at": 1}]
         self.assertEqual(1, yt.committee_first(turns, "clip Matías Walker at the Chilean Senate finance committee")[0]["at"])
+
+
+class SpanishSenate(unittest.TestCase):
+    TITLES = [("p", "Sesión Plenaria - 30/09/2026 - 10 h - castellano"),
+              ("j", "Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"),
+              ("s", "Comisión General de las Comunidades Autónomas - 30/09/2026 - 10 h - sonido sala"),
+              ("c", "Comisión General de las Comunidades Autónomas - 30/09/2026 - 10 h - sonido castellano")]
+
+    def test_committee_named(self):
+        self.assertEqual("es-senado-com", yt.committee_of("es-senado", "clip X at the Spanish Senate justice committee"))
+        self.assertIsNone(yt.committee_of("es-senado", "clip X in the Spanish Senate on 30 September"))
+
+    def test_the_days_committees_once(self):
+        com = [v for v in self.TITLES if __import__("re").search(yt.SITTING["es-senado-com"], v[1], 2)]
+        self.assertEqual(["j", "c"], [i for i, _t in yt.on_day(com, datetime.date(2026, 9, 30), "es-senado-com")])
+
+    def test_read_as_the_plenary(self):
+        self.assertNotIn("es-senado-com", yt.READ_AS_LATAM)
+        self.assertIn("es-senado-com", yt.BOTH_WAYS)
+
+    def test_a_turn(self):
+        words = said("Gracias. Tiene la palabra el senador Fernando de Rosa. " + "Señor presidente, la justicia " * 60, 300)
+        got = yt.speeches("es-senado-com", datetime.date(2026, 9, 30), "Fernando de Rosa", list_fn=lambda _c: self.TITLES,
+                          captions_fn=lambda v, *a, **k: words if v == "j" else [],
+                          facts_fn=lambda v, lang=None: (datetime.date(2026, 9, 30), 3600.0))
+        self.assertEqual("j", got[0]["video"])
+        self.assertTrue(300 < got[0]["at"] < 310, got[0]["at"])

@@ -1656,7 +1656,8 @@ def linked_quietly(text):
 # there are none. Chile's channels carried no committee in their latest 25 streams.
 COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com",
                 "cl-sen": "cl-sen-com",     # the Chilean Senate's: "Comisión de Hacienda - 14 de diciembre de 2026"
-                "br": "br-com", "br-senado": "br-senado-com"}  # "Comissão de Educação ... – 16/12/26" (21 December 2026)
+                "br": "br-com", "br-senado": "br-senado-com",  # "Comissão de Educação ... – 16/12/26" (21 December 2026)
+                "es-senado": "es-senado-com"}   # "Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
     _ch, _house, _lang = CHANNELS[_plen]
@@ -1670,6 +1671,13 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
     HEAR_ON_REQUEST.add(_com)
     if _plen in MARKERS:
         MARKERS[_com] = MARKERS[_plen]
+
+
+# The Spanish Senado's committees read as its plenary does (BOTH_WAYS), not the Latin American way, and once:
+# not the "sonido sala" copy of a stream also posted with interpretation (21 December 2026)
+READ_AS_LATAM.discard("es-senado-com")
+BOTH_WAYS.add("es-senado-com")
+SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
 
 
 def committee_of(cc, text):
