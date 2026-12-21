@@ -1240,9 +1240,40 @@ def nt_cells(line):
     return out
 
 
+# A line opening on a word the OCR split ('A nd so', 'M o tion negatived').
+NT_OCR_LEAD = re.compile(r"^(\s*)(A ?nd|T ?h ?e|T ?h ?at|M ?o ?t ?i ?o ?n|Q ?u ?e ?s ?t ?i ?o ?n)\b(?<! )")
+
+
+def _nt_name_ocr(m):
+    """Join a name the OCR split round a lone letter ('P a dgham-Purich')."""
+    out, prev_single, joined = [], False, False
+    for tok in m.group(2).split(" "):
+        single = len(tok) == 1
+        joined = bool(out and tok and tok[0].islower()
+                      and ((len(out[-1]) <= 2 and out[-1][0].isupper()) or (prev_single and joined)))
+        if joined:
+            out[-1] += tok
+        else:
+            out.append(tok)
+        prev_single = single
+    return m.group(1) + " " + " ".join(out)
+
+
+def _nt_ocr(line):
+    """The scanned Minutes (1990s) as their OCR spaces them: 'M r Hatton',
+    'Mrs P a dgham-Purich', 'Mr T i p iloura', 'A nd so it was resolved',
+    and a title set apart from its name in a column ('Mr   Collins')."""
+    line = re.sub(r"\b(M) (rs?|s)\b", r"\1\2", line)
+    line = NT_OCR_LEAD.sub(lambda m: m.group(1) + m.group(2).replace(" ", ""), line)
+    # The spaces taken out go after the name, so the columns keep their place.
+    line = re.sub(r"\b(Mrs|Miss|Mr|Ms|Dr)( {2,})([A-Z][A-Za-z\u2019'-]*)",
+                  lambda m: m.group(1) + " " + m.group(3) + " " * (len(m.group(2)) - 1), line)
+    return re.sub(r"\b(Mrs|Miss|Mr|Ms|Dr) ((?:[A-Za-z\u2019'-]+ )*[A-Za-z\u2019'-]+)", _nt_name_ocr, line)
+
+
 def _nt_lines(text):
     """The day's lines without the running heads and page numbers."""
-    return [ln for ln in (text or "").replace("\f", "\n").split("\n") if not NT_RUNNING.match(ln)]
+    return [_nt_ocr(ln) for ln in (text or "").replace("\f", "\n").split("\n") if not NT_RUNNING.match(ln)]
 
 
 def _nt_heading(lines, i):
