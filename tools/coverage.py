@@ -1598,6 +1598,10 @@ ON_DEMAND = {
     "Italy Senate open data backfill": "Mac Mini only, by hand (jobs/it-senato-dump-backfill.sh, "
                                        "13 December 2026): the Senate's bills, votes and positions of "
                                        "2008 to 2018 from its files on GitHub (tools/it_senato_dump.py)",
+    "Italy Senate amendments backfill": "Mac Mini only, by hand (jobs/it-senato-amend-backfill.sh, "
+                                        "21 December 2026): the Senate's amendment texts for every "
+                                        "Senate vote with a verdict, legislatures 13 to 18 included "
+                                        "(tools/it_senato_amendments.py)",
     "Italy questions backfill": "Mac Mini only, by hand (jobs/it-allegato-b-backfill.sh, 13 December 2026): "
                                 "the Camera's questions of 2008 to now from its sittings' Allegato B "
                                 "(tools/it_allegato_b.py)",

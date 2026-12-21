@@ -56,6 +56,7 @@ import datetime
 import json
 import os
 import re
+import sqlite3
 import sys
 import urllib.parse
 
@@ -86,10 +87,28 @@ def _gap(conn, today, detail, log=print):
 # --- which acts --------------------------------------------------------------------
 
 def ground_divisions(conn):
-    """The Senate divisions on our ground (country5ca's qualifying: watched,
-    or tier 1 with an area) whose wording names an amendment number."""
+    """The Senate divisions on our ground whose wording names an amendment
+    number: country5ca's qualifying (watched, or tier 1 with an area), and
+    every Senate vote with a vote verdict, in any legislature.
+
+    The verdicts' ground (21 December 2026): the 5CA's qualifying set is
+    the current term's, so only legislature 19's acts were read, while the
+    vote verdicts held about 1,600 judged unclear in legislatures 16 to 18,
+    most "an amendment recorded by number only". The Senate's repository
+    has those legislatures' folders too (Leg13 to Leg19), and a text read
+    here reaches the judge (vote_verdicts.amendment_texts), which offers
+    the vote again ("judged without text that now has text")."""
     from src import country5ca as c5
     keys = [r["key"] for r in c5.qualifying(conn, "it") if r.get("chamber") == "senato"]
+    try:
+        seen = set(keys)
+        for (k,) in conn.execute("SELECT division_key FROM vote_verdicts WHERE cc='it' "
+                                 "AND division_key LIKE 'senato-%' ORDER BY division_key"):
+            if k not in seen:
+                seen.add(k)
+                keys.append(k)
+    except sqlite3.OperationalError:
+        pass                                           # an old store without the verdicts
     out = []
     for i in range(0, len(keys), 400):
         part = keys[i:i + 400]
