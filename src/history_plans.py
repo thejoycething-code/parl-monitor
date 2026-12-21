@@ -31,6 +31,7 @@ import datetime
 from src.history_backfill import Period, Plan
 
 TODAY = datetime.date.today().isoformat()
+CL_REPORTS_AGAIN = ("2026",) + tuple(str(y) for y in range(2010, 2019))
 B = "{budget}"
 # The sitting terms' backfills stop here: the weeklies' speeches and questions
 # begin in September 2026 (the parity layers of 10 October looked back to it).
@@ -1082,7 +1083,9 @@ QUESTIONS = [
                            ("{0}-01-01".format(y), "{0}-12-31".format(y)) for y in range(2025, 1989, -1)])
          # The committees' reports on bills, a year at a time, newest first (19 December
          # 2026): some 500 a year, one file each, 10 s apart: about 85 minutes a year.
-         + tuple(Period("informes-" + a[:4], a, b,
+         # -r2 (21 December 2026): these years were marked done on 18 December by a listing
+         # that never named the files (PR 1794), so nothing in them was read.
+         + tuple(Period("informes-" + a[:4] + ("-r2" if a[:4] in CL_REPORTS_AGAIN else ""), a, b,
                         ("tools/cl_chamber.py", "--only", "committees", "--since", a,
                          "--until", b, "--budget-seconds", B), 550)
                  for a, b in [("2026-01-01", "2026-12-12")] + [

@@ -501,6 +501,11 @@ _NAMED = re.compile(r"Comisi[oó]n\s+((?:Primera|Segunda|Tercera|Cuarta|Quinta|S
 _SIENDO = re.compile(r"siendo\s+las\s+(?:[^.]|\.(?=\s*m\.)|(?<=\bm)\.){1,80}?\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
                      r"(\d{1,2}|[a-zA-Záéíóú]+)\s*[°º]?\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?"
                      r"(?:[a-zA-Záéíóú\s]{3,40}\(\s*)?(\d{4})", re.I)   # 'de dos mil veinticinco (2025)'
+# 'En Bogotá, D. C., el día miércoles 12 de abril de 2023, siendo las 9:16 a. m.': the date
+# before the hour (21 December 2026); its heading, '(miércoles 12 de abril)', gives no year.
+_EL_DIA = re.compile(r"\bel\s+d[ií]a\s+(?:(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bado|domingo)\s*,?\s+)?"
+                     r"(\d{1,2}|[a-zA-Záéíóú]+)\s*[°º]?\s+(?:\(\d{1,2}\)\s+)?de\s+([a-zA-Z]+)\s+(?:del?\s+)?(?:año\s+)?"
+                     r"(\d{4})\s*,?\s+siendo\s+las\b", re.I)
 _DAY_WORDS = {w: i for i, w in enumerate(
     "primero dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete "
     "dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete "
@@ -525,7 +530,8 @@ def committee_actas(text):
         committee = " ".join((m.group("committee") or "").split()).strip(" ,") or None
         out.append((m.start(), committee, int(m.group("num")), date))
     if not out:
-        m = _FECHA.search(text or "") or _SIENDO.search(text or "")
+        m = (_FECHA.search(text or "") or _EL_DIA.search(text or "")
+             or _SIENDO.search(text or ""))
         month = gaceta.MONTHS.get(fold(m.group(2))) if m else None
         if month:
             day = int(m.group(1)) if m.group(1).isdigit() else _DAY_WORDS.get(fold(m.group(1)).lower())
@@ -575,14 +581,14 @@ def committee_contributions(text, keep_all=False):
     return out
 
 
-UNDATED_AGAIN = "/d5"          # an acta found with no date is read once more by each newer date reader
+UNDATED_AGAIN = "/d6"          # an acta found with no date is read once more by each newer date reader
                                # (/d2 the notice's date, 19 December; /d3 the opening line, 20 December)
 
 
 def committee_due(conn, doc_id):
     version, status = cs.read_state(conn, CC, doc_id)
     if status == "read" and version in (COMMITTEE_READER, COMMITTEE_READER + "/d2", COMMITTEE_READER + "/d3",
-                                                 COMMITTEE_READER + "/d4"):
+                                                 COMMITTEE_READER + "/d4", COMMITTEE_READER + "/d5"):
         row = conn.execute("SELECT date FROM co_record_reads WHERE doc_id=?", (doc_id,)).fetchone()
         return not (row and row[0])
     return not (status == "read" and (version or "").startswith((COMMITTEE_READER, PROBED)))
