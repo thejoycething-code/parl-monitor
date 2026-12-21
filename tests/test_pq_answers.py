@@ -133,6 +133,27 @@ class RunTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT status FROM pq_answers WHERE question_key='2026Z001'")
                          .fetchone()[0], "answered")
 
+    def test_a_daily_sweep_reads_new_questions_but_leaves_rechecks_to_the_weekly(self):
+        from unittest import mock
+        conn = store()
+        reader = FakeReader({"2026Z001": pa.Answer("unanswered", question_text="Abortus?"),
+                             "2026Z002": ANSWERED})
+        pa.run(conn, reader, today="2026-10-12", log=lambda *a: None)
+        reader.fetched = []
+        with mock.patch.dict(os.environ, {"SWEEP_MODE": "daily"}):
+            pa.run(conn, reader, today="2026-10-30", log=lambda *a: None)
+        self.assertEqual(reader.fetched, [])            # due, but daily: left
+        pa.run(conn, reader, today="2026-10-30", log=lambda *a: None)
+        self.assertEqual(reader.fetched, ["2026Z001"])  # the weekly re-checks
+
+    def test_a_daily_sweep_still_reads_a_new_question(self):
+        from unittest import mock
+        conn = store()
+        reader = FakeReader({"2026Z001": ANSWERED, "2026Z002": ANSWERED})
+        with mock.patch.dict(os.environ, {"SWEEP_MODE": "daily"}):
+            pa.run(conn, reader, today="2026-10-12", log=lambda *a: None)
+        self.assertEqual(sorted(reader.fetched), ["2026Z001", "2026Z002"])
+
     def test_a_frozen_question_is_not_asked_again(self):
         conn = store()
         reader = FakeReader({"2026Z001": pa.Answer("unanswered", question_text="Abortus?"),
