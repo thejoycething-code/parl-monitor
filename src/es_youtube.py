@@ -1676,6 +1676,7 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
 # The Spanish Senado's committees read as its plenary does (BOTH_WAYS), not the Latin American way, and once:
 # not the "sonido sala" copy of a stream also posted with interpretation (21 December 2026)
 READ_AS_LATAM.discard("es-senado-com")
+HEAR_ON_REQUEST.discard("es-senado-com")       # as its plenary: captions only, not another committee transcribed first
 BOTH_WAYS.add("es-senado-com")
 SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
 
