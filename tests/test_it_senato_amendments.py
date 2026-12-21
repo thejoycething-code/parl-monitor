@@ -212,6 +212,29 @@ class CollectorTests(Base):
                           "WHERE act='19/S.1735'").fetchone()
         self.assertEqual(tuple(st), (59761, "tree-1", 4, "2026-10-12"))
 
+    def test_an_older_legislature_with_a_verdict_is_read(self):
+        """21 December 2026: a legislature-16 Senate vote outside the 5CA's
+        ground but judged unclear by the vote verdicts names its act too."""
+        conn = self.conn()
+        conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, date, title, bill_key, "
+                     "bill_keys) VALUES ('senato-16-178-2', 'senato', 16, '2009-03-25', "
+                     "'Em. 01.15, Perduca e altri', '16/S.10', '[\"16/S.10\", \"16/S.51\"]')")
+        conn.execute("INSERT INTO it_divisions (division_key, chamber, legislature, date, title, bill_key, "
+                     "bill_keys) VALUES ('senato-16-178-9', 'senato', 16, '2009-03-25', "
+                     "'Em. 2.1, Bianchi', '16/S.10', '[\"16/S.10\"]')")    # no verdict: not named
+        conn.execute("INSERT INTO vote_verdicts (cc, division_key, with_us_side, basis, positions_version) "
+                     "VALUES ('it', 'senato-16-178-2', NULL, 'judge', 'v1')")
+        conn.commit()
+        keys = [r["division_key"] for r in T.ground_divisions(conn)]
+        self.assertIn("senato-16-178-2", keys)
+        self.assertNotIn("senato-16-178-9", keys)
+        self.assertEqual(len(keys), len(set(keys)))
+        self.assertIn("16/S.10", T.acts_named(T.ground_divisions(conn)))
+        self.assertIn("16/S.51", T.acts_named(T.ground_divisions(conn)))
+        self.assertIn("16, 19", T.q_id_fase(["16/S.10", "19/S.1735"]))
+        self.assertEqual(ia.act_folder(16, 29623), "Leg16/Atto00029623")
+        conn.close()
+
     def test_nothing_is_fetched_twice(self):
         self.run_tool(FakeClient())
         same = FakeClient()
