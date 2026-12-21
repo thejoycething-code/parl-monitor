@@ -74,6 +74,38 @@ class LabelTests(unittest.TestCase):
         self.assertIn("Bitt%C3%B3+Cig%C3%A1niko%25", url)
 
 
+ZEMANOVA = {"id": "z-2017-11-29", "speaker": "Zemanová, Anna", "snapshot": "2017-11-29", "transcript": (
+    "Ďakujem pekne. Príjemné dobré ráno vospolok, takže pokračujeme v rozprave k zákonu o obchodovaní s "
+    "emisnými kvótami a o Environmentálnom fonde. ... Z tohto dôvodu mám pripravený pozmeňujúci a doplňujúci "
+    "návrh, ktorý je veľmi jednoduchý a kratučký ... Preto by som teraz prečítala môj návrh. V čl. I sa za bod 4 "
+    "vkladá nový bod 5, ktorý znie: „5. V § 18 ods. 9 sa na konci pripája táto veta: „Ministerstvo vopred "
+    "prerokuje výšku použiteľného výnosu z dražieb ...“ Odôvodnenie: Cieľom návrhu zákona je dosiahnuť "
+    "transparentnosť použitia výnosu z dražieb kvót. Ďakujem pekne, skončila som.")}
+EMISIE = ("Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 414/2012 Z. z. o obchodovaní s emisnými "
+          "kvótami a o zmene a doplnení niektorých zákonov v znení neskorších predpisov")
+
+
+class InformalTests(unittest.TestCase):
+    """Proposals read out without their formal heading (vote 39471, 2017)."""
+
+    def test_one_informal_proposal_in_a_speech_on_the_bill(self):
+        got = fl.proposals([ZEMANOVA], EMISIE, "750")
+        self.assertEqual(len(got), 1)
+        sp, start, end = got[0]
+        self.assertTrue(sp["transcript"][start:end].startswith("prečítala môj návrh. V čl. I"))
+
+    def test_not_in_a_speech_on_another_bill(self):
+        self.assertEqual(fl.proposals([ZEMANOVA], "Vládny návrh zákona o štátnom rozpočte na rok 2018", "700"), [])
+
+    def test_talk_of_a_proposal_is_not_one(self):
+        sp = dict(ZEMANOVA, transcript=ZEMANOVA["transcript"].replace("V čl. I sa", "Bude to o tom, že"))
+        self.assertEqual(fl.proposals([sp], EMISIE, "750"), [])
+
+    def test_the_filter_asks_for_informal_readings_too(self):
+        from urllib.parse import unquote_plus
+        self.assertIn("prečít", unquote_plus(fl.filter_url(23, "2017-09-01", "2017-11-29", "Zemanov")))
+
+
 class FetchTests(unittest.TestCase):
     def setUp(self):
         with open(FIX, encoding="utf-8") as fh:
