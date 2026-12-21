@@ -54,3 +54,10 @@ class Brazil(unittest.TestCase):
     def test_the_plenary_is_unchanged(self):
         self.assertTrue(re.search(yt.SITTING["br-senado"], LISTED[0][1], re.I))
         self.assertTrue(callable(yt._base))
+
+    def test_the_rapporteur_named_after_his_role(self):
+        from src import latam_turns as lt
+        words = said("decorrente de estupro. Passo a palavra ao relator, senador Magno Malta. >> Vossa senhora, presidente, "
+                     + "o projeto " * 60 + "Concedo a palavra ao senador Girão para a leitura do relatório.", 1240)
+        got, _alike = lt.turns(words, "Magno Malta")
+        self.assertTrue(got and 1240 < got[0][0] < 1250, got)
