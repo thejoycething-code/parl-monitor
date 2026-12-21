@@ -21,7 +21,10 @@ from src import es_video as ev
 TITLES = {"senador", "senadora", "senado", "diputado", "diputada", "representante", "legislador", "legisladora",
           "asambleista", "congresista", "parlamentario", "parlamentaria", "doctor", "doctora", "senor", "senora",
           "don", "dona", "honorable", "estimado", "estimada", "colega", "companero", "companera", "ciudadano",
-          "ciudadana", "parlamentarios", "jefe", "jefa", "licenciado", "licenciada", "nacional", "deputado", "deputada", "doutor", "doutora", "nobre", "eminente", "ilustre", "nacionales", "ingeniero", "ingeniera"}
+          "ciudadana", "parlamentarios", "jefe", "jefa", "licenciado", "licenciada", "nacional", "deputado", "deputada", "doutor", "doutora", "nobre", "eminente", "ilustre", "nacionales", "ingeniero", "ingeniera",
+          # the member's role in a committee, before the name (21 December 2026): "Passo a palavra ao relator, senador
+          # Magno Malta", "tiene la palabra el ponente, representante ..."
+          "relator", "relatora", "ponente", "autor", "autora"}
 MEMBER = {"senador", "senadora", "senado", "diputado", "diputada", "representante", "legislador", "legisladora",
           "asambleista", "congresista", "deputado", "deputada"}
 FLOOR = {"palabra", "palavra", "voz"}
