@@ -7720,7 +7720,7 @@
       "sha256": "e83a894fb5362ae72f614c8563bbc9e8add0a8184504d6eb08a8262f8c66529c"
     },
     "2026-12-21": {
-      "bytes": 300431123,
+      "bytes": 302097516,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -7829,6 +7829,7 @@
         "nl-chamber",
         "nl-eerstekamer",
         "nl-rollcalls",
+        "nl-sweep",
         "ohchr",
         "pa-rollcalls",
         "pe-agenda",
@@ -7848,6 +7849,7 @@
         "prov-bc",
         "prov-pe",
         "pt-agenda",
+        "pt-govdocs",
         "pt-regional-agenda",
         "pt-rollcalls",
         "scotland",
@@ -7859,17 +7861,21 @@
         "sk-slovlex",
         "sv-rollcalls",
         "uncal",
+        "us-division-brief",
+        "us-record",
+        "us-schedule",
+        "us-senate-record",
         "us-states-ks-votes",
         "us-states-wy-votes",
         "uy-rollcalls",
         "uy-secleg",
         "whatson"
       ],
-      "files": 19791,
-      "parts": 10,
+      "files": 19985,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-21T20:31:02Z",
-      "sha256": "e9294d4fd5379e60d35d32a6973b8ddcd24f38cc779133de761958b4fba4e9b2"
+      "published_utc": "2026-12-21T22:12:49Z",
+      "sha256": "535d3b6b9eeb77a89c289d272c011846404b19e1f0810db5086b4c61df7a9a3f"
     },
     "captions": {
       "bytes": 2236753,

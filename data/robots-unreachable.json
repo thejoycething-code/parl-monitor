@@ -146,8 +146,8 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-19",
-  "reason": "500"
+  "last": "2026-12-21",
+  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
  },
  "https://webserver.rilin.state.ri.us": {
   "first": "2026-12-20",
