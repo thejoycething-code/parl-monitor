@@ -70,3 +70,33 @@ class Request(unittest.TestCase):
                      + "Compañeras y compañeros " * 40, 500)
         req = self.ask("clip Laura Hernández García at Mexico's Chamber of Deputies budget committee on 15 December", words=words)
         self.assertTrue(500 < req["from_s"] < 510, req["from_s"])
+
+
+def roster(*names):
+    import sqlite3
+    conn = sqlite3.connect(":memory:")
+    conn.execute("CREATE TABLE mx_members (member_key TEXT, legislature INTEGER, name TEXT)")
+    conn.executemany("INSERT INTO mx_members VALUES (?, 66, ?)", [(str(i), n) for i, n in enumerate(names)])
+    return conn
+
+
+class SecondGivenName(unittest.TestCase):
+    WORDS = said("Gracias. Tiene el uso de la voz la diputada Cristina Márquez del PAN. " + "Muy buenos días " * 40, 1664)
+
+    def test_called_by_the_second_given_name(self):
+        conn = roster("Márquez Alcalá Laura Cristina", "Hernández García Laura")
+        req = fc.us_heard_floor({"text": "clip Laura Cristina Márquez Alcalá at Mexico's Chamber of Deputies budget committee on 15 December"},
+                                conn, today=datetime.date(2026, 12, 20), src={}, get=get,
+                                heard_words=lambda _k: self.WORDS)
+        self.assertTrue(1664 < req["from_s"] < 1675, req["from_s"])
+        self.assertIn("Cristina Márquez", req["found"])
+
+    def test_not_when_two_deputies_share_it(self):
+        conn = roster("Márquez Alcalá Laura Cristina", "Márquez Pérez Ana Cristina")
+        with self.assertRaises(ValueError):
+            fc.us_heard_floor({"text": "clip Laura Cristina Márquez Alcalá at Mexico's Chamber of Deputies budget committee on 15 December"},
+                              conn, today=datetime.date(2026, 12, 20), src={}, get=get,
+                              heard_words=lambda _k: self.WORDS)
+
+    def test_not_without_a_roster(self):
+        self.assertFalse(fc._mx_alone(None, "Cristina", "Márquez"))

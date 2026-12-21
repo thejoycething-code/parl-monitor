@@ -2498,6 +2498,24 @@ def tas_floor(tag, conn, today=None, src=None, exists=None, heard_words=None, as
     return req
 
 
+def _mx_alone(conn, given, surname):
+    """True when exactly one deputy of the current legislature has both this given name and this surname (the
+    roster lists surnames first: "Márquez Alcalá Laura Cristina"); False with no roster."""
+    if conn is None:
+        return False
+    try:
+        rows = conn.execute("SELECT name FROM mx_members WHERE legislature = (SELECT max(legislature) FROM mx_members)").fetchall()
+    except Exception:                                   # noqa: BLE001 - a store without the roster
+        return False
+    want = {_fold_name(given), _fold_name(surname)}
+    return sum(1 for (n,) in rows if want <= {_fold_name(w) for w in (n or "").split()}) == 1
+
+
+def _fold_name(word):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", word.lower()) if c.isalpha())
+
+
 def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, **_):
     """A member's speech on a US state chamber's floor from its own video archive (src/us_floor_video.py:
     Colorado's House and Senate on Sliq, the Texas Senate's archive) by name and day: the session's HLS, heard on
@@ -2671,6 +2689,14 @@ def us_heard_floor(tag, conn, today=None, src=None, get=None, heard_words=None, 
             # "la diputada Cristina Márquez" for Laura Cristina Márquez Alcalá (20 December 2026)
             short = " ".join(name.split()[:-1])
             turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, short, marker=marker)]
+            parts = name.split()
+            if not turns and len(parts) == 4 and _mx_alone(conn, parts[1], parts[2]):
+                # the second given name and the first surname: "la diputada Cristina Márquez" for Laura Cristina
+                # Márquez Alcalá (21 December 2026), only where no other deputy has both
+                short = " ".join(parts[1:3])
+                turns = [(n, url, words, t) for n, url, words in heard_all for t in yt.turns_en(words, short, marker=marker)]
+                if turns:
+                    note += ". The chair called the member \"%s\": check it's the right member" % short
     if mod is uv and cc == "us-tx-house" and not given:
         places = [uv.txh_place(words, name, t[0]) for _n, _u, words, t in turns]
         told = sorted({p for p in places if p})
