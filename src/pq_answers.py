@@ -444,10 +444,18 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     rows = sorted(reader.candidates(conn), key=lambda r: (r.get("date") or "", str(r["key"])),
                   reverse=True)
     out, gaps, fetched = [], [], 0
+    # A DAILY SWEEP READS NEW QUESTIONS ONLY (21 December 2026): re-checks of
+    # unanswered ones wait for the country's weekly. Each re-check is due every
+    # RECHECK_DAYS anyway and the editions are weekly, while France's daily
+    # re-checks pulled its 50 MB question dump every day (12 minutes). Stored
+    # answers are still re-applied every run, after the collector's upsert.
+    from src import sweep
+    daily = sweep.daily()
     for row in rows:
         key = str(row["key"])
         a, checked, version = cached(conn, reader.cc, key)
-        due = a is not None and _due_for_recheck(checked, today) and reader.recheck(row)
+        due = (a is not None and not daily and _due_for_recheck(checked, today)
+               and reader.recheck(row))
         stale = a is not None and (str(version) != str(reader.version) or (
             a.status in ("unanswered", "partial") and due) or (
             a.status == "answered" and not a.answer_text and due))
