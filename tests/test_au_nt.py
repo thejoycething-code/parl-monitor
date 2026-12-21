@@ -175,6 +175,18 @@ class FirstResultsFixTests(unittest.TestCase):
                          [("Ms Ah Kit", "aye"), ("Ms Boothby", "no"), ("Mr Bowden", "aye"), ("Mr Burgoyne", "no"),
                           ("Mr Kirby", "aye"), ("Mrs Hersey", "no")])
 
+    def test_scanned_minutes_ocr_spacing(self):
+        # 13 November 1991: 'M r Hatton', 'Mrs P a dgham-Purich', 'Mr   Collins'.
+        text = ("      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"
+                "                AYES, 2                                       NOES, 2\n\n"
+                "            Mr   Collins                               Mr Bailey\n"
+                "            M r Hatton                                 Mrs P a dgham-Purich\n\n"
+                "     A nd so it was resolved in the affirmative.\n")
+        d = votes.parse_nt_minutes(text)[0]
+        self.assertEqual([v[:2] for v in d["votes"]],
+                         [("Mr Collins", "aye"), ("Mr Bailey", "no"), ("Mr Hatton", "aye"),
+                          ("Mrs Padgham-Purich", "no")])
+
     def test_misprinted_names_fold_into_the_member(self):
         conn = db.init_db(db.connect(":memory:"))
         rows = [("d{0}".format(k), "nt:name:j-davis", "no") for k in range(12)]
