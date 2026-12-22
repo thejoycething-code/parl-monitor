@@ -1768,6 +1768,9 @@ ON_DEMAND = {
                            "allowance (src/vote_verdicts.py); no GitHub workflow, and "
                            "a run with claude signed out publishes nothing, so no "
                            "cadence is expected; mini_run.sh DMs its failures.",
+    "Vote verdicts recheck": "Mac Mini only, by hand (jobs/verdict-recheck.sh, 22 December 2026): a "
+                             "second reading of stored YES/NO vote verdicts (Haiku first, Opus 5.6 "
+                             "referee on disagreements; src/verdict_recheck.py); no schedule, so no cadence.",
     "Vote verdicts apply": "Mac Mini only, by hand (jobs/vote-verdicts-apply.sh with "
                            "VERDICTS_FILE under ~/runner/, 20 October 2026): applies a "
                            "batch of vote verdicts scored elsewhere, strictly, and "
