@@ -47,11 +47,24 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and row.get("pages_list") and (row.get("pages_meeting") or
+        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months")) and (row.get("pages_meeting") or
                                                                        row.get("pages_flat") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
+    return out
+
+
+def list_urls(council, since, last):
+    """The council's list pages. pages_months: a month-archive address ("...?month={m}&year={y}"), one page for
+    each month of the window (Clackmannanshire), newest first."""
+    fmt = council.get("pages_months")
+    if not fmt:
+        return council["pages_list"]
+    out, y, m = [], last.year, last.month
+    while (y, m) >= (since.year, since.month):
+        out.append(fmt.format(m=m, y=y))
+        y, m = (y, m - 1) if m > 1 else (y - 1, 12)
     return out
 
 
@@ -60,7 +73,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     started = time.monotonic()
     last = min(until, datetime.date.today())
     meetings, moments, gaps, refs, flat = [], [], [], {}, {}
-    for n, url in enumerate(council["pages_list"]):
+    for n, url in enumerate(list_urls(council, since, last)):
         if council.get("pages_codes"):
             # one page of every committee's minutes, the committee a code in the file name: {code: committee}
             try:

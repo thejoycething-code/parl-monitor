@@ -182,3 +182,13 @@ class NearDateTests(unittest.TestCase):
         self.assertEqual(got[0][1], "https://www.inverclyde.gov.uk/meetings/documents/20599/16%20Minute%20%20LPFS%20%2019%2011%2026.pdf")
         self.assertEqual(got[0][0], "16 Minute  LPFS  19 11 26")
 
+
+class MonthsTests(unittest.TestCase):
+    def test_one_page_per_month_newest_first(self):
+        import datetime
+        c = {"pages_months": "https://x/archive/?month={m}&year={y}"}
+        self.assertEqual(tool.list_urls(c, datetime.date(2025, 11, 20), datetime.date(2026, 1, 5)),
+                         ["https://x/archive/?month=1&year=2026", "https://x/archive/?month=12&year=2025",
+                          "https://x/archive/?month=11&year=2025"])
+        self.assertEqual(tool.list_urls({"pages_list": ["a"]}, None, None), ["a"])
+
