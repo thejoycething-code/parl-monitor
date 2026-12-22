@@ -1021,7 +1021,8 @@ def catalonia_committee_diaris(ctx, leg):
     with open(CT_COM_SEED, encoding="utf-8") as fh:
         diaris = json.load(fh)[str(leg)]
     prefix = "ct:" if leg == 15 else "ct:{0}-".format(leg)
-    items = [(prefix + d["number"].replace(" ", "-"), CT_DOC.format(id=d["id"])) for d in diaris
+    # an entry with a url is a Wayback copy of a Diari the search no longer lists (22 December 2026)
+    items = [(prefix + d["number"].replace(" ", "-"), d.get("url") or CT_DOC.format(id=d["id"])) for d in diaris
              if d["date"][-4:] >= "2022"]
     if leg != 15:          # the XV is the current legislature
         ct_read(ctx, items, [], anyone=True)

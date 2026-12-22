@@ -1,5 +1,5 @@
 {
- "_note": "Parlament de Catalunya: the edited committee Diaris (DSPC-C) and their document ids, from the public search (siap-cerca, PUB_DSPCC, newest first) on 20 December 2026. The XV's list stops at 19/09/2024: the search dropped most requests that night, so the older ones are still to be added; the XIV's (search value 13, as for its plenaries) runs back to 29/04/2022 (593), where the search's list ends: Diaris before DSPC-C 280 are not in it. tools/esr_chamber.py --only ct-dspcc-15 / ct-dspcc-14.",
+ "_note": "Parlament de Catalunya: the edited committee Diaris (DSPC-C) and their document ids, from the public search (siap-cerca, PUB_DSPCC, newest first) on 20 December 2026. The XV's list stops at 19/09/2024: the search dropped most requests that night, so the older ones are still to be added; the XIV's (search value 13, as for its plenaries) runs back to 29/04/2022 (593), where the search's list ends: Diaris before DSPC-C 280 are not in it. tools/esr_chamber.py --only ct-dspcc-15 / ct-dspcc-14. The XIV's Diaris before DSPC-C 280 (January to March 2022) are not in the search; 30 of them were found in the Wayback Machine's copies of parlament.cat/document/dspcc/<id>.pdf (22 December 2026) and carry that copy's url instead of an id.",
  "15": [
   {
    "number": "DSPC-C 563",
@@ -7618,6 +7618,216 @@
    "committee": "Comissió de Control de l'Actuació de la Corporació Catalana de Mitjans Audiovisuals",
    "sitting": "11.1, ordinària",
    "id": "3287934"
+  },
+  {
+   "number": "DSPC-C 166",
+   "date": "18/01/2022",
+   "committee": "Comissió d’Estudi sobre la Protecció del Delta de l’Ebre",
+   "sitting": "3",
+   "url": "https://web.archive.org/web/20220403214405id_/https://www.parlament.cat/document/dspcc/251659642.pdf"
+  },
+  {
+   "number": "DSPC-C 169",
+   "date": "19/01/2022",
+   "committee": "Comissió de Drets Socials",
+   "sitting": "12",
+   "url": "https://web.archive.org/web/20220403214407id_/https://www.parlament.cat/document/dspcc/255168238.pdf"
+  },
+  {
+   "number": "DSPC-C 171",
+   "date": "19/01/2022",
+   "committee": "Comissió d’Acció Climàtica",
+   "sitting": "8",
+   "url": "https://web.archive.org/web/20220403214408id_/https://www.parlament.cat/document/dspcc/254834436.pdf"
+  },
+  {
+   "number": "DSPC-C 173",
+   "date": "20/01/2022",
+   "committee": "Comissió de Salut",
+   "sitting": "10",
+   "url": "https://web.archive.org/web/20220403214405id_/https://www.parlament.cat/document/dspcc/253074242.pdf"
+  },
+  {
+   "number": "DSPC-C 175",
+   "date": "20/01/2022",
+   "committee": "Comissió d’Afers Institucionals",
+   "sitting": "11",
+   "url": "https://web.archive.org/web/20220403214425id_/https://www.parlament.cat/document/dspcc/255146547.pdf"
+  },
+  {
+   "number": "DSPC-C 178",
+   "date": "20/01/2022",
+   "committee": "Comissió de Polítiques de Joventut",
+   "sitting": "3",
+   "url": "https://web.archive.org/web/20220403214413id_/https://www.parlament.cat/document/dspcc/254796797.pdf"
+  },
+  {
+   "number": "DSPC-C 183",
+   "date": "24/01/2022",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "8",
+   "url": "https://web.archive.org/web/20220403214405id_/https://www.parlament.cat/document/dspcc/255946627.pdf"
+  },
+  {
+   "number": "DSPC-C 188",
+   "date": "02/02/2022",
+   "committee": "Comissió de l’Estatut dels Diputats",
+   "sitting": "5",
+   "url": "https://web.archive.org/web/20220403214428id_/https://www.parlament.cat/document/dspcc/259012864.pdf"
+  },
+  {
+   "number": "DSPC-C 190",
+   "date": "07/02/2022",
+   "committee": "Comissió d’Afers Institucionals",
+   "sitting": "12",
+   "url": "https://web.archive.org/web/20220403214409id_/https://www.parlament.cat/document/dspcc/258359250.pdf"
+  },
+  {
+   "number": "DSPC-C 193",
+   "date": "15/02/2022",
+   "committee": "Comissió d’Agricultura, Ramaderia, Pesca, Alimentació i Món Rural",
+   "sitting": "7",
+   "url": "https://web.archive.org/web/20220403214423id_/https://www.parlament.cat/document/dspcc/259177990.pdf"
+  },
+  {
+   "number": "DSPC-C 213",
+   "date": "25/02/2022",
+   "committee": "Comissió de Control de l’Actuació de la Corporació Catalana de Mitjans Audiovisuals",
+   "sitting": "10",
+   "url": "https://web.archive.org/web/20220615041620id_/https://www.parlament.cat/document/dspcc/265525839.pdf"
+  },
+  {
+   "number": "DSPC-C 215",
+   "date": "01/03/2022",
+   "committee": "Comissió de Peticions",
+   "sitting": "5",
+   "url": "https://web.archive.org/web/20220403214404id_/https://www.parlament.cat/document/dspcc/258861593.pdf"
+  },
+  {
+   "number": "DSPC-C 216",
+   "date": "01/03/2022",
+   "committee": "Comissió d’Agricultura, Ramaderia, Pesca, Alimentació i Món Rural",
+   "sitting": "8",
+   "url": "https://web.archive.org/web/20220615041707id_/https://www.parlament.cat/document/dspcc/267210167.pdf"
+  },
+  {
+   "number": "DSPC-C 217",
+   "date": "02/03/2022",
+   "committee": "Comissió de Polítiques Digitals i Territori",
+   "sitting": "14",
+   "url": "https://web.archive.org/web/20220615041519id_/https://www.parlament.cat/document/dspcc/270765566.pdf"
+  },
+  {
+   "number": "DSPC-C 219",
+   "date": "02/03/2022",
+   "committee": "Comissió d’Interior",
+   "sitting": "12",
+   "url": "https://web.archive.org/web/20220615041535id_/https://www.parlament.cat/document/dspcc/270256501.pdf"
+  },
+  {
+   "number": "DSPC-C 220",
+   "date": "02/03/2022",
+   "committee": "Comissió de Cultura",
+   "sitting": "8",
+   "url": "https://web.archive.org/web/20220615041609id_/https://www.parlament.cat/document/dspcc/270495339.pdf"
+  },
+  {
+   "number": "DSPC-C 221",
+   "date": "02/03/2022",
+   "committee": "Comissió de Polítiques de Joventut",
+   "sitting": "5",
+   "url": "https://web.archive.org/web/20220615041728id_/https://www.parlament.cat/document/dspcc/270256067.pdf"
+  },
+  {
+   "number": "DSPC-C 222",
+   "date": "03/03/2022",
+   "committee": "Comissió de Salut",
+   "sitting": "12",
+   "url": "https://web.archive.org/web/20220615041518id_/https://www.parlament.cat/document/dspcc/268385357.pdf"
+  },
+  {
+   "number": "DSPC-C 223",
+   "date": "03/03/2022",
+   "committee": "Comissió de Justícia",
+   "sitting": "7",
+   "url": "https://web.archive.org/web/20220615041529id_/https://www.parlament.cat/document/dspcc/260242687.pdf"
+  },
+  {
+   "number": "DSPC-C 224",
+   "date": "03/03/2022",
+   "committee": "Comissió d’Empresa i Treball",
+   "sitting": "12",
+   "url": "https://web.archive.org/web/20220615041632id_/https://www.parlament.cat/document/dspcc/269842341.pdf"
+  },
+  {
+   "number": "DSPC-C 225",
+   "date": "04/03/2022",
+   "committee": "Comissió del Reglament",
+   "sitting": "1",
+   "url": "https://web.archive.org/web/20220403214405id_/https://www.parlament.cat/document/dspcc/259301156.pdf"
+  },
+  {
+   "number": "DSPC-C 226",
+   "date": "04/03/2022",
+   "committee": "Comissió d’Estudi sobre el Model Policial",
+   "sitting": "6",
+   "url": "https://web.archive.org/web/20220528063749id_/https://www.parlament.cat/document/dspcc/267021718.pdf"
+  },
+  {
+   "number": "DSPC-C 227",
+   "date": "07/03/2022",
+   "committee": "Comissió d’Afers Institucionals",
+   "sitting": "14",
+   "url": "https://web.archive.org/web/20220528075403id_/https://www.parlament.cat/document/dspcc/268581468.pdf"
+  },
+  {
+   "number": "DSPC-C 228",
+   "date": "14/03/2022",
+   "committee": "Comissió del Síndic de Greuges",
+   "sitting": "10",
+   "url": "https://web.archive.org/web/20220615041616id_/https://www.parlament.cat/document/dspcc/271192641.pdf"
+  },
+  {
+   "number": "DSPC-C 229",
+   "date": "15/03/2022",
+   "committee": "Comissió de Recerca i Universitats",
+   "sitting": "10",
+   "url": "https://web.archive.org/web/20220615041518id_/https://www.parlament.cat/document/dspcc/271192141.pdf"
+  },
+  {
+   "number": "DSPC-C 232",
+   "date": "15/03/2022",
+   "committee": "Comissió de la Infància",
+   "sitting": "4",
+   "url": "https://web.archive.org/web/20220619165032id_/https://www.parlament.cat/document/dspcc/271548652.pdf"
+  },
+  {
+   "number": "DSPC-C 238",
+   "date": "17/03/2022",
+   "committee": "Comissió d’Afers Institucionals",
+   "sitting": "15",
+   "url": "https://web.archive.org/web/20220615041525id_/https://www.parlament.cat/document/dspcc/270261294.pdf"
+  },
+  {
+   "number": "DSPC-C 243",
+   "date": "18/03/2022",
+   "committee": "Comissió d’Estudi sobre el Model Policial",
+   "sitting": "7",
+   "url": "https://web.archive.org/web/20220615041708id_/https://www.parlament.cat/document/dspcc/271676087.pdf"
+  },
+  {
+   "number": "DSPC-C 244",
+   "date": "18/03/2022",
+   "committee": "Comissió d’Estudi sobre el Racisme Institucional i Estructural",
+   "sitting": "4",
+   "url": "https://web.archive.org/web/20220615041547id_/https://www.parlament.cat/document/dspcc/274461174.pdf"
+  },
+  {
+   "number": "DSPC-C 254",
+   "date": "30/03/2022",
+   "committee": "Comissió de Cultura",
+   "sitting": "9",
+   "url": "https://web.archive.org/web/20220802103910id_/https://www.parlament.cat/document/dspcc/277836268.pdf"
   }
  ]
 }
