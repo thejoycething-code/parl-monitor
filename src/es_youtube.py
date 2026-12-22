@@ -1179,8 +1179,11 @@ def _names_again(words, i, look, names):
 
 
 def _near(a, b):
-    """A first name as the captions spell it ("Isalc" for Izalci, "Soraya" for Soraia)."""
-    return a == b or (min(len(a), len(b)) >= 4 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
+    """A first name as the captions spell it ("Isalc" for Izalci, "Soraya" for Soraia). The first letter must
+    agree (22 December 2026: "iniciais" and "início" were near enough to Vinícius that "Passo a palavra para os
+    meus colegas ... registros iniciais" was taken for his name again, and his turn moved there)."""
+    return a == b or (min(len(a), len(b)) >= 4 and a[:1] == b[:1]
+                      and difflib.SequenceMatcher(None, a, b).ratio() >= 0.7)
 
 
 RIDING_SKIP = {"and", "the", "of", "st", "ste", "de", "la", "le", "du", "des"}
