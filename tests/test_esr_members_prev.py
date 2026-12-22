@@ -191,7 +191,8 @@ class Store(unittest.TestCase):
         out = P.read_cc_own(client, "es-ga", log=lambda m: None)
         self.assertEqual(out[0][1], "prev-own-cc")
         self.assertEqual(out[0][0], [{"key": "parlamentodegalicia:478", "name": "Noelia Otero Lago"}])
-        self.assertTrue(client._ranged.call_args[0][3].startswith("bytes=1014110965-"))
+        self.assertTrue(client._ranged.call_args_list[0][0][3].startswith("bytes=1014110965-"))
+        self.assertEqual(client._ranged.call_count, 5)
 
     def test_a_crawled_full_list_lets_surnames_alone_link_but_wikipedia_keeps_its_deputies(self):
         members = [("Noelia Otero Lago", "wikidata:Q1", 0, "prev-wikidata"),
