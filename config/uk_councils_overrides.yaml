@@ -56,5 +56,32 @@ councils:
   leicestershire: {platform: moderngov, base: 'https://democracy.leics.gov.uk/'}
   shropshire: {platform: moderngov, base: 'https://shropshire.gov.uk/committee-services/'}
   bath-and-north-east-somerset: {platform: moderngov, base: 'https://democracy.bathnes.gov.uk/'}
+  # Found by the survey re-run from the Mini, 22 December 2026 (no answer to the cloud).
+  solihull: {platform: moderngov, base: 'https://democracy.solihull.gov.uk/'}
+  caerphilly: {platform: moderngov, base: 'https://democracy.caerphilly.gov.uk/'}
+  new-forest: {platform: moderngov, base: 'https://democracy.newforest.gov.uk/'}
+  west-suffolk: {platform: moderngov, base: 'https://democracy.westsuffolk.gov.uk/'}
+  wealden: {platform: moderngov, base: 'https://meetings.wealden.gov.uk/'}
+  west-berkshire: {platform: moderngov, base: 'https://decisionmaking.westberks.gov.uk/'}
+  dacorum: {platform: moderngov, base: 'https://democracy.dacorum.gov.uk/'}
+  knowsley: {platform: moderngov, base: 'https://councillors.knowsley.gov.uk/'}
+  breckland: {platform: moderngov, base: 'https://democracy.breckland.gov.uk/'}
+  blackpool: {platform: moderngov, base: 'https://democracy.blackpool.gov.uk/'}
+  wrexham: {platform: moderngov, base: 'https://moderngov.wrexham.gov.uk/'}
+  ipswich: {platform: moderngov, base: 'https://democracy.ipswich.gov.uk/'}
+  tonbridge-and-malling: {platform: moderngov, base: 'https://democracy.tmbc.gov.uk/'}
+  wychavon: {platform: moderngov, base: 'https://mgov.wychavon.gov.uk/'}
+  newcastle-under-lyme: {platform: moderngov, base: 'https://moderngov.newcastle-staffs.gov.uk/'}
+  welwyn-hatfield: {platform: moderngov, base: 'https://democracy.welhat.gov.uk/'}
+  newark-and-sherwood: {platform: moderngov, base: 'https://democracy.newark-sherwooddc.gov.uk/'}
+  rushcliffe: {platform: moderngov, base: 'https://democracy.rushcliffe.gov.uk/'}
+  north-norfolk: {platform: moderngov, base: 'https://modgov.north-norfolk.gov.uk/'}
+  worcester: {platform: moderngov, base: 'https://committee.worcester.gov.uk/'}
+  north-devon: {platform: moderngov, base: 'https://democracy.northdevon.gov.uk/'}
+  denbighshire: {platform: moderngov, base: 'https://moderngov.denbighshire.gov.uk/'}
+  stevenage: {platform: moderngov, base: 'https://democracy.stevenage.gov.uk/'}
+  mid-devon: {platform: moderngov, base: 'https://democracy.middevon.gov.uk/'}
+  malvern-hills: {platform: moderngov, base: 'https://moderngov.malvernhills.gov.uk/'}
+  oadby-and-wigston: {platform: moderngov, base: 'https://moderngov.oadby-wigston.gov.uk/'}
   walsall: {platform: cmis, cmis_meetings: 'https://cmispublic.walsall.gov.uk/cmis/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
