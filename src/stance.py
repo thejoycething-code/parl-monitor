@@ -1074,6 +1074,12 @@ def mixed_record(votes):
     return column, decider, n_with, n_against
 
 
+def votes_decide_note(n_votes, side):
+    return ("VOTES DECIDE: {0} vote{1} on this issue, every one {2} us; a speech or question "
+            "the other way does not outweigh them".format(
+                n_votes, "" if n_votes == 1 else "s", "with" if side > 0 else "against"))
+
+
 def mixed_note(n_with, n_against, column):
     how = ("split evenly, so 0" if column == "0" else
            "most of their votes went that way, so {0}".format(column))
@@ -1460,6 +1466,19 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
                                        r["date"]))
         stance = best["stance"] or 0
         cap_notes = []
+        # VOTES DECIDE (Chris's rules: own votes place a member, a mixed record
+        # follows the majority, ++ only when every vote went with us). A member
+        # whose votes on the issue all went one way is placed on that side: a
+        # speech or question the other way no longer outranks them (22 December
+        # 2026: Baroness Harman sat at ++ on free speech with her only vote
+        # against us). Mixed records are mixed_record's below; floors still win.
+        one_way = [r for r in evs if r["kind"] == "vote" and (r["stance"] or 0) != 0]
+        if one_way and len({r["stance"] > 0 for r in one_way}) == 1:
+            side = 1 if one_way[0]["stance"] > 0 else -1
+            if (stance > 0) - (stance < 0) != side:
+                best = max(one_way, key=lambda r: (abs(r["stance"]), r["date"]))
+                stance = best["stance"]
+                cap_notes.append(votes_decide_note(len(one_way), side))
         for ceiling, note in applicable_caps(evs, (overrides_cfg or {}).get("caps")):
             if stance > ceiling:
                 stance = ceiling
