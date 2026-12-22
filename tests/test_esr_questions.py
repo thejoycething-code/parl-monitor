@@ -884,6 +884,8 @@ class Answers(unittest.TestCase):
         self.assertEqual(q.answer_day("ri", self.page("ri-pe-3101-answered.html")), "2025-03-14")
         self.assertEqual(q.answer_day("cl", self.page("cl-pe-1000-answered.html")), "2023-01-27")
         self.assertEqual(q.answer_day("ri", self.page("ri-pe-8443-answered.html")), "2026-07-24")
+        self.assertEqual(q.answer_day("cb", self.page("cb-5300-1433-answered.html")), "2025-03-21")
+        self.assertIsNone(q.answer_day("cb", self.page("an-pe-000011-answered.html")))
 
     def test_no_answer_yet_is_none(self):
         self.assertIsNone(q.answer_day("an", self.page("an-poc-002134-lapsed.html")))

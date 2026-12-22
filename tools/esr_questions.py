@@ -2253,7 +2253,8 @@ def redate(ctx):
             ctx.conn.commit()
 
 
-# The answer's day on a question's own page, for the parliaments whose pages give it (22 December 2026). The lists
+# The answer's day on a question's own page, for the parliaments whose pages give it (22 December 2026; Cantabria
+# the 23rd). The lists
 # these regions are read from carry no answer, so every question of theirs was stored unanswered. A written answer
 # only: an oral question answered in its sitting has no such line, and keeps none.
 ANSWER_DAY = {
@@ -2263,6 +2264,8 @@ ANSWER_DAY = {
     "ri": re.compile(r"Publicaci.n (?:de la )?(?:respuesta|contestaci.n)\s+(\d\d/\d\d/\d{4})", re.I),
     # '27/01/2023 Contestación de la Junta de Castilla y León a la pregunta'
     "cl": re.compile(r"(\d\d/\d\d/\d{4})\s+Contestaci.n de la Junta", re.I),
+    # '21/03/2025 - 12:00 Contestación del Gobierno Registro de entrada nº 1109072'
+    "cb": re.compile(r"(\d\d/\d\d/\d{4})\s*-\s*\d\d:\d\d\s+Contestaci.n del Gobierno", re.I),
 }
 
 
