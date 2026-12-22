@@ -134,5 +134,6 @@ councils:
   redditch: {platform: moderngov, base: 'https://moderngovwebpublic.redditchbc.gov.uk/'}
   bromsgrove: {platform: moderngov, base: 'https://moderngovwebpublic.bromsgrove.gov.uk/'}
   stafford: {platform: pages, pages_list: ['https://staffordbc.gov.uk/26-27-committee-meetings', 'https://staffordbc.gov.uk/25-26-committee-meetings', 'https://staffordbc.gov.uk/24-25-Committee-Meetings'], pages_meeting: '-minutes$', pages_is_doc: true, note: 'year pages (add 27-28 when it appears); each minutes link redirects to its PDF'}
+  braintree: {platform: cmis, cmis_meetings: 'https://braintree.cmis.uk.com/braintree/Meetings.aspx'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
