@@ -221,6 +221,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/pull_judgments.py
+      - name: Privy Council cases on our issues
+        # The same reader over www.jcpc.uk, this year's and last year's case
+        # numbers (tools/pull_judgments.py --court jcpc, 22 December 2026).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/pull_judgments.py --court jcpc --years "$(( $(date +%Y) - 1 ))-$(date +%Y)"
       - name: Committee scrutiny
         # tools/pull_committees.py (26 October 2026): Westminster committee
         # business of this Parliament from the Committees API, matched by the

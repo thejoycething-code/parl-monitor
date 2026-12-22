@@ -6,6 +6,7 @@
     python3 tools/pull_judgments.py --months 12    # a deeper history of permission decisions
     python3 tools/pull_judgments.py --if-empty     # the deploy: only if uksc_cases has no rows yet
     python3 tools/pull_judgments.py --years 2009-2024   # history: walk each year's case numbers
+    python3 tools/pull_judgments.py --court jcpc --years 2009-2026   # the Privy Council the same way
 
 SOURCES. The Supreme Court's own website (www.supremecourt.uk; robots.txt
 allows all but its room-booking page). Its terms put Crown copyright text under
@@ -70,6 +71,13 @@ LISTINGS = (("home", BASE + "/"), ("sittings", BASE + "/term-sittings"),
 MONTHS = 3
 MONTHS_FIRST = 12
 _ID = re.compile(r"UKSC/(\d{4})/(\d{4})")
+# The Judicial Committee of the Privy Council (22 December 2026): the same
+# Justices, the same site template at www.jcpc.uk, case ids JCPC/<year>/<n>.
+# Its appeals from the Caribbean and Bermuda reach our issues (marriage,
+# sexual offences laws, abortion, the death penalty's mandatory form). Its cases
+# are stored in uksc_cases under their own ids; the courts page labels them.
+SITES = {"UKSC": BASE, "JCPC": "https://www.jcpc.uk"}
+_ANY_ID = re.compile(r"(UKSC|JCPC)/(\d{4})/(\d{4})")
 _MONTH_NAMES = ("january", "february", "march", "april", "may", "june", "july", "august",
                 "september", "october", "november", "december")
 
@@ -95,8 +103,8 @@ def iso(text):
 
 
 def case_url(case_id):
-    m = _ID.search(case_id or "")
-    return "{0}/cases/uksc-{1}-{2}".format(BASE, m.group(1), m.group(2)) if m else None
+    m = _ANY_ID.search(case_id or "")
+    return "{0}/cases/{1}-{2}-{3}".format(SITES[m.group(1)], m.group(1).lower(), m.group(2), m.group(3)) if m else None
 
 
 def case_ids(page):
@@ -179,7 +187,7 @@ def parse_case(page):
     t = fields(page)
     # A case page shows its area of law before the title and its status after;
     # a new application may show neither.
-    head = re.search(r"\|Cases\|(UKSC/\d{4}/\d{4})\|(?:•\|([^|]*)\|)?([^|]+)\|(?:([^|]+)\|)?Contents\|", t)
+    head = re.search(r"\|Cases\|((?:UKSC|JCPC)/\d{4}/\d{4})\|(?:•\|([^|]*)\|)?([^|]+)\|(?:([^|]+)\|)?Contents\|", t)
     if not head:
         return None
     issue = None
@@ -251,12 +259,12 @@ def year_range(text):
     return list(range(min(a, b), max(a, b) + 1))
 
 
-def walk_ids(year, held, fetch):
+def walk_ids(year, held, fetch, prefix="UKSC"):
     """Case ids of a year by number: fetch(case_id) -> page or None (missing).
     Yields (case_id, page) for the pages found; held ids are not fetched again."""
     misses = 0
     for n in range(1, WALK_MAX + 1):
-        cid = "UKSC/{0}/{1:04d}".format(year, n)
+        cid = "{0}/{1}/{2:04d}".format(prefix, year, n)
         if cid in held:
             misses = 0
             continue
@@ -270,7 +278,7 @@ def walk_ids(year, held, fetch):
         yield cid, page
 
 
-def history(conn, client, tax, wl, years, today):
+def history(conn, client, tax, wl, years, today, prefix="UKSC"):
     """15 December 2026: the store held about 20 cases from before 2025, all reached
     through the current listings. The Court's site keeps a page for each case it
     published, by number, from 2009 (not every number: refused applications are not
@@ -290,7 +298,7 @@ def history(conn, client, tax, wl, years, today):
 
     for year in years:
         read = kept = 0
-        for cid, page in walk_ids(year, held, fetch):
+        for cid, page in walk_ids(year, held, fetch, prefix):
             case = parse_case(page)
             if not case:
                 gaps.append("{0}: not a case page".format(cid))
@@ -300,7 +308,8 @@ def history(conn, client, tax, wl, years, today):
             kept += 1 if r else 0
             store(conn, case, r, today.isoformat())
             conn.commit()
-        print("uksc history {0}: {1} case page(s) read, {2} on our issues".format(year, read, kept), flush=True)
+        print("{0} history {1}: {2} case page(s) read, {3} on our issues".format(prefix.lower(), year, read, kept),
+              flush=True)
     for g in gaps:
         print("  [gap] " + g)
     return 0
@@ -313,6 +322,8 @@ def main(argv=None):
     ap.add_argument("--if-empty", action="store_true", help="do nothing if uksc_cases already has rows (the deploy)")
     ap.add_argument("--limit", type=int, default=0, help="case pages to read at most (0: all)")
     ap.add_argument("--years", help="history: walk the case numbers of these years (YYYY or YYYY-YYYY)")
+    ap.add_argument("--court", choices=("uksc", "jcpc"), default="uksc",
+                    help="with --years: the Supreme Court (default) or the Privy Council")
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))   # uksc_cases is in src/db.py's schema
     first = not conn.execute("SELECT 1 FROM uksc_cases LIMIT 1").fetchone()
@@ -325,7 +336,7 @@ def main(argv=None):
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=1.0)
     today = datetime.date.today()
     if args.years:
-        return history(conn, client, tax, wl, year_range(args.years), today)
+        return history(conn, client, tax, wl, year_range(args.years), today, args.court.upper())
     gaps, listed, extra = [], set(), {}
 
     for slug, url in LISTINGS:
