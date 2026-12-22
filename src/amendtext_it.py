@@ -113,10 +113,13 @@ LEGISLATURE = 19
 # The legislatures read (20 December 2026): the XVIII (2018-2022) prints the
 # same Allegato A ids and its vote titles take the same forms as the XIX; 681
 # of its votes on our ground had been judged "unclear" for want of their text.
-# The XVII and earlier title their votes otherwise ("Pdl 3558-A - subem
-# 0.5.201.1") and are not read. A sitting ref is "seduta <n>" in the XIX (as
-# stored since October) and "seduta <leg>/<n>" in another.
-LEGISLATURES = (18, 19)
+# The XVII (2013-2018, 22 December 2026) prints the same ids too, but titles
+# its votes otherwise ("Pdl 3558-A - subem. 0.5.201.1", "odg 9/624-A/4"):
+# old_title puts them in the long form; 746 of its votes on our ground were
+# "unclear". The XVI's Allegato A carries no amendment ids and is not read. A
+# sitting ref is "seduta <n>" in the XIX (as stored since October) and
+# "seduta <leg>/<n>" in another.
+LEGISLATURES = (17, 18, 19)
 ALLEGATO = "https://documenti.camera.it/leg{leg}/resoconti/assemblea/html/sed{sed:04d}/allegato_a.htm"
 FEED = "it-amendment-text"
 LOOKBACK = 25            # earlier sittings searched for a bill's amendment texts
@@ -269,13 +272,45 @@ def context_acts(rows):
     return out
 
 
+# THE XVII'S TITLES (22 December 2026): the act first, then the item, with a
+# hyphen or an en dash between ("Ddl 1540-A \u2013 em. 2.100", "T.U. pdl 3466-A -
+# em. 1.20", "TU PdL 1142 e a.-A - em. pr. 01.06", "Pdl 2350 abb.-A - articolo
+# prem. 01.0266", "Pdl 3558-A - art. agg. 7.050"); orders of the day are "odg
+# 9/624-A/4".
+_OLD_ACT = re.compile(r"^(?:T\.?\s*U\.?\s+)?(?:DDL|PDL)\s+0*(?P<act>\d+)", re.I)
+_OLD_ITEM = re.compile(r"[-\u2013]\s*(?P<code>subem\.|em\.(?:\s*pr\.)?|art(?:\.|icolo)\s+agg\.|articolo\s+prem\.)"
+                       r"\s*(?P<num>{0})\b".format(_AMD_NUM), re.I)
+_OLD_WORDS = {"subem": "Subemendamento", "em": "Emendamento", "art": "Articolo aggiuntivo",
+              "articolo agg": "Articolo aggiuntivo", "articolo prem": "Emendamento"}
+_OLD_ODG = re.compile(r"^odg\s+(?P<rest>9/.*)$", re.I)
+
+
+def old_title(title):
+    """An XVII vote title in the long form refs_of reads, or the title as it was."""
+    t = " ".join((title or "").split())
+    o = _OLD_ODG.match(t)
+    if o:
+        return "Ordine del giorno n. {0}".format(o.group("rest"))
+    a = _OLD_ACT.match(t)
+    if not a:
+        return title
+    m = _OLD_ITEM.search(t, a.end())
+    if not m:
+        return title
+    code = re.sub(r"\s+", " ", m.group("code").lower().rstrip(".")).split(".")[0].strip()
+    word = _OLD_WORDS.get(code, "Emendamento")
+    return "{0} {1} DDL n. {2}".format(word, m.group("num"), int(a.group("act")))
+
+
 def refs_of(title, key, bill_key=None, context_act=None):
     """The Camera identifiers a vote names: ['seduta 554', 'eme 7-bis.1 ac 2662'] etc., or []."""
     m = _KEY.match(key or "")
     if not m or int(m.group("leg")) not in LEGISLATURES:
         return []
-    t = " ".join(expand_short(title, bill_key, context_act).split())
     leg = int(m.group("leg"))
+    if leg == 17:
+        title = old_title(title)
+    t = " ".join(expand_short(title, bill_key, context_act).split())
     sed = "seduta {0}".format(int(m.group("sed"))) if leg == LEGISLATURE else \
         "seduta {0}/{1}".format(leg, int(m.group("sed")))
     a = _AMEND.match(t)
@@ -763,7 +798,10 @@ class ItalyReader(amendtext.Reader):
             "OR title LIKE 'EM %' OR title LIKE 'SUBEM %' OR title LIKE 'ART AGG %' OR title LIKE 'ODG %' "
             "OR title LIKE 'DDL % - EM %' OR title LIKE 'PDL % - EM %' OR title LIKE 'DDL % - SUBEM %' "
             "OR title LIKE 'PDL % - SUBEM %' OR title LIKE 'DDL % - ART AGG %' OR title LIKE 'PDL % - ART AGG %' "
-            "OR title LIKE 'DDL % - ODG %' OR title LIKE 'PDL % - ODG %') "
+            "OR title LIKE 'DDL % - ODG %' OR title LIKE 'PDL % - ODG %' "
+            # the XVII's titles (old_title; 22 December 2026)
+            "OR (division_key LIKE 'camera-vs17%' AND (title LIKE 'DDL %' OR title LIKE 'PDL %' "
+            "OR title LIKE 'T.U.%' OR title LIKE 'TU %'))) "
             "ORDER BY date DESC, division_key DESC")
         out = [dict(zip(("key", "date", "title", "areas", "bill_key"), r)) for r in rows]
         ctx = context_acts(conn.execute("SELECT division_key, title FROM it_divisions WHERE chamber='camera'"))

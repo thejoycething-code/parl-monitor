@@ -216,7 +216,7 @@ class EighteenthLegislatureTests(unittest.TestCase):
                                     "camera-vs18_439_167"), ["seduta 18/439", "odg 9/2727/282"])
         self.assertEqual(it.refs_of("Ordine del giorno n. 9/1866/11 BONETTI ELENA (APERRE) - Votazione",
                                     "camera-vs19_551_078"), ["seduta 551", "odg 9/1866/11"])
-        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1/1 X - Votazione", "camera-vs17_100_001"), [])
+        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1/1 X - Votazione", "camera-vs16_100_001"), [])
 
     def test_the_xviii_page_is_its_own(self):
         r = it.ItalyReader(None)
@@ -228,6 +228,37 @@ class EighteenthLegislatureTests(unittest.TestCase):
         lk = r.fetch(row, r.refs(row))
         self.assertEqual(lk.status, "ok", lk.gap)
         self.assertIn("leg18", lk.texts[0]["url"])
+
+
+class SeventeenthLegislatureTests(unittest.TestCase):
+    """The XVII (2013-2018) is read from its own title forms (22 December 2026)."""
+
+    def test_its_titles_give_the_same_refs(self):
+        cases = {
+            "Pdl 3558-A - subem. 0.5.201.1": "eme 0.5.201.1 ac 3558",
+            "Ddl 1540-A \u2013 em. 2.100": "eme 2.100 ac 1540",
+            "T.U. pdl 3466-A - em. 1.20": "eme 1.20 ac 3466",
+            "TU PdL 1142 e a.-A - em. pr. 01.06": "eme 01.06 ac 1142",
+            "Pdl 2350 abb.-A - articolo prem. 01.0266": "eme 01.0266 ac 2350",
+            "Ddl 2232-A - articolo agg. 6.0501": "eme 6.0501 ac 2232",
+            "Pdl 3558-A - art. agg. 7.050": "eme 7.050 ac 3558",
+            "odg 9/624-A/4": "odg 9/624/4",
+        }
+        for title, ref in cases.items():
+            self.assertEqual(it.refs_of(title, "camera-vs17_836_001"), ["seduta 17/836", ref], title)
+
+    def test_a_bill_vote_is_not_an_item(self):
+        self.assertEqual(it.refs_of("Ddl 2232-A - voto finale", "camera-vs17_836_001"), [])
+        self.assertEqual(it.refs_of("Pdl 3297 e abb. - articolo 1", "camera-vs17_836_001"), [])
+
+    def test_the_xvii_page_is_read(self):
+        r = it.ItalyReader(None)
+        r._pages = {(17, s): {} for s in range(812, 837)}
+        r._pages[(17, 836)] = {"eme 0.5.201.1 ac 3558": "Sopprimere il comma 1.\n0. 5. 201. 1. Rossi."}
+        row = {"key": "camera-vs17_836_001", "title": "Pdl 3558-A - subem. 0.5.201.1", "bill_key": None}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("leg17", lk.texts[0]["url"])
 
 
 class OperativePartTests(unittest.TestCase):
