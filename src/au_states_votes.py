@@ -655,6 +655,30 @@ def _tasv_cells(line, col):
     return out
 
 
+def _tasv_lists(lines, head, col):
+    """The names under a division's head: ([(name, side, teller)], the
+    line after them). A cell starting at or after `col` (less 6) is a No."""
+    votes, pairs, k = [], False, head + 1
+    while k < len(lines):
+        line = lines[k]
+        if not line.strip():
+            k += 1
+            continue
+        if TASV_PAIRS.match(line):
+            pairs, k = True, k + 1
+            continue
+        cells = _tasv_cells(line, col)
+        names = [(side, c) for side, c in cells if TASV_NAME.match(c)]
+        if not names or len(names) != len(cells):
+            break
+        for side, c in names:
+            got = clean_name(c)
+            if got:
+                votes.append((got[0], "pair" if pairs else ("aye" if side == "left" else "no"), got[1]))
+        k += 1
+    return votes, k
+
+
 def _tasv_heading(lines, i):
     for k in range(i - 1, max(-1, i - 400), -1):
         if TASV_ITEM.match(lines[k]):
@@ -704,24 +728,15 @@ def parse_tas_votes(text):
         col = lines[head].index("NOES", hm.start())
         d = {"heading": _tasv_heading(lines, i), "question": _tasv_question(lines, i), "result": None,
              "ayes": int(hm.group(1)), "noes": int(hm.group(2)), "pairs": 0, "votes": []}
-        pairs, k = False, head + 1
-        while k < len(lines):
-            line = lines[k]
-            if not line.strip():
-                k += 1
-                continue
-            if TASV_PAIRS.match(line):
-                pairs, k = True, k + 1
-                continue
-            cells = _tasv_cells(line, col)
-            names = [(side, c) for side, c in cells if TASV_NAME.match(c)]
-            if not names or len(names) != len(cells):
-                break
-            for side, c in names:
-                got = clean_name(c)
-                if got:
-                    d["votes"].append((got[0], "pair" if pairs else ("aye" if side == "left" else "no"), got[1]))
-            k += 1
+        d["votes"], k = _tasv_lists(lines, head, col)
+        if sum(v[1] == "aye" for v in d["votes"]) > d["ayes"] or sum(v[1] == "no" for v in d["votes"]) > d["noes"]:
+            # The Noes' column starts left of its head (Council 2018-19:
+            # 'AYES 6' at 13, 'NOES 8' at 48, its names at 41): cut midway
+            # between the heads instead.
+            mid = (hm.start() + col) // 2 + 6
+            other, k2 = _tasv_lists(lines, head, mid)
+            if sum(v[1] == "aye" for v in other) <= d["ayes"] and sum(v[1] == "no" for v in other) <= d["noes"]:
+                d["votes"], k = other, k2
         for j in range(k, min(len(lines), k + 60)):
             m = TASV_RESULT.search(lines[j])
             if m:

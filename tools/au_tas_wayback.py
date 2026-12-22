@@ -172,7 +172,40 @@ def store_file(conn, tax, item, divs, date, today):
         return "held", 0
     ours = st._store_record(conn, tax, "tas", date, chamber, divs, item["url"], today,
                             "wayback {0} {1}".format(item["ts"], item["name"]))
-    return "ok", ours
+    return READ_OK, ours
+
+
+# Reads noted "ok" were made before the Council's Noes column (starting left
+# of its head) was cut midway between the heads (22 December 2026): a day of
+# theirs whose lists do not fit the counts is forgotten once and read again.
+READ_OK = "ok2"
+
+
+def forget_misread(conn):
+    """Forget the days read before READ_OK whose stored lists do not fit
+    their counts (a side over its count, or the total short); how many."""
+    rows = conn.execute(
+        "SELECT DISTINCT h.date, h.chamber, h.toc_id FROM aus_hansard_days h JOIN aus_divisions d "
+        "ON d.state=h.state AND d.date=h.date AND d.chamber=h.chamber "
+        "WHERE h.state='tas' AND h.toc_id LIKE 'wayback %' AND d.superseded IS NULL AND ("
+        "(SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='aye') > d.ayes "
+        "OR (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='no') > d.noes "
+        "OR (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
+        "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0))").fetchall()
+    n = 0
+    for date, chamber, toc in rows:
+        parts = toc.split(" ", 2)
+        if len(parts) < 3:
+            continue
+        house = "LC" if chamber == "Legislative Council" else "HA"
+        src = "tas-wayback:{0}-{1}".format(house, parts[2].lower())
+        if conn.execute("SELECT 1 FROM aus_reads WHERE source=? AND status='ok'", (src,)).fetchone():
+            conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
+            conn.execute("DELETE FROM aus_hansard_days WHERE state='tas' AND date=? AND chamber=? AND toc_id=?",
+                         (date, chamber, toc))
+            n += 1
+    conn.commit()
+    return n
 
 
 def fetch(client, item, tries=MAX_CAPTURES):
@@ -227,6 +260,7 @@ def run(conn, client, tax, today, budget, max_files):
             st._gap(conn, today, "Tasmania Wayback index {0}: {1}".format(prefix, st._cause(e)))
             return None
     todo = candidates(rows)
+    forget_misread(conn)
     seen = read_files(conn)
     left = sorted((k for k in todo if k.lower() not in seen), key=lambda k: (todo[k]["kind"], todo[k]["ts"]))
     stats = {"files": len(todo), "read": 0, "divisions": 0, "ours": 0, "held": 0, "gaps": 0}
@@ -246,7 +280,7 @@ def run(conn, client, tax, today, budget, max_files):
             continue
         note(conn, key, today, n, status)
         stats["read"] += 1
-        stats["divisions"] += n if status == "ok" else 0
+        stats["divisions"] += n if status in ("ok", READ_OK) else 0
         stats["ours"] += ours
         stats["held"] += status == "held"
     stats["left"] = len(left) - stats["read"] - stats["gaps"]

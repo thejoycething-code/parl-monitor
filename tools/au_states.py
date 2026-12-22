@@ -217,6 +217,7 @@ TAS_SEARCH_MORE = "&IW_BATCHSIZE=50"
 # Days whose Hansard was not found before the older file names were read
 # (18 December 2026) are searched again in a history read.
 TAS_NAMES_PARSER = "2026-12-21"  # 20 Dec: "Pair:" cells, placeholder lists
+TAS_SIDES_PARSER = "2026-12-24"  # 22 Dec: the Noes' column left of its head (Council 2018-19)
 TAS_HOUSES = (("HA", "House of Assembly"), ("LC", "Legislative Council"))
 # The ACT: the Assembly's Hansard site, each sitting day's PDF.
 ACT_HANSARD = "https://www.hansard.act.gov.au/hansard/{assembly}/{year}/debates(PDF).htm"
@@ -1689,8 +1690,15 @@ def _short_days(conn, state, before, empty=False):
         "AND d.superseded IS NULL "
         "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
         "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
-        "AND (? OR EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key))",
-        (state, before, 1 if empty else 0)).fetchall())
+        "AND (? OR EXISTS (SELECT 1 FROM aus_votes v WHERE v.division_key=d.division_key)) "
+        # or a side longer than its count: the total right, names on the
+        # wrong side (Tasmania's Council 2018-19, all fourteen 'ayes').
+        "UNION SELECT h.date, h.chamber FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state "
+        "AND d.date=h.date AND d.chamber=h.chamber WHERE h.state=? AND COALESCE(h.read_on, '') < ? "
+        "AND d.superseded IS NULL "
+        "AND ((SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='aye') > d.ayes "
+        "OR (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='no') > d.noes)",
+        (state, before, 1 if empty else 0, state, before)).fetchall())
 
 
 def _vic_short_days(conn):
@@ -2045,7 +2053,7 @@ def pull_tas_votes(conn, client, today, tax, budget):
             done.pop((d, chamber), None)
         # Days an older reader read with lists that do not add up (the
         # Council's 2018 lists all on one side) are read again once.
-        for key in _short_days(conn, "tas", TAS_NAMES_PARSER, empty=True):
+        for key in _short_days(conn, "tas", TAS_SIDES_PARSER, empty=True):
             done.pop(key, None)
     give_up = _window_start(today, TAS_GIVE_UP_DAYS)
     days, gaps = {}, 0

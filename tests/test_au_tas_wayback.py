@@ -108,7 +108,7 @@ class HansardAndListingTests(unittest.TestCase):
         divs = V.parse_tas_votes(W.pdf_text(raw("ha-votes-2021-03-04.pdf")))
         item = {"house": "HA", "url": "https://www.parliament.tas.gov.au/ha/proceedings/2021/Votes/v85%20040321.pdf",
                 "ts": "20210327052857", "name": "v85 040321.pdf"}
-        self.assertEqual(W.store_file(conn, st.load_taxonomy(None), item, divs, "2021-03-04", "2026-12-02")[0], "ok")
+        self.assertEqual(W.store_file(conn, st.load_taxonomy(None), item, divs, "2021-03-04", "2026-12-02")[0], W.READ_OK)
         self.assertEqual(conn.execute("SELECT ayes, noes, url FROM aus_divisions WHERE division_key='tas:2021-03-04:ha:3'"
                                       ).fetchone()[:2], (16, 6))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM aus_votes").fetchone()[0], 22 + 22 + 22)
@@ -141,6 +141,46 @@ class HansardAndListingTests(unittest.TestCase):
             ("20230314034236", "https://www.parliament.tas.gov.au/lc/proceedings/2022/Votes/vop004220824.pdf")])
         self.assertEqual(len(todo), 1)
         self.assertEqual(len(next(iter(todo.values()))["captures"]), 2)
+
+    def test_council_noes_left_of_their_head(self):
+        """21 March 2019 (Council): the Noes' names start left of 'NOES'."""
+        text = (" 3   Bill\n       The Council divided.\n\n"
+                "             AYES 6                             NOES 8\n\n"
+                "      Ms Armitage                        Mr Farrell\n"
+                "      Mr Armstrong                       Mr Finch (Teller)\n"
+                "      Mr Dean                            Mr Forrest\n"
+                "      Mrs Hiscutt                        Mr Gaffney\n"
+                "      Ms Howlett (Teller)                Ms Lovell\n"
+                "      Ms Rattray                         Ms Siejka\n"
+                "                                         Mr Valentine\n"
+                "                                         Mr Willie\n\n"
+                "       So it passed in the Negative.\n")
+        d = V.parse_tas_votes(text)[0]
+        self.assertEqual((d["ayes"], d["noes"]), (6, 8))
+        self.assertEqual(sum(v[1] == "aye" for v in d["votes"]), 6)
+        self.assertEqual(sum(v[1] == "no" for v in d["votes"]), 8)
+        self.assertIn(("Mr Valentine", "no", False), d["votes"])
+
+    def test_misread_days_are_forgotten_once(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        au_states_store.ensure_schema(conn)
+        toc = "wayback 20230311081949 VOT003190321.pdf"
+        conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, draft, read_on, topics) "
+                     "VALUES ('tas', '2019-03-21', 'Legislative Council', ?, NULL, '2026-12-04', 0)", (toc,))
+        conn.execute("INSERT INTO aus_divisions (division_key, state, date, chamber, ayes, noes) "
+                     "VALUES ('tas:2019-03-21:lc:1', 'tas', '2019-03-21', 'Legislative Council', 6, 8)")
+        for i in range(14):
+            conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES (?, ?, 'aye')",
+                         ("tas:2019-03-21:lc:1", "tas:m{0}".format(i)))
+        W.note(conn, "LC-vot003190321.pdf", "2026-12-04", 1, "ok")
+        self.assertEqual(W.forget_misread(conn), 1)
+        self.assertNotIn("lc-vot003190321.pdf", W.read_files(conn))
+        self.assertNotIn(("2019-03-21", "Legislative Council"), W.done_days(conn))
+        # Read again under READ_OK and still short: not forgotten a second time.
+        conn.execute("INSERT INTO aus_hansard_days (state, date, chamber, toc_id, draft, read_on, topics) "
+                     "VALUES ('tas', '2019-03-21', 'Legislative Council', ?, NULL, '2026-12-22', 0)", (toc,))
+        W.note(conn, "LC-vot003190321.pdf", "2026-12-22", 1, W.READ_OK)
+        self.assertEqual(W.forget_misread(conn), 0)
 
     def test_files_read_under_a_mixed_case_key_stay_read(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
