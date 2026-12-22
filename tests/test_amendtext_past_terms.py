@@ -768,6 +768,9 @@ class PolandLostNumbersReadByOcr(unittest.TestCase):
         row = {"key": "pl-7-23-55", "term": 7, "prints": ["768"], "topic": "głosowanie nad odrzuceniem 13. poprawki",
                "title": "Sprawozdanie Komisji o uchwale Senatu"}
         r._past[(7, "768")] = "Uchwała Senatu"
+        from unittest import mock
+        mock.patch.object(pl.shutil, "which", return_value=None).start()   # no Poppler re-read here
+        self.addCleanup(mock.patch.stopall)
         out = r.fetch(row, ["senat 13", "druk 768"])
         self.assertEqual(out.status, "ok")
         self.assertEqual(calls, [False, True])
@@ -1127,3 +1130,37 @@ class PolandOlderPypdfLayout2026(unittest.TestCase):
                 "– KP Polska 2050 - Trzecia Droga\n– przyjąć\n")
         self.assertEqual(pl.items(text, pl._POPR_START),
                          {1: "w art. 1 w pkt 2 ust. 3 nadać brzmienie: „3. Zakaz obowiązuje.”."})
+
+
+class PolandPopplerReread2026(unittest.TestCase):
+    """pypdf 6.14.2 (the Mini's) runs some reports' lines together; Poppler reads them again."""
+
+    def _reader(self, first, poppler):
+        from unittest import mock
+        r = pl.PolandReader(None)
+        r._read = lambda term, num, how: (poppler if r._poppler else first, num, "u")
+        r._choose = lambda row, kind: ("2113", "minority")
+        r._past[(8, "2113")] = "Sprawozdanie Komisji"
+        return r, mock.patch.object(pl.shutil, "which", return_value="/usr/bin/pdftotext")
+
+    def test_missing_items_filled_from_poppler(self):
+        r, which = self._reader({1: "tytułowi nadać brzmienie"}, {1: "x", 2: "w art. 1 skreślić pkt 7;"})
+        row = {"key": "k", "term": 8, "topic": "wniosek mniejszości 2", "title": "x", "prints": ["2113"]}
+        with which:
+            lk = r._fetch(row, ["mniejszosc 2", "druk 2113"])
+        self.assertEqual(lk.status, "ok")
+        self.assertEqual(lk.texts[0]["text"], "w art. 1 skreślić pkt 7;")
+
+    def test_no_poppler_no_change(self):
+        from unittest import mock
+        r, _ = self._reader({1: "a"}, {1: "a", 2: "b"})
+        row = {"key": "k", "term": 8, "topic": "wniosek mniejszości 2", "title": "x", "prints": ["2113"]}
+        with mock.patch.object(pl.shutil, "which", return_value=None):
+            lk = r._fetch(row, ["mniejszosc 2", "druk 2113"])
+        self.assertEqual(lk.status, "unreadable")
+
+    def test_poppler_text_joins_pages_as_pdf_text_does(self):
+        from unittest import mock
+        done = mock.Mock(stdout="one\ftwo\f".encode())
+        with mock.patch.object(pl.subprocess, "run", return_value=done):
+            self.assertEqual(pl.poppler_text(b"%PDF-"), "one\n=====PAGE\ntwo")
