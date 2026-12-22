@@ -308,6 +308,14 @@ class PolandPrintFiles(unittest.TestCase):
         url, raw = r._attachment(8, "3021", {"attachments": ["3021-zał.pdf", "3021.pdf"]}, ".pdf")
         self.assertTrue(url.endswith("/3021.pdf"))
 
+    def test_the_senate_resolution_before_its_grounds(self):
+        class Client:
+            def get_bytes(self, url, feed, slug, archive=False):
+                return url
+        r = pl.make_reader(Client())
+        url, raw = r._attachment(9, "2343", {"attachments": ["2343.pdf", "2343-uzas.docx", "2343-uchwała.docx"]}, ".docx")
+        self.assertIn("uchwa", url)
+
 
 class PolandOcrNumbers(unittest.TestCase):
     def test_a_split_ocr_ten_opens_item_ten(self):
@@ -476,3 +484,12 @@ class PolandBudgetMotions(unittest.TestCase):
                 "„2) w art. 38eb uchyla się ust. 5.”; \n3) art. 7 i 8 nadać brzmienie: \n„Art. 7. Treść.”; \n"
                 "– poseł J. Kowalski \n")
         self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2, 3])
+
+
+class PolandBudgetSenate(unittest.TestCase):
+    def test_a_scanned_resolution_whose_items_open_with_their_first_letter(self):
+        text = ("ustawy budżetowej na rok 2025, wprowadza do jej tekstu następujące poprawki:\n"
+                "1) a) wart. 16 w pkt 2 zmniejsza się środki o 393 tys. zł,\nb) w załączniku nr 2: x;\n"
+                "2) - w załączniku nr 10 tabela 46 otrzymuje brzmienie określone w załączniku nr 12;\n"
+                "3) © wzałączniku nr 12 tabela 9 otrzymuje brzmienie: y;\nMarszałek Senatu\n")
+        self.assertEqual(sorted(pl.senate_pdf_items(text, True)), [1, 2, 3])
