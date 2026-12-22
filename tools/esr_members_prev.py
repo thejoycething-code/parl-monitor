@@ -66,6 +66,9 @@ OWN = {
     # (109 deputies), read with the current list's parser.
     "es-an": (["https://web.archive.org/web/20251115123329id_/https://www.parlamentodeandalucia.es/webdinamica/"
                "portal-web-parlamento/composicionyfuncionamiento/diputadosysenadores.do"], esm.parse_andalucia, False),
+    # The X (2019-2023): the parliament's list by group, its Wayback copy of 22 March 2023 (59 deputies)
+    "es-ib": (["https://web.archive.org/web/20230322215703id_/http://www.parlamentib.es/Representants/"
+               "Diputats.aspx?criteria=2"], esm.parse_balears, False),
 }
 # region -> (article, parser, wiki language): the earlier legislature's article
 WIKI = {
