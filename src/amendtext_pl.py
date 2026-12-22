@@ -797,6 +797,15 @@ def _senate_pdf_items(text, scan=False):
                 if m and _INSTRUCTS.match(s[m.end():].lstrip(",.|;«»©®-–— ")):
                     break
                 m = None
+            if m is None and cur is not None:
+                # OCR lost the number and kept its bracket (") w załączniku
+                # nr 1 ...", the 2025 budget's 7, druk 10/919): item `expect`.
+                # Or its bracket and kept the number ("4 w art. 37 ...", druk
+                # 10/377), when it is the very one expected.
+                bare = re.match(r"[)\]}]\s*", s) or re.match(r"(\d{1,3})\s+(?=w\s)", s)
+                if bare and (not bare.groups() or int(bare.group(1)) == expect) \
+                        and _INSTRUCTS.match(s[bare.end():]):
+                    m, at = bare, expect
         elif depth <= 0:
             m = item_number(s, expect)
         if m:
