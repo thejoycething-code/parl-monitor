@@ -104,14 +104,15 @@ def parse_committees(xml):
 # What we read: full council (motions), the executive, scrutiny, health,
 # children, schools, SACRE (RE in schools), equalities, communities, policy
 # and licensing policy, and the main decision committees of councils run on
-# the committee system (Strategy and Resources; Crime and Disorder). What we skip: planning, audit, pensions, staffing,
+# the committee system (Strategy and Resources; Crime and Disorder), and the full meetings of the shadow
+# authorities that become new unitary councils (West Surrey Shadow Authority, on Guildford's host). What we skip: planning, audit, pensions, staffing,
 # appeals, standards hearings and licensing hearings, which never touch our
 # ground and are most of the volume.
 _KEEP = re.compile(
     r"\bcouncil\b|cabinet|executive|city administration|scrutiny|overview|health|wellbeing|well-being|children|"
     r"young people|school|education|sacre|religious education|adult|social care|equalit|"
     r"communit|inclusion|policy|corporate parenting|families|public protection|safer|"
-    r"licensing committee$|licensing policy|strategy (?:and|&|&amp;) resources|crime (?:and|&|&amp;) disorder|culture|libraries|leisure|combined (?:county )?authority|mayor|"
+    r"licensing committee$|licensing policy|strategy (?:and|&|&amp;) resources|shadow authority$|crime (?:and|&|&amp;) disorder|culture|libraries|leisure|combined (?:county )?authority|mayor|"
     r"\bboard$|^(?:gmca|wmca|wyca|lcrca|symca|neca|weca|tvca|cpca|emcca|ynyca)\b", re.I)
 _SKIP = re.compile(
     r"planning|development control|development management|audit|pension|appeal|"

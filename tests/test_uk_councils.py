@@ -75,8 +75,10 @@ class ParseTests(unittest.TestCase):
 
     def test_committee_system_decision_committees_are_read(self):
         for title in ("Strategy and Resources Committee", "Crime and Disorder Committee",
-                      "Strategy & Resources Committee", "Strategy &amp; Resources Committee"):
+                      "Strategy & Resources Committee", "Strategy &amp; Resources Committee",
+                      "West Surrey Shadow Authority"):
             self.assertTrue(ukc.wanted(ukc.Committee(1, title, "", True)), title)
+        self.assertFalse(ukc.wanted(ukc.Committee(1, "West Surrey Shadow Authority Audit and Governance Committee", "", True)))
 
     def test_meetings_list(self):
         refs = ukc.parse_meetings(fixture("manchester-meetings-c145.xml"))
