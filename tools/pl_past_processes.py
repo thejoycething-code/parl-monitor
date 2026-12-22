@@ -87,6 +87,41 @@ def summary(rec):
     return out
 
 
+_PRINTS = {}
+
+
+def _bill_name(title):
+    m = re.search(r"projek\w*\s+ustaw\w*\s+(.*)$", title or "", re.I | re.S)
+    if m:
+        # "... - trzecie czytanie", "(druki nr 963 i 1052)": the agenda's, not the bill's
+        m = re.match(r"(.*?)(?:\s*\(druk[^)]*\))?(?:\s*[-–]\s*(?:drugie|trzecie)\s+czytanie)?\s*\.?\s*$", m.group(1), re.S)
+    return re.sub(r"[^\w]+", " ", m.group(1)).strip().lower() if m else None
+
+
+def from_prints(client, base, term, item, conn):
+    """A process whose own record the API will not serve (HTTP 500: 8/963, the
+    2016 Constitutional Tribunal act; 8/2389; 6/1947, 22 December 2026),
+    built from what else is open: its reports, the prints that name it
+    (processPrint), and its Sejm votes, those in the store whose agenda title
+    names the bill as its own title does (never a Senate stage). None when
+    either is missing."""
+    if term not in _PRINTS:
+        _PRINTS[term] = client.get_json(base + "/prints?limit=10000", FEED, "prints-{0}".format(term),
+                                        archive=False) or []
+    num = item["number"]
+    reports = sorted(p["number"] for p in _PRINTS[term] if num in (p.get("processPrint") or [])
+                     and re.match(r"\s*(?:Dodatkowe\s+)?sprawozdanie\s+Komisji", p.get("title") or "", re.I))
+    name = _bill_name(item.get("title"))
+    if not reports or not name:
+        return None
+    votes = sorted({(s, t) for s, t in conn.execute(
+        "SELECT sitting, title FROM pl_divisions WHERE term = ? AND title NOT LIKE '%Senat%'", (term,))
+        if _bill_name(t) == name})
+    if not votes:
+        return None
+    return {"n": num, "title": item.get("title") or "", "reports": reports, "votes": [list(v) for v in votes]}
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--terms", nargs="+", type=int, default=[6, 7, 8])
@@ -111,6 +146,7 @@ def main(argv=None):
         index = {}
     failed = 0
     wanted = None
+    conn = None
     if args.db:
         import sqlite3
         conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
@@ -144,6 +180,11 @@ def main(argv=None):
                     rec = client.get_json("{0}/processes/{1}".format(base, num), FEED,
                                           "process-{0}-{1}".format(term, num), archive=False)
                 except Exception as exc:            # noqa: BLE001 - counted, the run goes on
+                    s = from_prints(client, base, term, item, conn) if conn is not None else None
+                    if s:
+                        print("  [prints] term {0} process {1}: its record fails, built from its prints".format(term, num))
+                        procs.append(s)
+                        continue
                     print("  [gap] term {0} process {1}: {2}".format(term, num, str(exc)[:120]))
                     failed += 1
                     continue
