@@ -44,6 +44,17 @@ class Queue(unittest.TestCase):
         self.assertEqual(["1.1"], [t["ts"] for t in dropped])
         self.assertEqual([], heard.waiting(self.tmp))
 
+    def test_a_job_withdrawn_while_heard_does_not_stop_the_rest(self):
+        self.ask()
+        self.ask(key="nb-2026-12-05", ts="3.3")
+
+        def hear(job):          # 22 December 2026: a scratch test removed its own job file while it was heard
+            os.remove(os.path.join(self.tmp, "queue", "%s.json" % job["key"]))
+            return [(1.0, "Hi")]
+        n = heard.run("ffmpeg", folder=self.tmp, hear_fn=hear, drop=lambda t: None, log=lambda *_a: None)
+        self.assertEqual(2, n)
+        self.assertEqual([], heard.waiting(self.tmp))
+
     def test_a_failure_is_said_not_queued_again(self):
         self.ask()
 

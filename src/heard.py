@@ -256,7 +256,10 @@ def run(ffmpeg, folder=None, hear_fn=None, drop=None, log=print):
             log("  [gap] %s: not heard (%s: %s)" % (job["label"], e.__class__.__name__, str(e)[:160]))
             with open(os.path.join(folder, "%s.failed" % job["key"]), "w", encoding="utf-8") as fh:
                 fh.write(e.__class__.__name__)
-        os.remove(os.path.join(folder, "queue", "%s.json" % job["key"]))
+        try:
+            os.remove(os.path.join(folder, "queue", "%s.json" % job["key"]))
+        except FileNotFoundError:       # withdrawn while it was heard (22 December 2026: the hearer stopped there,
+            pass                        # leaving the jobs behind it until the next request started it again)
         for tag in job.get("tags") or []:
             (drop or _drop)(tag)
 
