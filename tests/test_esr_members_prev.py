@@ -10,7 +10,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import esr_members_prev as P  # noqa: E402
-from src import db, es_regions_store  # noqa: E402
+from src import db, es_regions_store, esr_members as esm  # noqa: E402
 
 
 def store():
@@ -84,3 +84,17 @@ class Store(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ElectedTable(unittest.TestCase):
+    def test_navarra_2019_elected_table(self):
+        wt = ('== Diputados electos ==\nRelación:\n{| class = "wikitable sortable\n'
+              '! N.º !! Nombre !! colspan = 2 | Lista\n|-\n'
+              '| align = "center" | 1 || [[José Javier Esparza Abaurrea]] || bgcolor = "#2A52BE" | || '
+              'align = "center" |  {{co|1}}NA+\n|-\n'
+              '| align = "center" | 7 || [[Ramón Alzórriz|Ramón Alzórriz Goñi]] || bgcolor = "#e30512" | || '
+              'align = "center" |  {{co|2}}PSN\n|}\n== Notas ==\n')
+        rows = esm.parse_wiki_elected_table(wt)
+        self.assertEqual([(r["name"], r["party"]) for r in rows],
+                         [("José Javier Esparza Abaurrea", "NA+"), ("Ramón Alzórriz Goñi", "PSN")])
+        self.assertEqual(esm.parse_wiki_elected_table("no section"), [])
