@@ -155,5 +155,6 @@ councils:
   surrey: {disabled: true, note: 'mycouncil.surreycc.gov.uk answers an Incapsula bot check page, not the API (Mini, 22 Dec 2026); left alone'}
   barnsley: {platform: moderngov, base: 'https://barnsleymbc.moderngov.co.uk/', note: 'barnsley.moderngov.co.uk is dead (522); the council links barnsleymbc (22 Dec 2026)'}
   nottinghamshire: {platform: cmis, cmis_meetings: 'https://www.nottinghamshire.gov.uk/dms/Meetings.aspx', note: 'nottinghamshire.moderngov.co.uk is dead (522); the council runs CMIS under /dms (22 Dec 2026)'}
+  derry-strabane: {platform: moderngov, base: 'https://meetings.derrycityandstrabanedistrict.com/', note: 'meetings.derrystrabane.com is dead; the council links this host from its councillors page (22 Dec 2026)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
