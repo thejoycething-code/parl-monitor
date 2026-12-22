@@ -294,3 +294,14 @@ class MurciaGroupCalls(unittest.TestCase):
     def test_only_murcia_reads_them(self):
         self.assertEqual({"es-mu-com"}, yt.GROUP_CALLED)
 
+
+class JaliscoDottedDates(unittest.TestCase):
+    """22 December 2026: Jalisco's titles end "| 18.12.26.", which no date form read."""
+
+    def test_the_plenary_and_its_committees(self):
+        day = datetime.date(2026, 12, 18)
+        listed = [("a", "📍EN VIVO: Comisión de Movilidad y Transporte | 18.12.26."),
+                  ("b", "📍EN VIVO: Sesión Extraordinaria No. 113 | 18.12.26."), ("c", "Sesión | 8.12.26.")]
+        self.assertEqual({"a", "b"}, {v for v, _t in yt.on_day(listed, day, "mx-jal")})
+        self.assertEqual({"a", "b"}, {v for v, _t in yt.on_day(listed, day, "mx-jal-com")})
+
