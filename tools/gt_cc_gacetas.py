@@ -61,7 +61,15 @@ PDF = re.compile(r'href="\s*(https?://[^"]*?/(?:SUMARIO|Sumario|Gaceta|GACETA)[^
 ISSUE = re.compile(r"(?:SUMARIO|Sumario|Gaceta|GACETA)[-_ ](?:Jurisprudencial[-_ ]|No\.?-?[-_ ]?)?(\d{3})")
 CASE = re.compile(r"^\s*EXPEDIENTES?\s+(.+?)\s*$")
 WHEN = re.compile(r"^\s*(Sentencia|Auto|Opini[oó]n(?: consultiva)?|Dictamen|Resoluci[oó]n)\s+"
-                  r"(?:de\s+)?(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})[\s_]*$", re.I)
+                  r"(?:de\s+)?(\d{1,2}|[a-záéíóú]+(?:\s+y\s+[a-záéíóú]+)?)\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})[\s_]*$",
+                  re.I)
+# Sumario 138 (late 2020) writes the day in words: "Sentencia de veintiséis de octubre de 2020".
+DAYS = {w: i + 1 for i, w in enumerate(
+    "uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis "
+    "diecisiete dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco "
+    "veintiséis veintisiete veintiocho veintinueve treinta".split())}
+DAYS.update({"primero": 1, "un": 1, "treinta y uno": 31, "dieciseis": 16, "veintidos": 22,
+             "veintitres": 23, "veintiseis": 26})
 OUTCOME = re.compile(r"^\s*([A-ZÁÉÍÓÚÑ ,]{4,60}?)[\s_]*$")
 NOISE = re.compile(r"p[àá]g\.\s*\d+|^\s*\d{3}\s+[A-Za-zé]+\s*[-–]\s*[A-Za-zé]+\s+\d{4}\s*$|"
                    r"^\s*Corte de Constitucionalidad\s*/\s*Gaceta|Unidad de Gaceta", re.I)
@@ -103,9 +111,11 @@ def no_applicant(text):
 
 
 def _date(day, month, year):
+    day = day.lower()
+    day = DAYS.get(re.sub(r"\s+", " ", day)) if not day.isdigit() else int(day)
     try:
         return datetime.date(int(year), MONTHS[month.lower()], int(day)).isoformat()
-    except (KeyError, ValueError):
+    except (KeyError, ValueError, TypeError):
         return None
 
 
