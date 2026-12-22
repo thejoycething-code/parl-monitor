@@ -114,6 +114,8 @@ from urllib.parse import urlsplit, urlunsplit
 # Root G2, valid to 2027). Torridge's Modern.gov host sends its leaf alone.
 # Same day: GlobalSign GCC R3 EV TLS CA 2025 (GlobalSign's file from the leaf's AIA, secure.globalsign.com; under
 # GlobalSign Root CA - R3, valid to 2027). Hull City Council's cmis.hullcc.gov.uk sends its leaf alone.
+# Same day: GeoTrust TLS RSA CA G1 (DigiCert's published file, cacerts.digicert.com; under DigiCert Global Root G2,
+# valid to 2027). Plymouth's democracy.plymouth.gov.uk sends its leaf alone.
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 
