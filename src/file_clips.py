@@ -2359,7 +2359,7 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         words = (heard_words or heard.words)(k)
         if words is None:
             try:
-                (ask or heard.ask)(k, {"url": url, "lang": "en"}, "%s's sitting of %s" % (
+                (ask or heard.ask)(k, {"url": iv.hear_url(url), "lang": "en"}, "%s's sitting of %s" % (
                     house, last.strftime("%-d %B")), tag=tag, seconds=None)
             except heard.Queued as q:
                 pending = pending or q
