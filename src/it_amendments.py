@@ -217,11 +217,21 @@ def link_division(conn, row, read_acts, today=None):
     acts = senate_acts(row)
     out = []
     for num in nums:
-        hits = []
+        hits, texts = [], set()
         for act in acts:
-            hits += [(act, r["file_path"]) for r in _rows(
-                conn, "SELECT file_path FROM it_senate_amendments WHERE act=? AND sede='A' "
-                      "AND number_norm=?", (act, norm(num)))]
+            for r in _rows(conn, "SELECT file_path, text FROM it_senate_amendments WHERE act=? AND sede='A' "
+                                 "AND number_norm=? ORDER BY file_path", (act, norm(num))):
+                hits.append((act, r["file_path"]))
+                texts.add("".join((r["text"] or "").split()))
+        # JOINT BILLS (22 December 2026): bills examined together (16/S.1114,
+        # S.1218, S.1589 ...) each carry the same amendment set in their own
+        # folder, so one number is found once per bill; and a folder may hold
+        # a number twice, reprinted with only its spacing changed ("«Art. 72»,"
+        # and "«Art. 72» ,", 16/S.24 7.224). The same text, spacing aside, is
+        # one amendment: the first copy (bill_key's act first). Texts that
+        # differ (a "testo 2") stay ambiguous.
+        if len(hits) > 1 and len(texts) == 1:
+            hits = hits[:1]
         if len(hits) == 1:
             status = "split" if part else "linked"
             out.append((num, part, status, hits[0][0], hits[0][1]))

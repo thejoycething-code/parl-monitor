@@ -356,3 +356,41 @@ class ReaderTests(Base):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class JointBillTests(unittest.TestCase):
+    """Bills examined together carry one amendment set in each folder (22 December 2026)."""
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp()
+        self.conn = db.init_db(db.connect(os.path.join(self.tmp, "store.db")))
+
+    def tearDown(self):
+        self.conn.close()
+
+    def add(self, act, path, text):
+        self.conn.execute("INSERT INTO it_senate_amendments (file_path, legislature, act, sede, number, number_norm, "
+                          "text) VALUES (?, 16, ?, 'A', '1.1', ?, ?)", (path, act, ia.norm("1.1"), text))
+
+    def row(self):
+        return {"division_key": "senato-16-100-1", "title": "Emendamento 1.1", "bill_key": "16/S.1114",
+                "bill_keys": '["16/S.1218"]'}
+
+    def test_the_same_text_under_each_joint_bill_is_one_amendment(self):
+        self.add("16/S.1114", "Leg16/Atto00032526/emend/00664355-em.akn.xml", "Sopprimere l'articolo.")
+        self.add("16/S.1218", "Leg16/Atto00032774/emend/00664355-em.akn.xml", "Sopprimere  l'articolo.")
+        (num, part, status, act, path), = ia.link_division(self.conn, self.row(), {"16/S.1114", "16/S.1218"})
+        self.assertEqual((status, act), ("linked", "16/S.1114"))
+        self.assertTrue(path.startswith("Leg16/Atto00032526/"))
+
+    def test_different_texts_stay_ambiguous(self):
+        self.add("16/S.1114", "Leg16/Atto00032526/emend/1-em.akn.xml", "Sopprimere l'articolo.")
+        self.add("16/S.1218", "Leg16/Atto00032774/emend/2-em.akn.xml", "Al comma 1, aggiungere ...")
+        self.assertEqual(ia.link_division(self.conn, self.row(), set())[0][2], "ambiguous")
+
+    def test_a_reprint_with_only_its_spacing_changed_is_one_amendment(self):
+        self.add("16/S.1114", "Leg16/Atto00032526/emend/00664546-em.akn.xml", "capoverso «Art. 72», secondo comma")
+        self.add("16/S.1114", "Leg16/Atto00032526/emend/00668320-em.akn.xml", "capoverso «Art. 72» , secondo comma")
+        (num, part, status, act, path), = ia.link_division(self.conn, self.row(), set())
+        self.assertEqual(status, "linked")
+        self.assertTrue(path.endswith("00664546-em.akn.xml"))
