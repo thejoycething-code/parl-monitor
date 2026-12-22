@@ -782,3 +782,12 @@ class ScannedHeadingTests(unittest.TestCase):
                      "Módosító javaslat !"):
             t = "Fejléc\n{0}\nKövér László úrnak\n1. A 3. § helyébe lép.\nIndokolás\nMert.".format(head)
             self.assertIn("1. A 3. §", hu.purpose(t), head)
+
+
+class NamesPaperRunTogetherTests(unittest.TestCase):
+    def test_a_bill_number_run_into_the_word_before(self):
+        from src import amendtext_hu as hu
+        self.assertTrue(hu.names_paper("a tárgyról szólóT/4118. számú törvényjavaslathoz", "04118"))
+        self.assertFalse(hu.names_paper("XT/4118. számú", "04118"))
+        self.assertFalse(hu.names_paper("T14477 . számú", "04477"))
+        self.assertFalse(hu.names_paper("T/41185. számú", "04118"))
