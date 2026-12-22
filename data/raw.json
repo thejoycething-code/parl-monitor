@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 73465416,
+      "bytes": 73464953,
       "feeds": [
         "au-states",
         "co-rulings",
@@ -7898,13 +7898,13 @@
         "uk-tribunals",
         "us-division-brief",
         "us-record",
-        "us-senate-record",
-        "whatson"
+        "us-senate-record"
       ],
-      "files": 8388,
+      "files": 8387,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-22T03:34:09Z",
-      "sha256": "a28ae4914a64fa05d781e744919d33ae6a7586ae60e4e2bfb763d911567c4842"
+      "published_utc": "2026-12-22T03:35:56Z",
+      "sha256": "21f74dd8698ba5d120407d345091881f6d5c446b963fd532ae80106e31f182e4"
     },
     "captions": {
       "bytes": 2236753,
