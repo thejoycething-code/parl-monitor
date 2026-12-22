@@ -507,3 +507,21 @@ class PolandPastRecordPrints(unittest.TestCase):
                "title": "x", "prints": ["16", "53", "53-A"]}
         out = r.fetch(row, r.refs(row))
         self.assertEqual((out.status, seen), ("ok", [("53", "minority")]))
+
+
+class PolandMinorityLayouts2013(unittest.TestCase):
+    def test_motions_headed_wniosek_nr_n(self):
+        text = ("wnioskodawców, następujące wnioski mniejszości: \n\nWniosek nr 1 \n1) tytuł ustawy otrzymuje brzmienie: „x”; \n"
+                "2) w art. 2 skreślić pkt 1; \n– poseł S. Szwed z grupą posłów \n\nWniosek nr 2 \n1) w art. 3 skreślić ust. 2; \n"
+                "– poseł S. Szwed \n")
+        found = pl.items(text, pl._MINORITY_START)
+        self.assertEqual(sorted(found), [1, 2])
+        self.assertIn("w art. 2 skreślić pkt 1", found[1])
+
+    def test_an_opening_with_no_colon_and_an_underscore_mover(self):
+        text = ("przedstawiają, na żądanie \nwnioskodawcy, następujące wnioski mniejszości \n"
+                "1) w art. 1 skreślić pkt 3; \n_ poseł L. Dorn \n2) w art. 3 skreślić pkt 2. \n- posel L. Dorn \n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
+
+    def test_an_opening_split_by_ocr(self):
+        self.assertTrue(pl._MINORITY_START.search("Żqdanie wnio skodawcy' następuj 4ce wnio ski mniej szo ści :"))

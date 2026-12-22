@@ -84,7 +84,7 @@ _NUMS = re.compile(r"^\s*(?:poprawk[aiy]|wniose?k[ai]?\s+mniejszości)\s*(?:nr\.
 _SENAT_VOTE = re.compile(r"uchwa\w*\s+Senatu", re.I)
 
 # The end of a voted item: its mover, or the committee's recommendation.
-_MOVER = re.compile(r"^\s*[–-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
+_MOVER = re.compile(r"^\s*[–_-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
                     r"przyj[ąa][ćc]|odrzuci[ćc]|Komisj\w*|senator\w*|Prezydium|wnioskodaw\w*|Rz[ąa]d\w*|"
                     # the movers by initial ("– M. Suchoń, W. Wilk", druk 8/1896)
                     r"(?-i:[A-ZĄĆĘŁŃÓŚŹŻ]\.\s?[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+(?:-[A-ZĄĆĘŁŃÓŚŹŻ]\w+)?\s*(?:,|$)))", re.I)
@@ -103,7 +103,9 @@ _SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc[ay]\b|Przewodnic
 _ACT_COMMON = {w[:5] for w in ("niektórych", "innych", "oraz", "ustawy", "ustaw", "zmianie", "kodeks", "prawo",
                                "przepisy")}
 # Or the list's own heading on a page of its own ("Wnioski mniejszości", 8/3461).
-_MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$", re.I | re.M)
+_MINORITY_START = re.compile(r"wnio\s?s\w*\s+mniej\s?szo\s?\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$|"
+                             # no colon ("następujące wnioski mniejszości", 7/3767)
+                             r"następując\w*\s+wnioski\s+mniejszo\w*\s*$", re.I | re.M)
 _POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:[i1l]|zą)\s*:", re.I)
 
 
@@ -290,6 +292,9 @@ def items(text, start=None, scan=False):
         if pos is None:
             return {}
         i0 = pos + 1
+        headed = _headed(lines[i0:])
+        if headed:
+            return headed
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
@@ -306,12 +311,12 @@ def items(text, start=None, scan=False):
             # third, druk 10/3227): the next number opens one once every
             # quotation has closed and the item before ends its change (";").
             m = item_number(s, expect)
-            if m and not _INSTRUCTS.match(s[m.end():]):
+            if m and not _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 ")):
                 m = None
         if scan and closed and not m and cur is not None:
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = item_number(s, n)
-                if m and _INSTRUCTS.match(s[m.end():]):
+                if m and _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 ")):
                     expect = n
                     break
                 m = None
@@ -321,13 +326,13 @@ def items(text, start=None, scan=False):
             # item, the next printed number goes on.
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = _ITEM.match(s)
-                if m and int(m.group(1)) == n and (not ocr or _INSTRUCTS.match(s[m.end():])):
+                if m and int(m.group(1)) == n and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 "))):
                     expect = n
                     break
                 m = None
         if m:
             ocr = ocr or not m.group(1).isdigit()
-        if m and (not ocr or _INSTRUCTS.match(s[m.end():])):
+        if m and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 "))):
             if cur is not None:
                 out[cur] = " ".join(buf).strip()
             cur, buf, closed, expect = expect, [s[m.end():]], False, expect + 1
@@ -350,6 +355,36 @@ def items(text, start=None, scan=False):
         at = next((i for i, l in enumerate(lines) if re.match(r"\s*\(druk(?:i|u)?\s+nr\b", l)), None)
         if at is not None:
             out = _single(lines[at + 1:])
+    return out
+
+
+_HEADED = re.compile(r"^\s*Wniosek\s+nr\s+(\d{1,3})\s*$", re.I)
+
+
+def _headed(lines):
+    """{n: motion text} of a list headed "Wniosek nr N" over each motion, its
+    own changes numbered 1), 2) ... inside (a whole alternative bill, druk
+    7/370): each runs from its heading to its mover; {} when the list is not
+    laid out so (the first heading is not "Wniosek nr 1", or only one)."""
+    heads = [(i, int(m.group(1))) for i, l in enumerate(lines) for m in [_HEADED.match(l)] if m]
+    if len(heads) < 2 or heads[0][1] != 1 or [n for _, n in heads] != list(range(1, len(heads) + 1)):
+        return {}
+    first = next((i for i, l in enumerate(lines) if l.strip() and not l.startswith("=====PAGE")), None)
+    if first != heads[0][0]:
+        return {}                       # numbered motions before the first heading: not this layout
+    out = {}
+    for k, (i, n) in enumerate(heads):
+        end = heads[k + 1][0] if k + 1 < len(heads) else len(lines)
+        buf = []
+        for l in lines[i + 1:end]:
+            t = l.strip()
+            if not t or t.startswith("=====PAGE"):
+                continue
+            if _MOVER.match(t) or _SIGNED.match(t) or _SECTION_END.match(t):
+                break
+            buf.append(t)
+        if buf:
+            out[n] = " ".join(buf)
     return out
 
 
