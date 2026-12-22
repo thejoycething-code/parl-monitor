@@ -365,6 +365,17 @@ def first_asker(asker):
     return esm.given_first(first) if first else ""
 
 
+def ex_first_asker(asker):
+    """Extremadura's askers as stored before 22 December 2026: the page's 'Surnames, Given; Surnames, Given' turned
+    about at its first comma alone, so 'Vega Prieto, Soraya ;' became 'Soraya ; Vega Prieto'. The first asker is the
+    given name before the first ';' and the surnames after the last ';' (up to a comma)."""
+    parts = (asker or "").split(";")
+    if len(parts) < 2 or not (" ;" in asker or "," in parts[-1]):
+        return first_asker(asker)     # the reader's own form since then: 'Soraya Vega Prieto; Manuel Mejias Tapia'
+    given, surnames = parts[0].strip(), parts[-1].split(",")[0].strip()
+    return "{0} {1}".format(given, surnames) if given and surnames and "," not in given else first_asker(asker)
+
+
 def link_questions(conn, log=print):
     """Give each regional question with no person_id its first asker's deputy, by person_of's strict rule (no
     one-surname fits). Returns {region: (questions looked at, linked)}."""
@@ -377,7 +388,7 @@ def link_questions(conn, log=print):
         region = "es-" + (qid or "").split(":", 1)[0]
         if region not in members:
             continue
-        name = first_asker(asker)
+        name = ex_first_asker(asker) if region == "es-ex" else first_asker(asker)
         if (region, name) not in cache:
             cache[(region, name)] = (person_of(members[region], name, loose=False)
                                      or person_of_mended(members[region], name)) if name else None
