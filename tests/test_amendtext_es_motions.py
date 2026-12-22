@@ -408,19 +408,34 @@ class BudgetVolumeTests(unittest.TestCase):
         refs = [self.KEY, "Grupo Parlamentario Popular en el Congreso"] + nums
         return r.fetch(row, refs)
 
-    BODY = ("ENMIENDA NÚM. 1705\nFIRMANTE:\nGrupo Parlamentario Popular en el Congreso\n"
-            "Sección 26. Ministerio de Sanidad.\nDe adición.\nAlta: Programa 231G. Atención a la familia "
-            "y a la infancia. Importe 5.000.000 euros. Baja: Sección 31.\n"
-            "JUSTIFICACIÓN\nApoyo a la maternidad y a las familias numerosas en situación de vulnerabilidad.\n")
+    # as the Mini's Tesseract read TOMO_5 (22 December 2026), body shortened
+    BODY = ("A LA MESA DE LA COMISIÓN DE PRESUPUESTOS\n"
+            "El Grupo Parlamentario Popular en el Congreso, al amparo de lo dispuesto en el\n"
+            "artículo 110 y ss. del Reglamento de la Cámara, presenta la siguiente enmienda a la\n"
+            "totalidad de la Sección 30 Ministerio de Igualdad.\nMadrid, 17 de noviembre de 2010\n"
+            "PARLAMENTARIO\nPOPULAR EN EL PD\nCONGRESO\n001705\nENMIENDA DE DEVOLUCIÓN A\n"
+            "SECCIÓN 30: MINISTERIO DE IGUALDAD\nJUSTIFICACIÓN\nApoyo a la maternidad y a las familias "
+            "numerosas en situación de vulnerabilidad, importe de 500.000 euros.\n")
 
     def test_a_clear_block_is_read_and_marked_ocr(self):
         import tempfile
-        r = self._reader(self.BODY + "ENMIENDA NÚM. 1706\nFIRMANTE:\nGrupo Parlamentario Popular\n", tempfile.mkdtemp())
+        r = self._reader(self.BODY + "A LA MESA DE LA COMISIÓN\nEl Grupo Parlamentario Republicano, al amparo de lo "
+                                    "dispuesto, presenta\n001706\nJUSTIFICACIÓN\nOtra cosa.\n", tempfile.mkdtemp())
         lk = self._fetch(r, ["1705"])
         self.assertEqual(lk.status, "ok")
         self.assertIn(es.OCR_MARK, lk.refs)
         self.assertIn("OCR", lk.texts[0]["label"])
         self.assertIn("maternidad", lk.texts[0]["text"])
+
+    def test_split_volume_by_register_stamps_in_range(self):
+        text = ("El Grupo Parlamentario Vox, al amparo del Reglamento, presenta las siguientes enmiendas\n"
+                "C Congreso\n000264 ENMIENDA N 2 6\nTIPO DE ENMIENDA: MODIFICACIÓN\nJUSTIFICACIÓN:\nUno.\n"
+                "importe 001000 euros\nENMIENDA Nº 7 000265\nJUSTIFICACIÓN:\nDos.\n")
+        got = es.split_volume(text, 259, 570)
+        self.assertEqual(sorted(got), ["264", "265"])
+        self.assertIn("Uno", got["264"][0][0])
+        self.assertNotIn("Dos", got["264"][0][0])
+        self.assertEqual(got["265"][0][1], "Vox")
 
     def test_a_scanner_text_layer_is_marked_ocr_too(self):
         import tempfile
@@ -432,10 +447,12 @@ class BudgetVolumeTests(unittest.TestCase):
 
     def test_an_unclear_number_or_group_stays_a_gap(self):
         import tempfile
-        garbled = self.BODY.replace("NÚM. 1705", "NÚM. 17O5").replace("Popular", "Popu1ar")
+        garbled = self.BODY.replace("001705", "0017O5")
         r = self._reader(garbled, tempfile.mkdtemp())
         lk = self._fetch(r, ["1705"])
         self.assertNotEqual(lk.status, "ok")
+        self.assertNotEqual(self._fetch(self._reader(self.BODY.replace("Popular en el Congreso", "Popu1ar"),
+                                                     tempfile.mkdtemp()), ["1705"]).status, "ok")
         wrong_group = self.BODY.replace("Popular en el Congreso", "Republicano")
         lk = self._fetch(self._reader(wrong_group, tempfile.mkdtemp()), ["1705"])
         self.assertNotEqual(lk.status, "ok")

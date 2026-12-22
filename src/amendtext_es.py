@@ -670,8 +670,8 @@ class SpainReader(amendtext.Reader):
             except Exception as exc:                    # noqa: BLE001
                 why.append("{0} ({1})".format(n, str(exc)[:80]))
                 continue
-            blocks = split_amendments(text).get(n, [])
-            ok = [b for b in blocks if ocr_block_ok(b, gkey)]
+            blocks = split_volume(text, vol[0][1], vol[0][2]).get(n, [])
+            ok = [b for b, g in blocks if ocr_block_ok(b, gkey, g)]
             if len(ok) != 1:
                 why.append("{0} (the scan's text has {1} clear block(s) by the {2})".format(n, len(ok), group))
                 continue
@@ -799,10 +799,45 @@ def volume_range(url):
     return (int(a), int(b))
 
 
-def ocr_block_ok(block, gkey):
-    """A scanned amendment taken only when read clearly: its own header, the
-    group named near it, a body, and a text proposed or a justification."""
-    return bool(block and len(block) >= MIN_OCR_BLOCK and gkey and gkey in _fold(block[:300])
+# In the volumes an amendment's own number is the register's six-digit stamp
+# ("001705" on a line of its own in 2021, "000264 ENMIENDA N 2 6" in 2022; the
+# "ENMIENDA Nº 7" beside it is the group's private count): probed on the Mini,
+# 22 December 2026. The group is named by the covering letter before it ("El
+# Grupo Parlamentario Popular en el Congreso, al amparo de ... presenta").
+_STAMP = re.compile(r"(?<![\d.,/])00(\d{4})(?![\d.,/])")
+_LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*(?:a\s+instancia|al\s+amparo)"
+                     r"[\s\S]{0,600}?\bpresenta", re.I)
+MAX_OCR_BLOCK = 12000
+
+
+def split_volume(text, first, last):
+    """{n: [(block, group)]} of a scanned volume: each register stamp whose
+    number falls in the volume's range, to the next such stamp (cut before
+    the next covering letter), with the group of the last letter before it."""
+    stamps = [m for m in _STAMP.finditer(text or "") if first <= int(m.group(1)) <= last]
+    letters = [(m.start(), m.group("g")) for m in _LETTER.finditer(text or "")]
+    out = {}
+    for i, m in enumerate(stamps):
+        end = stamps[i + 1].start() if i + 1 < len(stamps) else len(text)
+        block = text[m.start():min(end, m.start() + MAX_OCR_BLOCK)]
+        cut = re.search(r"\bA\s+LA\s+MESA\b", block[20:], re.I)
+        if cut:
+            block = block[:20 + cut.start()]
+        group = ""
+        for pos, g in letters:
+            if pos >= m.start():
+                break
+            group = g
+        out.setdefault(str(int(m.group(1))), []).append((block, group))
+    return out
+
+
+def ocr_block_ok(block, gkey, group=None):
+    """A scanned amendment taken only when read clearly: its own stamp, the
+    group (named by its covering letter, or near the block's head), a body,
+    and a text proposed or a justification."""
+    named = _fold(group) if group else _fold(block[:300])
+    return bool(block and len(block) >= MIN_OCR_BLOCK and gkey and gkey in named
                 and purpose_of(block))
 
 
