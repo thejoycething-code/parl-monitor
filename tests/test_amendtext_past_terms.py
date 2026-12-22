@@ -547,3 +547,25 @@ class PolandReread(unittest.TestCase):
         A.store(conn, "pl", "k", redone, "2026-12-22", "1.r1")
         self.assertEqual(A.cached(conn, "pl", "k", "1").version, "1.r1")
         self.assertIsNone(A.cached(conn, "pl", "k", "2"))
+
+
+class PolandScannedAdditionalReports2021(unittest.TestCase):
+    def test_a_budget_change_opens_in_a_scan(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\nI) W części 16 – Kancelaria Prezesa Rady Ministrów "
+                "zmniejszyć wydatki o kwotę 200.000 tys. zł,\nKP KO - odrzucić\n2) W części 29 – Obrona narodowa "
+                "zmniejszyć wydatki o kwotę 5.300.000 tys. zł,\nKP Lewica - odrzucić\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START, scan=True)), [1, 2])
+
+    def test_a_number_alone_over_lettered_changes(self):
+        text = ("wnoszą:\nWysoki Sejm raczy następujące poprawki:\n1)\na) w tytule przedmiotowi ustawy nadać brzmienie:\n"
+                "„Ustawa o zmianie ustawy”,\n– przyjąć\n2) w:\na) art. 1 w pkt 1 nadać brzmienie: „x”,\n– przyjąć\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START, scan=True)), [1, 2])
+
+    def test_a_bill_with_no_report_reads_its_second_reading_sheet(self):
+        r = pl.PolandReader(None)
+        r._prints = {(9, "551"): {"title": "Komisyjny projekt ustawy o zmianie niektórych ustaw"}}
+        seen = []
+        r._read = lambda term, num, how: (seen.append((num, how)) or ({1: "skreślić art. 2"}, num + "-002", "u"))
+        row = {"key": "k", "term": 9, "topic": "głosowanie nad przyjęciem 1. poprawki", "title": "x", "prints": ["551"]}
+        out = r.fetch(row, r.refs(row))
+        self.assertEqual((out.status, seen), ("ok", [("551", "second-reading")]))
