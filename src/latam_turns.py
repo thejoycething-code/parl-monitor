@@ -488,6 +488,7 @@ def heard_at(words, name, limit=6):
 
 
 for _c in ("ar-sen", "ar-dip", "co", "co-sen", "cl-sen", "br", "br-senado", "py-sen", "cr", "pa", "gt", "sv", "pe",
-           "br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua"):        # their committees, read against the same rosters (20 December 2026)
+           "br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",
+           "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c"):        # their committees, read against the same rosters (20 December 2026)
     if _c in ROSTERS:
         ROSTERS[_c + "-com"] = ROSTERS[_c]

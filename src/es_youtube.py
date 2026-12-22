@@ -1668,8 +1668,14 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 # regional (22 December 2026): "17/12/2026 16:00 - Comissão de Cultura" (Minas Gerais), "COMISSÃO DE
                 # ASSUNTOS MUNICIPAIS - 22/12/2026" (Rio Grande do Sul), "Comisión de Movilidad y Seguridad Vial 14/12/26"
                 "br-sp": "br-sp-com", "br-mg": "br-mg-com", "br-rs": "br-rs-com", "br-go": "br-go-com",
-                "mx-cmx": "mx-cmx-com", "mx-jal": "mx-jal-com", "mx-gua": "mx-gua-com"}
-REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua"}   # read exactly as their plenary
+                "mx-cmx": "mx-cmx-com", "mx-jal": "mx-jal-com", "mx-gua": "mx-gua-com",
+                # and (22 December 2026, later) "COMISSÃO DE JUSTIÇA | 15/12/2026" (Pernambuco), "Reunión Comisión
+                # Programación, Presupuesto y Hacienda Pública" (Chihuahua), "Diputados - Comisión Especial ..." (Córdoba)
+                "br-sc": "br-sc-com", "br-pe": "br-pe-com", "br-es": "br-es-com", "br-mt": "br-mt-com",
+                "mx-mex": "mx-mex-com", "mx-chh": "mx-chh-com", "mx-yuc": "mx-yuc-com", "mx-son": "mx-son-com",
+                "ar-c": "ar-c-com"}
+REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",   # read exactly as their plenary
+                "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c"}
 LIKE_PLENARY = {"py-sen", "cr", "pa", "gt", "sv", "pe"}   # their committees read exactly as their plenary (captions only)
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above

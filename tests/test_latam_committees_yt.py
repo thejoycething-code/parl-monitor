@@ -135,7 +135,8 @@ class Regional(unittest.TestCase):
     DAY = [("cult", "17/12/2026 16:00 - Comissão de Cultura"), ("edu", "17/12/2026 10:00 - Comissão de Educação, Ciência e Tecnologia")]
 
     def test_routed_and_read_as_their_plenary(self):
-        for cc in ("br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua"):
+        for cc in ("br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",
+                   "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c"):
             com = yt.committee_of(cc, "clip X at the committee")
             self.assertEqual(cc + "-com", com)
             self.assertIs(yt.MARKERS.get(cc), yt.MARKERS.get(com))
