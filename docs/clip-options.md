@@ -1535,3 +1535,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Institutions committee of 2 June 2026 (Bill 1, 3 h, heard in 18 minutes): André Albert Morin (Acadie) 0:57, 51:41
   and 1:24:41; Michelle Setlakwe 1:19:01; Jean-Talon's member 41:04. Ask "clip <name> at Quebec's Commission des
   institutions on 2 June" (or "health committee", "finance committee").
+- **Prince Edward Island's committees** (22 December 2026): 94 of the last 120 streams on the Assembly's channel
+  ("Standing Committee on Public Accounts - December 15th, 2026"), captioned. The chair calls members by given name
+  alone ("Um Carolyn?", "Sydney.") and the member opens "Thank you, Chair." (es_youtube._turns_given): a given name two
+  sitting members share (the two Matthews) is never read, and a caption's spelling is taken when it is near one given
+  name and nearer than the rest ("Sydney" for Sidney MacEwen). Live, Public Accounts on 15 December: Carolyn Simpson
+  14:57, Sidney MacEwen 18:51, Tyler DesRoches 77:15, Peter Bevan-Baker 95:15.

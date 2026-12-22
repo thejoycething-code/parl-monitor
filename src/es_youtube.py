@@ -1550,7 +1550,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 out += [{"video": video, "title": title, "at": a, "end": b, "heard": said}
                         for a, b, said in assembly_turns.turns(heard or [], name)]
                 continue
-            got = ([(a, b) for a, b, _h in _turns_mla(heard or [], name, roster)] if cc in MLA_CALLED
+            got = (_turns_given(heard or [], name, roster) if cc in GIVEN_CALLED
+                   else [(a, b) for a, b, _h in _turns_mla(heard or [], name, roster)] if cc in MLA_CALLED
                    else turns_qc(heard, riding, ridings) if cc == "ca-qc"
                    else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY, asked_only=cc in ASKED_ONLY,
                                      member_from=cc in MEMBER_FROM)
@@ -1685,8 +1686,12 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 # Canadian provinces (22 December 2026): "December 10th, 2026 - Standing Committee on Legislative
                 # Offices" (Alberta), "Dec. 16, 2026 - Public Accounts Committee Proceedings" (Nova Scotia), "Standing
                 # Committee on Public Accounts - November 27, 2026" (Manitoba): the chair calls "MLA Wazny"
-                "ca-ab": "ca-ab-com", "ca-ns": "ca-ns-com", "ca-mb": "ca-mb-com"}
-MLA_CALLED = {"ca-ab-com", "ca-ns-com", "ca-mb-com"}     # read as Saskatchewan's (isilive_video.turns_sk)
+                "ca-ab": "ca-ab-com", "ca-ns": "ca-ns-com", "ca-mb": "ca-mb-com",
+                # and PEI's (94 of its channel's last 120 streams): "Standing Committee on Public Accounts - December
+                # 15th, 2026", whose chair calls members by given name ("Carolyn?" >> "Thank you, Chair.")
+                "ca-pe": "ca-pe-com"}
+MLA_CALLED = {"ca-ab-com", "ca-ns-com", "ca-mb-com", "ca-pe-com"}     # read as Saskatchewan's (isilive_video.turns_sk)
+GIVEN_CALLED = {"ca-pe-com"}                                          # but by given name (_turns_given)
 REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",   # read exactly as their plenary
                 "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c",
                 "br-ms", "br-df"}
@@ -1729,6 +1734,45 @@ SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
 def _turns_mla(words, name, roster):
     from src import isilive_video as iv
     return iv.turns_sk(words, name, list(roster))[0]
+
+
+GIVEN_LONGEST = 600
+
+
+def _turns_given(words, name, roster):
+    """A member's turns in PEI's standing committees (22 December 2026): the chair calls each by given name alone, as a
+    sentence of its own ("Um Carolyn?", "Tyler.", "Peter."), and the member opens "Thank you, Chair." A given name two
+    sitting members share is never read; the turn runs to the next call, held to ten minutes."""
+    first = lambda n: re.sub(r"[^a-z]", "", ev.fold(n.split()[0])) if n.split() else ""
+    firsts = [first(r) for r in roster]
+    mine = first(name)
+    if not mine or firsts.count(mine) != 1:
+        return []
+    said = [re.sub(r"[^a-z]", "", ev.fold(w)) for _t, w in words]
+    import difflib
+
+    def known(w):                       # the captions' "Sydney" for Sidney MacEwen: near one given name, nearer than the rest
+        if w in firsts:
+            return w
+        near = sorted(((difflib.SequenceMatcher(None, w, f).ratio(), f) for f in set(firsts)), reverse=True)
+        return near[0][1] if near and near[0][0] >= 0.8 and (len(near) < 2 or near[0][0] - near[1][0] > 0.1) else None
+    calls = []
+    for i in range(len(words) - 4):
+        if not said[i] or words[i][1].rstrip()[-1:] not in ".?":
+            continue
+        who = known(said[i])
+        if not who:
+            continue
+        ahead = [w for w in said[i + 1:i + 9] if w][:6]                 # past the captions' ">>"
+        if "chair" in ahead and any(w in ("thank", "thanks") for w in ahead[:ahead.index("chair")]):
+            calls.append((words[i + 1][0], who))
+    out = []
+    for n, (t0, who) in enumerate(calls):
+        if who != mine:
+            continue
+        t1 = calls[n + 1][0] if n + 1 < len(calls) else words[-1][0] + 1
+        out.append((t0, min(t1, t0 + GIVEN_LONGEST)))
+    return out
 
 
 def committee_of(cc, text):
