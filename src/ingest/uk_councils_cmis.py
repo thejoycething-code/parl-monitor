@@ -49,6 +49,7 @@ class Appointment:
     time: str           # HH:MM
     title: str          # the committee or meeting name
     venue: str = ""
+    url: str = ""       # list-view rows carry the meeting's own address
 
 
 @dataclass
@@ -148,6 +149,47 @@ def meeting_url(meetings_url, page):
         return urljoin(meetings_url, unquote(m.group(1)))
     m = re.search(r'href="([^"]*ViewMeetingPublic[^"]*)"', page)
     return urljoin(meetings_url, html.unescape(m.group(1))) if m else None
+
+
+# The list view some CMIS sites show instead of the calendar (Nottinghamshire, 22 Dec 2026): one grid of the
+# month's meetings, a month-and-year picker that posts back, and plain links to each meeting's page.
+_PICKER = re.compile(r'name="([^"]*\$monthYearPicker)"')
+_LIST_ROW = re.compile(r'<a[^>]*href="([^"]*ViewMeetingPublic/mid/\d+/Meeting/(\d+)/[^"]*)"[^>]*>\s*'
+                       r'(\d{1,2}) ([A-Za-z]{3})[a-z]* (\d{4}) (\d{1,2}:\d\d)\s*-\s*([^<]+?)\s*</a>')
+_MON = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+
+
+def month_picker(page):
+    """The list view's month picker field (dnn$ctr397$MeetingCalendarPublicList$monthYearPicker), if any."""
+    m = _PICKER.search(page)
+    return m.group(1) if m else None
+
+
+def list_rows(page, base):
+    out, seen = [], set()
+    for href, mid, d, mon, y, when, title in _LIST_ROW.findall(page):
+        if mon.title() not in _MON or mid in seen:
+            continue
+        seen.add(mid)
+        out.append(Appointment(id=int(mid), internal="", date="%s-%02d-%02d" % (y, _MON[mon.title()], int(d)),
+                               time=when, title=" ".join(html.unescape(title).split()),
+                               url=urljoin(base, html.unescape(href))))
+    return out
+
+
+def month_fields(fields, picker, year, month):
+    """The postback that turns the list view to a month."""
+    import calendar
+    label = "%s %d" % (calendar.month_name[month], year)
+    stamp = "%d-%02d-01-00-00-00" % (year, month)
+    client_id = picker.replace("$", "_")
+    return dict(fields, **{
+        picker: "%d-%02d-01" % (year, month), picker + "$dateInput": label,
+        client_id + "_dateInput_ClientState": json.dumps({
+            "enabled": True, "emptyMessage": "", "validationText": stamp, "valueAsString": stamp,
+            "minDateStr": "1980-01-01-00-00-00", "maxDateStr": "2099-12-31-00-00-00",
+            "lastSetTextBoxValue": label}, separators=(",", ":")),
+        "__EVENTTARGET": picker, "__EVENTARGUMENT": ""})
 
 
 def docs_to_read(docs):
