@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 344093552,
+      "bytes": 344096986,
       "feeds": [
         "at-ris",
         "au-states",
@@ -7901,16 +7901,17 @@
         "sk-rollcalls",
         "sk-slovlex",
         "uk-councils",
+        "uk-tra",
         "uk-tribunals",
         "us-division-brief",
         "us-record",
         "us-senate-record"
       ],
-      "files": 23029,
-      "parts": 29,
+      "files": 23030,
+      "parts": 30,
       "published_by": "local",
-      "published_utc": "2026-12-22T06:56:32Z",
-      "sha256": "83125b6eb8e9ca872533dab37ced9851e34064cf81bfba0df058f33ffb66e6bf"
+      "published_utc": "2026-12-22T06:59:28Z",
+      "sha256": "f7669356fbc513d959efcf87235c2b1b14ae95bbce13b1492551d129da4a2d80"
     },
     "captions": {
       "bytes": 2236753,
