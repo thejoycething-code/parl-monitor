@@ -642,3 +642,12 @@ class PolandNoReportBills2020(unittest.TestCase):
         rows = r.candidates(Conn())
         self.assertEqual(rows[0]["prints"], [])
         self.assertNotIn("pl-9-8-20", r._said)
+
+
+class PolandShortSheetTitles2019(unittest.TestCase):
+    def test_a_sheet_titled_only_poprawki_after_its_prints(self):
+        for t in ("Do druku nr 3013 - poprawki", "Do druków 3622 i 3701 - poprawki do projektu ustawy.",
+                  "Do druku nr 2731 - 2781 - Wnioski i poprawki"):
+            self.assertTrue(pl._SHEET_TITLE_SHORT.search(t), t)
+        for t in ("Do druku nr 3013 - opinia BAS", "Do druku nr 1 - autopoprawka", "Do druku nr 2 - poprawki Senatu"):
+            self.assertFalse(pl._SHEET_TITLE_SHORT.search(t), t)

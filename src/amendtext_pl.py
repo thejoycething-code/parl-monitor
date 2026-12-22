@@ -383,6 +383,12 @@ def items(text, start=None, scan=False):
 # drugiego czytania", "zestawienie poprawek zgłoszonych w drugim czytaniu"
 # (8/693), "zgłoszone poprawki i wnioski" (8/20-001).
 _SHEET_TITLE = re.compile(r"popraw\w*\s+zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani|zgłoszone\s+poprawki", re.I)
+# Titled only by what it holds, after the prints it belongs to: "Do druku nr
+# 3013 - poprawki", "Do druków 3622 i 3701 - poprawki do projektu ustawy.",
+# "Do druku nr 2731 - 2781 - Wnioski i poprawki" (term 8, 2017-19). Read
+# only when no print has the full title.
+_SHEET_TITLE_SHORT = re.compile(r"[-–]\s*(?:wnioski\s+i\s+)?poprawki(?:\s+i\s+wnioski)?"
+                                r"(?:\s+do\s+projektu\s+ustawy)?\s*\.?\s*$", re.I)
 _HEADED = re.compile(r"^\s*Wniosek\s+nr\s+(\d{1,3})\s*$", re.I)
 
 
@@ -1060,6 +1066,9 @@ class PolandReader(amendtext.Reader):
         elif how == "second-reading":
             extra = [a for a in rec.get("additionalPrints") or []
                      if _SHEET_TITLE.search(a.get("title") or "")]
+            if not extra:
+                extra = [a for a in rec.get("additionalPrints") or []
+                         if _SHEET_TITLE_SHORT.search(a.get("title") or "")]
             if not extra:
                 # The additional report the vote's title does not name (druk
                 # 2587-A beside "druki nr 2429 i 2587", 20 December 2026): its
