@@ -78,6 +78,14 @@ class Requests(unittest.TestCase):
     def test_the_chambers_are_named(self):
         self.assertEqual(fc.named_country("clip X on 17 November, Baleares"), "es-ib")
         self.assertEqual(fc.named_country("clip X on 3 December, Catalunya"), "es-ct")
+
+    def test_catalonias_floor_is_its_plens_not_a_press_conference(self):
+        listed = [("p", "Conferències de premsa 18/12/26 12:45"), ("i", "Actes institucionals 18/12/26 06:00"),
+                  ("a", "Plens 18/12/26 09:00"), ("c", "Comissions 18/12/26 10:00")]
+        read = []
+        yt.speeches("es-ct", datetime.date(2026, 12, 18), "Salvador Illa", list_fn=lambda c: listed,
+                    captions_fn=lambda v, lang, f: read.append(v) or [], facts_fn=lambda v, lang=None: (None, 100.0))
+        self.assertEqual(["a"], read)
         self.assertEqual(fc.named_country("clip X on 3 December, Castilla-La Mancha"), "es-cm")
 
 
