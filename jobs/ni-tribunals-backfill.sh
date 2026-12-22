@@ -23,6 +23,9 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-NI tribunals backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
+# NI_TRIBUNALS_REGATE_ONLY=1: only narrow the held decisions (22 December 2026:
+# a run that spent its clock reading never reached the re-gate).
+if [ "${NI_TRIBUNALS_REGATE_ONLY:-0}" != 1 ]; then
 python3 tools/ni_tribunals.py --from-year "${NI_TRIBUNALS_FROM:-2007}" \
   --budget-seconds "${NI_TRIBUNALS_SECONDS:-10800}"
 case $? in
@@ -30,6 +33,7 @@ case $? in
   3) echo "  [gap] ni-tribunals recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
   *) rc=1 ;;
 esac
+fi
 # Narrow the held rows by their stored terms (the gate's dropped terms, 22 Dec 2026).
 python3 tools/ni_tribunals.py --regate || rc=1
 python3 tools/raw_state.py --push || rc=1
