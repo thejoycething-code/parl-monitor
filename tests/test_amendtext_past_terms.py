@@ -1022,3 +1022,21 @@ class PolandLoneSheetsAndDashedPoprawka(unittest.TestCase):
 class PolandChangeNumberedPoprawka2012(unittest.TestCase):
     def test_w_zmianie_opens_a_change(self):
         self.assertTrue(pl._INSTRUCTS.match("W zmianie 4 w lit. a, w art. 50 w ust. 2 pkt 1 nadać brzmienie:"))
+
+
+class PolandLonePoprawki2025(unittest.TestCase):
+    def test_a_poprawka_quoting_the_bills_points(self):
+        text = ("wnosi:\nW y s o k i  S ej m raczy następującą poprawkę:\n"
+                "„2) w art. 32 po ust. 6 dodaje się ust. 6a w brzmieniu:\n„6a. Zezwolenie sądu opiekuńczego.”;\n"
+                "– KP KO\n– przyjąć\n")
+        got = pl.items(text, pl._POPR_START)
+        self.assertTrue(got[1].startswith("„2) w art. 32 po ust. 6"))
+
+    def test_a_heading_broken_after_poprawka(self):
+        text = ("Do druku nr 1195\nPoprawka\nzgłoszona w czasie drugiego czytania do rządowego projektu\n"
+                "ustawy o zmianie ustawy o emeryturach\n(druk nr 1195)\n"
+                "do projektu ustawy o zmianie ustawy o emeryturach (druk nr 1172i 1195)\n"
+                "Art. 14 otrzymuje brzmienie:\n„Art. 14. Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.”.\n"
+                "Uzasadnienie\nSkrócenie vacatio legis.\n")
+        self.assertEqual(pl.items(text, None, scan=True),
+                         {1: "Art. 14 otrzymuje brzmienie: „Art. 14. Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.”."})

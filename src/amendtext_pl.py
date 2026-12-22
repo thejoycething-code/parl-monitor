@@ -413,10 +413,12 @@ def items(text, start=None, scan=False):
             # Sprawozdania Krajowej Rady Radiofonii i Telewizji z działalności
             # w 2012 r." then "Treści uchwały nadać brzmienie:", 7/1461-001):
             # from the first change within the heading's next lines.
-            head = next((i for i, l in enumerate(lines) if re.search(r"Poprawk\w*\s+zg[łl]oszon", l)), None)
+            # The heading may break after "Poprawka" (10/1195-001).
+            head = next((i for i, l in enumerate(lines) if re.search(r"Poprawk\w*\s+zg[łl]oszon|^\s*Poprawk[ai]\s*$", l)), None)
             if head is not None:
-                first = next((i for i in range(head + 1, min(head + 8, len(lines)))
-                              if _INSTRUCTS.match(lines[i].strip())), None)
+                first = next((i for i in range(head + 1, min(head + 12, len(lines)))
+                              if _INSTRUCTS.match(lines[i].strip()) and not re.match(r"\s*ustaw", lines[i])
+                              and re.search(r"brzmieni|skre[śs]l|doda|zast[ąę]p", lines[i])), None)
                 if first is not None:
                     out = _single(lines[first:])
     return out
@@ -537,7 +539,7 @@ def _single(lines):
         if not s or s.startswith("=====PAGE"):
             continue
         if _SECTION_END.match(s) or _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80) \
-                or re.match(r"UZASADNIENIE\s*$", s):
+                or re.match(r"(?:UZASADNIENIE|Uzasadnienie)\s*$", s):
             break
         if not buf and (_POPR_START.search(s) or _MINORITY_START.search(s) or re.search(r"S\s?e\s?j\s?m", s)):
             continue                    # "wnosi:" then "Wysoki Sejm raczy poprawkę:"
@@ -545,7 +547,9 @@ def _single(lines):
             s = s.lstrip(",.|;«»©® ")
             if re.match(r"[-–]\s+\S", s) and _INSTRUCTS.match(s[1:].lstrip()):
                 s = s[1:].lstrip()      # "- art. 4 nadać brzmienie:" (6/2397-A)
-        if not buf and not _INSTRUCTS.match(s):
+        if not buf and not _INSTRUCTS.match(s) and not _INSTRUCTS.match(re.sub(r"^[„\"]?\d{1,3}\)\s*", "", s)):
+            # (A poprawka quoting the bill's own points: "„2) w art. 32 po
+            # ust. 6 dodaje się ust. 6a ...", 10/1372-A.)
             return {}
         buf.append(s)
     return {1: " ".join(buf).strip()} if buf else {}
