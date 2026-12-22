@@ -74,7 +74,8 @@ class ParseTests(unittest.TestCase):
         self.assertFalse(ukc.wanted(coms[260]))           # expired
 
     def test_committee_system_decision_committees_are_read(self):
-        for title in ("Strategy and Resources Committee", "Crime and Disorder Committee"):
+        for title in ("Strategy and Resources Committee", "Crime and Disorder Committee",
+                      "Strategy & Resources Committee", "Strategy &amp; Resources Committee"):
             self.assertTrue(ukc.wanted(ukc.Committee(1, title, "", True)), title)
 
     def test_meetings_list(self):
