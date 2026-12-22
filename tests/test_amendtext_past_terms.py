@@ -738,3 +738,16 @@ class PolandResolutionIndex(unittest.TestCase):
             with open(out) as fh:
                 got = json.load(fh)
         self.assertEqual([p["n"] for p in got["8"]["processes"]], ["2427"])
+
+
+class PolandMoreSheetTitles(unittest.TestCase):
+    def test_more_titles_of_a_poprawki_sheet(self):
+        for t in ("Do druków nr 69 i 107 - zestawienie poprawek", "Do druku nr 3351 - poprawki w drugim czytaniu.",
+                  "Do druków nr 1726 i 1774 - poprawki do ustawy o Krajowym Zasobie Nieruchomości",
+                  "Do druków 2507, 2755 - wnioski i poprawki do Regulaminu Sejmu", "Do druku nr 3331 - poprawka",
+                  "Do druku nr 2023 - poprawka do projektu uchwały.", "Do druku nr 755 - poprawki do uchwały.",
+                  "Poprawka zgłoszona podczas II czytania poselskiego projektu uchwały."):
+            self.assertTrue(pl._SHEET_TITLE_SHORT.search(t), t)
+        for t in ("Do druku nr 2663 - poprawka PO", "Do druku nr 1 - zestawienie poprawek Senatu",
+                  "Do druku nr 2 - poprawki Senatu", "Do druku nr 3 - opinia BAS"):
+            self.assertFalse(pl._SHEET_TITLE_SHORT.search(t), t)
