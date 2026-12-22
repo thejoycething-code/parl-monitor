@@ -1619,5 +1619,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   turn and "to recognize we are a strong province" doesn't. Live, 10 December: Scott Moe, Jeremy Cockrill, Terry
   Jenson. Limit: a member who stands without being called (the Leader of the Opposition's second question, heard
   with no call) runs on in the minister's turn before it.
+- **Nunavut's ministers and its Committee of the Whole** (22 December 2026): besides "Member for Tununiq, Mr.
+  Kunuk.", the Speaker's "Minister of Justice, Mr. Hicks." / "Minister Hicks." and the chair's "Mr. Mike?" are
+  calls by surname (isilive_video.nu_minister_calls), and a turn ends where the chair turns to a bill's clauses
+  ("Please go to Bill 11 ...", "Clause 1, agreed. Agreed."). Sitting of 5 November: 15 members found, up from 8
+  (George Hickes in 10 turns, Janet Brewster); Johnny Mike's longest turn, which ran 20 minutes through the
+  ministers' answers, is now 3:37; the Premier's no longer runs through clause-by-clause.
 - **Titles read only against the cabinet that held them** (22 December 2026): a sitting more than 120 days back, or
   before a shuffle the weekly cabinet cache saw, isn't read by title (prov_ministers.holds), in every route above.

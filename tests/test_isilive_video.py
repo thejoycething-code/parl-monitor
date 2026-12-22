@@ -198,6 +198,25 @@ class Nunavut(unittest.TestCase):
         (a, b), = got["Brian Koonoo"]
         self.assertTrue(1025 < a < 1040 and 1100 < b < 1115)
 
+    def test_a_minister_called_by_title_and_surname(self):
+        ws = [(float(k), w) for k, w in enumerate(
+            "Thank you, Mr. Speaker. Minister of Justice, Mr. Hicks. Thank you, Mr. Speaker. We will review it. "
+            "Member for Tununiq, Mr. Kunuk. Thank you, Mr. Speaker. Will he act? Minister Hicks. Thank you, "
+            "Mr. Speaker. Yes. Thank you, Minister of Statements. Minister responsible for the Nunavut Housing "
+            "Corporation, Ms. Lyle. Mr. Speaker, I rise".split())]
+        self.assertEqual(["hicks", "hicks", "lyle"], [c[2] for c in iv.nu_minister_calls(ws)])
+        hickes = iv.turns_nu(ws, "George Hickes", "Iqaluit-Tasiluk", ["Iqaluit-Tasiluk", "Tununiq"])
+        self.assertEqual(2, len(hickes))
+        self.assertLess(hickes[0][1], next(t for t, w in ws if w == "Tununiq,"))   # to the member's call
+
+    def test_the_chairs_call_by_surname(self):
+        ws = [(float(k), w) for k, w in enumerate(
+            "Can the board be established? Thank you. Minister Brewster. Thank you, Mr. Chair. The answer is yes. "
+            "Thank you, Chair. Mr. Mike? I'm glad to hear that.".split())]
+        (a, b), = iv.turns_nu(ws, "Janet Brewster", "Iqaluit-Sinaa", ["Iqaluit-Sinaa", "Pangnirtung"])
+        self.assertLess(b, next(t for t, w in ws if w == "Mike?"))
+        self.assertEqual(1, len(iv.turns_nu(ws, "Johnny Mike", "Pangnirtung", ["Iqaluit-Sinaa", "Pangnirtung"])))
+
     def test_a_member_named_in_a_speech_is_not_called(self):
         ws = [(float(k), w) for k, w in enumerate("Congratulations to Ms. Hana Angutialuk, member for Ivy League, "
                                                    "on this tremendous success".split())]
