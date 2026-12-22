@@ -933,3 +933,15 @@ class PolandBillTitlesAcrossSittings2017(unittest.TestCase):
         # never a Senate stage: one act's name serves many resolutions
         self.assertEqual(pl.index_prints(self.INDEX, 8, 82, "Pkt 31. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w "
                                          "sprawie ustawy o zmianie ustawy - Kodeks karny", "poprawka"), [])
+
+
+class PolandChairNamedOnlyTheBill2020(unittest.TestCase):
+    def test_the_bills_own_record_gives_its_committee_report(self):
+        r = pl.make_reader(mock.Mock())
+        r._index = {"9": {"processes": [
+            {"n": "822", "reports": ["837"], "votes": [[23, "Pkt 15. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie zakresu obowiązywania Konwencji"]]},
+            {"n": "117", "reports": ["149"], "votes": [[3, "Pkt 11. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o emeryturach"]]}]}}
+        self.assertEqual(r._bill_reports(9, 23, ["822"]), ["837"])
+        self.assertEqual(r._bill_reports(9, 3, ["117", "117-A"]), ["149"])      # the bill's autopoprawka beside it
+        self.assertEqual(r._bill_reports(9, 24, ["822"]), [])                    # the bill's record lists no vote then
+        self.assertEqual(r._bill_reports(9, 23, ["822", "900"]), [])             # the chair named a report too
