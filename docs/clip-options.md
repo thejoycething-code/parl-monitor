@@ -1597,3 +1597,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Live, through the chain: Cory Deagle (PEI, 4 December), Michelle Thompson (Nova Scotia, 18 September) and Joedy
   Wall (Newfoundland and Labrador, 26 November); in Yukon's latest sitting 15 of 22 calls by title matched a
   minister (Wikipedia still lists the old "Economic Development" for the Assembly's "Economy, Tourism and Culture").
+- **Ministers by portfolio in the Northern Territory** (22 December 2026, later): the same, from Wikipedia's
+  "Finocchiaro ministry" (nt.gov.au answers a bot check); a later arrangement replaces the interim one. Live: Robyn
+  Cahill and Marie-Clare Boothby, Question Time of 26 November. Not Queensland: its ministry article lists the
+  interim posts with the full ones, and its Speaker seldom calls a minister by title.

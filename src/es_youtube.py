@@ -1325,7 +1325,7 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
 
 # 22 December 2026: Ontario's, Alberta's and Manitoba's Speakers give a minister the floor by portfolio (">> Minister of
 # Health. >> Thank you, Speaker."); a minister asked for is found by their cabinet's titles too (src/prov_ministers.py)
-MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl"}
+MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl", "au-nt"}
 RECOGNISES = {"recognize", "recognizes", "recognise", "recognises"}    # "I recognize the honourable Minister of ..."
 TITLE_OPEN = HANDOVER_TITLES | {"deputy", "president", "chair", "government"}
 
