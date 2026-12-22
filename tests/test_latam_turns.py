@@ -127,6 +127,32 @@ class Finding(unittest.TestCase):
         got = yt.speeches("py-sen", self.DAY, "Dionisio Amarilla", captions_fn=lambda v, lang, f: [], **kw)
         self.assertEqual((asked, got[0]["video"]), ([("a", 100.0)], "a"))
 
+    def test_a_sitting_already_heard_is_read_before_another_is_queued(self):
+        # Durango, 9 December 2026: three sittings that day, the second heard, the first queued and the second unread
+        import os, tempfile
+        from src import heard as hd
+        listed = [("a", "SESIÓN ORDINARIA DE LA CÁMARA DE SENADORES- 09-12-2026"),
+                  ("b", "SESIÓN EXTRAORDINARIA DE LA CÁMARA DE SENADORES- 09-12-2026")]
+        words = said("Gracias. Senador Dionisio Amarilla, tiene la palabra. Sí. {90} Senador Rojas tiene la palabra. {99} Fin.")
+        asked = []
+
+        def hear(v, t, seconds=None):
+            asked.append(v)
+            if v == "a":
+                raise hd.Queued("queued")
+            return words
+        with tempfile.TemporaryDirectory() as folder:
+            old, hd.FOLDER = hd.FOLDER, folder
+            try:
+                with open(os.path.join(folder, "yt-b.words.json"), "w") as fh:
+                    fh.write('{"words": []}')
+                got = yt.speeches("py-sen", self.DAY, "Dionisio Amarilla", list_fn=lambda c: listed,
+                                  captions_fn=lambda v, lang, f: [], facts_fn=lambda v, lang=None: (self.DAY, 100.0),
+                                  hear=hear)
+            finally:
+                hd.FOLDER = old
+        self.assertEqual((asked, got[0]["video"]), (["b"], "b"))
+
     def test_a_day_far_back_on_an_undated_channel(self):
         days = [datetime.date(2026, 12, 14) - datetime.timedelta(days=k // 2) for k in range(100)]
         looked = []
