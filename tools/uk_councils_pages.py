@@ -77,6 +77,7 @@ def later_minutes(client, council, refs, since, last, gaps):
     """{meeting url: [(title, url)]} for councils whose minutes are papers of a later meeting."""
     slug = council["slug"]
     out = {m.url: [] for m in refs.values()}
+    own, copies = set(), {}
     by_day = {}
     for m in refs.values():
         by_day.setdefault(m.date, []).append(m)
@@ -107,6 +108,13 @@ def later_minutes(client, council, refs, since, last, gaps):
                 target = max(earlier, key=lambda m: m.date) if earlier else None
             if target is not None and (title, url) not in out[target.url]:
                 out[target.url].append((title, url))
+                if target.url == ref.url:
+                    own.add(target.url)
+                else:
+                    copies.setdefault(target.url, []).append((title, url))
+    # a meeting whose own page carries its minutes keeps those, not the copy put up later for approval (Rossendale)
+    for url in own:
+        out[url] = [p for p in out[url] if p not in copies.get(url, [])]
     return out
 
 
