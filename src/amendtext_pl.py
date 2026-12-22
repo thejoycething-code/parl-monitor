@@ -725,9 +725,49 @@ class Scanned(ValueError):
     """A print whose PDF is pictures of its pages."""
 
 
+REREAD = os.path.join(ROOT, "data", "pl-reread-prints.json")
+
+
+def load_reread(path=REREAD):
+    """(tag, {"term/print"}) of prints read wrong before a fix: their stored
+    reads are done again once (data/pl-reread-prints.json)."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            d = json.load(fh)
+        return str(d.get("tag") or ""), set(d.get("prints") or [])
+    except FileNotFoundError:
+        return "", set()
+
+
+def read_print(lookup):
+    """"term/print" a stored read came from, by its texts' URLs."""
+    for t in lookup.texts or []:
+        m = re.search(r"/term(\d+)/prints/([^/]+)/", t.get("url") or "")
+        if m:
+            return "{0}/{1}".format(m.group(1), m.group(2))
+    return None
+
+
 class PolandReader(amendtext.Reader):
     cc, table, key_col = "pl", "pl_divisions", "division_key"
     version = "1"
+    _reread = None
+
+    def _again(self, lookup):
+        if self._reread is None:
+            self._reread = load_reread()
+        tag, prints = self._reread
+        return bool(tag) and read_print(lookup) in prints, tag
+
+    def stale(self, lookup):
+        """A read of a print read wrong before a fix (the "Wniosek nr N"
+        layout, PR 2046), not yet done again since."""
+        again, tag = self._again(lookup)
+        return again and lookup.version != "{0}.{1}".format(self.version, tag)
+
+    def version_for(self, lookup):
+        again, tag = self._again(lookup)
+        return "{0}.{1}".format(self.version, tag) if again else self.version
 
     def __init__(self, client):
         self.client = client
