@@ -913,3 +913,23 @@ class PolandSenateScanLostNumbers2024(unittest.TestCase):
         self.assertEqual(sorted(got), [1, 2, 3, 4])
         self.assertTrue(got[3].startswith("w art. 37"))
         self.assertEqual(sorted(pl.senate_pdf_items(text.replace("3 w art. 37", "7 w art. 37"), scan=True)), [1, 4])
+
+
+class PolandBillTitlesAcrossSittings2017(unittest.TestCase):
+    INDEX = {"8": {"processes": [
+        {"n": "932", "reports": ["1084", "1084-A"], "votes": [[33, "Pkt 9. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy -Kodeks postępowania cywilnego - trzecie czytanie"]]},
+        {"n": "1509", "reports": ["1646", "1646-A"], "votes": [[57, "Pkt 20. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie ustawy o ochronie zwierząt oraz ustawy - Kodeks karny - trzecie czytanie - kontynuacja"]]},
+        {"n": "897", "reports": ["986"], "votes": [[30, "Pkt 8. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o ochronie zwierząt "]]},
+        {"n": "1189", "reports": ["1189"], "votes": [[38, "Pkt 24. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o zmianie ustawy - Kodeks karny"]]}]}}
+
+    def test_a_dash_spaced_one_way_in_the_vote_and_another_in_the_bill(self):
+        self.assertEqual(pl.index_prints(self.INDEX, 8, 33, "Pkt 9. Sprawozdanie Komisji o rządowym projekcie ustawy o zmianie "
+                                         "ustawy - Kodeks postępowania cywilnego - trzecie czytanie", "poprawka")[1][0], "1084-A")
+
+    def test_poprawki_voted_a_sitting_before_the_bills_record_lists_it(self):
+        got = pl.index_prints(self.INDEX, 8, 44, "Pkt 15. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy o "
+                              "zmianie ustawy o ochronie zwierząt oraz ustawy - Kodeks karny", "poprawka")
+        self.assertEqual([n for n, _ in got], ["1646", "1646-A"])
+        # never a Senate stage: one act's name serves many resolutions
+        self.assertEqual(pl.index_prints(self.INDEX, 8, 82, "Pkt 31. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w "
+                                         "sprawie ustawy o zmianie ustawy - Kodeks karny", "poprawka"), [])
