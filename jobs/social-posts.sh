@@ -20,6 +20,12 @@ set -o pipefail
 cd "$(dirname "$0")/.."
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-Social posts}"
 export PYTHONUNBUFFERED=1
+# The reads stop short of mini_run's limit, leaving time for the ads and
+# opposition steps and the stage (src/drain.py; 22 December 2026: the weekly
+# was killed mid-read on 15 and 22 December and alerted, though its reads
+# were staged). mini_run sets JOB_DEADLINE only for backfills.
+export JOB_DEADLINE="${JOB_DEADLINE:-$(( $(date +%s) + ${JOB_TIMEOUT:-7200} ))}"
+export JOB_RESERVE_S="${JOB_RESERVE_S:-1200}"
 args=()
 [ -n "${SOCIAL_READ:-}" ] && args+=(--read "$SOCIAL_READ")
 rc=0

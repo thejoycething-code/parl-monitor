@@ -340,6 +340,21 @@ class QueueOrderTests(unittest.TestCase):
         self.assertEqual(t["unavailable"], 1)
         self.assertEqual(self.conn.execute("SELECT COUNT(*) FROM social_seen WHERE fetched_on IS NULL").fetchone()[0], 0)
 
+    def test_reads_stop_short_of_the_jobs_deadline(self):
+        from unittest import mock
+        seen = []
+
+        class C:
+            def get_json(self, url, feed, slug, **kw):
+                seen.append(slug)
+                return oembed("Lovely day")
+        with mock.patch.dict(os.environ, {"JOB_DEADLINE": "1000", "JOB_RESERVE_S": "100"}):
+            self.run_with(C())              # 1970: long past
+        self.assertEqual(seen, [])
+        with mock.patch.dict(os.environ, {"JOB_DEADLINE": "0"}):
+            self.run_with(C(), cap=1)       # no deadline: reads as before
+        self.assertEqual(seen, ["x-2"])
+
     def test_three_refusals_in_a_row_stop_the_platform(self):
         calls = []
 

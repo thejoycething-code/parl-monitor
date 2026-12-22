@@ -53,7 +53,7 @@ import urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [ROOT, os.path.join(ROOT, "tools")]
 
-from src import db, filter as filt, robots_guard, stance  # noqa: E402
+from src import db, drain, filter as filt, robots_guard, stance  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 
 FEED = "social-posts"
@@ -329,6 +329,13 @@ def read_queue(conn, client, tax, wl, today, caps=None, log=print, workers=1, pa
             streak = []                                  # (url, outcome before, recorded unavailable)
             i = 0
             while i < len(rows):
+                # THE JOB'S CLOCK (22 December 2026): the weekly hit mini_run's two-hour limit on
+                # 15 and 22 December mid-read and raised a failure alert, though its reads were
+                # staged. Stop short of JOB_DEADLINE (src/drain.py) and leave the rest unread.
+                if drain.past_deadline():
+                    log("  {0}: the job's time limit is near; {1} link(s) left unread for the next "
+                        "run".format(platform, len(rows) - i))
+                    break
                 chunk = rows[i:i + workers]
                 i += len(chunk)
 
