@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10032975872,
+  "bytes": 10067513344,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2007079950,
-  "manifest_sha256": "a2471f7d1a9f38e0124906c88496eacdc6c1dd9cc94c821135c1b282c93fcd61",
+  "gz_total_bytes": 2007079994,
+  "manifest_sha256": "f3669b26a4158937659f47e83c78dbc9614ba4f84c7895095fe190511601430e",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-22T06:53:15Z",
-  "sha256": "13c0a10c7bd0da3f87e426ad0e200ab3119a8f99075ff546535050a339a39146",
+  "published_utc": "2026-12-22T06:58:44Z",
+  "sha256": "2b242af9214823a82a46afebc72b5b4b97ecaedbef1b583e9903a599e9fd370c",
   "shards": {
     "ar": {
       "asset": "store-ar-a453cf1586ca3525.db.gz",
@@ -133,13 +133,13 @@
       "base_sha256": "271a74f5afad242e393f3ff6166061e2a9145a308fd482b0e34e3caa01f38055",
       "bytes": 402767872,
       "delta": {
-        "asset": "store-core-delta-68573e55c9c28da4.db.gz",
-        "gz_bytes": 949,
-        "gz_sha256": "68573e55c9c28da41d767e699664007572f3ce2de80c05063a8fb32efacf4828"
+        "asset": "store-core-delta-5fb40a014db801a2.db.gz",
+        "gz_bytes": 1093,
+        "gz_sha256": "5fb40a014db801a2a297611815eeb3b4766a198b7ed23ef9b31bf8fdf498544f"
       },
       "gz_bytes": 72114956,
       "gz_sha256": "8adffa233854764a4657c9d44771a182b01f0b8cbb11cbe12b69f73a6e435cbb",
-      "sha256": "ec5f8e5885007c3af0fad54ec931d7b3146edf802e2f2e1242f183c07c896282"
+      "sha256": "5f0b837420749282f34a990da9246d1b585dcb5b8435b69ea81c7d3e670e2858"
     },
     "de": {
       "asset": "store-de-9a3ea128799dcb55.db.gz",
@@ -239,10 +239,16 @@
     },
     "it": {
       "asset": "store-it-d0057f490db419c2.db.gz",
-      "bytes": 693940224,
+      "base_sha256": "60ed77365f62112bc54a714e66f1441bc97b600483701abf387cc07d69e2b6c5",
+      "bytes": 728293376,
+      "delta": {
+        "asset": "store-it-delta-95dd5030eb830b29.db.gz",
+        "gz_bytes": 4840689,
+        "gz_sha256": "95dd5030eb830b2993112651670b7321fd6811705be45174bf5bf53dfe3017ae"
+      },
       "gz_bytes": 140302951,
       "gz_sha256": "d0057f490db419c2f270b0be77bc8b52ca67e77126c6c41737422d1119616bcd",
-      "sha256": "60ed77365f62112bc54a714e66f1441bc97b600483701abf387cc07d69e2b6c5"
+      "sha256": "ccf92de71027a4c0138d88995bb4c0ee1e02c4e84466d7536cb036a342429e54"
     },
     "mx": {
       "asset": "store-mx-0fb0a721f32cc576.db.gz",
@@ -327,11 +333,11 @@
       "sha256": "714e5cd27e50728f4e6da39ba29fe4f96c7d01ad1082db38ccc670c49646e300"
     },
     "runs": {
-      "asset": "store-runs-f5ad45fcc5b51361.db.gz",
+      "asset": "store-runs-82d5619aec006d0f.db.gz",
       "bytes": 294912,
-      "gz_bytes": 90929,
-      "gz_sha256": "f5ad45fcc5b51361a79f61ce835333d46785b45663a6434cd29c6e1e26934838",
-      "sha256": "2d85e95e95173a36585fabfd8a1eec7ad81d5102c8aa276609cb7810b2ca705b"
+      "gz_bytes": 90973,
+      "gz_sha256": "82d5619aec006d0fc7817afac05a634cfa748bde280ac0aa0dce88871b851191",
+      "sha256": "2b05000d92b3c94506b3cfe9a72c0e9d89ffb9d7098630c11963994ae3078526"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -402,9 +408,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "1cf0f51f8076fc45e2b88742194c4a837c42f5543a617ecaf9f8e55b422d5e74",
+  "store_sha": "c06be52c84be77a56a98778aa4eee1d39cde87ba5956697e5a9b8e3a84017d05",
   "tables": {
-    "_delta_applied": 2057,
+    "_delta_applied": 2058,
     "ad_spend": 1771,
     "amendment_text": 183899,
     "amendment_text_tries": 27797,
@@ -745,7 +751,7 @@
     "fr_votes": 4469436,
     "fr_votes_n": 4469436,
     "fundraising_series": 15,
-    "gaps": 79306,
+    "gaps": 79307,
     "gov_departments": 27,
     "gov_doc_runs": 961,
     "gov_doc_text_reads": 5610,
@@ -839,7 +845,7 @@
     "it_seat_results": 2003,
     "it_senate_amend_acts": 104,
     "it_senate_amendment_votes": 1619,
-    "it_senate_amendments": 9188,
+    "it_senate_amendments": 37297,
     "it_speeches": 18177,
     "it_steno_sittings": 2126,
     "it_vote_keys": 25820,
