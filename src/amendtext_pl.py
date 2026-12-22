@@ -229,9 +229,11 @@ _ITEM_OCR = re.compile(r"^\s*(?:[.,·]\s+)?([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?
 # In such a print the margin's marks fall out of place among the lines, so a
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
-_INSTRUCTS = re.compile(r"wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
+# "1) a) w art. 16 ..." (the 2025 budget's Senate resolution, 10/919) opens
+# with its first letter.
+_INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s|"
-                        r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik", re.I)
+                        r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik)", re.I)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -606,7 +608,7 @@ def _senate_pdf_items(text, scan=False):
         if scan:
             for at in range(expect, expect + SKIP + 1):
                 m = item_number(s, at)
-                if m and _INSTRUCTS.match(s[m.end():].lstrip(",.|; ")):
+                if m and _INSTRUCTS.match(s[m.end():].lstrip(",.|;«»©®-–— ")):
                     break
                 m = None
         elif depth <= 0:
@@ -811,7 +813,9 @@ class PolandReader(amendtext.Reader):
             return None, None
         # The print's own file before its annexes ("3021-zał.pdf" is listed
         # first beside "3021.pdf": the 2019 budget's tables, 8/3021).
-        names.sort(key=lambda a: a.lower() != (str(num) + ext).lower())
+        # A Senate resolution's grounds ("2343-uzas.docx") come after the
+        # resolution itself ("2343-uchwała.docx", 9/2343).
+        names.sort(key=lambda a: (a.lower() != (str(num) + ext).lower(), "uzas" in a.lower()))
         url = API.format(term=term, num=num) + "/" + quote(names[0])
         return url, self.client.get_bytes(url, FEED, "print-{0}-{1}".format(num, ext.strip(".")), archive=False)
 
