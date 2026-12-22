@@ -112,3 +112,25 @@ class ConfigTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ListViewTests(unittest.TestCase):
+    PAGE = ('<input type="text" name="dnn$ctr397$MeetingCalendarPublicList$monthYearPicker" />'
+            '<a id="x" title="Click to view" href="https://www.nottinghamshire.gov.uk/dms/Meetings/tabid/70/ctl/'
+            'ViewMeetingPublic/mid/397/Meeting/6177/Committee/538/SelectedTab/Documents/Default.aspx">'
+            '3 Dec 2026 10:30 - Full Council</a><td>Oak House</td>')
+
+    def test_rows_and_picker(self):
+        from src.ingest import uk_councils_cmis as c
+        picker = c.month_picker(self.PAGE)
+        self.assertEqual(picker, "dnn$ctr397$MeetingCalendarPublicList$monthYearPicker")
+        self.assertIsNone(c.scheduler(self.PAGE))
+        [row] = c.list_rows(self.PAGE, "https://www.nottinghamshire.gov.uk/dms/Meetings.aspx")
+        self.assertEqual((row.id, row.date, row.time, row.title), (6177, "2026-12-03", "10:30", "Full Council"))
+        self.assertTrue(row.url.endswith("/Meeting/6177/Committee/538/SelectedTab/Documents/Default.aspx"))
+        f = c.month_fields({"__VIEWSTATE": "v"}, picker, 2026, 10)
+        self.assertEqual(f[picker], "2026-10-01")
+        self.assertEqual(f[picker + "$dateInput"], "October 2026")
+        self.assertIn('"valueAsString":"2026-10-01-00-00-00"',
+                      f["dnn_ctr397_MeetingCalendarPublicList_monthYearPicker_dateInput_ClientState"])
+        self.assertEqual(f["__EVENTTARGET"], picker)
