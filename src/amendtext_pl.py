@@ -244,7 +244,8 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s?|przed\s+)?(?:art|u
                         r"(?:w|po|przed)\s+(?:\w+\s+)?akapi|"       # "przed pierwszym akapitem" (10/1169-001)
                         r"odrzuci[ćc]\s+projekt|"                    # a motion to reject on a sheet (8/20-001)
                         r"(?:po|w)\s+dodawan\w*\s|"                 # "po dodawanym art. 31a" (9/2698-001)
-                        r"na\s+(?:pocz[ąa]tku|ko[ńn]cu)\s)", re.I)   # "na początku trzeciego akapitu" (7/210-A)
+                        r"na\s+(?:pocz[ąa]tku|ko[ńn]cu)\s|"
+                        r"tre[śs][ćc]\s+projektu)", re.I)     # "Treść projektu uchwały otrzymuje brzmienie:" (10/2830-001)   # "na początku trzeciego akapitu" (7/210-A)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 FORCED_OCR_PAGES = 30        # longest typed print read again by OCR when its numbers are lost
 SKIP = 2                     # items misread in a row before a scan's list ends
@@ -295,6 +296,9 @@ def items(text, start=None, scan=False):
         else:
             joined_lines.append(x)
     lines = joined_lines
+    dotted = _dot_items(lines) if start is None else {}      # a sheet's list only, never a report's bill text
+    if dotted:
+        return dotted
     i0 = 0
     if start is not None:
         joined, pos = "", None
@@ -388,9 +392,13 @@ def items(text, start=None, scan=False):
         # A second-reading sheet with ONE poprawka ("Poprawka zgłoszona w
         # czasie drugiego czytania ... (druki nr 1431 i 1571)", 10/1571-001):
         # its text, after the heading's prints, unnumbered.
-        at = next((i for i, l in enumerate(lines) if re.match(r"\s*\(druk(?:i|u)?\s+nr\b", l)), None)
-        if at is not None:
-            out = _single(lines[at + 1:])
+        # The last such line: a club's covering letter names the print too
+        # before its poprawka (10/2830-001).
+        at = [i for i, l in enumerate(lines) if re.match(r"\s*\(druk(?:i|u)?\s+nr\b", l)]
+        for i in reversed(at):
+            out = _single(lines[i + 1:])
+            if out:
+                break
     return out
 
 
@@ -413,7 +421,7 @@ _SHEET_TITLE_SHORT = re.compile(r"zestawienie\s+poprawek(?!\s+Senat)|"     # 9/1
                                 # zgłoszona podczas II czytania" (8/2205)
                                 r"popraw\w*\s+(?:zg[łl]oszon\w*\s+)?(?:w|podczas)\s+(?:czasie\s+)?(?:II|drugi\w*)\s+czytani|"
                                 r"[-–]\s*(?:wnioski\s+i\s+)?poprawk[ia](?:\s+i\s+wnioski)?"
-                                r"(?:\s+do\s+(?:projektu\s+)?(?:ustawy|uchwały)(?:\s+o\s[^;]*)?|"
+                                r"(?:\s+do\s+(?:projektu\s+)?(?:ustawy|uchwały)(?:\s+o\s[^;]*)?|\s+do\s+projektu|"
                                 r"\s+do\s+Regulaminu\s+Sejmu)?\s*\.?\s*$", re.I)
 _HEADED = re.compile(r"^\s*Wniosek\s+nr\s+(\d{1,3})\s*$", re.I)
 
@@ -445,6 +453,41 @@ def _headed(lines):
     return out
 
 
+_DOT_ITEM = re.compile(r"^(\s*)(\d{1,3}|Il|I|l)\.\s+(?=\S)")
+
+
+def _dot_items(lines):
+    """{n: text} of a list numbered "1. W art. 1 ...", "2. ..." (the 2025
+    sheets, 10/1973-001, their changes' own points "1)", "2)" inside; a
+    club's 2017 list, 8/1726-1774-001): when at least three lines open so as
+    changes, numbered on from 1 in order (OCR's "Il." is 11). Each runs to
+    the next, or to its mover or the signature. {} for any other list."""
+    def num(tok):
+        return {"I": 1, "l": 1, "Il": 11}.get(tok) or int(tok)
+    hits = []
+    for i, l in enumerate(lines):
+        m = _DOT_ITEM.match(l)
+        if m and _INSTRUCTS.match(l[m.end():]):
+            hits.append((i, num(m.group(2)), m.end()))
+    nums = [n for _, n, _ in hits]
+    if len(hits) < 3 or nums[:2] != [1, 2] or nums != sorted(set(nums)):
+        return {}
+    out = {}
+    for k, (i, n, at) in enumerate(hits):
+        end = hits[k + 1][0] if k + 1 < len(hits) else len(lines)
+        buf = [lines[i][at:].strip()]
+        for l in lines[i + 1:end]:
+            t = l.strip()
+            if not t or t.startswith("=====PAGE"):
+                continue
+            if _MOVER.match(t) or _SIGNED.match(t) or _SECTION_END.match(t) or re.match(
+                    r"(?:PRZEWODNICZ|UZASADNIENIE)", t):
+                break
+            buf.append(t)
+        out[n] = " ".join(buf).strip()
+    return out
+
+
 def _unnumbered(lines):
     """True when the list's first line is a change with no number and the
     list closes (its mover) before any "1)" outside a quotation."""
@@ -473,7 +516,8 @@ def _single(lines):
         s = l.strip()
         if not s or s.startswith("=====PAGE"):
             continue
-        if _SECTION_END.match(s) or _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80):
+        if _SECTION_END.match(s) or _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80) \
+                or re.match(r"UZASADNIENIE\s*$", s):
             break
         if not buf and (_POPR_START.search(s) or _MINORITY_START.search(s) or re.search(r"S\s?e\s?j\s?m", s)):
             continue                    # "wnosi:" then "Wysoki Sejm raczy poprawkę:"
@@ -978,6 +1022,12 @@ class PolandReader(amendtext.Reader):
                 # A bill read straight to its second reading with no report
                 # (druk 9/368, 9/551): its poprawki sheet hangs on the bill.
                 return bills[0], "second-reading"
+            drafts = [p for p in bills if re.match(r"\s*\w+\s+projekt\s+(?:ustawy|uchwały)", titles[p] or "", re.I)]
+            if not reports and len(drafts) == 1:
+                # A committee's draft resolution on a body's annual report
+                # ("druki nr 2725 i 2829", the KRRiT's 2025 report, 10/65):
+                # the poprawka sheet hangs on the draft.
+                return drafts[0], "second-reading"
             return None, "no additional report and {0} report prints among {1}".format(
                 len(reports), ", ".join(prints) or "none")
         if len(reports) == 1:
