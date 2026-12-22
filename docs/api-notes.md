@@ -2651,3 +2651,18 @@ on the laptop and the Mini, while curl and urllib read it at about 5 MB/s, and a
 hearer had heard an 8-hour sitting as two words ("Thank you."). It now fetches the 240p rendition's MP4 whole
 (heard.WHOLE_FIRST, isilive_video.hear_url) and reads that file locally: Committee C of 26 May (28 minutes), 2,322
 words to 27:42. Clips still cut from the master with a seek.
+
+## US state vote sheets for totals-only roll calls (22 December 2026)
+
+- Montana (2023): LAWS serves vote sheets keylessly at bearbeta.legmt.gov. A floor sheet is
+  `{legislative day:03}.{sequence:04}.pdf` in the docs folder `68/20231/Bills/FloorVotes/{House|Senate}`;
+  the legislative day comes from `POST archive/v1/legislativeCalendars/byDate` with `{"date":"MM/DD/YYYY"}`.
+  House sheets head their tally "AYES", Senate sheets "YEAS". The session roster
+  (`archive/v1/legislators/findBySession`) leaves out a member who left (Rep. Green), so an unmatched
+  surname is kept as printed. Committee sheets come from `docs/v1/documents/getBillVoteSheets` and can hold
+  several motions; the vote's own tally picks the block.
+- Alaska: a Journal link (`basis/Journal/Pages/{leg}?...&Page=N`) serves the whole day's Journal, so one
+  page holds several roll calls with the same tally; the motion's amendment number, then the page, picks one.
+- Virginia: `lis.virginia.gov/cgi-bin/legp604.exe?...+vot+...` now answers at `legacylis.virginia.gov`.
+- Wisconsin: docs.legis.wisconsin.gov timed out (TCP connect) from both the Air and the Mac Mini on
+  22 December 2026, so its 271 totals-only roll calls (211 of them committee reports) are not read yet.

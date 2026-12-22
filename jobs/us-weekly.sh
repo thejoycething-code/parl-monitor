@@ -345,6 +345,14 @@ python3 tools/us_states_ks_votes.py | tee "$LOG/us-states-ks-votes.log" \
 # tally. After the Open States step, which rewrites them each week.
 python3 tools/us_states_wy_votes.py | tee "$LOG/us-states-wy-votes.log" \
   || echo "  [gap] some Wyoming roll calls were not re-read; they stay held"
+# Montana, Alaska and Virginia roll calls Open States holds as totals only
+# (22 December 2026): named from the Legislature's vote sheets, the Journals
+# and LIS's vote pages (tools/us_states_{mt,ak,va}_votes.py). Only held votes
+# are asked for, so a week with none costs no requests.
+for st in mt ak va; do
+  python3 tools/us_states_${st}_votes.py | tee "$LOG/us-states-${st}-votes.log" \
+    || echo "  [gap] some ${st} roll calls were not named; their totals stand"
+done
 # Other official routes (13 October 2026; Christopher: "Where states block
 # find other routes", and LegiScan dropped the same day: "Legiscan needs an
 # API for each state so look for other methods"). tools/us_states_routes.py:

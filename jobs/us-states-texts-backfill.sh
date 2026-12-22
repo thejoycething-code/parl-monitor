@@ -36,6 +36,12 @@ if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
 r=0
 python3 tools/us_states_wy_votes.py || r=$?
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
+# Montana, Alaska and Virginia's totals-only roll calls by name (22 December 2026).
+for st in mt ak va; do
+  r=0
+  python3 tools/us_states_${st}_votes.py || r=$?
+  if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
+done
 python3 tools/us_states_texts.py --docs --budget-seconds "$BUDGET" || rc=1
 # Texts the cloud read for the states that refuse the Mini (Nevada, North
 # Carolina, Tennessee; tools/us_states_cloud_texts.py), before reading the rest.
