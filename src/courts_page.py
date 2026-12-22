@@ -143,8 +143,10 @@ def stored_rulings(conn):
         ul = ("Find it on the tribunal's decision search (case " + (ncn or "") + ")" if key.startswith("nit:")
               else "Read the outcome on GOV.UK" if key.startswith("tra:")
               else "Read the report on the Judiciary's site" if coroner
+              else "Read it on the Judiciary's site" if key.startswith("jud:")
               else "Read the decision on GOV.UK" if tribunal else "Read the judgment")
         out.append({"k": "judgment", "c": "coroner" if coroner else "trib" if tribunal else court_group(court, ncn),
+                    "jud": key.startswith("jud:"),
                     "cn": court or "",
                     "n": ncn or "", "d": str(day)[:10], "t": " ".join((title or "").split()),
                     "s": " ".join((excerpt or "").split()), "sl": "Passage from the decision" if excerpt else "",
@@ -200,6 +202,13 @@ def supreme_court(conn, hidden=None):
     return out
 
 
+def _name_key(title):
+    """'Ms L Young -v- Manchester City Council' and 'Ms L Young v Manchester City
+    Council: 2401234/2024' -> one key."""
+    t = re.sub(r"\s*-v-\s*", " v ", (title or "").lower()).split(":")[0]
+    return re.sub(r"[^a-z0-9]+", "", t)
+
+
 def rows(conn, hidden=None):
     """Every row for the page, newest first; a Supreme Court judgment the sweep
     also stored is one row, the Court's Issue as its summary and both links."""
@@ -216,8 +225,17 @@ def rows(conn, hidden=None):
             by_ncn[key] = r
         sc.append(r)
     out = list(sc)
-    out += stored_rulings(conn)
-    for j in stored_judgments(conn):
+    fcl = stored_judgments(conn)
+    seen = set(by_ncn) | {(j["n"] or "").replace(" ", "") for j in fcl if j["n"]}
+    rulings = stored_rulings(conn)
+    names = {_name_key(r["t"]) for r in rulings if not r["jud"]}
+    for r in rulings:
+        # A judgment the Judiciary's site and Find Case Law, the Supreme Court
+        # or GOV.UK's tribunal decisions also publish shows once, from there.
+        if r.pop("jud") and ((r["n"] and r["n"].replace(" ", "") in seen) or _name_key(r["t"]) in names):
+            continue
+        out.append(r)
+    for j in fcl:
         twin = by_ncn.get((j["n"] or "").replace(" ", ""))
         if twin:
             twin["u2"], twin["u2l"] = twin["u"], twin["ul"]
@@ -367,8 +385,8 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Privy Council appeals (the Caribbean, Bermuda and other jurisdictions) on our issues back to 2009. '
             'Coroners\' prevention of future deaths reports on our issues back to 2013. '
             'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
-            '<b>Not yet here</b>: judgments of the courts of England and Wales before September 2026, which wait on a licence from The National '
-            'Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
+            '<b>Not yet here</b>: the full run of judgments of the courts of England and Wales before September 2026, which waits on a licence '
+            'from The National Archives to read them in bulk; until then, the judgments the Judiciary publishes on its own site (from 2019) are here. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
             'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused.</p></div></div></div>' +
             loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '
@@ -379,9 +397,9 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Northern Ireland decisions from <a href="https://www.judiciaryni.uk/" target="_blank" rel="noopener">Judiciary NI</a>; employment tribunal '
             'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a> and, for Northern '
             'Ireland, the <a href="https://www.employmenttribunalsni.co.uk/" target="_blank" rel="noopener">Office of the Industrial Tribunals and the '
-            'Fair Employment Tribunal</a>; coroners\' reports from the <a href="https://www.judiciary.uk/prevention-of-future-death-reports/" '
-            'target="_blank" rel="noopener">Courts and Tribunals Judiciary</a>. '
-            'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a> and Privy Council '
+            'Fair Employment Tribunal</a>. '
+            'Coroners\' reports and judgments from the <a href="https://www.judiciary.uk/" target="_blank" rel="noopener">Courts and '
+            'Tribunals Judiciary</a> (Crown copyright), Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a> and Privy Council '
             'cases from <a href="https://www.jcpc.uk/" target="_blank" rel="noopener">jcpc.uk</a>: contain public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
             'Migration-only cases are left out, as everywhere on the site.</p>'))

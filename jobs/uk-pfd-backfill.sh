@@ -16,7 +16,7 @@
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
 # mini_run: collect-outside-lock
-# mini_run: lane-pool courts
+# mini_run: lane-pool judiciary
 set -o pipefail
 cd "$(dirname "$0")/.."
 # Its own heartbeat, never the Sunday pull's (tools/coverage.py ON_DEMAND).
