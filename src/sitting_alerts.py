@@ -476,7 +476,10 @@ def run(conn, today=None, conf=None, post=None, log=print, prompts=None, five_ca
             drop_clip(conf["clip_inbox"], where or channel, ts, n, m)
         clips_left -= len(clipping)
         sent[sitting] = {"date": top[0]["date"], "sent": today.isoformat(), "ts": ts,
-                         "moments": [m["id"] for m in top]}
+                         "moments": [m["id"] for m in top], "body": top[0]["body"],
+                         "country": top[0]["country"], "business": top[0].get("business") or "",
+                         "top": [{"who": _who(m), "quote": m["quote"], "url": m.get("url") or "",
+                                  "why": m.get("why") or "", "clip": m in clipping} for m in top]}
         done.append(sitting)
     if channel:
         _save(sent_path, sent)
@@ -524,3 +527,130 @@ def james_bot_post(sender=None, runner=None):
         # a DM posted to a user id comes back with the DM's own channel id, which the clip lane's replies need
         return (out.get("ts"), out.get("channel") or channel) if rc == 0 else (None, None)
     return post
+
+
+# -- the weekly review task in Asana (Chris, 22 December 2026) ---------------------------------------------------
+#
+# "Maybe create a weekly task for me to review them also. Place in weekly meetings - the UK project", then, once it
+# repeated weekly: "Can you have James Bot add the consultations and details into that document." The task
+# "Review James Bot's top-three committee alerts from the week" in the 🇬🇧 EN GB Weekly Meeting agenda project
+# repeats, so each week's copy is a new task: the open one with that name is found and its description rewritten
+# with the alerts sent in the last seven days (every moment in full) and the consultations and calls for evidence
+# open on our issues. The task is only edited, never created or completed.
+
+ASANA_PROJECT = "1211423235936092"
+ASANA_TASK = "Review James Bot's top-three committee alerts from the week"
+ASANA_API = "https://app.asana.com/api/1.0"
+CONSULTATIONS_SHOWN = 15
+
+INTRO = ("<strong>What to review</strong>: were the three picks per committee the right ones, anything missed or "
+         "sent that shouldn't have been; did the clips arrive and look right; changes to the UK or Irish "
+         "\u201cwhat counts as newsworthy\u201d wording (config/newsworthy/uk.md, ie.md), ideally written by the "
+         "campaigners; after the trial, which staff channel and which countries next.")
+
+
+def _esc(text):
+    import html
+    return html.escape(str(text or ""), quote=True)
+
+
+def _link(url, text):
+    return '<a href="%s">%s</a>' % (_esc(url), _esc(text)) if url and url.startswith("https://") else _esc(text)
+
+
+def week_sent(sent, today, days=7):
+    edge = (today - datetime.timedelta(days=days)).isoformat()
+    return sorted(((k, v) for k, v in sent.items() if (v.get("sent") or "") >= edge),
+                  key=lambda kv: (kv[1].get("sent") or "", kv[1].get("date") or ""), reverse=True)
+
+
+def open_consultations(conn, today, limit=CONSULTATIONS_SHOWN):
+    """Open tier-1 consultations and calls for evidence, soonest closing first (src/consultations_page)."""
+    from src import consultations_page
+    out = []
+    for row in consultations_page.entries(conn):
+        if row.get("x") or row.get("tr") != 1:
+            continue
+        closes = (row.get("cl") or "")[:10]
+        if closes and closes < today.isoformat():
+            continue
+        out.append(row)
+    out.sort(key=lambda r: ((r.get("cl") or "9999")[:10], r.get("t") or ""))
+    return out[:limit]
+
+
+def week_notes(sent, consultations, today):
+    """The review task's description (Asana html_notes)."""
+    parts = ["<body>", INTRO, "\n\n<h2>Alerts sent in the last seven days (updated %s)</h2>" % _day(today.isoformat())]
+    week = week_sent(sent, today)
+    if not week:
+        parts.append("\nNone yet this week.")
+    for _key, v in week:
+        title = "%s, %s, %s" % (v.get("body") or "Committee", COUNTRY.get(v.get("country"), v.get("country") or ""),
+                                _day(v["date"]) if v.get("date") else "")
+        parts.append("\n<strong>%s</strong>" % _esc(title))
+        if v.get("business"):
+            parts.append("\n<em>%s</em>" % _esc(v["business"]))
+        items = []
+        for m in v.get("top") or []:
+            line = "<strong>%s</strong>: \u201c%s\u201d %s" % (_esc(m.get("who")), _esc(m.get("quote")),
+                                                              _link(m.get("url"), "record"))
+            if m.get("why"):
+                line += "\n%s" % _esc(m["why"])
+            if m.get("clip"):
+                line += "\nClip asked for in James Bot's thread."
+            items.append("<li>%s</li>" % line)
+        if items:
+            parts.append("<ol>%s</ol>" % "".join(items))
+        else:
+            parts.append("\n(sent before details were kept: see James Bot's DM)\n")
+    parts.append("\n<h2>Consultations and calls for evidence open on our issues</h2>")
+    if not consultations:
+        parts.append("\nNone open.")
+    else:
+        items = []
+        for r in consultations:
+            closes = (r.get("cl") or "")[:10]
+            when = "closes %s" % _day(closes) if closes else "no closing date given"
+            items.append("<li>%s, %s (%s)%s</li>" % (
+                _link(r.get("u"), r.get("t")), _esc(r.get("w") or ""), when,
+                ": " + _esc(", ".join(r.get("a") or [])) if r.get("a") else ""))
+        parts.append("<ul>%s</ul>" % "".join(items))
+    parts.append("\nWritten by the Parliamentary Monitor (src/sitting_alerts.py, docs/sitting-alerts.md).</body>")
+    return "".join(parts).replace("\u2014", ",")
+
+
+def _asana(method, path, pat, payload=None, opener=None):  # pragma: no cover - network unless opener given
+    if opener:
+        return opener(method, path, payload)
+    import urllib.request
+    req = urllib.request.Request(ASANA_API + path, method=method,
+                                 data=json.dumps(payload).encode("utf-8") if payload is not None else None,
+                                 headers={"Authorization": "Bearer " + pat,
+                                          "Content-Type": "application/json; charset=utf-8"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def update_review_task(conn, secrets, today=None, sent_path=SENT, opener=None, log=print):
+    """Rewrite the open weekly review task's description. Returns {"task": gid} or {"skipped"/"error": why}."""
+    today = today or datetime.date.today()
+    pat = (secrets or {}).get("asana_pat")
+    if not pat:
+        return {"skipped": "asana_pat missing from config/secrets.yaml"}
+    try:
+        got = _asana("GET", "/projects/%s/tasks?completed_since=now&opt_fields=name&limit=100" % ASANA_PROJECT,
+                     pat, opener=opener)
+        task = next((t for t in got.get("data") or [] if (t.get("name") or "").strip() == ASANA_TASK), None)
+        if not task:
+            return {"skipped": "no open task named %r in the weekly meeting project" % ASANA_TASK}
+        try:
+            cons = open_consultations(conn, today)
+        except Exception as exc:                    # noqa: BLE001 - the alerts still go in
+            log("  [gap] sitting alerts: consultations: %s" % exc)
+            cons = []
+        notes = week_notes(prune(_load(sent_path), today), cons, today)
+        _asana("PUT", "/tasks/%s" % task["gid"], pat, {"data": {"html_notes": notes}}, opener=opener)
+        return {"task": task["gid"], "consultations": len(cons)}
+    except Exception as exc:                        # noqa: BLE001
+        return {"error": "Asana: %s" % exc}
