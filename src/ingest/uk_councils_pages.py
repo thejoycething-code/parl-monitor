@@ -103,7 +103,7 @@ def parse_list(page, base, meeting_re, skip_re=None, near=0):
     return out
 
 
-def parse_papers(page, base, doc_re=None):
+def parse_papers(page, base, doc_re=None, skip_re=None):
     """[(title, url)] of the meeting's PDFs that are minutes, motions or questions. doc_re: addresses that are
     documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""
     out, seen = [], set()
@@ -115,6 +115,9 @@ def parse_papers(page, base, doc_re=None):
         if not is_doc or url in seen:
             continue
         text = _text(label)
+        if skip_re and (re.search(skip_re, text, re.I) or re.search(skip_re, name, re.I)):
+            # an earlier meeting's minutes put up for approval (East Lothian): read at their own meeting instead
+            continue
         if not (_DOCWORD.search(text) or _DOCWORD.search(name)) or re.search(r"agenda", name, re.I) and not \
                 _DOCWORD.search(name):
             continue

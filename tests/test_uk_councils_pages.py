@@ -192,3 +192,13 @@ class MonthsTests(unittest.TestCase):
                           "https://x/archive/?month=11&year=2025"])
         self.assertEqual(tool.list_urls({"pages_list": ["a"]}, None, None), ["a"])
 
+
+class DocSkipTests(unittest.TestCase):
+    def test_minutes_for_approval_left_to_their_own_meeting(self):
+        page = ('<a href="/f/ELC20260825%2001%20ELC20260623%20Draft%20Minute%20for%20approval_0.pdf">'
+                '1. Minutes for Approval - East Lothian Council, 23 June 2026</a>'
+                '<a href="/f/ELC20260825%20Minute.pdf">East Lothian Council Minutes, 25 08 26</a>')
+        got = pages.parse_papers(page, "https://www.eastlothian.gov.uk/x", None, "for approval|draft minute")
+        self.assertEqual([t for t, _ in got], ["ELC20260825 Minute"])
+        self.assertEqual(len(pages.parse_papers(page, "https://www.eastlothian.gov.uk/x")), 2)
+
