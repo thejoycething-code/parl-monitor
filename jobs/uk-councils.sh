@@ -1,0 +1,25 @@
+#!/bin/bash
+# UK council meetings, daily on the Mac Mini (22 December 2026, Chris: "Build
+# cities and councils for the UK only for now"). tools/uk_councils_pull.py
+# reads every Modern.gov council in config/uk_councils.yaml for meetings in the
+# last three weeks whose minutes are out and not yet read, and keeps the
+# passages on our ground in uk_council_moments, which the James Bot top-three
+# alerts read. Then publishes the raw archive and the store.
+#
+#   UKC_DAYS     look back this many days (default 21)
+#   UKC_ONLY     comma list of council slugs (default all)
+#
+# Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
+# its own, on a copy of the store; the lock only to merge and publish.
+# mini_run: collect-outside-lock
+# mini_run: lane-pool councils
+set -o pipefail
+cd "$(dirname "$0")/.."
+export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK councils}"
+export PYTHONUNBUFFERED=1
+python3 tools/raw_state.py --pull || exit 1
+rc=0
+python3 tools/uk_councils_pull.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+python3 tools/raw_state.py --push || rc=1
+python3 tools/db_state.py --push || rc=1
+exit $rc
