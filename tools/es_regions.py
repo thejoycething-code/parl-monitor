@@ -142,7 +142,9 @@ SOURCES["pv"] = tuple(
     "&p_p_state=normal&p_p_mode=view&p_p_resource_id=%2Fopendata%2Fdescargar"
     "&p_p_cacheability=cacheLevelPage&_{0}_fileName=c_iniciativas_open_data_13_{1}.xml".format(
         PV_PORTLET, n) for n in ("02", "03", "04", "06"))
-SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "vc", "pv", "boparl")
+# Valencia last (22 December 2026): the Corts have not answered us since 11 December, and their timeouts (371 s on
+# 19 December) spent the weekly budget before the Basque bills and BOPARL were reached.
+SOURCE_ORDER = ("boe", "an", "cn", "ri", "cb", "pv", "boparl", "vc")
 CEPC = "https://www.cepc.gob.es"
 BOPARL = (CEPC + "/biblioteca-y-documentacion/documentacion/boletines/"
           "actividad-parlamentaria-de-las-comunidades-autonomas")
