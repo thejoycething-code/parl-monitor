@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 4043051374,
+      "bytes": 4043212741,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8055,11 +8055,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 166195,
-      "parts": 28,
+      "files": 166206,
+      "parts": 29,
       "published_by": "local",
-      "published_utc": "2026-12-22T22:33:20Z",
-      "sha256": "cf7041502fd4df113f952ff99ad92b04a7fe6ed31c084a17002e4dc480d9ed0b"
+      "published_utc": "2026-12-22T22:41:12Z",
+      "sha256": "1aea8a48740b6dd6414c185a0844a54945d6f8a190011ee47b0c1360b353be2e"
     },
     "captions": {
       "bytes": 2236753,
