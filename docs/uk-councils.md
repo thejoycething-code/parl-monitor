@@ -81,7 +81,8 @@ standards and licensing hearings.
    (403 to the cloud), Cambridgeshire, North Ayrshire, Moray, West Dunbartonshire
    (hosts not found yet). Added later on 22 December: Essex (CalendarofMeetings.aspx),
    Cambridgeshire (MeetingsCalendar.aspx), West Dunbartonshire, Hull (answers the
-   Mini only). Lancashire, Devon and Torbay and Greater Lincolnshire combined county
+   Mini only), South Lanarkshire, North Lanarkshire, Dudley and Stirling (found by
+   probing <name>.cmis.uk.com). Lancashire, Devon and Torbay and Greater Lincolnshire combined county
    authorities meet on their county council's Modern.gov site ("Combined County
    Authority" now counts as wanted).
    Glasgow (built 22 December, `tools/uk_councils_coins.py`): Northgate .asp pages,
