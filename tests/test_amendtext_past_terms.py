@@ -1224,3 +1224,14 @@ class PolandDotForTheMoversDash2010(unittest.TestCase):
         got = pl.items(text.replace("4)", "1)").replace("5)", "2)"), pl._MINORITY_START)
         self.assertEqual(sorted(got), [1, 2])
         self.assertFalse(pl._MOVER.match(". przyjąć"))
+
+
+class PolandScanTiretItemsAndSpecks2021(unittest.TestCase):
+    def test_a_tiret_led_item_and_a_speck_before_a_number(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\n1) w art. 6 w ust. 4 skreślić pkt 1;\n– KP Polska 2050\n– odrzucić\n"
+                "2)\n– w art. 6 w ust. 4 skreślić pkt 7,\n– w art. 10 ust. 5 nadać brzmienie:\n„5. Podmiot udostępnia.”;\n– KP Lewica\n– odrzucić\n"
+                "i 3) w art. 1 skreślić pkt 12;\n– KP Konfederacja\n– odrzucić\n")
+        got = pl.items(text, pl._POPR_START, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3])
+        self.assertTrue(got[2].startswith("– w art. 6"))
+        self.assertEqual(got[3], "w art. 1 skreślić pkt 12;")
