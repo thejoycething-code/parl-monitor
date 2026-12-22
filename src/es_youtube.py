@@ -786,6 +786,10 @@ def name_after(cc):
 # before it ("Moltes gràcies, senyora Gomila. Té la paraula, senyor Boades"), so they are read one way only. Whisper
 # hears the Mallorcan article too: "té sa paraula", "té a paraula".
 CATALAN_COM = {"es-ib-com", "es-ct-com"}
+# Every committee stream of the day is queued at once and one already heard is read meanwhile (22 December 2026):
+# the Parliament of Catalonia titles each "Comissions 21/12/26 10:00", so the one asked for can't be told by its title,
+# and one still unheard raised "Queued" before the heard one holding the turn was read.
+HEAR_ALL.update(CATALAN_COM)
 
 
 THANKS_OPEN = {"muchas", "moltes", "moitas", "gracias", "gracies", "grazas", "gracia"}   # a speech's first word
@@ -1623,11 +1627,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     for video, title in silent if not out and hear is not None else []:
         heard = hear(video, title, seconds=facts_fn(video, lang)[1])
         _note(notes, video, title, heard, name)
-        if cc in CATALAN_COM:       # heard in Catalan, read as their chairs call ("té la paraula la senyora Carrió")
-            out += [{"video": video, "title": title, "at": a, "end": b}
-                    for a, b in turns(heard or [], name, after=name_after(cc))]
-        else:
-            out += latam_found(video, title, heard, name, roster)
+        out += latam_found(video, title, heard, name, roster)
         if out:
             break
     if not out and queued is not None:

@@ -162,6 +162,9 @@ class Regional(unittest.TestCase):
         self.assertEqual(["s"], [i for i, _t in yt.committee_days(      # the chamber's name is no committee's
             "es-ib-com", days, "clip Carrió at the Parlament de les Illes Balears Comissió d Assumptes Socials")])
 
+    def test_the_catalan_committees_queue_the_whole_day(self):
+        self.assertTrue(yt.CATALAN_COM <= yt.HEAR_ALL)
+
     def test_the_catalan_committees_name_the_member_after(self):
         """The Balearic Assumptes Socials committee, 17 December 2026, heard on the Mini: the member is named after
         "té la paraula" and the one thanked before it is never the one called."""
