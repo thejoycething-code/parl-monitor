@@ -1052,3 +1052,8 @@ class PolandOcrFirstItemAndRenumbering2026(unittest.TestCase):
         got = pl.items(text, pl._POPR_START, scan=True)
         self.assertEqual(sorted(got), [1, 2, 3])
         self.assertTrue(got[1].startswith("wart. I w pkt 22"))
+
+
+class PolandOgolneOkreslenie2022(unittest.TestCase):
+    def test_the_acts_general_description_opens_a_change(self):
+        self.assertTrue(pl._INSTRUCTS.match("ogólnemu określeniu przedmiotu ustawy nadać brzmienie:"))
