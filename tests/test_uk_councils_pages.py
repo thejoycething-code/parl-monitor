@@ -36,9 +36,23 @@ class PagesTests(unittest.TestCase):
         self.assertEqual([t for t, _ in got], ["261103 Council Meeting FINAL Unconfirmed",
                                                "261103 CM Item 6 Planning Committee Minutes"])
 
+    def test_flat(self):
+        page = ('<a href="https://www.newrymournedown.org/media/uploads/council%5Fagenda%2Dpack%5F%5F2026%5F06%5F01%2Epdf">'
+                'Agenda</a><a href="https://www.newrymournedown.org/media/uploads/council%5Fminutes%5F2026%2D06%2D01'
+                '%2Epdf">Minutes</a><a href="https://www.newrymournedown.org/media/uploads/council%5Fmeeting%5F2026'
+                '%2D06%2D01%2Emp3">Audio</a>')
+        got = pages.parse_flat(page, "https://www.newrymournedown.org/council-committee-agenda-minutes-audio-council",
+                               "Council")
+        self.assertEqual(len(got), 1)
+        meeting, docs = got[0]
+        self.assertEqual((meeting.date, meeting.title), ("2026-06-01", "Council"))
+        self.assertEqual(len(docs), 1)                   # the minutes; the agenda pack and the audio are not read
+        self.assertIn("minutes", docs[0][0])
+
     def test_config(self):
         got = {c["slug"]: c for c in tool.load_councils()}
         self.assertIn("causeway-coast-and-glens", got)
+        self.assertIn("newry-mourne-down", got)
 
 
 if __name__ == "__main__":
