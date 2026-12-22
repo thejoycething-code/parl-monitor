@@ -8,7 +8,8 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh uk-councils-backfill \
 #     >> ~/runner/logs/uk-councils-backfill.log 2>&1 &
 #
-# With UKC_VIDEO=1 it reads only the recordings of meetings since UKC_FROM that have moments.
+# With UKC_VIDEO=1 it reads only the recordings of meetings since UKC_FROM that have moments (UKC_VIDEO_ALL=1:
+# every webcast meeting too).
 #
 # mini_run: collect-outside-lock
 # mini_run: lane-pool councilsback
@@ -28,7 +29,8 @@ rc=0
 if [ "${UKC_VIDEO:-0}" = 1 ]; then
   budget=$(( ${JOB_DEADLINE:-$(( $(date +%s) + 21600 ))} - $(date +%s) - 1800 ))
   [ "$budget" -lt 60 ] && budget=60
-  python3 tools/uk_councils_video.py --from "$from" --moments-only --limit 100000 --budget-seconds "$budget" \
+  # UKC_VIDEO_ALL=1: webcast meetings without moments too (their captions find what the minutes left out)
+  python3 tools/uk_councils_video.py --from "$from" $( [ "${UKC_VIDEO_ALL:-0}" = 1 ] || echo --moments-only ) --limit 100000 --budget-seconds "$budget" \
     ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
   python3 tools/raw_state.py --push || rc=1
   python3 tools/db_state.py --push || rc=1
