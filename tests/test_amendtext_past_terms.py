@@ -1270,3 +1270,23 @@ class PolandClubSheetWithNoMovers2024(unittest.TestCase):
         got = pl.items(text, None, scan=True)
         self.assertEqual(sorted(got), [1, 2])
         self.assertTrue(got[2].startswith("Treść uchwały"))
+
+
+class PolandUnnumberedVoteLeftOverBySiblings(unittest.TestCase):
+    def test_the_one_item_the_other_votes_leave(self):
+        r = pl.PolandReader(None)
+        title = "Sprawozdanie Komisji o uchwale Senatu"
+        r._siblings[(8, 33, title, "senat")] = [[1, 2, 3, 4, 6, 7], []]
+        row = {"term": 8, "sitting": 33, "vote_title": title}
+        found = {n: "x" for n in range(1, 8)}
+        self.assertEqual(r._left_over(row, "senat", found), [5])
+
+    def test_ambiguous_when_two_are_left_or_two_votes_unnumbered(self):
+        r = pl.PolandReader(None)
+        row = {"term": 8, "sitting": 33, "vote_title": "t"}
+        r._siblings[(8, 33, "t", "senat")] = [[1], []]
+        self.assertEqual(r._left_over(row, "senat", {1: "a", 2: "b", 3: "c"}), [])
+        r._siblings[(8, 33, "t", "senat")] = [[1], [], []]
+        self.assertEqual(r._left_over(row, "senat", {1: "a", 2: "b"}), [])
+        r._siblings[(8, 33, "t", "senat")] = [[]]
+        self.assertEqual(r._left_over(row, "senat", {1: "a", 2: "b"}), [])

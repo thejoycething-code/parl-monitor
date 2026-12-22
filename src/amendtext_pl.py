@@ -1088,6 +1088,7 @@ class PolandReader(amendtext.Reader):
         self._index = None
         self._chair = None
         self._said = set()
+        self._siblings = {}         # (term, sitting, vote title, kind) -> each vote's numbers
         self._by_n = {}
 
     def taxonomy(self):
@@ -1132,7 +1133,20 @@ class PolandReader(amendtext.Reader):
                 prints = [n for n, _ in pairs]
             out.append({"key": k, "date": d, "title": "{0} | {1}".format(tp or "", t or ""), "vote_title": t,
                         "topic": tp, "prints": prints, "areas": a, "term": term, "sitting": sitting})
+            self._siblings.setdefault((term, sitting, t, kind_of({"topic": tp, "title": t})), []).append(
+                vote_numbers({"topic": tp}))
         return out
+
+    def _left_over(self, row, kind, found):
+        """The one item that a point's other votes leave unnamed ("odrzuceniem
+        1. poprawki" then "odrzuceniem poprawki", 8/2258; "poprawek 1., 2.,
+        3., 4., 6. i 7." then "poprawki", 8/1175): [n], else []."""
+        votes = self._siblings.get((row.get("term"), row.get("sitting"), row.get("vote_title"), kind), [])
+        if sum(1 for v in votes if not v) != 1:
+            return []                   # this vote must be the point's only unnumbered one
+        named = {n for v in votes for n in v}
+        rest = set(found) - named
+        return sorted(rest) if named and named <= set(found) and len(rest) == 1 else []
 
     def _bill_reports(self, term, sitting, prints):
         """The committee reports of the bills the chair named, when he named
@@ -1355,8 +1369,11 @@ class PolandReader(amendtext.Reader):
         if not nums:
             # "poprawka" with no number: the list's only item, or a gap.
             if len(found) != 1 or 1 not in found:
-                return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
-            nums = [1]
+                nums = self._left_over(row, kind, found)
+                if not nums:
+                    return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
+            else:
+                nums = [1]
         missing = [n for n in nums if not found.get(n)]
         if missing and (term, src_print) not in self._ocr \
                 and (term, num, how) not in self._poppler_read and shutil.which("pdftotext"):
