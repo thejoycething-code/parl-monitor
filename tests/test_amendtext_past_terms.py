@@ -1066,3 +1066,14 @@ class PolandFirstNumberLost2022(unittest.TestCase):
         got = pl.items(text, pl._POPR_START, scan=True)
         self.assertEqual(sorted(got), [1, 2])
         self.assertEqual(got[1], "wart. 1: a) skreślić art. 35c;")
+
+
+class PolandResolutionGivenNewWording2016(unittest.TestCase):
+    def test_uchwale_nadac_brzmienie_opens_a_scanned_item(self):
+        text = ("Poprawki zgłoszone w czasie drugiego czytania\n(druki nr 923 i 942)\n"
+                "1) uchwale nadać brzmienie:\n„UCHWAŁA\nSejm ustanawia dzień 22 października Dniem Praw Rodziny. ”;\n- KP PO\n"
+                "2) akapitowi pierwszemu nadać brzmienie:\n„Sejm ustanawia dzień. ”.\n— KP Nowoczesna\n"
+                "Sporządzono w Biurze Legislacyjnym\n")
+        got = pl.items(text, None, scan=True)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertTrue(got[1].startswith("uchwale nadać brzmienie"))
