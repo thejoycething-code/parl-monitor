@@ -313,3 +313,22 @@ class PolandOcrNumbers(unittest.TestCase):
     def test_a_split_ocr_ten_opens_item_ten(self):
         self.assertIsNotNone(pl.item_number("l O) wart. l w pkt 27 lit. a nadać brzmienie:", 10))
         self.assertIsNone(pl.item_number("l O) wart. l w pkt 27", 11))
+
+
+class PolandRenamedActs(unittest.TestCase):
+    PROCS = [{"n": "1", "title": "Rządowy projekt ustawy o udziale społeczeństwa w ochronie środowiska oraz o "
+                                 "ocenach oddziaływania na środowisko", "senate_sittings": [23], "senate": ["700"]},
+             {"n": "2", "title": "Rządowy projekt ustawy o zmianie ustawy o drogach publicznych",
+              "senate_sittings": [23], "senate": ["701"]}]
+
+    def test_a_renamed_act_links_to_its_bill(self):
+        index = {"6": {"processes": self.PROCS}}
+        title = ("Pkt 26. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o udostępnianiu "
+                 "informacji o środowisku i jego ochronie, udziale społeczeństwa w ochronie środowiska oraz o "
+                 "ocenach oddziaływania na środowisko")
+        self.assertEqual(pl.index_prints(index, 6, 23, title, "senat"), [["700", "Uchwała Senatu"]])
+
+    def test_an_act_like_none_links_nothing(self):
+        index = {"6": {"processes": self.PROCS}}
+        title = "Pkt 2. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o Komitecie do Spraw Sportu"
+        self.assertEqual(pl.index_prints(index, 6, 23, title, "senat"), [])

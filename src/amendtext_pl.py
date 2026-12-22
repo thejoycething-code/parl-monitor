@@ -93,6 +93,8 @@ _ITEM = re.compile(r"^\s*(\d{1,3})\s?\)\s*")
 # Case matters: "sprawozdawczym" inside a quoted article is not the signature
 # (druk 3403-A ended at poprawka 12 of 17, 20 December 2026).
 _SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc[ay]\b|Przewodnicz\w*\s+Komisji)")
+_ACT_COMMON = {w[:5] for w in ("niektórych", "innych", "oraz", "ustawy", "ustaw", "zmianie", "kodeks", "prawo",
+                               "przepisy")}
 # Or the list's own heading on a page of its own ("Wnioski mniejszości", 8/3461).
 _MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$", re.I | re.M)
 _POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:i|zą)\s*:", re.I)
@@ -467,6 +469,8 @@ def index_prints(index, term, sitting, title, kind):
         name = act_name(title)
         hit = [p for p in procs if sitting in (p.get("senate_sittings") or [])
                and name and name in (act_name(p.get("senate_title")), act_name(p.get("title")))]
+        if not hit and name:
+            hit = _renamed(procs, sitting, name)
         # Several bills joined into one act share its resolution: one print.
         if len({tuple(p.get("senate") or []) for p in hit}) != 1:
             return []
@@ -480,6 +484,32 @@ def index_prints(index, term, sitting, title, kind):
             if pair not in out:
                 out.append(pair)
     return out
+
+
+def _renamed(procs, sitting, name):
+    """The bill at the sitting whose act the Sejm renamed on the way ("o
+    udostępnianiu informacji o środowisku ..." began as "o udziale
+    społeczeństwa w ochronie środowiska ...", 6/23; 711 of 899 Senate votes
+    linked no print, 22 December 2026): at least 60% of the act's own words
+    in the bill's title, and a clear lead (a quarter) over the next bill,
+    unless both share one resolution."""
+    def words(t):
+        return {w[:5] for w in re.findall(r"\w+", _norm(t or "")) if len(w) >= 4 and w[:5] not in _ACT_COMMON}
+    a = words(name)
+    if not a:
+        return []
+    scored = []
+    for p in procs:
+        if sitting in (p.get("senate_sittings") or []) and p.get("senate"):
+            b = words(act_name(p.get("senate_title"))) | words(act_name(p.get("title")))
+            scored.append((len(a & b) / len(a), p))
+    scored.sort(key=lambda x: -x[0])
+    if not scored or scored[0][0] < 0.6:
+        return []
+    if len(scored) > 1 and scored[0][0] - scored[1][0] < 0.25 and \
+            tuple(scored[0][1]["senate"]) != tuple(scored[1][1]["senate"]):
+        return []
+    return [scored[0][1]]
 
 
 _PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
