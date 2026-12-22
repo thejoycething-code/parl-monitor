@@ -63,6 +63,13 @@ class TraTests(unittest.TestCase):
         row = conn.execute("SELECT title, ncn, excerpt FROM uk_court_rulings WHERE key=?", ("tra:" + link,)).fetchone()
         self.assertNotIn("1990", " ".join(str(x) for x in row))
 
+    def test_a_teachers_own_misconduct_is_not_our_ground(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        text = ("Mr Z admitted visiting a brothel while on a school trip. " + FILLER +
+                "He hit a pupil and claimed reasonable chastisement; he had visited a brothel again. " + FILLER)
+        self.assertFalse(tra.store(conn, "/government/publications/z", "Mr Z: teacher misconduct panel",
+                                   "2024-01-06", text, "2026-12-22T08:00:00"))
+
     def test_religious_education_alone_is_not_our_ground(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         text = ("Mr Y was a teacher of religious education. " + FILLER +
