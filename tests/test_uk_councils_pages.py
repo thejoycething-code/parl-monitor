@@ -300,3 +300,12 @@ class CommaDateTests(unittest.TestCase):
                                "https://www.angus.gov.uk/committees/angus_council", "/committees/angus_council/")
         self.assertEqual([(m.date, m.title) for m in got], [("2026-12-10", "Angus Council")])
 
+
+class YymmddTests(unittest.TestCase):
+    def test_vale_of_glamorgan_list(self):
+        base = "https://www.valeofglamorgan.gov.uk/en/our_council/Council-Structure/minutes,_agendas_and_reports/agendas/cabinet/Cabinet-Agendas.aspx"
+        page = '<a href="/en/our_council/Council-Structure/minutes,_agendas_and_reports/agendas/cabinet/2026/26-07-09.aspx">View Agenda and Minutes</a>'
+        self.assertEqual(pages.parse_list(page, base, r"/20\d\d/\d\d-\d\d-\d\d\.aspx$"), [])
+        got = pages.parse_list(page, base, r"/20\d\d/\d\d-\d\d-\d\d\.aspx$", yymmdd=True)
+        self.assertEqual([m.date for m in got], ["2026-07-09"])
+

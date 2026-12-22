@@ -82,7 +82,7 @@ def meeting_id(url):
     return zlib.crc32(url.rstrip("/").lower().encode("utf-8"))
 
 
-def parse_list(page, base, meeting_re, skip_re=None, near=0):
+def parse_list(page, base, meeting_re, skip_re=None, near=0, yymmdd=False):
     """near: when the link names no date, look for one in the next `near` characters of the page
     (Inverclyde lists the committee as the link and the date in a row below it)."""
     out, seen = [], set()
@@ -93,6 +93,10 @@ def parse_list(page, base, meeting_re, skip_re=None, near=0):
             continue
         text = _text(label)
         day = uk_date(text) or uk_date(url.rsplit("/", 1)[-1])
+        if not day and yymmdd:
+            # Vale of Glamorgan: ".../cabinet/2026/26-07-09.aspx", the links all "View Agenda and Minutes"
+            d = re.search(r"/(\d\d)-(\d\d)-(\d\d)\.aspx$", url, re.I)
+            day = uk_date("20%s-%s-%s" % d.groups()) if d else None
         if not day and near:
             day = uk_date(_text(page[a.end():a.end() + near].split("<a ", 1)[0]))
         if not day:
