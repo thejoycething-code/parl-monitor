@@ -358,3 +358,20 @@ class LaterMinutesTests(unittest.TestCase):
                          ["Minutes%20of%20Cabinet%2023rd%20September%202026.pdf"])
         self.assertEqual(out[base + "2"], [])
 
+
+
+class IcalTests(unittest.TestCase):
+    FEED = ("BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nDTSTART;TZID=Europe/London:20260630T103000\r\n"
+            "SUMMARY:General Meeting of the Council\r\nURL:https://www.orkney.gov.uk/meeting/general-meeting-of-the-c\r\n"
+            " ouncil-30-june-2026\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nDTSTART:20260506T103000\r\n"
+            "SUMMARY:General Meeting (cancelled)\r\nURL:https://www.orkney.gov.uk/meeting/x\r\nEND:VEVENT\r\n"
+            "BEGIN:VEVENT\r\nDTSTART:20260410\r\nSUMMARY:No address\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n")
+
+    def test_events_with_addresses_unfolded_and_not_cancelled(self):
+        got = pages.ical_events(self.FEED)
+        self.assertEqual([(m.date, m.title, m.url) for m in got],
+                         [("2026-06-30", "General Meeting of the Council",
+                           "https://www.orkney.gov.uk/meeting/general-meeting-of-the-council-30-june-2026")])
+
+    def test_the_configured_title_wins(self):
+        self.assertEqual(pages.ical_events(self.FEED, "Council")[0].title, "Council")

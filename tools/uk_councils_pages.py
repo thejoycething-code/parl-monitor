@@ -49,8 +49,8 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe")) and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or
+        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe") or row.get("ical")) and (row.get("pages_meeting") or
+                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
@@ -153,7 +153,16 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 flat[m.url] = docs
             if not url:
                 break
-    for n, url in enumerate([] if host or tribe else list_urls(council, since, last)):
+    feeds = council.get("ical") or {}
+    for n, (url, name) in enumerate(feeds.items()):
+        # iCalendar feeds, one per committee: {feed url: committee title} (Orkney)
+        try:
+            for m in pages.ical_events(client.get_text(url, FEED, "{0}-ical{1}".format(slug, n), archive=False),
+                                       name):
+                refs.setdefault(m.url, m)
+        except FetchError as exc:
+            gaps.append("{0}: feed {1} unreadable ({2})".format(slug, url, exc))
+    for n, url in enumerate([] if host or tribe or feeds else list_urls(council, since, last)):
         if council.get("pages_codes"):
             # one page of every committee's minutes, the committee a code in the file name: {code: committee}
             try:

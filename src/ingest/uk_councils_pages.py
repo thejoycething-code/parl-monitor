@@ -273,6 +273,23 @@ def tribe_events(raw):
     return out, nxt
 
 
+def ical_events(raw, title=None):
+    """A council's meetings from an iCalendar feed (Orkney: one feed per committee,
+    /actions/_orkney/calendar/ical-feed?calendars=<id>). Each event with a URL is a meeting on its start day;
+    title (the committee's name from the config) wins over the event's summary. Cancelled ones are left out."""
+    text = re.sub(r"\r?\n[ \t]", "", (raw or "").replace("\r\n", "\n"))
+    out = []
+    for ev in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
+        start = re.search(r"^DTSTART[^:\n]*:(\d{4})(\d\d)(\d\d)", ev, re.M)
+        url = re.search(r"^URL[^:\n]*:(\S+)", ev, re.M)
+        summary = re.search(r"^SUMMARY[^:\n]*:(.*)$", ev, re.M)
+        name = (summary.group(1) if summary else "").replace("\\,", ",").strip()
+        if not start or not url or re.search(r"cancel", name, re.I) or re.search(r"^STATUS:CANCELLED", ev, re.M):
+            continue
+        out.append(Meeting(meeting_id(url.group(1)), "%s-%s-%s" % start.groups(), title or name, url.group(1)))
+    return out
+
+
 def qualigraf_list(raw, host):
     """One month of a Qualigraf council's meetings (Canterbury): the JSON of
     /vji/public/agenda/agendaview/action=datalist/yr=Y/mn=M. Cancelled meetings are left out; each meeting's
