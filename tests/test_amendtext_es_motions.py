@@ -206,6 +206,44 @@ class MotionFetchTests(unittest.TestCase):
 
 
 
+
+class XivLayoutTests(unittest.TestCase):
+    """XIV-legislature motions the laptop probe found on 22 December 2026
+    (D-299, D-304, D-329, D-334), abridged."""
+
+    PP = ("El Pleno de la Cámara, en su sesión del día de hoy, rechazó la Moción ... Asimismo se inserta la "
+          "enmienda formulada a la misma.\nA la Mesa del Congreso de los Diputados\nEl Grupo Parlamentario Popular "
+          "... presenta la siguiente Moción ... Exposición de motivos ... «Filomena» ...\nMoción.\n«Por todo ello, el "
+          "Grupo Parlamentario Popular insta al Gobierno a:\n{points}»\nPalacio del Congreso de los Diputados, 15 de "
+          "junio de 2021.\nA la Mesa del Congreso de los Diputados\nEl Grupo Parlamentario Plural ... presenta la "
+          "siguiente enmienda ...\nRedacción que se propone: «El Congreso de los Diputados insta al Gobierno a: "
+          "Primero. Otra cosa.»")
+
+    def test_por_todo_ello_el_grupo_insta(self):
+        item = self.PP.format(points="1. Denegar el indulto a los condenados.\n2. Desistir de su pretensión.")
+        op = es.operative_text(item, tabled=True)
+        self.assertTrue(op.startswith("Por todo ello, el Grupo Parlamentario Popular insta"))
+        self.assertEqual(es.points(op)[2], "Desistir de su pretensión.")
+
+    def test_points_numbered_in_words(self):
+        item = self.PP.format(points="Primero. La reducción del tipo de gravamen del 7 % al 0 %.\nSegundo. Suprimir "
+                                     "de los costes regulados.")
+        pts = es.points(es.operative_text(item))
+        self.assertEqual(sorted(pts), [1, 2])
+        self.assertEqual(pts[2], "Suprimir de los costes regulados.")
+
+    def test_an_unquoted_motion(self):
+        item = ("El Pleno de la Cámara ... rechazó la Moción ... presentada por el Grupo Parlamentario Mixto ...\n"
+                "A la Mesa del Congreso de los Diputados\nEl Grupo Parlamentario Mixto ... presenta la siguiente "
+                "Moción consecuencia de interpelación urgente.\nEl Congreso de los Diputados insta al Gobierno de "
+                "España a arbitrar los mecanismos, en los términos siguientes:\n1. Reconocer al personal interino.\n"
+                "2. Convocar los procesos.\nPalacio del Congreso de los Diputados, 8 de septiembre de 2021.\n"
+                "A la Mesa del Congreso de los Diputados\nEl Grupo Parlamentario VOX ... presenta la siguiente "
+                "enmienda ... «El Congreso de los Diputados insta al Gobierno a: 1. Otra.»")
+        op = es.operative_text(item)
+        self.assertTrue(op.startswith("El Congreso de los Diputados insta al Gobierno de España"))
+        self.assertEqual(es.points(op), {1: "Reconocer al personal interino.", 2: "Convocar los procesos."})
+
 class PartlyApprovedTests(unittest.TestCase):
     """A motion voted by points and passed in part: the text approved keeps
     only the points that passed, renumbered (173/000156, D-507, 2026)."""
