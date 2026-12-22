@@ -135,7 +135,40 @@ def divisions(raw):
     from src.prov_fetch import pdf_rows, pdf_text
     pages = pdf_text(raw).split("\n=====PAGE\n")
     sel = votes.act_vote_pages(pages)
-    return votes.parse_act(pdf_rows(raw, pages=sel), sel) if sel else []
+    divs = votes.parse_act(pdf_rows(raw, pages=sel), sel) if sel else []
+    return mend_sides(divs, raw)
+
+
+def _sides(d):
+    return sum(v[1] == "aye" for v in d["votes"]), sum(v[1] == "no" for v in d["votes"])
+
+
+def mend_sides(divs, raw, layout=None):
+    """Divisions whose lists do not fit their counts are read again from
+    `pdftotext -layout` (2010: overlapping fragments put names on the wrong
+    side). A list from the laid-out text is kept when no side runs over its
+    count and it names more members than the first reading kept right."""
+    bad = [d for d in divs if _sides(d) != (d["ayes"], d["noes"])]
+    if not bad:
+        return divs
+    try:
+        if layout is None:
+            import au_states as st
+            layout = st._pdftotext_layout(raw)
+        other = votes.parse_act_layout(layout)
+    except Exception:  # no poppler here, or it could not read the file
+        return divs
+    if len(other) != len(divs):
+        return divs
+    for d, o in zip(divs, other):
+        if _sides(d) == (d["ayes"], d["noes"]) or (o["ayes"], o["noes"]) != (d["ayes"], d["noes"]):
+            continue
+        a, n = _sides(o)
+        da, dn = _sides(d)
+        kept = len(d["votes"]) if da <= d["ayes"] and dn <= d["noes"] else 0
+        if a <= d["ayes"] and n <= d["noes"] and a + n > kept:
+            d["votes"] = o["votes"]
+    return divs
 
 
 def read_one(conn, client, tax, item, today):
@@ -159,7 +192,7 @@ def make_client(raw_dir=None):
 # 2026) notes its reads "ok2". Every run forgets the days the first reader
 # noted "ok" (a run of it may save after this reader's first run), so they
 # are read again, and drops votes keyed on text that is not a member's name.
-READ_OK = "ok8"  # ok8: 'A yes' heads and letter-spaced surnames (22 December 2026); ok3: initials kept; ok4: two columns run together split; ok5: column cut fits the ayes count; ok6: one-fragment rows by column lengths (18 December 2026); ok7: 'Noe' + 's' fragments joined (20 December 2026)
+READ_OK = "ok8"  # ok8: 'A yes' heads, letter-spaced surnames, sides from the laid-out text (22 December 2026); ok3: initials kept; ok4: two columns run together split; ok5: column cut fits the ayes count; ok6: one-fragment rows by column lengths (18 December 2026); ok7: 'Noe' + 's' fragments joined (20 December 2026)
 
 
 def _note_date(name):
@@ -186,8 +219,11 @@ def mend_first_reader(conn, today):
     short = {d for (d,) in conn.execute(
         "SELECT DISTINCT h.date FROM aus_hansard_days h JOIN aus_divisions d ON d.state=h.state AND d.date=h.date "
         "WHERE h.state='act' AND h.toc_id LIKE 'wayback %' "
-        "AND (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
-        "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0)")}
+        "AND ((SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote IN ('aye', 'no')) "
+        "!= COALESCE(d.ayes, 0) + COALESCE(d.noes, 0) "
+        # or a side longer than its count (2010: names on the wrong side, the total right)
+        "OR (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='aye') > d.ayes "
+        "OR (SELECT COUNT(*) FROM aus_votes v WHERE v.division_key=d.division_key AND v.vote='no') > d.noes)")}
     if short:
         for (src,) in conn.execute("SELECT source FROM aus_reads WHERE source LIKE 'act-wayback:%' "
                                    "AND status IN ('ok2', 'ok3', 'ok4', 'ok5', 'ok6', 'ok7')").fetchall():

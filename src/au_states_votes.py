@@ -977,6 +977,12 @@ def parse_act(rows, pages=None):
                     sides = list(by_rows)
                 elif threshold == float("inf"):
                     sides = []   # no way to tell the sides: keep the counts only
+            # More names on a side than its count (24 June 2010: 16 ayes for
+            # 6, the columns' fragments overlapping): the sides are wrong, so
+            # keep the counts only.
+            if d["ayes"] is not None and d["noes"] is not None and \
+                    (sides.count("aye") > d["ayes"] or sides.count("no") > d["noes"]):
+                sides = []
             d["votes"] = [(n, side, tl) for (x, n, tl), side in zip(placed, sides)]
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
@@ -1010,6 +1016,53 @@ def parse_act(rows, pages=None):
             continue
         d["ayes"] = d["ayes"] if d["ayes"] is not None else sum(v[1] == "aye" for v in d["votes"])
         d["noes"] = d["noes"] if d["noes"] is not None else sum(v[1] == "no" for v in d["votes"])
+        out.append(d)
+    return out
+
+
+def parse_act_layout(text):
+    """Divisions' lists from `pdftotext -layout` of an ACT Hansard day, in
+    order: [{"ayes", "noes", "votes"}]. In 2010 the PDF draws a row's names
+    as overlapping fragments, so positions read from the PDF put names on
+    the wrong side; the laid-out text keeps the columns (24 June 2010: the
+    Noes printed first, on the left). A name's side is the head nearer the
+    left of its column: left of the midpoint between the heads."""
+    lines = text.splitlines()
+    out = []
+    for i, line in enumerate(lines):
+        if "Assembly voted" not in line:
+            continue
+        head = None
+        for j in range(i + 1, min(len(lines), i + 5)):
+            a = re.search(r"A\s?yes[,:]?\s*(\d+)", lines[j])
+            n = re.search(r"N\s?oes[,:]?\s*(\d+)", lines[j])
+            if a and n:
+                head = j, a, n
+                break
+        if not head:
+            continue
+        j, a, n = head
+        left_side = "aye" if a.start() < n.start() else "no"
+        right_side = "no" if left_side == "aye" else "aye"
+        mid = (a.start() + n.start()) / 2.0
+        d = {"ayes": int(a.group(1)), "noes": int(n.group(1)), "votes": []}
+        blanks = 0
+        for k in range(j + 1, min(len(lines), j + 40)):
+            row = lines[k]
+            if not row.strip() or ACT_SKIP.search(row.strip()):
+                blanks += 1
+                if blanks > 3 and d["votes"]:
+                    break
+                continue
+            if ACT_RESULT.match(row.strip()) or row.strip().startswith(("Question", "The Assembly")):
+                break
+            cells = [(m.start(), m.group(0)) for m in re.finditer(r"\S+(?: \S+)*", row)]
+            got = [(x, clean_name(c)) for x, c in cells]
+            if not all(g and act_is_name(g[0]) for _x, g in got):
+                break
+            blanks = 0
+            for x, g in got:
+                d["votes"].append((g[0], left_side if x < mid else right_side, g[1]))
         out.append(d)
     return out
 

@@ -206,3 +206,53 @@ class ReaderTwo(unittest.TestCase):
         st.mend_act_names(conn)
         self.assertEqual(sorted(k for (k,) in conn.execute("SELECT member_key FROM aus_votes")),
                          ["act:name:candice-burch", "act:name:mr-coe"])
+
+
+class LayoutSidesTests(unittest.TestCase):
+    LAYOUT = """The Assembly voted\u2014
+
+                       Noes 11                              Ayes 6
+
+       Mr Barr             Ms Hunter           Mr Coe
+       Ms Bresnan          Ms Le Couteur       Mr Doszpot
+       Ms Burch            Ms Porter           Mrs Dunne
+       Mr Corbell          Mr Rattenbury       Mr Hanson
+       Ms Gallagher        Mr Stanhope         Mr Seselja
+       Mr Hargreaves                           Mr Smyth
+
+Question so resolved in the negative.
+
+The Assembly voted\u2014
+
+                       Ayes 6                                   Noes 11
+
+       Mr Coe              Mr Hanson            Mr Barr              Ms Hunter
+       Mr Doszpot          Mr Seselja           Ms Bresnan           Ms Le Couteur
+       Mrs Dunne           Mr Smyth             Ms Burch             Ms Porter
+                                                Mr Corbell           Mr Rattenbury
+                                                Ms Gallagher         Mr Stanhope
+                                                Mr Hargreaves
+
+Question so resolved in the negative.
+"""
+
+    def test_layout_sides_noes_first(self):
+        """24 June 2010: two divisions, the first with the Noes on the left."""
+        from src import au_states_votes as V
+        got = V.parse_act_layout(self.LAYOUT)
+        self.assertEqual(len(got), 2)
+        for d in got:
+            self.assertEqual((d["ayes"], d["noes"]), (6, 11))
+            ayes = sorted(n for n, s, _t in d["votes"] if s == "aye")
+            self.assertEqual(ayes, ["Mr Coe", "Mr Doszpot", "Mr Hanson", "Mr Seselja", "Mr Smyth", "Mrs Dunne"])
+            self.assertEqual(sum(s == "no" for _n, s, _t in d["votes"]), 11)
+
+    def test_mend_sides_replaces_wrong_sides_only(self):
+        wrong = [("Mr Barr", "aye", False)] * 16 + [("Mr Coe", "no", False)]
+        right = [("Mr Coe", "aye", False)] * 6 + [("Mr Barr", "no", False)] * 11
+        divs = [{"ayes": 6, "noes": 11, "votes": list(right)},
+                {"ayes": 6, "noes": 11, "votes": list(wrong)}]
+        out = W.mend_sides(divs, b"", layout=self.LAYOUT)
+        self.assertEqual(out[0]["votes"], right)
+        self.assertEqual(sum(v[1] == "aye" for v in out[1]["votes"]), 6)
+        self.assertEqual(sum(v[1] == "no" for v in out[1]["votes"]), 11)
