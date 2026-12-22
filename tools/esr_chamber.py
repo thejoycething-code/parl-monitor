@@ -1189,6 +1189,8 @@ def parse_pv_list(page, leg=PV_LEG, committees=False):
             m = re.search(r"P15_SESION_ID:(\d+)", htmlmod.unescape(row))
             n = "com-" + m.group(1) if m else ""
         link = re.search(r"/dok/restAPI/pvgune_descargar/default/[0-9a-f-]{36}", cells[-1])
+        if not link and not committees:   # most 2022-23 sittings: the official Diario only, no transcript (22 Dec 2026)
+            link = re.search(r"/dok/restAPI/pvgune_descargar/default/[0-9a-f-]{36}", cells[-2])
         if (n.startswith("com-") if committees else n.isdigit()) and date and link:
             out.append(("pv:{0}-{1}".format(leg, n), "-".join(reversed(date.groups())), PV_HOST + link.group(0)))
     m = re.search(r"\b\d+ - (\d+) de (\d+)\b", page or "")
