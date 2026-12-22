@@ -2591,3 +2591,12 @@ HTTP 422. `filter_tribunal_decision_categories=<slug>` works; the ET and EAT
 category lists differ (the EAT has gender reassignment and marriage). ET
 decisions start in February 2017; 136,397 ET and 2,681 EAT decisions on 21
 December 2026.
+
+## Northern Ireland employment tribunals (OITFET), 22 December 2026
+
+- https://oitfet.employmenttribunalsni.co.uk/DecisionSearch.aspx: ASP.NET WebForms, no login or bot check; decisions from 2007. The www.employmenttribunalsni.co.uk home page links it; employment-tribunalsni.co.uk (with a hyphen) answered 502.
+- A POST without the GET's cookies (ASP.NET_SessionId, CookiePersistEnc, TS01...) answers "An error has occurred with the page".
+- The type-of-claim dropdown applies only through "Add to search" (btnAddToSearch); choosing it and pressing Search returns the whole year (2,984 decisions in 2024).
+- 2024 counts: "Religious Belief/Political Opinion" 40, "FET - Religious Belief / Political Opinion" 11, "Discrimination - Religious Belief/ Political opinion" none, "Discrimination - Sexual Orientation" 22, "Discrimination - Sex" 246 (not read: pregnancy, pay, harassment).
+- Ten results a page; the DataPager's Next link is a postback (lvResults$dpResults$ctl02$ctl00). Each decision's Download is a postback (lvResults$ctrlN$lbViewDoc) answered with the PDF itself: no per-decision URL exists.
+- GOV.UK's `utaac_decision` format (Upper Tribunal, Administrative Appeals Chamber): 2,141 decisions, full text in indexable_content like the employment tribunals; no tribunal_decision_categories of the employment names.
