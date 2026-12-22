@@ -466,6 +466,15 @@ class BudgetVolumeTests(unittest.TestCase):
                   "las siguientes ENMIENDAS\n")
         self.assertEqual(es.last_letter_group(letter), "Plural")
 
+    def test_a_spaced_stamp_and_a_block_naming_its_own_group(self):
+        text = ("El Grupo Parlamentario Popular en el Congreso, al amparo de X, presenta\n"
+                "*Partit\nDemócrata PDeCAT\nENMIENDA 0 0 3 8 1 4\nQue presenta el Grupo Parlamentario Plural, a "
+                "instancias de FERRAN\nBEL i ACCENSI diputado del PDeCAT, al Proyecto de Ley\n"
+                "Redacción que se propone:\nArtículo 63 bis.\nJUSTIFICACIÓN\nRebaja del IVA.\n")
+        got = es.split_volume(text, 3814, 4141)
+        self.assertEqual(list(got), ["3814"])
+        self.assertEqual(got["3814"][0][1], "Plural")
+
     def test_a_scanner_text_layer_is_marked_ocr_too(self):
         import tempfile
         r = self._reader(self.BODY, tempfile.mkdtemp())

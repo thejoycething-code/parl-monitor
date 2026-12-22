@@ -68,7 +68,10 @@ _MOVER = re.compile(r"Benyújtók?\s*:\s*([^\n]+)")
 # Before 2014 an amendment is a letter to the Speaker: the House's number is a
 # rubber stamp the text layer garbles, the body names the bill ("a T/6391.
 # számú törvényjavaslathoz az alábbi módosító javaslatot terjesztem elő:").
-_LETTER = re.compile(r"(?:terjeszt\w*|ny[úu]jt\w*|beny[úu]jt\w*|tesz\w*|javaso\w*)\s*(?:el[őöo]|be)?\s*:", re.I)
+# A 2013 letter may end that sentence with a full stop, and its text layer
+# splits words ("javaslato t / terjeszti el ő.", irom39/11210/11210-0014).
+_LETTER = re.compile(r"(?:(?:terjeszt\w*|ny[úu]jt\w*|beny[úu]jt\w*|tesz\w*|javaso\w*)\s*(?:el\s?[őöo]|be)?\s*:"
+                     r"|terjeszt\w*\s+el\s?[őöo]\s*\.)", re.I)
 _LETTER_REASONS = re.compile(r"^\s*I\s*N\s*D\s*O\s*K\s*O\s*L\s*[ÁA]\s*S\s*:?\s*$", re.M | re.I)
 _MOTION = re.compile(r"^(\d+)/(\d+)$")
 
