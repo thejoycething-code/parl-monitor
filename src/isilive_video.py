@@ -81,6 +81,108 @@ def nb_file(page):
     return ("https:" + m.group(0)) if m and m.group(0).startswith("//") else (m.group(0) if m else None)
 
 
+# New Brunswick's committees (22 December 2026) are on the same webcasts list ("Standing Committee on Public Accounts -
+# December 10, 2026"), each page's player naming its file (data-file_name="committees/<committee>/2026-12-10_flr.mp4").
+# A title's date can differ from the list's by a day ("... - November 19, 2026", listed November 18): either is taken.
+NB_FILES = "https://video.isilive.ca/download/gnb/"
+
+
+def nb_committees(page):
+    """The webcasts list -> [(webcast id, committee, {days})] of New Brunswick's committee meetings."""
+    out = []
+    for m in re.finditer(r'<a href="/en/webcasts/(\d+)">(.*?)</article>', page, re.S):
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", m.group(2))).split())
+        c = re.match(r"((?:Standing|Select|Special) Committee .+?) - ", text)
+        if not c:
+            continue
+        days = {datetime.datetime.strptime(d, "%B %d, %Y").date()
+                for d in re.findall(r"[A-Z][a-z]+ \d{1,2}, \d{4}", text[c.end() - 3:])}
+        if days:
+            out.append((m.group(1), c.group(1), days))
+    return out
+
+
+def nb_committee_file(page):
+    """A committee webcast page -> its MP4, or None."""
+    from urllib.parse import quote
+    m = re.search(r'data-file_name="(committees/[^"]+\.mp4)"', page)
+    return NB_FILES + quote(html.unescape(m.group(1))) if m else None
+
+
+def nb_committee(day, text, get=_get):
+    """(committee, key, MP4) of the New Brunswick committee the message names that day (the only one, if one met);
+    ValueError with the day's own to choose from."""
+    rows = [(wid, name) for wid, name, days in nb_committees(_polite(NB_LIST, get)) if day in days]
+    if not rows:
+        raise ValueError("New Brunswick's webcasts have no committee meeting on %s." % day.strftime("%-d %B"))
+    plain = {"the", "and", "committee", "standing", "select", "special", "on", "of", "legislative", "assembly"}
+    said = set(re.findall(r"[a-z]+", text.lower())) - plain
+    score = {wid: len(said & set(re.findall(r"[a-z]+", name.lower())) - plain) for wid, name in rows}
+    best = [r for r in rows if score[r[0]] == max(score.values()) and (score[r[0]] or len(rows) == 1)]
+    if len(best) != 1:
+        raise ValueError("Which committee? New Brunswick's met that day: %s." % "; ".join(n for _w, n in rows))
+    wid, name = best[0]
+    url = nb_committee_file(_polite(NB_PAGE % wid, get))
+    if not url:
+        raise ValueError("New Brunswick's webcast page gives no recording of the %s's meeting." % name)
+    return name, "ca-nb-com-%s" % wid, url
+
+
+NB_COM_LONGEST = 1000.0      # the chair moves round the room "in 15-minute chunks" (Public Accounts, 10 December 2026)
+NB_TITLES = {"mr", "mrs", "ms", "mx", "miss", "dr"}
+
+
+def turns_nb_com(words, name, roster):
+    """[(from, to, as heard)] of a member's turns in a New Brunswick committee (Public Accounts, 10 December 2026,
+    heard on the Mini). The chair calls each by title and surname, a sentence of its own ("Mr. Kuhn.", "So Mr.
+    Weir? Oh, Mr. Lee.", "If we could move to Ms. Mitten please."). One thanked ("Thank you, Mr. Weir.") is not
+    called, nor one named just before another is ("Mr. Weir? Oh, Mr. Lee."). A surname two sitting members share is
+    never read. The turn runs to the next call, held to NB_COM_LONGEST."""
+    import difflib
+    from src import es_video as ev
+    last = lambda n: re.sub(r"[^a-z]", "", ev.fold(n.split()[-1])) if n.split() else ""
+    lasts = [last(r) for r in roster]
+    mine = last(name)
+    if not mine or lasts.count(mine) != 1:
+        return []
+    said = [re.sub(r"[^a-z]", "", ev.fold(w)) for _t, w in words]
+    ends = lambda k: words[k][1].rstrip()[-1:] in ".?!" if 0 <= k < len(words) else True
+
+    def known(w):                       # Whisper's spelling of a surname: near one, nearer than the rest
+        if w in lasts:
+            return w
+        near = sorted(((difflib.SequenceMatcher(None, w, f).ratio(), f) for f in set(lasts)), reverse=True)
+        return near[0][1] if near and near[0][0] >= 0.8 and (len(near) < 2 or near[0][0] - near[1][0] > 0.1) else None
+    calls = []
+    for i in range(1, len(words) - 1):
+        if said[i - 1] not in NB_TITLES or not said[i]:
+            continue
+        stop = i if ends(i) else i + 1 if said[i + 1] == "please" and ends(i + 1) else None
+        back = []
+        for k in range(i - 2, max(-1, i - 6), -1):
+            if ends(k):
+                break
+            back.append(said[k])
+        if stop is None or {"thank", "thanks"} & set(back):
+            continue                    # "Thank you very much, Mr. Johnston." (not "Thank you. Mr. Kuhn.")
+        if any(said[k] in NB_TITLES for k in range(stop + 1, min(stop + 4, len(words)))):
+            continue                    # "Mr. Weir? Oh, Mr. Lee.": the later one is called
+        who = known(said[i])
+        ahead = [w for w in said[stop + 1:stop + 9] if w][:6]
+        thanked = "chair" in ahead and {"thank", "thanks"} & set(ahead[:ahead.index("chair")])
+        if who or thanked:      # a call by a name not on the roster ("Mr. Kuhn.", a substitute) or shared ("Mr.
+            calls.append((words[min(stop + 1, len(words) - 1)][0], who, words[i][1].strip(".?,")))   # LeBlanc.")
+            #                     ends the turn before it only when its member thanks the chair: "Good morning, Mr.
+            #                     Martin." greets a witness
+    out = []
+    for n, (t0, who, heard) in enumerate(calls):
+        if who != mine:
+            continue
+        t1 = calls[n + 1][0] if n + 1 < len(calls) else words[-1][0] + 1
+        out.append((t0, min(t1, t0 + NB_COM_LONGEST), heard))
+    return out
+
+
 def nu_files(page):
     """The webcasts page -> {day: English MP4} of the House's sittings (not "...Oath", "...LF" extras)."""
     out = {}
