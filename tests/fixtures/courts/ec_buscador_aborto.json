@@ -1,0 +1,292 @@
+{
+ "totalFilas": 31,
+ "dato": [
+  {
+   "resolucion": {
+    "id": 5680,
+    "idcausa": 41591,
+    "idactuacion": 206012,
+    "numero": "34-19-IN/21",
+    "numeroorigen": "",
+    "fechanotificacion": 1619672400000,
+    "fechadecision": 1619586000000,
+    "metadatasentencia": "",
+    "motivo": "En sentencia de mayoría, la Corte Constitucional declaró la inconstitucionalidad por el fondo de la frase “en una mujer que padezca de discapacidad mental” constante en el art. 150 num. 2 del Código Orgánico Integral Penal, por considerarla contraria a los derechos a la integridad —física, psíquica, moral y sexual—, al libre desarrollo de la personalidad, a la igualdad y no discriminación, así como derechos conexos. Examinó la norma respecto de: 1) Si la sanción penal hacia mujeres víctimas de violación que han interrumpido su embarazo sin tener una discapacidad mental es una pena proporcional; 2) la protección del nasciturus y el derecho a la integridad de las niñas, adolescentes y mujeres víctimas de violencia sexual como derechos jerárquicamente iguales, indivisibles e interdependientes; 3) Proporcionalidad y penalización del delito de aborto consentido en casos de violación; 4) Si el art. 150 num. 2 del COIP es contrario al derecho a la igualdad y no discriminación al establecer como excepción únicamente el aborto consentido en casos de violación de mujeres con discapacidad mental; y, 5) Penalización del aborto consentido en casos de incesto, graves malformaciones e inseminación forzada. Dispuso, entre otros, que el Defensor del Pueblo, contando con la participación activa de la sociedad civil y de manera coordinada con los distintos organismos estatales, en el plazo máximo de 2 meses, prepare un proyecto de ley, sobre la base de los criterios establecidos en esta decisión; y que la Asamblea Nacional, en el plazo máximo de 6 meses, contados desde la presentación del proyecto de ley, lo conozca y discuta, con los más altos estándares de deliberación democrática. El juez Ramiro Avila Santamaría, razonó su voto concurrente, respecto del contexto y la importancia del caso, así como sobre la despenalización del aborto por violación. La Jueza Carmen Corral Ponce, en su voto salvado, disintió con la sentencia de mayoría por considerar que se invadió la esfera de libertad de configuración del Legislador, en cuanto al establecimiento de las figuras penales que merecen un debate y deliberación democrática. La jueza Teresa Nuques Martínez, en su voto salvado, precisó que el voto de mayoría contraviene el principio de reserva de ley sustantiva en materia penal y no agotó las vías dialógicas que exige la deliberación y construcción democrática del Derecho. ",
+    "contenido": null,
+    "esvisible": true,
+    "esnovedad": false,
+    "esrelevante": true,
+    "aplicaderecho": true,
+    "analisismerito": "NO",
+    "causa": [
+     {
+      "numero": "0034-19-IN",
+      "codigo": "IN",
+      "idaccion": 13,
+      "tipoaccion": "ACCIÓN PÚBLICA DE INCONSTITUCIONALIDAD"
+     }
+    ],
+    "materia": [
+     {
+      "id": 4,
+      "nombre": "Constitucional"
+     }
+    ],
+    "juez": [
+     {
+      "login": "karla.andrade",
+      "nombrecompleto": "KARLA ELIZABETH ANDRADE QUEVEDO"
+     }
+    ],
+    "decision": [
+     {
+      "id": 14495,
+      "idtipodecision": 1197,
+      "resumendecision": "DECLARAR LA INCONSTITUCIONALIDAD"
+     }
+    ],
+    "documento": [
+     {
+      "carpeta": "tramite",
+      "nombre": "SENTENCIA",
+      "uuid": "bda6414a-c425-430c-aeb6-cb64845a465e.pdf",
+      "repositorio": "HDFS"
+     }
+    ],
+    "cita": [],
+    "precedenteaprobado": []
+   }
+  },
+  {
+   "resolucion": {
+    "id": 8085,
+    "idcausa": 41590,
+    "idactuacion": 396871,
+    "numero": "38-19-AN/23",
+    "numeroorigen": "",
+    "fechanotificacion": 1696395600000,
+    "fechadecision": 1695790800000,
+    "metadatasentencia": "política exterior; reclamo al ministerio; obligaciones internacionales; Comités de Las Naciones Unidas; recomendaciones y observaciones; ",
+    "motivo": "Acción por incumplimiento presentada por varias personas para exigir el cumplimiento de algunas recomendaciones generales y observaciones finales de varios Comités de la ONU. Las accionantes señalaron que requirieron a la Asamblea Nacional el procesamiento y aplicación de las recomendaciones y observaciones objeto de la demanda que, a su decir, versan sobre la despenalización del aborto en casos de violación, incesto, abuso sexual y malformación grave del feto. La Corte desestimó la AN porque verificó que la demanda no cumplió con los requisitos establecidos en la sentencia 46-18-AN/22 respecto del reclamo previo. La Corte recordó que cuando se trate de la exigibilidad del cumplimiento de sentencias o informes de organismos internacionales de derechos humanos que no individualicen los órganos del Estado a los cuales están dirigidas las decisiones adoptadas, el reclamo previo deberá realizarse a la entidad que, según el ordenamiento jurídico ecuatoriano, tiene la obligación de coordinar y supervisar el cumplimiento de las obligaciones derivadas de decisiones internacionales en materia de derechos humanos, es decir, el Ministerio de la Mujer y Derechos Humanos. Además, la Corte concluyó que las accionantes no incluyeron en su reclamo previo ni un detalle de las recomendaciones específicas, ni de su contenido, ni una identificación de los Comités de la ONU que habrían exhortado al Ecuador a despenalizar el aborto por violación, estupro o malformaciones congénitas, por lo que el reclamo previo no cumple con el requisito que obliga a la parte accionante a identificar claramente las obligaciones que se solicita que se cumplan.",
+    "contenido": null,
+    "esvisible": true,
+    "esnovedad": true,
+    "esrelevante": false,
+    "aplicaderecho": false,
+    "analisismerito": "NO",
+    "causa": [
+     {
+      "numero": "0038-19-AN",
+      "codigo": "AN",
+      "idaccion": 1,
+      "tipoaccion": "ACCIÓN POR INCUMPLIMIENTO"
+     }
+    ],
+    "materia": [
+     {
+      "id": 4,
+      "nombre": "Constitucional"
+     }
+    ],
+    "juez": [
+     {
+      "login": "ximena.cardenas",
+      "nombrecompleto": "XIMENA ALEJANDRA CARDENAS REYES"
+     }
+    ],
+    "decision": [
+     {
+      "id": 27974,
+      "idtipodecision": 388,
+      "resumendecision": "DESESTIMAR"
+     }
+    ],
+    "documento": [
+     {
+      "carpeta": "tramite",
+      "nombre": "SENTENCIA",
+      "uuid": "c38eab85-0646-48a4-a0c8-7f3bbcea9c60.pdf",
+      "repositorio": "HDFS"
+     }
+    ],
+    "cita": [
+     {
+      "id": 583,
+      "iddestinoresolucion": 5680,
+      "numero": "34-19-IN/21",
+      "url": "http://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiZGE2NDE0YS1jNDI1LTQzMGMtYWViNi1jYjY0ODQ1YTQ2NWUucGRmJ30="
+     }
+    ],
+    "precedenteaprobado": []
+   }
+  },
+  {
+   "resolucion": {
+    "id": 8891,
+    "idcausa": 104882,
+    "idactuacion": 475028,
+    "numero": "155-22-IS/24",
+    "numeroorigen": "0034-19-IN/21",
+    "fechanotificacion": 1725944400000,
+    "fechadecision": 1724302800000,
+    "metadatasentencia": "",
+    "motivo": "La Corte Constitucional desestima la acción de incumplimiento presentada respecto de la sentencia 34-19-IN/21 y su auto de aclaración, pues se verifica que, en esencia, se pretende un control abstracto de constitucionalidad sobre varias disposiciones de la “Ley Orgánica que Regula la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y Mujeres en Caso de Violación”.",
+    "contenido": null,
+    "esvisible": true,
+    "esnovedad": false,
+    "esrelevante": false,
+    "aplicaderecho": true,
+    "analisismerito": "NO",
+    "causa": [
+     {
+      "numero": "155-22-IS",
+      "codigo": "IS",
+      "idaccion": 16,
+      "tipoaccion": "INCUMPLIMIENTO DE SENTENCIAS Y DICTÁMENES"
+     }
+    ],
+    "materia": [
+     {
+      "id": 4,
+      "nombre": "Constitucional"
+     }
+    ],
+    "juez": [
+     {
+      "login": "karla.andrade",
+      "nombrecompleto": "KARLA ELIZABETH ANDRADE QUEVEDO"
+     }
+    ],
+    "decision": [
+     {
+      "id": 33406,
+      "idtipodecision": 388,
+      "resumendecision": "DESESTIMAR"
+     }
+    ],
+    "documento": [
+     {
+      "carpeta": "tramite",
+      "nombre": "SENTENCIA",
+      "uuid": "e96376a6-c781-4e21-832e-fe9a995ede11.pdf",
+      "repositorio": "HDFS"
+     }
+    ],
+    "cita": [],
+    "precedenteaprobado": []
+   }
+  },
+  {
+   "resolucion": {
+    "id": 5705,
+    "idcausa": 42306,
+    "idactuacion": 159699,
+    "numero": "4-19-OP/19",
+    "numeroorigen": "",
+    "fechanotificacion": 1574830800000,
+    "fechadecision": 1574744400000,
+    "metadatasentencia": "Comiso sin condena / Delitos contra la integridad sexual de niñas, niños y adolescentes / conflicto armado internacional o no internacional; ",
+    "motivo": "En el marco las cuatro objeciones presidenciales presentadas al proyecto de Ley Reformatoria al Código Orgánico Integral Penal, la Corte consideró: 1. Sobre la figura del “comiso sin sentencia”, la Corte señaló que era procedente la objeción de inconstitucionalidad, en virtud de que el proyecto reformatorio era indeterminado y por lo tanto contrario al derecho a la seguridad jurídica. 2. Con relación a la objeción que pretende vincular la existencia de un “conflicto armado” con la vigencia de un estado de excepción, la Corte consideró que esta no procede, pues el texto reformatorio es coherente con las convenciones internacionales que rigen la materia y los principios de derecho internacional humanitario 3. Respecto a la habilitación del juzgamiento en ausencia para los delitos sexuales cometidos en contra de niñas, niños y adolescentes, la Corte consideró que es procedente la objeción de inconstitucionalidad toda vez que los únicos delitos que actualmente pueden ser juzgados en ausencia son los que taxativamente se enumeran en el artículo 233 de la Constitución, es decir, ningún delito no leve ajeno a ese listado puede juzgarse en ausencia, en coherencia con el principio de mínima intervención penal. 4. Sobre la Disposición Transitoria Segunda del proyecto reformatorio, la Corte constató que la objeción presidencial se refiere a un error de técnica legislativa, el cual no debe ser corregido por medio del control previo   de constitucionalidad.",
+    "contenido": null,
+    "esvisible": true,
+    "esnovedad": false,
+    "esrelevante": false,
+    "aplicaderecho": true,
+    "analisismerito": "NO",
+    "causa": [
+     {
+      "numero": "0004-19-OP",
+      "codigo": "OP",
+      "idaccion": 22,
+      "tipoaccion": "OBJECIÓN PRESIDENCIAL"
+     }
+    ],
+    "materia": [
+     {
+      "id": 4,
+      "nombre": "Constitucional"
+     }
+    ],
+    "juez": [
+     {
+      "login": "ali.lozada",
+      "nombrecompleto": "ALI VICENTE LOZADA PRADO"
+     }
+    ],
+    "decision": [
+     {
+      "id": 14643,
+      "idtipodecision": 361,
+      "resumendecision": "ACEPTAR PARCIALMENTE"
+     }
+    ],
+    "documento": [
+     {
+      "carpeta": "tramite2023",
+      "nombre": "DICTAMEN",
+      "uuid": "4807e963-cf55-443d-876f-1168aaeb518c.pdf",
+      "repositorio": "HDFS"
+     }
+    ],
+    "cita": [],
+    "precedenteaprobado": []
+   }
+  },
+  {
+   "resolucion": {
+    "id": 529,
+    "idcausa": 549,
+    "idactuacion": 162032,
+    "numero": "001-12-SIN-CC",
+    "numeroorigen": "0",
+    "fechanotificacion": 1331010000000,
+    "fechadecision": 1331010000000,
+    "metadatasentencia": "Proyectos de ley económico urgente",
+    "motivo": "El economista Rafael Vicente Correa Delgado, presidente de la República del Ecuador, presentó ante la Corte Constitucional acción pública de inconstitucionalidad, en la cual solicitó que se declare la inconstitucionalidad por el fondo y contenido del inciso segundo del artículo 63 de la Ley Orgánica de la Función Legislativa, aprobada por la Asamblea Nacional y promulgada en el Suplemento del Registro Oficial No. 642 del 27 de julio del 2009.",
+    "contenido": null,
+    "esvisible": true,
+    "esnovedad": false,
+    "esrelevante": false,
+    "aplicaderecho": true,
+    "analisismerito": "",
+    "causa": [
+     {
+      "numero": "0067-11-IN",
+      "codigo": "IN",
+      "idaccion": 13,
+      "tipoaccion": "ACCIÓN PÚBLICA DE INCONSTITUCIONALIDAD"
+     }
+    ],
+    "materia": [
+     {
+      "id": 4,
+      "nombre": "Constitucional"
+     }
+    ],
+    "juez": [
+     {
+      "login": "manuel.viteri",
+      "nombrecompleto": "MANUEL VITERI OLVERA"
+     }
+    ],
+    "decision": [
+     {
+      "id": 18217,
+      "idtipodecision": 383,
+      "resumendecision": "ACEPTAR"
+     }
+    ],
+    "documento": [
+     {
+      "carpeta": "alfresco",
+      "nombre": "SENTENCIA",
+      "uuid": "c57862fb-32ad-410d-8c56-46cdaf0c8809.pdf",
+      "repositorio": "HDFS"
+     }
+    ],
+    "cita": [],
+    "precedenteaprobado": []
+   }
+  }
+ ]
+}
