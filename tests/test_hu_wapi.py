@@ -773,3 +773,12 @@ class LetterFullStopTests(unittest.TestCase):
              "a következ ő\nzárószavazás el őtti módosító javaslato t\nterjeszti el ő.\n"
              "1. A törvényjavaslat 3. § (2) bekezdése helyébe lép.\nIndokolás\nMert.")
         self.assertTrue(hu.letter_purpose(t).startswith("1. A törvényjavaslat 3. §"))
+
+
+class ScannedHeadingTests(unittest.TestCase):
+    def test_2007_headings_with_punctuation_and_split_words(self):
+        from src import amendtext_hu as hu
+        for head in ("Kapcsolódó módosító javaslat!", "Bizottsági módosító javasla t", "Módosító javaslat?",
+                     "Módosító javaslat !"):
+            t = "Fejléc\n{0}\nKövér László úrnak\n1. A 3. § helyébe lép.\nIndokolás\nMert.".format(head)
+            self.assertIn("1. A 3. §", hu.purpose(t), head)

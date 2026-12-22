@@ -55,9 +55,12 @@ _NUMBER = re.compile(r"Iromány\s*száma\s*:\s*([A-Z])\s*/\s*(\d+)\s*/\s*(\d+)",
 # text layer) or with a reason after them ("Módosító javaslat
 # alaptörvény-ellenesség kiküszöbölése érdekében", the HHSZ 79. § (2)
 # amendment after a constitutional challenge).
-_HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s*előtti|Részletes\s*vitát\s*"
-                      r"lezáró\s*bizottsági)\s*)?[Mm]ódosító\s*javaslat(?:\s*\d+)?"
-                      r"(?:\s+[^\n]{1,80}?\s+érdekében)?\s*$", re.M)
+# A 2007 scan's text layer adds punctuation and splits words ("Kapcsolódó
+# módosító javaslat!", "Bizottsági módosító javasla t", "Módosító javaslat ?",
+# irom38, probed 22 December 2026).
+_HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s*el\s?őtti|Részletes\s*vitát\s*"
+                      r"lezáró\s*bizottsági|Kapcsolódó|Bizottsági)\s*)?[Mm]ódosító\s*javasla\s?t(?:\s*\d+)?"
+                      r"(?:\s+[^\n]{1,80}?\s+érdekében)?\s*[!?.]?\s*$", re.M)
 # No heading the text layer kept (an OCR scan garbles it): the first point
 # of the standard form opens the amendment.
 _FIRST_POINT = re.compile(r"^\s*Módosítópont\s*sorszáma\s*:", re.M)
@@ -196,7 +199,7 @@ class HungaryReader(amendtext.Reader):
                 return amendtext.unreadable(refs, "{0}: its own number could not be read (a scan?) "
                                                   "and its title does not confirm it".format(url))
         what = purpose(text) if num or not hu_store.past_term(row.get("date")) else ""
-        what = what or (letter_purpose(text) if hu_store.past_term(row.get("date")) else "")
+        what = what or (letter_purpose(text) or purpose(text) if hu_store.past_term(row.get("date")) else "")
         if not what:
             return amendtext.unreadable(refs, "{0}: no 'Módosító javaslat' heading found".format(url))
         mover = _MOVER.search(text)
