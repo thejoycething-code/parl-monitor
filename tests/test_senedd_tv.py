@@ -181,4 +181,5 @@ class CommitteeTest(unittest.TestCase):
         with self.assertRaises(ValueError) as e:
             fc.wls_floor({"text": "clip Luke Fletcher at the Senedd health committee on 16 December"}, None,
                          today=datetime.date(2026, 12, 22), get=committee_get)
-        self.assertIn("Name the Member", str(e.exception))
+        self.assertIn("I couldn't find Luke Fletcher speaking in the Record of Health and Social Care Committee",
+                      str(e.exception))
