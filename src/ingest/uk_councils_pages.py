@@ -103,7 +103,9 @@ def parse_list(page, base, meeting_re, skip_re=None, near=0, yymmdd=False):
         if not day:
             continue
         seen.add(url)
-        title = _TRAIL.sub("", _DATE.sub(" ", text)).strip(" -–,:") or text
+        # East Cambridgeshire's link text carries a stray attribute tail ('Full Council 21/05/2026 "> 6:00 pm')
+        clean = _NUMERIC.sub(" ", re.sub(r'"\s*>.*$', "", text)) if '">' in text else text
+        title = _TRAIL.sub("", _DATE.sub(" ", clean)).strip(" -–,:") or text
         out.append(Meeting(meeting_id(url), day, " ".join(title.split()), url))
     return out
 
