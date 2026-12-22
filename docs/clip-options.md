@@ -1558,3 +1558,12 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   title just after a group's name, the surnames before the sentence ends, the member's thanks next). Live: María
   Marín Martínez, Sanidad, 17 December, 24:58. Its
   captions also mishear names ("Avenza" for Abenza). The reply quotes where the name was heard.
+- **New Brunswick's committees** (22 December 2026): legnb.ca's webcasts list carries the committee meetings beside the
+  daily sittings ("Standing Committee on Public Accounts - December 10, 2026"), each page's player naming its MP4 on
+  video.isilive.ca (`data-file_name="committees/<committee>/<day>_flr.mp4"`). "clip <member> at the New Brunswick
+  Public Accounts committee on 10 December" picks the committee named (or the only one that met), hears it on the Mini
+  and reads the chair's calls (src/isilive_video.py: nb_committee, turns_nb_com): title and surname as a sentence of
+  its own ("Mr. Kuhn.", "Oh, Mr. Lee.", "If we could move to Ms. Mitten please."), never one thanked or named just
+  before another, and a surname two members share (the LeBlancs) isn't read. The chair moves round the room in
+  15-minute chunks, so a turn is held to 1,000 s. The host is slow: Public Accounts of 10 December (2 h 49 min) took
+  27 minutes to fetch and 5 to hear. Live, through the full chain with those words: Ian Lee 4:42 and Megan Mitton 2:30:18.

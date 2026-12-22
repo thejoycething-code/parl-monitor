@@ -26,6 +26,7 @@ def page(name):
 
 def get(url):
     return {iv.NB_LIST: page("legnb-webcasts.html"), iv.NB_PAGE % "1289": page("legnb-webcast-1289.html"),
+            iv.NB_PAGE % "1287": page("legnb-webcast-1287.html"),
             iv.NU_LIST: page("nunavut-webcasts.html")}[url]
 
 
@@ -338,4 +339,45 @@ class HearWhole(unittest.TestCase):
                          os.path.join(tmp, "sitting.wav"), "ffmpeg")
         self.assertEqual(got["input"], got["path"])
         self.assertTrue(got["path"].endswith("source.mp4"))
+
+
+class NewBrunswickCommittees(unittest.TestCase):
+    """22 December 2026: legnb.ca's webcasts list carries the committees too, each page's player naming its MP4."""
+
+    def setUp(self):
+        iv._last[0] = 0.0
+        self.sleep, iv.NB_DELAY = iv.NB_DELAY, 0.0
+
+    def tearDown(self):
+        iv.NB_DELAY = self.sleep
+
+    def test_the_committee_that_met(self):
+        name, key, url = iv.nb_committee(datetime.date(2026, 12, 2), "clip X at the economic policy committee", get)
+        self.assertEqual(("Standing Committee on Economic Policy", "ca-nb-com-1287"), (name, key))
+        self.assertEqual("https://video.isilive.ca/download/gnb/committees/standing%20committee%20on%20economic%20policy/"
+                         "2026-12-02_flr.mp4", url)
+        self.assertEqual(key, iv.nb_committee(datetime.date(2026, 12, 2), "a committee", get)[1])   # the only one
+
+    def test_a_day_with_none(self):
+        with self.assertRaises(ValueError):
+            iv.nb_committee(datetime.date(2026, 12, 3), "the economic policy committee", get)
+
+    def test_the_sittings_are_unchanged(self):
+        self.assertTrue(all(isinstance(d, datetime.date) for _w, d in iv.nb_sittings(page("legnb-webcasts.html").decode())))
+
+    ROSTER = ["Ian Lee", "Rob Weir", "Megan Mitton", "Jacques LeBlanc", "Marco LeBlanc", "Sam Johnston"]
+    WORDS = [(t * 10.0, x) for t, x in enumerate(
+        "So Mr. Weir? Oh, Mr. Lee. Day two. Good morning, Mr. Martin. Questions here. Thank you. Mr. Kuhn. Thank you, "
+        "Madam Chair. More questions. Thank you very much Mr. Johnston. Thank you sir. If we could move to Ms. Mitten "
+        "please. Thank you, Madam Chair. Thank you, Mr. Weir. Mr. LeBlanc. Thank you, Madam Chair. Done.".split())]
+
+    def test_called_by_title_and_surname(self):
+        lee = iv.turns_nb_com(self.WORDS, "Ian Lee", self.ROSTER)
+        self.assertEqual([(60.0, 180.0, "Lee")], lee)              # to "Mr. Kuhn.", whom the roster doesn't hold
+        self.assertEqual(1, len(iv.turns_nb_com(self.WORDS, "Megan Mitton", self.ROSTER)))    # heard "Mitten"
+
+    def test_thanked_or_named_before_another_is_not_called(self):
+        self.assertEqual([], iv.turns_nb_com(self.WORDS, "Rob Weir", self.ROSTER))
+        self.assertEqual([], iv.turns_nb_com(self.WORDS, "Sam Johnston", self.ROSTER))
+        self.assertEqual([], iv.turns_nb_com(self.WORDS, "Marco LeBlanc", self.ROSTER))      # a shared surname
 

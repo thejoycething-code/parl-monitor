@@ -2340,6 +2340,8 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     from src import us_committees as uc
     if cc == "ca-sk" and uc.asked(text):
         return _sk_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
+    if cc == "ca-nb" and uc.asked(text):
+        return _nb_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
     if not riding:
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
@@ -2507,6 +2509,43 @@ def _sk_committee(tag, conn, text, day, name, roster, riding, src, get, heard_wo
            "settings": settings("ca-sk", cfg), "link": url, "date": day.isoformat()}
     req["found"] = ("%s (the member for %s) in Saskatchewan's %s, %s, %s to %s into the meeting%s. The name was heard as \"%s\", and "
                     "nobody calls the minister who answers: check who is speaking and where it ends" % (
+                        name, riding, where, day.strftime("%-d %B %Y"), clock(lo), clock(hi),
+                        " (%d turns: the longest)" % len(got) if len(got) > 1 else "", said)) + warned(terms_warning(cfg))
+    return req
+
+
+def _nb_committee(tag, conn, text, day, name, roster, riding, src, get, heard_words, ask):
+    """A member's turn in one of New Brunswick's committees (src/isilive_video.py: nb_committee, turns_nb_com)."""
+    from src import clip_describe as cd
+    from src import heard
+    from src import isilive_video as iv
+    if not riding:
+        raise ValueError("I couldn't find %s among the sitting members of New Brunswick's Legislature. Give their full "
+                         "name." % name)
+    name = next(n for n, r in roster if r == riding)
+    try:
+        where, key, url = iv.nb_committee(day, text.replace(name, " "), get)
+    except OSError as e:
+        raise ValueError("New Brunswick's webcasts didn't answer (%s)." % e)
+    label = "New Brunswick's %s meeting of %s" % (where, day.strftime("%-d %B"))
+    words = (heard_words or heard.words)(key)
+    if words is None:
+        (ask or heard.ask)(key, {"url": url, "lang": "en"}, label, tag=tag, seconds=None)
+        return None
+    got = iv.turns_nb_com(words, name, [n for n, _r in roster])
+    if not got:
+        raise ValueError("I couldn't hear %s called in %s (the chair calls \"Mr. Lee.\"; a surname two members share "
+                         "isn't read). Send the times instead (\"from 1:02:10 to 1:05:00\")." % (name, label))
+    lo, hi, said = max(got, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get("ca-nb") or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "ca-nb", "name": name,
+           "member": {"id": "", "name": name, "party": "", "seat": riding, "house": "the Legislative Assembly of New Brunswick", "x": ""},
+           "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("ca-nb", cfg), "link": url, "date": day.isoformat()}
+    req["found"] = ("%s (the member for %s) in New Brunswick's %s, %s, %s to %s into the meeting%s. The name was heard as "
+                    "\"%s\", and witnesses answer without being called: check who is speaking and where it ends" % (
                         name, riding, where, day.strftime("%-d %B %Y"), clock(lo), clock(hi),
                         " (%d turns: the longest)" % len(got) if len(got) > 1 else "", said)) + warned(terms_warning(cfg))
     return req
