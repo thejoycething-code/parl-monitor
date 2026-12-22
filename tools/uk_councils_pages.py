@@ -24,6 +24,7 @@ sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 import yaml  # noqa: E402
+from urllib.parse import unquote  # noqa: E402
 
 from src import db, filter as filt  # noqa: E402
 from src.http import FetchError  # noqa: E402
@@ -180,7 +181,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 found = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
                                                          archive=False),
                                          page_url, council["pages_meeting"], council.get("pages_skip"),
-                                         council.get("pages_near", 0))
+                                         council.get("pages_near", 0), bool(council.get("pages_yymmdd")))
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, page_url, exc))
                 break
@@ -235,6 +236,11 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         except FetchError as exc:
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue
+        if council.get("pages_doc_own"):
+            # only the meeting's own minutes: their address carries the meeting's own stem ("26-07-09"); the
+            # earlier meeting's minutes, put up for approval, carry theirs (Vale of Glamorgan)
+            stem = ref.url.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+            papers = [(t, u) for t, u in papers if "/" + stem + "/" in unquote(u)]
         appt = cmis.Appointment(id=ref.id, internal="", date=ref.date, time="", title=ref.title)
         found = []
         for title, url in papers:
