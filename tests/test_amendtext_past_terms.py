@@ -1214,3 +1214,13 @@ class PolandMotionsEndingInCommas2008(unittest.TestCase):
         text = ("następujące wnioski mniejszości:\n1) art. 5 nadać brzmienie:\n„Art. 5. Minister określi:\n"
                 "1) wzór wniosku,\n2) tryb.”;\n- poseł A. B.\n")
         self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1])
+
+
+class PolandDotForTheMoversDash2010(unittest.TestCase):
+    def test_dot_poslowie_closes_the_motion(self):
+        text = ("następujące wnioski mniejszości:\n4) w art. 11 w pkt 2 nadać brzmienie:\n„1. Sponsor dostarcza.”;\n"
+                ". posłowie: B. Piecha, Cz. Hoc\n5) w art. 11 w pkt 53 nadać brzmienie:\n„1. Kto nie powiadomi.”;\n"
+                "- posłowie: B. Piecha\n")
+        got = pl.items(text.replace("4)", "1)").replace("5)", "2)"), pl._MINORITY_START)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertFalse(pl._MOVER.match(". przyjąć"))
