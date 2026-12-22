@@ -225,9 +225,17 @@ class EntriesTests(unittest.TestCase):
                 '<a href="/url-directory/committees-resource/?entry=the_cabinet_agenda_-_15_july_2025">x</a>'
                 '<a href="/url-directory/committees-resource/?entry=children_and_young_people_sub-committee_minutes_3_march_2026">x</a>'
                 '<a href="/url-directory/committees-resource/?entry=appointment_committee_minutes_30_may_22">x</a>')
-        got = pages.parse_entries(page, "https://er/files/{e}/{e}.pdf")
-        self.assertEqual([(m.date, m.title, d[0][1]) for m, d in got],
-                         [("2025-07-15", "The Cabinet", "https://er/files/the_cabinet_minutes_-_15_july_2025/the_cabinet_minutes_-_15_july_2025.pdf"),
+        got = pages.parse_entries(page, "https://www.eastriding.gov.uk/council/committees/minutes-and-agendas/")
+        self.assertEqual([(m.date, m.title, m.url) for m in got],
+                         [("2025-07-15", "The Cabinet", "https://www.eastriding.gov.uk/url-directory/committees-resource/?entry=the_cabinet_minutes_-_15_july_2025"),
                           ("2026-03-03", "Children and Young People Sub Committee",
-                           "https://er/files/children_and_young_people_sub-committee_minutes_3_march_2026/children_and_young_people_sub-committee_minutes_3_march_2026.pdf")])
+                           "https://www.eastriding.gov.uk/url-directory/committees-resource/?entry=children_and_young_people_sub-committee_minutes_3_march_2026")])
+
+    def test_download_button_file(self):
+        page = ('<a href="/url-directory/committee-minutes-or-agenda/?entry=the_cabinet_minutes_08_december_2026" '
+                'data-asset-directory-download="/files/x/the_cabinet_minutes_08_december_2026/the_cabinet_minutes_-_08_december_2026.pdf" '
+                'class="er-btn-download">Download</a>')
+        got = pages.parse_papers(page, "https://www.eastriding.gov.uk/url-directory/committees-resource/?entry=x")
+        self.assertEqual(got, [("the cabinet minutes 08 december 2026",
+                                "https://www.eastriding.gov.uk/files/x/the_cabinet_minutes_08_december_2026/the_cabinet_minutes_-_08_december_2026.pdf")])
 

@@ -87,10 +87,9 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         if council.get("pages_entries"):
             # one directory page naming every document; minutes found by their entry names (East Riding)
             try:
-                for m, docs in pages.parse_entries(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
-                                                                   archive=False), council["pages_entries"]):
+                for m in pages.parse_entries(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
+                                                             archive=False), url):
                     refs.setdefault(m.url, m)
-                    flat[m.url] = docs
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
             continue
