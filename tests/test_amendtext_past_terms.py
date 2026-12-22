@@ -968,3 +968,20 @@ class PolandVoteRecordedBeforeItsAdditionalReport2026(unittest.TestCase):
         row["vote_title"] = "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy (druki nr 2697 i 3440)"
         self.assertEqual(r.fetch(row, ["poprawka 1", "druk 3440"]).status, "unreadable")    # no blank print number
         self.assertEqual(len(seen), 1)
+
+
+class PolandScannedSheetQuotesUnreliable2024(unittest.TestCase):
+    def test_items_after_a_misread_quotation_and_a_page_number(self):
+        text = ("Do druku nr 762\nPoprawki\nzgłoszone w czasie drugiego czytania\n(druk nr 762)\n"
+                "1) w art. 1 w pkt 2, w art. 180” w $ 7 wyraz „Przepisy” zastąpić wyrazami „Do\n"
+                "uzupełniającego urlopu przepisy”;\n"
+                "2) w art. 1 w pkt 3, wart. 183 w $ 3 wyrazy „$ 1 albo w $ 17” zastąpić wyrazami „S$ 1\nalbo $ 1*;\n"
+                "3) w art. 5 skreślić ust. 2;\n\n3\n"
+                "4) w art. 29 w ust. 1 wyrazy „którym dysponuje” zastąpić wyrazami „którego dysponentem jest”.\n"
+                "Sporządzono w Biurze Legislacyjnym\n")
+        got = pl.items(text, None, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3, 4])
+        self.assertEqual(got[3], "w art. 5 skreślić ust. 2;")
+        self.assertTrue(got[4].endswith("dysponentem jest”."))
+        # A typed text layer keeps its quotations as the guide
+        self.assertEqual(sorted(pl.items(text, None, scan=False)), [1])
