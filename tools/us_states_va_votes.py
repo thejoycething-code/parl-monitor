@@ -2,10 +2,10 @@
 """Virginia roll calls held as totals only, named from LIS's public vote pages (22 December 2026).
 
 Open States lists 267 Virginia roll calls on our ground (2017-2019 sessions) with a tally and no names. Each
-links LIS's vote page, now served by the legacy LIS host:
+links LIS's old vote page (lis.virginia.gov/cgi-bin/legp604.exe?181+vot+H0802V0031+HB1218, over plain
+HTTP), which is read over HTTPS from the legacy LIS host:
 
-    http://lis.virginia.gov/cgi-bin/legp604.exe?181+vot+H0802V0031+HB1218
-    -> https://legacylis.virginia.gov/cgi-bin/legp604.exe?181+vot+H0802V0031+HB1218
+    https://legacylis.virginia.gov/cgi-bin/legp604.exe?181+vot+H0802V0031+HB1218
 
 whose text reads "YEAS--Habeeb, Kilgore, Campbell, Miyares--4. NAYS--Toscano, Bourne--2. ABSTENTIONS--0.
 NOT VOTING--Leftwich, Hope--2." Lists are split at commas, and a piece with a full stop ("Robert B.", "J.L.")
