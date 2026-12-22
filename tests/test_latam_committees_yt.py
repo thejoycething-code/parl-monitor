@@ -215,3 +215,24 @@ class Regional(unittest.TestCase):
         got, _alike = lt.turns(words, "Roger Torres", roster=["Roger Torres Peniche", "Larisa Acosta Escalante"])
         self.assertTrue(got and 930 < got[0][0] < 945, got)       # the only Roger in the roster
         self.assertEqual([], lt.turns(words, "Roger Torres")[0])  # a given name alone, with no roster: never
+
+
+class MurciaGroupCalls(unittest.TestCase):
+    """22 December 2026: Murcia's committee chair calls each group's member without "la palabra"."""
+
+    WORDS = [(t * 1.0, x) for t, x in enumerate(
+        "Muchas gracias. Por el grupo parlamentario Vox, doña María José Ruiz. Muchas gracias, presidente. Señorías, "
+        "hoy hablamos de sanidad. Por el grupo parlamentario Popular, doña María Marín. Gracias, presidente.".split())]
+
+    def test_each_member_from_their_thanks_to_the_next_call(self):
+        self.assertEqual([(11.0, 24.0)], yt.turns_group(self.WORDS, "María José Ruiz Díaz"))
+        self.assertEqual([(27.0, 27.0 + yt.OPEN_END)], yt.turns_group(self.WORDS, "María Marín Martínez"))
+
+    def test_someone_else_or_no_thanks_is_no_call(self):
+        self.assertEqual([], yt.turns_group(self.WORDS, "Juan Pérez"))
+        words = [(t * 1.0, x) for t, x in enumerate("el grupo parlamentario Vox, doña María José Ruiz. Y además".split())]
+        self.assertEqual([], yt.turns_group(words, "María José Ruiz Díaz"))
+
+    def test_only_murcia_reads_them(self):
+        self.assertEqual({"es-mu-com"}, yt.GROUP_CALLED)
+

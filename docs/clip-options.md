@@ -1550,5 +1550,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Extremadura, Presidencia, 21 December (4:44). The Balearic and Catalan committee streams carry no captions, so they
   are heard on the Mini, in Catalan, and are not yet tested live. Murcia's chair gives the floor once ("tiene la palabra
   por el Grupo Socialista doña ...") and then names each group and member without "la palabra" ("el grupo
-  parlamentario Vox, doña María José Ruiz. Muchas gracias, presidente."), so only the first speaker is read. Its
+  parlamentario Vox, doña María José Ruiz. Muchas gracias, presidente."): `turns_group` reads those calls too (a
+  title just after a group's name, the surnames before the sentence ends, the member's thanks next). Live: María
+  Marín Martínez, Sanidad, 17 December, 24:58. Its
   captions also mishear names ("Avenza" for Abenza). The reply quotes where the name was heard.
