@@ -1509,3 +1509,8 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   answered with the turn's Senedd.tv link and times (src/senedd_tv.meetings, file_clips._wls_committee); with no
   committee named, every committee that day is searched. Live: Jayne Bryant, Health and Social Care Committee, 10
   December, 1:01 to 2:14.
+- **Mato Grosso do Sul and the Federal District** (22 December 2026, morning): their committees too. Mato Grosso do
+  Sul's CCJ meets weekly ("passo a palavra ao deputado Júnior Mochi"); the Federal District's are mostly hearings whose
+  chair gives the floor to guests. The European regional channels checked the same morning (Lazio, Toscana, Veneto,
+  Bavaria, Hessen, Wallonia, Flanders, Galicia) stream no committees, nor do the Polish Senate's (press conferences
+  only) and the Sabor's.

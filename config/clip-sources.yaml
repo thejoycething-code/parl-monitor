@@ -5498,6 +5498,22 @@ br-ms:
   retention_days: 30
   language: pt
 
+br-ms-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Mato Grosso do Sul (its own YouTube channel, UCEdaprsWfgfUDh5joar1hCA); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCEdaprsWfgfUDh5joar1hCA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Mato Grosso do Sul"
+  post_credit: "Video: Assembleia Legislativa de Mato Grosso do Sul (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
 br-es:
   status: manual
   agreement: null
@@ -6696,6 +6712,23 @@ br-df:
   agreement: null
   basis: fair-dealing
   source: "Câmara Legislativa do Distrito Federal (its own YouTube channel, UCq1lyhE02Q9I0x8gBDM9lOQ)"
+  fetch: youtube
+  channel: UCq1lyhE02Q9I0x8gBDM9lOQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament. Heard on request: YouTube refuses
+    the Mini its captions.
+  credit: "Câmara Legislativa do Distrito Federal"
+  post_credit: "Video: Câmara Legislativa do Distrito Federal (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-df-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Câmara Legislativa do Distrito Federal (its own YouTube channel, UCq1lyhE02Q9I0x8gBDM9lOQ); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCq1lyhE02Q9I0x8gBDM9lOQ
   terms: >-

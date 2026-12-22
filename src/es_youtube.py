@@ -1676,9 +1676,13 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 # Programación, Presupuesto y Hacienda Pública" (Chihuahua), "Diputados - Comisión Especial ..." (Buenos Aires City)
                 "br-sc": "br-sc-com", "br-pe": "br-pe-com", "br-es": "br-es-com", "br-mt": "br-mt-com",
                 "mx-mex": "mx-mex-com", "mx-chh": "mx-chh-com", "mx-yuc": "mx-yuc-com", "mx-son": "mx-son-com",
-                "ar-c": "ar-c-com"}
+                "ar-c": "ar-c-com",
+                # and (22 December 2026, morning) "Reunião da Comissão de Constituição, Justiça e Redação - 16/12/2026"
+                # (Mato Grosso do Sul, weekly), "Reunião Ordinária - CCJ - Comissão de Constituição e Justiça" (Federal District)
+                "br-ms": "br-ms-com", "br-df": "br-df-com"}
 REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",   # read exactly as their plenary
-                "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c"}
+                "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c",
+                "br-ms", "br-df"}
 LIKE_PLENARY = {"py-sen", "cr", "pa", "gt", "sv", "pe"}   # their committees read exactly as their plenary (captions only)
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
