@@ -408,7 +408,50 @@ def nu_calls(words):
             surname = _fold(words[k + 1][1])
             k += 2
         out.append((i, tuple(w for w in riding if w), surname, k))
+    out += nu_minister_calls(words)
+    return sorted(out)
+
+
+def nu_minister_calls(words):
+    """The Speaker's calls of a minister (22 December 2026), by title and surname at a sentence's start: "Minister
+    of Justice, Mr. Hicks.", "Minister of Health, Minister Brewster.", "Minister Hicks.", and the chair's "Mr.
+    Mike?" in the Committee of the Whole -> as nu_calls, with no riding heard."""
+    out = []
+    for i in range(1, len(words)):
+        if not words[i - 1][1].endswith((".", "?", "!")):
+            continue
+        if (_fold(words[i][1]) in NU_TITLES and i + 1 < len(words) and words[i + 1][1].endswith((".", "?"))
+                and _fold(words[i + 1][1]) not in NU_TITLES + ("speaker", "chair", "chairman", "chairperson")):     # the Committee of the Whole's chair: "Mr. Mike?"
+            out.append((i, (), _fold(words[i + 1][1]), i + 2))
+            continue
+        if _fold(words[i][1]) not in ("minister", "premier"):
+            continue
+        k = i
+        while k < len(words) and k < i + 12 and (not words[k][1].endswith((".", "?", "!"))
+                                                 or _fold(words[k][1]) in NU_TITLES):     # "Mr." doesn't end it
+            k += 1
+        if k >= len(words) or not words[k][1].endswith((".", "?", "!")):
+            continue
+        said = [_fold(w[1]) for w in words[i:k + 1]]
+        at = next((p for p in range(1, len(said) - 1) if said[p] in NU_TITLES + ("minister", "premier")), None)
+        surname = said[at + 1] if at is not None and at + 2 == len(said) else (
+            said[1] if len(said) == 2 and said[0] == "minister" else "")
+        if surname:
+            out.append((i, (), surname, k + 1))
     return out
+
+
+def _before_clauses(words, k, start, end):
+    """`end`, or earlier where the Committee of the Whole turns to a bill's clauses ("Please go to Bill 11 in your
+    legislation binder ... Clause 1, agreed. Agreed."): the chair's business is no one's turn (22 December 2026)."""
+    while k + 2 < len(words) and words[k][0] < end:
+        if words[k][0] > start + 20 and (
+                [_fold(w[1]) for w in words[k:k + 3]] == ["please", "go", "to"]
+                or (_fold(words[k][1]) == "agreed" and words[k][1].endswith(".")
+                    and words[k - 1][1].endswith((".", ",")))):
+            return words[k][0]
+        k += 1
+    return end
 
 
 def turns_nu(words, name, riding, ridings=()):
@@ -428,7 +471,8 @@ def turns_nu(words, name, riding, ridings=()):
             continue
         start = words[min(k, len(words) - 1)][0] + 0.3
         end = words[calls[n + 1][0] - 1][0] if n + 1 < len(calls) else start + NU_OPEN
-        end = yt.closing(words, start, min(end, start + NU_LONGEST))
+        end = _before_clauses(words, k, start, min(end, start + NU_LONGEST))
+        end = yt.closing(words, start, end)
         if end - start > 5:
             found.append((start, end))
     return found
