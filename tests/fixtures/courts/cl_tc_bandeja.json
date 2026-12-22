@@ -1,0 +1,31 @@
+{
+ "results": [
+  {
+   "idCausa": 204092,
+   "idCuaderno": 204097,
+   "idTramite": 255182,
+   "idProcedimiento": 1,
+   "idDocumentoIndexado": 446632,
+   "rol": "17328-26-CPR",
+   "caratulado": "Control de constitucionalidad del proyecto de ley que moderniza el régimen sancionatorio de la Superintendencia de Servicios Sanitarios, correspondiente al Boletín N° 10.795-33",
+   "horaSentencia": "12:00",
+   "fechaSentencia": "31-03-2026",
+   "fragmento": []
+  },
+  {
+   "idCausa": 1,
+   "idCuaderno": 2,
+   "idTramite": 3,
+   "idProcedimiento": 6,
+   "idDocumentoIndexado": 4,
+   "rol": "15664-24-INA",
+   "caratulado": "Requerimiento de inaplicabilidad por inconstitucionalidad presentado por Ana Ejemplo Prueba, respecto de los artículos 12, 13, 14, 15, 16, y 17, de la Ley N° 21.120, que reconoce y da protección al derecho a la identidad de género, en el proceso RIT N° R-17-2024, seguido ante el Juzgado de Familia de Ejemplo",
+   "horaSentencia": "12:00",
+   "fechaSentencia": "24-04-2025",
+   "fragmento": []
+  }
+ ],
+ "terminos": [],
+ "resultsCount": 2,
+ "facets": {}
+}

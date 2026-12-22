@@ -776,6 +776,9 @@ FEEDS = [
     # 23 October 2026: the Cámara's resolutions (tools/cl_resolutions.py),
     # this year's and last year's lists re-read and re-stamped every run.
     ("cl_resolutions", "last_seen", 7, 4, "Cámara resolutions from the Open Data (Chile weekly)"),
+    # 22 December 2026 (tools/cl_tc_rulings.py): the weekly re-reads the whole
+    # judgment index and re-stamps every row.
+    ("cl_rulings", "last_seen", 14, 4, "Tribunal Constitucional judgments (Chile weekly)"),
     # Dominican Republic (9 October 2026). MEASURED which re-stamp: the whole
     # 2024-2028 iniciativa list and the legislator list are re-read every
     # run, so bills and members move every week, recess included. Sessions
@@ -1977,6 +1980,9 @@ ON_DEMAND = {
     "Argentina courts backfill": "run by hand on the Mac Mini (jobs/ar-courts-backfill.sh, "
                                  "20 December 2026): the Supreme Court's rulings 2010 on, "
                                  "the paged walk in a backfill lane; no cadence is expected.",
+    "Chile TC rulings backfill": "run by hand on the Mac Mini (jobs/cl-tc-rulings-backfill.sh, "
+                                 "22 December 2026): the Constitutional Tribunal's judgment "
+                                 "index, 2023 on; no cadence is expected.",
     "Peru TC rulings backfill": "run by hand on the Mac Mini (jobs/pe-tc-rulings-backfill.sh, "
                                 "22 December 2026): the Constitutional Tribunal's judgments "
                                 "from its search, 1996 on; no cadence is expected.",

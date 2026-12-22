@@ -107,6 +107,14 @@ $STEP govdocs 400 --keep 900 -- bash tools/gov_docs_step.sh cl \
 # this week's countdown rows. Never fatal.
 $STEP secleg 150 --keep 900 -- bash tools/secondary_leg_step.sh cl \
   || echo "  [gap] cl-secleg did not finish in its time; last week's rows stand"
+# The Tribunal Constitucional's judgments (22 December 2026,
+# tools/cl_tc_rulings.py): its public judgment search, the whole index
+# (about 16 requests 2 s apart). Weekly only (*_rulings in
+# config/sweep-weekly-only.txt). A failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/cl_tc_rulings.py \
+    || echo "  [gap] cl-tc-rulings recorded gaps or failed; the next run retries"
+fi
 # Instant Latam alerts (tools/latam_alerts.py): this country's watched and
 # tier-1 items, a short DM each to Chris alone, de-duplicated in
 # data/latam-alerts/cl.json (committed with data/). Never stops the run.
