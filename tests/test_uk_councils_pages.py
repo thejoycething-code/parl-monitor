@@ -338,3 +338,23 @@ class LaterMinutesTests(unittest.TestCase):
         self.assertEqual(sorted(names["2026-09-28"]), ["CL%20260928%2009%20Motion.pdf",
                                                        "CL%20261207%2003%20Minutes%20of%20meeting%20of%2028%20September%202026.pdf"])
         self.assertEqual(names["2026-12-07"], [])
+
+    def test_own_minutes_beat_the_later_copy(self):
+        import datetime
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import uk_councils_pages as tool
+        base = "https://www.rossendale.gov.uk/meetings/meeting/"
+        refs = {base + "1": pages.Meeting(1, "2026-09-23", "Cabinet", base + "1"),
+                base + "2": pages.Meeting(2, "2026-10-21", "Cabinet", base + "2")}
+        papers = {base + "1": '<a href="/m/Minutes of Cabinet 23rd September 2026.pdf">Minutes</a>',
+                  base + "2": '<a href="/m/A2. Minutes of Cabinet 23rd September 2026.pdf">A2</a>'}
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                return papers[url]
+        out = tool.later_minutes(Client(), {"slug": "rossendale"}, refs, datetime.date(2026, 9, 1),
+                                 datetime.date(2026, 11, 30), [])
+        self.assertEqual([u.rsplit("/", 1)[-1] for _, u in out[base + "1"]],
+                         ["Minutes%20of%20Cabinet%2023rd%20September%202026.pdf"])
+        self.assertEqual(out[base + "2"], [])
+
