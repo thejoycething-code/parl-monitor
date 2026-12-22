@@ -300,6 +300,16 @@ def items(text, start=None, scan=False):
         else:
             joined_lines.append(x)
     lines = joined_lines
+    # A mover's dash alone on its line, the mover on the next ("–" then
+    # "poseł A. Dziambor", 9/1895 with the Mini's pypdf 6.14): one line.
+    joined_lines = []
+    for x in lines:
+        if joined_lines and joined_lines[-1].strip() in ("–", "-") and x.strip() \
+                and _MOVER.match("– " + x.strip()):
+            joined_lines[-1] = joined_lines[-1].strip() + " " + x.strip()
+        else:
+            joined_lines.append(x)
+    lines = joined_lines
     dotted = _dot_items(lines) if start is None else {}      # a sheet's list only, never a report's bill text
     if dotted:
         return dotted
@@ -320,8 +330,20 @@ def items(text, start=None, scan=False):
         if pos is None:
             return {}
         i0 = pos + 1
-        while i0 < len(lines) and start.search(lines[i0]) and re.search(r"poprawkę", lines[i0]):
-            i0 += 1         # "wnosi:" over "Wysoki Sejm raczy następującą poprawkę:" (OCR, 6/490-A)
+        while i0 < len(lines):
+            if start.search(lines[i0]) and re.search(r"poprawkę", lines[i0]):
+                i0 += 1     # "wnosi:" over "Wysoki Sejm raczy następującą poprawkę:" (OCR, 6/490-A)
+                continue
+            here = next((j for j in range(i0, min(i0 + 4, len(lines))) if lines[j].strip()), None)
+            nxt = None if here is None else next(
+                (j for j in range(here + 1, min(here + 3, len(lines))) if lines[j].strip()), None)
+            if nxt is None or not re.search(r"\braczy\b", lines[here]) \
+                    or not re.match(r"\s*poprawk\w*\s*:\s*$", lines[nxt]):
+                break
+            # The same broken over two lines ("W y s o k i  S e j m  raczy
+            # następującą" then "poprawkę:", 10/67-A with the Mini's pypdf)
+            i0 = nxt + 1
+            break
         # The first number misread in a bad text layer ("I ) tytułowi ustawy
         # nadać brzmienie:" over "2) w art. 1 ...", 6/2184-A): the list's
         # first item is 1.

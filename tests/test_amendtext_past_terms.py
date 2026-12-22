@@ -1105,3 +1105,25 @@ class PolandSenateOneUnmarkedPoprawka2012(unittest.TestCase):
         paras = [("", "wprowadza do jej tekstu następujące poprawki:"), (pl._MARK, "1)"), ("", "w art. 1 a;"),
                  (pl._MARK, "2)"), ("", "w art. 2 b."), ("", "MARSZAŁEK SENATU")]
         self.assertEqual(pl.senate_items(paras), {1: "1) w art. 1 a;", 2: "2) w art. 2 b."})
+
+
+class PolandOlderPypdfLayout2026(unittest.TestCase):
+    """The Mini's pypdf 6.14 lays some prints out differently from 6.17."""
+
+    def test_a_movers_dash_alone_on_its_line(self):
+        text = ("Wnioski mniejszości:\n1) w art. 1 skreślić pkt 2;\n– poseł A. Nowak\n"
+                "2) w art. 1 skreślić pkt 3;\n–\nposeł A. Dziambor\n\n"
+                "3) w art. 1 skreślić pkt 4;\n– poseł K. Lubnauer\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2, 3])
+
+    def test_a_lone_dash_before_the_next_item_is_not_joined(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\n1) w art. 2 skreślić pkt 2;\n– KP PO KO\n–\n"
+                "2) w art. 2 skreślić pkt 3;\n– KP PO KO\n–\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
+
+    def test_raczy_and_poprawke_on_two_lines(self):
+        text = ("wnosi:\n \nW y s o k i  S e j m  raczy następującą\npoprawkę:\n \n"
+                "w art. 1 w pkt 2 ust. 3 nadać brzmienie:\n„3. Zakaz obowiązuje.”.\n\n"
+                "– KP Polska 2050 - Trzecia Droga\n– przyjąć\n")
+        self.assertEqual(pl.items(text, pl._POPR_START),
+                         {1: "w art. 1 w pkt 2 ust. 3 nadać brzmienie: „3. Zakaz obowiązuje.”."})
