@@ -17,7 +17,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Freedom of religion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (26 items)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
-- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (3 items)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (4 items)).
 - Surrogacy embryology (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 5 of these 6 rest on speech readings.
 
@@ -30,7 +30,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (48): “Yea” 21, “Nay” 16, “Did not vote” 10, “Abstention” 1.
 By area (every vote): assisted dying: “Yea” 14, “Nay” 8, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Did not vote” 10, “Nay” 6, “Yea” 3; religious freedom: “Did not vote” 3; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 37 vote(s): with their party's majority 37, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 20, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 21, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

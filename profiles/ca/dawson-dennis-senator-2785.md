@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -27,7 +28,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (42): “Did not vote” 16, “Yea” 14, “Nay” 12.
 By area (every vote): assisted dying: “Did not vote” 14, “Nay” 6, “Yea” 3; sex-based rights: “Did not vote” 2, “Nay” 1, “Yea” 1; free speech and civil liberties: “Yea” 9, “Nay” 5; prostitution and trafficking: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 26 vote(s): with their party's majority 26, against it 0.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 4, against us 13 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 4, against us 14 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

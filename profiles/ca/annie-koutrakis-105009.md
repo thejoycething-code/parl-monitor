@@ -18,11 +18,11 @@ Party spells, as the source dates them: Liberal (21 October 2019 to now).
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -63,12 +63,13 @@ The latest 20:
 
 39 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (10)
+## Debates on our ground they spoke in (11)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-60/evidence) | House of Commons committee HUMA | 2 | free speech and civil liberties |
 | 1 Dec 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/evidence) | House of Commons committee HUMA | 1 | free speech and civil liberties |
 | 27 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-5/evidence) | House of Commons committee AMAD | 1 | assisted dying |
 | 21 Apr 2026 | [Eligibility of Persons Whose Sole Underlying Medical Condition is a Mental Illness](https://www.parl.ca/DocumentViewer/en/45-1/AMAD/meeting-4/evidence) | House of Commons committee AMAD | 2 | assisted dying |

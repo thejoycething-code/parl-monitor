@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 1062193399,
+      "bytes": 1064948868,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -7906,6 +7906,16 @@
         "br-chamber",
         "br-rollcalls",
         "ca-agenda",
+        "ca-committees",
+        "ca-courts",
+        "ca-elections",
+        "ca-govdocs",
+        "ca-house-calendar",
+        "ca-ministers",
+        "ca-parlinfo",
+        "ca-secleg-regs",
+        "ca-senate-calendar",
+        "ca-senate-committees",
         "ch-agenda",
         "ch-cantons",
         "ch-chamber",
@@ -7994,11 +8004,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 101429,
-      "parts": 29,
+      "files": 101470,
+      "parts": 30,
       "published_by": "local",
-      "published_utc": "2026-12-22T11:17:20Z",
-      "sha256": "8fc35d16deb0e773b4c0928d2c232b4c63336b3ab644de8cf4037c09e0458018"
+      "published_utc": "2026-12-22T11:23:19Z",
+      "sha256": "b731048752b4e9ee52157dd29805474f9725f29956480a10baec13f6f23a4058"
     },
     "captions": {
       "bytes": 2236753,

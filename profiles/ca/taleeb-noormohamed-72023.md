@@ -24,7 +24,7 @@ Party spells, as the source dates them: Liberal (20 September 2021 to now).
 - Gender medicine children (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 years ago; thin (only 1 evidence item on record)).
 - Marriage family (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 9 rest on speech readings.
 
 ## Party history

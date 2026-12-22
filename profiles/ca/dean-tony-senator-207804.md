@@ -8,15 +8,15 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **Serving since:** 10 November 2016 (Senate; ISG; the current unbroken run of periods, as the source dates them)
+- **Serving since:** 10 November 2016 (Senate; Senate Centrist Coalition; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 years ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
@@ -92,7 +92,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 ## Attendance
 
 - **Plenary**: present at 85 of 98 sitting(s) (7 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 8 sitting(s) as a member (absences not recorded), 2026-02-09 to 2026-11-23.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 9 sitting(s) as a member (absences not recorded), 2026-02-09 to 2026-11-25.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 3 sitting(s) (not a member), 2026-02-09 to 2026-02-12.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 1 sitting(s) as a member (absences not recorded), 2026-02-12 to 2026-02-12.
 

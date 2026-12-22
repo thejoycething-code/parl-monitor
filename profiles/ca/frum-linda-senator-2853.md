@@ -14,7 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; conflicting (5 items point the other way)).
-- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; thin (only 1 evidence item on record)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; consistent (2 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
@@ -26,7 +26,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (34): “Nay” 17, “Yea” 16, “Did not vote” 1.
 By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 5, “Yea” 1; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 26, against it 7.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 14, against us 11 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

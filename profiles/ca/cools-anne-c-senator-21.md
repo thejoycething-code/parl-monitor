@@ -13,10 +13,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 12 years ago; neutral (spoke, no stance)).
+- Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
 
@@ -27,7 +27,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (19): “Nay” 11, “Yea” 5, “Abstention” 2, “Did not vote” 1.
 By area (every vote): assisted dying: “Nay” 11, “Yea” 2, “Abstention” 1; sex-based rights: “Yea” 2, “Abstention” 1, “Did not vote” 1; prostitution and trafficking: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 15 vote(s): with their party's majority 12, against it 3.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 4, against us 7.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 4, against us 8 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -51,7 +51,7 @@ Every vote:
 | 9 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) · **against us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 9 Jun 2016 | Abstention | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) | assisted dying, tier 1 |
 | 8 Jun 2016 | Nay | Non-affiliated (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against the amendment; the bill stays as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 4 Nov 2014 | Yea | Independent (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 4 Nov 2014 | Yea | Independent (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
 
 ## Debates on our ground they spoke in (29)
 

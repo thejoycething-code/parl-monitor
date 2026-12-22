@@ -1,6 +1,6 @@
 # Canada: member profiles
 
-Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 1186 with a record on our ground (a profile each); 164 vote(s) on our ground in the store.
+Store read 22 December 2026. 1192 member(s) listed (sitting, or with a record), 1186 with a record on our ground (a profile each); 164 vote(s) on our ground in the store.
 105 vote position(s) name someone not matched to exactly one listed member; they are shown under the printed name.
 18 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
@@ -52,7 +52,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Andrew Leslie](andrew-leslie-openparliament-andrew-leslie.md) | Liberal | House of Commons | Orléans (Ontario) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
 | [Andrew Saxton](andrew-saxton-59287.md) | Conservative | House of Commons | North Vancouver (British Columbia) | in our records 15 March 2010 to 24 February 2015 (derived) | 20 |  |  | 5 area(s) |
 | [Andrew Scheer](andrew-scheer-25454.md) | Conservative | House of Commons | Regina - Qu'Appelle (Saskatchewan) | serving since at least 28 June 2004 | 84 |  |  | 9 area(s) (1 speech) |
-| [A. Raynell Andreychuk](andreychuk-a-raynell-senator-2.md) | Conservative Party of Canada | Senate | Saskatchewan | in our records 28 June 2010 to 30 April 2019 (derived) | 25 |  |  | 2 area(s) (1 speech) |
+| [A. Raynell Andreychuk](andreychuk-a-raynell-senator-2.md) | Conservative Party of Canada | Senate | Saskatchewan | in our records 28 June 2010 to 30 April 2019 (derived) | 25 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Andy Fillmore](andy-fillmore-88325.md) | Liberal | House of Commons | Halifax (Nova Scotia) | in our records 21 March 2016 to 19 June 2024 (derived) | 67 |  |  | 7 area(s) |
 | [Angelo Iacono](angelo-iacono-71337.md) | Liberal | House of Commons | Alfred-Pellan (Quebec) | serving since 19 October 2015 | 85 |  |  | 8 area(s) |
 | [Anita Anand](anita-anand-96081.md) | Liberal | House of Commons | Oakville East (Ontario) | serving since 21 October 2019 | 53 |  |  | 7 area(s) |
@@ -95,7 +95,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Wanda Thomas Bernard](bernard-wanda-thomas-senator-207808.md) | Progressive Senate Group | Senate | Nova Scotia | serving since 10 November 2016 | 30 |  |  | 7 area(s) (4 speech) |
 | [Bev Oda](bev-oda-19994.md) | Conservative | House of Commons | Durham (Ontario) | in our records 18 March 2010 to 6 June 2012 (derived) | 9 |  |  | 4 area(s) |
 | [Bev Shipley](bev-shipley-31664.md) | Conservative | House of Commons | Lambton - Kent - Middlesex (Ontario) | in our records 21 April 2010 to 4 June 2019 (derived) | 39 |  |  | 6 area(s) |
-| [Lynn Beyak](beyak-lynn-senator-3569.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 25 February 2020 (derived) | 25 |  |  | 3 area(s) (1 speech) |
+| [Lynn Beyak](beyak-lynn-senator-3569.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 25 February 2020 (derived) | 25 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Bienvenu-Olivier Ntumba](bienvenu-olivier-ntumba-122668.md) | Liberal | House of Commons | Mont-Saint-Bruno - L'Acadie (Quebec) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Bill Blair](bill-blair-88961.md) | Liberal | House of Commons | Scarborough Southwest (Ontario) | in our records 21 March 2016 to 24 September 2025 (derived) | 66 |  |  | 8 area(s) |
 | [Bill Casey](bill-casey-51.md) | Liberal | House of Commons | Cumberland - Colchester (Nova Scotia) | in our records 21 March 2016 to 4 June 2019 (derived) | 26 |  |  | 5 area(s) |
@@ -151,7 +151,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Sharon Burey](burey-sharon-senator-229861.md) | Canadian Senators Group | Senate | Ontario | serving since 21 November 2022 | 15 |  |  | 2 area(s) |
 | [Burton Bailey](burton-bailey-123500.md) | Conservative | House of Commons | Red Deer (Alberta) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
 | [Bev Busson](busson-bev-senator-217405.md) | Independent Senators Group | Senate | British Columbia | in our records 9 February 2021 to 18 June 2026 (derived) | 26 |  |  | 3 area(s) (1 speech) |
-| [Larry W. Campbell](campbell-larry-w-senator-2787.md) | Non-affiliated | Senate | British Columbia | in our records 18 April 2013 to 2 February 2023 (derived) | 41 |  |  | 3 area(s) |
+| [Larry W. Campbell](campbell-larry-w-senator-2787.md) | Non-affiliated | Senate | British Columbia | in our records 18 April 2013 to 2 February 2023 (derived) | 41 |  |  | 4 area(s) (1 auto) |
 | [Candice Bergen](candice-bergen-59110.md) | Conservative | House of Commons | Portage - Lisgar (Manitoba) | in our records 21 April 2010 to 23 November 2022 (derived) | 71 |  |  | 7 area(s) |
 | [Andrew Cardozo](cardozo-andrew-senator-229863.md) | Progressive Senate Group | Senate | Ontario | serving since 21 November 2022 | 15 |  |  | 4 area(s) (3 speech) |
 | [Claude Carignan](carignan-claude-senator-2841.md) | Conservative Party of Canada | Senate | Quebec | serving since at least 27 August 2009 | 51 |  |  | 5 area(s) (3 speech) |
@@ -210,7 +210,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Colin Mayes](colin-mayes-35952.md) | Conservative | House of Commons | Okanagan - Shuswap (British Columbia) | in our records 21 April 2010 to 14 May 2015 (derived) | 22 |  |  | 5 area(s) |
 | [Colin Reynolds](colin-reynolds-119991.md) | Conservative | House of Commons | Elmwood - Transcona (Manitoba) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Connie Cody](connie-cody-110365.md) | Conservative | House of Commons | Cambridge (Ontario) | serving since 28 April 2025 | 15 |  |  | 3 area(s) |
-| [Anne C. Cools](cools-anne-c-senator-21.md) | Independent Senators Group | Senate | Ontario | in our records 30 March 2010 to 26 February 2018 (derived) | 19 |  |  | 3 area(s) (1 speech) |
+| [Anne C. Cools](cools-anne-c-senator-21.md) | Independent Senators Group | Senate | Ontario | in our records 30 March 2010 to 26 February 2018 (derived) | 19 |  |  | 3 area(s) (1 auto) |
 | [Jane Cordy](cordy-jane-senator-159.md) | Progressive Senate Group | Senate | Nova Scotia | in our records 30 March 2010 to 27 April 2023 (derived) | 46 |  |  | 3 area(s) (1 auto) |
 | [Corey Hogan](corey-hogan-123382.md) | Liberal | House of Commons | Calgary Confederation (Alberta) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Corey Tochor](corey-tochor-84882.md) | Conservative | House of Commons | Saskatoon East (Saskatchewan) | serving since 21 October 2019 | 57 |  |  | 7 area(s) |
@@ -218,11 +218,11 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Corneliu Chisu](corneliu-chisu-71755.md) | Conservative | House of Commons | Pickering - Scarborough East (Ontario) | in our records 15 February 2012 to 24 February 2015 (derived) | 20 |  |  | 5 area(s) (1 auto) |
 | [Costas Menegakis](costas-menegakis-71762.md) | Conservative | House of Commons | Aurora - Oak Ridges - Richmond Hill (Ontario) | serving since 28 April 2025; 1 earlier period(s) from 2 May 2011 | 38 |  |  | 7 area(s) (1 speech) |
 | [Brent Cotter](cotter-brent-senator-221886.md) | Independent Senators Group | Senate | Saskatchewan | in our records 23 November 2020 to 29 February 2024 (derived) | 22 |  |  | 2 area(s) |
-| [James S. Cowan](cowan-james-s-senator-2773.md) | Senate Liberal Caucus | Senate | Nova Scotia | in our records 11 March 2010 to 15 December 2016 (derived) | 21 |  |  | 2 area(s) (1 speech) |
+| [James S. Cowan](cowan-james-s-senator-2773.md) | Senate Liberal Caucus | Senate | Nova Scotia | in our records 11 March 2010 to 15 December 2016 (derived) | 21 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Mary Coyle](coyle-mary-senator-211695.md) | Independent Senators Group | Senate | Nova Scotia | serving since 4 December 2017 | 26 |  |  | 10 area(s) (7 speech) |
 | [Craig Scott](craig-scott-75006.md) | NDP | House of Commons | Toronto - Danforth (Ontario) | in our records 4 April 2012 to 24 February 2015 (derived) | 19 |  |  | 5 area(s) (1 auto) |
 | [Rodger Cuzner](cuzner-rodger-senator-232753.md) | Progressive Senate Group | Senate | Nova Scotia | serving since 31 October 2023 | 4 |  |  |  |
-| [Jean-Guy Dagenais](dagenais-jean-guy-senator-3555.md) | Canadian Senators Group | Senate | Quebec | in our records 17 June 2013 to 24 September 2024 (derived) | 47 |  |  | 3 area(s) |
+| [Jean-Guy Dagenais](dagenais-jean-guy-senator-3555.md) | Canadian Senators Group | Senate | Quebec | in our records 17 June 2013 to 24 September 2024 (derived) | 47 |  |  | 4 area(s) (1 auto) |
 | [Pierre J. Dalphond](dalphond-pierre-j-senator-213956.md) | Progressive Senate Group | Senate | Quebec | serving since 6 June 2018 | 26 |  |  | 7 area(s) (4 speech) |
 | [Dalwinder Gill](dalwinder-gill-123401.md) | Conservative | House of Commons | Calgary McKnight (Alberta) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Damien Kurek](damien-kurek-105614.md) | Conservative | House of Commons | Battle River - Crowfoot (Alberta) | in our records 27 October 2020 to 11 December 2024 (derived) | 42 |  |  | 7 area(s) |
@@ -263,8 +263,8 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [David Tilson](david-tilson-25461.md) | Conservative | House of Commons | Dufferin - Caledon (Ontario) | in our records 21 April 2010 to 7 November 2018 (derived) | 48 |  |  | 6 area(s) |
 | [David Wilks](david-wilks-72006.md) | Conservative | House of Commons | Kootenay - Columbia (British Columbia) | in our records 15 February 2012 to 24 February 2015 (derived) | 21 |  |  | 5 area(s) (1 auto) |
 | [David Yurdiga](david-yurdiga-86260.md) | Conservative | House of Commons | Fort McMurray - Cold Lake (Alberta) | in our records 25 September 2014 to 22 June 2021 (derived) | 38 |  |  | 7 area(s) |
-| [Dennis Dawson](dawson-dennis-senator-2785.md) | Progressive Senate Group | Senate | Quebec | in our records 22 June 2011 to 2 February 2023 (derived) | 42 |  |  | 3 area(s) |
-| [Joseph A. Day](day-joseph-a-senator-170.md) | Senate Liberal Caucus | Senate | New Brunswick | in our records 16 May 2012 to 2 November 2017 (derived) | 25 |  |  | 3 area(s) (1 speech) |
+| [Dennis Dawson](dawson-dennis-senator-2785.md) | Progressive Senate Group | Senate | Quebec | in our records 22 June 2011 to 2 February 2023 (derived) | 42 |  |  | 4 area(s) (1 auto) |
+| [Joseph A. Day](day-joseph-a-senator-170.md) | Senate Liberal Caucus | Senate | New Brunswick | in our records 16 May 2012 to 2 November 2017 (derived) | 25 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Colin Deacon](deacon-colin-senator-214082.md) | Independent Senators Group | Senate | Nova Scotia | serving since 15 June 2018 | 26 |  |  | 4 area(s) (1 speech) |
 | [Marty Deacon](deacon-marty-senator-212389.md) | Independent Senators Group | Senate | Ontario | serving since 15 February 2018 | 26 |  |  | 3 area(s) (1 speech) |
 | [Dean Allison](dean-allison-25446.md) | Conservative | House of Commons | Niagara West (Ontario) | serving since at least 28 June 2004 | 110 |  |  | 8 area(s) |
@@ -305,14 +305,14 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Dona Cadman](dona-cadman-59313.md) | Conservative | House of Commons | Surrey North (British Columbia) | in our records 16 November 2010 to 9 February 2011 (derived) | 3 |  |  | 2 area(s) |
 | [Doug Eyolfson](doug-eyolfson-89027.md) | Liberal | House of Commons | Winnipeg West (Manitoba) | serving since 28 April 2025; 1 earlier period(s) from 19 October 2015 | 45 |  |  | 5 area(s) |
 | [Doug Shipley](doug-shipley-105031.md) | Conservative | House of Commons | Barrie - Springwater - Oro-Medonte (Ontario) | serving since 21 October 2019 | 59 |  |  | 5 area(s) |
-| [Percy E. Downe](downe-percy-e-senator-2755.md) | Canadian Senators Group | Senate | Prince Edward Island | serving since at least 26 June 2003 | 51 |  |  | 4 area(s) (1 speech) |
-| [Norman E. Doyle](doyle-norman-e-senator-3553.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | in our records 17 June 2013 to 7 June 2018 (derived) | 25 |  |  | 3 area(s) (1 speech) |
+| [Percy E. Downe](downe-percy-e-senator-2755.md) | Canadian Senators Group | Senate | Prince Edward Island | serving since at least 26 June 2003 | 51 |  |  | 5 area(s) (1 speech, 1 auto) |
+| [Norman E. Doyle](doyle-norman-e-senator-3553.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | in our records 17 June 2013 to 7 June 2018 (derived) | 25 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Michael Duffy](duffy-michael-senator-2802.md) | Independent Senators Group | Senate | Prince Edward Island | in our records 30 March 2010 to 17 March 2021 (derived) | 27 |  |  | 2 area(s) |
 | [Pat Duncan](duncan-pat-senator-218933.md) | Independent Senators Group | Senate | Yukon | serving since 12 December 2018 | 26 |  |  | 4 area(s) (2 speech) |
 | [Renée Dupuis](dupuis-renee-senator-207816.md) | Independent Senators Group | Senate | Quebec | in our records 2 February 2017 to 5 December 2023 (derived) | 26 |  |  | 3 area(s) |
 | [Lillian Eva Dyck](dyck-lillian-eva-senator-2776.md) | Senate Liberal Caucus | Senate | Saskatchewan | in our records 23 March 2010 to 28 May 2019 (derived) | 24 |  |  | 3 area(s) (1 speech) |
 | [Earl Dreeshen](earl-dreeshen-59226.md) | Conservative | House of Commons | Red Deer - Mountain View (Alberta) | in our records 21 April 2010 to 31 October 2024 (derived) | 93 |  |  | 8 area(s) |
-| [Nicole Eaton](eaton-nicole-senator-2809.md) | Conservative Party of Canada | Senate | Ontario | in our records 13 April 2010 to 19 June 2018 (derived) | 25 |  |  | 2 area(s) (1 speech) |
+| [Nicole Eaton](eaton-nicole-senator-2809.md) | Conservative Party of Canada | Senate | Ontario | in our records 13 April 2010 to 19 June 2018 (derived) | 25 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Ed Fast](ed-fast-35904.md) | Conservative | House of Commons | Abbotsford (British Columbia) | in our records 23 March 2010 to 5 November 2024 (derived) | 90 | 1 |  | 8 area(s) |
 | [Ed Holder](ed-holder-58939.md) | Conservative | House of Commons | London West (Ontario) | in our records 21 April 2010 to 24 February 2015 (derived) | 25 |  |  | 5 area(s) |
 | [Ed Komarnicki](ed-komarnicki-25513.md) | Conservative | House of Commons | Souris - Moose Mountain (Saskatchewan) | in our records 21 April 2010 to 15 June 2015 (derived) | 24 |  |  | 5 area(s) |
@@ -325,7 +325,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Emma Harrison](emma-harrison-123133.md) | Liberal | House of Commons | Peterborough (Ontario) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
 | [Emmanuel Dubourg](emmanuel-dubourg-84660.md) | Liberal | House of Commons | Bourassa (Quebec) | in our records 12 June 2014 to 31 October 2024 (derived) | 73 |  |  | 8 area(s) |
 | [Emmanuella Lambropoulos](emmanuella-lambropoulos-96350.md) | Liberal | House of Commons | Saint-Laurent (Quebec) | serving since 3 April 2017 | 58 |  |  | 8 area(s) (1 speech) |
-| [Tobias C. Jr. Enverga](enverga-tobias-c-jr-senator-3563.md) | Conservative Party of Canada | Senate | Ontario | in our records 21 March 2013 to 7 November 2017 (derived) | 25 |  |  | 3 area(s) (1 auto) |
+| [Tobias C. Jr. Enverga](enverga-tobias-c-jr-senator-3563.md) | Conservative Party of Canada | Senate | Ontario | in our records 21 March 2013 to 7 November 2017 (derived) | 25 |  |  | 4 area(s) (2 auto) |
 | [Eric Duncan](eric-duncan-105422.md) | Conservative | House of Commons | Stormont - Dundas - Glengarry (Ontario) | serving since 21 October 2019 | 58 |  |  | 5 area(s) |
 | [Eric Lefebvre](eric-lefebvre-58757.md) | Conservative | House of Commons | Richmond - Arthabaska - des-Sources (Quebec) | serving since 28 April 2025 | 12 |  |  | 2 area(s) |
 | [Eric Melillo](eric-melillo-105186.md) | Conservative | House of Commons | Kenora - Kiiwetinoong (Ontario) | serving since 21 October 2019 | 59 |  |  | 5 area(s) |
@@ -367,7 +367,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Fred Davies](fred-davies-123073.md) | Conservative | House of Commons | Niagara South (Ontario) | serving since 28 April 2025 | 17 |  |  | 2 area(s) |
 | [Daryl S. Fridhandler](fridhandler-daryl-s-senator-235200.md) | Progressive Senate Group | Senate | Alberta | serving since 30 August 2024 | 4 |  |  |  |
 | [Linda Frum](frum-linda-senator-2853.md) | Conservative Party of Canada | Senate | Ontario | in our records 22 April 2010 to 17 March 2021 (derived) | 34 |  |  | 2 area(s) (2 speech) |
-| [George J. Furey](furey-george-j-senator-149.md) | Non-affiliated | Senate | Newfoundland and Labrador | in our records 4 November 2014 to 27 April 2023 (derived) | 41 |  |  | 1 area(s) |
+| [George J. Furey](furey-george-j-senator-149.md) | Non-affiliated | Senate | Newfoundland and Labrador | in our records 4 November 2014 to 27 April 2023 (derived) | 41 |  |  | 2 area(s) (1 auto) |
 | [Gabriel Hardy](gabriel-hardy-122678.md) | Conservative | House of Commons | Montmorency - Charlevoix (Quebec) | serving since 28 April 2025 | 16 |  |  | 2 area(s) |
 | [Gabriel Ste-Marie](gabriel-ste-marie-88485.md) | Bloc Québécois | House of Commons | Joliette - Manawan (Quebec) | serving since 19 October 2015 | 87 |  |  | 7 area(s) (1 auto) |
 | [Gaétan Malette](gaetan-malette-122975.md) | Conservative | House of Commons | Kapuskasing - Timmins - Mushkegowuk (Ontario) | serving since 28 April 2025 | 17 |  |  | 2 area(s) |
@@ -411,7 +411,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Gordon Brown](gordon-brown-25483.md) | Conservative | House of Commons | Leeds - Grenville - Thousand Islands and Rideau Lakes (Ontario) | in our records 21 April 2010 to 24 October 2024 (derived) | 51 |  |  | 6 area(s) |
 | [Gordon O'Connor](gordon-o-connor-25523.md) | Conservative | House of Commons | Carleton - Mississippi Mills (Ontario) | in our records 21 April 2010 to 6 October 2014 (derived) | 25 |  |  | 5 area(s) |
 | [Grant Jackson](grant-jackson-123287.md) | Conservative | House of Commons | Brandon - Souris (Manitoba) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
-| [Stephen Greene](greene-stephen-senator-2800.md) | Canadian Senators Group | Senate | Nova Scotia | in our records 23 November 2010 to 27 April 2023 (derived) | 47 |  |  | 3 area(s) |
+| [Stephen Greene](greene-stephen-senator-2800.md) | Canadian Senators Group | Senate | Nova Scotia | in our records 23 November 2010 to 27 April 2023 (derived) | 47 |  |  | 4 area(s) (1 auto) |
 | [Margo Greenwood](greenwood-margo-senator-229677.md) | Independent Senators Group | Senate | British Columbia | serving since 10 November 2022 | 15 |  |  | 1 area(s) |
 | [Greg Fergus](greg-fergus-88478.md) | Liberal | House of Commons | Hull - Aylmer (Quebec) | serving since 19 October 2015 | 73 |  |  | 6 area(s) |
 | [Greg Kerr](greg-kerr-35274.md) | Conservative | House of Commons | West Nova (Nova Scotia) | in our records 21 April 2010 to 24 February 2015 (derived) | 21 |  |  | 5 area(s) |
@@ -445,7 +445,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Hélène LeBlanc](helene-leblanc-71424.md) | NDP | House of Commons | LaSalle - Émard (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 18 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Danièle Henkel](henkel-daniele-senator-236823.md) | Progressive Senate Group | Senate | Quebec | serving since 14 February 2025 | 4 |  |  | 1 area(s) (1 speech) |
 | [Hoang Mai](hoang-mai-58620.md) | NDP | House of Commons | Brossard - La Prairie (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 20 |  |  | 5 area(s) (1 auto) |
-| [Leo Housakos](housakos-leo-senator-2818.md) | Conservative Party of Canada | Senate | Quebec | serving since at least 8 January 2009 | 51 |  |  | 6 area(s) (3 speech) |
+| [Leo Housakos](housakos-leo-senator-2818.md) | Conservative Party of Canada | Senate | Quebec | serving since at least 8 January 2009 | 51 |  |  | 7 area(s) (3 speech, 1 auto) |
 | [Elizabeth Hubley](hubley-elizabeth-senator-163.md) | Senate Liberal Caucus | Senate | Prince Edward Island | in our records 4 May 2010 to 15 June 2017 (derived) | 24 |  |  | 3 area(s) (1 auto) |
 | [Hunter Tootoo](hunter-tootoo-1665.md) | Independent | House of Commons | Nunavut (Nunavut) | in our records 21 March 2016 to 7 November 2018 (derived) | 19 |  |  |  |
 | [Hunter Tootoo](hunter-tootoo-openparliament-hunter-tootoo.md) | Independent | House of Commons | Nunavut (Nunavut) | in our records 1 December 2016 to 1 December 2016 (derived) | 1 |  |  |  |
@@ -552,7 +552,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [John Williamson](john-williamson-71323.md) | Conservative | House of Commons | New Brunswick Southwest (New Brunswick) | serving since 21 October 2019; 1 earlier period(s) from 2 May 2011 | 76 |  |  | 8 area(s) |
 | [John Zerucelli](john-zerucelli-122925.md) | Liberal | House of Commons | Etobicoke North (Ontario) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [John-Paul Danko](john-paul-danko-122959.md) | Liberal | House of Commons | Hamilton West - Ancaster - Dundas (Ontario) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
-| [Janis G. Johnson](johnson-janis-g-senator-47.md) | Conservative Party of Canada | Senate | Manitoba | in our records 17 June 2013 to 27 September 2016 (derived) | 16 |  |  | 2 area(s) (1 auto) |
+| [Janis G. Johnson](johnson-janis-g-senator-47.md) | Conservative Party of Canada | Senate | Manitoba | in our records 17 June 2013 to 27 September 2016 (derived) | 16 |  |  | 3 area(s) (2 auto) |
 | [Jonathan Genest-Jourdain](jonathan-genest-jourdain-71458.md) | NDP | House of Commons | Manicouagan (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 20 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Jonathan Rowe](jonathan-rowe-122389.md) | Conservative | House of Commons | The Eastern Peninsulas (Newfoundland and Labrador) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Jonathan Tremblay](jonathan-tremblay-58628.md) | NDP | House of Commons | Montmorency - Charlevoix - Haute-Côte-Nord (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 19 |  |  | 5 area(s) (1 auto) |
@@ -626,7 +626,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Kyle Seeback](kyle-seeback-58841.md) | Conservative | House of Commons | Dufferin - Caledon (Ontario) | serving since 21 October 2019; 1 earlier period(s) from 2 May 2011 | 73 |  |  | 7 area(s) |
 | [Patti LaBoucane-Benson](laboucane-benson-patti-senator-217514.md) | Non-affiliated | Senate | Alberta | serving since 3 October 2018 | 26 |  |  | 3 area(s) |
 | [Laila Goodridge](laila-goodridge-110918.md) | Conservative | House of Commons | Fort McMurray - Cold Lake (Alberta) | serving since 20 September 2021 | 46 |  |  | 6 area(s) |
-| [Daniel Lang](lang-daniel-senator-2815.md) | Conservative Party of Canada | Senate | Yukon | in our records 6 March 2012 to 15 June 2017 (derived) | 22 |  |  | 2 area(s) (1 auto) |
+| [Daniel Lang](lang-daniel-senator-2815.md) | Conservative Party of Canada | Senate | Yukon | in our records 6 March 2012 to 15 June 2017 (derived) | 22 |  |  | 3 area(s) (2 auto) |
 | [Frances Lankin](lankin-frances-senator-206050.md) | Independent Senators Group | Senate | Ontario | in our records 12 May 2016 to 12 February 2024 (derived) | 40 |  |  | 3 area(s) |
 | [Larry Bagnell](larry-bagnell-1796.md) | Liberal | House of Commons | Yukon (Yukon) | in our records 15 April 2010 to 22 June 2021 (derived) | 44 |  |  | 5 area(s) |
 | [Larry Brock](larry-brock-110354.md) | Conservative | House of Commons | Brantford - Brant South (Ontario) | in our records 2 May 2022 to 17 June 2026 (derived) | 38 |  |  | 6 area(s) |
@@ -671,7 +671,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Louis-Philippe Sauvé](louis-philippe-sauve-120060.md) | Bloc Québécois | House of Commons | LaSalle - Émard - Verdun (Quebec) | in our records 31 October 2024 to 31 October 2024 (derived) | 1 |  |  | 1 area(s) |
 | [Louise Chabot](louise-chabot-104678.md) | Bloc Québécois | House of Commons | Thérèse-De Blainville (Quebec) | in our records 28 October 2020 to 3 December 2024 (derived) | 42 |  |  | 7 area(s) |
 | [Louise Charbonneau](louise-charbonneau-104994.md) | Bloc Québécois | House of Commons | Trois-Rivières (Quebec) | in our records 26 February 2020 to 22 June 2021 (derived) | 12 |  |  | 3 area(s) |
-| [Sandra M. Lovelace Nicholas](lovelace-nicholas-sandra-m-senator-2792.md) | Progressive Senate Group | Senate | New Brunswick | in our records 17 June 2013 to 14 December 2022 (derived) | 37 |  |  | 2 area(s) (1 auto) |
+| [Sandra M. Lovelace Nicholas](lovelace-nicholas-sandra-m-senator-2792.md) | Progressive Senate Group | Senate | New Brunswick | in our records 17 June 2013 to 14 December 2022 (derived) | 37 |  |  | 3 area(s) (2 auto) |
 | [Luc Berthold](luc-berthold-88541.md) | Conservative | House of Commons | Mégantic - L'Érable - Lotbinière (Quebec) | serving since 19 October 2015 | 85 |  |  | 8 area(s) (1 speech) |
 | [Luc Desilets](luc-desilets-104922.md) | Bloc Québécois | House of Commons | Rivière-des-Mille-Îles (Quebec) | in our records 26 October 2020 to 31 October 2024 (derived) | 41 |  |  | 7 area(s) |
 | [Luc Desnoyers](luc-desnoyers-58762.md) | Bloc Québécois | House of Commons | Rivière-des-Mille-Îles (Quebec) | in our records 21 April 2010 to 9 February 2011 (derived) | 5 |  |  | 3 area(s) |
@@ -681,15 +681,15 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Lynne Yelich](lynne-yelich-1838.md) | Conservative | House of Commons | Blackstrap (Saskatchewan) | in our records 21 April 2010 to 26 March 2015 (derived) | 23 |  |  | 5 area(s) (1 speech) |
 | [Lysane Blanchette-Lamothe](lysane-blanchette-lamothe-71490.md) | NDP | House of Commons | Pierrefonds - Dollard (Quebec) | in our records 27 October 2011 to 16 June 2015 (derived) | 17 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Jane MacAdam](macadam-jane-senator-231352.md) | Independent Senators Group | Senate | Prince Edward Island | serving since 3 May 2023 | 4 |  |  | 2 area(s) |
-| [Michael L. MacDonald](macdonald-michael-l-senator-2801.md) | Conservative Party of Canada | Senate | Nova Scotia | serving since at least 2 January 2009 | 51 |  |  | 3 area(s) |
+| [Michael L. MacDonald](macdonald-michael-l-senator-2801.md) | Conservative Party of Canada | Senate | Nova Scotia | serving since at least 2 January 2009 | 51 |  |  | 4 area(s) (1 auto) |
 | [Madeleine Chenette](madeleine-chenette-122756.md) | Liberal | House of Commons | Thérèse-De Blainville (Quebec) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Maggie Chi](maggie-chi-122899.md) | Liberal | House of Commons | Don Valley North (Ontario) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Majid Jowhari](majid-jowhari-88929.md) | Liberal | House of Commons | Richmond Hill (Ontario) | in our records 21 March 2016 to 31 October 2024 (derived) | 69 |  |  | 8 area(s) |
 | [Malcolm Allen](malcolm-allen-59068.md) | NDP | House of Commons | Welland (Ontario) | in our records 25 March 2010 to 24 February 2015 (derived) | 25 | 3 |  | 4 area(s) |
-| [Ghislain Maltais](maltais-ghislain-senator-3551.md) | Conservative Party of Canada | Senate | Quebec | in our records 17 June 2013 to 26 February 2018 (derived) | 25 |  |  | 4 area(s) (2 speech) |
+| [Ghislain Maltais](maltais-ghislain-senator-3551.md) | Conservative Party of Canada | Senate | Quebec | in our records 17 June 2013 to 26 February 2018 (derived) | 25 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Mandy Gull-Masty](mandy-gull-masty-122492.md) | Liberal | House of Commons | Abitibi - Baie-James - Nunavik - Eeyou (Quebec) | serving since 28 April 2025 | 16 |  |  | 3 area(s) |
 | [Maninder Sidhu](maninder-sidhu-105045.md) | Liberal | House of Commons | Brampton East (Ontario) | serving since 21 October 2019 | 58 |  |  | 7 area(s) |
-| [Fabian Manning](manning-fabian-senator-2798.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | serving since 25 May 2011 | 51 |  |  | 2 area(s) |
+| [Fabian Manning](manning-fabian-senator-2798.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | serving since 25 May 2011 | 51 |  |  | 3 area(s) (1 auto) |
 | [Manon Perreault](manon-perreault-71471.md) | Independent | House of Commons | Montcalm (Quebec) | in our records 14 November 2011 to 7 May 2015 (derived) | 12 |  |  | 5 area(s) (1 auto) |
 | [Marc Dalton](marc-dalton-35909.md) | Conservative | House of Commons | Pitt Meadows - Maple Ridge (British Columbia) | serving since 21 October 2019 | 54 | 1 |  | 7 area(s) |
 | [Marc Garneau](marc-garneau-10524.md) | Liberal | House of Commons | Notre-Dame-de-Grâce - Westmount (Quebec) | in our records 15 April 2010 to 8 March 2023 (derived) | 72 |  |  | 8 area(s) (1 speech) |
@@ -725,11 +725,11 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Mark Strahl](mark-strahl-71986.md) | Conservative | House of Commons | Chilliwack - Hope (British Columbia) | serving since 2 May 2011 | 101 |  |  | 8 area(s) |
 | [Mark Warawa](mark-warawa-25467.md) | Conservative | House of Commons | Langley - Aldergrove (British Columbia) | in our records 16 March 2010 to 12 December 2024 (derived) | 50 | 1 |  | 6 area(s) |
 | [Marlene Jennings](marlene-jennings-289.md) | Liberal | House of Commons | Notre-Dame-de-Grâce - Lachine (Quebec) | in our records 4 May 2010 to 24 March 2011 (derived) | 3 | 1 |  | 2 area(s) (1 speech) |
-| [Elizabeth Marshall](marshall-elizabeth-senator-2866.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | in our records 25 October 2012 to 27 April 2023 (derived) | 47 |  |  | 2 area(s) (1 auto) |
+| [Elizabeth Marshall](marshall-elizabeth-senator-2866.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | in our records 25 October 2012 to 27 April 2023 (derived) | 47 |  |  | 3 area(s) (2 auto) |
 | [Martha Hall Findlay](martha-hall-findlay-31254.md) | Liberal | House of Commons | Willowdale (Ontario) | in our records 21 April 2010 to 9 February 2011 (derived) | 4 |  |  | 3 area(s) |
 | [Martin Champoux](martin-champoux-104741.md) | Bloc Québécois | House of Commons | Drummond (Quebec) | serving since 21 October 2019 | 59 |  |  | 7 area(s) (1 auto) |
 | [Martin Shields](martin-shields-89109.md) | Conservative | House of Commons | Bow River (Alberta) | in our records 21 March 2016 to 31 October 2024 (derived) | 69 |  |  | 8 area(s) |
-| [Yonah Martin](martin-yonah-senator-2813.md) | Conservative Party of Canada | Senate | British Columbia | serving since at least 2 January 2009 | 48 |  |  | 6 area(s) (3 speech) |
+| [Yonah Martin](martin-yonah-senator-2813.md) | Conservative Party of Canada | Senate | British Columbia | serving since at least 2 January 2009 | 48 |  |  | 6 area(s) (2 speech, 1 auto) |
 | [Marty Morantz](marty-morantz-105511.md) | Conservative | House of Commons | Charleswood - St. James - Assiniboia - Headingley (Manitoba) | in our records 17 February 2016 to 31 October 2024 (derived) | 42 |  |  | 5 area(s) |
 | [Sabi Marwah](marwah-sabi-senator-207810.md) | Independent Senators Group | Senate | Ontario | in our records 8 June 2017 to 27 April 2023 (derived) | 26 |  |  | 3 area(s) |
 | [Marwan Tabbara](marwan-tabbara-88813.md) | Independent | House of Commons | Kitchener South - Hespeler (Ontario) | in our records 21 March 2016 to 22 June 2021 (derived) | 35 |  |  |  |
@@ -739,7 +739,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Maryam Monsef](maryam-monsef-openparliament-maryam-monsef.md) | Liberal | House of Commons | Peterborough - Kawartha (Ontario) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
 | [MaryAnn Mihychuk](maryann-mihychuk-89037.md) | Liberal | House of Commons | Kildonan - St. Paul (Manitoba) | in our records 21 March 2016 to 7 November 2018 (derived) | 25 |  |  |  |
 | [MaryAnn Mihychuk](maryann-mihychuk-openparliament-maryann-mihychuk.md) | Liberal | House of Commons | Kildonan - St. Paul (Manitoba) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
-| [Paul J. Massicotte](massicotte-paul-j-senator-2754.md) | Independent Senators Group | Senate | Quebec | in our records 4 November 2014 to 27 April 2023 (derived) | 41 |  |  | 3 area(s) |
+| [Paul J. Massicotte](massicotte-paul-j-senator-2754.md) | Independent Senators Group | Senate | Quebec | in our records 4 November 2014 to 27 April 2023 (derived) | 41 |  |  | 4 area(s) (1 auto) |
 | [Massimo Pacetti](massimo-pacetti-9135.md) | Liberal | House of Commons | Saint-Léonard - Saint-Michel (Quebec) | in our records 21 April 2010 to 10 October 2014 (derived) | 22 |  |  | 5 area(s) |
 | [Mathieu Ravignat](mathieu-ravignat-318.md) | NDP | House of Commons | Pontiac (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 21 |  |  | 5 area(s) (1 auto) |
 | [Matt DeCourcey](matt-decourcey-88355.md) | Liberal | House of Commons | Fredericton (New Brunswick) | in our records 21 March 2016 to 20 November 2018 (derived) | 26 |  |  |  |
@@ -756,9 +756,9 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Maxime Blanchette-Joncas](maxime-blanchette-joncas-104705.md) | Bloc Québécois | House of Commons | Rimouski-Neigette - Mitis - Matapédia - Les Basques (Quebec) | serving since 21 October 2019 | 58 |  |  | 7 area(s) (1 auto) |
 | [Marnie McBean](mcbean-marnie-senator-233392.md) | Independent Senators Group | Senate | Ontario | serving since 20 December 2023 | 4 |  |  | 2 area(s) |
 | [Mary Jane McCallum](mccallum-mary-jane-senator-211689.md) | Non-affiliated | Senate | Manitoba | serving since 4 December 2017 | 26 |  |  | 7 area(s) (4 speech) |
-| [Elaine McCoy](mccoy-elaine-senator-2779.md) | Independent Senators Group | Senate | Alberta | in our records 27 May 2010 to 11 April 2019 (derived) | 19 |  |  | 2 area(s) |
-| [Thomas J. McInnis](mcinnis-thomas-j-senator-3565.md) | Conservative Party of Canada | Senate | Nova Scotia | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 2 area(s) (1 auto) |
-| [Paul E. McIntyre](mcintyre-paul-e-senator-3566.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 17 June 2013 to 11 April 2019 (derived) | 25 |  |  | 2 area(s) (1 auto) |
+| [Elaine McCoy](mccoy-elaine-senator-2779.md) | Independent Senators Group | Senate | Alberta | in our records 27 May 2010 to 11 April 2019 (derived) | 19 |  |  | 3 area(s) (1 auto) |
+| [Thomas J. McInnis](mcinnis-thomas-j-senator-3565.md) | Conservative Party of Canada | Senate | Nova Scotia | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 3 area(s) (2 auto) |
+| [Paul E. McIntyre](mcintyre-paul-e-senator-3566.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 17 June 2013 to 11 April 2019 (derived) | 25 |  |  | 3 area(s) (2 auto) |
 | [John M. McNair](mcnair-john-m-senator-232742.md) | Independent Senators Group | Senate | New Brunswick | serving since 31 October 2023 | 4 |  |  | 2 area(s) |
 | [Marilou McPhedran](mcphedran-marilou-senator-207818.md) | Non-affiliated | Senate | Manitoba | in our records 14 February 2017 to 18 June 2026 (derived) | 30 |  |  | 6 area(s) (4 speech) |
 | [Megan Leslie](megan-leslie-58550.md) | NDP | House of Commons | Halifax (Nova Scotia) | in our records 23 March 2010 to 12 June 2015 (derived) | 25 | 1 |  | 5 area(s) |
@@ -768,8 +768,8 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Mélanie Joly](melanie-joly-88384.md) | Liberal | House of Commons | Ahuntsic-Cartierville (Quebec) | serving since 19 October 2015 | 70 |  |  | 7 area(s) |
 | [Melissa Lantsman](melissa-lantsman-110665.md) | Conservative | House of Commons | Thornhill (Ontario) | serving since 20 September 2021 | 44 |  |  | 6 area(s) |
 | [Terry M. Mercer](mercer-terry-m-senator-2759.md) | Senate Liberal Caucus | Senate | Nova Scotia | in our records 4 May 2010 to 17 March 2021 (derived) | 33 |  |  | 2 area(s) (1 speech) |
-| [Pana Merchant](merchant-pana-senator-2752.md) | Senate Liberal Caucus | Senate | Saskatchewan | in our records 26 June 2013 to 17 June 2016 (derived) | 18 |  |  | 2 area(s) (1 auto) |
-| [Don Meredith](meredith-don-senator-2871.md) | Non-affiliated | Senate | Ontario | in our records 2 March 2011 to 17 June 2016 (derived) | 19 |  |  | 2 area(s) (1 speech) |
+| [Pana Merchant](merchant-pana-senator-2752.md) | Senate Liberal Caucus | Senate | Saskatchewan | in our records 26 June 2013 to 17 June 2016 (derived) | 18 |  |  | 3 area(s) (2 auto) |
+| [Don Meredith](meredith-don-senator-2871.md) | Non-affiliated | Senate | Ontario | in our records 2 March 2011 to 17 June 2016 (derived) | 19 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Merv Tweed](merv-tweed-25463.md) | Conservative | House of Commons | Brandon - Souris (Manitoba) | in our records 21 April 2010 to 24 April 2013 (derived) | 17 |  |  | 4 area(s) |
 | [Michael Barrett](michael-barrett-102275.md) | Conservative | House of Commons | Leeds - Grenville - Thousand Islands - Rideau Lakes (Ontario) | serving since 3 December 2018 | 59 |  |  | 7 area(s) |
 | [Michael Chong](michael-chong-25488.md) | Conservative | House of Commons | Wellington - Halton Hills North (Ontario) | serving since at least 28 June 2004 | 109 |  |  | 7 area(s) (1 auto) |
@@ -799,23 +799,23 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Mike Morrice](mike-morrice-110476.md) | Green Party | House of Commons | Kitchener Centre (Ontario) | in our records 2 May 2022 to 5 December 2024 (derived) | 30 |  |  | 6 area(s) |
 | [Mike Sullivan](mike-sullivan-59087.md) | NDP | House of Commons | York South - Weston (Ontario) | in our records 20 September 2011 to 6 October 2014 (derived) | 18 |  |  | 6 area(s) (2 speech) |
 | [Mike Wallace](mike-wallace-31791.md) | Conservative | House of Commons | Burlington (Ontario) | in our records 21 April 2010 to 24 February 2015 (derived) | 26 |  |  | 5 area(s) |
-| [Grant Mitchell](mitchell-grant-senator-2778.md) | Non-affiliated | Senate | Alberta | in our records 22 April 2010 to 25 February 2020 (derived) | 25 |  |  | 3 area(s) (1 speech) |
+| [Grant Mitchell](mitchell-grant-senator-2778.md) | Non-affiliated | Senate | Alberta | in our records 22 April 2010 to 25 February 2020 (derived) | 25 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Julie Miville-Dechêne](miville-dechene-julie-senator-214107.md) | Independent Senators Group | Senate | Quebec | serving since 20 June 2018 | 26 |  |  | 8 area(s) (7 speech) |
-| [Percy Mockler](mockler-percy-senator-2803.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 15 April 2010 to 11 April 2024 (derived) | 47 |  |  | 1 area(s) (1 auto) |
+| [Percy Mockler](mockler-percy-senator-2803.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 15 April 2010 to 11 April 2024 (derived) | 47 |  |  | 2 area(s) (2 auto) |
 | [Farah Mohamed](mohamed-farah-senator-236848.md) | Independent Senators Group | Senate | Ontario | serving since 7 March 2025 | 4 |  |  | 2 area(s) |
 | [Mona Fortier](mona-fortier-96356.md) | Liberal | House of Commons | Ottawa - Vanier - Gloucester (Ontario) | serving since 3 April 2017 | 59 |  |  | 7 area(s) |
 | [Lucie Moncion](moncion-lucie-senator-207814.md) | Independent Senators Group | Senate | Ontario | serving since 10 November 2016 | 30 |  |  | 7 area(s) (3 speech) |
 | [Monique Guay](monique-guay-308.md) | Bloc Québécois | House of Commons | Rivière-du-Nord (Quebec) | in our records 21 April 2010 to 9 February 2011 (derived) | 5 |  |  | 3 area(s) |
 | [Monique Pauzé](monique-pauze-88595.md) | Bloc Québécois | House of Commons | Repentigny (Quebec) | in our records 18 February 2016 to 31 October 2024 (derived) | 69 |  |  | 8 area(s) |
 | [Rosemary Moodie](moodie-rosemary-senator-218931.md) | Independent Senators Group | Senate | Ontario | serving since 12 December 2018 | 26 |  |  | 6 area(s) (3 speech) |
-| [Wilfred P. Moore](moore-wilfred-p-senator-124.md) | Senate Liberal Caucus | Senate | Nova Scotia | in our records 14 December 2011 to 22 November 2016 (derived) | 21 |  |  | 2 area(s) (1 speech) |
+| [Wilfred P. Moore](moore-wilfred-p-senator-124.md) | Senate Liberal Caucus | Senate | Nova Scotia | in our records 14 December 2011 to 22 November 2016 (derived) | 21 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Pierre Moreau](moreau-pierre-senator-235254.md) | Government Representative Office | Senate | Quebec | serving since 10 September 2024 | 4 |  |  | 3 area(s) (1 speech) |
 | [Tracy Muggli](muggli-tracy-senator-235183.md) | Progressive Senate Group | Senate | Saskatchewan | serving since 16 August 2024 | 4 |  |  | 2 area(s) |
 | [Mumilaaq Qaqqaq](mumilaaq-qaqqaq-105927.md) | NDP | House of Commons | Nunavut (Nunavut) | in our records 22 February 2021 to 22 June 2021 (derived) | 7 |  |  | 3 area(s) |
-| [Jim Munson](munson-jim-senator-2760.md) | Senate Liberal Caucus | Senate | Ontario | in our records 30 March 2010 to 9 June 2021 (derived) | 34 |  |  | 3 area(s) (2 speech) |
+| [Jim Munson](munson-jim-senator-2760.md) | Senate Liberal Caucus | Senate | Ontario | in our records 30 March 2010 to 9 June 2021 (derived) | 34 |  |  | 4 area(s) (2 speech, 1 auto) |
 | [Murray Rankin](murray-rankin-60078.md) | NDP | House of Commons | Victoria (British Columbia) | in our records 6 March 2013 to 5 June 2019 (derived) | 41 |  |  | 6 area(s) (1 auto) |
 | [Mylène Freeman](mylene-freeman-71341.md) | NDP | House of Commons | Argenteuil - Papineau - Mirabel (Quebec) | in our records 14 February 2012 to 28 April 2015 (derived) | 20 |  |  | 5 area(s) (1 auto) |
-| [Nancy Ruth](nancy-ruth-senator-2775.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 17 June 2016 (derived) | 21 |  |  | 2 area(s) (1 auto) |
+| [Nancy Ruth](nancy-ruth-senator-2775.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 17 June 2016 (derived) | 21 |  |  | 3 area(s) (2 auto) |
 | [Nathalie Provost](nathalie-provost-122552.md) | Liberal | House of Commons | Châteauguay - Les Jardins-de-Napierville (Quebec) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Nathalie Sinclair-Desgagné](nathalie-sinclair-desgagne-110300.md) | Bloc Québécois | House of Commons | Terrebonne (Quebec) | in our records 20 February 2022 to 31 October 2024 (derived) | 29 |  |  | 6 area(s) |
 | [Nathan Cullen](nathan-cullen-25493.md) | NDP | House of Commons | Skeena - Bulkley Valley (British Columbia) | in our records 21 April 2010 to 7 November 2018 (derived) | 53 |  |  | 6 area(s) |
@@ -827,8 +827,8 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Neil Ellis](neil-ellis-openparliament-neil-ellis.md) | Liberal | House of Commons | Bay of Quinte (Ontario) | in our records 1 December 2016 to 1 December 2016 (derived) | 1 |  |  |  |
 | [Nelly Shin](nelly-shin-105835.md) | Conservative | House of Commons | Port Moody - Coquitlam (British Columbia) | in our records 12 December 2019 to 22 June 2021 (derived) | 12 |  |  | 3 area(s) |
 | Nelson Pohl | Conservative | House of Commons | Yorkton - Melville (Saskatchewan) |  |  |  |  |  |
-| [Richard Neufeld](neufeld-richard-senator-2814.md) | Conservative Party of Canada | Senate | British Columbia | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 2 area(s) (1 auto) |
-| [Thanh Hai Ngo](ngo-thanh-hai-senator-3564.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 25 November 2021 (derived) | 34 |  |  | 3 area(s) (1 speech) |
+| [Richard Neufeld](neufeld-richard-senator-2814.md) | Conservative Party of Canada | Senate | British Columbia | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 3 area(s) (2 auto) |
+| [Thanh Hai Ngo](ngo-thanh-hai-senator-3564.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 25 November 2021 (derived) | 34 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Nick Whalen](nick-whalen-88296.md) | Liberal | House of Commons | St. John's East (Newfoundland and Labrador) | in our records 21 March 2016 to 7 November 2018 (derived) | 24 |  |  |  |
 | [Nick Whalen](nick-whalen-openparliament-nick-whalen.md) | Liberal | House of Commons | St. John's East (Newfoundland and Labrador) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
 | [Nicola Di Iorio](nicola-di-iorio-88627.md) | Liberal | House of Commons | Saint-Léonard - Saint-Michel (Quebec) | in our records 21 March 2016 to 11 December 2018 (derived) | 24 |  |  |  |
@@ -839,8 +839,8 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | Nimâ Machouf | NDP | House of Commons | Laurier - Sainte-Marie (Quebec) |  |  |  |  |  |
 | [Nina Grewal](nina-grewal-25505.md) | Conservative | House of Commons | Fleetwood - Port Kells (British Columbia) | in our records 21 April 2010 to 21 April 2015 (derived) | 23 |  |  | 6 area(s) (1 speech) |
 | [Nycole Turmel](nycole-turmel-71401.md) | NDP | House of Commons | Hull - Aylmer (Quebec) | in our records 8 February 2012 to 24 February 2015 (derived) | 21 |  |  | 5 area(s) (1 auto) |
-| [Kelvin Kenneth Ogilvie](ogilvie-kelvin-kenneth-senator-2855.md) | Conservative Party of Canada | Senate | Nova Scotia | in our records 8 November 2012 to 2 November 2017 (derived) | 22 |  |  | 3 area(s) (1 auto) |
-| [Victor Oh](oh-victor-senator-3570.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 1 June 2023 (derived) | 47 |  |  | 2 area(s) (1 speech) |
+| [Kelvin Kenneth Ogilvie](ogilvie-kelvin-kenneth-senator-2855.md) | Conservative Party of Canada | Senate | Nova Scotia | in our records 8 November 2012 to 2 November 2017 (derived) | 22 |  |  | 4 area(s) (2 auto) |
+| [Victor Oh](oh-victor-senator-3570.md) | Conservative Party of Canada | Senate | Ontario | in our records 17 June 2013 to 1 June 2023 (derived) | 47 |  |  | 2 area(s) (1 auto) |
 | [Olivia Chow](olivia-chow-20816.md) | NDP | House of Commons | Trinity - Spadina (Ontario) | in our records 23 March 2010 to 28 May 2015 (derived) | 17 |  |  | 5 area(s) (1 speech) |
 | [Omar Alghabra](omar-alghabra-89535.md) | Liberal | House of Commons | Mississauga Centre (Ontario) | in our records 18 February 2016 to 31 October 2024 (derived) | 65 |  |  | 8 area(s) |
 | [Ratna Omidvar](omidvar-ratna-senator-206052.md) | Independent Senators Group | Senate | Ontario | in our records 3 June 2016 to 8 October 2024 (derived) | 40 |  |  | 3 area(s) |
@@ -849,7 +849,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Pablo Rodriguez](pablo-rodriguez-25451.md) | Independent | House of Commons | Honoré-Mercier (Quebec) | in our records 21 April 2010 to 31 October 2024 (derived) | 69 | 1 |  | 7 area(s) |
 | [Pam Damoff](pam-damoff-88884.md) | Liberal | House of Commons | Oakville North - Burlington (Ontario) | in our records 21 March 2016 to 16 December 2024 (derived) | 68 |  |  | 7 area(s) |
 | [Pam Goldsmith-Jones](pam-goldsmith-jones-openparliament-pam-goldsmith-jones.md) | Liberal | House of Commons | West Vancouver - Sunshine Coast - Sea to Sky Country (British Columbia) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  | 1 area(s) (1 auto) |
-| [Pamela Goldsmith-Jones](pamela-goldsmith-jones-89370.md) | Liberal | House of Commons | West Vancouver - Sunshine Coast - Sea to Sky Country (British Columbia) | in our records 21 March 2016 to 29 January 2019 (derived) | 23 |  |  | 5 area(s) |
+| [Pamela Goldsmith-Jones](pamela-goldsmith-jones-89370.md) | Liberal | House of Commons | West Vancouver - Sunshine Coast - Sea to Sky Country (British Columbia) | in our records 29 January 2016 to 29 January 2019 (derived) | 23 |  |  | 5 area(s) |
 | [Parm Bains](parm-bains-111067.md) | Liberal | House of Commons | Richmond East - Steveston (British Columbia) | serving since 20 September 2021 | 47 |  |  | 6 area(s) |
 | [Parm Gill](parm-gill-35767.md) | Conservative | House of Commons | Brampton - Springdale (Ontario) | in our records 15 February 2012 to 24 February 2015 (derived) | 21 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Pascal-Pierre Paillé](pascal-pierre-paille-58702.md) | Bloc Québécois | House of Commons | Louis-Hébert (Quebec) | in our records 21 April 2010 to 9 February 2011 (derived) | 3 |  |  | 2 area(s) |
@@ -865,7 +865,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Patrick Bonin](patrick-bonin-122709.md) | Bloc Québécois | House of Commons | Repentigny (Quebec) | serving since 28 April 2025 | 17 |  |  | 3 area(s) (1 auto) |
 | [Patrick Brown](patrick-brown-30979.md) | Conservative | House of Commons | Barrie (Ontario) | in our records 21 April 2010 to 6 October 2014 (derived) | 23 |  |  | 5 area(s) |
 | [Patrick Weiler](patrick-weiler-105918.md) | Liberal | House of Commons | West Vancouver - Sunshine Coast - Sea to Sky Country (British Columbia) | serving since 21 October 2019 | 58 |  |  | 7 area(s) |
-| [Dennis Glen Patterson](patterson-dennis-glen-senator-2857.md) | Canadian Senators Group | Senate | Nunavut | in our records 29 March 2012 to 27 April 2023 (derived) | 47 |  |  | 1 area(s) |
+| [Dennis Glen Patterson](patterson-dennis-glen-senator-2857.md) | Canadian Senators Group | Senate | Nunavut | in our records 29 March 2012 to 27 April 2023 (derived) | 47 |  |  | 2 area(s) (1 auto) |
 | [Rebecca Patterson](patterson-rebecca-senator-229864.md) | Canadian Senators Group | Senate | Ontario | serving since 21 November 2022 | 15 |  |  | 3 area(s) (1 speech) |
 | [Patty Hajdu](patty-hajdu-88984.md) | Liberal | House of Commons | Thunder Bay - Superior North (Ontario) | serving since 19 October 2015 | 76 |  |  | 8 area(s) |
 | [Paul Calandra](paul-calandra-30418.md) | Conservative | House of Commons | Oak Ridges - Markham (Ontario) | in our records 21 April 2010 to 24 February 2015 (derived) | 26 |  |  | 5 area(s) (1 speech) |
@@ -909,7 +909,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Pierre Poilievre](pierre-poilievre-25524.md) | Conservative | House of Commons | Battle River - Crowfoot (Alberta) | serving since 18 August 2025; 1 earlier period(s) from 28 June 2004 | 98 |  |  | 8 area(s) |
 | [Pierre-Luc Dusseault](pierre-luc-dusseault-71553.md) | NDP | House of Commons | Sherbrooke (Quebec) | in our records 5 December 2011 to 23 May 2018 (derived) | 42 |  |  | 6 area(s) |
 | [Donald Neil Plett](plett-donald-neil-senator-2858.md) | Conservative Party of Canada | Senate | Manitoba | in our records 23 March 2010 to 12 December 2024 (derived) | 47 |  |  | 3 area(s) (1 speech) |
-| [Rose-May Poirier](poirier-rose-may-senator-2867.md) | Conservative Party of Canada | Senate | New Brunswick | serving since at least 28 February 2010 | 51 |  |  | 2 area(s) (1 auto) |
+| [Rose-May Poirier](poirier-rose-may-senator-2867.md) | Conservative Party of Canada | Senate | New Brunswick | serving since at least 28 February 2010 | 51 |  |  | 3 area(s) (2 auto) |
 | [André Pratte](pratte-andre-senator-206056.md) | Independent Senators Group | Senate | Quebec | in our records 12 May 2016 to 20 June 2019 (derived) | 18 |  |  | 2 area(s) |
 | [Paul (PJ) Prosper](prosper-paul-pj-senator-231960.md) | Canadian Senators Group | Senate | Nova Scotia | serving since 6 July 2023 | 4 |  |  |  |
 | [Sandra Pupatello](pupatello-sandra-senator-236850.md) | Government Representative Office | Senate | Ontario | serving since 7 March 2025 | 4 |  |  | 2 area(s) |
@@ -960,7 +960,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Rick Dykstra](rick-dykstra-35697.md) | Conservative | House of Commons | St. Catharines (Ontario) | in our records 23 March 2010 to 25 March 2015 (derived) | 26 |  |  | 6 area(s) (1 speech) |
 | [Rick Norlock](rick-norlock-30338.md) | Conservative | House of Commons | Northumberland - Quinte West (Ontario) | in our records 21 April 2010 to 10 March 2015 (derived) | 26 |  |  | 6 area(s) (1 speech) |
 | [Rick Perkins](rick-perkins-109922.md) | Conservative | House of Commons | South Shore - St. Margarets (Nova Scotia) | in our records 17 February 2022 to 31 October 2024 (derived) | 29 |  |  | 6 area(s) |
-| [Pierrette Ringuette](ringuette-pierrette-senator-2753.md) | Independent Senators Group | Senate | New Brunswick | serving since at least 12 December 2002 | 48 |  |  | 6 area(s) (2 speech) |
+| [Pierrette Ringuette](ringuette-pierrette-senator-2753.md) | Independent Senators Group | Senate | New Brunswick | serving since at least 12 December 2002 | 48 |  |  | 7 area(s) (2 speech, 1 auto) |
 | [Michel Rivard](rivard-michel-senator-2808.md) | Non-affiliated | Senate | Quebec | in our records 17 June 2013 to 17 June 2016 (derived) | 20 |  |  | 2 area(s) (1 auto) |
 | [Rob Anders](rob-anders-1313.md) | Conservative | House of Commons | Calgary West (Alberta) | in our records 21 April 2010 to 9 June 2015 (derived) | 23 |  |  | 6 area(s) (1 speech) |
 | [Rob Clarke](rob-clarke-55139.md) | Conservative | House of Commons | Desnethé - Missinippi - Churchill River (Saskatchewan) | in our records 21 April 2010 to 23 March 2015 (derived) | 23 |  |  | 5 area(s) |
@@ -1000,7 +1000,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Royal Galipeau](royal-galipeau-35668.md) | Conservative | House of Commons | Ottawa - Orléans (Ontario) | in our records 29 March 2010 to 24 February 2015 (derived) | 26 |  |  | 5 area(s) |
 | [Ruby Dhalla](ruby-dhalla-25498.md) | Liberal | House of Commons | Brampton - Springdale (Ontario) | in our records 16 November 2010 to 9 February 2011 (derived) | 4 |  |  | 2 area(s) |
 | [Ruby Sahota](ruby-sahota-88698.md) | Liberal | House of Commons | Brampton North - Caledon (Ontario) | serving since 19 October 2015 | 86 |  |  | 8 area(s) |
-| [Bob Runciman](runciman-bob-senator-2863.md) | Conservative Party of Canada | Senate | Ontario | in our records 29 November 2012 to 15 June 2017 (derived) | 22 |  |  | 3 area(s) (2 speech) |
+| [Bob Runciman](runciman-bob-senator-2863.md) | Conservative Party of Canada | Senate | Ontario | in our records 29 November 2012 to 15 June 2017 (derived) | 22 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Russ Hiebert](russ-hiebert-23897.md) | Conservative | House of Commons | South Surrey - White Rock - Cloverdale (British Columbia) | in our records 21 April 2010 to 24 February 2015 (derived) | 21 |  |  | 6 area(s) (1 speech) |
 | [Ruth Ellen Brosseau](ruth-ellen-brosseau-71357.md) | NDP | House of Commons | Berthier - Maskinongé (Quebec) | in our records 23 June 2011 to 7 November 2018 (derived) | 34 |  |  | 6 area(s) |
 | [Ryan Cleary](ryan-cleary-58528.md) | NDP | House of Commons | St. John's South - Mount Pearl (Newfoundland and Labrador) | in our records 15 February 2012 to 24 February 2015 (derived) | 20 |  |  | 5 area(s) (1 auto) |
@@ -1026,7 +1026,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Sean Casey](sean-casey-71270.md) | Liberal | House of Commons | Charlottetown (Prince Edward Island) | serving since 2 May 2011 | 107 |  |  | 9 area(s) (1 speech) |
 | [Sean Fraser](sean-fraser-88316.md) | Liberal | House of Commons | Central Nova (Nova Scotia) | serving since 19 October 2015 | 85 | 3 |  | 8 area(s) |
 | [Sébastien Lemire](sebastien-lemire-104630.md) | Bloc Québécois | House of Commons | Abitibi - Témiscamingue (Quebec) | serving since 21 October 2019 | 59 |  |  | 8 area(s) (1 speech, 1 auto) |
-| [Judith G. Seidman](seidman-judith-g-senator-2859.md) | Conservative Party of Canada | Senate | Quebec | in our records 7 February 2012 to 19 June 2025 (derived) | 47 |  |  | 1 area(s) |
+| [Judith G. Seidman](seidman-judith-g-senator-2859.md) | Conservative Party of Canada | Senate | Quebec | in our records 7 February 2012 to 19 June 2025 (derived) | 47 |  |  | 2 area(s) (1 auto) |
 | [Paulette Senior](senior-paulette-senator-233394.md) | Independent Senators Group | Senate | Ontario | serving since 20 December 2023 | 4 |  |  | 5 area(s) (3 speech) |
 | [Serge Cardin](serge-cardin-1683.md) | Bloc Québécois | House of Commons | Sherbrooke (Quebec) | in our records 21 April 2010 to 9 February 2011 (derived) | 4 |  |  | 2 area(s) |
 | [Serge Cormier](serge-cormier-88350.md) | Liberal | House of Commons | Acadie - Bathurst (New Brunswick) | serving since 19 October 2015 | 84 |  |  | 8 area(s) |
@@ -1053,7 +1053,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Paula Simons](simons-paula-senator-217516.md) | Independent Senators Group | Senate | Alberta | serving since 3 October 2018 | 26 |  |  | 9 area(s) (7 speech) |
 | [Murray Sinclair](sinclair-murray-senator-206060.md) | Independent Senators Group | Senate | Manitoba | in our records 2 June 2016 to 26 February 2020 (derived) | 18 |  |  | 1 area(s) |
 | [Siobhan Coady](siobhan-coady-31035.md) | Liberal | House of Commons | St. John's South - Mount Pearl (Newfoundland and Labrador) | in our records 13 April 2010 to 9 February 2011 (derived) | 5 |  |  | 4 area(s) (1 speech) |
-| [Larry W. Smith](smith-larry-w-senator-2870.md) | Canadian Senators Group | Senate | Quebec | in our records 7 March 2012 to 27 April 2023 (derived) | 47 |  |  | 2 area(s) (1 speech) |
+| [Larry W. Smith](smith-larry-w-senator-2870.md) | Canadian Senators Group | Senate | Quebec | in our records 7 March 2012 to 27 April 2023 (derived) | 47 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Sonia Sidhu](sonia-sidhu-88703.md) | Liberal | House of Commons | Brampton South (Ontario) | serving since 19 October 2015 | 87 |  |  | 8 area(s) |
 | [Sophie Chatel](sophie-chatel-110225.md) | Liberal | House of Commons | Pontiac - Kitigan Zibi (Quebec) | serving since 20 September 2021 | 47 |  |  | 7 area(s) (1 speech) |
 | [Soraya Martinez Ferrada](soraya-martinez-ferrada-104756.md) | Liberal | House of Commons | Hochelaga (Quebec) | in our records 28 October 2020 to 31 October 2024 (derived) | 40 |  |  | 7 area(s) |
@@ -1074,7 +1074,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Steven Fletcher](steven-fletcher-25502.md) | Conservative | House of Commons | Charleswood - St. James - Assiniboia (Manitoba) | in our records 15 March 2010 to 5 May 2015 (derived) | 24 | 2 |  | 5 area(s) (1 speech) |
 | [Steven Guilbeault](steven-guilbeault-14171.md) | Liberal | House of Commons | Laurier - Sainte-Marie (Quebec) | in our records 26 February 2020 to 17 June 2026 (derived) | 52 |  |  | 7 area(s) |
 | [Steven MacKinnon](steven-mackinnon-88468.md) | Liberal | House of Commons | Gatineau (Quebec) | serving since 19 October 2015 | 85 |  |  | 7 area(s) (1 speech) |
-| [Carolyn Stewart Olsen](stewart-olsen-carolyn-senator-2860.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 17 June 2013 to 17 March 2021 (derived) | 34 |  |  | 2 area(s) (1 speech) |
+| [Carolyn Stewart Olsen](stewart-olsen-carolyn-senator-2860.md) | Conservative Party of Canada | Senate | New Brunswick | in our records 17 June 2013 to 17 March 2021 (derived) | 34 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Stockwell Day](stockwell-day-1792.md) | Conservative | House of Commons | Okanagan - Coquihalla (British Columbia) | in our records 21 April 2010 to 8 May 2013 (derived) | 5 |  |  | 4 area(s) (1 speech) |
 | [Sukh Dhaliwal](sukh-dhaliwal-31098.md) | Liberal | House of Commons | Surrey Newton (British Columbia) | serving since 19 October 2015; 1 earlier period(s) from 23 January 2006 | 90 |  |  | 8 area(s) |
 | [Sukhman Gill](sukhman-gill-123517.md) | Conservative | House of Commons | Abbotsford - South Langley (British Columbia) | serving since 28 April 2025 | 16 |  |  | 3 area(s) |
@@ -1090,7 +1090,7 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Taleeb Noormohamed](taleeb-noormohamed-72023.md) | Liberal | House of Commons | Vancouver Granville (British Columbia) | serving since 20 September 2021 | 47 |  |  | 9 area(s) (3 speech) |
 | [Tamara Jansen](tamara-jansen-105774.md) | Conservative | House of Commons | Cloverdale - Langley City (British Columbia) | serving since 16 December 2024; 1 earlier period(s) from 21 October 2019 | 28 | 1 |  | 9 area(s) (4 speech) |
 | [Tamara Kronis](tamara-kronis-111025.md) | Conservative | House of Commons | Nanaimo - Ladysmith (British Columbia) | serving since 28 April 2025 | 17 |  |  | 5 area(s) (2 speech) |
-| [Scott Tannas](tannas-scott-senator-3577.md) | Canadian Senators Group | Senate | Alberta | serving since 25 March 2013 | 48 |  |  | 3 area(s) (1 speech) |
+| [Scott Tannas](tannas-scott-senator-3577.md) | Canadian Senators Group | Senate | Alberta | serving since 25 March 2013 | 48 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Tanveer Shahnawaz](tanveer-shahnawaz-142763.md) | Liberal | House of Commons | Beaches - East York (Ontario) | serving since 31 August 2026 | 4 |  |  | 2 area(s) (1 auto) |
 | [Claudette Tardif](tardif-claudette-senator-2780.md) | Senate Liberal Caucus | Senate | Alberta | in our records 27 April 2010 to 15 June 2017 (derived) | 24 |  |  | 3 area(s) (1 speech) |
 | [Tarik Brahmi](tarik-brahmi-71537.md) | NDP | House of Commons | Saint-Jean (Quebec) | in our records 15 February 2012 to 24 February 2015 (derived) | 21 |  |  | 5 area(s) (1 auto) |
@@ -1128,11 +1128,11 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Tracy Gray](tracy-gray-105802.md) | Conservative | House of Commons | Kelowna - Lake Country (British Columbia) | in our records 26 October 2020 to 5 November 2024 (derived) | 42 |  |  | 6 area(s) |
 | [Tyrone Benskin](tyrone-benskin-71407.md) | NDP | House of Commons | Jeanne-Le Ber (Quebec) | in our records 18 November 2011 to 24 February 2015 (derived) | 21 |  |  | 6 area(s) (1 speech, 1 auto) |
 | [Ujjal Dosanjh](ujjal-dosanjh-25499.md) | Liberal | House of Commons | Vancouver South (British Columbia) | in our records 21 April 2010 to 24 March 2011 (derived) | 5 |  |  | 3 area(s) |
-| [Betty Unger](unger-betty-senator-3549.md) | Conservative Party of Canada | Senate | Alberta | in our records 17 June 2013 to 17 April 2018 (derived) | 25 |  |  | 3 area(s) (1 auto) |
+| [Betty Unger](unger-betty-senator-3549.md) | Conservative Party of Canada | Senate | Alberta | in our records 17 June 2013 to 17 April 2018 (derived) | 25 |  |  | 4 area(s) (2 auto) |
 | [Valerie Bradford](valerie-bradford-110487.md) | Liberal | House of Commons | Kitchener South - Hespeler (Ontario) | in our records 31 January 2022 to 5 November 2024 (derived) | 30 |  |  | 6 area(s) |
 | [Vance Badawey](vance-badawey-88867.md) | Liberal | House of Commons | Niagara Centre (Ontario) | in our records 21 March 2016 to 31 October 2024 (derived) | 66 |  |  | 7 area(s) (1 speech) |
 | [Toni Varone](varone-toni-senator-233396.md) | Independent Senators Group | Senate | Ontario | serving since 20 December 2023 | 4 |  |  |  |
-| [Josée Verner](verner-josee-senator-3336.md) | Canadian Senators Group | Senate | Quebec | serving since 13 June 2011 | 51 |  |  | 3 area(s) (1 speech) |
+| [Josée Verner](verner-josee-senator-3336.md) | Canadian Senators Group | Senate | Quebec | serving since 13 June 2011 | 51 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Vic Toews](vic-toews-1836.md) | Conservative | House of Commons | Provencher (Manitoba) | in our records 21 April 2010 to 24 April 2013 (derived) | 14 |  |  | 5 area(s) (1 speech) |
 | [Vince Gasparro](vince-gasparro-122911.md) | Liberal | House of Commons | Eglinton - Lawrence (Ontario) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Vincent Ho](vincent-ho-123153.md) | Conservative | House of Commons | Richmond Hill South (Ontario) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
@@ -1140,20 +1140,20 @@ Store read 17 December 2026. 1192 member(s) listed (sitting, or with a record), 
 | [Wade Chang](wade-chang-123520.md) | Liberal | House of Commons | Burnaby Central (British Columbia) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
 | [Wade Grant](wade-grant-123653.md) | Liberal | House of Commons | Vancouver Quadra (British Columbia) | serving since 28 April 2025 | 17 |  |  | 3 area(s) |
 | [Wai Young](wai-young-59331.md) | Conservative | House of Commons | Vancouver South (British Columbia) | in our records 15 February 2012 to 11 June 2015 (derived) | 20 |  |  | 5 area(s) (1 auto) |
-| [John D. Wallace](wallace-john-d-senator-2804.md) | Non-affiliated | Senate | New Brunswick | in our records 13 April 2010 to 31 January 2017 (derived) | 21 |  |  | 2 area(s) (1 speech) |
+| [John D. Wallace](wallace-john-d-senator-2804.md) | Non-affiliated | Senate | New Brunswick | in our records 13 April 2010 to 31 January 2017 (derived) | 21 |  |  | 3 area(s) (1 speech, 1 auto) |
 | [Pamela Wallin](wallin-pamela-senator-2811.md) | Canadian Senators Group | Senate | Saskatchewan | in our records 30 March 2010 to 6 October 2026 (derived) | 44 |  |  | 6 area(s) (3 speech) |
 | [Warren Steinley](warren-steinley-105581.md) | Conservative | House of Commons | Regina - Lewvan (Saskatchewan) | serving since 21 October 2019 | 59 |  |  | 7 area(s) |
-| [Charlie Watt](watt-charlie-senator-103.md) | Senate Liberal Caucus | Senate | Quebec | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 3 area(s) (1 auto) |
+| [Charlie Watt](watt-charlie-senator-103.md) | Senate Liberal Caucus | Senate | Quebec | in our records 17 June 2013 to 15 June 2017 (derived) | 25 |  |  | 4 area(s) (2 auto) |
 | [Wayne Easter](wayne-easter-43.md) | Liberal | House of Commons | Malpeque (Prince Edward Island) | in our records 16 November 2010 to 22 June 2021 (derived) | 60 |  |  | 7 area(s) |
 | [Wayne Long](wayne-long-88368.md) | Liberal | House of Commons | Saint John - Kennebecasis (New Brunswick) | serving since 19 October 2015 | 86 |  |  | 8 area(s) |
 | [Wayne Marston](wayne-marston-681.md) | NDP | House of Commons | Hamilton East - Stoney Creek (Ontario) | in our records 21 April 2010 to 29 January 2015 (derived) | 24 |  |  | 6 area(s) (1 speech) |
 | [Wayne Stetski](wayne-stetski-89281.md) | NDP | House of Commons | Kootenay - Columbia (British Columbia) | in our records 21 March 2016 to 7 June 2019 (derived) | 26 |  |  |  |
 | [Wayne Stetski](wayne-stetski-openparliament-wayne-stetski.md) | NDP | House of Commons | Kootenay - Columbia (British Columbia) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
-| [David M. Wells](wells-david-m-senator-3568.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | serving since 25 January 2013 | 51 |  |  | 4 area(s) (2 speech) |
+| [David M. Wells](wells-david-m-senator-3568.md) | Conservative Party of Canada | Senate | Newfoundland and Labrador | serving since 25 January 2013 | 51 |  |  | 5 area(s) (2 speech, 1 auto) |
 | [Kristopher Wells](wells-kristopher-senator-235202.md) | Progressive Senate Group | Senate | Alberta | serving since 30 August 2024 | 4 |  |  | 10 area(s) (8 speech) |
 | [Howard Wetston](wetston-howard-senator-207812.md) | Independent Senators Group | Senate | Ontario | in our records 8 June 2017 to 31 May 2022 (derived) | 14 |  |  | 2 area(s) |
 | [Judy A. White](white-judy-a-senator-231958.md) | Progressive Senate Group | Senate | Newfoundland and Labrador | serving since 6 July 2023 | 4 |  |  | 2 area(s) |
-| [Vernon White](white-vernon-senator-3561.md) | Canadian Senators Group | Senate | Ontario | in our records 17 June 2013 to 31 May 2022 (derived) | 35 |  |  | 3 area(s) (1 speech) |
+| [Vernon White](white-vernon-senator-3561.md) | Canadian Senators Group | Senate | Ontario | in our records 17 June 2013 to 31 May 2022 (derived) | 35 |  |  | 4 area(s) (1 speech, 1 auto) |
 | [Will Greaves](will-greaves-123665.md) | Liberal | House of Commons | Victoria (British Columbia) | serving since 28 April 2025 | 17 |  |  | 4 area(s) (1 speech) |
 | [William Amos](william-amos-89527.md) | Liberal | House of Commons | Pontiac (Quebec) | in our records 21 March 2016 to 11 March 2021 (derived) | 36 |  |  |  |
 | [William Amos](william-amos-openparliament-william-amos.md) | Liberal | House of Commons | Pontiac (Quebec) | in our records 1 December 2016 to 23 May 2018 (derived) | 2 |  |  |  |
@@ -1616,7 +1616,7 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yea or Nay did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-ca.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the federal 5CA sheets (data/5ca/ca-5ca-*.csv, tools/ca_5ca.py), matched by name within the chamber. A column comes first from votes and bill sponsorships a named person signed off (config/ca_stance.yaml); where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and written questions (tools/ca_stance.py), signed off automatically on Chris's instruction (9 November 2026), marked so; and only then from AUTOMATIC verdicts from our settled positions, at + or - only, marked so.
 - Party line: no whip line is published here, so it is DERIVED from each roll call (src/party_line.py): the side most of the party's members who voted Yea or Nay took, for parties of three or more on that vote, ties left out, members with no group line never counted; only where the party is the party at the vote. 'Against their party's majority' marks a recorded Yea or Nay the other way; a free vote or an allowed split looks the same.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; ca-commons-roles read 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list read 15 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records read 15 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; ca-commons-roles read 1 December 2026: every House of Commons seat the House's own member profiles list for each sitting MP (roles), with the caucus; the Senate and Parlinfo are not read; ca-senate-list read 22 December 2026: the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; ca-store-records read 22 December 2026: DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; ca-associations read 2026-11-03 (1685 row(s)); ca-committees-derived read 2026-11-03 (84 row(s)); ca-disclosure read 2026-11-03 (1814 row(s)); ca-gifts read 2026-11-03 (282 row(s)); ca-openparliament-contacts read 2026-10-22 (0 row(s)); ca-senate-committees read 2026-11-03 (226 row(s)); ca-senate-contacts read 2026-11-03 (0 row(s)); ca-senate-disclosure read 2026-11-03 (465 row(s)); ca-travel read 2026-11-03 (356 row(s)); parlinfo read 2026-11-10 (863 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml). 121 row(s) named no listed member and are not shown. Declared interests in Canada: the Conflict of Interest and Ethics Commissioner's public registry (disclosure summaries, sponsored travel, gifts), the member's own items only; spouses' and dependants' sections, and any item naming a relative, are never stored. Senators: the Senate Ethics Officer's public disclosure summaries (the latest of each senator, in the language the senator filed in); the family members' contracts section is never read, and a summary published only as a scanned image is not read.
-- Attendance: sittings from the parliament's own open data (src/attendance.py; ca-house-committees read 2026-12-17 (45-1: JUST, HESA, FEWO, ETHI, SECU, HUMA, CHPC, SDIR, AMAD, BILI, REGS); ca-senate-committees read 2026-12-17 (45-1: SOCI, LCJC, RIDR, SECD); ca-senate-register read 2026-12-17 (45-1, as of 2026-10; 100 of 104 senators complete)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 7 member(s) in the attendance record matched no listed member and are not shown.
+- Attendance: sittings from the parliament's own open data (src/attendance.py; ca-house-committees read 2026-12-22 (45-1: JUST, HESA, FEWO, ETHI, SECU, HUMA, CHPC, SDIR, AMAD, BILI, REGS); ca-senate-committees read 2026-12-22 (45-1: SOCI, LCJC, RIDR, SECD); ca-senate-register read 2026-12-22 (45-1, as of 2026-10; 104 of 104 senators complete)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 7 member(s) in the attendance record matched no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

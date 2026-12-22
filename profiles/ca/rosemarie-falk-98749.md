@@ -18,11 +18,11 @@ Party spells, as the source dates them: Conservative (11 December 2017 to now).
 
 - Abortion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Surrogacy embryology (House of Commons): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 8 rest on speech readings.
 
@@ -64,12 +64,13 @@ The latest 20:
 
 41 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (31)
+## Debates on our ground they spoke in (32)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-60/evidence) | House of Commons committee HUMA | 2 | free speech and civil liberties |
 | 1 Dec 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-59/evidence) | House of Commons committee HUMA | 4 | free speech and civil liberties |
 | 26 Nov 2026 | [Bill S-209; Committee Business; Homelessness in Canada](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-58/evidence) | House of Commons committee HUMA | 1 | free speech and civil liberties |
 | 24 Nov 2026 | [Bill S-209](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-57/evidence) | Senate committee HUMA | 6 | assisted dying, parental rights and education, free speech and civil liberties |
@@ -89,9 +90,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 14 Jun 2023 | [Canada Early Learning and Child Care Act (Bill C-35)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-213/hansard) | House of Commons | 1 | surrogacy and embryology |
 | 31 May 2023 | [Canada Early Learning and Child Care Act - Motion in Amendment](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-203/hansard) | House of Commons | 1 | parental rights and education |
 | 4 May 2023 | [Employment Insurance Act](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-191/hansard) | House of Commons | 1 | surrogacy and embryology |
-| 6 Dec 2022 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-142/hansard) | House of Commons | 1 | assisted dying |
 
-11 earlier debate(s) are in the store.
+12 earlier debate(s) are in the store.
 
 ## Committees and groups (6)
 

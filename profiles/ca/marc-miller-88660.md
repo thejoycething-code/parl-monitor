@@ -18,11 +18,11 @@ Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 weeks ago; neutral (spoke, no stance)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 months ago; neutral (spoke, no stance)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 8 rest on speech readings.
 
@@ -70,12 +70,13 @@ The latest 20:
 |---|---|---|---|---|
 | 10 Jun 2026 | [Safe Social Media Act](https://www.parl.ca/legisinfo/en/bill/45-1/c-34) | 45-1/C-34 | sponsor | parental rights and education, free speech and civil liberties, **watched** |
 
-## Debates on our ground they spoke in (8)
+## Debates on our ground they spoke in (9)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 1 Dec 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/evidence) | House of Commons committee CHPC | 3 | free speech and civil liberties |
 | 21 Oct 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-152/hansard) | House of Commons | 2 | parental rights and education, free speech and civil liberties |
 | 10 Jun 2026 | [Safe Social Media Act (Bill C-34)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-133/hansard) | House of Commons | 1 | parental rights and education, free speech and civil liberties |
 | 5 May 2026 | [Main Estimates 2026-27](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-36/evidence) | House of Commons committee CHPC | 2 | free speech and civil liberties |

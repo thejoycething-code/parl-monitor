@@ -19,7 +19,7 @@ Party spells, as the source dates them: Liberal (28 April 2025 to now).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 weeks ago; neutral (spoke, no stance)).
+- Parental rights education (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
@@ -55,12 +55,13 @@ Every vote:
 | 10 Mar 2026 | Yea | Liberal (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/Members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Nay | Liberal (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/Members/en/votes/45/1/38) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (6)
+## Debates on our ground they spoke in (7)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-58/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 19 Nov 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-54/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 3 Nov 2026 | [Bill S-211, An Act respecting a national framework on sports betting advertising](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-51/evidence) | House of Commons committee CHPC | 1 | parental rights and education, free speech and civil liberties |
 | 22 Oct 2026 | [Business of Supply - Opposition Motion - Funding of the Cultural Sector](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-153/hansard) | House of Commons | 1 | free speech and civil liberties |

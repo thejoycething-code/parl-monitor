@@ -18,12 +18,12 @@ Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 months ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - Surrogacy embryology (House of Commons): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 9 years ago; consistent (2 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 10 rest on speech readings.
@@ -72,12 +72,13 @@ The latest 20:
 |---|---|---|---|---|
 | 29 May 2018 | [An Act to amend the Assisted Human Reproduction Act](https://www.parl.ca/legisinfo/en/bill/42-1/c-404) | 42-1/C-404 | sponsor | surrogacy and embryology |
 
-## Debates on our ground they spoke in (66)
+## Debates on our ground they spoke in (67)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill C-29; Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence) | House of Commons committee JUST | 3 | assisted dying |
 | 30 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence) | House of Commons committee JUST | 4 | assisted dying |
 | 26 Nov 2026 | [Bill C-41; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-48/evidence) | House of Commons committee JUST | 2 | assisted dying |
 | 23 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-47/evidence) | House of Commons committee JUST | 3 | assisted dying |
@@ -97,9 +98,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 23 Feb 2026 | [Bill C-9, Combatting Hate Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-18/evidence) | House of Commons committee JUST | 5 | free speech and civil liberties, religious freedom |
 | 4 Feb 2026 | [Bill C-14](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-17/evidence) | House of Commons committee JUST | 1 | free speech and civil liberties, religious freedom |
 | 9 Dec 2025 | [Bill C-9, Combatting Hate Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-14/evidence) | House of Commons committee JUST | 53 | free speech and civil liberties, religious freedom |
-| 27 Nov 2025 | [Bill C-9, Combatting Hate Act; Election of Chair](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-13/evidence) | House of Commons committee JUST | 21 | free speech and civil liberties, religious freedom |
 
-46 earlier debate(s) are in the store.
+47 earlier debate(s) are in the store.
 
 ## Committees and groups (8)
 

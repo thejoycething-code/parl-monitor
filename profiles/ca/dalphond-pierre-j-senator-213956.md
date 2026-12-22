@@ -8,7 +8,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **Serving since:** 6 June 2018 (Senate; ISG; the current unbroken run of periods, as the source dates them)
+- **Serving since:** 6 June 2018 (Senate; Senate Centrist Coalition; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -16,9 +16,9 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Abortion (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Conversion practices (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; neutral (spoke, no stance)).
-- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 years ago; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 years ago; neutral (spoke, no stance)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
 
@@ -125,7 +125,7 @@ The register's own words; nothing here is a judgment of the interest.
 - **Plenary**: present at 93 of 98 sitting(s) (2 excused or with a reason given), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 34 of 66 sitting(s), 2025-09-24 to 2026-12-03.
 - **Special Joint Committee on Medical Assistance in Dying (AMAD)**: attended 8 sitting(s) as a member (absences not recorded), 2026-03-10 to 2026-06-09.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-23.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 7 sitting(s) as a member (absences not recorded), 2026-02-23 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

@@ -8,18 +8,19 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 ## Length of service
 
-- **Serving since:** at least 12 December 2002 (Senate; ISG; the current unbroken run of periods, as the source dates them)
+- **Serving since:** at least 12 December 2002 (Senate; Senate Centrist Coalition; the current unbroken run of periods, as the source dates them)
 - **What the source covers:** the Senate of Canada's list of sitting senators (sencanada.ca): each senator's date of nomination; a senator sits from then until retirement; DERIVED from the store's own records, not the parliament's record of anyone's service: the first division (positions kept for the divisions on our ground) or speech (Hansard, Senate Debates, House, joint and Senate committees, on our ground) recorded for the member, from March 2010; the House of Commons' own member roles are not read while it refuses us. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 11 years ago; thin (only 1 evidence item on record)).
 - Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 6 years ago; neutral (spoke, no stance)).
+- Prostitution, trafficking and sexual exploitation (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 6 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +31,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (48): “Yea” 20, “Nay” 16, “Did not vote” 11, “Abstention” 1.
 By area (every vote): assisted dying: “Did not vote” 8, “Nay” 8, “Yea” 6, “Abstention” 1; sex-based rights: “Yea” 4, “Nay” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Yea” 9, “Nay” 7, “Did not vote” 3; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 36 vote(s): with their party's majority 34, against it 2.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 3, against us 17 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 3, against us 18 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

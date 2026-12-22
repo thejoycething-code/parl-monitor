@@ -15,6 +15,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Assisted dying (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-06-26; weak (automatic verdict, not signed off)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -26,7 +27,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (21): “Nay” 11, “Did not vote” 5, “Yea” 5.
 By area (every vote): assisted dying: “Nay” 6, “Did not vote” 5, “Yea” 3; free speech and civil liberties: “Nay” 4, “Yea” 2; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 16 vote(s): with their party's majority 6, against it 10.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +47,7 @@ The latest 20:
 | 9 Jun 2016 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431787/42-1) | assisted dying, tier 1 |
 | 9 Jun 2016 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading, as ame…](https://sencanada.ca/en/in-the-chamber/votes/details/431767/42-1) | assisted dying, tier 1 |
 | 8 Jun 2016 | Did not vote | Conservative Party of Canada (at the vote) | [An Act to amend the Criminal Code and to make related amendments to other Acts (medical assistance in dying) - C-14 - Third Reading - Amend…](https://sencanada.ca/en/in-the-chamber/votes/details/431585/42-1) | assisted dying, tier 1 |
-| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas | prostitution and trafficking, tier 2 |
+| 4 Nov 2014 | Nay | Conservative Party of Canada (at the vote) | [ded (a) on page 7, (i) in clause 14, by deleting lines 11 and 12 and the heading before line 13, and (ii) in clause 15, by replacing lines…](https://sencanada.ca/en/content/sen/chamber/412/journals/092jr_2014-11-04-e) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 2 |
 | 26 Jun 2013 | Nay | Conservative Party of Canada (at the vote) | [Gerstein, Greene, Housakos, Lang, LeBreton, MacDonald, Maltais, Manning, Marshall, Martin, McInnis, McIntyre, Mockler, Neufeld, Ngo, Ogilvi…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: a No vote opposed third reading of Bill C-304, the Act amending the Canadian Human Rights Act (protecting freedom) (read by the free session judge) | free speech and civil liberties, tier 2 |
 | 26 Jun 2013 | Yea | Conservative Party of Canada (at the vote) | [ct that that person or those persons are identifiable on the basis of any of the following prohibited grounds of discrimination, namely, ag…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 26 Jun 2013 | Yea | Conservative Party of Canada (at the vote) | [o expose a person or persons to hatred or contempt by reason of the fact that that person or those persons are identifiable on the basis of…](https://sencanada.ca/en/content/sen/chamber/411/journals/181jr_2013-06-26-e) · **watched** · bill's areas · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |

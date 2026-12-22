@@ -15,11 +15,12 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Abortion (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; thin (only 1 evidence item on record)).
 - Conversion practices (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 5 years ago; consistent (2 items)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 months ago; neutral (spoke, no stance)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Parental rights education (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 months ago; neutral (spoke, no stance)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 6 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +31,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (51): “Nay” 24, “Yea” 24, “Did not vote” 3.
 By area (every vote): assisted dying: “Yea” 12, “Nay” 8, “Did not vote” 3; sex-based rights: “Yea” 3, “Nay” 2; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 48 vote(s): with their party's majority 47, against it 1.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 24, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 25, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -112,8 +113,8 @@ The register's own words; nothing here is a judgment of the interest.
 
 - **Plenary**: present at 98 of 98 sitting(s), 2025-05-26 to 2026-10-29.
 - **The Standing Senate Committee on Legal and Constitutional Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2025-09-24 to 2026-06-17.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 5 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-11-25.
 - **The Standing Senate Committee on Human Rights**: attended 4 sitting(s) as a member (absences not recorded), 2025-10-27 to 2025-12-08.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 3 sitting(s) as a member (absences not recorded), 2026-06-01 to 2026-11-23.
 - **The Standing Senate Committee on Social Affairs, Science and Technology**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.

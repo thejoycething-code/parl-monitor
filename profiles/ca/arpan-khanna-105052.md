@@ -21,7 +21,7 @@ Party spells, as the source dates them: Conservative (19 June 2023 to now).
 - Freedom of religion (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Gender medicine children (House of Commons): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 years ago; neutral (spoke, no stance)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
@@ -62,12 +62,13 @@ The latest 20:
 
 8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (12)
+## Debates on our ground they spoke in (13)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill C-29; Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence) | House of Commons committee JUST | 2 | assisted dying |
 | 30 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence) | House of Commons committee JUST | 8 | assisted dying |
 | 4 Nov 2026 | [Medical Assistance in Dying Safeguards Act (Bill C-41)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-162/hansard) | House of Commons | 5 | assisted dying |
 | 25 May 2026 | [Spring Economic Update 2026 Implementation Act (Bill C-30)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-121/hansard) | House of Commons | 1 | assisted dying |

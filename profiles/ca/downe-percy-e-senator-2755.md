@@ -15,9 +15,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 
 - Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 months ago; consistent (2 items)).
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
-- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
+- Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (Senate): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - Sex based rights (Senate): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -28,7 +29,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (51): “Yea” 25, “Nay” 20, “Did not vote” 6.
 By area (every vote): assisted dying: “Nay” 12, “Yea” 11; sex-based rights: “Yea” 3, “Did not vote” 1, “Nay” 1; parental rights and education: “Did not vote” 1; free speech and civil liberties: “Yea” 10, “Nay” 7, “Did not vote” 5; religious freedom: “Yea” 2, “Nay” 1; prostitution and trafficking: “Yea” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 42 vote(s): with their party's majority 36, against it 6.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 5, against us 25 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 5, against us 26 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

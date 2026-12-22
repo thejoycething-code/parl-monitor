@@ -18,11 +18,11 @@ Party spells, as the source dates them: Liberal (19 October 2015 to now).
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Parental rights education (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -64,12 +64,13 @@ The latest 20:
 
 66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (28)
+## Debates on our ground they spoke in (29)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 1 Dec 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/evidence) | House of Commons committee CHPC | 1 | free speech and civil liberties |
 | 11 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-134/hansard) | House of Commons | 1 | free speech and civil liberties, religious freedom |
 | 21 Apr 2026 | [Ministry of Public Safety - Combatting Islamophobia](https://sencanada.ca/en/content/sen/chamber/451/debates/065db_2026-04-21-e) | Senate | 1 | free speech and civil liberties |
 | 6 Nov 2025 | [Bill C-8; Bill C-12](https://www.ourcommons.ca/DocumentViewer/en/45-1/SECU/meeting-12/evidence) | House of Commons committee SECU | 1 | free speech and civil liberties |
@@ -89,9 +90,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 1 Jun 2022 | [Justice](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-79/hansard) | House of Commons | 2 | assisted dying |
 | 16 May 2022 | [Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-7/evidence) | House of Commons committee AMAD | 1 | assisted dying |
 | 9 May 2022 | [Committee Business; Statutory Review - Medical Assistance in Dying](https://www.parl.ca/DocumentViewer/en/44-1/AMAD/meeting-6/evidence) | House of Commons committee AMAD | 4 | assisted dying |
-| 6 May 2022 | [Budget Implementation Act, 2022, No. 1 (Bill C-19)](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-66/hansard) | House of Commons | 1 | free speech and civil liberties |
 
-8 earlier debate(s) are in the store.
+9 earlier debate(s) are in the store.
 
 ## Declared interests (12)
 

@@ -20,9 +20,9 @@ Party spells, as the source dates them: Conservative (28 April 2025 to now).
 - Assisted dying (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, human-confirmed reading)).
-- Gender medicine children (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; thin (only 1 evidence item on record)).
+- Gender medicine children (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 8 months ago; thin (only 1 evidence item on record)).
 - Parental rights education (House of Commons): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 7 months ago; consistent (5 items)).
-- Sex based rights (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 2 months ago; thin (only 1 evidence item on record)).
+- Sex based rights (House of Commons): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 3 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
@@ -58,12 +58,15 @@ Every vote:
 | 10 Mar 2026 | Nay | Conservative (at the vote) | [Government Business No. 6 (Proceedings on Bill C-9, An Act to amend the Criminal Code (hate propaganda, hate crime and access to religious…](https://www.ourcommons.ca/Members/en/votes/45/1/84) | free speech and civil liberties, religious freedom, tier 2 |
 | 24 Sep 2025 | Yea | Conservative (at the vote) | [Opposition Motion (Constitutional powers of Quebec and the provinces)](https://www.ourcommons.ca/Members/en/votes/45/1/38) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the opposition day motion (Constitutional powers of Quebec and the provinces) (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-## Debates on our ground they spoke in (63)
+## Debates on our ground they spoke in (66)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill C-29; Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence) | House of Commons committee JUST | 1 | assisted dying |
+| 3 Dec 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-58/evidence) | House of Commons committee CHPC | 4 | free speech and civil liberties |
+| 1 Dec 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-57/evidence) | House of Commons committee CHPC | 4 | parental rights and education, free speech and civil liberties |
 | 30 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence) | House of Commons committee JUST | 3 | assisted dying |
 | 26 Nov 2026 | [Bill C-41; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-48/evidence) | House of Commons committee JUST | 3 | assisted dying |
 | 26 Nov 2026 | [Bill C-34, Safe Social Media Act](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-56/evidence) | House of Commons committee CHPC | 4 | parental rights and education, free speech and civil liberties |
@@ -81,11 +84,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 28 Oct 2026 | [Points of Order - Bill C-41 - Proposal to Apply Standing Order 69.1](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-157/hansard) | House of Commons | 1 | assisted dying |
 | 6 Oct 2026 | [Committee Business; Report of Future of Sport in Canada Commission](https://www.ourcommons.ca/DocumentViewer/en/45-1/CHPC/meeting-45/evidence) | House of Commons committee CHPC | 1 | sex-based rights |
 | 5 Oct 2026 | [Petitions - Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-145/hansard) | House of Commons | 1 | assisted dying |
-| 23 Sep 2026 | [Criminal Code (Bill C-218)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-142/hansard) | House of Commons | 1 | assisted dying |
-| 15 Jun 2026 | [Combatting Hate Act - Bill C-9 - Time Allocation Motion](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 4 | free speech and civil liberties, religious freedom |
-| 15 Jun 2026 | [Combatting Hate Act (Bill C-9)](https://www.ourcommons.ca/DocumentViewer/en/45-1/house/sitting-136/hansard) | House of Commons | 3 | free speech and civil liberties, religious freedom |
 
-43 earlier debate(s) are in the store.
+46 earlier debate(s) are in the store.
 
 ## Committees and groups (10)
 

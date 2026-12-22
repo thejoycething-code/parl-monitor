@@ -14,10 +14,10 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Abortion (Senate): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 10 years ago; thin (only 1 evidence item on record)).
-- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, human-confirmed reading)).
-- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; neutral (spoke, no stance)).
-- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; thin (only 1 evidence item on record)).
+- Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Freedom of religion (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, human-confirmed reading)).
+- Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 14 years ago; neutral (spoke, no stance)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 13 years ago; consistent (2 items)).
 - From the sheets (data/5ca/ca-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
@@ -29,7 +29,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (51): “Nay” 26, “Yea” 23, “Abstention” 1, “Did not vote” 1.
 By area (every vote): assisted dying: “Nay” 11, “Yea” 11, “Did not vote” 1; sex-based rights: “Yea” 3, “Abstention” 1, “Nay” 1; parental rights and education: “Nay” 1; free speech and civil liberties: “Nay” 13, “Yea” 9; religious freedom: “Nay” 2, “Yea” 1; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 49 vote(s): with their party's majority 40, against it 9.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 19, against us 11 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 20, against us 11 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -120,7 +120,7 @@ The register's own words; nothing here is a judgment of the interest.
 ## Attendance
 
 - **Plenary**: present at 79 of 88 sitting(s) (6 excused or with a reason given), 2025-05-26 to 2026-10-29.
-- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 29 sitting(s), 2025-10-20 to 2026-11-23.
+- **The Standing Senate Committee on National Security, Defence and Veterans Affairs**: attended 21 of 31 sitting(s), 2025-10-20 to 2026-11-25.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body; sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgment: an absence may be leave, a mission or a pair.
 

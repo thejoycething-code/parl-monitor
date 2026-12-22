@@ -18,10 +18,10 @@ Party spells, as the source dates them: Bloc Québécois (19 October 2015 to 27 
 
 - Abortion (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Assisted dying (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, human-confirmed reading)).
-- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 5 years ago; strong (recorded vote, human-confirmed reading)).
+- Conversion practices (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Freedom of religion (House of Commons): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - Parental rights education (House of Commons): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
-- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (House of Commons): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, human-confirmed reading)).
 - Sex based rights (House of Commons): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 years ago; strong (recorded vote, human-confirmed reading)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
@@ -63,12 +63,13 @@ The latest 20:
 
 65 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Debates on our ground they spoke in (119)
+## Debates on our ground they spoke in (120)
 
 The edition's debates on our ground where the record names them as a speaker: a floor debate per day, or a committee meeting, with how many of its speeches on our ground were theirs and the areas those matched. Activity, not a stance; the words are at the link.
 
 | Date | Debate | Where | Their speeches | Areas |
 |---|---|---|---|---|
+| 3 Dec 2026 | [Bill C-29; Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence) | House of Commons committee JUST | 6 | assisted dying |
 | 30 Nov 2026 | [Bill C-41](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-49/evidence) | House of Commons committee JUST | 8 | assisted dying |
 | 26 Nov 2026 | [Bill C-41; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-48/evidence) | House of Commons committee JUST | 10 | assisted dying |
 | 25 Nov 2026 | [Use of Artificial Intelligence in Algorithmic Pricing; Committee Business](https://www.ourcommons.ca/DocumentViewer/en/45-1/ETHI/meeting-61/evidence) | House of Commons committee ETHI | 1 | assisted dying |
@@ -88,9 +89,8 @@ The edition's debates on our ground where the record names them as a speaker: a 
 | 24 Sep 2024 | [Business of Supply - Opposition Motion - Confidence in the Prime Minister and the Government](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-342/hansard) | House of Commons | 1 | assisted dying |
 | 16 Sep 2024 | [Justice](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-336/hansard) | House of Commons | 1 | assisted dying |
 | 22 May 2024 | [Advance Requests for Medical Assistance in Dying](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-315/hansard) | House of Commons | 1 | assisted dying |
-| 15 Feb 2024 | [Criminal Code](https://www.ourcommons.ca/DocumentViewer/en/44-1/house/sitting-283/hansard) | House of Commons | 5 | assisted dying |
 
-99 earlier debate(s) are in the store.
+100 earlier debate(s) are in the store.
 
 ## Committees and groups (4)
 

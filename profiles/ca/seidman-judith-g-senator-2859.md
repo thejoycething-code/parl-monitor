@@ -14,6 +14,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - Free speech, privacy and civil liberties (Senate): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/ca-5ca-*.csv).
 
 ## Party history
@@ -25,7 +26,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (47): “Nay” 26, “Yea” 20, “Abstention” 1.
 By area (every vote): assisted dying: “Nay” 14, “Yea” 8, “Abstention” 1; sex-based rights: “Yea” 4; free speech and civil liberties: “Nay” 11, “Yea” 8; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 46 vote(s): with their party's majority 36, against it 10.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 14, against us 14 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

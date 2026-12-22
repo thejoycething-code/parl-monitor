@@ -16,7 +16,8 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 - Assisted dying (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, human-confirmed reading)).
 - Free speech, privacy and civil liberties (Senate): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, human-confirmed reading)).
 - Marriage family (Senate): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, signed off automatically (Chris, 9 November 2026)), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 3 rest on speech readings.
+- Prostitution, trafficking and sexual exploitation (Senate): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2014-11-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/ca-5ca-*.csv): 1 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -27,7 +28,7 @@ Canada, Senate. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (48): “Nay” 18, “Yea” 18, “Did not vote” 10, “Abstention” 2.
 By area (every vote): assisted dying: “Yea” 11, “Nay” 9, “Did not vote” 2, “Abstention” 1; sex-based rights: “Yea” 4, “Did not vote” 1; parental rights and education: “Yea” 1; free speech and civil liberties: “Nay” 8, “Did not vote” 7, “Yea” 3, “Abstention” 1; religious freedom: “Did not vote” 2, “Nay” 1; prostitution and trafficking: “Nay” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yea or Nay took) on 33 vote(s): with their party's majority 30, against it 3.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 9, against us 14 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 10, against us 14 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
