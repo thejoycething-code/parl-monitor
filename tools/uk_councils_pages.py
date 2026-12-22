@@ -49,7 +49,7 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe") or row.get("ical")) and (row.get("pages_meeting") or
+        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or row.get("pages_sitemap")) and (row.get("pages_meeting") or
                                                                        row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
@@ -162,7 +162,17 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 refs.setdefault(m.url, m)
         except FetchError as exc:
             gaps.append("{0}: feed {1} unreadable ({2})".format(slug, url, exc))
-    for n, url in enumerate([] if host or tribe or feeds else list_urls(council, since, last)):
+    sitemap = council.get("pages_sitemap")
+    if sitemap:
+        # every meeting page from the site's sitemap, those in the window's months; the day comes from the page
+        try:
+            for m in pages.sitemap_meetings(client.get_text(sitemap, FEED, "{0}-sitemap".format(slug), archive=False),
+                                            council["pages_meeting"]):
+                if since.replace(day=1).isoformat() <= m.date <= last.isoformat():
+                    refs.setdefault(m.url, m)
+        except FetchError as exc:
+            gaps.append("{0}: sitemap {1} unreadable ({2})".format(slug, sitemap, exc))
+    for n, url in enumerate([] if host or tribe or feeds or sitemap else list_urls(council, since, last)):
         if council.get("pages_codes"):
             # one page of every committee's minutes, the committee a code in the file name: {code: committee}
             try:
@@ -237,7 +247,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
         day = datetime.date.fromisoformat(ref.date)
         # a meeting before the window whose minutes a meeting in it has just put up is read too (pages_minutes_later)
-        early = day < since and not (council.get("pages_minutes_later") and flat.get(ref.url))
+        early = day < since and not (council.get("pages_minutes_later") and flat.get(ref.url)) and not sitemap
         if day > last or early or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
             continue
         if time.monotonic() - started > budget_s:
@@ -263,12 +273,18 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                                  moments=len(found), url=ref.url))
             continue
         try:
+            page = None if ref.url in flat else client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id))
             papers = flat[ref.url] if ref.url in flat else pages.parse_papers(
-                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url, council.get("pages_doc"),
-                council.get("pages_doc_skip"))
+                page, ref.url, council.get("pages_doc"), council.get("pages_doc_skip"))
         except FetchError as exc:
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue
+        if sitemap:
+            # the sitemap gave the month; the page gives the day
+            held = pages.meeting_page_date(page or "", council.get("pages_date_label", "Date"))
+            if not held or held < since.isoformat() or held > last.isoformat():
+                continue
+            ref = dataclasses.replace(ref, date=held)
         if council.get("pages_doc_own"):
             # only the meeting's own minutes: their address carries the meeting's own stem ("26-07-09"); the
             # earlier meeting's minutes, put up for approval, carry theirs (Vale of Glamorgan)
