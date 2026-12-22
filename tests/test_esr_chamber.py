@@ -6,6 +6,7 @@ import os
 import sqlite3
 import sys
 import unittest
+import unittest.mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -604,6 +605,20 @@ class Reader(unittest.TestCase):
         got = ch.wayback_items(rows, ch.WAYBACK_ONLY["vc"][2], "vc")
         self.assertEqual([d for d, _ in got], ["vc:460"])
         self.assertIn("20250201000000id_/", got[0][1])
+
+    def test_valencia_before_from_2022(self):
+        u = "https://www.cortsvalencianes.es/publicaciones-CV/obtenerPdfDS?f_clave_dscv={0}&idioma=ca_VA"
+        cdx = "\n".join("2023032517{0:04d} {1}".format(i, u.format(k)) for i, k in enumerate(
+            ("X%20%20%20001210", "X%20%20%20000870", "XI%20%20000020", "X%20%20%20001220")))
+        read = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return cdx
+        c = self.ctx(Client())
+        with unittest.mock.patch.object(ch, "read_pdfs", lambda ctx, region, items, cut=None: read.extend(items)):
+            ch.PAST["vc-10"](c)
+        self.assertEqual([d for d, _ in read], ["vc:10-1220", "vc:10-1210"])
 
     def test_a_home_page_instead_of_a_pdf_is_missing(self):
         class Client:
