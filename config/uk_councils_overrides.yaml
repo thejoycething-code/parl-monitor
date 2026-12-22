@@ -101,5 +101,7 @@ councils:
   renfrewshire: {platform: cmis, cmis_meetings: 'https://renfrewshire.cmis.uk.com/renfrewshire/Meetings.aspx'}
   argyll-and-bute: {platform: moderngov, base: 'https://www.argyll-bute.gov.uk/moderngov/'}
   shetland-islands: {platform: coins, coins_base: 'https://coins.shetland.gov.uk/'}
+  inverclyde: {platform: pages, pages_list: ['https://www.inverclyde.gov.uk/meetings/search'], pages_more: '?page={n1}', pages_meeting: '/meetings/meeting/[0-9]+$', pages_near: 600}
+  clackmannanshire: {platform: pages, pages_months: 'https://www.clacks.gov.uk/council/meetings/archive/?month={m}&year={y}', pages_meeting: '/council/meetings/[?]meeting=[0-9]+$', pages_near: 300}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
