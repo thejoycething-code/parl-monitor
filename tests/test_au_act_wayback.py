@@ -67,6 +67,37 @@ class OlderLayoutTests(unittest.TestCase):
         self.assertEqual(len(sides["no"]), 3)
         self.assertEqual(d["result"], "Amendment agreed to.")
 
+    def test_spaced_ayes_head_and_spaced_surname(self):
+        """11 February 2016: 'A yes ' drawn apart from its count, 'S m  yt h'
+        letter-spaced, and two noes printed 'Mr' with the surname lost."""
+        from src import au_states_votes as V
+        page = [
+            (112, [(0, 98, "The Assembly voted"), (92, 113, "\u2014   ")]),
+            (746, [(113, 140, "A yes "), (137, 339, "8" + " " * 40 + "Noes "), (336, 348, "9  ")]),
+            (720, [(34, 49, "Mr"), (52, 71, "Coe"), (133, 152, "Ms "), (152, 188, "Lawder"),
+                   (233, 247, "Mr"), (250, 271, "Barr"), (332, 350, "Ms "), (350, 396, "Fitzharris")]),
+            (708, [(34, 49, "Mr"), (52, 92, "Doszpot"), (133, 148, "Mr"), (151, 182, "S m  yt h"),
+                   (233, 251, "Ms "), (251, 278, "Berry"), (332, 347, "Mr")]),
+            (695, [(34, 56, "Mrs "), (57, 89, "Dunne"), (133, 148, "Mr"), (151, 174, "Wall"),
+                   (233, 245, "Dr"), (248, 283, "Bourke"), (332, 350, "Ms "), (350, 379, "Porter")]),
+            (683, [(34, 49, "Mr"), (52, 88, "Hanson"), (233, 251, "Ms "), (251, 280, "Burch"), (332, 347, "Mr")]),
+            (587, [(34, 54, "Mrs"), (56, 83, "Jones"), (233, 247, "Mr"), (250, 286, "Corbell")]),
+            (561, [(6, 49, "Question"), (37, 184, "   so resolved in the negative. ")]),
+        ]
+        d = V.parse_act([page], [234])[0]
+        self.assertEqual((d["ayes"], d["noes"]), (8, 9))
+        ayes = [n for n, side, _t in d["votes"] if side == "aye"]
+        noes = [n for n, side, _t in d["votes"] if side == "no"]
+        self.assertEqual(ayes, ["Mr Coe", "Ms Lawder", "Mr Doszpot", "Mr Smyth", "Mrs Dunne", "Mr Wall",
+                                "Mr Hanson", "Mrs Jones"])
+        self.assertEqual(noes, ["Mr Barr", "Ms Fitzharris", "Ms Berry", "Dr Bourke", "Ms Porter", "Ms Burch",
+                                "Mr Corbell"])
+
+    def test_unspace_leaves_real_names(self):
+        from src import au_states_votes as V
+        for name in ("Mr de Vries", "Ms Le Couteur", "Ms J Burch", "Ms Stephen-Smith", "Andrew Barr"):
+            self.assertEqual(V._act_unspace(name), name)
+
 
 class RunTests(unittest.TestCase):
     def conn(self):
@@ -175,3 +206,53 @@ class ReaderTwo(unittest.TestCase):
         st.mend_act_names(conn)
         self.assertEqual(sorted(k for (k,) in conn.execute("SELECT member_key FROM aus_votes")),
                          ["act:name:candice-burch", "act:name:mr-coe"])
+
+
+class LayoutSidesTests(unittest.TestCase):
+    LAYOUT = """The Assembly voted\u2014
+
+                       Noes 11                              Ayes 6
+
+       Mr Barr             Ms Hunter           Mr Coe
+       Ms Bresnan          Ms Le Couteur       Mr Doszpot
+       Ms Burch            Ms Porter           Mrs Dunne
+       Mr Corbell          Mr Rattenbury       Mr Hanson
+       Ms Gallagher        Mr Stanhope         Mr Seselja
+       Mr Hargreaves                           Mr Smyth
+
+Question so resolved in the negative.
+
+The Assembly voted\u2014
+
+                       Ayes 6                                   Noes 11
+
+       Mr Coe              Mr Hanson            Mr Barr              Ms Hunter
+       Mr Doszpot          Mr Seselja           Ms Bresnan           Ms Le Couteur
+       Mrs Dunne           Mr Smyth             Ms Burch             Ms Porter
+                                                Mr Corbell           Mr Rattenbury
+                                                Ms Gallagher         Mr Stanhope
+                                                Mr Hargreaves
+
+Question so resolved in the negative.
+"""
+
+    def test_layout_sides_noes_first(self):
+        """24 June 2010: two divisions, the first with the Noes on the left."""
+        from src import au_states_votes as V
+        got = V.parse_act_layout(self.LAYOUT)
+        self.assertEqual(len(got), 2)
+        for d in got:
+            self.assertEqual((d["ayes"], d["noes"]), (6, 11))
+            ayes = sorted(n for n, s, _t in d["votes"] if s == "aye")
+            self.assertEqual(ayes, ["Mr Coe", "Mr Doszpot", "Mr Hanson", "Mr Seselja", "Mr Smyth", "Mrs Dunne"])
+            self.assertEqual(sum(s == "no" for _n, s, _t in d["votes"]), 11)
+
+    def test_mend_sides_replaces_wrong_sides_only(self):
+        wrong = [("Mr Barr", "aye", False)] * 16 + [("Mr Coe", "no", False)]
+        right = [("Mr Coe", "aye", False)] * 6 + [("Mr Barr", "no", False)] * 11
+        divs = [{"ayes": 6, "noes": 11, "votes": list(right)},
+                {"ayes": 6, "noes": 11, "votes": list(wrong)}]
+        out = W.mend_sides(divs, b"", layout=self.LAYOUT)
+        self.assertEqual(out[0]["votes"], right)
+        self.assertEqual(sum(v[1] == "aye" for v in out[1]["votes"]), 6)
+        self.assertEqual(sum(v[1] == "no" for v in out[1]["votes"]), 11)

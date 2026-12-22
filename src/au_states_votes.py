@@ -655,6 +655,30 @@ def _tasv_cells(line, col):
     return out
 
 
+def _tasv_lists(lines, head, col):
+    """The names under a division's head: ([(name, side, teller)], the
+    line after them). A cell starting at or after `col` (less 6) is a No."""
+    votes, pairs, k = [], False, head + 1
+    while k < len(lines):
+        line = lines[k]
+        if not line.strip():
+            k += 1
+            continue
+        if TASV_PAIRS.match(line):
+            pairs, k = True, k + 1
+            continue
+        cells = _tasv_cells(line, col)
+        names = [(side, c) for side, c in cells if TASV_NAME.match(c)]
+        if not names or len(names) != len(cells):
+            break
+        for side, c in names:
+            got = clean_name(c)
+            if got:
+                votes.append((got[0], "pair" if pairs else ("aye" if side == "left" else "no"), got[1]))
+        k += 1
+    return votes, k
+
+
 def _tasv_heading(lines, i):
     for k in range(i - 1, max(-1, i - 400), -1):
         if TASV_ITEM.match(lines[k]):
@@ -704,24 +728,15 @@ def parse_tas_votes(text):
         col = lines[head].index("NOES", hm.start())
         d = {"heading": _tasv_heading(lines, i), "question": _tasv_question(lines, i), "result": None,
              "ayes": int(hm.group(1)), "noes": int(hm.group(2)), "pairs": 0, "votes": []}
-        pairs, k = False, head + 1
-        while k < len(lines):
-            line = lines[k]
-            if not line.strip():
-                k += 1
-                continue
-            if TASV_PAIRS.match(line):
-                pairs, k = True, k + 1
-                continue
-            cells = _tasv_cells(line, col)
-            names = [(side, c) for side, c in cells if TASV_NAME.match(c)]
-            if not names or len(names) != len(cells):
-                break
-            for side, c in names:
-                got = clean_name(c)
-                if got:
-                    d["votes"].append((got[0], "pair" if pairs else ("aye" if side == "left" else "no"), got[1]))
-            k += 1
+        d["votes"], k = _tasv_lists(lines, head, col)
+        if sum(v[1] == "aye" for v in d["votes"]) > d["ayes"] or sum(v[1] == "no" for v in d["votes"]) > d["noes"]:
+            # The Noes' column starts left of its head (Council 2018-19:
+            # 'AYES 6' at 13, 'NOES 8' at 48, its names at 41): cut midway
+            # between the heads instead.
+            mid = (hm.start() + col) // 2 + 6
+            other, k2 = _tasv_lists(lines, head, mid)
+            if sum(v[1] == "aye" for v in other) <= d["ayes"] and sum(v[1] == "no" for v in other) <= d["noes"]:
+                d["votes"], k = other, k2
         for j in range(k, min(len(lines), k + 60)):
             m = TASV_RESULT.search(lines[j])
             if m:
@@ -748,6 +763,9 @@ ACT_NAME = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\s(?:[A-Z]\.?\s)?)?[A-Z][A-Za-z
 def act_is_name(name):
     # Some pdftotext builds space a name's letters out ('Mi chael Pet t er sson').
     joined = re.sub(r"(?<=[a-z]) (?=[a-z])", "", name or "")
+    # A title alone ('Mr', its surname lost from the text: 2016) is no name.
+    if re.fullmatch(r"(?:Mrs|Mr|Ms|Miss|Dr)", joined.strip()):
+        return False
     return bool(ACT_NAME.match(joined)) and len(joined.split()) <= 4
 
 
@@ -764,7 +782,10 @@ def _act_names(frags):
     3 pt of each other are one name."""
     names = []
     for x0, x1, text in sorted(frags):
-        if names and x0 - names[-1][2] < 3:
+        # A title drawn on its own ('Mr', then 'Coe' 3 pt on: 2016) joins the
+        # name after it.
+        if names and (x0 - names[-1][2] < 3 or (re.fullmatch(r"(?:Mrs|Mr|Ms|Miss|Dr)\s*", names[-1][1])
+                                                and 0 <= x0 - names[-1][2] < 8)):
             sep = "" if (x0 - names[-1][2] < 1 or text.strip() == "-" or names[-1][1].endswith("-")) else " "
             names[-1] = (names[-1][0], names[-1][1] + sep + text.strip(), x1)
         else:
@@ -782,8 +803,21 @@ def _act_names(frags):
             if part:
                 out.append((x0 + (x1 - x0) * a / max(len(t), 1), part))
     # A title drawn as its own fragment ("Ms " then "Stephen") keeps its space.
-    return [(x0, re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip()))
+    return [(x0, _act_unspace(re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip())))
             for x0, t in out]
+
+
+def _act_unspace(name):
+    """'Mr S m  yt h' -> 'Mr Smyth' (11 February 2016): a surname drawn as
+    letters and pairs of letters is joined. Only when every piece after the
+    title is three letters or fewer, the first a capital and the rest lower."""
+    m = re.match(r"^((?:Mrs|Mr|Ms|Miss|Dr)\s+)?(.+)$", name)
+    title, rest = m.group(1) or "", m.group(2)
+    parts = rest.split()
+    if len(parts) >= 3 and all(len(p) <= 3 for p in parts) and parts[0][:1].isupper() \
+            and all(p.islower() for p in parts[1:]):
+        return title + "".join(parts)
+    return name
 
 
 def act_vote_pages(page_texts):
@@ -911,15 +945,16 @@ def parse_act(rows, pages=None):
         while j < len(lines) and j < i + 4:
             t, frags = lines[j]
             # "Ayes, 6  Noes, 15" (2024 on); "Ayes 16   Noes 9" (the older layout)
-            a = re.search(r"Ayes[,:]?\s*(\d+)", t)
-            n = re.search(r"Noes[,:]?\s*(\d+)", t)
+            # 'A yes 8' (11 February 2016): the head's letters drawn apart.
+            a = re.search(r"A\s?yes[,:]?\s*(\d+)", t)
+            n = re.search(r"N\s?oes[,:]?\s*(\d+)", t)
             if a:
                 d["ayes"] = int(a.group(1))
             if n:
                 d["noes"] = int(n.group(1))
             if a and n:
-                xa = next((x0 for x0, _x1, s in frags if "Ayes" in s), None)
-                xn = next((x0 for x0, _x1, s in frags if "Noes" in s), None)
+                xa = next((x0 for x0, _x1, s in frags if re.search(r"A\s?yes", s)), None)
+                xn = next((x0 for x0, _x1, s in frags if re.search(r"N\s?oes", s)), None)
                 if xa is not None and xn is not None and xn > xa:
                     threshold = (xa + xn) / 2.0
                 else:
@@ -957,6 +992,12 @@ def parse_act(rows, pages=None):
                     sides = list(by_rows)
                 elif threshold == float("inf"):
                     sides = []   # no way to tell the sides: keep the counts only
+            # More names on a side than its count (24 June 2010: 16 ayes for
+            # 6, the columns' fragments overlapping): the sides are wrong, so
+            # keep the counts only.
+            if d["ayes"] is not None and d["noes"] is not None and \
+                    (sides.count("aye") > d["ayes"] or sides.count("no") > d["noes"]):
+                sides = []
             d["votes"] = [(n, side, tl) for (x, n, tl), side in zip(placed, sides)]
         for t, _f in lines[j:j + 4]:
             if ACT_RESULT.match(t):
@@ -990,6 +1031,53 @@ def parse_act(rows, pages=None):
             continue
         d["ayes"] = d["ayes"] if d["ayes"] is not None else sum(v[1] == "aye" for v in d["votes"])
         d["noes"] = d["noes"] if d["noes"] is not None else sum(v[1] == "no" for v in d["votes"])
+        out.append(d)
+    return out
+
+
+def parse_act_layout(text):
+    """Divisions' lists from `pdftotext -layout` of an ACT Hansard day, in
+    order: [{"ayes", "noes", "votes"}]. In 2010 the PDF draws a row's names
+    as overlapping fragments, so positions read from the PDF put names on
+    the wrong side; the laid-out text keeps the columns (24 June 2010: the
+    Noes printed first, on the left). A name's side is the head nearer the
+    left of its column: left of the midpoint between the heads."""
+    lines = text.splitlines()
+    out = []
+    for i, line in enumerate(lines):
+        if "Assembly voted" not in line:
+            continue
+        head = None
+        for j in range(i + 1, min(len(lines), i + 5)):
+            a = re.search(r"A\s?yes[,:]?\s*(\d+)", lines[j])
+            n = re.search(r"N\s?oes[,:]?\s*(\d+)", lines[j])
+            if a and n:
+                head = j, a, n
+                break
+        if not head:
+            continue
+        j, a, n = head
+        left_side = "aye" if a.start() < n.start() else "no"
+        right_side = "no" if left_side == "aye" else "aye"
+        mid = (a.start() + n.start()) / 2.0
+        d = {"ayes": int(a.group(1)), "noes": int(n.group(1)), "votes": []}
+        blanks = 0
+        for k in range(j + 1, min(len(lines), j + 40)):
+            row = lines[k]
+            if not row.strip() or ACT_SKIP.search(row.strip()):
+                blanks += 1
+                if blanks > 3 and d["votes"]:
+                    break
+                continue
+            if ACT_RESULT.match(row.strip()) or row.strip().startswith(("Question", "The Assembly")):
+                break
+            cells = [(m.start(), m.group(0)) for m in re.finditer(r"\S+(?: \S+)*", row)]
+            got = [(x, clean_name(c)) for x, c in cells]
+            if not all(g and act_is_name(g[0]) for _x, g in got):
+                break
+            blanks = 0
+            for x, g in got:
+                d["votes"].append((g[0], left_side if x < mid else right_side, g[1]))
         out.append(d)
     return out
 
