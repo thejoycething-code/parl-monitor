@@ -10,6 +10,8 @@ Each council is described in config/uk_councils_overrides.yaml (platform: pages)
       pages_skip: 'legacy'                                                    # list links that are not meetings
       pages_more: '?page={n}'        # optional: the list's further pages, read until older than the window
       pages_doc: '/download/meetings/id/'   # optional: document addresses that do not end in .pdf
+      pages_self: true               # optional: the meeting's page is itself the minutes (Dundee)
+      pages_titles: {url: title}     # optional: the committee's name, where a list's links are bare dates
 
 A meeting's date and name come from its link text ("3 November 2026 The Council Meeting Agenda Minutes Audio"),
 or from its address when the text has no date. On a meeting's page, the papers read are the PDF links whose text
@@ -46,7 +48,16 @@ class Meeting:
     url: str
 
 
+_NUMERIC = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b")
+
+
 def uk_date(text):
+    n = _NUMERIC.search(text or "")
+    if n:
+        try:
+            return datetime.date(int(n.group(3)), int(n.group(2)), int(n.group(1))).isoformat()
+        except ValueError:
+            return None
     m = _DATE.search((text or "").replace("-", " "))
     if not m:
         return None
@@ -95,6 +106,16 @@ def parse_papers(page, base, doc_re=None):
         title = re.sub(r"[-_]+", " ", re.sub(r"\.pdf$", "", name, flags=re.I))
         out.append((title, url))
     return out
+
+
+def page_text(page):
+    """A meeting page that is itself the minutes (Dundee's /minutes/fulltext): its text, one paragraph per block."""
+    page = re.sub(r"(?is)<(script|style|nav|header|footer)\b.*?</\1>", " ", page)
+    page = re.sub(r"(?i)<br\s*/?>", "\n", page)
+    page = re.sub(r"(?i)</(p|div|li|tr|h[1-6]|table)>", "\n\n", page)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", page))
+    text = re.sub(r"[ \t\r]+", " ", text)
+    return re.sub(r"\n\s*\n(\s*\n)+", "\n\n", text).strip()
 
 
 _FILE_DATE = re.compile(r"(20\d\d)[-_](\d\d)[-_](\d\d)")
