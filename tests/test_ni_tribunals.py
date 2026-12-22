@@ -86,6 +86,30 @@ class StoreTests(unittest.TestCase):
         self.assertIn("12/24FET", rows[0]["ul"])
         self.assertEqual(rows[0]["t"], "Mr A v B Ltd (12/24FET)")
 
+    def test_a_sectarian_claim_is_not_our_ground(self):
+        import ni_tribunals as tool
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        d = nt.Decision("5/24FET", "Mr P", "Q Ltd", "FET - Religious Belief / Political Opinion", "2024-02-01", "t")
+        text = ("The claimant is of the Roman Catholic faith and the respondent's staff were Protestant. " + FILLER +
+                "He said he was treated less favourably because of his Roman Catholic faith. " + FILLER)
+        self.assertFalse(tool.store(conn, d, text, TAX, WL, "2026-12-22T08:00:00"))
+
+    def test_regate_takes_held_sectarian_rows_off(self):
+        import json
+        import ni_tribunals as tool
+        from src import court_gate
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        for key, terms, areas in (("nit:1/10FET:2010-01-01", ["Catholic faith"], [8]),
+                                  ("nit:2/10FET:2010-01-02", ["Ashers", "Christian belief"], [8, 9])):
+            conn.execute("INSERT INTO uk_court_rulings (key, jurisdiction, court, title, areas, matched_terms, excerpt, "
+                         "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?)",
+                         (key, "northern-ireland", "Fair Employment Tribunal", "A v B", json.dumps(areas),
+                          json.dumps(terms), "x", "x", "x"))
+        self.assertEqual(court_gate.regate_held(conn, "nit:", TAX, WL, tool.DROP), (2, 1))
+        rows = dict(conn.execute("SELECT key, areas FROM uk_court_rulings").fetchall())
+        self.assertEqual(rows["nit:1/10FET:2010-01-01"], "[]")
+        self.assertNotEqual(rows["nit:2/10FET:2010-01-02"], "[]")
+
     def test_words_refuses_what_is_not_a_decision(self):
         import ni_tribunals as tool
         with self.assertRaises(ValueError):

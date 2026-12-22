@@ -42,6 +42,10 @@ PAGE = 100
 LOOK_BACK_DAYS = 21
 FIRST = "2012-01-01"
 COURT = "Teaching Regulation Agency panel"
+# Terms a misconduct outcome cannot rest on (22 December 2026): a teacher's own
+# visits to a brothel, or a teacher who hit a pupil, are misconduct cases, not
+# the law on prostitution or on smacking.
+DROP = ("brothel*", "reasonable chastisement")
 _PREFIX = re.compile(r"^\s*Teacher misconduct(?: panel)? outcome:\s*", re.I)
 
 
@@ -87,7 +91,7 @@ def held(conn):
 
 def store(conn, link, title, published, text, now):
     tax, wl = _lists()
-    hit = court_gate.classify(filt, tax, wl, title, text) if text else None
+    hit = court_gate.classify(filt, tax, wl, title, text, drop=DROP) if text else None
     if hit:
         res, terms, excerpt = hit
         areas, tier = res.issue_areas, res.tier
@@ -131,11 +135,18 @@ def main(argv=None):
     ap.add_argument("--since", help="published on or after (default: three weeks back)")
     ap.add_argument("--budget-seconds", type=int, default=3000)
     ap.add_argument("--gaps-ok", action="store_true")
+    ap.add_argument("--regate", action="store_true", help="only narrow the held outcomes by their stored terms")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     now = datetime.datetime.now().isoformat(timespec="seconds")
     since = max(args.since or (datetime.date.today() - datetime.timedelta(days=LOOK_BACK_DAYS)).isoformat(), FIRST)
     conn = db.init_db(db.connect(args.db))
+    if args.regate:
+        tax, wl = _lists()
+        held_ours, off = court_gate.regate_held(conn, "tra:", tax, wl, DROP)
+        print("teacher misconduct re-gate: {0} held on our ground, {1} now off".format(held_ours, off))
+        conn.commit()
+        return 0
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     deadline = time.time() + args.budget_seconds
     have, gaps = held(conn), []

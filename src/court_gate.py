@@ -115,14 +115,15 @@ def _term_areas(tax, wl):
     return out
 
 
-def strong(result, tax, wl):
-    """(terms, areas) of a FilterResult that a court ruling can rest on."""
+def strong(result, tax, wl, drop=()):
+    """(terms, areas) of a FilterResult that a court ruling can rest on;
+    `drop` (lower case) are terms a particular source cannot rest on."""
     if result is None or not result.matched():
         return [], set()
     by_term = _term_areas(tax, wl)
     terms, areas = [], set()
     for term in list(result.matched_terms) + list(result.watchlist_hits):
-        if str(term).lower() in WEAK:
+        if str(term).lower() in WEAK or str(term).lower() in drop:
             continue
         known = by_term.get(str(term).lower())
         if known is None:
@@ -146,19 +147,25 @@ def court_terms(passage):
     return [(area, label) for area, label, rx in COURT_TERMS if rx.search(passage or "")]
 
 
-def classify(filt, tax, wl, title, text, min_passages=2):
+def classify(filt, tax, wl, title, text, min_passages=2, drop=()):
     """(result, terms, excerpt) when the ruling is on our ground, else None.
 
-    result is a FilterResult whose issue_areas are the strong areas only."""
+    result is a FilterResult whose issue_areas are the strong areas only.
+    `drop` names terms or court labels (lower case) this source cannot rest
+    on: a Northern Ireland Fair Employment case names a claimant's Catholic or
+    Protestant community, not a belief on our ground (22 December 2026)."""
+    drop = {d.lower() for d in drop}
     head = filt.filter_item(tax, wl, title or "")
-    head_terms, head_areas = strong(head, tax, wl)
+    head_terms, head_areas = strong(head, tax, wl, drop)
     head_ok = bool(head_terms) and (head.tier == 1 or bool(head.watchlist_hits))
 
     passages = []                       # (passage, terms, areas, tier1)
     for passage in filt.split_passages(text or ""):
         res = filt.filter_item(tax, wl, passage, title="")
-        terms, areas = strong(res, tax, wl) if (res.tier == 1 or res.watchlist_hits) else ([], set())
+        terms, areas = strong(res, tax, wl, drop) if (res.tier == 1 or res.watchlist_hits) else ([], set())
         for area, label in court_terms(passage):
+            if label.lower() in drop:
+                continue
             if label not in terms:
                 terms.append(label)
             areas.add(area)
@@ -187,7 +194,7 @@ def classify(filt, tax, wl, title, text, min_passages=2):
     return result, terms, excerpt
 
 
-def regate_terms(terms, areas, tax, wl):
+def regate_terms(terms, areas, tax, wl, drop=()):
     """The stored areas a held ruling keeps, from its stored matched terms
     alone (tools/regate_courts.py): weak and migration terms dropped. The
     passage count cannot be checked again without the text, so this only
@@ -195,11 +202,34 @@ def regate_terms(terms, areas, tax, wl):
     by_term = _term_areas(tax, wl)
     court_labels = {label: area for area, label, _rx in COURT_TERMS}
     keep = set()
+    drop = {d.lower() for d in drop}
     for term in terms or []:
-        if str(term).lower() in WEAK:
+        if str(term).lower() in WEAK or str(term).lower() in drop:
             continue
         if term in court_labels:
             keep.add(court_labels[term])
             continue
         keep |= (by_term.get(str(term).lower()) or set()) - NOT_COURT_AREAS
     return sorted(keep & set(areas or [])) if areas else sorted(keep)
+
+
+def regate_held(conn, prefix, tax, wl, drop=()):
+    """Narrow the rows of uk_court_rulings under `prefix` ('nit:', 'tra:') by
+    their stored terms (regate_terms with `drop`). Returns (rows on our
+    ground before, rows taken off). The row stays; only areas and terms change."""
+    import json
+    rows = conn.execute("SELECT key, areas, matched_terms FROM uk_court_rulings WHERE key LIKE ? "
+                        "AND areas IS NOT NULL AND areas NOT IN ('', '[]')", (prefix + "%",)).fetchall()
+    off = 0
+    dropped = {d.lower() for d in drop}
+    for key, areas_raw, terms_raw in rows:
+        areas, terms = json.loads(areas_raw or "[]"), json.loads(terms_raw or "[]")
+        new = regate_terms(terms, areas, tax, wl, drop)
+        kept = [t for t in terms if str(t).lower() not in WEAK and str(t).lower() not in dropped]
+        if new == sorted(areas) and kept == terms:
+            continue
+        off += 0 if new else 1
+        conn.execute("UPDATE uk_court_rulings SET areas=?, matched_terms=?, tier=CASE WHEN ?='[]' THEN NULL ELSE tier END, "
+                     "excerpt=CASE WHEN ?='[]' THEN NULL ELSE excerpt END WHERE key=?",
+                     (json.dumps(new), json.dumps(kept if new else []), json.dumps(new), json.dumps(new), key))
+    return len(rows), off

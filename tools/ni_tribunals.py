@@ -33,6 +33,11 @@ from src.ingest import ni_tribunals as nt  # noqa: E402
 
 FEED = "ni-tribunals"
 HOST = "oitfet.employmenttribunalsni.co.uk"
+# Terms a Fair Employment case cannot rest on: the tribunal's subject is the
+# claimant's community background, so "Roman Catholic faith" names a side of
+# a sectarian claim, not a belief on our ground (22 December 2026: 5 of the
+# first 16 matches were sectarian claims matched on it alone).
+DROP = ("catholic faith",)
 PACE_SECONDS = 2.0
 
 
@@ -111,7 +116,7 @@ def _doc_text(raw):
 
 
 def store(conn, d, text, tax, wl, now):
-    hit = court_gate.classify(filt, tax, wl, d.title, text) if text else None
+    hit = court_gate.classify(filt, tax, wl, d.title, text, drop=DROP) if text else None
     if hit:
         res, terms, excerpt = hit
         areas, tier = res.issue_areas, res.tier
@@ -162,7 +167,7 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
             have.add(d.key)
             stats["read"] += 1
             if dry_run:
-                hit = court_gate.classify(filt, tax, wl, d.title, text)
+                hit = court_gate.classify(filt, tax, wl, d.title, text, drop=DROP)
                 if hit:
                     stats["ours"] += 1
                     print("  OURS {0} {1} {2} {3}".format(d.decided, d.case_id, d.title[:60], hit[1][:4]), flush=True)
@@ -192,6 +197,7 @@ def main(argv=None):
     ap.add_argument("--to-year", type=int, default=this_year)
     ap.add_argument("--budget-seconds", type=int, default=3000)
     ap.add_argument("--dry-run", action="store_true", help="read and gate, store nothing")
+    ap.add_argument("--regate", action="store_true", help="only narrow the held decisions by their stored terms")
     ap.add_argument("--gaps-ok", action="store_true",
                     help="exit 0 with gaps (recorded in the gaps table): the Sunday pull's step")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -200,6 +206,11 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    if args.regate:
+        held_ours, off = court_gate.regate_held(conn, "nit:", tax, wl, DROP)
+        print("NI tribunals re-gate: {0} held on our ground, {1} now off".format(held_ours, off))
+        conn.commit()
+        return 0
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     client.set_host_throttle(HOST, PACE_SECONDS)
     deadline = time.time() + args.budget_seconds
