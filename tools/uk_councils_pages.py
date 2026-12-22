@@ -33,6 +33,9 @@ import uk_councils_pull as pull  # noqa: E402
 FEED = "uk-councils"
 
 
+MAX_LIST_PAGES = 200
+
+
 def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     with open(path, encoding="utf-8") as fh:
         rows = {r["slug"]: r for r in (yaml.safe_load(fh) or {}).get("councils") or []}
@@ -66,12 +69,22 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
             continue
-        try:
-            for m in pages.parse_list(client.get_text(url, FEED, "{0}-list{1}".format(slug, n), archive=False),
-                                      url, council["pages_meeting"], council.get("pages_skip")):
-                refs.setdefault(m.url, m)
-        except FetchError as exc:
-            gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+        # pages_more: the list's further pages ("?page={n}"), read until a page is older than the window or empty
+        more = council.get("pages_more")
+        for k in range(MAX_LIST_PAGES if more else 1):
+            page_url = url if k == 0 else url + more.format(n=k)
+            try:
+                found = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
+                                                         archive=False),
+                                         page_url, council["pages_meeting"], council.get("pages_skip"))
+            except FetchError as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, page_url, exc))
+                break
+            new = [m for m in found if m.url not in refs]
+            for m in new:
+                refs[m.url] = m
+            if not new or min(m.date for m in new) < since.isoformat():
+                break
     for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
         day = datetime.date.fromisoformat(ref.date)
         if day > last or day < since or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
@@ -81,7 +94,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             break
         try:
             papers = flat[ref.url] if ref.url in flat else pages.parse_papers(
-                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url)
+                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url, council.get("pages_doc"))
         except FetchError as exc:
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue

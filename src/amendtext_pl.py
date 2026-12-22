@@ -527,9 +527,20 @@ def senate_pdf_items(text, scan=False):
         # 2008-era text layers split words ("nast ępujące") and the opening
         # over two lines (druk 1161, 21 December 2026).
         m = _SENAT_START_LOOSE.search("\n".join(lines))
-        if m is None:
-            return {}
-        pos = "\n".join(lines)[:m.end()].count("\n")
+        if m is not None:
+            pos = "\n".join(lines)[:m.end()].count("\n")
+        else:
+            # The opening sentence left out of the text layer (7/1910: the
+            # heading "U C H W A Ł A  S E N A T U", the act, then "1) w art.
+            # 1 ..."): the list starts at the first change after the heading.
+            head = next((i for i, l in enumerate(lines) if re.match(r"^\s*U\s?C\s?H\s?W\s?A\s?[ŁL]\s?A\s*$", l)), None)
+            first = None if head is None else next(
+                (i for i in range(head + 1, min(head + 12, len(lines)))
+                 if item_number(lines[i].strip(), 1) and _INSTRUCTS.match(lines[i].strip()[item_number(lines[i].strip(), 1).end():])),
+                None)
+            if first is None:
+                return {}
+            pos = first - 1
     out, cur, buf, depth, expect, lone = {}, None, [], 0, 1, []
     single = re.search(r"następującą\s+poprawkę|ępującą\s+poprawk", " ".join(lines[max(0, pos - 1):pos + 1]))
     for l in lines[pos + 1:]:

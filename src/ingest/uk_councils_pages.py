@@ -8,6 +8,8 @@ Each council is described in config/uk_councils_overrides.yaml (platform: pages)
       pages_list: ['https://causewaycoastandglens.gov.uk/council/minutes']    # where the meetings are listed
       pages_meeting: '/council/minutes/[^/"?#]+$'                             # a meeting page's address (regex)
       pages_skip: 'legacy'                                                    # list links that are not meetings
+      pages_more: '?page={n}'        # optional: the list's further pages, read until older than the window
+      pages_doc: '/download/meetings/id/'   # optional: document addresses that do not end in .pdf
 
 A meeting's date and name come from its link text ("3 November 2026 The Council Meeting Agenda Minutes Audio"),
 or from its address when the text has no date. On a meeting's page, the papers read are the PDF links whose text
@@ -70,18 +72,20 @@ def parse_list(page, base, meeting_re, skip_re=None):
         if not day:
             continue
         seen.add(url)
-        title = _TRAIL.sub("", _DATE.sub(" ", text)).strip(" -–,") or text
+        title = _TRAIL.sub("", _DATE.sub(" ", text)).strip(" -–,:") or text
         out.append(Meeting(meeting_id(url), day, " ".join(title.split()), url))
     return out
 
 
-def parse_papers(page, base):
-    """[(title, url)] of the meeting's PDFs that are minutes, motions or questions."""
+def parse_papers(page, base, doc_re=None):
+    """[(title, url)] of the meeting's PDFs that are minutes, motions or questions. doc_re: addresses that are
+    documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""
     out, seen = [], set()
     for href, label in _A.findall(page):
         url = urljoin(base, html.unescape(href))
-        name = unquote(url.rsplit("/", 1)[-1])
-        if not name.lower().endswith(".pdf") or url in seen:
+        name = unquote(unquote(url.rsplit("/", 1)[-1]))
+        is_doc = name.lower().endswith(".pdf") or bool(doc_re and re.search(doc_re, url))
+        if not is_doc or url in seen:
             continue
         text = _text(label)
         if not (_DOCWORD.search(text) or _DOCWORD.search(name)) or re.search(r"agenda", name, re.I) and not \
