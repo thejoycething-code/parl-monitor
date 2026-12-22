@@ -175,6 +175,14 @@ class Reader(unittest.TestCase):
                          "2026-11-03")
         self.assertTrue(c.done("cb:1"))
 
+    def test_stale_dates_are_those_with_none_or_before_2019(self):
+        from src import chamber_store as cs
+        c = self.ctx(None)
+        for doc, day in (("ga:D120081", None), ("ga:D120082", "2026-02-11"), ("ga:D120083", "2013-04-29"),
+                         ("cb:x", None)):
+            cs.mark_read(self.conn, ch.CC, doc, "speeches", day, None, 1, 0, 10, "2026-12-14")
+        self.assertEqual(ch.stale_dates(c, "ga"), {"ga:D120081", "ga:D120083"})
+
     def test_canarias_stores_on_our_ground_only_and_never_twice(self):
         doc = json.loads(text("cn-transcripts.json"))[0]
         doc["parrafos"].append({"orden": 9, "n_linea": 9999, "texto": "La señora GONZÁLEZ PÉREZ: Pedimos "

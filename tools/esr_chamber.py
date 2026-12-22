@@ -599,6 +599,13 @@ def pdf_links(page, base):
     return out
 
 
+def stale_dates(ctx, region):
+    """Doc ids of the region stored with no date or one before 2019: read again, their speeches' date is
+    corrected (store_doc)."""
+    return {r[0] for r in ctx.conn.execute("SELECT doc_id FROM esr_record_reads WHERE doc_id LIKE ? "
+                                           "AND (date IS NULL OR date < '2019')", (region + ":%",))}
+
+
 def cantabria(ctx, pages=CB_PAGES, committees=False):
     """Each Diario's page links one PDF per item of business: all are read as one document."""
     items = []
@@ -615,8 +622,7 @@ def cantabria(ctx, pages=CB_PAGES, committees=False):
         items += [i for i in got if i not in items]
     # 22 December 2026: 65 Diarios read on 11 December were stored under a law's date (29 April 2013); a
     # Diario stored before 2019 is read again, which corrects its speeches' date
-    stale = {r[0] for r in ctx.conn.execute("SELECT doc_id FROM esr_record_reads WHERE doc_id LIKE 'cb:%' "
-                                            "AND (date IS NULL OR date < '2019')")}
+    stale = stale_dates(ctx, "cb")
     todo = [(d, u) for d, u in items if not ctx.done(d) or d in stale]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -766,7 +772,10 @@ def galicia(ctx, leg=12, first=0):
         except FetchError as e:
             ctx.gap("ga: Wayback index for {0}: {1}".format(host, str(e)[:120]))
     caps = ga_captures(rows, leg)
-    todo = [k for k in sorted(caps, reverse=True) if int(k[-4:]) >= first and not ctx.done(k)]
+    # 22 December 2026: 58 Diarios read on 14 December were stored with no date (365 speeches); today's
+    # reader finds it on the cover, so they are read again
+    stale = stale_dates(ctx, "ga")
+    todo = [k for k in sorted(caps, reverse=True) if int(k[-4:]) >= first and (not ctx.done(k) or k in stale)]
     for doc_id in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
             break
