@@ -1639,5 +1639,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   is read by its words ("Minister Respons Strategic Infrastructure, Energy and Supply Chain" is Caroline Wawzonek's).
   Day 109 of the first session: six of seven ministers found (Kuptana 11 answers, the Premier 9, Wawzonek 7 with her
   statement and bills, Rodgers 5, Cleveland 3, MacDonald 3; McKay wasn't asked).
+- **Catalonia's floor** (23 December 2026): the Parlament's channel posts "Plens 18/12/26 09:00" beside "Conferències
+  de premsa", "Actes institucionals" and "Ponències" the same day; a request for the floor now reads only the Plens
+  (a test request had read, and queued for hearing, a press conference first).
+- **Colombia's Cámara, tested live** (22 December 2026): the plenary of 21 December, "Tiene la palabra el
+  representante ...": Santiago Osorio, Laura Beltrán and Óscar Benavides found (test requests only: the Cámara asks
+  for written consent before reproduction).
 - **Titles read only against the cabinet that held them** (22 December 2026): a sitting more than 120 days back, or
   before a shuffle the weekly cabinet cache saw, isn't read by title (prov_ministers.holds), in every route above.

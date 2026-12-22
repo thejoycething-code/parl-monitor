@@ -2070,6 +2070,9 @@ BOTH_WAYS.add("es-senado-com")
 # a regional committee's chair says both: "Tiene la palabra el señor Cobo por parte del Grupo ..." and "señor Serrano.
 # Tiene la palabra" (Castilla-La Mancha's Economía y Presupuestos, 9 December 2026)
 BOTH_WAYS.update(("es-mu-com", "es-cm-com", "es-ex-com"))
+# the Parlament de Catalunya's plenary is "Plens 18/12/26 09:00", beside "Conferències de premsa", "Actes
+# institucionals" and "Ponències" the same day: a request for the floor read (and queued) a press conference
+SITTING["es-ct"] = r"^plens?\b|\bple del parlament\b"
 for _com in ("es-ib-com", "es-ct-com"):      # Catalan titles: "COMISSIÓ D'EDUCACIÓ", "Comissions 22/12/26 10:00"
     SITTING[_com] = r"\bcomissi[oó]\b|\bcomissions\b|\bcomisi[oó]n\b"
     HEAR_ON_REQUEST.add(_com)               # their committee streams carry no captions (22 December 2026)
