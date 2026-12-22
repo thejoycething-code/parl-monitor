@@ -595,3 +595,20 @@ class PolandSheets2015(unittest.TestCase):
         text = ("(druki nr 12 i 20)\n1) odrzucić projekt ustawy;\n– poseł S. Neumann w imieniu KP PO\n"
                 "2) wart. 1 skreślić pkt 1;\n– poseł S. Neumann w imieniu KP PO\n")
         self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2])
+
+
+class PolandOneMotion2008(unittest.TestCase):
+    def test_one_unnumbered_motion_whose_article_has_points(self):
+        text = ("Komisja przedstawia, na żądanie \nwnioskodawców, następujący wniosek  mniejszości  \n \n"
+                "art. 6-9 nadać brzmienie: \n„Art. 6. 1. Opłaty pobiera się do dnia 30 czerwca 2012 r. \n"
+                "2. Sprzedaż kart prowadzi się nie dłużej niż: \n1) w przypadku opłaty rocznej – do dnia 30 czerwca 2011 r.; \n"
+                "2) w przypadku opłaty półrocznej – do dnia 31 grudnia 2011 r.”; \nWarszawa, dnia 30 września 2008 r. \n"
+                "Sprawozdawca \n")
+        found = pl.items(text, pl._MINORITY_START)
+        self.assertEqual(list(found), [1])
+        self.assertIn("półrocznej", found[1])
+
+    def test_a_heading_before_numbered_motions_is_not_one_motion(self):
+        text = ("następujące wnioski mniejszości: \nw projekcie ustawy: \n1) w art. 1 skreślić pkt 4; \n"
+                "2) w art. 2 skreślić pkt 2; \n– poseł J. Kowalski \n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
