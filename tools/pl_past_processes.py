@@ -10,6 +10,12 @@ title) and the prints of its stages. The terms are closed, so this runs once
 repair it.
 
     python3 tools/pl_past_processes.py                 # terms 6 7 8
+    python3 tools/pl_past_processes.py --terms 9 --no-senate-titles   # 2019-23 (22 December 2026)
+
+Term 9's votes name their prints from 2021 and the chair's words place most
+of the rest (tools/pl_chair_votes.py); its bills are in the file for the
+votes neither places (70 on 22 December 2026). The run keeps the terms it
+does not build.
     python3 tools/pl_past_processes.py --terms 8 --cache /tmp/plp
 
 --cache DIR reads DIR/p<term>/<number>.json first (a record already fetched)
