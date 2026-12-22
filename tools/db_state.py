@@ -2151,6 +2151,40 @@ def shard_assets(meta):
     return out - {None}
 
 
+# What stamp_heartbeat can change after check_counts took the counts: its
+# source_runs row, and any table init_db creates. Everything else stands.
+STAMPED_TABLES = ("source_runs",)
+
+
+def _store_stat():
+    """(size, mtime_ns, inode) of the store and its WAL and journal files."""
+    out = []
+    for path in (DB, DB + "-wal", DB + "-journal"):
+        try:
+            st = os.stat(path)
+            out.append((st.st_size, st.st_mtime_ns, st.st_ino))
+        except OSError:
+            out.append(None)
+    return tuple(out)
+
+
+def _counts_after_stamp(store_shards, counts):
+    """{table: rows} for the store as published: push()'s counts (taken before
+    the heartbeat was stamped), with the stamped tables and any table that is
+    new since counted again. None or empty counts: every table is counted."""
+    if not counts:
+        return store_shards.table_rows(DB)
+    import sqlite3
+    conn = sqlite3.connect(store_shards.uri(DB, "ro"), uri=True)
+    try:
+        names = [t for t, _sql in store_shards._tables(conn)]
+        names += [n for kind, n, _on, _sql in store_shards._others(conn) if kind == "view"]
+        return {t: (counts[t] if t in counts and t not in STAMPED_TABLES
+                    else store_shards._count(conn, t)) for t in sorted(names)}
+    finally:
+        conn.close()
+
+
 def _publish_shards(tok, counts, digest, size, log=print):
     """Export the store as shards, upload the changed ones, then the manifest
     (swapped in like the single store, so the release always has one), then
@@ -2162,16 +2196,21 @@ def _publish_shards(tok, counts, digest, size, log=print):
     shutil.rmtree(work, ignore_errors=True)
     started = time.time()
     try:
+        before = _store_stat()
         only = save_shards(store_shards, side, log=log)
         paths = store_shards.export(DB, work, only=only)
-        if sha256(DB) != digest:
+        # Hash again only when the file was touched (22 December 2026: each
+        # whole-store hash is 19 s under the writers' lock, every save). Any
+        # write moves the store's or its journal's size or mtime.
+        if _store_stat() != before or sha256(DB) != digest:
             log("REFUSING TO PUBLISH: the store changed while it was being exported. "
                 "Is another process writing it?")
             return 1
         # The counts a pull checks its rebuild against, taken from the bytes
         # being published: push()'s were read before stamp_heartbeat, which
-        # may add a source_runs row or (init_db) a table.
-        counts = store_shards.table_rows(DB)
+        # may add a source_runs row or (init_db) a table. Only those are
+        # counted again (22 December 2026: a full count is 29 s per save).
+        counts = _counts_after_stamp(store_shards, counts)
         if only is not None:
             moved = skipped_moved(store_shards, only, side, counts)
             if moved:
