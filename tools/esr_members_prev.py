@@ -7,7 +7,8 @@ The regional speeches go back to 2022 (tools/esr_chamber.py), but esr_members he
 so a speaker of an earlier legislature matched no one. This reads, per region:
 
   * the parliament's own list of the earlier legislature where it takes the legislature as a parameter
-    (Aragon, Castilla y Leon, Castilla-La Mancha, Canarias's API, Extremadura), with the parsers
+    (Aragon, Castilla y Leon, Castilla-La Mancha, Canarias's API, Extremadura's four pages), or its Wayback
+    copy from the earlier legislature where it takes none (Andalusia, 15 November 2025), with the parsers
     src/esr_members.py already has for the current list;
   * the Spanish (or Galician) Wikipedia's article on the earlier legislature (Madrid, Asturias, Galicia,
     the Basque Country, Navarre), likewise;
@@ -59,7 +60,12 @@ OWN = {
     "es-cm": (["https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=10"],
               esm.parse_castilla_la_mancha, False),
     "es-cn": (["https://www.parcan.es/api/diputados/por_legislatura/10/?format=json"], esm.parse_canarias_api, True),
-    "es-ex": (["https://www.asambleaex.es/dipslegis-11"], esm.parse_extremadura, False),
+    "es-ex": (["https://www.asambleaex.es/dipslegis-11"] + ["https://www.asambleaex.es/dipslegis-11-ALTA-%d" % n
+                                                            for n in (21, 41, 61)], esm.parse_extremadura, False),
+    # The XII (2022-2026): the parliament's list takes no legislature, so its Wayback copy of 15 November 2025
+    # (109 deputies), read with the current list's parser.
+    "es-an": (["https://web.archive.org/web/20251115123329id_/https://www.parlamentodeandalucia.es/webdinamica/"
+               "portal-web-parlamento/composicionyfuncionamiento/diputadosysenadores.do"], esm.parse_andalucia, False),
 }
 # region -> (article, parser, wiki language): the earlier legislature's article
 WIKI = {
