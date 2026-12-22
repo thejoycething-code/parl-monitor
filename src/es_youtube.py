@@ -679,7 +679,7 @@ def date_forms(day, cc=""):
         cc = cc[:-4]                 # Brazil's committees are dated as its plenary: "– 16/12/26"
     if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
         mes = MESES[day.month - 1]           # and Colombia's Senate's "DICIEMBRE 10 de 2026", "DICIEMBRE 11 DE 2026"
-        plen = next((p for p, c in COMMITTEE_OF.items() if c == cc and p in LIKE_PLENARY), None)
+        plen = next((p for p, c in COMMITTEE_OF.items() if c == cc and (p in LIKE_PLENARY or p in REGIONAL_COM)), None)
         return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y"),
                 "%s %d de %d" % (mes, day.day, day.year), "%s %02d de %d" % (mes, day.day, day.year)} | date_forms(day) | (
                     date_forms(day, plen) if plen else set())    # and as its plenary's: Costa Rica's "16 diciembre 2026"
@@ -1437,7 +1437,7 @@ def own_index(cc, day):
 
 
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None, own=None, roster=(), hearing=None, notes=None):
+             hear=None, own=None, roster=(), hearing=None, notes=None, committee=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     `notes` (a dict), filled for the reply when nothing is found: "sittings" searched, "near" (where the name was heard
     all the same, `_note`) and "vocab" (each sitting's words, to tell a speech off the topic asked).
@@ -1481,6 +1481,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
             days = streamed_on(cc, day, channel, lang, facts_fn)
     if not days and refusals and re.search(r"not a bot|429|Too Many", str(refusals[-1])):
         raise refusals[-1]
+    days = committee_days(cc, days, committee)        # 22 December 2026: only the committee asked for
     if notes is not None:
         notes["sittings"] = [t for _i, t in days]
     alone = own_video(days, name)
@@ -1663,7 +1664,12 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 # 22 December 2026, on the plenary's own channel: "COMISIÓN DE INDUSTRIA Y COMERCIO- 15/12/2026" (Paraguay's
                 # Senate), "Comisión Permanente Ordinaria de Asuntos Económicos, 16 diciembre 2026" (Costa Rica), "COMISION
                 # DE PRESUPUESTO" (Panama), "#EnVivo: Comisión de Derechos Humanos" (Guatemala, El Salvador), Peru's
-                "py-sen": "py-sen-com", "cr": "cr-com", "pa": "pa-com", "gt": "gt-com", "sv": "sv-com", "pe": "pe-com"}
+                "py-sen": "py-sen-com", "cr": "cr-com", "pa": "pa-com", "gt": "gt-com", "sv": "sv-com", "pe": "pe-com",
+                # regional (22 December 2026): "17/12/2026 16:00 - Comissão de Cultura" (Minas Gerais), "COMISSÃO DE
+                # ASSUNTOS MUNICIPAIS - 22/12/2026" (Rio Grande do Sul), "Comisión de Movilidad y Seguridad Vial 14/12/26"
+                "br-sp": "br-sp-com", "br-mg": "br-mg-com", "br-rs": "br-rs-com", "br-go": "br-go-com",
+                "mx-cmx": "mx-cmx-com", "mx-jal": "mx-jal-com", "mx-gua": "mx-gua-com"}
+REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua"}   # read exactly as their plenary
 LIKE_PLENARY = {"py-sen", "cr", "pa", "gt", "sv", "pe"}   # their committees read exactly as their plenary (captions only)
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
@@ -1684,6 +1690,9 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
 # not the "sonido sala" copy of a stream also posted with interpretation (21 December 2026)
 READ_AS_LATAM.discard("es-senado-com")
 HEAR_ON_REQUEST.discard("es-senado-com")       # as its plenary: captions only, not another committee transcribed first
+for _plen in REGIONAL_COM:
+    for _reg in (READ_AS_LATAM, HEAR_ON_REQUEST, CALLED):
+        (_reg.add if _plen in _reg else _reg.discard)(COMMITTEE_OF[_plen])
 for _plen in LIKE_PLENARY:
     HEAR_ON_REQUEST.discard(COMMITTEE_OF[_plen])
     LATAM_CHANNELS[COMMITTEE_OF[_plen]] = CHANNELS[COMMITTEE_OF[_plen]]
@@ -1705,6 +1714,27 @@ AS_ASKED_PT = {"foreign": "exteriores", "finance": "financas", "budget": "orcame
                "labour": "trabalho", "labor": "trabalho", "economy": "economicos", "energy": "energia", "women": "mulher",
                "family": "familia", "agriculture": "agricultura", "security": "seguranca", "rights": "direitos",
                "human": "humanos", "infrastructure": "infraestrutura", "environment": "ambiente", "culture": "cultura"}
+
+
+MONTH_WORDS = {"january", "february", "march", "april", "june", "july", "august", "september", "october", "november",
+               "december"} | {ev.fold(m) for m in MESES} | {ev.fold(m) for m in MESES_PT}
+
+
+def committee_words(text):
+    """The words of a request or a title that can name a committee: not the month both carry (22 December 2026)."""
+    asked = {w for w in re.findall(r"\w{5,}", ev.fold(text or ""))} - {
+        "comision", "comisiones", "committee", "senado", "senate", "comissao", "comissoes", "federal", "camara", "chamber",
+        "deputies", "deputados", "brazil", "brazilian", "reuniao", "reunion", "sesion", "ordinaria", "envivo"} - MONTH_WORDS
+    return asked | {AS_ASKED[w] for w in list(asked) if w in AS_ASKED} | {AS_ASKED_PT[w] for w in list(asked) if w in AS_ASKED_PT}
+
+
+def committee_days(cc, days, text):
+    """A committee route's streams that day, only the committee's the request names where it names one of them, so a
+    route that transcribes on request doesn't queue another committee's stream first; all of them otherwise."""
+    if not text or cc not in COMMITTEE_OF.values() or not days:
+        return days
+    want = committee_words(text)
+    return [(i, t) for i, t in days if want & committee_words(t)] or days
 
 
 def committee_first(turns, text):

@@ -1486,3 +1486,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   last 100 streams), Costa Rica (37), Panama (19), Guatemala (13), El Salvador (11) and Peru (9) stream committees on
   their plenary's own channel. Each reads as its plenary does (captions only, its date forms, its roster); the plenary's
   terms are copied. Ecuador, Uruguay, the Dominican Republic, Honduras, Bolivia and Croatia's channels carry few or none.
+- **Regional committees** (22 December 2026): São Paulo, Minas Gerais (44 of its last 100 streams), Rio Grande do Sul,
+  Goiás (30), Mexico City, Jalisco and Guanajuato (34) stream committees on their plenary's own channel, and join
+  COMMITTEE_OF, read as their plenary (its handover marker, transcription where it transcribes). A committee search now
+  reads only the streams of the committee the request names (es_youtube.committee_days), every one where it names none,
+  so it no longer transcribes another committee's stream first. Paraná, Bahia, Nuevo León and Galicia's channels carry
+  few or none; Puebla's are its Comisión Permanente, the plenary in recess.

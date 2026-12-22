@@ -128,3 +128,32 @@ class MoreChambers(unittest.TestCase):
     def test_the_earlier_committees_keep_their_forms(self):
         self.assertEqual(["com1"], [i for i, _t in yt.on_day([("com1", "COMISIÓN DE PRESUPUESTO 10-12-26")],
                                                               datetime.date(2026, 12, 10), "ar-sen-com")])
+
+
+class Regional(unittest.TestCase):
+    """22 December 2026: São Paulo, Minas Gerais, Rio Grande do Sul, Goiás, Mexico City, Jalisco and Guanajuato."""
+    DAY = [("cult", "17/12/2026 16:00 - Comissão de Cultura"), ("edu", "17/12/2026 10:00 - Comissão de Educação, Ciência e Tecnologia")]
+
+    def test_routed_and_read_as_their_plenary(self):
+        for cc in ("br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua"):
+            com = yt.committee_of(cc, "clip X at the committee")
+            self.assertEqual(cc + "-com", com)
+            self.assertIs(yt.MARKERS.get(cc), yt.MARKERS.get(com))
+            for reg in (yt.READ_AS_LATAM, yt.HEAR_ON_REQUEST, yt.CALLED):
+                self.assertEqual(cc in reg, com in reg, (cc, reg is yt.CALLED))
+
+    def test_only_the_committee_named_is_read(self):
+        self.assertEqual(["cult"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "the culture committee on 17 December")])
+        self.assertEqual(["cult", "edu"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "a committee on 17 December")])
+        self.assertEqual(["cult", "edu"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "the Minas Gerais committee")])
+        self.assertEqual(self.DAY, yt.committee_days("br-mg", self.DAY, "the culture committee"))   # a plenary: unchanged
+
+    def test_a_month_names_no_committee(self):
+        self.assertFalse(yt.committee_words("on 17 de dezembro, 17 de diciembre, 17 December") )
+
+    def test_the_search_skips_the_other_committee(self):
+        read = []
+        yt.speeches("br-mg-com", datetime.date(2026, 12, 17), "Beatriz Cerqueira", list_fn=lambda _c: self.DAY,
+                    captions_fn=lambda v, *a, **k: read.append(v) or [], facts_fn=lambda v, lang=None: (datetime.date(2026, 12, 17), 3600.0),
+                    committee="the Minas Gerais culture committee on 17 December", hear=lambda *a, **k: [])
+        self.assertEqual(["cult"], read)
