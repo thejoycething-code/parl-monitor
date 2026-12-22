@@ -102,6 +102,13 @@ class WholeLegislature(unittest.TestCase):
         self.assertEqual(q.parse_ex_item(page), ("David Araujo Gomez", "G.P. Unidas Por Extremadura", "2026-01-23"))
         self.assertEqual(q.ex_answered(page), "2026-03-02")
 
+    def test_extremadura_several_askers(self):
+        page = ("<strong>Autor/Remitente</strong> VEGA PRIETO, SORAYA; MEJIAS TAPIA, MANUEL "
+                "<strong>Proponente</strong> G.P. VOX")
+        self.assertEqual(q.parse_ex_item(page)[0], "Soraya Vega Prieto; Manuel Mejias Tapia")
+        page = "<strong>Autor/Remitente</strong> VEGA PRIETO, SORAYA ; "
+        self.assertEqual(q.parse_ex_item(page)[0], "Soraya Vega Prieto")
+
     def test_canarias_oral_search(self):
         rows = q.parse_cn_search(text("cn-q-oral-pleno-trimmed.html", where=FIX2), "oral")
         self.assertEqual(len(rows), 25)

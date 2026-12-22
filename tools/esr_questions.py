@@ -735,8 +735,16 @@ def parse_ex_item(page):
         return _text(m.group(1)) if m else None
     author, group = field("Autor/Remitente"), field("Proponente")
     if author and "," in author:
-        sur, given = [x.strip() for x in author.split(",", 1)]
-        author = "{0} {1}".format(given.title(), sur.title())
+        # 'Vega Prieto, Soraya; Mejias Tapia, Manuel': each asker turned about, kept in order (22 December 2026:
+        # turning the whole field at its first comma gave 'Soraya; Mejias Tapia, Manuel Vega Prieto')
+        people = []
+        for one in (x.strip() for x in author.split(";")):
+            if "," in one:
+                sur, given = [x.strip() for x in one.split(",", 1)]
+                one = "{0} {1}".format(given.title(), sur.title())
+            if one:
+                people.append(one)
+        author = "; ".join(people)
     m = re.search(r"Registro\s+Fecha:\s*(\d{2}-\d{2}-\d{4})", _text(page))
     return author, (group.title() if group else None), _dmy(m.group(1)) if m else None
 

@@ -164,6 +164,13 @@ class Store(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT name, current FROM esr_members WHERE member_key='own:5'").fetchone(),
                          ("Tomás Guitarte Gimeno (fixed)", 0))
 
+    def test_extremadura_s_askers_stored_turned_about(self):
+        self.assertEqual(P.ex_first_asker("Soraya ; Vega Prieto"), "Soraya Vega Prieto")
+        self.assertEqual(P.ex_first_asker("Jose Antonio; Gonzalez Frutos, Jose Antonio Gonzalez Frutos"),
+                         "Jose Antonio Gonzalez Frutos")
+        self.assertEqual(P.ex_first_asker("Soraya Vega Prieto; Manuel Mejias Tapia"), "Soraya Vega Prieto")
+        self.assertEqual(P.ex_first_asker("David Araujo Gomez"), P.first_asker("David Araujo Gomez"))
+
     def test_first_asker(self):
         self.assertEqual(P.first_asker("Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel"),
                          "Noa Susana Díaz Varela")
