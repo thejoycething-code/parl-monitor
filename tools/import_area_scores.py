@@ -18,6 +18,11 @@ Monitor's one score is about a different issue from the area it counts on,
 picked by a keyword rule (expect some false hits). The ref gets a row per
 area: 0 on the listed areas, its one score on the others.
 
+wrong-area-restore.csv (optional): the false hits, (ref, area) pairs from
+the file above whose score is about that issue after all (mostly free
+speech: buffer zones, online safety, protest, surveillance), found by
+reading the reasons. They keep the ref's one score on that area.
+
 Votes are never touched: a division is scored by the side, not the issue.
 Idempotent; rows already in stance_area are replaced by the same values.
 """
@@ -71,11 +76,16 @@ def plan_new(conn, rows):
     return area_rows, one
 
 
-def plan_wrong(conn, rows):
-    """[(ref, area, stance, why, model)] for the wrong-area pairs."""
+def plan_wrong(conn, rows, restore=frozenset()):
+    """[(ref, area, stance, why, model)] for the wrong-area pairs.
+
+    A (ref, area) pair in `restore` keeps the ref's one score; the ref still
+    gets its rows, so a re-run replaces an earlier 0."""
     wrong = {}
     for r in rows:
-        wrong.setdefault(r["ref"], set()).add(int(r["area"]))
+        areas = wrong.setdefault(r["ref"], set())
+        if (r["ref"], r["area"]) not in restore:
+            areas.add(int(r["area"]))
     out = []
     for ref, areas in wrong.items():
         ev = _event(conn, ref)
@@ -113,10 +123,15 @@ def main(argv=None):
     stance.ensure_table(conn)
     new_rows, one = plan_new(conn, _read(os.path.join(a.dir, "new-scores.csv")))
     new_refs = {r[0] for r in new_rows}
-    wrong_rows = [r for r in plan_wrong(conn, _read(os.path.join(a.dir, "monitor-scores-on-wrong-area.csv")))
+    restore_path = os.path.join(a.dir, "wrong-area-restore.csv")
+    restore = ({(r["ref"], r["area"]) for r in _read(restore_path)}
+               if os.path.exists(restore_path) else set())
+    wrong_rows = [r for r in plan_wrong(conn, _read(os.path.join(a.dir, "monitor-scores-on-wrong-area.csv")),
+                                        restore)
                   if r[0] not in new_refs]
-    print("new scores: %d area rows over %d refs; wrong area: %d area rows over %d refs"
-          % (len(new_rows), len(new_refs), len(wrong_rows), len({r[0] for r in wrong_rows})))
+    print("new scores: %d area rows over %d refs; wrong area: %d area rows over %d refs; "
+          "%d pairs restored" % (len(new_rows), len(new_refs), len(wrong_rows),
+                                 len({r[0] for r in wrong_rows}), len(restore)))
     if a.dry_run:
         return 0
     n = apply(conn, new_rows + wrong_rows, one, datetime.date.today().isoformat())
