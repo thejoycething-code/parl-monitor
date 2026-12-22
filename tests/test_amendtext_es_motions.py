@@ -460,6 +460,12 @@ class BudgetVolumeTests(unittest.TestCase):
         gap = (b[0].replace("571-892", "900-950"), 900, 950)
         self.assertEqual(r._carried([a, gap], gap), "")
 
+    def test_a_letter_by_a_deputy_of_the_group(self):
+        letter = ("El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE NACIONALISTA GALEGO, "
+                  "Néstor Rego Candamil, al amparo de lo establecido en los artículos 110 y siguientes, presenta "
+                  "las siguientes ENMIENDAS\n")
+        self.assertEqual(es.last_letter_group(letter), "Plural")
+
     def test_a_scanner_text_layer_is_marked_ocr_too(self):
         import tempfile
         r = self._reader(self.BODY, tempfile.mkdtemp())
