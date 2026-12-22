@@ -247,6 +247,15 @@ class Reader(unittest.TestCase):
         self.assertEqual(self.conn.execute("SELECT date FROM esr_record_reads WHERE doc_id='ib:DP-11-001'").fetchone()[0],
                          "2023-07-11")
 
+    def test_castilla_la_mancha_committee_list(self):
+        rows = ch.parse_cm_committees(text("cm-committees.html"))
+        self.assertEqual(len(rows), 95)
+        self.assertEqual(rows[0], ("cm:11C095ECPR", ch.CM_BASE + "publicaciones/diario/comision/comision11/pdf/095ECPR.pdf",
+                                   "2026-12-09"))
+        self.assertEqual(rows[-1][0], "cm:11C001ASGE")
+        self.assertEqual(rows[-1][2], "2023-07-10")
+        self.assertEqual(len({r[0] for r in rows}), 95)
+
     def test_lists(self):
         an = ch.parse_an_list(text("an-transcripts.html"))
         self.assertEqual(an[0], ("an:diario-207994", "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id=207994"))
