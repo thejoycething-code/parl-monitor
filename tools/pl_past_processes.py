@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build data/pl-past-processes.json: the prints and votes of every bill of the
-Sejm's 6th, 7th and 8th terms (2007-2019), from the Sejm API's process records
+"""Build data/pl-past-processes.json: the prints and votes of every bill and
+draft resolution (uchwała, since 22 December 2026) of the Sejm's 6th, 7th and
+8th terms (2007-2019), from the Sejm API's process records
 (20 December 2026; src/amendtext_pl.py, PAST TERMS).
 
 Those terms' vote records name no print, so the amendment-text reader links a
@@ -96,6 +97,9 @@ def main(argv=None):
                     help="skip the Senate resolutions' own titles (the bill's title is the link then)")
     ap.add_argument("--db", help="the store: fetch Senate titles only for the sittings whose Senate-poprawka "
                                  "votes are on our ground (the rest on a later run without --db)")
+    ap.add_argument("--types", nargs="+", default=["BILL", "DRAFT_RESOLUTION"],
+                    help="process types to keep (documentTypeEnum); resolutions since 22 December 2026, their "
+                         "amendment votes ('projekt uchwały ... w sprawie zmiany Regulaminu Sejmu') had no link")
     ap.add_argument("--out", default=os.path.join(ROOT, "data", "pl-past-processes.json"))
     args = ap.parse_args(argv)
     from src.http import HttpClient
@@ -125,7 +129,7 @@ def main(argv=None):
             listing = client.get_json(base + "/processes?limit=5000", FEED, "list-{0}".format(term))
         procs = []
         for item in listing or []:
-            if item.get("documentTypeEnum") != "BILL":
+            if item.get("documentTypeEnum") not in args.types:
                 continue
             num = item["number"]
             rec = None

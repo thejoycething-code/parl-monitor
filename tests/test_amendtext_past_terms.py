@@ -1,5 +1,6 @@
 """Amendment texts of past terms: Hungary's letters, Poland's print titles
 (11 December 2026)."""
+import json
 import os
 import sys
 import unittest
@@ -711,3 +712,29 @@ class PolandResolutionPoprawka2012(unittest.TestCase):
         got = pl.items(text, pl._POPR_START)
         self.assertEqual(list(got), [1])
         self.assertTrue(got[1].startswith("na początku trzeciego akapitu"))
+
+
+class PolandResolutionIndex(unittest.TestCase):
+    def test_the_index_holds_resolutions_beside_bills(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "pl_past_processes_for_test", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                                       "tools", "pl_past_processes.py"))
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        listing = [{"number": "2427", "documentTypeEnum": "DRAFT_RESOLUTION"}, {"number": "9", "documentTypeEnum": None}]
+        rec = {"number": "2427", "stages": [{"stageName": "Głosowanie", "sittingNum": 63, "votings": [
+            {"sitting": 63, "title": "Pkt 52. porz. dzien. Sprawozdanie Komisji o projekcie uchwały - głosowania"}]}]}
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, "p8"))
+            with open(os.path.join(d, "list8.json"), "w") as fh:
+                json.dump(listing, fh)
+            with open(os.path.join(d, "p8", "2427.json"), "w") as fh:
+                json.dump(rec, fh)
+            out = os.path.join(d, "out.json")
+            with mock.patch.object(tool, "summary", return_value={"n": "2427", "votes": [[63, "x"]], "reports": ["2484"]}):
+                tool.main(["--terms", "8", "--cache", d, "--cache-only", "--no-senate-titles", "--out", out])
+            with open(out) as fh:
+                got = json.load(fh)
+        self.assertEqual([p["n"] for p in got["8"]["processes"]], ["2427"])
