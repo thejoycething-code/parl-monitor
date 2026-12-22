@@ -1623,7 +1623,11 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     for video, title in silent if not out and hear is not None else []:
         heard = hear(video, title, seconds=facts_fn(video, lang)[1])
         _note(notes, video, title, heard, name)
-        out += latam_found(video, title, heard, name, roster)
+        if cc in CATALAN_COM:       # heard in Catalan, read as their chairs call ("té la paraula la senyora Carrió")
+            out += [{"video": video, "title": title, "at": a, "end": b}
+                    for a, b in turns(heard or [], name, after=name_after(cc))]
+        else:
+            out += latam_found(video, title, heard, name, roster)
         if out:
             break
     if not out and queued is not None:
@@ -1861,7 +1865,9 @@ def committee_words(text):
     """The words of a request or a title that can name a committee: not the month both carry (22 December 2026)."""
     asked = {w for w in re.findall(r"\w{5,}", ev.fold(text or ""))} - {
         "comision", "comisiones", "committee", "senado", "senate", "comissao", "comissoes", "federal", "camara", "chamber",
-        "deputies", "deputados", "brazil", "brazilian", "reuniao", "reunion", "sesion", "ordinaria", "envivo"} - MONTH_WORDS
+        "deputies", "deputados", "brazil", "brazilian", "reuniao", "reunion", "sesion", "ordinaria", "envivo",
+        "comissio", "comissions", "hores", "illes", "balears", "parlament", "catalunya"} - MONTH_WORDS
+    # the Balearic and Catalan titles' "COMISSIÓ ... hores", and the chamber's own name in a request
     return asked | {AS_ASKED[w] for w in list(asked) if w in AS_ASKED} | {AS_ASKED_PT[w] for w in list(asked) if w in AS_ASKED_PT}
 
 
