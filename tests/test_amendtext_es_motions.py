@@ -518,3 +518,13 @@ class TrailingGroupTitleTests(unittest.TestCase):
                "presentada por el Grupo Parlamentario Plural (Sr. Rego Candamil).")
         self.assertEqual(es.refs_of({"subgroup": sub, "initiative_key": "14/121/000070"}),
                          ["14/121/000070", "Grupo Parlamentario Plural (Sr. Rego Candamil)", "3292"])
+
+
+class MaintenanceTests(unittest.TestCase):
+    def test_the_maintenance_page_is_an_outage_not_an_empty_record(self):
+        url = record_url("XIV", "122/000003")
+        r = es.SpainReader(FakeClient({url: "<title>La página web que está solicitando no está disponible por "
+                                            "razones de mantenimiento</title>"}, set()))
+        with self.assertRaises(RuntimeError):
+            r._record("14/122/000003")
+        self.assertNotIn("14/122/000003", r._records)
