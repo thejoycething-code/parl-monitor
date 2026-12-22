@@ -47,8 +47,8 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf")) and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or
+        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe")) and (row.get("pages_meeting") or
+                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
@@ -86,7 +86,24 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             except (FetchError, ValueError) as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
             y, mo = (y, mo - 1) if mo > 1 else (y - 1, 12)
-    for n, url in enumerate([] if host else list_urls(council, since, last)):
+    tribe = council.get("tribe")
+    if tribe:
+        # WordPress Events Calendar (North East Lincolnshire): the events API, 50 meetings a page
+        url = "{0}/wp-json/tribe/events/v1/events?start_date={1}&end_date={2}&per_page=50".format(
+            tribe.rstrip("/"), since.isoformat(), last.isoformat())
+        for k in range(MAX_LIST_PAGES):
+            try:
+                found, url = pages.tribe_events(client.get_text(url, FEED, "{0}-list{1}".format(slug, k),
+                                                                archive=False))
+            except (FetchError, ValueError) as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+                break
+            for m, docs in found:
+                refs.setdefault(m.url, m)
+                flat[m.url] = docs
+            if not url:
+                break
+    for n, url in enumerate([] if host or tribe else list_urls(council, since, last)):
         if council.get("pages_codes"):
             # one page of every committee's minutes, the committee a code in the file name: {code: committee}
             try:

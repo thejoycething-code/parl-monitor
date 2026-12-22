@@ -128,5 +128,7 @@ councils:
   babergh: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Babergh', note: 'shares its host with Mid Suffolk; joint committees not read (22 Dec 2026)'}
   mid-suffolk: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Mid Suffolk', note: 'shares its host with Babergh; joint committees not read (22 Dec 2026)'}
   canterbury: {platform: pages, qualigraf: 'https://canterbury.qualigraf.co.uk', note: 'Qualigraf JSON (22 Dec 2026): month lists, minutes per item'}
+  north-east-lincolnshire: {platform: pages, tribe: 'https://www.nelincs.gov.uk', note: 'WordPress Events Calendar API (22 Dec 2026); minutes kept only when the file name carries the meeting date'}
+  nuneaton-and-bedworth: {platform: pages, pages_list: ['https://www.nuneatonandbedworth.gov.uk/meetings'], pages_more: '?page={n1}', pages_meeting: '/meetings/meeting/[0-9]+/', pages_skip: 'delegated-authority|forward-plan|individual-cabinet-member', pages_doc: '/download/meetings/id/', pages_doc_skip: 'agenda'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}

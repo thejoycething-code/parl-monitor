@@ -257,3 +257,20 @@ class QualigrafTests(unittest.TestCase):
         self.assertIn("Concern was expressed.", text)
         self.assertEqual(pages.qualigraf_text('{"points":[]}'), "")
 
+
+class TribeTests(unittest.TestCase):
+    def test_only_this_meetings_minutes(self):
+        raw = ('{"events":[{"title":"Council","start_date":"2026-09-24 18:30:00",'
+               '"url":"https://www.nelincs.gov.uk/meetings/council-40/","description":'
+               '"<a href=\\"https://www.nelincs.gov.uk/assets/uploads/2026/09/003.-Minutes-Council-30th-July-2026.pdf\\">3. Minutes</a>'
+               '<a href=\\"https://www.nelincs.gov.uk/assets/uploads/2026/10/Minutes-Council-24th-September-2026.pdf\\">Minutes</a>'
+               '<a href=\\"https://www.nelincs.gov.uk/assets/uploads/2026/09/5.-Report.pdf\\">5. Report</a>"},'
+               '{"title":"Cancelled &#8211; Cabinet","start_date":"2026-10-07 17:00:00","url":"https://x/c/","description":""}],'
+               '"next_rest_url":"https://www.nelincs.gov.uk/wp-json/tribe/events/v1/events?page=2"}')
+        found, nxt = pages.tribe_events(raw)
+        self.assertEqual(len(found), 1)
+        m, docs = found[0]
+        self.assertEqual((m.date, m.title), ("2026-09-24", "Council"))
+        self.assertEqual([u.rsplit("/", 1)[-1] for _, u in docs], ["Minutes-Council-24th-September-2026.pdf"])
+        self.assertTrue(nxt.endswith("page=2"))
+
