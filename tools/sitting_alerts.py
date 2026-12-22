@@ -35,6 +35,8 @@ def main(argv=None, conn=None, post=None):
     ap.add_argument("--queue-out")
     ap.add_argument("--queue-in")
     ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--asana", action="store_true",
+                    help="rewrite the weekly review task in Asana with this week's alerts and open consultations")
     args = ap.parse_args(argv)
     today = datetime.date.fromisoformat(args.date) if args.date else datetime.date.today()
     conf = sa.settings()
@@ -55,6 +57,12 @@ def main(argv=None, conn=None, post=None):
             return 1
         conn = open_store(args.db)
     since = (today - datetime.timedelta(days=conf["days"])).isoformat()
+
+    if args.asana:
+        from src import publish
+        out = sa.update_review_task(conn, publish.load_secrets(), today=today)
+        print("sitting alerts: review task: %s" % out)
+        return 1 if out.get("error") else 0
 
     if args.queue_out:
         sent = sa._load(sa.SENT)

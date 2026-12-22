@@ -48,3 +48,15 @@ rewrite.
 Ranking without a judge score: always-list or watch-list hit +4 each, the
 speaker's 5CA placement on the issue (either side) +2 per step, tier. A judge
 score of 2 or 3 decides when there is one; 0 or 1 drops the moment.
+
+## The weekly review task
+
+Chris, 22 December 2026: a weekly task for him to review the alerts, in the
+"🇬🇧 EN GB Weekly Meeting agenda" Asana project (it repeats weekly), and "have
+James Bot add the consultations and details into that document". Each
+morning sweep (`tools/sitting_alerts.py --asana`, with `asana_pat` from
+config/secrets.yaml) finds the open task named "Review James Bot's top-three
+committee alerts from the week" and rewrites its description: every alert
+sent in the last seven days with each moment in full, then the consultations
+and calls for evidence open on our issues (tier 1, soonest closing first). It
+never creates, completes or comments on the task.
