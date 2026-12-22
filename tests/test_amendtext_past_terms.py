@@ -1009,3 +1009,11 @@ class PolandSheetErratum2018(unittest.TestCase):
         self.assertTrue(pl._SHEET_TITLE.search(title))
         src = open(pl.__file__, encoding="utf-8").read()
         self.assertIn('not re.match(r"\\s*Errat"', src)
+
+
+class PolandLoneSheetsAndDashedPoprawka(unittest.TestCase):
+    def test_a_lone_poprawka_opening_with_a_dash(self):
+        text = ("wnosi:\nWysoki Sejm r a c z y n a s tępującą poprawkę:\n- art. 4 nadać brzmienie:\n"
+                "„Art. 4. Ustawa wchodzi w życie z dniem ogłoszenia.”;\n- KP PSL\n- przyjąć\n")
+        self.assertEqual(pl.items(text, pl._POPR_START),
+                         {1: "art. 4 nadać brzmienie: „Art. 4. Ustawa wchodzi w życie z dniem ogłoszenia.”;"})

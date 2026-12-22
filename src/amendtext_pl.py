@@ -543,6 +543,8 @@ def _single(lines):
             continue                    # "wnosi:" then "Wysoki Sejm raczy poprawkę:"
         if not buf:
             s = s.lstrip(",.|;«»©® ")
+            if re.match(r"[-–]\s+\S", s) and _INSTRUCTS.match(s[1:].lstrip()):
+                s = s[1:].lstrip()      # "- art. 4 nadać brzmienie:" (6/2397-A)
         if not buf and not _INSTRUCTS.match(s):
             return {}
         buf.append(s)
@@ -1320,6 +1322,13 @@ class PolandReader(amendtext.Reader):
             if not extra:
                 extra = [a for a in rec.get("additionalPrints") or []
                          if _SHEET_TITLE_SHORT.search(a.get("title") or "")]
+            if not extra:
+                # One sheet titled by its print alone ("Do druku nr 2530.",
+                # 7/2530-001, a motion to reject the broadcasting council's
+                # 2013 report): the print's only additional one.
+                lone = rec.get("additionalPrints") or []
+                if len(lone) == 1 and re.match(r"\s*Do\s+druk\w*\s+nr\s+[\d\s,i-]+\.?\s*$", lone[0].get("title") or ""):
+                    extra = lone
             if not extra:
                 # The additional report the vote's title does not name (druk
                 # 2587-A beside "druki nr 2429 i 2587", 20 December 2026): its
