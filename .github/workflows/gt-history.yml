@@ -38,8 +38,11 @@ defaults:
     shell: bash -eo pipefail {0}
 
 # Same group as everything that commits data/: one writer at a time.
+# A stage_only run (the Mini's lane) publishes nothing, so it leaves the
+# writers' group, as mx-history does (22 December 2026: the Colombia and
+# Guatemala history runs had queued behind each other for hours).
 concurrency:
-  group: parl-monitor-state
+  group: ${{ inputs.stage_only == true && format('gt-history-stage-{0}', github.run_id) || 'parl-monitor-state' }}
   cancel-in-progress: false
 
 jobs:
