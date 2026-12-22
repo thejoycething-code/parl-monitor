@@ -9,6 +9,7 @@ Each council is described in config/uk_councils_overrides.yaml (platform: pages)
       pages_meeting: '/council/minutes/[^/"?#]+$'                             # a meeting page's address (regex)
       pages_skip: 'legacy'                                                    # list links that are not meetings
       pages_more: '?page={n}'        # optional: the list's further pages, read until older than the window
+                                     # ({n} counts from 1 for the second page; {n1} from 2)
       pages_doc: '/download/meetings/id/'   # optional: document addresses that do not end in .pdf
       pages_self: true               # optional: the meeting's page is itself the minutes (Dundee)
       pages_titles: {url: title}     # optional: the committee's name, where a list's links are bare dates
@@ -51,7 +52,16 @@ class Meeting:
 _NUMERIC = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b")
 
 
+_ISO = re.compile(r"\b(20\d\d)-(\d\d)-(\d\d)\b")
+
+
 def uk_date(text):
+    i = _ISO.search(text or "")
+    if i:
+        try:
+            return datetime.date(int(i.group(1)), int(i.group(2)), int(i.group(3))).isoformat()
+        except ValueError:
+            return None
     n = _NUMERIC.search(text or "")
     if n:
         try:
@@ -165,13 +175,15 @@ def parse_coded(page, base, codes):
     return out
 
 
-def parse_flat(page, base, title):
+def parse_flat(page, base, title, doc_re=None):
     """A committee's one page holding every meeting's papers (Newry, Mourne and Down): [(Meeting, [(title, url)])],
-    the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf")."""
+    the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf", or Antrim and
+    Newtownabbey's "06-Minutes-Full-Council-29-June-2026.pdf.aspx")."""
     by_day = {}
-    for name, url in parse_papers(page, base):
+    for name, url in parse_papers(page, base, doc_re):
         m = _FILE_DATE.search(name.replace(" ", "_")) or _FILE_DATE.search(unquote(url))
-        if m:
-            by_day.setdefault("%s-%s-%s" % m.groups(), []).append((name, url))
+        day = "%s-%s-%s" % m.groups() if m else uk_date(name.replace("_", " "))
+        if day:
+            by_day.setdefault(day, []).append((name, url))
     return [(Meeting(meeting_id("%s#%s" % (base, day)), day, title, "%s#%s" % (base.split("#")[0], day)), docs)
             for day, docs in sorted(by_day.items(), reverse=True)]

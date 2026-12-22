@@ -56,6 +56,8 @@ class PagesTests(unittest.TestCase):
         self.assertIn("highland", got)
         self.assertIn("dundee", got)
         self.assertIn("ards-and-north-down", got)
+        self.assertIn("antrim-newtownabbey", got)
+        self.assertIn("lisburn-castlereagh", got)
 
     def test_numeric_dates_and_pages_that_are_the_minutes(self):
         self.assertEqual(pages.uk_date("21/09/2026"), "2026-09-21")
@@ -111,6 +113,15 @@ class PagesTests(unittest.TestCase):
                                             '<w:p><w:r><w:t>Second</w:t></w:r></w:p></w:body></w:document>')
         self.assertEqual(pages.docx_text(buf.getvalue()), "That this Council notes & agrees\n\nSecond")
         self.assertEqual(pages.docx_text(b"%PDF-1.4"), "")
+
+    def test_iso_dates_and_word_dates_in_flat_file_names(self):
+        self.assertEqual(pages.uk_date("full-council-2026-10-27"), "2026-10-27")
+        page = ('<a href="/getmedia/9716/08-Minutes-Full-Council-24-August-2026-web.pdf.aspx">Minutes</a>'
+                '<a href="/getmedia/1b28/05-Web-Agenda-Full-Council-26-May-2026.pdf.aspx">Agenda</a>')
+        base = "https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2025-(1)/"
+        self.assertEqual(pages.parse_flat(page, base, "Council"), [])            # not .pdf addresses
+        got = pages.parse_flat(page, base, "Council", "/getmedia/")
+        self.assertEqual([(m.date, m.title, len(d)) for m, d in got], [("2026-08-24", "Council", 1)])
 
     def test_documents_without_pdf_in_the_address(self):
         page = ('<a href="/download/meetings/id/88011/Download%2520the%2520Minutes">Download the Minutes</a>'

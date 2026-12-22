@@ -75,7 +75,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             # one page per committee with every meeting's papers on it: {url: committee title}
             try:
                 for m, docs in pages.parse_flat(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
-                                                                archive=False), url, council["pages_flat"][url]):
+                                                                archive=False), url, council["pages_flat"][url],
+                                                     council.get("pages_doc")):
                     refs.setdefault(m.url, m)
                     flat[m.url] = docs
             except FetchError as exc:
@@ -84,7 +85,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         # pages_more: the list's further pages ("?page={n}"), read until a page is older than the window or empty
         more = council.get("pages_more")
         for k in range(MAX_LIST_PAGES if more else 1):
-            page_url = url if k == 0 else url + more.format(n=k)
+            page_url = url if k == 0 else url + more.format(n=k, n1=k + 1)
             try:
                 found = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
                                                          archive=False),
