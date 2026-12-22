@@ -345,6 +345,9 @@ class SpainReader(amendtext.Reader):
         self._pubs = {}
         self._records = {}
         self._issues = {}
+        self._vols = {}
+        # the budget volumes' OCR cache: only where set (the Mini's backfill)
+        self.ocr_dir = os.environ.get("ES_PGE_OCR_DIR") or None
 
     def taxonomy(self):
         if self._tax is None:
@@ -603,6 +606,81 @@ class SpainReader(amendtext.Reader):
         self._pubs[base] = out
         return out
 
+    def _volumes(self, key):
+        """[(url, first, last)] of a budget's scanned amendment volumes, from
+        the covers its record page lists."""
+        if key in self._vols:
+            return self._vols[key]
+        out = []
+        for b in self._record(key):
+            if not b.get("url") or not re.search(r"enmiendas|[íi]ndice", b.get("label") or "", re.I):
+                continue
+            url = b["url"].split("#")[0]
+            try:
+                raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
+            except Exception:                           # noqa: BLE001
+                continue
+            for v in volume_links(raw):
+                rng = volume_range(v)
+                if rng and all(v != o[0] for o in out):
+                    out.append((v, rng[0], rng[1]))
+        self._vols[key] = out
+        return out
+
+    def _volume_text(self, url):
+        """(text, engine) of a scanned volume: the cache, else the text layer if
+        it has one, else Tesseract (spa), saved to the cache."""
+        import json
+        from src import ocr
+        from src.prov_fetch import pdf_text
+        cache = os.path.join(self.ocr_dir, re.sub(r"[^\w.-]", "_", url.rsplit("/", 1)[-1]) + ".json")
+        if os.path.exists(cache):
+            with open(cache, encoding="utf-8") as fh:
+                got = json.load(fh)
+            return "\n".join(got["pages"]), got["engine"]
+        raw = self.client.get_bytes(url, FEED, "pge-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
+        layer = pdf_text(raw, joiner="\n", limit_mb=BIG_PDF_MB) if raw[:5] == b"%PDF-" else ""
+        if len(re.sub(r"\s", "", layer)) > 20000:
+            pages, engine = [layer], "text layer"
+        else:
+            if not ocr.available("spa"):
+                raise ValueError(ocr.why_not("spa"))
+            # rendered whole (pdftoppm), as the Xerox scans' layers read as noise one by one
+            read = ocr.rendered_pdf_text(raw, "spa", max_pages=5000) or ocr.pdf_text(raw, "spa", max_pages=5000) or []
+            pages, engine = [t for _, t in read], "tesseract {0} spa".format(ocr.version() or "")
+        os.makedirs(self.ocr_dir, exist_ok=True)
+        with open(cache + ".tmp", "w", encoding="utf-8") as fh:
+            json.dump({"url": url, "engine": engine, "pages": pages}, fh, ensure_ascii=False)
+        os.replace(cache + ".tmp", cache)
+        return "\n".join(pages), engine
+
+    def _from_volumes(self, key, nums, gkey, group):
+        """{n: entry} for the amendment numbers read clearly from the budget's
+        scanned volumes, and [why] for the rest."""
+        got, why = {}, []
+        vols = self._volumes(key)
+        for n in nums:
+            vol = [v for v in vols if v[1] <= int(n) <= v[2]]
+            if not vol:
+                why.append("{0} (no scanned volume holds it)".format(n))
+                continue
+            url = vol[0][0]
+            try:
+                text, engine = self._volume_text(url)
+            except Exception as exc:                    # noqa: BLE001
+                why.append("{0} ({1})".format(n, str(exc)[:80]))
+                continue
+            blocks = split_amendments(text).get(n, [])
+            ok = [b for b in blocks if ocr_block_ok(b, gkey)]
+            if len(ok) != 1:
+                why.append("{0} (the scan's text has {1} clear block(s) by the {2})".format(n, len(ok), group))
+                continue
+            scanned = engine.startswith("tesseract")
+            label = "enmienda {0}{1}".format(n, " (OCR of the scanned volume)" if scanned else "")
+            got[n] = (amendtext.entry(label, "enmienda", "{0} enmienda {1}".format(key, n), url,
+                                      purpose_of(ok[0]), ok[0]), scanned)
+        return got, why
+
     def fetch(self, row, refs):
         if row.get("motion"):
             return self._fetch_motion(row, refs)
@@ -619,29 +697,105 @@ class SpainReader(amendtext.Reader):
         try:
             pubs = self._amendment_pubs(self._bocg(row))
         except Exception as exc:                        # noqa: BLE001 - fail loud
-            return amendtext.unreadable(refs, "BOCG of {0}: {1}".format(key, str(exc)[:140]))
-        if not pubs:
+            if not self.ocr_dir:
+                return amendtext.unreadable(refs, "BOCG of {0}: {1}".format(key, str(exc)[:140]))
+            pubs = []
+        if not pubs and not self.ocr_dir:
             return amendtext.unreadable(refs, "no amendments publication among the BOCG of {0}".format(key))
-        texts, missing = [], []
+        texts, missing, unfound = [], [], []
         # the group's first word ("popular", "vox", "mixto", "junts"): the
         # BOCG prints "Grupo Parlamentario Mixto" or the member's name with it
         gkey = (_fold(group).replace("grupo parlamentario", "").split() or [""])[0].strip("().,")
+        found = {}
         for n in nums:
             hits = [(url, b) for url, blocks in pubs for b in blocks.get(n, [])]
             mine = [(url, b) for url, b in hits if gkey and gkey in _fold(b[:200])]
             if len(mine) != 1:
+                if not hits:
+                    unfound.append(n)
                 missing.append("{0} ({1} printed, {2} by the {3})".format(n, len(hits), len(mine), group))
                 continue
             url, block = mine[0]
-            texts.append(amendtext.entry("enmienda {0}".format(n), "enmienda", "{0} enmienda {1}".format(key, n),
-                                         url, purpose_of(block), block))
+            found[n] = amendtext.entry("enmienda {0}".format(n), "enmienda", "{0} enmienda {1}".format(key, n),
+                                       url, purpose_of(block), block)
+        scanned = False
+        if unfound and self.ocr_dir:
+            try:
+                got, why = self._from_volumes(key, unfound, gkey, group)
+            except Exception as exc:                    # noqa: BLE001
+                got, why = {}, ["record page: {0}".format(str(exc)[:80])]
+            for n, (entry, was_ocr) in got.items():
+                found[n] = entry
+                scanned = scanned or was_ocr
+            missing = [m for m in missing if m.split(" ", 1)[0] not in unfound] + why
+        texts = [found[n] for n in nums if n in found]
         if not texts:
             return amendtext.unreadable(refs, "amendment(s) {0} of {1} not found once in its BOCG".format(
                 "; ".join(missing), key))
-        lk = amendtext.Lookup("ok", refs=refs, texts=texts)
+        lk = amendtext.Lookup("ok", refs=list(refs) + ([OCR_MARK] if scanned else []), texts=texts)
         if missing:
             lk.reason = "partly read; missing {0}".format("; ".join(missing))
         return lk
+
+
+# -- the budget's scanned amendment volumes (22 December 2026) ---------------------------
+#
+# A Presupuestos Generales bill's amendments to its articles and sections are
+# not printed in the BOCG: the "Enmiendas al articulado" publications are
+# one-page covers linking volumes under www.congreso.es/docu/pge<year>/enmiendas/
+# (PRESUPUESTOS_2021_TOMO_5_ENMIENDAS_1401_A_1742.pdf), and those volumes are
+# image-only scans (Xerox). Chris (via the project, 22 December 2026): OCR them
+# on the Mini, votes on our ground first; nothing the OCR cannot read clearly
+# is filled in, and every such text is marked OCR. A volume is OCRed once and
+# kept in ES_PGE_OCR_DIR (only where that is set: the Mini's backfill), so the
+# next vote on it reads the cache.
+
+_VOLUME = re.compile(r"https?://www\.congreso\.es/docu/pge\d{4}/enmiendas/[^\s\"'<>)\]]+?\.pdf", re.I)
+_VOLUME_RANGE = re.compile(r"ENMIENDAS?_*%?2?0?_*(\d+)_(?:AL|A)_(\d+)", re.I)
+OCR_MARK = "ocr:tesseract"
+MIN_OCR_BLOCK = 120             # characters: a shorter block is a header the scan lost the body of
+
+
+def volume_links(pdf_raw):
+    """The budget volumes a cover publication links: its annotations' URIs and
+    any URL in its text."""
+    import io
+    import pypdf
+    out = []
+    try:
+        reader = pypdf.PdfReader(io.BytesIO(pdf_raw))
+    except Exception:                                   # noqa: BLE001
+        return out
+    for page in reader.pages:
+        for a in page.get("/Annots") or []:
+            try:
+                uri = a.get_object().get("/A", {}).get("/URI")
+            except Exception:                           # noqa: BLE001
+                uri = None
+            if uri and _VOLUME.match(str(uri)) and str(uri) not in out:
+                out.append(str(uri))
+        try:
+            text = page.extract_text() or ""
+        except Exception:                               # noqa: BLE001
+            text = ""
+        for m in _VOLUME.finditer(text.replace("\n", "")):
+            if m.group(0) not in out:
+                out.append(m.group(0))
+    return out
+
+
+def volume_range(url):
+    """(first, last) amendment numbers a volume's file name gives, or None."""
+    from urllib.parse import unquote
+    m = _VOLUME_RANGE.search(unquote(url.rsplit("/", 1)[-1]).replace(" ", ""))
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+
+def ocr_block_ok(block, gkey):
+    """A scanned amendment taken only when read clearly: its own header, the
+    group named near it, a body, and a text proposed or a justification."""
+    return bool(block and len(block) >= MIN_OCR_BLOCK and gkey and gkey in _fold(block[:300])
+                and purpose_of(block))
 
 
 ES_PACE_S = 3.0                 # the Congreso's own pages and PDFs, as src/pq_answers_es.py

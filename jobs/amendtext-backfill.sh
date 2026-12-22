@@ -44,6 +44,9 @@ if [ -s "$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet" ]; then
   export SK_STENO_PARQUET="$SK_STENO_DIR/cache/sk-steno/train-00000-of-00001.parquet"
   export SK_STENO_PYLIB="$SK_STENO_DIR/pylib/sk-steno"      # pyarrow, for that read only
 fi
+# Spain's scanned budget amendment volumes (src/amendtext_es.py, 22 December
+# 2026): OCRed once with Tesseract (spa) and kept here for the next vote.
+export ES_PGE_OCR_DIR="${ES_PGE_OCR_DIR:-$SK_STENO_DIR/cache/es-pge-ocr}"
 rc=0
 for cc in ${AMENDTEXT_CC:-nl fr it de pt es ca ie au us}; do
   r=0
