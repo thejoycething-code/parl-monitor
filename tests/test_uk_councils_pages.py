@@ -274,3 +274,14 @@ class TribeTests(unittest.TestCase):
         self.assertEqual([u.rsplit("/", 1)[-1] for _, u in docs], ["Minutes-Council-24th-September-2026.pdf"])
         self.assertTrue(nxt.endswith("page=2"))
 
+
+class CompactFileDateTests(unittest.TestCase):
+    def test_wyre_forest_committee_page(self):
+        page = ("<h2><A NAME='#mt9089'></a> Meeting Date: 25/03/26 </h2>"
+                "<li><A HREF='../docs/doc61226_20260325_audit_committee_agenda.pdf'>Agenda: Final PDF Agenda 25-03-2026</a>"
+                "<li><A HREF='../docs/doc61358_20260325_audit_committee_minute.pdf'>Minute: Minutes 25-03-2026</a>")
+        got = pages.parse_flat(page, "https://forms.wyreforestdc.gov.uk/council/meetings/com57.htm", "Audit Committee",
+                               r"_minute\.pdf$")
+        self.assertEqual([(m.date, m.title, [u.rsplit("/", 1)[-1] for _, u in d]) for m, d in got],
+                         [("2026-03-25", "Audit Committee", ["doc61358_20260325_audit_committee_minute.pdf"])])
+
