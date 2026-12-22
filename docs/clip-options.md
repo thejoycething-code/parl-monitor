@@ -1502,3 +1502,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   held the House from October 2025 to 6 May 2026, and Committees A and C (the Committee of Supply's two sections,
   whose chair calls by riding as the Speaker does) to 26 May, and no select committee yet. A request naming a
   committee goes to Committees A and C; a day it doesn't hold is answered so.
+- **The Senedd's committees** (22 December 2026): the Record's export lists every meeting under "All"
+  (`XMLExport/?committee=0`), each row naming its committee, and a committee's transcript places each contribution
+  to the second on Senedd.tv, as the plenary's does. "clip <MS> at the Senedd health committee on 10 December" is
+  answered with the turn's Senedd.tv link and times (src/senedd_tv.meetings, file_clips._wls_committee); with no
+  committee named, every committee that day is searched. Live: Jayne Bryant, Health and Social Care Committee, 10
+  December, 1:01 to 2:14.

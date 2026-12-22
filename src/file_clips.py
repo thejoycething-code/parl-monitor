@@ -3105,6 +3105,9 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None, youtu
     first, last = cd.when(text, today)
     if first != last:
         raise ValueError("Which day? Give the plenary's date (\"clip <name> on 2 December, Senedd\").")
+    from src import us_committees as uc
+    if uc.asked(text):
+        return _wls_committee(text, last, get, find_member)
     try:
         rows = [c for mid in st.sittings(last, get=get)
                 for c in [dict(r, meeting=mid) for r in st.contributions(get(st.TRANSCRIPT.format(mid)).decode(
@@ -3148,6 +3151,53 @@ def wls_floor(tag, conn, today=None, find_member=None, get=None, src=None, youtu
                      % (member["name"], got["item"] or "plenary", st.clock(got["at"]), end, last.strftime("%-d %B"),
                         " (the longest of %d turns)" % got["turns"] if got["turns"] > 1 else "",
                         st.TV.format(got["meeting"], got["at"])))
+
+
+def _wls_committee(text, day, get, find_member):
+    """A Member's turn in a Senedd committee by name and day (22 December 2026): the Record's "All" index names
+    each meeting's committee, and its transcript places every contribution to the second on Senedd.tv. Answered
+    with the Senedd.tv link and times, as the plenary is where its stream can't be used."""
+    from src import clip_describe as cd
+    from src import senedd_tv as st
+    try:
+        held = [(mid, name) for mid, name in st.meetings(day, get=get) if name.lower() != "plenary"]
+    except OSError as e:
+        raise ValueError("The Senedd's Record didn't answer (%s)." % e)
+    if not held:
+        raise ValueError("The Senedd's Record has no committee meeting on %s yet. Attach the video and I'll cut it."
+                         % day.strftime("%-d %B"))
+    named = st.committee_named(text, [n for _m, n in held])
+    if named:
+        held = [(m, n) for m, n in held if n == named]
+    rows = []
+    try:
+        for mid, cname in held:
+            rows += [dict(r, meeting=mid, committee=cname) for r in st.contributions(
+                get(st.TRANSCRIPT.format(mid)).decode("utf-8", "replace"))]
+    except OSError as e:
+        raise ValueError("The Senedd's Record didn't answer (%s)." % e)
+    names = {c["name"]: c["member_id"] for c in rows if c["name"] and not re.search(r"senedd|/", c["name"], re.I)}
+    member = (find_member or cd.find_member)(text, [{"id": i, "name": n, "party": "", "seat": "", "house": "Senedd",
+                                                     "x": ""} for n, i in names.items()])
+    if not member:
+        raise ValueError("Whose turn? Name the Member who spoke at %s on %s (the day's committees: %s)." % (
+            named or "the committee", day.strftime("%-d %B"), ", ".join(sorted({n for _m, n in held}))))
+    best = None
+    for mid, cname in held:
+        got = st.speech([r for r in rows if r["meeting"] == mid], member["name"])
+        if got and (best is None or len(got["text"]) > len(best[0]["text"])):
+            best = (got, mid, cname)
+    if not best:
+        raise ValueError("I couldn't find %s speaking in the Record of %s on %s." % (
+            member["name"], named or "the day's committees (%s)" % ", ".join(sorted({n for _m, n in held})),
+            day.strftime("%-d %B")))
+    got, mid, cname = best
+    end = (" to %s" % st.clock(got["end"])) if got["end"] else ""
+    raise ValueError("Senedd.tv won't let me fetch its video, so here is the turn to clip there (\"Clip, share and "
+                     "download\"): %s, %s, %s%s into its meeting of %s%s.\n%s\nOr attach the video and I'll cut it."
+                     % (member["name"], cname, st.clock(got["at"]), end, day.strftime("%-d %B"),
+                        " (the longest of %d turns)" % got["turns"] if got["turns"] > 1 else "",
+                        st.TV.format(mid, got["at"])))
 
 
 # Chambers whose video James Bot fetches itself when a speech is asked for by name, in order.

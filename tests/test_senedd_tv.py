@@ -127,3 +127,58 @@ class YouTubeTest(unittest.TestCase):
         self.assertEqual((req["from_s"], req["to_s"]), (1364, 1431))
         self.assertIn("youtube.com/watch?v=vid&t=1364s", req["link"])
         self.assertIn("Video: Senedd Cymru", req["settings"]["credit"])
+
+
+ALL_INDEX = ("<table><tr><th>Meeting Date</th><th>Committee</th></tr>"
+             "<tr><td>17/12/2026 09:30</td><td>Finance Committee</td><td><a href=\"?meetingID=16460\">x</a></td></tr>"
+             "<tr><td>16/12/2026 13:30</td><td>Plenary</td><td><a href=\"?meetingID=16477\">x</a></td></tr>"
+             "<tr><td>16/12/2026 09:46</td><td>Economy, Energy and Connectivity Committee</td>"
+             "<td><a href=\"?meetingID=16454\">x</a></td></tr>"
+             "<tr><td>16/12/2026 09:30</td><td>Health and Social Care Committee</td>"
+             "<td><a href=\"?meetingID=16473\">x</a></td></tr>"
+             "<tr><td>15/12/2026 13:30</td><td>Plenary</td><td><a href=\"?meetingID=16476\">x</a></td></tr></table>")
+
+
+def committee_get(url, timeout=60):
+    if "committee=0" in url:
+        return ALL_INDEX.encode()
+    if "meetingID=16473" in url:
+        return XML.encode()
+    if "meetingID=16454" in url:
+        return ("<root>" + block(1, "Luke Fletcher", "9003", 30, "En", "Thank you, Chair. " * 30) + "</root>").encode()
+    raise AssertionError(url)
+
+
+class CommitteeTest(unittest.TestCase):
+    """Senedd committees by name (22 December 2026): the Record's "All" index names each meeting's committee."""
+
+    def test_the_days_meetings(self):
+        self.assertEqual([(16477, "Plenary"), (16454, "Economy, Energy and Connectivity Committee"),
+                          (16473, "Health and Social Care Committee")],
+                         st.meetings(datetime.date(2026, 12, 16), get=committee_get))
+
+    def test_the_committee_named(self):
+        names = ["Plenary", "Economy, Energy and Connectivity Committee", "Health and Social Care Committee"]
+        self.assertEqual("Health and Social Care Committee", st.committee_named("at the health committee", names))
+        self.assertIsNone(st.committee_named("at a Senedd committee", names))
+
+    def test_answered_with_the_link_and_times(self):
+        with self.assertRaises(ValueError) as e:
+            fc.wls_floor({"text": "clip Zaynub Akbar at the Senedd health committee on 16 December"}, None,
+                         today=datetime.date(2026, 12, 22), get=committee_get)
+        msg = str(e.exception)
+        self.assertIn("Zaynub Akbar, Health and Social Care Committee, 11:04 to 12:09", msg)
+        self.assertIn("https://www.senedd.tv/en/16473?startPos=664", msg)
+
+    def test_any_committee_that_day(self):
+        with self.assertRaises(ValueError) as e:
+            fc.wls_floor({"text": "clip Luke Fletcher at a Senedd committee on 16 December"}, None,
+                         today=datetime.date(2026, 12, 22), get=committee_get)
+        self.assertIn("Economy, Energy and Connectivity Committee", str(e.exception))
+        self.assertIn("16454?startPos=30", str(e.exception))
+
+    def test_not_there(self):
+        with self.assertRaises(ValueError) as e:
+            fc.wls_floor({"text": "clip Luke Fletcher at the Senedd health committee on 16 December"}, None,
+                         today=datetime.date(2026, 12, 22), get=committee_get)
+        self.assertIn("Name the Member", str(e.exception))
