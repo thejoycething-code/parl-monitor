@@ -375,3 +375,28 @@ class PolandSenate2007(unittest.TestCase):
                 '"11a) wyrażanie opinii; \n2)  w art. 12 dodaje się ust. 6 w brzmieniu: \n"6. Kadencja wygasa."; \n'
                 '3)  w art. 15 skreśla się wyrazy "Programowej"; \n MARSZAŁEK SENATU \n')
         self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2, 3])
+
+
+class PolandPreamble(unittest.TestCase):
+    def test_a_motion_on_the_preamble_opens_in_a_scan(self):
+        text = ("wnioskodawców, następujące wnioski mniejszości:\n1) preambule nadać brzmienie:\n„Treść.”;\n"
+                "– poseł A. B.\n2) wart. 1 skreślić pkt 3;\n– poseł A. B.\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START, scan=True)), [1, 2])
+
+
+class PolandAutopoprawka(unittest.TestCase):
+    def test_a_lone_autopoprawka_sends_the_vote_to_the_reports_additional_report(self):
+        r = pl.PolandReader(None)
+        r._prints = {(9, "2697"): {"title": "Rządowy projekt ustawy o środkach nadzwyczajnych"},
+                     (9, "2697-A"): {"title": "Autopoprawka do rządowego projektu ustawy"},
+                     (9, "2698"): {"title": "Sprawozdanie Komisji o rządowym projekcie ustawy"}}
+        seen = []
+        r._read = lambda term, num, how: (seen.append((num, how)) or ({9: "skreślić art. 2"}, num + "-A", "u"))
+        row = {"key": "k", "term": 9, "topic": "poprawka 9", "title": "poprawka 9", "prints": ["2697", "2697-A", "2698"]}
+        out = r.fetch(row, r.refs(row))
+        self.assertEqual((out.status, seen), ("ok", [("2698", "second-reading")]))
+
+    def test_an_ocr_wnosi_still_opens_the_list(self):
+        text = ("po rozpatrzeniu poprawek\nwnos1: \n1) art. 2 nadać brzmienie: \"x\";\n-KP Lewica\n"
+                "2) w art. 4 skreślić ust. 2;\n-KP Lewica\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])

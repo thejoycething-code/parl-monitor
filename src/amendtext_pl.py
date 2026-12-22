@@ -97,7 +97,7 @@ _ACT_COMMON = {w[:5] for w in ("niektórych", "innych", "oraz", "ustawy", "ustaw
                                "przepisy")}
 # Or the list's own heading on a page of its own ("Wnioski mniejszości", 8/3461).
 _MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$", re.I | re.M)
-_POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:i|zą)\s*:", re.I)
+_POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:[i1l]|zą)\s*:", re.I)
 
 
 def numbers(topic):
@@ -223,7 +223,8 @@ _ITEM_OCR = re.compile(r"^\s*([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?=\S)")    # "l
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 _INSTRUCTS = re.compile(r"wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
-                        r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s", re.I)
+                        r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s|"
+                        r"(?:w\s+)?preambu", re.I)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -733,7 +734,10 @@ class PolandReader(amendtext.Reader):
         reports = [p for p in prints if re.match(r"\s*Sprawozdanie\s+Komisji", titles[p], re.I)
                    and not p.endswith("-A")]
         if kind == "poprawka":
-            extra = [p for p in prints if p.endswith("-A")]
+            # A bill's own autopoprawka is no list of poprawki: the additional
+            # report is then the -A of the committee's report (druki 2697,
+            # 2697-A i 2698: 2698-A, read below as "second-reading").
+            extra = [p for p in prints if p.endswith("-A") and not re.match(r"\s*Autopoprawk", titles[p], re.I)]
             if len(extra) > 1:
                 # A government bill's own -A is its autopoprawka; the poprawki
                 # are the additional report, the -A of the committee's report
@@ -793,7 +797,7 @@ class PolandReader(amendtext.Reader):
         if 9 <= int(term) < 10:
             try:
                 for q in row.get("prints") or []:
-                    if not q.endswith("-A") and (int(term), q) not in self._past:
+                    if (int(term), q) not in self._past:
                         self._past[(int(term), q)] = self._record(term, q).get("title") or ""
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
