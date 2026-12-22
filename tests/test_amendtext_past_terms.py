@@ -493,3 +493,17 @@ class PolandBudgetSenate(unittest.TestCase):
                 "2) - w załączniku nr 10 tabela 46 otrzymuje brzmienie określone w załączniku nr 12;\n"
                 "3) © wzałączniku nr 12 tabela 9 otrzymuje brzmienie: y;\nMarszałek Senatu\n")
         self.assertEqual(sorted(pl.senate_pdf_items(text, True)), [1, 2, 3])
+
+
+class PolandPastRecordPrints(unittest.TestCase):
+    def test_prints_the_vote_record_names_are_titled_by_their_own_records(self):
+        r = pl.PolandReader(None)
+        r._prints = {(6, "16"): {"title": "Rządowy projekt ustawy budżetowej na rok 2008."},
+                     (6, "53"): {"title": "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie"},
+                     (6, "53-A"): {"title": "Dodatkowe sprawozdanie Komisji Finansów Publicznych"}}
+        seen = []
+        r._read = lambda term, num, how: (seen.append((num, how)) or ({4: "skreślić art. 2"}, num, "u"))
+        row = {"key": "k", "term": 6, "topic": "głosowanie nad przyjęciem 4. wniosku mniejszości",
+               "title": "x", "prints": ["16", "53", "53-A"]}
+        out = r.fetch(row, r.refs(row))
+        self.assertEqual((out.status, seen), ("ok", [("53", "minority")]))
