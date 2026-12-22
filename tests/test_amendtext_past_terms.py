@@ -985,3 +985,19 @@ class PolandScannedSheetQuotesUnreliable2024(unittest.TestCase):
         self.assertTrue(got[4].endswith("dysponentem jest”."))
         # A typed text layer keeps its quotations as the guide
         self.assertEqual(sorted(pl.items(text, None, scan=False)), [1])
+
+
+class PolandSenateScanSpecks2013(unittest.TestCase):
+    def test_specks_before_a_number_and_after_its_bracket(self):
+        text = ("Senat wprowadza do jej tekstu następujące poprawki:\n"
+                "1) w art. 45 skreśla się ust. 3;\n"
+                "2) _ wart. 66 w ust. 6 skreśla się wyraz „stałego”;\n"
+                ". 3)  wart. 471 skreśla się ust. 2;\n"
+                "Ż 4) _ w art. 485 skreśla się pkt 20;\n"
+                "| 5) wart. 494 ust. 2 otrzymuje brzmienie:\n"
+                "„2) Decyzja podlega natychmiastowemu wykonaniu. ”;\n"
+                "Marszałek Senatu\n")
+        got = pl.senate_pdf_items(text, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3, 4, 5])
+        self.assertEqual(got[2], "wart. 66 w ust. 6 skreśla się wyraz „stałego”;")
+        self.assertTrue(got[5].endswith("„2) Decyzja podlega natychmiastowemu wykonaniu. ”;"))

@@ -245,7 +245,7 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s?|przed\s+)?(?:art|u
                         r"odrzuci[ćc]\s+projekt|"                    # a motion to reject on a sheet (8/20-001)
                         r"(?:po|w)\s+dodawan\w*\s|"                 # "po dodawanym art. 31a" (9/2698-001)
                         r"na\s+(?:pocz[ąa]tku|ko[ńn]cu)\s|"
-                        r"tre[śs][ćc]\s+projektu)", re.I)     # "Treść projektu uchwały otrzymuje brzmienie:" (10/2830-001)   # "na początku trzeciego akapitu" (7/210-A)
+                        r"tre[śs][ćc]i?\s+(?:projektu|uchwa[łl]))", re.I)     # "Treść projektu uchwały otrzymuje brzmienie:" (10/2830-001)   # "na początku trzeciego akapitu" (7/210-A)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 FORCED_OCR_PAGES = 30        # longest typed print read again by OCR when its numbers are lost
 SKIP = 2                     # items misread in a row before a scan's list ends
@@ -407,6 +407,18 @@ def items(text, start=None, scan=False):
             out = _single(lines[i + 1:])
             if out:
                 break
+        if not out:
+            # No prints named under the heading ("Poprawka zgłoszona w
+            # czasie drugiego czytania ... do projektu uchwały ... w sprawie
+            # Sprawozdania Krajowej Rady Radiofonii i Telewizji z działalności
+            # w 2012 r." then "Treści uchwały nadać brzmienie:", 7/1461-001):
+            # from the first change within the heading's next lines.
+            head = next((i for i, l in enumerate(lines) if re.search(r"Poprawk\w*\s+zg[łl]oszon", l)), None)
+            if head is not None:
+                first = next((i for i in range(head + 1, min(head + 8, len(lines)))
+                              if _INSTRUCTS.match(lines[i].strip())), None)
+                if first is not None:
+                    out = _single(lines[first:])
     return out
 
 
@@ -758,6 +770,9 @@ def _renamed(procs, sitting, name):
 _PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
 
 
+_SPECKS = re.compile(r"^(?:[.|_\-–—;«»©®]\s*|[A-ZĄĆĘŁŃÓŚŹŻ]\s+){1,2}(?=\d{1,3}\s*[)\]}])")
+
+
 def senate_pdf_items(text, scan=False):
     found = _senate_pdf_items(text, scan)
     if not scan:
@@ -814,9 +829,14 @@ def _senate_pdf_items(text, scan=False):
         # in a scan an item opens as a change does, up to SKIP misread on.
         m, at = None, expect
         if scan:
+            # OCR's specks before a number (". 49)", "Ż 50) _ w art.", "| 51)",
+            # druk 7/1982).
+            bare = _SPECKS.sub("", s)
             for at in range(expect, expect + SKIP + 1):
-                m = item_number(s, at)
-                if m and _INSTRUCTS.match(s[m.end():].lstrip(",.|;«»©®-–— ")):
+                m = item_number(bare, at)
+                if m and _INSTRUCTS.match(bare[m.end():].lstrip(",.|;«»©®-–—_ ")):
+                    s = bare[:m.end()] + bare[m.end():].lstrip("_ ")
+                    m = item_number(s, at)
                     break
                 m = None
             if m is None and cur is not None:
