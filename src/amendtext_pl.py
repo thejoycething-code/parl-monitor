@@ -404,8 +404,16 @@ _SHEET_TITLE = re.compile(r"popraw\w*\s+(?:do\s+projektu\s+\w+\s+)?zgłoszon\w*\
 # 3013 - poprawki", "Do druków 3622 i 3701 - poprawki do projektu ustawy.",
 # "Do druku nr 2731 - 2781 - Wnioski i poprawki" (term 8, 2017-19). Read
 # only when no print has the full title.
-_SHEET_TITLE_SHORT = re.compile(r"[-–]\s*(?:wnioski\s+i\s+)?poprawki(?:\s+i\s+wnioski)?"
-                                r"(?:\s+do\s+projektu\s+ustawy)?\s*\.?\s*$", re.I)
+# Also "- poprawka", "- poprawki do uchwały", "- poprawka do projektu uchwały",
+# "- poprawki do ustawy o Krajowym Zasobie Nieruchomości" (8/1774) and
+# "- wnioski i poprawki do Regulaminu Sejmu" (8/2755).
+_SHEET_TITLE_SHORT = re.compile(r"zestawienie\s+poprawek(?!\s+Senat)|"     # 9/107, 8/161
+                                # "poprawki w drugim czytaniu" (7/3351), "poprawka
+                                # zgłoszona podczas II czytania" (8/2205)
+                                r"popraw\w*\s+(?:zg[łl]oszon\w*\s+)?(?:w|podczas)\s+(?:czasie\s+)?(?:II|drugi\w*)\s+czytani|"
+                                r"[-–]\s*(?:wnioski\s+i\s+)?poprawk[ia](?:\s+i\s+wnioski)?"
+                                r"(?:\s+do\s+(?:projektu\s+)?(?:ustawy|uchwały)(?:\s+o\s[^;]*)?|"
+                                r"\s+do\s+Regulaminu\s+Sejmu)?\s*\.?\s*$", re.I)
 _HEADED = re.compile(r"^\s*Wniosek\s+nr\s+(\d{1,3})\s*$", re.I)
 
 
