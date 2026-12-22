@@ -176,7 +176,9 @@ def queue_in(conn, path, today, log=print):
         good.append(res)
     stance.store_scores(conn, good, today, model=SESSION_MODEL)
     cfg = stance.load_overrides(os.path.join(ROOT, "config", "stance_overrides.yaml"))
-    overridden = stance.apply_overrides(conn, cfg, today) if good else 0
+    # Always: idempotent, and a new rule in stance_overrides.yaml then lands
+    # at the next session run even when no new item was scored.
+    overridden = stance.apply_overrides(conn, cfg, today)
     for ref, why in refused:
         log("  [gap] queue item refused: {0}: {1}".format(ref, why))
     log("uk-stance-judge: session queue: {0} item(s) scored, {1} refused, {2} left blank; "
