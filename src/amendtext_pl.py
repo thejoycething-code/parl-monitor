@@ -1117,6 +1117,34 @@ class PolandReader(amendtext.Reader):
         return text
 
     def fetch(self, row, refs):
+        got = self._fetch(row, refs)
+        if got.status == "ok" or int(row.get("term") or 10) != 10 or kind_of(row) != "poprawka":
+            return got
+        if not re.search(r"(?:\bi|,)\s*\)\s*$", row.get("vote_title") or "") or any(
+                p.endswith("-A") for p in row.get("prints") or []):
+            return got
+        # The vote was recorded before its additional report was printed:
+        # "(druki nr 2697, 3440 i )", the December 2026 act protecting
+        # minors from pornography, whose poprawki are 3440-A's. The report's
+        # -A, when the Sejm has printed one since.
+        more = []
+        for q in row.get("prints") or []:
+            if not re.match(r"\s*(?:Poprawione\s+)?Sprawozdanie\s+Komisji", self._titles.get(q) or "", re.I):
+                continue
+            try:
+                title = self._record(10, q + "-A").get("title") or ""
+            except Exception:                           # noqa: BLE001 - none printed: the first gap stands
+                continue
+            if re.match(r"\s*Dodatkowe\s+sprawozdanie", title, re.I):
+                self._titles[q + "-A"] = title
+                more.append(q + "-A")
+        if len(more) != 1:
+            return got
+        row = dict(row, prints=list(row.get("prints") or []) + more)
+        again = self._fetch(row, self.refs(row))
+        return again if again.status == "ok" else got
+
+    def _fetch(self, row, refs):
         kind = kind_of(row)
         nums = vote_numbers(row)
         term = row.get("term") or 10

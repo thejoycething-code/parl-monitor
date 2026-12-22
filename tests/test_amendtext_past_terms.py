@@ -945,3 +945,26 @@ class PolandChairNamedOnlyTheBill2020(unittest.TestCase):
         self.assertEqual(r._bill_reports(9, 3, ["117", "117-A"]), ["149"])      # the bill's autopoprawka beside it
         self.assertEqual(r._bill_reports(9, 24, ["822"]), [])                    # the bill's record lists no vote then
         self.assertEqual(r._bill_reports(9, 23, ["822", "900"]), [])             # the chair named a report too
+
+
+class PolandVoteRecordedBeforeItsAdditionalReport2026(unittest.TestCase):
+    def test_the_reports_a_printed_since_is_read(self):
+        r = pl.make_reader(mock.Mock())
+        r._titles = {"2697": "Rządowy projekt ustawy o ochronie małoletnich", "3440": "Sprawozdanie Komisji Cyfryzacji"}
+        r._record = mock.Mock(return_value={"title": "Dodatkowe sprawozdanie Komisji Cyfryzacji"})
+        seen = []
+
+        def fake(row, refs):
+            seen.append(list(row["prints"]))
+            return mock.Mock(status="ok" if "3440-A" in row["prints"] else "unreadable")
+        r._fetch = fake
+        row = {"key": "pl-10-72-75", "term": 10, "topic": "poprawka 1", "prints": ["2697", "3440"],
+               "title": "poprawka 1 | Pkt. 8 Sprawozdanie Komisji", "vote_title":
+               "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy (druki nr 2697, 3440 i )"}
+        self.assertEqual(r.fetch(row, ["poprawka 1", "druk 3440"]).status, "ok")
+        self.assertEqual(seen, [["2697", "3440"], ["2697", "3440", "3440-A"]])
+        r._record.assert_called_once_with(10, "3440-A")
+        seen.clear()
+        row["vote_title"] = "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy (druki nr 2697 i 3440)"
+        self.assertEqual(r.fetch(row, ["poprawka 1", "druk 3440"]).status, "unreadable")    # no blank print number
+        self.assertEqual(len(seen), 1)
