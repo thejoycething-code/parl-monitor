@@ -1,85 +1,100 @@
 {
 "pl-9-1-31": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-1-32": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-1-33": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem poprawek od 1. do 4."
 },
 "pl-9-1-35": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-1-36": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-1-37": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-1-38": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-1-39": {
 "prints": [
-"15",
-"24"
+"25-A",
+"25"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-1-41": {
 "prints": [
-"15",
+"24-A",
 "24"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-10-11": {
-"prints": [],
+"prints": [
+"251-A",
+"251"
+],
 "q": "przyjęciem poprawek 1. i 6."
 },
 "pl-9-10-12": {
-"prints": [],
+"prints": [
+"251-A",
+"251"
+],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-10-13": {
-"prints": [],
+"prints": [
+"251-A",
+"251"
+],
 "q": "przyjęciem poprawek 3. i 7."
 },
 "pl-9-10-14": {
-"prints": [],
+"prints": [
+"251-A",
+"251"
+],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-10-15": {
-"prints": [],
+"prints": [
+"251-A",
+"251"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-10-17": {
@@ -326,312 +341,323 @@
 },
 "pl-9-11-13": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-11-14": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-11-15": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem poprawek 3. i 4."
 },
 "pl-9-11-16": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-11-17": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-11-18": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-11-19": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-11-20": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-11-21": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-11-22": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-11-23": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-11-24": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-11-25": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-11-26": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-11-27": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-11-28": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem poprawek 17. i 69."
 },
 "pl-9-11-29": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-11-30": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem poprawek 23. i 24."
 },
 "pl-9-11-31": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 25. poprawki"
 },
 "pl-9-11-32": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 29. poprawki"
 },
 "pl-9-11-33": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 42. poprawki"
 },
 "pl-9-11-34": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 43. poprawki"
 },
 "pl-9-11-35": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-11-36": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 48. poprawki"
 },
 "pl-9-11-37": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem poprawek 59. i 61."
 },
 "pl-9-11-38": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 62. poprawki"
 },
 "pl-9-11-39": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 63. poprawki"
 },
 "pl-9-11-40": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 64. poprawki"
 },
 "pl-9-11-41": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 65. poprawki"
 },
 "pl-9-11-42": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 66. poprawki"
 },
 "pl-9-11-43": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 67. poprawki"
 },
 "pl-9-11-44": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 68. poprawki"
 },
 "pl-9-11-45": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem poprawek 70. i 72."
 },
 "pl-9-11-46": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-11-47": {
 "prints": [
-"342",
-"349"
+"350-A",
+"350"
 ],
 "q": "przyjęciem 71. poprawki"
 },
 "pl-9-11-57": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-11-58": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-11-59": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-11-61": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 2. wniosku mniejszości oraz tożsamej 5. poprawki"
 },
 "pl-9-11-62": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-11-63": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 3. wniosku mniejszości oraz tożsamej 7. poprawki"
 },
 "pl-9-11-64": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-11-65": {
 "prints": [
-"236"
+"349-A",
+"349"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-11-67": {
 "prints": [
-"236"
+"351-A",
+"351"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-11-69": {
 "prints": [
-"236"
+"352-A",
+"352"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-11-70": {
 "prints": [
-"236"
+"352-A",
+"352"
 ],
 "q": "przyjęciem 2. i 3. poprawki"
 },
@@ -700,475 +726,553 @@
 },
 "pl-9-12-10": {
 "prints": [
-"391"
+"364-A",
+"364"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-12-100": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 25. poprawki"
 },
 "pl-9-12-101": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-12-102": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-12-103": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-12-104": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 29. i 81."
 },
 "pl-9-12-105": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 31. poprawki"
 },
 "pl-9-12-106": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 32. i 122."
 },
 "pl-9-12-107": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 34. poprawki"
 },
 "pl-9-12-108": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 35. poprawki"
 },
 "pl-9-12-109": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 36. poprawki"
 },
 "pl-9-12-11": {
 "prints": [
-"391"
+"364-A",
+"364"
 ],
 "q": "przyjęciem poprawek od 3. do 5."
 },
 "pl-9-12-110": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 38. poprawki"
 },
 "pl-9-12-111": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 40. i 68."
 },
 "pl-9-12-112": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 41. poprawki"
 },
 "pl-9-12-113": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 43. poprawki"
 },
 "pl-9-12-114": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 44. poprawki"
 },
 "pl-9-12-115": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 45. poprawki"
 },
 "pl-9-12-116": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 46. poprawki"
 },
 "pl-9-12-117": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 47. poprawki"
 },
 "pl-9-12-118": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 50. poprawki"
 },
 "pl-9-12-119": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 54. i 55."
 },
 "pl-9-12-120": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 56. poprawki"
 },
 "pl-9-12-121": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 57. poprawki"
 },
 "pl-9-12-122": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 58. poprawki"
 },
 "pl-9-12-123": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 59. poprawki"
 },
 "pl-9-12-124": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 60. poprawki"
 },
 "pl-9-12-125": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 61. i 92."
 },
 "pl-9-12-126": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 62. poprawki"
 },
 "pl-9-12-127": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-12-128": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 63. poprawki"
 },
 "pl-9-12-129": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 64. poprawki"
 },
 "pl-9-12-13": {
 "prints": [
-"391"
+"363"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-12-130": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 65. poprawki"
 },
 "pl-9-12-131": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 66. i 83."
 },
 "pl-9-12-132": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 67. poprawki"
 },
 "pl-9-12-133": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 69. poprawki"
 },
 "pl-9-12-134": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 70. poprawki"
 },
 "pl-9-12-135": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 71. poprawki"
 },
 "pl-9-12-136": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 72. poprawki"
 },
 "pl-9-12-137": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 73. poprawki"
 },
 "pl-9-12-138": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 74. poprawki"
 },
 "pl-9-12-139": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 75. poprawki"
 },
 "pl-9-12-140": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 76. poprawki"
 },
 "pl-9-12-141": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 77. poprawki"
 },
 "pl-9-12-142": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 78. i 126."
 },
 "pl-9-12-143": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 79. poprawki"
 },
 "pl-9-12-144": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 80. poprawki"
 },
 "pl-9-12-145": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 82. poprawki"
 },
 "pl-9-12-146": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 84. poprawki"
 },
 "pl-9-12-147": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 85. poprawki"
 },
 "pl-9-12-148": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 86. poprawki"
 },
 "pl-9-12-149": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 87. poprawki"
 },
 "pl-9-12-15": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-12-150": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 88. poprawki"
 },
 "pl-9-12-151": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 89. i 119."
 },
 "pl-9-12-152": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 91. poprawki"
 },
 "pl-9-12-153": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 93. poprawki"
 },
 "pl-9-12-154": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 95. poprawki"
 },
 "pl-9-12-155": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 96. poprawki"
 },
 "pl-9-12-156": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 97. poprawki"
 },
 "pl-9-12-157": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 99. poprawki"
 },
 "pl-9-12-158": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 100. poprawki"
 },
 "pl-9-12-159": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 101. poprawki"
 },
 "pl-9-12-16": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem poprawek od 2. do 5."
 },
 "pl-9-12-160": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 102. poprawki"
 },
 "pl-9-12-161": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 103. poprawki"
 },
 "pl-9-12-162": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 104 poprawki"
 },
 "pl-9-12-163": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 105. poprawki"
 },
 "pl-9-12-164": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 106. poprawki"
 },
 "pl-9-12-165": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 107. poprawki"
 },
 "pl-9-12-166": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 108. poprawki"
 },
 "pl-9-12-167": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 109. i 114."
 },
 "pl-9-12-168": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 110. poprawki"
 },
 "pl-9-12-169": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 111. poprawki"
 },
 "pl-9-12-17": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-12-170": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 112. poprawki"
 },
 "pl-9-12-171": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 113. poprawki"
 },
 "pl-9-12-172": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 115. poprawki"
 },
@@ -1210,7 +1314,8 @@
 },
 "pl-9-12-18": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 7. poprawki"
 },
@@ -1268,61 +1373,66 @@
 },
 "pl-9-12-19": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-12-20": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-12-21": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-12-22": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem poprawek 11. oraz 13."
 },
 "pl-9-12-23": {
 "prints": [
-"391"
+"387-A",
+"387"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-12-26": {
 "prints": [
-"391"
+"384"
 ],
 "q": "przyjęciem poprawek 1. i 6."
 },
 "pl-9-12-27": {
 "prints": [
-"391"
+"384"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-12-28": {
 "prints": [
-"391"
+"384"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-12-29": {
 "prints": [
-"391"
+"384"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-12-30": {
 "prints": [
-"391"
+"384"
 ],
 "q": "przyjęciem 5. poprawki"
 },
@@ -1344,15 +1454,15 @@
 },
 "pl-9-12-42": {
 "prints": [
-"375",
-"385"
+"392-A",
+"392"
 ],
 "q": "przyjęciem poprawek od 1. do 7."
 },
 "pl-9-12-43": {
 "prints": [
-"375",
-"385"
+"392-A",
+"392"
 ],
 "q": "przyjęciem 8. poprawki"
 },
@@ -1490,7 +1600,8 @@
 },
 "pl-9-12-7": {
 "prints": [
-"391"
+"365-A",
+"365"
 ],
 "q": "przyjęciem poprawki"
 },
@@ -1526,115 +1637,134 @@
 },
 "pl-9-12-82": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem wymienionych poprawek"
 },
 "pl-9-12-83": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-12-84": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-12-85": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 6. i 10."
 },
 "pl-9-12-86": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-12-87": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem poprawek 9. i 12."
 },
 "pl-9-12-88": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-12-89": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-12-9": {
 "prints": [
-"391"
+"364-A",
+"364"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-12-90": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-12-91": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-12-92": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-12-93": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-12-94": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-12-95": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-12-96": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 19. poprawki"
 },
 "pl-9-12-97": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-12-98": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-12-99": {
 "prints": [
-"406"
+"390-A",
+"390"
 ],
 "q": "przyjęciem 24. poprawki"
 },
@@ -1658,31 +1788,36 @@
 },
 "pl-9-13-13": {
 "prints": [
-"426"
+"419-A",
+"419"
 ],
 "q": "przyjęciem poprawek 1. i 5."
 },
 "pl-9-13-14": {
 "prints": [
-"426"
+"419-A",
+"419"
 ],
 "q": "przyjęciem poprawek 2. i 3."
 },
 "pl-9-13-15": {
 "prints": [
-"426"
+"419-A",
+"419"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-13-17": {
 "prints": [
-"426"
+"417-A",
+"417"
 ],
 "q": "przyjęciem poprawek od 1. do 3."
 },
 "pl-9-13-18": {
 "prints": [
-"426"
+"417-A",
+"417"
 ],
 "q": "przyjęciem 4. poprawki"
 },
@@ -1863,141 +1998,121 @@
 },
 "pl-9-13-50": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-13-51": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-13-52": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-13-53": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-13-54": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-13-55": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-13-56": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-13-57": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-13-58": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-13-59": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-13-60": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-13-61": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-13-62": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-13-63": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-13-64": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-13-65": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-13-66": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-13-67": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-13-68": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-13-69": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 14. poprawki"
 },
@@ -2009,71 +2124,61 @@
 },
 "pl-9-13-70": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-13-71": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-13-72": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-13-73": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-13-74": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-13-75": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 19. poprawki"
 },
 "pl-9-13-76": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-13-77": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-13-78": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-13-79": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
@@ -2085,8 +2190,7 @@
 },
 "pl-9-13-80": {
 "prints": [
-"427",
-"441"
+"429"
 ],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
@@ -2266,15 +2370,15 @@
 },
 "pl-9-14-68": {
 "prints": [
-"437",
-"437-A"
+"482-A",
+"482"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-14-69": {
 "prints": [
-"437",
-"437-A"
+"482-A",
+"482"
 ],
 "q": "przyjęciem 2. poprawki"
 },
@@ -2287,29 +2391,29 @@
 },
 "pl-9-14-70": {
 "prints": [
-"437",
-"437-A"
+"482-A",
+"482"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-14-71": {
 "prints": [
-"437",
-"437-A"
+"482-A",
+"482"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-14-74": {
 "prints": [
-"437",
-"437-A"
+"480-A",
+"480"
 ],
 "q": "przyjęciem poprawek 1., 3. i 4."
 },
 "pl-9-14-75": {
 "prints": [
-"437",
-"437-A"
+"480-A",
+"480"
 ],
 "q": "przyjęciem 2. poprawki"
 },
@@ -2476,394 +2580,435 @@
 },
 "pl-9-15-10": {
 "prints": [
-"518"
+"481-A",
+"481"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-15-12": {
 "prints": [
-"518"
+"499-A",
+"499"
 ],
 "q": "przyjęciem poprawek 1. i 3."
 },
 "pl-9-15-13": {
 "prints": [
-"518"
+"499-A",
+"499"
 ],
 "q": "przyjęciem poprawki 2."
 },
 "pl-9-15-14": {
 "prints": [
-"518"
+"499-A",
+"499"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-15-16": {
 "prints": [
-"518"
+"493-A",
+"493"
 ],
 "q": "przyjęciem poprawek 1. i 6."
 },
 "pl-9-15-17": {
 "prints": [
-"518"
+"493-A",
+"493"
 ],
 "q": "przyjęciem poprawek 2., 7. i 8."
 },
 "pl-9-15-18": {
 "prints": [
-"518"
+"493-A",
+"493"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-15-19": {
 "prints": [
-"518"
+"493-A",
+"493"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-15-20": {
 "prints": [
-"518"
+"493-A",
+"493"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-15-22": {
 "prints": [
-"518"
+"502"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-15-24": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem poprawek 1. i 10."
 },
 "pl-9-15-25": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-15-26": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-15-27": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-15-28": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-15-29": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-15-30": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-15-31": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-15-32": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem poprawek 15. i 32."
 },
 "pl-9-15-33": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-15-34": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-15-35": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-15-36": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 19. poprawki"
 },
 "pl-9-15-37": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-15-38": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-15-39": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-15-41": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 24. poprawki"
 },
 "pl-9-15-42": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 25. poprawki"
 },
 "pl-9-15-43": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-15-44": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem poprawek 27. i 31."
 },
 "pl-9-15-45": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-15-46": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 29. poprawki"
 },
 "pl-9-15-47": {
 "prints": [
-"518"
+"503-A",
+"503"
 ],
 "q": "przyjęciem 30. poprawki"
 },
 "pl-9-15-50": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-15-51": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem poprawek 2., 7., 13. i 14."
 },
 "pl-9-15-52": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-15-53": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-15-54": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem poprawek 5. i 8."
 },
 "pl-9-15-55": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-15-56": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-15-57": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-15-58": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-15-59": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-15-60": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-15-61": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-15-62": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem poprawek 19. i 24."
 },
 "pl-9-15-63": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-15-65": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-15-66": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-15-67": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 23. poprawki"
 },
 "pl-9-15-68": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem poprawek 25. i 29."
 },
 "pl-9-15-69": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-15-70": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-15-71": {
 "prints": [
-"518"
+"505-A",
+"505"
 ],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-15-8": {
 "prints": [
-"518"
+"500-A",
+"500"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-15-80": {
-"prints": [
-"412",
-"496"
-],
+"prints": [],
 "q": "przystąpieniem do głosowania nad projektem uchwały po doręczeniu zestawienia poprawek"
 },
 "pl-9-15-82": {
-"prints": [
-"412",
-"496"
-],
+"prints": [],
 "q": "przystąpieniem do głosowania nad projektem uchwały po doręczeniu zestawienia poprawek"
 },
 "pl-9-16-10": {
 "prints": [
-"559",
-"570"
+"535"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-16-11": {
 "prints": [
-"559",
-"570"
+"535"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-16-14": {
 "prints": [
-"559",
-"570"
+"551"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-16-15": {
 "prints": [
-"559",
-"570"
+"551"
 ],
 "q": "przyjęciem poprawek od 2. do 4."
 },
 "pl-9-16-16": {
 "prints": [
-"559",
-"570"
+"551"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-16-17": {
 "prints": [
-"559",
-"570"
+"551"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-16-18": {
 "prints": [
-"559",
-"570"
+"551"
 ],
 "q": "przyjęciem 7. poprawki"
 },
@@ -3089,9 +3234,7 @@
 },
 "pl-9-16-52": {
 "prints": [
-"420",
-"451",
-"451-A"
+"554"
 ],
 "q": "przyjęciem poprawek 3. i 5."
 },
@@ -3370,331 +3513,321 @@
 },
 "pl-9-17-100": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-17-101": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-17-102": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 13. poprawki i 7. wniosku mniejszości"
 },
 "pl-9-17-103": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
 "pl-9-17-104": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 10. wniosku mniejszości"
 },
 "pl-9-17-105": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-17-106": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-17-107": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 12. wniosku mniejszości"
 },
 "pl-9-17-108": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 13. wniosku mniejszości"
 },
 "pl-9-17-109": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-17-110": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-17-111": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 22. wniosku mniejszości"
 },
 "pl-9-17-112": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 23. wniosku mniejszości"
 },
 "pl-9-17-113": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 24. wniosku mniejszości"
 },
 "pl-9-17-114": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 25. wniosku mniejszości"
 },
 "pl-9-17-115": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem wniosków mniejszości 26., 27., 28., 30., 32. i 33."
 },
 "pl-9-17-116": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 29. wniosku mniejszości"
 },
 "pl-9-17-117": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 31. wniosku mniejszości"
 },
 "pl-9-17-118": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 34. wniosku mniejszości"
 },
 "pl-9-17-119": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-17-120": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 36. wniosku mniejszości"
 },
 "pl-9-17-121": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 37. wniosku mniejszości"
 },
 "pl-9-17-122": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 38. wniosku mniejszości"
 },
 "pl-9-17-123": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 39. wniosku mniejszości"
 },
 "pl-9-17-124": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 40. wniosku mniejszości"
 },
 "pl-9-17-125": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 41. wniosku mniejszości"
 },
 "pl-9-17-126": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 46. wniosku mniejszości"
 },
 "pl-9-17-127": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 31. poprawki i 47. wniosku mniejszości"
 },
 "pl-9-17-128": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 48. wniosku mniejszości"
 },
 "pl-9-17-129": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 34. poprawki"
 },
 "pl-9-17-21": {
 "prints": [
-"627"
+"604-A",
+"604"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-17-22": {
 "prints": [
-"627"
+"604-A",
+"604"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-17-24": {
 "prints": [
-"627"
+"617-A",
+"617"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-17-27": {
 "prints": [
-"627"
+"589-A",
+"589"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-17-28": {
 "prints": [
-"627"
+"589-A",
+"589"
 ],
 "q": "przyjęciem poprawek 2. i 3."
 },
 "pl-9-17-31": {
 "prints": [
-"627"
+"591-A",
+"591"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-17-32": {
 "prints": [
-"627"
+"591-A",
+"591"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-17-35": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-17-36": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-17-37": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-17-38": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-17-39": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-17-40": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-17-41": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-17-42": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-17-43": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-17-44": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-17-45": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem poprawek 8. i 9."
 },
 "pl-9-17-46": {
 "prints": [
-"627"
+"622-A",
+"622"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-17-48": {
 "prints": [
-"627"
+"593-A",
+"593"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
@@ -3980,246 +4113,239 @@
 },
 "pl-9-17-91": {
 "prints": [
-"595",
-"603"
+"597",
+"378",
+"625"
 ],
 "q": "przyjęciem wniosku o przystąpienie do trzeciego czytania bez odsyłania projektu ustawy do komisji po doręczeniu zestawienia poprawek"
 },
 "pl-9-17-92": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem poprawek 5., 8., 11., 12., 15., 19., 24., 25., 27., 28., 29., 32. i 35."
 },
 "pl-9-17-93": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-17-94": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-17-95": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-17-96": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-17-97": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-17-98": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-17-99": {
 "prints": [
-"595",
-"603"
+"625"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-18-10": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-18-11": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-18-12": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-18-13": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-18-14": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-18-15": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-18-16": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-18-17": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-18-18": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-18-19": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-18-20": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-18-21": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-18-22": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-18-23": {
 "prints": [
-"611",
-"658"
+"636-A",
+"636"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-18-25": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem wniosków mniejszości od 1. do 24."
 },
 "pl-9-18-26": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem poprawek 1., 6., 14. i 16."
 },
 "pl-9-18-27": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-18-28": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-18-29": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-18-30": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-18-31": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-18-32": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-18-33": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-18-34": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-18-35": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-18-36": {
 "prints": [
-"611",
-"658"
+"598-A",
+"598"
 ],
 "q": "przyjęciem poprawek 12., 13. i 15."
 },
@@ -4477,450 +4603,270 @@
 },
 "pl-9-19-10": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-19-11": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-19-12": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-19-13": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-19-14": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-19-15": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-19-16": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
 "pl-9-19-17": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
 "pl-9-19-18": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem wniosków mniejszości 10. i 51."
 },
 "pl-9-19-19": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-19-20": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 12. wniosku mniejszości i 1. poprawki"
 },
 "pl-9-19-21": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 13. wniosku mniejszości i 2. poprawki"
 },
 "pl-9-19-22": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 14. wniosku mniejszości"
 },
 "pl-9-19-23": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 15. wniosku mniejszości"
 },
 "pl-9-19-24": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 16. wniosku mniejszości"
 },
 "pl-9-19-25": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 17. wniosku mniejszości"
 },
 "pl-9-19-26": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 18. wniosku mniejszości"
 },
 "pl-9-19-27": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 19. wniosku mniejszości"
 },
 "pl-9-19-28": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 20. wniosku mniejszości i 3. poprawki"
 },
 "pl-9-19-29": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 21. wniosku mniejszości"
 },
 "pl-9-19-30": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-19-31": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 22. wniosku mniejszości"
 },
 "pl-9-19-32": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 23. wniosku mniejszości"
 },
 "pl-9-19-33": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-19-34": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem poprawek 6., 7. i 8."
 },
 "pl-9-19-35": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 24. wniosku mniejszości"
 },
 "pl-9-19-36": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 25. wniosku mniejszości"
 },
 "pl-9-19-37": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 26. wniosku mniejszości"
 },
 "pl-9-19-38": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 27. wniosku mniejszości"
 },
 "pl-9-19-39": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 28. wniosku mniejszości"
 },
 "pl-9-19-40": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 29. wniosku mniejszości"
 },
 "pl-9-19-41": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 30. wniosku mniejszości"
 },
 "pl-9-19-42": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 31. wniosku mniejszości"
 },
 "pl-9-19-43": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 32. wniosku mniejszości"
 },
 "pl-9-19-44": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 33. wniosku mniejszości"
 },
 "pl-9-19-45": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-19-47": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-19-48": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 35. wniosku mniejszości"
 },
 "pl-9-19-49": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 36. wniosku mniejszości"
 },
 "pl-9-19-51": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-19-52": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 38. wniosku mniejszości"
 },
 "pl-9-19-53": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 39. wniosku mniejszości"
 },
 "pl-9-19-54": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-19-55": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 41. wniosku mniejszości"
 },
 "pl-9-19-56": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 13. poprawki"
@@ -5117,10 +5063,6 @@
 },
 "pl-9-19-9": {
 "prints": [
-"683",
-"684",
-"685",
-"686",
 "698"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
@@ -5134,393 +5076,344 @@
 },
 "pl-9-2-10": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem poprawek 1. i 2."
 },
 "pl-9-2-100": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 38. wniosku mniejszości"
 },
 "pl-9-2-101": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 39. wniosku mniejszości"
 },
 "pl-9-2-102": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-2-103": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 5. i 12. poprawki"
 },
 "pl-9-2-104": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 40. wniosku mniejszości"
 },
 "pl-9-2-105": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 41. wniosku mniejszości"
 },
 "pl-9-2-106": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 42. wniosku mniejszości"
 },
 "pl-9-2-107": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-2-109": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 44. wniosku mniejszości"
 },
 "pl-9-2-110": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 45. wniosku mniejszości"
 },
 "pl-9-2-111": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 46. wniosku mniejszości"
 },
 "pl-9-2-112": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-2-113": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-2-114": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 47. wniosku mniejszości"
 },
 "pl-9-2-116": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 49. wniosku mniejszości"
 },
 "pl-9-2-117": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 50. wniosku mniejszości"
 },
 "pl-9-2-118": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 51. wniosku mniejszości"
 },
 "pl-9-2-119": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 52. wniosku mniejszości"
 },
 "pl-9-2-12": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem poprawek 4. i 12."
 },
 "pl-9-2-120": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 53. wniosku mniejszości"
 },
 "pl-9-2-121": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 54. wniosku mniejszości"
 },
 "pl-9-2-122": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 55. wniosku mniejszości"
 },
 "pl-9-2-123": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 56. wniosku mniejszości"
 },
 "pl-9-2-124": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 57. wniosku mniejszości"
 },
 "pl-9-2-125": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 58. wniosku mniejszości"
 },
 "pl-9-2-126": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-2-127": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 59. wniosku mniejszości"
 },
 "pl-9-2-128": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 61. wniosku mniejszości"
 },
 "pl-9-2-129": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 60. wniosku mniejszości"
 },
 "pl-9-2-13": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem poprawek 5., 9. i 11."
 },
 "pl-9-2-130": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-2-132": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-2-133": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 63. wniosku mniejszości"
 },
 "pl-9-2-134": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 64. wniosku mniejszości"
 },
 "pl-9-2-135": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 65. wniosku mniejszości"
 },
 "pl-9-2-136": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 66. wniosku mniejszości"
 },
 "pl-9-2-137": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 67. wniosku mniejszości"
 },
 "pl-9-2-138": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 68. wniosku mniejszości"
 },
 "pl-9-2-139": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 69. wniosku mniejszości"
 },
 "pl-9-2-14": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem poprawki 6."
 },
 "pl-9-2-140": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 70. wniosku mniejszości"
 },
 "pl-9-2-141": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 71. wniosku mniejszości"
 },
 "pl-9-2-142": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 72. wniosku mniejszości"
 },
 "pl-9-2-143": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 73. wniosku mniejszości"
 },
 "pl-9-2-144": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 74. wniosku mniejszości"
 },
 "pl-9-2-145": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 75. wniosku mniejszości"
 },
 "pl-9-2-146": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 76. wniosku mniejszości"
 },
 "pl-9-2-147": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 77. wniosku mniejszości"
 },
 "pl-9-2-148": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 78. wniosku mniejszości"
 },
 "pl-9-2-149": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 79. wniosku mniejszości"
 },
 "pl-9-2-15": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem poprawek 7., 8. i 10."
 },
 "pl-9-2-150": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 80. wniosku mniejszości"
 },
 "pl-9-2-16": {
 "prints": [
-"56",
-"60"
+"54-A",
+"54"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-2-19": {
 "prints": [
-"56",
+"60-A",
 "60"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-2-2": {
 "prints": [
-"56",
-"60"
+"51"
 ],
 "q": "przyjęciem poprawki"
 },
@@ -5561,407 +5454,367 @@
 },
 "pl-9-2-41": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-2-42": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-2-43": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-2-44": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-2-45": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-2-46": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-2-47": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 3. wniosku mniejszości i tożsamej 5. poprawki"
 },
 "pl-9-2-48": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 4. wniosku mniejszości oraz tożsamej 6. poprawki"
 },
 "pl-9-2-49": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem wniosków mniejszości 5., 6., 7., 9. i 10."
 },
 "pl-9-2-50": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem poprawek 7. i 8."
 },
 "pl-9-2-51": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
 "pl-9-2-52": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-2-53": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-2-54": {
 "prints": [
-"96",
-"106"
+"93-A",
+"93"
 ],
 "q": "przyjęciem 12. wniosku mniejszości"
 },
 "pl-9-2-58": {
 "prints": [
-"96",
-"106"
+"69",
+"107"
 ],
 "q": "niezwłocznym przystąpieniem do trzeciego czytania projektu ustawy bez odsyłania go do komisji po doręczeniu paniom i panom posłom zestawienia poprawek"
 },
 "pl-9-2-6": {
 "prints": [
-"56",
-"60"
+"55-A",
+"55"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-2-60": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-2-61": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-2-62": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-2-63": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-2-64": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-2-65": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-2-66": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-2-67": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-2-68": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
 "pl-9-2-69": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
 "pl-9-2-7": {
 "prints": [
-"56",
-"60"
+"55-A",
+"55"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-2-70": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 10. wniosku mniejszości"
 },
 "pl-9-2-71": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-2-72": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 12. wniosku mniejszości"
 },
 "pl-9-2-73": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 13. wniosku mniejszości"
 },
 "pl-9-2-74": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 14. wniosku mniejszości"
 },
 "pl-9-2-75": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 15. wniosku mniejszości"
 },
 "pl-9-2-76": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 16. wniosku mniejszości"
 },
 "pl-9-2-77": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 17. wniosku mniejszości"
 },
 "pl-9-2-78": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 18. wniosku mniejszości"
 },
 "pl-9-2-79": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 19. wniosku mniejszości"
 },
 "pl-9-2-8": {
 "prints": [
-"56",
-"60"
+"55-A",
+"55"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-2-80": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 21. wniosku mniejszości"
 },
 "pl-9-2-81": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 20. wniosku mniejszości"
 },
 "pl-9-2-82": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 22. wniosku mniejszości"
 },
 "pl-9-2-83": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 23. wniosku mniejszości"
 },
 "pl-9-2-84": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 24. wniosku mniejszości"
 },
 "pl-9-2-85": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 25. wniosku mniejszości"
 },
 "pl-9-2-86": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 26. wniosku mniejszości"
 },
 "pl-9-2-87": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 27. wniosku mniejszości"
 },
 "pl-9-2-88": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 28. wniosku mniejszości"
 },
 "pl-9-2-89": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-2-90": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 29. wniosku mniejszości"
 },
 "pl-9-2-91": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 30. wniosku mniejszości"
 },
 "pl-9-2-92": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-2-93": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 31. wniosku mniejszości"
 },
 "pl-9-2-94": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 32. wniosku mniejszości"
 },
 "pl-9-2-95": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 33. wniosku mniejszości"
 },
 "pl-9-2-96": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 34. wniosku mniejszości"
 },
 "pl-9-2-97": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 35. wniosku mniejszości"
 },
 "pl-9-2-98": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 36. wniosku mniejszości"
 },
 "pl-9-2-99": {
 "prints": [
-"96",
-"106"
+"107"
 ],
 "q": "przyjęciem 37. wniosku mniejszości"
 },
@@ -5995,15 +5848,15 @@
 },
 "pl-9-20-123": {
 "prints": [
-"712",
-"713"
+"660-A",
+"660"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-20-129": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem 1. poprawki"
 },
@@ -6016,71 +5869,71 @@
 },
 "pl-9-20-130": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem 2 poprawki"
 },
 "pl-9-20-131": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawek 3., 8., 11. i 20."
 },
 "pl-9-20-132": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 4."
 },
 "pl-9-20-133": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 5. i 7."
 },
 "pl-9-20-134": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 6."
 },
 "pl-9-20-135": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawek 9. i 10."
 },
 "pl-9-20-136": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawek 12. i 15."
 },
 "pl-9-20-137": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawek 13. i 16."
 },
 "pl-9-20-138": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 14."
 },
 "pl-9-20-139": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 17."
 },
@@ -6093,71 +5946,71 @@
 },
 "pl-9-20-140": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 18."
 },
 "pl-9-20-141": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 19."
 },
 "pl-9-20-142": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 21."
 },
 "pl-9-20-143": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 22."
 },
 "pl-9-20-144": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 23."
 },
 "pl-9-20-145": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 24."
 },
 "pl-9-20-146": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 25."
 },
 "pl-9-20-147": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 26."
 },
 "pl-9-20-148": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 27."
 },
 "pl-9-20-149": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 28."
 },
@@ -6170,71 +6023,71 @@
 },
 "pl-9-20-150": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 29."
 },
 "pl-9-20-151": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 30."
 },
 "pl-9-20-152": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 31."
 },
 "pl-9-20-153": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 32."
 },
 "pl-9-20-154": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 33."
 },
 "pl-9-20-155": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 34."
 },
 "pl-9-20-156": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 35."
 },
 "pl-9-20-157": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 36."
 },
 "pl-9-20-158": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 37."
 },
 "pl-9-20-159": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 38."
 },
@@ -6247,8 +6100,8 @@
 },
 "pl-9-20-160": {
 "prints": [
-"712",
-"713"
+"663-A",
+"663"
 ],
 "q": "przyjęciem poprawki 39."
 },
@@ -6549,103 +6402,178 @@
 "q": "odrzuceniem 3. poprawki"
 },
 "pl-9-20-61": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem wymienionych poprawek"
 },
 "pl-9-20-62": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-20-63": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 2."
 },
 "pl-9-20-64": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 9."
 },
 "pl-9-20-65": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 10."
 },
 "pl-9-20-66": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 12."
 },
 "pl-9-20-67": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 15."
 },
 "pl-9-20-68": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 19."
 },
 "pl-9-20-69": {
-"prints": [],
+"prints": [
+"676-A",
+"676"
+],
 "q": "przyjęciem poprawki 20."
 },
 "pl-9-20-71": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem wniosku o odrzucenie projektu ustawy oraz 1. wniosku mniejszości"
 },
 "pl-9-20-72": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-20-73": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-20-74": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-20-76": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-20-77": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-20-78": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-20-79": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 8. wniosku mniejszości oraz tożsamej 2. poprawki"
 },
 "pl-9-20-80": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-20-81": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-20-82": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-20-83": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-20-88": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem poprawek 10., 14., 16., 17. i 19."
 },
 "pl-9-20-89": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 10. wniosku mniejszości"
 },
 "pl-9-20-90": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-20-98": {
-"prints": [],
+"prints": [
+"675-A",
+"675"
+],
 "q": "przyjęciem 15. wniosku mniejszości"
 },
 "pl-9-21-10": {
@@ -6657,55 +6585,64 @@
 },
 "pl-9-21-100": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-21-101": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-21-102": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-21-104": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-21-105": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-21-106": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
 "pl-9-21-107": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
 "pl-9-21-108": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 10. wniosku mniejszości"
 },
 "pl-9-21-109": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 6. poprawki"
 },
@@ -6718,37 +6655,41 @@
 },
 "pl-9-21-110": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-21-112": {
 "prints": [
-"750"
+"728-A",
+"728"
 ],
 "q": "przyjęciem 1. i 2. poprawki"
 },
 "pl-9-21-114": {
 "prints": [
-"750"
+"297"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-21-116": {
 "prints": [
-"750"
+"610"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-21-118": {
 "prints": [
-"750"
+"730-A",
+"730"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-119": {
 "prints": [
-"750"
+"730-A",
+"730"
 ],
 "q": "przyjęciem 2. poprawki"
 },
@@ -6761,49 +6702,57 @@
 },
 "pl-9-21-120": {
 "prints": [
-"750"
+"730-A",
+"730"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-21-121": {
 "prints": [
-"750"
+"730-A",
+"730"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-123": {
 "prints": [
-"750"
+"751-A",
+"751"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-21-125": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-126": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-21-127": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-128": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem poprawek 4. i 7."
 },
 "pl-9-21-129": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem 5. poprawki"
 },
@@ -6816,43 +6765,50 @@
 },
 "pl-9-21-130": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-21-131": {
 "prints": [
-"750"
+"737-A",
+"737"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-21-135": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-21-136": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-21-137": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-21-138": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-21-139": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 1. poprawki"
 },
@@ -6865,43 +6821,50 @@
 },
 "pl-9-21-140": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-21-141": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-21-142": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-143": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-21-144": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-21-145": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-21-146": {
 "prints": [
-"750"
+"752-A",
+"752"
 ],
 "q": "przyjęciem 6. poprawki"
 },
@@ -6914,13 +6877,15 @@
 },
 "pl-9-21-158": {
 "prints": [
-"782"
+"777-A",
+"777"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-159": {
 "prints": [
-"782"
+"777-A",
+"777"
 ],
 "q": "przyjęciem 2. poprawki"
 },
@@ -6933,37 +6898,43 @@
 },
 "pl-9-21-160": {
 "prints": [
-"782"
+"777-A",
+"777"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-162": {
 "prints": [
-"782"
+"778-A",
+"778"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-163": {
 "prints": [
-"782"
+"778-A",
+"778"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-21-164": {
 "prints": [
-"782"
+"778-A",
+"778"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-21-165": {
 "prints": [
-"782"
+"778-A",
+"778"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-166": {
 "prints": [
-"782"
+"778-A",
+"778"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
@@ -6976,37 +6947,42 @@
 },
 "pl-9-21-172": {
 "prints": [
-"782"
+"700"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-21-175": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem poprawek 1., 2., 5., 7., 13. i 16."
 },
 "pl-9-21-176": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem poprawek 3. i 4."
 },
 "pl-9-21-177": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem poprawek 9., 10., 15. i 17."
 },
 "pl-9-21-178": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-21-179": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem 12. poprawki"
 },
@@ -7019,31 +6995,36 @@
 },
 "pl-9-21-180": {
 "prints": [
-"782"
+"776-A",
+"776"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-21-186": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-187": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem poprawek 2. i 4."
 },
 "pl-9-21-188": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-189": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem poprawek 5. i 6."
 },
@@ -7056,37 +7037,43 @@
 },
 "pl-9-21-190": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-21-191": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-21-192": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-21-193": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-21-194": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem poprawek 11. i 12."
 },
 "pl-9-21-195": {
 "prints": [
-"782"
+"759-A",
+"759"
 ],
 "q": "przyjęciem 13. poprawki"
 },
@@ -7393,97 +7380,112 @@
 },
 "pl-9-21-57": {
 "prints": [
-"753"
+"755"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-21-65": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem wymienionych poprawek"
 },
 "pl-9-21-66": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 2."
 },
 "pl-9-21-67": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 3."
 },
 "pl-9-21-68": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 4."
 },
 "pl-9-21-69": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 9."
 },
 "pl-9-21-70": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 10."
 },
 "pl-9-21-71": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 11."
 },
 "pl-9-21-72": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 38."
 },
 "pl-9-21-73": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 51."
 },
 "pl-9-21-74": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 52."
 },
 "pl-9-21-75": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 58."
 },
 "pl-9-21-76": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 59."
 },
 "pl-9-21-77": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 65."
 },
 "pl-9-21-78": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 66."
 },
 "pl-9-21-79": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawek 77. i 92."
 },
@@ -7496,61 +7498,71 @@
 },
 "pl-9-21-80": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 78."
 },
 "pl-9-21-81": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 79."
 },
 "pl-9-21-82": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 80."
 },
 "pl-9-21-83": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 82."
 },
 "pl-9-21-84": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 84."
 },
 "pl-9-21-85": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 85."
 },
 "pl-9-21-86": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 86."
 },
 "pl-9-21-87": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 87."
 },
 "pl-9-21-88": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 88."
 },
 "pl-9-21-89": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 89."
 },
@@ -7563,55 +7575,64 @@
 },
 "pl-9-21-90": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 90."
 },
 "pl-9-21-91": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 93."
 },
 "pl-9-21-92": {
 "prints": [
-"750"
+"709-A",
+"709"
 ],
 "q": "przyjęciem poprawki 94."
 },
 "pl-9-21-94": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-21-95": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-21-96": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-21-97": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-21-98": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-21-99": {
 "prints": [
-"750"
+"714-A",
+"714"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
@@ -7631,57 +7652,57 @@
 },
 "pl-9-22-102": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 211. poprawki"
 },
 "pl-9-22-103": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 212. poprawki"
 },
 "pl-9-22-104": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 216. poprawki"
 },
 "pl-9-22-105": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 217. poprawki"
 },
 "pl-9-22-106": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 218. poprawki"
 },
 "pl-9-22-107": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem poprawek 222. i 226."
 },
 "pl-9-22-108": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem poprawek 224., 228., 436. i 451."
 },
 "pl-9-22-109": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem poprawek 225. i 433."
 },
@@ -7694,71 +7715,71 @@
 },
 "pl-9-22-110": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 229. poprawki"
 },
 "pl-9-22-111": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 295. poprawki"
 },
 "pl-9-22-112": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 296. poprawki"
 },
 "pl-9-22-113": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 369. poprawki"
 },
 "pl-9-22-114": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 400. poprawki"
 },
 "pl-9-22-115": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 431. poprawki"
 },
 "pl-9-22-116": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 434. poprawki"
 },
 "pl-9-22-117": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 437. poprawki"
 },
 "pl-9-22-118": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 438. poprawki"
 },
 "pl-9-22-119": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 439. poprawki"
 },
@@ -7771,64 +7792,64 @@
 },
 "pl-9-22-120": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 442. poprawki"
 },
 "pl-9-22-121": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 443. poprawki"
 },
 "pl-9-22-122": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 444. poprawki"
 },
 "pl-9-22-123": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 445. poprawki"
 },
 "pl-9-22-124": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 446. poprawki"
 },
 "pl-9-22-125": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 447. poprawki"
 },
 "pl-9-22-126": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 448. poprawki"
 },
 "pl-9-22-127": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 449. poprawki"
 },
 "pl-9-22-128": {
 "prints": [
-"797",
-"811"
+"789",
+"807"
 ],
 "q": "odrzuceniem 450. poprawki"
 },
@@ -8107,29 +8128,29 @@
 },
 "pl-9-22-174": {
 "prints": [
-"795",
-"818"
+"760-A",
+"760"
 ],
 "q": "przyjęciem poprawki 1."
 },
 "pl-9-22-175": {
 "prints": [
-"795",
-"818"
+"760-A",
+"760"
 ],
 "q": "przyjęciem poprawki 2."
 },
 "pl-9-22-176": {
 "prints": [
-"795",
-"818"
+"760-A",
+"760"
 ],
 "q": "przyjęciem poprawek 3. i 4."
 },
 "pl-9-22-179": {
 "prints": [
-"795",
-"818"
+"635-A",
+"635"
 ],
 "q": "przyjęciem poprawki"
 },
@@ -8142,8 +8163,7 @@
 },
 "pl-9-22-184": {
 "prints": [
-"795",
-"818"
+"820"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
@@ -8737,71 +8757,68 @@
 },
 "pl-9-23-11": {
 "prints": [
-"829",
-"839"
+"812-A",
+"812"
 ],
 "q": "przyjęciem poprawki 1."
 },
 "pl-9-23-12": {
 "prints": [
-"829",
-"839"
+"812-A",
+"812"
 ],
 "q": "przyjęciem poprawek 2., 3. i 4."
 },
 "pl-9-23-15": {
 "prints": [
-"829",
-"839"
+"796-A",
+"796"
 ],
 "q": "przyjęciem poprawek 1. oraz od 3. do 9."
 },
 "pl-9-23-16": {
 "prints": [
-"829",
-"839"
+"796-A",
+"796"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-23-18": {
 "prints": [
-"829",
-"839"
+"732"
 ],
 "q": "przyjęciem wniosków mniejszości 1. i 2."
 },
 "pl-9-23-19": {
 "prints": [
-"829",
-"839"
+"732"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-23-21": {
 "prints": [
-"829",
-"839"
+"822"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-23-7": {
 "prints": [
-"829",
-"839"
+"819-A",
+"819"
 ],
 "q": "przyjęciem poprawek 1. i 4."
 },
 "pl-9-23-8": {
 "prints": [
-"829",
-"839"
+"819-A",
+"819"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-23-9": {
 "prints": [
-"829",
-"839"
+"819-A",
+"819"
 ],
 "q": "przyjęciem 3. poprawki"
 },
@@ -9372,43 +9389,50 @@
 },
 "pl-9-25-121": {
 "prints": [
-"905"
+"884-A",
+"884"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-25-122": {
 "prints": [
-"905"
+"884-A",
+"884"
 ],
 "q": "przyjęciem poprawek 1., 2. i 3."
 },
 "pl-9-25-124": {
 "prints": [
-"905"
+"883-A",
+"883"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-25-125": {
 "prints": [
-"905"
+"883-A",
+"883"
 ],
 "q": "przyjęciem poprawek 2. i 3."
 },
 "pl-9-25-127": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem poprawek 1. i 25."
 },
 "pl-9-25-128": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-25-129": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 3. poprawki"
 },
@@ -9421,61 +9445,71 @@
 },
 "pl-9-25-130": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-25-131": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem poprawek 5., 6. i 28."
 },
 "pl-9-25-132": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-25-133": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-25-134": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-25-135": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-25-136": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-25-137": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-25-138": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-25-139": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 14. poprawki"
 },
@@ -9488,61 +9522,71 @@
 },
 "pl-9-25-140": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-25-141": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-25-142": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-25-143": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-25-144": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 19. poprawki"
 },
 "pl-9-25-145": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-25-146": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-25-147": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-25-148": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 23. poprawki"
 },
 "pl-9-25-149": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 24. poprawki"
 },
@@ -9555,55 +9599,64 @@
 },
 "pl-9-25-150": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-25-151": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-25-152": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 29. poprawki"
 },
 "pl-9-25-153": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 30. poprawki"
 },
 "pl-9-25-154": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 31. poprawki"
 },
 "pl-9-25-155": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 32. poprawki"
 },
 "pl-9-25-156": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 33. poprawki"
 },
 "pl-9-25-157": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 34. poprawki"
 },
 "pl-9-25-158": {
 "prints": [
-"905"
+"840-A",
+"840"
 ],
 "q": "przyjęciem 35. poprawki"
 },
@@ -9616,7 +9669,8 @@
 },
 "pl-9-25-160": {
 "prints": [
-"905"
+"633-A",
+"633"
 ],
 "q": "przyjęciem poprawki, a tym samym za podjęciem uchwały w brzmieniu proponowanym przez wnioskodawców"
 },
@@ -10406,223 +10460,260 @@
 },
 "pl-9-26-20": {
 "prints": [
-"981"
+"964-A",
+"964"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-21": {
 "prints": [
-"981"
+"964-A",
+"964"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-26-23": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-24": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem poprawek 2. i 4."
 },
 "pl-9-26-25": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem poprawek 3. i 5."
 },
 "pl-9-26-26": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-26-27": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem poprawek 7. i 9."
 },
 "pl-9-26-28": {
 "prints": [
-"981"
+"912-A",
+"912"
 ],
 "q": "przyjęciem poprawek 8. i 10."
 },
 "pl-9-26-30": {
 "prints": [
-"981"
+"914-A",
+"914"
 ],
 "q": "przyjęciem poprawek 1. i 2."
 },
 "pl-9-26-32": {
 "prints": [
-"981"
+"889-A",
+"889"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-33": {
 "prints": [
-"981"
+"889-A",
+"889"
 ],
 "q": "przyjęciem poprawek 2. i 3."
 },
 "pl-9-26-36": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-26-37": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-26-38": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-26-39": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-26-40": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-26-41": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem poprawek 10. i 18."
 },
 "pl-9-26-42": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem poprawek 11. i 19."
 },
 "pl-9-26-43": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem poprawek 13. i 20."
 },
 "pl-9-26-44": {
 "prints": [
-"981"
+"931-A",
+"931"
 ],
 "q": "przyjęciem poprawek 14., 15., 16., 17. i 21."
 },
 "pl-9-26-47": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-48": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-26-49": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem poprawek 3. i 4."
 },
 "pl-9-26-50": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-26-51": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-26-52": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-26-53": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem poprawek 7. i 13."
 },
 "pl-9-26-54": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem poprawek 8. i 14."
 },
 "pl-9-26-55": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem poprawek 9. i 15."
 },
 "pl-9-26-56": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-26-57": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem poprawek 11., 16. i 17."
 },
 "pl-9-26-58": {
 "prints": [
-"981"
+"960-A",
+"960"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-26-61": {
 "prints": [
-"981"
+"968-A",
+"968"
 ],
 "q": "przyjęciem poprawek od 1. do 4."
 },
 "pl-9-26-63": {
 "prints": [
-"981"
+"958-A",
+"958"
 ],
 "q": "przyjęciem poprawek 1. i 2."
 },
 "pl-9-26-67": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-68": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-26-69": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem poprawek 3. i 6."
 },
@@ -10635,79 +10726,92 @@
 },
 "pl-9-26-70": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-26-71": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-26-72": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-26-73": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem poprawek od 8. do 12."
 },
 "pl-9-26-74": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-26-75": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem poprawek od 14. do 20."
 },
 "pl-9-26-76": {
 "prints": [
-"981"
+"959-A",
+"959"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-26-82": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-26-83": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-26-84": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-26-86": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-26-87": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-26-88": {
 "prints": [
-"981"
+"943-A",
+"943"
 ],
 "q": "przyjęciem 5. poprawki"
 },
@@ -10734,91 +10838,106 @@
 },
 "pl-9-27-10": {
 "prints": [
-"1027"
+"963-A",
+"963"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-27-13": {
 "prints": [
-"1027"
+"962-A",
+"962"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-27-15": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-27-16": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-27-17": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-27-18": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem poprawek 4. i 11."
 },
 "pl-9-27-19": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem poprawek 5. i 6."
 },
 "pl-9-27-20": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-27-21": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-27-22": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-27-23": {
 "prints": [
-"1027"
+"987-A",
+"987"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-27-26": {
 "prints": [
-"1027"
+"1006-A",
+"1006"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-27-27": {
 "prints": [
-"1027"
+"1006-A",
+"1006"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-27-28": {
 "prints": [
-"1027"
+"1006-A",
+"1006"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-27-29": {
 "prints": [
-"1027"
+"1006-A",
+"1006"
 ],
 "q": "przyjęciem 4. poprawki"
 },
@@ -11118,236 +11237,408 @@
 },
 "pl-9-27-9": {
 "prints": [
-"1027"
+"963-A",
+"963"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-101": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-102": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-28-103": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-28-104": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 4. poprawki i 2. wniosku mniejszości"
 },
 "pl-9-28-105": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-28-106": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-28-107": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-28-108": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-28-109": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-28-110": {
-"prints": [],
+"prints": [
+"1036-A",
+"1036"
+],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-28-113": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-114": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-28-115": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-28-116": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-28-117": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-28-118": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-28-119": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-28-120": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-28-121": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-28-122": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-28-123": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-28-124": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-28-125": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-28-126": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-28-127": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-28-128": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-28-129": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-28-130": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-28-131": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 19. poprawki"
 },
 "pl-9-28-132": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-28-133": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-28-134": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-28-135": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 23. poprawki"
 },
 "pl-9-28-136": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 24. poprawki"
 },
 "pl-9-28-137": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 25. poprawki"
 },
 "pl-9-28-138": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-28-139": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-28-140": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-28-141": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 29. poprawki"
 },
 "pl-9-28-142": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 30. poprawki"
 },
 "pl-9-28-143": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 31. poprawki"
 },
 "pl-9-28-144": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 32. poprawki"
 },
 "pl-9-28-145": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 33. poprawki"
 },
 "pl-9-28-146": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 34. poprawki"
 },
 "pl-9-28-147": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 35. poprawki"
 },
 "pl-9-28-148": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 36. poprawki"
 },
 "pl-9-28-149": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem poprawek 37. i 39."
 },
 "pl-9-28-150": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 38. poprawki"
 },
 "pl-9-28-153": {
-"prints": [],
+"prints": [
+"1066-A",
+"1066"
+],
 "q": "przyjęciem 42. poprawki"
 },
 "pl-9-28-155": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem poprawek 1. i 9."
 },
 "pl-9-28-156": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-28-157": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-28-158": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-28-159": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-28-160": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-28-161": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-28-162": {
-"prints": [],
+"prints": [
+"1067-A",
+"1067"
+],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-28-166": {
@@ -11380,8 +11671,7 @@
 },
 "pl-9-28-17": {
 "prints": [
-"1062",
-"1075"
+"1069"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
@@ -11415,127 +11705,147 @@
 },
 "pl-9-28-26": {
 "prints": [
-"1111"
+"1025-A",
+"1025"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-27": {
 "prints": [
-"1111"
+"1025-A",
+"1025"
 ],
 "q": "przyjęciem poprawek 2., 3. i 5."
 },
 "pl-9-28-28": {
 "prints": [
-"1111"
+"1025-A",
+"1025"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-28-30": {
 "prints": [
-"1111"
+"1061-A",
+"1061"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-31": {
 "prints": [
-"1111"
+"1061-A",
+"1061"
 ],
 "q": "przyjęciem poprawek od 2. do 5."
 },
 "pl-9-28-33": {
 "prints": [
-"1111"
+"1037-A",
+"1037"
 ],
 "q": "przejęciem 1. poprawki"
 },
 "pl-9-28-34": {
 "prints": [
-"1111"
+"1037-A",
+"1037"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-28-36": {
 "prints": [
-"1111"
+"1075-A",
+"1075"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-28-37": {
 "prints": [
-"1111"
+"1075-A",
+"1075"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-39": {
 "prints": [
-"1111"
+"1075-A",
+"1075"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-28-41": {
 "prints": [
-"1111"
+"1075-A",
+"1075"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-28-42": {
 "prints": [
-"1111"
+"1075-A",
+"1075"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-28-44": {
 "prints": [
-"1111"
+"1057-A",
+"1057"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-28-48": {
 "prints": [
-"1111"
+"1076"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-28-53": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem poprawek 1., 2., 4. i 5."
 },
 "pl-9-28-54": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-28-55": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem wniosków mniejszości 1. i 5."
 },
 "pl-9-28-56": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-28-57": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-28-58": {
 "prints": [
-"1111"
+"1080-A",
+"1080"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-28-60": {
 "prints": [
-"1111"
+"1082-A",
+"1082"
 ],
 "q": "przyjęciem poprawki"
 },
@@ -11575,439 +11885,534 @@
 "q": "odrzuceniem 6. poprawki"
 },
 "pl-9-28-75": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-28-76": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-28-77": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-28-78": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-28-79": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-28-80": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-28-81": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 7. wniosku mniejszości"
 },
 "pl-9-28-82": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 8. wniosku mniejszości"
 },
 "pl-9-28-83": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 9. wniosku mniejszości"
 },
 "pl-9-28-84": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 10. wniosku mniejszości"
 },
 "pl-9-28-85": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 11. wniosku mniejszości"
 },
 "pl-9-28-86": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 12. wniosku mniejszości"
 },
 "pl-9-28-87": {
-"prints": [],
+"prints": [
+"1002-A",
+"1002"
+],
 "q": "przyjęciem 13. wniosku mniejszości"
 },
 "pl-9-28-90": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-28-91": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-28-92": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem poprawek 3. i 11."
 },
 "pl-9-28-93": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-28-94": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-28-95": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-28-96": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-28-97": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-28-98": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-28-99": {
-"prints": [],
+"prints": [
+"1034-A",
+"1034"
+],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-3-10": {
 "prints": [
-"154"
+"120-A",
+"120"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-3-12": {
 "prints": [
-"154"
+"136-A",
+"136"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-3-16": {
 "prints": [
-"154"
+"148-A",
+"148"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-3-17": {
 "prints": [
-"154"
+"148-A",
+"148"
 ],
 "q": "przyjęciem poprawek 2. i 3."
 },
 "pl-9-3-19": {
 "prints": [
-"154"
+"117",
+"117-A"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-3-20": {
 "prints": [
-"154"
+"117",
+"117-A"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-3-23": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-3-24": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-3-25": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-3-26": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-3-27": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przycięciem 5. poprawki"
 },
 "pl-9-3-28": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-3-29": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-3-30": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-3-31": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-3-32": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-3-33": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-3-34": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-3-35": {
 "prints": [
-"154"
+"91-A",
+"91"
 ],
 "q": "przyjęciem 13. poprawki"
 },
 "pl-9-3-38": {
 "prints": [
-"154"
+"127-A",
+"127"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-3-39": {
 "prints": [
-"154"
+"127-A",
+"127"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-3-40": {
 "prints": [
-"154"
+"127-A",
+"127"
 ],
 "q": "przyjęciem 3. wniosku mniejszości i tożsamej 1. poprawki"
 },
 "pl-9-3-41": {
 "prints": [
-"154"
+"127-A",
+"127"
 ],
 "q": "przyjęciem 4. wniosku mniejszości i tożsamej 2. poprawki"
 },
 "pl-9-3-7": {
 "prints": [
-"154"
+"120-A",
+"120"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-3-8": {
 "prints": [
-"154"
+"120-A",
+"120"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-3-9": {
 "prints": [
-"154"
+"120-A",
+"120"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-4-11": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem poprawek 1., 2., 9., 11., 13., 14. i 15."
 },
 "pl-9-4-12": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-4-13": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-4-14": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-4-15": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-4-16": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-4-17": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-4-18": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-4-19": {
 "prints": [
-"163",
-"188"
+"110-A",
+"110"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-4-23": {
 "prints": [
-"163",
-"188"
+"156-A",
+"156"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-4-24": {
 "prints": [
-"163",
-"188"
+"156-A",
+"156"
 ],
 "q": "przyjęciem poprawek 2., 3., 5. i 7."
 },
 "pl-9-4-25": {
 "prints": [
-"163",
-"188"
+"156-A",
+"156"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-4-26": {
 "prints": [
-"163",
-"188"
+"156-A",
+"156"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-4-27": {
 "prints": [
-"163",
-"188"
+"156-A",
+"156"
 ],
 "q": "przyjęciem poprawek od 8. do 12."
 },
 "pl-9-4-31": {
 "prints": [
-"163",
-"188"
+"168-A",
+"168"
 ],
 "q": "przyjęciem poprawki"
 },
 "pl-9-4-36": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-4-37": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-4-38": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem poprawek 4. i 5."
 },
 "pl-9-4-39": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-4-40": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-4-41": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-4-42": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-4-43": {
 "prints": [
-"163",
-"188"
+"174-A",
+"174"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-4-46": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 1. poprawki"
 },
 "pl-9-4-47": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-4-48": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-4-49": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 4. poprawki"
 },
@@ -12020,15 +12425,15 @@
 },
 "pl-9-4-50": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-4-51": {
 "prints": [
-"163",
-"188"
+"192-A",
+"192"
 ],
 "q": "przyjęciem 6. poprawki"
 },
@@ -12062,7 +12467,8 @@
 },
 "pl-9-5-10": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem poprawek 4. i 7."
 },
@@ -12138,7 +12544,8 @@
 },
 "pl-9-5-11": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 5. poprawki"
 },
@@ -12179,229 +12586,267 @@
 },
 "pl-9-5-12": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-5-13": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-5-15": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-5-16": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-5-17": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-5-18": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-5-19": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-5-20": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 2. wniosku mniejszości i 16. poprawki"
 },
 "pl-9-5-21": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-5-22": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-5-23": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-5-24": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-5-25": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-5-27": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 1., 19., 21., 24., 31., 32. i 34."
 },
 "pl-9-5-28": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 2. i 20."
 },
 "pl-9-5-29": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 3. i 4."
 },
 "pl-9-5-30": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-5-31": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 6., 7. i 13."
 },
 "pl-9-5-32": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-5-33": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-5-34": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-5-35": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 11. poprawki"
 },
 "pl-9-5-36": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 12. i 25."
 },
 "pl-9-5-37": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 14. poprawki"
 },
 "pl-9-5-38": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-5-39": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-5-40": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem... (Wypowiedź poza mikrofonem, wesołość na sali, oklaski) Panie pośle... Kto z pań i panów posłów jest za przyjęciem 17. poprawki"
 },
 "pl-9-5-41": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-5-42": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem poprawek 22. i 23."
 },
 "pl-9-5-43": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-5-44": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-5-45": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-5-46": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 29. poprawki"
 },
 "pl-9-5-47": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 30. poprawki"
 },
 "pl-9-5-48": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 33. poprawki"
 },
 "pl-9-5-49": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 35. poprawki"
 },
 "pl-9-5-50": {
 "prints": [
-"259"
+"169-A",
+"169"
 ],
 "q": "przyjęciem 36. poprawki"
 },
 "pl-9-5-52": {
 "prints": [
-"259"
+"198-A",
+"198"
 ],
 "q": "przyjęciem 2. poprawki"
 },
@@ -12477,7 +12922,8 @@
 },
 "pl-9-5-7": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
@@ -12553,7 +12999,8 @@
 },
 "pl-9-5-8": {
 "prints": [
-"259"
+"201-A",
+"201"
 ],
 "q": "przyjęciem poprawek 1., 2. i 13."
 },
@@ -17911,124 +18358,86 @@
 },
 "pl-9-7-5": {
 "prints": [
-"265",
 "266"
 ],
 "q": "przyjęciem wniosku mniejszości"
 },
 "pl-9-7-6": {
 "prints": [
-"265",
 "266"
 ],
 "q": "przyjęciem poprawek 1. i 2."
 },
 "pl-9-8-19": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-20": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-8-21": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-8-22": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-8-23": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 15. poprawki"
 },
 "pl-9-8-24": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-25": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem poprawek 17. i 32."
 },
 "pl-9-8-26": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-8-27": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem poprawek 19. i 20."
 },
 "pl-9-8-28": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-8-29": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-8-30": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 30. poprawki"
 },
 "pl-9-8-32": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-33": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem poprawek 1., 7., 10., 16. i 19."
 },
 "pl-9-8-34": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 2. poprawki"
 },
 "pl-9-8-35": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-8-36": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem poprawek 14., 15., 20. i 21."
 },
 "pl-9-8-37": {
-"prints": [
-"302"
-],
+"prints": [],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-8-39": {
@@ -18046,129 +18455,75 @@
 "q": "odrzuceniem poprawek od 1. do 94."
 },
 "pl-9-8-42": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-43": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-44": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 4."
 },
 "pl-9-8-45": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-46": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 7."
 },
 "pl-9-8-48": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-49": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawek 10. i 13."
 },
 "pl-9-8-50": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-51": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-52": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 25."
 },
 "pl-9-8-53": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-54": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem ww. poprawek"
 },
 "pl-9-8-56": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 44."
 },
 "pl-9-8-57": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 48."
 },
 "pl-9-8-58": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 49."
 },
 "pl-9-8-59": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 70."
 },
 "pl-9-8-61": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem... (Poseł Krystyna Skowrońska: Myśmy głosowali ją.) Aha, okej, dobrze. Dziękuję bardzo. Cieszę się, że taka czujność, że patrzymy. Przechodzimy do rozpatrzenia poprawek 85. i 94. Nad tymi poprawkami głosować będziemy łącznie. Przystępujemy do głosowania. Kto z pań i panów posłów jest za przyjęciem poprawek 85. i 94."
 },
 "pl-9-8-62": {
-"prints": [
-"267",
-"271"
-],
+"prints": [],
 "q": "przyjęciem poprawki 86."
 },
 "pl-9-9-10": {
@@ -18180,64 +18535,56 @@
 },
 "pl-9-9-100": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 20. wniosku mniejszości"
 },
 "pl-9-9-101": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 70. poprawki"
 },
 "pl-9-9-102": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 71. poprawki"
 },
 "pl-9-9-103": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 72. poprawki"
 },
 "pl-9-9-104": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 73. poprawki"
 },
 "pl-9-9-105": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 75. poprawki"
 },
 "pl-9-9-106": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 76. poprawki"
 },
 "pl-9-9-107": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 77. poprawki"
@@ -18258,56 +18605,56 @@
 },
 "pl-9-9-16": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 1. i 2. poprawki"
 },
 "pl-9-9-17": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-9-18": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-9-19": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-9-20": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-9-21": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-9-22": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 8. poprawki"
 },
 "pl-9-9-24": {
 "prints": [
-"313",
+"315-A",
 "315"
 ],
 "q": "przyjęciem 10. poprawki"
@@ -18333,72 +18680,63 @@
 },
 "pl-9-9-50": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 1. wniosku mniejszości"
 },
 "pl-9-9-52": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 2. i 37."
 },
 "pl-9-9-53": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 2. wniosku mniejszości"
 },
 "pl-9-9-54": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 3. poprawki"
 },
 "pl-9-9-55": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 4. poprawki"
 },
 "pl-9-9-56": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 5. poprawki"
 },
 "pl-9-9-57": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 6. poprawki"
 },
 "pl-9-9-58": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 7. poprawki"
 },
 "pl-9-9-59": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 8. poprawki"
@@ -18412,80 +18750,70 @@
 },
 "pl-9-9-60": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 9. poprawki"
 },
 "pl-9-9-61": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 3. wniosku mniejszości"
 },
 "pl-9-9-62": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 4. wniosku mniejszości"
 },
 "pl-9-9-63": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 5. wniosku mniejszości"
 },
 "pl-9-9-64": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 6. wniosku mniejszości"
 },
 "pl-9-9-65": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 10. poprawki"
 },
 "pl-9-9-66": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem wniosków mniejszości 7. i 18. oraz poprawki 11."
 },
 "pl-9-9-67": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 12. poprawki"
 },
 "pl-9-9-68": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 13. i 59."
 },
 "pl-9-9-69": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 8. wniosku mniejszości i poprawki 14."
@@ -18499,80 +18827,70 @@
 },
 "pl-9-9-70": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 9. wniosku mniejszości i poprawki 15."
 },
 "pl-9-9-71": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 16. poprawki"
 },
 "pl-9-9-72": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 17. poprawki"
 },
 "pl-9-9-73": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 18. poprawki"
 },
 "pl-9-9-74": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 19., 23., 25., 29., 30., 35., 43., 46., 49., 60. i 74."
 },
 "pl-9-9-75": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 20. poprawki"
 },
 "pl-9-9-76": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 21. poprawki"
 },
 "pl-9-9-77": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 22. poprawki"
 },
 "pl-9-9-78": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem wniosków mniejszości 10., 11. i 12."
 },
 "pl-9-9-79": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 24., 31., 33., 48., 55., 62. i od 64. do 66."
@@ -18586,80 +18904,70 @@
 },
 "pl-9-9-80": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 13. wniosku mniejszości"
 },
 "pl-9-9-81": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 26. poprawki"
 },
 "pl-9-9-82": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 27. poprawki"
 },
 "pl-9-9-83": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 28. poprawki"
 },
 "pl-9-9-84": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 14. wniosku mniejszości"
 },
 "pl-9-9-85": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 32., 38., 39. i 41."
 },
 "pl-9-9-86": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 34., 44., 45., 50., od 52. do 54., 61. i 68."
 },
 "pl-9-9-87": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 15. wniosku mniejszości"
 },
 "pl-9-9-88": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 36. poprawki"
 },
 "pl-9-9-89": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 40. i 42."
@@ -18673,80 +18981,70 @@
 },
 "pl-9-9-90": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 16. wniosku mniejszości"
 },
 "pl-9-9-91": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 17. wniosku mniejszości"
 },
 "pl-9-9-92": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawki 47."
 },
 "pl-9-9-93": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 51. poprawki"
 },
 "pl-9-9-94": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem poprawek 56. i 57."
 },
 "pl-9-9-95": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 19. wniosku mniejszości"
 },
 "pl-9-9-96": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 58. poprawki"
 },
 "pl-9-9-97": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 63. poprawki"
 },
 "pl-9-9-98": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 67. poprawki"
 },
 "pl-9-9-99": {
 "prints": [
-"330",
-"324",
+"332-A",
 "332"
 ],
 "q": "przyjęciem 69. poprawki"

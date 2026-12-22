@@ -44,7 +44,7 @@ SQL = ("SELECT division_key, sitting, date(voted_at, '-5 hours'), number, yes, n
 # Every vote of the sitting: the chair's other questions take their own votes,
 # so one with the same counts is never taken for an amendment vote. A day's
 # proceeding runs past midnight: its date is the vote's less five hours.
-ALL = ("SELECT division_key, date(voted_at, '-5 hours'), number, yes, no, abstain, total_voted, topic "
+ALL = ("SELECT division_key, date(voted_at, '-5 hours'), number, yes, no, abstain, total_voted, topic, title "
        "FROM pl_divisions WHERE term = ? AND sitting = ?")
 
 _QUESTION = re.compile(r"Kto\s+z\s+pa[ńn]\s+i\s+pan[óo]w\s+pos[łl][óo]w\s+(?:jest\s+)?za\s+(.{5,400}?),?\s+"
@@ -56,6 +56,8 @@ _RESULT = re.compile(r"G[łl]osowa[łl]o\s+(\d+)\b|(\d+)\s+g[łl]osowa[łl]o\b",
 _TAKEN_UP = re.compile(r"(?:(?:rozpatrzenia|głosowania\s+nad|[Rr]ozpatrujemy|[Gg]łosujemy\s+nad|[Pp]rzechodzimy\s+do)\s+|"
                        r"(?<=[.?!)] ))(\d{1,3})\.\s+(poprawk\w*|wnios\w*\s+mniejszości)")
 _PRINTS = re.compile(r"\(\s*druk(?:i|u|ów)?\s+nr\s+([^)]{1,80})\)")
+_LOOSE = re.compile(r"druk\w*\s+nr\s+(\d+(?:-[A-Za-z])?(?:\s*(?:,|i|oraz)\s*\d+(?:-[A-Za-z])?)*)")
+_POINT = re.compile(r"punktu\s+(\d+)\.?\s+porządku\s+dziennego")
 _NOBODY = re.compile(r"\b[Nn]ikt\b")
 
 
@@ -86,7 +88,29 @@ def events(text):
         tail = re.sub(r"(?:[Ww]iększość\s+\w+|[Kk]worum|3/5\s+\w+)\s*[-–]\s*\d+", "", tail)
         counts = [int(x) for x in re.findall(r"\d+", tail)][:3]
         counts += [0] * len(_NOBODY.findall(tail))
-        before = list(_PRINTS.finditer(text[:m.start()]))
+        # The prints of the point the vote is under: named after the chair
+        # took that point up ("rozpatrzenia punktu 30. porządku dziennego:
+        # ... (druki nr 1108 i 1110)"), never an earlier point's (22 December
+        # 2026: a point taken up with no prints named had the last point's).
+        points = list(_POINT.finditer(text[:m.start()]))
+        point = int(points[-1].group(1)) if points else None
+        here = text[points[-1].start() if points else 0:m.start()]
+        before = list(_PRINTS.finditer(here))
+        if not before and points:
+            # "Dodatkowe sprawozdanie komisji to druk nr 390-A. ... projektu
+            # ustawy z druku nr 390": every print named under the point.
+            loose = [n for x in _LOOSE.finditer(here) for n in print_numbers(x.group(1))]
+            if loose:
+                return_prints = list(dict.fromkeys(loose))
+                before = [re.match(r"(.*)", ", ".join(return_prints))]
+        if not before and point is not None:
+            # "Powracamy do rozpatrzenia punktu 15." names none: those named
+            # when the point was first taken up.
+            for i in range(len(points) - 2, -1, -1):
+                if int(points[i].group(1)) == point:
+                    before = list(_PRINTS.finditer(text[points[i].start():points[i + 1].start()]))
+                    if before:
+                        break
         q = re.sub(r"\s+", " ", qs[-1].group(1)).strip().rstrip(",") if qs else ""
         up = list(_TAKEN_UP.finditer(seg))
         if up and not re.search(r"\d", q) and (not q or re.match(r"(?:przyjęciem|odrzuceniem)\s+(?:poprawki|wniosku\s+mniejszości)$", q)):
@@ -95,7 +119,7 @@ def events(text):
             q = "{0} {1}. {2}".format(how, up[-1].group(1), what)
         if q and len(counts) == 3:
             out.append((q, int(m.group(1) or m.group(2)), sorted(counts),
-                        print_numbers(before[-1].group(1)) if before else []))
+                        print_numbers(before[-1].group(1)) if before else [], point))
         last = m.end()
     return out
 
@@ -107,7 +131,7 @@ def match_day(votes, evs):
     vote last placed. votes: [(key, number, yes, no, abstain, total[, topic])]."""
     from src.amendtext_pl import vote_numbers
     taken, out, last = set(), {}, 0
-    for q, total, counts, prints in evs:
+    for q, total, counts, prints, *point in evs:
         said = vote_numbers({"topic": "głosowanie nad " + q})
         same = [v for v in sorted(votes, key=lambda v: v[1])
                 if v[0] not in taken and v[5] == total and sorted(v[2:5]) == counts]
@@ -118,6 +142,11 @@ def match_day(votes, evs):
             same = [v for v in same if v[1] > last] or same
         if same:
             taken.add(same[0][0])
+            # The vote's own record names its point ("Pkt 24. porz. dzien."):
+            # another point's prints are none of its.
+            pkt = re.match(r"\s*Pkt\.?\s*(\d+)", same[0][7] if len(same[0]) > 7 else "")
+            if pkt and point and point[0] is not None and int(pkt.group(1)) != point[0]:
+                prints = []
             out[same[0][0]] = (q, prints)
             last = same[0][1]
     return out
@@ -159,8 +188,8 @@ def main(argv=None):
         want.add(key)
         days[(int(sitting), date)] = []
     for sitting, date in days:
-        days[(sitting, date)] = [(k, int(num), y or 0, n or 0, a or 0, t or 0, tp)
-                                 for k, d, num, y, n, a, t, tp in conn.execute(ALL, (args.term, sitting)) if d == date]
+        days[(sitting, date)] = [(k, int(num), y or 0, n or 0, a or 0, t or 0, tp, ti or "")
+                                 for k, d, num, y, n, a, t, tp, ti in conn.execute(ALL, (args.term, sitting)) if d == date]
     out = {}
     if os.path.exists(args.out):
         with open(args.out, encoding="utf-8") as fh:
