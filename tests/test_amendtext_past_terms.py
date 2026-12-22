@@ -332,3 +332,12 @@ class PolandRenamedActs(unittest.TestCase):
         index = {"6": {"processes": self.PROCS}}
         title = "Pkt 2. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o Komitecie do Spraw Sportu"
         self.assertEqual(pl.index_prints(index, 6, 23, title, "senat"), [])
+
+
+class PolandSenateNoOpening(unittest.TestCase):
+    def test_the_list_starts_after_the_resolutions_heading(self):
+        text = ("Z poważaniem\n=====PAGE\nU C H W A Ł A \nS E N A T U  R Z E C Z Y P O S P O L IT E J  P O L S K I E J \n"
+                "w sprawie ustawy o postępowaniu wobec osób z zaburzeniami psychicznymi \n \n"
+                "1)  w art. 1 pkt 1 otrzymuje brzmienie: \n„1) treść”;\n2)  w art. 32 w ust. 1 skreśla się zdanie drugie; \n"
+                " MARSZAŁEK SENATU \n")
+        self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2])
