@@ -669,3 +669,24 @@ stamp, so the items of a run of kinds are counted, and where no count agrees a t
 right on three bulletins whose count does agree). Bulletins printed as images give nothing. These are register days; the other Galician dates are the
 bulletin's, some two weeks later.
 Navarre's answers name the bulletin that first printed the question, with its date: `--only nc-dates` reads that. Madrid's print none.
+
+**Committees, the weekly, and what is left (22 December 2026).**
+- **Castilla-La Mancha.** Its committee Diarios are listed in order on `cdiario.php?crono=1&tipo=comisiones` (95 of the XI, July
+  2023 to December 2026, each with its date). `cm-com` reads new ones each week and `cm-com-11` the whole legislature; all 95 are held.
+- **The Balearic Diputació Permanent.** Its seven Diarios of the XI (`DP-11-001` to `007`) are in no Wayback copy, but Common
+  Crawl's CC-MAIN-2026-21 kept them. `ib-diper-11` reads each from its WARC record by byte range (`config/esr-ib-diper.json`).
+  No crawl after May 2026 holds any parlamentib.es file.
+- **No committee transcripts at all:** Aragón (its Diario page's committee list holds one item, a mislinked bulletin; the XI
+  page has plenaries only) and La Rioja (only `dspr-` plenaries).
+- **The weekly run read only part of Spain.**
+  - The bills step read Valencia sixth of eight, and Valencia's timeouts (371 s on 19 December) spent its 300-second budget
+    before the Basque bills and BOPARL. Valencia now goes last.
+  - The questions step's 10 minutes reach about eight of its 21 lists, and it always read the same eight. Each list read to its
+    end is now noted in `esr_reads` as `q-<key>`, and the next run starts with the one read longest ago.
+  - The Diarios step meets the same limit, but the Saturday `esr-chamber-backfill` reads every parliament.
+- **Not linked, and why:**
+  - Deputies of Galicia's XI who came in after the election (PUY FRAGA, OTERO LAGO) are only in Wikidata's thin list, which never
+    takes a speaker named by surnames alone. The Parliament's composition page as the Wayback Machine kept it would give them; the
+    Archive was offline.
+  - Most of the rest are ministers who are not deputies (Pablo Rubio Medrano in La Rioja), officials and guests, or two people
+    with the same surnames (PÉREZ LÓPEZ in Galicia, MORENO GARCÍA in Madrid).
