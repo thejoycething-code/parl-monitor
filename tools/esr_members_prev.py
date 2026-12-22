@@ -84,6 +84,8 @@ WIKI = {
     # copies hold only those sitting on the day (Andalusia's XII: Rodríguez Tamayo, Mora Grande)
     "es-an": ("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
     "es-ex": ("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
+    "es-cl": ("Anexo:Procuradores de la XI legislatura de Castilla y León",
+              lambda w: esm.parse_wiki_deputies_annex(w, "Procuradores"), "es"),
 }
 # region -> (deputy position, first day of the current legislature); tools/esr_members.WIKIDATA's, and the
 # regions it reads from their own lists.
