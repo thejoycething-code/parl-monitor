@@ -89,7 +89,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             try:
                 found = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
                                                          archive=False),
-                                         page_url, council["pages_meeting"], council.get("pages_skip"))
+                                         page_url, council["pages_meeting"], council.get("pages_skip"),
+                                         council.get("pages_near", 0))
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, page_url, exc))
                 break

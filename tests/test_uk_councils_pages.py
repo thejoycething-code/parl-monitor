@@ -163,3 +163,16 @@ class PagesTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class NearDateTests(unittest.TestCase):
+    def test_date_in_row_below_link(self):
+        page = ('<p><a href="/meetings/meeting/3899"><span>Petitions Committee</span></a></p>'
+                '<p><span>Date: </span><span>07/01/2027</span></p>'
+                '<p><a href="/meetings/meeting/3900"><span>Inverclyde Council</span></a></p>'
+                '<p><span>Date: </span><span>04/12/2026</span></p>')
+        got = pages.parse_list(page, "https://www.inverclyde.gov.uk/meetings", "/meetings/meeting/[0-9]+", near=600)
+        self.assertEqual([(m.date, m.title) for m in got],
+                         [("2027-01-07", "Petitions Committee"), ("2026-12-04", "Inverclyde Council")])
+        self.assertEqual(pages.parse_list(page, "https://www.inverclyde.gov.uk/meetings", "/meetings/meeting/[0-9]+"), [])
+

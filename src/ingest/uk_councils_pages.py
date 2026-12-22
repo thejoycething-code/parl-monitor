@@ -82,14 +82,19 @@ def meeting_id(url):
     return zlib.crc32(url.rstrip("/").lower().encode("utf-8"))
 
 
-def parse_list(page, base, meeting_re, skip_re=None):
+def parse_list(page, base, meeting_re, skip_re=None, near=0):
+    """near: when the link names no date, look for one in the next `near` characters of the page
+    (Inverclyde lists the committee as the link and the date in a row below it)."""
     out, seen = [], set()
-    for href, label in _A.findall(page):
+    for a in _A.finditer(page):
+        href, label = a.group(1), a.group(2)
         url = urljoin(base, html.unescape(href)).split("#")[0]
         if not re.search(meeting_re, url) or (skip_re and re.search(skip_re, url, re.I)) or url in seen:
             continue
         text = _text(label)
         day = uk_date(text) or uk_date(url.rsplit("/", 1)[-1])
+        if not day and near:
+            day = uk_date(_text(page[a.end():a.end() + near].split("<a ", 1)[0]))
         if not day:
             continue
         seen.add(url)
