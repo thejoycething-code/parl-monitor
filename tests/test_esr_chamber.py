@@ -545,6 +545,34 @@ class Reader(unittest.TestCase):
         ch.cantabria(c, pages=1)
         self.assertEqual(asked, ["diario-de-sesion-no-9-a11"])
 
+    def test_cantabria_x_legislature_back_to_2022(self):
+        from src import chamber_store as cs
+        link = '<a href="/publicaciones/diariodesesion/diario-de-sesion-no-{0}">x</a>'
+        pages = {20: link.format("4-a11") + link.format("3-b11"),
+                 21: link.format("130-fasc110") + link.format("250-b10") + link.format("129-a10"),
+                 22: link.format("128-a10"), 23: link.format("40-a9")}
+        dates = {"130-fasc110": "2023-03-27", "129-a10": "2023-03-20", "128-a10": "2021-12-20"}
+        stored = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "?page=" in url:
+                    return pages.get(int(url.split("=")[1]), "")
+                return '<a href="/sites/default/files/{0}.pdf">pdf</a>'.format(url.rsplit("-no-", 1)[1])
+
+            def get_bytes(self, url, feed, slug, **kw):
+                return url.encode()
+        c = self.ctx(Client())
+        with unittest.mock.patch.object(ch, "_pdf_lines", lambda raw: [raw.decode().rsplit("/", 1)[1][:-4]]), \
+                unittest.mock.patch.object(ch.esr_diario, "first_date", lambda text: dates.get(text.strip())), \
+                unittest.mock.patch.object(ch, "store_doc", lambda ctx, region, doc, date, url, lines: (
+                    stored.append((doc, date)), cs.mark_read(self.conn, ch.CC, doc, "speeches", date,
+                                                             ch.wanted(doc, "cb"), 1, 0, 1, "2026-12-22"))):
+            ch.PAST["cb-10"](c)
+        self.assertEqual(stored, [("cb:diario-de-sesion-no-130-fasc110", "2023-03-27"),
+                                  ("cb:diario-de-sesion-no-129-a10", "2023-03-20")])
+        self.assertEqual(c.left, 0)
+
     def test_rioja_and_cantabria_turns(self):
         ri = d.turns(text("ri-votes.txt").splitlines())
         self.assertIn("COTELO BALMASEDA", [t["speaker"] for t in ri if t["role"] == "member"])
