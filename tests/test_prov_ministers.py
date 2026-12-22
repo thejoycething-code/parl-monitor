@@ -150,6 +150,43 @@ class WikipediaCouncils(unittest.TestCase):
         self.assertNotIn("Vacant", cab)
 
 
+NORTHERN_TERRITORY = """==First (interim) arrangement==
+{| class="wikitable"
+|-
+! Minister
+! Office
+|-
+|| Hon [[Lia Finocchiaro]], MLA
+|
+* Chief Minister
+* Minister for Health
+|}
+==First (full) arrangement==
+{| class="wikitable"
+|-
+! Minister
+! Office
+|-
+|| Hon [[Lia Finocchiaro]], MLA
+|
+* Chief Minister
+* Minister for Police
+|-
+|| Hon [[Steve Edgington]], MLA
+|
+* Minister for Health
+* Minister for Essential Services
+|}"""
+
+
+class NorthernTerritory(unittest.TestCase):
+    def test_the_later_arrangement_holds(self):
+        cab = pm.parse_portfolio_table(NORTHERN_TERRITORY)
+        self.assertEqual(["Chief Minister", "Minister for Police"], cab["Lia Finocchiaro"])
+        self.assertEqual("Steve Edgington", pm.called(cab, "Minister for Health"))
+        self.assertEqual("Lia Finocchiaro", pm.called(cab, "Chief Minister"))
+
+
 class Calls(unittest.TestCase):
     ON = pm.parse("ca-on", json.dumps({"parse": {"wikitext": {"*": ONTARIO}}}))
     AB = pm.parse_sworn(ALBERTA)

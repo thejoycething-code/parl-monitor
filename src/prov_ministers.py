@@ -38,9 +38,10 @@ SOURCES = {
 WIKI_COUNCIL = "https://en.wikipedia.org/w/api.php?action=parse&page=%s&prop=wikitext&format=json&redirects=1"
 for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-yt", "Executive_Council_of_Yukon"),
                    ("ca-ns", "Executive_Council_of_Nova_Scotia"),
-                   ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador")):
+                   ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador"),
+                   ("au-nt", "Finocchiaro_ministry")):        # nt.gov.au answers a bot check
     SOURCES[_cc] = WIKI_COUNCIL % _page        # their Governments' pages refuse us (a bot check) or list no titles
-TITLE_START = r"(?:Deputy Premier|Premier|Minister|Associate Minister|Attorney General|Solicitor General|President of"\
+TITLE_START = r"(?:Deputy Chief Minister|Chief Minister|Treasurer|Attorney-General|Deputy Premier|Premier|Minister|Associate Minister|Attorney General|Solicitor General|President of"\
               r"|Government House Leader|Deputy (?:Government )?House Leader|House Leader|Chair of Cabinet)"
 _SPLIT = re.compile(r",\s*(?:and\s+)?(?=%s)|\s+(?:and|&)\s+(?=%s)" % (TITLE_START, TITLE_START))
 SMALL = {"of", "and", "the", "for", "minister", "responsible", "s"}
@@ -121,44 +122,57 @@ def parse_portfolio_table(wikitext):
     minister the cell that is only a link -> {name: [titles]}."""
     out = {}
     for table in re.findall(r"\{\|(.*?)\n\|\}", wikitext, re.S):
-        if not re.search(r"!\s*(?:colspan=\S+\s*\|\s*)?Portfolio", table):
+        if not re.search(r"!\s*(?:colspan=\S+\s*\|\s*)?(?:Portfolio|Office)", table):
             continue
-        for row in table.split("\n|-")[1:]:
-            cells, cur = [], None
-            for line in row.strip("\n").split("\n"):
-                if line.startswith("!"):
-                    cells, cur = [], None
-                    break
-                if line.startswith("|"):
-                    for part in line[1:].split("||"):
-                        cur = [part]
-                        cells.append(cur)
-                elif cur is not None:
-                    cur.append(line)
-            cells = ["\n".join(c) for c in cells]
-            who = next((k for k, c in enumerate(cells) if re.fullmatch(r"\s*\[\[[^\]]+\]\]\s*", c)
-                        and not re.search(r"Minister|Premier|Attorney", c)), None)
-            if who is None or who == 0:
-                continue
-            name = _wiki_plain(cells[who])
-            name = re.sub(r"\s*\(.*?\)$", "", name)
-            text = re.sub(r"<br\s*/?>|\n\s*[*:]+\s*|\n|&nbsp;", "\n", "\n".join(cells[:who]))
-            titles = []
-            for line in text.split("\n"):
-                line = _wiki_plain(re.sub(r"^\s*[&*:]\s*", "", line))
-                held = re.search(r"\s*\(\d{4}\s*[–-]\s*(present|\d{4})?\s*\)\s*$", line)
-                if held:            # Newfoundland and Labrador's "Minister of Housing (2025–2026)": held no longer
-                    if held.group(1) and held.group(1) != "present":
-                        continue
-                    line = line[:held.start()]
-                line = re.sub(r"^(Deputy Premier|Premier) of [A-Z][\w ]+$", r"\1", line)
-                for t in split_titles(line):
-                    if re.match(TITLE_START, t) and t not in titles:
-                        titles.append(t)
-            if titles and name.lower() != "vacant":
-                out.setdefault(name, [])
-                out[name] += [t for t in titles if t not in out[name]]
+        out = _portfolio_rows(table, out)
     return out
+
+
+def _portfolio_rows(table, before):
+    """One table's rows; a minister it lists replaces what an earlier table gave them (the Northern Territory's
+    article: the interim arrangement, then the full one)."""
+    out, kept = {}, dict(before)
+    for row in table.split("\n|-")[1:]:
+        cells, cur = [], None
+        for line in row.strip("\n").split("\n"):
+            if line.startswith("!"):
+                cells, cur = [], None
+                break
+            if line.startswith("|"):
+                for part in line[1:].split("||"):
+                    cur = [part.lstrip("| ")]       # the Northern Territory's rows open "|| Hon [[...]]"
+                    cells.append(cur)
+            elif cur is not None:
+                cur.append(line)
+        cells = ["\n".join(c) for c in cells]
+        # the minister: the cell that is only a link (PEI: "[[Rob Lantz]]"; the Northern Territory, before its
+        # titles: "Hon [[Lia Finocchiaro]], MLA")
+        who = next((k for k, c in enumerate(cells) if re.fullmatch(r"\s*(?:Hon\.?\s+)?\[\[(?!File:)[^\]]+\]\]"
+                                                                    r"(?:,\s*MLA)?\s*", c)
+                    and not re.search(r"Minister|Premier|Attorney", c)), None)
+        if who is None or not [c for k, c in enumerate(cells) if k != who and c.strip()]:
+            continue
+        name = re.sub(r"^Hon\.?\s+|,\s*MLA$", "", _wiki_plain(cells[who]))
+        name = re.sub(r"\s*\(.*?\)$", "", name)
+        text = re.sub(r"<br\s*/?>|\n\s*[*:]+\s*|\n|&nbsp;", "\n",
+                      "\n".join(c for k, c in enumerate(cells) if k != who))
+        titles = []
+        for line in text.split("\n"):
+            line = _wiki_plain(re.sub(r"^\s*[&*:]\s*", "", line))
+            held = re.search(r"\s*\(\d{4}\s*[–-]\s*(present|\d{4})?\s*\)\s*$", line)
+            if held:            # Newfoundland and Labrador's "Minister of Housing (2025–2026)": held no longer
+                if held.group(1) and held.group(1) != "present":
+                    continue
+                line = line[:held.start()]
+            line = re.sub(r"^(Deputy Premier|Premier) of [A-Z][\w ]+$", r"\1", line)
+            for t in split_titles(line):
+                if re.match(TITLE_START, t) and t not in titles:
+                    titles.append(t)
+        if titles and name.lower() != "vacant":
+            out.setdefault(name, [])
+            out[name] += [t for t in titles if t not in out[name]]
+    kept.update(out)
+    return kept
 
 
 def parse(cc, raw):
