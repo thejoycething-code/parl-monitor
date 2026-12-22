@@ -1888,6 +1888,11 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 break        # the plenary heard first holds the turn; its committees and excerpts aren't asked
     for video, title, heard in kept if not out else []:
         out += latam_found(video, title, heard, name, roster)
+    if silent and not out and hear is not None:
+        # a sitting already heard is read before another is queued (Durango, 9 December 2026: three sittings that
+        # day, the second heard; the first, not yet heard, was queued and the second never read)
+        from src import heard as hd
+        silent.sort(key=lambda vt: hd.words("yt-" + vt[0]) is None)
     for video, title in silent if not out and hear is not None else []:
         heard = hear(video, title, seconds=facts_fn(video, lang)[1])
         _note(notes, video, title, heard, name)
