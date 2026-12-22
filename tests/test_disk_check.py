@@ -15,6 +15,11 @@ import disk_check as dc  # noqa: E402
 
 class DiskCheckTests(unittest.TestCase):
     def test_health_line(self):
+        # 22 December 2026: the internal disk is read live, so pin it; with the
+        # Mini's internal disk under the warning this failed the deploy gate.
+        pin = mock.patch.object(dc, "internal_free", return_value=(100.0, 228.0))
+        pin.start()
+        self.addCleanup(pin.stop)
         self.assertEqual(dc.health_line(54.2, 245.1), "• Mini disk: 54 GB free of 245 GB")
         line = dc.health_line(8.0, 245.0)
         self.assertIn(":warning:", line)
