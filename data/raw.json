@@ -7878,13 +7878,17 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 142598326,
+      "bytes": 163283187,
       "feeds": [
+        "at-ris",
         "au-states",
         "co-rulings",
         "ec-buscador",
         "esr-chamber",
+        "hu-felicitas",
         "hu-wapi",
+        "it-allegato-b",
+        "it-pq-answers",
         "it-senato-amendments",
         "mx-rollcalls",
         "mx-senate",
@@ -7901,11 +7905,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 11092,
-      "parts": 21,
+      "files": 15541,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-22T04:46:50Z",
-      "sha256": "cfe02a79856a7ee8990f55b3570abc5f1f10529384db81f17db58a1b99ed25cc"
+      "published_utc": "2026-12-22T04:57:01Z",
+      "sha256": "de9c6f9867e42f0f00f79f027b864fb1e04840d9a89f0c02031495c61e52ba17"
     },
     "captions": {
       "bytes": 2236753,
