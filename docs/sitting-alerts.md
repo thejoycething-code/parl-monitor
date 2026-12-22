@@ -8,9 +8,9 @@ campaigners; committees first.
 
 ## How it runs
 
-`jobs/day-sweep.sh` (Mini, morning and evening):
+`jobs/day-sweep.sh` (Mini, weekdays 08:00 London):
 
-1. Evening only: new Westminster evidence transcripts
+1. New Westminster evidence transcripts
    (`tools/uk_oral_evidence.py --days 21`) and Oireachtas committee records
    (`tools/ie_debates.py`), both incremental.
 2. `tools/session_judge.sh tools/sitting_alerts.py 60 20`: the free judge (plan

@@ -52,15 +52,16 @@ fi
 python3 tools/pack_watches.py 2>&1 | tee "$LOGS/packs.log" || echo "  [gap] the pack sweep failed"
 
 # Top three moments after each committee or council meeting, from James Bot
-# (tools/sitting_alerts.py; Chris, 22 December 2026). Committees first: the
-# evening slot reads new Westminster evidence transcripts and Oireachtas
-# committee records (both incremental: what was read is skipped), then the
+# (tools/sitting_alerts.py; Chris, 22 December 2026). Committees first: each
+# run (the Mini runs this at 08:00 London on weekdays only) reads new
+# Westminster evidence transcripts and Oireachtas committee records (both
+# incremental: what was read is skipped), then the
 # free session judge scores the moments with each country's own words
 # (config/newsworthy/), then the alerts go out, at most three a sitting. With
 # no channel in config/sitting-alerts.yaml they are only previewed
 # (data/alerts/sitting-preview/). Writes data/alerts/ and the store's
 # committee rows only.
-if [ "$SLOT" = evening ]; then
+if true; then
   python3 tools/uk_oral_evidence.py --days 21 --budget-seconds 900 --gaps-ok 2>&1 | tee "$LOGS/oral-evidence.log" \
     || echo "  [gap] the evidence transcripts failed"
   python3 tools/ie_debates.py --budget-seconds 600 2>&1 | tee "$LOGS/ie-debates.log" \
