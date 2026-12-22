@@ -222,6 +222,17 @@ class Serve(unittest.TestCase):
             self.assertFalse([t for t in sent if t.startswith("In this thread I can")])
 
 
+class Announcements(unittest.TestCase):
+    def test_a_post_to_the_whole_channel_is_not_a_request(self):
+        tags = [{"channel": "C1", "ts": "1.0", "text": "<!channel> The Parliamentary Monitor is now in Claude. Tag "
+                                                        "<@U0CLE85KQEQ|James Bot> with the speaker and debate"},
+                {"channel": "C1", "ts": "2.0", "text": "<!here|here> clips: ask <@U0CLE85KQEQ>"},
+                {"channel": "C1", "ts": "3.0", "text": "<!everyone> news"},
+                {"channel": "C1", "ts": "4.0", "thread_ts": "1.0",
+                 "text": "<@U0CLE85KQEQ|James Bot> please clip Garnett Genuis on 4 November 2026"}]
+        self.assertEqual(["4.0"], [t["ts"] for t in sc.not_announcements(tags, log=lambda *a: None)])
+
+
 class AnsweredOnce(unittest.TestCase):
     """Slack hands a mention over again when its message is edited (16 December 2026: two answers to one tag)."""
 
