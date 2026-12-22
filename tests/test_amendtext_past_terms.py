@@ -1198,3 +1198,19 @@ class PolandRejectionHeadsTheList2016(unittest.TestCase):
     def test_a_lone_motion_to_reject_stays_one_item(self):
         text = "wnosi:\n\nodrzucić projekt ustawy\n– KP PO\n– odrzucić\n"
         self.assertEqual(pl.items(text, pl._POPR_START), {1: "odrzucić projekt ustawy"})
+
+
+class PolandMotionsEndingInCommas2008(unittest.TestCase):
+    def test_comma_ended_motions_signed_once(self):
+        text = ("następujące wnioski mniejszości:\n\n"
+                "1) w art. 3 w ust. 5 dodać wyrazy „Bankowego Funduszu Gwarancyjnego”,\n"
+                "2) w art. 4 w ust. 1 dodać pkt 4 w brzmieniu:\n„4) Prezes Funduszu.”;\n=====PAGE\n 2\n"
+                "3) w art. 8 w ust. 1 dodać wyrazy „Funduszu”.\n- poseł S. Stec\n")
+        got = pl.items(text, pl._MINORITY_START)
+        self.assertEqual(sorted(got), [1, 2, 3])
+        self.assertEqual(got[3], "w art. 8 w ust. 1 dodać wyrazy „Funduszu”.")
+
+    def test_a_comma_inside_a_quotation_opens_nothing(self):
+        text = ("następujące wnioski mniejszości:\n1) art. 5 nadać brzmienie:\n„Art. 5. Minister określi:\n"
+                "1) wzór wniosku,\n2) tryb.”;\n- poseł A. B.\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1])
