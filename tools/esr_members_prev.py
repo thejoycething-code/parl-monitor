@@ -106,7 +106,9 @@ WIKI = {
               ("Anexo:Diputados de la XI legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es")],
     # Every deputy of the legislature, those who left before its end too (22 December 2026): the own lists'
     # copies hold only those sitting on the day (Andalusia's XII: Rodríguez Tamayo, Mora Grande)
-    "es-an": ("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
+    # and the XI (2018-22), whose deputies asked the questions of early 2022 (Valpuesta Bermúdez, Barranco García)
+    "es-an": [("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XI legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es")],
     # Extremadura's X (2019-23), XI (2023-25) and XII (since the election of 21 December 2025): speeches go
     # back to January 2022 (Rodríguez Lucero, Salazar Pachón of the X: 22 December 2026)
     "es-ex": [("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
@@ -215,7 +217,8 @@ GIVEN = {"xose": "jose", "josep": "jose", "pepe": "jose", "xoan": "juan", "xan":
 
 
 def _words(name):
-    return [GIVEN.get(w, w) for w in esm.words(name)]
+    """A name's words, a given name in one form, an initial ('Oscar A. Fernandez Calle') left out."""
+    return [GIVEN.get(w, w) for w in esm.words(name) if len(w.strip(".")) > 1]
 
 
 def _one_person(names):

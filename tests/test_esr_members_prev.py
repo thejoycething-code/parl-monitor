@@ -64,6 +64,11 @@ class Match(unittest.TestCase):
         self.assertEqual(P.person_of(m, "PONTÓN MONDELO"), "eswiki:A")
         self.assertIsNone(P.person_of(m, "PONTÓN VÁZQUEZ"))       # the fuller form says Mondelo
 
+    def test_an_initial_is_left_out(self):
+        m = [("Óscar Arturo Fernández Calle", "own:O", 1, "own"), ("Ana Fernández Calle", "own:A", 1, "own")]
+        self.assertEqual(P.person_of(m, "Oscar A. Fernandez Calle"), "own:O")
+        self.assertIsNone(P.person_of(m, "FERNÁNDEZ CALLE"))      # two of them
+
     def test_a_name_split_inside_a_word(self):
         m = [("Isabel Olave Ballarena", "w:O", 0, "prev-wiki"), ("Blanca Isabel Regúlez Álvarez", "w:R", 0, "prev-wiki"),
              ("Ainhoa Unzu Gárate", "w:U", 0, "prev-wiki"), ("Ana Ola Vega", "w:V", 0, "prev-wiki")]
