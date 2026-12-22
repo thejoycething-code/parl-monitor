@@ -751,7 +751,10 @@ class SpainReader(amendtext.Reader):
 # next vote on it reads the cache.
 
 _VOLUME = re.compile(r"https?://www\.congreso\.es/docu/pge\d{4}/enmiendas/[^\s\"'<>)\]]+?\.pdf", re.I)
-_VOLUME_RANGE = re.compile(r"ENMIENDAS?_*%?2?0?_*(\d+)_(?:AL|A)_(\d+)", re.I)
+# 2021: PRESUPUESTOS_2021_TOMO_2_ENMIENDAS_293_A_622.pdf; 2022:
+# Enmiendas_Presupuestos_2022_TOMO_II_259-570.pdf (the name is unquoted and its
+# spaces dropped first, so a "%20" never reaches these)
+_VOLUME_RANGE = re.compile(r"ENMIENDAS?_*(\d+)_(?:AL|A)_(\d+)|TOMO_[IVXLC\d]+_(\d+)-(\d+)", re.I)
 OCR_MARK = "ocr:tesseract"
 MIN_OCR_BLOCK = 120             # characters: a shorter block is a header the scan lost the body of
 
@@ -788,7 +791,10 @@ def volume_range(url):
     """(first, last) amendment numbers a volume's file name gives, or None."""
     from urllib.parse import unquote
     m = _VOLUME_RANGE.search(unquote(url.rsplit("/", 1)[-1]).replace(" ", ""))
-    return (int(m.group(1)), int(m.group(2))) if m else None
+    if not m:
+        return None
+    a, b = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+    return (int(a), int(b))
 
 
 def ocr_block_ok(block, gkey):
