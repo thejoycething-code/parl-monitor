@@ -31,6 +31,7 @@ MLX_MODEL = "mlx-community/whisper-large-v3-turbo"
 # Hosts whose files ffmpeg's TLS cannot read straight through (22 December 2026: BC's video archive stalls ffmpeg
 # 390 KB into a sitting's MP4, from the laptop and the Mini, where curl reads it at 5 MB/s): fetched whole first.
 WHOLE_FIRST = ("hansard.leg.bc.ca",)
+RETRY_403 = 120                     # seconds before the one retry of a YouTube download its servers refused
 
 
 def _whole(url, path, chunk=1 << 20):
@@ -154,8 +155,20 @@ def _audio(source, wav, ffmpeg):
         import glob
         from src import es_youtube as yt
         folder = os.path.dirname(wav)
-        yt._run(["-f", "ba/b", "-o", os.path.join(folder, "source.%(ext)s"),
-                 "https://www.youtube.com/watch?v=%s" % source["youtube"]], timeout=4 * 3600)
+        fetch = ["-f", "ba/b", "-o", os.path.join(folder, "source.%(ext)s"),
+                 "https://www.youtube.com/watch?v=%s" % source["youtube"]]
+        try:
+            yt._run(fetch, timeout=4 * 3600)
+        except OSError as e:
+            # 22 December 2026: YouTube's video servers answered a whole download 403 now and then (the Hessian and
+            # Durango sittings, a Balearic committee), and the same download went through minutes later: once more,
+            # after a pause. A bot check is never retried.
+            if "HTTP Error 403" not in str(e) or "not a bot" in str(e):
+                raise
+            for left in glob.glob(os.path.join(folder, "source.*")):
+                os.remove(left)
+            time.sleep(RETRY_403)
+            yt._run(fetch, timeout=4 * 3600)
         got = sorted(glob.glob(os.path.join(folder, "source.*")))
         if not got:
             raise OSError("yt-dlp fetched no sound for %s" % source["youtube"])

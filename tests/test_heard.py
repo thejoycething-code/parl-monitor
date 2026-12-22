@@ -5,6 +5,7 @@ import os
 import shutil
 import tempfile
 import unittest
+from unittest import mock
 
 from src import heard
 
@@ -104,6 +105,35 @@ class YouTubeSound(unittest.TestCase):
             self.assertNotIn("-g", calls[0])
             self.assertNotIn("-user_agent", sp.call_args[0][0])      # ffmpeg refuses it for a local file
             self.assertEqual(os.path.join(d, "source.webm"), sp.call_args[0][0][sp.call_args[0][0].index("-i") + 1])
+
+
+class YouTubeRefusedOnce(unittest.TestCase):
+    """22 December 2026: a whole download answered 403 went through minutes later."""
+
+    def run_with(self, errors):
+        calls = []
+
+        def run(args, timeout=None):
+            calls.append(args)
+            if errors:
+                raise OSError(errors.pop(0))
+            open(args[3].replace("%(ext)s", "webm"), "w").close()
+
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(heard, "RETRY_403", 0), \
+                mock.patch("src.es_youtube._run", run), mock.patch.object(heard.subprocess, "run", lambda *a, **k: None):
+            heard._audio({"youtube": "abc"}, os.path.join(tmp, "sitting.wav"), "ffmpeg")
+        return calls
+
+    def test_a_403_is_tried_once_more(self):
+        self.assertEqual(2, len(self.run_with(["ERROR: unable to download video data: HTTP Error 403: Forbidden"])))
+
+    def test_twice_refused_is_a_failure(self):
+        with self.assertRaises(OSError):
+            self.run_with(["ERROR: unable to download video data: HTTP Error 403: Forbidden"] * 2)
+
+    def test_a_bot_check_is_never_retried(self):
+        with self.assertRaises(OSError):
+            self.run_with(["ERROR: [youtube] x: Sign in to confirm you're not a bot. HTTP Error 403"])
 
 
 class SaysWhy(unittest.TestCase):          # 20 December 2026: Durango's sittings have captions, heard all the same
