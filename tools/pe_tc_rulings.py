@@ -4,7 +4,7 @@ search (22 December 2026, thread "Close and merge more data gaps").
 
     python3 tools/pe_tc_rulings.py                    # every term (Mini, a few hours)
     python3 tools/pe_tc_rulings.py --terms aborto --max-pages 2 --dry-run
-    python3 tools/pe_tc_rulings.py --weekly           # newest pages of each term
+    python3 tools/pe_tc_rulings.py --weekly --budget-seconds 600   # pe-weekly: newest page a term
 
 WHY: pe_rulings held only the Tribunal's press notes (tools/pe_courts.py),
 never its judgments, so a ruling the press office did not write up was
@@ -42,6 +42,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import os
+import time
 import sys
 import urllib.parse
 
@@ -58,7 +59,7 @@ API = "https://jurisbackend.sedetc.gob.pe/api/visitor/sentencia/busqueda"
 SOURCE = "jurisprudencia.sedetc.gob.pe"
 TAXONOMY = os.path.join(ROOT, "config", "taxonomy-es.yaml")
 MAX_PAGES = 30
-WEEKLY_PAGES = 2
+WEEKLY_PAGES = 1
 THROTTLE_S = 2.0
 MIN_TERM = 4
 
@@ -113,10 +114,19 @@ def row_from(hit):
     }
 
 
-def pull(conn, client, today, tax, terms, max_pages=MAX_PAGES, log=print):
-    """Returns (seen, new, ours, gaps)."""
+def pull(conn, client, today, tax, terms, max_pages=MAX_PAGES, log=print, budget=None,
+         clock=time.monotonic):
+    """Returns (seen, new, ours, gaps). `budget` seconds: stop before the
+    next term once spent, recording the terms not asked as a gap."""
     seen, new, ours, gaps = set(), 0, 0, 0
-    for term in terms:
+    start = clock()
+    for i, term in enumerate(terms):
+        if budget is not None and clock() - start >= budget:
+            db.record_gap(conn, FEED, "budget spent: {0} of {1} term(s) not asked this run".format(
+                len(terms) - i, len(terms)), today)
+            conn.commit()
+            gaps += 1
+            break
         for page in range(1, max_pages + 1):
             try:
                 got = client.get_json(url_for(term, page), FEED,
@@ -154,6 +164,7 @@ def main(argv=None):
     ap.add_argument("--terms", help="comma-separated terms instead of the taxonomy's")
     ap.add_argument("--max-pages", type=int, default=MAX_PAGES)
     ap.add_argument("--weekly", action="store_true", help="only the newest pages of each term")
+    ap.add_argument("--budget-seconds", type=float)
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
     today = datetime.date.today().isoformat()
@@ -162,7 +173,8 @@ def main(argv=None):
     pages = WEEKLY_PAGES if args.weekly else args.max_pages
     conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
     client = HttpClient(raw_dir=args.raw_dir, throttle=THROTTLE_S)
-    seen, new, ours, gaps = pull(conn, client, today, tax, terms, max_pages=pages)
+    seen, new, ours, gaps = pull(conn, client, today, tax, terms, max_pages=pages,
+                                   budget=args.budget_seconds)
     print("pe-tc-rulings: {0} term(s), {1} judgment(s) listed, {2} new, {3} on our ground{4}.".format(
         len(terms), seen, new, ours, " (dry run, nothing stored)" if args.dry_run else ""))
     conn.close()

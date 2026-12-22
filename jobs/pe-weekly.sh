@@ -58,6 +58,15 @@ if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
   python3 tools/pe_courts.py \
     || echo "  [gap] pe-courts recorded gaps or failed; the next run retries"
 fi
+# The Tribunal's judgments themselves (22 December 2026, PR 2133): the newest
+# page of its jurisprudence search for each of our terms
+# (tools/pe_tc_rulings.py --weekly; ~335 requests 2 s apart, cut at ten
+# minutes, the rest recorded as a gap). Weekly only (*_rulings in
+# config/sweep-weekly-only.txt). A failure never stops the run.
+if [ "$rc" -eq 0 ] || [ "$rc" -eq 3 ]; then
+  python3 tools/pe_tc_rulings.py --weekly --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" \
+    || echo "  [gap] pe-tc-rulings recorded gaps or failed; the next run retries"
+fi
 # PE4 (12 October 2026): the 25 regional governments' and Lima
 # Metropolitana's ordenanzas, acuerdos and decretos (tools/pe_regions.py):
 # one El Peruano Normas Legales request for the last fortnight, then the
