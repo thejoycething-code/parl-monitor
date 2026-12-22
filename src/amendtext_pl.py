@@ -221,6 +221,7 @@ _ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 _INSTRUCTS = re.compile(r"wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s", re.I)
+OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
 
@@ -827,7 +828,9 @@ class PolandReader(amendtext.Reader):
         except Scanned as exc:
             if not ocr.available("pol"):
                 raise ValueError("{0}; {1}".format(exc, ocr.why_not("pol")))
-            pages = ocr.rendered_pdf_text(raw, "pol")
+            # Up to OCR_PAGES: a long Senate resolution runs past ocr's
+            # default 40 pages (druk 9/789: 74 pages, 400 poprawki, read to 290).
+            pages = ocr.rendered_pdf_text(raw, "pol", max_pages=OCR_PAGES)
             if not pages:
                 raise ValueError("{0}; OCR read nothing".format(exc))
             self._ocr.add((term, num))
