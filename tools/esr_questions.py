@@ -2253,6 +2253,52 @@ def redate(ctx):
             ctx.conn.commit()
 
 
+# The answer's day on a question's own page, for the parliaments whose pages give it (22 December 2026). The lists
+# these regions are read from carry no answer, so every question of theirs was stored unanswered. A written answer
+# only: an oral question answered in its sitting has no such line, and keeps none.
+ANSWER_DAY = {
+    # trámites 'Fecha: 02/04/2025 Descripción: Contestación del Consejo de Gobierno a la Pregunta escrita'
+    "an": re.compile(r"Fecha:\s*(\d\d/\d\d/\d{4})\s*Descripci.n:\s*(?:Publicaci.n de la )?Contestaci.n", re.I),
+    # 'Publicación RESPUESTA 14/03/2025', 'Publicación contestación 09/09/2025'
+    "ri": re.compile(r"Publicaci.n (?:de la )?(?:respuesta|contestaci.n)\s+(\d\d/\d\d/\d{4})", re.I),
+    # '27/01/2023 Contestación de la Junta de Castilla y León a la pregunta'
+    "cl": re.compile(r"(\d\d/\d\d/\d{4})\s+Contestaci.n de la Junta", re.I),
+}
+
+
+def answer_day(region, page):
+    """The ISO day of the first answer a question's page gives, or None."""
+    m = ANSWER_DAY[region].search(_text(page))
+    return _dmy(m.group(1)) if m else None
+
+
+def answers(ctx, regions=tuple(ANSWER_DAY), before_days=21):
+    """Each question of these regions stored with no answer, oldest first, from its own page: its answer's day is
+    written and nothing else of the row is touched. One asked in the last three weeks is left for a later run."""
+    cut = (datetime.date.fromisoformat(ctx.today) - datetime.timedelta(days=before_days)).isoformat()
+    rows = ctx.conn.execute(
+        "SELECT question_id, url FROM esr_questions WHERE answered IS NULL AND url IS NOT NULL AND date < ? AND "
+        "substr(question_id, 1, instr(question_id, ':') - 1) IN (%s) ORDER BY date, question_id"
+        % ",".join("?" * len(regions)), (cut,) + tuple(regions)).fetchall()
+    for qid, url in rows:
+        if ctx.budget.exhausted():
+            ctx.left += 1
+            return
+        ctx.listed += 1
+        region = qid.split(":", 1)[0]
+        try:
+            day = answer_day(region, ctx.client.get_text(url, FEED, "answer-" + re.sub(r"[^A-Za-z0-9.-]+", "-", qid)))
+        except FetchError as e:
+            ctx.gap("{0} answer: {1}".format(qid, str(e)[:120]))
+            continue
+        if not day:
+            continue
+        ctx.kept += 1
+        if not ctx.dry_run:
+            ctx.conn.execute("UPDATE esr_questions SET answered=? WHERE question_id=? AND answered IS NULL", (day, qid))
+            ctx.conn.commit()
+
+
 def past(fn, **kw):
     def read(ctx):
         ctx.since = SINCE
@@ -2263,7 +2309,7 @@ def past(fn, **kw):
     return read
 
 
-PAST = {"dates": redate, "ga-dates": galicia_dates, "nc-dates": navarra_dates, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
+PAST = {"answers": answers, "dates": redate, "ga-dates": galicia_dates, "nc-dates": navarra_dates, "an-12": past(andalucia_months), "an-12-rest": past(andalucia_rest), "ar-11": past(aragon_past), "ri-10": past(la_rioja, leg=10),
         "cn-10": past(canarias, this_year=2023, leg=10, first_year=2022), "cn-10-oral": past(canarias_oral, leg=10),
         "ex-11": past(extremadura, leg=11), "ex-10": past(extremadura, leg=10), "cl-11": past(castilla_leon, leg=11),
         "cm-10": past(castilla_la_mancha, leg="10+.O+X", years=(2023, 2022)), "as-11": past(asturias, leg=11),

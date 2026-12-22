@@ -872,6 +872,49 @@ class StalestFirst(unittest.TestCase):
         self.assertEqual(q.stalest_first(conn, keys)[-1], "an")
 
 
+class Answers(unittest.TestCase):
+    """The answer's day from a question's own page (22 December 2026)."""
+    A = os.path.join(ROOT, "tests", "fixtures", "es_regions_answers")
+
+    def page(self, name):
+        return text(name, where=self.A)
+
+    def test_each_region_s_answer_line(self):
+        self.assertEqual(q.answer_day("an", self.page("an-pe-000011-answered.html")), "2025-04-02")
+        self.assertEqual(q.answer_day("ri", self.page("ri-pe-3101-answered.html")), "2025-03-14")
+        self.assertEqual(q.answer_day("cl", self.page("cl-pe-1000-answered.html")), "2023-01-27")
+        self.assertEqual(q.answer_day("ri", self.page("ri-pe-8443-answered.html")), "2026-07-24")
+
+    def test_no_answer_yet_is_none(self):
+        self.assertIsNone(q.answer_day("an", self.page("an-poc-002134-lapsed.html")))
+        self.assertIsNone(q.answer_day("cl", self.page("cl-pe-4056-open.html")))
+
+    def test_only_unanswered_questions_are_asked_and_only_answered_is_written(self):
+        pages = {"u-an": self.page("an-pe-000011-answered.html"), "u-ri": self.page("ri-pe-8443-answered.html")}
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.append(url)
+                return pages[url]
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        rows = [("an:12-25/PE-000011", "2025-01-01", None, "u-an", "t1"),
+                ("ri:11L/PE-8443", "2026-05-27", None, "u-ri", "t2"),
+                ("cl:PE 1/11", "2024-01-01", "2024-02-01", "u-cl", "t3"),     # answered already: not asked
+                ("an:12-26/PE-009999", "2026-12-20", None, "u-new", "t4"),    # too new: not asked
+                ("ex:PE-1", "2024-01-01", None, "u-ex", "t5")]                # another region: not asked
+        conn.executemany("INSERT INTO esr_questions (question_id, date, answered, url, title) VALUES (?,?,?,?,?)", rows)
+        c = q.Ctx(conn, Client(), [], "2026-12-22", drain.Budget(600), 3, 50, log=lambda *_: None)
+        q.answers(c)
+        self.assertEqual(asked, ["u-an", "u-ri"])
+        self.assertEqual((c.listed, c.kept, c.gaps), (2, 2, 0))
+        self.assertEqual(dict(conn.execute("SELECT question_id, answered FROM esr_questions")),
+                         {"an:12-25/PE-000011": "2025-04-02", "ri:11L/PE-8443": "2026-07-24", "cl:PE 1/11": "2024-02-01",
+                          "an:12-26/PE-009999": None, "ex:PE-1": None})
+        self.assertEqual(conn.execute("SELECT title FROM esr_questions WHERE question_id='an:12-25/PE-000011'").fetchone(),
+                         ("t1",))
+
+
 if __name__ == "__main__":
     unittest.main()
 
