@@ -1574,6 +1574,8 @@ ON_DEMAND = {
     "Spain regional earlier deputies backfill": "Mac Mini only, by hand (jobs/esr-prev-members-backfill.sh, "
         "22 December 2026): the regional deputies of the legislatures since January 2022 (current=0) and the "
         "regional speeches linked to one deputy (tools/esr_members_prev.py).",
+    "Spain regional bills backfill": "Mac Mini only, by hand (jobs/es-regions-backfill.sh, 22 December 2026): "
+        "one of the Spain weekly's bill and motion sources read again when the weekly had no time for it.",
     "Spain BOPARL backfill": "Mac Mini only, by hand (jobs/es-boparl-backfill.sh, 11 December 2026): back issues of "
                              "the monthly bulletin of regional bills and motions (tools/es_regions.py --sources "
                              "boparl), each new issue of which the Spain weekly then reads",
