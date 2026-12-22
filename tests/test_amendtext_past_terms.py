@@ -701,3 +701,13 @@ class PolandChairPrintsTitled2019(unittest.TestCase):
             out = r.fetch(row, ["poprawka 7", "druk 107"])
         self.assertEqual(r._past[(9, "107")], own)
         self.assertNotIn("not this vote's act", out.reason or "")
+
+
+class PolandResolutionPoprawka2012(unittest.TestCase):
+    def test_a_lone_poprawka_adding_a_sentence_at_a_paragraphs_start(self):
+        text = ("wnosi:\n\nWysoki Sejm raczy poprawk ę:\n\nna początku trzeciego akapitu dodać zdanie:\n\n"
+                "„Sejm uznaje działania Rządu za niewystarczające”;\n- poseł A. Mularczyk w imieniu KP Solidarna Polska\n"
+                "- odrzucić\nWarszawa, dnia 24 kwietnia 2012 r.\n")
+        got = pl.items(text, pl._POPR_START)
+        self.assertEqual(list(got), [1])
+        self.assertTrue(got[1].startswith("na początku trzeciego akapitu"))
