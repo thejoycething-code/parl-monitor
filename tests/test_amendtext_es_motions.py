@@ -461,7 +461,7 @@ class BudgetVolumeTests(unittest.TestCase):
         self.assertEqual(r._carried([a, gap], gap), "")
 
     def test_a_letter_by_a_deputy_of_the_group(self):
-        letter = ("El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE NACIONALISTA GALEGO, "
+        letter = ("El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE NACIONALISTA \nGALEGO, "
                   "Néstor Rego Candamil, al amparo de lo establecido en los artículos 110 y siguientes, presenta "
                   "las siguientes ENMIENDAS\n")
         self.assertEqual(es.last_letter_group(letter), "Plural")
