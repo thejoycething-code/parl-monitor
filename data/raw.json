@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 3683837206,
+      "bytes": 3687494526,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8009,6 +8009,7 @@
         "pe-regional-agenda",
         "pe-regions",
         "pe-rollcalls",
+        "pe-tc-rulings",
         "pga",
         "pl-agenda",
         "pl-chamber",
@@ -8047,11 +8048,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 154699,
-      "parts": 4,
+      "files": 155280,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-22T16:33:52Z",
-      "sha256": "78566b1b4b8aa719bfaf45b65a5ec8aa0c713ab607435276e3c2497c793491c4"
+      "published_utc": "2026-12-22T16:38:47Z",
+      "sha256": "c99cc925c6d01a1bf395dad4b1d8e5a19fbc109da61515388cb0ffd0bf831de0"
     },
     "captions": {
       "bytes": 2236753,
