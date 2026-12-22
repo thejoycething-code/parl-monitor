@@ -850,6 +850,21 @@ class NavarraBulletins(unittest.TestCase):
                                                            "animales de compañía"})
 
 
+class StalestFirst(unittest.TestCase):
+    def test_the_list_read_longest_ago_comes_first(self):
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        keys = list(q.READERS)
+        self.assertEqual(q.stalest_first(conn, keys), keys)          # none read: READERS' own order
+        q.note_read(conn, "cb", "2026-12-19", 0)
+        q.note_read(conn, "an", "2026-12-12", 1)
+        order = q.stalest_first(conn, keys)
+        self.assertEqual(order[-2:], ["an", "cb"])
+        self.assertEqual(order[0], [k for k in keys if k not in ("an", "cb")][0])
+        self.assertEqual(conn.execute("SELECT status FROM esr_reads WHERE source='q-an'").fetchone()[0], "gap")
+        q.note_read(conn, "an", "2026-12-26", 0)
+        self.assertEqual(q.stalest_first(conn, keys)[-1], "an")
+
+
 if __name__ == "__main__":
     unittest.main()
 
