@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 27796454,
+      "bytes": 32656539,
       "feeds": [
         "au-states",
         "esr-chamber",
@@ -7886,11 +7886,11 @@
         "it-senato-amendments",
         "pl-chamber"
       ],
-      "files": 2204,
-      "parts": 7,
+      "files": 2222,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-22T01:04:50Z",
-      "sha256": "778cda29e67f0b3b4efe750016c836df7c0931be46efa3badf552a68ef760949"
+      "published_utc": "2026-12-22T01:18:34Z",
+      "sha256": "e57c9fdff42317abe1a815c1862a16b73aa51b95bafa72b70ad8693ae29f2e87"
     },
     "captions": {
       "bytes": 2236753,
