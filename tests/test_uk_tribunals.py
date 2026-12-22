@@ -144,6 +144,16 @@ class GateTests(unittest.TestCase):
 
 
 class StoreTests(unittest.TestCase):
+    def test_an_employer_called_the_tavistock_is_not_our_ground(self):
+        import uk_tribunals as tool
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        d = ut.Decision(key="et:/employment-tribunal-decisions/t", jurisdiction="england-and-wales",
+                        court="Employment Tribunal", title="Ms T v Tavistock and Portman NHS Foundation Trust",
+                        decided="2024-01-01", published="2024-01-02", url="https://www.gov.uk/x", case_no="1/2024",
+                        text=text("The Tavistock and Portman NHS Foundation Trust employed her as a receptionist.",
+                                  "The Tavistock rota and the sick-note IHR forms were in dispute."))
+        self.assertFalse(tool.store(conn, d, TAX, WL, "2026-12-22T08:00:00"))
+
     def test_store_skip_held_and_show_on_the_courts_page(self):
         import uk_tribunals as tool
         conn = db.init_db(sqlite3.connect(":memory:"))

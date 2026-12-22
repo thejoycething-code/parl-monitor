@@ -36,6 +36,8 @@ esac
 if [ "${UK_COURTS_REGATE:-1}" = "1" ]; then
   python3 tools/regate_courts.py || rc=1
 fi
+# Narrow the held decisions by their stored terms (the gate's dropped terms, 22 Dec 2026).
+python3 tools/uk_tribunals.py --regate || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
