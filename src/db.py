@@ -3296,6 +3296,7 @@ TABLES = (
     "cl_divisions",
     "cl_votes",
     "cl_resolutions",            # 23 October 2026: the Cámara's proyectos de resolución
+    "cl_rulings",                # 22 December 2026: tools/cl_tc_rulings.py
     "cl_votes_set_aside",  # duplicate rows, kept (src/votes_set_aside.py, 11 December 2026)
     # Dominican Republic Congress (tools/do_rollcalls.py), created by
     # src/do_store.ensure_schema -- declared from day one.

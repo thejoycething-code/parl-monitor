@@ -170,7 +170,14 @@ def one_senate_id(conn):
     return n
 
 
-TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes", "cl_resolutions")
+# The Tribunal Constitucional's judgments (tools/cl_tc_rulings.py, 22 December
+# 2026), in the shared court shape (src/courts.py).
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = tuple(SCHEMA) + tuple(_courts.schema("cl"))
+
+TABLES = ("cl_members", "cl_party_spells", "cl_bills", "cl_divisions", "cl_votes", "cl_resolutions",
+          "cl_rulings")
 
 
 def ensure_schema(conn):
