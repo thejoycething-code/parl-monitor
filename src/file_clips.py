@@ -3180,8 +3180,13 @@ def _wls_committee(text, day, get, find_member):
     member = (find_member or cd.find_member)(text, [{"id": i, "name": n, "party": "", "seat": "", "house": "Senedd",
                                                      "x": ""} for n, i in names.items()])
     if not member:
+        asked = _asked_name(text)
+        day_s, which = day.strftime("%-d %B"), ", ".join(sorted({n for _m, n in held}))
+        if asked:
+            raise ValueError("I couldn't find %s speaking in the Record of %s on %s (that day: %s)." % (
+                asked, named or "the Senedd's committees", day_s, which))
         raise ValueError("Whose turn? Name the Member who spoke at %s on %s (the day's committees: %s)." % (
-            named or "the committee", day.strftime("%-d %B"), ", ".join(sorted({n for _m, n in held}))))
+            named or "the committee", day_s, which))
     best = None
     for mid, cname in held:
         got = st.speech([r for r in rows if r["meeting"] == mid], member["name"])
