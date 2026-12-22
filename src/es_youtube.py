@@ -679,8 +679,10 @@ def date_forms(day, cc=""):
         cc = cc[:-4]                 # Brazil's committees are dated as its plenary: "– 16/12/26"
     if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
         mes = MESES[day.month - 1]           # and Colombia's Senate's "DICIEMBRE 10 de 2026", "DICIEMBRE 11 DE 2026"
+        plen = next((p for p, c in COMMITTEE_OF.items() if c == cc and p in LIKE_PLENARY), None)
         return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y"),
-                "%s %d de %d" % (mes, day.day, day.year), "%s %02d de %d" % (mes, day.day, day.year)} | date_forms(day)
+                "%s %d de %d" % (mes, day.day, day.year), "%s %02d de %d" % (mes, day.day, day.year)} | date_forms(day) | (
+                    date_forms(day, plen) if plen else set())    # and as its plenary's: Costa Rica's "16 diciembre 2026"
     if cc in ("br-senado", "br"):    # "7/12/26", "07/12/2026"
         return {"%d/%d/%02d" % (day.day, day.month, day.year % 100), day.strftime("%d/%m/%y"),
                 day.strftime("%d/%m/%Y"), "%d/%d/%d" % (day.day, day.month, day.year)}
@@ -1657,7 +1659,12 @@ def linked_quietly(text):
 COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", "co-sen": "co-sen-com",
                 "cl-sen": "cl-sen-com",     # the Chilean Senate's: "Comisión de Hacienda - 14 de diciembre de 2026"
                 "br": "br-com", "br-senado": "br-senado-com",  # "Comissão de Educação ... – 16/12/26" (21 December 2026)
-                "es-senado": "es-senado-com"}   # "Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"
+                "es-senado": "es-senado-com",   # "Comisión de Justicia - 30/09/2026 - al finalizar sesión plenaria"
+                # 22 December 2026, on the plenary's own channel: "COMISIÓN DE INDUSTRIA Y COMERCIO- 15/12/2026" (Paraguay's
+                # Senate), "Comisión Permanente Ordinaria de Asuntos Económicos, 16 diciembre 2026" (Costa Rica), "COMISION
+                # DE PRESUPUESTO" (Panama), "#EnVivo: Comisión de Derechos Humanos" (Guatemala, El Salvador), Peru's
+                "py-sen": "py-sen-com", "cr": "cr-com", "pa": "pa-com", "gt": "gt-com", "sv": "sv-com", "pe": "pe-com"}
+LIKE_PLENARY = {"py-sen", "cr", "pa", "gt", "sv", "pe"}   # their committees read exactly as their plenary (captions only)
 COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
     _ch, _house, _lang = CHANNELS[_plen]
@@ -1677,6 +1684,9 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
 # not the "sonido sala" copy of a stream also posted with interpretation (21 December 2026)
 READ_AS_LATAM.discard("es-senado-com")
 HEAR_ON_REQUEST.discard("es-senado-com")       # as its plenary: captions only, not another committee transcribed first
+for _plen in LIKE_PLENARY:
+    HEAR_ON_REQUEST.discard(COMMITTEE_OF[_plen])
+    LATAM_CHANNELS[COMMITTEE_OF[_plen]] = CHANNELS[COMMITTEE_OF[_plen]]
 BOTH_WAYS.add("es-senado-com")
 SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
 
