@@ -105,7 +105,7 @@ def test_council_source_is_optional_and_read_when_present():
               "'2026-12-17','https://democracy.leeds.gov.uk/x','Cllr A','Labour',NULL,'Our schools will teach "
               "gender identity.','[6]','https://leeds.public-i.tv/core/portal/webcast_interactive/1',125)")
     got = sa.uk_councils(c, "2026-12-01")
-    assert got[0]["sitting"] == "uk-councils:leeds:77" and got[0]["body"] == "Leeds City Council Full Council"
+    assert got[0]["sitting"] == "uk-councils:leeds:77" and got[0]["body"] == "Leeds City Council, Full Council"
     assert got[0]["url"].endswith("#t=125") and got[0]["clip_where"] is None and got[0]["areas"] == [6]
 
 
@@ -275,3 +275,32 @@ def test_review_task_skips_without_a_token_or_task(tmp_path):
     out = sa.update_review_task(store(), {"asana_pat": "x"}, today=TODAY, sent_path=str(tmp_path / "none.json"),
                                 opener=lambda m, p, d: {"data": []})
     assert "skipped" in out
+
+
+def test_council_names_roles_and_unnamed_moments():
+    assert sa.council_body("Horsham District Council", "Council") == "Horsham District Council, Full Council"
+    assert sa.council_body("Oxford City Council", "Scrutiny Committee") == "Oxford City Council, Scrutiny Committee"
+    assert sa.council_body("Kent County Council", "Kent County Council Cabinet") == "Kent County Council Cabinet"
+    c = sqlite3.connect(":memory:")
+    c.execute("CREATE TABLE uk_council_moments (moment_id TEXT, council TEXT, council_name TEXT, body TEXT, "
+              "meeting_id TEXT, meeting_date TEXT, source_url TEXT, speaker TEXT, party TEXT, role TEXT, quote TEXT, "
+              "areas TEXT)")
+    c.execute("INSERT INTO uk_council_moments VALUES ('a','belfast','Belfast City Council','Council','9',"
+              "'2026-12-02','https://x',NULL,NULL,NULL,'Members called in Safe Abortion Week','[1]')")
+    c.execute("INSERT INTO uk_council_moments VALUES ('b','horsham','Horsham District Council','Council','3',"
+              "'2026-12-09','https://y','Councillor Tony Bevis','LIBDEM','Committee Member','single-sex spaces','[4]')")
+    got = {m["id"]: m for m in sa.moments(c, "2026-12-01", ["uk-councils"], ["uk"])}
+    assert got["uk-councils:a"]["speaker"] == "From the minutes"
+    assert got["uk-councils:b"]["role"] == "" and sa._who(got["uk-councils:b"]) .endswith("(LIBDEM)")
+
+
+def test_more_than_three_only_for_the_judges_top_marks():
+    conf = dict(sa.DEFAULTS, min_score=0)
+    found = [dict(id="m%d" % i, sitting="s", country="uk", speaker="Councillor " + ["Ada Ames", "Bo Bell", "Cy Cole", "Di Dunn", "Ed Earl", "Flo Fox", "Gus Gray",
+                                                       "Hal Hunt"][i], quote="q", body="b",
+                  business="", areas=[1], tier=1, sheet=None, kind="council", date="2026-12-01") for i in range(8)]
+    judged = {"m%d" % i: {"score": 3 if i < 5 else 2, "why": "w"} for i in range(8)}
+    got = sa.pick(found, judged, lambda c: {}, lambda s: {}, {}, conf)["s"]
+    assert len(got) == 5                                   # three, plus the two more with the top mark
+    judged = {"m%d" % i: {"score": 2, "why": "w"} for i in range(8)}
+    assert len(sa.pick(found, judged, lambda c: {}, lambda s: {}, {}, conf)["s"]) == 3

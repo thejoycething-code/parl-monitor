@@ -13,7 +13,8 @@ channel: dm
 countries: [uk, ie]
 sources: [uk-evidence, ie-committees, uk-councils]
 days: 21                 # sittings this recent (UK transcripts come out days to weeks after)
-per_sitting: 3           # the cap: at most three moments a sitting
+per_sitting: 3           # usually three moments a sitting
+max_per_sitting: 6       # more only when the judge gives the extras its top mark (Chris, 22 Dec 2026)
 max_sittings_per_run: 6  # committees go first when more are due
 min_score: 4             # no-AI floor when the judge hasn't scored a moment
 min_judge: 2             # judge floor (0-3) when it has

@@ -58,7 +58,7 @@ KEEP_DAYS = 120
 QUOTE_CHARS = 300
 
 DEFAULTS = {"channel": None, "countries": ["uk", "ie"], "sources": ["uk-evidence", "ie-committees", "uk-councils"],
-            "days": 21, "per_sitting": 3, "max_sittings_per_run": 6, "min_score": 4, "min_judge": 2,
+            "days": 21, "per_sitting": 3, "max_per_sitting": 6, "max_sittings_per_run": 6, "min_score": 4, "min_judge": 2,
             "clips": True, "max_clips_per_run": 6, "clip_inbox": "~/.james-bot-clips"}
 
 
@@ -186,6 +186,20 @@ def ie_committees(conn, since):
     return out
 
 
+COUNCIL_ROLES = {"committee member", "member", "councillor", "co-opted member"}
+
+
+def council_body(council, body):
+    """"Horsham District Council" + "Council" -> "Horsham District Council, Full Council"; never the name twice."""
+    if not body:
+        return council
+    if body.lower() in ("council", "full council", "council meeting", "meeting of the council"):
+        return "%s, Full Council" % council
+    if body.lower().startswith(council.lower()):
+        return body
+    return "%s, %s" % (council, body)
+
+
 def uk_councils(conn, since):
     """UK city and county council meetings (uk_council_moments, the council thread's reader). No clip: the lane has no
     reader for council webcasts, so the link carries the time instead."""
@@ -211,9 +225,11 @@ def uk_councils(conn, since):
                 pass
         out.append({"id": "uk-councils:%s" % (mid or "%s-%s-%s" % (council, meeting, abs(hash(quote)))),
                     "source": "uk-councils", "country": "uk", "kind": "council",
-                    "sitting": "uk-councils:%s:%s" % (council, meeting), "body": " ".join(
-                        p for p in (cname or council or "", body or "") if p), "business": "", "date": day,
-                    "speaker": speaker or "", "party": party or "", "role": role or "", "quote": _quote(quote),
+                    "sitting": "uk-councils:%s:%s" % (council, meeting),
+                    "body": council_body(cname or council or "", body or ""), "business": "", "date": day,
+                    # most minutes say "Members": an unnamed moment is the minutes' own (Chris, 22 Dec 2026)
+                    "speaker": speaker or "From the minutes", "party": party or "",
+                    "role": "" if (role or "").lower() in COUNCIL_ROLES else (role or ""), "quote": _quote(quote),
                     "areas": _areas(areas) or _areas(issues), "tier": None, "sheet": None, "url": link,
                     "clip_where": None})
     return out
@@ -293,7 +309,12 @@ def pick(found, judged, rules_of, placements_of, area_names, conf):
                 continue
             seen.add(k)
             top.append(m)
-        out[sitting] = top[:conf["per_sitting"]]
+        # Past the usual three, only moments the judge gave its top mark (Chris, 22 December 2026: "You can do more
+        # than three if it makes sense to do so"), up to max_per_sitting.
+        keep = top[:conf["per_sitting"]]
+        keep += [m for m in top[conf["per_sitting"]:] if m.get("judged") and m["score"] >= 30][
+            :max(0, conf.get("max_per_sitting", conf["per_sitting"]) - len(keep))]
+        out[sitting] = keep
     return out
 
 
@@ -361,8 +382,8 @@ def message(sitting, top, clipping=()):
     if clipping:
         nums = [str(top.index(m) + 1) for m in clipping]
         note += (" A clip of %s follows in this thread." % nums[0] if len(nums) == 1 else
-                 " Clips of all three follow in this thread." if len(nums) == 3 else
-                 " Clips of %s follow in this thread." % " and ".join(nums))
+                 " Clips of all %d follow in this thread." % len(nums) if len(nums) == len(top) else
+                 " Clips of %s follow in this thread." % (", ".join(nums[:-1]) + " and " + nums[-1]))
     lines.append("_%s_" % note)
     return "\n".join(lines).replace("\u2014", ",")
 
