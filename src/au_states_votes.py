@@ -1277,6 +1277,8 @@ def _nt_ocr(line):
     """The scanned Minutes (1990s) as their OCR spaces them: 'M r Hatton',
     'Mrs P a dgham-Purich', 'Mr T i p iloura', 'A nd so it was resolved',
     and a title set apart from its name in a column ('Mr   Collins')."""
+    # A speck read as a stray mark between the columns ("Mr Elferink   '   Mr Kiely").
+    line = re.sub(r"(?<=\s)['`\u2018\u2019,.;:]{1,2}(?=\s)", lambda m: " " * len(m.group(0)), line)
     line = re.sub(r"\b(M) (rs?|s)\b", r"\1\2", line)
     line = NT_OCR_LEAD.sub(lambda m: m.group(1) + m.group(2).replace(" ", ""), line)
     # The spaces taken out go after the name, so the columns keep their place.

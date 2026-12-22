@@ -184,7 +184,7 @@ class FirstResultsFixTests(unittest.TestCase):
             text = ("      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"
                     "                AYES, 3                                       NOES, 2\n\n"
                     "            Mr Coulter                                 Mr Bailey\n"
-                    "            Mr Dondas                                  Mr Bell\n\n\n"
+                    "            Mr Dondas                        '         Mr Bell\n\n\n"
                     "                                     732\n\n" + head + "\n\n"
                     "            Mr Finch\n\n"
                     "     Motion agreed to.\n")
