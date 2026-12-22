@@ -1724,7 +1724,8 @@ def current_term(cc, date, terms):
     return bool(start) and str(date or "")[:10] >= start
 
 
-def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=False, terms=None):
+def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=False, terms=None,
+            only=None):
     """What the judge is offered, in one order across countries: each
     country's CURRENT TERM first (config/legislative_terms.yaml), then newer
     before older, then watched and tier 1. A vote the judge has read is not
@@ -1736,6 +1737,9 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
     carries `reoffered`: 'positions' (an UNCLEAR whose areas' positions
     changed since it was judged; POSITIONS VERSIONED PER AREA), 'inputs' or
     'text' (OFFERED AGAIN).
+    `only`, a set of (cc, division key), offers exactly those votes, judged
+    or not (src/verdict_recheck.py: a second reading of stored verdicts);
+    a vote a rule or a signed reading decides is never offered.
     A judge row with no inputs_hash yet is backfilled from the vote's
     current inputs (idempotent: only an empty column is filled)."""
     pos = pos or load_positions()
@@ -1764,7 +1768,11 @@ def pending(conn, ccs=None, config_dir=None, pos=None, since=None, current_only=
         for r in judge:
             h = have.get(r["key"])
             why = None
-            if h and h["basis"] == "judge":
+            if only is not None:
+                if (cc, r["key"]) not in only:
+                    continue
+                why = "recheck" if h else None
+            elif h and h["basis"] == "judge":
                 # Per area: an older version re-offers only an UNCLEAR whose
                 # areas changed since; otherwise the answer counts as current
                 # and only a change in what the judge reads re-offers it.
@@ -2252,11 +2260,11 @@ def read_queue(path, members=None):
 
 
 def queue_out(conn, path, today, limit, ccs=None, log=print, config_dir=None, since=None,
-              current_only=False, everything=False):
+              current_only=False, everything=False, only=None):
     """Write the next `limit` queue items (groups count once), or every one
     with `everything`. Returns (items written, items left)."""
     pos = load_positions()
-    todo = pending(conn, ccs, config_dir, pos, since=since, current_only=current_only)
+    todo = pending(conn, ccs, config_dir, pos, since=since, current_only=current_only, only=only)
     groups = group_pending(conn, todo, pos)
     items = groups if everything else groups[:max(0, limit)]
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
@@ -2273,7 +2281,7 @@ def queue_out(conn, path, today, limit, ccs=None, log=print, config_dir=None, si
     return len(items), len(groups) - len(items)
 
 
-def queue_in(conn, path, today, ccs=None, log=print, config_dir=None):
+def queue_in(conn, path, today, ccs=None, log=print, config_dir=None, only=None):
     """Apply a filled queue or an answers file. A group's answer goes to
     every member still pending and still in the same group (by its hash in
     an answers file; by the listed members in a filled queue)."""
@@ -2287,7 +2295,7 @@ def queue_in(conn, path, today, ccs=None, log=print, config_dir=None):
     groups, where = [], {}
     if answers:
         want = sorted({(parse_id(i) or ("",))[0] for i in answers} & set(countries()))
-        todo = pending(conn, ccs or want, config_dir, pos)
+        todo = pending(conn, ccs or want, config_dir, pos, only=only)
         groups = group_pending(conn, todo, pos)
         for gi, g in enumerate(groups):
             for m in g["members"]:
