@@ -1552,6 +1552,8 @@ EXEMPT = {
 # get no heartbeat expectation. They still stamp one when they run, which
 # is what makes the clobber check work for them too.
 ON_DEMAND = {
+    "Area scores import": "Mac Mini only, by hand (jobs/area-scores-import.sh, 22 December 2026): speech scores "
+                          "issue by issue into stance_area (tools/import_area_scores.py), from the profiles review",
     "Captions backfill": "Mac Mini only, by hand (jobs/captions-backfill.sh, 13 December 2026): the provisional "
                          "record of sitting days from the chambers' broadcast captions (Hungary, Portugal, Yukon)",
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
