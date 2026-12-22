@@ -112,6 +112,8 @@ from urllib.parse import urlsplit, urlunsplit
 # Holland's Modern.gov hosts send their leaf alone. Chains still end at ISRG Root X1, already trusted.
 # Same day: Thawte TLS RSA CA G1 (DigiCert's file from the leaf's AIA, cacerts.thawte.com; under DigiCert Global
 # Root G2, valid to 2027). Torridge's Modern.gov host sends its leaf alone.
+# Same day: GlobalSign GCC R3 EV TLS CA 2025 (GlobalSign's file from the leaf's AIA, secure.globalsign.com; under
+# GlobalSign Root CA - R3, valid to 2027). Hull City Council's cmis.hullcc.gov.uk sends its leaf alone.
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 

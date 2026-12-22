@@ -37,7 +37,7 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import yaml  # noqa: E402
 
 from src import db, filter as filt  # noqa: E402
-from src.http import FetchError, HttpClient  # noqa: E402
+from src.http import FetchError, HttpClient, tls_context  # noqa: E402
 from src.ingest import uk_councils as ukc  # noqa: E402
 from src.ingest import uk_councils_cmis as cmis  # noqa: E402
 import uk_councils_pull as pull  # noqa: E402
@@ -135,7 +135,8 @@ def moment_rows(council, appt, title, page_url, webcast, doc, text, tax, wl):
 def make_client():
     jar = http.cookiejar.CookieJar()
     return HttpClient(os.path.join(ROOT, "data", "raw"), max_retries=1,
-                      opener=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar)))
+                      opener=urllib.request.build_opener(urllib.request.HTTPSHandler(context=tls_context()),
+                                                         urllib.request.HTTPCookieProcessor(jar)))
 
 
 def read_council(client, council, since, until, done, tax, wl, budget_s, log=print):
