@@ -29,6 +29,8 @@ case $? in
   3) echo "  [gap] uk-tra recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
   *) rc=1 ;;
 esac
+# Narrow the held rows by their stored terms (the gate's dropped terms, 22 Dec 2026).
+python3 tools/uk_tra.py --regate || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
