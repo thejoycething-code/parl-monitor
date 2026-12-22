@@ -371,8 +371,20 @@ def load_directions(path=None):
     for t in cfg.get("themes") or []:
         if t.get("adopting") in ("with", "against") and t.get("words"):
             themes.append(dict(t, words=[fold(w) for w in t["words"]]))
-    return {"bills": bills, "themes": themes,
+    # Votes or bills held on profiles with NO verdict (22 December 2026, Chris
+    # on porn bans and porn age checks: "Keep on profiles but don't score it").
+    unscored = {}
+    for u in cfg.get("unscored") or []:
+        if u.get("cc") and u.get("key"):
+            unscored.setdefault(str(u["cc"]), {})[str(u["key"])] = clean(u.get("why"))
+    return {"bills": bills, "themes": themes, "unscored": unscored,
             "position": clean((cfg.get("bills_position") or {}).get("quote"))}
+
+
+def is_unscored(row, unscored):
+    """True when a vote, or a bill it names, is held with no verdict."""
+    return bool(unscored) and (str(row.get("key")) in unscored
+                               or any(str(k) in unscored for k in row.get("refs") or [] if k))
 
 
 def load_terms(path=None):
@@ -1422,8 +1434,9 @@ def bill_directions(src, rows=(), entries=None, config_dir=None, extra=None):
     conf = (extra.get("bills") or {}).get(src.cc, {})
     fromread = signed_directions(src, rows, entries)
     out, conflict = {}, set()
+    unscored = (extra.get("unscored") or {}).get(src.cc, {})
     for b in set(stance) | set(conf) | set(fromread):
-        if b in blocked:
+        if b in blocked or b in unscored:
             continue
         signed = []
         st = stance.get(b)
@@ -1565,8 +1578,12 @@ def plan(conn, cc, config_dir=None, pos=None, extra=None):
     rules, judge = {}, []
     counts = {"on_ground": 0, "signed": 0, "evidence": 0, "rules": 0, "procedural": 0,
               "judge_ground": 0, "conflict": 0}
+    unscored = (extra.get("unscored") or {}).get(cc, {})
     for r in rows:
         counts["on_ground"] += 1
+        if is_unscored(r, unscored):
+            counts["evidence"] += 1          # held on profiles, never scored
+            continue
         e = entries.get(r["key"])
         s = signed_side(src, e) if e else None
         if s == "evidence":
@@ -2381,6 +2398,7 @@ def combined(conn, cc, config_dir=None):
                       "area": None, "version": None}
         elif src.status(e) == "confirmed":
             evidence.add(k)
+    evidence |= set(load_directions().get("unscored", {}).get(cc, {}))
     for k, v in stored(conn, cc).items():
         if k in out or k in evidence or v["with_us_side"] not in ("yes", "no"):
             continue

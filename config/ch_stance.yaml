@@ -43,8 +43,9 @@ bill_directions:
     why: "Mo. 23.4408 Stopp der Gender-Ideologie: protect minors from hasty sex-change procedures. 'Geschlechtsumwandlung' is not a term in taxonomy-de."
     drafted: "Claude, 10 October 2026, from config/watchlist-ch.yaml"
   - key: "25.4892"
-    direction: with
-    status: draft
+    direction: hold
+    decided: "Chris, 22 December 2026: \"Keep on profiles but don't score it.\" (porn bans and porn age checks: not scored)"
+    status: needs_reading
     areas: [6, 7]
     why: "Po. 25.4892 binding age verification against online pornography for minors. Neither 'Pornografie' nor 'Altersverifikation' is a German term; the French list has 'vérification de l'âge' but the French title did not use it"
     drafted: "Claude, 10 October 2026, from config/watchlist-ch.yaml"

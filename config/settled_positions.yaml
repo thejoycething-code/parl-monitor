@@ -79,8 +79,13 @@
 # Chris ("All drafts look right to me"): docs/positions-2026-12-22.md. Areas
 # 1, 3, 5, 6, 7 and 9 `changed_in: 5`, so their UNCLEAR answers are offered
 # again; a YES or NO already given stands.
+#
+# VERSION 6 (22 December 2026, later). Chris on porn bans and porn age checks:
+# "Keep on profiles but don't score it." (docs/positions-2026-12-22.md). A
+# position on area 7 (`changed_in: 6`) tells the judge to answer UNCLEAR;
+# the votes already scored are listed `unscored:` in config/bill_directions.yaml.
 
-version: "5 (22 December 2026)"
+version: "6 (22 December 2026, later)"
 
 areas:
   1:
@@ -203,7 +208,7 @@ areas:
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
-    changed_in: 5
+    changed_in: 6
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
@@ -221,6 +226,10 @@ areas:
       - text: "Against new or wider speech offences (hate speech, non-crime hate incidents); a vote to narrow or drop them is with us."
         source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
         signed: "Christopher, 22 December 2026"
+      - text: "Keep on profiles but don't score it."
+        source: "docs/positions-2026-12-22.md (Chris on porn bans and porn age checks, quoted verbatim)"
+        signed: "Christopher, 22 December 2026"
+        note: "A vote on banning pornography, or on age checks or blocks for pornography sites, gets NO verdict: answer UNCLEAR, whichever way it runs. Age checks for the internet, social media or apps in general stay against us; laws on child sexual abuse material, non-consensual images or sexual exploitation are not covered by this line."
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"
