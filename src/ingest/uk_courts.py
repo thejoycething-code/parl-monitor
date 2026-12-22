@@ -155,19 +155,9 @@ def parse_ni_decision(page):
 def classify(filt, tax, wl, title, text):
     """(result, terms, excerpt) when the ruling is on our ground, else None.
 
-    The weekly judgments sweep's gate (run_weekly.sweep_judgments): a judgment
-    runs to a hundred pages, and one tier-1 phrase somewhere in it is not a
-    judgment on our ground. Two qualifying passages, or a match in the case
-    name itself."""
-    head = filt.filter_item(tax, wl, title)
-    matches = filt.match_passages(tax, wl, text, title=title) if text else []
-    if len(matches) < 2 and not (head.matched() and (head.tier == 1 or head.watchlist_hits)):
-        return None
-    if matches:
-        _areas, terms, excerpt = filt.aggregate_passages(matches)
-        r = filt.filter_item(tax, wl, " ".join(m.passage for m in matches[:6]))
-    else:
-        terms, excerpt, r = head.matched_terms + head.watchlist_hits, None, head
-    if not r.matched():
-        return None
-    return r, terms, excerpt
+    The courts' own gate (src/court_gate.py, 22 December 2026): two passages
+    holding a strong term, or a strong term in the case name. Weak terms (the
+    Convention's article headings, family-law and criminal vocabulary) and
+    migration lend nothing."""
+    from src import court_gate
+    return court_gate.classify(filt, tax, wl, title, text)

@@ -2578,3 +2578,16 @@ turns: they record attendance and votes, and name who took part without saying w
   RESOLUTION" (the contents line ends in a page number) and the next upper-case section. The API's own labels
   often drop the reference ("Gender Equality Strategy 2025 — § 46"); the sitting's roll-call labels on the same
   title print it. src/amendtext_eu.py reads both.
+
+## GOV.UK employment tribunal decisions (22 December 2026)
+
+The GOV.UK search API (`/api/search.json?filter_format=employment_tribunal_decision`,
+and `employment_appeal_tribunal_decision`) returns each decision's whole text in
+the `indexable_content` field when it is asked for in `fields=`, so
+tools/uk_tribunals.py fetches no PDF. `hidden_indexable_content` in the content
+API is cut at about 2,500 characters and is not used. Asking for a field the
+index does not know (or a `facet_` on `tribunal_decision_categories`) answers
+HTTP 422. `filter_tribunal_decision_categories=<slug>` works; the ET and EAT
+category lists differ (the EAT has gender reassignment and marriage). ET
+decisions start in February 2017; 136,397 ET and 2,681 EAT decisions on 21
+December 2026.

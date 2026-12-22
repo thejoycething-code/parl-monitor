@@ -121,6 +121,28 @@ def stored_judgments(conn):
     return out
 
 
+def stored_rulings(conn):
+    """The Scottish and NI courts' rulings and the employment tribunals'
+    decisions (uk_court_rulings: tools/uk_courts.py, tools/uk_tribunals.py) on
+    our issues. Until 22 December 2026 the page read neither."""
+    if not _table(conn, "uk_court_rulings"):
+        return []
+    out = []
+    for key, court, title, ncn, day, url, areas, excerpt in conn.execute(
+            "SELECT key, court, title, ncn, decided, url, areas, excerpt FROM uk_court_rulings "
+            "WHERE areas IS NOT NULL AND areas != '[]' AND decided IS NOT NULL AND decided != ''"):
+        ar = _areas(areas)
+        if not ar:
+            continue
+        tribunal = key.startswith(("et:", "eat:"))
+        out.append({"k": "judgment", "c": "trib" if tribunal else court_group(court, ncn), "cn": court or "",
+                    "n": ncn or "", "d": str(day)[:10], "t": " ".join((title or "").split()),
+                    "s": " ".join((excerpt or "").split()), "sl": "Passage from the decision" if excerpt else "",
+                    "u": url, "ul": "Read the decision on GOV.UK" if tribunal else "Read the judgment",
+                    "a": ar, "st": "Decision" if tribunal else "Judgment"})
+    return out
+
+
 def supreme_court(conn, hidden=None):
     """The Supreme Court's own case pages (uksc_cases) on our issues; one the
     session judge scored 0 (src/loose.py) goes to `hidden`."""
@@ -182,6 +204,7 @@ def rows(conn, hidden=None):
             by_ncn[key] = r
         sc.append(r)
     out = list(sc)
+    out += stored_rulings(conn)
     for j in stored_judgments(conn):
         twin = by_ncn.get((j["n"] or "").replace(" ", ""))
         if twin:
@@ -324,14 +347,18 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Hearings and hand-downs from the Court\'s hearing list and future judgments page.</p></div>'
             '<div class="ct-panel"><h3>What is here</h3><p class="ct-s" style="margin:0">'
             '<b>Judgments</b>: judgments on our issues the weekly sweep has stored, from the Supreme Court, the Court of Appeal and the High Court '
-            '(Administrative Court, Family Division, King\'s Bench). <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
-            'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused. Tribunals and the Scottish and '
-            'Northern Ireland courts have no source collected yet, so their filters show nothing until one is.</p></div></div></div>' +
+            '(Administrative Court, Family Division, King\'s Bench) of England and Wales since September 2026; the Scottish courts\' opinions '
+            'and the Northern Ireland courts\' decisions back to 2010; and Employment Tribunal and Employment Appeal Tribunal decisions on belief, '
+            'sex and our other issues back to 2017. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
+            'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused.</p></div></div></div>' +
             loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '
             'judgments, the passage of the judgment that matched our issues (the store keeps no headnote). Nothing is summarised by AI; the weekly judge only reads each Supreme Court case once to set aside any that is not, in fact, on our issues. '
             'Judgments from <a href="https://caselaw.nationalarchives.gov.uk/" target="_blank" rel="noopener">Find Case Law</a>, The National Archives. '
             'Contains information licensed under the <a href="' + OJL + '" target="_blank" rel="noopener">Open Justice Licence v2.0</a>. '
+            'Scottish opinions from the <a href="https://www.scotcourts.gov.uk/" target="_blank" rel="noopener">Scottish Courts and Tribunals Service</a>; '
+            'Northern Ireland decisions from <a href="https://www.judiciaryni.uk/" target="_blank" rel="noopener">Judiciary NI</a>; employment tribunal '
+            'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a>. '
             'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a>: contains public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
             'Migration-only cases are left out, as everywhere on the site.</p>'))

@@ -324,6 +324,13 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/uk_courts.py --gaps-ok
+      - name: Pull employment tribunal decisions
+        # Employment Tribunal and EAT decisions on belief, sex and our other
+        # issues from GOV.UK's search API (tools/uk_tribunals.py, 22 December
+        # 2026). Same failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/uk_tribunals.py --gaps-ok
       - name: Pull Westminster speeches the term search misses
         # Every sitting day of the last three weeks from mySociety's Hansard
         # scrape (tools/backfill_debates_twfy.py, 15 December 2026). Same

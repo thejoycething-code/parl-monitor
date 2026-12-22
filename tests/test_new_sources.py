@@ -302,7 +302,8 @@ class RenderTests(unittest.TestCase):
 
     def test_one_stray_phrase_does_not_admit_a_judgment_and_migration_hides(self):
         src = open(os.path.join(ROOT, "run_weekly.py"), encoding="utf-8").read()
-        self.assertIn("if len(matches) < 2 and not (head.matched()", src)
+        # The courts' own gate since 22 December 2026 (tests/test_uk_tribunals.py).
+        self.assertIn("hit = court_gate.classify(filt, tax, wl, j.title, text or j.summary)", src)
         self.assertIn('if feed == "judgment" and not [a for a in json.loads(r["issue_areas"] or "[]") if a != 11]', src)
 
     def test_judgments_are_described_not_judged(self):
