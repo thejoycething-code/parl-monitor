@@ -73,7 +73,10 @@ OWN = {
 }
 # region -> (article, parser, wiki language): the earlier legislature's article
 WIKI = {
-    "es-md": ("XII Legislatura de la Asamblea de Madrid", esm.parse_wiki_pleno, "es"),
+    # A list: each article in turn. Madrid's XIII (the current one) for its deputies the own list lacks
+    # (Carmona Osorio, Arce García: 22 December 2026)
+    "es-md": [("XII Legislatura de la Asamblea de Madrid", esm.parse_wiki_pleno, "es"),
+              ("Anexo:Diputados de la XIII legislatura de la Comunidad de Madrid", esm.parse_wiki_deputies_annex, "es")],
     "es-as": ("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
     "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
@@ -131,14 +134,14 @@ def read_region(client, region, log=print):
                     seen.add(r["key"])
                     rows.append(r)
         out.append((rows, "prev-own", urls[0]))
-    if region in WIKI:
-        article, parse, lang = WIKI[region]
+    entries = WIKI.get(region, [])
+    for i, (article, parse, lang) in enumerate(entries if isinstance(entries, list) else [entries]):
         api = cur.WIKI_API.replace("//es.", "//%s." % lang)
         url = api + "?" + urlencode([("action", "parse"), ("page", article), ("prop", "wikitext|revid"),
                                      ("format", "json"), ("formatversion", "2"), ("maxlag", "5")])
         page = "https://%s.wikipedia.org/wiki/" % lang + quote(article.replace(" ", "_"))
         try:
-            p = (client.get_json(url, FEED, region + "-prev-wiki") or {}).get("parse") or {}
+            p = (client.get_json(url, FEED, region + "-prev-wiki" + ("-%d" % i if i else "")) or {}).get("parse") or {}
             out.append((parse(p.get("wikitext") or ""), "prev-wiki", page))
         except FetchError as e:
             log("  [gap] %s: %s earlier article: %s" % (FEED, region, str(e)[:100]))
