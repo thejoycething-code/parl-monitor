@@ -158,7 +158,7 @@ _ROMAN = ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
 _BULLETIN = re.compile(r"N[úu]m\.\s*(?P<number>[A-Z]-[\d-]*\d)\s+de\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})"
                        r"(?:\s*P[áa]g\.?\s*:?\s*(?P<page>\d+))?\s*(?:<br\s*/?>)?(?P<label>.*?)</div>", re.S | re.I)
 _ITEM_HEAD = re.compile(r"(?m)^[ \t]*(\d{3}/\d{6})[ \t]*$")
-_AMENDMENTS = re.compile(r"A la Mesa[^«]{0,600}?siguientes?\s+enmiendas?", re.I)
+_AMENDMENTS = re.compile(r"A la Mesa(?:(?!A la Mesa|Palacio del Congreso)[^«]){0,600}?siguientes?\s+enmiendas?", re.I)
 _POINTS = re.compile(r"(?:\bpunto|\bpuntos)\s+(\d+(?:\s*(?:,|\by\b)\s*\d+)*)", re.I)
 
 
@@ -236,6 +236,12 @@ def motion_item(text, expediente):
 
 _APPROVED_TEXT = re.compile(r"(?:ha\s+acordado\s+lo\s+siguiente|aprob[óo][^«]{0,300}?siguiente\s+texto)[^«]{0,160}«", re.I)
 _OPENS = re.compile(r"«(?=[^«»]{0,240}?\bel\s+Congreso\s+de\s+los\s+Diputados)", re.I)
+_MOCION_QUOTE = re.compile(r"\bMoci[óo]n\.\s*«")
+_POR_TODO = re.compile(r"«(?=\s*Por\s+todo\s+ello[^«»]{0,160}?\b(?:insta|acuerda|manifiesta|reconoce|exige)\b)", re.I)
+_UNQUOTED = re.compile(r"(?m)^[ \t]*El Congreso de los Diputados\s+(?:insta|acuerda|manifiesta|reconoce|exige|"
+                       r"declara|rechaza|condena|muestra|expresa)\b")
+_ORDINALS = ("Primero", "Segundo", "Tercero", "Cuarto", "Quinto", "Sexto", "Séptimo", "Octavo", "Noveno",
+             "Décimo", "Undécimo", "Duodécimo")
 _DASH = re.compile(r"(?:^|(?<=[:.;»”\"])\s*)[—–-]\s*(?=[A-ZÁÉÍÓÚÑ«“\"])")
 
 
@@ -269,10 +275,23 @@ def operative_text(item, tabled=False):
     if ap:
         return _quoted(t, ap.end() - 1) or None
     am = _AMENDMENTS.search(t)
-    m = _OPENS.search(t, 0, am.start() if am else len(t))
-    if not m:
+    stop = am.start() if am else len(t)
+    m = (_MOCION_QUOTE.search(t, 0, stop) or _OPENS.search(t, 0, stop) or _POR_TODO.search(t, 0, stop))
+    if m:
+        return _quoted(t, m.end() - 1) or None
+    # unquoted: "El Congreso de los Diputados insta ..." opening a line, to the
+    # amendments or the signature (Coalición Canaria, 14/173/000088)
+    raw = item or ""
+    ram = _AMENDMENTS.search(" ".join(raw.split()))
+    u = _UNQUOTED.search(raw)
+    if not u:
         return None
-    return _quoted(t, m.start()) or None
+    body = " ".join(raw[u.start():].split())
+    if ram:
+        body = body[:max(0, len(body) - (len(" ".join(raw.split())) - ram.start()))]
+    sig = re.search(r"Palacio del Congreso de los Diputados,", body)
+    body = body[:sig.start()] if sig else body
+    return body.strip() or None
 
 
 def points(operative):
@@ -289,6 +308,13 @@ def points(operative):
             break
         starts.append((n, m.start(), m.end()))
         pos, n = m.end(), n + 1
+    if not starts:                                   # "Primero. ... Segundo. ..."
+        for k, word in enumerate(_ORDINALS, 1):
+            m = re.compile(r"(?:^|(?<=[:.;»”\"])\s*|\s)" + word + r"[.:]\s+(?=[A-ZÁÉÍÓÚÑ«“\"])").search(t, pos)
+            if not m:
+                break
+            starts.append((k, m.start(), m.end()))
+            pos = m.end()
     if not starts:
         starts = [(k, m.start(), m.end()) for k, m in enumerate(_DASH.finditer(t), 1)]
     for i, (k, _s, e) in enumerate(starts):
