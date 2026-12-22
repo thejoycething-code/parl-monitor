@@ -418,7 +418,11 @@ def items(text, start=None, scan=False):
         m = item_number(s, expect) if closed else None
         last = next((x for x in reversed(buf) if not _PAGE_NUMBER.match(x.strip())), "") if buf else ""
         if not closed and cur is not None and buf and (
-                last.rstrip().endswith(";") and (scan or sum(quote_depth(x) for x in buf) == 0)
+                # or "”." closing a whole change, in a club's sheet with no
+                # movers ("1) Tytuł uchwały otrzymuje brzmienie: „...”." then
+                # "2) Treść uchwały ...", 10/473-001)
+                (last.rstrip().endswith(";") or last.rstrip().endswith(("”.", "\".")))
+                and (scan or sum(quote_depth(x) for x in buf) == 0)
                 # or "," in a typed text, every quotation closed ("1) w art. 3
                 # dodać wyrazy „Bankowego Funduszu Gwarancyjnego”," then "2)
                 # w art. 4 ...", the motions signed once, 6/1141)

@@ -1258,3 +1258,15 @@ class PolandScanMisreadNumberBetweenNeighbours2022(unittest.TestCase):
         self.assertEqual(sorted(got), list(range(1, 10)))
         self.assertEqual(got[8], "w art. 1 skreślić pkt 107;")
         self.assertEqual(got[6], "w art. 1 skreślić pkt 6;")
+
+
+class PolandClubSheetWithNoMovers2024(unittest.TestCase):
+    def test_a_closed_quotation_ends_an_item(self):
+        text = ("Poprawki Koalicyjnego Klubu Parlamentarnego Lewicy do uchwały Sejmu (druk nr 354)\n\n"
+                "1) Tytuł uchwały otrzymuje brzmienie: „w sprawie ustanowienia roku 2025 Rokiem\n\n"
+                "Milenium Koronacji Dwóch Pierwszych Królów w Gnieźnie”.\n\n"
+                "2) Treść uchwały otrzymuje brzmienie: „W 2025 roku przypada wyjątkowa 1000. rocznica\n"
+                "koronacji.”.\n")
+        got = pl.items(text, None, scan=True)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertTrue(got[2].startswith("Treść uchwały"))
