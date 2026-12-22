@@ -774,3 +774,22 @@ class PolandLostNumbersReadByOcr(unittest.TestCase):
         row2 = dict(row, key="pl-7-23-99", topic="głosowanie nad odrzuceniem 40. poprawki")
         self.assertEqual(r.fetch(row2, ["senat 40", "druk 768"]).status, "unreadable")
         self.assertEqual(calls, [False, True])            # once per print
+
+
+class PolandTwoActsOfOneName2008(unittest.TestCase):
+    def test_the_bill_whose_record_lists_the_vote_is_the_one(self):
+        t22 = "Pkt 22. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie ustawy - Prawo o ruchu drogowym "
+        t23 = t22.replace("Pkt 22.", "Pkt 23.")
+        index = {"6": {"processes": [
+            {"n": "917", "title": "Komisyjny projekt ustawy o zmianie ustawy - Prawo o ruchu drogowym", "senate": ["1322"],
+             "senate_sittings": [29], "senate_title": "Uchwała Senatu RP w sprawie ustawy o zmianie ustawy - Prawo o ruchu drogowym.",
+             "votes": [[29, t23]]},
+            {"n": "919", "title": "Komisyjny projekt ustawy o zmianie ustawy - Prawo o ruchu drogowym", "senate": ["1321"],
+             "senate_sittings": [29], "senate_title": "Uchwała Senatu RP w sprawie ustawy o zmianie ustawy - Prawo o ruchu drogowym.",
+             "votes": [[29, t22]]}]}}
+        self.assertEqual(pl.index_prints(index, 6, 29, t22, "senat"), [["1321", "Uchwała Senatu"]])
+        self.assertEqual(pl.index_prints(index, 6, 29, t23, "senat"), [["1322", "Uchwała Senatu"]])
+
+    def test_senatu_w_ustawy_names_the_act(self):
+        self.assertEqual(pl.act_name("Sprawozdanie Komisji o stanowisku Senatu w ustawy o swobodzie działalności"),
+                         pl.act_name("Uchwała Senatu w sprawie ustawy o swobodzie działalności"))

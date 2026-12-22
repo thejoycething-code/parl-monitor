@@ -572,7 +572,8 @@ def _norm(text):
 
 def act_name(title):
     """The act a title names after "w sprawie ustawy"/"do ustawy", normalised."""
-    m = re.search(r"(?:w\s+sprawie|\bdo|projekt\w*)\s+ustaw[yi]\s+(.*)$", title or "", re.I | re.S)
+    # "o stanowisku Senatu w ustawy o ..." (sic, 6/32)
+    m = re.search(r"(?:w\s+sprawie|\bdo|projekt\w*|Senatu\s+w)\s+ustaw[yi]\s+(.*)$", title or "", re.I | re.S)
     return _norm(m.group(1)) if m else None
 
 
@@ -610,6 +611,15 @@ def index_prints(index, term, sitting, title, kind):
                and name and name in (act_name(p.get("senate_title")), act_name(p.get("title")))]
         if not hit and name:
             hit = _renamed(procs, sitting, name)
+        if len({tuple(p.get("senate") or []) for p in hit}) != 1:
+            # Two acts of one name at the sitting (two "Prawo o ruchu
+            # drogowym" amendments, 6/29, Pkt 22 and 23): the bill whose own
+            # record lists this vote, agenda item and all, is the one.
+            want = _norm(title)
+            own = [p for p in procs if p.get("senate") and any(
+                v[0] == sitting and _norm(v[1]) == want for v in p.get("votes") or [])]
+            if own:
+                hit = own
         # Several bills joined into one act share its resolution: one print.
         if len({tuple(p.get("senate") or []) for p in hit}) != 1:
             return []
