@@ -22,7 +22,7 @@ from concurrent import futures
 
 import yaml
 
-from src import (actionable, board, clausetext, daysweep, db, digest, filter as filt, intel, members, publish, review,
+from src import (actionable, board, clausetext, court_gate, daysweep, db, digest, filter as filt, intel, members, publish, review,
                  spend, stance, triage)
 from src.http import FetchError, HttpClient
 from src.ingest import (amendments, bills, caselaw, committee_pubs, committees, consultations, divisions,
@@ -521,27 +521,20 @@ def sweep_judgments(client, conn, tax, wl, report_start, report_end, edition, lo
             if not j.published or not (report_start <= j.published <= report_end):
                 continue
             seen += 1
-            head = filt.filter_item(tax, wl, j.title, j.summary)
             text = ""
             try:
                 text = caselaw.fetch_text(client, j)
                 fetched += 1
             except FetchError:
                 pass
-            matches = filt.match_passages(tax, wl, text, title=j.title) if text else []
-            # A judgment runs to a hundred pages; one tier-1 phrase somewhere
-            # in it is not a judgment on our ground ("religious education"
-            # once, in a clinical-negligence case, 2026-09-07). Two qualifying
-            # passages, or a match in the case name itself.
-            if len(matches) < 2 and not (head.matched() and (head.tier == 1 or head.watchlist_hits)):
+            # A judgment runs to a hundred pages and recites the same phrases
+            # whatever it is about; the courts' gate (src/court_gate.py, 22
+            # December 2026) wants two passages holding a strong term, or one
+            # in the case name. The summary stands in for an unread text.
+            hit = court_gate.classify(filt, tax, wl, j.title, text or j.summary)
+            if not hit:
                 continue
-            if matches:
-                areas, terms, excerpt = filt.aggregate_passages(matches)
-                r = filt.filter_item(tax, wl, " ".join(m.passage for m in matches[:6]))
-            else:
-                terms, excerpt, r = head.matched_terms, None, head
-            if not r.matched():
-                continue
+            r, terms, excerpt = hit
             n += 1
             store_item(conn, "judgment:{0}".format(j.key or j.url), "judgment", "judgment",
                        "{0}: {1}{2}".format(j.court_name, j.title, " " + j.ncn if j.ncn else ""), j.url, r,
