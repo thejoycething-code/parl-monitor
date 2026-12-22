@@ -106,7 +106,7 @@ _ACT_COMMON = {w[:5] for w in ("niektórych", "innych", "oraz", "ustawy", "ustaw
 _MINORITY_START = re.compile(r"wnio\s?s\w*\s+mniej\s?szo\s?\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$|"
                              # no colon ("następujące wnioski mniejszości", 7/3767)
                              r"następując\w*\s+wnios\w*\s+mniejszo\w*\s*$", re.I | re.M)
-_POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:[i1l]|zą)\s*:", re.I)
+_POPR_START = re.compile(r"(?:r[aą]czy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:[i1l]|zą)\s*:", re.I)
 
 
 def numbers(topic):
@@ -308,6 +308,17 @@ def items(text, start=None, scan=False):
         if pos is None:
             return {}
         i0 = pos + 1
+        while i0 < len(lines) and start.search(lines[i0]) and re.search(r"poprawkę", lines[i0]):
+            i0 += 1         # "wnosi:" over "Wysoki Sejm raczy następującą poprawkę:" (OCR, 6/490-A)
+        # The first number misread in a bad text layer ("I ) tytułowi ustawy
+        # nadać brzmienie:" over "2) w art. 1 ...", 6/2184-A): the list's
+        # first item is 1.
+        for j in range(i0, min(i0 + 4, len(lines))):
+            if re.match(r"^\s*[\dlI|]{1,3}\s?\)", lines[j]):
+                # Only "I )" and "|)": an "l)" stays a letter-read one, its
+                # list then taking only changes as items.
+                lines[j] = re.sub(r"^(\s*)(?:I\s+|\|\s?)\)", r"\g<1>1)", lines[j])
+                break
         headed = _headed(lines[i0:])
         if headed:
             return headed
@@ -423,6 +434,8 @@ def _unnumbered(lines):
     """True when the list's first line is a change with no number and the
     list closes (its mover) before any "1)" outside a quotation."""
     body = [l.strip() for l in lines if l.strip() and not l.startswith("=====PAGE")]
+    if body:
+        body[0] = body[0].lstrip(",.|;«»©® ")    # OCR's specks before the change ("; w art. ]", 6/490-A)
     if not body or item_number(body[0], 1) or not _INSTRUCTS.match(body[0]) or _SECTION_END.match(body[0]):
         return False
     depth = 0
@@ -449,6 +462,8 @@ def _single(lines):
             break
         if not buf and (_POPR_START.search(s) or _MINORITY_START.search(s) or re.search(r"S\s?e\s?j\s?m", s)):
             continue                    # "wnosi:" then "Wysoki Sejm raczy poprawkę:"
+        if not buf:
+            s = s.lstrip(",.|;«»©® ")
         if not buf and not _INSTRUCTS.match(s):
             return {}
         buf.append(s)
