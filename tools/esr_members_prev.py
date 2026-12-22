@@ -90,7 +90,16 @@ WIKI = {
               ("Anexo:Diputados de la XI legislatura de Asturias", esm.parse_wiki_deputies_annex, "es")],
     "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
-    "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
+    # Navarra: the 2019 election's table, then both legislatures' annexes, every member who sat (Unzu Gárate,
+    # Regúlez Álvarez came in during the X: 22 December 2026)
+    "es-nc": [("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
+              ("Anexo:Parlamentarios forales de la X legislatura de Navarra",
+               lambda w: esm.parse_wiki_deputies_annex(w, "Parlamentarios"), "es"),
+              ("Anexo:Parlamentarios forales de la XI legislatura de Navarra",
+               lambda w: esm.parse_wiki_deputies_annex(w, "Parlamentarios"), "es")],
+    # The Balearics: both legislatures' annexes (Sanz Igual of the X, Gómez Estévez of the XI: no list had them)
+    "es-ib": [("Anexo:Diputados de la X legislatura de las Islas Baleares", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XI legislatura de las Islas Baleares", esm.parse_wiki_deputies_annex, "es")],
     "es-ri": ("Elecciones al Parlamento de La Rioja de 2019", esm.parse_wiki_elected_table, "es"),
     # with the XI's annex: those of this legislature who left (López Marcano, who died in March 2026)
     "es-cb": [("Anexo:Diputados de la X legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es"),
@@ -262,6 +271,22 @@ def person_of(members, name, loose=True):
     return fits[0][1]
 
 
+def person_of_mended(members, name):
+    """A name a PDF split inside a word ('OLA VE BALLARENA', 'ÁLV AREZ', 'UNZU GARA TE': Navarra's Diarios set
+    some letter pairs apart): the two pieces joined, where one is of three letters or fewer, when exactly one
+    such joining fits one person (22 December 2026)."""
+    parts = name.split()
+    keys = set()
+    for i in range(len(parts) - 1):
+        a, b = parts[i], parts[i + 1]
+        if min(len(a), len(b)) > 3 or len(a) + len(b) < 5:
+            continue
+        key = person_of(members, " ".join(parts[:i] + [a + b] + parts[i + 2:]), loose=False)
+        if key:
+            keys.add(key)
+    return keys.pop() if len(keys) == 1 else None
+
+
 def link_speeches(conn, log=print):
     """Give each regional speech with no person_id the one deputy of its region its speaker fits. Returns
     {region: (speeches looked at, linked)}."""
@@ -286,6 +311,8 @@ def link_speeches(conn, log=print):
                         cache[(region, speaker)] = person_of(members[region], speaker[:-len(cut)], loose=False)
             if not cache[(region, speaker)]:
                 cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
+            if not cache[(region, speaker)]:
+                cache[(region, speaker)] = person_of_mended(members[region], speaker)
             if not cache[(region, speaker)]:
                 key = person_of(members[region], speaker)
                 if key:

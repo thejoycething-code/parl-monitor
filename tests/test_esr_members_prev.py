@@ -64,6 +64,14 @@ class Match(unittest.TestCase):
         self.assertEqual(P.person_of(m, "PONTÓN MONDELO"), "eswiki:A")
         self.assertIsNone(P.person_of(m, "PONTÓN VÁZQUEZ"))       # the fuller form says Mondelo
 
+    def test_a_name_split_inside_a_word(self):
+        m = [("Isabel Olave Ballarena", "w:O", 0, "prev-wiki"), ("Blanca Isabel Regúlez Álvarez", "w:R", 0, "prev-wiki"),
+             ("Ainhoa Unzu Gárate", "w:U", 0, "prev-wiki"), ("Ana Ola Vega", "w:V", 0, "prev-wiki")]
+        self.assertEqual(P.person_of_mended(m, "OLA VE BALLARENA"), "w:O")
+        self.assertEqual(P.person_of_mended(m, "REGÚLEZ ÁLV AREZ"), "w:R")
+        self.assertEqual(P.person_of_mended(m, "UNZU GARA TE"), "w:U")
+        self.assertIsNone(P.person_of_mended(m, "GARCÍA LÓPEZ"))
+
     def test_the_same_surname_twice(self):
         m = [("Pedro Gómez Gómez", "own:G", 1, "own"), ("Ana Gómez Ruiz", "own:A", 1, "own"),
              ("Luis Curbelo Curbelo", "wd:C", 0, "prev-wikidata"),
