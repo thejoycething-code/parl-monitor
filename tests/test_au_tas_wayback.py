@@ -172,7 +172,7 @@ class HansardAndListingTests(unittest.TestCase):
         for i in range(14):
             conn.execute("INSERT INTO aus_votes (division_key, member_key, vote) VALUES (?, ?, 'aye')",
                          ("tas:2019-03-21:lc:1", "tas:m{0}".format(i)))
-        W.note(conn, "LC-vot003190321.pdf", "2026-12-04", 1, "ok")
+        W.note(conn, "LC-VOT003190321.pdf", "2026-12-04", 1, "ok")
         self.assertEqual(W.forget_misread(conn), 1)
         self.assertNotIn("lc-vot003190321.pdf", W.read_files(conn))
         self.assertNotIn(("2019-03-21", "Legislative Council"), W.done_days(conn))
