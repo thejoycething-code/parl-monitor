@@ -51,6 +51,19 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(m2, "GONZÁLEZ VEGAS"))      # his fuller name is known, and not this
         self.assertEqual(P.person_of(m2, "GONZÁLEZ MENÉNDEZ"), "eswiki:P")
 
+    def test_other_forms_of_a_given_name(self):
+        m = [("Xosé Ramón Gómez Besteiro", "eswiki:B", 1, "eswiki"),
+             ("María Monserrat Prado Cores", "w:M", 0, "prev-wiki"), ("Montse Prado Cores", "eswiki:M", 1, "eswiki"),
+             ("Paula Prado del Río", "eswiki:P", 1, "eswiki")]
+        self.assertEqual(P.person_of(m, "JOSÉ RAMÓN GÓMEZ BESTEIRO"), "eswiki:B")
+        self.assertEqual(P.person_of(m, "PRADO CORES"), "eswiki:M")
+        self.assertIsNone(P.person_of(m, "PRADO GÓMEZ"))          # a surname is never another form
+
+    def test_a_short_list_name_whose_fuller_form_is_the_speaker_s(self):
+        m = [("Ana Pontón", "eswiki:A", 1, "eswiki"), ("Ana Belén Pontón Mondelo", "wd:A", 0, "prev-wikidata")]
+        self.assertEqual(P.person_of(m, "PONTÓN MONDELO"), "eswiki:A")
+        self.assertIsNone(P.person_of(m, "PONTÓN VÁZQUEZ"))       # the fuller form says Mondelo
+
     def test_the_same_surname_twice(self):
         m = [("Pedro Gómez Gómez", "own:G", 1, "own"), ("Ana Gómez Ruiz", "own:A", 1, "own"),
              ("Luis Curbelo Curbelo", "wd:C", 0, "prev-wikidata"),
@@ -198,6 +211,15 @@ class Store(unittest.TestCase):
                      "('b#1','pv:doc-1','AMAIA MARTÍNEZ GRISALEÑAK','member')")
         P.link_speeches(conn, log=lambda *a: None)
         self.assertEqual(conn.execute("SELECT person_id FROM esr_speeches").fetchone()[0], "own:A")
+
+    def test_basque_ergative_before_a_shorter_row(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) VALUES "
+                     "('es-pv','eswiki:C','Carmelo Barrio Baroja','eswiki',1), ('es-pv','wd:C','Carmelo Barrio','wikidata',1)")
+        conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role) VALUES "
+                     "('b#1','pv:doc-1','CARMELO BARRIO BAROJAK','member'), ('b#2','pv:doc-2','Carmelo Barrio Baroja','member')")
+        P.link_speeches(conn, log=lambda *a: None)
+        self.assertEqual({p for (p,) in conn.execute("SELECT person_id FROM esr_speeches")}, {"eswiki:C"})
 
     def test_the_wikidata_query_bounds_the_earlier_legislature(self):
         q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")

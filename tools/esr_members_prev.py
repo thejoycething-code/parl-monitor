@@ -188,21 +188,35 @@ def store_prev(conn, region, rows, source, url, today):
 THIN = ("wikidata", "prev-wikidata")
 
 
+# Other forms of a given name that one deputy is printed under (22 December 2026: Galicia's Diario prints
+# JOSÉ RAMÓN GÓMEZ BESTEIRO, Wikipedia Xosé Ramón; MONTSE PRADO CORES is María Monserrat Prado Cores). Only
+# given names: a surname is never changed, so two people of the same surnames stay two.
+GIVEN = {"xose": "jose", "josep": "jose", "pepe": "jose", "xoan": "juan", "xan": "juan", "montse": "montserrat",
+         "monserrat": "montserrat", "nacho": "ignacio", "xabier": "javier", "xavier": "javier", "jordi": "jorge",
+         "pere": "pedro", "lluis": "luis", "miquel": "miguel", "paco": "francisco", "manolo": "manuel",
+         "lola": "dolores", "concha": "concepcion", "charo": "rosario", "toni": "antonio", "quique": "enrique",
+         "rafa": "rafael", "pili": "pilar", "chelo": "consuelo", "xesus": "jesus", "xurxo": "jorge"}
+
+
+def _words(name):
+    return [GIVEN.get(w, w) for w in esm.words(name)]
+
+
 def _one_person(names):
     """True when every name is the same person written more or less fully ('Ana González Cachero', 'Ana Isabel
     González Cachero'): each pair's words, one set within the other."""
-    sets = [set(esm.words(n)) for n in names]
+    sets = [set(_words(n)) for n in names]
     return all(a <= b or b <= a for i, a in enumerate(sets) for b in sets[i + 1:])
 
 
 def person_of(members, name, loose=True):
     """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
     current row's key first, then a parliament's own; None when no one or two people fit."""
-    asked = set(esm.words(name))
-    said = esm.words(name)
+    asked = set(_words(name))
+    said = _words(name)
     if len(said) == 2 and said[0] == said[1]:
         # The same surname twice (GÓMEZ GÓMEZ, CURBELO CURBELO): a full list's one name that has it twice
-        fits = [m for m in members if m[3] not in THIN and esm.words(m[0]).count(said[0]) >= 2]
+        fits = [m for m in members if m[3] not in THIN and _words(m[0]).count(said[0]) >= 2]
         if not fits or not _one_person([n for n, *_ in fits]):
             return None
         rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4}
@@ -212,7 +226,7 @@ def person_of(members, name, loose=True):
         return None
     fits = []
     for row_name, key, current, source in members:
-        have = set(esm.words(row_name))
+        have = set(_words(row_name))
         small, big = (asked, have) if len(asked) <= len(have) else (have, asked)
         if len(asked & have) >= 2 and small <= big:
             fits.append((row_name, key, current, source))
@@ -223,16 +237,17 @@ def person_of(members, name, loose=True):
         if not fits and loose:
             # A list giving one surname only ('Covadonga Tomé' for TOMÉ NESTAL): the one two-word name whose
             # surname is the speaker's first, from a full list (22 December 2026, Asturias). Not a short form
-            # whose fuller one is known ('Pablo González' is Pablo González Menéndez, never GONZÁLEZ VEGAS).
-            first = esm.words(name)[0]
-            sets = [set(esm.words(m[0])) for m in members]
+            # whose fuller one is known ('Pablo González' is Pablo González Menéndez, never GONZÁLEZ VEGAS),
+            # unless that fuller one is the speaker's own (Ana Pontón, Ana Belén Pontón Mondelo: PONTÓN MONDELO).
+            first = _words(name)[0]
+            sets = [set(_words(m[0])) for m in members]
             fits = [m for m, s in zip(members, sets) if m[3] not in THIN and len(s) == 2
-                    and esm.words(m[0])[1] == first and not any(s < o for o in sets)]
+                    and _words(m[0])[1] == first and not any(s < o and not asked <= o for o in sets)]
     if fits and not _one_person([n for n, *_ in fits]):
         # Two people share the words but not their order (JIMÉNEZ DÍAZ: Mario Jesús Jiménez Díaz, not María
         # Rocío Díaz Jiménez; DE MIGUEL PÉREZ: Irene de Miguel Pérez, not Luis Miguel Pérez Escanilla): the one
         # whose name ends in the speaker's words, in that order (22 December 2026)
-        fits = [f for f in fits if esm.words(f[0])[-len(said):] == said]
+        fits = [f for f in fits if _words(f[0])[-len(said):] == said]
     if not fits or not _one_person([n for n, *_ in fits]):
         return None
     rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}
@@ -255,12 +270,15 @@ def link_speeches(conn, log=print):
     loose = {}
     for region, speaker in speakers:
         if region in members:
-            cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
-            if not cache[(region, speaker)] and region == "es-pv":
-                # Basque text puts the ergative on the last surname (MARTÍNEZ GRISALEÑAK, GIL VEGASEK)
+            cache[(region, speaker)] = None
+            if region == "es-pv":
+                # Basque text puts the ergative on the last surname (MARTÍNEZ GRISALEÑAK, GIL VEGASEK). Tried
+                # first: CARMELO BARRIO BAROJAK otherwise fits a short 'Carmelo Barrio' row, another key for him
                 for cut in ("k", "ek"):
                     if not cache[(region, speaker)] and speaker[-len(cut):].lower() == cut:
                         cache[(region, speaker)] = person_of(members[region], speaker[:-len(cut)], loose=False)
+            if not cache[(region, speaker)]:
+                cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
             if not cache[(region, speaker)]:
                 key = person_of(members[region], speaker)
                 if key:
