@@ -830,7 +830,7 @@ _STAMP = re.compile(r"(?<![\d.,/])00(\d{4})(?![\d.,/])")
 # "El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE
 # NACIONALISTA GALEGO, Néstor Rego Candamil, al amparo ..." (2022 TOMO_X)
 _LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*"
-                     r"(?:(?:por|a)\s+iniciativa\s+de[^\n]{0,200}?,\s*)?(?:a\s+instancia|al\s+amparo)"
+                     r"(?:(?:por|a)\s+iniciativa\s+de[^.]{0,200}?,\s*)?(?:a\s+instancia|al\s+amparo)"
                      r"[\s\S]{0,600}?\bpresenta", re.I)
 MAX_OCR_BLOCK = 12000
 
