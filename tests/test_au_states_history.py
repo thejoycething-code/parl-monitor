@@ -301,6 +301,10 @@ class QldWaybackFallback(unittest.TestCase):
                                          "parliament.qld.gov.au/") for u in asked) is False)
         S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
         self.assertTrue(any(u == S.QLD_WAYBACK.format(url=S.qld_hansard_url("2012-10-30")) for u in asked))
+        # 22 December 2026: the files were also captured under the old address.
+        self.assertTrue(any(u == S.QLD_WAYBACK.format(url=S.qld_hansard_old_url("2012-10-30")) for u in asked))
+        self.assertEqual(S.qld_hansard_old_url("2014-09-09"),
+                         "https://www.parliament.qld.gov.au/documents/hansard/2014/2014_09_09_WEEKLY.pdf")
 
 
 class TasOlderNames(unittest.TestCase):
