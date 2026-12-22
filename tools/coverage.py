@@ -1983,6 +1983,9 @@ ON_DEMAND = {
     "Chile TC rulings backfill": "run by hand on the Mac Mini (jobs/cl-tc-rulings-backfill.sh, "
                                  "22 December 2026): the Constitutional Tribunal's judgment "
                                  "index, 2023 on; no cadence is expected.",
+    "Guatemala court gazette backfill": "run by hand on the Mac Mini (jobs/gt-cc-gacetas-backfill.sh, "
+                                        "22 December 2026): the Constitutional Court's quarterly "
+                                        "Gaceta, 2016 on; no cadence is expected.",
     "Peru TC rulings backfill": "run by hand on the Mac Mini (jobs/pe-tc-rulings-backfill.sh, "
                                 "22 December 2026): the Constitutional Tribunal's judgments "
                                 "from its search, 1996 on; no cadence is expected.",
@@ -2086,6 +2089,11 @@ ON_DEMAND = {
 # only gains rows goes quiet in recess through no fault of anyone, and
 # alarming on it would train people to ignore the alert.
 ONCE_EVER = {
+    # Guatemala's Corte de Constitucionalidad (22 December 2026,
+    # tools/gt_cc_gacetas.py): read from its quarterly gazette by hand on the
+    # Mini (jobs/gt-cc-gacetas-backfill.sh); a row is written once per decision.
+    "gt_rulings": "Constitutional Court decisions from its quarterly Gaceta, read by hand on the Mini; "
+                  "nothing arrives between issues",
     # Hungary's earlier terms' papers (15 December 2026, tools/hu_past_papers.py
     # via the history backfill): closed terms, read once a month at a time.
     "hu_past_papers": "closed terms' papers, read once by the history backfill; nothing new arrives",
