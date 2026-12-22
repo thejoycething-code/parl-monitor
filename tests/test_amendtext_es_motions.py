@@ -495,3 +495,11 @@ class BudgetVolumeTests(unittest.TestCase):
         with open(os.path.join(tmp, name), "w", encoding="utf-8") as fh:
             json.dump({"url": self.VOL, "engine": "tesseract 5 spa", "pages": ["a", "b"]}, fh)
         self.assertEqual(r._volume_text(self.VOL), ("a\nb", "tesseract 5 spa"))
+
+
+class TrailingGroupTitleTests(unittest.TestCase):
+    def test_a_title_naming_the_group_again_after_the_number(self):
+        sub = ("Enmienda presentada por el Grupo Parlamentario Plural (Sr. Rego Candamil). Enmienda 3292 "
+               "presentada por el Grupo Parlamentario Plural (Sr. Rego Candamil).")
+        self.assertEqual(es.refs_of({"subgroup": sub, "initiative_key": "14/121/000070"}),
+                         ["14/121/000070", "Grupo Parlamentario Plural (Sr. Rego Candamil)", "3292"])

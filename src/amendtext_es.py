@@ -52,7 +52,9 @@ PURPOSE_JUSTIFICATION = 300
 
 _VOTE = re.compile(r"^Enmiendas?\s+(?:(?:presentadas?|al articulado)\s+)?(?:por\s+)?(?:(?:el|del?)\s+)?"
                    r"(?P<group>Grupo Parlamentario.+?)\.?\s+Enmiendas?\s+(?:números?\s+|núms?\.\s*)?"
-                   r"(?P<nums>\d+(?:\s*(?:,|y|a)\s*\d+)*)\s*\.?\s*$", re.I)
+                   r"(?P<nums>\d+(?:\s*(?:,|y|a)\s*\d+)*)"
+                   # "Enmienda 3292 presentada por el Grupo Parlamentario Plural (Sr. Rego Candamil)."
+                   r"(?:\s+presentadas?\s+por\s+(?:el\s+)?Grupo\s+Parlamentario[^.]*?(?:\([^)]*\))?)?\s*\.?\s*$", re.I)
 MAX_RANGE = 60                  # "Enmiendas 102 a 104": a wider span is a misreading, not a range
 _BOCG = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/BOCG-(?P=leg)-(?P=ser)-(?P<num>\d+)-\d+\.PDF",
                    re.I)
