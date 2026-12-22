@@ -569,3 +569,15 @@ class PolandScannedAdditionalReports2021(unittest.TestCase):
         row = {"key": "k", "term": 9, "topic": "głosowanie nad przyjęciem 1. poprawki", "title": "x", "prints": ["551"]}
         out = r.fetch(row, r.refs(row))
         self.assertEqual((out.status, seen), ("ok", [("551", "second-reading")]))
+
+
+class PolandResolutionSheets(unittest.TestCase):
+    def test_changes_to_a_resolutions_paragraphs(self):
+        text = ("(druki nr 1138, 1165 i 1169)\n1) tytułowi uchwały nadać brzmienie:\n„x”;\n– KP PIS\n"
+                "2) przed pierwszym akapitem dodać akapit w brzmieniu:\n„y”;\n– KP PIS\n"
+                "3) w pierwszym akapicie wyrazy „4 czerwca” zastąpić wyrazami „4 i 18 czerwca”;\n– KP PIS\n")
+        self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2, 3])
+
+    def test_one_motion_after_a_paragraph(self):
+        text = "następujący wniosek mniejszości: \n\nPo akapicie dziewiątym dodać nowy akapit w brzmieniu: \n„Sejm RP.”. \n– poseł A. B.\n"
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1])

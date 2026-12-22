@@ -238,7 +238,8 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|u
                         r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik|"
                         # a budget's changes ("W części 16 – ... zmniejszyć wydatki", 9/1616-A)
                         r"w\s+cz[ęe][śs]ci\s+\d|w\s+za[łl][ąa]czniku|"
-                        r"w\s*:\s*$)", re.I)        # "2) w:" over its lettered changes (9/1036-A)
+                        r"w\s*:\s*$|"                  # "2) w:" over its lettered changes (9/1036-A)
+                        r"(?:w|po|przed)\s+(?:\w+\s+)?akapi)", re.I)   # "przed pierwszym akapitem" (10/1169-001)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
