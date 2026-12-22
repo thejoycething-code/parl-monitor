@@ -1582,3 +1582,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   handovers), Jalisco and Chihuahua (roll calls and votes), Mato Grosso (a CPI's handovers go to its witnesses) and
   Espírito Santo (its newest committee stream is from August). Blocked: Tasmania (parliament.tas.gov.au answers a
   firewall's 403, its media host times out).
+- **Ministers by portfolio in Ontario, Alberta and Manitoba** (src/prov_ministers.py, es_youtube.turns_portfolio, 22
+  December 2026): the Speakers give a minister the floor by title (">> Minister of Health.", "The honourable First
+  Minister.", "Minister LaGrange."), so ministers' answers in question period weren't found by name. A minister asked
+  for is now found by their cabinet's titles too: Alberta's and Manitoba's from the Governments' own cabinet pages,
+  Ontario's from Wikipedia's "Ford ministry" (ontario.ca has no list we can read; ola.org refuses us). A call that
+  fits two ministers equally (Alberta's three health ministers, for "Minister of Health") is nobody's. Kept a week in
+  data/live. Live, through the chain (captions only): Sylvia Jones, Nolan Quinn and Rob Flack (Ontario, 10 December),
+  Danielle Smith and Adriana LaGrange (Alberta, 2 December), Adrien Sala and Tracy Schmidt (Manitoba, 2 December).
