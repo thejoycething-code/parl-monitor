@@ -232,3 +232,46 @@ def test_dm_clips_use_the_channel_slack_returns(tmp_path):
            prompts=prompts(tmp_path), five_ca=str(tmp_path), sent_path=str(tmp_path / "sent.json"),
            judged_path=str(tmp_path / "j.json"), preview_dir=str(tmp_path / "p"), log=lambda *a: None)
     assert {t["channel"] for t in sc.inbox(str(inbox), log=lambda *a: None)} == {"D0DM"}
+
+
+def test_weekly_review_task_gets_the_alerts_and_consultations(tmp_path, monkeypatch):
+    import xml.dom.minidom
+    posted = []
+
+    def post(channel, text, thread_ts=None):
+        posted.append(text)
+        return "1766400000.00030%d" % len(posted)
+    sent_path = str(tmp_path / "sent.json")
+    sa.run(store(), today=TODAY, conf=conf(channel="C1", min_score=1, clip_inbox=str(tmp_path / "in")), post=post,
+           prompts=prompts(tmp_path), five_ca=str(tmp_path), sent_path=sent_path,
+           judged_path=str(tmp_path / "j.json"), preview_dir=str(tmp_path / "p"), log=lambda *a: None)
+    cons = [{"t": "Assisted dying & palliative care: call for evidence", "u": "https://committees.parliament.uk/x",
+             "w": "Health and Social Care Committee", "cl": "2027-01-15", "tr": 1, "a": ["Assisted dying"]},
+            {"t": "Old one", "u": "https://x", "cl": "2026-12-01", "tr": 1, "a": []},
+            {"t": "Tier two", "u": "https://y", "cl": "2027-01-01", "tr": 2, "a": []}]
+    monkeypatch.setattr("src.consultations_page.entries", lambda conn: cons)
+    calls = []
+
+    def opener(method, path, payload):
+        calls.append((method, path, payload))
+        if method == "GET":
+            return {"data": [{"gid": "9", "name": "Something else"}, {"gid": "42", "name": sa.ASANA_TASK}]}
+        return {"data": {"gid": "42"}}
+    out = sa.update_review_task(store(), {"asana_pat": "x"}, today=TODAY, sent_path=sent_path, opener=opener)
+    assert out == {"task": "42", "consultations": 1}
+    method, path, payload = calls[-1]
+    assert method == "PUT" and path == "/tasks/42"
+    notes = payload["data"]["html_notes"]
+    xml.dom.minidom.parseString(notes)              # Asana refuses notes that are not well-formed
+    assert "Health and Social Care Committee, UK, Tue 15 December 2026" in notes
+    assert "Hospices told us" in notes and "Clip asked for" in notes
+    assert "Assisted dying &amp; palliative care" in notes and "closes Fri 15 January 2027" in notes
+    assert "Old one" not in notes and "Tier two" not in notes
+    assert "<br" not in notes and "\u2014" not in notes
+
+
+def test_review_task_skips_without_a_token_or_task(tmp_path):
+    assert "skipped" in sa.update_review_task(store(), {}, today=TODAY)
+    out = sa.update_review_task(store(), {"asana_pat": "x"}, today=TODAY, sent_path=str(tmp_path / "none.json"),
+                                opener=lambda m, p, d: {"data": []})
+    assert "skipped" in out

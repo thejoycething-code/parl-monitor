@@ -71,6 +71,11 @@ if command -v claude >/dev/null 2>&1; then
     || echo "  [gap] the sitting alerts judge failed; alerts rank without it"
 fi
 python3 tools/sitting_alerts.py 2>&1 | tee "$LOGS/sitting-alerts.log" || echo "  [gap] the sitting alerts failed"
+# The weekly review task in Asana (Chris, 22 December 2026): the week's alerts in
+# full and the consultations open on our issues, rewritten each morning.
+if [ "$SLOT" = morning ]; then
+  python3 tools/sitting_alerts.py --asana || echo "  [gap] the alerts review task was not updated"
+fi
 
 # Supreme Court backfill, a daily drip on the morning slot until it is done.
 if [ "$SLOT" = morning ] && [ ! -f data/ca-courts-backfill.done ]; then
