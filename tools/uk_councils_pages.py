@@ -70,6 +70,9 @@ def list_urls(council, since, last):
     return out
 
 
+LATER_AHEAD_DAYS = 21   # a coming meeting's papers (with the last meeting's minutes) are up a week or two before it
+
+
 def later_minutes(client, council, refs, since, last, gaps):
     """{meeting url: [(title, url)]} for councils whose minutes are papers of a later meeting."""
     slug = council["slug"]
@@ -77,9 +80,10 @@ def later_minutes(client, council, refs, since, last, gaps):
     by_day = {}
     for m in refs.values():
         by_day.setdefault(m.date, []).append(m)
+    ahead = last + datetime.timedelta(days=LATER_AHEAD_DAYS)
     for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
         day = datetime.date.fromisoformat(ref.date)
-        if day > last or day < since:
+        if day > ahead or day < since:
             continue
         try:
             papers = pages.parse_papers(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url,
@@ -88,12 +92,21 @@ def later_minutes(client, council, refs, since, last, gaps):
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue
         for title, url in papers:
-            held = pages.uk_date(title)
-            if not re.search(r"[mn]inute", title, re.I) or not held or held not in by_day:
+            if not re.search(r"[mn]inute", title, re.I):
+                # a motion or question paper is the meeting's own
+                if day <= last and (title, url) not in out[ref.url]:
+                    out[ref.url].append((title, url))
                 continue
-            same = [m for m in by_day[held] if m.title == ref.title] or by_day[held]
-            if (title, url) not in out[same[0].url]:
-                out[same[0].url].append((title, url))
+            target = None
+            held = pages.uk_date(title)
+            if held and held in by_day:
+                target = ([m for m in by_day[held] if m.title == ref.title] or by_day[held])[0]
+            elif not held and re.search(r"previous meeting", title, re.I):
+                # East Staffordshire: "CL 260928 03 Minutes of the previous meeting": the same committee's last
+                earlier = [m for m in refs.values() if m.title == ref.title and m.date < ref.date]
+                target = max(earlier, key=lambda m: m.date) if earlier else None
+            if target is not None and (title, url) not in out[target.url]:
+                out[target.url].append((title, url))
     return out
 
 
@@ -205,7 +218,9 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         flat.update(later_minutes(client, council, refs, since, last, gaps))
     for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
         day = datetime.date.fromisoformat(ref.date)
-        if day > last or day < since or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
+        # a meeting before the window whose minutes a meeting in it has just put up is read too (pages_minutes_later)
+        early = day < since and not (council.get("pages_minutes_later") and flat.get(ref.url))
+        if day > last or early or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
             continue
         if time.monotonic() - started > budget_s:
             gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))

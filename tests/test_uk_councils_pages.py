@@ -309,3 +309,32 @@ class YymmddTests(unittest.TestCase):
         got = pages.parse_list(page, base, r"/20\d\d/\d\d-\d\d-\d\d\.aspx$", yymmdd=True)
         self.assertEqual([m.date for m in got], ["2026-07-09"])
 
+
+
+class LaterMinutesTests(unittest.TestCase):
+    def test_previous_meeting_and_dated_minutes(self):
+        import datetime
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import uk_councils_pages as tool
+        base = "https://www.eaststaffsbc.gov.uk/council-democracy/committees/council/"
+        refs = {base + d: pages.Meeting(i, d, "Council", base + d)
+                for i, d in enumerate(["2026-07-06", "2026-09-28", "2026-12-07"])}
+        papers = {
+            base + "2026-09-28": '<a href="/f/CL 260928 03 Minutes of the previous meeting.pdf">Minutes</a>'
+                                 '<a href="/f/CL 260928 09 Motion.pdf">Motion on notice</a>',
+            base + "2026-12-07": '<a href="/f/CL 261207 03 Minutes of meeting of 28 September 2026.pdf">x</a>',
+            base + "2026-07-06": "",
+        }
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                return papers[url]
+        gaps = []
+        out = tool.later_minutes(Client(), {"slug": "east-staffordshire"}, refs, datetime.date(2026, 6, 1),
+                                 datetime.date(2026, 11, 30), gaps)
+        names = {d: [u.rsplit("/", 1)[-1] for _, u in v] for d, v in
+                 ((k.rsplit("/", 1)[-1], v) for k, v in out.items())}
+        self.assertEqual(names["2026-07-06"], ["CL%20260928%2003%20Minutes%20of%20the%20previous%20meeting.pdf"])
+        self.assertEqual(sorted(names["2026-09-28"]), ["CL%20260928%2009%20Motion.pdf",
+                                                       "CL%20261207%2003%20Minutes%20of%20meeting%20of%2028%20September%202026.pdf"])
+        self.assertEqual(names["2026-12-07"], [])
