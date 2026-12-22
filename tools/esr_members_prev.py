@@ -84,6 +84,10 @@ WIKI = {
     # copies hold only those sitting on the day (Andalusia's XII: Rodríguez Tamayo, Mora Grande)
     "es-an": ("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
     "es-ex": ("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
+    "es-vc": ("Anexo:Diputados de la X legislatura de la Comunidad Valenciana", esm.parse_wiki_deputies_annex, "es"),
+    # Canarias: the current legislature's annex, for its deputies who have left (the parliament's list holds
+    # those sitting only)
+    "es-cn": ("Anexo:Diputados de la XI legislatura de Canarias", esm.parse_wiki_deputies_annex, "es"),
     "es-cl": ("Anexo:Procuradores de la XI legislatura de Castilla y León",
               lambda w: esm.parse_wiki_deputies_annex(w, "Procuradores"), "es"),
 }
