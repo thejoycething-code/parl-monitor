@@ -1520,3 +1520,6 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   (isilive_video.turns_sk), against the province's roster, from the call to the next, held to four minutes.
   Live: Paul Wozney, Nova Scotia Public Accounts, 16 December, 27:48; Peggy Wright, Alberta Legislative Offices,
   10 December, 55:00. Ontario's channel carries no committees; Quebec's and Newfoundland's only a few.
+  Manitoba's chair calls "Mr. Schuler.", "Ms. Robbins." or "MLA Robbins" and introduces nobody, so a title with a
+  surname counts as a call (at a stricter match) and the whole roster is the pool unless more than two members were
+  introduced. Live, 27 November Public Accounts: Ron Schuler 9:54, Colleen Robbins 27:20, Wayne Ewasko 48:57.
