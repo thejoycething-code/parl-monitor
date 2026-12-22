@@ -92,7 +92,9 @@ _MOVER = re.compile(r"^\s*[–_-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klu
 # budget's report, druk 10/857)
 _SIGNED = re.compile(r"^\s*Pos[łl](?:owie|anki)\s*:?\s*$|"     # their names on the dashed lines below
                      r"^\s*Pos(?:e[łl]|[łl]anka|[łl]anki|[łl]owie)\s+[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+"
-                     r"(?:[ -][A-ZĄĆĘŁŃÓŚŹŻ][\w-]+){1,3}(?:\s*,\s*[A-ZĄĆĘŁŃÓŚŹŻ][\w .-]+)*\s*$")
+                     r"(?:[ -][A-ZĄĆĘŁŃÓŚŹŻ][\w-]+){1,3}(?:\s*,\s*[A-ZĄĆĘŁŃÓŚŹŻ][\w .-]+)*\s*$|"
+                     # a club with no dash ("KP Konfederacja", "KP PSL- Kukiz15", 9/302-002)
+                     r"^\s*KK?P\s+[A-ZĄĆĘŁŃÓŚŹŻ][\w\- ]{0,40}$")
 _UWAGA = re.compile(r"^\s*Uwaga\s*:?\s*$|^\s*Uwaga\s*:", re.I)
 # a mover and recommendation on one line, with no leading dash: "KP Razem – odrzucić"
 _MOVER_LINE = re.compile(r"[–-]\s*(?:przyj[ąa][ćc]|odrzuci[ćc])\s*$", re.I)
@@ -393,7 +395,10 @@ def items(text, start=None, scan=False):
 # A second-reading poprawki sheet's title: "poprawki zgłoszone w czasie
 # drugiego czytania", "zestawienie poprawek zgłoszonych w drugim czytaniu"
 # (8/693), "zgłoszone poprawki i wnioski" (8/20-001).
-_SHEET_TITLE = re.compile(r"popraw\w*\s+zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani|zgłoszone\s+poprawki", re.I)
+# "poprawki do projektu ustawy zgłoszone w czasie drugiego czytania" (9/1424),
+# "poprawki po drugim czytaniu ustawy" (9/625).
+_SHEET_TITLE = re.compile(r"popraw\w*\s+(?:do\s+projektu\s+\w+\s+)?zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani|"
+                          r"zgłoszone\s+poprawki|popraw\w*\s+po\s+drugim\s+czytaniu", re.I)
 # Titled only by what it holds, after the prints it belongs to: "Do druku nr
 # 3013 - poprawki", "Do druków 3622 i 3701 - poprawki do projektu ustawy.",
 # "Do druku nr 2731 - 2781 - Wnioski i poprawki" (term 8, 2017-19). Read
@@ -912,7 +917,8 @@ class PolandReader(amendtext.Reader):
             hit = [p for p in prints if re.match(r"\s*Uchwała\s+Senatu", titles[p], re.I)]
             return (hit[0], "senat") if len(hit) == 1 else (None, "{0} Senate resolution prints among {1}".format(
                 len(hit), ", ".join(prints) or "none"))
-        reports = [p for p in prints if re.match(r"\s*Sprawozdanie\s+Komisji", titles[p], re.I)
+        # "Poprawione sprawozdanie Komisji" (a corrected report, 9/1424)
+        reports = [p for p in prints if re.match(r"\s*(?:Poprawione\s+)?Sprawozdanie\s+Komisji", titles[p], re.I)
                    and not p.endswith("-A")]
         if kind == "poprawka":
             # A bill's own autopoprawka is no list of poprawki: the additional
@@ -1038,7 +1044,7 @@ class PolandReader(amendtext.Reader):
     def _minority_among(self, row, nums):
         term = int(row.get("term") or 10)
         reports = [p for p in row.get("prints") or [] if not p.endswith("-A") and re.match(
-            r"\s*Sprawozdanie\s+Komisji", (self._titles.get(p) if term == 10 else self._past.get((term, p))) or "", re.I)]
+            r"\s*(?:Poprawione\s+)?Sprawozdanie\s+Komisji", (self._titles.get(p) if term == 10 else self._past.get((term, p))) or "", re.I)]
         if not 2 <= len(reports) <= 3:
             return None
         holds = []
