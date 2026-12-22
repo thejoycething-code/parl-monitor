@@ -95,6 +95,11 @@ class Tests(unittest.TestCase):
         self.assertIn("objetando", got[0]["summary"])
         self.assertFalse(g.plausible(got[1], "2026-12-22"))
 
+    def test_day_in_words(self):
+        self.assertEqual(g._date("veintiséis", "octubre", "2020"), "2020-10-26")
+        self.assertEqual(g._date("treinta y uno", "agosto", "2020"), "2020-08-31")
+        self.assertIsNone(g._date("pronto", "agosto", "2020"))
+
 
 if __name__ == "__main__":
     unittest.main()
