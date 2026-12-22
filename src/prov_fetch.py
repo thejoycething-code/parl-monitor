@@ -798,20 +798,29 @@ def rebuild_cut_xref(raw):
             + b"trailer\n<< /Size %d /Root %s 0 R >>\nstartxref\n%d\n%%%%EOF\n" % (size, root[0], len(body)))
 
 
-def pdf_text(raw, pages=None, joiner="\n=====PAGE\n"):
-    """Text of a PDF's pages (all, or the given indexes)."""
+def pdf_text(raw, pages=None, joiner="\n=====PAGE\n", limit_mb=None):
+    """Text of a PDF's pages (all, or the given indexes). `limit_mb` raises
+    pypdf's 75 MB cap on one decompressed stream for this read only, for a
+    caller that reads a known official publisher's very large files (the
+    Spanish budget bills' BOCG, 22 December 2026); the cap is restored after."""
     if not raw or not raw[:5] == b"%PDF-":
         raise Unreadable("not a PDF ({0} bytes)".format(len(raw or b"")))
     if b"%%EOF" not in raw[-2048:]:
         raise Unreadable("truncated PDF: no %%EOF marker in {0} bytes".format(len(raw)))
+    import pypdf
+    from pypdf import filters
+    saved = filters.ZLIB_MAX_OUTPUT_LENGTH
+    if limit_mb:
+        filters.ZLIB_MAX_OUTPUT_LENGTH = max(saved, int(limit_mb) * 1_000_000)
     try:
-        import pypdf
         reader = pypdf.PdfReader(io.BytesIO(raw))
         idx = range(len(reader.pages)) if pages is None else [
             i for i in pages if i < len(reader.pages)]
         return joiner.join(reader.pages[i].extract_text() or "" for i in idx)
     except Exception as exc:  # pypdf raises a zoo of errors on a damaged file
         raise Unreadable("PDF could not be read: {0}".format(exc))
+    finally:
+        filters.ZLIB_MAX_OUTPUT_LENGTH = saved
 
 
 def glyph_width(text, font_dict, font_size):
