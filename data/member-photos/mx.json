@@ -127,7 +127,8 @@
    }
   },
   "66/108": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-eda1325bb1e6: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -331,7 +332,8 @@
    }
   },
   "66/139": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-eaf77f4a9cf9: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -451,7 +453,8 @@
    }
   },
   "66/158": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-c42fb1601893: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -571,7 +574,8 @@
    }
   },
   "66/176": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-7f69f363da25: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -2759,7 +2763,8 @@
    }
   },
   "66/539": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-27ccbdc9f41d: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -3186,7 +3191,8 @@
    }
   },
   "66/804": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-ad6d92862134: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }
@@ -3428,7 +3434,8 @@
    }
   },
   "66/98": {
-   "why": "no freely licensed Wikimedia Commons photo",
+   "checked": "2026-12-22",
+   "why": "member page failed: fetch failed after 4 attempt(s) for member-photos/page-c4571669fc45: https://sitl.diputados.gob.mx/LXVI_leg/curricula.ph",
    "checked_by": {
     "camara-de-diputados-wikimedia-commons": "2026-11-24"
    }

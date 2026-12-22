@@ -6627,17 +6627,17 @@
   "256956": {
    "name": "Galato ALEXANDRAKI",
    "route": "european-parliament-wikimedia-commons",
-   "file": "dc4dfa3a961ab588.jpg",
-   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Galato_Alexandraki_MEP_%282024%29.jpg/250px-Galato_Alexandraki_MEP_%282024%29.jpg",
-   "page_url": "https://commons.wikimedia.org/wiki/File:Galato_Alexandraki_MEP_(2024).jpg",
-   "fetched": "2026-11-03",
-   "bytes": 5502,
+   "file": "06b58fb2487853e1.jpg",
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Member_of_the_European_Parliament_Galato_%22Toula%22_Alexandraki.jpg/250px-Member_of_the_European_Parliament_Galato_%22Toula%22_Alexandraki.jpg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Member_of_the_European_Parliament_Galato_%22Toula%22_Alexandraki.jpg",
+   "fetched": "2026-12-22",
+   "bytes": 5391,
    "sitting": true,
    "credit": "European Union, European Parliament, via Wikimedia Commons",
    "licence": "European Parliament",
    "licence_url": "https://www.europarl.europa.eu/legal-notice/",
    "author": "European Union",
-   "source_file": "Galato Alexandraki MEP (2024).jpg",
+   "source_file": "Member of the European Parliament Galato \"Toula\" Alexandraki.jpg",
    "wikidata": "Q126486927"
   },
   "256957": {
@@ -11568,6 +11568,11 @@
    "image_url": "https://www.europarl.europa.eu/mepphoto/197432.jpg",
    "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
   },
+  "197433": {
+   "checked": "2026-12-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197433.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)"
+  },
   "197435": {
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
@@ -11592,6 +11597,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/197461.jpg"
+  },
+  "197462": {
+   "checked": "2026-12-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/197462.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-75ba1f7ef0b5: https://www.europarl.europa.eu/mepphoto/197462.jpg (HTTP Error 403: Forbidden)"
   },
   "197463": {
    "checked": "2026-11-24",
@@ -12300,9 +12310,9 @@
    "image_url": "https://www.europarl.europa.eu/mepphoto/256854.jpg"
   },
   "256858": {
-   "checked": "2026-10-24",
-   "why": "robots.txt disallows",
+   "checked": "2026-12-22",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256858.jpg",
+   "why": "fetch failed: www.europarl.europa.eu not asked: refused 3 request(s) in a row (HTTP 403)",
    "checked_by": {
     "european-parliament-wikimedia-commons": "2026-11-24"
    }
@@ -12349,6 +12359,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/256879.jpg"
+  },
+  "256880": {
+   "checked": "2026-12-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/256880.jpg",
+   "why": "fetch failed: mpt(s) for member-photos/eu-31913b6a4340: https://www.europarl.europa.eu/mepphoto/256880.jpg (HTTP Error 403: Forbidden)"
   },
   "256881": {
    "checked": "2026-11-24",
@@ -13297,6 +13312,11 @@
    "checked": "2026-11-24",
    "why": "robots.txt disallows",
    "image_url": "https://www.europarl.europa.eu/mepphoto/28347.jpg"
+  },
+  "28390": {
+   "checked": "2026-12-22",
+   "image_url": "https://www.europarl.europa.eu/mepphoto/28390.jpg",
+   "why": "fetch failed: empt(s) for member-photos/eu-a76142fa7555: https://www.europarl.europa.eu/mepphoto/28390.jpg (HTTP Error 403: Forbidden)"
   },
   "28419": {
    "checked": "2026-11-24",

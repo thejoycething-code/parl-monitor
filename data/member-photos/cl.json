@@ -1180,6 +1180,18 @@
     "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-12-01"
    }
   },
+  "D-1265": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-12-22"
+   }
+  },
+  "D-1266": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "camara-de-diputadas-y-diputados-wikimedia-commons": "2026-12-22"
+   }
+  },
   "D-172": {
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
@@ -2372,6 +2384,18 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senado-wikimedia-commons": "2026-11-24"
+   }
+  },
+  "S-1512": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-12-22"
+   }
+  },
+  "S-1513": {
+   "why": "no freely licensed Wikimedia Commons photo",
+   "checked_by": {
+    "senado-wikimedia-commons": "2026-12-22"
    }
   },
   "S-1514": {

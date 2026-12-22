@@ -5082,6 +5082,16 @@
    "bytes": 7625,
    "sitting": true
   },
+  "S:32435": {
+   "name": "Liliana Segre",
+   "route": "senato-della-repubblica",
+   "file": "a631e44233f7fd76.jpg",
+   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00032435.jpg",
+   "page_url": "https://dati.senato.it/senatore/32435",
+   "fetched": "2026-12-22",
+   "bytes": 9683,
+   "sitting": true
+  },
   "S:32578": {
    "name": "Alessandro Alfieri",
    "route": "senato-della-repubblica",
@@ -9901,14 +9911,6 @@
    "why": "no freely licensed Wikimedia Commons photo",
    "checked_by": {
     "senato-della-repubblica-wikimedia-commons": "2026-11-15"
-   }
-  },
-  "S:32435": {
-   "checked": "2026-11-17",
-   "image_url": "https://www.senato.it/leg/19/Immagini/Senatori/00032435.jpg",
-   "why": "not an image",
-   "checked_by": {
-    "senato-della-repubblica-wikimedia-commons": "2026-11-24"
    }
   },
   "S:32576": {

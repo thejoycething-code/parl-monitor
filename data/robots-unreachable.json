@@ -149,6 +149,11 @@
   "last": "2026-12-22",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
  },
+ "https://sitl.diputados.gob.mx": {
+  "first": "2026-12-22",
+  "last": "2026-12-22",
+  "reason": "<urlopen error timed out>"
+ },
  "https://webserver.rilin.state.ri.us": {
   "first": "2026-12-20",
   "last": "2026-12-21",
