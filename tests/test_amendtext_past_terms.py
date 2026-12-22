@@ -751,3 +751,26 @@ class PolandMoreSheetTitles(unittest.TestCase):
         for t in ("Do druku nr 2663 - poprawka PO", "Do druku nr 1 - zestawienie poprawek Senatu",
                   "Do druku nr 2 - poprawki Senatu", "Do druku nr 3 - opinia BAS"):
             self.assertFalse(pl._SHEET_TITLE_SHORT.search(t), t)
+
+
+class PolandLostNumbersReadByOcr(unittest.TestCase):
+    def test_a_print_missing_the_vote_s_item_is_read_again_by_ocr_once(self):
+        r = pl.PolandReader(None)
+        calls = []
+
+        def read(term, num, how):
+            calls.append(r._force_ocr)
+            if r._force_ocr:
+                return {n: "w art. %d skreśla się ust. 2;" % n for n in range(1, 31)}, num, "u"
+            return {1: "w art. 1 skreśla się ust. 1;", 2: "x", 3: "y"}, num, "u"
+        r._read = read
+        r._choose = lambda row, kind: ("768", "senat")
+        row = {"key": "pl-7-23-55", "term": 7, "prints": ["768"], "topic": "głosowanie nad odrzuceniem 13. poprawki",
+               "title": "Sprawozdanie Komisji o uchwale Senatu"}
+        r._past[(7, "768")] = "Uchwała Senatu"
+        out = r.fetch(row, ["senat 13", "druk 768"])
+        self.assertEqual(out.status, "ok")
+        self.assertEqual(calls, [False, True])
+        row2 = dict(row, key="pl-7-23-99", topic="głosowanie nad odrzuceniem 40. poprawki")
+        self.assertEqual(r.fetch(row2, ["senat 40", "druk 768"]).status, "unreadable")
+        self.assertEqual(calls, [False, True])            # once per print

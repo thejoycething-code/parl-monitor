@@ -246,6 +246,7 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s?|przed\s+)?(?:art|u
                         r"(?:po|w)\s+dodawan\w*\s|"                 # "po dodawanym art. 31a" (9/2698-001)
                         r"na\s+(?:pocz[ąa]tku|ko[ńn]cu)\s)", re.I)   # "na początku trzeciego akapitu" (7/210-A)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
+FORCED_OCR_PAGES = 30        # longest typed print read again by OCR when its numbers are lost
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
 
@@ -858,6 +859,8 @@ class PolandReader(amendtext.Reader):
         self._titles = {}
         self._past = {}
         self._ocr = set()
+        self._forced = set()        # (term, print, how) read again by OCR
+        self._force_ocr = False
         self._index = None
         self._chair = None
         self._said = set()
@@ -1045,6 +1048,24 @@ class PolandReader(amendtext.Reader):
                 return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
             nums = [1]
         missing = [n for n in nums if not found.get(n)]
+        if missing and len(found) < max(missing) and (term, src_print) not in self._ocr \
+                and (term, num, how) not in self._forced:
+            # A text layer that lost the item numbers ("1) w art. 1 ..." then
+            # bare "w art. 1 ..." lines with "3)" "4)" stranded below, the
+            # Senate resolution 7/768: 3 of 30 read): the print is read
+            # again by OCR, once.
+            self._forced.add((term, num, how))
+            self._force_ocr = True
+            try:
+                again = self._read(term, num, how)
+            except Exception:                           # noqa: BLE001 - keep the first reading
+                again = None
+            finally:
+                self._force_ocr = False
+            if again is not None and len(again[0]) > len(found):
+                self._items[(term, num, how)] = again
+                found, src_print, url = again
+                missing = [n for n in nums if not found.get(n)]
         if missing:
             return amendtext.unreadable(refs, "{0} {1} not found in print {2} ({3} items read)".format(
                 "item" if len(missing) == 1 else "items", ", ".join(str(n) for n in missing), src_print, len(found)))
@@ -1151,6 +1172,10 @@ class PolandReader(amendtext.Reader):
         from src import ocr
         try:
             text = self._pdf_text(raw)
+            if self._force_ocr and ocr.available("pol"):
+                if text.count("=====PAGE") >= FORCED_OCR_PAGES:
+                    raise ValueError("its text layer lost item numbers; too long to read again by OCR")
+                raise Scanned("its text layer lost the item numbers")
         except Scanned as exc:
             if not ocr.available("pol"):
                 raise ValueError("{0}; {1}".format(exc, ocr.why_not("pol")))
