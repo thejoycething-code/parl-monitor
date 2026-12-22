@@ -15,8 +15,8 @@ so a speaker of an earlier legislature matched no one. This reads, per region:
   * Wikidata: every P39 statement of the region's deputy position held at any time from 1 January 2022 to
     the start of the current legislature (thin for some regions, so it is joined to the others, not a fallback).
 
-Rows are written with current=0 and source 'prev-own', 'prev-wiki' or 'prev-wikidata'; a key already stored
-(a deputy re-elected, under the same key) is left as it is. Nothing is deleted, and the weekly's own reads
+Rows are written with current=0 and source 'prev-own', 'prev-wiki' or 'prev-wikidata'; a key another source
+stored (a deputy re-elected, under the same key) is left as it is, and the same source's row is refreshed. Nothing is deleted, and the weekly's own reads
 (tools/esr_members.py) never make these rows current: they upsert their own keys only.
 
 THE LINK (--link, offline): a speech's printed speaker, folded, against every stored deputy of its region
@@ -105,7 +105,8 @@ def read_region(client, region, log=print):
         for i, url in enumerate(urls):
             try:
                 got = (parse(client.get_json(url, FEED, "%s-prev-own-%d" % (region, i))) if is_json
-                       else parse(client.get_text(url, FEED, "%s-prev-own-%d" % (region, i))))
+                       else parse(client.get_text(url, FEED, "%s-prev-own-%d" % (region, i),
+                                                     fallback_encoding=cur.PAGE_FALLBACK)))
             except (FetchError, ValueError, TypeError) as e:
                 log("  [gap] %s: %s earlier list %s: %s" % (FEED, region, url, str(e)[:100]))
                 continue
@@ -140,11 +141,19 @@ def store_prev(conn, region, rows, source, url, today):
     """Insert rows as not current; a key already stored is left alone. Returns rows added."""
     n = 0
     for r in rows:
-        cur_ = conn.execute(
-            "INSERT OR IGNORE INTO esr_members (region, member_key, name, party, grupo, source, source_url, current, "
-            "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,0,?,?)",
-            (region, r["key"], r["name"], r.get("party"), r.get("grupo"), source, url, today, today))
-        n += cur_.rowcount
+        had = conn.execute("SELECT source FROM esr_members WHERE region=? AND member_key=?",
+                           (region, r["key"])).fetchone()
+        if had is None:
+            conn.execute(
+                "INSERT INTO esr_members (region, member_key, name, party, grupo, source, source_url, current, "
+                "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,0,?,?)",
+                (region, r["key"], r["name"], r.get("party"), r.get("grupo"), source, url, today, today))
+            n += 1
+        elif had[0] == source:
+            # this run's own earlier row: refreshed (a name once stored garbled is corrected), still not current
+            conn.execute("UPDATE esr_members SET name=?, party=?, grupo=?, source_url=?, last_seen=? "
+                         "WHERE region=? AND member_key=? AND current=0",
+                         (r["name"], r.get("party"), r.get("grupo"), url, today, region, r["key"]))
     return n
 
 
