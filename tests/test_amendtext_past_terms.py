@@ -419,3 +419,29 @@ class PolandSenate2011(unittest.TestCase):
                 "2)  w art. 1 w pkt 10 skreśla się wyrazy „lub karty”; \n"
                 "3)  w art. 2 skreśla się pkt 4; \n MARSZAŁEK SENATU \n")
         self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2, 3])
+
+
+class PolandTenthTermSheets(unittest.TestCase):
+    def test_a_quoted_article_naming_the_committee_chair_does_not_end_the_list(self):
+        text = ("wnosi:\nW y s o k i  S e j m  raczy następujące poprawki:\n1) po art. 63 dodać art. 63a w brzmieniu:\n"
+                "„Art. 63a. 1. Jeżeli jest to niezbędne,\nPrzewodniczący Komisji może wystąpić do dostawcy.”;\n"
+                "– Prezydent RP\n– odrzucić\n2) art. 64 nadać brzmienie:\n„Art. 64. Treść.”;\n– Prezydent RP\n"
+                "Przewodniczący Komisji\n")
+        found = pl.items(text, pl._POPR_START)
+        self.assertEqual(sorted(found), [1, 2])
+        self.assertIn("Przewodniczący Komisji może", found[1])
+
+    def test_one_poprawka_on_the_preamble_paragraph(self):
+        text = "wnosi:\nW y s o k i  S e j m  raczy następującą poprawkę:\nakapitowi drugiemu nadać brzmienie:\n„Treść.”;\n– poseł A. B.\n"
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1])
+
+    def test_a_sheet_with_one_unnumbered_poprawka(self):
+        text = ("Do druku nr 1571\nWarszawa, dnia 9 września 2025 r.\nPoprawka\nzgłoszona w czasie drugiego czytania\n"
+                "do rządowego projektu ustawy\n(druki nr 1431 i 1571)\nw art. 1 w pkt 2 ust. 28 nadać brzmienie:\n"
+                "„28. Zakład udostępnia dane.”.\n– KP PiS\nSporządzono w Biurze Legislacyjnym\n")
+        self.assertEqual(list(pl.items(text, None, scan=True)), [1])
+
+    def test_a_scanned_sheet_that_opens_on_a_footnote(self):
+        text = ("(druki nr 1889 i 3429)\n1) w odnośniku nr 1 do tytułu ustawy dodać wyrazy „x”;\n– KP Rozwój Plus\n"
+                "2) wart. 1 skreślić pkt 2;\n– KP Rozwój Plus\n")
+        self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2])

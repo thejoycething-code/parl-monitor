@@ -224,7 +224,7 @@ _ITEM_OCR = re.compile(r"^\s*(?:[.,·]\s+)?([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 _INSTRUCTS = re.compile(r"wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s|"
-                        r"(?:w\s+)?preambu", re.I)
+                        r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik", re.I)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -286,8 +286,10 @@ def items(text, start=None, scan=False):
         s = l.strip()
         if not s or s.startswith("=====PAGE"):
             continue
-        if _SECTION_END.match(s) and cur is not None:
-            break               # a sheet's own date heads it (druk 376-001)
+        if _SECTION_END.match(s) and cur is not None and closed:
+            # A sheet's own date heads it (druk 376-001); never a line of a
+            # quoted article ("Przewodniczący Komisji może ...", 10/2563-A).
+            break
         m = item_number(s, expect) if closed else None
         if scan and closed and not m and cur is not None:
             for n in range(expect + 1, expect + 1 + SKIP):
@@ -324,6 +326,13 @@ def items(text, start=None, scan=False):
         out[cur] = " ".join(buf).strip()
     if not out and start is not None:
         out = _single(lines[i0:])
+    elif not out:
+        # A second-reading sheet with ONE poprawka ("Poprawka zgłoszona w
+        # czasie drugiego czytania ... (druki nr 1431 i 1571)", 10/1571-001):
+        # its text, after the heading's prints, unnumbered.
+        at = next((i for i, l in enumerate(lines) if re.match(r"\s*\(druk(?:i|u)?\s+nr\b", l)), None)
+        if at is not None:
+            out = _single(lines[at + 1:])
     return out
 
 
