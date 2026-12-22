@@ -12,6 +12,7 @@
 # mini_run: lane-pool councilsback
 set -o pipefail
 cd "$(dirname "$0")/.."
+# UKC_QUARTER_S: time kept back for one more quarter (default 6000 s).
 # Its own heartbeat, never the daily's (tools/coverage.py ON_DEMAND).
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK councils backfill}"
 export PYTHONUNBUFFERED=1
@@ -19,18 +20,24 @@ python3 tools/raw_state.py --pull || exit 1
 from="${UKC_FROM:-2024-01-01}"
 to="${UKC_TO:-$(date +%Y-%m-%d)}"
 rc=0
-start="$from"
-while [[ "$start" < "$to" || "$start" == "$to" ]]; do
-  end=$(python3 -c "import datetime as d,sys;s=d.date.fromisoformat(sys.argv[1]);e=min(d.date(s.year+(s.month+2)//12,(s.month+2)%12+1,1)-d.timedelta(days=1),d.date.fromisoformat(sys.argv[2]));print(e)" "$start" "$to")
-  python3 tools/uk_councils_pull.py --from "$start" --to "$end" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
-  start=$(python3 -c "import datetime as d,sys;print(d.date.fromisoformat(sys.argv[1])+d.timedelta(days=1))" "$end")
-done
-# CMIS councils (Birmingham and others, tools/uk_councils_cmis.py): one pass, the calendar walked back month by month.
+# The other platforms first (quick; their own calendars are walked back once). CMIS councils (Birmingham and others, tools/uk_councils_cmis.py): one pass, the calendar walked back month by month.
 python3 tools/uk_councils_cmis.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
   --gaps-ok || rc=1
 python3 tools/uk_councils_coins.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
   --gaps-ok || rc=1
 python3 tools/uk_councils_pages.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+start="$from"
+while [[ "$start" < "$to" || "$start" == "$to" ]]; do
+  # Stop a quarter short of mini_run's limit (a quarter of all Modern.gov councils takes about 80 minutes,
+  # 22 December 2026), so the run ends cleanly and what it read is saved; the next run starts where it says.
+  if [ -n "${JOB_DEADLINE:-}" ] && [ $(( $(date +%s) + ${UKC_QUARTER_S:-6000} )) -gt "$JOB_DEADLINE" ]; then
+    echo "  [gap] uk-councils backfill: stopped before $start for time; carry on with UKC_FROM=$start"
+    break
+  fi
+  end=$(python3 -c "import datetime as d,sys;s=d.date.fromisoformat(sys.argv[1]);e=min(d.date(s.year+(s.month+2)//12,(s.month+2)%12+1,1)-d.timedelta(days=1),d.date.fromisoformat(sys.argv[2]));print(e)" "$start" "$to")
+  python3 tools/uk_councils_pull.py --from "$start" --to "$end" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+  start=$(python3 -c "import datetime as d,sys;print(d.date.fromisoformat(sys.argv[1])+d.timedelta(days=1))" "$end")
+done
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc
