@@ -583,9 +583,6 @@ class LawsToBills(unittest.TestCase):
                          {"juventud", "justicia", "intergeneracional"})
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class DefaultStoreTests(unittest.TestCase):
     """12 October 2026: the weekly calls es_regions without --db; main() must
@@ -604,3 +601,15 @@ class DefaultStoreTests(unittest.TestCase):
             with self.assertRaises(SystemExit):
                 R.main(["--reclassify"])
         self.assertTrue(seen["path"].endswith(os.path.join("data", "parl-monitor.db")))
+
+
+class SourceOrder(unittest.TestCase):
+    def test_a_site_that_never_answers_goes_last(self):
+        # Valencia's timeouts spent the weekly budget before the Basque bills and BOPARL (19 December 2026)
+        self.assertEqual(R.SOURCE_ORDER[-1], "vc")
+        self.assertLess(R.SOURCE_ORDER.index("pv"), R.SOURCE_ORDER.index("vc"))
+        self.assertLess(R.SOURCE_ORDER.index("boparl"), R.SOURCE_ORDER.index("vc"))
+
+
+if __name__ == "__main__":
+    unittest.main()
