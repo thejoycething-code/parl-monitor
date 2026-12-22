@@ -1323,6 +1323,77 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
     return sorted(found)
 
 
+# 22 December 2026: Ontario's, Alberta's and Manitoba's Speakers give a minister the floor by portfolio (">> Minister of
+# Health. >> Thank you, Speaker."); a minister asked for is found by their cabinet's titles too (src/prov_ministers.py)
+MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb"}
+TITLE_OPEN = HANDOVER_TITLES | {"deputy", "president", "chair", "government"}
+
+
+def _portfolio_call(words, i):
+    """At ">>" (or at "The honourable" opening a sentence, as Manitoba's Speaker often calls without a ">>"): the
+    call the Speaker makes by title, to its last word -> (phrase, index of its last word) or None."""
+    if words[i][1] != ">>":
+        if not (_w(words, i) == "the" and _w(words, i + 1) in ("honourable", "honorable") and i > 0
+                and words[i - 1][1][-1:] in ".?!"):
+            return None
+        i -= 1
+    k, said = i + 1, []
+    while k < len(words) and len(said) < 16:
+        w = words[k][1]
+        if w.startswith("[") or w.endswith("]") or w == ">>":     # "[applause]" said over the call
+            if w == ">>":
+                return None
+            k += 1
+            continue
+        said.append(w)
+        if w[-1:] in ".?!":
+            break
+        k += 1
+    if not said or said[-1][-1:] not in ".?!":
+        return None
+    folded = [ev.fold(w).strip(".,;:!?") for w in said]
+    while folded and folded[0] in ("the", "honourable", "honorable"):     # "The honourable Minister of Justice."
+        folded, said = folded[1:], said[1:]
+    if not folded or folded[0] not in TITLE_OPEN:
+        return None
+    return " ".join(said).rstrip(".?!"), k
+
+
+# the Speaker's next word after an answer, within four words of the ">>" ("Hear, hear. Back to the Minister of",
+# "I recognize the member for Essex"), and a new voice opening on the chair ("Speaker, sadly there is ...")
+SPEAKER_NEXT = {"supplementary", "back", "recognize", "recognized", "recognise", "recognised"}
+NEXT_VOICE = {"speaker", "thank", "question", "order", "member", "next", "mr", "madam"}
+
+
+def turns_portfolio(words, cab, who):
+    """The minister `who`'s turns where the Speaker calls them by a title of theirs, to the next call by title or
+    riding or the Speaker's next word (">> Supplementary question.", ">> Back to the Leader of the Opposition.")."""
+    from src import prov_ministers as pm
+    out = []
+    for i in range(len(words)):
+        call = _portfolio_call(words, i)
+        if not call or pm.called(cab, call[0]) != who:
+            continue
+        last = call[1]
+        nxt = next((k for k in range(last + 1, min(last + 6, len(words))) if words[k][1] == ">>"), None)
+        first = (nxt if nxt is not None else last) + 1
+        if first >= len(words):
+            continue
+        stop = len(words)
+        for k in range(first + 1, len(words)):
+            if words[k][1] == ">>" and (_portfolio_call(words, k) or _w(words, k + 1) in NEXT_VOICE or any(
+                    _w(words, j) in SPEAKER_NEXT for j in range(k + 1, k + 5))) \
+                    or _w(words, k) == "for" and _w(words, k - 1) == "member" and words[k - 2][1] == ">>":
+                stop = k
+                break
+        start = words[first][0]
+        end = words[stop][0] if stop < len(words) else start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
+        if end - start > 5:
+            out.append((start, end))
+    return out
+
+
 MEMBER_FROM = {"ca-pe"}               # PEI's Speaker: "Next, the member from Morell-Donagh."
 CHAIR_FR = ("monsieur le president", "madame la presidente", "merci monsieur le president",
             "merci madame la presidente", "merci beaucoup monsieur le president", "m le president")
@@ -1494,7 +1565,7 @@ def own_index(cc, day):
 
 
 def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=video_facts, riding=None, ridings=(),
-             hear=None, own=None, roster=(), hearing=None, notes=None, committee=None):
+             hear=None, own=None, roster=(), hearing=None, notes=None, committee=None, cabinet_fn=None):
     """The member's turns on `day` on the chamber's channel -> [{"video", "title", "at", "end"}], longest first.
     `notes` (a dict), filled for the reply when nothing is found: "sittings" searched, "near" (where the name was heard
     all the same, `_note`) and "vocab" (each sitting's words, to tell a speech off the topic asked).
@@ -1621,6 +1692,12 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))
                                | set(turns_group(heard, name) if cc in GROUP_CALLED else ())) if cc in BOTH_WAYS
                    else turns(heard, name, after=name_after(cc), galician=cc == "es-ga"))
+            if cc in MINISTER_CALLED and heard and (cabinet_fn or list_fn is listing):
+                from src import prov_ministers as pm     # (the real channel's listing: tests that mock it fetch no cabinet)
+                cab = (cabinet_fn or pm.cabinet)(cc)
+                who = pm.whose(cab, name)
+                if who:
+                    got = sorted(set(got) | set(turns_portfolio(heard, cab, who)))
             if str(cc).startswith(("ar-", "br-", "mx-")):
                 kept.append((video, title, heard))
             for a, b in got:
