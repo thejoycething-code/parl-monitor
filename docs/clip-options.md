@@ -1573,3 +1573,12 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   before another, and a surname two members share (the LeBlancs) isn't read. The chair moves round the room in
   15-minute chunks, so a turn is held to 1,000 s. The host is slow: Public Accounts of 10 December (2 h 49 min) took
   27 minutes to fetch and 5 to hear. Live, through the full chain with those words: Ian Lee 4:42 and Megan Mitton 2:30:18.
+- **Live tests of the committee routes, 22 December 2026** (James Bot's chain on the Mini, test requests only, nothing
+  posted): found: Paraguay's Senate, Panama, El Salvador, Guatemala (Human Rights, 14 December: Sonia Gutiérrez 45:22,
+  Lucrecia Palomo 10:39), São Paulo, Rio Grande do Sul, Goiás, Santa Catarina, Mato Grosso do Sul, Mexico City, the State
+  of Mexico, Sonora, Yucatán, the Buenos Aires City Legislature, Alberta, Nova Scotia, Manitoba, PEI, Quebec, BC's
+  Committee of Supply, New Brunswick, Castilla-La Mancha, Extremadura, Murcia, the Balearics and Catalonia. Nothing to
+  test: Peru (its Ética and Modernización meetings sampled were hearings, a witness questioned without the chair's
+  handovers), Jalisco and Chihuahua (roll calls and votes), Mato Grosso (a CPI's handovers go to its witnesses) and
+  Espírito Santo (its newest committee stream is from August). Blocked: Tasmania (parliament.tas.gov.au answers a
+  firewall's 403, its media host times out).
