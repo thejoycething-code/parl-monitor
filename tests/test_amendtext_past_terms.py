@@ -873,3 +873,20 @@ class PolandTenthTermSheets2025(unittest.TestCase):
         self.assertEqual(pl.items(text, None, scan=True),
                          {1: "Treść projektu uchwały otrzymuje brzmienie: „Sejm odrzuca Informację.”"})
         self.assertTrue(pl._SHEET_TITLE_SHORT.search("Do druku nr 2830 - poprawka do projektu"))
+
+
+class OcrPageTimeoutRetried(unittest.TestCase):
+    def test_a_page_past_its_time_is_read_once_more(self):
+        import subprocess
+        from src import ocr
+        calls = []
+
+        def run(cmd, capture_output, timeout):
+            calls.append(timeout)
+            if len(calls) == 1:
+                raise subprocess.TimeoutExpired(cmd, timeout)
+            return mock.Mock(stdout="1) w art. 1 skreśla się ust. 2;".encode())
+        with mock.patch.object(ocr, "command", return_value="tesseract"):
+            got = ocr.image_text(b"x", "p.pgm", "pol", run=run)
+        self.assertEqual(got, "1) w art. 1 skreśla się ust. 2;")
+        self.assertEqual(calls, [ocr.PAGE_TIMEOUT_S, ocr.PAGE_TIMEOUT_S * 3])

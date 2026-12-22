@@ -282,8 +282,16 @@ def image_text(data, name="page.png", lang="spa", psm=6, run=subprocess.run):
         fh.write(data)
         path = fh.name
     try:
-        got = run([cmd, path, "stdout", "-l", lang, "--psm", str(psm)],
-                  capture_output=True, timeout=PAGE_TIMEOUT_S)
+        try:
+            got = run([cmd, path, "stdout", "-l", lang, "--psm", str(psm)],
+                      capture_output=True, timeout=PAGE_TIMEOUT_S)
+        except subprocess.TimeoutExpired:
+            # A busy machine (another job's OCR beside it) ran a page past
+            # its time, and the page came back blank: a Sejm sheet read 1 of
+            # its 9 poprawki that way (10/1666-A, 22 December 2026). Once
+            # more, with three times as long.
+            got = run([cmd, path, "stdout", "-l", lang, "--psm", str(psm)],
+                      capture_output=True, timeout=PAGE_TIMEOUT_S * 3)
         out = got.stdout or b""
         # bytes (Tesseract's stderr is not always UTF-8); a test's stand-in may return text
         return out.decode("utf-8", "replace") if isinstance(out, bytes) else out
