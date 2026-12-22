@@ -422,6 +422,14 @@ class BudgetVolumeTests(unittest.TestCase):
         self.assertIn("OCR", lk.texts[0]["label"])
         self.assertIn("maternidad", lk.texts[0]["text"])
 
+    def test_a_scanner_text_layer_is_marked_ocr_too(self):
+        import tempfile
+        r = self._reader(self.BODY, tempfile.mkdtemp())
+        r._volume_text = lambda url: (self.BODY, "scanner text layer")
+        lk = self._fetch(r, ["1705"])
+        self.assertIn(es.OCR_MARK, lk.refs)
+        self.assertIn("OCR", lk.texts[0]["label"])
+
     def test_an_unclear_number_or_group_stays_a_gap(self):
         import tempfile
         garbled = self.BODY.replace("NÚM. 1705", "NÚM. 17O5").replace("Popular", "Popu1ar")

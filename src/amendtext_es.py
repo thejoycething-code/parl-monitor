@@ -641,7 +641,7 @@ class SpainReader(amendtext.Reader):
         raw = self.client.get_bytes(url, FEED, "pge-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
         layer = pdf_text(raw, joiner="\n", limit_mb=BIG_PDF_MB) if raw[:5] == b"%PDF-" else ""
         if len(re.sub(r"\s", "", layer)) > 20000:
-            pages, engine = [layer], "text layer"
+            pages, engine = [layer], "scanner text layer"
         else:
             if not ocr.available("spa"):
                 raise ValueError(ocr.why_not("spa"))
@@ -675,8 +675,10 @@ class SpainReader(amendtext.Reader):
             if len(ok) != 1:
                 why.append("{0} (the scan's text has {1} clear block(s) by the {2})".format(n, len(ok), group))
                 continue
-            scanned = engine.startswith("tesseract")
-            label = "enmienda {0}{1}".format(n, " (OCR of the scanned volume)" if scanned else "")
+            # every volume is a scan: a text layer there is the scanner's own OCR
+            # (the 2022 Xerox volumes), so it is marked OCR the same way
+            scanned = True
+            label = "enmienda {0} (OCR of the scanned volume)".format(n)
             got[n] = (amendtext.entry(label, "enmienda", "{0} enmienda {1}".format(key, n), url,
                                       purpose_of(ok[0]), ok[0]), scanned)
         return got, why
