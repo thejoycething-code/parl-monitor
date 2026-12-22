@@ -1563,6 +1563,9 @@ ON_DEMAND = {
                               "reads them every Saturday, had no time for",
     "Spain BOE regional laws backfill": "Mac Mini only, by hand (jobs/es-boe-backfill.sh, 22 December 2026): "
         "every autonomous community's act in back issues of the BOE since January 2022, into esr_laws.",
+    "Spain regional earlier deputies backfill": "Mac Mini only, by hand (jobs/esr-prev-members-backfill.sh, "
+        "22 December 2026): the regional deputies of the legislatures since January 2022 (current=0) and the "
+        "regional speeches linked to one deputy (tools/esr_members_prev.py).",
     "Spain BOPARL backfill": "Mac Mini only, by hand (jobs/es-boparl-backfill.sh, 11 December 2026): back issues of "
                              "the monthly bulletin of regional bills and motions (tools/es_regions.py --sources "
                              "boparl), each new issue of which the Spain weekly then reads",

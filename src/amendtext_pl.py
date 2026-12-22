@@ -362,7 +362,7 @@ def docx_styled(raw):
 
 _MARK = "OZNACZENIEPUNKTUWUCHWALESENACKIEJ"
 _SENAT_START = re.compile(r"następujące\s+poprawk\w*\s*:?|wprowadza\s+(?:do\s+jej\s+tekstu\s+)?(?:następujące\s+)?poprawk", re.I)
-_SENAT_START_LOOSE = re.compile(r"wprowadza\s+(?:do\s+jej\s+tekstu\s+)?nast\s?ępując\w*\s+poprawk", re.I)
+_SENAT_START_LOOSE = re.compile(r"wprowadza\s+(?:do\s*jej\s+tekstu\s+)?nast\s?ę\s?p\s?u\s?j\s?ą\s?c\w*\s+poprawk", re.I)
 _SENAT_END = re.compile(r"^\s*MARSZA[ŁL]EK\s+SENATU\b|^\s*uzasadnienie\s*$", re.I)
 
 
@@ -503,19 +503,39 @@ def _renamed(procs, sitting, name):
         if sitting in (p.get("senate_sittings") or []) and p.get("senate"):
             b = words(act_name(p.get("senate_title"))) | words(act_name(p.get("title")))
             scored.append((len(a & b) / len(a), p))
-    scored.sort(key=lambda x: -x[0])
-    if not scored or scored[0][0] < 0.6:
-        return []
-    if len(scored) > 1 and scored[0][0] - scored[1][0] < 0.25 and \
-            tuple(scored[0][1]["senate"]) != tuple(scored[1][1]["senate"]):
-        return []
-    return [scored[0][1]]
+    for rank in (lambda x, y: len(x & y) / len(x),                # most of the act's words in the bill's title
+                 lambda x, y: len(x & y) / len(x | y)):           # the two titles alike (Jaccard)
+        tier = sorted(((rank(a, words(act_name(p.get("senate_title"))) | words(act_name(p.get("title")))), p)
+                       for _, p in scored), key=lambda x: -x[0])
+        if tier and tier[0][0] >= 0.6 and (len(tier) == 1 or tier[0][0] - tier[1][0] >= 0.25 or
+                                           tuple(tier[0][1]["senate"]) == tuple(tier[1][1]["senate"])):
+            return [tier[0][1]]
+    # An act that added a second law to the bill ("Prawo o ruchu drogowym
+    # oraz ustawy o ubezpieczeniach ...", 6/41): the one resolution whose
+    # bills' titles lie wholly within the act's, two words or more.
+    whole = {tuple(p["senate"]) for _, p in scored
+             if len(b := words(act_name(p.get("senate_title"))) | words(act_name(p.get("title")))) >= 2 and b <= a}
+    if len(whole) == 1:
+        return [next(p for _, p in scored if tuple(p["senate"]) in whole)]
+    return []
 
 
 _PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
 
 
 def senate_pdf_items(text, scan=False):
+    found = _senate_pdf_items(text, scan)
+    if not scan and '"' in (text or ""):
+        # Straight quotes typed unpaired ('"11a) wyrażanie ...;' never closed,
+        # 6/1384) hold the list at the item that opened them: read as a scan
+        # is (an item opens as a change does) when that finds more, 1..N.
+        alt = _senate_pdf_items(text, True)
+        if len(alt) > len(found) and sorted(alt) == list(range(1, len(alt) + 1)):
+            return alt
+    return found
+
+
+def _senate_pdf_items(text, scan=False):
     """{n: poprawka text} of a Senate resolution's PDF (no Word file in the
     template): after "wprowadza do jej tekstu następujące poprawki:", item n+1
     opens with "n+1)" at a line's start once every quotation the items before
@@ -590,8 +610,43 @@ def quote_depth(s):
     (the 2008 prints type them straight, druk 1161)."""
     n = s.count("\u201e") - s.count("\u201d")
     for m in re.finditer(r'"', s):
-        n += 1 if (m.start() == 0 or s[m.start() - 1] in " \t(") else -1
+        i = m.start()
+        before = s[i - 1] if i else " "
+        after = s[i + 1] if i + 1 < len(s) else " "
+        # Opens before a word ('wyrazy "art. 4'), closes after one, and a
+        # space typed inside the quotation ('"wspierającej " zastępuje',
+        # 6/4264) still closes it.
+        n += 1 if before in " \t(" and not (after.isspace() or after in ",.;:)") else -1
     return n
+
+
+def old_word_text(raw):
+    """An old binary Word .doc's text: macOS textutil (the Mini), else
+    LibreOffice; "" when this machine has neither."""
+    from src.au_states_votes import NoReader, doc_paragraphs
+    try:
+        return "\n".join(doc_paragraphs(raw))
+    except NoReader:
+        pass
+    except Exception:                                   # noqa: BLE001 - unreadable file: no text
+        return ""
+    import shutil
+    import subprocess
+    import tempfile
+    tool = shutil.which("soffice") or shutil.which("libreoffice")
+    if not tool:
+        return ""
+    with tempfile.TemporaryDirectory() as d:
+        src = os.path.join(d, "in.doc")
+        with open(src, "wb") as fh:
+            fh.write(raw)
+        try:
+            subprocess.run([tool, "--headless", "--convert-to", "txt:Text (encoded):UTF8", "--outdir", d, src],
+                           capture_output=True, timeout=180, check=True)
+            with open(os.path.join(d, "in.txt"), encoding="utf-8", errors="replace") as fh:
+                return fh.read()
+        except (OSError, subprocess.SubprocessError):
+            return ""
 
 
 class Scanned(ValueError):
@@ -818,6 +873,14 @@ class PolandReader(amendtext.Reader):
                     raise ValueError("Senate resolution {0} has no Word file and no PDF".format(num))
                 text, scan = self._text(raw, term, num, _SENAT_START)
                 found = senate_pdf_items(text, scan=scan)
+                if not found:
+                    # The PDF only the covering letter, the resolution an old
+                    # Word .doc beside it ("2716-uchwała.doc", 6/2716).
+                    d_url, d_raw = self._attachment(term, num, rec, ".doc")
+                    if d_raw is not None:
+                        found = senate_pdf_items(old_word_text(d_raw))
+                        if found:
+                            url = d_url
             src_print = num
         elif how == "second-reading":
             extra = [a for a in rec.get("additionalPrints") or []
