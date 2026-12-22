@@ -421,3 +421,15 @@ class StrayTailTitleTests(unittest.TestCase):
         page = '<a href="/node/2660">Full Council 21/05/2026 "&gt; 6:00 pm</a>'
         got = pages.parse_list(page, "https://eastcambs.gov.uk/x", "/node/[0-9]+$")
         self.assertEqual([(m.date, m.title) for m in got], [("2026-05-21", "Full Council")])
+
+
+class HeadingsTests(unittest.TestCase):
+    def test_meetings_under_headings_with_their_papers(self):
+        page = ('<h3>December 2026</h3><h4>Planning Committee 16th December 2026 - 6.00pm</h4>'
+                '<p><a href="/doc/1/name/Planning%20agenda.pdf">Notice of Meeting</a></p>'
+                '<h4>Full Council 14th December 2026 - 2.00pm</h4><p><a href="/doc/2/name/Notice.pdf">Notice</a></p>'
+                '<p><a href="/doc/3/name/Minute%20392.pdf">Minute 392 - Local Development Scheme</a></p>'
+                '<h4>Extraordinary Meeting, Council 18th January 2027 - 2.00pm</h4><p>The agenda will be displayed</p>')
+        got = pages.parse_headings(page, "https://www.stratford.gov.uk/council-democracy/council-meetings.cfm")
+        self.assertEqual([(m.date, m.title) for m, _ in got], [("2026-12-14", "Full Council")])
+        self.assertEqual([u for _, u in got[0][1]], ["https://www.stratford.gov.uk/doc/3/name/Minute%20392.pdf"])

@@ -251,6 +251,28 @@ def parse_rows(page, base, doc_re=None, committee=None):
     return out
 
 
+def parse_headings(page, base, doc_re=None, level="h4"):
+    """One page listing every meeting under its own heading, "Full Council 14th December 2026 - 2.00pm", its
+    papers linked below it until the next heading (Stratford-on-Avon's council-meetings page, which shows the
+    current months only): [(Meeting, [(title, url)])], the meeting's address the page plus "#<date>-<name>"."""
+    out = []
+    parts = re.split(r"(?is)<{0}\b[^>]*>(.*?)</{0}>".format(level), page)
+    for i in range(1, len(parts) - 1, 2):
+        heading = _text(parts[i])
+        day = uk_date(heading)
+        if not day:
+            continue
+        title = " ".join(_DATE.split(heading.replace("-", " "))[0].split()).strip(" ,") \
+            if _DATE.search(heading.replace("-", " ")) else heading
+        title = re.sub(r"^extraordinary meeting,?\s*", "", title, flags=re.I) or heading
+        docs = parse_papers(parts[i + 1], base, doc_re)
+        if not docs:
+            continue
+        url = "%s#%s-%s" % (base.split("#")[0], day, re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-"))
+        out.append((Meeting(meeting_id(url), day, title, url), docs))
+    return out
+
+
 _ENTRY = re.compile(r"[?&]entry=([A-Za-z0-9_.-]+)")
 _ENTRY_MIN = re.compile(r"^(.*?)[_-]*minutes[_-]*(.+)$", re.I)
 

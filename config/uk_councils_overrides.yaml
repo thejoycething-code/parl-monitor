@@ -156,5 +156,6 @@ councils:
   barnsley: {platform: moderngov, base: 'https://barnsleymbc.moderngov.co.uk/', note: 'barnsley.moderngov.co.uk is dead (522); the council links barnsleymbc (22 Dec 2026)'}
   nottinghamshire: {platform: cmis, cmis_meetings: 'https://www.nottinghamshire.gov.uk/dms/Meetings.aspx', note: 'nottinghamshire.moderngov.co.uk is dead (522); the council runs CMIS under /dms (22 Dec 2026)'}
   derry-strabane: {platform: moderngov, base: 'https://meetings.derrycityandstrabanedistrict.com/', note: 'meetings.derrystrabane.com is dead; the council links this host from its councillors page (22 Dec 2026)'}
+  stratford-on-avon: {platform: pages, pages_list: ['https://www.stratford.gov.uk/council-democracy/council-meetings.cfm'], pages_headings: true, note: 'one page, current months only (no archive on the site); the daily keeps it from 22 Dec 2026'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}

@@ -50,7 +50,7 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
         if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or row.get("pages_sitemap")) and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or
+                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_headings") or row.get("pages_entries") or row.get("qualigraf") or row.get("tribe") or row.get("ical") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
@@ -189,6 +189,16 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 for m in pages.parse_entries(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
                                                              archive=False), url):
                     refs.setdefault(m.url, m)
+            except FetchError as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+            continue
+        if council.get("pages_headings"):
+            # one page with every meeting under its own heading and its papers below (Stratford-on-Avon)
+            try:
+                for m, docs in pages.parse_headings(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
+                                                                    archive=False), url, council.get("pages_doc")):
+                    refs.setdefault(m.url, m)
+                    flat[m.url] = docs
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
             continue
