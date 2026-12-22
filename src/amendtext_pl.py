@@ -832,7 +832,10 @@ class PolandReader(amendtext.Reader):
         kind = kind_of(row)
         nums = vote_numbers(row)
         term = row.get("term") or 10
-        if 9 <= int(term) < 10:
+        if int(term) < 10:
+            # A past term's prints are titled by their own records; the vote
+            # record's own prints ("druki nr 16, 53 i 53-A", 6/5) were not
+            # until 22 December 2026.
             try:
                 for q in row.get("prints") or []:
                     if (int(term), q) not in self._past:
