@@ -3155,6 +3155,21 @@ ar-c:
   retention_days: 30
   language: es
 
+ar-c-com:
+  status: manual
+  agreement: null
+  source: "Legislatura de la Ciudad de Buenos Aires (its own YouTube channel, UC6AHvTa7a-iAeZmcjnagPVQ); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UC6AHvTa7a-iAeZmcjnagPVQ
+  override: *ar_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the chamber's own found. Credit the chamber.
+  credit: "Fuente: Legislatura de la Ciudad de Buenos Aires"
+  post_credit: "Video: Legislatura de la Ciudad de Buenos Aires (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 ar-b-dip:
   status: manual
   agreement: null
@@ -5499,6 +5514,22 @@ br-es:
   retention_days: 30
   language: pt
 
+br-es-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa do Espírito Santo (its own YouTube channel, UCWooZZntqkVthzzjdHq0VRg); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCWooZZntqkVthzzjdHq0VRg
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa do Espírito Santo"
+  post_credit: "Video: Assembleia Legislativa do Espírito Santo (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
 br-go:
   status: manual
   agreement: null
@@ -5616,6 +5647,22 @@ br-sc:
   agreement: null
   basis: fair-dealing
   source: "Assembleia Legislativa de Santa Catarina (its own YouTube channel, UCeBR3fhWb-Jyt8i7Hy6_mjA)"
+  fetch: youtube
+  channel: UCeBR3fhWb-Jyt8i7Hy6_mjA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Santa Catarina"
+  post_credit: "Video: Assembleia Legislativa de Santa Catarina (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-sc-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Santa Catarina (its own YouTube channel, UCeBR3fhWb-Jyt8i7Hy6_mjA); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCeBR3fhWb-Jyt8i7Hy6_mjA
   terms: >-
@@ -5755,6 +5802,22 @@ mx-mex:
   retention_days: 30
   language: es
 
+mx-mex-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de México (its own YouTube channel, UC9kqSF0ZBUhSRp4cyWL_oAA); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UC9kqSF0ZBUhSRp4cyWL_oAA
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de México"
+  post_credit: "Video: Congreso del Estado de México (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 mx-pue:
   status: manual
   agreement: null
@@ -5808,6 +5871,22 @@ mx-son:
   agreement: null
   basis: fair-dealing
   source: "Congreso del Estado de Sonora (its own YouTube channel, UCqyctA-OkJPMtI3WfrUrtUQ)"
+  fetch: youtube
+  channel: UCqyctA-OkJPMtI3WfrUrtUQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Sonora"
+  post_credit: "Video: Congreso del Estado de Sonora (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-son-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Sonora (its own YouTube channel, UCqyctA-OkJPMtI3WfrUrtUQ); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCqyctA-OkJPMtI3WfrUrtUQ
   terms: >-
@@ -5979,11 +6058,43 @@ br-pe:
   retention_days: 30
   language: pt
 
+br-pe-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Pernambuco (its own YouTube channel, UCkyG4rLP-0_83lgIS38LXiQ); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCkyG4rLP-0_83lgIS38LXiQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Pernambuco"
+  post_credit: "Video: Assembleia Legislativa de Pernambuco (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
 mx-yuc:
   status: manual
   agreement: null
   basis: fair-dealing
   source: "Congreso del Estado de Yucatán (its own YouTube channel, UCgDj28qosiWZUiQZFPJ31HQ)"
+  fetch: youtube
+  channel: UCgDj28qosiWZUiQZFPJ31HQ
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Yucatán"
+  post_credit: "Video: Congreso del Estado de Yucatán (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-yuc-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Yucatán (its own YouTube channel, UCgDj28qosiWZUiQZFPJ31HQ); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCgDj28qosiWZUiQZFPJ31HQ
   terms: >-
@@ -6032,6 +6143,22 @@ br-mt:
   agreement: null
   basis: fair-dealing
   source: "Assembleia Legislativa de Mato Grosso (its own YouTube channel, UCIxlLEYzjWPLb_CXpc-e74w)"
+  fetch: youtube
+  channel: UCIxlLEYzjWPLb_CXpc-e74w
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Assembleia Legislativa de Mato Grosso"
+  post_credit: "Video: Assembleia Legislativa de Mato Grosso (YouTube)"
+  logo: true
+  retention_days: 30
+  language: pt
+
+br-mt-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Assembleia Legislativa de Mato Grosso (its own YouTube channel, UCIxlLEYzjWPLb_CXpc-e74w); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCIxlLEYzjWPLb_CXpc-e74w
   terms: >-
@@ -6224,6 +6351,22 @@ mx-chh:
   agreement: null
   basis: fair-dealing
   source: "Congreso del Estado de Chihuahua (its own YouTube channel, UCvrY2Vs-6xoRmiXPoxkg0bw)"
+  fetch: youtube
+  channel: UCvrY2Vs-6xoRmiXPoxkg0bw
+  terms: >-
+    YouTube's terms; no reuse terms of the parliament's own read. Built under Chris's rule of 6 December
+    2026 (fair dealing, requested clips only). Credit the parliament.
+  credit: "Congreso del Estado de Chihuahua"
+  post_credit: "Video: Congreso del Estado de Chihuahua (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+mx-chh-com:
+  status: manual
+  agreement: null
+  basis: fair-dealing
+  source: "Congreso del Estado de Chihuahua (its own YouTube channel, UCvrY2Vs-6xoRmiXPoxkg0bw); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCvrY2Vs-6xoRmiXPoxkg0bw
   terms: >-

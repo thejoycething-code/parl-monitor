@@ -1492,3 +1492,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   reads only the streams of the committee the request names (es_youtube.committee_days), every one where it names none,
   so it no longer transcribes another committee's stream first. Paraná, Bahia, Nuevo León and Galicia's channels carry
   few or none; Puebla's are its Comisión Permanente, the plenary in recess.
+- **More regional committees** (22 December 2026, later): Santa Catarina, Pernambuco, Espírito Santo, Mato Grosso, the
+  State of Mexico, Chihuahua (54 of its last 100 streams), Yucatán, Sonora and Córdoba's Legislature, the same way.
+  Pará, Amazonas, Veracruz, Michoacán and two Argentine provinces' channels carry none; Ceará's are joint "Reunião de
+  Comissões Técnicas".
