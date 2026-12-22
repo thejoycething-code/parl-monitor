@@ -30,6 +30,13 @@ def text(*paragraphs):
 
 
 class ListingTests(unittest.TestCase):
+    def test_upper_tribunal_lanes_are_phrases_only(self):
+        lanes = ut.lanes(("utaac",))
+        self.assertTrue(lanes)
+        self.assertEqual({k for _, k, _ in lanes}, {"q"})
+        self.assertIn("filter_format=utaac_decision", ut.search_url("utaac", "q", "abortion"))
+        self.assertEqual(ut.FORMATS["utaac"][1], "Upper Tribunal (Administrative Appeals Chamber)")
+
     def test_search_url(self):
         url = ut.search_url("eat", "category", "religion-or-belief-discrimination", start=40)
         self.assertIn("filter_format=employment_appeal_tribunal_decision", url)

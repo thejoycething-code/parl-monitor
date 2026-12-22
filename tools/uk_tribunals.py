@@ -39,7 +39,7 @@ FIRST = "2017-01-01"            # GOV.UK's Employment Tribunal decisions start i
 
 def held(conn):
     return {r[0] for r in conn.execute(
-        "SELECT key FROM uk_court_rulings WHERE key LIKE 'et:%' OR key LIKE 'eat:%'")}
+        "SELECT key FROM uk_court_rulings WHERE key LIKE 'et:%' OR key LIKE 'eat:%' OR key LIKE 'utaac:%'")}
 
 
 def store(conn, d, tax, wl, now):

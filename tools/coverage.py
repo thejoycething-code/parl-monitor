@@ -1363,7 +1363,7 @@ EXEMPT = {
     "uk_council_moments": "passages of UK council minutes on our ground, written once per meeting read; "
                           "weeks pass with none, so an old last_seen is not a fault",
     "uk_court_rulings": "Scottish and NI court rulings and employment tribunal decisions, one row per decision, "
-                        "written once when the Sunday pull (tools/uk_courts.py, tools/uk_tribunals.py) first lists it; "
+                        "written once when the Sunday pull (tools/uk_courts.py, tools/uk_tribunals.py, tools/ni_tribunals.py) first lists it; "
                         "a week without a published decision adds none",
     "ni_marshalled": "Stormont Marshalled Lists of Amendments, one row per amendment, written once when a list "
                      "is published (ni-weekly); weeks without a Bill's amending stage add none",
@@ -1978,6 +1978,9 @@ ON_DEMAND = {
                            "June 2026 from entscheidsuche.ch; no cadence is expected.",
     "Portugal courts backfill": "run by hand on the Mac Mini (jobs/pt-courts-backfill.sh, "
                                 "past years of the Tribunal Constitucional, 16 December 2026)",
+    "NI tribunals backfill": "run by hand on the Mac Mini (jobs/ni-tribunals-backfill.sh, "
+                             "22 December 2026): Northern Ireland Industrial and Fair Employment "
+                             "Tribunal decisions back to 2007; no cadence is expected.",
     "UK tribunals backfill": "run by hand on the Mac Mini (jobs/uk-tribunals-backfill.sh, "
                              "22 December 2026): Employment Tribunal and EAT decisions back to 2017 "
                              "from GOV.UK, and the courts' stricter gate over held rulings; "

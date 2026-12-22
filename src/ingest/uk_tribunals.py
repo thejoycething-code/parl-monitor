@@ -40,6 +40,11 @@ FIELDS = ("title", "link", "public_timestamp", "tribunal_decision_decision_date"
 FORMATS = {
     "et": ("employment_tribunal_decision", "Employment Tribunal"),
     "eat": ("employment_appeal_tribunal_decision", "Employment Appeal Tribunal"),
+    # The Upper Tribunal's Administrative Appeals Chamber (22 December 2026):
+    # special educational needs, schools and information appeals; about 2,100
+    # decisions on GOV.UK, full text like the others. It has no categories of
+    # these names, so only the phrases list anything.
+    "utaac": ("utaac_decision", "Upper Tribunal (Administrative Appeals Chamber)"),
 }
 
 # The tribunals' own categories that hold belief and sex cases. The EAT's
@@ -81,7 +86,8 @@ def lanes(formats=("et", "eat")):
     """[(format code, kind, value)]: every category, then every phrase."""
     out = []
     for code in formats:
-        out += [(code, "category", c) for c in CATEGORIES]
+        if code != "utaac":
+            out += [(code, "category", c) for c in CATEGORIES]
         out += [(code, "q", q) for q in QUERIES]
     return out
 

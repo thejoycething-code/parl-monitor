@@ -123,8 +123,10 @@ def stored_judgments(conn):
 
 def stored_rulings(conn):
     """The Scottish and NI courts' rulings and the employment tribunals'
-    decisions (uk_court_rulings: tools/uk_courts.py, tools/uk_tribunals.py) on
-    our issues. Until 22 December 2026 the page read neither."""
+    decisions (uk_court_rulings: tools/uk_courts.py, tools/uk_tribunals.py,
+    tools/ni_tribunals.py) on our issues. Until 22 December 2026 the page read
+    neither. A Northern Ireland tribunal decision has no address of its own:
+    its link is the tribunal's search, and the case reference finds it."""
     if not _table(conn, "uk_court_rulings"):
         return []
     out = []
@@ -134,11 +136,13 @@ def stored_rulings(conn):
         ar = _areas(areas)
         if not ar:
             continue
-        tribunal = key.startswith(("et:", "eat:"))
+        tribunal = key.startswith(("et:", "eat:", "utaac:", "nit:"))
+        ul = ("Find it on the tribunal's decision search (case " + (ncn or "") + ")" if key.startswith("nit:")
+              else "Read the decision on GOV.UK" if tribunal else "Read the judgment")
         out.append({"k": "judgment", "c": "trib" if tribunal else court_group(court, ncn), "cn": court or "",
                     "n": ncn or "", "d": str(day)[:10], "t": " ".join((title or "").split()),
                     "s": " ".join((excerpt or "").split()), "sl": "Passage from the decision" if excerpt else "",
-                    "u": url, "ul": "Read the decision on GOV.UK" if tribunal else "Read the judgment",
+                    "u": url, "ul": ul,
                     "a": ar, "st": "Decision" if tribunal else "Judgment"})
     return out
 
@@ -313,6 +317,7 @@ def page_html(data, eyebrow, side, groups=GROUPS, counts=None, empty="No court c
     present = {r["c"] for r in data}
     newest = max((r["d"] for r in data if r["k"] == "judgment"), default=None)
     return ("<!doctype html><html lang=\"en-GB\"><head><meta charset=\"utf-8\">"
+            "<meta name=\"robots\" content=\"noindex, nofollow\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>Courts and judgments · CitizenGO staff</title>"
             "<link href=\"https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap\" rel=\"stylesheet\">"
             "<style>body{font-family:Roboto,-apple-system,'Segoe UI',sans-serif;color:#20242a;margin:0}/*__BRAND_CSS__*/" + CSS + "</style></head><body>" +
@@ -349,7 +354,10 @@ def build(site_dir, conn, area_labels=None, today=None):
             '<b>Judgments</b>: judgments on our issues the weekly sweep has stored, from the Supreme Court, the Court of Appeal and the High Court '
             '(Administrative Court, Family Division, King\'s Bench) of England and Wales since September 2026; the Scottish courts\' opinions '
             'and the Northern Ireland courts\' decisions back to 2010; and Employment Tribunal and Employment Appeal Tribunal decisions on belief, '
-            'sex and our other issues back to 2017. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
+            'sex and our other issues back to 2017; Upper Tribunal (Administrative Appeals Chamber) decisions on GOV.UK; and Northern Ireland '
+            'Industrial Tribunal and Fair Employment Tribunal decisions on religious belief, political opinion and sexual orientation back to 2007. '
+            '<b>Not yet here</b>: judgments of the courts of England and Wales before September 2026, which wait on a licence from The National '
+            'Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
             'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused.</p></div></div></div>' +
             loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '
@@ -358,7 +366,9 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Contains information licensed under the <a href="' + OJL + '" target="_blank" rel="noopener">Open Justice Licence v2.0</a>. '
             'Scottish opinions from the <a href="https://www.scotcourts.gov.uk/" target="_blank" rel="noopener">Scottish Courts and Tribunals Service</a>; '
             'Northern Ireland decisions from <a href="https://www.judiciaryni.uk/" target="_blank" rel="noopener">Judiciary NI</a>; employment tribunal '
-            'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a>. '
+            'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a> and, for Northern '
+            'Ireland, the <a href="https://www.employmenttribunalsni.co.uk/" target="_blank" rel="noopener">Office of the Industrial Tribunals and the '
+            'Fair Employment Tribunal</a>. '
             'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a>: contains public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
             'Migration-only cases are left out, as everywhere on the site.</p>'))
