@@ -307,3 +307,9 @@ class PolandPrintFiles(unittest.TestCase):
         r = pl.make_reader(Client())
         url, raw = r._attachment(8, "3021", {"attachments": ["3021-zał.pdf", "3021.pdf"]}, ".pdf")
         self.assertTrue(url.endswith("/3021.pdf"))
+
+
+class PolandOcrNumbers(unittest.TestCase):
+    def test_a_split_ocr_ten_opens_item_ten(self):
+        self.assertIsNotNone(pl.item_number("l O) wart. l w pkt 27 lit. a nadać brzmienie:", 10))
+        self.assertIsNone(pl.item_number("l O) wart. l w pkt 27", 11))

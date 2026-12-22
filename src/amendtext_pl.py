@@ -216,7 +216,7 @@ def sole(row):
 
 
 # A number the print's own OCR read as letters: "l)" for 1), "ll)" for 11).
-_ITEM_OCR = re.compile(r"^\s*([\dlIO]{1,3})\s?\)\s*(?=\S)")
+_ITEM_OCR = re.compile(r"^\s*([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?=\S)")    # "l O)" is 10) (7/2292-A)
 # In such a print the margin's marks fall out of place among the lines, so a
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
@@ -244,7 +244,7 @@ def item_number(line, expect):
     if m:
         return m if int(m.group(1)) == expect else None
     m = _ITEM_OCR.match(line)
-    if m and m.group(1).translate(str.maketrans("lIO", "110")) == str(expect):
+    if m and m.group(1).replace(" ", "").translate(str.maketrans("lIO", "110")) == str(expect):
         return m
     return None
 
@@ -293,13 +293,13 @@ def items(text, start=None, scan=False):
                     expect = n
                     break
                 m = None
-        elif closed and not m and cur is not None and not ocr:
+        elif closed and not m and cur is not None:
             # A number the print itself leaves out (the 2020 budget's report
             # goes 187) to 189), druk 9/204, 22 December 2026): after a closed
             # item, the next printed number goes on.
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = _ITEM.match(s)
-                if m and int(m.group(1)) == n:
+                if m and int(m.group(1)) == n and (not ocr or _INSTRUCTS.match(s[m.end():])):
                     expect = n
                     break
                 m = None
