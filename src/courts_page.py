@@ -383,7 +383,6 @@ def build(site_dir, conn, area_labels=None, today=None):
             'sex and our other issues back to 2017; Upper Tribunal (Administrative Appeals Chamber) decisions on GOV.UK; and Northern Ireland '
             'Industrial Tribunal and Fair Employment Tribunal decisions on religious belief, political opinion and sexual orientation back to 2007. '
             'Privy Council appeals (the Caribbean, Bermuda and other jurisdictions) on our issues back to 2009. '
-            'Coroners\' prevention of future deaths reports on our issues back to 2013. '
             'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
             '<b>Not yet here</b>: the full run of judgments of the courts of England and Wales before September 2026, which waits on a licence '
             'from The National Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
