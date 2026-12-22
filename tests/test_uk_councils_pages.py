@@ -53,6 +53,44 @@ class PagesTests(unittest.TestCase):
         got = {c["slug"]: c for c in tool.load_councils()}
         self.assertIn("causeway-coast-and-glens", got)
         self.assertIn("newry-mourne-down", got)
+        self.assertIn("highland", got)
+
+    def test_documents_without_pdf_in_the_address(self):
+        page = ('<a href="/download/meetings/id/88011/Download%2520the%2520Minutes">Download the Minutes</a>'
+                '<a href="/download/meetings/id/87900/3.%2520Outstanding%2520Achievements">3. Outstanding</a>'
+                '<a href="/meetings/meeting/5435/education-committee">Education Committee</a>')
+        base = "https://www.highland.gov.uk/meetings/meeting/5435/education-committee"
+        self.assertEqual(pages.parse_papers(page, base), [])
+        docs = pages.parse_papers(page, base, "/download/meetings/id/")
+        self.assertEqual(docs, [("Download the Minutes",
+                                 "https://www.highland.gov.uk/download/meetings/id/88011/Download%2520the%2520Minutes")])
+
+    def test_further_list_pages_until_older_than_the_window(self):
+        import datetime
+
+        def listing(k):
+            day = datetime.date(2026, 12, 20) - datetime.timedelta(days=10 * k)
+            return '<a href="/meetings/meeting/{0}/council">{1} {2} {3}: The Highland Council</a>'.format(
+                100 - k, day.day, day.strftime("%B"), day.year)
+
+        class Client:
+            asked = []
+
+            def get_text(self, url, *a, **k):
+                self.asked.append(url)
+                n = int(url.split("page=")[1]) if "page=" in url else 0
+                return listing(n) if url.startswith("https://h.test/meetings") else ""
+
+        council = {"slug": "highland", "pages_list": ["https://h.test/meetings"], "pages_more": "?page={n}",
+                   "pages_meeting": "/meetings/meeting/[0-9]+/", "pages_doc": "/download/"}
+        client = Client()
+        meetings, moments, gaps = tool.read_council(client, council, datetime.date(2026, 11, 25),
+                                                    datetime.date(2026, 12, 31), set(), None, None, 60)
+        lists = [u for u in client.asked if "meetings/meeting" not in u]
+        self.assertEqual(lists, ["https://h.test/meetings", "https://h.test/meetings?page=1",
+                                 "https://h.test/meetings?page=2", "https://h.test/meetings?page=3"])
+        self.assertEqual(len(meetings), 3)
+        self.assertEqual(gaps, [])
 
 
 if __name__ == "__main__":
