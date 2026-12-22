@@ -285,3 +285,10 @@ class CompactFileDateTests(unittest.TestCase):
         self.assertEqual([(m.date, m.title, [u.rsplit("/", 1)[-1] for _, u in d]) for m, d in got],
                          [("2026-03-25", "Audit Committee", ["doc61358_20260325_audit_committee_minute.pdf"])])
 
+
+class DocLinkTitleTests(unittest.TestCase):
+    def test_stafford_minutes_link(self):
+        self.assertEqual(pages.doc_link_title("Minutes - Cabinet 12 November 2026 (pdf 123kb)"), "Cabinet")
+        self.assertEqual(pages.doc_link_title("Minutes - Community Wellbeing Scrutiny Committee 3 December 2026 (pdf 1kb)"),
+                         "Community Wellbeing Scrutiny Committee")
+
