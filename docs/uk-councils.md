@@ -115,6 +115,13 @@ West Lothian and Falkirk (the same Northgate system as Glasgow) (PR 1973). Probe
 from the Mini with Python, not the system curl: macOS LibreSSL fails the handshake
 with some hosts that Python reaches.
 
+Later the same morning: Highland and Dundee (pages reader: `pages_more` for a paged list, `pages_doc` for
+document addresses without .pdf, `pages_self` where the meeting page is the minutes, `pages_titles` for lists
+of bare dates), Moray, Derby, Colchester and Mid Ulster (CMIS; Mid Ulster on cmis-ni.org), Bury and Basildon
+(Modern.gov), Neath Port Talbot, Suffolk (its own ASP.NET papers site, `tools/uk_councils_suffolk.py`, front
+page only, about three months, no backfill) and Ards and North Down (Word minutes on one page a year, the
+committee a code in the folder name: `pages_codes`).
+
 Left out: Southampton (Incapsula bot check), Aberdeen (TLS handshake refused),
 hosted nottinghamshire and barnsley.moderngov.co.uk (time out to the Mini), Fife
 (403 to both).
