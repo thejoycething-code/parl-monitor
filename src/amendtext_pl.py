@@ -1177,6 +1177,14 @@ class PolandReader(amendtext.Reader):
             self._index = load_index()
         return index_prints(self._index, term, sitting, title, kind)
 
+    def _exists(self, term, num):
+        """False only when the API answers that the print is not there (404)."""
+        try:
+            self._record(term, num)
+        except Exception as exc:                        # noqa: BLE001 - only a 404 says "not there"
+            return "404" not in str(exc)
+        return True
+
     def _latest_by(self, term, prints, day):
         """The one print of `prints` delivered last on or before `day`, when
         every other was delivered strictly earlier; else None."""
@@ -1221,6 +1229,12 @@ class PolandReader(amendtext.Reader):
                 # (druki 2865, 2865-A, 3119 i 3119-A: 3119-A).
                 extra = [p for p in extra if p[:-2] in reports] or extra
             if len(extra) == 1:
+                if extra[0].endswith("-A") and extra[0][:-2] in reports and not self._exists(term, extra[0]):
+                    # A -A the vote names but the API never had ("druki nr
+                    # 1758, 1759, 1774 i 1774-A", 9/42, 2021 border crisis
+                    # resolution; 1774-A is 404): the poprawki are the
+                    # report's second-reading sheet (1774-001).
+                    return extra[0][:-2], "second-reading"
                 return extra[0], "list"
             if len(extra) > 1:
                 # A bill sent back to committee twice (Prawo budowlane, druki
@@ -1331,6 +1345,9 @@ class PolandReader(amendtext.Reader):
                     # print's own (9/107, the 2019 courts act).
                     if (int(term), q) not in self._past or (row.get("key") in self._said and self._past[(
                             int(term), q)] in ("Sprawozdanie Komisji", "Dodatkowe sprawozdanie Komisji")):
+                        if not self._exists(term, q):
+                            self._past[(int(term), q)] = ""     # named by the vote, never printed (9/1774-A)
+                            continue
                         self._past[(int(term), q)] = self._record(term, q).get("title") or ""
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))

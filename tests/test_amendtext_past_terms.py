@@ -966,7 +966,9 @@ class PolandVoteRecordedBeforeItsAdditionalReport2026(unittest.TestCase):
                "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy (druki nr 2697, 3440 i )"}
         self.assertEqual(r.fetch(row, ["poprawka 1", "druk 3440"]).status, "ok")
         self.assertEqual(seen, [["2697", "3440"], ["2697", "3440", "3440-A"]])
-        r._record.assert_called_once_with(10, "3440-A")
+        # only the -A asked for (refs may ask again; the real _record keeps it)
+        self.assertTrue(r._record.call_args_list)
+        self.assertTrue(all(c == mock.call(10, "3440-A") for c in r._record.call_args_list))
         seen.clear()
         row["vote_title"] = "Pkt. 8 Sprawozdanie Komisji o rządowym projekcie ustawy (druki nr 2697 i 3440)"
         self.assertEqual(r.fetch(row, ["poprawka 1", "druk 3440"]).status, "unreadable")    # no blank print number
@@ -1311,3 +1313,26 @@ class PolandReportOnPoprawkiUnderItsOwnNumber2013(unittest.TestCase):
                                 "projektu uchwały w sprawie udziału Rzeczypospolitej Polskiej w pracach Unii Europejskiej")
         row = {"term": 7, "prints": ["1652", "1737"], "date": "2013-09-27"}
         self.assertEqual(r._choose(row, "poprawka"), ("1737", "list"))
+
+
+class PolandAdditionalReportNeverPrinted2021(unittest.TestCase):
+    def test_a_404_additional_report_falls_back_to_the_reports_sheet(self):
+        r = pl.PolandReader(None)
+
+        def record(term, num):
+            if num == "1774-A":
+                raise RuntimeError("fetch failed after 1 attempt(s): HTTP Error 404: Not Found")
+            return {"title": "Sprawozdanie Komisji Kultury i Środków Przekazu o poselskim projekcie uchwały"}
+        r._record = record
+        r._past[(9, "1774")] = "Sprawozdanie Komisji Kultury i Środków Przekazu o poselskim projekcie uchwały"
+        r._past[(9, "1774-A")] = ""
+        row = {"term": 9, "prints": ["1758", "1759", "1774", "1774-A"], "date": "2021-11-17"}
+        self.assertEqual(r._choose(row, "poprawka"), ("1774", "second-reading"))
+
+    def test_a_server_error_is_not_absence(self):
+        r = pl.PolandReader(None)
+
+        def record(term, num):
+            raise RuntimeError("HTTP Error 503: Service Unavailable")
+        r._record = record
+        self.assertTrue(r._exists(9, "1774-A"))
