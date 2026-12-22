@@ -107,6 +107,9 @@ def parse_papers(page, base, doc_re=None, skip_re=None):
     """[(title, url)] of the meeting's PDFs that are minutes, motions or questions. doc_re: addresses that are
     documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""
     out, seen = [], set()
+    # East Riding's download button carries the file in data-asset-directory-download, its href a dead page
+    page = re.sub(r'(<a\b[^>]*?)href="[^"]*"([^>]*?)data-asset-directory-download="([^"]+)"',
+                  r'\1href="\3"\2', page)
     for href, label in _A.findall(page):
         # spaces in the address (Inverclyde's "/meetings/documents/20569/Complete PUBLIC Minute Book.pdf")
         url = quote(urljoin(base, html.unescape(href)), safe=":/?=&%#;~+,@!$'()*[]")
@@ -201,6 +204,33 @@ def parse_rows(page, base, doc_re=None):
             continue
         url = "%s#%s-%s" % (base.split("#")[0], day, re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-"))
         out.append((Meeting(meeting_id(url), day, title, url), docs))
+    return out
+
+
+_ENTRY = re.compile(r"[?&]entry=([A-Za-z0-9_.-]+)")
+_ENTRY_MIN = re.compile(r"^(.*?)[_-]*minutes[_-]*(.+)$", re.I)
+
+
+def parse_entries(page, base):
+    """A directory page naming every committee document by an entry ("the_cabinet_minutes_-_15_july_2025", East
+    Riding): a Meeting for each set of minutes with a four-figure year, its committee the name's first part and
+    its address the document's own page (which links the PDF)."""
+    out, seen = [], set()
+    for href in re.findall(r'href="([^"]*[?&]entry=[^"]+)"', page):
+        href = html.unescape(href)
+        entry = _ENTRY.search(href).group(1)
+        m = _ENTRY_MIN.match(entry)
+        if not m or entry in seen:
+            continue
+        day = uk_date(m.group(2).replace("_", " ").replace("-", " "))
+        if not day:
+            continue
+        seen.add(entry)
+        words = m.group(1).replace("_", " ").replace("-", " ").split()
+        title = " ".join(w.upper() if w in ("sacre", "osc", "cyp") else
+                         w if w in ("and", "of", "the") and i else w.capitalize() for i, w in enumerate(words))
+        url = urljoin(base, href)
+        out.append(Meeting(meeting_id(url), day, title, url))
     return out
 
 
