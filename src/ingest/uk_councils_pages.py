@@ -184,6 +184,26 @@ def parse_coded(page, base, codes):
     return out
 
 
+def parse_rows(page, base, doc_re=None):
+    """One table of past meetings, a row each: date, committee (in <strong>), time, papers (Mid and East Antrim's
+    /Past-Meetings): [(Meeting, [(title, url)])], the meeting's address the page plus "#<date>-<committee>"."""
+    out = []
+    for row in re.findall(r"(?is)<tr\b.*?</tr>", page):
+        cells = re.findall(r"(?is)<td\b[^>]*>(.*?)</td>", row)
+        if len(cells) < 2:
+            continue
+        day = uk_date(_text(cells[0]))
+        title = " ".join(_text(cells[1]).split())
+        if not day or not title:
+            continue
+        docs = parse_papers(row, base, doc_re)
+        if not docs:
+            continue
+        url = "%s#%s-%s" % (base.split("#")[0], day, re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-"))
+        out.append((Meeting(meeting_id(url), day, title, url), docs))
+    return out
+
+
 def parse_flat(page, base, title, doc_re=None):
     """A committee's one page holding every meeting's papers (Newry, Mourne and Down): [(Meeting, [(title, url)])],
     the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf", or Antrim and

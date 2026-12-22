@@ -202,3 +202,19 @@ class DocSkipTests(unittest.TestCase):
         self.assertEqual([t for t, _ in got], ["ELC20260825 Minute"])
         self.assertEqual(len(pages.parse_papers(page, "https://www.eastlothian.gov.uk/x")), 2)
 
+
+class RowsTests(unittest.TestCase):
+    def test_a_row_per_meeting(self):
+        page = ('<table><tr><th>Date</th><th>Meeting</th></tr>'
+                '<tr><td>15 October 2026</td><td><strong>Planning</strong></td><td>10:00</td><td>'
+                '<a href="/media/852/p/pdf/pack.pdf?m=1"><span>Meeting pack</span></a>'
+                '<a href="/media/1008/x/pdf/8310.26_Planning_Minutes.pdf?m=2"><span>Minutes</span></a></td></tr>'
+                '<tr><td>12 October 2026</td><td><strong>Full Council</strong></td><td>18:30</td><td>'
+                '<a href="/media/1006/x/pdf/6a10-26_Full_Council_Mins.pdf?m=3"><span>Minutes</span></a></td></tr>'
+                '<tr><td>1 December 2026</td><td><strong>Neighbourhoods</strong></td><td>'
+                '<a href="/media/1/x/pdf/pack.pdf">Meeting pack</a></td></tr></table>')
+        got = pages.parse_rows(page, "https://www.midandeastantrim.gov.uk/Past-Meetings")
+        self.assertEqual([(m.date, m.title, m.url.split("#")[1], len(d)) for m, d in got],
+                         [("2026-10-15", "Planning", "2026-10-15-planning", 1),
+                          ("2026-10-12", "Full Council", "2026-10-12-full-council", 1)])
+
