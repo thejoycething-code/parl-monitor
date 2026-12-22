@@ -21,6 +21,9 @@ export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 python3 tools/uk_councils_pull.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+# CMIS councils (Birmingham, East Suffolk, Castle Point, South Derbyshire, Midlothian; tools/uk_councils_cmis.py,
+# 22 December 2026): their minutes, motions and written answers are PDFs, read the same way.
+python3 tools/uk_councils_cmis.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
 # Each meeting's recording: Public-i agenda times, YouTube captions for what was said and by whom
 # (tools/uk_councils_video.py, 22 December 2026). A failure here leaves the minutes moments as they are.
 python3 tools/uk_councils_video.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok \
