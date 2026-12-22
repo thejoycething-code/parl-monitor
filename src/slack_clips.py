@@ -193,6 +193,23 @@ def inbox(folder, log=print):
     return sorted(out, key=lambda t: float(t["ts"]))
 
 
+_BROADCAST = re.compile(r"<!(?:channel|here|everyone)(?:\|[^>]*)?>")
+
+
+def not_announcements(tags, log=print):
+    """The tags that aren't a post to the whole channel. An announcement (@channel, @here, @everyone) that names
+    James Bot in its examples isn't a clip request: he answered two of them "Whose speech?" (#cluster-3,
+    11 December 2026; 16 December). A tag of him alone, in its thread or anywhere, is still taken."""
+    out = []
+    for tag in tags:
+        if _BROADCAST.search(tag.get("text") or ""):
+            log("  slack: %s/%s is an announcement to the whole channel: not a clip request"
+                % (tag.get("channel"), tag.get("ts")))
+            continue
+        out.append(tag)
+    return out
+
+
 def once(tags, seen, keep=1000, log=print):
     """The tags not taken before. `seen` (["channel/ts"], the newest `keep`) is updated in place.
 

@@ -1717,6 +1717,7 @@ def slack_tags(slack, get=None, log=print):
             json.dump(state, fh)
     if slack.get("inbox"):
         tags += sc.inbox(slack["inbox"], log=log)
+    tags = sc.not_announcements(tags, log=log)
     if not tags:
         return tags
     path = os.path.join(LIVE, SLACK_SEEN)
