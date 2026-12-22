@@ -77,6 +77,8 @@ WIKI = {
     "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
     "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
+    "es-ri": ("Elecciones al Parlamento de La Rioja de 2019", esm.parse_wiki_elected_table, "es"),
+    "es-cb": ("Anexo:Diputados de la X legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es"),
 }
 # region -> (deputy position, first day of the current legislature); tools/esr_members.WIKIDATA's, and the
 # regions it reads from their own lists.
