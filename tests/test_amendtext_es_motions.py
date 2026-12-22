@@ -205,6 +205,36 @@ class MotionFetchTests(unittest.TestCase):
         self.assertIn("record page of 10/173/000999", lk.gap)
 
 
+
+class PartlyApprovedTests(unittest.TestCase):
+    """A motion voted by points and passed in part: the text approved keeps
+    only the points that passed, renumbered (173/000156, D-507, 2026)."""
+
+    def test_a_point_vote_reads_the_motion_as_tabled(self):
+        d1 = "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-500.PDF"
+        d2 = "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-507.PDF"
+        page = ('<h3>Boletines</h3><ul><li><div>BOCG. Congreso de los Diputados Núm. D-500 de 20/03/2026 '
+                'Pág.: 3 <br />Iniciativa</div><div><a href="/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-500.PDF'
+                '#page=3" /> PDF</a></div></li><li><div>BOCG. Congreso de los Diputados Núm. D-507 de 01/04/2026 '
+                'Pág.: 9 <br />Aprobada</div><div><a href="/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-507.PDF'
+                '#page=9" /> PDF</a></div></li></ul><h3>Diarios</h3>')
+        tabled = ("173/000156\nA la Mesa ... presenta la siguiente Moción ... «El Congreso de los Diputados insta "
+                  "al Gobierno a: 1. Uno. 2. Dos. 3. Tres sobre el aborto. 4. Cuatro.» Palacio del Congreso.\n")
+        passed = ("173/000156\nEl Pleno del Congreso de los Diputados, en su sesión del día de hoy, ha acordado "
+                  "lo siguiente: «El Congreso de los Diputados insta al Gobierno a: 1. Uno. 2. Cuatro.» "
+                  "Palacio del Congreso.\n")
+        r, (pf, orig) = reader({record_url("XV", "173/000156"): page}, {d1: tabled, d2: passed})
+        try:
+            row = {"key": "congreso-15-169-41", "date": "2026-03-26", "initiative_key": "15/173/000156",
+                   "subgroup": "Votación separada por puntos Punto 3", "motion": True}
+            lk = r.fetch(row, r.refs(row))
+            self.assertEqual(lk.status, "ok")
+            self.assertEqual(lk.texts[0]["label"], "point 3 of the motion as published (BOCG-15-D-500)")
+            self.assertEqual(lk.texts[0]["purpose"], "Tres sobre el aborto.")
+            self.assertEqual(lk.texts[1]["label"], "the text approved (BOCG-15-D-507)")
+        finally:
+            pf.pdf_text = orig
+
 class EarlierBocgTests(unittest.TestCase):
     def test_old_file_names(self):
         old = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/B/B_002-01.PDF#page=1"

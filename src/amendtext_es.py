@@ -259,13 +259,13 @@ def _quoted(t, start):
     return t[start + 1:].strip()
 
 
-def operative_text(item):
+def operative_text(item, tabled=False):
     """The operative part, or None: the text the Pleno approved where the
     outcome prints it ('ha acordado lo siguiente: «...»', before or after the
     amendments), else the first «... el Congreso de los Diputados ...» before
     any amendment (never an amendment's own), up to its closing »."""
     t = " ".join((item or "").split())
-    ap = _APPROVED_TEXT.search(t)
+    ap = None if tabled else _APPROVED_TEXT.search(t)
     if ap:
         return _quoted(t, ap.end() - 1) or None
     am = _AMENDMENTS.search(t)
@@ -487,25 +487,32 @@ class SpainReader(amendtext.Reader):
                 items.append((u, item))
         if not items:
             return amendtext.unreadable(refs, "{0} not printed as an item of its Serie D issue(s)".format(exp))
-        operative = None
+        operative, tabled = None, None
         for u, item in items:
             op = operative_text(item)
             if op and (operative is None or approved(item)):
                 operative = (u, op, approved(item))
+            tb = operative_text(item, tabled=True)
+            if tb and tabled is None:
+                tabled = (u, tb)
         texts, wanted = [], [int(n) for n in refs[2:]]
         if operative:
             u, op, was_approved = operative
             issue = u.rsplit("/", 1)[-1][:-4]
             what = "the text approved" if was_approved else "the motion as published"
             if wanted:
-                pts = points(op)
+                # A vote by points numbers the motion as tabled: the text approved
+                # after such votes holds only the points that passed, renumbered.
+                pu, pop, pwhat = (tabled[0], tabled[1], "the motion as published") if tabled else (u, op, what)
+                pissue = pu.rsplit("/", 1)[-1][:-4]
+                pts = points(pop)
                 missing = [n for n in wanted if n not in pts]
                 if missing:
                     return amendtext.unreadable(refs, "point(s) {0} not found in {1} of {2} ({3})".format(
-                        ", ".join(str(n) for n in missing), what, exp, issue))
+                        ", ".join(str(n) for n in missing), pwhat, exp, pissue))
                 for n in wanted:
-                    texts.append(amendtext.entry("point {0} of {1} ({2})".format(n, what, issue), "point",
-                                                 "{0} punto {1}".format(key, n), u, pts[n], pts[n],
+                    texts.append(amendtext.entry("point {0} of {1} ({2})".format(n, pwhat, pissue), "point",
+                                                 "{0} punto {1}".format(key, n), pu, pts[n], pts[n],
                                                  purpose_chars=amendtext.OPERATIVE_CHARS))
             texts.append(amendtext.entry("{0} ({1})".format(what, issue), "motion", key, u, op, op,
                                          purpose_chars=amendtext.OPERATIVE_CHARS))
