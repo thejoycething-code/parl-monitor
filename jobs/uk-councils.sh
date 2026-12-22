@@ -30,6 +30,8 @@ python3 tools/uk_councils_coins.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "
 python3 tools/uk_councils_pages.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
 # Suffolk County Council's own papers site (tools/uk_councils_suffolk.py, 22 December 2026).
 python3 tools/uk_councils_suffolk.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+# Amber Valley's democracy web service (tools/uk_councils_ambervalley.py, 22 December 2026).
+python3 tools/uk_councils_ambervalley.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
 # Each meeting's recording: Public-i agenda times, YouTube captions for what was said and by whom
 # (tools/uk_councils_video.py, 22 December 2026). A failure here leaves the minutes moments as they are.
 python3 tools/uk_councils_video.py --days "${UKC_DAYS:-21}" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok \

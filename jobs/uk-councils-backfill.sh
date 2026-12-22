@@ -26,6 +26,8 @@ python3 tools/uk_councils_cmis.py --from "$from" --to "$to" ${UKC_ONLY:+--only "
 python3 tools/uk_councils_coins.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
   --gaps-ok || rc=1
 python3 tools/uk_councils_pages.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+python3 tools/uk_councils_ambervalley.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 7200 \
+  --gaps-ok || rc=1
 start="$from"
 while [[ "$start" < "$to" || "$start" == "$to" ]]; do
   # Stop a quarter short of mini_run's limit (a quarter of all Modern.gov councils takes about 80 minutes,
