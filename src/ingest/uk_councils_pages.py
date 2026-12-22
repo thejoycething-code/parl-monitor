@@ -26,7 +26,7 @@ import html
 import re
 import zlib
 from dataclasses import dataclass
-from urllib.parse import unquote, urljoin
+from urllib.parse import quote, unquote, urljoin
 
 _A = re.compile(r'<a[^>]*href="([^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 _MONTHS = {m.lower(): i for i, m in enumerate(
@@ -108,7 +108,8 @@ def parse_papers(page, base, doc_re=None):
     documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""
     out, seen = [], set()
     for href, label in _A.findall(page):
-        url = urljoin(base, html.unescape(href))
+        # spaces in the address (Inverclyde's "/meetings/documents/20569/Complete PUBLIC Minute Book.pdf")
+        url = quote(urljoin(base, html.unescape(href)), safe=":/?=&%#;~+,@!$'()*[]")
         name = unquote(unquote(url.split("?")[0].rsplit("/", 1)[-1]))
         is_doc = name.lower().endswith((".pdf", ".docx")) or bool(doc_re and re.search(doc_re, url))
         if not is_doc or url in seen:

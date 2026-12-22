@@ -176,3 +176,9 @@ class NearDateTests(unittest.TestCase):
                          [("2027-01-07", "Petitions Committee"), ("2026-12-04", "Inverclyde Council")])
         self.assertEqual(pages.parse_list(page, "https://www.inverclyde.gov.uk/meetings", "/meetings/meeting/[0-9]+"), [])
 
+    def test_spaces_in_document_address(self):
+        got = pages.parse_papers('<a href="/meetings/documents/20599/16 Minute  LPFS  19 11 26.pdf">Minute</a>',
+                                 "https://www.inverclyde.gov.uk/meetings/meeting/3891")
+        self.assertEqual(got[0][1], "https://www.inverclyde.gov.uk/meetings/documents/20599/16%20Minute%20%20LPFS%20%2019%2011%2026.pdf")
+        self.assertEqual(got[0][0], "16 Minute  LPFS  19 11 26")
+
