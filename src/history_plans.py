@@ -430,6 +430,15 @@ VOTES = [
                     ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-11-16",
                      "--budget-seconds", B), 400)
              for y in range(2015, 2009, -1)
+         ) + tuple(
+             # 22 December 2026: four divisions (12 May 2010 Council, 28 February
+             # 2013 Assembly) still hold an old read that gave Mr and Ms Robertson
+             # (and one other pair) the same member, losing a vote. Today's
+             # resolver tells them apart; r4 reads those two years again.
+             Period("nsw-{0}-r4".format(y), "{0}-01-01".format(y), "{0}-12-31".format(y),
+                    ("tools/au_nsw_history.py", "--year", str(y), "--reread-before", "2026-12-23",
+                     "--budget-seconds", B), 400)
+             for y in (2013, 2010)
          ) + (
              # 15 November 2026 (Chris: "Build and run it now"): the Northern
              # Territory's divisions from the Minutes of Proceedings on the NT
