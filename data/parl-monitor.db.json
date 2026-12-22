@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10110418944,
+  "bytes": 10110726144,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2010569441,
-  "manifest_sha256": "ef0baeacb2fc8c9305960093fc86396577fc573801266ae236dd1c3dcb6bdda6",
+  "gz_total_bytes": 2010569476,
+  "manifest_sha256": "f7a011af4f631620a75428f5e7067f772e591e9f0ca8a72c94b7b4e0372eff1c",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-22T08:35:41Z",
-  "sha256": "6aa7633bbf536d2b80781be5c4e660047280fe01436b3a8269252e30aa157a78",
+  "published_utc": "2026-12-22T08:38:23Z",
+  "sha256": "5f5a1a206702ddaf1b5d03fe93f4fca3cc79ffcf27deeb067775a1b968e69153",
   "shards": {
     "ar": {
       "asset": "store-ar-a453cf1586ca3525.db.gz",
@@ -441,11 +441,11 @@
       "sha256": "527af5e9104369fae3760e13c36cb399d23f11eb02e184bed5000910b57c0324"
     },
     "runs": {
-      "asset": "store-runs-e8000a8fdaec6e35.db.gz",
+      "asset": "store-runs-59b45bd94fba3072.db.gz",
       "bytes": 294912,
-      "gz_bytes": 92171,
-      "gz_sha256": "e8000a8fdaec6e359e8a35deaff6e018d77e7c6e442bf17547aa771e45f29f9d",
-      "sha256": "71b684c745dfedd29de38c17b390a2c5397167ebc54b160d05ab2843a210e555"
+      "gz_bytes": 92206,
+      "gz_sha256": "59b45bd94fba30720895843be35d305983c60828f1b6022088994c5829bafad5",
+      "sha256": "408cf015e2666f3354b60e8d6f081574e29815eed0ce14e3e03df282fed7a98c"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -470,15 +470,15 @@
     "uk": {
       "asset": "store-uk-6ee6344de3e333dc.db.gz",
       "base_sha256": "a7e1fdcc74d6c0156f779e5b19f2f538eeb5568ca629b660e2f48a10befacfe7",
-      "bytes": 261013504,
+      "bytes": 261341184,
       "delta": {
-        "asset": "store-uk-delta-b817ddbd0bf05058.db.gz",
-        "gz_bytes": 6801452,
-        "gz_sha256": "b817ddbd0bf05058cf56073ade101651273fa8ed9f9211f912a6b2bbe69ccec2"
+        "asset": "store-uk-delta-b3c4176ecea359c4.db.gz",
+        "gz_bytes": 6849108,
+        "gz_sha256": "b3c4176ecea359c4ce65a31ef501e55514c95b925da57b5babb1ba667bf653ca"
       },
       "gz_bytes": 60599544,
       "gz_sha256": "6ee6344de3e333dca90e880c16617ad9a3d5f31d9c941b1905a3e3ddd31aee27",
-      "sha256": "9b4f5c9009d686098409ce121df70e2c5752084f1bad16e43a02a9e93d89c77d"
+      "sha256": "fb91b573e59da3c60356c59abe010d174a9bb96a39f9c684ab1732bb0c0fce3a"
     },
     "un": {
       "asset": "store-un-c120bf56554a031a.db.gz",
@@ -534,9 +534,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "db08068c7d26f4d984ba62a95911648373b53e884fa6d32c959ae9bccccf7ba9",
+  "store_sha": "84fcf6f9f63fcfc63c5ced336a1a3f57b3aaa3e054b57ad037dbf8e437809f54",
   "tables": {
-    "_delta_applied": 2087,
+    "_delta_applied": 2088,
     "ad_spend": 1771,
     "amendment_text": 192067,
     "amendment_text_tries": 23946,
@@ -1212,7 +1212,7 @@
     "uk_council_meetings": 2911,
     "uk_council_moments": 224,
     "uk_council_videos": 361,
-    "uk_court_rulings": 21814,
+    "uk_court_rulings": 22695,
     "uk_oral_evidence_reads": 17749,
     "uk_petition_counts": 2797,
     "uk_petitions": 1195,
