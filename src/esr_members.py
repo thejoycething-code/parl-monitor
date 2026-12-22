@@ -477,6 +477,29 @@ def parse_wiki_galicia(wikitext):
     return _parse_party_lists(_section(wikitext, "Deputados elixidos"), "glwiki:", "*")
 
 
+def parse_wiki_elected_table(wikitext):
+    """An election article's "== Diputados electos ==" as a table (Navarra 2019): N.º | name | colour |
+    {{co|k}}LIST. The list's short name is the party."""
+    body = _section(wikitext, "Diputados electos")
+    t0 = body.find("{|")
+    rows, seen = [], set()
+    if t0 < 0:
+        return rows
+    for cells in _wiki_rows(body[t0:body.find("\n|}", t0)]):
+        if len(cells) < 3:
+            continue
+        name, article = _wiki_person(cells[1])
+        if not name or not re.search(r"[a-zá-ú]", name):
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        lista = re.sub(r"\{\{[^}]*\}\}", "", cells[-1]).strip() or None
+        rows.append({"key": key, "name": name, "grupo": lista, "party": short_party(lista or "") or lista})
+    return rows
+
+
 def parse_wiki_navarra(wikitext):
     """"Elecciones al Parlamento de Navarra de 2023", "== Diputados electos ==": the elected by list."""
     return _parse_party_lists(_section(wikitext, "Diputados electos"), "eswiki:", "#")
