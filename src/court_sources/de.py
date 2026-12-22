@@ -48,6 +48,11 @@ WEB = ("https://www.rechtsprechung-im-internet.de/jportal/?quelle=jlink&docid={0
        "&psml=bsjrsprod.psml&max=true")
 FEED = "de-courts"
 MAX_DETAIL = 60
+# A gentle pace (22 December 2026): the first backfill read 215 decisions in
+# about four minutes, then the host (and its sister gesetze-im-internet.de)
+# stopped answering our address. Six seconds a decision is ~10 an hour per
+# minute of patience: the full 5,800 back to 2010 over two nights.
+THROTTLE = {"www.rechtsprechung-im-internet.de": 6.0}
 DOKNR = re.compile(r"jb-([A-Z0-9]+)\.zip$")
 
 
