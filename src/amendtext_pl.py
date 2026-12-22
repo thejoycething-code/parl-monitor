@@ -93,7 +93,8 @@ _ITEM = re.compile(r"^\s*(\d{1,3})\s?\)\s*")
 # Case matters: "sprawozdawczym" inside a quoted article is not the signature
 # (druk 3403-A ended at poprawka 12 of 17, 20 December 2026).
 _SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc[ay]\b|Przewodnicz\w*\s+Komisji)")
-_MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:", re.I)
+# Or the list's own heading on a page of its own ("Wnioski mniejszości", 8/3461).
+_MINORITY_START = re.compile(r"wnios\w*\s+mniejszo\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$", re.I | re.M)
 _POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:i|zą)\s*:", re.I)
 
 
@@ -674,6 +675,9 @@ class PolandReader(amendtext.Reader):
         names = [a for a in rec.get("attachments") or [] if a.lower().endswith(ext)]
         if not names:
             return None, None
+        # The print's own file before its annexes ("3021-zał.pdf" is listed
+        # first beside "3021.pdf": the 2019 budget's tables, 8/3021).
+        names.sort(key=lambda a: a.lower() != (str(num) + ext).lower())
         url = API.format(term=term, num=num) + "/" + quote(names[0])
         return url, self.client.get_bytes(url, FEED, "print-{0}-{1}".format(num, ext.strip(".")), archive=False)
 
