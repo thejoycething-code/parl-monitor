@@ -1548,7 +1548,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   señor Cobo por parte del Grupo ..." and "señor Serrano. Tiene la palabra". Live: Francisco José Cobo Navarro (286:02)
   and Santiago Serrano Godoy (539:36), Castilla-La Mancha, Economía y Presupuestos, 9 December. Alfonso Beltrán Muñoz,
   Extremadura, Presidencia, 21 December (4:44). The Balearic and Catalan committee streams carry no captions, so they
-  are heard on the Mini, in Catalan, and are not yet tested live. Murcia's chair gives the floor once ("tiene la palabra
+  are heard on the Mini, in Catalan. Their chairs name the member after "té la paraula" and thank the one before
+  it, so they are read one way only (`CATALAN_COM`); Whisper hears Mallorca's "té sa paraula" and "té a paraula".
+  Heard on the Mini: the Balearic Assumptes Socials committee, 17 December (64 minutes, 8,345 words in 166 s),
+  with every handover read: Carrió 7:52 and 37:42, Gomila 18:19 and 41:34, Álvarez 20:25, Boades 46:43 and
+  Canyelles 52:11. Murcia's chair gives the floor once ("tiene la palabra
   por el Grupo Socialista doña ...") and then names each group and member without "la palabra" ("el grupo
   parlamentario Vox, doña María José Ruiz. Muchas gracias, presidente."): `turns_group` reads those calls too (a
   title just after a group's name, the surnames before the sentence ends, the member's thanks next). Live: María

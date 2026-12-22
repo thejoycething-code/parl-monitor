@@ -153,6 +153,21 @@ class Regional(unittest.TestCase):
             self.assertTrue(re.search(yt.SITTING[com], "COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026", re.I))
         self.assertEqual("es-ct-com", yt.committee_of("es-ct", "clip X a la Comissió de Salut del Parlament"))
 
+    def test_the_catalan_committees_name_the_member_after(self):
+        """The Balearic Assumptes Socials committee, 17 December 2026, heard on the Mini: the member is named after
+        "té la paraula" and the one thanked before it is never the one called."""
+        words = [(t * 1.0, x) for t, x in enumerate(
+            "Moltes gràcies, senyora Carrió. Per aquest grup parlamentari mixt, té la paraula la senyora Gomila per un "
+            "temps màxim de cinc minuts. Gràcies. Moltes gràcies, senyora Gomila. Té a paraula el senyor Agustí Boades "
+            "per un temps màxim de cinc minuts.".split())]
+        for com in yt.CATALAN_COM:
+            self.assertTrue(yt.name_after(com))
+            self.assertNotIn(com, yt.BOTH_WAYS)
+        after = yt.name_after("es-ib-com")
+        self.assertEqual([], yt.turns(words, "Maria Carrió", after=after))
+        self.assertEqual([(15.5, 28.0)], yt.turns(words, "Joana Gomila", after=after))
+        self.assertEqual(1, len(yt.turns(words, "Agustí Boades", after=after)))     # "té a paraula"
+
     def test_only_the_committee_named_is_read(self):
         self.assertEqual(["cult"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "the culture committee on 17 December")])
         self.assertEqual(["cult", "edu"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "a committee on 17 December")])
