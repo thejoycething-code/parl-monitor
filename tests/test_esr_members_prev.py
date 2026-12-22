@@ -35,6 +35,21 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(self.M, "LÓPEZ RUIZ"))
         self.assertEqual(P.person_of(self.M, "Ana López Ruiz"), "own:2")
 
+    def test_one_person_written_more_or_less_fully(self):
+        m = [("Ana Isabel González Cachero", "eswiki:A", 1, "eswiki"), ("Ana González Cachero", "w:B", 0, "prev-wiki")]
+        self.assertEqual(P.person_of(m, "GONZÁLEZ CACHERO"), "eswiki:A")
+
+    def test_a_list_with_one_surname(self):
+        m = [("Covadonga Tomé", "eswiki:C", 1, "eswiki"), ("Xabel Vegas", "wd:X", 0, "wikidata"),
+             ("Rafael Palacios", "w:R", 0, "prev-wiki"), ("Luis Palacios", "w:L", 0, "prev-wiki")]
+        self.assertEqual(P.person_of(m, "TOMÉ NESTAL"), "eswiki:C")
+        self.assertIsNone(P.person_of(m, "VEGAS GONZÁLEZ"))       # Wikidata's thin list: never
+        self.assertIsNone(P.person_of(m, "PALACIOS GARCÍA"))      # two deputies named Palacios
+        self.assertIsNone(P.person_of(m, "NESTAL TOMÉ"))          # the first surname must be the list's
+        m2 = [("Pablo González", "w:P", 0, "prev-wiki"), ("Pablo González Menéndez", "eswiki:P", 1, "eswiki")]
+        self.assertIsNone(P.person_of(m2, "GONZÁLEZ VEGAS"))      # his fuller name is known, and not this
+        self.assertEqual(P.person_of(m2, "GONZÁLEZ MENÉNDEZ"), "eswiki:P")
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 
@@ -74,6 +89,18 @@ class Store(unittest.TestCase):
         got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
         self.assertEqual(got, {"a#1": "prev-own:5", "a#2": None, "a#3": "kept:9", "a#4": None})
         self.assertEqual(out["es-ar"], (2, 1))
+
+    def test_a_one_surname_fit_taken_by_two_speakers_links_neither(self):
+        conn = store()
+        for key, name in (("w:S", "Sergio García"), ("w:C", "Covadonga Tomé")):
+            conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                         "VALUES ('es-as',?,?,'eswiki',1)", (key, name))
+        for sid, speaker in (("s#1", "GARCÍA GONZÁLEZ"), ("s#2", "GARCÍA RODRÍGUEZ"), ("s#3", "TOMÉ NESTAL")):
+            conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role) VALUES (?,?,?,?)",
+                         (sid, "as:doc-1", speaker, "member"))
+        P.link_speeches(conn, log=lambda *a: None)
+        got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
+        self.assertEqual(got, {"s#1": None, "s#2": None, "s#3": "w:C"})
 
     def test_the_wikidata_query_bounds_the_earlier_legislature(self):
         q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")
