@@ -82,6 +82,74 @@ class Parsing(unittest.TestCase):
         self.assertEqual(5, len(cab))
 
 
+YUKON = """{|class="wikitable"
+! colspan="3" | Commissioner
+|-
+| colspan="2" | The Honourable [[Adeline Webber]]
+| 2023—
+|-
+!Portfolio
+!colspan=2 bgcolor="#CCCCCC"|Minister
+|-
+| [[Premier of Yukon]]<br />&nbsp;&nbsp;& Minister of the Executive Council Office<br />&nbsp;&nbsp;& Minister of Finance<br />
+| [[Currie Dixon]]
+| 2025—
+|-
+| Minister of Health and Social Services
+|[[Brad Cathers]]
+| 2025—
+|}"""
+
+NOVA_SCOTIA = """{| class="wikitable"
+|-
+! colspan=1 | Portfolio
+! colspan=2 | Minister
+|-
+| [[Premier of Nova Scotia]]
+* President of the Executive Council
+* Minister of Intergovernmental Affairs
+| [[Tim Houston]]
+| (2021–)
+|-
+| Minister of Health and Wellness
+* Minister responsible for Healthcare Redevelopment
+| [[Michelle Thompson (politician)|Michelle Thompson]]
+| (2021–)
+|}"""
+
+NEWFOUNDLAND = """{| class="wikitable"
+!Portfolio
+!Minister
+|-
+|Minister of Housing (2025–2026)<br>Minister of Health and Community Services (2026–present)
+|[[Joedy Wall]]
+|-
+|Minister of Health and Community Services (2025–2026)<br>Minister of Women and Gender Equality (2026–present)
+|[[Lela Evans]]
+|-
+|[[Deputy Premier of Newfoundland and Labrador|Deputy Premier]] (2025–present)
+| Vacant
+|}"""
+
+
+class WikipediaCouncils(unittest.TestCase):
+    def test_yukon(self):
+        cab = pm.parse_portfolio_table(YUKON)
+        self.assertEqual(["Premier", "Minister of the Executive Council Office", "Minister of Finance"], cab["Currie Dixon"])
+        self.assertEqual(["Minister of Health and Social Services"], cab["Brad Cathers"])
+
+    def test_nova_scotia(self):
+        cab = pm.parse_portfolio_table(NOVA_SCOTIA)
+        self.assertEqual("Premier", cab["Tim Houston"][0])
+        self.assertIn("Minister of Health and Wellness", cab["Michelle Thompson"])
+
+    def test_a_post_held_no_longer_is_left_out(self):
+        cab = pm.parse_portfolio_table(NEWFOUNDLAND)
+        self.assertEqual(["Minister of Health and Community Services"], cab["Joedy Wall"])
+        self.assertEqual("Joedy Wall", pm.called(cab, "Minister of Health and Community Services"))
+        self.assertNotIn("Vacant", cab)
+
+
 class Calls(unittest.TestCase):
     ON = pm.parse("ca-on", json.dumps({"parse": {"wikitext": {"*": ONTARIO}}}))
     AB = pm.parse_sworn(ALBERTA)
@@ -164,6 +232,18 @@ class Speeches(unittest.TestCase):
                           ridings=("Dufferin—Caledon",), list_fn=lambda _c: [("q", "2026-12-10 Question Period")],
                           captions_fn=lambda *a: Turns.QP, facts_fn=lambda *a: (None, 600.0))
         self.assertEqual([], got)
+
+
+class Recognised(unittest.TestCase):
+    def test_nova_scotias_i_recognize(self):
+        cab = pm.parse_portfolio_table(NOVA_SCOTIA)
+        q = words("Thank you. I recognize the honourable Minister of Health and Wellness. >> Thank you, Speaker. We "
+                  "have hired more doctors this year than in any year before and we will keep at it for every family. "
+                  ">> I recognize the honourable member for Dartmouth South.")
+        got = yt.turns_portfolio(q, cab, "Michelle Thompson")
+        self.assertEqual(1, len(got))
+        said = [w for t, w in q if got[0][0] <= t < got[0][1]]
+        self.assertEqual(("Thank", "family."), (said[0], said[-1]))
 
 
 class Cache(unittest.TestCase):

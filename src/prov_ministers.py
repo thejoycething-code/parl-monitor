@@ -10,6 +10,8 @@ THE SOURCES.
     and "Name was sworn in as <titles> on <date>."
   * Manitoba: www.gov.mb.ca/minister/index.html, the Government's own page, the same sentence ("Hon. Name was
     sworn in as <titles> on <date>.").
+  * Prince Edward Island, Yukon, Nova Scotia, Newfoundland and Labrador: Wikipedia's "Executive Council of ..."
+    articles, their Portfolio | Minister table (the Governments' pages answer a bot check or list no titles).
   * Ontario: ontario.ca has no cabinet list we can read and ola.org refuses us (Akamai), so Wikipedia's "Ford
     ministry" article, its "Current composition" table (Minister || Portfolio, a row per portfolio, rowspans
     for the minister), through the MediaWiki API. CC BY-SA; only names and titles are kept.
@@ -33,6 +35,11 @@ SOURCES = {
     "ca-mb": "https://www.gov.mb.ca/minister/index.html",
     "ca-on": "https://en.wikipedia.org/w/api.php?action=parse&page=Ford_ministry&prop=wikitext&format=json",
 }
+WIKI_COUNCIL = "https://en.wikipedia.org/w/api.php?action=parse&page=%s&prop=wikitext&format=json&redirects=1"
+for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-yt", "Executive_Council_of_Yukon"),
+                   ("ca-ns", "Executive_Council_of_Nova_Scotia"),
+                   ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador")):
+    SOURCES[_cc] = WIKI_COUNCIL % _page        # their Governments' pages refuse us (a bot check) or list no titles
 TITLE_START = r"(?:Deputy Premier|Premier|Minister|Associate Minister|Attorney General|Solicitor General|President of"\
               r"|Government House Leader|Deputy (?:Government )?House Leader|House Leader|Chair of Cabinet)"
 _SPLIT = re.compile(r",\s*(?:and\s+)?(?=%s)|\s+(?:and|&)\s+(?=%s)" % (TITLE_START, TITLE_START))
@@ -108,9 +115,57 @@ def parse_wiki_ministry(wikitext):
     return {k: v for k, v in out.items() if v}
 
 
+def parse_portfolio_table(wikitext):
+    """A Wikipedia "Executive Council of ..." table of Portfolio | Minister rows (PEI, Yukon, Nova Scotia,
+    Newfoundland and Labrador): the titles in the row's first cell (one a line, "<br>", "* " or "& " apart), the
+    minister the cell that is only a link -> {name: [titles]}."""
+    out = {}
+    for table in re.findall(r"\{\|(.*?)\n\|\}", wikitext, re.S):
+        if not re.search(r"!\s*(?:colspan=\S+\s*\|\s*)?Portfolio", table):
+            continue
+        for row in table.split("\n|-")[1:]:
+            cells, cur = [], None
+            for line in row.strip("\n").split("\n"):
+                if line.startswith("!"):
+                    cells, cur = [], None
+                    break
+                if line.startswith("|"):
+                    for part in line[1:].split("||"):
+                        cur = [part]
+                        cells.append(cur)
+                elif cur is not None:
+                    cur.append(line)
+            cells = ["\n".join(c) for c in cells]
+            who = next((k for k, c in enumerate(cells) if re.fullmatch(r"\s*\[\[[^\]]+\]\]\s*", c)
+                        and not re.search(r"Minister|Premier|Attorney", c)), None)
+            if who is None or who == 0:
+                continue
+            name = _wiki_plain(cells[who])
+            name = re.sub(r"\s*\(.*?\)$", "", name)
+            text = re.sub(r"<br\s*/?>|\n\s*[*:]+\s*|\n|&nbsp;", "\n", "\n".join(cells[:who]))
+            titles = []
+            for line in text.split("\n"):
+                line = _wiki_plain(re.sub(r"^\s*[&*:]\s*", "", line))
+                held = re.search(r"\s*\(\d{4}\s*[–-]\s*(present|\d{4})?\s*\)\s*$", line)
+                if held:            # Newfoundland and Labrador's "Minister of Housing (2025–2026)": held no longer
+                    if held.group(1) and held.group(1) != "present":
+                        continue
+                    line = line[:held.start()]
+                line = re.sub(r"^(Deputy Premier|Premier) of [A-Z][\w ]+$", r"\1", line)
+                for t in split_titles(line):
+                    if re.match(TITLE_START, t) and t not in titles:
+                        titles.append(t)
+            if titles and name.lower() != "vacant":
+                out.setdefault(name, [])
+                out[name] += [t for t in titles if t not in out[name]]
+    return out
+
+
 def parse(cc, raw):
     if cc == "ca-on":
         return parse_wiki_ministry(json.loads(raw).get("parse", {}).get("wikitext", {}).get("*", ""))
+    if SOURCES.get(cc, "").startswith(WIKI_COUNCIL[:30]):
+        return parse_portfolio_table(json.loads(raw).get("parse", {}).get("wikitext", {}).get("*", ""))
     return parse_sworn(raw)
 
 

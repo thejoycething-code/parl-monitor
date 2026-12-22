@@ -1325,15 +1325,16 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
 
 # 22 December 2026: Ontario's, Alberta's and Manitoba's Speakers give a minister the floor by portfolio (">> Minister of
 # Health. >> Thank you, Speaker."); a minister asked for is found by their cabinet's titles too (src/prov_ministers.py)
-MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb"}
+MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl"}
+RECOGNISES = {"recognize", "recognizes", "recognise", "recognises"}    # "I recognize the honourable Minister of ..."
 TITLE_OPEN = HANDOVER_TITLES | {"deputy", "president", "chair", "government"}
 
 
 def _portfolio_call(words, i):
     """At ">>" (or at "The honourable" opening a sentence, as Manitoba's Speaker often calls without a ">>"): the
     call the Speaker makes by title, to its last word -> (phrase, index of its last word) or None."""
-    if words[i][1] != ">>":
-        if not (_w(words, i) == "the" and _w(words, i + 1) in ("honourable", "honorable") and i > 0
+    if words[i][1] != ">>" and _w(words, i) not in RECOGNISES:     # Nova Scotia's "I recognize", NL's "The Chair
+        if not (_w(words, i) == "the" and _w(words, i + 1) in ("honourable", "honorable") and i > 0     # recognizes"
                 and words[i - 1][1][-1:] in ".?!"):
             return None
         i -= 1
