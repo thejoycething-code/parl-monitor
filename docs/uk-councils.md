@@ -125,3 +125,34 @@ committee a code in the folder name: `pages_codes`).
 Left out: Southampton (Incapsula bot check), Aberdeen (TLS handshake refused),
 hosted nottinghamshire and barnsley.moderngov.co.uk (time out to the Mini), Fife
 (403 to both).
+
+## The rest of 22 December 2026 (to about 375 of 397)
+
+The web-pages reader (`tools/uk_councils_pages.py`, `src/ingest/uk_councils_pages.py`) gained one option per new
+site shape. Each is in config/uk_councils_overrides.yaml:
+
+- `qualigraf` (Canterbury: a JSON list per month, minutes per item); `tribe` (North East Lincolnshire: the
+  WordPress Events Calendar API); `ical: {feed: committee}` (Orkney: a calendar feed per committee).
+- `pages_sitemap` (Chelmsford: the list shows only coming meetings, the sitemap has them all; the day comes from
+  each page's "Date").
+- `pages_rows` with `pages_titles` (East Ayrshire: one table per committee, dates like "26 Nov 26"; its papers
+  redirect is unwrapped and the file is asked for over https).
+- `pages_is_doc` (Stafford: each listed link is the minutes file); `pages_yymmdd` and `pages_doc_own` (Vale of
+  Glamorgan); `pages_flat` with compact file dates (Wyre Forest).
+- `pages_minutes_later` (Angus, East Staffordshire, Rossendale, Pendle, Orkney): minutes are put up with a later
+  meeting's papers and filed back under the meeting they record. A meeting's own copy beats the later one.
+- Amber Valley has its own reader (`tools/uk_councils_ambervalley.py`, its public DemocracyJSON service, documents
+  not marked confidential only).
+
+Some hosts send their certificate without its intermediate. For those, the issuer's own published intermediate
+goes in config/tls (Let's Encrypt Generation Y for East Lindsey, Boston, South Holland and Flintshire; Thawte TLS
+RSA CA G1 for Torridge). Verification stays on.
+
+Still not read:
+- Blocks, left alone: South Tyneside and Great Yarmouth (bot checks); Leeds, Camden, Cherwell, Elmbridge,
+  Hillingdon, Luton, Rugby, Sefton, Pembrokeshire, Lancaster (403); Southampton, Aberdeen, Fife, Perth and Kinross,
+  East and South Ayrshire's neighbours East Renfrewshire, North and South Ayrshire, Eilean Siar.
+- Down at their end: barnsley and nottinghamshire.moderngov.co.uk (522).
+- No list to read: Norwich and East Cambridgeshire (loose files), Mole Valley (SharePoint folder), Stratford
+  (current meetings only), Cannock Chase (full papers packs only), Derry and Strabane (meetings host dead).
+- Armagh Banbridge Craigavon and Fermanagh Omagh (decisiontime.online, keyed to its own site).
