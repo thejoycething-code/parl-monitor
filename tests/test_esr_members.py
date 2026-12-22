@@ -179,7 +179,7 @@ class Bulletin(unittest.TestCase):
         from src.http import FetchError
 
         class Refusing:
-            def get_text(self, url, feed, slug):
+            def get_text(self, url, feed, slug, **kw):
                 raise FetchError(url, feed, slug, 1, "403")
         with self.assertRaises(ValueError):
             tool.read(Refusing(), "es-cm", None)        # own list refused: the notice, never through the guard
@@ -398,7 +398,7 @@ class BalearsWayback(unittest.TestCase):
             def __init__(self):
                 self.urls = []
 
-            def get_text(self, url, feed, slug, timeout=None):
+            def get_text(self, url, feed, slug, timeout=None, **kw):
                 self.urls.append(url)
                 if "cdx" in url:
                     return ("20260101000000 https://parlamentib.es/Representants/Diputats.aspx?criteria=2\n"
@@ -412,3 +412,17 @@ class BalearsWayback(unittest.TestCase):
         self.assertEqual(source, "own")
         self.assertIn("20260608080634id_/", url)
         self.assertEqual(len(rows), 3)
+
+
+class Encoding(unittest.TestCase):
+    def test_an_own_list_is_read_with_the_windows_1252_fallback(self):
+        import tools.esr_members as tem
+        asked = {}
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                asked.update(kw)
+                raise tem.FetchError(url, feed, slug, 1, "down")
+        with self.assertRaises(Exception):
+            tem.read(Client(), "es-an")
+        self.assertEqual(asked.get("fallback_encoding"), "cp1252")

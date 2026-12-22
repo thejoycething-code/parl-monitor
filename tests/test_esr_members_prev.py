@@ -55,6 +55,10 @@ class Store(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT name, current FROM esr_members WHERE member_key='own:1'").fetchone(),
                          ("Fernando Ledesma Gelas", 1))
         self.assertEqual(conn.execute("SELECT current FROM esr_members WHERE member_key='own:5'").fetchone()[0], 0)
+        # the same source again: its row is refreshed (a garbled name corrected), never made current
+        P.store_prev(conn, "es-ar", [{"key": "own:5", "name": "Tomás Guitarte Gimeno (fixed)"}], "prev-own", "u", "2026-12-23")
+        self.assertEqual(conn.execute("SELECT name, current FROM esr_members WHERE member_key='own:5'").fetchone(),
+                         ("Tomás Guitarte Gimeno (fixed)", 0))
 
     def test_link_fills_only_empty_person_ids_and_skips_the_government(self):
         conn = store()

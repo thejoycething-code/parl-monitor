@@ -99,6 +99,9 @@ WAYBACK = {
         ("filter", "statuscode:200"), ("fl", "timestamp,original")]), "criteria=2", esm.parse_balears, 50),
 }
 CHANGES = os.path.join(ROOT, "config", "esr-member-changes.yaml")
+# A parliament's page that is not UTF-8 is read as Windows-1252 (22 December 2026: Andalusia's list is
+# Latin-1, and every accented name was stored with U+FFFD, so no speaker or clip name matched it).
+PAGE_FALLBACK = "cp1252"
 # region -> (deputy position item, first day of the current legislature): Wikidata, the fallback.
 # Election days of the legislatures elected since 2023 (10 December 2026): Extremadura 21 December 2025,
 # Aragon 8 February 2026, Castilla y Leon 15 March 2026, Andalucia 17 May 2026; the old dates kept the
@@ -126,7 +129,7 @@ def read(client, region, plain=None):
                 raise ValueError("no Wayback capture holds " + want)
             ts, original = caps[-1][:2]
             url = "https://web.archive.org/web/%sid_/%s" % (ts, original)
-            rows = parse(via.get_text(url, FEED, region + "-wayback"))
+            rows = parse(via.get_text(url, FEED, region + "-wayback", fallback_encoding=PAGE_FALLBACK))
         except (FetchError, ValueError):
             if region not in WIKIDATA:
                 raise
@@ -146,7 +149,8 @@ def read(client, region, plain=None):
         rows, seen, read_any, last_err = [], set(), False, None
         for i, url in enumerate(urls):
             try:
-                page = client.get_text(url, FEED, "%s-own%s" % (region, "-%d" % i if len(urls) > 1 else ""))
+                page = client.get_text(url, FEED, "%s-own%s" % (region, "-%d" % i if len(urls) > 1 else ""),
+                                       fallback_encoding=PAGE_FALLBACK)
             except FetchError as exc:      # one page of several missing: the floor decides
                 last_err = exc
                 continue
