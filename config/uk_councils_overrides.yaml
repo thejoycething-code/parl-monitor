@@ -53,3 +53,8 @@ councils:
   medway: {platform: moderngov, base: 'https://democracy.medway.gov.uk/'}
   dorset-council: {platform: moderngov, base: 'https://moderngov.dorsetcouncil.gov.uk/'}
   central-bedfordshire: {platform: moderngov, base: 'https://centralbeds.moderngov.co.uk/'}
+  leicestershire: {platform: moderngov, base: 'https://democracy.leics.gov.uk/'}
+  shropshire: {platform: moderngov, base: 'https://shropshire.gov.uk/committee-services/'}
+  bath-and-north-east-somerset: {platform: moderngov, base: 'https://democracy.bathnes.gov.uk/'}
+  walsall: {platform: cmis, cmis_meetings: 'https://cmispublic.walsall.gov.uk/cmis/Meetings.aspx'}
+  sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
