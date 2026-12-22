@@ -107,17 +107,17 @@ def parse_committees(xml):
 # appeals, standards hearings and licensing hearings, which never touch our
 # ground and are most of the volume.
 _KEEP = re.compile(
-    r"\bcouncil\b|cabinet|executive|scrutiny|overview|health|wellbeing|well-being|children|"
+    r"\bcouncil\b|cabinet|executive|city administration|scrutiny|overview|health|wellbeing|well-being|children|"
     r"young people|school|education|sacre|religious education|adult|social care|equalit|"
     r"communit|inclusion|policy|corporate parenting|families|public protection|safer|"
-    r"licensing committee$|licensing policy|culture|libraries|leisure|combined authority|mayor|"
+    r"licensing committee$|licensing policy|culture|libraries|leisure|combined (?:county )?authority|mayor|"
     r"\bboard$|^(?:gmca|wmca|wyca|lcrca|symca|neca|weca|tvca|cpca|emcca|ynyca)\b", re.I)
 _SKIP = re.compile(
     r"planning|development control|development management|audit|pension|appeal|"
     r"appointment|disciplinary|personnel|employment|remuneration|standards|"
     r"hearing|sub[- ]committee hearing|licensing sub|licensing panel|investigat|"
     r"parish|town council|governance committee|treasury|constitution\b|"
-    r"member development|joint negotiating|grievance|staffing|chief officer", re.I)
+    r"member development|joint negotiating|grievance|staffing|chief officer|\(test\)|\btest\b|^licensing board$", re.I)
 
 
 def wanted(committee):

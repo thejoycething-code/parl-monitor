@@ -24,3 +24,8 @@ councils:
   castle-point: {platform: cmis, cmis_meetings: 'https://castlepoint.cmis.uk.com/castlepoint/Meetings.aspx'}
   south-derbyshire: {platform: cmis, cmis_meetings: 'https://south-derbys.cmis.uk.com/southderbyshire/Meetings.aspx'}
   midlothian: {platform: cmis, cmis_meetings: 'https://midlothian.cmis.uk.com/live/Meetings.aspx'}
+  essex: {platform: cmis, cmis_meetings: 'https://cmis.essex.gov.uk/essexcmis5/CalendarofMeetings.aspx'}
+  kingston-upon-hull: {platform: cmis, cmis_meetings: 'https://cmis.hullcc.gov.uk/cmis/Meetings.aspx', note: 'no answer to the cloud 22 Dec 2026; read from the Mini'}
+  cambridgeshire: {platform: cmis, cmis_meetings: 'https://cambridgeshire.cmis.uk.com/ccc_live/MeetingsCalendar.aspx'}
+  west-dunbartonshire: {platform: cmis, cmis_meetings: 'https://wdccmis.west-dunbarton.gov.uk/cmis5/Meetings.aspx'}
+  glasgow: {platform: coins, coins_base: 'https://onlineservices.glasgow.gov.uk/councillorsandcommittees/'}
