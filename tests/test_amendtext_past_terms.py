@@ -651,3 +651,23 @@ class PolandShortSheetTitles2019(unittest.TestCase):
             self.assertTrue(pl._SHEET_TITLE_SHORT.search(t), t)
         for t in ("Do druku nr 3013 - opinia BAS", "Do druku nr 1 - autopoprawka", "Do druku nr 2 - poprawki Senatu"):
             self.assertFalse(pl._SHEET_TITLE_SHORT.search(t), t)
+
+
+class PolandBadTextLayers2008(unittest.TestCase):
+    def test_a_misread_first_number_is_item_one(self):
+        text = ("wnoszą:\nW y s o k i S e j m raczy nastQpuj4ce poprawki:\nI ) tytułowi ustawy nadać brzmienie:\n"
+                "„o Komitecie”;\n- poseł S. Rybicki w imieniu KP PO\n- przyjąć\n2) w art. 1 skreślić ust. 2;\n"
+                "- poseł S. Rybicki w imieniu KP PO\n- przyjąć\n")
+        self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
+
+    def test_one_scanned_poprawka_after_a_misread_raczy_and_a_speck(self):
+        text = ("wnosi: a z : me | | aa\nRE Wysoki Se jm raczy następującą poprawkę: | | a\n"
+                "; w art. ] w pkt 2 dotyczącym art. 10 ust. 5 nadać brzmienie:\n„5. Wniosek podlega opłacie.”\n"
+                "- poseł W. Olejniczak w imieniu Klubu Poselskiego Lewica |\n")
+        got = pl.items(text, pl._POPR_START, scan=True)
+        self.assertEqual(list(got), [1])
+        self.assertTrue(got[1].startswith("w art. ] w pkt 2"))
+        text = ("wrtosi:\nWysoki Sejm rączy następująca poprawkę:\nart. 10 nadać brzmienie:\n„Art. 10. Ustawa wchodzi "
+                "w życie z dniem 1 stycznia 2010 r., z wyjątkiem:\n1) art. 126, które wchodzą w życie z dniem ogłoszenia;\n"
+                "2) art. 2.”;\n- poseł G. Dolniak w imieniu KP PO\n")
+        self.assertEqual(list(pl.items(text, pl._POPR_START, scan=True)), [1])
