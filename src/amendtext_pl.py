@@ -1343,9 +1343,11 @@ class PolandReader(amendtext.Reader):
             if not extra:
                 # One sheet titled by its print alone ("Do druku nr 2530.",
                 # 7/2530-001, a motion to reject the broadcasting council's
-                # 2013 report): the print's only additional one.
+                # 2013 report): the print's only additional one. Or "Do druku nr
+                # 2829 - poprawka do projektu" (10/2829-001, the 2025 report).
                 lone = rec.get("additionalPrints") or []
-                if len(lone) == 1 and re.match(r"\s*Do\s+druk\w*\s+nr\s+[\d\s,i-]+\.?\s*$", lone[0].get("title") or ""):
+                if len(lone) == 1 and re.match(r"\s*Do\s+druk\w*\s+nr\s+[\d\s,i-]+(?:\.|\s*[-–]\s*poprawk\w*(?:\s+do\s+projektu\w*)?)?\s*$",
+                                                   lone[0].get("title") or ""):
                     extra = lone
             if not extra:
                 # The additional report the vote's title does not name (druk
