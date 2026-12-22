@@ -556,6 +556,33 @@ class RobotsAtRunTime(unittest.TestCase):
         self.assertEqual(self.gaps(), [])
 
 
+class LawsToBills(unittest.TestCase):
+    def test_a_law_links_to_the_one_bill_it_passed_as(self):
+        conn = store()
+        for key, title, presented in (
+                ("cm:11/PL-1", "Proyecto de Ley de Medidas Administrativas y Tributarias de Castilla-La Mancha.", "2025-10-01"),
+                ("cm:11/PL-2", "Proyecto de Ley de espectáculos públicos y actividades recreativas de Castilla-La Mancha.", "2026-11-01"),
+                ("cm:11/PNL-3", "Proposición no de ley sobre medidas administrativas y tributarias de Castilla-La Mancha.", None)):
+            conn.execute("INSERT INTO esr_bills (bill_key, region, expediente, kind, title, presented) VALUES (?,?,?,?,?,?)",
+                         (key, "cm", key[3:], R.kind_of(title), title, presented))
+        for boe_id, title, published in (
+                ("BOE-A-1", "Ley 1/2026, de 26 de marzo, de Medidas Administrativas y Tributarias de Castilla-La Mancha.", "2026-04-10"),
+                ("BOE-A-2", "Ley 6/2026, de 1 de octubre, de Espectáculos Públicos y Actividades Recreativas de Castilla-La Mancha.", "2026-10-20"),
+                ("BOE-A-3", "Ley 9/2026, de 2 de diciembre, de Caza de Castilla-La Mancha.", "2026-12-10")):
+            conn.execute("INSERT INTO esr_laws (boe_id, region, published, rank, title) VALUES (?,?,?,?,?)",
+                         (boe_id, "cm", published, "ley", title))
+        self.assertEqual(R.link_laws(conn), 1)
+        got = dict(conn.execute("SELECT boe_id, bill_key FROM esr_laws"))
+        # the PNL is no bill; the second bill was presented after the law; the third law has no bill
+        self.assertEqual(got, {"BOE-A-1": "cm:11/PL-1", "BOE-A-2": None, "BOE-A-3": None})
+
+    def test_subjects_leave_out_numbers_and_the_kind(self):
+        self.assertEqual(R.law_subject("Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional."),
+                         {"juventud", "justicia", "intergeneracional"})
+        self.assertEqual(R.bill_subject("Proyecto de Ley Foral 10L/PL-0003, de Juventud y Justicia Intergeneracional"),
+                         {"juventud", "justicia", "intergeneracional"})
+
+
 if __name__ == "__main__":
     unittest.main()
 
