@@ -1,0 +1,61 @@
+{
+ "_note": "The Parlament de les Illes Balears does not answer us; the Diarios of its Diputació Permanent (the standing committee that sits between sessions) of the XI are in no Wayback copy, but Common Crawl CC-MAIN-2026-21 kept all seven (index looked up 22 December 2026). Each is read from its WARC record by byte range.",
+ "diaris": [
+  {
+   "doc": "ib:DP-11-001",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-001.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00949.warc.gz",
+   "offset": 468551453,
+   "length": 179251,
+   "crawled": "20260519130832"
+  },
+  {
+   "doc": "ib:DP-11-002",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-002.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00470.warc.gz",
+   "offset": 547885079,
+   "length": 182483,
+   "crawled": "20260519125718"
+  },
+  {
+   "doc": "ib:DP-11-003",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-003.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00991.warc.gz",
+   "offset": 531376637,
+   "length": 232840,
+   "crawled": "20260519125151"
+  },
+  {
+   "doc": "ib:DP-11-004",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-004.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00512.warc.gz",
+   "offset": 531501182,
+   "length": 231224,
+   "crawled": "20260519124652"
+  },
+  {
+   "doc": "ib:DP-11-005",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-005.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00033.warc.gz",
+   "offset": 516570074,
+   "length": 292349,
+   "crawled": "20260519123709"
+  },
+  {
+   "doc": "ib:DP-11-006",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-006.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00554.warc.gz",
+   "offset": 494926288,
+   "length": 203261,
+   "crawled": "20260519122916"
+  },
+  {
+   "doc": "ib:DP-11-007",
+   "url": "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-007.pdf",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2026-21/segments/1778213376901.20/warc/CC-MAIN-20260519120024-20260519150024-00075.warc.gz",
+   "offset": 560464686,
+   "length": 200794,
+   "crawled": "20260519121737"
+  }
+ ]
+}

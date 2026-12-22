@@ -881,6 +881,43 @@ def balears(ctx, leg=IB_LEG, first=0):
     read_pdfs(ctx, "ib", [i for i in ib_items(rows) if int(i[0].split("-")[2]) >= first])
 
 
+IB_DIPER = os.path.join(ROOT, "config", "esr-ib-diper.json")
+
+
+def balears_diper(ctx, path=IB_DIPER):
+    """The Diarios of the Balearic Diputació Permanent (the standing committee between sessions), DP-11-001 to
+    007: in no Wayback copy, but kept by Common Crawl (config/esr-ib-diper.json, 22 December 2026). Each is
+    its WARC record, fetched by byte range; the record must be that file's 200 response and a PDF."""
+    from src.ingest.prov_pe import Unreadable, warc_body
+    with open(path, encoding="utf-8") as f:
+        items = json.load(f)["diaris"]
+    todo = [d for d in items if not ctx.done(d["doc"])]
+    for d in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        slug = re.sub(r"[^A-Za-z0-9.-]+", "-", d["doc"])
+        end = int(d["offset"]) + int(d["length"]) - 1
+        try:
+            record = ctx.client._ranged(d["warc"], FEED, slug + "-cc", "bytes={0}-{1}".format(d["offset"], end))
+            raw = warc_body(record, d["url"])
+        except FetchError as e:
+            ctx.gap("ib {0} (Common Crawl): {1}".format(d["doc"], str(e)[:120]))
+            continue
+        except (Unreadable, OSError, ValueError) as e:
+            ctx.gap("ib {0} (Common Crawl): {1}".format(d["doc"], str(e)[:120]))
+            continue
+        if not raw.startswith(b"%PDF"):
+            ctx.gap("ib {0} (Common Crawl): not a PDF".format(d["doc"]))
+            continue
+        ctx.client.archive(raw, FEED, slug)
+        lines = ctx.lines(raw)
+        if not lines:
+            ctx.gap("ib {0}: no text in the PDF".format(d["doc"]))
+            continue
+        store_doc(ctx, "ib", d["doc"], esr_diario.first_date("\n".join(lines[:200])), d["url"], lines)
+    ctx.left += len([d for d in todo if not ctx.done(d["doc"])])
+
+
 # Parliaments that refuse us (a browser check, which is never answered) but whose Diarios the Wayback
 # Machine holds (counted 11 December 2026): (CDX url, matchType, file-name pattern, CDX original filter).
 WAYBACK_ONLY = {
@@ -1289,7 +1326,7 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
         "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
-        "ib-10": lambda ctx: balears(ctx, 10, 104), "ga-11": lambda ctx: galicia(ctx, 11, 68),
+        "ib-10": lambda ctx: balears(ctx, 10, 104), "ib-diper-11": balears_diper, "ga-11": lambda ctx: galicia(ctx, 11, 68),
         "md-12": lambda ctx: wayback_only(ctx, "md", past=True), "nc-10": lambda ctx: wayback_only(ctx, "nc", past=True),
         "vc-10": valencia_past,
         "ar-10": lambda ctx: aragon(ctx, AR_PAST.format("X", 2824), "ar-diarios-10", "2022", "2023"),
