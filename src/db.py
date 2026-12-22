@@ -1198,9 +1198,13 @@ CREATE TABLE IF NOT EXISTS loose_verdicts (
 -- 14 December 2026): every opinion the Scottish courts and the Judiciary NI
 -- publish, read once; areas '[]' when off our ground, so nothing is fetched
 -- twice. read: 'read' (text matched), 'title' (PDF unreadable, title only).
+-- Since 22 December 2026 also Employment Tribunal and EAT decisions from
+-- GOV.UK (tools/uk_tribunals.py): keys 'et:/employment-tribunal-decisions/..'
+-- and 'eat:/employment-appeal-tribunal-decisions/..', ncn the case number,
+-- jurisdiction england-and-wales or scotland. Areas through src/court_gate.py.
 CREATE TABLE IF NOT EXISTS uk_court_rulings (
   key TEXT PRIMARY KEY,           -- 'sc:/media/.../2026csih55-....pdf', 'ni:2026-nica-54'
-  jurisdiction TEXT NOT NULL,     -- scotland | northern-ireland
+  jurisdiction TEXT NOT NULL,     -- scotland | northern-ireland | england-and-wales
   court TEXT, title TEXT, ncn TEXT, judges TEXT,
   decided TEXT,                   -- ISO date of the opinion
   url TEXT, pdf_url TEXT,
