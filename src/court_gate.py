@@ -66,6 +66,15 @@ WEAK = {t.lower() for t in (
     # The subject a teacher taught, in every teacher misconduct outcome for an
     # RE teacher (tools/uk_tra.py, 22 December 2026).
     "religious education",
+    # Court prose on other subjects (22 December 2026, the held Scottish and
+    # NI rulings read by hand): the Law Commission cited on any point of law;
+    # Article 7 (no punishment without law) in extradition and sentencing; a
+    # landlord's Ground E; IHR forms; a fetal heartbeat in an obstetric
+    # negligence claim; an animal's euthanasia; "surrogate" for a substitute;
+    # the Tavistock as a party's name; reasonable chastisement recited in
+    # historic abuse claims.
+    "Law Commission", "Article 7", "Ground E", "IHR", "fetal heartbeat", "euthanasia", "surrogate",
+    "Tavistock", "reasonable chastisement",
 )}
 
 # Areas that are not court subjects (the courts page hides them too).
@@ -202,6 +211,7 @@ def regate_terms(terms, areas, tax, wl, drop=()):
     by_term = _term_areas(tax, wl)
     court_labels = {label: area for area, label, _rx in COURT_TERMS}
     keep = set()
+    org = False
     drop = {d.lower() for d in drop}
     for term in terms or []:
         if str(term).lower() in WEAK or str(term).lower() in drop:
@@ -209,7 +219,15 @@ def regate_terms(terms, areas, tax, wl, drop=()):
         if term in court_labels:
             keep.add(court_labels[term])
             continue
-        keep |= (by_term.get(str(term).lower()) or set()) - NOT_COURT_AREAS
+        known = by_term.get(str(term).lower())
+        if known is not None and not known:
+            org = True                  # a watched organisation: no areas of its own
+        keep |= (known or set()) - NOT_COURT_AREAS
+    if not keep and org:
+        # A party such as The Christian Institute (the Named Person case) keeps
+        # the ruling on our ground; its areas stay as stored, less the ones
+        # that are never a court subject.
+        return sorted(set(areas or []) - NOT_COURT_AREAS)
     return sorted(keep & set(areas or [])) if areas else sorted(keep)
 
 
