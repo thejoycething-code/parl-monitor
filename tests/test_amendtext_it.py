@@ -216,7 +216,7 @@ class EighteenthLegislatureTests(unittest.TestCase):
                                     "camera-vs18_439_167"), ["seduta 18/439", "odg 9/2727/282"])
         self.assertEqual(it.refs_of("Ordine del giorno n. 9/1866/11 BONETTI ELENA (APERRE) - Votazione",
                                     "camera-vs19_551_078"), ["seduta 551", "odg 9/1866/11"])
-        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1/1 X - Votazione", "camera-vs16_100_001"), [])
+        self.assertEqual(it.refs_of("Ordine del giorno n. 9/1/1 X - Votazione", "camera-vs15_100_001"), [])
 
     def test_the_xviii_page_is_its_own(self):
         r = it.ItalyReader(None)
@@ -259,6 +259,48 @@ class SeventeenthLegislatureTests(unittest.TestCase):
         lk = r.fetch(row, r.refs(row))
         self.assertEqual(lk.status, "ok", lk.gap)
         self.assertIn("leg17", lk.texts[0]["url"])
+
+
+XVI_PAGE = """<div id="AC235000" class="sezione">
+<p class="tipologia">PROPOSTE EMENDATIVE RIFERITE  ALL'ARTICOLO 3 DELLA PROPOSTA DI LEGGE</p>
+<p>ART. 3.<br /><em>(Contenuti).</em></p>
+<p><em>Sostituire il comma 5, con il seguente:</em><br />5. Nella dichiarazione.<br /><strong>3. 2040.</strong> Mura, Palagiano.</p>
+<p><em>Al comma 5, aggiungere:</em> in fase terminale.<br /><strong>*3. 2022.</strong> Castellani.<br /><strong><em>(Approvato)</em></strong></p>
+<p><em>Al comma 6, sopprimere.</em><br /><strong>3. 7.</strong> Rossi.</p>
+<p><em>Al comma 7, sopprimere.</em><br /><strong>3. 7.</strong> Bianchi.</p>
+<p class="tipologia">ORDINI DEL GIORNO</p>
+<p id="si9-2350-4" class="documento" title="9-2350-4">La Camera,<br />premesso che:</p>
+<p>impegna il Governo<br />9/2350/<strong>4</strong>. Verdi.</p>
+</div>
+<div id="ac.3466-A" class="sezione">
+<p id="ac.3466-A.eme_art_2" class="tipologia" title="x">PROPOSTE EMENDATIVE RIFERITE ALL'ARTICOLO 2 DEL TESTO UNIFICATO</p>
+<p>  <em>Al comma 1, sostituire</em> le parole.
+<br /><strong>2. 26.</strong> Mura, Di Giuseppe.
+</p>
+</div>"""
+
+
+class SixteenthLegislatureTests(unittest.TestCase):
+    """The XVI (2008-2013) Allegato A carries no ids (22 December 2026)."""
+
+    def test_the_page_is_read_without_ids(self):
+        page = it.parse_allegato_xvi(XVI_PAGE)
+        self.assertIn("3. 2040. Mura", page["eme 3.2040 ac 2350"])
+        self.assertNotIn("Approvato", page["eme 3.2022 ac 2350"])
+        self.assertIn("Al comma 1, sostituire", page["eme 2.26 ac 3466"])
+        self.assertIn("impegna il Governo", page["si.9_ac.2350_4"])
+        self.assertNotIn("eme 3.7 ac 2350", page)          # one number, two texts: never guessed
+
+    def test_its_titles_and_its_sitting(self):
+        self.assertEqual(it.refs_of("Pdl 2350 e abb.-A - em. 3.2040", "camera-vs16_499_001"),
+                         ["seduta 16/499", "eme 3.2040 ac 2350"])
+        r = it.ItalyReader(None)
+        r._pages = {(16, s): {} for s in range(475, 499)}
+        r._pages[(16, 499)] = it.parse_allegato_xvi(XVI_PAGE)
+        row = {"key": "camera-vs16_499_001", "title": "Pdl 2350 e abb.-A - em. 3.2040", "bill_key": None}
+        lk = r.fetch(row, r.refs(row))
+        self.assertEqual(lk.status, "ok", lk.gap)
+        self.assertIn("leg16", lk.texts[0]["url"])
 
 
 class OperativePartTests(unittest.TestCase):
