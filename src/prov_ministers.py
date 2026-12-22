@@ -41,7 +41,8 @@ for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-
                    ("ca-ns", "Executive_Council_of_Nova_Scotia"),
                    ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador"),
                    ("au-nt", "Finocchiaro_ministry"), ("ca-nb", "Executive_Council_of_New_Brunswick"),
-                   ("ca-sk", "Executive_Council_of_Saskatchewan")):        # nt.gov.au answers a bot check
+                   ("ca-sk", "Executive_Council_of_Saskatchewan"),
+                   ("ca-nt", "20th_Northwest_Territories_Legislative_Assembly")):   # the Assembly's page names no portfolios        # nt.gov.au answers a bot check
     SOURCES[_cc] = WIKI_COUNCIL % _page
 # Quebec: the French Wikipedia's "Conseil exécutif du Québec", its Nom | Fonction table (quebec.ca's page moved)
 SOURCES["ca-qc"] = WIKI_COUNCIL.replace("en.wikipedia", "fr.wikipedia") % "Conseil_ex%C3%A9cutif_du_Qu%C3%A9bec"        # their Governments' pages refuse us (a bot check) or list no titles

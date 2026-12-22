@@ -1626,5 +1626,15 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   ("Please go to Bill 11 ...", "Clause 1, agreed. Agreed."). Sitting of 5 November: 15 members found, up from 8
   (George Hickes in 10 turns, Janet Brewster); Johnny Mike's longest turn, which ran 20 minutes through the
   ministers' answers, is now 3:37; the Premier's no longer runs through clause-by-clause.
+- **Ministers by title in the Northwest Territories** (22 December 2026, night): from YouTube's captions. The
+  Speaker calls a minister by portfolio, often with no change-of-speaker mark and after thanking the member ("Thank
+  you, member from Tu Nedhé-Wiilideh. Minister responsible for Housing NWT."; "Member from Deh Cho, Mr. Premier."),
+  and a call is one the minister answers on the chair ("Thank you, Mr. Speaker."). A title before a member's call
+  or the next item ("Minister of Health and Social Services. Oral questions.") is the Speaker's thank-you, not a
+  call (es_youtube.turns_nt_minister). The cabinet is the table on Wikipedia's "20th Northwest Territories
+  Legislative Assembly" (the Assembly's "Premier and Ministers" page names no portfolios). A garbled or renamed title
+  is read by its words ("Minister Respons Strategic Infrastructure, Energy and Supply Chain" is Caroline Wawzonek's).
+  Day 109 of the first session: six of seven ministers found (Kuptana 11 answers, the Premier 9, Wawzonek 7 with her
+  statement and bills, Rodgers 5, Cleveland 3, MacDonald 3; McKay wasn't asked).
 - **Titles read only against the cabinet that held them** (22 December 2026): a sitting more than 120 days back, or
   before a shuffle the weekly cabinet cache saw, isn't read by title (prov_ministers.holds), in every route above.
