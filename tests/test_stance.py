@@ -153,6 +153,22 @@ class SuggestRowsTests(unittest.TestCase):
         self.assertEqual(rows[0]["column"], "0")
         self.assertIn("[unscored]", rows[0]["comments"])
 
+    def test_a_speech_scored_issue_by_issue_counts_only_on_its_own_issue(self):
+        # 22 Dec 2026: an abortion speech also filed under gender medicine placed
+        # its speaker at -- on gender medicine. With stance_area rows the speech
+        # counts on abortion and is 0 on gender medicine.
+        self.seed(1, "debate", "hansard:x", "Spoke: Crime and Policing Bill", st=-2, areas=(1, 3))
+        self.conn.execute("INSERT INTO stance_area VALUES ('hansard:x', 1, -2, 'abortion', 'm', '2026-12-22')")
+        self.conn.commit()
+        self.assertEqual(stance.suggest_rows(self.conn, 1)[0]["column"], "--")
+        self.assertEqual(stance.suggest_rows(self.conn, 3)[0]["column"], "0")
+
+    def test_votes_ignore_area_rows(self):
+        self.seed(1, "vote", "div:c1:aye", "Voted Aye: X", st=2, areas=(1, 3))
+        self.conn.execute("INSERT INTO stance_area VALUES ('div:c1:aye', 1, 2, 'x', 'm', '2026-12-22')")
+        self.conn.commit()
+        self.assertEqual(stance.suggest_rows(self.conn, 3)[0]["column"], "++")
+
     def test_only_requested_area_included(self):
         self.seed(1, "pq", "pq:1", "Migration q", areas=(11,))
         self.seed(2, "pq", "pq:2", "Abortion q", areas=(1,))

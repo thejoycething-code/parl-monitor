@@ -2051,6 +2051,22 @@ CREATE TABLE IF NOT EXISTS stance (
   model TEXT,
   scored_at TEXT
 );
+CREATE TABLE IF NOT EXISTS stance_area (
+  -- A speech's (or question's, or motion's) stance ON ONE AREA (22 December
+  -- 2026). `stance` holds one score per ref, and the 5CA applied it to every
+  -- area the ref is filed under, so an abortion speech also tagged gender
+  -- medicine placed its speaker on gender medicine (Tonia Antoniazzi at --).
+  -- Where a ref has rows here, src/stance.suggest_rows reads the area's own row
+  -- and an area with no row counts 0 for that ref. Refs with no rows here keep
+  -- the one score, as before. Written by tools/import_area_scores.py.
+  ref TEXT NOT NULL,
+  area INTEGER NOT NULL,
+  stance INTEGER,
+  why TEXT,
+  model TEXT,
+  scored_at TEXT,
+  PRIMARY KEY (ref, area)
+);
 CREATE TABLE IF NOT EXISTS edition_scores (
   -- The free session judge's scores for the weekly country editions and the
   -- Latam monitor (tools/edition_judge.py, jobs/editions-session-judge.sh:
@@ -3618,6 +3634,7 @@ TABLES = (
     "response_guides",
     "publish_log",
     "stance",
+    "stance_area",
     "pull_log",
     "division_whip",
     "de_judgments",
