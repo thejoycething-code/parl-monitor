@@ -292,3 +292,11 @@ class DocLinkTitleTests(unittest.TestCase):
         self.assertEqual(pages.doc_link_title("Minutes - Community Wellbeing Scrutiny Committee 3 December 2026 (pdf 1kb)"),
                          "Community Wellbeing Scrutiny Committee")
 
+
+class CommaDateTests(unittest.TestCase):
+    def test_angus_list(self):
+        got = pages.parse_list('<a href="/committees/angus_council/angus_council_10_december_2026">'
+                               'Angus Council - 10 December, 2026</a>',
+                               "https://www.angus.gov.uk/committees/angus_council", "/committees/angus_council/")
+        self.assertEqual([(m.date, m.title) for m in got], [("2026-12-10", "Angus Council")])
+

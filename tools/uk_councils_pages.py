@@ -69,6 +69,33 @@ def list_urls(council, since, last):
     return out
 
 
+def later_minutes(client, council, refs, since, last, gaps):
+    """{meeting url: [(title, url)]} for councils whose minutes are papers of a later meeting."""
+    slug = council["slug"]
+    out = {m.url: [] for m in refs.values()}
+    by_day = {}
+    for m in refs.values():
+        by_day.setdefault(m.date, []).append(m)
+    for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
+        day = datetime.date.fromisoformat(ref.date)
+        if day > last or day < since:
+            continue
+        try:
+            papers = pages.parse_papers(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url,
+                                        council.get("pages_doc"), council.get("pages_doc_skip"))
+        except FetchError as exc:
+            gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
+            continue
+        for title, url in papers:
+            held = pages.uk_date(title)
+            if not re.search(r"[mn]inute", title, re.I) or not held or held not in by_day:
+                continue
+            same = [m for m in by_day[held] if m.title == ref.title] or by_day[held]
+            if (title, url) not in out[same[0].url]:
+                out[same[0].url].append((title, url))
+    return out
+
+
 def read_council(client, council, since, until, done, tax, wl, budget_s):
     slug = council["slug"]
     started = time.monotonic()
@@ -170,6 +197,11 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 refs[m.url] = m
             if not new or min(m.date for m in new) < since.isoformat():
                 break
+    if council.get("pages_minutes_later"):
+        # a meeting's minutes are put up at a later meeting (Angus: "Minute of Meeting of 12 March 2026" on the
+        # 25 June page): read each meeting page in the window and file every minutes paper under the meeting
+        # its title dates, the same committee first
+        flat.update(later_minutes(client, council, refs, since, last, gaps))
     for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
         day = datetime.date.fromisoformat(ref.date)
         if day > last or day < since or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
