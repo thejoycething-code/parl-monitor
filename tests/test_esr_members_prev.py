@@ -51,6 +51,19 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(m2, "GONZÁLEZ VEGAS"))      # his fuller name is known, and not this
         self.assertEqual(P.person_of(m2, "GONZÁLEZ MENÉNDEZ"), "eswiki:P")
 
+    def test_other_forms_of_a_given_name(self):
+        m = [("Xosé Ramón Gómez Besteiro", "eswiki:B", 1, "eswiki"),
+             ("María Monserrat Prado Cores", "w:M", 0, "prev-wiki"), ("Montse Prado Cores", "eswiki:M", 1, "eswiki"),
+             ("Paula Prado del Río", "eswiki:P", 1, "eswiki")]
+        self.assertEqual(P.person_of(m, "JOSÉ RAMÓN GÓMEZ BESTEIRO"), "eswiki:B")
+        self.assertEqual(P.person_of(m, "PRADO CORES"), "eswiki:M")
+        self.assertIsNone(P.person_of(m, "PRADO GÓMEZ"))          # a surname is never another form
+
+    def test_a_short_list_name_whose_fuller_form_is_the_speaker_s(self):
+        m = [("Ana Pontón", "eswiki:A", 1, "eswiki"), ("Ana Belén Pontón Mondelo", "wd:A", 0, "prev-wikidata")]
+        self.assertEqual(P.person_of(m, "PONTÓN MONDELO"), "eswiki:A")
+        self.assertIsNone(P.person_of(m, "PONTÓN VÁZQUEZ"))       # the fuller form says Mondelo
+
     def test_the_same_surname_twice(self):
         m = [("Pedro Gómez Gómez", "own:G", 1, "own"), ("Ana Gómez Ruiz", "own:A", 1, "own"),
              ("Luis Curbelo Curbelo", "wd:C", 0, "prev-wikidata"),
