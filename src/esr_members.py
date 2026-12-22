@@ -301,6 +301,22 @@ def parse_catalunya(page):
     return rows
 
 
+def parse_catalunya_history(page):
+    """A group's composition history in an earlier legislature (legislatures-anteriors/.../historial-grups):
+    everyone who sat in it, those who left too; the group from the page's heading."""
+    head = re.search(r"Historial de la composici[oó]:\s*([^<]+)<", page or "")
+    grupo = " ".join(_html.unescape(head.group(1)).split()) if head else None
+    rows, seen = [], set()
+    for code, text in re.findall(r'href="/web/composicio/diputats-fitxa/index\.html\?p_codi=(\d+)[^"]*"[^>]*>([^<]+)</a>',
+                                 page or ""):
+        if code in seen:
+            continue
+        seen.add(code)
+        name = _HONORIFIC.sub("", " ".join(_html.unescape(text).split()))
+        rows.append({"key": "parlament:" + code, "name": name, "grupo": grupo, "party": short_party(grupo or "")})
+    return rows
+
+
 _LINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]*))?\]\]")
 _TEMPLATE = re.compile(r"\{\{[^{}]*\}\}")
 

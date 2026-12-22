@@ -67,6 +67,11 @@ OWN = {
     # (109 deputies), read with the current list's parser.
     "es-an": (["https://web.archive.org/web/20251115123329id_/https://www.parlamentodeandalucia.es/webdinamica/"
                "portal-web-parlamento/composicionyfuncionamiento/diputadosysenadores.do"], esm.parse_andalucia, False),
+    # Catalonia's XIII (2021-2024): each group's composition history on the Parlament's own pages, every
+    # deputy who sat, those who left too (22 December 2026: Basha Changue Canalejo, Ignacio Martín Blanco)
+    "es-ct": (["https://www.parlament.cat/web/composicio/legislatures-anteriors/XIII-XIV-legislatura/historial-grups/"
+               "index.html?p_codi=%d&p_mesa=S&p_ordre=GRUP_PARLAMENTARI&p_tipus=BIOGRAFIA" % c
+               for c in (31, 35, 36, 37, 38, 39, 43, 52, 195)], esm.parse_catalunya_history, False),
     # The X (2019-2023): the parliament's list by group, its Wayback copy of 22 March 2023 (59 deputies)
     "es-ib": (["https://web.archive.org/web/20230322215703id_/https://www.parlamentib.es/Representants/"
                "Diputats.aspx?criteria=2"], esm.parse_balears, False),

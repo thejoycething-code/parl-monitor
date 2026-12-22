@@ -86,6 +86,19 @@ class Match(unittest.TestCase):
         self.assertEqual(asked, ["es-md-prev-wiki", "es-md-prev-wiki-1"])
         self.assertEqual(len(got), 2)
 
+    def test_catalonia_s_group_history_lists_who_left_too(self):
+        page = ('<h2>Historial de la composició:  Grup Parlamentari de la Candidatura d&#39;Unitat Popular</h2>'
+                '<a href="/web/composicio/diputats-fitxa/index.html?p_codi=2263&amp;p_legislatura=13" title="Vegeu la '
+                'fitxa completa de: Sra. Basha Changue Canalejo">Sra. Basha Changue Canalejo</a>'
+                '<p><span>Baixa: 19/03/2024</span></p>'
+                '<a href="/web/composicio/diputats-fitxa/index.html?p_codi=1603&amp;p_legislatura=13" title="x">'
+                'H. Sra. Alícia Romero Llano</a>'
+                '<a href="/web/composicio/diputats-fitxa/index.html?p_codi=2263&amp;p_legislatura=13">again</a>')
+        rows = P.OWN["es-ct"][1](page)
+        self.assertEqual([(r["key"], r["name"]) for r in rows],
+                         [("parlament:2263", "Basha Changue Canalejo"), ("parlament:1603", "Alícia Romero Llano")])
+        self.assertTrue(rows[0]["grupo"].startswith("Grup Parlamentari de la Candidatura"))
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 
