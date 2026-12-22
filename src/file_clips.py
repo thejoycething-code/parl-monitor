@@ -1173,6 +1173,8 @@ def _yt_party(conn, cc, name):
                              .fetchall(), name)
         except Exception:                                   # noqa: BLE001 - a store without the roster
             return None
+    if cc in ("ca-ab-com", "ca-ns-com", "ca-mb-com"):         # a province's committee: its Assembly's roster
+        cc = cc[:-4]
     if cc in ("ca-on", "ca-ab", "ca-mb", "ca-yt", "ca-nt", "ca-qc", "ca-ns", "ca-pe"):
         try:
             return esm_match(conn.execute("SELECT name, party FROM prov_members WHERE prov = ? AND sitting = 1",
@@ -1491,6 +1493,15 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 raise ValueError("I couldn't find %s among the sitting members of the %s, whose Speaker calls them "
                                  "by riding. Give their full name as the Assembly lists it." % (name, house))
             extra = {"riding": riding, "ridings": [r for _n, r in ridings]}
+        if cc in yt.MLA_CALLED:                     # a province's committee: the chair calls "MLA Wazny"
+            plen = next(p for p, c in yt.COMMITTEE_OF.items() if c == cc)
+            ridings = _prov_ridings(conn, plen)
+            riding = esm_match(ridings, name)
+            if not riding:
+                raise ValueError("I couldn't find %s among the sitting members of the %s. Give their full name as the "
+                                 "Assembly lists it." % (name, yt.CHANNELS[plen][1]))
+            name = next(n for n, r in ridings if r == riding)
+            extra = {"roster": [n for n, _r in ridings]}
         from src import latam_turns as lt
         latam = []
         if hearing:

@@ -161,7 +161,7 @@ def turns_sk(words, name, roster):
     floor = 0.4 if len(there) > 1 else 0.65
     calls = []
     for i, w in enumerate(said[:-1]):
-        if w.lower() not in ("mla", "emily") or not said[i + 1][:1].isupper():
+        if w.lower() not in ("mla", "emily", "emila") or not said[i + 1][:1].isupper():     # Nova Scotia's "Emila Wazny"
             continue
         end = words[i + 1][1][-1:] in ".?,!"
         full = " ".join(said[i + 1:i + 3])
