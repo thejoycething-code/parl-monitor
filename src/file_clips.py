@@ -1385,15 +1385,18 @@ def _at(seconds):
     return "%d:%02d:%02d" % (s // 3600, s // 60 % 60, s % 60) if s >= 3600 else "%d:%02d" % (s // 60, s % 60)
 
 
-def off_topic(text, name, turn, vocab, turns=1):
+def off_topic(text, name, turn, vocab, turns=1, place=""):
     """A note when the turn found never touches the subject asked about, though the sitting does (17 December 2026:
-    asked for Cecilia Moreau on the Soberanía bill; her one turn was on PAMI)."""
+    asked for Cecilia Moreau on the Soberanía bill; her one turn was on PAMI). `place`: the chamber's and the
+    sitting's names, whose words are where, not what (22 December 2026: "clip Bia de Lima at the Assembleia
+    Legislativa de Goiás Comissão de Finanças" was told her speech didn't mention "assembleia")."""
     from src import clip_describe as cd
     said = cd.fold(turn.get("said") or "")
     if not said or not vocab:
         return ""
     stem = lambda w: w[:6]
-    asked = [w for w in cd.topic_words(text, {"name": name}) if len(w) >= 6]
+    where = {stem(w) for w in re.findall(r"[a-z]+", cd.fold(place or "")) if len(w) >= 4}
+    asked = [w for w in cd.topic_words(text, {"name": name}) if len(w) >= 6 and stem(w) not in where]
     debated = [w for w in asked if stem(w) in vocab]                     # words of the sitting, not English filler
     if debated and not any(stem(w) in said for w in debated):
         return (". This speech doesn't mention %s, which the sitting does: it may be on another subject%s" % (
@@ -1557,7 +1560,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             found += ". %s sits there too, and the chair gave a name they share: check it's the right one" % (
                 " and ".join(turn["alike"][:3]))
         found += day_note(text, asked_day, said_day, last, len(got))
-        found += off_topic(text, name, turn, (notes or {}).get("vocab", {}).get(turn["video"]), len(got))
+        found += off_topic(text, name, turn, (notes or {}).get("vocab", {}).get(turn["video"]), len(got),
+                           place="%s %s %s" % (house, title, yt.CHANNELS.get(cc, ("", ""))[1]))
     house = yt.CHANNELS[cc][1]
     party = au_party if cc in yt.LATAM_CHANNELS or cc in ("br", "br-senado", "br-com", "br-senado-com") or cc in yt.RIDING_CHANNELS and str(cc).startswith("au-") else _yt_party(conn, cc, name)
     member = {"id": "", "name": name, "party": party, "seat": "", "house": house, "x": ""}
