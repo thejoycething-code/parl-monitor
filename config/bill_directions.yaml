@@ -109,16 +109,19 @@ themes:
     signed: "Chris, 12 October 2026"
     words: ["smacking", "corporal punishment", "physical punishment", "telesne trest", "fessee", "chatiment corporel", "castigo corporal", "castigo fisico"]
 
-# NOT SCORED (Chris, 22 December 2026, on Poland's online porn age-check bill 10/2697):
+# NOT SCORED (Chris, 22 December 2026, on Poland's online porn age-check bill 10/2697; corrected
+# the same evening: "Age checks are unscored. Bans are different. Banning the actual activity or
+# sale of it would score positively" -- so only AGE CHECKS are held here, never a ban):
 # "It's a conflicting opinion. Porn is a moral wrong but age checks are also bad. I think we
 # definitely wouldn't score a MP negatively for voting in favour of a ban. Keep on profiles but
-# don't score it." Votes on banning pornography or on age checks for pornography sites, in every
+# don't score it." Votes on age checks or blocks for minors on pornography sites, in every
 # country, stay on profiles and get NO verdict: no rule, no judge, and a judge answer already
 # stored is not used (src/vote_verdicts.py, load_directions `unscored`). A `key` is a vote, or a
 # bill whose every vote is held. Wider age-gating of the internet stays against us (area 7), and
 # laws on child sexual abuse material, non-consensual images or exploitation are judged as before.
 # The vote list was drawn on 22 December 2026 from stored verdicts whose reason is a porn age
-# check or porn block; the judge answers UNCLEAR on new ones (settled positions version 6).
+# check or porn block (rechecked after the correction: all age checks, no ban); the judge answers
+# UNCLEAR on new ones (settled positions version 7, area 7), and a ban scores (area 12).
 unscored:
   - {cc: pl, key: "10/2697", why: "bill: online porn age checks"}
   - {cc: pl, key: "10/1006", why: "bill: online porn age checks"}

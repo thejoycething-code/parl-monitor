@@ -84,8 +84,13 @@
 # "Keep on profiles but don't score it." (docs/positions-2026-12-22.md). A
 # position on area 7 (`changed_in: 6`) tells the judge to answer UNCLEAR;
 # the votes already scored are listed `unscored:` in config/bill_directions.yaml.
+#
+# VERSION 7 (22 December 2026, evening). Chris corrected version 6: "Age
+# checks are unscored. Bans are different. Banning the actual activity or sale
+# of it would score positively" (docs/positions-2026-12-22.md). Area 7's line
+# now covers age checks only; area 12 gains the ban line. Both `changed_in: 7`.
 
-version: "6 (22 December 2026, later)"
+version: "7 (22 December 2026, evening)"
 
 areas:
   1:
@@ -208,7 +213,7 @@ areas:
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
-    changed_in: 6
+    changed_in: 7
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
@@ -227,9 +232,9 @@ areas:
         source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
         signed: "Christopher, 22 December 2026"
       - text: "Keep on profiles but don't score it."
-        source: "docs/positions-2026-12-22.md (Chris on porn bans and porn age checks, quoted verbatim)"
+        source: "docs/positions-2026-12-22.md (Chris on porn age checks, quoted verbatim)"
         signed: "Christopher, 22 December 2026"
-        note: "A vote on banning pornography, or on age checks or blocks for pornography sites, gets NO verdict: answer UNCLEAR, whichever way it runs. Age checks for the internet, social media or apps in general stay against us; laws on child sexual abuse material, non-consensual images or sexual exploitation are not covered by this line."
+        note: "A vote on age checks, or on blocks for minors, for pornography sites gets NO verdict: answer UNCLEAR, whichever way it runs (Chris, later the same day: \"Age checks are unscored. Bans are different.\"). A ban on pornography itself or its sale is area 12, with us. Age checks for the internet, social media or apps in general stay against us; laws on child sexual abuse material, non-consensual images or sexual exploitation are not covered by this line."
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"
@@ -313,7 +318,7 @@ areas:
   12:
     name: Prostitution, trafficking and sexual exploitation
     settled: full
-    changed_in: 2
+    changed_in: 7
     positions:
       - text: "to recognise coerced and controlled adults as victims of sexual exploitation (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:397"
@@ -322,6 +327,10 @@ areas:
         source: "docs/positions-2026-10-20.md (Chris's message, quoted verbatim)"
         signed: "Christopher, 20 October 2026"
         note: "Coerced adults are victims (the line above); prostitution beyond them should be banned: a vote that licenses, regulates as work or decriminalises it is against us, one that bans or restricts it is with us."
+      - text: "Banning the actual activity or sale of it would score positively"
+        source: "docs/positions-2026-12-22.md (Chris on banning pornography, quoted verbatim)"
+        signed: "Christopher, 22 December 2026"
+        note: "A vote to ban pornography itself, its production or its sale is with us; one against such a ban is against us. Age checks or blocks for minors on pornography sites are not a ban: no verdict (area 7)."
 
   13:
     name: Organ donation and transplant ethics
