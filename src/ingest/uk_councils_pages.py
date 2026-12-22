@@ -300,6 +300,40 @@ def tribe_events(raw):
     return out, nxt
 
 
+_SITEMAP_SLUG = re.compile(r"/([a-z0-9-]+?)(?:-(\d{1,2}))?-(%s)-(20\d\d)/?$" % "|".join(_MONTHS), re.I)
+
+
+def sitemap_meetings(raw, meeting_re):
+    """Meetings from a sitemap (Chelmsford: /sitemap/ lists every /committee-meetings/<committee>-<month>-<year>/
+    page, the meetings list itself only the coming ones). The address gives the committee and the month; the date
+    is a placeholder, the month's first day (or the day the address names), until the page is read
+    (meeting_page_date). Cancelled meetings are left out."""
+    out, seen = [], set()
+    for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", raw or ""):
+        loc = html.unescape(loc)
+        if loc in seen or not re.search(meeting_re, loc) or re.search(r"cancel", loc, re.I):
+            continue
+        m = _SITEMAP_SLUG.search(loc)
+        if not m:
+            continue
+        seen.add(loc)
+        try:
+            day = datetime.date(int(m.group(4)), _MONTHS[m.group(3).lower()], int(m.group(2) or 1)).isoformat()
+        except ValueError:
+            continue
+        title = " ".join(w.capitalize() if w not in ("and", "of", "the", "for") else w
+                         for w in m.group(1).split("-"))
+        out.append(Meeting(meeting_id(loc), day, title[:1].upper() + title[1:], loc))
+    return out
+
+
+def meeting_page_date(page, label):
+    """The meeting's date from its own page, the text after `label` ("Date 13 October 2026", Chelmsford)."""
+    text = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", page or "")).split())
+    m = re.search(r"\b%s\b\W{0,3}(.{0,40})" % re.escape(label), text)
+    return uk_date(m.group(1)) if m else None
+
+
 def ical_events(raw, title=None):
     """A council's meetings from an iCalendar feed (Orkney: one feed per committee,
     /actions/_orkney/calendar/ical-feed?calendars=<id>). Each event with a URL is a meeting on its start day;

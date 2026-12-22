@@ -397,3 +397,20 @@ class EastAyrshireRowsTests(unittest.TestCase):
         self.assertEqual(got[0][1], [("East Ayrshire Council   29 October 2026",
                                       "https://docs.east-ayrshire.gov.uk/CRPADMMIN/2012%20AGENDAS/COUNCIL/17%20"
                                       "December%202026/East%20Ayrshire%20Council%20-%2029%20October%202026.pdf")])
+
+
+class SitemapTests(unittest.TestCase):
+    MAP = ("<urlset><url><loc>https://www.chelmsford.gov.uk/committee-meetings/full-council-july-2026/</loc></url>"
+           "<url><loc>https://www.chelmsford.gov.uk/committee-meetings/planning-committee-12-january-2027/</loc></url>"
+           "<url><loc>https://www.chelmsford.gov.uk/committee-meetings/cabinet-june-2026-cancelled/</loc></url>"
+           "<url><loc>https://www.chelmsford.gov.uk/news/</loc></url></urlset>")
+
+    def test_meetings_by_address(self):
+        got = pages.sitemap_meetings(self.MAP, "/committee-meetings/[a-z0-9-]+-20[0-9][0-9]/?$")
+        self.assertEqual([(m.date, m.title) for m in got],
+                         [("2026-07-01", "Full Council"), ("2027-01-12", "Planning Committee")])
+
+    def test_the_day_from_the_page(self):
+        page = '<h2 class="dt">Venue</h2><p>Civic Centre</p><h2 class="dt">Date</h2><div><p>\n 13 October 2026\n</p>'
+        self.assertEqual(pages.meeting_page_date(page, "Date"), "2026-10-13")
+        self.assertIsNone(pages.meeting_page_date("<p>no date here</p>", "Date"))
