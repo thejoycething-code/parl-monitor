@@ -270,6 +270,13 @@ class Reader(unittest.TestCase):
             self.assertTrue(d.get("id", "").isdigit() or
                             d.get("url", "").startswith("https://web.archive.org/web/"), d["number"])
 
+    def test_a_basque_sitting_with_only_the_diario_is_read_from_it(self):
+        pdf = "/dok/restAPI/pvgune_descargar/default/dc315e6f-52a4-41c9-8ee0-3cbf972ddb9b"
+        page = ('<tr><td>1</td><td>XII Legislatura</td><td>106</td><td>30.06.2022</td>'
+                '<td><a onclick="javaScript:abrir_pdf(\'' + pdf + '\');" href="f?p=120:15:::NO::P15_SESION_ID:1">pdf</a></td>'
+                '<td>-</td></tr>')
+        self.assertEqual(ch.parse_pv_list(page, 12)[0], [("pv:12-106", "2022-06-30", ch.PV_HOST + pdf)])
+
     def test_pais_vasco_committee_list(self):
         rows, complete = ch.parse_pv_list(text("pv-committees.html"), committees=True)
         self.assertTrue(complete)
