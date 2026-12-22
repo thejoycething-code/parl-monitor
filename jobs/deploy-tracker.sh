@@ -1,7 +1,7 @@
 #!/bin/bash
 # Deploy tracker: rebuild the staff site from the store, run the suite as the
 # gate, deploy it to Vercel ("CitizenGO Teammates", project
-# cgo-political-monitor-mcp, serving parliamentary-monitor.vercel.app and the
+# cgo-political-monitor (named cgo-political-monitor-mcp until 22 Dec 2026), serving parliamentary-monitor.vercel.app and the
 # staff connector at parl-monitor-mcp.vercel.app), then publish the raw archive.
 #
 # ONE DEPLOYMENT, TWO ADDRESSES (15 December 2026, Chris: "I want to merge
