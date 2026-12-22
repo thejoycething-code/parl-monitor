@@ -297,9 +297,13 @@ class WrapperTests(unittest.TestCase):
         with open(os.path.join(tmp, "locks", "state-collect-1", "pid"), "w") as h:
             h.write(str(os.getpid()))
 
-        def run(job):
-            script = 'RUNNER="{0}"; JOB="{1}"\n{2}'.format(tmp, job, pick)
+        def run(job, pool=""):
+            script = 'RUNNER="{0}"; JOB="{1}"; MINI_LANE_POOL="{3}"\n{2}'.format(tmp, job, pick, pool)
             return subprocess.run([BASH, "-c", script], capture_output=True, text=True).stdout.strip()
+
+        # MINI_LANE_POOL moves one run into a pool of its own (22 December 2026).
+        self.assertEqual(run("uk-tribunals-backfill", "courtsgovuk"), "courtsgovuk-1")
+        self.assertEqual(run("ni-weekly", "bad pool!"), "collect-2")
 
         self.assertEqual(run("ni-weekly"), "collect-2")
         self.assertEqual(run("history-backfill"), "backfill-1")
@@ -314,10 +318,10 @@ class WrapperTests(unittest.TestCase):
 
     def test_a_lane_wait_names_the_lane_and_since_when(self):
         src = self.src()
-        self.assertIn('lanes="${MINI_BACKFILL_LANES:-4}"', src)
+        self.assertIn('lanes="${MINI_BACKFILL_LANES:-16}"', src)
         self.assertIn('holder="$holder (lane $COLLECT_LANE${since:+, since $since})"', src)
         pause = open(os.path.join(ROOT, "tools", "mini_pause.sh")).read()
-        self.assertIn('LANES_BACKFILL="${MINI_BACKFILL_LANES:-4}"', pause)
+        self.assertIn('LANES_BACKFILL="${MINI_BACKFILL_LANES:-16}"', pause)
 
     def test_a_job_started_inside_a_phase_starts_afresh(self):
         src = self.src()
