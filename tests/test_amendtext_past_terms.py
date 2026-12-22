@@ -445,3 +445,34 @@ class PolandTenthTermSheets(unittest.TestCase):
         text = ("(druki nr 1889 i 3429)\n1) w odnośniku nr 1 do tytułu ustawy dodać wyrazy „x”;\n– KP Rozwój Plus\n"
                 "2) wart. 1 skreślić pkt 2;\n– KP Rozwój Plus\n")
         self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2])
+
+
+class PolandMoversByInitial(unittest.TestCase):
+    def test_motions_signed_by_initial_and_surname(self):
+        text = ("wnioskodawców, następujące wnioski mniejszości: \n1) w art. 1 w pkt 98 skreślić lit. b; \n"
+                "– M. Suchoń, W. Wilk, J. Meysztowicz \n2) w art. 1 skreślić pkt 107; \n– M. Suchoń \n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
+
+    def test_a_quoted_dash_line_is_no_mover(self):
+        self.assertIsNone(pl._MOVER.match("– w art. 5 skreśla się ust. 2"))
+
+
+class PolandBudgetMotions(unittest.TestCase):
+    def test_numbers_alone_and_movers_with_no_dash(self):
+        text = ("na żądanie wnioskodawców, następujące wnioski mniejszości: \ndo części tekstowej: \n1) \n"
+                "W art. 9 w ust. 1 pkt 3 nadać brzmienie: \n„3) wskaźnik 115,0%.” \n"
+                "Wniosek nr 1 należy głosować łącznie z wnioskiem nr 3. \nPoseł Adrian Zandberg \n"
+                "do załącznika nr 1: \n2) \nW części 77 zwiększyć dochody o kwotę 20.000 tys. zł. \nPosłowie \n"
+                "-  Edward Siarka \n-  Henryk Kowalczyk \n3) \nW części 13 zmniejszyć wydatki o kwotę 50 tys. zł. \n"
+                "Poseł Marcelina Zawisza \n")
+        found = pl.items(text, pl._MINORITY_START)
+        self.assertEqual(sorted(found), [1, 2, 3])
+        self.assertNotIn("Siarka", found[2] + found[3])
+
+    def test_motions_signed_once_for_all(self):
+        text = ("na żądanie wnioskodawcy, następujące wnioski mniejszości: \nw projekcie ustawy: \n"
+                "1) w art. 1 pkt 4 nadać brzmienie: \n„4) w art. 52jb: \na) ust. 1 otrzymuje brzmienie: \n"
+                "„1. Podatnik może odliczyć.”, \nb) uchyla się ust. 5.”; \n2) w art. 2 pkt 2 nadać brzmienie: \n"
+                "„2) w art. 38eb uchyla się ust. 5.”; \n3) art. 7 i 8 nadać brzmienie: \n„Art. 7. Treść.”; \n"
+                "– poseł J. Kowalski \n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2, 3])

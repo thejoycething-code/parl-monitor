@@ -85,7 +85,14 @@ _SENAT_VOTE = re.compile(r"uchwa\w*\s+Senatu", re.I)
 
 # The end of a voted item: its mover, or the committee's recommendation.
 _MOVER = re.compile(r"^\s*[–-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
-                    r"przyj[ąa][ćc]|odrzuci[ćc]|Komisj\w*|senator\w*|Prezydium|wnioskodaw\w*|Rz[ąa]d\w*)", re.I)
+                    r"przyj[ąa][ćc]|odrzuci[ćc]|Komisj\w*|senator\w*|Prezydium|wnioskodaw\w*|Rz[ąa]d\w*|"
+                    # the movers by initial ("– M. Suchoń, W. Wilk", druk 8/1896)
+                    r"(?-i:[A-ZĄĆĘŁŃÓŚŹŻ]\.\s?[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+(?:-[A-ZĄĆĘŁŃÓŚŹŻ]\w+)?\s*(?:,|$)))", re.I)
+# a mover with no dash, alone on a line ("Poseł Adrian Zandberg", the 2025
+# budget's report, druk 10/857)
+_SIGNED = re.compile(r"^\s*Pos[łl](?:owie|anki)\s*:?\s*$|"     # their names on the dashed lines below
+                     r"^\s*Pos(?:e[łl]|[łl]anka|[łl]anki|[łl]owie)\s+[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+"
+                     r"(?:[ -][A-ZĄĆĘŁŃÓŚŹŻ][\w-]+){1,3}(?:\s*,\s*[A-ZĄĆĘŁŃÓŚŹŻ][\w .-]+)*\s*$")
 _UWAGA = re.compile(r"^\s*Uwaga\s*:?\s*$|^\s*Uwaga\s*:", re.I)
 # a mover and recommendation on one line, with no leading dash: "KP Razem – odrzucić"
 _MOVER_LINE = re.compile(r"[–-]\s*(?:przyj[ąa][ćc]|odrzuci[ćc])\s*$", re.I)
@@ -291,6 +298,14 @@ def items(text, start=None, scan=False):
             # quoted article ("Przewodniczący Komisji może ...", 10/2563-A).
             break
         m = item_number(s, expect) if closed else None
+        if not closed and cur is not None and buf and buf[-1].rstrip().endswith(";") \
+                and sum(quote_depth(x) for x in buf) == 0:
+            # Motions signed once for all ("– poseł J. Kowalski" after the
+            # third, druk 10/3227): the next number opens one once every
+            # quotation has closed and the item before ends its change (";").
+            m = item_number(s, expect)
+            if m and not _INSTRUCTS.match(s[m.end():]):
+                m = None
         if scan and closed and not m and cur is not None:
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = item_number(s, n)
@@ -315,7 +330,7 @@ def items(text, start=None, scan=False):
                 out[cur] = " ".join(buf).strip()
             cur, buf, closed, expect = expect, [s[m.end():]], False, expect + 1
             continue
-        if _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80):
+        if _MOVER.match(s) or _UWAGA.match(s) or (_MOVER_LINE.search(s) and len(s) < 80) or _SIGNED.match(s):
             if cur is not None and not closed:
                 out[cur] = " ".join(buf).strip()
             closed = True
