@@ -586,6 +586,11 @@ def index_prints(index, term, sitting, title, kind):
             pair = [n, "Dodatkowe sprawozdanie Komisji" if n.endswith("-A") else "Sprawozdanie Komisji"]
             if pair not in out:
                 out.append(pair)
+    if not out and len(hit) == 1:
+        # A bill passed with no committee report (all three readings at one
+        # sitting, the COVID-19 acts of 27-28 March 2020, 9/8): its
+        # poprawki sheet hangs on the bill's own print.
+        out = [[hit[0]["n"], hit[0].get("title") or "projekt ustawy"]]
     return out
 
 
@@ -852,7 +857,8 @@ class PolandReader(amendtext.Reader):
             said = self._chair.get(k) if not prints else None
             if said:
                 prints = list(said.get("prints") or [])
-                self._said.add(k)
+                if prints:
+                    self._said.add(k)       # the chair's prints are checked against the act (fetch)
                 if not vote_numbers({"topic": tp}):     # the record's own numbers first
                     tp = "głosowanie nad " + said.get("q", "")
             if not prints and term is not None and int(term) < 10:
