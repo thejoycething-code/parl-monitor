@@ -1486,6 +1486,58 @@ def turns_qc_minister(words, cab, who):
     return sorted(found)
 
 
+CHAIR_EN = ("thank you", "thanks", "honourable", "honorable", "mr speaker", "mr. speaker", "madam speaker", "mister speaker",
+            "speaker", "madam chair", "mr chair", "chair", "merci", "monsieur", "madame")
+
+
+def turns_heard_minister(words, cab, who):
+    """A minister's turns in a sitting heard on the Mini (no change-of-speaker marks; 22 December 2026): New
+    Brunswick's "I recognize the Minister of Natural Resources." or a call by title alone followed by the
+    minister's address to the chair ("Minister of Labour. Thank you, Honourable Speaker."), and a bare "Minister."
+    for the last minister called. Each turn runs to the next call of any member, by title or by riding."""
+    from src import prov_ministers as pm
+    sents = _sentences(words)
+    toks_of = lambda a, b: [t.strip(".,;:!?") for t in " ".join(ev.fold(words[k][1]) for k in range(a, b + 1)).split()]
+    calls = []
+    for n in range(len(sents) - 1):
+        a, b = sents[n]
+        toks = toks_of(a, b)
+        if b - a > 12:       # "I recognize the, I recognize the, pardon, the Minister Responsable for ...": a call
+            if {"recognize", "recognise"} & set(toks):              # all the same, if not one read
+                calls.append((a, sents[n + 1][0], None))
+            continue
+        named = False
+        if toks[:2] in (["i", "recognize"], ["i", "recognise"]):
+            toks, named = toks[2:], True
+        elif toks[:1] in (["recognizing"], ["recognising"]):
+            toks, named = toks[1:], True
+        while toks and toks[0] in ("the", "our", "a", "honourable", "honorable", "hon", "mr", "madam", "mister"):
+            toks = toks[1:]
+        if not toks:
+            continue
+        nxt = " ".join(toks_of(*sents[n + 1])[:3])
+        if not named and not nxt.startswith(CHAIR_EN):
+            continue
+        if toks[0] in ("member", "leader") or toks[:3] == ["government", "house", "leader"]:
+            calls.append((a, sents[n + 1][0], None))
+        elif toks[0] in TITLE_OPEN | {"minister", "premier", "attorney"}:
+            calls.append((a, sents[n + 1][0], " ".join(toks)))
+    found, last = set(), None
+    for n, (_call, first, phrase) in enumerate(calls):
+        if phrase is None:
+            continue
+        whom = last if phrase == "minister" else pm.called(cab, phrase)
+        last = whom or last
+        if not whom or whom != who:
+            continue
+        start = words[first][0]
+        end = words[calls[n + 1][0]][0] if n + 1 < len(calls) else start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
 def closing(words, start, end):
     """In a sitting's words as heard (no change-of-speaker marks), the end of the member's last "Thank you,
     Madam Speaker." / "Thank you, Mr. Speaker." between a minute into the turn and `end`, else `end` (New
@@ -1738,7 +1790,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    else turns(heard, name, after=name_after(cc), galician=cc == "es-ga"))
             if cc in MINISTER_CALLED and heard and (cabinet_fn or list_fn is listing):
                 from src import prov_ministers as pm     # (the real channel's listing: tests that mock it fetch no cabinet)
-                cab = (cabinet_fn or pm.cabinet)(cc)
+                cab = (cabinet_fn or pm.cabinet)(cc) if cabinet_fn or pm.holds(cc, day) else {}
                 who = pm.whose(cab, name)
                 if who:
                     got = sorted(set(got) | set(turns_qc_minister(heard, cab, who) if cc == "ca-qc"

@@ -1607,3 +1607,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Wikipedia's "Conseil exécutif du Québec" (quebec.ca's council page now answers 404); "St-Pierre" and "Saint-Pierre"
   are one name. Live, question periods of 10 and 11 December: Nicolas Marceau's 8 answers, Jean Pellerin's 3 and
   6, the Premier's 7 and 5.
+- **Ministers by title in New Brunswick** (22 December 2026, later): the sitting heard on the Mini, read for the
+  Speaker's "I recognize the Minister of Justice." or a title alone before the minister's "Thank you, Madam
+  Speaker." (es_youtube.turns_heard_minister), each turn to the next call. Cabinet from Wikipedia's "Executive
+  Council of New Brunswick" (its rowspan rows read). A roster's "Robert McKee" is the cabinet's "Rob McKee". Live,
+  4 December: Susan Holt, Claire Johnson and Rob McKee. Not British Columbia: its archive holds the House to May
+  2026, before its cabinet changed.
+- **Titles read only against the cabinet that held them** (22 December 2026): a sitting more than 120 days back, or
+  before a shuffle the weekly cabinet cache saw, isn't read by title (prov_ministers.holds), in every route above.

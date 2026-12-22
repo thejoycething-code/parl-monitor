@@ -20,6 +20,7 @@ A page that doesn't answer or doesn't parse leaves the cabinet cached before (if
 the minister is found as before, by riding only. Kept a week in data/live (not committed).
 """
 
+import datetime
 import html
 import json
 import os
@@ -39,7 +40,7 @@ WIKI_COUNCIL = "https://en.wikipedia.org/w/api.php?action=parse&page=%s&prop=wik
 for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-yt", "Executive_Council_of_Yukon"),
                    ("ca-ns", "Executive_Council_of_Nova_Scotia"),
                    ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador"),
-                   ("au-nt", "Finocchiaro_ministry")):        # nt.gov.au answers a bot check
+                   ("au-nt", "Finocchiaro_ministry"), ("ca-nb", "Executive_Council_of_New_Brunswick")):        # nt.gov.au answers a bot check
     SOURCES[_cc] = WIKI_COUNCIL % _page
 # Quebec: the French Wikipedia's "Conseil exécutif du Québec", its Nom | Fonction table (quebec.ca's page moved)
 SOURCES["ca-qc"] = WIKI_COUNCIL.replace("en.wikipedia", "fr.wikipedia") % "Conseil_ex%C3%A9cutif_du_Qu%C3%A9bec"        # their Governments' pages refuse us (a bot check) or list no titles
@@ -136,6 +137,7 @@ def _portfolio_rows(table, before):
     """One table's rows; a minister it lists replaces what an earlier table gave them (the Northern Territory's
     article: the interim arrangement, then the full one)."""
     out, kept = {}, dict(before)
+    carry, left = None, 0           # New Brunswick's "rowspan=3 | [[Susan Holt]]": her next rows hold a title only
     for row in table.split("\n|-")[1:]:
         cells, cur = [], None
         for line in row.strip("\n").split("\n"):
@@ -148,16 +150,23 @@ def _portfolio_rows(table, before):
                     cells.append(cur)
             elif cur is not None:
                 cur.append(line)
-        cells = ["\n".join(c) for c in cells]
+        cells = [re.sub(r"^\s*(?:(?:rowspan|colspan|style|align)=\S+\s*)+\|\s*", "", "\n".join(c)) for c in cells]
+        spans = re.findall(r"rowspan=\"?(\d+)", row.split("\n|", 2)[1] if "\n|" in row else row)
         # the minister: the cell that is only a link (PEI: "[[Rob Lantz]]"; the Northern Territory, before its
         # titles: "Hon [[Lia Finocchiaro]], MLA")
         who = next((k for k, c in enumerate(cells) if re.fullmatch(r"\s*(?:Hon\.?\s+)?\[\[(?!File:)[^\]]+\]\]"
                                                                     r"(?:,\s*MLA)?\s*", c)
                     and not re.search(r"Minister|Premier|Attorney", c)), None)
-        if who is None or not [c for k, c in enumerate(cells) if k != who and c.strip()]:
+        if who is None and left > 0 and cells:
+            left -= 1
+            name, cells, who = carry, [""] + cells, 0
+        elif who is None or not [c for k, c in enumerate(cells) if k != who and c.strip()]:
+            left = 0
             continue
-        name = re.sub(r"^Hon\.?\s+|,\s*MLA$", "", _wiki_plain(cells[who]))
-        name = re.sub(r"\s*\(.*?\)$", "", name)
+        else:
+            name = re.sub(r"^Hon\.?\s+|,\s*MLA$", "", _wiki_plain(cells[who]))
+            name = re.sub(r"\s*\(.*?\)$", "", name)
+            carry, left = name, (int(spans[0]) - 1 if spans else 0)
         text = re.sub(r"<br\s*/?>|\n\s*[*:]+\s*|\n|&nbsp;", "\n",
                       "\n".join(c for k, c in enumerate(cells) if k != who))
         titles = []
@@ -210,11 +219,31 @@ def cabinet(cc, get=None, folder=None, now=time.time):
         got = {}
     if len(got) < 5:        # a page that didn't parse: keep what was there
         return kept.get("cabinet") or {}
+    since = kept.get("since")
+    if kept.get("cabinet") and kept["cabinet"] != got:     # a shuffle seen: older sittings had other holders
+        since = time.strftime("%Y-%m-%d", time.gmtime(now()))
     os.makedirs(folder, exist_ok=True)
     with open(path + ".part", "w", encoding="utf-8") as fh:
-        json.dump({"at": now(), "source": SOURCES[cc], "cabinet": got}, fh, ensure_ascii=False)
+        json.dump({"at": now(), "source": SOURCES[cc], "cabinet": got, "since": since}, fh, ensure_ascii=False)
     os.replace(path + ".part", path)
     return got
+
+
+RECENT = 120     # days back a sitting's titles are read against today's cabinet (22 December 2026)
+
+
+def holds(cc, day, today=None, folder=None):
+    """May the cabinet as it stands name who held a title on `day`? Only for a sitting in the last RECENT days, and
+    none before a shuffle this cache saw (its "since"): a title called months ago may have been someone else's."""
+    today = today or datetime.date.today()
+    if day < today - datetime.timedelta(days=RECENT):
+        return False
+    try:
+        with open(os.path.join(folder or FOLDER, "prov-ministers-%s.json" % cc), encoding="utf-8") as fh:
+            since = json.load(fh).get("since")
+    except (OSError, ValueError):
+        since = None
+    return not since or day.isoformat() >= since
 
 
 def whose(cab, name):
@@ -223,6 +252,9 @@ def whose(cab, name):
     want = norm(name)        # "Paul St-Pierre Plamondon", Wikipedia's "Paul Saint-Pierre Plamondon"
     hits = [k for k in cab if want and (set(want) <= set(norm(k)) or set(norm(k)) <= set(want))
             and want[-1] == norm(k)[-1]]
+    if not hits and len(want) > 1:     # "Robert McKee" on the roster, "Rob McKee" in the cabinet
+        hits = [k for k in cab if norm(k)[-1] == want[-1] and len(norm(k)) > 1 and len(min(norm(k)[0], want[0])) >= 3
+                and (norm(k)[0].startswith(want[0]) or want[0].startswith(norm(k)[0]))]
     return hits[0] if len(hits) == 1 else None
 
 
