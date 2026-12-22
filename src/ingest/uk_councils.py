@@ -271,3 +271,132 @@ def quote_of(passage, limit=400):
 def moment_id(council, meeting_id, item_id, passage):
     h = hashlib.sha1(" ".join(passage.split()).encode("utf-8")).hexdigest()[:10]
     return "ukc:{0}:{1}:{2}:{3}".format(council, meeting_id, item_id, h)
+
+
+# -- video (22 December 2026, second step: "council video first, for named speakers and clips") ----------------
+#
+# A Modern.gov meeting page (ieListDocuments.aspx) names the meeting's recordings in its media player's list,
+# new mgMediaPlayer(mgJQuery, "mgMeetingMedia", [{"Title": ..., "Url": ..., "IsYoutube": ...}]), whether the
+# council films on YouTube, Vimeo or anything else; and a council that webcasts through Public-i links every
+# agenda item to its place in the webcast, <host>.public-i.tv/site/mg_bounce.php?mg_a_id=<item>&mg_m_id=<meeting>,
+# which redirects to .../webcast_interactive/<webcast>/start_time/<milliseconds>.
+
+_MEDIA = re.compile(r'new mgMediaPlayer\([^,]+,\s*"mgMeetingMedia",\s*(\[.*?\])\s*,\s*\{', re.S)
+_BOUNCE = re.compile(r'(https?://[\w.-]+\.public-i\.tv/site/mg_bounce\.php\?mg_a_id=(\d+)&(?:amp;)?mg_m_id=\d+[^"\'\s<>]*)')
+_YT = re.compile(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|live/|embed/|shorts/)|youtu\.be/)([\w-]{11})")
+_PI_START = re.compile(r"(https?://[\w.-]+\.public-i\.tv/core/portal/webcast_interactive/(\d+))/start_time/(\d+)")
+
+
+@dataclass
+class Media:
+    kind: str           # youtube | vimeo | public-i | link
+    url: str
+    title: str = ""
+    video_id: str = ""  # the YouTube id, for captions
+
+
+def media_kind(url):
+    if _YT.search(url or ""):
+        return "youtube"
+    if "vimeo.com" in (url or ""):
+        return "vimeo"
+    if "public-i.tv" in (url or ""):
+        return "public-i"
+    return "link"
+
+
+def parse_media(page_html):
+    """(recordings, {agenda item id: Public-i link}) of one Modern.gov meeting page."""
+    import json
+    out = []
+    m = _MEDIA.search(page_html or "")
+    if m:
+        try:
+            listed = json.loads(m.group(1))
+        except ValueError:
+            listed = []
+        for entry in listed:
+            url = (entry.get("Url") or "").strip()
+            if not url or entry.get("IsAudioFile") == "True":
+                continue
+            kind = media_kind(url)
+            if kind == "link" and not re.search(r"video|webcast|stream|watch|teams|zoom", url, re.I):
+                continue
+            yt = _YT.search(url)
+            out.append(Media(kind, url, (entry.get("Title") or "").strip(), yt.group(1) if yt else ""))
+    bounces = {}
+    for url, item in _BOUNCE.findall(page_html or ""):
+        bounces.setdefault(int(item), re.sub(r"^http://", "https://", htmllib.unescape(url)))
+    if bounces and not any(x.kind == "public-i" for x in out):
+        first = next(iter(bounces.values()))
+        out.append(Media("public-i", first, "webcast"))
+    return out, bounces
+
+
+def public_i_start(page_html):
+    """(webcast URL, seconds) a Public-i bounce landed on, or (None, None)."""
+    m = _PI_START.search(page_html or "")
+    if not m:
+        return None, None
+    return m.group(1), int(m.group(3)) // 1000
+
+
+# -- what is said on camera -------------------------------------------------------------------------------------
+#
+# Automatic captions have no speakers, but chairs call members by name ("I call Councillor Patel", "thank you
+# Councillor Smith"), so a passage's speaker is the last Councillor named before it, when the meeting's attendees
+# have that surname; otherwise none is guessed.
+
+_HEARD_CLLR = re.compile(r"\bcouncil+or\s+([A-Za-z][a-z'’-]+(?:\s+[A-Za-z][a-z'’-]+)?)", re.I)
+
+
+def spoken_windows(words, seconds=40):
+    """[(start, end, text)] windows of about `seconds` of captions, cut at the first word past each boundary."""
+    out, start, buf = [], None, []
+    for t, w in words:
+        if start is None:
+            start = t
+        buf.append(w)
+        if t - start >= seconds:
+            out.append((start, t, " ".join(buf)))
+            start, buf = None, []
+    if buf:
+        out.append((start, words[-1][0], " ".join(buf)))
+    return out
+
+
+def heard_speaker(words, at, attendees, look_back=180):
+    """The attendee named "Councillor <surname>" most recently before `at` (seconds), within look_back; None."""
+    surnames = {}
+    for a in attendees:
+        parts = [p for p in re.sub(r"^(?:Councillor|Cllr\.?|County Councillor)\s+", "", a.name).split()
+                 if p.lower() not in ("mbe", "obe", "cbe", "jp")]
+        if parts:
+            surnames.setdefault(parts[-1].lower().strip(".,"), []).append(a)
+    best = None
+    lo = at - look_back
+    for i, (t, w) in enumerate(words):
+        if t > at:
+            break
+        if t < lo or not re.fullmatch(r"(?i)council+or", w.strip(".,")):
+            continue
+        nxt = [x[1].strip(".,?!").lower() for x in words[i + 1:i + 3]]
+        for cand in nxt:
+            hits = surnames.get(cand)
+            if hits and len(hits) == 1:
+                best = hits[0]
+                break
+    return best
+
+
+def first_heard(words, terms):
+    """Seconds at which any of the terms (the filter's matched terms) is first heard, or None."""
+    wanted = [t.lower().rstrip("*").split() for t in terms if t]
+    low = [(t, w.lower().strip(".,?!;:\"'")) for t, w in words]
+    for i in range(len(low)):
+        for parts in wanted:
+            if not parts:
+                continue
+            if all(i + k < len(low) and low[i + k][1].startswith(p) for k, p in enumerate(parts)):
+                return low[i][0]
+    return None
