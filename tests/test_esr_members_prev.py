@@ -212,6 +212,15 @@ class Store(unittest.TestCase):
         P.link_speeches(conn, log=lambda *a: None)
         self.assertEqual(conn.execute("SELECT person_id FROM esr_speeches").fetchone()[0], "own:A")
 
+    def test_basque_ergative_before_a_shorter_row(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) VALUES "
+                     "('es-pv','eswiki:C','Carmelo Barrio Baroja','eswiki',1), ('es-pv','wd:C','Carmelo Barrio','wikidata',1)")
+        conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role) VALUES "
+                     "('b#1','pv:doc-1','CARMELO BARRIO BAROJAK','member'), ('b#2','pv:doc-2','Carmelo Barrio Baroja','member')")
+        P.link_speeches(conn, log=lambda *a: None)
+        self.assertEqual({p for (p,) in conn.execute("SELECT person_id FROM esr_speeches")}, {"eswiki:C"})
+
     def test_the_wikidata_query_bounds_the_earlier_legislature(self):
         q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")
         self.assertIn("wd:Q42407451", q)

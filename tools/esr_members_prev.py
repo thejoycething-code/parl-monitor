@@ -270,12 +270,15 @@ def link_speeches(conn, log=print):
     loose = {}
     for region, speaker in speakers:
         if region in members:
-            cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
-            if not cache[(region, speaker)] and region == "es-pv":
-                # Basque text puts the ergative on the last surname (MARTÍNEZ GRISALEÑAK, GIL VEGASEK)
+            cache[(region, speaker)] = None
+            if region == "es-pv":
+                # Basque text puts the ergative on the last surname (MARTÍNEZ GRISALEÑAK, GIL VEGASEK). Tried
+                # first: CARMELO BARRIO BAROJAK otherwise fits a short 'Carmelo Barrio' row, another key for him
                 for cut in ("k", "ek"):
                     if not cache[(region, speaker)] and speaker[-len(cut):].lower() == cut:
                         cache[(region, speaker)] = person_of(members[region], speaker[:-len(cut)], loose=False)
+            if not cache[(region, speaker)]:
+                cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
             if not cache[(region, speaker)]:
                 key = person_of(members[region], speaker)
                 if key:
