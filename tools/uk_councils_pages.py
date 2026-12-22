@@ -12,6 +12,7 @@ The committees, papers and moments are as the other readers have them.
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import datetime
 import os
 import sys
@@ -80,6 +81,9 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, page_url, exc))
                 break
+            if (council.get("pages_titles") or {}).get(url):
+                # the list's links are bare dates (Dundee): the committee's name comes from the config
+                found = [dataclasses.replace(m, title=council["pages_titles"][url]) for m in found]
             new = [m for m in found if m.url not in refs]
             for m in new:
                 refs[m.url] = m
@@ -92,6 +96,20 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         if time.monotonic() - started > budget_s:
             gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
             break
+        if council.get("pages_self"):
+            try:
+                text = pages.page_text(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)))
+            except FetchError as exc:
+                gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
+                continue
+            appt = cmis.Appointment(id=ref.id, internal="", date=ref.date, time="", title=ref.title)
+            found = cmis_tool.moment_rows(council, appt, ref.title, ref.url, None,
+                                          cmis.Doc(ref.title + " minutes", ref.url), text, tax, wl)
+            moments.extend(found)
+            meetings.append(dict(council=slug, meeting_id=ref.id, committee_id=None, committee=ref.title,
+                                 dated=ref.date, webcast=0, minutes_published=int(bool(text)), items=1,
+                                 moments=len(found), url=ref.url))
+            continue
         try:
             papers = flat[ref.url] if ref.url in flat else pages.parse_papers(
                 client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url, council.get("pages_doc"))

@@ -54,6 +54,40 @@ class PagesTests(unittest.TestCase):
         self.assertIn("causeway-coast-and-glens", got)
         self.assertIn("newry-mourne-down", got)
         self.assertIn("highland", got)
+        self.assertIn("dundee", got)
+
+    def test_numeric_dates_and_pages_that_are_the_minutes(self):
+        self.assertEqual(pages.uk_date("21/09/2026"), "2026-09-21")
+        got = pages.parse_list('<a href="/minutes/fulltext?meeting_ref=8524">21/09/2026</a>',
+                               "https://www.dundeecity.gov.uk/minutes/meetings?in_cc=11",
+                               r"/minutes/fulltext\?meeting_ref=[0-9]+$")
+        self.assertEqual([(m.date, m.url) for m in got],
+                         [("2026-09-21", "https://www.dundeecity.gov.uk/minutes/fulltext?meeting_ref=8524")])
+        text = pages.page_text("<script>x()</script><p>It was reported that the Council</p><p>agreed &amp; noted"
+                               "</p>")
+        self.assertIn("agreed & noted", text)
+        self.assertNotIn("x()", text)
+        self.assertEqual(len([p for p in text.split("\n\n") if p.strip()]), 2)
+
+    def test_list_titles_from_the_config(self):
+        import datetime
+
+        class Client:
+            def get_text(self, url, *a, **k):
+                if "fulltext" in url:
+                    return "<p>Minutes</p>"
+                return '<a href="/minutes/fulltext?meeting_ref=9">10/12/2026</a>'
+
+        url = "https://d.test/minutes/meetings?in_cc=11"
+        council = {"slug": "dundee", "pages_list": [url], "pages_meeting": r"/minutes/fulltext\?meeting_ref=[0-9]+$",
+                   "pages_self": True, "pages_titles": {url: "Dundee City Council"}}
+        from unittest import mock
+        with mock.patch.object(tool.cmis_tool, "moment_rows", return_value=[]) as rows:
+            meetings, moments, gaps = tool.read_council(Client(), council, datetime.date(2026, 12, 1),
+                                                        datetime.date(2026, 12, 31), set(), None, None, 60)
+        self.assertEqual([m["committee"] for m in meetings], ["Dundee City Council"])
+        self.assertEqual(rows.call_args[0][6], "Minutes")
+        self.assertEqual(gaps, [])
 
     def test_documents_without_pdf_in_the_address(self):
         page = ('<a href="/download/meetings/id/88011/Download%2520the%2520Minutes">Download the Minutes</a>'
