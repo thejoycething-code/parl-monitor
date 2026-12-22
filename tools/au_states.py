@@ -240,6 +240,7 @@ ACT_VOTES_PER_RUN = 4            # PDFs of about 1 MB
 # marked as not sitting.
 QLD_HANSARD = "https://documents.parliament.qld.gov.au/events/han/{year}/{ymd}_WEEKLY.pdf"
 QLD_WAYBACK = "https://web.archive.org/web/2026id_/{url}"   # its newest capture
+QLD_WAYBACK_PART = 512 * 1024
 # Where the same files lived until about 2015, kept by the Wayback Machine.
 QLD_HANSARD_OLD = "https://www.parliament.qld.gov.au/documents/hansard/{year}/{ymd}_WEEKLY.pdf"
 QLD_VOTES_PER_RUN = 6            # PDFs of 1 to 1.7 MB
@@ -2248,11 +2249,16 @@ def pull_qld_votes(conn, client, today, tax, budget):
                 # (www.parliament.qld.gov.au/documents/hansard/...).
                 for k, src in enumerate((url, qld_hansard_old_url(date))):
                     try:
-                        raw = client.get_bytes(QLD_WAYBACK.format(url=src), FEED,
-                                               "qld-hansard-wb-" + date + ("-old" if k else ""),
-                                               archive=False)
+                        wb = QLD_WAYBACK.format(url=src)
+                        slug = "qld-hansard-wb-" + date + ("-old" if k else "")
+                        raw = client.get_bytes(wb, FEED, slug, archive=False)
                         if not raw.startswith(b"%PDF"):
                             raw = None
+                        elif b"%%EOF" not in raw[-4096:]:
+                            # The archive cuts a long answer off (1 MB of the
+                            # 2014-09-09 Record, 22 December 2026): read it in parts.
+                            raw = client.get_bytes_in_parts(wb, FEED, slug + "-parts",
+                                                            part_bytes=QLD_WAYBACK_PART)
                     except FetchError:
                         raw = None
                     if raw is not None:
