@@ -103,6 +103,14 @@ def parse_list(page, base, meeting_re, skip_re=None, near=0):
     return out
 
 
+def doc_link_title(label):
+    """The committee in a link that is itself a minutes file: "Minutes - Cabinet 12 November 2026 (pdf 123kb)"
+    -> "Cabinet" (Stafford)."""
+    t = re.sub(r"^\s*minutes\s*[-:\u2013]\s*|\s*\((?:pdf|docx?)\b[^)]*\)", "", label, flags=re.I)
+    t = " ".join(_DATE.sub(" ", t).split()).strip(" -\u2013,:")
+    return t or label
+
+
 def parse_papers(page, base, doc_re=None, skip_re=None):
     """[(title, url)] of the meeting's PDFs that are minutes, motions or questions. doc_re: addresses that are
     documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""

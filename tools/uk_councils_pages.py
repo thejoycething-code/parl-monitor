@@ -15,6 +15,7 @@ import argparse
 import dataclasses
 import datetime
 import os
+import re
 import sys
 import time
 
@@ -159,6 +160,11 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             if (council.get("pages_titles") or {}).get(url):
                 # the list's links are bare dates (Dundee): the committee's name comes from the config
                 found = [dataclasses.replace(m, title=council["pages_titles"][url]) for m in found]
+            if council.get("pages_is_doc"):
+                # each listed link is itself the minutes file (Stafford's "Minutes - Cabinet 12 November 2026 (pdf)")
+                found = [dataclasses.replace(m, title=pages.doc_link_title(m.title)) for m in found]
+                for m in found:
+                    flat.setdefault(m.url, [(m.title + " minutes", m.url)])
             new = [m for m in found if m.url not in refs]
             for m in new:
                 refs[m.url] = m
