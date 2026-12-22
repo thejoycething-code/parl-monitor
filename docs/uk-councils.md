@@ -153,6 +153,6 @@ Still not read:
   Hillingdon, Luton, Rugby, Sefton, Pembrokeshire, Lancaster (403); Southampton, Aberdeen, Fife, Perth and Kinross,
   East Renfrewshire, North Ayrshire, South Ayrshire, Eilean Siar.
 - Down at their end: barnsley and nottinghamshire.moderngov.co.uk (522).
-- No list to read: Norwich and East Cambridgeshire (loose files), Mole Valley (SharePoint folder), Stratford
+- No list to read: Norwich (loose files), Mole Valley (SharePoint folder), Stratford
   (current meetings only), Cannock Chase (full papers packs only), Derry and Strabane (meetings host dead).
 - Armagh Banbridge Craigavon and Fermanagh Omagh (decisiontime.online, keyed to its own site).
