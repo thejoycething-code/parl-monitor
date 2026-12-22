@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 3697438448,
+      "bytes": 3710242947,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8030,6 +8030,7 @@
         "sk-petitions",
         "sk-rollcalls",
         "sk-slovlex",
+        "social-posts",
         "sv-rollcalls",
         "uk-councils",
         "uk-courts",
@@ -8050,11 +8051,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 155664,
-      "parts": 8,
+      "files": 157220,
+      "parts": 9,
       "published_by": "local",
-      "published_utc": "2026-12-22T16:48:18Z",
-      "sha256": "e1e346a9eaf48d3c460328d23cab228b457705946a50f8634674e58f6bba7184"
+      "published_utc": "2026-12-22T17:23:14Z",
+      "sha256": "0deaa752de737f333b33547187b391f28d3aa9533bc13968f2ea83487d8bec1b"
     },
     "captions": {
       "bytes": 2236753,
