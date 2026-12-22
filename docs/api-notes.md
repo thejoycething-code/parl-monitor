@@ -2603,6 +2603,11 @@ December 2026.
 - 22 December 2026, about 04:00 UTC: the servlet answered **403 (Akamai) to the Mini on every
   file**, the sittings list (tipoFich=14) included, which it served on 11 December. Retried at
   04:20 with the same result. Not worked around (an address block is an access control).
+- The Internet Archive holds 1,480 item PDFs of the Senado's own bulletin (BOCG Senado, section I,
+  `legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_<issue>_<item>.PDF`, 311 of about 472 issues,
+  counted 22 December 2026). 24 sampled across the legislature held motions, bills, authorisations
+  and administration, and **no questions** (no 680 to 689 expediente in any). The Senado does not
+  print its questions in the bulletin, so the Archive gives no route to them either.
 - Interpelaciones (15) and motions (16) are not read yet; a reader can follow es_senado_speakers'
   pattern once the servlet answers again.
 - es_senado_speakers: the XV's sittings after list 14's last (XV_LATER) had their second and third
