@@ -11,7 +11,7 @@
 #   cd ~ && JOB_TIMEOUT=21600 nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     uk-tribunals-backfill >> ~/runner/logs/uk-tribunals-backfill.log 2>&1 &
 #
-#     UK_TRIBUNALS_SINCE    first publication date (default 2017-01-01)
+#     UK_TRIBUNALS_SINCE    first publication date (default 2016-01-01, for the Upper Tribunal)
 #     UK_TRIBUNALS_SECONDS  the reader's clock (default 14400)
 #     UK_COURTS_REGATE      0 to skip the re-gate (default 1)
 #
@@ -26,7 +26,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK tribunals backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/uk_tribunals.py --since "${UK_TRIBUNALS_SINCE:-2017-01-01}" \
+python3 tools/uk_tribunals.py --since "${UK_TRIBUNALS_SINCE:-2016-01-01}" \
   --budget-seconds "${UK_TRIBUNALS_SECONDS:-14400}"
 case $? in
   0) ;;
