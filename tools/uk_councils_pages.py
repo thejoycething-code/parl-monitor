@@ -243,7 +243,9 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             listed_seen.update(m.url for m in listed)
             for m in found:
                 refs.setdefault(m.url, m)
-            if not fresh or min(m.date for m in fresh) < since.isoformat():
+            # stop once a page holds nothing new, or nothing new inside the window (lists are not always in
+            # strict date order: Lisburn's pages mix in older meetings)
+            if not fresh or max(m.date for m in fresh) < since.isoformat():
                 break
     if council.get("pages_minutes_later"):
         # a meeting's minutes are put up at a later meeting (Angus: "Minute of Meeting of 12 March 2026" on the
