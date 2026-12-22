@@ -67,6 +67,37 @@ class OlderLayoutTests(unittest.TestCase):
         self.assertEqual(len(sides["no"]), 3)
         self.assertEqual(d["result"], "Amendment agreed to.")
 
+    def test_spaced_ayes_head_and_spaced_surname(self):
+        """11 February 2016: 'A yes ' drawn apart from its count, 'S m  yt h'
+        letter-spaced, and two noes printed 'Mr' with the surname lost."""
+        from src import au_states_votes as V
+        page = [
+            (112, [(0, 98, "The Assembly voted"), (92, 113, "\u2014   ")]),
+            (746, [(113, 140, "A yes "), (137, 339, "8" + " " * 40 + "Noes "), (336, 348, "9  ")]),
+            (720, [(34, 49, "Mr"), (52, 71, "Coe"), (133, 152, "Ms "), (152, 188, "Lawder"),
+                   (233, 247, "Mr"), (250, 271, "Barr"), (332, 350, "Ms "), (350, 396, "Fitzharris")]),
+            (708, [(34, 49, "Mr"), (52, 92, "Doszpot"), (133, 148, "Mr"), (151, 182, "S m  yt h"),
+                   (233, 251, "Ms "), (251, 278, "Berry"), (332, 347, "Mr")]),
+            (695, [(34, 56, "Mrs "), (57, 89, "Dunne"), (133, 148, "Mr"), (151, 174, "Wall"),
+                   (233, 245, "Dr"), (248, 283, "Bourke"), (332, 350, "Ms "), (350, 379, "Porter")]),
+            (683, [(34, 49, "Mr"), (52, 88, "Hanson"), (233, 251, "Ms "), (251, 280, "Burch"), (332, 347, "Mr")]),
+            (587, [(34, 54, "Mrs"), (56, 83, "Jones"), (233, 247, "Mr"), (250, 286, "Corbell")]),
+            (561, [(6, 49, "Question"), (37, 184, "   so resolved in the negative. ")]),
+        ]
+        d = V.parse_act([page], [234])[0]
+        self.assertEqual((d["ayes"], d["noes"]), (8, 9))
+        ayes = [n for n, side, _t in d["votes"] if side == "aye"]
+        noes = [n for n, side, _t in d["votes"] if side == "no"]
+        self.assertEqual(ayes, ["Mr Coe", "Ms Lawder", "Mr Doszpot", "Mr Smyth", "Mrs Dunne", "Mr Wall",
+                                "Mr Hanson", "Mrs Jones"])
+        self.assertEqual(noes, ["Mr Barr", "Ms Fitzharris", "Ms Berry", "Dr Bourke", "Ms Porter", "Ms Burch",
+                                "Mr Corbell"])
+
+    def test_unspace_leaves_real_names(self):
+        from src import au_states_votes as V
+        for name in ("Mr de Vries", "Ms Le Couteur", "Ms J Burch", "Ms Stephen-Smith", "Andrew Barr"):
+            self.assertEqual(V._act_unspace(name), name)
+
 
 class RunTests(unittest.TestCase):
     def conn(self):

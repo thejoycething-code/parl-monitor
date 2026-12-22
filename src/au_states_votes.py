@@ -748,6 +748,9 @@ ACT_NAME = re.compile(r"^(?:(?:Mr|Mrs|Ms|Miss|Dr)\s(?:[A-Z]\.?\s)?)?[A-Z][A-Za-z
 def act_is_name(name):
     # Some pdftotext builds space a name's letters out ('Mi chael Pet t er sson').
     joined = re.sub(r"(?<=[a-z]) (?=[a-z])", "", name or "")
+    # A title alone ('Mr', its surname lost from the text: 2016) is no name.
+    if re.fullmatch(r"(?:Mrs|Mr|Ms|Miss|Dr)", joined.strip()):
+        return False
     return bool(ACT_NAME.match(joined)) and len(joined.split()) <= 4
 
 
@@ -764,7 +767,10 @@ def _act_names(frags):
     3 pt of each other are one name."""
     names = []
     for x0, x1, text in sorted(frags):
-        if names and x0 - names[-1][2] < 3:
+        # A title drawn on its own ('Mr', then 'Coe' 3 pt on: 2016) joins the
+        # name after it.
+        if names and (x0 - names[-1][2] < 3 or (re.fullmatch(r"(?:Mrs|Mr|Ms|Miss|Dr)\s*", names[-1][1])
+                                                and 0 <= x0 - names[-1][2] < 8)):
             sep = "" if (x0 - names[-1][2] < 1 or text.strip() == "-" or names[-1][1].endswith("-")) else " "
             names[-1] = (names[-1][0], names[-1][1] + sep + text.strip(), x1)
         else:
@@ -782,8 +788,21 @@ def _act_names(frags):
             if part:
                 out.append((x0 + (x1 - x0) * a / max(len(t), 1), part))
     # A title drawn as its own fragment ("Ms " then "Stephen") keeps its space.
-    return [(x0, re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip()))
+    return [(x0, _act_unspace(re.sub(r"^(Mrs|Mr|Ms|Miss|Dr)(?=[A-Z])", r"\1 ", re.sub(r"\s*-\s*", "-", t).strip())))
             for x0, t in out]
+
+
+def _act_unspace(name):
+    """'Mr S m  yt h' -> 'Mr Smyth' (11 February 2016): a surname drawn as
+    letters and pairs of letters is joined. Only when every piece after the
+    title is three letters or fewer, the first a capital and the rest lower."""
+    m = re.match(r"^((?:Mrs|Mr|Ms|Miss|Dr)\s+)?(.+)$", name)
+    title, rest = m.group(1) or "", m.group(2)
+    parts = rest.split()
+    if len(parts) >= 3 and all(len(p) <= 3 for p in parts) and parts[0][:1].isupper() \
+            and all(p.islower() for p in parts[1:]):
+        return title + "".join(parts)
+    return name
 
 
 def act_vote_pages(page_texts):
@@ -911,15 +930,16 @@ def parse_act(rows, pages=None):
         while j < len(lines) and j < i + 4:
             t, frags = lines[j]
             # "Ayes, 6  Noes, 15" (2024 on); "Ayes 16   Noes 9" (the older layout)
-            a = re.search(r"Ayes[,:]?\s*(\d+)", t)
-            n = re.search(r"Noes[,:]?\s*(\d+)", t)
+            # 'A yes 8' (11 February 2016): the head's letters drawn apart.
+            a = re.search(r"A\s?yes[,:]?\s*(\d+)", t)
+            n = re.search(r"N\s?oes[,:]?\s*(\d+)", t)
             if a:
                 d["ayes"] = int(a.group(1))
             if n:
                 d["noes"] = int(n.group(1))
             if a and n:
-                xa = next((x0 for x0, _x1, s in frags if "Ayes" in s), None)
-                xn = next((x0 for x0, _x1, s in frags if "Noes" in s), None)
+                xa = next((x0 for x0, _x1, s in frags if re.search(r"A\s?yes", s)), None)
+                xn = next((x0 for x0, _x1, s in frags if re.search(r"N\s?oes", s)), None)
                 if xa is not None and xn is not None and xn > xa:
                     threshold = (xa + xn) / 2.0
                 else:
