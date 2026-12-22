@@ -262,7 +262,13 @@ def score(heard, person, given=""):
     got = [max(near(h, o) for o in own) for h in heard]
     if given and all(near(h, given) >= NEAR for h in heard) or max(got) < NEAR:
         return 0.0
-    return sum(g if g >= 0.6 else 0.0 for g in got) / len(got)
+    plain = sum(g if g >= 0.6 else 0.0 for g in got) / len(got)
+    # every word of a name of two or more said, with one the request left out (22 December 2026: Sonora's chair
+    # gave the floor to "Gabriela Daniza Félix", asked for as "Gabriela Félix"): near, short of a perfect match
+    named = [o for o in own if len(o) > 2]
+    if len(named) >= 2 and len(heard) == len(named) + 1 and all(max(near(h, o) for h in heard) >= NEAR for o in named):
+        return max(plain, 0.9)
+    return plain
 
 
 def given_first(name):

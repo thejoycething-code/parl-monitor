@@ -1673,7 +1673,7 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 "br-sp": "br-sp-com", "br-mg": "br-mg-com", "br-rs": "br-rs-com", "br-go": "br-go-com",
                 "mx-cmx": "mx-cmx-com", "mx-jal": "mx-jal-com", "mx-gua": "mx-gua-com",
                 # and (22 December 2026, later) "COMISSÃO DE JUSTIÇA | 15/12/2026" (Pernambuco), "Reunión Comisión
-                # Programación, Presupuesto y Hacienda Pública" (Chihuahua), "Diputados - Comisión Especial ..." (Córdoba)
+                # Programación, Presupuesto y Hacienda Pública" (Chihuahua), "Diputados - Comisión Especial ..." (Buenos Aires City)
                 "br-sc": "br-sc-com", "br-pe": "br-pe-com", "br-es": "br-es-com", "br-mt": "br-mt-com",
                 "mx-mex": "mx-mex-com", "mx-chh": "mx-chh-com", "mx-yuc": "mx-yuc-com", "mx-son": "mx-son-com",
                 "ar-c": "ar-c-com"}
