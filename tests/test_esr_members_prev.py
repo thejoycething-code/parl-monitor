@@ -35,6 +35,18 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(self.M, "LÓPEZ RUIZ"))
         self.assertEqual(P.person_of(self.M, "Ana López Ruiz"), "own:2")
 
+    def test_one_person_written_more_or_less_fully(self):
+        m = [("Ana Isabel González Cachero", "eswiki:A", 1, "eswiki"), ("Ana González Cachero", "w:B", 0, "prev-wiki")]
+        self.assertEqual(P.person_of(m, "GONZÁLEZ CACHERO"), "eswiki:A")
+
+    def test_a_list_with_one_surname(self):
+        m = [("Covadonga Tomé", "eswiki:C", 1, "eswiki"), ("Xabel Vegas", "wd:X", 0, "wikidata"),
+             ("Rafael Palacios", "w:R", 0, "prev-wiki"), ("Luis Palacios", "w:L", 0, "prev-wiki")]
+        self.assertEqual(P.person_of(m, "TOMÉ NESTAL"), "eswiki:C")
+        self.assertIsNone(P.person_of(m, "VEGAS GONZÁLEZ"))       # Wikidata's thin list: never
+        self.assertIsNone(P.person_of(m, "PALACIOS GARCÍA"))      # two deputies named Palacios
+        self.assertIsNone(P.person_of(m, "NESTAL TOMÉ"))          # the first surname must be the list's
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 

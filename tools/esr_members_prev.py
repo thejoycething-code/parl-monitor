@@ -160,6 +160,13 @@ def store_prev(conn, region, rows, source, url, today):
 THIN = ("wikidata", "prev-wikidata")
 
 
+def _one_person(names):
+    """True when every name is the same person written more or less fully ('Ana González Cachero', 'Ana Isabel
+    González Cachero'): each pair's words, one set within the other."""
+    sets = [set(esm.words(n)) for n in names]
+    return all(a <= b or b <= a for i, a in enumerate(sets) for b in sets[i + 1:])
+
+
 def person_of(members, name):
     """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
     current row's key first, then a parliament's own; None when no one or two people fit."""
@@ -176,7 +183,13 @@ def person_of(members, name):
         # Surnames alone: only a parliament's or Wikipedia's full list, never Wikidata's thin one, where the
         # real speaker may be missing and another deputy of the same two surnames would take the speech.
         fits = [f for f in fits if f[3] not in THIN]
-    if len({esm.fold(n) for n, *_ in fits}) != 1:
+        if not fits:
+            # A list giving one surname only ('Covadonga Tomé' for TOMÉ NESTAL): the one two-word name whose
+            # surname is the speaker's first, from a full list (22 December 2026, Asturias)
+            first = esm.words(name)[0]
+            fits = [m for m in members if m[3] not in THIN and len(esm.words(m[0])) == 2
+                    and esm.words(m[0])[1] == first]
+    if not fits or not _one_person([n for n, *_ in fits]):
         return None
     rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}
     fits.sort(key=lambda f: (-int(f[2] or 0), rank.get(f[3], 9), f[1]))
