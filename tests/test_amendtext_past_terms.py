@@ -612,3 +612,11 @@ class PolandOneMotion2008(unittest.TestCase):
         text = ("następujące wnioski mniejszości: \nw projekcie ustawy: \n1) w art. 1 skreślić pkt 4; \n"
                 "2) w art. 2 skreślić pkt 2; \n– poseł J. Kowalski \n")
         self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
+
+
+class PolandOcrSheets2022(unittest.TestCase):
+    def test_glued_po_art_and_added_articles_open_in_a_scan(self):
+        text = ("(druki nr 2697 i 2698)\n1) skreślić rozdział 4;\n– KP Lewica\n2) poart. 31 dodać art. 31a w brzmieniu:\n"
+                "„Art. 31a. x.”;\n– KP Lewica\n3) po dodawanym art. 31a dodać art. 31b w brzmieniu:\n„Art. 31b. y.”;\n"
+                "– KP Lewica\n")
+        self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2, 3])

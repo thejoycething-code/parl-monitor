@@ -233,14 +233,15 @@ _ITEM_OCR = re.compile(r"^\s*(?:[.,·]\s+)?([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?
 # imieniu gminy umowę"): there an item must open as a change to the text does.
 # "1) a) w art. 16 ..." (the 2025 budget's Senate resolution, 10/919) opens
 # with its first letter.
-_INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
+_INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s?|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s|"
                         r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik|"
                         # a budget's changes ("W części 16 – ... zmniejszyć wydatki", 9/1616-A)
                         r"w\s+cz[ęe][śs]ci\s+\d|w\s+za[łl][ąa]czniku|"
                         r"w\s*:\s*$|"                  # "2) w:" over its lettered changes (9/1036-A)
                         r"(?:w|po|przed)\s+(?:\w+\s+)?akapi|"
-                        r"odrzuci[ćc]\s+projekt)", re.I)     # a motion to reject on a sheet (8/20-001)   # "przed pierwszym akapitem" (10/1169-001)
+                        r"odrzuci[ćc]\s+projekt|"
+                        r"(?:po|w)\s+dodawan\w*\s)", re.I)   # "po dodawanym art. 31a" (9/2698-001)     # a motion to reject on a sheet (8/20-001)   # "przed pierwszym akapitem" (10/1169-001)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
