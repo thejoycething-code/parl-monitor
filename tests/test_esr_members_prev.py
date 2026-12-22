@@ -96,8 +96,8 @@ class Match(unittest.TestCase):
                 return {"parse": {"wikitext": ""}}
         with unittest.mock.patch.dict(P.OWN, {}, clear=True), unittest.mock.patch.dict(P.WIKIDATA, {}, clear=True):
             got = P.read_region(Client(), "es-md", log=lambda *a: None)
-        self.assertEqual(asked, ["es-md-prev-wiki", "es-md-prev-wiki-1"])
-        self.assertEqual(len(got), 2)
+        self.assertEqual(asked, ["es-md-prev-wiki", "es-md-prev-wiki-1", "es-md-prev-wiki-2"])
+        self.assertEqual(len(got), 3)
 
     def test_catalonia_s_group_history_lists_who_left_too(self):
         page = ('<h2>Historial de la composició:  Grup Parlamentari de la Candidatura d&#39;Unitat Popular</h2>'
