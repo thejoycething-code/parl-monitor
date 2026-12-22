@@ -890,3 +890,26 @@ class OcrPageTimeoutRetried(unittest.TestCase):
             got = ocr.image_text(b"x", "p.pgm", "pol", run=run)
         self.assertEqual(got, "1) w art. 1 skreśla się ust. 2;")
         self.assertEqual(calls, [ocr.PAGE_TIMEOUT_S, ocr.PAGE_TIMEOUT_S * 3])
+
+
+class PolandSenateScanLostNumbers2024(unittest.TestCase):
+    HEAD = "Senat wprowadza do jej tekstu następujące poprawki:\n"
+
+    def test_a_bracket_left_without_its_number(self):
+        text = self.HEAD + ("5) w art. 28 dodaje się pkt 51;\n6) art. 39 otrzymuje brzmienie:\n"
+                            "„Art. 39. Ustawa wchodzi w życie z dniem ogłoszenia.”;\n"
+                            ") w załączniku nr 1 w części 77 skreśla się dział 600;\n"
+                            "8) w załączniku nr 2 w części 04 zwiększa się wydatki;\nMarszałek Senatu\n")
+        text = text.replace("5)", "1)").replace("6)", "2)").replace("8)", "4)")
+        got = pl.senate_pdf_items(text, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3, 4])
+        self.assertTrue(got[3].startswith("w załączniku nr 1"))
+
+    def test_a_number_left_without_its_bracket(self):
+        text = self.HEAD + ("1) w art. 11 w pkt 2 skreśla się wyraz „użyty”;\n2) w art. 28 dodaje się przecinek;\n"
+                            "3 w art. 37 wyrazy „w ust. 1” zastępuje się wyrazami „w ust. 3”;\n"
+                            "4) w art. 43 skreśla się pkt 2;\nMarszałek Senatu\n")
+        got = pl.senate_pdf_items(text, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3, 4])
+        self.assertTrue(got[3].startswith("w art. 37"))
+        self.assertEqual(sorted(pl.senate_pdf_items(text.replace("3 w art. 37", "7 w art. 37"), scan=True)), [1, 4])
