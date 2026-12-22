@@ -110,5 +110,11 @@ councils:
   rutland: {platform: moderngov, base: 'https://rutlandcounty.moderngov.co.uk/', note: 'found by hand 22 Dec 2026'}
   south-hams: {platform: moderngov, base: 'https://democracy.swdevon.gov.uk/', committee_prefix: 'South Hams', note: 'shares its host with West Devon (22 Dec 2026)'}
   west-devon: {platform: moderngov, base: 'https://democracy.swdevon.gov.uk/', committee_prefix: 'West Devon', note: 'shares its host with South Hams (22 Dec 2026)'}
+  swindon: {platform: moderngov, base: 'https://ww5.swindon.gov.uk/moderngov/', note: 'found by hand 22 Dec 2026'}
+  redcar-and-cleveland: {platform: moderngov, base: 'https://rcbc.moderngov.co.uk/', note: 'found by hand 22 Dec 2026'}
+  warrington: {platform: cmis, cmis_meetings: 'https://cmis.warrington.gov.uk/cmis5/MeetingsCalendar.aspx'}
+  warwick: {platform: cmis, cmis_meetings: 'https://estates10.warwickdc.gov.uk/cmis/Meetingdates.aspx'}
+  harborough: {platform: cmis, cmis_meetings: 'https://cmis.harborough.gov.uk/cmis5/Meetings.aspx'}
+  south-staffordshire: {platform: cmis, cmis_meetings: 'https://southstaffs.cmis.uk.com/Meetings.aspx'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
