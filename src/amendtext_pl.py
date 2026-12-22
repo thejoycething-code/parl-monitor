@@ -956,6 +956,7 @@ class PolandReader(amendtext.Reader):
         self._index = None
         self._chair = None
         self._said = set()
+        self._by_n = {}
 
     def taxonomy(self):
         if self._tax is None:
@@ -999,6 +1000,27 @@ class PolandReader(amendtext.Reader):
                 prints = [n for n, _ in pairs]
             out.append({"key": k, "date": d, "title": "{0} | {1}".format(tp or "", t or ""), "vote_title": t,
                         "topic": tp, "prints": prints, "areas": a, "term": term, "sitting": sitting})
+        return out
+
+    def _bill_reports(self, term, sitting, prints):
+        """The committee reports of the bills the chair named, when he named
+        only the bill ("druk nr 822", the 2020 Istanbul Convention act, its
+        report 837, 9/23): from the bill's own record, if it lists a vote at
+        this sitting."""
+        if self._index is None:
+            self._index = load_index()
+        if self._by_n.get(term) is None:
+            self._by_n[term] = {p["n"]: p for p in (self._index.get(str(term)) or {}).get("processes") or []}
+        out = []
+        if not all(n in self._by_n[term] or n.endswith("-A") for n in prints):   # a bill's -A: its autopoprawka
+            return out                      # the chair named a report too: his prints stand
+        for n in prints:
+            p = self._by_n[term].get(n)
+            if not p or sitting is None or not any(v[0] == int(sitting) for v in p.get("votes") or []):
+                continue
+            for r in p.get("reports") or []:
+                if r not in prints and r not in out:
+                    out.append(r)
         return out
 
     def past_prints(self, term, sitting, title, kind):
@@ -1119,6 +1141,18 @@ class PolandReader(amendtext.Reader):
                 return amendtext.unreadable(refs, "the chair's prints ({0}) are not this vote's act".format(
                     ", ".join(row.get("prints") or [])))
             q, how = self._choose(row, kind)
+            if q is None and row.get("key") in self._said:
+                # The chair named only the bill (2019-23): its committee
+                # reports from the bill's own record (_bill_reports).
+                more = self._bill_reports(int(term), row.get("sitting"), row.get("prints") or [])
+                if more:
+                    row = dict(row, prints=list(row.get("prints") or []) + more)
+                    try:
+                        for r in more:
+                            self._past[(int(term), r)] = self._record(term, r).get("title") or ""
+                    except Exception as exc:            # noqa: BLE001 - a gap, never fatal
+                        return amendtext.unreadable(refs, "print {0}: {1}".format(r, str(exc)[:140]))
+                    q, how = self._choose(row, kind)
             refs = [refs[0], "druk {0}".format(q) if q else "?" + how]
         if refs[1].startswith("?") and kind == "mniejszosc" and nums:
             # Two or three reports (a joint item, or a bill sent back to
