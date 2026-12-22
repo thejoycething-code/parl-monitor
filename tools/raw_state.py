@@ -141,6 +141,21 @@ STAT_CACHE = os.path.join(ROOT, "data", ".raw-stat.json")
 # A folder gathers at most this many parts; past it, the next push republishes
 # it whole (in as few parts as fit), which also drops the add-ons.
 MAX_PARTS = 32
+# MORE PARTS WHILE THE RELEASE HAS ROOM (22 December 2026): with collect lanes
+# a busy day takes a part per save, so today's folder reached 32 by 15:46 and
+# the next save re-sent it whole (3.8 GB, about half an hour under the
+# writers' lock, every other save waiting). GitHub holds at most 1,000 assets
+# in a release (540 on 22 December), so the higher cap applies only while the
+# release is below RELEASE_ASSET_ROOM; past it, MAX_PARTS again.
+RELEASE_ASSET_ROOM = 850
+
+
+def roomy_parts():
+    """RAW_MAX_PARTS (default 96); 0 keeps MAX_PARTS (the tests set it)."""
+    try:
+        return int(os.environ.get("RAW_MAX_PARTS", "96"))
+    except ValueError:
+        return 96
 # Local retention (see LOCAL RETENTION above). The feeds a reader globs across
 # every day folder: src/stance.py (pq_, hansard_, edm_), src/uk_vote_pages.py
 # and src/trackerledger.py (division_, hansard-division_), src/ingest/pqs.py,
@@ -612,6 +627,28 @@ def ensure_release():
         _release(tok)
         return True
     return False
+
+
+def release_asset_count():
+    """How many assets the raw release holds, or None when it cannot be read."""
+    try:
+        if have_gh():
+            out = subprocess.run(["gh", "api", "repos/{0}/releases/tags/{1}".format(REPO, TAG),
+                                  "--jq", ".assets | length"],
+                                 capture_output=True, text=True, timeout=120)
+            return int(out.stdout.strip()) if out.returncode == 0 else None
+        tok = token()
+        return len(_release(tok).get("assets") or []) if tok else None
+    except (OSError, ValueError, subprocess.SubprocessError, urllib.error.URLError):
+        return None
+
+
+def part_cap(assets):
+    """The most parts a folder may gather: roomy_parts() while the release
+    is known to have room, else MAX_PARTS."""
+    if assets is not None and assets < RELEASE_ASSET_ROOM:
+        return max(MAX_PARTS, roomy_parts())
+    return MAX_PARTS
 
 
 DOWNLOAD_STALL_S = 180      # no byte for this long: the connection is dead, try again
@@ -1217,6 +1254,7 @@ def push(log=print, only=None):
             "moved-under-you check.")
         theirs = {}
     held = _held()
+    cap = part_cap(release_asset_count()) if roomy_parts() > MAX_PARTS else MAX_PARTS
     partial = load_partial()
     index = load_index()
     stats = load_stat_cache()
@@ -1326,7 +1364,7 @@ def push(log=print, only=None):
                 new = added_files(files, moved_record[folder], published_sha, [published_sha])
             else:
                 new = added_files(files, index.get(folder), published_sha, held.get(folder))
-            addon = new is not None and have + len(plan_parts(path, None, new)) <= MAX_PARTS
+            addon = new is not None and have + len(plan_parts(path, None, new)) <= cap
             if addon:
                 tars = make_tars(path, folder, tmp, rels=new, first=have + 1)
             else:
