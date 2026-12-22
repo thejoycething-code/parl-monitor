@@ -198,9 +198,10 @@ def forget_misread(conn):
         if len(parts) < 3:
             continue
         house = "LC" if chamber == "Legislative Council" else "HA"
-        src = "tas-wayback:{0}-{1}".format(house, parts[2].lower())
-        if conn.execute("SELECT 1 FROM aus_reads WHERE source=? AND status='ok'", (src,)).fetchone():
-            conn.execute("DELETE FROM aus_reads WHERE source=?", (src,))
+        src = "tas-wayback:{0}-{1}".format(house, parts[2]).lower()
+        # A file's key keeps the case it was listed under ('LC-VOT003190321.pdf').
+        if conn.execute("SELECT 1 FROM aus_reads WHERE LOWER(source)=? AND status='ok'", (src,)).fetchone():
+            conn.execute("DELETE FROM aus_reads WHERE LOWER(source)=?", (src,))
             conn.execute("DELETE FROM aus_hansard_days WHERE state='tas' AND date=? AND chamber=? AND toc_id=?",
                          (date, chamber, toc))
             n += 1
