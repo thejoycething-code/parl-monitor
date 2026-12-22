@@ -1017,3 +1017,8 @@ class PolandLoneSheetsAndDashedPoprawka(unittest.TestCase):
                 "„Art. 4. Ustawa wchodzi w życie z dniem ogłoszenia.”;\n- KP PSL\n- przyjąć\n")
         self.assertEqual(pl.items(text, pl._POPR_START),
                          {1: "art. 4 nadać brzmienie: „Art. 4. Ustawa wchodzi w życie z dniem ogłoszenia.”;"})
+
+
+class PolandChangeNumberedPoprawka2012(unittest.TestCase):
+    def test_w_zmianie_opens_a_change(self):
+        self.assertTrue(pl._INSTRUCTS.match("W zmianie 4 w lit. a, w art. 50 w ust. 2 pkt 1 nadać brzmienie:"))
