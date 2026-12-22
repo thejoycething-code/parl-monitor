@@ -274,6 +274,9 @@ def item_number(line, expect):
     return None
 
 
+_PAGE_NUMBER = re.compile(r"^[–-]?\s*\d{1,3}\s*[–-]?$")     # a scan's page number, alone on its line
+
+
 def items(text, start=None, scan=False):
     """{n: item text} of a report's numbered list: an item opens with "n)" at
     a line's start, n the next number, when the previous item has closed
@@ -338,15 +341,20 @@ def items(text, start=None, scan=False):
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
-        if not s or s.startswith("=====PAGE"):
+        if not s or s.startswith("=====PAGE") or (scan and _PAGE_NUMBER.match(s)):
             continue
+        if cur is not None and s.startswith("Sporządzono w Biurze Legislacyjnym"):
+            break                       # the sheet's foot (10/762-002)
         if _SECTION_END.match(s) and cur is not None and closed:
             # A sheet's own date heads it (druk 376-001); never a line of a
             # quoted article ("Przewodniczący Komisji może ...", 10/2563-A).
             break
         m = item_number(s, expect) if closed else None
         if not closed and cur is not None and buf and buf[-1].rstrip().endswith(";") \
-                and sum(quote_depth(x) for x in buf) == 0:
+                and (scan or sum(quote_depth(x) for x in buf) == 0):
+            # (In a scan OCR's quotation marks are no guide: "w art. 180” w
+            # § 7" for 180^4, "„§ 1 albo § 1*;" for "§ 1”;", 10/762-002. The
+            # number expected, opening a change, after a ";" serves.)
             # Motions signed once for all ("– poseł J. Kowalski" after the
             # third, druk 10/3227): the next number opens one once every
             # quotation has closed and the item before ends its change (";").
