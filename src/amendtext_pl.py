@@ -1184,15 +1184,17 @@ class PolandReader(amendtext.Reader):
                                                      archive=False) or {}
         return self._prints[key]
 
-    def _attachment(self, term, num, rec, ext):
+    def _attachment(self, term, num, rec, ext, prefer=None):
         names = [a for a in rec.get("attachments") or [] if a.lower().endswith(ext)]
         if not names:
             return None, None
         # The print's own file before its annexes ("3021-zał.pdf" is listed
         # first beside "3021.pdf": the 2019 budget's tables, 8/3021).
         # A Senate resolution's grounds ("2343-uzas.docx") come after the
-        # resolution itself ("2343-uchwała.docx", 9/2343).
-        names.sort(key=lambda a: (a.lower() != (str(num) + ext).lower(), "uzas" in a.lower()))
+        # resolution itself ("2343-uchwała.docx", 9/2343). `prefer`: a name
+        # holding it first ("416-uchwała.doc" beside the letter "416.doc", 10/416).
+        names.sort(key=lambda a: (bool(prefer) and prefer not in a.lower(),
+                                  a.lower() != (str(num) + ext).lower(), "uzas" in a.lower()))
         url = API.format(term=term, num=quote(str(num))) + "/" + quote(names[0])   # "558, 693" (8/693)
         return url, self.client.get_bytes(url, FEED, "print-{0}-{1}".format(num, ext.strip(".")), archive=False)
 
@@ -1404,7 +1406,7 @@ class PolandReader(amendtext.Reader):
                 if not found:
                     # The PDF only the covering letter, the resolution an old
                     # Word .doc beside it ("2716-uchwała.doc", 6/2716).
-                    d_url, d_raw = self._attachment(term, num, rec, ".doc")
+                    d_url, d_raw = self._attachment(term, num, rec, ".doc", prefer="uchwa")
                     if d_raw is not None:
                         found = senate_pdf_items(old_word_text(d_raw))
                         if found:
