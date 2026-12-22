@@ -292,3 +292,18 @@ class PolandOldPrintLayouts(unittest.TestCase):
                 "lO) wa rt. l w pkt 4 wyrazy zastąpić;\n")
         found = pl.items(text, None, scan=True)
         self.assertIn(2, found)
+
+
+class PolandPrintFiles(unittest.TestCase):
+    def test_a_minority_list_under_its_own_heading(self):
+        text = ("wnoszą:\nWysoki Sejm uchwalić raczy załączony projekt ustawy.\n=====PAGE\n2156wm\n"
+                "Wnioski mniejszości\n1) skreślić art. 2;\n– poseł M. Suchoń\n2) w art. 5 skreślić pkt 1;\n– poseł M. Wójcik\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1, 2])
+
+    def test_the_prints_own_file_before_its_annex(self):
+        class Client:
+            def get_bytes(self, url, feed, slug, archive=False):
+                return url
+        r = pl.make_reader(Client())
+        url, raw = r._attachment(8, "3021", {"attachments": ["3021-zał.pdf", "3021.pdf"]}, ".pdf")
+        self.assertTrue(url.endswith("/3021.pdf"))
