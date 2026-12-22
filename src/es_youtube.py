@@ -1326,7 +1326,7 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
 
 # 22 December 2026: Ontario's, Alberta's and Manitoba's Speakers give a minister the floor by portfolio (">> Minister of
 # Health. >> Thank you, Speaker."); a minister asked for is found by their cabinet's titles too (src/prov_ministers.py)
-MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl", "au-nt", "ca-qc"}
+MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl", "au-nt", "ca-qc", "ca-nt"}
 RECOGNISES = {"recognize", "recognizes", "recognise", "recognises"}    # "I recognize the honourable Minister of ..."
 TITLE_OPEN = HANDOVER_TITLES | {"deputy", "president", "chair", "government"}
 
@@ -1535,6 +1535,87 @@ def turns_heard_minister(words, cab, who):
             continue
         start = words[first][0]
         end = words[calls[n + 1][0]][0] if n + 1 < len(calls) else start + OPEN_END
+        end = min(end, start + LONGEST_TURN)
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
+NT_FILLER = ("uh", "um", "er", "the", "honourable", "honorable", "mr", "mister", "madam")
+NT_PLAIN = {"minister", "ministers", "of", "for", "the", "and", "responsible", "response", "respons", "nwt", "mr",
+            "honourable", "honorable", "in", "wt", "deputy", "state"}
+
+
+def _nt_whom(cab, phrase):
+    """The minister a Northwest Territories call names: by title as pm.called reads it, else by the words of a
+    title heard garbled or out of date ("Minister response for housing NWT"; "Minister Respons Strategic
+    Infrastructure, Energy and Supply Chain", a portfolio renamed since the cabinet list was written)."""
+    from src import prov_ministers as pm
+    who = pm.called(cab, phrase)
+    if who:
+        return who
+    said = set(phrase.split())
+    if said <= {"premier", "mr"}:
+        hits = [n for n, ts in cab.items() if any(ev.fold(t) == "premier" for t in ts)]
+        return hits[0] if len(hits) == 1 else None
+    said -= NT_PLAIN
+    if not said:
+        return None
+    score = {n: len(said & {w for t in ts for w in re.findall(r"[a-z]+", ev.fold(t))} - NT_PLAIN)
+             for n, ts in cab.items()}
+    best = max(score.values() or [0])
+    hits = [n for n, v in score.items() if v == best]
+    return hits[0] if best and len(hits) == 1 else None
+
+
+def turns_nt_minister(words, cab, who):
+    """A minister's turns in a Northwest Territories sitting, from YouTube's captions (22 December 2026). The
+    Speaker calls a minister by portfolio, often with no change-of-speaker mark and after thanking the member
+    ("Thank you, member from Tu Nedhé-Wiilideh. Minister responsible for Housing NWT."; "Member from Deh Cho,
+    Mr. Premier."), and the minister opens on the chair ("Thank you, Mr. Speaker."). A title followed by a
+    member's call or the next item ("Minister of Health and Social Services. Oral questions.") is the Speaker
+    thanking the minister, so not a call. Each turn runs to the Speaker's next short call or item."""
+    sents = []
+    for a, b in _sentences(words):           # "Thank you, Mr." | "Speaker.": the captions end a sentence at "Mr."
+        if sents and ev.fold(words[sents[-1][1]][1]).rstrip(".") in ("mr", "mrs", "ms", "dr", "madam"):
+            sents[-1] = (sents[-1][0], b)
+        else:
+            sents.append((a, b))
+    toks_of = lambda a, b: [t.strip(".,;:!?") for t in " ".join(ev.fold(words[k][1]) for k in range(a, b + 1))
+                            .split() if t != ">>"]
+    opens = lambda toks: " ".join(t for t in toks[:4] if t not in ("uh", "um", "er"))
+    called_member = lambda toks: any(t == "member" and k + 1 < len(toks) and toks[k + 1] in ("from", "for")
+                                     or toks[k:k + 2] in (["oral", "questions"], ["final", "supplementary"],
+                                                          ["member", "statements"], ["minister", "statements"])
+                                     or t == "members" and len(toks) <= 6 for k, t in enumerate(toks))
+    calls, ends = [], []
+    for n in range(len(sents)):
+        a, b = sents[n]
+        toks = toks_of(a, b)
+        if not toks or len(toks) > 16:
+            continue
+        lead = toks[2:] if toks[:2] == ["thank", "you"] else toks
+        if called_member(lead) or lead[:1] and lead[0] in ("minister", "premier", "mr") and "speaker" not in lead[:3]:
+            ends.append(a)                                   # the Speaker: a call, a thank-you or the next item
+        p = max((k for k, t in enumerate(toks) if t in ("minister", "premier")), default=None)
+        if p is None or "member" in toks[p:] or n + 1 >= len(sents):
+            continue
+        while p > 0 and toks[p - 1] in NT_FILLER:
+            p -= 1
+        if p > 0 and toks[p - 1] not in ("you",) and toks[:p][-2:-1] != ["from"] and "member" not in toks[:p] \
+                and toks[:2] != ["thank", "you"]:
+            continue                                         # "... to the Minister of Health at the appropriate time"
+        if not opens(toks_of(*sents[n + 1])).startswith(CHAIR_EN):
+            continue
+        phrase = " ".join(t for t in toks[p:] if t not in ("uh", "um", "er"))
+        calls.append((sents[n + 1][0], _nt_whom(cab, phrase)))
+    found = set()
+    for first, whom in calls:
+        if whom != who:
+            continue
+        start = words[first][0]
+        stop = next((e for e in ends if e > first), None)
+        end = words[stop][0] if stop is not None else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
         if end - start > 5:
             found.add((start, end))
@@ -1797,6 +1878,7 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 who = pm.whose(cab, name)
                 if who:
                     got = sorted(set(got) | set(turns_qc_minister(heard, cab, who) if cc == "ca-qc"
+                                                else turns_nt_minister(heard, cab, who) if cc == "ca-nt"
                                                 else turns_portfolio(heard, cab, who)))
             if str(cc).startswith(("ar-", "br-", "mx-")):
                 kept.append((video, title, heard))

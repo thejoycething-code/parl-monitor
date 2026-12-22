@@ -469,6 +469,78 @@ class SaskatchewanTurns(unittest.TestCase):
         self.assertLessEqual(got[1][1], next(t for t, x in w if x == "Cumberland."))
 
 
+NT_WIKI = """{| class="wikitable"
+|+ Cabinet of the 20th Northwest Territories Legislative Assembly
+|-
+! Portfolio
+! Minister
+|-
+|
+*'''[[Premier of the Northwest Territories|Premier]]'''
+*'''Government House Leader'''
+*Minister of Justice
+|[[R.J. Simpson]]
+|-
+|
+*'''Deputy Premier'''
+*Minister of Finance
+*Minister of Infrastructure
+| [[Caroline Wawzonek]]
+|-
+|
+*Minister Responsible for Housing NWT
+*Minister Responsible for the Status of Women
+|[[Lucy Kuptana]]
+|-
+|
+*Minister of Health and Social Services
+|[[Denny Rodgers]]
+|}"""
+
+# Day 109 of the 20th Assembly's first session, as YouTube's captions have it (22 December 2026)
+NT_SITTING = ("Thank you, member from Tu Nedhe. Minister response for housing NWT. >> Thank you, Mr. Speaker. "
+              "We are working with the member on the encampment sites and our partners. Thank you, Mr. Speaker. "
+              ">> Minister responsible for housing NWT. Oral questions. Member from Frame Lake. >> Thank you, Mr. "
+              "Speaker. I will have questions for the Minister of Health at the appropriate time. Thank you. "
+              ">> Minister of Health and Social Services. >> Thank you, Mr. Speaker. Always open to that, and our "
+              "staff would take advantage of that. Thank you, Mr. Speaker. >> Thank you. Minister of Health and "
+              "Social Services, member from Mackenzie Delta. >> Uh thank you, Mr. Speaker. My question is for the "
+              "premier. Thank you. Member from Deh Cho, Mr. Premier. >> Thank you, Mr. Speaker. I'll leave it at "
+              "that, the negotiations are ongoing. Thanks. >> Mr. Premier. Oral questions.")
+
+
+class NorthwestTerritories(unittest.TestCase):
+    def test_cabinet_from_the_assembly_article(self):
+        cab = pm.parse_portfolio_table(NT_WIKI)
+        self.assertEqual(["Premier", "Government House Leader", "Minister of Justice"], cab["R.J. Simpson"])
+        self.assertIn("Minister Responsible for Housing NWT", cab["Lucy Kuptana"])
+        self.assertIn("ca-nt", pm.SOURCES)
+
+    def test_calls_by_title_garbled_and_by_premier(self):
+        cab = pm.parse_portfolio_table(NT_WIKI)
+        w = words(NT_SITTING)
+        at = lambda word: next(t for t, x in w if x == word)
+        housing = yt.turns_nt_minister(w, cab, "Lucy Kuptana")
+        self.assertEqual(1, len(housing))                    # the title before "Oral questions." thanks her
+        self.assertLess(housing[0][0], at("encampment"))
+        self.assertLessEqual(housing[0][1], at("Frame"))
+        health = yt.turns_nt_minister(w, cab, "Denny Rodgers")
+        self.assertEqual(1, len(health))                     # "for the Minister of Health at the appropriate time"
+        self.assertLess(health[0][0], at("Always"))          # and the title before "member from": no calls
+        self.assertLessEqual(health[0][1], at("Mackenzie"))
+        premier = yt.turns_nt_minister(w, cab, "R.J. Simpson")
+        self.assertEqual(1, len(premier))
+        self.assertLess(premier[0][0], at("negotiations"))
+
+    def test_a_renamed_portfolio_by_its_words(self):
+        cab = {"Caroline Wawzonek": ["Minister of Infrastructure"],
+               "Lucy Kuptana": ["Minister Responsible for Housing NWT"]}
+        self.assertEqual("Caroline Wawzonek",
+                         yt._nt_whom(cab, "minister respons strategic infrastructure energy and supply chain"))
+        self.assertEqual("Lucy Kuptana", yt._nt_whom(cab, "minister response for housing nwt"))
+        self.assertIsNone(yt._nt_whom(cab, "minister of finance"))
+
+
 if __name__ == "__main__":
     unittest.main()
 
