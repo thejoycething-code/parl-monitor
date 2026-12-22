@@ -1504,6 +1504,8 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
                 **({"reason": "has captions that miss the chair's handovers"} if cc in yt.HEAR_INSTEAD else {}))
         find = speeches or yt.speeches
         notes = {} if "notes" in inspect.signature(find).parameters else None
+        if cc in yt.COMMITTEE_OF.values() and "committee" in inspect.signature(find).parameters:
+            extra["committee"] = text.replace(name, " ") if name else text
         asked_day, said_day = last, stated_day(text, last)
         tried, got = [], []
         for day in [last] + [d for d in (said_day,) if d and d != last]:
