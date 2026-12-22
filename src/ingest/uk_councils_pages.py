@@ -234,6 +234,30 @@ def parse_entries(page, base):
     return out
 
 
+def tribe_events(raw):
+    """One page of a WordPress Events Calendar council's meetings (North East Lincolnshire): the JSON of
+    /wp-json/tribe/events/v1/events. Returns (meetings with their minutes, next page or None). Cancelled
+    meetings are left out. A meeting page lists the minutes of earlier meetings too, so only a minutes file
+    whose name carries this meeting's date is kept."""
+    import json
+    data = json.loads(raw or "{}") or {}
+    out = []
+    for ev in data.get("events") or []:
+        title = _text(ev.get("title") or "")
+        day = (ev.get("start_date") or "")[:10]
+        if not day or re.search(r"cancel", title, re.I):
+            continue
+        docs = []
+        for href, label in re.findall(r'<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>', ev.get("description") or "", re.S):
+            name = unquote(href.rsplit("/", 1)[-1])
+            if re.search(r"minute", name + " " + label, re.I) and uk_date(name.replace("-", " ")) == day:
+                docs.append((_text(label) or name, quote(html.unescape(href), safe=":/?=&%#;~+,@!$'()*[]")))
+        url = ev.get("url") or ""
+        out.append((Meeting(meeting_id(url), day, title, url), docs))
+    nxt = data.get("next_rest_url")
+    return out, nxt
+
+
 def qualigraf_list(raw, host):
     """One month of a Qualigraf council's meetings (Canterbury): the JSON of
     /vji/public/agenda/agendaview/action=datalist/yr=Y/mn=M. Cancelled meetings are left out; each meeting's
