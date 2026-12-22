@@ -77,6 +77,7 @@ def regate_rulings(conn, tax, wl, dry_run, terms_only, deadline):
     rows = conn.execute(
         "SELECT key, title, pdf_url, areas, matched_terms FROM uk_court_rulings "
         "WHERE areas IS NOT NULL AND areas != '[]' AND key NOT LIKE 'et:%' AND key NOT LIKE 'eat:%' "
+        "AND key NOT LIKE 'utaac:%' AND key NOT LIKE 'nit:%' "
         "ORDER BY decided DESC").fetchall()
     kept = off = reread = 0
     for key, title, pdf_url, areas_raw, terms_raw in rows:

@@ -1,0 +1,651 @@
+
+
+<!DOCTYPE html>
+<link rel="shortcut icon" href="Images/oitfetLogo_xs.png" type="image/x-icon" />
+
+<html lang="en">
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>
+	OITFET - Decision Search
+</title>
+
+
+    
+    
+
+    
+    
+    
+    
+
+
+    <!--/*/*-/-*/-*/  Local files Bootstrap 4.5, JS, Popper.js, and jQuery - 14/05/2020 /*/*-/-*/-*/  -->
+    
+    <link href="Content/bootstrap.css" rel="stylesheet" />
+
+
+    
+    
+    
+    
+    
+    
+    
+
+
+    <!-- ******** Custom CSS 14/05/2020 ******** -->
+    <link href="Content/sb-admin.css" rel="stylesheet" /><link href="Content/font-awesome.min.css" rel="stylesheet" />
+    
+    
+    
+    
+
+    
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-footable/3.1.6/footable.bootstrap.css" />
+    
+    
+
+    
+    <title>OITFET - Decision Search</title>
+
+
+    
+
+
+
+
+</head>
+<body>
+
+
+
+    <button onclick="topFunction()" id="btnBackToTop" class="btn btn-sm">
+        <i class="fa fa-chevron-up fa-sm fa-fw" aria-hidden="true"></i>
+        <br />
+        Top</button>
+
+    
+
+
+    <form method="post" action="./DecisionSearch.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="VIEWSTATE-CUT" />
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="2C19290C" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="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" />
+
+        <input type="hidden" name="ctl00$forgeryToken" id="forgeryToken" value="b70ff044-1eae-40bb-b314-5275a8ec1c17" />
+
+        <div id="wrapper">
+
+            <!-- Navigation -->
+            <header class="container-fluid">
+                <h1 class="sr-only">OITFET login</h1>
+
+                <div class="row pt-2">
+                    <div class="col-sm-8">
+                        <img id="logo-main" src="images/clearlogo.png" alt="Industrial Tribunals and the Fair Employment Tribunal logo" class="img-fluid" />
+
+
+                    </div>
+
+                    
+                    <div id="skiplink-container" class="col-sm-4">
+                        <div>
+                            <a href="#content" class="skip-link">Skip to main content</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                
+                
+
+
+
+                    <nav id="navbar-primary" class="navbar navbar-expand-sm navbar-dark text-success" style="background-color: #562359;" aria-expanded="false">
+
+                        
+
+                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar" title="Navigation" value="Navigation" aria-label="Navigation">
+                            <span class="navbar-toggler-icon" style="background-color: #2c8151; border: none"></span>
+                        </button>
+
+
+                        
+                        
+                        <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                            <ul class="navbar-nav">
+                                <li class="nav-item" onmouseover="this.style.color='#96ea96'" onmouseout="this.style.color='white'" onfocus="this.style.color='#96ea96'" onblur="this.style.color='white'"><a href="Login.aspx" class="nav-link NavLinkOITFET align-content-center pr-3 ml-3 mr-2" style="background-color: #562359; color: white" onmouseover="this.style.color='#96ea96'" onmouseout="this.style.color='white'" onfocus="this.style.color='#96ea96'" onblur="this.style.color='white'"><i class="fa fa-user fa-fw fa-lg mr-2" style="color: #58B658;" aria-hidden="true"></i>Login</a></li>
+                                
+                                
+
+                                <li class="nav-item" onmouseover="this.style.color='#96ea96'" onmouseout="this.style.color='white'" onfocus="this.style.color='#96ea96'" onblur="this.style.color='white'"><a href="DecisionSearch.aspx" class="nav-link NavLinkOITFET align-content-center pr-3 ml-3 mr-2" style="background-color: #562359; color: white" onmouseover="this.style.color='#96ea96'" onmouseout="this.style.color='white'" onfocus="this.style.color='#96ea96'" onblur="this.style.color='white'"><i class="fa fa-search fa-fw fa-lg mr-2" style="color: #58B658;" aria-hidden="true"></i>Tribunal Decisions</a></li>
+                                <li class="nav-item"><a href="Feedback_Out.aspx" class="nav-link NavLinkOITFET align-content-center ml-3" style="background-color: #562359; color: white" onmouseover="this.style.color='#96ea96'" onmouseout="this.style.color='white'" onfocus="this.style.color='#96ea96'" onblur="this.style.color='white'"><i class="fa fa-envelope-o fa-fw fa-lg font-weight-bold mr-2" style="color: #58B658" aria-hidden="true"></i>Contact us</a></li>
+                            </ul>
+                        </div>
+
+
+
+
+                        
+
+
+                        
+                        
+
+
+                        <!-- /.container-fluid -->
+                    </nav>
+
+                
+
+                
+                
+
+
+                
+
+                
+                
+
+                <div id="cookieConsent">
+                    <div id="closeCookieConsent">
+                        <a href="#" class="btn btn-sm ConsentCloseButton" style="text-decoration: none;" title="Close cookie consent" role="button">x</a>
+
+                    </div>
+                    <span>This website places small amounts of information known as cookies on your device.</span>
+                    
+                    <a href="https://www.finance-ni.gov.uk/cookies" target="_blank" class="LinkGreenOutline ml-2" title="Opens in a new window" id="CookieMoreInfo">Find out more about cookies</a>
+                    <input type="button" name="ctl00$cookieConsentOK" value="I understand" onclick="javascript:__doPostBack(&#39;ctl00$cookieConsentOK&#39;,&#39;&#39;)" id="cookieConsentOK" class="btn btn-xs SuccessButton ml-2" />
+                </div>
+                
+            </header>
+        </div>
+        
+
+    <h1 class="sr-only">Tribunal decision search</h1>
+
+<main id="content" role="main">
+
+    <div class="container-fluid">
+        <div class="jumbotron p-3 mt-4">
+            <span class="h4" style="color: #562359">Tribunal decision search</span>
+            <div class="pt-3" style="color: #562359">
+                <p>You are advised to refine your search to avoid getting a lengthy list of decisions which may take longer to download.</p>
+                
+            </div>
+        </div>
+
+        <div id="dvSearchCriteriaButton">
+            <button type="button" class="btn PrimaryButton" id="btnSearchCriteria" data-toggle="collapse" data-target="#SearchCriteria">Show/hide search criteria <i class="fa fa-chevron-circle-up ml-1"></i></button>
+
+            
+
+        </div>
+
+        <div id="SearchCriteria" class="card border-secondary OnlineDecSearch-card collapse show">
+            
+            <div class="card-body">
+                
+                <div class="form-row col-sm-12 bg-light pt-1 pb-2">
+                    <label for="ContentPlaceHolder1_ddlTribunalName" id="ContentPlaceHolder1_lblTribunalName" class="pr-1">Tribunal name</label>
+                    <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover1" data-toggle="modal" data-target="#Modal1" title="Tribunal name - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                    <!-- Modal1 -->
+                    <div class="modal fade" id="Modal1" role="dialog" tabindex="0">
+                        <div class="modal-dialog modal-dialog-centered">
+                            <div class="modal-content">
+
+                                <!-- Modal Header -->
+                                <div class="modal-header">
+                                    <span class="modal-title ModalHeader">Tribunal name</span>
+                                </div>
+
+                                <!-- Modal body -->
+                                <div class="modal-body">
+                                    <p>You can search for main decisions of the Industrial Tribunals or The Fair Employment Tribunal or both Tribunals.</p>
+                                </div>
+
+                                <!-- Modal footer -->
+                                <div class="modal-footer">
+                                    <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <select name="ctl00$ContentPlaceHolder1$ddlTribunalName" id="ContentPlaceHolder1_ddlTribunalName" class="form-control custom-select">
+	<option selected="selected" value="">Select...</option>
+	<option value="IT">Industrial Tribunal</option>
+	<option value="FET">Fair Employment Tribunal</option>
+	<option value="">Both</option>
+
+</select>
+
+                </div>
+                <div class="form-row col-sm-12 pt-1 pb-2">
+                    <div class="col-sm-6">
+                        
+                        <label for="ContentPlaceHolder1_txtDecisionIssuedYr" id="ContentPlaceHolder1_lblDecisionIssuedYr">Decision issued year</label>
+                        <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover2" data-toggle="modal" data-target="#Modal2" title="Decision issued year - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                        <!-- Modal2 -->
+                        <div class="modal fade" id="Modal2" role="dialog" tabindex="0">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <span class="modal-title ModalHeader">Decision issued year</span>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <p>You can search for main decisions that have been uploaded to our website from the beginning of 2007.</p>
+					<p>Please note that the correct format for your search will be a single year with four digits e.g. 2007.</p>
+                                        <p>Decisions issued before then are not available on the website but can be viewed in the Register of Decisions which is available for inspection at the Office of the Tribunals during office hours.</p>
+                                    </div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <input name="ctl00$ContentPlaceHolder1$txtDecisionIssuedYr" type="number" value="2024" id="ContentPlaceHolder1_txtDecisionIssuedYr" class="form-control mb-3" placeholder="yyyy" />
+                        
+                        
+                    </div>
+                    <div class="col-sm-6">
+                        <label for="ContentPlaceHolder1_txtCaseID" id="ContentPlaceHolder1_lblCaseID">Case ID</label>
+
+                        <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover3" data-toggle="modal" data-target="#Modal3" title="Case ID - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                        <!-- Modal3 -->
+                        <div class="modal fade" id="Modal3" role="dialog" tabindex="0">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <span class="modal-title ModalHeader">Case ID</span>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <p>If you know the case reference number of the decision that you wish to view, you can search by this field.</p>
+                                        <p>Please note that the correct format for your search will be e.g. 12/14FET or 12345/14IT.</p>
+                                        <p>Where a decision relates to more than 10 claimants and/or respondents it will not always be possible to search for that decision by "Claimant" and/or "Case ID", however, you can still search using the other fields.</p>
+                                    </div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <input name="ctl00$ContentPlaceHolder1$txtCaseID" type="text" id="ContentPlaceHolder1_txtCaseID" class="form-control mb-3" placeholder="xxxxx/xx(FET or IT)" />
+                        
+                    </div>
+                </div>
+                <div class="form-row col-sm-12 bg-light pt-1 pb-2">
+                    <div class="col-sm-6">
+
+                        <label for="ContentPlaceHolder1_txtClaimant" id="ContentPlaceHolder1_lblClaimant">Claimant</label>
+
+                        <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover4" data-toggle="modal" data-target="#Modal4" title="Claimant - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                        <!-- Modal4 -->
+                        <div class="modal fade" id="Modal4" role="dialog" tabindex="0">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <span class="modal-title ModalHeader">Claimant</span>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <p>If you know the claimant’s surname you can search by this field.</p>
+                                        <p>Where a decision relates to more than 10 claimants and/or respondents it will not always be possible to search for that decision by Claimant” and/or Case ID,” however, you can still search using the other fields.</p>
+                                    </div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <input name="ctl00$ContentPlaceHolder1$txtClaimant" type="text" id="ContentPlaceHolder1_txtClaimant" class="form-control mb-3" />
+                    </div>
+                    <div class="col-sm-6">
+                        <label for="ContentPlaceHolder1_txtRespondent" id="ContentPlaceHolder1_lblRespondent">Respondent</label>
+
+                        <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover5" data-toggle="modal" data-target="#Modal5" title="Respondent - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                        <!-- Modal5 -->
+                        <div class="modal fade" id="Modal5" role="dialog" tabindex="0">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <span class="modal-title ModalHeader">Respondent</span>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <p>If you know the respondent’s name you can search by this field. Please note that there can be more than one respondent in a particular case.</p>
+                                    </div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <input name="ctl00$ContentPlaceHolder1$txtRespondent" type="text" id="ContentPlaceHolder1_txtRespondent" class="form-control mb-3" />
+                    </div>
+                </div>
+                <div class="form-row col-sm-12 pt-1 pb-2">
+                    <div class="col-sm-6">
+                        <label for="ContentPlaceHolder1_txtEmpJudgeForename" id="ContentPlaceHolder1_lblEmpJudgeForename">Employment Judge forename</label>
+                        <button tabindex="0" class="btn btn-sm btn-info btn-circle text-white" type="button" id="popover6" data-toggle="modal" data-target="#Modal6" title="Employment judge - more information"><i class="fa fa-xs fa-info"></i></button>
+
+
+                        <!-- Modal6 -->
+                        <div class="modal fade" id="Modal6" role="dialog" tabindex="0">
+                            <div class="modal-dialog modal-dialog-centered">
+                                <div class="modal-content">
+
+                                    <!-- Modal Header -->
+                                    <div class="modal-header">
+                                        <span class="modal-title ModalHeader">Employment judge</span>
+                                    </div>
+
+                                    <!-- Modal body -->
+                                    <div class="modal-body">
+                                        <p>If you wish to search for main decisions by the Employment Judge who made the decision, you can do so by inputting their forename and/or their surname.</p>
+                                    </div>
+
+                                    <!-- Modal footer -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn InfoButtonDarker" data-dismiss="modal">Close</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <input name="ctl00$ContentPlaceHolder1$txtEmpJudgeForename" type="text" id="ContentPlaceHolder1_txtEmpJudgeForename" class="form-control" />
+
+                    </div>
+                    <div class="col-sm-6">
+
+                        <label for="ContentPlaceHolder1_txtEmpJudgeSurname" id="ContentPlaceHolder1_lblEmpJudgeSurname">Employment Judge surname</label>
+
+                        <input name="ctl00$ContentPlaceHolder1$txtEmpJudgeSurname" type="text" id="ContentPlaceHolder1_txtEmpJudgeSurname" class="form-control" />
+                    </div>
+
+
+                </div>
+                <div class="form-row col-sm-12 bg-light pt-1 pb-2">
+
+                    <label for="ContentPlaceHolder1_ddlJurisdiction" id="ContentPlaceHolder1_lblJurisdiction" class="col-sm-12 font-weight-bold pt-2 mt-2 pb-1">Type of claim</label>
+                    <div>Select from the list below and click 'Add to search' to search by type(s) of claim</div>
+                    <div class="input-group pb-1">
+                        <select name="ctl00$ContentPlaceHolder1$ddlJurisdiction" id="ContentPlaceHolder1_ddlJurisdiction" class="form-control custom-select w-100" style="max-width:100%"><option value="">Select...</option></select>
+
+                        <input type="button" name="ctl00$ContentPlaceHolder1$btnAddToSearch" value="Add to search" onclick="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$btnAddToSearch&#39;,&#39;&#39;)" id="ContentPlaceHolder1_btnAddToSearch" class="btn PrimaryButton" />
+                    </div>
+                    <div class="panel-group table-responsive-sm w-100">
+                        
+                            <div>
+                            <div id="ContentPlaceHolder1_pnlJurisdictions" class="alert alert-info mt-1 p-1">
+	
+<div class="font-weight-bold pb-1">Claim types added to search:</div>
+                            <div ID="dvJurisDiscrimination - Sex1" class="col-sm-12 mr-2" style="font-family:Arial">• Discrimination - Sex</div>
+</div>
+                                </div>
+                                <input type="submit" name="ctl00$ContentPlaceHolder1$btnRemoveAllFromSearch" value="Remove claim types from search" id="ContentPlaceHolder1_btnRemoveAllFromSearch" class="btn InfoButtonDarker text-wrap" />
+                    </div>
+                    
+
+                    
+
+                    
+                </div>
+
+
+                <div>
+
+                    
+
+
+                </div>
+                <input type="submit" name="ctl00$ContentPlaceHolder1$btnSearch" value="Search" onclick="javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(&quot;ctl00$ContentPlaceHolder1$btnSearch&quot;, &quot;&quot;, true, &quot;DecisionSearch&quot;, &quot;&quot;, false, false))" id="ContentPlaceHolder1_btnSearch" class="btn btn SuccessButton" />
+                
+            </div>
+
+        </div>
+
+        <div id="ContentPlaceHolder1_divAllResults" class="card border-secondary mt-3">
+
+            
+
+
+        <div id="ContentPlaceHolder1_divRowsReturned" class="font-weight-bold p-2" style="background-color:#2C8151; color:#FFF">Search returned 246 records</div>
+
+                   <div id="ContentPlaceHolder1_dvResults" class="card-body">
+            
+        
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 42288/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Theresa Keenan</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Mitie</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Discrimination - Sex</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-17</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_0" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl0$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 26731/23IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Alison Carty </div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Atlas Fire & Security</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Equal Pay, Discrimination - Sex, Breach Of Contract, F.T.P Wages / Unauthorised Deduction From Wages</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-13</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_1" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl1$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 6262/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Fiona Mary Mc Clenaghan</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Galar Ireland Limited</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Discrimination - Sex, Discrimination - Disability, F.T.P Wages / Unauthorised Deduction From Wages, R.T. Receive Particulars of Contract, R.T Paid Annual Leave (W.T.R), Discrimination - Age</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-11</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_2" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl2$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 33582/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Seana Magill</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Mr Paddy Matthews</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, F.T.P. Redundancy Payment, Discrimination - Sex, Right to Written Reason for Dismissal</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-05</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_3" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl3$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 17101/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Louise Rhiannon O'Reilly</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Dumfries And Galloway Council, The Oyster Partnership Limited, Champion Contract Services Limited</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Discrimination - Sex</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-05</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_4" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl4$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 17761/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Matthew Hackett</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Auto Windscreens</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Discrimination - Sex</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-12-04</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_5" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl5$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 36736/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Teanna Regan</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> LBN Homecare Services Ltd</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Discrimination - Sex, Breach Of Contract, Disciplinary/Grievance Hearing, Transfer of Undertakings, Harassment/Victimisation on a protected ground</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-11-29</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_6" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl6$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 36736/24IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Teanna Regan</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> LBN Homecare Services Ltd</div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, Discrimination - Sex, Breach Of Contract, Disciplinary/Grievance Hearing, Transfer of Undertakings, Harassment/Victimisation on a protected ground</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-11-29</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_7" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl7$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 32077/23IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> Gemma Nelson</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Vets Now Emergency Limited </div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Unfair Dismissal, F.T.C. (T.U) on Redundancy or Relevant Transfer, Discrimination - Sex</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-11-27</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_8" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl8$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+                    <div class="alert alert-secondary border-success mt-1 p-1 mb-2 text-dark p-2">
+                        <div id="CaseID" class="pb-1"><span class="font-weight-bold">Case ID</span> 38393/23IT</div>
+                        <div id="ClaimantName" class="pb-1"><span class="font-weight-bold">Claimant name</span> DEBORAH AIKEN</div>
+                        <div id="Respondents" class="pb-1"><span class="font-weight-bold">Respondents</span> Northern Ireland Ambulance Service </div>
+                        <div id="Jurisdictions" class="pb-1"><span class="font-weight-bold">Type of claim</span> Discrimination - Sex, Part-time Working</div>
+                        <div id="DateIssued" class="pb-1"><span class="font-weight-bold">Date decision issued</span> 2024-11-25</div>
+                        <div></div>
+                        <div class="pb-1"><a id="ContentPlaceHolder1_lvResults_lbViewDoc_9" title="Download decision" class="btn SuccessButton p-2 btn-sm" href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$ctrl9$lbViewDoc&#39;,&#39;&#39;)"><i class="fa fa-download fa-fw"></i> Download</a></div>
+                        <div></div>
+
+                    </div>
+
+                
+
+    <div class="pager">
+                <span id="ContentPlaceHolder1_lvResults_dpResults"><span>Previous</span>&nbsp;<span class="currentPage">1</span>&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl01$ctl01&#39;,&#39;&#39;)">2</a>&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl01$ctl02&#39;,&#39;&#39;)">3</a>&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl01$ctl03&#39;,&#39;&#39;)">4</a>&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl01$ctl04&#39;,&#39;&#39;)">5</a>&nbsp;&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl01$ctl05&#39;,&#39;&#39;)">...</a>&nbsp;<a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder1$lvResults$dpResults$ctl02$ctl00&#39;,&#39;&#39;)">Next</a>&nbsp;</span>
+        </div>
+
+</div>
+
+ </div>
+        <div>
+        </div>
+    </div>
+
+</main>
+
+
+
+        
+            <!-- Footer -->
+            <footer class="page-footer font-small py-3 mt-5">
+
+                <!-- Footer Elements -->
+                <div class="container align-content-center">
+
+                    <div class="form-row">
+                        <div class="form-group d-flex mr-5">
+                            <a href="AccessibilityStatement-Lo.aspx" class="LinkGreenOutline FooterLink" role="button">Accessibility statement</a>
+                        </div>
+                                                <div class="form-group d-flex mr-5">
+                            <a href="https://www.employmenttribunalsni.co.uk/privacy-policy" class="LinkGreenOutline FooterLink" role="button" rel="noreferrer noopener" target="_blank">Privacy policy <i class="fa fa-external-link" title="Link opens in new browser window"></i></a>
+                        </div>
+                        <div class="form-group d-flex mr-5">
+
+                            <span>Developed by <a href="https://www.finance-ni.gov.uk/" class="FooterLink LinkGreenOutline" role="button" rel="noreferrer noopener" target="_blank">Department of Finance <i class="fa fa-external-link" title="Link opens in new browser window"></i></a></span>
+
+                        </div>
+
+                        <!-- Copyright -->
+                        <div class="form-group col-sm-12 d-flex align-content-sm-end">
+
+                            <span style="text-align: right">© 2026 Crown Copyright.
+                            </span>
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- Footer Elements -->
+
+            </footer>
+
+
+        
+
+        <!-- /#page-wrapper -->
+
+
+        <!-- /#wrapper -->
+
+
+
+
+    </form>
+</body>
+</html>
