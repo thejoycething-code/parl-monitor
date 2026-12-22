@@ -56,11 +56,14 @@ _VOTE = re.compile(r"^Enmiendas?\s+(?:(?:presentadas?|al articulado)\s+)?(?:por\
                    # "Enmienda 3292 presentada por el Grupo Parlamentario Plural (Sr. Rego Candamil)."
                    r"(?:\s+presentadas?\s+por\s+(?:el\s+)?Grupo\s+Parlamentario[^.]*?(?:\([^)]*\))?)?\s*\.?\s*$", re.I)
 MAX_RANGE = 60                  # "Enmiendas 102 a 104": a wider span is a misreading, not a range
-_BOCG = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/BOCG-(?P=leg)-(?P=ser)-(?P<num>\d+)-\d+\.PDF",
-                   re.I)
+# A publication printed in parts names its files "-C1", "-C2": BOCG-14-B-28-1-C1.PDF
+# is the first publication of 122/000003 (its record page, 22 December 2026).
+_BOCG = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/BOCG-(?P=leg)-(?P=ser)-(?P<num>\d+)-"
+                   r"(?P<pub>\d+)(?P<part>-C\d+)?\.PDF", re.I)
 # The X legislature's first years name the files the old way: B_002-01.PDF is
 # BOCG-10-B-2-1 (seen on 122/000002's record page, 20 December 2026).
-_BOCG_OLD = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/(?P=ser)_(?P<num>\d+)-\d+\.PDF", re.I)
+_BOCG_OLD = re.compile(r"/public_oficiales/L(?P<leg>\d+)/CONG/BOCG/(?P<ser>[A-Z])/(?P=ser)_(?P<num>\d+)-(?P<pub>\d+)\.PDF",
+                       re.I)
 
 
 def bocg_base(url):
@@ -75,6 +78,25 @@ def bocg_base(url):
         return "https://www.congreso.es/public_oficiales/L{0}/CONG/BOCG/{1}/{1}_{2}-{{0:02d}}.PDF".format(
             m.group("leg"), m.group("ser").upper(), m.group("num"))
     return None
+
+
+def first_pub(url):
+    """The URL of an initiative's first publication, from any one of its
+    publications: the given one itself when it is the first (as listed, so a
+    "-C1" part keeps its name), else the template's number 1; None."""
+    base = bocg_base(url)
+    if not base:
+        return None
+    m = _BOCG.search(url) or _BOCG_OLD.search(url)
+    if int(m.group("pub")) == 1:
+        return "https://www.congreso.es" + url[m.start():m.end()]
+    return base.format(1)
+
+
+def _part(url):
+    """The "-C1" of a publication printed in parts, else ''."""
+    m = _BOCG.search(url or "")
+    return (m.group("part") or "") if m else ""
 
 
 _ENMIENDA = re.compile(r"ENMIENDA\s+N[ÚU]M\.\s*(?P<n>\d+)\b")
@@ -224,17 +246,25 @@ def _clean_d(text):
     return re.sub(r"=====PAGE", "\n", t)
 
 
-def motion_item(text, expediente):
-    """The item of a Serie D issue headed by `expediente` alone on its line,
-    to the next such heading (several items per issue: the first is used,
-    a reprint in the same issue being the same text), or None."""
+def motion_items(text, expediente):
+    """Every item of a Serie D issue headed by `expediente` alone on its line,
+    each to the next such heading, in order. One issue can print a motion
+    more than once and differently: D-660 (2015) prints 162/001208's
+    amendments and then the text the Pleno approved."""
     t = _clean_d(text)
     heads = list(_ITEM_HEAD.finditer(t))
+    out = []
     for i, m in enumerate(heads):
         if m.group(1) == expediente:
             end = heads[i + 1].start() if i + 1 < len(heads) else len(t)
-            return t[m.end():end].strip()
-    return None
+            out.append(t[m.end():end].strip())
+    return out
+
+
+def motion_item(text, expediente):
+    """The first item of a Serie D issue headed by `expediente`, or None."""
+    got = motion_items(text, expediente)
+    return got[0] if got else None
 
 
 _APPROVED_TEXT = re.compile(r"(?:ha\s+acordado\s+lo\s+siguiente|aprob[óo][^«]{0,300}?siguiente\s+texto)[^«]{0,160}«", re.I)
@@ -515,17 +545,21 @@ class SpainReader(amendtext.Reader):
                 urls.append(u)
         if not urls:
             return amendtext.unreadable(refs, "no Serie D publication on the record page of {0}".format(key))
-        items = []
+        items, failed = [], []
         for u in urls[:MAX_MOTION_ISSUES]:
+            # an issue that fails (D-637 of 2015 answers 404) is passed over:
+            # the motion's other issues may print it
             try:
                 text = self._serie_d(u)
             except Exception as exc:                    # noqa: BLE001
-                return amendtext.unreadable(refs, "{0}: {1}".format(u.rsplit("/", 1)[-1], str(exc)[:140]))
-            item = motion_item(text, exp)
-            if item:
-                items.append((u, item))
+                failed.append("{0}: {1}".format(u.rsplit("/", 1)[-1], str(exc)[:140]))
+                continue
+            items += [(u, item) for item in motion_items(text, exp)]
         if not items:
-            return amendtext.unreadable(refs, "{0} not printed as an item of its Serie D issue(s)".format(exp))
+            if failed and len(failed) == len(urls[:MAX_MOTION_ISSUES]):
+                return amendtext.unreadable(refs, "; ".join(failed)[:280])
+            return amendtext.unreadable(refs, "{0} not printed as an item of its Serie D issue(s){1}".format(
+                exp, " ({0})".format("; ".join(failed)[:200]) if failed else ""))
         operative, tabled = None, None
         for u, item in items:
             op = operative_text(item)
@@ -569,7 +603,7 @@ class SpainReader(amendtext.Reader):
         return amendtext.Lookup("ok", refs=list(refs), texts=texts)
 
     def _fetch_initiative(self, row, refs):
-        url = bocg_base(row.get("bocg")).format(1)
+        url = first_pub(row.get("bocg"))
         try:
             if url not in self._pubs:
                 from src.prov_fetch import pdf_text
@@ -596,14 +630,26 @@ class SpainReader(amendtext.Reader):
             return self._pubs[base]
         from src.prov_fetch import pdf_text
         out = []
+        part = _part(bocg)
         for k in range(1, MAX_PUBLICATIONS + 1):
-            url = base.format(k)
+            url = first_pub(bocg) if k == 1 else base.format(k)
             try:
                 raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
             except Exception as exc:                    # noqa: BLE001
-                if "404" in str(exc):
+                if "404" not in str(exc):
+                    raise
+                raw = None
+                if part and k > 1:
+                    # printed in parts like the first: the same "-C1" name
+                    url = url[:-4] + part + ".PDF"
+                    try:
+                        raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]),
+                                                    archive=False)
+                    except Exception as exc2:           # noqa: BLE001
+                        if "404" not in str(exc2):
+                            raise
+                if raw is None:
                     break
-                raise
             if raw[:5] != b"%PDF-":
                 break                                   # past the last publication: an HTML not-found page
             text = pdf_text(raw, limit_mb=BIG_PDF_MB)

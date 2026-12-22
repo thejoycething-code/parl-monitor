@@ -371,6 +371,86 @@ class EarlierBocgTests(unittest.TestCase):
         finally:
             pf.pdf_text = orig
 
+class PartsAndFailedIssuesTests(unittest.TestCase):
+    """Two record pages the Mini read on 22 December 2026 (after the
+    Congreso's maintenance): a first publication printed in parts
+    (122/000003, BOCG-14-B-28-1-C1) and a motion whose first issue answers
+    404 while the next prints its amendments and then the text approved
+    (162/001208, D-637 and D-660)."""
+
+    C1 = "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-28-1-C1.PDF"
+
+    def test_a_first_publication_in_parts(self):
+        self.assertEqual(es.bocg_base(self.C1 + "#page=1").format(4),
+                         "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-28-4.PDF")
+        self.assertEqual(es.first_pub(self.C1 + "#page=1"), self.C1)            # the name as listed
+        self.assertEqual(es.first_pub("https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/"
+                                      "BOCG-14-B-28-4.PDF"),
+                         "https://www.congreso.es/public_oficiales/L14/CONG/BOCG/B/BOCG-14-B-28-1.PDF")
+        self.assertEqual(es.first_pub("https://www.congreso.es/public_oficiales/L10/CONG/BOCG/B/B_002-03.PDF"),
+                         "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/B/B_002-01.PDF")
+        page = ('<h3>Boletines</h3><ul><li><div>BOCG. Congreso de los Diputados Núm. B-28-1 de 21/02/2020 '
+                'Pág.: 1 <br />Iniciativa</div><div><a href="/public_oficiales/L14/CONG/BOCG/B/'
+                'BOCG-14-B-28-1-C1.PDF#page=1" /> PDF</a></div></li></ul><h3>Diarios</h3>')
+        r, (pf, orig) = reader({record_url("XIV", "122/000003"): page},
+                               {self.C1: "PROPOSICIONES DE LEY 122/000003 Proposición de Ley ... "
+                                         "EXPOSICIÓN DE MOTIVOS La Ley Orgánica 4/2015 ..."})
+        try:
+            row = {"key": "congreso-14-45-1", "initiative_key": "14/122/000003", "bocg": None,
+                   "subgroup": None, "whole": True}
+            lk = r.fetch(row, r.refs(row))
+            self.assertEqual(lk.status, "ok")
+            self.assertEqual(lk.texts[0]["url"], self.C1)
+            self.assertTrue(lk.texts[0]["purpose"].startswith("La Ley Orgánica 4/2015"))
+        finally:
+            pf.pdf_text = orig
+
+    def test_a_failed_issue_is_passed_over_and_the_approved_item_read(self):
+        d637 = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/D/BOCG-10-D-637.PDF"
+        d660 = "https://www.congreso.es/public_oficiales/L10/CONG/BOCG/D/BOCG-10-D-660.PDF"
+        page = ('<h3>Boletines</h3><ul><li><div>BOCG. Congreso de los Diputados Núm. D-637 de 27/03/2015 '
+                'Pág.: 31 <br />Iniciativa</div><div><a href="/public_oficiales/L10/CONG/BOCG/D/BOCG-10-D-637.PDF'
+                '#page=31" /> PDF</a></div></li><li><div>BOCG. Congreso de los Diputados Núm. D-660 de '
+                '07/05/2015 Pág.: 3 <br />Enmiendas</div><div><a href="/public_oficiales/L10/CONG/BOCG/D/'
+                'BOCG-10-D-660.PDF#page=3" /> PDF</a></div></li><li><div>BOCG. Congreso de los Diputados Núm. '
+                'D-660 de 07/05/2015 Pág.: 7 <br />Aprobación por el Pleno</div><div><a href="/public_oficiales/'
+                'L10/CONG/BOCG/D/BOCG-10-D-660.PDF#page=7" /> PDF</a></div></li></ul><h3>Diarios</h3>')
+        issue = ("162/001208\nSe ordena la publicación ... de las enmiendas formuladas a la Proposición no de Ley "
+                 "... A la Mesa del Congreso de los Diputados El Grupo Parlamentario IU presenta las siguientes "
+                 "enmiendas: Enmienda Al punto 1 De modificación. «1. Elaborar un protocolo.» Justificación. "
+                 "Mejora técnica.\n"
+                 "162/001208\nEl Pleno del Congreso de los Diputados, en su sesión del día de hoy, ... ha acordado "
+                 "lo siguiente: «El Congreso de los Diputados insta al Gobierno a: 1. Continuar promoviendo una "
+                 "cultura de tolerancia cero frente al acoso sexual. 2. Elaborar un protocolo.» Palacio del "
+                 "Congreso de los Diputados.\n")
+        r, (pf, orig) = reader({record_url("X", "162/001208"): page}, {d660: issue})     # D-637: 404
+        try:
+            row = {"key": "congreso-10-259-3", "date": "2015-04-28", "initiative_key": "10/162/001208",
+                   "subgroup": None, "motion": True}
+            lk = r.fetch(row, r.refs(row))
+            self.assertEqual(lk.status, "ok")
+            self.assertEqual(lk.texts[0]["label"], "the text approved (BOCG-10-D-660)")
+            self.assertIn("tolerancia cero", lk.texts[0]["purpose"])
+            self.assertIn(d637, r.client.asked)
+            self.assertEqual(len(es.motion_items(issue, "162/001208")), 2)
+            self.assertTrue(es.motion_item(issue, "162/001208").startswith("Se ordena"))   # the first, as before
+        finally:
+            pf.pdf_text = orig
+
+    def test_every_issue_failing_is_a_gap_naming_them(self):
+        page = ('<h3>Boletines</h3><ul><li><div>BOCG. Congreso de los Diputados Núm. D-637 de 27/03/2015 '
+                'Pág.: 31 <br />Iniciativa</div><div><a href="/public_oficiales/L10/CONG/BOCG/D/BOCG-10-D-637.PDF'
+                '#page=31" /> PDF</a></div></li></ul><h3>Diarios</h3>')
+        r, (pf, orig) = reader({record_url("X", "162/001208"): page}, {})
+        try:
+            row = {"key": "congreso-10-259-3", "initiative_key": "10/162/001208", "subgroup": None, "motion": True}
+            lk = r.fetch(row, r.refs(row))
+            self.assertEqual(lk.status, "unreadable")
+            self.assertIn("BOCG-10-D-637.PDF: HTTP 404", lk.gap)
+        finally:
+            pf.pdf_text = orig
+
+
 if __name__ == "__main__":
     unittest.main()
 
