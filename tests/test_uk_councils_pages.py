@@ -414,3 +414,10 @@ class SitemapTests(unittest.TestCase):
         page = '<h2 class="dt">Venue</h2><p>Civic Centre</p><h2 class="dt">Date</h2><div><p>\n 13 October 2026\n</p>'
         self.assertEqual(pages.meeting_page_date(page, "Date"), "2026-10-13")
         self.assertIsNone(pages.meeting_page_date("<p>no date here</p>", "Date"))
+
+
+class StrayTailTitleTests(unittest.TestCase):
+    def test_east_cambridgeshire_link_text(self):
+        page = '<a href="/node/2660">Full Council 21/05/2026 "&gt; 6:00 pm</a>'
+        got = pages.parse_list(page, "https://eastcambs.gov.uk/x", "/node/[0-9]+$")
+        self.assertEqual([(m.date, m.title) for m in got], [("2026-05-21", "Full Council")])
