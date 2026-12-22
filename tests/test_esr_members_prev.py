@@ -171,6 +171,36 @@ class Store(unittest.TestCase):
         self.assertEqual(P.ex_first_asker("Soraya Vega Prieto; Manuel Mejias Tapia"), "Soraya Vega Prieto")
         self.assertEqual(P.ex_first_asker("David Araujo Gomez"), P.first_asker("David Araujo Gomez"))
 
+    def test_galicia_s_own_list_from_common_crawl(self):
+        page = open(os.path.join(ROOT, "tests", "fixtures", "es_regions_q2", "ga-deputados-cc-2023.html"),
+                    encoding="utf-8").read()
+        rows = esm.parse_galicia(page)
+        self.assertEqual(len(rows), 75)
+        self.assertIn({"key": "parlamentodegalicia:478", "name": "Noelia Otero Lago"}, rows)
+        self.assertEqual(rows[0], {"key": "parlamentodegalicia:406", "name": "María Encarnación Amigo Díaz"})
+
+    def test_common_crawl_copies_are_read_by_byte_range(self):
+        import gzip
+        page = b'<a href="/Composicion/Deputados/478/otero-lago-noelia" alt="Ver informaci&#xF3;n de &#x27;Otero Lago, Noelia&#x27;">'
+        url = "https://www.parlamentodegalicia.gal/Composicion/Deputados"
+        http = b"HTTP/1.1 200 OK\r\nContent-Type: text/html\r\n\r\n" + page
+        record = gzip.compress(b"WARC/1.0\r\nWARC-Type: response\r\nWARC-Target-URI: " + url.encode()
+                               + b"\r\nContent-Length: %d\r\n\r\n" % len(http) + http)
+        client = unittest.mock.Mock()
+        client._ranged.return_value = record
+        out = P.read_cc_own(client, "es-ga", log=lambda m: None)
+        self.assertEqual(out[0][1], "prev-own-cc")
+        self.assertEqual(out[0][0], [{"key": "parlamentodegalicia:478", "name": "Noelia Otero Lago"}])
+        self.assertTrue(client._ranged.call_args[0][3].startswith("bytes=1014110965-"))
+
+    def test_a_crawled_full_list_lets_surnames_alone_link_but_wikipedia_keeps_its_deputies(self):
+        members = [("Noelia Otero Lago", "wikidata:Q1", 0, "prev-wikidata"),
+                   ("Noelia Otero Lago", "parlamentodegalicia:478", 0, "prev-own-cc"),
+                   ("Marina Ortega Otero", "glwiki:Marina", 0, "prev-wiki"),
+                   ("Marina Ortega Otero", "parlamentodegalicia:468", 0, "prev-own-cc")]
+        self.assertEqual(P.person_of(members, "OTERO LAGO"), "parlamentodegalicia:478")
+        self.assertEqual(P.person_of(members, "Marina Ortega Otero"), "glwiki:Marina")
+
     def test_first_asker(self):
         self.assertEqual(P.first_asker("Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel"),
                          "Noa Susana Díaz Varela")

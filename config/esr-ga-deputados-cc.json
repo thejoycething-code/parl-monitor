@@ -1,0 +1,8 @@
+{
+  "_note": "The Parlamento de Galicia's own deputies page (/Composicion/Deputados) as Common Crawl kept it during the XI legislature (2020-2024): the sitting deputies at each copy's date, those who came in during the term too. Each copy is its WARC record, fetched by byte range from data.commoncrawl.org. Read by tools/esr_members_prev.py (22 December 2026).",
+  "copies": [
+    {"timestamp": "20231001191434", "url": "https://www.parlamentodegalicia.gal/Composicion/Deputados",
+     "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2023-40/segments/1695233510924.74/warc/CC-MAIN-20231001173415-20231001203415-00703.warc.gz",
+     "offset": 1014110965, "length": 9240}
+  ]
+}

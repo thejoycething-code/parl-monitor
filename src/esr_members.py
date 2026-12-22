@@ -575,6 +575,22 @@ def parse_balears(page):
     return rows
 
 
+_GA_CARD = re.compile(r'href="/Composicion/Deputados/(\d+)/[a-z0-9-]+"\s+alt="Ver informaci[^"]*?de \'([^\']+)\'"')
+
+
+def parse_galicia(page):
+    """The Parlamento de Galicia's own deputies page (/Composicion/Deputados): a card per deputy, its link
+    carrying the deputy's number and 'Ver información de 'Surnames, Given''. Read from Common Crawl's copies
+    (22 December 2026): the site itself does not answer us."""
+    rows, seen = [], set()
+    for num, printed in _GA_CARD.findall(_html.unescape(page or "")):
+        if num in seen:
+            continue
+        seen.add(num)
+        rows.append({"key": "parlamentodegalicia:" + num, "name": given_first(printed)})
+    return rows
+
+
 def wikidata_query(position, since):
     """Current holders of a regional deputy position (no end, started since `since`, or in a term that did)."""
     return ("SELECT ?p ?pLabel ?gLabel ?ptyLabel WHERE {\n"
