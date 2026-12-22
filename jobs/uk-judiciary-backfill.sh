@@ -22,6 +22,15 @@ cd "$(dirname "$0")/.."
 # Its own heartbeat, never the Sunday pull's (tools/coverage.py ON_DEMAND).
 export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK judiciary judgments backfill}"
 export PYTHONUNBUFFERED=1
+# HELD (22 December 2026): the Open Justice Licence says it covers court
+# judgments "in which Crown copyright subsists", wherever published, and needs
+# a separate licence for computational analysis; judiciary.uk's own OGL notice
+# is "unless otherwise indicated". Runs only once the National Archives
+# licence Chris applied for is granted: UK_JUD_LICENSED=1.
+if [ "${UK_JUD_LICENSED:-0}" != 1 ]; then
+  echo "uk-judiciary-backfill is held until the Find Case Law licence is granted (UK_JUD_LICENSED=1)."
+  exit 0
+fi
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 python3 tools/uk_judiciary.py --since "${UK_JUD_SINCE:-2019-01-01}" --budget-seconds "${UK_JUD_SECONDS:-19800}"

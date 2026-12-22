@@ -9,8 +9,11 @@ England and Wales before the Find Case Law sweep began in September 2026).
 The Courts and Tribunals Judiciary publishes the judgments of public interest
 (about 10,400 since May 2019: Court of Appeal and High Court judgments, Crown
 Court sentencing remarks, anonymity orders) under the Open Government Licence
-(www.judiciary.uk/copyright), not the Open Justice Licence that covers Find
-Case Law; so this reader needs no licence from The National Archives. The site
+(www.judiciary.uk/copyright, "unless otherwise indicated"). HELD, 22 December
+2026: the Open Justice Licence says it covers court judgments in which Crown
+copyright subsists and asks for a separate licence for computational
+analysis, so this reader runs only once that licence is granted (not in the
+Sunday pull; jobs/uk-judiciary-backfill.sh needs UK_JUD_LICENSED=1). The site
 is WordPress: its REST API (post type 'judgment') gives each judgment's text,
 or a front page and its PDF, which is then read. Each is matched through the
 courts' gate (src/court_gate.py) and stored once, areas '[]' when off our
