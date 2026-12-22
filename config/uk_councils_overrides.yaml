@@ -98,5 +98,8 @@ councils:
   mid-ulster: {platform: cmis, cmis_meetings: 'https://mid-ulster.cmis-ni.org/midulster/MeetingsCalendar.aspx'}
   antrim-newtownabbey: {platform: pages, pages_list: ['https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2025-(1)/', 'https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2025/', 'https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2024/'], pages_flat: {'https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2025-(1)/': Council, 'https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2025/': Council, 'https://antrimandnewtownabbey.gov.uk/council/committees-meetings/council-monthly-meetings/2024/': Council}, pages_doc: /getmedia/|/getattachment/}
   lisburn-castlereagh: {platform: pages, pages_list: ['https://www.lisburncastlereagh.gov.uk/council-and-performance/meetings-and-minutes/previous-meetings?delta=20'], pages_more: '&start={n1}', pages_meeting: '/w/[a-z0-9-]+-20[0-9][0-9]-[0-9][0-9]-[0-9][0-9](-[0-9]+)?$', pages_skip: 'planning|licensing|audit', pages_doc: '/documents/[0-9]+/'}
+  renfrewshire: {platform: cmis, cmis_meetings: 'https://renfrewshire.cmis.uk.com/renfrewshire/Meetings.aspx'}
+  argyll-and-bute: {platform: moderngov, base: 'https://www.argyll-bute.gov.uk/moderngov/'}
+  shetland-islands: {platform: coins, coins_base: 'https://coins.shetland.gov.uk/'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
