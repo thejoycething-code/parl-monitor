@@ -764,3 +764,12 @@ class SharedNameTests(unittest.TestCase):
         self.assertEqual(hr.relink_shared_names(self.conn, index), 1)
         rows = [tuple(r) for r in self.conn.execute("SELECT member_id FROM hu_votes")]
         self.assertEqual(rows, [("b034",)])
+
+
+class LetterFullStopTests(unittest.TestCase):
+    def test_a_2013_letter_ending_with_a_full_stop_and_split_words(self):
+        from src import amendtext_hu as hu
+        t = ("MAGYARORSZÁG KORMÁNYA\nZárószavazás el őtti módosító javasla t\nA T/11210/1 .1. számú törvényhez "
+             "a következ ő\nzárószavazás el őtti módosító javaslato t\nterjeszti el ő.\n"
+             "1. A törvényjavaslat 3. § (2) bekezdése helyébe lép.\nIndokolás\nMert.")
+        self.assertTrue(hu.letter_purpose(t).startswith("1. A törvényjavaslat 3. §"))

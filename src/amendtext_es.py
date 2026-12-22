@@ -826,7 +826,13 @@ def volume_range(url):
 # "ENMIENDA Nº 7" beside it is the group's private count): probed on the Mini,
 # 22 December 2026. The group is named by the covering letter before it ("El
 # Grupo Parlamentario Popular en el Congreso, al amparo de ... presenta").
-_STAMP = re.compile(r"(?<![\d.,/])00(\d{4})(?![\d.,/])")
+# PDeCAT's pages print it spaced: "ENMIENDA 0 0 3 8 1 4 / Que presenta el Grupo
+# Parlamentario Plural, a instancias de FERRAN BEL i ACCENSI" (2022 TOMO_XII)
+_STAMP = re.compile(r"(?<![\d.,/])(?:00(\d{4})|0 0 (\d) (\d) (\d) (\d))(?![\d.,/])")
+
+
+def _stamp_number(m):
+    return int(m.group(1) or "".join(m.group(i) for i in range(2, 6)))
 # "El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE
 # NACIONALISTA GALEGO, Néstor Rego Candamil, al amparo ..." (2022 TOMO_X)
 _LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*"
@@ -848,7 +854,7 @@ def split_volume(text, first, last, carried=""):
     A volume can open in the middle of a group's series, its letter in the
     volume before (2022 TOMO_III goes on with Ciudadanos' "ENMIENDA Nº 313"
     from TOMO_II): such stamps carry that volume's last letter's group."""
-    stamps = [m for m in _STAMP.finditer(text or "") if first <= int(m.group(1)) <= last]
+    stamps = [m for m in _STAMP.finditer(text or "") if first <= _stamp_number(m) <= last]
     letters = [(m.start(), m.group("g")) for m in _LETTER.finditer(text or "")]
     out = {}
     for i, m in enumerate(stamps):
@@ -862,7 +868,10 @@ def split_volume(text, first, last, carried=""):
             if pos >= m.start():
                 break
             group = g
-        out.setdefault(str(int(m.group(1))), []).append((block, group))
+        # a block naming its own group ("Que presenta el Grupo Parlamentario
+        # Plural, a instancias de ...") goes by that, not the last letter
+        own = re.search(r"presentan?\s+(?:el\s+)?Grupo\s+Parlamentario\s+([^\n,]{2,80})", block[:400], re.I)
+        out.setdefault(str(_stamp_number(m)), []).append((block, own.group(1) if own else group))
     return out
 
 
