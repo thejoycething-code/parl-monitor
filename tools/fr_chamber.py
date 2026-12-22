@@ -671,9 +671,13 @@ def questions(run):
         if run.out_of_time("question dumps", run.questions):
             return
         try:
-            blob = run.client.get_bytes(url, FEED, "questions-" + kind, archive=False,
-                                        timeout=180)
+            from src import pq_answers_fr
+            blob = pq_answers_fr.cached_dump(url)
+            if blob is None:
+                blob = run.client.get_bytes(url, FEED, "questions-" + kind, archive=False,
+                                            timeout=180)
             zf = zipfile.ZipFile(io.BytesIO(blob))
+            pq_answers_fr.keep_dump(url, blob)      # the answers reader uses this copy
         except (FetchError, zipfile.BadZipFile) as exc:
             run.gap("{0} questions dump unreadable: {1}".format(kind, str(exc)[:100]))
             continue

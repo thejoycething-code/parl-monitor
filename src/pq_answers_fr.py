@@ -97,9 +97,12 @@ Language: French. The key line is the answer's own sentence, verbatim.
 
 from __future__ import annotations
 
+import hashlib
 import io
 import json
+import os
 import re
+import time
 import zipfile
 
 from src import pq_answers
@@ -356,6 +359,50 @@ def parse_senate_page(page, url):
     return pq_answers.Answer("unanswered", **base)
 
 
+# ONE DOWNLOAD A RUN (22 December 2026). tools/fr_chamber.py reads the same
+# 49 MB Questions_ecrites dump minutes before this reader does, and the daily
+# sweep fetched it twice (the second time in Range parts: 1,164 s, enough to
+# run fr-weekly past its hour). Whoever reads a current dump first keeps it here
+# for DUMP_CACHE_HOURS; the other uses that copy. Not committed (.gitignore).
+DUMP_CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                          "data", ".dump-cache")
+DUMP_CACHE_HOURS = 6
+
+
+def _dump_path(url):
+    return os.path.join(DUMP_CACHE, hashlib.sha1(url.encode("utf-8")).hexdigest()[:16] + "-" +
+                        url.rstrip("/").rsplit("/", 1)[-1])
+
+
+def cached_dump(url, now=None):
+    """The bytes kept for url within DUMP_CACHE_HOURS, or None."""
+    if os.environ.get("PM_DUMP_CACHE") == "0":
+        return None
+    path = _dump_path(url)
+    try:
+        age = (now or time.time()) - os.path.getmtime(path)
+        if age > DUMP_CACHE_HOURS * 3600:
+            return None
+        with open(path, "rb") as fh:
+            return fh.read()
+    except OSError:
+        return None
+
+
+def keep_dump(url, blob):
+    """Keep a freshly read dump for the run's other reader. Never fails the run."""
+    if os.environ.get("PM_DUMP_CACHE") == "0":
+        return
+    try:
+        os.makedirs(DUMP_CACHE, exist_ok=True)
+        tmp = _dump_path(url) + ".part"
+        with open(tmp, "wb") as fh:
+            fh.write(blob)
+        os.replace(tmp, _dump_path(url))
+    except OSError:
+        pass
+
+
 class Dumps:
     """The two question dumps, each downloaded once per run on first use."""
 
@@ -378,10 +425,15 @@ class Dumps:
             slug = "questions-" + code.lower() + ("" if leg == LEGISLATURE else "-{0}".format(leg))
             # In Range parts where the client offers it (9 December 2026): the
             # host drops whole GETs of the 14th's 134 MB QE dump part-way.
-            parts = getattr(self.client, "get_bytes_in_parts", None)
-            blob = (parts(url, FEED, slug, timeout=45) if callable(parts)
-                    else self.client.get_bytes(url, FEED, slug, archive=False, timeout=600))
-            self.zips[k] = zipfile.ZipFile(io.BytesIO(blob))
+            blob = cached_dump(url)
+            if blob is None:
+                parts = getattr(self.client, "get_bytes_in_parts", None)
+                blob = (parts(url, FEED, slug, timeout=45) if callable(parts)
+                        else self.client.get_bytes(url, FEED, slug, archive=False, timeout=600))
+                self.zips[k] = zipfile.ZipFile(io.BytesIO(blob))
+                keep_dump(url, blob)
+            else:
+                self.zips[k] = zipfile.ZipFile(io.BytesIO(blob))
         except Exception as exc:                        # noqa: BLE001 - one failure per run
             self.errors[k] = "{0} dump unreadable: {1}: {2}".format(
                 code, type(exc).__name__, str(exc)[:120])
