@@ -290,6 +290,10 @@ class OwnLists(unittest.TestCase):
         rows = esm.parse_aragon(self.page("ar-roster.html"))
         self.assertEqual(len(rows), 67)
         self.assertEqual(self.parties(rows), {"PP": 26, "PSOE": 18, "VOX": 14, "CHA": 6, None: 3})
+        # an earlier legislature's list: every card closed, so all are kept
+        past = esm.parse_aragon(self.page("ar-roster.html"), past=True)
+        self.assertGreater(len(past), len(rows))
+        self.assertTrue({r["key"] for r in rows} <= {r["key"] for r in past})
 
     def test_cantabria_castilla_leon_extremadura_la_rioja_clm(self):
         self.assertEqual(len(esm.parse_cantabria(self.page("cb-roster.html"))), 12)
