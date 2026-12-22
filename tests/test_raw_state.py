@@ -1393,3 +1393,20 @@ class PushOnlyTests(RawReleaseFixture):
         self.assertEqual(rs.push(log=self.log.append, only=["2026-11-10"]), 0)
         self.assertNotIn("2026-11-09", self.side["folders"])
         self.assertEqual(self.side["folders"]["2026-11-10"]["parts"], 2)
+
+
+from unittest import mock  # noqa: E402
+
+
+class PartCapTests(unittest.TestCase):
+    """22 December 2026: more parts while the release has room."""
+
+    def test_roomy_only_below_the_asset_room(self):
+        with mock.patch.dict(os.environ, {"RAW_MAX_PARTS": "96"}):
+            self.assertEqual(rs.part_cap(540), 96)
+            self.assertEqual(rs.part_cap(rs.RELEASE_ASSET_ROOM), rs.MAX_PARTS)
+            self.assertEqual(rs.part_cap(None), rs.MAX_PARTS)
+
+    def test_zero_keeps_the_old_cap(self):
+        with mock.patch.dict(os.environ, {"RAW_MAX_PARTS": "0"}):
+            self.assertEqual(rs.part_cap(10), rs.MAX_PARTS)

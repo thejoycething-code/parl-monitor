@@ -71,3 +71,4 @@ def _robots_obeyed(monkeypatch):
 os.environ.setdefault("PM_SCHEMA_TEMPLATE", "1")
 # No shared French question-dump copy between tests (src/pq_answers_fr.DUMP_CACHE).
 os.environ.setdefault("PM_DUMP_CACHE", "0")
+os.environ.setdefault("RAW_MAX_PARTS", "0")   # no release lookup in tests (raw_state.part_cap)
