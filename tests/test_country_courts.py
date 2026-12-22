@@ -378,8 +378,13 @@ class ReaderTests(unittest.TestCase):
             '<td>3/2021&nbsp;Z.&nbsp;z.</td> <td><a href="3/">Rozhodnutie pléna Ústavného súdu '
             'Slovenskej republiky zo 17. marca 2021, ktorým sa mení a dopĺňa Spravovací a rokovací '
             'poriadok</a>')
+        page += ('<td>13/2024&nbsp;Z.&nbsp;z.</td> <td><a href="13/">Nález Ústavného súdu Slovenskej '
+                 'republiky sp. zn. PL. ÚS 17/2022 z 13. decembra 2023 vo veci vyslovenia nesúladu</a>')
         rows = {r["ruling_key"]: r for r in sk.parse_register(page)}
-        self.assertEqual(sorted(rows), ["sk:186/2016", "sk:290/2010"])
+        self.assertEqual(sorted(rows), ["sk:13/2024", "sk:186/2016", "sk:290/2010"])
+        # The optional case must not stop short and drop the date (PR 1910's slip).
+        self.assertEqual(rows["sk:13/2024"]["date"], "2023-12-13")
+        self.assertEqual(rows["sk:13/2024"]["case_no"], "PL. ÚS 17/2022, 13/2024 Z. z.")
         self.assertEqual(rows["sk:290/2010"]["date"], "2010-05-18")
         r = rows["sk:186/2016"]
         self.assertIsNone(r["date"])
