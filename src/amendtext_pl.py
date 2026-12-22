@@ -562,6 +562,12 @@ def _unnumbered(lines):
         if depth <= 0 and item_number(t, 1):
             return False
         if _MOVER.match(t) or _SIGNED.match(t) or _UWAGA.match(t) or (depth <= 0 and _SECTION_END.match(t)):
+            # A motion to reject the bill heads a numbered list ("odrzucić
+            # projekt ustawy" then "1 ) w art. 1 ..." and "2) ...", 8/197-A):
+            # the list's, not one unnumbered change.
+            if re.match(r"odrzuci[ćc]\s+projekt", body[0], re.I) and any(
+                    item_number(x, 1) for x in body) and any(item_number(x, 2) for x in body):
+                return False
             return True
         depth += quote_depth(t)
     return False
