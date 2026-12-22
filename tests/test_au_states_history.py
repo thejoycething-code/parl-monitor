@@ -328,6 +328,8 @@ class QldWaybackCutOff(unittest.TestCase):
 
             def get_bytes_in_parts(self, url, feed, slug, **kw):
                 parts.append(url)
+                if "documents.parliament.qld.gov.au" in url:   # this capture is itself cut off
+                    return b"%PDF-1.5 still cut off"
                 return b"%PDF-1.5 whole %%EOF"
 
         conn = store()
@@ -335,6 +337,8 @@ class QldWaybackCutOff(unittest.TestCase):
         au_states_store.ensure_schema(conn)
         S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
         self.assertTrue(parts and all(u.startswith("https://web.archive.org/web/2026id_/") for u in parts))
+        # The cut-off capture at documents. sends it on to the old address.
+        self.assertTrue(any("www.parliament.qld.gov.au/documents/hansard/" in u for u in parts))
 
 
 class TasOlderNames(unittest.TestCase):

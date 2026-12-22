@@ -2247,22 +2247,29 @@ def pull_qld_votes(conn, client, today, tax, budget):
                 # Wayback Machine's copy of the same file, in a history read.
                 # The 2014 files were captured under the old address too
                 # (www.parliament.qld.gov.au/documents/hansard/...).
+                # The archive's newest copy at one address can be a capture cut
+                # off at 1 MB (2014-09-09 at documents., 22 December 2026) while
+                # the other address leads to a whole one: keep the first whole
+                # PDF, else the longest part-copy (which reads as a gap).
+                best = None
                 for k, src in enumerate((url, qld_hansard_old_url(date))):
+                    wb = QLD_WAYBACK.format(url=src)
+                    slug = "qld-hansard-wb-" + date + ("-old" if k else "")
                     try:
-                        wb = QLD_WAYBACK.format(url=src)
-                        slug = "qld-hansard-wb-" + date + ("-old" if k else "")
-                        raw = client.get_bytes(wb, FEED, slug, archive=False)
-                        if not raw.startswith(b"%PDF"):
-                            raw = None
-                        elif b"%%EOF" not in raw[-4096:]:
-                            # The archive cuts a long answer off (1 MB of the
-                            # 2014-09-09 Record, 22 December 2026): read it in parts.
-                            raw = client.get_bytes_in_parts(wb, FEED, slug + "-parts",
+                        got = client.get_bytes(wb, FEED, slug, archive=False)
+                        if got.startswith(b"%PDF") and b"%%EOF" not in got[-4096:]:
+                            got = client.get_bytes_in_parts(wb, FEED, slug + "-parts",
                                                             part_bytes=QLD_WAYBACK_PART)
                     except FetchError:
-                        raw = None
-                    if raw is not None:
+                        continue
+                    if not got.startswith(b"%PDF"):
+                        continue
+                    if b"%%EOF" in got[-4096:]:
+                        best = got
                         break
+                    if best is None or len(got) > len(best):
+                        best = got
+                raw = best
             if raw is None:
                 _gap(conn, today, "Queensland Record of Proceedings {0}: {1}".format(date, _cause(e)))
                 gaps += 1
