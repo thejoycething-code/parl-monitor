@@ -150,6 +150,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s, log=pri
         page = client.get_text(url, FEED, slug + "-cmis-calendar", archive=False)
     except FetchError as exc:
         return meetings, moments, ["{0}: calendar unreadable ({1})".format(slug, exc)]
+    if cmis.month_picker(page) and not cmis.scheduler(page):
+        return read_list_view(client, council, page, since, last, done, tax, wl, budget_s, started)
     seen = set()
     for _month in range(MAX_MONTHS):
         target = cmis.scheduler(page)
@@ -203,6 +205,58 @@ def read_council(client, council, since, until, done, tax, wl, budget_s, log=pri
         except FetchError as exc:
             gaps.append("{0}: the month before {1} unreadable ({2})".format(slug, oldest, exc))
             break
+    return meetings, moments, gaps
+
+
+def read_list_view(client, council, page, since, last, done, tax, wl, budget_s, started):
+    """CMIS sites that list a month's meetings in a grid: turn the month picker back a month at a time and
+    open each meeting's own page."""
+    slug, url = council["slug"], council["cmis_meetings"]
+    meetings, moments, gaps = [], [], []
+    picker = cmis.month_picker(page)
+    year, month = last.year, last.month
+    for _month in range(MAX_MONTHS):
+        if datetime.date(year, month, 1) < since.replace(day=1):
+            break
+        try:
+            page = client.post_form(url, cmis.month_fields(cmis.form_fields(page), picker, year, month),
+                                    FEED, "{0}-cmis-list-{1}-{2:02d}".format(slug, year, month))
+        except FetchError as exc:
+            gaps.append("{0}: the list for {1}-{2:02d} unreadable ({3})".format(slug, year, month, exc))
+            break
+        for appt in cmis.list_rows(page, url):
+            day = datetime.date.fromisoformat(appt.date)
+            if (day.year, day.month) != (year, month):
+                continue
+            if day > last or day < since or (slug, appt.id) in done or not wanted(appt.title):
+                continue
+            if time.monotonic() - started > budget_s:
+                gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
+                return meetings, moments, gaps
+            try:
+                answer = client.get_text(appt.url, FEED, "{0}-m{1}".format(slug, appt.id))
+            except FetchError as exc:
+                gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, appt.id, exc))
+                continue
+            mp = cmis.parse_meeting_page(answer, appt.url)
+            if mp is None:
+                gaps.append("{0}: meeting {1} gave no meeting page".format(slug, appt.id))
+                continue
+            found, read = [], cmis.docs_to_read(mp.docs)
+            for doc in read:
+                try:
+                    raw = client.get_bytes(doc.url, FEED, "{0}-m{1}-doc".format(slug, appt.id))
+                except FetchError as exc:
+                    gaps.append("{0}: a document of meeting {1} unreadable ({2})".format(slug, appt.id, exc))
+                    continue
+                found.extend(moment_rows(council, appt, appt.title, appt.url, mp.webcast, doc,
+                                         paragraphs(pdf_text(raw)), tax, wl))
+            moments.extend(found)
+            meetings.append(dict(
+                council=slug, meeting_id=appt.id, committee_id=mp.committee_id, committee=appt.title,
+                dated=appt.date, webcast=int(bool(mp.webcast)), minutes_published=int(bool(read)),
+                items=len(mp.docs), moments=len(found), url=appt.url))
+        year, month = (year, month - 1) if month > 1 else (year - 1, 12)
     return meetings, moments, gaps
 
 
