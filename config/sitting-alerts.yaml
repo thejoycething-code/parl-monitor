@@ -1,10 +1,13 @@
 # Top three moments after each sitting, from James Bot (src/sitting_alerts.py,
 # tools/sitting_alerts.py; Chris, 22 December 2026). Hand-edited.
 #
-# channel: the Slack channel id James Bot posts the alerts in. While it is
-# empty nothing is posted: each run writes what it would have sent to
-# data/alerts/sitting-preview/<date>.md instead. Chris picks the channel.
-channel:
+# channel: the Slack channel id James Bot posts the alerts in, or "dm" for
+# James Bot's DM with Chris (slack_dm_user_id in config/secrets.yaml). While it
+# is empty nothing is posted: each run writes what it would have sent to
+# data/alerts/sitting-preview/<date>.md instead.
+# Chris, 22 December 2026 (card): DM to him for the two-week trial, UK and
+# Irish committees, before any staff channel.
+channel: dm
 # The trial: UK and Irish committees first, then UK councils (Chris: "Build
 # cities and councils for the UK only for now").
 countries: [uk, ie]

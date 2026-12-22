@@ -207,9 +207,11 @@ def test_judge_queue_round_trip(tmp_path):
     assert session_queue.read_queue(path, sa.QUEUE_MARKER)[0] == []
 
 
-def test_settings_default_to_no_channel():
+def test_settings_trial_goes_to_chris_dm():
     got = sa.settings()
-    assert got["channel"] in (None, "") and got["per_sitting"] == 3
+    assert got["channel"] == "dm" and got["per_sitting"] == 3
+    assert sa.resolve_channel("dm", {"slack_dm_user_id": "U999"}) == "U999"
+    assert sa.resolve_channel("dm", {}) is None and sa.resolve_channel("C1", {}) == "C1"
     assert "uk-evidence" in got["sources"] and got["sources"][0] != "uk-councils"
 
 
@@ -219,3 +221,14 @@ def test_inbox_keeps_fresh_flag(tmp_path):
     tag = sc.inbox(str(tmp_path), log=lambda *a: None)[0]
     assert tag["fresh"] and tag["thread_ts"] == "1766400000.000100" and tag["ts"] == "1766400000.0001002"
     assert tag["text"] == "clip Danny Kruger at the Health Committee on 15 December 2026"
+
+
+def test_dm_clips_use_the_channel_slack_returns(tmp_path):
+    inbox = tmp_path / "inbox"
+
+    def post(channel, text, thread_ts=None):
+        return ("1766400000.000200", "D0DM")
+    sa.run(store(), today=TODAY, conf=conf(channel="U999", min_score=1, clip_inbox=str(inbox)), post=post,
+           prompts=prompts(tmp_path), five_ca=str(tmp_path), sent_path=str(tmp_path / "sent.json"),
+           judged_path=str(tmp_path / "j.json"), preview_dir=str(tmp_path / "p"), log=lambda *a: None)
+    assert {t["channel"] for t in sc.inbox(str(inbox), log=lambda *a: None)} == {"D0DM"}

@@ -467,12 +467,13 @@ def run(conn, today=None, conf=None, post=None, log=print, prompts=None, five_ca
         if not channel:
             previews.append(text)
             continue
-        ts = post(channel, text)
+        got = post(channel, text)
+        ts, where = (got if isinstance(got, tuple) else (got, channel))
         if not ts:
             log("  [gap] sitting alert %s not posted" % sitting)
             continue
         for n, m in enumerate(clipping, 1):
-            drop_clip(conf["clip_inbox"], channel, ts, n, m)
+            drop_clip(conf["clip_inbox"], where or channel, ts, n, m)
         clips_left -= len(clipping)
         sent[sitting] = {"date": top[0]["date"], "sent": today.isoformat(), "ts": ts,
                          "moments": [m["id"] for m in top]}
@@ -492,6 +493,17 @@ def run(conn, today=None, conf=None, post=None, log=print, prompts=None, five_ca
     return {"sent": done, "previewed": len(previews), "moments": len(found)}
 
 
+def resolve_channel(channel, secrets=None):
+    """'dm' -> Chris's Slack user id (slack_dm_user_id in config/secrets.yaml, as the same-day alerts use), so
+    James Bot posts in his DM with Chris; anything else as it is. None when 'dm' has no id."""
+    if str(channel or "").strip().lower() != "dm":
+        return channel
+    if secrets is None:
+        from src import publish
+        secrets = publish.load_secrets()
+    return (secrets or {}).get("slack_dm_user_id") or None
+
+
 def james_bot_post(sender=None, runner=None):
     """post(channel, text) through the CoS's sender (src/edition_thread), or None when it isn't on this machine."""
     import subprocess
@@ -509,5 +521,6 @@ def james_bot_post(sender=None, runner=None):
         args = ["post", channel, "--no-joke"] + (["--thread", thread_ts] if thread_ts else [])
         rc, out = et._run(args, text, run_)
         time.sleep(1)
-        return out.get("ts") if rc == 0 else None
+        # a DM posted to a user id comes back with the DM's own channel id, which the clip lane's replies need
+        return (out.get("ts"), out.get("channel") or channel) if rc == 0 else (None, None)
     return post

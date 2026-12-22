@@ -22,7 +22,7 @@ campaigners; committees first.
    under it. Ledger: `data/alerts/sittings-sent.json` (a sitting is alerted
    once).
 
-While `channel` in `config/sitting-alerts.yaml` is empty nothing posts: each
+`channel: dm` (the trial, Chris 22 Dec 2026) posts in James Bot's DM with Chris. While `channel` in `config/sitting-alerts.yaml` is empty nothing posts: each
 run writes `data/alerts/sitting-preview/<date>.md`. `--preview` does the same
 whatever the config says.
 

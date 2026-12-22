@@ -63,6 +63,11 @@ def main(argv=None, conn=None, post=None):
         print("sitting alerts: session queue: %d item(s) written to %s" % (n, args.queue_out))
         return 0
 
+    if conf.get("channel"):
+        resolved = sa.resolve_channel(conf["channel"])
+        if not resolved:
+            print("[gap] sitting alerts: channel 'dm' but no slack_dm_user_id in config/secrets.yaml; preview only")
+        conf = dict(conf, channel=resolved)
     if args.preview:
         conf = dict(conf, channel=None)
     if conf.get("channel") and post is None:
