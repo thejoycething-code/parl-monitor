@@ -2146,6 +2146,29 @@ es-mu:
   language: es
   brand: hazteoir
 
+es-mu-com:
+  status: needs-agreement
+  agreement: null
+  source: "Asamblea Regional de Murcia (its own YouTube channel, UCGWt3Hunyq2i8Qso_de8x5g); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCGWt3Hunyq2i8Qso_de8x5g
+  override: &es_youtube_es_mu_com >-
+    Chris, 4 December 2026 (12:48): "If they're live on YouTube we can go for
+    those". The chamber's own channel carries its plenaries whole; James Bot
+    fetches the speaker's stretch asked for by name and day ("clip Rubén
+    Martínez Alpañez on 11 November, Murcia") or a YouTube link with times.
+  terms: >-
+    YouTube's terms; the chamber's own site did not answer. Credit the chamber.
+  credit: "Fuente: Asamblea Regional de Murcia"
+  # its live subtitles are burned in (x 660-1260, y 940-1050 at 1080p): blurred under our captions in the
+  # social shapes; the sign-language inset (bottom right) stays, outside the narrow crops
+  blur: [[560, 925, 800, 140]]
+  post_credit: "Video: Asamblea Regional de Murcia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
 es-ib:
   status: needs-agreement
   agreement: null
@@ -2162,10 +2185,43 @@ es-ib:
   language: es
   brand: hazteoir
 
+es-ib-com:
+  status: needs-agreement
+  agreement: null
+  source: "Parlament de les Illes Balears (its own YouTube channel, UCpLm25L3R1VVOQDFiSCCmDA); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCpLm25L3R1VVOQDFiSCCmDA
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; parlamentib.es timed out. Credit the chamber.
+  credit: "Fuente: Parlament de les Illes Balears"
+  post_credit: "Video: Parlament de les Illes Balears (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
 es-ct:
   status: needs-agreement
   agreement: null
   source: "Parlament de Catalunya (its own YouTube channel, UCeaOTM-Usz7hp4t43t6Kt2A)"
+  fetch: youtube
+  channel: UCeaOTM-Usz7hp4t43t6Kt2A
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; parlament.cat/web/avis is disallowed and canalparlament.cat
+    did not answer. Credit the chamber.
+  credit: "Font: Parlament de Catalunya"
+  post_credit: "Video: Parlament de Catalunya (YouTube)"
+  logo: true
+  retention_days: 30
+  language: ca
+  brand: hazteoir
+
+es-ct-com:
+  status: needs-agreement
+  agreement: null
+  source: "Parlament de Catalunya (its own YouTube channel, UCeaOTM-Usz7hp4t43t6Kt2A); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCeaOTM-Usz7hp4t43t6Kt2A
   override: *es_youtube
@@ -2196,10 +2252,43 @@ es-cm:
   language: es
   brand: hazteoir
 
+es-cm-com:
+  status: needs-agreement
+  agreement: null
+  source: "Cortes de Castilla-La Mancha (its own YouTube channel, UCnv_UB9qXkE8YWpDOp6_p2g); its committees on the same channel (22 December 2026)"
+  fetch: youtube
+  channel: UCnv_UB9qXkE8YWpDOp6_p2g
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; the videoteca's search is script-built with no speech
+    times served. Credit the chamber.
+  credit: "Fuente: Cortes de Castilla-La Mancha"
+  post_credit: "Video: Cortes de Castilla-La Mancha (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
 es-ex:
   status: needs-agreement
   agreement: null
   source: "Asamblea de Extremadura (its own YouTube channel, UCDRei0Imqv9iV8mHQdYwGdQ)"
+  fetch: youtube
+  channel: UCDRei0Imqv9iV8mHQdYwGdQ
+  override: *es_youtube
+  terms: >-
+    YouTube's terms; no reuse terms of the Asamblea's own read (8 December 2026). Credit the chamber.
+  credit: "Fuente: Asamblea de Extremadura"
+  post_credit: "Video: Asamblea de Extremadura (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  brand: hazteoir
+
+es-ex-com:
+  status: needs-agreement
+  agreement: null
+  source: "Asamblea de Extremadura (its own YouTube channel, UCDRei0Imqv9iV8mHQdYwGdQ); its committees on the same channel (22 December 2026)"
   fetch: youtube
   channel: UCDRei0Imqv9iV8mHQdYwGdQ
   override: *es_youtube
