@@ -1496,3 +1496,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   State of Mexico, Chihuahua (54 of its last 100 streams), Yucatán, Sonora and Córdoba's Legislature, the same way.
   Pará, Amazonas, Veracruz, Michoacán and two Argentine provinces' channels carry none; Ceará's are joint "Reunião de
   Comissões Técnicas".
+- **British Columbia's archive moved** (22 December 2026): videoarchive.leg.bc.ca now answers only a relocation
+  notice, so the BC route found nothing. The Hansard Video Archive (hansard.leg.bc.ca/VideoArchive, keyless) lists
+  each meeting by category, with its HLS named on its Watch page; src/isilive_video.py reads it now. On that day it
+  held the House from October 2025 to 6 May 2026, and Committees A and C (the Committee of Supply's two sections,
+  whose chair calls by riding as the Speaker does) to 26 May, and no select committee yet. A request naming a
+  committee goes to Committees A and C; a day it doesn't hold is answered so.

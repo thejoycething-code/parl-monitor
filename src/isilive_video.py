@@ -36,9 +36,15 @@ SK_STREAM = SK_HARMONY + "/PowerBrowserData/GetStreamData?id=%d"
 # copy; the Assembly's own archive (videoarchive.leg.bc.ca, Sliq Harmony, keyless, linked from each Hansard
 # day) has every House sitting whole ("Meeting of the Legislative Assembly", location "House"), morning and
 # afternoon apart.
-BC_HARMONY = "https://videoarchive.leg.bc.ca/Harmony/en/api"
-BC_DAY = BC_HARMONY + "/Data/GetContentEntityByYMD/%s/-1"
-BC_STREAM = BC_HARMONY + "/PowerBrowserData/GetStreamData?id=%d"
+# The archive moved (found 22 December 2026): videoarchive.leg.bc.ca now answers only a relocation notice, and the
+# Hansard Video Archive (hansard.leg.bc.ca/VideoArchive, keyless) lists each meeting by category ("Hansard — House —
+# Tuesday, May 5, 2026, a.m.") with its HLS named on its Watch page (Media/MeetingStream/<id>/<file>.m3u8). On that
+# day it held October 2025 to 6 May 2026 for the House and Committees A and C (the Committee of Supply's two
+# sections) to 26 May, and no select committee yet: what it doesn't hold is said so.
+BC_ARCHIVE = "https://hansard.leg.bc.ca/VideoArchive"
+BC_LIST = BC_ARCHIVE + "/Meetings?SortBy=Oldest&StartDate=%s&CategoryId=%d"
+BC_WATCH = BC_ARCHIVE + "/Meetings/Watch/%d"
+BC_HOUSE, BC_SUPPLY = (1,), (2, 3)      # the House; Committee A and Committee C
 _last = [0.0]
 
 
@@ -172,26 +178,42 @@ def turns_sk(words, name, roster):
     return out, there
 
 
-def bc_sittings(day, get):
-    """The HLS of each of British Columbia's House sittings on `day`, morning first: [(entity id, url)]."""
-    import json
-    from src import us_floor_video as uv
-    rows = [(e.get("ActualStart") or e.get("ScheduledStart") or "", e["Id"])
-            for e in (json.loads(_text(get(BC_DAY % day.strftime("%Y%m%d")))) or {}).get("ContentEntityDatas") or []
-            if (e.get("Location") or "") == "House" and re.match(r"^Meeting of the Legislative Assembly",
-                                                                  e.get("Title") or "")]
+def bc_meetings(page, day):
+    """[(id, title)] of the meetings on `day` in one Meeting Index page."""
+    import html
+    page = html.unescape(_text(page))
     out = []
-    for _start, eid in sorted(rows):
-        got = uv.hls(json.loads(_text(get(BC_STREAM % eid))))
-        if got:
-            out.append((eid, got[0]))
+    for m in re.finditer(r'Details/(\d+)">\s*<h6[^>]*>Hansard\s*\W\s*([^<]+)</h6>', page):
+        title = re.sub(r"\s+", " ", m.group(2)).strip()
+        when = re.search(r"(\w+ \d{1,2}, \d{4})", title)
+        try:
+            on = datetime.datetime.strptime(when.group(1), "%B %d, %Y").date() if when else None
+        except ValueError:
+            on = None
+        if on == day:
+            out.append((int(m.group(1)), title))
+    return out
+
+
+def bc_sittings(day, get, categories=BC_HOUSE):
+    """The HLS of each of British Columbia's meetings on `day` in `categories` (the House by default; Committees A
+    and C for the Committee of Supply), morning first: [(meeting id, url)]."""
+    rows = []
+    for cat in categories:
+        rows += bc_meetings(get(BC_LIST % (day.isoformat(), cat)), day)
+    out = []
+    for mid, _title in sorted(rows, key=lambda r: (" p.m." in r[1], r[0])):
+        m = re.search(r'["\'](https://[^"\']+/Media/MeetingStream/%d/[^"\']+\.m3u8)' % mid, _text(get(BC_WATCH % mid)))
+        if m:
+            out.append((mid, m.group(1)))
     return out
 
 
 def sittings(cc, day, get=_get):
     """[(key, url)]: each sitting that day (British Columbia sits mornings and afternoons apart)."""
-    if cc == "ca-bc":
-        return [("%s-%s-%d" % (cc, day.isoformat(), eid), url) for eid, url in bc_sittings(day, get)]
+    if cc in ("ca-bc", "ca-bc-supply"):
+        cats = BC_SUPPLY if cc == "ca-bc-supply" else BC_HOUSE
+        return [("ca-bc-va-%s-%d" % (day.isoformat(), mid), url) for mid, url in bc_sittings(day, get, cats)]
     one = sitting(cc, day, get)
     return [(key(cc, day), one)] if one else []
 
