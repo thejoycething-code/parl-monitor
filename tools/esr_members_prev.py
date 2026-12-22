@@ -252,7 +252,9 @@ GIVEN = {"xose": "jose", "josep": "jose", "pepe": "jose", "xoan": "juan", "xan":
          "monserrat": "montserrat", "nacho": "ignacio", "xabier": "javier", "xavier": "javier", "jordi": "jorge",
          "pere": "pedro", "lluis": "luis", "miquel": "miguel", "paco": "francisco", "manolo": "manuel",
          "lola": "dolores", "concha": "concepcion", "charo": "rosario", "toni": "antonio", "quique": "enrique",
-         "rafa": "rafael", "pili": "pilar", "chelo": "consuelo", "xesus": "jesus", "xurxo": "jorge"}
+         "rafa": "rafael", "pili": "pilar", "chelo": "consuelo", "xesus": "jesus", "xurxo": "jorge",
+         # the Basque Diario's Amaia Martínez Grisaleña is Wikipedia's María Amaya Martínez Grisaleña
+         "amaya": "amaia"}
 
 
 def _words(name):
