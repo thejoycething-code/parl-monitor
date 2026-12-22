@@ -1561,6 +1561,8 @@ ON_DEMAND = {
     "Italy regions backfill": "Mac Mini only, by hand (jobs/it-regions-backfill.sh, 13 December 2026): the first read "
                               "of a regional council (tools/it_regions.py), or of those the Italy weekly, which "
                               "reads them every Saturday, had no time for",
+    "Spain BOE regional laws backfill": "Mac Mini only, by hand (jobs/es-boe-backfill.sh, 22 December 2026): "
+        "every autonomous community's act in back issues of the BOE since January 2022, into esr_laws.",
     "Spain BOPARL backfill": "Mac Mini only, by hand (jobs/es-boparl-backfill.sh, 11 December 2026): back issues of "
                              "the monthly bulletin of regional bills and motions (tools/es_regions.py --sources "
                              "boparl), each new issue of which the Spain weekly then reads",
