@@ -525,3 +525,25 @@ class PolandMinorityLayouts2013(unittest.TestCase):
 
     def test_an_opening_split_by_ocr(self):
         self.assertTrue(pl._MINORITY_START.search("Żqdanie wnio skodawcy' następuj 4ce wnio ski mniej szo ści :"))
+
+
+class PolandReread(unittest.TestCase):
+    def test_a_read_of_a_listed_print_is_done_again_once(self):
+        import sqlite3
+        from src import amendtext as A
+        r = pl.PolandReader(None)
+        r._reread = ("r1", {"7/370"})
+        url = "https://api.sejm.gov.pl/sejm/term7/prints/370/370.pdf"
+        old = A.Lookup("ok", refs=["mniejszosc 1", "druk 370"], texts=[{"url": url}], cached=True, version="1")
+        self.assertTrue(r.stale(old))
+        self.assertEqual(r.version_for(old), "1.r1")
+        redone = A.Lookup("ok", refs=["mniejszosc 1", "druk 370"], texts=[{"url": url}], cached=True, version="1.r1")
+        self.assertFalse(r.stale(redone))
+        other = A.Lookup("ok", texts=[{"url": url.replace("370", "369")}], cached=True, version="1")
+        self.assertFalse(r.stale(other))
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE amendment_text (cc, division_key, refs, texts, fetched_at, reader_version, "
+                     "PRIMARY KEY (cc, division_key))")
+        A.store(conn, "pl", "k", redone, "2026-12-22", "1.r1")
+        self.assertEqual(A.cached(conn, "pl", "k", "1").version, "1.r1")
+        self.assertIsNone(A.cached(conn, "pl", "k", "2"))

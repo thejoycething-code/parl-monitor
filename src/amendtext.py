@@ -87,6 +87,7 @@ class Lookup:
     texts: list = field(default_factory=list)     # [{label, kind, source_id, url, purpose, text}]
     reason: str = None
     cached: bool = False
+    version: str = None                           # the reader version a cached read was stored by
 
     @property
     def gap(self):
@@ -125,15 +126,18 @@ def entry(label, kind, source_id, url, purpose, text, purpose_chars=PURPOSE_CHAR
 
 def cached(conn, cc, key, version=None):
     """The stored read of a vote, or None. A row read by another version of
-    the reader (its link or purpose rule changed) is read again."""
+    the reader (its link or purpose rule changed) is read again; "1.<tag>"
+    is version 1 too (a row a reader asked to read again, Reader.stale)."""
     try:
         row = conn.execute("SELECT refs, texts, reader_version FROM amendment_text WHERE cc=? AND division_key=?",
                            (cc, str(key))).fetchone()
     except Exception:                                   # noqa: BLE001 - pre-migration store
         return None
-    if not row or (version is not None and row[2] != str(version)):
+    if not row or (version is not None and row[2] != str(version)
+                   and not str(row[2] or "").startswith(str(version) + ".")):
         return None
-    return Lookup("ok", refs=json.loads(row[0] or "[]"), texts=json.loads(row[1] or "[]"), cached=True)
+    return Lookup("ok", refs=json.loads(row[0] or "[]"), texts=json.loads(row[1] or "[]"), cached=True,
+                  version=row[2])
 
 
 def store(conn, cc, key, lk, today=None, version=None):
@@ -367,6 +371,8 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
             continue
         key = str(row["key"])
         lk = cached(conn, reader.cc, key, reader.version)
+        if lk is not None and getattr(reader, "stale", None) and reader.stale(lk):
+            lk = None                                   # a read the reader now knows was wrong
         if lk is None and recent and tried.get(key, "") >= recent:
             waited += 1
             continue
@@ -381,7 +387,8 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
             except Exception as exc:                    # noqa: BLE001 - fail loud, never fatal
                 lk = unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
             if lk.status == "ok":
-                store(conn, reader.cc, key, lk, today, reader.version)
+                store(conn, reader.cc, key, lk, today,
+                      reader.version_for(lk) if hasattr(reader, "version_for") else reader.version)
             if lk.status != "ok" or key in tried:
                 note_try(conn, reader.cc, key, lk.status == "ok",
                          today + "T00:00:00Z" if today else None)
@@ -455,6 +462,16 @@ class Reader:
 
     def fetch(self, row, refs):
         raise NotImplementedError
+
+    def stale(self, lookup):
+        """True for a cached read to do again although its version matches
+        (a layout read wrong before a fix, Poland 22 December 2026)."""
+        return False
+
+    def version_for(self, lookup):
+        """The version a new read is stored by (version, or "version.<tag>"
+        once a stale read is done again, so it is not read a third time)."""
+        return self.version
 
     def apply(self, conn, row, result):
         return apply_columns(conn, self.table, self.key_col, row["key"], result)

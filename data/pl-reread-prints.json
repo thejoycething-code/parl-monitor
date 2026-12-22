@@ -1,0 +1,5 @@
+{
+  "tag": "r20261222",
+  "why": "Minority-motion reports laid out \"Wniosek nr N\" were read by their sub-points before PR 2046; their stored reads are done again once.",
+  "prints": ["7/370"]
+}
