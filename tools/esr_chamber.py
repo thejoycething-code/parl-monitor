@@ -613,7 +613,11 @@ def cantabria(ctx, pages=CB_PAGES, committees=False):
                             re.search(r'/diario-de-sesion-[^"]*-b(?:-?fasc-?\d*)?11\b', page)):
             break       # a page of the other series only is passed over; one of the legislature before ends it
         items += [i for i in got if i not in items]
-    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    # 22 December 2026: 65 Diarios read on 11 December were stored under a law's date (29 April 2013); a
+    # Diario stored before 2019 is read again, which corrects its speeches' date
+    stale = {r[0] for r in ctx.conn.execute("SELECT doc_id FROM esr_record_reads WHERE doc_id LIKE 'cb:%' "
+                                            "AND (date IS NULL OR date < '2019')")}
+    todo = [(d, u) for d, u in items if not ctx.done(d) or d in stale]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
             break
@@ -1045,8 +1049,17 @@ def catalonia_committee_diaris(ctx, leg):
     # an entry with a url is a Wayback copy of a Diari the search no longer lists (22 December 2026)
     items = [(prefix + d["number"].replace(" ", "-"), d.get("url") or CT_DOC.format(id=d["id"])) for d in diaris
              if d["date"][-4:] >= "2022"]
+    # The file's date is the sitting's: a cover's first date can be a law's ('30 d'abril de 1990', 22 December
+    # 2026: 13 Diaris), so it is used, and speeches stored before under another date are corrected.
+    dates = {prefix + d["number"].replace(" ", "-"): "{2}-{1}-{0}".format(*d["date"].split("/")) for d in diaris}
+    if not ctx.dry_run:
+        for doc_id, day in dates.items():
+            for table in ("esr_speeches", "esr_record_reads"):
+                ctx.conn.execute("UPDATE {0} SET date=? WHERE doc_id=? AND (date IS NULL OR date<>?)".format(table),
+                                 (day, doc_id, day))
+        ctx.conn.commit()
     if leg != 15:          # the XV is the current legislature
-        ct_read(ctx, items, [], anyone=True)
+        ct_read(ctx, items, [], anyone=True, dates=dates)
         return
     names = [r[0] for r in ctx.conn.execute("SELECT name FROM esr_members WHERE region='es-ct' AND current=1")]
     if not names:
@@ -1054,7 +1067,7 @@ def catalonia_committee_diaris(ctx, leg):
         return
     with open(CT_SEED, encoding="utf-8") as fh:
         more = json.load(fh)["names"]
-    ct_read(ctx, items, names, more=more, unknown=False)
+    ct_read(ctx, items, names, more=more, unknown=False, dates=dates)
 
 
 def catalonia_past(ctx):
@@ -1077,7 +1090,7 @@ def ct_unknown(lines, names):
     return sorted(n for n, k in seen.items() if k > 1)
 
 
-def ct_read(ctx, items, names, anyone=False, more=(), unknown=True):
+def ct_read(ctx, items, names, anyone=False, more=(), unknown=True, dates=None):
     todo = [(d, u) for d, u in items if not ctx.done(d)]
     for doc_id, url in todo[:ctx.max_docs]:
         if ctx.budget.exhausted():
@@ -1091,7 +1104,7 @@ def ct_read(ctx, items, names, anyone=False, more=(), unknown=True):
         if not lines:
             ctx.gap("ct {0}: no text in the PDF".format(doc_id))
             continue
-        store_doc(ctx, "ct", doc_id, cover_date(raw, lines), url, lines,
+        store_doc(ctx, "ct", doc_id, (dates or {}).get(doc_id) or cover_date(raw, lines), url, lines,
                   turns=catalan_turns(lines, names, anyone, more))
         for name in [] if anyone or not unknown else ct_unknown(lines, list(names) + list(more)):
             ctx.gap("ct {0}: {1} speaks but is on no list (config/esr-ct-diaris.json, names)".format(doc_id, name))

@@ -72,6 +72,22 @@ class Reader(unittest.TestCase):
         return ch.Ctx(self.conn, client, ch.taxonomies(), "2026-12-11", drain.Budget(600), max_docs,
                       log=lambda *a: None)
 
+    def test_catalan_committee_diaris_take_the_file_s_date(self):
+        from src import chamber_store as cs
+        c = self.ctx(None)
+        with open(ch.CT_COM_SEED, encoding="utf-8") as fh:
+            d = json.load(fh)["15"][0]
+        doc = "ct:" + d["number"].replace(" ", "-")
+        day = "{2}-{1}-{0}".format(*d["date"].split("/"))
+        cs.mark_read(self.conn, ch.CC, doc, "speeches", "1990-04-30", None, 1, 0, 10, "2026-12-10")
+        self.conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, date, speaker) VALUES (?,?,?,?)",
+                          (doc + "#1", doc, "1990-04-30", "X"))
+        seen = {}
+        with unittest.mock.patch.object(ch, "ct_read", lambda ctx, items, names, **kw: seen.update(kw)):
+            ch.catalonia_committee_diaris(c, 15)
+        self.assertEqual(self.conn.execute("SELECT date FROM esr_speeches WHERE doc_id=?", (doc,)).fetchone()[0], day)
+        self.assertEqual(self.conn.execute("SELECT date FROM esr_record_reads WHERE doc_id=?", (doc,)).fetchone()[0], day)
+
     def test_catalan_transcripts_read_before_the_catalan_list_are_read_again(self):
         from src import chamber_store as cs
         c = self.ctx(None)
@@ -501,6 +517,25 @@ class Reader(unittest.TestCase):
                 return ""
         ch.cantabria(self.ctx(Client()))
         self.assertEqual(asked, ["cb-diarios-0", "cb-diarios-1", "cb-diarios-2", "cb-diarios-3"])
+
+    def test_cantabria_diario_stored_under_a_law_s_date_is_read_again(self):
+        from src import chamber_store as cs
+        link = '<a href="/publicaciones/diariodesesion/diario-de-sesion-no-{0}">x</a>'
+        pages = [link.format("9-a11") + link.format("8-a11")]
+        asked = []
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                if "?page=" in url:
+                    n = int(url.split("=")[1])
+                    return pages[n] if n < len(pages) else ""
+                asked.append(url.rsplit("/", 1)[1])
+                return ""
+        c = self.ctx(Client())
+        for doc, day in (("cb:diario-de-sesion-no-9-a11", "2013-04-29"), ("cb:diario-de-sesion-no-8-a11", "2026-10-01")):
+            cs.mark_read(self.conn, ch.CC, doc, "speeches", day, ch.wanted(doc, "cb"), 1, 0, 10, "2026-12-11")
+        ch.cantabria(c, pages=1)
+        self.assertEqual(asked, ["diario-de-sesion-no-9-a11"])
 
     def test_rioja_and_cantabria_turns(self):
         ri = d.turns(text("ri-votes.txt").splitlines())
