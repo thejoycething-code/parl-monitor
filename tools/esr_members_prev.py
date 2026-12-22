@@ -80,6 +80,10 @@ WIKI = {
     "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
     "es-ri": ("Elecciones al Parlamento de La Rioja de 2019", esm.parse_wiki_elected_table, "es"),
     "es-cb": ("Anexo:Diputados de la X legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es"),
+    # Every deputy of the legislature, those who left before its end too (22 December 2026): the own lists'
+    # copies hold only those sitting on the day (Andalusia's XII: Rodríguez Tamayo, Mora Grande)
+    "es-an": ("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
+    "es-ex": ("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
 }
 # region -> (deputy position, first day of the current legislature); tools/esr_members.WIKIDATA's, and the
 # regions it reads from their own lists.
