@@ -69,6 +69,20 @@ class Match(unittest.TestCase):
         self.assertEqual(P.person_of(m, "Oscar A. Fernandez Calle"), "own:O")
         self.assertIsNone(P.person_of(m, "FERNÁNDEZ CALLE"))      # two of them
 
+    def test_a_question_s_asker_split_inside_a_word(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                     "VALUES ('es-md','own:B','Carla Borrás Vergel','own',1)")
+        conn.execute("INSERT INTO esr_questions (question_id, asker) VALUES ('md:PE-1/2024','Borrás Ver gel')")
+        P.link_questions(conn, log=lambda *a: None)
+        self.assertEqual(conn.execute("SELECT person_id FROM esr_questions").fetchone()[0], "own:B")
+
+    def test_galicia_s_xii_annex_keeps_names_only(self):
+        w = ("{| class=\"wikitable\"\n! Nombre\n|-\n|[[Nicole Grueira Fernández|Grueira Fernández, Nicole]]\n"
+             "| bgcolor=\"#0056a3\" |\n|Grupo Parlamentario Popular de Galicia\n|}\n")
+        rows = P.WIKI["es-ga"][1][1](w)
+        self.assertEqual([(r["name"], r["party"], r["grupo"]) for r in rows], [("Nicole Grueira Fernández", None, None)])
+
     def test_a_name_split_inside_a_word(self):
         m = [("Isabel Olave Ballarena", "w:O", 0, "prev-wiki"), ("Blanca Isabel Regúlez Álvarez", "w:R", 0, "prev-wiki"),
              ("Ainhoa Unzu Gárate", "w:U", 0, "prev-wiki"), ("Ana Ola Vega", "w:V", 0, "prev-wiki")]
