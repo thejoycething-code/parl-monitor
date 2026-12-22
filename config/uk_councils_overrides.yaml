@@ -29,3 +29,5 @@ councils:
   cambridgeshire: {platform: cmis, cmis_meetings: 'https://cambridgeshire.cmis.uk.com/ccc_live/MeetingsCalendar.aspx'}
   west-dunbartonshire: {platform: cmis, cmis_meetings: 'https://wdccmis.west-dunbarton.gov.uk/cmis5/Meetings.aspx'}
   glasgow: {platform: coins, coins_base: 'https://onlineservices.glasgow.gov.uk/councillorsandcommittees/'}
+  # Councils with only web pages for their meetings (tools/uk_councils_pages.py, 22 December 2026).
+  causeway-coast-and-glens: {platform: pages, pages_list: ['https://causewaycoastandglens.gov.uk/council/minutes'], pages_meeting: '/council/minutes/[^/"?#]+$', pages_skip: 'legacy'}
