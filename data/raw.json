@@ -7878,9 +7878,10 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 36020554,
+      "bytes": 36075375,
       "feeds": [
         "au-states",
+        "co-rulings",
         "esr-chamber",
         "hu-wapi",
         "it-senato-amendments",
@@ -7891,11 +7892,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2462,
-      "parts": 11,
+      "files": 2463,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-22T01:36:43Z",
-      "sha256": "aba4761df3ada0542c42c7c088b6c0cd9402e492ab8c5658c2c75ec9374e0454"
+      "published_utc": "2026-12-22T01:51:10Z",
+      "sha256": "177531614deaf5be4e6cc43984db00fcc0903dd25469d69b3fff3ee91c03538d"
     },
     "captions": {
       "bytes": 2236753,
