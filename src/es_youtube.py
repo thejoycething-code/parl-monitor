@@ -709,7 +709,8 @@ def date_forms(day, cc=""):
         return forms | date_forms(day)
     if str(cc).startswith("mx-") and cc not in ("mx-gro", "mx-bc"):     # "10 DE DICIEMBRE DEL 2026", "15/Diciembre/2026", "20261117"
         return {"%d de %s del %d" % (day.day, mes, day.year), "%02d de %s del %d" % (day.day, mes, day.year),
-                "%d/%s/%d" % (day.day, mes, day.year), "%02d/%s/%d" % (day.day, mes, day.year)} | date_forms(day)
+                "%d/%s/%d" % (day.day, mes, day.year), "%02d/%s/%d" % (day.day, mes, day.year)} | date_forms(day) | (
+                    {day.strftime("%d.%m.%y")} if cc == "mx-jal" else set())   # Jalisco's "| 18.12.26." (22 December 2026)
     if cc == "mx-gro":               # "Sesión 09 diciembre 2026."
         return {"%02d %s %d" % (day.day, mes, day.year)} | date_forms(day)
     if cc == "mx-bc":                # "Sesión Ordinaria Nov 26 2026", "Sesión Ordinaria 2da Parte Nov 06 26"
