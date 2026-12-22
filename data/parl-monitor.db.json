@@ -4,12 +4,12 @@
   "bytes": 10257899520,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2015363194,
-  "manifest_sha256": "348c26f8b124f86eeef3f6dd1661e73170ff78cbca38d9898cf4b26077fac89b",
+  "gz_total_bytes": 2015363246,
+  "manifest_sha256": "e97886f5b7931d06f247213efd95942a3e87551bf12592d26e51179d0413f9ce",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-22T13:51:59Z",
-  "sha256": "f52935df7ccdf182d67de35c8b17f889e95682997fc46c75cf8cf49011110486",
+  "published_utc": "2026-12-22T13:55:00Z",
+  "sha256": "39f7a8b51c5c8df2f5201d4b4e28f1db90dc4373efc79f95d3dcb5b81331b1be",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -69,13 +69,13 @@
       "base_sha256": "4efba75b2a70b69bbaf29bd4ba3541392f1be4f028fafc5fa6bd32fa0f904bcc",
       "bytes": 71827456,
       "delta": {
-        "asset": "store-aus-delta-3191ac3d4369e4fe.db.gz",
-        "gz_bytes": 79004,
-        "gz_sha256": "3191ac3d4369e4fe4d34290781f2ab7ac848c0516d23c318db11f8a66616d954"
+        "asset": "store-aus-delta-39891d16a54f29d1.db.gz",
+        "gz_bytes": 79043,
+        "gz_sha256": "39891d16a54f29d1c040c83f3fcd1877cb4eb7c1717bce5770563e30a648e716"
       },
       "gz_bytes": 9922258,
       "gz_sha256": "23fd07522148e1d777cbb2f291c0009905f3a08aa7fea6003c39fd1d8f2abebc",
-      "sha256": "bff037a5f172a54e7c484fd3c15c048f5cc54cf6d4f88be811f40e938fbc28e2"
+      "sha256": "79f3105a264acf749b89f9cdd14ce196e341e2680dd512e1f83330d0fd649887"
     },
     "be": {
       "asset": "store-be-c21b2287922fa424.db.gz",
@@ -175,13 +175,13 @@
       "base_sha256": "271a74f5afad242e393f3ff6166061e2a9145a308fd482b0e34e3caa01f38055",
       "bytes": 403824640,
       "delta": {
-        "asset": "store-core-delta-d2d4483d468d1692.db.gz",
-        "gz_bytes": 219121,
-        "gz_sha256": "d2d4483d468d16920102c02c359b9188eba923a699e65372a085aa5746395a45"
+        "asset": "store-core-delta-a1d7cb92f2428cbc.db.gz",
+        "gz_bytes": 219271,
+        "gz_sha256": "a1d7cb92f2428cbcd49fc356adb753c7ea3c8471c44059a1bb9acc5f18fe12e5"
       },
       "gz_bytes": 72114956,
       "gz_sha256": "8adffa233854764a4657c9d44771a182b01f0b8cbb11cbe12b69f73a6e435cbb",
-      "sha256": "b7baf91da532074518284cc62f4ad7c58fa3ed09ea2bed366d87e250a5715506"
+      "sha256": "dd067d4de619b5dd874c2d8d2f6a35755d1baf4ca6918c5b635f594cd5cddeea"
     },
     "de": {
       "asset": "store-de-9a3ea128799dcb55.db.gz",
@@ -459,11 +459,11 @@
       "sha256": "104d777d459381b5dd3034b68dcb0358a3ad000d76359f9f762aaed30787a36e"
     },
     "runs": {
-      "asset": "store-runs-036c84976153d923.db.gz",
+      "asset": "store-runs-7d00d1dc00f5c543.db.gz",
       "bytes": 307200,
-      "gz_bytes": 95088,
-      "gz_sha256": "036c84976153d92380b4daebca045560ccc22fbe59043a91e33310981df58f84",
-      "sha256": "3081316366488b4608ce8ccb698d27ce2a6542abcf76807825729b3235229076"
+      "gz_bytes": 95140,
+      "gz_sha256": "7d00d1dc00f5c543fa01722ba306e5a39bb2b0983655670668d064bff007d84a",
+      "sha256": "65da873c8bf649f4dc04fed49007d96f365e1dad42a3eeb5578b1ef3f3ee4842"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -564,9 +564,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "447fc111e67ef73fe4ea8b87239459f3ee1e2db21310f2ba7485c16aee07a752",
+  "store_sha": "b96584a0fd62d3e64ab889e9b24b9afa4c38ccca2e9019f69320391a28c6e648",
   "tables": {
-    "_delta_applied": 2163,
+    "_delta_applied": 2164,
     "ad_spend": 1771,
     "amendment_text": 205257,
     "amendment_text_tries": 22551,
@@ -632,7 +632,7 @@
     "aus_hansard_days": 10088,
     "aus_members": 2912,
     "aus_nt_records": 8299,
-    "aus_reads": 1729,
+    "aus_reads": 1730,
     "aus_votes": 683821,
     "be_divisions": 10164,
     "be_dossiers": 15110,
@@ -907,7 +907,7 @@
     "fr_votes": 4469436,
     "fr_votes_n": 4469436,
     "fundraising_series": 15,
-    "gaps": 80651,
+    "gaps": 80657,
     "gov_departments": 27,
     "gov_doc_runs": 965,
     "gov_doc_text_reads": 5675,

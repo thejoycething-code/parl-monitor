@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 1686077165,
+      "bytes": 1686112578,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -7906,6 +7906,7 @@
         "au-schedule",
         "au-secleg",
         "au-states",
+        "au-tas-wayback",
         "be-agenda",
         "be-chamber",
         "be-regional-agenda",
@@ -8040,11 +8041,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 110277,
-      "parts": 17,
+      "files": 110282,
+      "parts": 18,
       "published_by": "local",
-      "published_utc": "2026-12-22T13:50:42Z",
-      "sha256": "c908586df5c3f03d891c3154b0b284c85f85353caca3e9f3d8c3bd3db98b72a1"
+      "published_utc": "2026-12-22T13:52:47Z",
+      "sha256": "08ad4c2e4c869f11f292d26c5b659d979ae559c238ac4fd0242fb266ae4e4684"
     },
     "captions": {
       "bytes": 2236753,
