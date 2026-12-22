@@ -184,3 +184,14 @@ class Regional(unittest.TestCase):
         self.assertGreaterEqual(lt.score(["gabriela", "daniza", "felix"], "Gabriela Félix"), lt.NEAR)
         self.assertLess(lt.score(["gabriela", "daniza", "felix"], "Gabriela Félix"), 0.97)
         self.assertLess(lt.score(["gabriela", "ruiz"], "Gabriela Félix"), lt.NEAR)
+
+    def test_the_chambers_name_is_no_subject(self):
+        from src import file_clips as fc
+        text = "clip Bia de Lima at the Assembleia Legislativa de Goiás Comissão de Finanças e Orçamento on 21 December"
+        turn = {"said": "o projeto da saude publica do estado"}
+        vocab = {"assemb", "legisl", "comiss", "financ", "orcame", "projet"}
+        self.assertIn("doesn't mention", fc.off_topic(text, "Bia de Lima", turn, vocab))
+        self.assertEqual("", fc.off_topic(text, "Bia de Lima", turn, vocab, place=(
+            "Assembleia Legislativa de Goiás (comissões) Comissão de Finanças e Orçamento - 21/12/2026")))
+        asked = "clip Bia de Lima at the Goiás finance committee on the orçamento of saneamento on 21 December"
+        self.assertIn("saneamento", fc.off_topic(asked, "Bia de Lima", turn, vocab | {"saneam"}, place="Goiás"))
