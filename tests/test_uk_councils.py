@@ -310,3 +310,22 @@ class SharedHostTests(unittest.TestCase):
         self.assertFalse(pull.ours(sh, com("West Devon Council")))
         self.assertTrue(pull.ours({}, com("West Devon Council")))
 
+
+
+class PageLinkedMediaTests(unittest.TestCase):
+    def test_a_recording_linked_in_the_page_itself(self):
+        found, _ = ukc.parse_media('<p>When the meeting is live the committee can be watched '
+                                   '<a href="https://youtube.com/live/PwrPkmWa8-A?feature=share">here</a></p>')
+        self.assertEqual([(m.kind, m.video_id) for m in found], [("youtube", "PwrPkmWa8-A")])
+
+    def test_an_embedded_public_i_webcast(self):
+        found, _ = ukc.parse_media('<iframe src="https://cardiff.public-i.tv/core/l/en_GB/justwidget/'
+                                   'mod_gov_embed/9063/autostart/0"></iframe>')
+        self.assertEqual([(m.kind, m.url) for m in found],
+                         [("public-i", "https://cardiff.public-i.tv/core/l/en_GB/justwidget/mod_gov_embed/9063")])
+
+    def test_the_media_player_list_wins(self):
+        page = PAGE if "new mgMediaPlayer" in PAGE else ""
+        if page:
+            found, _ = ukc.parse_media(page + '<a href="https://youtu.be/AAAAAAAAAAA">old</a>')
+            self.assertNotIn("AAAAAAAAAAA", [m.video_id for m in found])

@@ -287,6 +287,9 @@ def moment_id(council, meeting_id, item_id, passage):
 _MEDIA = re.compile(r'new mgMediaPlayer\([^,]+,\s*"mgMeetingMedia",\s*(\[.*?\])\s*,\s*\{', re.S)
 _BOUNCE = re.compile(r'(https?://[\w.-]+\.public-i\.tv/site/mg_bounce\.php\?mg_a_id=(\d+)&(?:amp;)?mg_m_id=\d+[^"\'\s<>]*)')
 _YT = re.compile(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|live/|embed/|shorts/)|youtu\.be/)([\w-]{11})")
+# A Public-i webcast embedded in the meeting's page with no agenda links (Cardiff, 22 December 2026):
+# <host>.public-i.tv/core/l/en_GB/justwidget/mod_gov_embed/<meeting>/...
+_PI_EMBED = re.compile(r'(https?://[\w.-]+\.public-i\.tv/core/[\w/]*mod_gov_embed/\d+)')
 _PI_START = re.compile(r"(https?://[\w.-]+\.public-i\.tv/core/portal/webcast_interactive/(\d+))/start_time/(\d+)")
 
 
@@ -333,6 +336,15 @@ def parse_media(page_html):
     if bounces and not any(x.kind == "public-i" for x in out):
         first = next(iter(bounces.values()))
         out.append(Media("public-i", first, "webcast"))
+    if not out:
+        # no media player: a recording linked in the page itself, "When the meeting is live the committee can be
+        # watched at youtube.com/live/<id>" (Devon), or an embedded Public-i webcast (Cardiff). A YouTube video
+        # is still only taken when it is from the meeting's day (tools/uk_councils_video.py same_day).
+        for yt in dict.fromkeys(_YT.findall(page_html or "")):
+            out.append(Media("youtube", "https://www.youtube.com/watch?v=" + yt, "linked in the page", yt))
+        embed = _PI_EMBED.search(page_html or "")
+        if embed:
+            out.append(Media("public-i", embed.group(1), "webcast"))
     return out, bounces
 
 

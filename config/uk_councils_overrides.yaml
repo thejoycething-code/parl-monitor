@@ -175,5 +175,7 @@ councils:
   south-kesteven: {youtube: 'https://www.youtube.com/@SouthKestevenGovUK', note: 'channel linked from its homepage (22 Dec 2026)'}
   sutton: {youtube: 'https://www.youtube.com/@SuttonCouncilOfficial', note: 'channel linked from its homepage (22 Dec 2026)'}
   swansea: {youtube: 'https://www.youtube.com/channel/UCjI6DNU_GUFMx11Ai95s0QA', note: 'channel linked from its homepage (22 Dec 2026)'}
+  devon: {youtube: ['https://www.youtube.com/playlist?list=PLQc9Le2m2W6t05falQrrB7VHo81nHpS9Z', 'https://www.youtube.com/playlist?list=PLQc9Le2m2W6v1RsYFmWFoE9vNhXnE7r2p'], note: 'recordings linked from its meeting pages (22 Dec 2026)'}
+  gloucestershire: {youtube: 'https://www.youtube.com/gloucestershirecc', note: 'recordings linked from its meeting pages (22 Dec 2026)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
