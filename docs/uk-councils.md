@@ -100,3 +100,21 @@ standards and licensing hearings.
    the cloud), North and South Lanarkshire, Derry and Strabane (Public-i webcasts).
 6. The rest by population: Edinburgh, Belfast and the other Scottish and
    Northern Irish councils first.
+
+## Hosts the cloud cannot see (22 December 2026)
+
+The first survey ran in the cloud, and many council hosts give the cloud no answer
+at all (not a refusal), so the survey called them "unknown". Re-run from the Mini
+(`tools/uk_councils_survey.py --redo-unfound`), it found Modern.gov at 253 councils
+instead of 192. Added the same day: Oxfordshire, North Yorkshire, Wiltshire, Coventry,
+Nottingham, Bromley, Lambeth, Newcastle, Stockport, Westminster, Plymouth, Trafford,
+Medway, Dorset, Central Bedfordshire (PR 1966); 26 more from the survey, plus
+Leicestershire (moved to democracy.leics.gov.uk), Shropshire, Bath and NE Somerset,
+and Walsall and Sunderland on CMIS (PR 1970); Norfolk (CMIS, CalendarofMeetings.aspx),
+West Lothian and Falkirk (the same Northgate system as Glasgow) (PR 1973). Probe
+from the Mini with Python, not the system curl: macOS LibreSSL fails the handshake
+with some hosts that Python reaches.
+
+Left out: Southampton (Incapsula bot check), Aberdeen (TLS handshake refused),
+hosted nottinghamshire and barnsley.moderngov.co.uk (time out to the Mini), Fife
+(403 to both).
