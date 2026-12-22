@@ -53,12 +53,13 @@ _RESULT = re.compile(r"G[łl]osowa[łl]o\s+(\d+)\b|(\d+)\s+g[łl]osowa[łl]o\b",
 # The budget's hundreds of votes are put shortly (2020-02-14): "Przechodzimy do
 # rozpatrzenia 3. poprawki. ... Kto jest za?"; and "za przyjęciem poprawki"
 # names the number only in the sentence before.
-_TAKEN_UP = re.compile(r"(?:(?:rozpatrzenia|głosowania\s+nad|[Rr]ozpatrujemy|[Gg]łosujemy\s+nad|[Pp]rzechodzimy\s+do)\s+|"
+# 2011-15 puts it "W 1. wniosku mniejszości wnioskodawcy proponują ..." (7/95).
+_TAKEN_UP = re.compile(r"(?:(?:rozpatrzenia|głosowania\s+nad|[Rr]ozpatrujemy|[Gg]łosujemy\s+nad|[Pp]rzechodzimy\s+do|(?<=[.?!)] )W)\s+|"
                        r"(?<=[.?!)] ))(\d{1,3})\.\s+(poprawk\w*|wnios\w*\s+mniejszości)")
 _PRINTS = re.compile(r"\(\s*druk(?:i|u|ów)?\s+nr\s+([^)]{1,80})\)")
 _LOOSE = re.compile(r"druk\w*\s+nr\s+(\d+(?:-[A-Za-z])?(?:\s*(?:,|i|oraz)\s*\d+(?:-[A-Za-z])?)*)")
 _POINT = re.compile(r"punktu\s+(\d+)\.?\s+porządku\s+dziennego")
-_NOBODY = re.compile(r"\b[Nn]ikt\b")
+_NOBODY = re.compile(r"\b[Nn]ikt\b|przy\s+braku\s+g[łl]os[óo]w")     # "przy braku głosów wstrzymujących się" (2012)
 
 
 def plain(text):
@@ -168,7 +169,8 @@ def chair_texts(client, term, sitting, date, cache=None):
     base = API.format(term=term, sitting=sitting, date=date)
     listing = json.loads(get(base, "{0}-{1}-{2}.json".format(term, sitting, date), "json") or "{}")
     nums = [s.get("num") for s in listing.get("statements") or []
-            if re.search(r"arsza[łl]ek", s.get("name") or "") and s.get("num") is not None]
+            if (re.search(r"arsza[łl]ek", s.get("name") or "") or (s.get("num") == 0 and not s.get("name")))
+            and s.get("num") is not None]          # 2011-15: the chair is statement 0, unnamed (7/9)
     return [plain(get("{0}/{1}".format(base, n), "{0}-{1}-{2}-{3}.html".format(term, sitting, date, n), "html"))
             for n in nums]
 
@@ -179,12 +181,17 @@ def main(argv=None):
     ap.add_argument("--term", type=int, default=9)
     ap.add_argument("--cache", help="directory of transcripts already fetched")
     ap.add_argument("--out", default=OUT)
+    ap.add_argument("--unread", action="store_true",
+                    help="only votes the reader tried and could not read whose record names no number "
+                         "(terms 6-8: \"głosowanie nad przyjęciem wniosku mniejszości\", 7/95, the 2015 IVF act)")
     args = ap.parse_args(argv)
     from src.http import HttpClient
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     conn = sqlite3.connect("file:{0}?mode=ro".format(args.db), uri=True)
     want, days = set(), {}
-    for key, sitting, date, num, y, n, a, t in conn.execute(SQL, (args.term,)):
+    sql = SQL + (" AND topic NOT GLOB '*[0-9]*' AND division_key IN "
+                 "(SELECT division_key FROM amendment_text_tries WHERE cc = 'pl')" if args.unread else "")
+    for key, sitting, date, num, y, n, a, t in conn.execute(sql, (args.term,)):
         want.add(key)
         days[(int(sitting), date)] = []
     for sitting, date in days:
