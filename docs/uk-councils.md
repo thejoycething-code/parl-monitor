@@ -151,7 +151,7 @@ RSA CA G1 for Torridge). Verification stays on.
 Still not read:
 - Blocks, left alone: South Tyneside and Great Yarmouth (bot checks); Leeds, Camden, Cherwell, Elmbridge,
   Hillingdon, Luton, Rugby, Sefton, Pembrokeshire, Lancaster (403); Southampton, Aberdeen, Fife, Perth and Kinross,
-  East and South Ayrshire's neighbours East Renfrewshire, North and South Ayrshire, Eilean Siar.
+  East Renfrewshire, North Ayrshire, South Ayrshire, Eilean Siar.
 - Down at their end: barnsley and nottinghamshire.moderngov.co.uk (522).
 - No list to read: Norwich and East Cambridgeshire (loose files), Mole Valley (SharePoint folder), Stratford
   (current meetings only), Cannock Chase (full papers packs only), Derry and Strabane (meetings host dead).
