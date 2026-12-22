@@ -1590,3 +1590,10 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   fits two ministers equally (Alberta's three health ministers, for "Minister of Health") is nobody's. Kept a week in
   data/live. Live, through the chain (captions only): Sylvia Jones, Nolan Quinn and Rob Flack (Ontario, 10 December),
   Danielle Smith and Adriana LaGrange (Alberta, 2 December), Adrien Sala and Tracy Schmidt (Manitoba, 2 December).
+- **Ministers by portfolio in PEI, Nova Scotia, Newfoundland and Labrador and Yukon** (22 December 2026, later): the
+  same, with each cabinet from Wikipedia's "Executive Council of ..." Portfolio | Minister table (the Governments'
+  own pages answer a bot check or list no titles; a post Wikipedia dates as ended is left out). Nova Scotia's
+  "I recognize the honourable Minister of ..." and Newfoundland's "The Chair recognizes ..." are read as calls.
+  Live, through the chain: Cory Deagle (PEI, 4 December), Michelle Thompson (Nova Scotia, 18 September) and Joedy
+  Wall (Newfoundland and Labrador, 26 November); in Yukon's latest sitting 15 of 22 calls by title matched a
+  minister (Wikipedia still lists the old "Economic Development" for the Assembly's "Economy, Tourism and Culture").
