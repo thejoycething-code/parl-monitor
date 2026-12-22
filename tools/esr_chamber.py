@@ -508,6 +508,36 @@ def castilla_la_mancha(ctx, leg=CM_LEG, first=1, last=400):
              lambda n: CM_BASE + "publicaciones/diario/pleno/pleno{0}/pdf/{1:03d}.pdf".format(leg, n), first, last)
 
 
+CM_COM_LIST = CM_BASE + "cdiario.php?crono=1&tipo=comisiones"
+
+
+def parse_cm_committees(page):
+    """[(doc_id, url, date)] of the Cortes de Castilla-La Mancha's committee Diarios, newest first, from the
+    chronological list (22 December 2026: 95 of the XI). Rows the page has commented out are left out."""
+    page = re.sub(r"<!--.*?-->", "", page or "", flags=re.S)
+    out = {}
+    for m in re.finditer(r'<div align="center">(\d\d)-(\d\d)-(\d{4})</div></td>\s*<td>\s*<a href="'
+                         r'(publicaciones/diario/comision/comision(\d+)/pdf/([^"/]+)\.pdf)"', page):
+        doc_id = "cm:{0}C{1}".format(m.group(5), m.group(6))
+        out[doc_id] = (doc_id, CM_BASE + m.group(4), "{0}-{1}-{2}".format(m.group(3), m.group(2), m.group(1)))
+    return sorted(out.values(), key=lambda r: (r[2], r[0]), reverse=True)
+
+
+def castilla_la_mancha_committees(ctx):
+    """The committee Diarios, from their chronological list: each read with the date the list gives it."""
+    try:
+        page = ctx.client.get_text(CM_COM_LIST, FEED, "cm-committees")
+    except FetchError as e:
+        ctx.gap("cm: the committee list: {0}".format(str(e)[:120]))
+        return
+    rows = parse_cm_committees(page)
+    if not rows:
+        ctx.gap("cm: the committee list has no Diarios")
+        return
+    dates = {d: date for d, _, date in rows}
+    read_pdfs(ctx, "cm", [(d, u) for d, u, _ in rows], date_of=dates.get)
+
+
 def asturias_committees(ctx, leg=AS_LEG, first=1, last=1500):
     """The Junta General's committee Diarios, a series of their own on the same host: 12C001.pdf upwards
     (18 December 2026)."""
@@ -1309,7 +1339,7 @@ READERS = {"cn": canarias, "an": andalucia, "ar": aragon, "cl": castilla_leon, "
            # the committees' newest sittings each week, after every plenary reader (18 December 2026); the
            # backfills are the --only keys in PAST. Castilla y León's weekly reader reads both lists already.
            "an-com": lambda ctx: andalucia(ctx, AN_LEG, True), "ex-com": lambda ctx: extremadura(ctx, 2, 22),
-           "as-com": asturias_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True),
+           "as-com": asturias_committees, "cm-com": castilla_la_mancha_committees, "cb-com": lambda ctx: cantabria(ctx, 3, committees=True),
            "ct-com": lambda ctx: catalonia_committees(ctx, 1),
            "pv-com": lambda ctx: pais_vasco(ctx, first=int(ctx.today[:4]), committees=True)}
 
@@ -1320,7 +1350,7 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "ct-com-15": catalonia_committees, "ct-dspcc-15": lambda ctx: catalonia_committee_diaris(ctx, 15),
         "ct-dspcc-14": lambda ctx: catalonia_committee_diaris(ctx, 14), "pv-com-13": lambda ctx: pais_vasco(ctx, committees=True),
         "pv-com-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024, committees=True), "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
-        "as-com-12": asturias_committees,
+        "as-com-12": asturias_committees, "cm-com-11": castilla_la_mancha_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
         "cb-com-11": lambda ctx: cantabria(ctx, committees=True), "cb-10": cantabria_past,
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
