@@ -1523,3 +1523,15 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Manitoba's chair calls "Mr. Schuler.", "Ms. Robbins." or "MLA Robbins" and introduces nobody, so a title with a
   surname counts as a call (at a stricter match) and the whole roster is the pool unless more than two members were
   introduced. Live, 27 November Public Accounts: Ron Schuler 9:54, Colleen Robbins 27:20, Wayne Ewasko 48:57.
+- **Quebec's National Assembly committees** (22 December 2026, src/qc_committees.py): not on the Assembly's YouTube
+  channel, but every sitting is in its own video archive (assnat.qc.ca, keyless). The archive page's search is a JSON
+  POST (/Gabarits/RefonteVA_Archives.aspx/Rechercher, category 3, the day as the period, page 0) that answers 404
+  without jQuery's X-Requested-With header and an empty list without the page's session cookie; each result's page
+  names the sitting's MP4. A hearing day is one video per witness, so up to six of the named committee's are heard on
+  the Mini. Chairs call by riding with a title ("M. le député de l'Acadie, s'il vous plaît."), which Whisper hears
+  loosely ("Lacazie", "Akadier"): the riding is matched run together (difflib, 0.72) and must beat every other riding.
+  The roster is today's, so a sitting before the 44th legislature (1 December 2026) carries a warning that the riding's
+  member then may be someone else. Since 1 December the committees have only elected their chairs. Tested on the
+  Institutions committee of 2 June 2026 (Bill 1, 3 h, heard in 18 minutes): André Albert Morin (Acadie) 0:57, 51:41
+  and 1:24:41; Michelle Setlakwe 1:19:01; Jean-Talon's member 41:04. Ask "clip <name> at Quebec's Commission des
+  institutions on 2 June" (or "health committee", "finance committee").

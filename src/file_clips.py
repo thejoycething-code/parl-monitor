@@ -2393,6 +2393,89 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     return req
 
 
+QC_LEGISLATURE = datetime.date(2026, 12, 1)    # the 44th legislature's first sitting: today's roster holds from it
+QC_MOST = 6        # a committee's sittings in one day heard for one request: each hearing's witness is its own video
+
+
+def qc_com_floor(tag, conn, today=None, src=None, site=None, heard_words=None, ask=None, ridings=None):
+    """A member's turn in one of Quebec's National Assembly committees by name and day (src/qc_committees.py): the
+    sitting's own MP4 from the Assembly's archive, heard on the Mini on first request and read for the chair's call
+    by riding (es_youtube.turns_qc) -> the request, or raises heard.Queued; None when the message is not about a
+    Quebec committee."""
+    from src import clip_describe as cd
+    from src import es_youtube as yt
+    from src import heard
+    from src import qc_committees as qc
+    from src import us_committees as uc
+    text = tag.get("text") or ""
+    if named_country(text) != "ca-qc" or not re.search(r"\bclip\b", text, re.I) or yt.linked_quietly(text) or not (
+            uc.asked(text) or re.search(r"\bcommission\b", text, re.I)):
+        return None
+    today = today or datetime.date.today()
+    name = _asked_name(text)
+    if not name:
+        raise ValueError("Whose speech? Name the member (\"clip <name> at Quebec's health committee on 2 June\").")
+    first, last = cd.when(text, today)
+    if first != last:
+        raise ValueError("Which day? Give the committee sitting's date (\"clip %s at Quebec's health committee on "
+                         "2 June\")." % name)
+    roster = ridings if ridings is not None else _prov_ridings(conn, "ca-qc")
+    riding = esm_match(roster, name)
+    if not riding:
+        raise ValueError("I couldn't find %s among the sitting members of Quebec's National Assembly, whose committee "
+                         "chairs call them by riding. Give their full name as the Assembly lists it." % name)
+    name = next(n for n, r in roster if r == riding)
+    site = site or qc.Site()
+    try:
+        found = qc.chosen(qc.meetings(site.search(last)), text, name)
+    except (OSError, ValueError) as e:
+        raise ValueError("Quebec's National Assembly video archive didn't answer (%s)." % e)
+    if not found:
+        raise ValueError("Quebec's National Assembly has no committee sitting on %s in its video archive." % last.strftime("%-d %B"))
+    got, pending, used = [], None, None
+    for m in found[:QC_MOST]:
+        key = "ca-qc-com-%s" % m["id"]
+        words = (heard_words or heard.words)(key)
+        if words is None:
+            try:
+                url = qc.media(site.get(m["url"]))
+                if not url:
+                    continue
+                (ask or heard.ask)(key, {"url": url, "lang": "fr"}, "Quebec's %s committee sitting of %s" % (
+                    m["committee"], last.strftime("%-d %B")), tag=tag, seconds=None)
+            except heard.Queued as q:
+                pending = pending or q
+            except OSError:
+                continue
+            continue
+        mine = qc.turns(words, riding, [r for _n, r in roster])
+        if mine and (not got or max(b - a for a, b in mine) > max(b - a for a, b in got)):
+            got, used = mine, m
+    if not got and pending is not None:
+        raise pending
+    if not got:
+        raise ValueError("I couldn't hear %s (the member for %s) called in Quebec's %s committee on %s (%s). Send the "
+                         "times instead (\"from 1:02:10 to 1:05:00\")." % (
+                             name, riding, found[0]["committee"], last.strftime("%-d %B"),
+                             ", ".join(sorted({m["committee"] for m in found}))))
+    url = qc.media(site.get(used["url"]))
+    lo, hi = max(got, key=lambda t: t[1] - t[0])
+    cfg = (src if src is not None else sources()).get("ca-qc") or {}
+    clock = lambda s: "%d:%02d:%02d" % (int(s) // 3600, int(s) % 3600 // 60, int(s) % 60)
+    req = {"kind": "isilive", "country": "ca-qc", "name": name,
+           "member": {"id": "", "name": name, "party": "", "seat": riding, "house": "National Assembly of Quebec", "x": ""},
+           "source": {"mp4": url}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
+           "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
+           "settings": settings("ca-qc", cfg), "link": used["url"], "date": last.isoformat()}
+    req["found"] = "%s (the member for %s) in Quebec's %s committee, %s (%s), %s to %s into the sitting%s" % (
+        name, riding, used["committee"], last.strftime("%-d %B %Y"), re.sub(r"<[^>]+>|\s+", " ", used["title"]).strip(" •\u2002")[:120],
+        clock(lo), clock(hi), " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + (
+        ". This sitting is from before the present legislature (1 December 2026), and the chair calls by riding: the "
+        "member for %s then may be someone else, so check who is speaking" % riding if last < QC_LEGISLATURE else ""
+    ) + warned(terms_warning(cfg))
+    return req
+
+
 def _sk_committee(tag, conn, text, day, name, roster, riding, src, get, heard_words, ask):
     """A member's turn in one of Saskatchewan's standing committees (src/isilive_video.py: sk_committee, turns_sk)."""
     from src import clip_describe as cd
@@ -3505,7 +3588,7 @@ def regional_floor(tag, conn, today=None, src=None, get=None, probe=None, **_):
 
 
 FETCHERS = ("es_link_floor", "council_floor", "sct_floor", "wls_floor", "us_floor", "ca_floor", "mx_sen_floor", "mx_floor", "pl_floor", "nl_ek_floor", "nl_dd_floor", "es_floor", "es_cb_floor", "es_reg_floor",
-            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_an_com_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
+            "be_floor", "us_ca_floor", "wa_floor", "ut_floor", "fl_floor", "oh_floor", "mi_floor", "us_sc_floor", "recapp_floor", "nds_floor", "isilive_floor", "qc_com_floor", "us_la_floor", "tas_floor", "us_heard_floor", "pt_floor", "fr_an_com_floor", "fr_sen_floor", "regional_floor", "it_floor", "it_sen_floor", "hu_floor", "un_floor", "ebs_floor", "us_state_floor", "es_yt_floor")
 
 
 def fetched(tag, conn, **kw):
