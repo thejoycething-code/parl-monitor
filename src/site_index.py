@@ -24,6 +24,7 @@ PAGES = (
     ("Debate packs", "/debate-packs.html", "Video, transcript, quotes and quote cards for every key debate."),
     ("Bills", "/bills.html", "Every bill we track, its stage, our amendments and what comes next; Acts and the regulations made under them."),
     ("Committees", "/committees.html", "Committee inquiries, evidence sessions, witnesses and reports on our issues, in all five legislatures."),
+    ("Sitting alerts", "/alerts.html", "James Bot's top three after each committee or council sitting, and every UK council moment on our issues."),
     ("Consultations", "/consultations.html", "Open consultations and calls for evidence on our issues, closing soonest first."),
     ("Early day motions", "/edms.html", "Commons EDMs on our issues: who tabled them, who signed, how fast they grow."),
     ("Statements & publications", "/statements.html", "Ministerial statements and government publications on our issues, searchable."),

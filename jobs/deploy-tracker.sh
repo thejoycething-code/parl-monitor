@@ -492,6 +492,7 @@ t python3 tools/make_courts_page.py partner_site || exit 1
 # sessions and publications; until the store first has them, a quick title-only read here.
 uk_pull python3 tools/pull_committees.py --if-empty || echo "committees not pulled; the Committees page shows what the store holds"
 t python3 tools/make_committees_page.py partner_site || exit 1
+t python3 -c "from src import db, alerts_page; print('alerts page:', alerts_page.build('partner_site', db.connect('data/parl-monitor.db'))[1])" || echo "[gap] sitting alerts page not built"   # James Bot alerts + UK council moments (22 Dec 2026)
 t python3 tools/make_questions_page.py partner_site || exit 1
 t python3 tools/make_site_index.py partner_site || exit 1
 # Seat results history (25 October 2026): the Sunday pull keeps it; until the
