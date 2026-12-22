@@ -86,10 +86,30 @@ class StoreTests(unittest.TestCase):
         self.assertIn("12/24FET", rows[0]["ul"])
         self.assertEqual(rows[0]["t"], "Mr A v B Ltd (12/24FET)")
 
-    def test_words_refuses_a_non_pdf(self):
+    def test_words_refuses_what_is_not_a_decision(self):
         import ni_tribunals as tool
         with self.assertRaises(ValueError):
             tool.words(b"<html>error</html>")
+
+    def test_words_reads_a_docx(self):
+        import io
+        import zipfile
+        import ni_tribunals as tool
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("word/document.xml", "<w:document><w:body><w:p><w:r><w:t>FAIR EMPLOYMENT</w:t></w:r></w:p>"
+                                            "<w:p><w:r><w:t>TRIBUNAL</w:t></w:r></w:p></w:body></w:document>")
+        self.assertEqual(tool.words(buf.getvalue()), "FAIR EMPLOYMENT TRIBUNAL")
+
+    def test_words_reads_an_old_word_doc(self):
+        import shutil
+        import ni_tribunals as tool
+        if not (shutil.which("textutil") or shutil.which("soffice") or shutil.which("libreoffice")):
+            self.skipTest("no .doc converter on this machine")
+        with open(os.path.join(FIX, "decision_40_10FET.doc"), "rb") as f:
+            text = tool.words(f.read())
+        self.assertIn("CASE REF: 40/10FET", text)
+        self.assertIn("Perfecseal Limited", text)
 
 
 class NoIndexTests(unittest.TestCase):

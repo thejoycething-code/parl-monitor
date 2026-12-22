@@ -48,12 +48,13 @@ class Session:
         self.cookie = "; ".join(c.split(";", 1)[0] for c in self.client.last_set_cookies)
         return page
 
-    def post(self, fields, slug, raw=False):
+    def post(self, fields, slug, raw=False, archive=False):
         headers = {"Cookie": self.cookie, "Referer": nt.SEARCH}
         if raw:
             return self.client.post_form(nt.SEARCH, fields, FEED, slug, headers=headers,
                                          encoding="latin-1", timeout=120).encode("latin-1")
-        page = self.client.post_form(nt.SEARCH, fields, FEED, slug, headers=headers, timeout=120)
+        page = self.client.post_form(nt.SEARCH, fields, FEED, slug, headers=headers, timeout=120,
+                                     archive=archive)
         if nt.is_error(page):
             raise FetchError(nt.SEARCH, FEED, slug, 1, "the tribunal's site answered its error page")
         return page
@@ -64,10 +65,49 @@ def held(conn):
 
 
 def words(raw):
+    """A decision's words. Decisions from about 2020 are PDFs; older ones are
+    the tribunal's binary Word .doc files (observed 22 December 2026), read
+    through macOS textutil on the Mini or LibreOffice where installed."""
     from src import prov_fetch
-    if not raw.startswith(b"%PDF"):
-        raise ValueError("not a PDF")
-    return " ".join(prov_fetch.pdf_text(raw).split())
+    if raw.startswith(b"%PDF"):
+        return " ".join(prov_fetch.pdf_text(raw).split())
+    if raw.startswith(b"PK"):
+        return " ".join(_docx_text(raw).split())
+    if raw.startswith(OLE_MAGIC):
+        return " ".join(_doc_text(raw).split())
+    raise ValueError("neither a PDF nor a Word file")
+
+
+OLE_MAGIC = b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1"
+
+
+def _docx_text(raw):
+    import io
+    import re
+    import zipfile
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        xml = z.read("word/document.xml").decode("utf-8", "replace")
+    return re.sub(r"<[^>]+>", " ", xml.replace("</w:p>", "\n"))
+
+
+def _doc_text(raw):
+    import shutil
+    import subprocess
+    import tempfile
+    from src import au_states_votes
+    if shutil.which("textutil"):
+        return "\n".join(au_states_votes.doc_paragraphs(raw))
+    office = shutil.which("soffice") or shutil.which("libreoffice")
+    if not office:
+        raise ValueError("an old Word .doc needs textutil or LibreOffice")
+    with tempfile.TemporaryDirectory() as d:
+        src = os.path.join(d, "in.doc")
+        with open(src, "wb") as f:
+            f.write(raw)
+        subprocess.run([office, "--headless", "--convert-to", "txt:Text", "--outdir", d, src],
+                       capture_output=True, timeout=180, check=True)
+        with open(os.path.join(d, "in.txt"), encoding="utf-8", errors="replace") as f:
+            return f.read()
 
 
 def store(conn, d, text, tax, wl, now):
@@ -98,7 +138,8 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
     try:
         page = s.start()
         page = s.post(nt.add_claim(page, year, claim), "add")
-        page = s.post(nt.search(page, year), "search")
+        slug = "{0}-{1}".format(year, "".join(ch for ch in claim.lower() if ch.isalnum())[:24])
+        page = s.post(nt.search(page, year), "search-" + slug, archive=True)
     except FetchError as exc:
         gaps.append("{0}: search not run ({1})".format(label, exc.cause))
         return
@@ -137,10 +178,10 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
         if not target or (listed is not None and seen >= listed):
             return
         try:
-            page = s.post(nt.postback(page, year, target), "page")
             n += 1
+            page = s.post(nt.postback(page, year, target), "search-{0}-p{1}".format(slug, n), archive=True)
         except FetchError as exc:
-            gaps.append("{0}: page {1} of {2} records not read ({3})".format(label, n + 1, listed, exc.cause))
+            gaps.append("{0}: page {1} of {2} records not read ({3})".format(label, n, listed, exc.cause))
             return
 
 
