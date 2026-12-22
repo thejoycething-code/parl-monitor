@@ -239,7 +239,8 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|u
                         # a budget's changes ("W części 16 – ... zmniejszyć wydatki", 9/1616-A)
                         r"w\s+cz[ęe][śs]ci\s+\d|w\s+za[łl][ąa]czniku|"
                         r"w\s*:\s*$|"                  # "2) w:" over its lettered changes (9/1036-A)
-                        r"(?:w|po|przed)\s+(?:\w+\s+)?akapi)", re.I)   # "przed pierwszym akapitem" (10/1169-001)
+                        r"(?:w|po|przed)\s+(?:\w+\s+)?akapi|"
+                        r"odrzuci[ćc]\s+projekt)", re.I)     # a motion to reject on a sheet (8/20-001)   # "przed pierwszym akapitem" (10/1169-001)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -372,6 +373,10 @@ def items(text, start=None, scan=False):
     return out
 
 
+# A second-reading poprawki sheet's title: "poprawki zgłoszone w czasie
+# drugiego czytania", "zestawienie poprawek zgłoszonych w drugim czytaniu"
+# (8/693), "zgłoszone poprawki i wnioski" (8/20-001).
+_SHEET_TITLE = re.compile(r"popraw\w*\s+zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani|zgłoszone\s+poprawki", re.I)
 _HEADED = re.compile(r"^\s*Wniosek\s+nr\s+(\d{1,3})\s*$", re.I)
 
 
@@ -828,7 +833,9 @@ class PolandReader(amendtext.Reader):
                 self._said.add(k)
                 if not vote_numbers({"topic": tp}):     # the record's own numbers first
                     tp = "głosowanie nad " + said.get("q", "")
-            if not prints and term is not None and int(term) < 9:
+            if not prints and term is not None and int(term) < 10:
+                # Terms 6-8 (and 2019-23 votes the chair's words do not place)
+                # link through the bill's own record (data/pl-past-processes.json).
                 pairs = self.past_prints(int(term), sitting, t, kind_of({"topic": tp, "title": t}))
                 self._past.update({(int(term), n): title for n, title in pairs})
                 prints = [n for n, _ in pairs]
@@ -910,7 +917,7 @@ class PolandReader(amendtext.Reader):
         # A Senate resolution's grounds ("2343-uzas.docx") come after the
         # resolution itself ("2343-uchwała.docx", 9/2343).
         names.sort(key=lambda a: (a.lower() != (str(num) + ext).lower(), "uzas" in a.lower()))
-        url = API.format(term=term, num=num) + "/" + quote(names[0])
+        url = API.format(term=term, num=quote(str(num))) + "/" + quote(names[0])   # "558, 693" (8/693)
         return url, self.client.get_bytes(url, FEED, "print-{0}-{1}".format(num, ext.strip(".")), archive=False)
 
     def _pdf_text(self, raw):
@@ -951,6 +958,7 @@ class PolandReader(amendtext.Reader):
             q = self._minority_among(row, nums)
             if q:
                 refs = [refs[0], "druk {0}".format(q)]
+
         if refs[1].startswith("?"):
             return amendtext.unreadable(refs, refs[1][1:])
         num = refs[1].split(" ", 1)[1]
@@ -1023,7 +1031,7 @@ class PolandReader(amendtext.Reader):
             src_print = num
         elif how == "second-reading":
             extra = [a for a in rec.get("additionalPrints") or []
-                     if re.search(r"poprawk\w*\s+zgłoszon\w*\s+w\s+(?:czasie\s+)?drugi\w*\s+czytani", a.get("title") or "", re.I)]
+                     if _SHEET_TITLE.search(a.get("title") or "")]
             if not extra:
                 # The additional report the vote's title does not name (druk
                 # 2587-A beside "druki nr 2429 i 2587", 20 December 2026): its
@@ -1040,7 +1048,7 @@ class PolandReader(amendtext.Reader):
                     return items(text, _POPR_START, scan=scan), num + "-A", url
             if len(extra) != 1:
                 raise ValueError("report {0}: {1} print(s) of second-reading poprawki".format(num, len(extra)))
-            src_print = (extra[0]["number"] or "").split()[-1]       # "368\r\n368-A-002" (9/368)
+            src_print = (extra[0]["number"] or "").splitlines()[-1].strip()   # "368\r\n368-A-002" (9/368)
             url, raw = self._attachment(term, src_print, extra[0], ".pdf")
             if raw is None:
                 raise ValueError("print {0} has no PDF".format(src_print))
