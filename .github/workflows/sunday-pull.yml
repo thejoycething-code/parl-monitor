@@ -351,6 +351,12 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/uk_tra.py --gaps-ok
+      - name: Pull coroners' prevention of future deaths reports
+        # The Judiciary's WordPress API, each new report read for our issues
+        # (tools/uk_pfd.py, 22 December 2026). Same failure rule.
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1'
+        run: python3 tools/uk_pfd.py --gaps-ok
       - name: Check for Find Case Law takedowns
         # A judgment The National Archives takes down leaves our ground, the
         # courts page and the editions (tools/fcl_takedown.py, 22 December
