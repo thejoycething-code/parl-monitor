@@ -778,7 +778,14 @@ def words_of(json3):
 def name_after(cc):
     """Argentina's chairs name the member after "tiene la palabra"; Spain's before it, except Galicia's and
     Madrid's ("Tiene la palabra ahora el señor Fernández Lara en representación del Grupo ...")."""
-    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS or cc in ("es-ga", "es-md")
+    return str(cc).startswith("ar-") or cc in LATAM_CHANNELS or cc in ("es-ga", "es-md") or cc in CATALAN_COM
+
+
+# The Balearic and Catalan committee chairs (heard on the Mini, 22 December 2026) name the member after "té la
+# paraula" ("Per part del grup parlamentari Més per Mallorca, té la paraula la senyora Carrió") and thank the one
+# before it ("Moltes gràcies, senyora Gomila. Té la paraula, senyor Boades"), so they are read one way only. Whisper
+# hears the Mallorcan article too: "té sa paraula", "té a paraula".
+CATALAN_COM = {"es-ib-com", "es-ct-com"}
 
 
 BOTH_WAYS = {"es-senado"}           # "tiene la palabra el senador García" and "senador Blanch. Tiene la palabra."
@@ -789,7 +796,9 @@ def turns(words, name, after=False, galician=False):
     Every surname word asked for named just before it ("Martínez Alpañez", not "Martínez Nieto"), or the last
     one alone ("Gracias, señor Antelo"); the first surname alone only when neither is ever heard."""
     marks = [i for i in range(1, len(words) - 1)
-             if (ev.fold(words[i][1]) == "la" and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
+             if ((ev.fold(words[i][1]) == "la" or ev.fold(words[i][1]) == "sa" and ev.fold(words[i + 1][1]) == "paraula"
+                  or ev.fold(words[i][1]) == "a" and ev.fold(words[i + 1][1]) == "paraula"
+                  and ev.fold(words[i - 1][1]) in ("te", "tens")) and ev.fold(words[i + 1][1]) in ("palabra", "paraula")
                  and (after or ev.fold(words[i - 1][1]) in ("tiene", "tienen", "te", "ten", "tens")
                       or ev.fold(words[i - 1][1]) == "usted" and ev.fold(words[i - 2][1]) == "tiene"))
              or (galician and ev.fold(words[i][1]) == "a" and ev.fold(words[i + 1][1]) == "palabra"
@@ -1772,7 +1781,7 @@ for _plen in LIKE_PLENARY:
 BOTH_WAYS.add("es-senado-com")
 # a regional committee's chair says both: "Tiene la palabra el señor Cobo por parte del Grupo ..." and "señor Serrano.
 # Tiene la palabra" (Castilla-La Mancha's Economía y Presupuestos, 9 December 2026)
-BOTH_WAYS.update(("es-mu-com", "es-ib-com", "es-ct-com", "es-cm-com", "es-ex-com"))
+BOTH_WAYS.update(("es-mu-com", "es-cm-com", "es-ex-com"))
 for _com in ("es-ib-com", "es-ct-com"):      # Catalan titles: "COMISSIÓ D'EDUCACIÓ", "Comissions 22/12/26 10:00"
     SITTING[_com] = r"\bcomissi[oó]\b|\bcomissions\b|\bcomisi[oó]n\b"
     HEAR_ON_REQUEST.add(_com)               # their committee streams carry no captions (22 December 2026)
