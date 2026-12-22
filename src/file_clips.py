@@ -1173,7 +1173,7 @@ def _yt_party(conn, cc, name):
                              .fetchall(), name)
         except Exception:                                   # noqa: BLE001 - a store without the roster
             return None
-    if cc in ("ca-ab-com", "ca-ns-com", "ca-mb-com"):         # a province's committee: its Assembly's roster
+    if cc in ("ca-ab-com", "ca-ns-com", "ca-mb-com", "ca-pe-com"):    # a province's committee: its Assembly's roster
         cc = cc[:-4]
     if cc in ("ca-on", "ca-ab", "ca-mb", "ca-yt", "ca-nt", "ca-qc", "ca-ns", "ca-pe"):
         try:

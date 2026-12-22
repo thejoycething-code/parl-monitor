@@ -726,6 +726,29 @@ ca-pe:
   retention_days: 30
   language: en
 
+ca-pe-com:
+  status: manual
+  source: "Legislative Assembly of Prince Edward Island (archive.assembly.pe.ca); its committees on the same channel (22 December 2026)"
+  terms: >-
+    Reproduction "must be accurate, factual and complete and in no way serves
+    to editorialize, dramatize or misrepresent the video record"; breaches
+    may be an offence against the Assembly. Ask first.
+  terms_url: "https://www.assembly.pe.ca/node/3662"
+  basis: fair-dealing
+  fetch: youtube
+  channel: UCdjcb2yJDV-Xmb3nzmCNnmw
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Legislative Assembly of Prince Edward Island's own YouTube channel (captioned), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    PEI's Assembly wants reproduction accurate, complete and not editorialised; Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  credit: "Video: Legislative Assembly of Prince Edward Island"
+  post_credit: "Video: Legislative Assembly of Prince Edward Island (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
+
 ca-sk:
   status: manual
   source: "Legislative Assembly of Saskatchewan (legassembly.sk.ca, Sliq Harmony site 00298)"

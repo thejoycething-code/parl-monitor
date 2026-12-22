@@ -75,5 +75,31 @@ class Manitoba(unittest.TestCase):
         self.assertEqual([], yt._turns_mla(words, "Mark Wasyliw", roster))      # "Mr. Chichalo" is nobody's
 
 
+class PrinceEdwardIsland(unittest.TestCase):
+    ROSTER = ["Carolyn Simpson", "Tyler DesRoches", "Peter Bevan-Baker", "Sidney MacEwen", "Matthew MacFarlane",
+              "Matthew MacKay", "Gordon McNeilly"]
+    TEXT = ("I shall end there, Chair. >> Thank you very much. Um Carolyn? >> Thank you. Thank you, Chair. "
+            + "I don't disagree with the motion " * 30 + ">> Sydney. >> Thank you, Chair. Her first one of the letters "
+            + "was in camera " * 20 + "list, Tyler. >> Thank you, Chair. Uh thank you, Lorae. " + "my question " * 20
+            + ">> Matthew. >> Thank you, Chair. " + "words " * 20 + "Thank you, Lorae. >> Thank you, Chair. " + "end " * 10)
+
+    def words(self):
+        return [(i * 0.5, w) for i, w in enumerate(self.TEXT.split())]
+
+    def test_by_given_name(self):
+        for name in ("Carolyn Simpson", "Sidney MacEwen", "Tyler DesRoches"):
+            self.assertEqual(1, len(yt._turns_given(self.words(), name, self.ROSTER)), name)
+        a, b = yt._turns_given(self.words(), "Carolyn Simpson", self.ROSTER)[0]
+        self.assertLess(b - a, 120)              # to the chair's next call ("Sydney.")
+
+    def test_a_shared_given_name_or_a_staff_name_is_nobodys(self):
+        self.assertEqual([], yt._turns_given(self.words(), "Matthew MacKay", self.ROSTER))
+        self.assertEqual([], yt._turns_given(self.words(), "Gordon McNeilly", self.ROSTER))
+
+    def test_routed(self):
+        self.assertEqual("ca-pe-com", yt.committee_of("ca-pe", "clip X at the PEI Public Accounts committee"))
+        self.assertIn("ca-pe-com", yt.GIVEN_CALLED)
+
+
 if __name__ == "__main__":
     unittest.main()
