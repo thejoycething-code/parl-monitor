@@ -47,8 +47,8 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months")) and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or
+        if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months") or row.get("qualigraf")) and (row.get("pages_meeting") or
+                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or row.get("qualigraf") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
@@ -73,7 +73,20 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     started = time.monotonic()
     last = min(until, datetime.date.today())
     meetings, moments, gaps, refs, flat = [], [], [], {}, {}
-    for n, url in enumerate(list_urls(council, since, last)):
+    host = council.get("qualigraf")
+    if host:
+        # Qualigraf (Canterbury): one JSON list per month of the window
+        y, mo = last.year, last.month
+        while (y, mo) >= (since.year, since.month):
+            url = "{0}/vji/public/agenda/agendaview/action=datalist/yr={1}/mn={2}".format(host.rstrip("/"), y, mo)
+            try:
+                for m in pages.qualigraf_list(client.get_text(url, FEED, "{0}-list-{1}-{2}".format(slug, y, mo),
+                                                              archive=False), host):
+                    refs.setdefault(m.url, m)
+            except (FetchError, ValueError) as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+            y, mo = (y, mo - 1) if mo > 1 else (y - 1, 12)
+    for n, url in enumerate([] if host else list_urls(council, since, last)):
         if council.get("pages_codes"):
             # one page of every committee's minutes, the committee a code in the file name: {code: committee}
             try:
@@ -141,10 +154,15 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
         if time.monotonic() - started > budget_s:
             gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
             break
-        if council.get("pages_self"):
+        if council.get("pages_self") or host:
             try:
-                text = pages.page_text(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)))
-            except FetchError as exc:
+                if host:
+                    text = pages.qualigraf_text(client.get_text(
+                        "{0}/vji/public/agenda/agendaview/action=detaildata/ag={1}".format(
+                            host.rstrip("/"), ref.url.rsplit("/", 1)[-1]), FEED, "{0}-m{1}".format(slug, ref.id)))
+                else:
+                    text = pages.page_text(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)))
+            except (FetchError, ValueError) as exc:
                 gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
                 continue
             appt = cmis.Appointment(id=ref.id, internal="", date=ref.date, time="", title=ref.title)

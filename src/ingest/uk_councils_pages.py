@@ -234,6 +234,36 @@ def parse_entries(page, base):
     return out
 
 
+def qualigraf_list(raw, host):
+    """One month of a Qualigraf council's meetings (Canterbury): the JSON of
+    /vji/public/agenda/agendaview/action=datalist/yr=Y/mn=M. Cancelled meetings are left out; each meeting's
+    address is its public page, /app/public/agenda/<hexkey>."""
+    import json
+    out = []
+    for row in json.loads(raw or "[]") or []:
+        if row.get("cancelled") or not row.get("hexkey"):
+            continue
+        d = re.match(r"(\d\d)-(\d\d)-(\d{4})", row.get("datum") or "")
+        if not d:
+            continue
+        url = "%s/app/public/agenda/%s" % (host.rstrip("/"), row["hexkey"])
+        out.append(Meeting(meeting_id(url), "%s-%s-%s" % (d.group(3), d.group(2), d.group(1)),
+                           " ".join((row.get("title") or "").split()), url))
+    return out
+
+
+def qualigraf_text(raw):
+    """The minutes of one Qualigraf meeting, from its detaildata JSON: each item's title, then what its minutes
+    say, one paragraph per block; "" when no item has minutes yet."""
+    import json
+    parts = []
+    for point in (json.loads(raw or "{}") or {}).get("points") or []:
+        said = page_text(point.get("minutes") or "")
+        if said:
+            parts.append(" ".join((point.get("title") or "").split()) + "\n\n" + said)
+    return "\n\n".join(parts)
+
+
 def parse_flat(page, base, title, doc_re=None):
     """A committee's one page holding every meeting's papers (Newry, Mourne and Down): [(Meeting, [(title, url)])],
     the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf", or Antrim and

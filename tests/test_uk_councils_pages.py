@@ -239,3 +239,21 @@ class EntriesTests(unittest.TestCase):
         self.assertEqual(got, [("the cabinet minutes 08 december 2026",
                                 "https://www.eastriding.gov.uk/files/x/the_cabinet_minutes_08_december_2026/the_cabinet_minutes_-_08_december_2026.pdf")])
 
+
+class QualigrafTests(unittest.TestCase):
+    def test_month_list_and_minutes(self):
+        listing = ('[{"cancelled":0,"datum":"26-11-2026 19:00","hexkey":"8a08a220a2208a82028282a2089a0dcb",'
+                   '"title":"Overview  Committee","type":"agenda"},'
+                   '{"cancelled":1,"datum":"05-11-2026 19:00","hexkey":"88a0a2020a2a0a8a0282a2a0a8b085df",'
+                   '"title":"Overview Committee","type":"agenda"}]')
+        got = pages.qualigraf_list(listing, "https://canterbury.qualigraf.co.uk/")
+        self.assertEqual([(m.date, m.title, m.url) for m in got],
+                         [("2026-11-26", "Overview Committee",
+                           "https://canterbury.qualigraf.co.uk/app/public/agenda/8a08a220a2208a82028282a2089a0dcb")])
+        detail = ('{"points":[{"title":"Apologies","minutes":""},'
+                  '{"title":"PSPO","minutes":"<p>Members debated the report.</p><ul><li><p>Concern was expressed.</p></li></ul>"}]}')
+        text = pages.qualigraf_text(detail)
+        self.assertTrue(text.startswith("PSPO\n\nMembers debated the report."))
+        self.assertIn("Concern was expressed.", text)
+        self.assertEqual(pages.qualigraf_text('{"points":[]}'), "")
+
