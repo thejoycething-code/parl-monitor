@@ -214,6 +214,24 @@ class SignedStanceTests(unittest.TestCase):
         self.assertEqual(rows["div:c2275:no"][0], 0)
         self.assertIn("not scored", rows["div:c2275:aye"][1])
 
+    def test_a_no_side_division_overwrites_the_models_score_with_zero(self):
+        # h1495 (Ann Coffey's review clause, 2015) was signed off with no side, but
+        # the model's +2 "ban on sex-selective abortion" stood until 22 Dec 2026.
+        cfg = {"issues": [{"id": "x", "area": 1}],
+               "divisions": [{"id": 1495, "source": "hansard", "issue": "x", "signed_off": True,
+                              "our_side": "none", "meaning_aye": "a", "meaning_no": "b"}]}
+        conn = store()
+        conn.execute("CREATE TABLE IF NOT EXISTS stance (ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, model TEXT, scored_at TEXT)")
+        conn.execute("INSERT INTO stance VALUES ('div:h1495:aye', 2, 'ban', 'claude-sonnet-5', '2026-10-04')")
+        conn.execute("INSERT INTO stance VALUES ('div:h1495:no', -2, 'ban', 'claude-sonnet-5', '2026-10-04')")
+        conn.commit()
+        tl.apply_signed_stances(conn, cfg, log=lambda *_: None)
+        rows = {r[0]: (r[1], r[2], r[3]) for r in conn.execute("SELECT ref, stance, why, model FROM stance")}
+        self.assertEqual(rows["div:h1495:aye"][0], 0)
+        self.assertEqual(rows["div:h1495:no"][0], 0)
+        self.assertIn("no side", rows["div:h1495:aye"][1])
+        self.assertEqual(rows["div:h1495:aye"][2], tl.SIGNED_MODEL)
+
 
 class NotAreasTests(unittest.TestCase):
     """Chris, 22 November 2026: the children's social media votes come OFF the

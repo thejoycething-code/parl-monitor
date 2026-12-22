@@ -204,6 +204,11 @@ SIGNED_MODEL = "tracker:signed"
 # but we won't score the vote"). Both lobbies are held at 0 under the sign-off,
 # so no model verdict can score them either.
 UNSCORED = "unscored"
+# `our_side: none` on a signed-off division: recorded with no side ("Neutralised",
+# Christopher, 7 August and 29 September 2026). Held at 0 like UNSCORED. Before
+# 22 December 2026 it was skipped, so the model's own +2/-2 stood: h1495 (Ann
+# Coffey's review clause, 2015) read as a vote to BAN sex-selective abortion.
+NO_SIDE = "none"
 ABSENT_MODEL = "rule:absent"
 
 
@@ -322,16 +327,19 @@ def apply_signed_stances(conn, cfg, log=print):
     n = 0
     for d in cfg.get("divisions") or []:
         side = str(d.get("our_side") or "").lower()
-        if not d.get("signed_off") or side not in ("aye", "no", UNSCORED) or not d.get("id"):
+        if not d.get("signed_off") or side not in ("aye", "no", UNSCORED, NO_SIDE) or not d.get("id"):
             continue
+        held = side in (UNSCORED, NO_SIDE)
         prefix = prefix_for(division_key(d))
         for lobby in ("aye", "no"):
             ref = "div:%s%s:%s" % (prefix, d["id"], lobby)
-            score = 0 if side == UNSCORED else (2 if lobby == side else -2)
+            score = 0 if held else (2 if lobby == side else -2)
             why = (d.get("meaning_aye") if lobby == "aye" else d.get("meaning_no")) or ""
             why = " ".join(str(why).split())
             if side == UNSCORED:
                 why = "not scored, by sign-off: " + why
+            elif side == NO_SIDE:
+                why = "no side, by sign-off: " + why
             have = conn.execute("SELECT stance, model FROM stance WHERE ref=?", (ref,)).fetchone()
             if have and have[1] == SIGNED_MODEL and have[0] == score:
                 continue

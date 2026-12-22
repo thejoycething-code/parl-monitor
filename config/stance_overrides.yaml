@@ -83,6 +83,18 @@ overrides:
     why_aye: "Voted to regret the Northern Ireland abortion regulations"
     why_no: "Voted against regretting the Northern Ireland abortion regulations"
 
+  # Lords, 24 Feb 2015: Lord Deben's amendment to Earl Howe's approval motion,
+  # "this House declines to approve" the mitochondrial donation regulations
+  # (Lords Votes API, amendmentMotionNotes; 48 to 280). Aye = for blocking
+  # them, our side. The model had it the other way round (found in the 22 Dec
+  # 2026 member profiles review). Same strength the model gave, signs swapped.
+  - match: "Mitochondrial Donation"
+    divisions: ["div:l1896"]
+    aye: 1
+    no: -1
+    why_aye: "Voted for Lord Deben's amendment declining to approve the mitochondrial donation regulations"
+    why_no: "Voted against declining to approve the mitochondrial donation regulations"
+
   # Chris, 15 Nov 2026, on the Transparency of Lobbying, Non-Party Campaigning
   # and Trade Union Administration Bill (the 2013 Lobbying Act): "Don't have
   # this vote score but mark it on our records of MPs". Its four 2013
