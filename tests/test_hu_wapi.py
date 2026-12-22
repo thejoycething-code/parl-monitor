@@ -791,3 +791,6 @@ class NamesPaperRunTogetherTests(unittest.TestCase):
         self.assertFalse(hu.names_paper("XT/4118. számú", "04118"))
         self.assertFalse(hu.names_paper("T14477 . számú", "04477"))
         self.assertFalse(hu.names_paper("T/41185. számú", "04118"))
+        self.assertTrue(hu.names_paper("módosításáról szóló T l 6374 számútörvényjavaslathoz", "06374"))
+        self.assertFalse(hu.names_paper('szóló 2"/6667 . törvény', "06667"))
+        self.assertFalse(hu.names_paper("szóló Tl6374 számú", "06374"))

@@ -124,7 +124,10 @@ def names_paper(text, izon):
     """True when the letter names the bill it amends by the House's number."""
     # a 2007 text layer runs words together ("szólóT/4118. számú"), so only a
     # capital, digit or slash before the letter rules a match out
-    return bool(re.search(r"(?<![A-Z0-9/])[A-Z]\s*/\s*{0}(?!\s*\d)\s*[./]?".format(int(izon)), text or ""))
+    # and a 2008 scan reads the slash as a lone "l", "I" or "|" between spaces
+    # ("szóló T l 6374 számú"); "T14477" or '2"/6667' are not taken (a guess)
+    return bool(re.search(r"(?<![A-Z0-9/])[A-Z](?:\s*/\s*|\s+[lI|]\s+){0}(?!\s*\d)\s*[./]?".format(int(izon)),
+                          text or ""))
 
 
 def letter_purpose(text):
