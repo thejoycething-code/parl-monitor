@@ -445,6 +445,10 @@ class SpainReader(amendtext.Reader):
         from src.pq_answers_es import record_url
         page = self.client.get_text(record_url(roman(leg), exp), FEED,
                                     "record-{0}-{1}".format(leg, exp.replace("/", "-")))
+        # the Congreso's maintenance page answers 200 for every record page (22
+        # December 2026, ~22:00Z): an outage, never "no publication"
+        if re.search(r"no\s+est[áa]\s+disponible\s+por\s+razones\s+de\s+mantenimiento", page or "", re.I):
+            raise RuntimeError("www.congreso.es is down for maintenance")
         got = bulletins(page)
         self._records[initiative_key] = got
         return got
