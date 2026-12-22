@@ -47,3 +47,11 @@ kept per folder (a count and a newest time) rather than per file.
 - (13 December 2026) A fixed outbound address for the Mac Mini would end the re-allowlisting emails each
   time the home broadband address moves (Hungary W-API, Yukon). Free routes only for now (Chris, 10 Dec):
   ask the sites to tie the exception to our token or user agent instead.
+
+## Member profiles review ideas (22 December 2026)
+
+From the separate MP and peer profiles project (Asana task 1221758559147177), not built:
+
+- **Changes of position.** A line on the profile when a member's votes on one issue switch sides over time (e.g. assisted suicide Second Reading No, then Third Reading Aye). The profiles work found 122.
+- **Words against votes.** Eight curated cases where a member's own words run against their vote on the same issue (Clement-Jones on non-crime hate incidents, Coffey and Gove on the right to withdraw, Hinder, Merron, Mohammed of Tinsley, Naz Shah, Melanie Ward). Each needs a human read before use; Clement-Jones needs the full 11 March 2026 Lords debate read first.
+- **Member labels** (Ally, Opponent, Split by issue) were declined: the 5CA placement is the Monitor's label, and a second set would conflict.
