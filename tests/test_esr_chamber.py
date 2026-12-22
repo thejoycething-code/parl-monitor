@@ -216,6 +216,37 @@ class Reader(unittest.TestCase):
         ch.canarias(again)
         self.assertEqual(again.docs, 0)
 
+    def test_balearic_standing_committee_from_common_crawl(self):
+        import gzip
+        import tempfile
+        url = "https://web.parlamentib.es/repositori/PUBLICACIONS/11/diper/DP-11-001.pdf"
+        body = b"%PDF-1.4 a standing committee"
+        http = b"HTTP/1.1 200 OK\r\nContent-Type: application/pdf\r\n\r\n" + body
+        record = gzip.compress(b"WARC/1.0\r\nWARC-Type: response\r\nWARC-Target-URI: " + url.encode() +
+                               b"\r\nContent-Length: " + str(len(http)).encode() + b"\r\n\r\n" + http)
+        asked = []
+
+        class Client:
+            def _ranged(self, u, feed, slug, spec, timeout=None):
+                asked.append((u, spec))
+                return record
+
+            def archive(self, raw, feed, slug):
+                asked.append(("archived", raw[:4]))
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+            json.dump({"diaris": [{"doc": "ib:DP-11-001", "url": url, "warc": "https://data.commoncrawl.org/x.warc.gz",
+                                   "offset": 100, "length": 50}]}, fh)
+        c = self.ctx(Client())
+        lines = ["DIPUTACIÓ PERMANENT / Núm. 1 / 11 de juliol de 2023", "EL SR. PRESIDENT:", "Comenzamos la sesión.",
+                 "LA SRA. RIBAS I MARINO:", "Defensem el dret a la vida des de la concepció i l'avortament no és un dret."]
+        with unittest.mock.patch.object(c, "lines", return_value=lines):
+            ch.balears_diper(c, fh.name)
+        os.unlink(fh.name)
+        self.assertEqual(asked[0], ("https://data.commoncrawl.org/x.warc.gz", "bytes=100-149"))
+        self.assertIn(("archived", b"%PDF"), asked)
+        self.assertEqual(self.conn.execute("SELECT date FROM esr_record_reads WHERE doc_id='ib:DP-11-001'").fetchone()[0],
+                         "2023-07-11")
+
     def test_lists(self):
         an = ch.parse_an_list(text("an-transcripts.html"))
         self.assertEqual(an[0], ("an:diario-207994", "https://www.parlamentodeandalucia.es/webdinamica/portal-web-parlamento/pdf.do?tipodoc=diario&id=207994"))
