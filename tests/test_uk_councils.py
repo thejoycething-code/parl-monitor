@@ -276,6 +276,12 @@ class VideoStepTests(unittest.TestCase):
                             matched_terms='["abortion"]', video_url=url, start_seconds=None)], "now")
             rows = video.wanted_meetings(conn, "2026-01-01")
             self.assertEqual(len(rows), 1)
+            pull.save(conn, [dict(council="kent", meeting_id=9801, committee_id=144, committee="County Council",
+                                  dated="2026-12-11", webcast=1, minutes_published=1, items=1, moments=0, url=url)],
+                      [], "now")
+            self.assertEqual(len(video.wanted_meetings(conn, "2026-01-01")), 2)
+            self.assertEqual([r[1] for r in video.wanted_meetings(conn, "2026-01-01", moments_only=True)], [9800])
+            conn.execute("DELETE FROM uk_council_meetings WHERE meeting_id = 9801")
             client = FakeClient({"ieListDocuments": page, "mg_bounce": LANDED})
             media, words, timed = video.do_meeting(conn, client, council, rows[0], tax, wl, False, d, {}, "now")
             self.assertEqual((media.kind, words, timed), ("public-i", 0, 1))
