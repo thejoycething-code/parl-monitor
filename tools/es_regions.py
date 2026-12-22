@@ -477,6 +477,71 @@ def pull_boe_range(conn, client, today, tax, budget, start, end):
     return read, stored, ours, gaps, 0
 
 
+# --- laws to bills ------------------------------------------------------------------
+
+_LAW_HEAD = re.compile(r"^.*?\b(?:ley|decreto[- ]ley)\b(?:\s+foral)?(?:\s+(?:del|de la|de las|de)\s+[^0-9]{0,60}?)?"
+                       r"\s*\d+/\d{4},\s*de\s+\d{1,2}\s+de\s+\w+,?\s*", re.I)
+_BILL_HEAD = re.compile(r"^.*?\b(?:proyecto|proposici[oó]n|iniciativa legislativa popular|decreto[- ]ley)\b"
+                        r"(?:\s+de\s+ley)?(?:\s+foral)?\s*(?:\d+/\d{4}\s*)?[,.:]?\s*", re.I)
+_LINK_STOP = {"de", "del", "la", "las", "el", "los", "y", "e", "a", "en", "para", "por", "sobre", "con",
+              "al", "o", "u", "su", "sus", "que", "se", "pl", "ppl", "ley", "foral"}
+LINK_MIN = 0.8
+LAW_LINK_KINDS = ("proyecto de ley", "proposición de ley", "ilp", "decreto-ley")
+
+
+def _link_words(text):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", text or "")
+    t = "".join(c for c in t if not unicodedata.combining(c)).casefold()
+    # numbers (expedientes, the laws a law amends) are left out: a bill's list prints them its own way
+    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in _LINK_STOP and len(w) > 1 and not re.search(r"\d", w)}
+
+
+def law_subject(title):
+    """'Ley 5/2023, de 7 de junio, de la Función Pública de Andalucía.' -> its words after the number and date."""
+    m = _LAW_HEAD.match(title or "")
+    return _link_words(title[m.end():] if m else "")
+
+
+def bill_subject(title):
+    """'Proyecto de Ley de la Función Pública de Andalucía' -> its words after the kind."""
+    m = _BILL_HEAD.match(title or "")
+    return _link_words(title[m.end():] if m else title)
+
+
+def link_laws(conn):
+    """Each law (rank 'ley' or 'decreto-ley') with no bill_key is given the one bill of its region whose
+    subject's words and the law's overlap by LINK_MIN or more (Jaccard), presented on or before the law's
+    issue. None when no bill or two fit. Returns the laws linked."""
+    bills = {}
+    for key, region, kind, title, presented in conn.execute(
+            "SELECT bill_key, region, kind, title, presented FROM esr_bills WHERE kind IN (%s)"
+            % ",".join("?" * len(LAW_LINK_KINDS)), LAW_LINK_KINDS):
+        words = bill_subject(title)
+        if len(words) >= 2:
+            bills.setdefault(region, []).append((key, words, presented))
+    linked = 0
+    for boe_id, region, title, published in conn.execute(
+            "SELECT boe_id, region, title, published FROM esr_laws "
+            "WHERE bill_key IS NULL AND rank IN ('ley', 'decreto-ley')").fetchall():
+        words = law_subject(title)
+        if len(words) < 2:
+            continue
+        fits = []
+        for key, bw, presented in bills.get(region, []):
+            if presented and published and presented > published:
+                continue
+            score = len(words & bw) / len(words | bw)
+            if score >= LINK_MIN:
+                fits.append((score, key))
+        fits.sort(reverse=True)
+        if len(fits) == 1 or (len(fits) > 1 and fits[0][0] > fits[1][0]):
+            conn.execute("UPDATE esr_laws SET bill_key=? WHERE boe_id=?", (fits[0][1], boe_id))
+            linked += 1
+    conn.commit()
+    return linked
+
+
 # --- the regional parliaments' lists -------------------------------------------------
 
 def parse_an(text):
@@ -949,6 +1014,8 @@ def main(argv=None):
             print("es-regions {0}: {1} bill(s) listed, {2} on our ground, {3} gap(s)".format(
                 src, n, o, g))
         gaps += g
+    linked = link_laws(conn)
+    print("es-regions: {0} law(s) linked to the bill they passed as".format(linked))
     conn.commit()
     summary(conn)
     conn.close()
