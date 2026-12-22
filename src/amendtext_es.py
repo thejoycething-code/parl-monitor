@@ -827,7 +827,10 @@ def volume_range(url):
 # 22 December 2026. The group is named by the covering letter before it ("El
 # Grupo Parlamentario Popular en el Congreso, al amparo de ... presenta").
 _STAMP = re.compile(r"(?<![\d.,/])00(\d{4})(?![\d.,/])")
-_LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*(?:a\s+instancia|al\s+amparo)"
+# "El Grupo Parlamentario Plural, por iniciativa del Diputado del BLOQUE
+# NACIONALISTA GALEGO, Néstor Rego Candamil, al amparo ..." (2022 TOMO_X)
+_LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*"
+                     r"(?:(?:por|a)\s+iniciativa\s+de[^\n]{0,200}?,\s*)?(?:a\s+instancia|al\s+amparo)"
                      r"[\s\S]{0,600}?\bpresenta", re.I)
 MAX_OCR_BLOCK = 12000
 
