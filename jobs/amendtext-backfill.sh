@@ -20,6 +20,7 @@
 #                          Hungary (hu) runs only from the Mini (its PDFs answer the
 #                          Mini's address, a CAPTCHA elsewhere); since 20 December
 #                          2026 every country reads the votes on our ground first
+#     AMENDTEXT_GROUND_FIRST=1  votes on our ground first, misses included (after a reader fix)
 #     AMENDTEXT_SECONDS=N  seconds at most for each country (default 3300);
 #                          keep JOB_TIMEOUT above it (11 December 2026: 30,106
 #                          Dutch and 24,588 Swiss votes were still unread)
@@ -46,7 +47,7 @@ fi
 rc=0
 for cc in ${AMENDTEXT_CC:-nl fr it de pt es ca ie au us}; do
   r=0
-  python3 tools/amendment_text.py --cc "$cc" \
+  python3 tools/amendment_text.py --cc "$cc" ${AMENDTEXT_GROUND_FIRST:+--ground-first} \
     --budget-seconds "$(bash tools/collector_budget.sh "${AMENDTEXT_SECONDS:-3300}" "$SECONDS")" || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then
     echo "  [gap] amendment text for $cc failed (exit $r)"

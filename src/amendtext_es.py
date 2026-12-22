@@ -158,7 +158,7 @@ _ROMAN = ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I"))
 _BULLETIN = re.compile(r"N[úu]m\.\s*(?P<number>[A-Z]-[\d-]*\d)\s+de\s+(?P<date>\d{1,2}/\d{1,2}/\d{4})"
                        r"(?:\s*P[áa]g\.?\s*:?\s*(?P<page>\d+))?\s*(?:<br\s*/?>)?(?P<label>.*?)</div>", re.S | re.I)
 _ITEM_HEAD = re.compile(r"(?m)^[ \t]*(\d{3}/\d{6})[ \t]*$")
-_AMENDMENTS = re.compile(r"A la Mesa[^«]{0,600}?siguientes?\s+enmiendas?", re.I)
+_AMENDMENTS = re.compile(r"A la Mesa(?:(?!A la Mesa|Palacio del Congreso)[^«]){0,600}?siguientes?\s+enmiendas?", re.I)
 _POINTS = re.compile(r"(?:\bpunto|\bpuntos)\s+(\d+(?:\s*(?:,|\by\b)\s*\d+)*)", re.I)
 
 
@@ -236,6 +236,12 @@ def motion_item(text, expediente):
 
 _APPROVED_TEXT = re.compile(r"(?:ha\s+acordado\s+lo\s+siguiente|aprob[óo][^«]{0,300}?siguiente\s+texto)[^«]{0,160}«", re.I)
 _OPENS = re.compile(r"«(?=[^«»]{0,240}?\bel\s+Congreso\s+de\s+los\s+Diputados)", re.I)
+_MOCION_QUOTE = re.compile(r"\bMoci[óo]n\.\s*«")
+_POR_TODO = re.compile(r"«(?=\s*Por\s+todo\s+ello[^«»]{0,160}?\b(?:insta|acuerda|manifiesta|reconoce|exige)\b)", re.I)
+_UNQUOTED = re.compile(r"(?m)^[ \t]*El Congreso de los Diputados\s+(?:insta|acuerda|manifiesta|reconoce|exige|"
+                       r"declara|rechaza|condena|muestra|expresa)\b")
+_ORDINALS = ("Primero", "Segundo", "Tercero", "Cuarto", "Quinto", "Sexto", "Séptimo", "Octavo", "Noveno",
+             "Décimo", "Undécimo", "Duodécimo")
 _DASH = re.compile(r"(?:^|(?<=[:.;»”\"])\s*)[—–-]\s*(?=[A-ZÁÉÍÓÚÑ«“\"])")
 
 
@@ -259,20 +265,33 @@ def _quoted(t, start):
     return t[start + 1:].strip()
 
 
-def operative_text(item):
+def operative_text(item, tabled=False):
     """The operative part, or None: the text the Pleno approved where the
     outcome prints it ('ha acordado lo siguiente: «...»', before or after the
     amendments), else the first «... el Congreso de los Diputados ...» before
     any amendment (never an amendment's own), up to its closing »."""
     t = " ".join((item or "").split())
-    ap = _APPROVED_TEXT.search(t)
+    ap = None if tabled else _APPROVED_TEXT.search(t)
     if ap:
         return _quoted(t, ap.end() - 1) or None
     am = _AMENDMENTS.search(t)
-    m = _OPENS.search(t, 0, am.start() if am else len(t))
-    if not m:
+    stop = am.start() if am else len(t)
+    m = (_MOCION_QUOTE.search(t, 0, stop) or _OPENS.search(t, 0, stop) or _POR_TODO.search(t, 0, stop))
+    if m:
+        return _quoted(t, m.end() - 1) or None
+    # unquoted: "El Congreso de los Diputados insta ..." opening a line, to the
+    # amendments or the signature (Coalición Canaria, 14/173/000088)
+    raw = item or ""
+    ram = _AMENDMENTS.search(" ".join(raw.split()))
+    u = _UNQUOTED.search(raw)
+    if not u:
         return None
-    return _quoted(t, m.start()) or None
+    body = " ".join(raw[u.start():].split())
+    if ram:
+        body = body[:max(0, len(body) - (len(" ".join(raw.split())) - ram.start()))]
+    sig = re.search(r"Palacio del Congreso de los Diputados,", body)
+    body = body[:sig.start()] if sig else body
+    return body.strip() or None
 
 
 def points(operative):
@@ -289,6 +308,13 @@ def points(operative):
             break
         starts.append((n, m.start(), m.end()))
         pos, n = m.end(), n + 1
+    if not starts:                                   # "Primero. ... Segundo. ..."
+        for k, word in enumerate(_ORDINALS, 1):
+            m = re.compile(r"(?:^|(?<=[:.;»”\"])\s*|\s)" + word + r"[.:]\s+(?=[A-ZÁÉÍÓÚÑ«“\"])").search(t, pos)
+            if not m:
+                break
+            starts.append((k, m.start(), m.end()))
+            pos = m.end()
     if not starts:
         starts = [(k, m.start(), m.end()) for k, m in enumerate(_DASH.finditer(t), 1)]
     for i, (k, _s, e) in enumerate(starts):
@@ -487,25 +513,32 @@ class SpainReader(amendtext.Reader):
                 items.append((u, item))
         if not items:
             return amendtext.unreadable(refs, "{0} not printed as an item of its Serie D issue(s)".format(exp))
-        operative = None
+        operative, tabled = None, None
         for u, item in items:
             op = operative_text(item)
             if op and (operative is None or approved(item)):
                 operative = (u, op, approved(item))
+            tb = operative_text(item, tabled=True)
+            if tb and tabled is None:
+                tabled = (u, tb)
         texts, wanted = [], [int(n) for n in refs[2:]]
         if operative:
             u, op, was_approved = operative
             issue = u.rsplit("/", 1)[-1][:-4]
             what = "the text approved" if was_approved else "the motion as published"
             if wanted:
-                pts = points(op)
+                # A vote by points numbers the motion as tabled: the text approved
+                # after such votes holds only the points that passed, renumbered.
+                pu, pop, pwhat = (tabled[0], tabled[1], "the motion as published") if tabled else (u, op, what)
+                pissue = pu.rsplit("/", 1)[-1][:-4]
+                pts = points(pop)
                 missing = [n for n in wanted if n not in pts]
                 if missing:
                     return amendtext.unreadable(refs, "point(s) {0} not found in {1} of {2} ({3})".format(
-                        ", ".join(str(n) for n in missing), what, exp, issue))
+                        ", ".join(str(n) for n in missing), pwhat, exp, pissue))
                 for n in wanted:
-                    texts.append(amendtext.entry("point {0} of {1} ({2})".format(n, what, issue), "point",
-                                                 "{0} punto {1}".format(key, n), u, pts[n], pts[n],
+                    texts.append(amendtext.entry("point {0} of {1} ({2})".format(n, pwhat, pissue), "point",
+                                                 "{0} punto {1}".format(key, n), pu, pts[n], pts[n],
                                                  purpose_chars=amendtext.OPERATIVE_CHARS))
             texts.append(amendtext.entry("{0} ({1})".format(what, issue), "motion", key, u, op, op,
                                          purpose_chars=amendtext.OPERATIVE_CHARS))

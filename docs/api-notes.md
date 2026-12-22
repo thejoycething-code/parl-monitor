@@ -2600,3 +2600,25 @@ December 2026.
 - 2024 counts: "Religious Belief/Political Opinion" 40, "FET - Religious Belief / Political Opinion" 11, "Discrimination - Religious Belief/ Political opinion" none, "Discrimination - Sexual Orientation" 22, "Discrimination - Sex" 246 (not read: pregnancy, pay, harassment).
 - Ten results a page; the DataPager's Next link is a postback (lvResults$dpResults$ctl02$ctl00). Each decision's Download is a postback (lvResults$ctrlN$lbViewDoc) answered with the PDF itself: no per-decision URL exists.
 - GOV.UK's `utaac_decision` format (Upper Tribunal, Administrative Appeals Chamber): 2,141 decisions, full text in indexable_content like the employment tribunals; no tribunal_decision_categories of the employment names.
+## Senado open-data servlet: no questions file; refused the Mini on 22 December 2026
+
+- The Senado's open-data catalogue (Wayback copy of
+  `/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html`, April 2021) lists these
+  servlet files: 4 groups, 5 organisation chart, 7 committees, 8 study panels, 9 legislative
+  initiatives, 10 senators since 1977, 14 plenary sittings, 15 interpelaciones, 16 motions,
+  17 motion votes. **None lists questions**: the Senado's written and oral questions are published
+  only in its own BOCG pages and PDFs, which Akamai refuses us. So Senado questions stay a gap.
+- 22 December 2026, about 04:00 UTC: the servlet answered **403 (Akamai) to the Mini on every
+  file**, the sittings list (tipoFich=14) included, which it served on 11 December. Retried at
+  04:20 with the same result. Not worked around (an address block is an access control).
+- The Internet Archive holds 1,480 item PDFs of the Senado's own bulletin (BOCG Senado, section I,
+  `legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_<issue>_<item>.PDF`, 311 of about 472 issues,
+  counted 22 December 2026). 24 sampled across the legislature held motions, bills, authorisations
+  and administration, and **no questions** (no 680 to 689 expediente in any). The Senado does not
+  print its questions in the bulletin, so the Archive gives no route to them either.
+- Interpelaciones (15) and motions (16) are not read yet; a reader can follow es_senado_speakers'
+  pattern once the servlet answers again.
+- es_senado_speakers: the XV's sittings after list 14's last (XV_LATER) had their second and third
+  days skipped, because those entries carry no page and were mistaken for days scanned for a
+  missing number. Fixed 22 December 2026 ("day" and "scan" now told apart); those days are read on
+  the next run that the servlet answers.

@@ -101,6 +101,21 @@ class InformalTests(unittest.TestCase):
         sp = dict(ZEMANOVA, transcript=ZEMANOVA["transcript"].replace("V čl. I sa", "Bude to o tom, že"))
         self.assertEqual(fl.proposals([sp], EMISIE, "750"), [])
 
+    def test_a_heading_to_the_bill_without_the_movers_name(self):
+        sp = {"id": "zah", "speaker": "Záhumenský, Marian", "snapshot": "2014-05-16", "transcript": (
+            "Chcem predložiť pozmeňujúci návrh k tomuto návrhu zákona. A to je skutočnosť, že lesné cesty ... "
+            "Tak dovoľte, aby som predložil pozmeňujúci návrh k vládnemu návrhu zákona, ktorým sa mení a dopĺňa "
+            "zákon č. 326/2005 Z. z. o lesoch v znení neskorších predpisov. 1. V čl. I sa za bod 3 vkladá nový bod. "
+            "Ďakujem.")}
+        got = fl.proposals([sp], "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 326/2005 Z. z. o lesoch", "724")
+        self.assertEqual(len(got), 1)
+        self.assertTrue(sp["transcript"][got[0][1]:].startswith("pozmeňujúci návrh k vládnemu"))
+
+    def test_po_prve_before_the_first_change(self):
+        sp = dict(ZEMANOVA, transcript=ZEMANOVA["transcript"].replace(
+            "Preto by som teraz prečítala môj návrh. V čl. I", "K tomu by som rád dal jeden pozmeňujúci návrh. Po prvé. V čl. I"))
+        self.assertEqual(len(fl.proposals([sp], EMISIE, "750")), 1)
+
     def test_the_filter_asks_for_informal_readings_too(self):
         from urllib.parse import unquote_plus
         self.assertIn("prečít", unquote_plus(fl.filter_url(23, "2017-09-01", "2017-11-29", "Zemanov")))

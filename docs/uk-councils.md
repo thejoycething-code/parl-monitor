@@ -79,6 +79,22 @@ standards and licensing hearings.
    60 days: 32 meetings, 17 moments (single-sex spaces questions, grooming gangs
    motion). Still to add: Essex (cmis.essex.gov.uk, another layout), Glasgow
    (403 to the cloud), Cambridgeshire, North Ayrshire, Moray, West Dunbartonshire
-   (hosts not found yet).
+   (hosts not found yet). Added later on 22 December: Essex (CalendarofMeetings.aspx),
+   Cambridgeshire (MeetingsCalendar.aspx), West Dunbartonshire, Hull (answers the
+   Mini only). Lancashire, Devon and Torbay and Greater Lincolnshire combined county
+   authorities meet on their county council's Modern.gov site ("Combined County
+   Authority" now counts as wanted).
+   Glasgow (built 22 December, `tools/uk_councils_coins.py`): Northgate .asp pages,
+   allCommittees -> allBodyMeetings per year -> Agenda.asp -> viewPack (needs the
+   agenda as Referer) -> viewSelectedPack PDF.
+   Not built: Armagh Banbridge Craigavon and Fermanagh Omagh publish through
+   public-minutes.com, whose data comes from a decisiontime.online API answering only
+   its own site's pages; reading it from here was refused, so they stay a gap.
+   Councils with only web pages (built 22 December, `tools/uk_councils_pages.py`,
+   `platform: pages` with `pages_list`, `pages_meeting`, `pages_skip`): a list page
+   of meetings, each meeting's page with its PDFs. Causeway Coast and Glens first
+   (its list shows the latest 20). Seen but not yet configured: Newry Mourne and
+   Down (one page per committee with every meeting's PDFs and audio), Fife (403 to
+   the cloud), North and South Lanarkshire, Derry and Strabane (Public-i webcasts).
 6. The rest by population: Edinburgh, Belfast and the other Scottish and
    Northern Irish councils first.

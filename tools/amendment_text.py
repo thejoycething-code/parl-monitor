@@ -138,6 +138,8 @@ def main(argv=None):
     ap.add_argument("--no-apply", action="store_true", help="match and store, but leave divisions alone")
     ap.add_argument("--report", action="store_true", help="offline: re-match the cache, fetch nothing")
     ap.add_argument("--json", help="write the outcomes here as JSON")
+    ap.add_argument("--ground-first", action="store_true",
+                    help="votes on our ground first, those missed before included (after a reader fix)")
     args = ap.parse_args(argv)
 
     conn = db.connect(args.db)
@@ -145,7 +147,7 @@ def main(argv=None):
     reader = make_reader(args.cc)
     outcomes = amendtext.run(conn, reader, budget_seconds=args.budget_seconds,
                              limit=0 if args.report else args.limit, apply=not args.no_apply,
-                             record_gaps=not args.report)
+                             record_gaps=not args.report, ground_first=args.ground_first)
     report(outcomes, args.cc, area_names())
     if args.json:
         with open(args.json, "w") as fh:
