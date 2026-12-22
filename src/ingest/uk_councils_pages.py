@@ -94,8 +94,8 @@ def parse_papers(page, base, doc_re=None):
     out, seen = [], set()
     for href, label in _A.findall(page):
         url = urljoin(base, html.unescape(href))
-        name = unquote(unquote(url.rsplit("/", 1)[-1]))
-        is_doc = name.lower().endswith(".pdf") or bool(doc_re and re.search(doc_re, url))
+        name = unquote(unquote(url.split("?")[0].rsplit("/", 1)[-1]))
+        is_doc = name.lower().endswith((".pdf", ".docx")) or bool(doc_re and re.search(doc_re, url))
         if not is_doc or url in seen:
             continue
         text = _text(label)
@@ -103,7 +103,7 @@ def parse_papers(page, base, doc_re=None):
                 _DOCWORD.search(name):
             continue
         seen.add(url)
-        title = re.sub(r"[-_]+", " ", re.sub(r"\.pdf$", "", name, flags=re.I))
+        title = re.sub(r"[-_]+", " ", re.sub(r"\.(?:pdf|docx)$", "", name, flags=re.I))
         out.append((title, url))
     return out
 
@@ -118,7 +118,51 @@ def page_text(page):
     return re.sub(r"\n\s*\n(\s*\n)+", "\n\n", text).strip()
 
 
-_FILE_DATE = re.compile(r"(20\d\d)[-_](\d\d)[-_](\d\d)")
+_FILE_DATE = re.compile(r"(20\d\d)[-_.](\d\d)[-_.](\d\d)")
+
+
+def docx_text(raw):
+    """Text of a Word document (Ards and North Down's minutes), one paragraph per block; "" if it is not one."""
+    import io
+    import zipfile
+    try:
+        with zipfile.ZipFile(io.BytesIO(raw)) as z:
+            xml = z.read("word/document.xml").decode("utf-8", "replace")
+    except (zipfile.BadZipFile, KeyError, OSError):
+        return ""
+    paras = []
+    for p in re.findall(r"<w:p[ >].*?</w:p>", xml, re.S):
+        t = html.unescape("".join(re.findall(r"<w:t[^>]*>([^<]*)</w:t>", p))).strip()
+        if t:
+            paras.append(t)
+    return "\n\n".join(paras)
+
+
+def parse_coded(page, base, codes):
+    """One page of every committee's minutes, told apart by a code before or after the date in the file name
+    (Ards and North Down: "C_2026.01.28_MinutesPM.docx" is Council, "2026.02.05_PP_Minutes_PM.docx" Place and
+    Prosperity). codes: {code: committee}; other codes are left. [(Meeting, [(title, url)])]."""
+    by = {}
+    for name, url in parse_papers(page, base):
+        found = None
+        # the folder names carry the code cleanly ("/media/3691/C-2026.01.28-MinutesPM/doc/glC_2026..."); the
+        # file name's own prefix can have letters glued on, so it is tried last
+        for seg in [s for s in unquote(url.split("?")[0]).split("/") if _FILE_DATE.search(s)]:
+            m = _FILE_DATE.search(seg)
+            for code in (re.search(r"(?:^|[-_ ])([A-Za-z]+)[-_ ]*$", seg[:m.start()]),
+                         re.match(r"[-_ ]*([A-Za-z]+)", seg[m.end():])):
+                if code and code.group(1) in codes:
+                    found = ("%s-%s-%s" % m.groups(), code.group(1))
+                    break
+            if found:
+                break
+        if found:
+            by.setdefault(found, []).append((name, url))
+    out = []
+    for (day, code), docs in sorted(by.items(), reverse=True):
+        key = "%s#%s-%s" % (base.split("#")[0], day, code)
+        out.append((Meeting(meeting_id(key), day, codes[code], key), docs))
+    return out
 
 
 def parse_flat(page, base, title):

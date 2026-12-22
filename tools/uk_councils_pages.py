@@ -48,7 +48,8 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
         if row.get("platform") == "pages" and row.get("pages_list") and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat")) \
+                                                                       row.get("pages_flat") or
+                                                                       row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
     return out
@@ -60,6 +61,16 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     last = min(until, datetime.date.today())
     meetings, moments, gaps, refs, flat = [], [], [], {}, {}
     for n, url in enumerate(council["pages_list"]):
+        if council.get("pages_codes"):
+            # one page of every committee's minutes, the committee a code in the file name: {code: committee}
+            try:
+                for m, docs in pages.parse_coded(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
+                                                                 archive=False), url, council["pages_codes"]):
+                    refs.setdefault(m.url, m)
+                    flat[m.url] = docs
+            except FetchError as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+            continue
         if council.get("pages_flat"):
             # one page per committee with every meeting's papers on it: {url: committee title}
             try:
@@ -125,7 +136,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 gaps.append("{0}: a paper of {1} unreadable ({2})".format(slug, ref.url, exc))
                 continue
             found.extend(cmis_tool.moment_rows(council, appt, ref.title, ref.url, None, cmis.Doc(title, url),
-                                               cmis_tool.paragraphs(cmis_tool.pdf_text(raw)), tax, wl))
+                                               cmis_tool.paragraphs(cmis_tool.pdf_text(raw)) or pages.docx_text(raw),
+                                               tax, wl))
         moments.extend(found)
         meetings.append(dict(council=slug, meeting_id=ref.id, committee_id=None, committee=ref.title,
                              dated=ref.date, webcast=0, minutes_published=int(bool(papers)), items=len(papers),

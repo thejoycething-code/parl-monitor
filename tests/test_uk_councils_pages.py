@@ -55,6 +55,7 @@ class PagesTests(unittest.TestCase):
         self.assertIn("newry-mourne-down", got)
         self.assertIn("highland", got)
         self.assertIn("dundee", got)
+        self.assertIn("ards-and-north-down", got)
 
     def test_numeric_dates_and_pages_that_are_the_minutes(self):
         self.assertEqual(pages.uk_date("21/09/2026"), "2026-09-21")
@@ -88,6 +89,28 @@ class PagesTests(unittest.TestCase):
         self.assertEqual([m["committee"] for m in meetings], ["Dundee City Council"])
         self.assertEqual(rows.call_args[0][6], "Minutes")
         self.assertEqual(gaps, [])
+
+    def test_committees_told_apart_by_a_code_in_the_file_name(self):
+        page = ('<a href="/media/3691/C-2026.01.28-MinutesPM/doc/glC_2026.01.28_MinutesPM.docx?m=1">Council</a>'
+                '<a href="/media/3689/SpC-2026.02.10-Minutes/doc/ghSpC_2026.02.10_Minutes.docx?m=2">Special</a>'
+                '<a href="/media/3699/2026.02.05-PP-Minutes-PM/doc/sb2026.02.05_PP_Minutes_PM.docx?m=3">PP</a>'
+                '<a href="/media/3698/EC-2026.01.07-MinutesPM/doc/r5EC_2026.01.07_MinutesPM.docx?m=4">EC</a>')
+        got = pages.parse_coded(page, "https://www.ardsandnorthdown.gov.uk/Minutes-2026",
+                                {"C": "Council", "SpC": "Special Council", "PP": "Place and Prosperity"})
+        self.assertEqual([(m.date, m.title, len(d)) for m, d in got],
+                         [("2026-02-10", "Special Council", 1), ("2026-02-05", "Place and Prosperity", 1),
+                          ("2026-01-28", "Council", 1)])
+
+    def test_word_minutes(self):
+        import io
+        import zipfile
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("word/document.xml", '<w:document><w:body><w:p><w:r><w:t>That this Council</w:t></w:r>'
+                                            '<w:r><w:t xml:space="preserve"> notes &amp; agrees</w:t></w:r></w:p>'
+                                            '<w:p><w:r><w:t>Second</w:t></w:r></w:p></w:body></w:document>')
+        self.assertEqual(pages.docx_text(buf.getvalue()), "That this Council notes & agrees\n\nSecond")
+        self.assertEqual(pages.docx_text(b"%PDF-1.4"), "")
 
     def test_documents_without_pdf_in_the_address(self):
         page = ('<a href="/download/meetings/id/88011/Download%2520the%2520Minutes">Download the Minutes</a>'
