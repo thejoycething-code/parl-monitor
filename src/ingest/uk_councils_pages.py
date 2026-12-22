@@ -130,7 +130,7 @@ def parse_papers(page, base, doc_re=None, skip_re=None):
         href = html.unescape(href)
         wrapped = _WRAPPED.match(href)
         if wrapped:
-            # East Ayrshire's papers go through its own redirect, docs.east-ayrshire.gov.uk/r?f=http://...: the
+            # East Ayrshire's papers go through its own redirect, docs.east-ayrshire.gov.uk/r?f=<the file>: the
             # file itself, asked over https
             href = "https://" + wrapped.group(1)
         url = quote(urljoin(base, href), safe=":/?=&%#;~+,@!$'()*[]")
