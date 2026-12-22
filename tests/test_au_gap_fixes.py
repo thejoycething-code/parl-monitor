@@ -31,7 +31,7 @@ class PlanTests(unittest.TestCase):
     def test_nsw_years_reach_2010(self):
         labels = [p.label for p in au_votes().periods if p.label.startswith("nsw-")]
         self.assertIn("nsw-2010", labels)
-        self.assertEqual(labels[-1], "nsw-2010-r3")
+        self.assertEqual(labels[-1], "nsw-2010-r4")
         nt = [p for p in au_votes().periods if p.label == "nt-15th-assembly"]
         self.assertEqual(len(nt), 1)
         self.assertIn("nt-votes", nt[0].argv)
@@ -48,6 +48,12 @@ class PlanTests(unittest.TestCase):
         self.assertEqual([p.label for p in r3], ["nsw-{0}-r3".format(y) for y in range(2015, 2009, -1)])
         for p in r3:
             self.assertIn("2026-11-16", p.argv)
+
+    def test_2013_and_2010_are_read_a_fourth_time_for_one_surname_pairs(self):
+        r4 = [p for p in au_votes().periods if p.label.startswith("nsw-") and p.label.endswith("-r4")]
+        self.assertEqual([p.label for p in r4], ["nsw-2013-r4", "nsw-2010-r4"])
+        for p in r4:
+            self.assertIn("2026-12-23", p.argv)
 
 
 class NswHistoryTests(unittest.TestCase):
