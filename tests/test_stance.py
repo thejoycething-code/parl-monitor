@@ -399,14 +399,33 @@ class CapTests(unittest.TestCase):
                            ref, line, areas=[1])
         stance.store_scores(self.conn, [stance.StanceResult(ref, st, "w")], date)
 
-    def test_good_record_capped_to_plus_not_double_plus(self):
+    def test_a_good_edm_no_longer_outweighs_the_only_vote(self):
+        # Until 22 Dec 2026 the EDM won and the 5 Aug cap held it at +. Votes now
+        # decide (Chris's rules): the only vote went against us, so -. The UK's
+        # live rule for this vote is the AT MOST 0 floor, which leaves - alone.
         self.seed(1, "edm:1", "Sponsored EDM: defend the unborn", 2)
         self.seed(1, "div:c9:aye", "Voted Aye: Abortion (Northern Ireland) Regulations 2021", -2)
         stance.apply_overrides(self.conn, self.CFG, "2026-08-05")
         row = next(r for r in stance.suggest_rows(self.conn, 1, overrides_cfg=self.CFG)
                    if r["member_id"] == 1)
+        self.assertEqual(row["column"], "-")
+        self.assertIn("VOTES DECIDE", row["comments"])
+
+    def test_votes_decide_but_a_speech_can_still_lift_a_with_us_voter(self):
+        self.seed(1, "div:c7:aye", "Voted Aye: Some Bill", 1)
+        self.seed(1, "edm:3", "Sponsored EDM: strongly with us", 2)
+        row = next(r for r in stance.suggest_rows(self.conn, 1, overrides_cfg=self.CFG)
+                   if r["member_id"] == 1)
+        self.assertEqual(row["column"], "++")
+        self.assertNotIn("VOTES DECIDE", row["comments"])
+
+    def test_a_speech_against_cannot_pull_a_with_us_voter_below_zero(self):
+        self.seed(2, "div:c7:aye", "Voted Aye: Some Bill", 1)
+        self.seed(2, "edm:4", "Sponsored EDM: strongly against us", -2)
+        row = next(r for r in stance.suggest_rows(self.conn, 1, overrides_cfg=self.CFG)
+                   if r["member_id"] == 2)
         self.assertEqual(row["column"], "+")
-        self.assertIn("CAPPED", row["comments"])
+        self.assertIn("VOTES DECIDE", row["comments"])
 
     def test_ni_vote_alone_is_minus_not_double_minus(self):
         self.seed(2, "div:c9:aye", "Voted Aye: Abortion (Northern Ireland) Regulations 2021", -2)

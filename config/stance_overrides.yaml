@@ -95,6 +95,19 @@ overrides:
     why_aye: "Voted for Lord Deben's amendment declining to approve the mitochondrial donation regulations"
     why_no: "Voted against declining to approve the mitochondrial donation regulations"
 
+  # Commons, 12 Feb 2025: approval of the Online Safety Act 2023 (Category 1,
+  # 2A and 2B Threshold Conditions) Regulations 2025, 320 to 178. Labour voted
+  # Aye; Conservatives and Liberal Democrats voted No because they wanted the
+  # regulations to reach more small, high-risk platforms, not fewer. Neither
+  # lobby was for less regulation, so the model's "Aye = stricter regulation"
+  # reading was wrong. On the record, not scored (22 Dec 2026 profiles review).
+  - match: "Online Safety Act 2023 (Category 1, Category 2A and Category 2B Threshold Conditions)"
+    divisions: ["div:c1926"]
+    aye: 0
+    no: 0
+    why_aye: "Approved the Online Safety Act category thresholds; both sides wanted the Act applied, so not scored"
+    why_no: "Opposed the Online Safety Act category thresholds for leaving small high-risk sites out; not scored"
+
   # Chris, 15 Nov 2026, on the Transparency of Lobbying, Non-Party Campaigning
   # and Trade Union Administration Bill (the 2013 Lobbying Act): "Don't have
   # this vote score but mark it on our records of MPs". Its four 2013
