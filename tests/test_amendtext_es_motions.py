@@ -373,3 +373,71 @@ class EarlierBocgTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BudgetVolumeTests(unittest.TestCase):
+    """The PGE amendments are scanned volumes linked from one-page covers
+    (22 December 2026): read only what the OCR prints clearly, marked OCR."""
+
+    KEY = "14/121/000035"
+    VOL = "https://www.congreso.es/docu/pge2021/enmiendas/PRESUPUESTOS_2021_TOMO_5_ENMIENDAS_1401_A_1742.pdf"
+
+    def test_volume_range_from_the_file_name(self):
+        self.assertEqual(es.volume_range(self.VOL), (1401, 1742))
+        self.assertEqual(es.volume_range(".../TOMO_12_ENMIENDAS_3619_AL_3793.pdf"), (3619, 3793))
+        self.assertIsNone(es.volume_range(".../Listado_enmiendas_PGE_2021.pdf"))
+
+    def _reader(self, text, tmp):
+        r = es.SpainReader(FakeClient({}, set()))
+        r.ocr_dir = tmp
+        r._vols[self.KEY] = [(self.VOL, 1401, 1742)]
+        r._volume_text = lambda url: (text, "tesseract 5.3 spa")
+        return r
+
+    def _fetch(self, r, nums):
+        row = {"key": "congreso-14-60-1", "initiative_key": self.KEY, "bocg": None,
+               "subgroup": "Enmiendas del Grupo Parlamentario Popular en el Congreso. Enmiendas {0}".format(
+                   " y ".join(nums))}
+        r._amendment_pubs = lambda bocg: []
+        refs = [self.KEY, "Grupo Parlamentario Popular en el Congreso"] + nums
+        return r.fetch(row, refs)
+
+    BODY = ("ENMIENDA NÚM. 1705\nFIRMANTE:\nGrupo Parlamentario Popular en el Congreso\n"
+            "Sección 26. Ministerio de Sanidad.\nDe adición.\nAlta: Programa 231G. Atención a la familia "
+            "y a la infancia. Importe 5.000.000 euros. Baja: Sección 31.\n"
+            "JUSTIFICACIÓN\nApoyo a la maternidad y a las familias numerosas en situación de vulnerabilidad.\n")
+
+    def test_a_clear_block_is_read_and_marked_ocr(self):
+        import tempfile
+        r = self._reader(self.BODY + "ENMIENDA NÚM. 1706\nFIRMANTE:\nGrupo Parlamentario Popular\n", tempfile.mkdtemp())
+        lk = self._fetch(r, ["1705"])
+        self.assertEqual(lk.status, "ok")
+        self.assertIn(es.OCR_MARK, lk.refs)
+        self.assertIn("OCR", lk.texts[0]["label"])
+        self.assertIn("maternidad", lk.texts[0]["text"])
+
+    def test_an_unclear_number_or_group_stays_a_gap(self):
+        import tempfile
+        garbled = self.BODY.replace("NÚM. 1705", "NÚM. 17O5").replace("Popular", "Popu1ar")
+        r = self._reader(garbled, tempfile.mkdtemp())
+        lk = self._fetch(r, ["1705"])
+        self.assertNotEqual(lk.status, "ok")
+        wrong_group = self.BODY.replace("Popular en el Congreso", "Republicano")
+        lk = self._fetch(self._reader(wrong_group, tempfile.mkdtemp()), ["1705"])
+        self.assertNotEqual(lk.status, "ok")
+
+    def test_no_ocr_dir_no_volumes(self):
+        r = es.SpainReader(FakeClient({}, set()))
+        r.ocr_dir = None
+        lk = self._fetch(r, ["1705"])
+        self.assertNotEqual(lk.status, "ok")
+
+    def test_volume_text_cache_is_read_back(self):
+        import json, os, tempfile
+        tmp = tempfile.mkdtemp()
+        r = es.SpainReader(FakeClient({}, set()))
+        r.ocr_dir = tmp
+        name = self.VOL.rsplit("/", 1)[-1] + ".json"
+        with open(os.path.join(tmp, name), "w", encoding="utf-8") as fh:
+            json.dump({"url": self.VOL, "engine": "tesseract 5 spa", "pages": ["a", "b"]}, fh)
+        self.assertEqual(r._volume_text(self.VOL), ("a\nb", "tesseract 5 spa"))
