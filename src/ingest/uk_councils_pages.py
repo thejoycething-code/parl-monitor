@@ -204,6 +204,30 @@ def parse_rows(page, base, doc_re=None):
     return out
 
 
+_ENTRY = re.compile(r"[?&]entry=([A-Za-z0-9_.-]+)")
+_ENTRY_MIN = re.compile(r"^(.*?)[_-]*minutes[_-]*(.+)$", re.I)
+
+
+def parse_entries(page, file_url):
+    """A directory page naming every committee document by an entry ("the_cabinet_minutes_-_15_july_2025", East
+    Riding): [(Meeting, [(title, url)])] for each set of minutes with a four-figure year, the committee its name's
+    first part and the document at file_url.format(e=entry)."""
+    out, seen = [], set()
+    for entry in _ENTRY.findall(page):
+        m = _ENTRY_MIN.match(entry)
+        if not m or entry in seen:
+            continue
+        day = uk_date(m.group(2).replace("_", " ").replace("-", " "))
+        if not day:
+            continue
+        seen.add(entry)
+        words = m.group(1).replace("_", " ").replace("-", " ").split()
+        title = " ".join(w if w in ("and", "of", "the") and i else w.capitalize() for i, w in enumerate(words))
+        url = file_url.format(e=entry)
+        out.append((Meeting(meeting_id(url), day, title, url), [(entry.replace("_", " "), url)]))
+    return out
+
+
 def parse_flat(page, base, title, doc_re=None):
     """A committee's one page holding every meeting's papers (Newry, Mourne and Down): [(Meeting, [(title, url)])],
     the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf", or Antrim and

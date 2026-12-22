@@ -218,3 +218,16 @@ class RowsTests(unittest.TestCase):
                          [("2026-10-15", "Planning", "2026-10-15-planning", 1),
                           ("2026-10-12", "Full Council", "2026-10-12-full-council", 1)])
 
+
+class EntriesTests(unittest.TestCase):
+    def test_minutes_named_by_entry(self):
+        page = ('<a href="/url-directory/committees-resource/?entry=the_cabinet_minutes_-_15_july_2025">x</a>'
+                '<a href="/url-directory/committees-resource/?entry=the_cabinet_agenda_-_15_july_2025">x</a>'
+                '<a href="/url-directory/committees-resource/?entry=children_and_young_people_sub-committee_minutes_3_march_2026">x</a>'
+                '<a href="/url-directory/committees-resource/?entry=appointment_committee_minutes_30_may_22">x</a>')
+        got = pages.parse_entries(page, "https://er/files/{e}/{e}.pdf")
+        self.assertEqual([(m.date, m.title, d[0][1]) for m, d in got],
+                         [("2025-07-15", "The Cabinet", "https://er/files/the_cabinet_minutes_-_15_july_2025/the_cabinet_minutes_-_15_july_2025.pdf"),
+                          ("2026-03-03", "Children and Young People Sub Committee",
+                           "https://er/files/children_and_young_people_sub-committee_minutes_3_march_2026/children_and_young_people_sub-committee_minutes_3_march_2026.pdf")])
+

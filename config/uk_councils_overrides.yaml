@@ -121,5 +121,6 @@ councils:
   conwy: {platform: moderngov, base: 'https://modgovpub-eng.secure.conwy.gov.uk/', note: 'found by hand 22 Dec 2026'}
   isle-of-anglesey: {platform: moderngov, base: 'https://democracy.anglesey.gov.wales/', note: 'found by hand 22 Dec 2026'}
   fylde: {platform: cmis, cmis_meetings: 'https://fylde.cmis.uk.com/fylde/MeetingsCalendar.aspx'}
+  east-riding-of-yorkshire: {platform: pages, pages_list: ['https://www.eastriding.gov.uk/council/committees/minutes-and-agendas/?committee=the_cabinet'], pages_entries: 'https://www.eastriding.gov.uk/files/eryc_directory/asset_directories/committees_agendas_and_minutes/{e}/{e}.pdf', note: 'one page lists every committee document (about 6 MB)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}

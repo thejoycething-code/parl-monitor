@@ -48,7 +48,7 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
         if row.get("platform") == "pages" and (row.get("pages_list") or row.get("pages_months")) and (row.get("pages_meeting") or
-                                                                       row.get("pages_flat") or row.get("pages_rows") or
+                                                                       row.get("pages_flat") or row.get("pages_rows") or row.get("pages_entries") or
                                                                        row.get("pages_codes")) \
                 and not row.get("disabled"):
             out.append(row)
@@ -79,6 +79,16 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             try:
                 for m, docs in pages.parse_coded(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
                                                                  archive=False), url, council["pages_codes"]):
+                    refs.setdefault(m.url, m)
+                    flat[m.url] = docs
+            except FetchError as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+            continue
+        if council.get("pages_entries"):
+            # one directory page naming every document; minutes found by their entry names (East Riding)
+            try:
+                for m, docs in pages.parse_entries(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
+                                                                   archive=False), council["pages_entries"]):
                     refs.setdefault(m.url, m)
                     flat[m.url] = docs
             except FetchError as exc:
