@@ -31,6 +31,7 @@ import os
 import re
 import sys
 import tempfile
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -94,14 +95,16 @@ def same_day(video_id, dated, slack=3):
     return -1 <= delta <= slack
 
 
-def wanted_meetings(conn, since, only=None):
+def wanted_meetings(conn, since, only=None, moments_only=False):
+    """Meetings to look at, newest first. moments_only keeps those with moments on our ground (the history
+    backfill: a recording matters most where there is something to time)."""
     rows = conn.execute(
         "SELECT m.council, m.meeting_id, m.committee_id, m.committee, m.dated, m.webcast, m.url, m.moments "
         "FROM uk_council_meetings m WHERE m.dated >= ? AND m.minutes_published = 1 "
         "AND (m.webcast = 1 OR m.moments > 0) AND NOT EXISTS (SELECT 1 FROM uk_council_videos v "
         "WHERE v.council = m.council AND v.meeting_id = m.meeting_id) ORDER BY m.dated DESC",
         (since,)).fetchall()
-    return [r for r in rows if not only or r[0] in only]
+    return [r for r in rows if (not only or r[0] in only) and (not moments_only or (r[7] or 0) > 0)]
 
 
 def minutes_moments(conn, council, meeting_id):
@@ -221,6 +224,10 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=400, help="meetings per run")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     ap.add_argument("--gaps-ok", action="store_true")
+    ap.add_argument("--from", dest="since", help="YYYY-MM-DD: meetings from this date (in place of --days)")
+    ap.add_argument("--moments-only", action="store_true", help="only meetings with moments on our ground")
+    ap.add_argument("--budget-seconds", type=int, default=0,
+                    help="stop taking new meetings after this long (0: no limit); the next run carries on")
     args = ap.parse_args(argv)
     councils = {c["slug"]: c for c in pull.load_councils()}
     only = set(args.only.split(",")) if args.only else None
@@ -228,8 +235,9 @@ def main(argv=None):
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = HttpClient(os.path.join(ROOT, "data", "raw"))
-    since = (datetime.date.today() - datetime.timedelta(days=args.days)).isoformat()
-    rows = [r for r in wanted_meetings(conn, since, only) if r[0] in councils][:args.limit]
+    since = args.since or (datetime.date.today() - datetime.timedelta(days=args.days)).isoformat()
+    rows = [r for r in wanted_meetings(conn, since, only, args.moments_only) if r[0] in councils][:args.limit]
+    stop_at = time.monotonic() + args.budget_seconds if args.budget_seconds else None
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print("uk-councils video: {0} meeting(s) to look at".format(len(rows)))
     stats = dict(meetings=0, youtube=0, publici=0, other=0, none=0, captioned=0, timed=0, spoken=0)
@@ -237,6 +245,10 @@ def main(argv=None):
     before = conn.execute("SELECT COUNT(*) FROM uk_council_moments WHERE source_kind='video_captions'").fetchone()[0]
     with tempfile.TemporaryDirectory() as folder:
         for row in rows:
+            if stop_at and time.monotonic() > stop_at:
+                print("  [gap] uk-councils video: stopped at its {0} s budget; the next run carries on"
+                      .format(args.budget_seconds))
+                break
             try:
                 media, words, timed = do_meeting(conn, client, councils[row[0]], row, tax, wl,
                                                  not args.no_captions, folder, listings, now)

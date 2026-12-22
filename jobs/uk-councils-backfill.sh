@@ -8,6 +8,8 @@
 #     nohup ~/runner/parl-monitor/tools/mini_run.sh uk-councils-backfill \
 #     >> ~/runner/logs/uk-councils-backfill.log 2>&1 &
 #
+# With UKC_VIDEO=1 it reads only the recordings of meetings since UKC_FROM that have moments.
+#
 # mini_run: collect-outside-lock
 # mini_run: lane-pool councilsback
 set -o pipefail
@@ -20,6 +22,18 @@ python3 tools/raw_state.py --pull || exit 1
 from="${UKC_FROM:-2024-01-01}"
 to="${UKC_TO:-$(date +%Y-%m-%d)}"
 rc=0
+# UKC_VIDEO=1: the recordings only (tools/uk_councils_video.py) for meetings since UKC_FROM that have moments on
+# our ground, newest first, stopping half an hour short of mini_run's limit so what it read is saved; the next
+# run carries on with the meetings not yet looked at.
+if [ "${UKC_VIDEO:-0}" = 1 ]; then
+  budget=$(( ${JOB_DEADLINE:-$(( $(date +%s) + 21600 ))} - $(date +%s) - 1800 ))
+  [ "$budget" -lt 60 ] && budget=60
+  python3 tools/uk_councils_video.py --from "$from" --moments-only --limit 100000 --budget-seconds "$budget" \
+    ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+  python3 tools/raw_state.py --push || rc=1
+  python3 tools/db_state.py --push || rc=1
+  exit $rc
+fi
 # The other platforms first (quick; their own calendars are walked back once). CMIS councils (Birmingham and others, tools/uk_councils_cmis.py): one pass, the calendar walked back month by month.
 python3 tools/uk_councils_cmis.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
   --gaps-ok || rc=1
