@@ -1803,7 +1803,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         unheard = []
         queued = None
-        if cc in HEAR_ALL and hear is not None:      # the day's streams already heard read first (22 December 2026)
+        if (cc in HEAR_ALL or cc in HEAR_ON_REQUEST or cc in HEAR_INSTEAD) and hear is not None:
+            # the day's streams already heard read first (22 December 2026; Durango's three sittings of 9 December:
+            # the first, not yet heard, was queued and the second, heard, never read)
             from src import heard as hd
             days = sorted(days, key=lambda d: hd.words("yt-" + d[0]) is None)
         for video, title in days:
@@ -1837,7 +1839,16 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                             queued = e               # the day's other items are queued too, then the reply
                             continue
                     else:
-                        heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
+                        from src import heard as hd
+                        try:
+                            heard = hear(video, title)   # the words heard on the Mini, or raises heard.Queued
+                        except hd.Queued:
+                            # a sitting heard already has the member (read the Latin American way): not queued
+                            found = out or [k for v, t, h in kept for k in latam_found(v, t, h, name, roster)]
+                            if not found:
+                                raise
+                            out = found
+                            break
             _note(notes, video, title, heard, name)
             if latam:
                 out += latam_found(video, title, heard, name, roster)

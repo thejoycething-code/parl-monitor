@@ -153,6 +153,33 @@ class Finding(unittest.TestCase):
                 hd.FOLDER = old
         self.assertEqual((asked, got[0]["video"]), (["b"], "b"))
 
+    def test_a_chamber_heard_instead_reads_its_heard_sitting_first(self):
+        import os, tempfile
+        from src import heard as hd
+        listed = [("a", "🔴EnVivo #SesiónOrdinaria del 9 de diciembre del 2026."),
+                  ("b", "🔴EnVivo #SegundaSesiónOrdianria del 9 de diciembre del 2026.")]
+        words = said("Gracias. Se concede el uso de la palabra al diputado Alejandro Mojica Narváez. Gracias, "
+                     "presidente. {90} Gracias, diputado. Se concede la palabra a la diputada Cintia Hernández. {99} Fin.")
+        asked = []
+
+        def hear(v, t, seconds=None):
+            asked.append(v)
+            if v == "a":
+                raise hd.Queued("queued")
+            return words
+        with tempfile.TemporaryDirectory() as folder:
+            old, hd.FOLDER = hd.FOLDER, folder
+            try:
+                with open(os.path.join(folder, "yt-b.words.json"), "w") as fh:
+                    fh.write('{"words": []}')
+                got = yt.speeches("mx-dur", self.DAY, "Alejandro Mojica Narváez", list_fn=lambda c: listed,
+                                  captions_fn=lambda v, lang, f: [], facts_fn=lambda v, lang=None: (self.DAY, 100.0),
+                                  hear=hear)
+            finally:
+                hd.FOLDER = old
+        self.assertEqual(asked[:1], ["b"])
+        self.assertEqual(got[0]["video"], "b")
+
     def test_a_day_far_back_on_an_undated_channel(self):
         days = [datetime.date(2026, 12, 14) - datetime.timedelta(days=k // 2) for k in range(100)]
         looked = []
