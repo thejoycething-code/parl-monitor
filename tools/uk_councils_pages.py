@@ -1,0 +1,142 @@
+"""UK councils with only web pages for their meetings: read new minutes, keep the moments on our ground.
+
+    python3 tools/uk_councils_pages.py                     # the daily run: last 21 days
+    python3 tools/uk_councils_pages.py --from 2024-01-01   # a backfill (as far back as the list pages go)
+    python3 tools/uk_councils_pages.py --only causeway-coast-and-glens --dry-run
+
+22 December 2026, the fourth way in after Modern.gov, CMIS and Glasgow's pages. Councils and their list pages
+are in config/uk_councils_overrides.yaml (platform: pages); src/ingest/uk_councils_pages.py explains the reading.
+The committees, papers and moments are as the other readers have them.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import os
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import yaml  # noqa: E402
+
+from src import db, filter as filt  # noqa: E402
+from src.http import FetchError  # noqa: E402
+from src.ingest import uk_councils_cmis as cmis  # noqa: E402
+from src.ingest import uk_councils_pages as pages  # noqa: E402
+import uk_councils_cmis as cmis_tool  # noqa: E402
+import uk_councils_pull as pull  # noqa: E402
+
+FEED = "uk-councils"
+
+
+def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
+    with open(path, encoding="utf-8") as fh:
+        rows = {r["slug"]: r for r in (yaml.safe_load(fh) or {}).get("councils") or []}
+    extra = {}
+    if overrides and os.path.exists(overrides):
+        with open(overrides, encoding="utf-8") as fh:
+            extra = (yaml.safe_load(fh) or {}).get("councils") or {}
+    out = []
+    for slug, add in extra.items():
+        row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
+        if row.get("platform") == "pages" and row.get("pages_list") and row.get("pages_meeting") \
+                and not row.get("disabled"):
+            out.append(row)
+    return out
+
+
+def read_council(client, council, since, until, done, tax, wl, budget_s):
+    slug = council["slug"]
+    started = time.monotonic()
+    last = min(until, datetime.date.today())
+    meetings, moments, gaps, refs = [], [], [], {}
+    for n, url in enumerate(council["pages_list"]):
+        try:
+            for m in pages.parse_list(client.get_text(url, FEED, "{0}-list{1}".format(slug, n), archive=False),
+                                      url, council["pages_meeting"], council.get("pages_skip")):
+                refs.setdefault(m.url, m)
+        except FetchError as exc:
+            gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+    for ref in sorted(refs.values(), key=lambda m: m.date, reverse=True):
+        day = datetime.date.fromisoformat(ref.date)
+        if day > last or day < since or (slug, ref.id) in done or not cmis_tool.wanted(ref.title):
+            continue
+        if time.monotonic() - started > budget_s:
+            gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
+            break
+        try:
+            papers = pages.parse_papers(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url)
+        except FetchError as exc:
+            gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
+            continue
+        appt = cmis.Appointment(id=ref.id, internal="", date=ref.date, time="", title=ref.title)
+        found = []
+        for title, url in papers:
+            try:
+                raw = client.get_bytes(url, FEED, "{0}-m{1}-doc".format(slug, ref.id))
+            except FetchError as exc:
+                gaps.append("{0}: a paper of {1} unreadable ({2})".format(slug, ref.url, exc))
+                continue
+            found.extend(cmis_tool.moment_rows(council, appt, ref.title, ref.url, None, cmis.Doc(title, url),
+                                               cmis_tool.paragraphs(cmis_tool.pdf_text(raw)), tax, wl))
+        moments.extend(found)
+        meetings.append(dict(council=slug, meeting_id=ref.id, committee_id=None, committee=ref.title,
+                             dated=ref.date, webcast=0, minutes_published=int(bool(papers)), items=len(papers),
+                             moments=len(found), url=ref.url))
+    return meetings, moments, gaps
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--days", type=int, default=21)
+    ap.add_argument("--from", dest="date_from")
+    ap.add_argument("--to", dest="date_to")
+    ap.add_argument("--only")
+    ap.add_argument("--budget-seconds", type=int, default=1800)
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--gaps-ok", action="store_true")
+    args = ap.parse_args(argv)
+    until = datetime.date.fromisoformat(args.date_to) if args.date_to else datetime.date.today()
+    since = (datetime.date.fromisoformat(args.date_from) if args.date_from
+             else until - datetime.timedelta(days=args.days))
+    councils = load_councils()
+    if args.only:
+        councils = [c for c in councils if c["slug"] in set(args.only.split(","))]
+    tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    conn = None if args.dry_run else db.init_db(db.connect(args.db))
+    done = pull.already_read(conn, since.isoformat()) if conn is not None else set()
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print("uk-councils pages: {0} council(s), {1} to {2}".format(len(councils), since, until))
+    all_gaps, tot = [], dict(meetings=0, moments=0)
+    for c in councils:
+        try:
+            meetings, moments, gaps = read_council(cmis_tool.make_client(), c, since, until, done, tax, wl,
+                                                   args.budget_seconds)
+        except Exception as exc:                            # noqa: BLE001
+            meetings, moments, gaps = [], [], ["{0}: {1!r}".format(c["slug"], exc)]
+        tot["meetings"] += len(meetings)
+        tot["moments"] += len(moments)
+        all_gaps.extend(gaps)
+        if args.dry_run:
+            for mo in moments:
+                print("  {0} {1} | {2} | {3} | {4}".format(mo["meeting_date"], mo["council"], mo["body"],
+                                                           mo["speaker"], mo["quote"][:160]))
+        elif meetings or moments:
+            pull.save(conn, meetings, moments, now)
+        print("  {0}: {1} meeting(s), {2} moment(s){3}".format(
+            c["slug"], len(meetings), len(moments), "  [gap] " + "; ".join(gaps)[:300] if gaps else ""))
+    if conn is not None and all_gaps:
+        db.record_gaps(conn, FEED, all_gaps)
+    print("uk-councils pages: {meetings} meeting(s), {moments} moment(s) on our ground, {0} gap(s)".format(
+        len(all_gaps), **tot))
+    return 3 if (all_gaps and not args.gaps_ok) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -30,6 +30,7 @@ python3 tools/uk_councils_cmis.py --from "$from" --to "$to" ${UKC_ONLY:+--only "
   --gaps-ok || rc=1
 python3 tools/uk_councils_coins.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
   --gaps-ok || rc=1
+python3 tools/uk_councils_pages.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

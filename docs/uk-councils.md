@@ -90,5 +90,11 @@ standards and licensing hearings.
    Not built: Armagh Banbridge Craigavon and Fermanagh Omagh publish through
    public-minutes.com, whose data comes from a decisiontime.online API answering only
    its own site's pages; reading it from here was refused, so they stay a gap.
+   Councils with only web pages (built 22 December, `tools/uk_councils_pages.py`,
+   `platform: pages` with `pages_list`, `pages_meeting`, `pages_skip`): a list page
+   of meetings, each meeting's page with its PDFs. Causeway Coast and Glens first
+   (its list shows the latest 20). Seen but not yet configured: Newry Mourne and
+   Down (one page per committee with every meeting's PDFs and audio), Fife (403 to
+   the cloud), North and South Lanarkshire, Derry and Strabane (Public-i webcasts).
 6. The rest by population: Edinburgh, Belfast and the other Scottish and
    Northern Irish councils first.
