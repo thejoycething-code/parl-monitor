@@ -671,3 +671,16 @@ class PolandBadTextLayers2008(unittest.TestCase):
                 "w życie z dniem 1 stycznia 2010 r., z wyjątkiem:\n1) art. 126, które wchodzą w życie z dniem ogłoszenia;\n"
                 "2) art. 2.”;\n- poseł G. Dolniak w imieniu KP PO\n")
         self.assertEqual(list(pl.items(text, pl._POPR_START, scan=True)), [1])
+
+
+class PolandCovidSheets2020(unittest.TestCase):
+    def test_clubs_named_with_no_dash_close_an_item(self):
+        text = ("(druk nr 302)\n1) w art. 1 pkt 3 nadać brzmienie:\n„3) obejmowaniu;”;\nKP Konfederacja\n"
+                "2) w art. 1 dodać pkt 5 w brzmieniu:\n„„5) nabywaniu.”.\nKP KO\n"
+                "3) w art. 2 skreślić ust. 1;\nKP PSL- Kukiz15\n")
+        self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2, 3])
+
+    def test_sheet_titles_and_a_corrected_report(self):
+        for t in ("Do druku nr 625 - poprawki po drugim czytaniu ustawy.",
+                  "Do druku nr 1424 - poprawki do projektu ustawy zgłoszone w czasie drugiego czytania."):
+            self.assertTrue(pl._SHEET_TITLE.search(t), t)
