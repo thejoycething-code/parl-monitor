@@ -325,6 +325,14 @@ def items(text, start=None, scan=False):
         # nadać brzmienie:" over "2) w art. 1 ...", 6/2184-A): the list's
         # first item is 1.
         for j in range(i0, min(i0 + 4, len(lines))):
+            if lines[j].strip() and not re.match(r"^\s*[\dlI|]{1,3}\s?\)", lines[j]) \
+                    and re.match(r"\s*wa\s?rt\.\s*\d+\w*\s*:\s*$", lines[j]) and any(
+                    re.match(r"^\s*2\)\s", x) for x in lines[j + 1:j + 30]) and not any(
+                    re.match(r"^\s*1\)\s", x) for x in lines[j + 1:j + 30]):
+                # The first number lost altogether ("w art. 1:" over its
+                # lettered changes, then "2) w art. 1 ...", 9/2580-A)
+                lines[j] = "1) " + lines[j].strip()
+                break
             if re.match(r"^\s*1[5S]\s+w\s?art", lines[j]) and any(
                     re.match(r"^\s*2\)\s", x) for x in lines[j + 1:j + 30]):
                 # "1)" read as "15" ("15 wart. I w pkt 22", 10/2761-A)
