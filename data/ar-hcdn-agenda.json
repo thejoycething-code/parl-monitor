@@ -1,25 +1,35 @@
 {
  "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
  "details": {
-  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1430&prosecretaria=comisiones": {
-   "read_on": "2026-12-19",
-   "room": "Sala 1 - Anexo \"A\"",
-   "subject": "Fue invitado el Secretario de Desregulación de la Nación. Proyectos de ley sobre Fortalecimiento de la Alianza Estratégica República Argentina – Estados Unidos. Proyecto de ley de fecha 15 de septiembre de 2026, de Presupuesto General de la Administración nacional para el Ejercicio Fiscal del año 2027. Consideración de las modificaciones introducidas por el Honorable Senado. Proyecto de ley por el cual se establece un Régimen de Incentivo para Grandes Inversiones en nuevas industrias (“Súper RIGI”). Consideración de las modificaciones introducidas por el Honorable Senado. Fueron invitados especialistas y representantes de organizaciones a fin de abordar el impacto que podrían tener los procesos de privatizaciones y licitaciones en curso. BICAMERAL DE SUPERVISIÓN PARLAMENTARIA DE LA OFICINA DE PRESUPUESTO DEL CONGRESO DE LA NACIÓN (LEY 27.343) Solicitudes e informes relacionados al funcionamiento de la Oficina de Presupuesto del Congreso (OPC)."
+  "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=51&prosecretaria=secparl": {
+   "read_on": "2026-12-22",
+   "room": "Sala 1 - Anexo \"A\" - Informativa",
+   "subject": "Fueron invitados especialistas y representantes de organizaciones a fin de abordar el impacto que podrían tener los procesos de privatizaciones y licitaciones en curso. BICAMERAL DE SUPERVISIÓN PARLAMENTARIA DE LA OFICINA DE PRESUPUESTO DEL CONGRESO DE LA NACIÓN (LEY 27.343) Solicitudes e informes relacionados al funcionamiento de la Oficina de Presupuesto del Congreso (OPC). A FIN DE COORDINAR EL DESARROLLO DE LA SESIÓN CITADA PARA EL MISMO DÍA A LAS 14 HS. Atento a la solicitud presentada por los diputados firmantes del pedido de Sesión Especial se han incorporado diversos expedientes al temario quedando conformado de la siguiente manera y se ha establecido, de acuerdo a lo solicitado, la sesión para el 22 de diciembre a las 14:00 horas: - Expediente 0013-JGM-2026. Proyecto de Ley de fecha 15 de septiembre de 2026, de Presupuesto General de la Administración Nacional para el Ejercicio Fiscal del año 2027. Consideración de las modificaciones introducidas por el Honorable Senado."
   }
  },
  "meetings": [
   {
-   "committee": "REUNIÓN CONJUNTA",
-   "date": "2026-12-21",
-   "doc": "https://www.hcdn.gob.ar/_ext/parlamentaria.hcdn.gob.ar/comisiones/reuniones/1430/archivo/07XCCPB48DW4G6TD.pdf",
-   "id": "hcdn/2026-12-21/5891d195e8",
-   "room": "Sala 1 - Anexo \"A\"",
-   "subject": "--> PRESUPUESTO Y HACIENDA, INDUSTRIA, CIENCIA, TECNOLOGIA E INNOVACION PRODUCTIVA Proyecto de ley por el cual se establece un Régimen de Incentivo para Grandes Inversiones en nuevas industrias (“Súper RIGI”). Consideración de las modificaciones introducidas por el Honorable Senado.",
-   "time": "17:30",
-   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=1430&prosecretaria=comisiones"
+   "committee": "REUNIÓN DE LA COMISIÓN DE LABOR PARLAMENTARIA",
+   "date": "2026-12-22",
+   "doc": null,
+   "id": "hcdn/2026-12-22/6429c450d6",
+   "room": "Sala 1 - Anexo \"A\" - Informativa",
+   "subject": "-->",
+   "time": "12:30",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/reunion.html?reun=51&prosecretaria=secparl"
+  },
+  {
+   "committee": "REUNIÓN DE LA COMISIÓN DE LABOR PARLAMENTARIA",
+   "date": "2026-12-22",
+   "doc": null,
+   "id": "hcdn/2026-12-22/81112f3a80",
+   "room": null,
+   "subject": "A LAS AUTORIDADES Y A LOS PRESIDENTES DE BLOQUES A FIN DE COORDINAR EL DESARROLLO DE LA SESIÓN CITADA PARA EL MISMO DÍA A LAS 14 HS. RECINTO SESIÓN ESPECIAL --> SESIÓN ESPECIAL A SOLICITUD DEL DIPUTADO GABRIEL BORNORONI Y OTROS DIPUTADOS Atento a la solicitud presentada por los diputados firmantes del pedido de Sesión Especial se han incorporado diversos expedientes al temario quedando conformado de la siguiente manera y se ha establecido, de acuerdo a lo solicitado, la sesión para el 22 de diciembre a las 14:00 horas: - Expediente 0013-JGM-2026. Proyecto de Ley de fecha 15 de septiembre de 2026, de Presupuesto General de la Administración Nacional para el Ejercicio Fiscal del año 2027. Consideración de las modificaciones introducidas por el Honorable Senado. - Expediente 0005-PE-2026. Proyecto de Ley por el cual se establece un Régimen de Incentivo para Grandes Inversiones en Nuevas Industrias (\"Súper RIGI\"). Consideración de las modificaciones introducidas por el Honorable Senado. - Orden del día 700. Régimen de Cabotaje, Marina Mercante y Admisión Temporaria. Establecimiento. - Orden del día 701. Ley de Combate contra el Juego Ilegal. - Orden del día 703. Marco Regulatorio del Mercado de Carbono. Establecimiento. - Expediente 0097-S-2026. Proyecto de Ley sobre fortalecimiento de la Alianza Estratégica República Argentina-Estados Unidos. Tratado de Budapest sobre el Reconocimiento Internacional del Depósito de Microorganismos a los fines del procedimiento en Materia de Pate",
+   "time": "14:00",
+   "url": "https://www.hcdn.gob.ar/comisiones/agenda/null"
   }
  ],
- "read_on": "2026-12-21",
+ "read_on": "2026-12-22",
  "status": "ok",
  "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
 }
