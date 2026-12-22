@@ -1057,3 +1057,12 @@ class PolandOcrFirstItemAndRenumbering2026(unittest.TestCase):
 class PolandOgolneOkreslenie2022(unittest.TestCase):
     def test_the_acts_general_description_opens_a_change(self):
         self.assertTrue(pl._INSTRUCTS.match("ogólnemu określeniu przedmiotu ustawy nadać brzmienie:"))
+
+
+class PolandFirstNumberLost2022(unittest.TestCase):
+    def test_w_art_over_its_letters_then_two(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\nwart. 1:\na) skreślić art. 35c;\n– KP PiS\n– przyjąć\n"
+                "2) wart. 1, w art. 35b wyrazy „75%” zastąpić wyrazami „80%”.\n– KP PiS\n– przyjąć\n")
+        got = pl.items(text, pl._POPR_START, scan=True)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertEqual(got[1], "wart. 1: a) skreślić art. 35c;")
