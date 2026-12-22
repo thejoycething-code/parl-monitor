@@ -1224,8 +1224,9 @@ NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|pas
 NT_ITEM = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(\S.*)$")
 # 'MINUTES OF PROCEEDINGS: ...' (now); 'MINUTES OF PROCEEDINGS – Wednesday 25 May 2016' (2013-16).
 # The running head, the page number, and (the 1990s scans) the rule under the
-# head as the OCR reads it: '- - - - ~ - - - · - - ----------·'.
-NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS\s*[:\u2013\u2014-].*|\d{1,4}|[-~\u00b7._=\u2013\u2014 ]{12,})\s*$")
+# head as the OCR reads it: '- - - - ~ - - - · - - ----------·', and the head
+# spaced out ('M IN U T E S O F P R O C E E D IN G S - T u esd ay 5 O ctob er').
+NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS\s*[:\u2013\u2014-].*|" + r"\s*".join("MINUTESOFPROCEEDINGS") + r"\s*-.*|\d{1,4}|[-~\u00b7._=\u2013\u2014 ]{12,})\s*$")
 NT_HONORIFIC = re.compile(r"^(Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?=[A-Z])")
 
 

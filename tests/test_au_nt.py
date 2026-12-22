@@ -175,6 +175,24 @@ class FirstResultsFixTests(unittest.TestCase):
                          [("Ms Ah Kit", "aye"), ("Ms Boothby", "no"), ("Mr Bowden", "aye"), ("Mr Burgoyne", "no"),
                           ("Mr Kirby", "aye"), ("Mrs Hersey", "no")])
 
+    def test_scanned_minutes_page_break_rule_and_spaced_head(self):
+        # 21 October 1993 and 5 October 2004: the list runs over a page whose
+        # head the OCR spaces out or underlines with a broken rule.
+        for head in ("   MINUTES OF PROCEEDINGS - Thursday 21 October 1993\n"
+                     "- - - - - - - - - - - ~ - - - - - - · - - - · · - - -----------------·\n",
+                     "M IN U T E S O F P R O C E E D IN G S - T u esd ay 5 O ctob er 2 0 0 4\n"):
+            text = ("      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"
+                    "                AYES, 3                                       NOES, 2\n\n"
+                    "            Mr Coulter                                 Mr Bailey\n"
+                    "            Mr Dondas                                  Mr Bell\n\n\n"
+                    "                                     732\n\n" + head + "\n\n"
+                    "            Mr Finch\n\n"
+                    "     Motion agreed to.\n")
+            d = votes.parse_nt_minutes(text)[0]
+            self.assertEqual(sorted(v[0] for v in d["votes"] if v[1] == "aye"),
+                             ["Mr Coulter", "Mr Dondas", "Mr Finch"])
+            self.assertEqual(sorted(v[0] for v in d["votes"] if v[1] == "no"), ["Mr Bailey", "Mr Bell"])
+
     def test_scanned_minutes_ocr_spacing(self):
         # 13 November 1991: 'M r Hatton', 'Mrs P a dgham-Purich', 'Mr   Collins'.
         text = ("      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"
