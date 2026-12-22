@@ -81,7 +81,8 @@ WIKI = {
     # A list: each article in turn. Madrid's XIII (the current one) for its deputies the own list lacks
     # (Carmona Osorio, Arce García: 22 December 2026)
     "es-md": [("XII Legislatura de la Asamblea de Madrid", esm.parse_wiki_pleno, "es"),
-              ("Anexo:Diputados de la XIII legislatura de la Comunidad de Madrid", esm.parse_wiki_deputies_annex, "es")],
+              ("Anexo:Diputados de la XIII legislatura de la Comunidad de Madrid", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XII legislatura de la Comunidad de Madrid", esm.parse_wiki_deputies_annex, "es")],
     # Asturias: both legislatures' annexes too, every deputy who sat (González Vegas, Braña Santos, Venta Cueli
     # of the XII and Blanco Urizar of the XI were in no list: 22 December 2026)
     "es-as": [("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
@@ -91,11 +92,17 @@ WIKI = {
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
     "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
     "es-ri": ("Elecciones al Parlamento de La Rioja de 2019", esm.parse_wiki_elected_table, "es"),
-    "es-cb": ("Anexo:Diputados de la X legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es"),
+    # with the XI's annex: those of this legislature who left (López Marcano, who died in March 2026)
+    "es-cb": [("Anexo:Diputados de la X legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XI legislatura de Cantabria", esm.parse_wiki_deputies_annex, "es")],
     # Every deputy of the legislature, those who left before its end too (22 December 2026): the own lists'
     # copies hold only those sitting on the day (Andalusia's XII: Rodríguez Tamayo, Mora Grande)
     "es-an": ("Anexo:Diputados de la XII legislatura de Andalucía", esm.parse_wiki_deputies_annex, "es"),
-    "es-ex": ("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
+    # Extremadura's X (2019-23), XI (2023-25) and XII (since the election of 21 December 2025): speeches go
+    # back to January 2022 (Rodríguez Lucero, Salazar Pachón of the X: 22 December 2026)
+    "es-ex": [("Anexo:Diputados de la XI legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la X legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XII legislatura de Extremadura", esm.parse_wiki_deputies_annex, "es")],
     "es-vc": ("Anexo:Diputados de la X legislatura de la Comunidad Valenciana", esm.parse_wiki_deputies_annex, "es"),
     # Canarias: the current legislature's annex, for its deputies who have left (the parliament's list holds
     # those sitting only)
