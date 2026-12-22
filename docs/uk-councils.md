@@ -146,13 +146,23 @@ site shape. Each is in config/uk_councils_overrides.yaml:
 
 Some hosts send their certificate without its intermediate. For those, the issuer's own published intermediate
 goes in config/tls (Let's Encrypt Generation Y for East Lindsey, Boston, South Holland and Flintshire; Thawte TLS
-RSA CA G1 for Torridge). Verification stays on.
+RSA CA G1 for Torridge; GlobalSign GCC R3 EV TLS CA 2025 for Hull's CMIS; GeoTrust TLS RSA CA G1 for Plymouth).
+Verification stays on.
+
+Later the same day:
+- Tees Valley Combined Authority: its Modern.gov host holds only a test committee. Its Cabinet and Overview and
+  Scrutiny papers are read from its own site (`pages_flat`, one page per committee).
+- Barnsley's real host is barnsleymbc.moderngov.co.uk. Nottinghamshire runs CMIS under /dms with a month list
+  instead of the calendar; the CMIS reader turns its month picker back a month at a time (list view).
+- The Modern.gov pull records a gap when a host answers with no committees (and says so when the answer looks
+  like a bot check), so a blocked council no longer looks like a quiet one. That is how Surrey's Incapsula check
+  was found; Surrey is set aside.
+- A sweep of every Modern.gov host from the Mini (313) found only Plymouth failing (certificate), now fixed.
 
 Still not read:
-- Blocks, left alone: South Tyneside and Great Yarmouth (bot checks); Leeds, Camden, Cherwell, Elmbridge,
+- Blocks, left alone: Surrey, South Tyneside and Great Yarmouth (bot checks); Leeds, Camden, Cherwell, Elmbridge,
   Hillingdon, Luton, Rugby, Sefton, Pembrokeshire, Lancaster (403); Southampton, Aberdeen, Fife, Perth and Kinross,
   East Renfrewshire, North Ayrshire, South Ayrshire, Eilean Siar.
-- Down at their end: barnsley and nottinghamshire.moderngov.co.uk (522).
 - No list to read: Norwich (loose files), Mole Valley (SharePoint folder), Stratford
   (current meetings only), Cannock Chase (full papers packs only), Derry and Strabane (meetings host dead).
 - Armagh Banbridge Craigavon and Fermanagh Omagh (decisiontime.online, keyed to its own site).
