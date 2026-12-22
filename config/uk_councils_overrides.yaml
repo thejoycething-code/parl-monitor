@@ -36,3 +36,20 @@ councils:
   north-lanarkshire: {platform: cmis, cmis_meetings: 'https://northlanarkshire.cmis.uk.com/Meetings.aspx'}
   dudley: {platform: cmis, cmis_meetings: 'https://dudley.cmis.uk.com/Meetings.aspx'}
   stirling: {platform: cmis, cmis_meetings: 'https://stirling.cmis.uk.com/MeetingsCalendar.aspx'}
+  # Modern.gov hosts that give the cloud no answer at all (so the survey called them unknown), found from the Mini
+  # 22 December 2026.
+  oxfordshire: {platform: moderngov, base: 'https://mycouncil.oxfordshire.gov.uk/'}
+  north-yorkshire: {platform: moderngov, base: 'https://edemocracy.northyorks.gov.uk/'}
+  wiltshire: {platform: moderngov, base: 'https://cms.wiltshire.gov.uk/'}
+  coventry: {platform: moderngov, base: 'https://edemocracy.coventry.gov.uk/'}
+  nottingham: {platform: moderngov, base: 'https://committee.nottinghamcity.gov.uk/'}
+  bromley: {platform: moderngov, base: 'https://cds.bromley.gov.uk/'}
+  lambeth: {platform: moderngov, base: 'https://moderngov.lambeth.gov.uk/'}
+  newcastle-upon-tyne: {platform: moderngov, base: 'https://democracy.newcastle.gov.uk/'}
+  stockport: {platform: moderngov, base: 'https://democracy.stockport.gov.uk/'}
+  westminster: {platform: moderngov, base: 'https://committees.westminster.gov.uk/'}
+  plymouth: {platform: moderngov, base: 'https://democracy.plymouth.gov.uk/'}
+  trafford: {platform: moderngov, base: 'https://democratic.trafford.gov.uk/'}
+  medway: {platform: moderngov, base: 'https://democracy.medway.gov.uk/'}
+  dorset-council: {platform: moderngov, base: 'https://moderngov.dorsetcouncil.gov.uk/'}
+  central-bedfordshire: {platform: moderngov, base: 'https://centralbeds.moderngov.co.uk/'}
