@@ -166,3 +166,15 @@ class Regional(unittest.TestCase):
         got, _alike = lt.turns(words, "Ernesto Millán")
         self.assertTrue(got and 652 < got[0][0] < 660, got)
         self.assertIn("mx-gua-com", yt.READ_AS_LATAM)
+
+    def test_el_salvadors_bare_call(self):
+        from src import latam_turns as lt
+        words = said("y garantizando siempre la competencia también. Diputado Soriano. Bueno, sean bienvenidos a la comisión. "
+                     + "La reforma portuaria " * 50 + "Muchas gracias, diputado Soriano. ¿Alguna participación adicional?", 1260)
+        got, _alike = lt.turns(words, "Ernesto Soriano")
+        self.assertTrue(got and 1262 < got[0][0] < 1268, got)
+
+    def test_a_roll_call_is_no_handover(self):
+        from src import latam_turns as lt
+        words = said("se va a pasar lista. Diputado Espinosa Wilca. Presente. Diputado Cipriani Thorne. Presente, buenas tardes.", 10)
+        self.assertEqual([], lt.called(words))
