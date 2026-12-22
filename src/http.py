@@ -254,7 +254,9 @@ DEFAULT_TIMEOUT = 60.0
 # caller asked (9 December 2026). nslegislature.ca's Hansard pages took 18 s
 # and 39 s to the first byte from the Mini that morning, and on 2 December the
 # index timed out at 60 s, so the session's sittings were not listed.
-HOST_TIMEOUT_FLOOR = {"nslegislature.ca": 150.0}
+# 22 December 2026: Halton's Modern.gov service (moderngov.halton.gov.uk) took 10 s for one meeting that
+# morning and ran past 60 s four times in a row for 13 meetings during the council backfill.
+HOST_TIMEOUT_FLOOR = {"nslegislature.ca": 150.0, "moderngov.halton.gov.uk": 150.0}
 # handoff section 3: exponential backoff with jitter, 2s/8s/20s between tries.
 DEFAULT_BACKOFF = (2.0, 8.0, 20.0)
 DEFAULT_MAX_RETRIES = 3
