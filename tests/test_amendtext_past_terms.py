@@ -1184,3 +1184,17 @@ class PolandMoverAfterAStrayDash2025(unittest.TestCase):
                 "- – poseł K. Wnuk\n6) w art. 1 w pkt 10 skreślić wyrazy „oraz”;\n– poseł K. Wnuk\n")
         self.assertTrue(pl._MOVER.match("- – poseł K. Wnuk"))
         self.assertFalse(pl._MOVER.match("-–poseł"))
+
+
+class PolandRejectionHeadsTheList2016(unittest.TestCase):
+    def test_a_motion_to_reject_then_numbered_poprawki(self):
+        text = ("wnosi:\n\nodrzucić projekt ustawy\n– KP PO\n– odrzucić\n"
+                "1 ) w art. 1 w § 2 skreślić zdanie drugie;\n– KP PO\n– odrzucić\n"
+                "2) w art. 3 w § 1 skreślić pkt 5;\n– KP PSL\n– odrzucić\n")
+        got = pl.items(text, pl._POPR_START)
+        self.assertEqual(sorted(got), [1, 2])
+        self.assertEqual(got[2], "w art. 3 w § 1 skreślić pkt 5;")
+
+    def test_a_lone_motion_to_reject_stays_one_item(self):
+        text = "wnosi:\n\nodrzucić projekt ustawy\n– KP PO\n– odrzucić\n"
+        self.assertEqual(pl.items(text, pl._POPR_START), {1: "odrzucić projekt ustawy"})
