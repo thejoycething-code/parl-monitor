@@ -87,4 +87,7 @@ councils:
   norfolk: {platform: cmis, cmis_meetings: 'https://norfolkcc.cmis.uk.com/norfolkcc/CalendarofMeetings.aspx'}
   west-lothian: {platform: coins, coins_base: 'https://coins.westlothian.gov.uk/'}
   falkirk: {platform: coins, coins_base: 'https://coins.falkirk.gov.uk/'}
+  neath-port-talbot: {platform: moderngov, base: 'https://democracy.npt.gov.uk/'}
+  highland: {platform: pages, pages_list: ['https://www.highland.gov.uk/meetings'], pages_more: '?page={n}', pages_meeting: '/meetings/meeting/[0-9]+/[^/"?#]+$', pages_skip: 'planning|licensing|pension|valuation', pages_doc: '/download/meetings/id/'}
+  moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
