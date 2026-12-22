@@ -1313,8 +1313,10 @@ class PolandReader(amendtext.Reader):
                             url = d_url
             src_print = num
         elif how == "second-reading":
+            # An erratum to the sheet quotes its title ("Errata do dokumentu
+            # „Poprawki zgłoszone w czasie drugiego czytania ...", 8/2643): never the sheet.
             extra = [a for a in rec.get("additionalPrints") or []
-                     if _SHEET_TITLE.search(a.get("title") or "")]
+                     if _SHEET_TITLE.search(a.get("title") or "") and not re.match(r"\s*Errat", a.get("title") or "", re.I)]
             if not extra:
                 extra = [a for a in rec.get("additionalPrints") or []
                          if _SHEET_TITLE_SHORT.search(a.get("title") or "")]

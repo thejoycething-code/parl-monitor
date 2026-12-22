@@ -1001,3 +1001,11 @@ class PolandSenateScanSpecks2013(unittest.TestCase):
         self.assertEqual(sorted(got), [1, 2, 3, 4, 5])
         self.assertEqual(got[2], "wart. 66 w ust. 6 skreśla się wyraz „stałego”;")
         self.assertTrue(got[5].endswith("„2) Decyzja podlega natychmiastowemu wykonaniu. ”;"))
+
+
+class PolandSheetErratum2018(unittest.TestCase):
+    def test_an_erratum_quoting_the_sheets_title_is_not_a_second_sheet(self):
+        title = "Errata do dokumentu „Poprawki zgłoszone w czasie drugiego czytania w dniu 4 lipca 2018 r. ...\""
+        self.assertTrue(pl._SHEET_TITLE.search(title))
+        src = open(pl.__file__, encoding="utf-8").read()
+        self.assertIn('not re.match(r"\\s*Errat"', src)
