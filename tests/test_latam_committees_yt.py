@@ -168,6 +168,12 @@ class Regional(unittest.TestCase):
         self.assertEqual([(15.5, 28.0)], yt.turns(words, "Joana Gomila", after=after))
         self.assertEqual(1, len(yt.turns(words, "Agustí Boades", after=after)))     # "té a paraula"
 
+    def test_the_floor_given_again_bare_does_not_end_the_turn(self):
+        words = [(t * 1.0, x) for t, x in enumerate(
+            "Té sa paraula per contradiccions del grup parlamentari proposant la senyora Carrió quan vulgui, 5 minuts. "
+            "Té sa paraula. Moltes gràcies, presidenta. Bla bla. Moltes gràcies. Té la paraula la senyora Gomila.".split())]
+        self.assertEqual([(12.5, 27.0)], yt.turns(words, "Maria Carrió", after=True))
+
     def test_only_the_committee_named_is_read(self):
         self.assertEqual(["cult"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "the culture committee on 17 December")])
         self.assertEqual(["cult", "edu"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "a committee on 17 December")])

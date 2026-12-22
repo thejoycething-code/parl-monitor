@@ -788,6 +788,7 @@ def name_after(cc):
 CATALAN_COM = {"es-ib-com", "es-ct-com"}
 
 
+THANKS_OPEN = {"muchas", "moltes", "moitas", "gracias", "gracies", "grazas", "gracia"}   # a speech's first word
 BOTH_WAYS = {"es-senado"}           # "tiene la palabra el senador García" and "senador Blanch. Tiene la palabra."
 
 
@@ -820,7 +821,10 @@ def turns(words, name, after=False, galician=False):
                     continue
                 last = i + 2 + hits[-1]
                 start = words[min(last + 1, len(words) - 1)][0] + 0.5
-                end = words[marks[n + 1]][0] if n + 1 < len(marks) else start + OPEN_END
+                m = n + 1                 # "... la senyora Carrió quan vulgui, 5 minuts. Té sa paraula. Moltes
+                while m < len(marks) and marks[m] - i < 40 and _w(words, marks[m] + 2) in THANKS_OPEN:
+                    m += 1                # gràcies, presidenta": the floor given again, bare, to the same member
+                end = words[marks[m]][0] if m < len(marks) else start + OPEN_END
                 found.add((start, end))
                 continue
             since = marks[n - 1] + 2 if n else 0          # never back past the floor given before
