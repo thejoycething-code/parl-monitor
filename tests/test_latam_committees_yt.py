@@ -139,7 +139,7 @@ class Regional(unittest.TestCase):
             com = yt.committee_of(cc, "clip X at the committee")
             self.assertEqual(cc + "-com", com)
             self.assertIs(yt.MARKERS.get(cc), yt.MARKERS.get(com))
-            for reg in (yt.READ_AS_LATAM, yt.HEAR_ON_REQUEST, yt.CALLED):
+            for reg in (yt.HEAR_ON_REQUEST, yt.CALLED) + (() if cc.startswith("mx-") else (yt.READ_AS_LATAM,)):
                 self.assertEqual(cc in reg, com in reg, (cc, reg is yt.CALLED))
 
     def test_only_the_committee_named_is_read(self):
@@ -157,3 +157,11 @@ class Regional(unittest.TestCase):
                     captions_fn=lambda v, *a, **k: read.append(v) or [], facts_fn=lambda v, lang=None: (datetime.date(2026, 12, 17), 3600.0),
                     committee="the Minas Gerais culture committee on 17 December", hear=lambda *a, **k: [])
         self.assertEqual(["cult"], read)
+
+    def test_a_mexican_state_committees_informal_handover(self):
+        from src import latam_turns as lt
+        words = said("proyecto, sírvanse indicarlo. ¿Diputado? Presidente. Sí, diputado Millán. Muy buenos días, tardes ya a "
+                     "todos. " + "El proyecto de movilidad " * 50 + "Gracias, diputado. ¿Alguien más quisiera hablar?", 650)
+        got, _alike = lt.turns(words, "Ernesto Millán")
+        self.assertTrue(got and 652 < got[0][0] < 660, got)
+        self.assertIn("mx-gua-com", yt.READ_AS_LATAM)

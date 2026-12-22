@@ -1693,6 +1693,8 @@ HEAR_ON_REQUEST.discard("es-senado-com")       # as its plenary: captions only, 
 for _plen in REGIONAL_COM:
     for _reg in (READ_AS_LATAM, HEAR_ON_REQUEST, CALLED):
         (_reg.add if _plen in _reg else _reg.discard)(COMMITTEE_OF[_plen])
+    if _plen.startswith("mx-"):     # their committee chairs hand over informally: "Sí, diputado Millán." (latam_turns.called)
+        READ_AS_LATAM.add(COMMITTEE_OF[_plen])
 for _plen in LIKE_PLENARY:
     HEAR_ON_REQUEST.discard(COMMITTEE_OF[_plen])
     LATAM_CHANNELS[COMMITTEE_OF[_plen]] = CHANNELS[COMMITTEE_OF[_plen]]
