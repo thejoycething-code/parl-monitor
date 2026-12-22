@@ -202,6 +202,11 @@ class Store(unittest.TestCase):
         self.assertEqual(P.person_of(members, "OTERO LAGO"), "parlamentodegalicia:478")
         self.assertEqual(P.person_of(members, "Marina Ortega Otero"), "glwiki:Marina")
 
+    def test_amaia_is_amaya(self):
+        members = [("María Amaya Martínez Grisaleña", "eswiki:A", 1, "eswiki"),
+                   ("Amaia Martínez Grisaleña", "eswiki:B", 0, "prev-wiki")]
+        self.assertEqual(P.person_of(members, "Amaia Martínez Grisaleña"), "eswiki:A")
+
     def test_first_asker(self):
         self.assertEqual(P.first_asker("Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel"),
                          "Noa Susana Díaz Varela")
