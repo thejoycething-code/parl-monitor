@@ -190,6 +190,11 @@ def _chamber_schema():
 def ensure_schema(conn):
     for stmt in SCHEMA + _chamber_schema():
         conn.execute(stmt)
+    # esr_laws.bill_key (22 December 2026): the regional bill a law passed as, where one listed bill's title
+    # is the law's (tools/es_regions.link_laws); NULL when none or two fit.
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(esr_laws)")}
+    if "bill_key" not in cols:
+        conn.execute("ALTER TABLE esr_laws ADD COLUMN bill_key TEXT")
     conn.commit()
     return conn
 
