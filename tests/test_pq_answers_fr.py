@@ -230,6 +230,41 @@ class ReaderTest(unittest.TestCase):
         self.assertTrue(row[2])
 
 
+class DumpCacheTest(unittest.TestCase):
+    """22 December 2026: fr_chamber and this reader read one dump once a run."""
+
+    def setUp(self):
+        import tempfile
+        from unittest import mock
+        tmp = tempfile.mkdtemp()
+        self.addCleanup(__import__("shutil").rmtree, tmp, True)
+        for p in (mock.patch.object(fr, "DUMP_CACHE", tmp),
+                  mock.patch.dict(os.environ, {"PM_DUMP_CACHE": "1"})):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def test_a_kept_dump_is_read_without_a_download(self):
+        url = fr.DUMP_URLS["QE"]
+        fr.keep_dump(url, zip_of([QE_ANSWERED, QE_OPEN]))
+        client = FakeClient({})
+        a = fr.make_reader(client).fetch({"key": "QE 10944", "url": None})
+        self.assertEqual(client.calls, [])
+        self.assertNotEqual(a.status, "unreadable")
+
+    def test_a_download_is_kept_and_an_old_copy_ignored(self):
+        url = fr.DUMP_URLS["QE"]
+        client = FakeClient({url: zip_of([QE_ANSWERED, QE_OPEN])})
+        fr.make_reader(client).fetch({"key": "QE 10944", "url": None})
+        self.assertEqual(client.calls, [url])
+        self.assertIsNotNone(fr.cached_dump(url))
+        self.assertIsNone(fr.cached_dump(url, now=__import__("time").time() + 7 * 3600))
+
+    def test_off_in_tests_by_default(self):
+        with __import__("unittest").mock.patch.dict(os.environ, {"PM_DUMP_CACHE": "0"}):
+            fr.keep_dump(fr.DUMP_URLS["QE"], b"x")
+            self.assertIsNone(fr.cached_dump(fr.DUMP_URLS["QE"]))
+
+
 class RecheckTest(unittest.TestCase):
     def test_only_the_current_legislature_is_rechecked(self):
         r = fr.FranceReader(None)

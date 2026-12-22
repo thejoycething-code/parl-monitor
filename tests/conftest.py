@@ -69,3 +69,5 @@ def _robots_obeyed(monkeypatch):
 # init_db copies a schema built once per process into each empty test store
 # (src/db.py, "THE SCHEMA TEMPLATE"): 0.4 s saved per store, 16 December 2026.
 os.environ.setdefault("PM_SCHEMA_TEMPLATE", "1")
+# No shared French question-dump copy between tests (src/pq_answers_fr.DUMP_CACHE).
+os.environ.setdefault("PM_DUMP_CACHE", "0")
