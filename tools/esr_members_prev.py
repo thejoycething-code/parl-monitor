@@ -88,7 +88,12 @@ WIKI = {
     "es-as": [("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
               ("Anexo:Diputados de la XII legislatura de Asturias", esm.parse_wiki_deputies_annex, "es"),
               ("Anexo:Diputados de la XI legislatura de Asturias", esm.parse_wiki_deputies_annex, "es")],
-    "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
+    # and the XII's Spanish annex, one table with no heading, of deputies sitting now, those who came in since
+    # the Galician list was made too (Grueira Fernández, Vázquez Suárez: 22 December 2026); its group column
+    # is read as a logo, so only the names are kept
+    "es-ga": [("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
+              ("Anexo:Diputados de la XII legislatura de Galicia", lambda w: [
+                  dict(r, grupo=None, party=None) for r in esm.parse_wiki_deputies_annex("== Diputados ==\n" + (w or ""))], "es")],
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
     # Navarra: the 2019 election's table, then both legislatures' annexes, every member who sat (Unzu Gárate,
     # Regúlez Álvarez came in during the X: 22 December 2026)
@@ -374,7 +379,8 @@ def link_questions(conn, log=print):
             continue
         name = first_asker(asker)
         if (region, name) not in cache:
-            cache[(region, name)] = person_of(members[region], name, loose=False) if name else None
+            cache[(region, name)] = (person_of(members[region], name, loose=False)
+                                     or person_of_mended(members[region], name)) if name else None
         seen, linked = out.get(region, (0, 0))
         if cache[(region, name)]:
             conn.execute("UPDATE esr_questions SET person_id=? WHERE question_id=? AND person_id IS NULL",
