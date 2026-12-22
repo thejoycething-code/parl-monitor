@@ -1,0 +1,30 @@
+#!/bin/bash
+# UK council meetings history, BY HAND on the Mac Mini (22 December 2026).
+# The daily reader (tools/uk_councils_pull.py) over a longer window, a quarter
+# at a time so each save is small. Re-reading is safe: meetings already read
+# are skipped, moments are keyed on meeting, item and passage.
+#
+#   cd ~ && UKC_FROM=2024-01-01 UKC_TO=2026-11-30 JOB_TIMEOUT=21600 \
+#     nohup ~/runner/parl-monitor/tools/mini_run.sh uk-councils-backfill \
+#     >> ~/runner/logs/uk-councils-backfill.log 2>&1 &
+#
+# mini_run: collect-outside-lock
+# mini_run: lane-pool councilsback
+set -o pipefail
+cd "$(dirname "$0")/.."
+# Its own heartbeat, never the daily's (tools/coverage.py ON_DEMAND).
+export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK councils backfill}"
+export PYTHONUNBUFFERED=1
+python3 tools/raw_state.py --pull || exit 1
+from="${UKC_FROM:-2024-01-01}"
+to="${UKC_TO:-$(date +%Y-%m-%d)}"
+rc=0
+start="$from"
+while [[ "$start" < "$to" || "$start" == "$to" ]]; do
+  end=$(python3 -c "import datetime as d,sys;s=d.date.fromisoformat(sys.argv[1]);e=min(d.date(s.year+(s.month+2)//12,(s.month+2)%12+1,1)-d.timedelta(days=1),d.date.fromisoformat(sys.argv[2]));print(e)" "$start" "$to")
+  python3 tools/uk_councils_pull.py --from "$start" --to "$end" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
+  start=$(python3 -c "import datetime as d,sys;print(d.date.fromisoformat(sys.argv[1])+d.timedelta(days=1))" "$end")
+done
+python3 tools/raw_state.py --push || rc=1
+python3 tools/db_state.py --push || rc=1
+exit $rc

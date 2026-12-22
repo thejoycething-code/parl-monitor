@@ -224,7 +224,9 @@ class ScopeTests(unittest.TestCase):
                  "Daily sweep Americas": "sweep-americas",
                  "Daily sweep Asia-Pacific": "sweep-asia-pacific",
                  # 18 December 2026: Wikidata answers the Mini only.
-                 "UN people weekly": "un-people"}
+                 "UN people weekly": "un-people",
+                 # 22 December 2026: UK council meetings, daily, Mini only.
+                 "UK councils": "uk-councils"}
 
     def test_every_watched_pipeline_is_alerted_on(self):
         """coverage.py noticing is no use if nobody is told. Since 22 October

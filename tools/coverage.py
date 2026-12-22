@@ -77,6 +77,9 @@ PIPELINES = {
     "Daily sweep Europe": (1, 2, "European parliaments' new votes, speeches and agendas, daily"),
     "Daily sweep Americas": (1, 2, "the Americas' new votes, speeches and agendas, daily"),
     "Daily sweep Asia-Pacific": (1, 2, "Australia's new votes, speeches and agendas, daily"),
+    # UK council meetings (22 December 2026, jobs/uk-councils.sh): every day,
+    # Mini only; grace 2 as for the daily sweeps.
+    "UK councils": (1, 2, "UK council minutes on our ground (Modern.gov councils), daily"),
     # Scheduled 26 September 2026, Tuesdays. Grace 4 as for the other weeklies.
     # 16 October 2026 (branch ca-gaps): also the week ahead (country_agenda,
     # cc='ca'), member profiles (profiles/ca/) and the vote briefs after the
@@ -1355,6 +1358,10 @@ EXEMPT = {
     "hn_divisions": "the Honduran Congreso's voting board of 2012 and 2013, read once from archived copies "
                     "(tools/hn_votes.py); nothing later was ever published",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
+    "uk_council_meetings": "UK council meetings read by tools/uk_councils_pull.py, one row per meeting; "
+                           "holiday weeks add none (the UK councils heartbeat is the pipeline's own)",
+    "uk_council_moments": "passages of UK council minutes on our ground, written once per meeting read; "
+                          "weeks pass with none, so an old last_seen is not a fault",
     "uk_court_rulings": "Scottish and NI court rulings, one row per opinion, written once when the Sunday pull "
                         "(tools/uk_courts.py) first lists it; a week without a published opinion adds none",
     "ni_marshalled": "Stormont Marshalled Lists of Amendments, one row per amendment, written once when a list "
@@ -1976,6 +1983,8 @@ ON_DEMAND = {
     "Senedd Wayback backfill": "run by hand on the Mac Mini (jobs/sd-wayback-backfill.sh, "
                                "14 December 2026): Fourth Assembly speeches from Wayback "
                                "copies of the Record; no cadence is expected.",
+    "UK councils backfill": "run by hand on the Mac Mini (jobs/uk-councils-backfill.sh, "
+                            "22 December 2026): UK council minutes before the daily's three weeks",
     "London Assembly backfill": "run by hand on the Mac Mini (jobs/la-backfill.sh, "
                                 "13 December 2026): London Assembly votes, questions and "
                                 "members back to autumn 2010; no cadence is expected.",

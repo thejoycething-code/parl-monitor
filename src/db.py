@@ -1601,6 +1601,39 @@ CREATE TABLE IF NOT EXISTS la_votes (
   captured_at TEXT NOT NULL,
   PRIMARY KEY (division_id, member_name)
 ) WITHOUT ROWID;
+-- UK council meetings (22 December 2026, Chris: "Build cities and councils
+-- for the UK only for now"; tools/uk_councils_pull.py, src/ingest/uk_councils.py).
+-- One row per meeting read, so a meeting is read once its minutes are out and
+-- not again; and one row per passage of a minute on our ground, which the
+-- James Bot top-three alerts read (one sitting = council + meeting_id). Never
+-- items/mp_events: nothing here reaches the Monday digest.
+CREATE TABLE IF NOT EXISTS uk_council_meetings (
+  council TEXT NOT NULL,          -- GOV.UK slug, config/uk_councils.yaml
+  meeting_id INTEGER NOT NULL,    -- the council's Modern.gov meeting id
+  committee_id INTEGER, committee TEXT,
+  dated TEXT,
+  webcast INTEGER DEFAULT 0,
+  minutes_published INTEGER DEFAULT 0,
+  items INTEGER, moments INTEGER,
+  url TEXT,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL,
+  PRIMARY KEY (council, meeting_id)
+) WITHOUT ROWID;
+CREATE TABLE IF NOT EXISTS uk_council_moments (
+  moment_id TEXT PRIMARY KEY,     -- 'ukc:<council>:<meeting>:<item>:<passage hash>'
+  council TEXT NOT NULL, council_name TEXT,
+  body TEXT,                      -- the committee, or 'Council' for full council
+  meeting_id INTEGER NOT NULL, meeting_date TEXT,
+  item_title TEXT,
+  source_kind TEXT NOT NULL,      -- minutes | transcript | video_captions
+  source_url TEXT,
+  speaker TEXT, party TEXT, role TEXT,
+  quote TEXT NOT NULL,            -- verbatim, at most ~400 characters
+  areas TEXT, matched_terms TEXT, -- JSON lists, as the speech tables
+  video_url TEXT, start_seconds INTEGER,
+  first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_uk_council_moments_sitting ON uk_council_moments(council, meeting_id);
 -- Members' words on our ground from the published transcripts of Plenary and
 -- Mayor's Question Time (16 December 2026, tools/la_pull.py): one row per
 -- turn that passage-matches the taxonomy.
@@ -2818,6 +2851,8 @@ TABLES = (
     "la_divisions",
     "la_votes",
     "la_speeches",
+    "uk_council_meetings",
+    "uk_council_moments",
     "uk_court_rulings",
     "member_aliases",
     "source_runs",

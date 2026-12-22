@@ -1,0 +1,5 @@
+# Hand overrides for config/uk_councils.yaml (which tools/uk_councils_survey.py
+# regenerates). Keyed by the council's slug; any key here replaces the
+# survey's. `disabled: true` stops the daily reading a council; `base:` points
+# it at a Modern.gov host the survey missed.
+councils: {}
