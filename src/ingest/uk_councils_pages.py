@@ -32,7 +32,7 @@ _A = re.compile(r'<a[^>]*href="([^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 _MONTHS = {m.lower(): i for i, m in enumerate(
     ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
      "November", "December"], 1)}
-_DATE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?[\s-]+(%s)[\s-]+(\d{4})\b" % "|".join(_MONTHS), re.I)
+_DATE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?[\s-]+(%s),?[\s-]+(\d{4})\b" % "|".join(_MONTHS), re.I)
 _TRAIL = re.compile(r"\s*\b(?:agenda|minutes|audio|video|view details|webcast|papers)\b.*$", re.I)
 _DOCWORD = re.compile(r"minute|motion|question", re.I)
 
