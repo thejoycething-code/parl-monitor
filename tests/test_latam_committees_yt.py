@@ -195,3 +195,13 @@ class Regional(unittest.TestCase):
             "Assembleia Legislativa de Goiás (comissões) Comissão de Finanças e Orçamento - 21/12/2026")))
         asked = "clip Bia de Lima at the Goiás finance committee on the orçamento of saneamento on 21 December"
         self.assertIn("saneamento", fc.off_topic(asked, "Bia de Lima", turn, vocab | {"saneam"}, place="Goiás"))
+
+    def test_adelante_with_a_title_and_name(self):
+        from src import latam_turns as lt
+        words = said("puede solicitarlo a esta presidencia. Adelante, diputado Roger. Eh, mira, eh diputado, yo quería "
+                     + "preguntar sobre el presupuesto " * 30 + "Gracias, diputado. Tomamos nota de sus preguntas. "
+                     "Adelante, diputada Larisa. Gracias, diputado. Eh, solamente para dejar " + "constancia " * 40, 930)
+        self.assertEqual([["roger"], ["larisa"]], [n for _i, _k, n, _t in lt.called(words)])
+        got, _alike = lt.turns(words, "Roger Torres", roster=["Roger Torres Peniche", "Larisa Acosta Escalante"])
+        self.assertTrue(got and 930 < got[0][0] < 945, got)       # the only Roger in the roster
+        self.assertEqual([], lt.turns(words, "Roger Torres")[0])  # a given name alone, with no roster: never
