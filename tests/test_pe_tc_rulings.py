@@ -63,5 +63,21 @@ class PullTests(unittest.TestCase):
         self.assertEqual(len(client.urls), 1)
 
 
+    def test_budget_stops_before_next_term(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        tax = courts.load_taxonomy("pe")
+        ticks = iter([0, 0, 1000])
+        client = FakeClient({mod.url_for("matrimonio igualitario", 1): fixture()})
+        seen, new, ours, gaps = mod.pull(conn, client, "2026-12-22", tax,
+                                         ["matrimonio igualitario", "aborto"], log=lambda *a: None,
+                                         budget=600, clock=lambda: next(ticks))
+        self.assertEqual((seen, gaps), (3, 1))
+        self.assertEqual(len(client.urls), 1)
+
+    def test_weekly_step_wired(self):
+        with open(os.path.join(ROOT, "jobs", "pe-weekly.sh"), encoding="utf-8") as fh:
+            self.assertIn("tools/pe_tc_rulings.py --weekly --budget-seconds", fh.read())
+
+
 if __name__ == "__main__":
     unittest.main()
