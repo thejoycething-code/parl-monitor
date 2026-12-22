@@ -1177,6 +1177,20 @@ class PolandReader(amendtext.Reader):
             self._index = load_index()
         return index_prints(self._index, term, sitting, title, kind)
 
+    def _latest_by(self, term, prints, day):
+        """The one print of `prints` delivered last on or before `day`, when
+        every other was delivered strictly earlier; else None."""
+        if not day:
+            return None
+        try:
+            dated = [((self._record(term, p) or {}).get("deliveryDate") or "", p) for p in prints]
+        except Exception:                               # noqa: BLE001 - no dates, no choice
+            return None
+        dated = sorted(x for x in dated if x[0] and x[0][:10] <= day[:10])
+        if len(dated) != len(prints) or (len(dated) > 1 and dated[-1][0][:10] == dated[-2][0][:10]):
+            return None
+        return dated[-1][1]
+
     def _choose(self, row, kind):
         """(print number, how) the vote's items are printed in, or (None, reason)."""
         prints = row.get("prints") or []
@@ -1205,6 +1219,12 @@ class PolandReader(amendtext.Reader):
             if len(extra) == 1:
                 return extra[0], "list"
             if len(extra) > 1:
+                # A bill sent back to committee twice (Prawo budowlane, druki
+                # 1330-A of December 2008 and 1553-A of 12 February 2009, voted
+                # that night, 6/35): the latest report printed by the vote's day.
+                latest = self._latest_by(term, extra, row.get("date") or "")
+                if latest:
+                    return latest, "list"
                 return None, "two additional reports ({0})".format(", ".join(extra))
             if len(reports) == 1:
                 return reports[0], "second-reading"

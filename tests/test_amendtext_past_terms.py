@@ -1290,3 +1290,14 @@ class PolandUnnumberedVoteLeftOverBySiblings(unittest.TestCase):
         self.assertEqual(r._left_over(row, "senat", {1: "a", 2: "b"}), [])
         r._siblings[(8, 33, "t", "senat")] = [[]]
         self.assertEqual(r._left_over(row, "senat", {1: "a", 2: "b"}), [])
+
+
+class PolandTwoAdditionalReportsLatestByTheVote2009(unittest.TestCase):
+    def test_the_latest_report_printed_by_the_vote(self):
+        r = pl.PolandReader(None)
+        r._prints[(6, "1330-A")] = {"deliveryDate": "2008-12-05"}
+        r._prints[(6, "1553-A")] = {"deliveryDate": "2009-02-12"}
+        self.assertEqual(r._latest_by(6, ["1330-A", "1553-A"], "2009-02-12"), "1553-A")
+        self.assertIsNone(r._latest_by(6, ["1330-A", "1553-A"], "2009-01-10"))   # one is later than the vote
+        r._prints[(6, "1553-A")] = {"deliveryDate": "2008-12-05"}
+        self.assertIsNone(r._latest_by(6, ["1330-A", "1553-A"], "2009-02-12"))   # same day: no choice
