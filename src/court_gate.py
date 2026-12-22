@@ -77,6 +77,21 @@ WEAK = {t.lower() for t in (
     "Tavistock", "reasonable chastisement",
 )}
 
+# Terms that are on our ground beside another strong term but never alone
+# (22 December 2026, the held rulings read by hand): a surrogate mother or IVF
+# in a discrimination or family history, a smack in a contact case, a brothel
+# in a trafficking or medical history, an organ donation at a deathbed.
+NOT_ALONE = {t.lower() for t in (
+    "surrogacy", "surrogacy arrangement*", "IVF", "smacking", "brothel*", "organ donation*",
+)}
+
+
+def _alone(terms):
+    """True when every term is one that cannot carry a ruling on its own."""
+    names = [str(t).lower() for t in terms or []]
+    return bool(names) and all(n in NOT_ALONE for n in names)
+
+
 # Areas that are not court subjects (the courts page hides them too).
 NOT_COURT_AREAS = {11}
 
@@ -189,7 +204,7 @@ def classify(filt, tax, wl, title, text, min_passages=2, drop=()):
         for term in t:
             if term not in terms:
                 terms.append(term)
-    if not areas:
+    if not areas or _alone(terms):
         return None
     excerpt = None
     if passages:
@@ -223,6 +238,8 @@ def regate_terms(terms, areas, tax, wl, drop=()):
         if known is not None and not known:
             org = True                  # a watched organisation: no areas of its own
         keep |= (known or set()) - NOT_COURT_AREAS
+    if _alone([t for t in terms or [] if str(t).lower() not in WEAK and str(t).lower() not in drop]):
+        return []
     if not keep and org:
         # A party such as The Christian Institute (the Named Person case) keeps
         # the ruling on our ground; its areas stay as stored, less the ones
