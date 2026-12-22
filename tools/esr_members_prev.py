@@ -185,10 +185,12 @@ def person_of(members, name):
         fits = [f for f in fits if f[3] not in THIN]
         if not fits:
             # A list giving one surname only ('Covadonga Tomé' for TOMÉ NESTAL): the one two-word name whose
-            # surname is the speaker's first, from a full list (22 December 2026, Asturias)
+            # surname is the speaker's first, from a full list (22 December 2026, Asturias). Not a short form
+            # whose fuller one is known ('Pablo González' is Pablo González Menéndez, never GONZÁLEZ VEGAS).
             first = esm.words(name)[0]
-            fits = [m for m in members if m[3] not in THIN and len(esm.words(m[0])) == 2
-                    and esm.words(m[0])[1] == first]
+            sets = [set(esm.words(m[0])) for m in members]
+            fits = [m for m, s in zip(members, sets) if m[3] not in THIN and len(s) == 2
+                    and esm.words(m[0])[1] == first and not any(s < o for o in sets)]
     if not fits or not _one_person([n for n, *_ in fits]):
         return None
     rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}

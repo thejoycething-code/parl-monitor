@@ -46,6 +46,9 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(m, "VEGAS GONZÁLEZ"))       # Wikidata's thin list: never
         self.assertIsNone(P.person_of(m, "PALACIOS GARCÍA"))      # two deputies named Palacios
         self.assertIsNone(P.person_of(m, "NESTAL TOMÉ"))          # the first surname must be the list's
+        m2 = [("Pablo González", "w:P", 0, "prev-wiki"), ("Pablo González Menéndez", "eswiki:P", 1, "eswiki")]
+        self.assertIsNone(P.person_of(m2, "GONZÁLEZ VEGAS"))      # his fuller name is known, and not this
+        self.assertEqual(P.person_of(m2, "GONZÁLEZ MENÉNDEZ"), "eswiki:P")
 
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
