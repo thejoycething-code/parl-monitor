@@ -21,11 +21,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 2 May 2012, last 5 May 2015).
 
-## Votes on our ground (64)
+## Votes on our ground (69)
 
-Recorded positions (64): “Z (za)” 26, “? (zdržal sa)” 22, “P (proti)” 14, “0 (neprítomný)” 2.
-By area (every vote): abortion: “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “? (zdržal sa)” 1; parental rights and education: “? (zdržal sa)” 10, “Z (za)” 10, “P (proti)” 7, “0 (neprítomný)” 1; marriage and family: “? (zdržal sa)” 10, “Z (za)” 9, “P (proti)” 7, “0 (neprítomný)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 39, against it 1.
+Recorded positions (69): “Z (za)” 28, “? (zdržal sa)” 24, “P (proti)” 15, “0 (neprítomný)” 2.
+By area (every vote): abortion: “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “? (zdržal sa)” 2; parental rights and education: “? (zdržal sa)” 10, “Z (za)” 10, “P (proti)” 7, “0 (neprítomný)” 1; marriage and family: “? (zdržal sa)” 11, “Z (za)” 10, “P (proti)” 8, “0 (neprítomný)” 1; surrogacy and embryology: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 42, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 24 Jun 2014 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 601/2003 Z. z. o životnom minime a o zmene a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34145) | marriage and family, tier 2 |
 | 10 Jun 2014 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34088) | parental rights and education, tier 2 |
 
-44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+49 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

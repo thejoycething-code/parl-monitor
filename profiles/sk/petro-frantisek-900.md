@@ -14,10 +14,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-18; weak (automatic verdict, not signed off)).
 - marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 3 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
-- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-09-29; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-11; weak (automatic verdict, not signed off)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 15 months ago; strong (recorded vote, signed reading)).
@@ -27,12 +27,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 27 November 2012, last 12 February 2016); SMER - SD (first 14 November 2023, last 2 December 2026).
 
-## Votes on our ground (908)
+## Votes on our ground (912)
 
-Recorded positions (908): “P (proti)” 556, “Z (za)” 256, “? (zdržal sa)” 93, “0 (neprítomný)” 3.
-By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 16, “P (proti)” 9; sex-based rights: “Z (za)” 29, “? (zdržal sa)” 15, “P (proti)” 9; parental rights and education: “Z (za)” 118, “P (proti)” 75, “? (zdržal sa)” 51, “0 (neprítomný)” 1; free speech and civil liberties: “P (proti)” 39, “Z (za)” 37, “? (zdržal sa)” 5; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “P (proti)” 464, “Z (za)” 138, “? (zdržal sa)” 49, “0 (neprítomný)” 1; surrogacy and embryology: “Z (za)” 18, “? (zdržal sa)” 7, “P (proti)” 7; prostitution and trafficking: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 812 vote(s): with their party's majority 812, against it 0.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 14, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (912): “P (proti)” 558, “Z (za)” 257, “? (zdržal sa)” 94, “0 (neprítomný)” 3.
+By area (every vote): abortion: “Z (za)” 20, “? (zdržal sa)” 16, “P (proti)” 9; sex-based rights: “Z (za)” 29, “? (zdržal sa)” 16, “P (proti)” 9; parental rights and education: “Z (za)” 118, “P (proti)” 75, “? (zdržal sa)” 51, “0 (neprítomný)” 1; free speech and civil liberties: “P (proti)” 39, “Z (za)” 37, “? (zdržal sa)” 5; religious freedom: “P (proti)” 23, “Z (za)” 23, “? (zdržal sa)” 6, “0 (neprítomný)” 1; marriage and family: “P (proti)” 466, “Z (za)” 139, “? (zdržal sa)” 49, “0 (neprítomný)” 1; surrogacy and embryology: “Z (za)” 18, “? (zdržal sa)” 7, “P (proti)” 7; prostitution and trafficking: “Z (za)” 11, “P (proti)” 4, “? (zdržal sa)” 3; organ donation: “Z (za)” 16, “P (proti)” 7, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 815 vote(s): with their party's majority 815, against it 0.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 15, against us 6 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 1 Dec 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 4 až 8 a 11 až 13. Vládny návrh zákona, ktorým…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58612) · bill's areas | parental rights and education, marriage and family |
 | 1 Dec 2026 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 1 a 3. Vládny návrh zákona, ktorým sa mení a d…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58613) · bill's areas | parental rights and education, marriage and family |
 
-888 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+892 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

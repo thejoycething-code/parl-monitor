@@ -21,11 +21,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SDKÚ - DS (first 20 January 2010, last 27 June 2014).
 
-## Votes on our ground (78)
+## Votes on our ground (83)
 
-Recorded positions (78): “Z (za)” 41, “? (zdržal sa)” 16, “P (proti)” 12, “0 (neprítomný)” 9.
-By area (every vote): abortion: “0 (neprítomný)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 2; parental rights and education: “Z (za)” 16, “? (zdržal sa)” 6, “P (proti)” 3, “0 (neprítomný)” 2; religious freedom: “Z (za)” 1; marriage and family: “Z (za)” 22, “P (proti)” 9, “0 (neprítomný)” 6, “? (zdržal sa)” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
+Recorded positions (83): “Z (za)” 43, “? (zdržal sa)” 18, “P (proti)” 13, “0 (neprítomný)” 9.
+By area (every vote): abortion: “0 (neprítomný)” 1; sex-based rights: “? (zdržal sa)” 6, “Z (za)” 2; parental rights and education: “Z (za)” 16, “? (zdržal sa)” 6, “P (proti)” 3, “0 (neprítomný)” 2; religious freedom: “Z (za)” 1; marriage and family: “Z (za)” 23, “P (proti)” 10, “0 (neprítomný)” 6, “? (zdržal sa)” 6; surrogacy and embryology: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 54, against it 1.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,6 +37,7 @@ The latest 20:
 | 10 Jun 2014 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34088) | parental rights and education, tier 2 |
 | 5 Jun 2014 | 0 (neprítomný) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34067) | parental rights and education, tier 2 |
 | 5 Jun 2014 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34066) | parental rights and education, tier 2 |
+| 4 Jun 2014 | ? (zdržal sa) | SDKÚ - DS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Poliačik. Návrh poslancov Národnej rady Slovenskej republiky Pavla PA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34035) · bill's areas | marriage and family, tier 1 |
 | 15 May 2014 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 601/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33880) | marriage and family, tier 2 |
 | 12 Feb 2014 | Z (za) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľudovíta KANÍKA a Vi…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33580) | marriage and family, tier 2 |
 | 18 Dec 2013 | 0 (neprítomný) | SDKÚ - DS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Alojza HLINU na vydan…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33432) | marriage and family, tier 2 |
@@ -51,9 +52,8 @@ The latest 20:
 | 4 Dec 2013 | P (proti) | SDKÚ - DS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/200…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33327) | parental rights and education, tier 2 |
 | 4 Dec 2013 | ? (zdržal sa) | SDKÚ - DS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Horváthová. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33328) | parental rights and education, tier 2 |
 | 4 Dec 2013 | ? (zdržal sa) | SDKÚ - DS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Blanár. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/200…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33329) | parental rights and education, tier 2 |
-| 4 Dec 2013 | ? (zdržal sa) | SDKÚ - DS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školsk…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33331) | parental rights and education, tier 2 |
 
-58 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+63 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

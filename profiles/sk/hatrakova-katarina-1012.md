@@ -16,20 +16,21 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (2 items point the other way)).
+- parental rights and education (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (3 items)).
 - religious freedom (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 4 of these 4 rest on speech readings.
+- From the sheets (data/5ca/sk-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: OĽANO (first 24 March 2020, last 6 May 2022).
 
-## Votes on our ground (147)
+## Votes on our ground (151)
 
-Recorded positions (147): “Z (za)” 81, “P (proti)” 34, “? (zdržal sa)” 23, “0 (neprítomný)” 9.
-By area (every vote): abortion: “P (proti)” 29, “Z (za)” 15, “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 4; parental rights and education: “Z (za)” 41, “? (zdržal sa)” 14, “0 (neprítomný)” 7, “P (proti)” 4; free speech and civil liberties: “Z (za)” 3; religious freedom: “Z (za)” 4; marriage and family: “Z (za)” 13, “? (zdržal sa)” 6, “0 (neprítomný)” 1, “P (proti)” 1; organ donation: “Z (za)” 4.
+Recorded positions (151): “Z (za)” 84, “P (proti)” 34, “? (zdržal sa)” 23, “0 (neprítomný)” 10.
+By area (every vote): abortion: “P (proti)” 29, “Z (za)” 16, “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 4; parental rights and education: “Z (za)” 41, “? (zdržal sa)” 14, “0 (neprítomný)” 7, “P (proti)” 4; free speech and civil liberties: “Z (za)” 3, “0 (neprítomný)” 1; religious freedom: “Z (za)” 5; marriage and family: “Z (za)” 14, “? (zdržal sa)” 6, “0 (neprítomný)” 1, “P (proti)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 71, against it 7.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +57,7 @@ The latest 20:
 | 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

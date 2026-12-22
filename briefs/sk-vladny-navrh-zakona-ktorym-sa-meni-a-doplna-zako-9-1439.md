@@ -35,13 +35,13 @@ Family & Education
 
 What: Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony. Who: [CAMPAIGNER: who brought it]. The decision lies with the Národná rada. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-08-27). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 119 with us, 48 against, 27 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 119 with us, 48 against, 28 undecided or with no record (Národná rada). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony (9/1439)
 - Who: [CAMPAIGNER: who brought it]; Národná rada
 - Stage: ? (2026-08-27)
 - Next date: none published
-- 5CA summary: 119 with us, 48 against, 27 undecided or with no record (Národná rada).
+- 5CA summary: 119 with us, 48 against, 28 undecided or with no record (Národná rada).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Národná rada (poslanci).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 184; allies (++): 8; firm opponents (--): 2, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 185; allies (++): 8; firm opponents (--): 2, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 184; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 119 with us, 48 against, 27 undecided or with no record (Národná rada).
+1. **Vote arithmetic:** 119 with us, 48 against, 28 undecided or with no record (Národná rada).
 2. **Earlier votes:** 2026-12-02 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 76, Proti 0); 2026-12-02 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 75, Proti 0, Abst. 1); 2026-12-02 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' (Za 76, Proti 0)
 3. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 4. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
@@ -153,7 +153,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Národná rada): ++ x8  + x111  0 x27  - x46  -- x2. Targets (Y): 184. The sheet is beside this file: sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439-5ca.csv.
+Five Column Analysis (Národná rada): ++ x8  + x111  0 x28  - x46  -- x2. Targets (Y): 185. The sheet is beside this file: sk-vladny-navrh-zakona-ktorym-sa-meni-a-doplna-zako-9-1439-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -184,7 +184,7 @@ Left blank at build time (rulebook cell 35).
   - `58640` 2026-12-02 Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný...: needs reading
   - and 1 more
 - Confirm in docs/5ca-sk-readings.md (tick, then `python3 tools/country_5ca.py --cc sk --sign-from-doc --by NAME`).
-- 5CA: nrsr parental rights and education, from CONFIRMED readings only. Readings for area 6: 12 signed, 19 unsigned; 7 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: nrsr parental rights and education, from CONFIRMED readings only. Readings for area 6: 12 signed, 20 unsigned; 7 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (13), newest last:
   - 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 0, Proti 1, Abst. 75 Návrh neprešiel
   - 2026-12-02 nrsr 'Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 301/2005 Z. z. Trestný poriadok v...' Za 75, Proti 0, Abst. 1 Návrh prešiel
@@ -202,3 +202,4 @@ Changelog:
 - 2026-12-08 tools/country_briefs.py refreshed by the builder
 - 2026-12-15 tools/country_briefs.py refreshed by the builder
 - 2026-12-20 tools/country_briefs.py refreshed by the builder
+- 2026-12-22 tools/country_briefs.py refreshed by the builder

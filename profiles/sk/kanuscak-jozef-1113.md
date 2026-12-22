@@ -20,16 +20,17 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 - Recorded at votes in the store: SaS (first 26 April 2022, last 22 September 2022).
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “P (proti)” 3.
-By area (every vote): abortion: “P (proti)” 2; parental rights and education: “P (proti)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (4): “P (proti)” 3, “Z (za)” 1.
+By area (every vote): abortion: “P (proti)” 2; parental rights and education: “P (proti)” 1; free speech and civil liberties: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Jun 2022 | Z (za) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kazda. Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákon…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=48152) · bill's areas · their vote meant: to adopt the amendment or part put to the vote (“Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v…”) on the text “Vládny návrh zákona, ktorým sa menia a dopĺňajú niektoré zákony v súvislosti so…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 16 Jun 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Martina BELUSKÉHO, S…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=48129) | parental rights and education, tier 2 |
 | 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina ČEPČEKA na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47930) · their vote meant: voting no meant refusing to send Martin Čepček's bill amending the abortion act and other laws on to second reading (read by the free session judge) | abortion, tier 1 |
 | 6 May 2022 | P (proti) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Rastislava SCHLOSÁRA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=47928) · their vote meant: voting no meant refusing to send the MPs' bill amending the abortion act on to second reading (read by the free session judge) | abortion, tier 1 |

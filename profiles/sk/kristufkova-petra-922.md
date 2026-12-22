@@ -22,12 +22,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SME RODINA (first 18 April 2016, last 5 July 2023).
 
-## Votes on our ground (330)
+## Votes on our ground (336)
 
-Recorded positions (330): “Z (za)” 201, “? (zdržal sa)” 73, “0 (neprítomný)” 25, “P (proti)” 25, “N (nehlasoval)” 6.
-By area (every vote): abortion: “? (zdržal sa)” 25, “Z (za)” 18, “P (proti)” 7, “N (nehlasoval)” 2; sex-based rights: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 3; parental rights and education: “Z (za)” 94, “? (zdržal sa)” 29, “0 (neprítomný)” 13, “P (proti)” 7, “N (nehlasoval)” 3; free speech and civil liberties: “Z (za)” 14, “? (zdržal sa)” 6, “0 (neprítomný)” 2, “N (nehlasoval)” 1; religious freedom: “Z (za)” 11, “0 (neprítomný)” 3, “P (proti)” 1; marriage and family: “Z (za)” 49, “? (zdržal sa)” 9, “0 (neprítomný)” 8, “P (proti)” 5; organ donation: “Z (za)” 7, “? (zdržal sa)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 224, against it 6.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (336): “Z (za)” 205, “? (zdržal sa)” 75, “0 (neprítomný)” 25, “P (proti)” 25, “N (nehlasoval)” 6.
+By area (every vote): abortion: “? (zdržal sa)” 26, “Z (za)” 19, “P (proti)” 7, “N (nehlasoval)” 2; sex-based rights: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 3; parental rights and education: “Z (za)” 94, “? (zdržal sa)” 29, “0 (neprítomný)” 13, “P (proti)” 7, “N (nehlasoval)” 3; free speech and civil liberties: “Z (za)” 15, “? (zdržal sa)” 6, “0 (neprítomný)” 2, “N (nehlasoval)” 1; religious freedom: “Z (za)” 12, “0 (neprítomný)” 3, “P (proti)” 1; marriage and family: “Z (za)” 50, “? (zdržal sa)” 9, “0 (neprítomný)” 8, “P (proti)” 5; organ donation: “Z (za)” 7, “? (zdržal sa)” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 234 vote(s): with their party's majority 228, against it 6.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 9 May 2023 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+316 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

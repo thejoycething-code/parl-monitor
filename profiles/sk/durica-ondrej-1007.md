@@ -15,18 +15,22 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
+- parental rights and education (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-04; weak (automatic verdict, not signed off)).
 - sex-based rights (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (6 items)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 2 of these 2 rest on speech readings.
+- From the sheets (data/5ca/sk-5ca-*.csv): 4 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: ĽS Naše Slovensko (first 24 March 2020, last 26 January 2021).
 
-## Votes on our ground (147)
+## Votes on our ground (151)
 
-Recorded positions (147): “Z (za)” 72, “P (proti)” 54, “? (zdržal sa)” 18, “0 (neprítomný)” 3.
-By area (every vote): abortion: “P (proti)” 30, “Z (za)” 15, “? (zdržal sa)” 1; sex-based rights: “P (proti)” 5, “Z (za)” 4; parental rights and education: “Z (za)” 38, “? (zdržal sa)” 14, “P (proti)” 14; free speech and civil liberties: “0 (neprítomný)” 2, “? (zdržal sa)” 1; religious freedom: “Z (za)” 2, “0 (neprítomný)” 1, “P (proti)” 1; marriage and family: “Z (za)” 14, “P (proti)” 6, “? (zdržal sa)” 1; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
+Recorded positions (151): “Z (za)” 74, “P (proti)” 56, “? (zdržal sa)” 18, “0 (neprítomný)” 3.
+By area (every vote): abortion: “P (proti)” 30, “Z (za)” 16, “? (zdržal sa)” 1; sex-based rights: “P (proti)” 5, “Z (za)” 4; parental rights and education: “Z (za)” 38, “? (zdržal sa)” 14, “P (proti)” 14; free speech and civil liberties: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “P (proti)” 1; religious freedom: “Z (za)” 3, “0 (neprítomný)” 1, “P (proti)” 1; marriage and family: “Z (za)” 14, “P (proti)” 7, “? (zdržal sa)” 1; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +57,7 @@ The latest 20:
 | 9 May 2023 | P (proti) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+131 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

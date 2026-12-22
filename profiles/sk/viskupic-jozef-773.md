@@ -28,12 +28,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SaS (first 9 July 2010, last 21 October 2011); OĽaNO (first 2 May 2012, last 12 February 2016); OĽANO (first 18 April 2016, last 21 December 2017).
 
-## Votes on our ground (205)
+## Votes on our ground (210)
 
-Recorded positions (205): “Z (za)” 95, “0 (neprítomný)” 44, “? (zdržal sa)” 39, “P (proti)” 22, “N (nehlasoval)” 5.
-By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 3, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 39, “0 (neprítomný)” 25, “? (zdržal sa)” 19, “P (proti)” 11, “N (nehlasoval)” 4; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “P (proti)” 1; religious freedom: “P (proti)” 3, “? (zdržal sa)” 2, “Z (za)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 45, “0 (neprítomný)” 12, “? (zdržal sa)” 11, “P (proti)” 7; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 111, against it 4.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (210): “Z (za)” 98, “0 (neprítomný)” 44, “? (zdržal sa)” 39, “P (proti)” 24, “N (nehlasoval)” 5.
+By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 3, “0 (neprítomný)” 2, “P (proti)” 1; parental rights and education: “Z (za)” 39, “0 (neprítomný)” 25, “? (zdržal sa)” 19, “P (proti)” 11, “N (nehlasoval)” 4; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 3, “P (proti)” 1; religious freedom: “P (proti)” 3, “? (zdržal sa)” 2, “Z (za)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 47, “0 (neprítomný)” 12, “? (zdržal sa)” 11, “P (proti)” 8; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 113, against it 6.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 20 Jun 2017 | Z (za) | OĽANO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=38913) | marriage and family, tier 2 |
 | 20 Jun 2017 | Z (za) | OĽANO (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petry KRIŠTÚFKOVEJ,…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=38917) | marriage and family, tier 2 |
 
-185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -26,12 +26,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SaS (first 9 July 2010, last 21 August 2024).
 
-## Votes on our ground (582)
+## Votes on our ground (590)
 
-Recorded positions (582): “0 (neprítomný)” 391, “Z (za)” 112, “? (zdržal sa)” 56, “P (proti)” 22, “N (nehlasoval)” 1.
-By area (every vote): abortion: “P (proti)” 3, “Z (za)” 3, “? (zdržal sa)” 2; sex-based rights: “Z (za)” 11, “? (zdržal sa)” 4, “P (proti)” 4; parental rights and education: “Z (za)” 33, “? (zdržal sa)” 14, “0 (neprítomný)” 10, “P (proti)” 7; free speech and civil liberties: “Z (za)” 6, “P (proti)” 1; religious freedom: “Z (za)” 15, “0 (neprítomný)” 4, “? (zdržal sa)” 4, “P (proti)” 2; marriage and family: “0 (neprítomný)” 381, “Z (za)” 52, “? (zdržal sa)” 34, “P (proti)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “P (proti)” 1; organ donation: “Z (za)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 118, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (590): “0 (neprítomný)” 394, “Z (za)” 113, “? (zdržal sa)” 58, “P (proti)” 24, “N (nehlasoval)” 1.
+By area (every vote): abortion: “P (proti)” 4, “Z (za)” 3, “? (zdržal sa)” 2; sex-based rights: “Z (za)” 11, “P (proti)” 5, “? (zdržal sa)” 4; parental rights and education: “Z (za)” 33, “? (zdržal sa)” 14, “0 (neprítomný)” 10, “P (proti)” 7; free speech and civil liberties: “Z (za)” 6, “P (proti)” 1; religious freedom: “Z (za)” 15, “0 (neprítomný)” 5, “? (zdržal sa)” 4, “P (proti)” 2; marriage and family: “0 (neprítomný)” 383, “Z (za)” 53, “? (zdržal sa)” 35, “P (proti)” 9, “N (nehlasoval)” 1; surrogacy and embryology: “? (zdržal sa)” 1, “P (proti)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 122 vote(s): with their party's majority 121, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 7 May 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Simony PETRÍK a Beát…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54709) | sex-based rights, tier 2 |
 | 7 May 2024 | ? (zdržal sa) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankýň Národnej rady Slovenskej republiky Lucie PLAVÁKOVEJ a S…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=54703) · bill's areas | abortion |
 
-562 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+570 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

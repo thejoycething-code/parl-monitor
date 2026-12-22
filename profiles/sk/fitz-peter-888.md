@@ -23,12 +23,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 2 May 2012, last 12 February 2016); SMER - SD (first 26 November 2019, last 26 February 2020).
 
-## Votes on our ground (112)
+## Votes on our ground (117)
 
-Recorded positions (112): “Z (za)” 45, “? (zdržal sa)” 31, “P (proti)” 30, “0 (neprítomný)” 5, “N (nehlasoval)” 1.
-By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 8, “P (proti)” 4, “0 (neprítomný)” 3, “? (zdržal sa)” 1; parental rights and education: “Z (za)” 21, “P (proti)” 17, “? (zdržal sa)” 16, “0 (neprítomný)” 1; marriage and family: “Z (za)” 16, “? (zdržal sa)” 13, “P (proti)” 9, “N (nehlasoval)” 1; prostitution and trafficking: “Z (za)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 76 vote(s): with their party's majority 76, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (117): “Z (za)” 47, “? (zdržal sa)” 32, “P (proti)” 32, “0 (neprítomný)” 5, “N (nehlasoval)” 1.
+By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 8, “P (proti)” 4, “0 (neprítomný)” 3, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 21, “P (proti)” 17, “? (zdržal sa)” 16, “0 (neprítomný)” 1; marriage and family: “Z (za)” 17, “? (zdržal sa)” 13, “P (proti)” 11, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 30 Jun 2015 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Érsek, 2. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36038) | parental rights and education, tier 2 |
 | 30 Jun 2015 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Vörös. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36039) | parental rights and education, tier 2 |
 
-92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

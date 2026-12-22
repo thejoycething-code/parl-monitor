@@ -14,18 +14,19 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
+- abortion (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/sk-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: SaS (first 4 October 2022, last 5 July 2023).
 
-## Votes on our ground (51)
+## Votes on our ground (54)
 
-Recorded positions (51): “Z (za)” 29, “? (zdržal sa)” 9, “P (proti)” 7, “0 (neprítomný)” 5, “N (nehlasoval)” 1.
-By area (every vote): abortion: “P (proti)” 2, “Z (za)” 1; sex-based rights: “Z (za)” 4, “P (proti)” 2; parental rights and education: “Z (za)” 14, “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 3; free speech and civil liberties: “Z (za)” 3; religious freedom: “? (zdržal sa)” 2, “N (nehlasoval)” 1; marriage and family: “Z (za)” 5, “0 (neprítomný)” 4; organ donation: “Z (za)” 3, “0 (neprítomný)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 35, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (54): “Z (za)” 30, “? (zdržal sa)” 10, “P (proti)” 8, “0 (neprítomný)” 5, “N (nehlasoval)” 1.
+By area (every vote): abortion: “P (proti)” 3, “Z (za)” 1; sex-based rights: “Z (za)” 4, “P (proti)” 2; parental rights and education: “Z (za)” 14, “? (zdržal sa)” 7, “0 (neprítomný)” 4, “P (proti)” 3; free speech and civil liberties: “Z (za)” 3; religious freedom: “? (zdržal sa)” 3, “N (nehlasoval)” 1; marriage and family: “Z (za)” 6, “0 (neprítomný)” 4; organ donation: “Z (za)” 3, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +53,7 @@ The latest 20:
 | 9 May 2023 | 0 (neprítomný) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | 0 (neprítomný) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-31 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

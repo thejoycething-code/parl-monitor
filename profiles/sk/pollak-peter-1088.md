@@ -20,12 +20,12 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 - Recorded at votes in the store: OĽANO (first 24 March 2020, last 5 July 2023); SLOVENSKO (first 14 November 2023, last 17 September 2026); SLOVENSKO - ZA ĽUDÍ (first 23 September 2026, last 2 December 2026).
 
-## Votes on our ground (957)
+## Votes on our ground (961)
 
-Recorded positions (957): “Z (za)” 460, “0 (neprítomný)” 250, “? (zdržal sa)” 158, “P (proti)” 74, “N (nehlasoval)” 15.
-By area (every vote): abortion: “? (zdržal sa)” 36, “Z (za)” 27, “P (proti)” 22, “0 (neprítomný)” 4; sex-based rights: “? (zdržal sa)” 24, “Z (za)” 11, “N (nehlasoval)” 8, “0 (neprítomný)” 7, “P (proti)” 3; parental rights and education: “Z (za)” 119, “? (zdržal sa)” 71, “P (proti)” 33, “0 (neprítomný)” 26, “N (nehlasoval)” 8; free speech and civil liberties: “0 (neprítomný)” 51, “? (zdržal sa)” 16, “Z (za)” 14, “P (proti)” 3; religious freedom: “Z (za)” 21, “0 (neprítomný)” 18, “? (zdržal sa)” 16, “P (proti)” 1; marriage and family: “Z (za)” 344, “0 (neprítomný)” 167, “? (zdržal sa)” 79, “P (proti)” 38, “N (nehlasoval)” 12; surrogacy and embryology: “0 (neprítomný)” 14, “? (zdržal sa)” 7, “N (nehlasoval)” 7, “Z (za)” 3, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 13, “? (zdržal sa)” 4; organ donation: “? (zdržal sa)” 13, “Z (za)” 10, “0 (neprítomný)” 3, “N (nehlasoval)” 1, “P (proti)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 537, against it 9.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (961): “Z (za)” 464, “0 (neprítomný)” 250, “? (zdržal sa)” 158, “P (proti)” 74, “N (nehlasoval)” 15.
+By area (every vote): abortion: “? (zdržal sa)” 36, “Z (za)” 28, “P (proti)” 22, “0 (neprítomný)” 4; sex-based rights: “? (zdržal sa)” 24, “Z (za)” 11, “N (nehlasoval)” 8, “0 (neprítomný)” 7, “P (proti)” 3; parental rights and education: “Z (za)” 119, “? (zdržal sa)” 71, “P (proti)” 33, “0 (neprítomný)” 26, “N (nehlasoval)” 8; free speech and civil liberties: “0 (neprítomný)” 51, “? (zdržal sa)” 16, “Z (za)” 15, “P (proti)” 3; religious freedom: “Z (za)” 23, “0 (neprítomný)” 18, “? (zdržal sa)” 16, “P (proti)” 1; marriage and family: “Z (za)” 345, “0 (neprítomný)” 167, “? (zdržal sa)” 79, “P (proti)” 38, “N (nehlasoval)” 12; surrogacy and embryology: “0 (neprítomný)” 14, “? (zdržal sa)” 7, “N (nehlasoval)” 7, “Z (za)” 3, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 13, “? (zdržal sa)” 4; organ donation: “? (zdržal sa)” 13, “Z (za)” 10, “0 (neprítomný)” 3, “N (nehlasoval)” 1, “P (proti)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 550 vote(s): with their party's majority 541, against it 9.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 17, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 1 Dec 2026 | Z (za) | SLOVENSKO - ZA ĽUDÍ (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 4 až 8 a 11 až 13. Vládny návrh zákona, ktorým…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58612) · bill's areas | parental rights and education, marriage and family |
 | 1 Dec 2026 | Z (za) | SLOVENSKO - ZA ĽUDÍ (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Kosová, 2. návrh, body 1 a 3. Vládny návrh zákona, ktorým sa mení a d…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=58613) · bill's areas | parental rights and education, marriage and family |
 
-937 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+941 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -24,12 +24,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 20 January 2010, last 12 February 2016); SMER - SD (first 18 April 2016, last 5 February 2021).
 
-## Votes on our ground (330)
+## Votes on our ground (337)
 
-Recorded positions (330): “Z (za)” 138, “? (zdržal sa)” 127, “P (proti)” 51, “0 (neprítomný)” 13, “N (nehlasoval)” 1.
-By area (every vote): abortion: “? (zdržal sa)” 7, “0 (neprítomný)” 2, “Z (za)” 1; sex-based rights: “Z (za)” 11, “? (zdržal sa)” 5, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 67, “? (zdržal sa)” 56, “P (proti)” 26, “0 (neprítomný)” 4, “N (nehlasoval)” 1; free speech and civil liberties: “Z (za)” 8, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 1; religious freedom: “Z (za)” 9, “? (zdržal sa)” 3; marriage and family: “? (zdržal sa)” 50, “Z (za)” 38, “P (proti)” 15, “0 (neprítomný)” 4; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 189 vote(s): with their party's majority 187, against it 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (337): “Z (za)” 141, “? (zdržal sa)” 130, “P (proti)” 52, “0 (neprítomný)” 13, “N (nehlasoval)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 8, “0 (neprítomný)” 2, “Z (za)” 1; sex-based rights: “Z (za)” 11, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 67, “? (zdržal sa)” 56, “P (proti)” 26, “0 (neprítomný)” 4, “N (nehlasoval)” 1; free speech and civil liberties: “Z (za)” 8, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 1; religious freedom: “Z (za)” 9, “? (zdržal sa)” 3; marriage and family: “? (zdržal sa)” 51, “Z (za)” 39, “P (proti)” 16, “0 (neprítomný)” 4; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 191, against it 2.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 26 Nov 2019 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pripomienke prezidentky Slovenskej republiky. Zákon zo 16. októbra 2019, ktorým sa mení a dopĺňa zákon č. 201/2008 Z. z. o náh…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43388) | marriage and family, tier 1 |
 | 26 Nov 2019 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o vrátenom zákone ako o celku. Zákon zo 16. októbra 2019, ktorým sa mení a dopĺňa zákon č. 201/2008 Z. z. o náhradnom výživnom a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43389) · their vote meant: yes: the Národná rada passed the substitute child maintenance law as a whole after the President had returned it for reconsideration (read by the free session judge) | marriage and family, tier 1 |
 
-310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+317 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

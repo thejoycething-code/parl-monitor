@@ -23,12 +23,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SME RODINA (first 18 April 2016, last 5 July 2023).
 
-## Votes on our ground (200)
+## Votes on our ground (202)
 
-Recorded positions (200): “Z (za)” 143, “? (zdržal sa)” 29, “0 (neprítomný)” 14, “P (proti)” 14.
-By area (every vote): abortion: “Z (za)” 6, “P (proti)” 2; sex-based rights: “Z (za)” 5, “P (proti)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 62, “? (zdržal sa)” 19, “0 (neprítomný)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 13, “? (zdržal sa)” 5, “0 (neprítomný)” 4; religious freedom: “Z (za)” 11, “P (proti)” 1; marriage and family: “Z (za)” 43, “? (zdržal sa)” 4, “0 (neprítomný)” 2, “P (proti)” 2; organ donation: “Z (za)” 3, “? (zdržal sa)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 152, against it 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (202): “Z (za)” 144, “? (zdržal sa)” 30, “0 (neprítomný)” 14, “P (proti)” 14.
+By area (every vote): abortion: “Z (za)” 7, “P (proti)” 2; sex-based rights: “Z (za)” 5, “P (proti)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 62, “? (zdržal sa)” 19, “0 (neprítomný)” 5, “P (proti)” 5; free speech and civil liberties: “Z (za)” 13, “? (zdržal sa)” 5, “0 (neprítomný)” 4; religious freedom: “Z (za)” 11, “P (proti)” 1; marriage and family: “Z (za)” 43, “? (zdržal sa)” 4, “0 (neprítomný)” 2, “P (proti)” 2; organ donation: “Z (za)” 3, “? (zdržal sa)” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 153, against it 1.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Feb 2020 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o procedurálnom návrhu posl. Dostál, 2. návrh. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovoro…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43644) | sex-based rights, tier 2 |
 | 25 Feb 2020 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o návrhu uznesenia, ktorým vyslovuje súhlas. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovorom…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43645) | sex-based rights, tier 2 |
 
-180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+182 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

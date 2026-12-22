@@ -23,12 +23,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SaS (first 2 May 2012, last 27 June 2019).
 
-## Votes on our ground (249)
+## Votes on our ground (254)
 
-Recorded positions (249): “Z (za)” 135, “? (zdržal sa)” 58, “0 (neprítomný)” 34, “P (proti)” 22.
-By area (every vote): abortion: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “Z (za)” 1; sex-based rights: “0 (neprítomný)” 6, “? (zdržal sa)” 4, “Z (za)” 4, “P (proti)” 2; parental rights and education: “Z (za)” 65, “? (zdržal sa)” 36, “0 (neprítomný)” 15, “P (proti)” 11; free speech and civil liberties: “Z (za)” 11, “0 (neprítomný)” 4, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “P (proti)” 5, “Z (za)” 2; marriage and family: “Z (za)” 49, “? (zdržal sa)” 15, “0 (neprítomný)” 6, “P (proti)” 2; prostitution and trafficking: “0 (neprítomný)” 1; organ donation: “Z (za)” 3, “0 (neprítomný)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 110, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (254): “Z (za)” 137, “? (zdržal sa)” 60, “0 (neprítomný)” 34, “P (proti)” 23.
+By area (every vote): abortion: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “Z (za)” 1; sex-based rights: “0 (neprítomný)” 6, “? (zdržal sa)” 4, “Z (za)” 4, “P (proti)” 3; parental rights and education: “Z (za)” 65, “? (zdržal sa)” 36, “0 (neprítomný)” 15, “P (proti)” 11; free speech and civil liberties: “Z (za)” 11, “0 (neprítomný)” 4, “? (zdržal sa)” 2, “P (proti)” 2; religious freedom: “P (proti)” 5, “Z (za)” 2; marriage and family: “Z (za)” 51, “? (zdržal sa)” 16, “0 (neprítomný)” 6, “P (proti)” 2; surrogacy and embryology: “? (zdržal sa)” 1; prostitution and trafficking: “0 (neprítomný)” 1; organ donation: “Z (za)” 3, “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 111, against it 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 29 Mar 2019 | P (proti) | SaS (at the vote) | [Hlasovanie o návrhu uznesenia, ako o celku. Návrh skupiny poslancov Národnej rady Slovenskej republiky na prijatie uznesenia Národnej rady…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42055) | sex-based rights, tier 2 |
 | 12 Feb 2019 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Viery DUBAČOVEJ na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=41827) | free speech and civil liberties, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+234 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

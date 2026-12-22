@@ -23,12 +23,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: OĽANO (first 18 April 2016, last 26 February 2020).
 
-## Votes on our ground (199)
+## Votes on our ground (201)
 
-Recorded positions (199): “Z (za)” 130, “? (zdržal sa)” 41, “0 (neprítomný)” 12, “N (nehlasoval)” 8, “P (proti)” 8.
-By area (every vote): abortion: “Z (za)” 6, “? (zdržal sa)” 1, “P (proti)” 1; sex-based rights: “Z (za)” 5, “P (proti)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 2; parental rights and education: “Z (za)” 56, “? (zdržal sa)” 24, “0 (neprítomný)” 5, “P (proti)” 3, “N (nehlasoval)” 2; free speech and civil liberties: “Z (za)” 15, “0 (neprítomný)” 2, “? (zdržal sa)” 2, “N (nehlasoval)” 2, “P (proti)” 1; religious freedom: “Z (za)” 6, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “Z (za)” 41, “? (zdržal sa)” 6, “0 (neprítomný)” 2, “N (nehlasoval)” 2; organ donation: “? (zdržal sa)” 3, “Z (za)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 133, against it 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (201): “Z (za)” 131, “? (zdržal sa)” 42, “0 (neprítomný)” 12, “N (nehlasoval)” 8, “P (proti)” 8.
+By area (every vote): abortion: “Z (za)” 7, “? (zdržal sa)” 1, “P (proti)” 1; sex-based rights: “Z (za)” 5, “P (proti)” 3, “0 (neprítomný)” 2, “N (nehlasoval)” 2; parental rights and education: “Z (za)” 56, “? (zdržal sa)” 24, “0 (neprítomný)” 5, “P (proti)” 3, “N (nehlasoval)” 2; free speech and civil liberties: “Z (za)” 15, “0 (neprítomný)” 2, “? (zdržal sa)” 2, “N (nehlasoval)” 2, “P (proti)” 1; religious freedom: “Z (za)” 6, “? (zdržal sa)” 5, “0 (neprítomný)” 1; marriage and family: “Z (za)” 41, “? (zdržal sa)” 6, “0 (neprítomný)” 2, “N (nehlasoval)” 2; organ donation: “? (zdržal sa)” 4, “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 134, against it 2.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 25 Feb 2020 | P (proti) | OĽANO (at the vote) | [Hlasovanie o návrhu uznesenia, ktorým vyslovuje súhlas. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovorom…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43645) | sex-based rights, tier 2 |
 | 25 Feb 2020 | Z (za) | OĽANO (at the vote) | [Hlasovanie o návrhu uznesenia, ktorým nevyslovuje súhlas. Návrh vlády na vyslovenie nesúhlasu Národnej rady Slovenskej republiky S Dohovoro…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43646) | sex-based rights, tier 2 |
 
-179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+181 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

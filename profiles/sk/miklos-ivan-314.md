@@ -22,12 +22,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SDKÚ - DS (first 20 January 2010, last 10 November 2014).
 
-## Votes on our ground (111)
+## Votes on our ground (116)
 
-Recorded positions (111): “Z (za)” 43, “0 (neprítomný)” 33, “? (zdržal sa)” 27, “P (proti)” 7, “N (nehlasoval)” 1.
-By area (every vote): abortion: “0 (neprítomný)” 2; sex-based rights: “? (zdržal sa)” 4, “Z (za)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 20, “0 (neprítomný)” 15, “? (zdržal sa)” 14, “P (proti)” 6, “N (nehlasoval)” 1; marriage and family: “Z (za)” 19, “0 (neprítomný)” 13, “? (zdržal sa)” 9, “P (proti)” 1; prostitution and trafficking: “Z (za)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 30, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (116): “Z (za)” 43, “0 (neprítomný)” 34, “? (zdržal sa)” 30, “P (proti)” 8, “N (nehlasoval)” 1.
+By area (every vote): abortion: “0 (neprítomný)” 2; sex-based rights: “? (zdržal sa)” 5, “Z (za)” 4, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 20, “0 (neprítomný)” 15, “? (zdržal sa)” 14, “P (proti)” 6, “N (nehlasoval)” 1; marriage and family: “Z (za)” 19, “0 (neprítomný)” 14, “? (zdržal sa)” 10, “P (proti)” 2; surrogacy and embryology: “? (zdržal sa)” 1; prostitution and trafficking: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 31, against it 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 30 Jun 2015 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák, 2.návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36046) | parental rights and education, tier 2 |
 | 30 Jun 2015 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Érsek, návrh podaný v opätovne otvorenej rozprave. Vládny návrh zákon…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36047) | parental rights and education, tier 2 |
 
-91 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -20,11 +20,11 @@ Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
 - Recorded at votes in the store: MOST-HÍD (first 2 May 2012, last 12 February 2016).
 
-## Votes on our ground (104)
+## Votes on our ground (109)
 
-Recorded positions (104): “Z (za)” 43, “? (zdržal sa)” 29, “0 (neprítomný)” 26, “P (proti)” 6.
-By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 6, “0 (neprítomný)” 2, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 23, “? (zdržal sa)” 14, “0 (neprítomný)” 13, “P (proti)” 5; marriage and family: “Z (za)” 14, “? (zdržal sa)” 12, “0 (neprítomný)” 10, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 46, against it 2.
+Recorded positions (109): “Z (za)” 46, “? (zdržal sa)” 29, “0 (neprítomný)” 28, “P (proti)” 6.
+By area (every vote): abortion: “0 (neprítomný)” 1, “? (zdržal sa)” 1; sex-based rights: “Z (za)” 7, “0 (neprítomný)” 2, “? (zdržal sa)” 2; parental rights and education: “Z (za)” 23, “? (zdržal sa)” 14, “0 (neprítomný)” 13, “P (proti)” 5; marriage and family: “Z (za)” 15, “0 (neprítomný)” 12, “? (zdržal sa)” 12, “P (proti)” 1; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “0 (neprítomný)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 48, against it 2.
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 30 Jun 2015 | P (proti) | MOST-HÍD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Petrák, 2.návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36046) | parental rights and education, tier 2 |
 | 30 Jun 2015 | Z (za) | MOST-HÍD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Érsek, návrh podaný v opätovne otvorenej rozprave. Vládny návrh zákon…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36047) | parental rights and education, tier 2 |
 
-84 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

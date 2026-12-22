@@ -15,9 +15,8 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
-- marriage and family (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-04; weak (automatic verdict, not signed off)).
-- parental rights and education (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-01; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-01; weak (automatic verdict, not signed off)).
 - sex-based rights (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv).
@@ -29,7 +28,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (810)
 
 Recorded positions (810): “? (zdržal sa)” 446, “Z (za)” 196, “P (proti)” 108, “0 (neprítomný)” 60.
-By area (every vote): abortion: “? (zdržal sa)” 18, “Z (za)” 14, “P (proti)” 8, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 13, “P (proti)” 13, “Z (za)” 13, “0 (neprítomný)” 5; parental rights and education: “Z (za)” 66, “? (zdržal sa)” 63, “P (proti)” 42, “0 (neprítomný)” 20; free speech and civil liberties: “P (proti)” 52, “Z (za)” 15, “? (zdržal sa)” 13, “0 (neprítomný)” 1; religious freedom: “Z (za)” 35, “? (zdržal sa)” 9, “P (proti)” 5, “0 (neprítomný)” 3; marriage and family: “? (zdržal sa)” 406, “Z (za)” 128, “0 (neprítomný)” 45, “P (proti)” 40; surrogacy and embryology: “0 (neprítomný)” 14, “P (proti)” 12, “Z (za)” 4, “? (zdržal sa)” 2; prostitution and trafficking: “0 (neprítomný)” 12, “? (zdržal sa)” 4, “Z (za)” 1; organ donation: “Z (za)” 13, “? (zdržal sa)” 7, “0 (neprítomný)” 3, “P (proti)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 18, “Z (za)” 14, “P (proti)” 8, “0 (neprítomný)” 3; sex-based rights: “? (zdržal sa)” 13, “P (proti)” 13, “Z (za)” 13, “0 (neprítomný)” 5; parental rights and education: “Z (za)” 66, “? (zdržal sa)” 63, “P (proti)” 42, “0 (neprítomný)” 20; free speech and civil liberties: “P (proti)” 52, “Z (za)” 15, “? (zdržal sa)” 13, “0 (neprítomný)” 1; religious freedom: “Z (za)” 35, “? (zdržal sa)” 9, “P (proti)” 6, “0 (neprítomný)” 3; marriage and family: “? (zdržal sa)” 406, “Z (za)” 128, “0 (neprítomný)” 45, “P (proti)” 40; surrogacy and embryology: “0 (neprítomný)” 14, “P (proti)” 12, “Z (za)” 4, “? (zdržal sa)” 2; prostitution and trafficking: “0 (neprítomný)” 12, “? (zdržal sa)” 4, “Z (za)” 1; organ donation: “Z (za)” 13, “? (zdržal sa)” 7, “0 (neprítomný)” 3, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 304 vote(s): with their party's majority 303, against it 1.
 With us or against us, on the 22 recorded vote(s) with a verdict: with us 6, against us 16 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

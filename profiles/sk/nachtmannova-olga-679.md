@@ -21,12 +21,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 20 January 2010, last 12 February 2016); SMER - SD (first 18 April 2016, last 27 October 2016).
 
-## Votes on our ground (129)
+## Votes on our ground (134)
 
-Recorded positions (129): “Z (za)” 57, “? (zdržal sa)” 37, “P (proti)” 32, “0 (neprítomný)” 2, “N (nehlasoval)” 1.
-By area (every vote): abortion: “? (zdržal sa)” 2; sex-based rights: “Z (za)” 8, “0 (neprítomný)” 1, “? (zdržal sa)” 1, “P (proti)” 1; parental rights and education: “Z (za)” 24, “P (proti)” 20, “? (zdržal sa)” 16, “0 (neprítomný)” 1, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 1; religious freedom: “P (proti)” 1, “Z (za)” 1; marriage and family: “Z (za)” 20, “? (zdržal sa)” 18, “P (proti)” 9; prostitution and trafficking: “0 (neprítomný)” 1; organ donation: “Z (za)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 87, against it 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (134): “Z (za)” 59, “? (zdržal sa)” 38, “P (proti)” 34, “0 (neprítomný)” 2, “N (nehlasoval)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 2; sex-based rights: “Z (za)” 8, “? (zdržal sa)” 2, “0 (neprítomný)” 1, “P (proti)” 1; parental rights and education: “Z (za)” 24, “P (proti)” 20, “? (zdržal sa)” 16, “0 (neprítomný)” 1, “N (nehlasoval)” 1; free speech and civil liberties: “P (proti)” 1; religious freedom: “P (proti)” 1, “Z (za)” 1; marriage and family: “Z (za)” 21, “? (zdržal sa)” 18, “P (proti)” 11; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “0 (neprítomný)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 91, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 10 Dec 2015 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Štefana KUFFU, Mariá…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=37068) | abortion, tier 1 |
 | 6 Oct 2015 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Martina POLlAČIKA na…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=36507) | parental rights and education, tier 2 |
 
-109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+114 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

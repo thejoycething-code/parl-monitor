@@ -28,7 +28,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 Recorded positions (145): “Z (za)” 66, “? (zdržal sa)” 40, “P (proti)” 25, “0 (neprítomný)” 14.
 By area (every vote): abortion: “P (proti)” 1, “Z (za)” 1; sex-based rights: “Z (za)” 4, “? (zdržal sa)” 1, “P (proti)” 1; parental rights and education: “? (zdržal sa)” 28, “Z (za)” 24, “P (proti)” 11, “0 (neprítomný)” 9; free speech and civil liberties: “Z (za)” 7, “P (proti)” 6, “0 (neprítomný)” 3, “? (zdržal sa)” 3; religious freedom: “Z (za)” 5, “? (zdržal sa)” 1, “P (proti)” 1; marriage and family: “Z (za)” 25, “? (zdržal sa)” 4, “P (proti)” 4, “0 (neprítomný)” 2; organ donation: “? (zdržal sa)” 3, “P (proti)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 91, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

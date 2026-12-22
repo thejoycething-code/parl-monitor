@@ -22,11 +22,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 20 January 2010, last 10 November 2014).
 
-## Votes on our ground (86)
+## Votes on our ground (91)
 
-Recorded positions (86): “Z (za)” 37, “? (zdržal sa)” 23, “P (proti)” 22, “0 (neprítomný)” 3, “N (nehlasoval)” 1.
-By area (every vote): abortion: “? (zdržal sa)” 1; sex-based rights: “Z (za)” 5, “P (proti)” 2; parental rights and education: “? (zdržal sa)” 12, “Z (za)” 11, “P (proti)” 9, “0 (neprítomný)” 2; religious freedom: “Z (za)” 1; marriage and family: “Z (za)” 20, “P (proti)” 11, “? (zdržal sa)” 10, “0 (neprítomný)” 1, “N (nehlasoval)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 60 vote(s): with their party's majority 59, against it 1.
+Recorded positions (91): “Z (za)” 39, “? (zdržal sa)” 24, “P (proti)” 24, “0 (neprítomný)” 3, “N (nehlasoval)” 1.
+By area (every vote): abortion: “? (zdržal sa)” 1; sex-based rights: “Z (za)” 5, “P (proti)” 2, “? (zdržal sa)” 1; parental rights and education: “? (zdržal sa)” 12, “Z (za)” 11, “P (proti)” 9, “0 (neprítomný)” 2; religious freedom: “Z (za)” 1; marriage and family: “Z (za)” 21, “P (proti)” 13, “? (zdržal sa)” 10, “0 (neprítomný)” 1, “N (nehlasoval)” 1; surrogacy and embryology: “Z (za)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 63, against it 1.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -46,15 +46,15 @@ The latest 20:
 | 10 Jun 2014 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34088) | parental rights and education, tier 2 |
 | 5 Jun 2014 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34067) | parental rights and education, tier 2 |
 | 5 Jun 2014 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34066) | parental rights and education, tier 2 |
+| 4 Jun 2014 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Poliačik. Návrh poslancov Národnej rady Slovenskej republiky Pavla PA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34035) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 15 May 2014 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 601/2003 Z. z. o…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33880) | marriage and family, tier 2 |
 | 12 Feb 2014 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Ľudovíta KANÍKA a Vi…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33580) | marriage and family, tier 2 |
 | 18 Dec 2013 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Alojza HLINU na vydan…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33432) | marriage and family, tier 2 |
 | 18 Dec 2013 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Richarda VAŠEČKU, Er…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33426) | abortion, tier 1 |
 | 17 Dec 2013 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Árpáda ÉRSEKA, Bélu…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33409) | parental rights and education, tier 2 |
 | 4 Dec 2013 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 21. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33320) | parental rights and education, tier 2 |
-| 4 Dec 2013 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Fronc. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 245/2008…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=33322) | parental rights and education, tier 2 |
 
-66 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -15,20 +15,21 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-03-23; weak (automatic verdict, not signed off)).
 - religious freedom (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-19; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/sk-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: SME RODINA (first 18 April 2016, last 5 July 2023).
 
-## Votes on our ground (330)
+## Votes on our ground (336)
 
-Recorded positions (330): “Z (za)” 202, “? (zdržal sa)” 61, “0 (neprítomný)” 38, “P (proti)” 29.
-By area (every vote): abortion: “Z (za)” 31, “P (proti)” 9, “? (zdržal sa)” 7, “0 (neprítomný)” 5; sex-based rights: “? (zdržal sa)” 7, “Z (za)” 6, “P (proti)” 5, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 82, “? (zdržal sa)” 33, “0 (neprítomný)” 20, “P (proti)” 11; free speech and civil liberties: “Z (za)” 16, “? (zdržal sa)” 7; religious freedom: “Z (za)” 12, “P (proti)” 3; marriage and family: “Z (za)” 50, “0 (neprítomný)” 10, “? (zdržal sa)” 8, “P (proti)” 3; organ donation: “Z (za)” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 229 vote(s): with their party's majority 198, against it 31.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (336): “Z (za)” 206, “? (zdržal sa)” 63, “0 (neprítomný)” 38, “P (proti)” 29.
+By area (every vote): abortion: “Z (za)” 32, “P (proti)” 9, “? (zdržal sa)” 8, “0 (neprítomný)” 5; sex-based rights: “? (zdržal sa)” 7, “Z (za)” 6, “P (proti)” 5, “0 (neprítomný)” 3; parental rights and education: “Z (za)” 82, “? (zdržal sa)” 33, “0 (neprítomný)” 20, “P (proti)” 11; free speech and civil liberties: “Z (za)” 17, “? (zdržal sa)” 7; religious freedom: “Z (za)” 13, “P (proti)” 3; marriage and family: “Z (za)” 51, “0 (neprítomný)” 10, “? (zdržal sa)” 8, “P (proti)” 3; organ donation: “Z (za)” 8, “? (zdržal sa)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 233 vote(s): with their party's majority 202, against it 31.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +56,7 @@ The latest 20:
 | 9 May 2023 | P (proti) | SME RODINA (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | Z (za) | SME RODINA (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+316 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

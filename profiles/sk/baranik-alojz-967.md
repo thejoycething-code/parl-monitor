@@ -15,21 +15,22 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (7 items)).
+- free speech and civil liberties (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; conflicting (2 items point the other way)).
 - marriage and family (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - sex-based rights (Národná rada): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (4 items)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 4 of these 4 rest on speech readings.
+- From the sheets (data/5ca/sk-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: SaS (first 18 April 2016, last 5 July 2023).
 
-## Votes on our ground (330)
+## Votes on our ground (336)
 
-Recorded positions (330): “Z (za)” 182, “? (zdržal sa)” 58, “P (proti)” 51, “0 (neprítomný)” 30, “N (nehlasoval)” 9.
-By area (every vote): abortion: “Z (za)” 31, “P (proti)” 14, “? (zdržal sa)” 6, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 10, “P (proti)” 8, “? (zdržal sa)” 2, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 71, “? (zdržal sa)” 31, “0 (neprítomný)” 20, “P (proti)” 16, “N (nehlasoval)” 8; free speech and civil liberties: “Z (za)” 16, “P (proti)” 4, “? (zdržal sa)” 2, “0 (neprítomný)” 1; religious freedom: “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 2, “Z (za)” 2; marriage and family: “Z (za)” 47, “? (zdržal sa)” 11, “0 (neprítomný)” 9, “P (proti)” 4; organ donation: “Z (za)” 7, “N (nehlasoval)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 240 vote(s): with their party's majority 234, against it 6.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (336): “Z (za)” 184, “? (zdržal sa)” 61, “P (proti)” 52, “0 (neprítomný)” 30, “N (nehlasoval)” 9.
+By area (every vote): abortion: “Z (za)” 31, “P (proti)” 15, “? (zdržal sa)” 7, “0 (neprítomný)” 1; sex-based rights: “Z (za)” 10, “P (proti)” 8, “? (zdržal sa)” 2, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 71, “? (zdržal sa)” 31, “0 (neprítomný)” 20, “P (proti)” 16, “N (nehlasoval)” 8; free speech and civil liberties: “Z (za)” 17, “P (proti)” 4, “? (zdržal sa)” 2, “0 (neprítomný)” 1; religious freedom: “? (zdržal sa)” 7, “P (proti)” 5, “0 (neprítomný)” 2, “Z (za)” 2; marriage and family: “Z (za)” 48, “? (zdržal sa)” 11, “0 (neprítomný)” 9, “P (proti)” 4; organ donation: “Z (za)” 7, “? (zdržal sa)” 1, “N (nehlasoval)” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 243 vote(s): with their party's majority 237, against it 6.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +57,7 @@ The latest 20:
 | 9 May 2023 | 0 (neprítomný) | SaS (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | 0 (neprítomný) | SaS (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-310 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+316 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

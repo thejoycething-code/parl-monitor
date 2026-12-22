@@ -14,24 +14,23 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Národná rada): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; consistent (3 items)).
 - marriage and family (Národná rada): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 11 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Národná rada): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Národná rada): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/sk-5ca-*.csv): 6 of these 6 rest on speech readings.
+- From the sheets (data/5ca/sk-5ca-*.csv): 5 of these 5 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: SMER - SD (first 9 July 2010, last 29 February 2012); SMER - SD (first 23 March 2018, last 5 July 2023).
 
-## Votes on our ground (263)
+## Votes on our ground (269)
 
-Recorded positions (263): “Z (za)” 103, “? (zdržal sa)” 75, “0 (neprítomný)” 50, “P (proti)” 35.
-By area (every vote): abortion: “Z (za)” 21, “? (zdržal sa)” 18, “0 (neprítomný)” 10, “P (proti)” 3; sex-based rights: “Z (za)” 7, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 45, “? (zdržal sa)” 32, “0 (neprítomný)” 18, “P (proti)” 12; free speech and civil liberties: “Z (za)” 5, “P (proti)” 4, “0 (neprítomný)” 3, “? (zdržal sa)” 3; religious freedom: “Z (za)” 6, “? (zdržal sa)” 2, “0 (neprítomný)” 1; marriage and family: “Z (za)” 22, “? (zdržal sa)” 16, “0 (neprítomný)” 13, “P (proti)” 11; organ donation: “0 (neprítomný)” 3, “Z (za)” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 138 vote(s): with their party's majority 138, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (269): “Z (za)” 105, “? (zdržal sa)” 77, “0 (neprítomný)” 52, “P (proti)” 35.
+By area (every vote): abortion: “Z (za)” 21, “? (zdržal sa)” 20, “0 (neprítomný)” 10, “P (proti)” 3; sex-based rights: “Z (za)” 7, “? (zdržal sa)” 6, “P (proti)” 5, “0 (neprítomný)” 2; parental rights and education: “Z (za)” 45, “? (zdržal sa)” 32, “0 (neprítomný)” 18, “P (proti)” 12; free speech and civil liberties: “Z (za)” 5, “0 (neprítomný)” 4, “P (proti)” 4, “? (zdržal sa)” 3; religious freedom: “Z (za)” 7, “? (zdržal sa)” 2, “0 (neprítomný)” 1; marriage and family: “Z (za)” 22, “? (zdržal sa)” 16, “0 (neprítomný)” 14, “P (proti)” 11; organ donation: “0 (neprítomný)” 3, “Z (za)” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +57,7 @@ The latest 20:
 | 9 May 2023 | ? (zdržal sa) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. M. Vetrák, bod 10. Návrh poslancov Národnej rady Slovenskej republiky…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50158) | parental rights and education, marriage and family, tier 2 |
 | 9 May 2023 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Petra PELLEGRINIHO, Denisy SAKOVEJ, Erika TOMÁŠA…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=50160) | parental rights and education, marriage and family, tier 2 |
 
-243 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+249 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

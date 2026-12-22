@@ -15,11 +15,9 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## 5CA placement
 
 - abortion (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
-- marriage and family (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-18; weak (automatic verdict, not signed off)).
+- parental rights and education (Národná rada): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-18; weak (automatic verdict, not signed off)).
 - religious freedom (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Národná rada): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/sk-5ca-*.csv).
 
@@ -30,7 +28,7 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (810)
 
 Recorded positions (810): “Z (za)” 486, “? (zdržal sa)” 121, “0 (neprítomný)” 109, “P (proti)” 80, “N (nehlasoval)” 14.
-By area (every vote): abortion: “? (zdržal sa)” 25, “Z (za)” 13, “0 (neprítomný)” 5; sex-based rights: “? (zdržal sa)” 25, “N (nehlasoval)” 9, “0 (neprítomný)” 5, “Z (za)” 4, “P (proti)” 1; parental rights and education: “Z (za)” 68, “? (zdržal sa)” 55, “0 (neprítomný)” 38, “P (proti)” 22, “N (nehlasoval)” 8; free speech and civil liberties: “P (proti)” 49, “? (zdržal sa)” 17, “Z (za)” 9, “0 (neprítomný)” 6; religious freedom: “Z (za)” 22, “? (zdržal sa)” 16, “0 (neprítomný)” 11, “P (proti)” 3; marriage and family: “Z (za)” 440, “? (zdržal sa)” 77, “0 (neprítomný)” 67, “P (proti)” 23, “N (nehlasoval)” 12; surrogacy and embryology: “0 (neprítomný)” 14, “N (nehlasoval)” 7, “? (zdržal sa)” 6, “Z (za)” 4, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 12, “? (zdržal sa)” 4, “Z (za)” 1; organ donation: “0 (neprítomný)” 9, “? (zdržal sa)” 8, “Z (za)” 5, “N (nehlasoval)” 2.
+By area (every vote): abortion: “? (zdržal sa)” 25, “Z (za)” 13, “0 (neprítomný)” 5; sex-based rights: “? (zdržal sa)” 25, “N (nehlasoval)” 9, “0 (neprítomný)” 5, “Z (za)” 4, “P (proti)” 1; parental rights and education: “Z (za)” 68, “? (zdržal sa)” 55, “0 (neprítomný)” 38, “P (proti)” 22, “N (nehlasoval)” 8; free speech and civil liberties: “P (proti)” 49, “? (zdržal sa)” 17, “Z (za)” 9, “0 (neprítomný)” 6; religious freedom: “Z (za)” 23, “? (zdržal sa)” 16, “0 (neprítomný)” 11, “P (proti)” 3; marriage and family: “Z (za)” 440, “? (zdržal sa)” 77, “0 (neprítomný)” 67, “P (proti)” 23, “N (nehlasoval)” 12; surrogacy and embryology: “0 (neprítomný)” 14, “N (nehlasoval)” 7, “? (zdržal sa)” 6, “Z (za)” 4, “P (proti)” 1; prostitution and trafficking: “0 (neprítomný)” 12, “? (zdržal sa)” 4, “Z (za)” 1; organ donation: “0 (neprítomný)” 9, “? (zdržal sa)” 8, “Z (za)” 5, “N (nehlasoval)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 579 vote(s): with their party's majority 577, against it 2.
 With us or against us, on the 17 recorded vote(s) with a verdict: with us 13, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

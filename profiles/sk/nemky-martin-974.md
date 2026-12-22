@@ -22,12 +22,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 18 April 2016, last 31 January 2024).
 
-## Votes on our ground (355)
+## Votes on our ground (361)
 
-Recorded positions (355): “Z (za)” 122, “? (zdržal sa)” 97, “0 (neprítomný)” 77, “P (proti)” 57, “N (nehlasoval)” 2.
-By area (every vote): abortion: “0 (neprítomný)” 39, “? (zdržal sa)” 8, “Z (za)” 3, “N (nehlasoval)” 1, “P (proti)” 1; sex-based rights: “0 (neprítomný)” 6, “Z (za)” 6, “? (zdržal sa)” 4, “P (proti)” 4, “N (nehlasoval)” 1; parental rights and education: “Z (za)” 67, “? (zdržal sa)” 45, “0 (neprítomný)” 20, “P (proti)” 14; free speech and civil liberties: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 5; religious freedom: “P (proti)” 15, “Z (za)” 12, “? (zdržal sa)” 4, “0 (neprítomný)” 3; marriage and family: “? (zdržal sa)” 31, “Z (za)” 21, “P (proti)” 16, “0 (neprítomný)” 9; organ donation: “0 (neprítomný)” 4, “Z (za)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 181 vote(s): with their party's majority 179, against it 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (361): “Z (za)” 123, “? (zdržal sa)” 100, “0 (neprítomný)” 79, “P (proti)” 57, “N (nehlasoval)” 2.
+By area (every vote): abortion: “0 (neprítomný)” 39, “? (zdržal sa)” 10, “Z (za)” 3, “N (nehlasoval)” 1, “P (proti)” 1; sex-based rights: “0 (neprítomný)” 6, “Z (za)” 6, “? (zdržal sa)” 4, “P (proti)” 4, “N (nehlasoval)” 1; parental rights and education: “Z (za)” 67, “? (zdržal sa)” 45, “0 (neprítomný)” 20, “P (proti)” 14; free speech and civil liberties: “Z (za)” 11, “P (proti)” 7, “? (zdržal sa)” 5, “0 (neprítomný)” 1; religious freedom: “P (proti)” 15, “Z (za)” 12, “0 (neprítomný)” 4, “? (zdržal sa)” 4; marriage and family: “? (zdržal sa)” 32, “Z (za)” 21, “P (proti)” 16, “0 (neprítomný)” 9; organ donation: “Z (za)” 5, “0 (neprítomný)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 182 vote(s): with their party's majority 180, against it 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 20 Dec 2023 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o námietke p. Petrík. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organi…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52871) · bill's areas | religious freedom |
 | 20 Dec 2023 | P (proti) | SMER - SD (at the vote) | [Neplatné hlasovanie.; on: Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 575/2001 Z. z. o organizácii činnosti vlády a organizácii ú…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=52872) · bill's areas | religious freedom |
 
-335 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+341 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

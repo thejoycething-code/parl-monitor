@@ -21,11 +21,11 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: KDH (first 9 July 2010, last 14 February 2013).
 
-## Votes on our ground (87)
+## Votes on our ground (92)
 
-Recorded positions (87): “Z (za)” 35, “0 (neprítomný)” 26, “P (proti)” 11, “? (zdržal sa)” 8, “N (nehlasoval)” 7.
-By area (every vote): abortion: “Z (za)” 1; sex-based rights: “? (zdržal sa)” 3, “N (nehlasoval)” 3; parental rights and education: “Z (za)” 16, “0 (neprítomný)” 12, “? (zdržal sa)” 2, “P (proti)” 2; free speech and civil liberties: “0 (neprítomný)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 1; marriage and family: “Z (za)” 17, “P (proti)” 9, “0 (neprítomný)” 7, “N (nehlasoval)” 4, “? (zdržal sa)” 3; organ donation: “0 (neprítomný)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 26 vote(s): with their party's majority 23, against it 3.
+Recorded positions (92): “Z (za)” 37, “0 (neprítomný)” 29, “P (proti)” 11, “? (zdržal sa)” 8, “N (nehlasoval)” 7.
+By area (every vote): abortion: “Z (za)” 1; sex-based rights: “? (zdržal sa)” 3, “N (nehlasoval)” 3, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 16, “0 (neprítomný)” 12, “? (zdržal sa)” 2, “P (proti)” 2; free speech and civil liberties: “0 (neprítomný)” 1; religious freedom: “0 (neprítomný)” 2, “Z (za)” 1; marriage and family: “Z (za)” 18, “0 (neprítomný)” 9, “P (proti)” 9, “N (nehlasoval)” 4, “? (zdržal sa)” 3; surrogacy and embryology: “Z (za)” 1; organ donation: “0 (neprítomný)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 24, against it 3.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -53,7 +53,7 @@ The latest 20:
 | 10 Jun 2014 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Lucie NICHOLSONOVEJ…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34088) | parental rights and education, tier 2 |
 | 5 Jun 2014 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=34067) | parental rights and education, tier 2 |
 
-67 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+72 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -27,12 +27,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SaS (first 9 July 2010, last 30 January 2018).
 
-## Votes on our ground (205)
+## Votes on our ground (210)
 
-Recorded positions (205): “Z (za)” 100, “0 (neprítomný)” 53, “? (zdržal sa)” 30, “P (proti)” 22.
-By area (every vote): abortion: “0 (neprítomný)” 1, “P (proti)” 1; sex-based rights: “? (zdržal sa)” 6, “Z (za)” 3, “0 (neprítomný)” 1; parental rights and education: “Z (za)” 48, “0 (neprítomný)” 30, “? (zdržal sa)” 13, “P (proti)” 7; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; religious freedom: “P (proti)” 5, “Z (za)” 2, “? (zdržal sa)” 1; marriage and family: “Z (za)” 41, “0 (neprítomný)” 17, “? (zdržal sa)” 9, “P (proti)” 8; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
+Recorded positions (210): “Z (za)” 102, “0 (neprítomný)” 53, “? (zdržal sa)” 32, “P (proti)” 23.
+By area (every vote): abortion: “0 (neprítomný)” 1, “P (proti)” 1; sex-based rights: “? (zdržal sa)” 6, “Z (za)” 3, “0 (neprítomný)” 1, “P (proti)” 1; parental rights and education: “Z (za)” 48, “0 (neprítomný)” 30, “? (zdržal sa)” 13, “P (proti)” 7; free speech and civil liberties: “0 (neprítomný)” 4, “Z (za)” 2, “? (zdržal sa)” 1, “P (proti)” 1; religious freedom: “P (proti)” 5, “Z (za)” 2, “? (zdržal sa)” 1; marriage and family: “Z (za)” 43, “0 (neprítomný)” 17, “? (zdržal sa)” 10, “P (proti)” 8; surrogacy and embryology: “? (zdržal sa)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 77 vote(s): with their party's majority 74, against it 3.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 20 Jun 2017 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=38913) | marriage and family, tier 2 |
 | 20 Jun 2017 | Z (za) | SaS (at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Petry KRIŠTÚFKOVEJ,…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=38917) | marriage and family, tier 2 |
 
-185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

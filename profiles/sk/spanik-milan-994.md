@@ -16,10 +16,10 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 Not placed on any 5CA sheet (data/5ca/sk-5ca-*.csv).
 
-## Votes on our ground (38)
+## Votes on our ground (40)
 
-Recorded positions (38): “0 (neprítomný)” 16, “Z (za)” 11, “P (proti)” 6, “? (zdržal sa)” 5.
-By area (every vote): abortion: “Z (za)” 4; sex-based rights: “P (proti)” 4, “Z (za)” 2; parental rights and education: “? (zdržal sa)” 4, “0 (neprítomný)” 2, “P (proti)” 1, “Z (za)” 1; free speech and civil liberties: “Z (za)” 1; religious freedom: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “Z (za)” 1; marriage and family: “0 (neprítomný)” 12, “Z (za)” 2, “P (proti)” 1.
+Recorded positions (40): “0 (neprítomný)” 17, “Z (za)” 11, “? (zdržal sa)” 6, “P (proti)” 6.
+By area (every vote): abortion: “Z (za)” 4, “? (zdržal sa)” 1; sex-based rights: “P (proti)” 4, “Z (za)” 2; parental rights and education: “? (zdržal sa)” 4, “0 (neprítomný)” 2, “P (proti)” 1, “Z (za)” 1; free speech and civil liberties: “Z (za)” 1; religious freedom: “0 (neprítomný)” 2, “? (zdržal sa)” 1, “Z (za)” 1; marriage and family: “0 (neprítomný)” 12, “Z (za)” 2, “P (proti)” 1; organ donation: “0 (neprítomný)” 1.
 
 The latest 20:
 
@@ -35,18 +35,18 @@ The latest 20:
 | 26 Nov 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o vrátenom zákone ako o celku. Zákon zo 16. októbra 2019, ktorým sa mení a dopĺňa zákon č. 201/2008 Z. z. o náhradnom výživnom a…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43389) · their vote meant: yes: the Národná rada passed the substitute child maintenance law as a whole after the President had returned it for reconsideration (read by the free session judge) | marriage and family, tier 1 |
 | 28 Oct 2019 | P (proti) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslankyne Národnej rady Slovenskej republiky Simony PETRÍK na vy…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43327) | parental rights and education, tier 2 |
 | 28 Oct 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43300) | parental rights and education, tier 2 |
+| 28 Oct 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Verešová, body 2 až 9. Vládny návrh zákona, ktorým sa mení a dopĺňa z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43335) · bill's areas | abortion, tier 1 |
 | 17 Oct 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1, 4, 6, 8, 10 až 14 a 17 až 19. Návrh poslancov Národnej rady Slove…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43184) | parental rights and education, tier 2 |
 | 17 Oct 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Štefana VAVREKA a Ladislava BALÓDIHO na vydanie…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43186) | parental rights and education, tier 2 |
 | 16 Oct 2019 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Návrh poslancov Národnej rady Slovenskej republiky Róberta M…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43154) | marriage and family, tier 1 |
 | 16 Oct 2019 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Návrh poslancov Národnej rady Slovenskej republiky Róberta MADEJA, Roberta FICA, Erika TOMÁŠA a Jur…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43156) | marriage and family, tier 1 |
+| 16 Oct 2019 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Zelník, 1. návrh. Vládny návrh zákona, ktorým sa mení a dopĺňa zákon…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43124) · bill's areas | organ donation, tier 1 |
 | 16 Oct 2019 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o pozmeňujúcich návrhoch zo spoločnej správy výborov - body 1 až 4. Vládny návrh zákona o finančnej podpore činnosti cirkví a ná…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43092) | religious freedom, tier 2 |
 | 16 Oct 2019 | 0 (neprítomný) | - (as listed, not at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o finančnej podpore činnosti cirkví a náboženských spoločností (tlač 1597) - tr…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=43094) | religious freedom, tier 2 |
 | 25 Sep 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh skupiny poslancov Národnej rady Slovenskej republiky na vydanie z…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42998) · their vote meant: a Yes vote backed sending the bill, which would add to Slovakia's 1986 abortion law, on to a second reading (read by the free session judge) | abortion, tier 1 |
 | 25 Sep 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Milana KRAJNIAKA a J…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42997) · their vote meant: voting for meant agreeing that the Krajniak and Lukáč bill amending the 1986 abortion law should be debated in second reading (read by the free session judge) | abortion, tier 1 |
-| 25 Sep 2019 | Z (za) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslancov Národnej rady Slovenskej republiky Mariana KOTLEBU, Ras…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42996) · their vote meant: voting for meant agreeing that the Kotleba group's bill amending the 1986 abortion law should be debated in second reading (read by the free session judge) | abortion, tier 1 |
-| 25 Sep 2019 | ? (zdržal sa) | - (as listed, not at the vote) | [Hlasovanie o tom, aby bol návrh zákona prerokovaný v druhom čítaní. Návrh poslanca Národnej rady Slovenskej republiky Ota ŽARNAYA na vydani…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=42992) | parental rights and education, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

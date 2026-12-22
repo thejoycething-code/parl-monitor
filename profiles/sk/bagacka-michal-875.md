@@ -23,12 +23,12 @@ Slovakia, Národná rada. From the parliamentary monitor's store; positions are 
 
 - Recorded at votes in the store: SMER - SD (first 2 May 2012, last 12 February 2016); SMER - SD (first 18 April 2016, last 28 February 2019).
 
-## Votes on our ground (230)
+## Votes on our ground (235)
 
-Recorded positions (230): “Z (za)” 93, “? (zdržal sa)” 84, “P (proti)” 48, “0 (neprítomný)” 5.
-By area (every vote): abortion: “? (zdržal sa)” 2, “P (proti)” 1, “Z (za)” 1; sex-based rights: “Z (za)” 8, “? (zdržal sa)” 2, “P (proti)” 2; parental rights and education: “Z (za)” 49, “? (zdržal sa)” 39, “P (proti)” 27, “0 (neprítomný)” 2; free speech and civil liberties: “Z (za)” 9, “? (zdržal sa)” 5, “P (proti)” 5; religious freedom: “Z (za)” 4, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “? (zdržal sa)” 35, “Z (za)” 18, “P (proti)” 11, “0 (neprítomný)” 3; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 141 vote(s): with their party's majority 141, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (235): “Z (za)” 95, “? (zdržal sa)” 85, “P (proti)” 50, “0 (neprítomný)” 5.
+By area (every vote): abortion: “? (zdržal sa)” 2, “P (proti)” 1, “Z (za)” 1; sex-based rights: “Z (za)” 8, “? (zdržal sa)” 3, “P (proti)” 2; parental rights and education: “Z (za)” 49, “? (zdržal sa)” 39, “P (proti)” 27, “0 (neprítomný)” 2; free speech and civil liberties: “Z (za)” 9, “? (zdržal sa)” 5, “P (proti)” 5; religious freedom: “Z (za)” 4, “P (proti)” 2, “? (zdržal sa)” 1; marriage and family: “? (zdržal sa)” 35, “Z (za)” 19, “P (proti)” 13, “0 (neprítomný)” 3; surrogacy and embryology: “Z (za)” 1; prostitution and trafficking: “Z (za)” 1; organ donation: “Z (za)” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 145 vote(s): with their party's majority 145, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 23 Oct 2018 | P (proti) | SMER - SD (at the vote) | [Hlasovanie o pozmeňujúcich a doplňujúcich návrhoch z rozpravy - posl. Dubačová. Vládny návrh zákona o registri mimovládnych neziskových org…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=40798) | free speech and civil liberties, tier 2 |
 | 23 Oct 2018 | Z (za) | SMER - SD (at the vote) | [Hlasovanie o návrhu zákona ako o celku. Vládny návrh zákona o registri mimovládnych neziskových organizácií a o zmene a doplnení niektorých…](https://www.nrsr.sk/web/Default.aspx?sid=schodze/hlasovanie/hlasklub&ID=40800) | free speech and civil liberties, tier 2 |
 
-210 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
