@@ -120,7 +120,6 @@ councils:
   huntingdonshire: {platform: moderngov, base: 'https://democracy.huntingdonshire.gov.uk/moderngov/', note: 'found by hand 22 Dec 2026'}
   conwy: {platform: moderngov, base: 'https://modgovpub-eng.secure.conwy.gov.uk/', note: 'found by hand 22 Dec 2026'}
   isle-of-anglesey: {platform: moderngov, base: 'https://democracy.anglesey.gov.wales/', note: 'found by hand 22 Dec 2026'}
-  flintshire: {platform: moderngov, base: 'https://committeemeetings.flintshire.gov.uk/', note: 'found by hand 22 Dec 2026'}
   fylde: {platform: cmis, cmis_meetings: 'https://fylde.cmis.uk.com/fylde/MeetingsCalendar.aspx'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
