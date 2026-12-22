@@ -658,10 +658,12 @@ class SpainReader(amendtext.Reader):
         """The group whose series runs on into this volume: the last letter of
         the volume before it by range, read from the cache only (never OCRed
         for this; with no cached text nothing is carried)."""
-        before = [v for v in vols if v[2] < vol[1]]
+        # only from the volume that ends just before this one starts: with one
+        # missing between (2022 TOMO_VI is not linked) the series is unknown
+        before = [v for v in vols if v[2] == vol[1] - 1]
         if not before:
             return ""
-        prev = max(before, key=lambda v: v[2])[0]
+        prev = before[0][0]
         if not os.path.exists(self._cache_path(prev)):
             return ""
         try:

@@ -457,6 +457,8 @@ class BudgetVolumeTests(unittest.TestCase):
                        "pages": ["El Grupo Parlamentario Ciudadanos, al amparo de X, presenta\n"]}, fh)
         self.assertEqual(r._carried([a, b], b), "Ciudadanos")
         self.assertEqual(r._carried([a, b], a), "")
+        gap = (b[0].replace("571-892", "900-950"), 900, 950)
+        self.assertEqual(r._carried([a, gap], gap), "")
 
     def test_a_scanner_text_layer_is_marked_ocr_too(self):
         import tempfile
