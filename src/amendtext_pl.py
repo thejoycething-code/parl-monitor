@@ -89,7 +89,7 @@ _MOVER = re.compile(r"^\s*[–-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub
 _UWAGA = re.compile(r"^\s*Uwaga\s*:?\s*$|^\s*Uwaga\s*:", re.I)
 # a mover and recommendation on one line, with no leading dash: "KP Razem – odrzucić"
 _MOVER_LINE = re.compile(r"[–-]\s*(?:przyj[ąa][ćc]|odrzuci[ćc])\s*$", re.I)
-_ITEM = re.compile(r"^\s*(\d{1,3})\s?\)\s*")
+_ITEM = re.compile(r"^\s*(?:[.,·]\s+)?(\d{1,3})\s?\)\s*")
 # Case matters: "sprawozdawczym" inside a quoted article is not the signature
 # (druk 3403-A ended at poprawka 12 of 17, 20 December 2026).
 _SECTION_END = re.compile(r"^\s*(?:Warszawa,\s+dnia|Sprawozdawc[ay]\b|Przewodnicz\w*\s+Komisji)")
@@ -218,7 +218,7 @@ def sole(row):
 
 
 # A number the print's own OCR read as letters: "l)" for 1), "ll)" for 11).
-_ITEM_OCR = re.compile(r"^\s*([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?=\S)")    # "l O)" is 10) (7/2292-A)
+_ITEM_OCR = re.compile(r"^\s*(?:[.,·]\s+)?([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?=\S)")    # "l O)" is 10) (7/2292-A)
 # In such a print the margin's marks fall out of place among the lines, so a
 # number inside the quoted wording can look like the next item ("7) zawiera w
 # imieniu gminy umowę"): there an item must open as a change to the text does.
@@ -526,10 +526,11 @@ _PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
 
 def senate_pdf_items(text, scan=False):
     found = _senate_pdf_items(text, scan)
-    if not scan and '"' in (text or ""):
-        # Straight quotes typed unpaired ('"11a) wyrażanie ...;' never closed,
-        # 6/1384) hold the list at the item that opened them: read as a scan
-        # is (an item opens as a change does) when that finds more, 1..N.
+    if not scan:
+        # A quotation left unclosed (straight '"11a) wyrażanie ...;', 6/1384;
+        # or a „ inside one closed once, 7/3504) holds the list at the item
+        # that opened it: read as a scan is (an item opens as a change does)
+        # when that finds more, 1..N.
         alt = _senate_pdf_items(text, True)
         if len(alt) > len(found) and sorted(alt) == list(range(1, len(alt) + 1)):
             return alt
@@ -610,14 +611,23 @@ def quote_depth(s):
     " that opens after a space or at the line's start and closes otherwise
     (the 2008 prints type them straight, druk 1161)."""
     n = s.count("\u201e") - s.count("\u201d")
+    opened = False
     for m in re.finditer(r'"', s):
         i = m.start()
         before = s[i - 1] if i else " "
         after = s[i + 1] if i + 1 < len(s) else " "
-        # Opens before a word ('wyrazy "art. 4'), closes after one, and a
-        # space typed inside the quotation ('"wspierającej " zastępuje',
-        # 6/4264) still closes it.
-        n += 1 if before in " \t(" and not (after.isspace() or after in ",.;:)") else -1
+        if opened:
+            # The one this line opened: a space typed inside the quotation
+            # ('"wspierającej " zastępuje', 6/4264) still closes it.
+            n, opened = n - 1, False
+        elif before in " \t(" and not after.isspace() and (
+                after not in ",.;:)" or s[:i].strip() or '"' in s[i + 1:]):
+            # Opens before a word ('wyrazy "art. 4'), or mid-line before a
+            # comma the quotation starts with ('wyrazami ", albo na okres',
+            # 7/2649); '";' at a line's start closes.
+            n, opened = n + 1, True
+        else:
+            n -= 1
     return n
 
 

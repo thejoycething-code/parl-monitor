@@ -400,3 +400,22 @@ class PolandAutopoprawka(unittest.TestCase):
         text = ("po rozpatrzeniu poprawek\nwnos1: \n1) art. 2 nadać brzmienie: \"x\";\n-KP Lewica\n"
                 "2) w art. 4 skreślić ust. 2;\n-KP Lewica\n")
         self.assertEqual(sorted(pl.items(text, pl._POPR_START)), [1, 2])
+
+
+class PolandSenate2011(unittest.TestCase):
+    def test_a_quotation_that_starts_with_a_comma(self):
+        self.assertEqual(pl.quote_depth('a) w ust. 4 wyrazy "albo ust. 8" zastępuje się wyrazami ", albo na okres'), 1)
+        self.assertEqual(pl.quote_depth('";'), -1)
+        self.assertEqual(pl.quote_depth('wyrazy ", art. 27" zastępuje się'), 0)
+
+    def test_a_stray_dot_before_the_number(self):
+        text = ("Senat wprowadza do jej tekstu następujące poprawki: \n1) w art. 2 skreśla się pkt 3; \n"
+                ". 2) w art. 3 skreśla się pkt 4; \n3) w art. 4 skreśla się pkt 5; \n MARSZAŁEK SENATU \n")
+        self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2, 3])
+
+    def test_an_inner_quotation_closed_once_does_not_end_the_list(self):
+        text = ("Senat wprowadza do jej tekstu następujące poprawki: \n1)  w art. 1 w pkt 9, § 8 otrzymuje brzmienie: \n"
+                "„§ 8. Wyborca wrzuca kartę w kopercie, zwanej dalej „kopertą.”, \n"
+                "2)  w art. 1 w pkt 10 skreśla się wyrazy „lub karty”; \n"
+                "3)  w art. 2 skreśla się pkt 4; \n MARSZAŁEK SENATU \n")
+        self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2, 3])
