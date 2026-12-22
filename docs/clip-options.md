@@ -1550,6 +1550,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Extremadura, Presidencia, 21 December (4:44). The Balearic and Catalan committee streams carry no captions, so they
   are heard on the Mini, in Catalan. Their chairs name the member after "té la paraula" and thank the one before
   it, so they are read one way only (`CATALAN_COM`); Whisper hears Mallorca's "té sa paraula" and "té a paraula".
+  Through the full chain (22 December, later): Carrió 25:45, Gomila 41:34 and Canyelles 52:10, once the committee named
+  was the one heard (a title's "COMISSIÓ ... hores" and the chamber's own name matched every committee) and its heard
+  words were read the Catalan way, not the Latin American one.
   Heard on the Mini: the Balearic Assumptes Socials committee, 17 December (64 minutes, 8,345 words in 166 s),
   with every handover read: Carrió 7:52 and 37:42, Gomila 18:19 and 41:34, Álvarez 20:25, Boades 46:43 and
   Canyelles 52:11. Murcia's chair gives the floor once ("tiene la palabra

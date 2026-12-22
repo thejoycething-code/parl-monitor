@@ -153,6 +153,15 @@ class Regional(unittest.TestCase):
             self.assertTrue(re.search(yt.SITTING[com], "COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026", re.I))
         self.assertEqual("es-ct-com", yt.committee_of("es-ct", "clip X a la Comissió de Salut del Parlament"))
 
+    def test_the_catalan_committee_asked_for_is_the_one_heard(self):
+        days = [("e", "COMISSIÓ D'EDUCACIÓ I UNIVERSITATS de dia 17/12/2026 a les 16:00 hores"),
+                ("s", "COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026 a les 15:00 hores")]
+        self.assertEqual(["s"], [i for i, _t in yt.committee_days(
+            "es-ib-com", days, "clip Carrió at the Balearic Comissió d'Assumptes Socials on 17 December")])
+        days.append(("r", "COMISSIÓ DE CONTROL SOBRE LA RADIOTELEVISIÓ ILLES BALEARS de dia 17/12/2026 a les 12:00 hores"))
+        self.assertEqual(["s"], [i for i, _t in yt.committee_days(      # the chamber's name is no committee's
+            "es-ib-com", days, "clip Carrió at the Parlament de les Illes Balears Comissió d Assumptes Socials")])
+
     def test_the_catalan_committees_name_the_member_after(self):
         """The Balearic Assumptes Socials committee, 17 December 2026, heard on the Mini: the member is named after
         "té la paraula" and the one thanked before it is never the one called."""
