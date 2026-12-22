@@ -1090,3 +1090,18 @@ class PolandLoneSheetTitledPoprawka2026(unittest.TestCase):
         found, src, url = r._read(10, "2829", "second-reading")
         self.assertEqual(src, "2829-001")
         self.assertEqual(seen, ["2829-001"])
+
+
+class PolandSenateOneUnmarkedPoprawka2012(unittest.TestCase):
+    def test_the_paragraphs_after_the_preamble(self):
+        paras = [("OZNRODZAKTU", "UCHWAŁA"),
+                 ("NIEARTTEKST", "Senat, po rozpatrzeniu uchwalonej przez Sejm ustawy o zmianie ustawy o "
+                                 "świadczeniach rodzinnych, wprowadza do jej tekstu następującą poprawkę:"),
+                 ("", "–"), ("", "w art. 1 skreśla się pkt 1."), ("", "MARSZAŁEK SENATU"), ("", "Uzasadnienie"),
+                 ("NIEARTTEKST", "Przyjęta przez Senat poprawka przywraca ...")]
+        self.assertEqual(pl.senate_items(paras), {1: "w art. 1 skreśla się pkt 1."})
+
+    def test_marked_poprawki_are_unchanged(self):
+        paras = [("", "wprowadza do jej tekstu następujące poprawki:"), (pl._MARK, "1)"), ("", "w art. 1 a;"),
+                 (pl._MARK, "2)"), ("", "w art. 2 b."), ("", "MARSZAŁEK SENATU")]
+        self.assertEqual(pl.senate_items(paras), {1: "1) w art. 1 a;", 2: "2) w art. 2 b."})
