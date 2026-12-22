@@ -1073,12 +1073,13 @@ class PolandReader(amendtext.Reader):
                 return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
             nums = [1]
         missing = [n for n in nums if not found.get(n)]
-        if missing and len(found) < max(missing) and (term, src_print) not in self._ocr \
+        if missing and (term, src_print) not in self._ocr \
                 and (term, num, how) not in self._forced:
             # A text layer that lost the item numbers ("1) w art. 1 ..." then
             # bare "w art. 1 ..." lines with "3)" "4)" stranded below, the
-            # Senate resolution 7/768: 3 of 30 read): the print is read
-            # again by OCR, once.
+            # Senate resolution 7/768: 3 of 30 read), or one that garbled
+            # some ("poprawki 3, 4, 8, 9" lost in 6/3321-A): the print is
+            # read again by OCR, once, and kept if it reads more.
             self._forced.add((term, num, how))
             self._force_ocr = True
             try:
@@ -1087,10 +1088,15 @@ class PolandReader(amendtext.Reader):
                 again = None
             finally:
                 self._force_ocr = False
-            if again is not None and len(again[0]) > len(found):
-                self._items[(term, num, how)] = again
-                found, src_print, url = again
-                missing = [n for n in nums if not found.get(n)]
+            if again is not None:
+                # The text layer's items stand; OCR's fill the gaps.
+                merged = dict(again[0])
+                merged.update({n: t for n, t in found.items() if t})
+                if len(merged) > len(found):
+                    found = merged
+                    self._items[(term, num, how)] = (found, src_print, url)
+                    self._ocr.add((term, src_print))
+                    missing = [n for n in nums if not found.get(n)]
         if missing:
             return amendtext.unreadable(refs, "{0} {1} not found in print {2} ({3} items read)".format(
                 "item" if len(missing) == 1 else "items", ", ".join(str(n) for n in missing), src_print, len(found)))
