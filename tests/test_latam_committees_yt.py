@@ -165,6 +165,31 @@ class Regional(unittest.TestCase):
     def test_the_catalan_committees_queue_the_whole_day(self):
         self.assertTrue(yt.CATALAN_COM <= yt.HEAR_ALL)
 
+    def test_a_stream_already_heard_is_read_first_and_the_rest_not_queued(self):
+        """22 December 2026: Comissions of 21 December, the second stream heard, the first not."""
+        import os
+        import tempfile
+        from unittest import mock
+        from src import heard as hd
+        words = [(t * 1.0, x) for t, x in enumerate(
+            "grup parlamentari dels comuns i té la paraula el seu portaveu, el senyor Cid. Endavant. Gràcies.".split())]
+        asked = []
+
+        def hear(video, title, seconds=None):
+            if video == "b":
+                return words
+            asked.append(video)
+            raise hd.Queued("queued")
+        with tempfile.TemporaryDirectory() as tmp:
+            with open(os.path.join(tmp, "yt-b.words.json"), "w") as fh:
+                fh.write('{"words": []}')
+            with mock.patch.object(hd, "FOLDER", tmp):
+                got = yt.speeches("es-ct-com", datetime.date(2026, 12, 21), "David Cid", list_fn=lambda _c: [
+                    ("a", "Comissions 21/12/26 10:00"), ("b", "Comissions 21/12/26 10:00")], hear=hear,
+                    captions_fn=lambda *a: None, facts_fn=lambda *a: (None, 600.0))
+        self.assertEqual(["b"], [k["video"] for k in got])
+        self.assertEqual([], asked)
+
     def test_the_catalan_committees_name_the_member_after(self):
         """The Balearic Assumptes Socials committee, 17 December 2026, heard on the Mini: the member is named after
         "té la paraula" and the one thanked before it is never the one called."""

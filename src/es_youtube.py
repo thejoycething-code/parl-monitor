@@ -1552,6 +1552,9 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
     with tempfile.TemporaryDirectory() as folder:
         unheard = []
         queued = None
+        if cc in HEAR_ALL and hear is not None:      # the day's streams already heard read first (22 December 2026)
+            from src import heard as hd
+            days = sorted(days, key=lambda d: hd.words("yt-" + d[0]) is None)
         for video, title in days:
             if cc in HEARD_OVERNIGHT and captions_fn is captions:
                 from src import hr_sabor
@@ -1575,6 +1578,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 if not heard and (cc in HEAR_ON_REQUEST or cc in HEAR_INSTEAD or refused) and hear is not None:
                     if cc in HEAR_ALL:
                         from src import heard as hd
+                        if out:                  # found in a stream already heard: the rest aren't queued for it,
+                            continue             # so the request isn't answered again when they are
                         try:
                             heard = hear(video, title, seconds=facts_fn(video, lang)[1])
                         except hd.Queued as e:
