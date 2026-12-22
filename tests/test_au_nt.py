@@ -193,6 +193,16 @@ class FirstResultsFixTests(unittest.TestCase):
                              ["Mr Coulter", "Mr Dondas", "Mr Finch"])
             self.assertEqual(sorted(v[0] for v in d["votes"] if v[1] == "no"), ["Mr Bailey", "Mr Bell"])
 
+    def test_a_title_lost_from_the_text_layer(self):
+        # 19 March 2025: 'Brown' printed without her title.
+        text = ("The Assembly divided.\n\n     Ayes 7\n"
+                "        Brown                 J Davis        MrGuyula          K McNamara\n"
+                "     Mr Paech                 Ms Uibo        Mr Young\n\n     Noes 1\n"
+                "     Ms Boothby\n    Amendment not agreed to.\n")
+        d = votes.parse_nt_minutes(text)[0]
+        self.assertEqual(sum(1 for v in d["votes"] if v[1] == "aye"), 7)
+        self.assertIn("Brown", [v[0] for v in d["votes"]])
+
     def test_scanned_minutes_ocr_spacing(self):
         # 13 November 1991: 'M r Hatton', 'Mrs P a dgham-Purich', 'Mr   Collins'.
         text = ("      The Assembly divided (the Speaker, Hon. N.M. Dondas, in the Chair) -\n\n"

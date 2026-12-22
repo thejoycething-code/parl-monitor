@@ -1240,6 +1240,8 @@ def nt_name(raw):
     return got
 
 
+NT_BARE_SURNAME = re.compile(r"^(?!(?:Ayes|Noes|Pairs|Question|Motion|Amendment|The|And)\b)"
+                             r"[A-Z][a-z][A-Za-z\u2019'-]+$")
 NT_CELL_SPLIT = re.compile(r"(?<=\S)\s*(?=(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?:\s|[A-Z]))|\s+(?=[A-Z]\s[A-Z][a-z])")
 
 
@@ -1410,6 +1412,11 @@ def parse_nt_minutes(text):
             if cells and re.fullmatch(r"(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)", cells[-1].strip()):
                 carry = cells.pop().strip()   # 'Mr' at a line's end, the name on the next
             names = [nt_name(c) for c in cells]
+            if not all(names) and sum(1 for n in names if n) >= 2:
+                # A title lost from the text layer ('Brown   J Davis   MrGuyula',
+                # 19 March 2025): a lone surname among names is a name.
+                names = [n or (clean_name(c.strip()) if NT_BARE_SURNAME.match(c.strip()) else None)
+                         for n, c in zip(names, cells)]
             if not all(names) and sum(1 for n in names if n) >= 2 and all(
                     n or not re.search(r"[a-z]{3}", c) for n, c in zip(names, cells)):
                 # A mark over one name ("Mr0'(", the 2026 scans): keep the
