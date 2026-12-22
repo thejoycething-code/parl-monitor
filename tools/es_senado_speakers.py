@@ -116,7 +116,8 @@ def detail_url(leg, num, iso):
 def plan_days(sittings, leg, find_missing=FIND_MISSING):
     """Every (number, date, page, maybe) to try: each listed sitting's day and the next EXTRA_DAYS,
     the XV's later sittings, and each day between two known sittings for a number not yet found.
-    `maybe` marks a guessed day, whose empty answer is no gap."""
+    `maybe` marks a guessed day, whose empty answer is no gap: "day" for a known sitting's later day,
+    "scan" for a day looked at for a missing number (skipped once that number is found)."""
     days = {}
     page = {}
     for s in sittings:
@@ -130,7 +131,7 @@ def plan_days(sittings, leg, find_missing=FIND_MISSING):
         d0 = datetime.date.fromisoformat(days[n])
         out.append((n, days[n], page.get(n), False))
         for k in range(1, EXTRA_DAYS + 1):
-            out.append((n, (d0 + datetime.timedelta(days=k)).isoformat(), page.get(n), True))
+            out.append((n, (d0 + datetime.timedelta(days=k)).isoformat(), page.get(n), "day"))
     if find_missing and days:
         known = sorted(days)
         end = XV_END if str(leg) == "15" else None
@@ -144,7 +145,7 @@ def plan_days(sittings, leg, find_missing=FIND_MISSING):
             d = lo
             while d < hi:
                 if d.weekday() < 5:
-                    out.append((n, d.isoformat(), None, True))
+                    out.append((n, d.isoformat(), None, "scan"))
                 d += datetime.timedelta(days=1)
     return out
 
@@ -197,7 +198,7 @@ def run(conn, client, tax, today, budget, max_sittings, legislatures=LEGISLATURE
                                 (KIND, key)).fetchone()[0]:
                     found.add(num)
                 continue
-            if maybe and page is None and num in found:
+            if maybe == "scan" and num in found:
                 continue                        # a missing number already found on an earlier day
             if stats["sittings"] >= max_sittings or budget.exhausted():
                 stats["left"] += 1
