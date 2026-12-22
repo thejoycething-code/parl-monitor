@@ -471,9 +471,11 @@ class TwoNamesALineTests(unittest.TestCase):
         lines = ["Resultados de Votos Totales", "SI:\t3\t76%", "NO:\t0\t0%", "ABST.\t0\t0%",
                  "Resultados de Votos en Grupo", "ARENA", "SI:\t3", "NO:\t0",
                  "Resultados de Votos Individuales", "ARENA", "SI:",
-                 "Alejandrina Castro\t Ana Larrave", "Mario\tMarroquín", "No se Votó", "Rodrigo Avila"]
+                 "Alejandrina Castro\t Ana Larrave", "Página 4 / 5", "Informe de la Votación",
+                 "Mario\tMarroquín", "No se Votó", "Rodrigo Avila", "SIN GRUPO", "SI:", "Carlos Reyes"]
         with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
             v = sv.parse_vote_pdf(b"%PDF")
         self.assertEqual(v["positions"], [("Alejandrina Castro", "ARENA", "SI"), ("Ana Larrave", "ARENA", "SI"),
                                           ("Mario Marroquín", "ARENA", "SI"),
-                                          ("Rodrigo Avila", "ARENA", "No Votado")])
+                                          ("Rodrigo Avila", "ARENA", "No Votado"),
+                                          ("Carlos Reyes", "SIN GRUPO", "SI")])

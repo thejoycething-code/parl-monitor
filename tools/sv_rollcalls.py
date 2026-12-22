@@ -320,6 +320,13 @@ def parse_vote_pdf(raw):
             elif nums and head not in _POS and not head.lower().startswith("total"):
                 out["groups"][head] = nums[:2]
         elif section == "individual":
+            # A page's foot and the next page's head between two names
+            # ('Página 4 / 5', the meeting, 'Informe de la Votación', the vote).
+            if re.match(r"^(?:Página|Page)\s+\d+\s*/\s*\d+$", bare) or bare in (
+                    "Informe de la Votación", "Voting Report", out["meeting"], out["vote_name"]) \
+                    or (out["vote_name"] and out["vote_name"].startswith(bare) and len(bare) > 12):
+                i += 1
+                continue
             if bare in _POS or (head in _POS and len(cells) == 1):
                 position = _POS.get(bare) or _POS[head]
             elif _is_party(bare, out["groups"]):
@@ -342,7 +349,7 @@ def parse_vote_pdf(raw):
 
 
 KNOWN_PARTIES = ("NUEVAS IDEAS", "ARENA", "PCN", "PDC", "VAMOS", "FMLN", "GANA",
-                 "NUESTRO TIEMPO", "CD")
+                 "NUESTRO TIEMPO", "CD", "SIN GRUPO", "NO PARTIDARIO")
 _POS = {"SI:": "SI", "SÍ:": "SI", "NO:": "NO", "ABST.": "ABST", "ABST:": "ABST",
         "No Votado": "No Votado", "No se Votó": "No Votado", "No se votó": "No Votado"}
 _AFTER_NAME = ("Vote subject", "Vote start", "Asunto de votos", "Inicio de los votos", "Reunión",
@@ -757,7 +764,11 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
     # Votes read before two names a line were split (22 December 2026) hold
     # about half their members, two names run together in each row: read again.
     conn.execute("UPDATE sv_divisions SET positions=NULL WHERE legislature=? AND positions IS NOT NULL "
-                 "AND positions * 3 < 2 * (COALESCE(yes, 0) + COALESCE(no, 0) + COALESCE(abstain, 0))",
+                 "AND (positions * 3 < 2 * (COALESCE(yes, 0) + COALESCE(no, 0) + COALESCE(abstain, 0)) "
+                 # or a party head or a page's head read as a member ('SIN GRUPO', 2021-24: one SI too many)
+                 "OR division_key IN (SELECT division_key FROM sv_votes WHERE name IN "
+                 "('SIN GRUPO', 'NO PARTIDARIO', 'Informe de la Votación', 'Empty Meeting') "
+                 "OR name LIKE 'Página %'))",
                  (legislature,))
     rows = conn.execute(
         "SELECT division_key, pdf_url FROM sv_divisions WHERE legislature=? AND positions IS NULL "
