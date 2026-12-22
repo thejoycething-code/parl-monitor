@@ -71,17 +71,29 @@
 # vote whose areas did not change is not offered again at all
 # (src/vote_verdicts.py, POSITIONS VERSIONED PER AREA). So a version bump no
 # longer re-judges everything.
+#
+# VERSION 5 (22 December 2026). Six lines drafted from existing material and
+# Chris's earlier rulings for votes the judge left UNCLEAR on neighbouring
+# topics (children online in any area, legal gender change, emergency
+# contraception, sex education, speech offences, family benefits), signed by
+# Chris ("All drafts look right to me"): docs/positions-2026-12-22.md. Areas
+# 1, 3, 5, 6, 7 and 9 `changed_in: 5`, so their UNCLEAR answers are offered
+# again; a YES or NO already given stands.
 
-version: "4 (28 October 2026)"
+version: "5 (22 December 2026)"
 
 areas:
   1:
     name: Abortion
     settled: full
+    changed_in: 5
     positions:
       - text: "abortion (pro-life)"
         source: "src/stance.py:29; src/triage.py:22; src/debatereport.py:37; docs/claude-code-handoff-parl-monitor.md:275"
         signed: "not dated (the handoff's triage prompt, 1 August 2026)"
+      - text: "Treated as a life issue: a vote widening access to emergency contraception is against us."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "against decriminalising abortion / against abortion clinic buffer zones (UK tracker stance phrases)"
         source: "config/vote_tracker.yaml:187, 209"
@@ -121,10 +133,14 @@ areas:
   3:
     name: Gender medicine and children
     settled: full
+    changed_in: 5
     positions:
       - text: "youth gender medicine (opposed to paediatric transition)"
         source: "src/stance.py:29-30; src/triage.py:24-25; docs/claude-code-handoff-parl-monitor.md:275-276"
         signed: "not dated (the handoff's triage prompt, 1 August 2026)"
+      - text: "Against changing legal sex on self-declaration, and against any legal gender change for children."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "to ban puberty blockers for under-18s for gender dysphoria (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:325"
@@ -146,10 +162,14 @@ areas:
   5:
     name: Sex-based rights and single-sex spaces
     settled: full
+    changed_in: 5
     positions:
       - text: "single-sex spaces (defends sex-based rights)"
         source: "src/stance.py:31"
         signed: "not dated"
+      - text: "Against changing legal sex on self-declaration, and against any legal gender change for children."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "to require single-sex facilities for NHS patients and staff (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:345"
@@ -160,7 +180,7 @@ areas:
   6:
     name: Parental rights and education
     settled: full
-    changed_in: 4
+    changed_in: 5
     positions:
       - text: "parental rights in education (supports)"
         source: "src/stance.py:32"
@@ -169,6 +189,12 @@ areas:
         source: "docs/country-decisions-2026-10-12.md (\"Smacking bans: against (parental rights): Slovakia 9/673 and 9/1218.\")"
         signed: "Chris, 12 October 2026"
         note: "A ban on smacking or physical punishment by parents is against us (parental rights): a vote to bring one in is against us."
+      - text: "Our age-gating and under-16 ban lines apply to any vote on children online, whatever area it was tagged: a vote against age checks or an under-16 ban is with us."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
+      - text: "For parents' right to be told about and withdraw their children from sex and sexuality education; against making it compulsory without that right."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "for parental rights in education (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:269"
@@ -177,7 +203,7 @@ areas:
   7:
     name: Free speech, privacy and civil liberties
     settled: partial
-    changed_in: 4
+    changed_in: 5
     positions:
       - text: "free speech (defends; wary of online safety overreach)"
         source: "src/stance.py:32-33; src/debatereport.py"
@@ -189,6 +215,12 @@ areas:
         source: "docs/decisions-2026-10-28.md (children online; Chris on the decisions page, quoted verbatim)"
         signed: "Chris, 28 October 2026"
         note: "Age verification, age assurance or ID checks to use the internet or social media, for children or adults, are against us: a vote to bring them in is against us."
+      - text: "Our age-gating and under-16 ban lines apply to any vote on children online, whatever area it was tagged: a vote against age checks or an under-16 ban is with us."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
+      - text: "Against new or wider speech offences (hate speech, non-crime hate incidents); a vote to narrow or drop them is with us."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "to abolish non-crime hate incidents (UK tracker stance phrase)"
         source: "config/vote_tracker.yaml:235"
@@ -223,7 +255,7 @@ areas:
   9:
     name: Marriage and family
     settled: full
-    changed_in: 3
+    changed_in: 5
     positions:
       - text: "marriage and family (supports)"
         source: "src/stance.py:33-34; src/debatereport.py"
@@ -235,6 +267,9 @@ areas:
         source: "docs/country-decisions-2026-10-12.md (\"... against (they weaken marriage in law).\")"
         signed: "Chris, 12 October 2026"
         note: "A measure that weakens marriage in law (taxing spouses as strangers, divorce without a court) is against us; recognising marriage in the tax system is with us (the UK precedent below)."
+      - text: "For measures that support families raising children (child benefit, parental allowance, family tax relief); a vote to cut them is against us."
+        source: "docs/positions-2026-12-22.md (Chris signed the drafted line, 22 December 2026)"
+        signed: "Christopher, 22 December 2026"
     precedents:
       - text: "Marriage (Same Sex Couples) Bill, Second and Third Reading: our_side no; Burrowes conscience and belief protections (new clauses 3, 6, 8): our_side aye"
         source: "config/vote_tracker.yaml, divisions 1015, 2189, 2184, 2185, 2186"
