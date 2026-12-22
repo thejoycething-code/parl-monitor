@@ -825,6 +825,42 @@ def turns(words, name, after=False, galician=False):
     return sorted(found)
 
 
+GROUP_CALLED = {"es-mu-com"}         # Murcia's committee chair names the group, then its member, no "la palabra"
+GROUP_WORDS = {"grupo", "parlamentario", "socialista", "popular", "vox", "mixto", "podemos", "izquierda"}
+MEMBER_TITLES = {"don", "dona", "senor", "senora"}
+
+
+def turns_group(words, name):
+    """Murcia's committee chair (22 December 2026) gives the floor once ("tiene la palabra por el Grupo Socialista
+    doña ...") and then calls each group's member without it: "Por el grupo parlamentario Vox, doña María José
+    Ruiz. Muchas gracias, presidente." A title just after a group's name, every surname asked for heard after it
+    before the sentence ends, and the member's thanks opening the next: the turn runs from the thanks to the
+    next such call or "la palabra", held to LONGEST_TURN."""
+    names = [w for w in ev.fold(name).split() if len(w) > 2]
+    surnames = names[1:] or names
+    calls, ends = [], []
+    for i in range(1, len(words) - 2):
+        if _w(words, i) not in MEMBER_TITLES or not ({_w(words, k) for k in range(max(0, i - 4), i)} & GROUP_WORDS):
+            continue
+        j = i + 1
+        while j < min(len(words), i + 7) and words[j - 1][1][-1:] not in ".?!":
+            j += 1
+        if words[j - 1][1][-1:] not in ".?!" or not any(_w(words, k) in ("gracias", "gracies") for k in (j, j + 1)):
+            continue
+        calls.append(i)
+        said = [_w(words, k) for k in range(i + 1, j)]
+        if all(n in said for n in surnames) or (len(surnames) > 1 and surnames[0] in said):
+            ends.append((i, j))
+    palabra = [i for i in range(1, len(words) - 1) if _w(words, i) == "la" and _w(words, i + 1) == "palabra"]
+    out = []
+    for i, j in ends:
+        start = words[j][0]
+        after = [k for k in calls + palabra if k > j]
+        end = words[min(after)][0] if after else start + OPEN_END
+        out.append((start, min(end, start + LONGEST_TURN)))
+    return out
+
+
 def _w(words, k):
     return ev.fold(words[k][1]).strip(".,;:!?'\"»«") if 0 <= k < len(words) else ""
 
@@ -1560,7 +1596,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                    if cc in INVITED_COMMITTEES and not re.search(r"floor", title, re.I)
                    else turns_en(heard, name, marker=MARKERS[cc], one_voice=cc in ONE_VOICE) if cc in MARKERS
                    else turns_en(heard, name) if lang == "en"
-                   else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))) if cc in BOTH_WAYS
+                   else sorted(set(turns(heard, name, after=True)) | set(turns(heard, name))
+                               | set(turns_group(heard, name) if cc in GROUP_CALLED else ())) if cc in BOTH_WAYS
                    else turns(heard, name, after=name_after(cc), galician=cc == "es-ga"))
             if str(cc).startswith(("ar-", "br-", "mx-")):
                 kept.append((video, title, heard))
