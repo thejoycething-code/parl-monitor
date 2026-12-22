@@ -136,8 +136,9 @@ def stored_rulings(conn):
         ar = _areas(areas)
         if not ar:
             continue
-        tribunal = key.startswith(("et:", "eat:", "utaac:", "nit:"))
+        tribunal = key.startswith(("et:", "eat:", "utaac:", "nit:", "tra:"))
         ul = ("Find it on the tribunal's decision search (case " + (ncn or "") + ")" if key.startswith("nit:")
+              else "Read the outcome on GOV.UK" if key.startswith("tra:")
               else "Read the decision on GOV.UK" if tribunal else "Read the judgment")
         out.append({"k": "judgment", "c": "trib" if tribunal else court_group(court, ncn), "cn": court or "",
                     "n": ncn or "", "d": str(day)[:10], "t": " ".join((title or "").split()),
@@ -356,6 +357,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             'and the Northern Ireland courts\' decisions back to 2010; and Employment Tribunal and Employment Appeal Tribunal decisions on belief, '
             'sex and our other issues back to 2017; Upper Tribunal (Administrative Appeals Chamber) decisions on GOV.UK; and Northern Ireland '
             'Industrial Tribunal and Fair Employment Tribunal decisions on religious belief, political opinion and sexual orientation back to 2007. '
+            'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
             '<b>Not yet here</b>: judgments of the courts of England and Wales before September 2026, which wait on a licence from The National '
             'Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
             'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused.</p></div></div></div>' +

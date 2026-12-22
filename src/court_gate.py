@@ -63,6 +63,9 @@ WEAK = {t.lower() for t in (
     # A Muslim claimant's complaint of Islamophobic treatment is a
     # discrimination claim, not the Islamophobia-definition debate.
     "Islamophobia",
+    # The subject a teacher taught, in every teacher misconduct outcome for an
+    # RE teacher (tools/uk_tra.py, 22 December 2026).
+    "religious education",
 )}
 
 # Areas that are not court subjects (the courts page hides them too).
