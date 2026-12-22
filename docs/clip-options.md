@@ -1601,3 +1601,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   "Finocchiaro ministry" (nt.gov.au answers a bot check); a later arrangement replaces the interim one. Live: Robyn
   Cahill and Marie-Clare Boothby, Question Time of 26 November. Not Queensland: its ministry article lists the
   interim posts with the full ones, and its Speaker seldom calls a minister by title.
+- **Ministers by title in Quebec** (22 December 2026, later): the President's call by title ("Réponse, monsieur le
+  ministre des Finances.", "Monsieur le premier ministre.") and the bare "Monsieur le ministre." that gives the same
+  minister the floor again after a supplementary (es_youtube.turns_qc_minister). The cabinet comes from the French
+  Wikipedia's "Conseil exécutif du Québec" (quebec.ca's council page now answers 404); "St-Pierre" and "Saint-Pierre"
+  are one name. Live, question periods of 10 and 11 December: Nicolas Marceau's 8 answers, Jean Pellerin's 3 and
+  6, the Premier's 7 and 5.

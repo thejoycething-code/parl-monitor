@@ -1326,7 +1326,7 @@ def turns_riding(words, riding, ridings=(), called_only=False, change_only=False
 
 # 22 December 2026: Ontario's, Alberta's and Manitoba's Speakers give a minister the floor by portfolio (">> Minister of
 # Health. >> Thank you, Speaker."); a minister asked for is found by their cabinet's titles too (src/prov_ministers.py)
-MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl", "au-nt"}
+MINISTER_CALLED = {"ca-on", "ca-ab", "ca-mb", "ca-pe", "ca-yt", "ca-ns", "ca-nl", "au-nt", "ca-qc"}
 RECOGNISES = {"recognize", "recognizes", "recognise", "recognises"}    # "I recognize the honourable Minister of ..."
 TITLE_OPEN = HANDOVER_TITLES | {"deputy", "president", "chair", "government"}
 
@@ -1438,6 +1438,48 @@ def turns_qc(words, riding, ridings=()):
             continue
         start = words[first][0]
         end = words[calls[n + 1][0]][0] if n + 1 < len(calls) else start + OPEN_END   # at the next call's words
+        end = min(end, start + LONGEST_TURN)
+        if end - start > 5:
+            found.add((start, end))
+    return sorted(found)
+
+
+def turns_qc_minister(words, cab, who):
+    """A minister's turns in Quebec's question period (22 December 2026): the President's short call by title
+    ("Réponse, monsieur le ministre des Finances. Monsieur le Président, ..."), and the bare "Monsieur le ministre."
+    that gives the same minister the floor again after a supplementary, each to the next call (as turns_qc)."""
+    from src import prov_ministers as pm
+    sents = _sentences(words)
+    text = lambda a, b: " ".join(ev.fold(words[k][1]) for k in range(a, b + 1))
+    calls = []
+    for n in range(len(sents) - 1):
+        a, b = sents[n]
+        toks = [t.strip(".,;:!?") for t in text(a, b).split()]
+        nxt = text(*sents[n + 1]).replace("monsieur monsieur", "monsieur")
+        # the next sentence addresses the chair (the captions often drop "Monsieur le": "Président, notre cadre"),
+        # or the President's "En réponse, monsieur le ministre." needs none
+        if b - a <= 8 and re.match(r"(en )?(question )?(premiere |deuxieme |troisieme )?(question )?"
+                                   r"(complementaire|principale)\b", " ".join(toks)):
+            calls.append((a, b + 1, None))          # "En deuxième complémentaire.": the member's, unnamed
+            continue
+        if b - a > 24 or not (nxt.startswith(CHAIR_FR + ("president", "presidente", "merci"))
+                              or toks[:1] == ["reponse"] or toks[:2] == ["en", "reponse"]):
+            continue
+        at = next((k for k, t in enumerate(toks) if t in ("ministre", "premier", "premiere", "vice", "president",
+                                                           "presidente", "leader")
+                   and k > 0 and toks[k - 1] in ("le", "la")), None)
+        calls.append((a, sents[n + 1][0], " ".join(toks[at:]) if at is not None else None))
+    found, last = set(), None
+    for n, (_call, first, phrase) in enumerate(calls):
+        if phrase is None:          # a member called; the bare "Monsieur le ministre." after their supplementary
+            continue                # is the last minister's
+        whom = last if phrase in ("ministre", "premier ministre", "premiere ministre") and last and (
+            phrase == "ministre" or pm.called(cab, phrase) is None) else pm.called(cab, phrase)
+        last = whom or last
+        if whom != who:
+            continue
+        start = words[first][0]
+        end = words[calls[n + 1][0]][0] if n + 1 < len(calls) else start + OPEN_END
         end = min(end, start + LONGEST_TURN)
         if end - start > 5:
             found.add((start, end))
@@ -1699,7 +1741,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 cab = (cabinet_fn or pm.cabinet)(cc)
                 who = pm.whose(cab, name)
                 if who:
-                    got = sorted(set(got) | set(turns_portfolio(heard, cab, who)))
+                    got = sorted(set(got) | set(turns_qc_minister(heard, cab, who) if cc == "ca-qc"
+                                                else turns_portfolio(heard, cab, who)))
             if str(cc).startswith(("ar-", "br-", "mx-")):
                 kept.append((video, title, heard))
             for a, b in got:

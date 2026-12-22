@@ -40,11 +40,15 @@ for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-
                    ("ca-ns", "Executive_Council_of_Nova_Scotia"),
                    ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador"),
                    ("au-nt", "Finocchiaro_ministry")):        # nt.gov.au answers a bot check
-    SOURCES[_cc] = WIKI_COUNCIL % _page        # their Governments' pages refuse us (a bot check) or list no titles
-TITLE_START = r"(?:Deputy Chief Minister|Chief Minister|Treasurer|Attorney-General|Deputy Premier|Premier|Minister|Associate Minister|Attorney General|Solicitor General|President of"\
+    SOURCES[_cc] = WIKI_COUNCIL % _page
+# Quebec: the French Wikipedia's "Conseil exécutif du Québec", its Nom | Fonction table (quebec.ca's page moved)
+SOURCES["ca-qc"] = WIKI_COUNCIL.replace("en.wikipedia", "fr.wikipedia") % "Conseil_ex%C3%A9cutif_du_Qu%C3%A9bec"        # their Governments' pages refuse us (a bot check) or list no titles
+TITLE_START = r"(?:Premier ministre|Première ministre|Vice-premier ministre|Vice-première ministre|Ministre|Président du Conseil"\
+              r"|Présidente du Conseil|Leader parlementaire|Deputy Chief Minister|Chief Minister|Treasurer|Attorney-General|Deputy Premier|Premier|Minister|Associate Minister|Attorney General|Solicitor General|President of"\
               r"|Government House Leader|Deputy (?:Government )?House Leader|House Leader|Chair of Cabinet)"
 _SPLIT = re.compile(r",\s*(?:and\s+)?(?=%s)|\s+(?:and|&)\s+(?=%s)" % (TITLE_START, TITLE_START))
-SMALL = {"of", "and", "the", "for", "minister", "responsible", "s"}
+SMALL = {"of", "and", "the", "for", "minister", "responsible", "s",
+         "de", "des", "du", "la", "le", "l", "d", "et", "aux", "au", "ministre", "responsable"}     # Quebec's titles
 
 
 def fold(text):
@@ -122,7 +126,7 @@ def parse_portfolio_table(wikitext):
     minister the cell that is only a link -> {name: [titles]}."""
     out = {}
     for table in re.findall(r"\{\|(.*?)\n\|\}", wikitext, re.S):
-        if not re.search(r"!\s*(?:colspan=\S+\s*\|\s*)?(?:Portfolio|Office)", table):
+        if not re.search(r"!\s*(?:(?:colspan|scope)=\S+\s*\|\s*)?(?:Portfolio|Office|Fonction)", table):
             continue
         out = _portfolio_rows(table, out)
     return out
@@ -178,7 +182,7 @@ def _portfolio_rows(table, before):
 def parse(cc, raw):
     if cc == "ca-on":
         return parse_wiki_ministry(json.loads(raw).get("parse", {}).get("wikitext", {}).get("*", ""))
-    if SOURCES.get(cc, "").startswith(WIKI_COUNCIL[:30]):
+    if "wikipedia.org/w/api.php" in SOURCES.get(cc, ""):
         return parse_portfolio_table(json.loads(raw).get("parse", {}).get("wikitext", {}).get("*", ""))
     return parse_sworn(raw)
 
@@ -215,16 +219,17 @@ def cabinet(cc, get=None, folder=None, now=time.time):
 
 def whose(cab, name):
     """The cabinet's key for the member asked for (every word of the shorter name in the longer), or None."""
-    want = fold(name).split()
-    hits = [k for k in cab if want and (set(want) <= set(fold(k).split()) or set(fold(k).split()) <= set(want))
-            and want[-1] == fold(k).split()[-1]]
+    norm = lambda n: [{"saint": "st", "sainte": "ste"}.get(w, w) for w in fold(n.replace("-", " ")).split()]
+    want = norm(name)        # "Paul St-Pierre Plamondon", Wikipedia's "Paul Saint-Pierre Plamondon"
+    hits = [k for k in cab if want and (set(want) <= set(norm(k)) or set(norm(k)) <= set(want))
+            and want[-1] == norm(k)[-1]]
     return hits[0] if len(hits) == 1 else None
 
 
 def _content(text):
     """The title's own words, plural or not ("Hospitals" heard for "Hospital", "Addictions" for "Addiction")."""
     return {w[:-1] if len(w) > 4 and w.endswith("s") else w
-            for w in fold(text).replace("-", " ").split()} - SMALL - {"associate", "deputy"}
+            for w in fold(text).replace("-", " ").replace("'", " ").split()} - SMALL - {"associate", "deputy"}
 
 
 def _kind(text):
