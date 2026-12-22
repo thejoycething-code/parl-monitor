@@ -47,8 +47,8 @@ class PositionsTests(unittest.TestCase):
     def test_every_area_is_there_and_migration_never_gets_a_verdict(self):
         self.assertEqual(sorted(self.pos["areas"]), list(range(1, 14)))
         self.assertEqual(vv.settled(self.pos, 11), "none")
-        self.assertTrue(self.pos["version"].startswith("4 "))
-        self.assertEqual(self.pos["number"], 4)
+        self.assertTrue(self.pos["version"].startswith("5 "))
+        self.assertEqual(self.pos["number"], 5)
         for a, ar in self.pos["areas"].items():
             self.assertIn(ar["settled"], ("full", "partial", "none"), a)
             self.assertTrue(ar.get("positions"), a)
@@ -76,8 +76,9 @@ class PositionsTests(unittest.TestCase):
                for a, ar in self.pos["areas"].items()}
         self.assertEqual(sorted(a for a, t in new.items() if t), [4, 7, 9, 10, 12])
         for a in (4, 7, 10, 12):
-            # Area 7 changed again in version 4 (age-gating, 28 October 2026).
-            self.assertEqual(self.pos["areas"][a]["changed_in"], 4 if a == 7 else 2, a)
+            # Area 7 changed again in versions 4 (age-gating, 28 October 2026)
+            # and 5 (22 December 2026).
+            self.assertEqual(self.pos["areas"][a]["changed_in"], 5 if a == 7 else 2, a)
             self.assertIn("Christopher, 20 October 2026",
                           [p["signed"] for p in self.pos["areas"][a]["positions"]], a)
         self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 2},
@@ -103,9 +104,9 @@ class PositionsTests(unittest.TestCase):
         v3 = {a: [p["text"] for p in ar["positions"] if "country-decisions-2026-10-1" in p["source"]]
               for a, ar in self.pos["areas"].items()}
         self.assertEqual(sorted(a for a, t in v3.items() if t), [2, 6, 8, 9])
-        # Area 6 changed again in version 4, when the UK precedent left it.
+        # Areas 6 and 9 changed again later (versions 4 and 5).
         self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 3},
-                         {2, 8, 9})
+                         {2, 8})
         self.assertIn("Religious-symbol bans are all with us, veils included.", v3[8])
         self.assertIn("Smacking bans: against", v3[6])
         every = " ".join(p["text"] for ar in self.pos["areas"].values() for p in ar["positions"])
@@ -115,7 +116,7 @@ class PositionsTests(unittest.TestCase):
     def test_version_4_is_chris_s_line_against_age_gating(self):
         # 28 October 2026, decisions page: his answer on children online.
         a7 = self.pos["areas"][7]
-        self.assertEqual(a7["changed_in"], 4)
+        self.assertEqual(a7["changed_in"], 5)
         self.assertTrue(any(p["text"].startswith("We're against age-gating the internet")
                             and p["signed"] == "Chris, 28 October 2026" for p in a7["positions"]))
         self.assertEqual(vv.changed_since(self.pos, [6, 7], "3 (27 October 2026)"), [6, 7])
@@ -125,12 +126,27 @@ class PositionsTests(unittest.TestCase):
                             for p in a7["precedents"]))
         self.assertFalse(any("social media" in p["text"] for p in self.pos["areas"][6]["precedents"]))
 
+    def test_version_5_is_chris_s_sign_off_of_22_december(self):
+        # Six drafted lines, signed on the sign-off page and in the thread.
+        doc = norm(read(os.path.join(ROOT, "docs", "positions-2026-12-22.md")))
+        self.assertIn("All drafts look right to me", doc)
+        self.assertIn("Christopher, 22 December 2026", doc)
+        v5 = {a: [p["text"] for p in ar["positions"] if "positions-2026-12-22" in p["source"]]
+              for a, ar in self.pos["areas"].items()}
+        self.assertEqual(sorted(a for a, t in v5.items() if t), [1, 3, 5, 6, 7, 9])
+        self.assertEqual(sorted(a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 5),
+                         [1, 3, 5, 6, 7, 9])
+        self.assertEqual(len(v5[6]), 2)
+        self.assertTrue(any("emergency contraception" in t for t in v5[1]))
+        self.assertEqual(v5[3], v5[5])
+
     def test_changed_since(self):
         self.assertEqual(vv.version_number("1 (20 October 2026)"), 1)
         self.assertEqual(vv.version_number("?"), 0)
-        self.assertEqual(vv.changed_since(self.pos, [1, 9], "1 (20 October 2026)"), [9])
-        self.assertEqual(vv.changed_since(self.pos, [1, 3], "1 (20 October 2026)"), [])
-        self.assertEqual(vv.changed_since(self.pos, [1, 2], "2 (20 October 2026)"), [2])
+        self.assertEqual(vv.changed_since(self.pos, [10, 9], "1 (20 October 2026)"), [10, 9])
+        self.assertEqual(vv.changed_since(self.pos, [11, 13], "1 (20 October 2026)"), [])
+        self.assertEqual(vv.changed_since(self.pos, [1, 2], "2 (20 October 2026)"), [1, 2])
+        self.assertEqual(vv.changed_since(self.pos, [2, 8, 9], "4 (28 October 2026)"), [9])
         self.assertEqual(vv.changed_since(self.pos, [10, 12], self.pos["version"]), [])
 
     def test_ground(self):
@@ -430,19 +446,20 @@ class ReofferTests(Base):
                          "pl:pl-10-1-6": ("UNCLEAR", "", "", "No text.")})
         self.conn.execute("UPDATE vote_verdicts SET positions_version=? WHERE basis='judge'", (v1,))
         self.conn.commit()
-        # Only the UNCLEAR in a changed area: not the YES (area 7 changed too),
-        # not the UNCLEAR in area 1.
-        self.assertEqual(self.waiting(), {"pl-10-1-2": "positions"})
+        # Only the UNCLEARs in changed areas (area 1 changed in version 5):
+        # not the YES (area 7 changed too).
+        self.assertEqual(self.waiting(), {"pl-10-1-2": "positions", "pl-10-1-6": "positions"})
         path = os.path.join(self.tmp.name, "q2.md")
         vv.queue_out(self.conn, path, "2026-10-21", 10, ["pl"], log=QUIET, config_dir=self.cfg)
         self.assertIn("We are against same-sex marriage.", read(path))
-        self.fill(path, {"pl:pl-10-1-2": ("NO", "medium", "9", "It recognises same-sex couples.")})
+        self.fill(path, {"pl:pl-10-1-2": ("NO", "medium", "9", "It recognises same-sex couples."),
+                         "pl:pl-10-1-6": ("UNCLEAR", "", "", "Still no text.")})
         vv.queue_in(self.conn, path, "2026-10-21", ["pl"], log=QUIET, config_dir=self.cfg)
         st = vv.stored(self.conn, "pl")
         self.assertEqual(st["pl-10-1-2"]["positions_version"], vv.load_positions()["version"])
         self.assertEqual(st["pl-10-1-5"]["positions_version"], v1)        # the YES stands
         self.assertEqual(self.waiting(), {})
-        # An old-version answer in an unchanged area still follows OFFERED AGAIN.
+        # An answer still follows OFFERED AGAIN when its inputs change.
         self.add_text("pl-10-1-6", "Nowy tekst.")
         self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
 
