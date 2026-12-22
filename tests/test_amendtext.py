@@ -168,6 +168,26 @@ class AmendTextTests(unittest.TestCase):
             at.run(conn, r, log=lambda *_: None)
         self.assertEqual(asked, ["v2", "v1", "v3"])      # v2 has an area; the rest keep their order
 
+    def test_ground_first_puts_a_missed_vote_on_our_ground_before_the_never_asked(self):
+        from unittest import mock
+        conn = store()
+        r = FakeReader({})
+        asked = []
+
+        def fetch(row, refs):
+            asked.append(str(row["key"]))
+            return at.unreadable(refs, "a scan")
+        with mock.patch.object(r, "fetch", side_effect=fetch):
+            at.run(conn, r, log=lambda *_: None)
+            conn.execute("DELETE FROM amendment_text_tries WHERE division_key IN ('v1', 'v3')")
+            asked.clear()
+            at.run(conn, r, log=lambda *_: None)
+            self.assertEqual(asked, ["v1", "v3", "v2"])  # the missed v2 waits behind the never asked
+            conn.execute("DELETE FROM amendment_text_tries WHERE division_key IN ('v1', 'v3')")
+            asked.clear()
+            at.run(conn, r, log=lambda *_: None, ground_first=True)
+        self.assertEqual(asked, ["v2", "v1", "v3"])
+
     def test_on_ground(self):
         self.assertTrue(at.on_ground({"areas": "[3]"}))
         self.assertTrue(at.on_ground({"areas": [3]}))

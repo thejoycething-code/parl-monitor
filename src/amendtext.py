@@ -329,7 +329,7 @@ class Outcome:
 
 
 def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=True, log=print,
-        clock=time.monotonic, today=None):
+        clock=time.monotonic, today=None, ground_first=False):
     """Read, match, gate and apply for every candidate vote. Returns [Outcome].
 
     Cached votes are re-matched and re-applied with no network (the weekly
@@ -355,8 +355,13 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     from src import sweep
     recent = _recent_cutoff(today) if sweep.daily() else None
     waited = 0
-    for row in sorted(reader.candidates(conn),
-                      key=lambda r: (tried.get(str(r["key"]), ""), not on_ground(r))):
+    # ground_first (a backfill after a reader fix, 22 December 2026): every vote
+    # on our ground comes before any other, the ones missed before included, so
+    # a fix reaches the held votes without waiting behind thousands never asked.
+    def order(r):
+        t = tried.get(str(r["key"]), "")
+        return (not on_ground(r), t) if ground_first else (t, not on_ground(r))
+    for row in sorted(reader.candidates(conn), key=order):
         refs = reader.refs(row)
         if not refs:
             continue
