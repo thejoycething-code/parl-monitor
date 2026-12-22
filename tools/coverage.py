@@ -1991,6 +1991,8 @@ ON_DEMAND = {
                            "June 2026 from entscheidsuche.ch; no cadence is expected.",
     "Portugal courts backfill": "run by hand on the Mac Mini (jobs/pt-courts-backfill.sh, "
                                 "past years of the Tribunal Constitucional, 16 December 2026)",
+    "Find Case Law backfill": "run by hand on the Mac Mini once the licence is granted (jobs/fcl-backfill.sh, "
+                              "22 December 2026): judgments back to 2010; no cadence is expected.",
     "UK judiciary judgments backfill": "run by hand on the Mac Mini (jobs/uk-judiciary-backfill.sh, 22 December 2026): "
                                        "judgments published on judiciary.uk back to 2019; no cadence is expected.",
     "UK coroners backfill": "run by hand on the Mac Mini (jobs/uk-pfd-backfill.sh, 22 December 2026): "

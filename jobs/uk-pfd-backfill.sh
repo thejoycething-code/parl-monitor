@@ -26,7 +26,7 @@ export PYTHONUNBUFFERED=1
 # produced for the administration of justice" in which Crown copyright
 # subsists, which may take in coroners' reports. Runs only once the National
 # Archives licence Chris applied for is granted: UK_PFD_LICENSED=1.
-if [ "${UK_PFD_LICENSED:-0}" != 1 ]; then
+if [ "${UK_PFD_LICENSED:-${FCL_LICENSED:-0}}" != 1 ]; then
   echo "uk-pfd-backfill is held until the Find Case Law licence is granted (UK_PFD_LICENSED=1)."
   exit 0
 fi

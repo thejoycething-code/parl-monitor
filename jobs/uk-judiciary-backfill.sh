@@ -27,7 +27,7 @@ export PYTHONUNBUFFERED=1
 # a separate licence for computational analysis; judiciary.uk's own OGL notice
 # is "unless otherwise indicated". Runs only once the National Archives
 # licence Chris applied for is granted: UK_JUD_LICENSED=1.
-if [ "${UK_JUD_LICENSED:-0}" != 1 ]; then
+if [ "${UK_JUD_LICENSED:-${FCL_LICENSED:-0}}" != 1 ]; then
   echo "uk-judiciary-backfill is held until the Find Case Law licence is granted (UK_JUD_LICENSED=1)."
   exit 0
 fi
