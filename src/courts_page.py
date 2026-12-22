@@ -386,7 +386,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Coroners\' prevention of future deaths reports on our issues back to 2013. '
             'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
             '<b>Not yet here</b>: the full run of judgments of the courts of England and Wales before September 2026, which waits on a licence '
-            'from The National Archives to read them in bulk; until then, the judgments the Judiciary publishes on its own site (from 2019) are here. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
+            'from The National Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
             'awaiting judgment. <b>Permission to appeal</b>: applications to the Supreme Court lodged or refused.</p></div></div></div>' +
             loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '

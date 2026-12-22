@@ -357,12 +357,6 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/uk_pfd.py --gaps-ok
-      - name: Pull judgments published on judiciary.uk
-        # The Judiciary's own judgments (Open Government Licence), read for our
-        # issues (tools/uk_judiciary.py, 22 December 2026). Same failure rule.
-        if: always() && steps.fetch.outcome == 'success'
-          && env.SKIP != '1'
-        run: python3 tools/uk_judiciary.py --gaps-ok
       - name: Check for Find Case Law takedowns
         # A judgment The National Archives takes down leaves our ground, the
         # courts page and the editions (tools/fcl_takedown.py, 22 December
