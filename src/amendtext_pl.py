@@ -334,6 +334,13 @@ def items(text, start=None, scan=False):
                     pos = i + 1
                     break
         if pos is None:
+            # With an empty line between ("następujące wnioski", "", "mniejszości:",
+            # OCR, 9/1593): the line after the next one with text.
+            for i in range(len(lines) - 2):
+                if lines[i].strip() and not lines[i + 1].strip() and start.search(lines[i] + " " + lines[i + 2]):
+                    pos = i + 2
+                    break
+        if pos is None:
             return {}
         i0 = pos + 1
         while i0 < len(lines):
