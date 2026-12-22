@@ -149,6 +149,11 @@ def called(words, roster=()):
         if not name or not _ends(words, k - 1):
             continue
         reply = [_f(words, j) for j in range(k, k + 7)]     # "Sí, comenzamos. Sí. Muy breve, presidente."
+        if titled and start < i and reply[:2] in (["muy", "buenos"], ["muy", "buenas"], ["buenos", "dias"],
+                                                  ["buenas", "tardes"], ["buenas", "noches"]):
+            # a Mexican state committee's chair (22 December 2026): "Sí, diputado Millán. Muy buenos días, tardes ya ..."
+            out.append((i, k, name, True))
+            continue
         if set(reply) & {"presidente", "presidenta"} and reply[0] in (
                 "gracias", "muchas", "muchisimas", "obrigado", "obrigada", "muito", "senhor", "senhora", "presidente", "presidenta", "si", "senor", "senora", "buenos", "buenas",
                 "eh", "bueno") and (titled or len(name) > 1 and max(score(name, n) for n in roster) >= 0.9):
