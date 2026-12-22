@@ -56,5 +56,24 @@ class Routes(unittest.TestCase):
         self.assertIn("Nova Scotia House of Assembly (committees)", req["found"])
 
 
+class Manitoba(unittest.TestCase):
+    def test_mr_and_ms_with_the_surname(self):
+        # the whole Assembly, as the store gives it: the chair introduces nobody, and only the election of the chair
+        # names two members ("Ms. Robbins. >> I nominate MLA Stone."), which is no list of who is there
+        roster = ["Ron Schuler", "Colleen Robbins", "Wayne Ewasko", "Lauren Stone", "Mark Wasyliw", "Jim Maloway"] + [
+            "Member Number%s" % c for c in "ABCDEFGHIJ"]
+        text = ("Are there any nominations? Ms. Robbins. >> I nominate MLA Stone. >> MLA Stone has been nominated. "
+                "Hearing no other nominations, Ms. Stone, will you please take the chair? " + "the auditor speaks " * 50
+                + "Other questions? Mr. Schuler. >> Sure. Thank you for the report " + "and the audit " * 40
+                + "Mr. Chichalo, please answer. >> " + "the deputy minister answers " * 30 + "MLA Wasko. >> Thank you "
+                + "words " * 50)
+        words = [(i * 0.6, w) for i, w in enumerate(text.split())]
+        got = yt._turns_mla(words, "Ron Schuler", roster)
+        self.assertEqual(1, len(got))
+        self.assertTrue(got[0][2].startswith("Schuler"))
+        self.assertEqual(1, len(yt._turns_mla(words, "Wayne Ewasko", roster)))
+        self.assertEqual([], yt._turns_mla(words, "Mark Wasyliw", roster))      # "Mr. Chichalo" is nobody's
+
+
 if __name__ == "__main__":
     unittest.main()

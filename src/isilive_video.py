@@ -157,17 +157,20 @@ def turns_sk(words, name, roster):
             elif top[1] not in there and "for" not in said[max(0, i - 1):i]:        # "sitting in for Leroy Laliberte"
                 there.append(top[1])
     there = [r for r in there if r != chair]
-    pool = there if len(there) > 1 else [r for r in roster if r != chair]
-    floor = 0.4 if len(there) > 1 else 0.65
+    # Manitoba's chair introduces nobody: two names from the election of the chair ("I nominate MLA Stone") are no list
+    listed = len(there) > 2 or len(there) > 1 and len(roster) < 10
+    pool = there if listed else [r for r in roster if r != chair]
+    floor = 0.4 if listed else 0.65
     calls = []
     for i, w in enumerate(said[:-1]):
-        if w.lower() not in ("mla", "emily", "emila") or not said[i + 1][:1].isupper():     # Nova Scotia's "Emila Wazny"
+        title = w.lower() in ("mr", "mrs", "ms", "mx")      # Manitoba's chair: "Mr. Schuler.", "Ms. Robbins."
+        if not (title or w.lower() in ("mla", "emily", "emila")) or not said[i + 1][:1].isupper():  # NS: "Emila Wazny"
             continue
         end = words[i + 1][1][-1:] in ".?,!"
         full = " ".join(said[i + 1:i + 3])
         near = sorted(((max(_ratio(said[i + 1], r.split()[-1]), 0 if end else _ratio(full, r)), r) for r in pool), reverse=True)
         at = i + (2 if end else 3)
-        if near[0][0] >= floor and at < len(words):
+        if near[0][0] >= (max(floor, 0.8) if title else floor) and at < len(words):
             calls.append((words[at][0], near[0][1], said[i + 1] if end else full, words[i][0]))
     out = []
     for n, (t0, who, heard, _t) in enumerate(calls):
