@@ -62,6 +62,48 @@ def sittings(day, get=_get, pages=3):
     return out
 
 
+# Committees (22 December 2026): the same export lists every meeting, committee and plenary alike, under
+# committee=0 ("All"), each row naming its committee ("Health and Social Care Committee"); a committee's transcript
+# carries the same Senedd.tv second for each contribution.
+ALL = "https://record.senedd.wales/XMLExport/?committee=0&page={0}"
+COMMON = {"committee", "and", "the", "of", "on", "for", "senedd", "welsh", "parliament", "s", "llywydd"}
+
+
+def meetings(day, get=_get, pages=12):
+    """[(meeting id, committee name)] held on `day`, from the export's "All" index (newest first, 16 a page)."""
+    want = day.isoformat()
+    out = []
+    for page in range(1, pages + 1):
+        raw = get(ALL.format(page), 60).decode("utf-8", "replace")
+        dates = []
+        for row in re.findall(r"<tr>(.*?)</tr>", raw, re.S):
+            mid = re.search(r"meetingID=(\d+)", row)
+            when = re.search(r"(\d\d)/(\d\d)/(\d\d\d\d) \d\d:\d\d", row)
+            if not (mid and when):
+                continue
+            dated = "%s-%s-%s" % (when.group(3), when.group(2), when.group(1))
+            dates.append(dated)
+            cells = [" ".join(_html.unescape(re.sub(r"<[^>]+>", " ", c)).split())
+                     for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
+            name = next((c for c in cells if c and not re.match(r"^\d\d/", c)), "")
+            if dated == want:
+                out.append((int(mid.group(1)), name))
+        if not dates or min(dates) < want:
+            break
+    return out
+
+
+def _words(text):
+    return set(re.findall(r"[a-z]+", text.lower().replace("\u2019", "'"))) - COMMON
+
+
+def committee_named(text, names):
+    """The committee among `names` that `text` names: the most of its own words said (at least one), or None."""
+    said = _words(text)
+    best = sorted(((len(_words(n) & said), n) for n in set(names) if n and n.lower() != "plenary"), reverse=True)
+    return best[0][1] if best and best[0][0] and (len(best) == 1 or best[0][0] > best[1][0]) else None
+
+
 def _field(block, name):
     m = re.search(r"<%s>(.*?)</%s>" % (name, name), block, re.S)
     return _html.unescape(m.group(1)).strip() if m else ""
