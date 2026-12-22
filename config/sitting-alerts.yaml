@@ -1,0 +1,19 @@
+# Top three moments after each sitting, from James Bot (src/sitting_alerts.py,
+# tools/sitting_alerts.py; Chris, 22 December 2026). Hand-edited.
+#
+# channel: the Slack channel id James Bot posts the alerts in. While it is
+# empty nothing is posted: each run writes what it would have sent to
+# data/alerts/sitting-preview/<date>.md instead. Chris picks the channel.
+channel:
+# The trial: UK and Irish committees first, then UK councils (Chris: "Build
+# cities and councils for the UK only for now").
+countries: [uk, ie]
+sources: [uk-evidence, ie-committees, uk-councils]
+days: 21                 # sittings this recent (UK transcripts come out days to weeks after)
+per_sitting: 3           # the cap: at most three moments a sitting
+max_sittings_per_run: 6  # committees go first when more are due
+min_score: 4             # no-AI floor when the judge hasn't scored a moment
+min_judge: 2             # judge floor (0-3) when it has
+clips: true              # committee moments the clip lane can cut get a clip in the alert's thread
+max_clips_per_run: 6
+clip_inbox: ~/.james-bot-clips

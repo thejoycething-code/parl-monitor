@@ -1758,7 +1758,7 @@ def slack_requests(slack, cfg, yt, ff, conn, get=None, send=None, cut=None, find
     for tag in tags:
         where = tag.get("thread_ts") or tag["ts"]
         key = "%s/%s" % (tag["channel"], where)
-        prev = thread_requests(threads_path).get(key) if where != tag["ts"] else None
+        prev = thread_requests(threads_path).get(key) if where != tag["ts"] and not tag.get("fresh") else None
         req, problem, found, change, fresh = None, None, "", None, None
         if prev:
             # a reply in a clip thread: the thread's request again, changed (sc.follow_up)

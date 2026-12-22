@@ -184,6 +184,8 @@ def inbox(folder, log=print):
                     "text": tag.get("text") or "", "user": tag.get("user")}
             if name.startswith("heard-"):
                 item["back"] = True
+            if tag.get("fresh"):                    # a new request in its thread (src/sitting_alerts.drop_clip)
+                item["fresh"] = True
             if tag.get("files") or tag.get("file_error"):  # a video attached (src/file_clips.py)
                 item["files"] = list(tag.get("files") or [])
                 item["file_error"] = tag.get("file_error") or ""
