@@ -1223,7 +1223,10 @@ NT_RESULT = re.compile(r"^\s*((?:Question|Motion|Amendment)s?\s+(?:agreed to|pas
                        r"not agreed to|defeated|lost)[^\n]*)", re.I)
 NT_ITEM = re.compile(r"^\s{0,8}(\d{1,3})\.\s+(\S.*)$")
 # 'MINUTES OF PROCEEDINGS: ...' (now); 'MINUTES OF PROCEEDINGS – Wednesday 25 May 2016' (2013-16).
-NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS\s*[:\u2013\u2014-].*|\d{1,4})\s*$")
+# The running head, the page number, and (the 1990s scans) the rule under the
+# head as the OCR reads it: '- - - - ~ - - - · - - ----------·', and the head
+# spaced out ('M IN U T E S O F P R O C E E D IN G S - T u esd ay 5 O ctob er').
+NT_RUNNING = re.compile(r"^\s*(MINUTES OF PROCEEDINGS\s*[:\u2013\u2014-].*|" + r"\s*".join("MINUTESOFPROCEEDINGS") + r"\s*-.*|\d{1,4}|[-~\u00b7._=\u2013\u2014 ]{12,})\s*$")
 NT_HONORIFIC = re.compile(r"^(Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?=[A-Z])")
 
 
@@ -1237,6 +1240,8 @@ def nt_name(raw):
     return got
 
 
+NT_BARE_SURNAME = re.compile(r"^(?!(?:Ayes|Noes|Pairs|Question|Motion|Amendment|The|And)\b)"
+                             r"[A-Z][a-z][A-Za-z\u2019'-]+$")
 NT_CELL_SPLIT = re.compile(r"(?<=\S)\s*(?=(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)(?:\s|[A-Z]))|\s+(?=[A-Z]\s[A-Z][a-z])")
 
 
@@ -1274,6 +1279,8 @@ def _nt_ocr(line):
     """The scanned Minutes (1990s) as their OCR spaces them: 'M r Hatton',
     'Mrs P a dgham-Purich', 'Mr T i p iloura', 'A nd so it was resolved',
     and a title set apart from its name in a column ('Mr   Collins')."""
+    # A speck read as a stray mark between the columns ("Mr Elferink   '   Mr Kiely").
+    line = re.sub(r"(?<=\s)['`\u2018\u2019,.;:\u2022\u00b7]{1,2}(?=\s)", lambda m: " " * len(m.group(0)), line)
     line = re.sub(r"\b(M) (rs?|s)\b", r"\1\2", line)
     line = NT_OCR_LEAD.sub(lambda m: m.group(1) + m.group(2).replace(" ", ""), line)
     # The spaces taken out go after the name, so the columns keep their place.
@@ -1405,6 +1412,11 @@ def parse_nt_minutes(text):
             if cells and re.fullmatch(r"(?:Mrs|Miss|Mr|Ms|Mx|Dr|Prof)", cells[-1].strip()):
                 carry = cells.pop().strip()   # 'Mr' at a line's end, the name on the next
             names = [nt_name(c) for c in cells]
+            if not all(names) and sum(1 for n in names if n) >= 2:
+                # A title lost from the text layer ('Brown   J Davis   MrGuyula',
+                # 19 March 2025): a lone surname among names is a name.
+                names = [n or (clean_name(c.strip()) if NT_BARE_SURNAME.match(c.strip()) else None)
+                         for n, c in zip(names, cells)]
             if not all(names) and sum(1 for n in names if n) >= 2 and all(
                     n or not re.search(r"[a-z]{3}", c) for n, c in zip(names, cells)):
                 # A mark over one name ("Mr0'(", the 2026 scans): keep the
