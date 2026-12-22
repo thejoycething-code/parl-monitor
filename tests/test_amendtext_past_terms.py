@@ -1235,3 +1235,11 @@ class PolandScanTiretItemsAndSpecks2021(unittest.TestCase):
         self.assertEqual(sorted(got), [1, 2, 3])
         self.assertTrue(got[2].startswith("– w art. 6"))
         self.assertEqual(got[3], "w art. 1 skreślić pkt 12;")
+
+
+class PolandMinorityHeadingOverAnEmptyLine2021(unittest.TestCase):
+    def test_wnioski_blank_mniejszosci(self):
+        text = ("przedstawia na żądanie wnioskodawcy, następujące wnioski\n\nmniejszości:\n"
+                "1) w art. 1 w pkt 1, w art. 117a ust. 2 nadać brzmienie:\n„2. Rozporządzenie.”;\n\n– poseł W. Maksymowicz\n"
+                "2) w art. 1 skreślić pkt 2;\n– poseł W. Maksymowicz\n")
+        self.assertEqual(sorted(pl.items(text, pl._MINORITY_START, scan=True)), [1, 2])
