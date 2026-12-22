@@ -304,6 +304,8 @@ def items(text, start=None, scan=False):
         else:
             joined_lines.append(x)
     lines = joined_lines
+    # (An item whose changes are tiret-led, "4)" over "– w art. 6 ...", 9/1390-A:
+    # the opening's dash is stripped before it is matched as a change.)
     # A mover's dash alone on its line, the mover on the next ("–" then
     # "poseł A. Dziambor", 9/1895 with the Mini's pypdf 6.14): one line.
     joined_lines = []
@@ -381,6 +383,8 @@ def items(text, start=None, scan=False):
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
+        if scan:
+            s = re.sub(r"^[iIl|]\s+(?=\d{1,3}\s?\))", "", s)     # OCR's speck before a number ("i 4) w art.", 9/2445-A)
         if not s or s.startswith("=====PAGE") or (scan and _PAGE_NUMBER.match(s)):
             continue
         if cur is not None and s.startswith("Sporządzono w Biurze Legislacyjnym"):
@@ -404,12 +408,12 @@ def items(text, start=None, scan=False):
             # third, druk 10/3227): the next number opens one once every
             # quotation has closed and the item before ends its change (";").
             m = item_number(s, expect)
-            if m and not _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 ")):
+            if m and not _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 –")):
                 m = None
         if scan and closed and not m and cur is not None:
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = item_number(s, n)
-                if m and _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 ")):
+                if m and _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 –")):
                     expect = n
                     break
                 m = None
@@ -419,13 +423,13 @@ def items(text, start=None, scan=False):
             # item, the next printed number goes on.
             for n in range(expect + 1, expect + 1 + SKIP):
                 m = _ITEM.match(s)
-                if m and int(m.group(1)) == n and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 "))):
+                if m and int(m.group(1)) == n and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 –"))):
                     expect = n
                     break
                 m = None
         if m:
             ocr = ocr or not m.group(1).isdigit()
-        if m and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 "))):
+        if m and (not ocr or _INSTRUCTS.match(s[m.end():].lstrip("*«»©\u2022 –"))):
             if cur is not None:
                 out[cur] = " ".join(buf).strip()
             cur, buf, closed, expect = expect, [s[m.end():]], False, expect + 1
