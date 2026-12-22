@@ -216,16 +216,21 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             continue
         # pages_more: the list's further pages ("?page={n}"), read until a page is older than the window or empty
         more = council.get("pages_more")
+        listed_seen = set()
         for k in range(MAX_LIST_PAGES if more else 1):
             page_url = url if k == 0 else url + more.format(n=k, n1=k + 1)
             try:
-                found = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
-                                                         archive=False),
-                                         page_url, council["pages_meeting"], council.get("pages_skip"),
-                                         council.get("pages_near", 0), bool(council.get("pages_yymmdd")))
+                # listed unfiltered: the walk goes on while a page holds anything new, even when every meeting
+                # on it is a skipped committee (a page of planning meetings is not the end of the list)
+                listed = pages.parse_list(client.get_text(page_url, FEED, "{0}-list{1}-{2}".format(slug, n, k),
+                                                          archive=False),
+                                          page_url, council["pages_meeting"], None,
+                                          council.get("pages_near", 0), bool(council.get("pages_yymmdd")))
             except FetchError as exc:
                 gaps.append("{0}: list {1} unreadable ({2})".format(slug, page_url, exc))
                 break
+            skip = council.get("pages_skip")
+            found = [m for m in listed if not (skip and re.search(skip, m.url, re.I))]
             if (council.get("pages_titles") or {}).get(url):
                 # the list's links are bare dates (Dundee): the committee's name comes from the config
                 found = [dataclasses.replace(m, title=council["pages_titles"][url]) for m in found]
@@ -234,10 +239,13 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
                 found = [dataclasses.replace(m, title=pages.doc_link_title(m.title)) for m in found]
                 for m in found:
                     flat.setdefault(m.url, [(m.title + " minutes", m.url)])
-            new = [m for m in found if m.url not in refs]
-            for m in new:
-                refs[m.url] = m
-            if not new or min(m.date for m in new) < since.isoformat():
+            fresh = [m for m in listed if m.url not in listed_seen]
+            listed_seen.update(m.url for m in listed)
+            for m in found:
+                refs.setdefault(m.url, m)
+            # stop once a page holds nothing new, or nothing new inside the window (lists are not always in
+            # strict date order: Lisburn's pages mix in older meetings)
+            if not fresh or max(m.date for m in fresh) < since.isoformat():
                 break
     if council.get("pages_minutes_later"):
         # a meeting's minutes are put up at a later meeting (Angus: "Minute of Meeting of 12 March 2026" on the
