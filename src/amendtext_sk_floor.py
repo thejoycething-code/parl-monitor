@@ -72,12 +72,13 @@ _FLOOR = re.compile(r"z\s+rozpravy\s*[-–]?\s*(?:posl\.\s*|poslan\w*\s+)?(?P<re
 _INITIAL = re.compile(r"^(?:[A-ZÁ-Ž][a-zá-ž]?\.\s*)+")
 _ORDINAL = re.compile(r"(?:(?P<a>\d+)\.\s*návrh(?!ov)|návrh\w*\s*č\.\s*(?P<b>\d+))", re.I)
 _POINTS = re.compile(r"\bbod\w*\s*(?:č\.\s*)?(?P<nums>\d+(?:\s*(?:,|\ba\b|až|-|–)\s*\d+)*)", re.I)
-_HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*\s+(?:a\s+doplňujúc\w*\s+)?návrh\w*\s+poslan\w*", re.I)
+_HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*\s+(?:a\s+doplňujúc\w*\s+)?návrh\w*\s+"
+                      r"(?:poslan\w*|k\s+(?:vládnemu\s+)?návrhu\s+(?:ústavného\s+)?zákona)", re.I)
 # An MP who reads a proposal out without its formal heading: "Preto by som
 # teraz prečítala môj návrh. V čl. I sa ..." (the proposal text must start
 # within a few words, with the usual opening of an amendment).
-_INFORMAL = re.compile(r"(?:preč[ií]ta\w*|predkladám|podávam)\s+(?:\w+\s+){0,3}?(?:pozme\w+\s+(?:a\s+doplňujúc\w*\s+)?)?"
-                       r"návrh\w*[.:]?\s+(?:(?:ktorý|ktorým|ktoré)\s+znie[:.]?\s+)?(?=(?:V\s+čl\.|V\s+článku|V\s+§|Čl\.|Článok|"
+_INFORMAL = re.compile(r"(?:preč[ií]ta\w*|predkladám|podávam|predlož\w*|da[lť]\w*)\s+(?:\w+\s+){0,3}?(?:pozme\w+\s+(?:a\s+doplňujúc\w*\s+)?)?"
+                       r"návrh\w*[.:]?\s+(?:(?:ktorý|ktorým|ktoré)\s+znie[:.]?\s+)?(?:Po\s+prvé[.,:]?\s+)?(?=(?:V\s+čl\.|V\s+článku|V\s+§|Čl\.|Článok|"
                        r"\d\.\s+V\s|1\.\s))", re.I)
 _TITLE_STOP = {"ktorym", "meni", "dopla", "zakon", "zakona", "zmene", "doplneni", "niektorych", "zakonov",
                "neskorsich", "predpisov", "zneni", "vladny", "navrh", "ktorou", "ustavny", "ustavneho"}
@@ -138,7 +139,8 @@ def filter_url(meeting, since, until, stem, offset=0):
     where = ('"session_num"={0} AND "snapshot">=\'{1}\' AND "snapshot"<=\'{2}\' AND "last_name" LIKE \'{3}%\' '
              'AND ("transcript" LIKE \'%návrh poslan%\' OR "transcript" LIKE \'%prečít%návrh%\' '
              'OR "transcript" LIKE \'%návrh%prečít%\' OR "transcript" LIKE \'%predkladám%návrh%\' '
-             'OR "transcript" LIKE \'%podávam%návrh%\')').format(int(meeting), since, until, stem.replace("'", "''"))
+             'OR "transcript" LIKE \'%podávam%návrh%\' OR "transcript" LIKE \'%predlož%návrh%\' '
+             'OR "transcript" LIKE \'%návrh k vládnemu návrhu%\' OR "transcript" LIKE \'%návrh k návrhu zákona%\')').format(int(meeting), since, until, stem.replace("'", "''"))
     return FILTER + urlencode({"dataset": DATASET, "config": "default", "split": "train", "where": where,
                                "offset": offset, "length": PAGE})
 
