@@ -84,4 +84,6 @@ councils:
   malvern-hills: {platform: moderngov, base: 'https://moderngov.malvernhills.gov.uk/'}
   oadby-and-wigston: {platform: moderngov, base: 'https://moderngov.oadby-wigston.gov.uk/'}
   walsall: {platform: cmis, cmis_meetings: 'https://cmispublic.walsall.gov.uk/cmis/Meetings.aspx'}
+  norfolk: {platform: cmis, cmis_meetings: 'https://norfolkcc.cmis.uk.com/norfolkcc/CalendarofMeetings.aspx'}
+  west-lothian: {platform: coins, coins_base: 'https://coins.westlothian.gov.uk/'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
