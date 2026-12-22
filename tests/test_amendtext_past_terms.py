@@ -1243,3 +1243,18 @@ class PolandMinorityHeadingOverAnEmptyLine2021(unittest.TestCase):
                 "1) w art. 1 w pkt 1, w art. 117a ust. 2 nadać brzmienie:\n„2. Rozporządzenie.”;\n\n– poseł W. Maksymowicz\n"
                 "2) w art. 1 skreślić pkt 2;\n– poseł W. Maksymowicz\n")
         self.assertEqual(sorted(pl.items(text, pl._MINORITY_START, scan=True)), [1, 2])
+
+
+class PolandScanMisreadNumberBetweenNeighbours2022(unittest.TestCase):
+    def test_six_between_seven_and_nine_is_eight(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\n"
+                "7) w art. 1 skreślić pkt 65;\n– KP Lewica\n– odrzucić\n"
+                "6) w art. 1 skreślić pkt 107;\n– KP Lewica\n– odrzucić\n"
+                "9) w art. 19 w ust. 2 skreślić pkt 1;\n– KP Lewica\n– odrzucić\n")
+        text = text.replace("7)", "1) w art. 1 skreślić pkt 1;\n– KP Lewica\n2) w art. 1 skreślić pkt 2;\n– KP Lewica\n"
+                            "3) w art. 1 skreślić pkt 3;\n– KP Lewica\n4) w art. 1 skreślić pkt 4;\n– KP Lewica\n"
+                            "5) w art. 1 skreślić pkt 5;\n– KP Lewica\n6) w art. 1 skreślić pkt 6;\n– KP Lewica\n7)", 1)
+        got = pl.items(text, pl._POPR_START, scan=True)
+        self.assertEqual(sorted(got), list(range(1, 10)))
+        self.assertEqual(got[8], "w art. 1 skreślić pkt 107;")
+        self.assertEqual(got[6], "w art. 1 skreślić pkt 6;")

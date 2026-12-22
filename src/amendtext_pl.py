@@ -282,6 +282,19 @@ def item_number(line, expect):
 _PAGE_NUMBER = re.compile(r"^[–-]?\s*\d{1,3}\s*[–-]?$")     # a scan's page number, alone on its line
 
 
+def _renumber_between(lines, i0):
+    """OCR's misread item number between two read ones ("7) ...", "6) w art.
+    1 skreślić pkt 107;", "9) ...", 9/2907-A): an item opening a change,
+    whose number is neither of its neighbours' successor, between n) and
+    n+2), is n+1)."""
+    at = [(j, int(m.group(1)), m) for j in range(i0, len(lines))
+          for m in [_ITEM.match(lines[j])]
+          if m and _INSTRUCTS.match(lines[j][m.end():].lstrip("*«»©\u2022 –"))]
+    for (j0, n0, _), (j, n, m), (j2, n2, _) in zip(at, at[1:], at[2:]):
+        if n2 == n0 + 2 and n != n0 + 1 and j2 - j0 < 80:
+            lines[j] = lines[j][:m.start(1)] + str(n0 + 1) + lines[j][m.end(1):]
+
+
 def items(text, start=None, scan=False):
     """{n: item text} of a report's numbered list: an item opens with "n)" at
     a line's start, n the next number, when the previous item has closed
@@ -387,6 +400,8 @@ def items(text, start=None, scan=False):
             # "art. 6-9 nadać brzmienie:", 6/1003): the points of its quoted
             # article are not motions.
             return _single(lines[i0:])
+    if scan:
+        _renumber_between(lines, i0)
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
