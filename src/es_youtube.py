@@ -1683,6 +1683,11 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 # and (22 December 2026, morning) "Reunião da Comissão de Constituição, Justiça e Redação - 16/12/2026"
                 # (Mato Grosso do Sul, weekly), "Reunião Ordinária - CCJ - Comissão de Constituição e Justiça" (Federal District)
                 "br-ms": "br-ms-com", "br-df": "br-df-com",
+                # Spain's regional parliaments (22 December 2026): "20261217 Comisión de Sanidad y Política Social"
+                # (Murcia), "COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026" (Balearics), "Comissions 22/12/26 10:00"
+                # (Catalonia), "Comisión de Sanidad - 23/11/2026" (Castilla-La Mancha), "2026_12_18 Comisión de
+                # Cultura" (Extremadura): their chairs give the floor as the plenary's do
+                "es-mu": "es-mu-com", "es-ib": "es-ib-com", "es-ct": "es-ct-com", "es-cm": "es-cm-com", "es-ex": "es-ex-com",
                 # Canadian provinces (22 December 2026): "December 10th, 2026 - Standing Committee on Legislative
                 # Offices" (Alberta), "Dec. 16, 2026 - Public Accounts Committee Proceedings" (Nova Scotia), "Standing
                 # Committee on Public Accounts - November 27, 2026" (Manitoba): the chair calls "MLA Wazny"
@@ -1694,9 +1699,9 @@ MLA_CALLED = {"ca-ab-com", "ca-ns-com", "ca-mb-com", "ca-pe-com"}     # read as 
 GIVEN_CALLED = {"ca-pe-com"}                                          # but by given name (_turns_given)
 REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",   # read exactly as their plenary
                 "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c",
-                "br-ms", "br-df"}
+                "br-ms", "br-df", "es-mu", "es-ib", "es-ct", "es-cm", "es-ex"}
 LIKE_PLENARY = {"py-sen", "cr", "pa", "gt", "sv", "pe"}   # their committees read exactly as their plenary (captions only)
-COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es)\b", re.I)
+COMMITTEE_ROOM = re.compile(r"\b(committee|committees|comisi[oó]n|comisiones|comiss[aã]o|comiss[oõ]es|comissi[oó]|comissions)\b", re.I)
 for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp command's builder above
     _ch, _house, _lang = CHANNELS[_plen]
     CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
@@ -1728,6 +1733,13 @@ for _plen in LIKE_PLENARY:
     HEAR_ON_REQUEST.discard(COMMITTEE_OF[_plen])
     LATAM_CHANNELS[COMMITTEE_OF[_plen]] = CHANNELS[COMMITTEE_OF[_plen]]
 BOTH_WAYS.add("es-senado-com")
+# a regional committee's chair says both: "Tiene la palabra el señor Cobo por parte del Grupo ..." and "señor Serrano.
+# Tiene la palabra" (Castilla-La Mancha's Economía y Presupuestos, 9 December 2026)
+BOTH_WAYS.update(("es-mu-com", "es-ib-com", "es-ct-com", "es-cm-com", "es-ex-com"))
+for _com in ("es-ib-com", "es-ct-com"):      # Catalan titles: "COMISSIÓ D'EDUCACIÓ", "Comissions 22/12/26 10:00"
+    SITTING[_com] = r"\bcomissi[oó]\b|\bcomissions\b|\bcomisi[oó]n\b"
+    HEAR_ON_REQUEST.add(_com)               # their committee streams carry no captions (22 December 2026)
+CHANNELS["es-ib-com"] = (CHANNELS["es-ib"][0], "%s (comisiones)" % CHANNELS["es-ib"][1], "ca")    # heard in Catalan
 SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
 
 

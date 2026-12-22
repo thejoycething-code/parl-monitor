@@ -1541,3 +1541,14 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   sitting members share (the two Matthews) is never read, and a caption's spelling is taken when it is near one given
   name and nearer than the rest ("Sydney" for Sidney MacEwen). Live, Public Accounts on 15 December: Carolyn Simpson
   14:57, Sidney MacEwen 18:51, Tyler DesRoches 77:15, Peter Bevan-Baker 95:15.
+- **Spain's regional committees** (22 December 2026): Murcia ("20261217 Comisión de Sanidad y Política Social"), the
+  Balearics ("COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026"), Catalonia ("Comissions 22/12/26 10:00"), Castilla-La
+  Mancha ("Comisión de Economía y Presupuestos - 9/12/2026") and Extremadura ("2026_12_18 Comisión de Cultura") stream
+  their committees on the plenary's channel. They are read as the plenary is, but both ways round: "Tiene la palabra el
+  señor Cobo por parte del Grupo ..." and "señor Serrano. Tiene la palabra". Live: Francisco José Cobo Navarro (286:02)
+  and Santiago Serrano Godoy (539:36), Castilla-La Mancha, Economía y Presupuestos, 9 December. Alfonso Beltrán Muñoz,
+  Extremadura, Presidencia, 21 December (4:44). The Balearic and Catalan committee streams carry no captions, so they
+  are heard on the Mini, in Catalan, and are not yet tested live. Murcia's chair gives the floor once ("tiene la palabra
+  por el Grupo Socialista doña ...") and then names each group and member without "la palabra" ("el grupo
+  parlamentario Vox, doña María José Ruiz. Muchas gracias, presidente."), so only the first speaker is read. Its
+  captions also mishear names ("Avenza" for Abenza). The reply quotes where the name was heard.

@@ -3,6 +3,7 @@
 the day's committee streams, not the plenary."""
 
 import datetime
+import re
 import unittest
 
 from src import es_youtube as yt
@@ -136,12 +137,21 @@ class Regional(unittest.TestCase):
 
     def test_routed_and_read_as_their_plenary(self):
         for cc in ("br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",
-                   "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c", "br-ms", "br-df"):
+                   "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c", "br-ms", "br-df",
+                   "es-mu", "es-ib", "es-ct", "es-cm", "es-ex"):
             com = yt.committee_of(cc, "clip X at the committee")
             self.assertEqual(cc + "-com", com)
             self.assertIs(yt.MARKERS.get(cc), yt.MARKERS.get(com))
-            for reg in (yt.HEAR_ON_REQUEST, yt.CALLED) + (() if cc.startswith("mx-") else (yt.READ_AS_LATAM,)):
+            for reg in ((yt.CALLED,) if cc in ("es-ib", "es-ct") else (yt.HEAR_ON_REQUEST, yt.CALLED)) + (
+                    () if cc.startswith("mx-") else (yt.READ_AS_LATAM,)):
                 self.assertEqual(cc in reg, com in reg, (cc, reg is yt.CALLED))
+
+    def test_the_catalan_committees_are_heard(self):
+        for com in ("es-ib-com", "es-ct-com"):
+            self.assertIn(com, yt.HEAR_ON_REQUEST)
+            self.assertEqual("ca", yt.CHANNELS[com][2])
+            self.assertTrue(re.search(yt.SITTING[com], "COMISSIÓ D'ASSUMPTES SOCIALS de dia 17/12/2026", re.I))
+        self.assertEqual("es-ct-com", yt.committee_of("es-ct", "clip X a la Comissió de Salut del Parlament"))
 
     def test_only_the_committee_named_is_read(self):
         self.assertEqual(["cult"], [i for i, _t in yt.committee_days("br-mg-com", self.DAY, "the culture committee on 17 December")])
