@@ -204,12 +204,13 @@ def parse_andalucia(page):
     return rows
 
 
-def parse_aragon(page):
+def parse_aragon(page, past=False):
     """Quienes-somos (numleg=12): each card's name (uiddip) and '(GPPCA)' after any office; members whose
-    card says they left (a closing date instead of 'Actualidad') are left out."""
+    card says they left (a closing date instead of 'Actualidad') are left out, unless `past` (an earlier
+    legislature's list, where every card has its closing date)."""
     rows, seen = [], set()
     for m in re.finditer(r'uiddip%5D=(\d+)" target="_self">([^<]+)</a></h4><span>(.*?)</span>', page or "", re.S):
-        if m.group(1) in seen or "Actualidad" not in m.group(3):
+        if m.group(1) in seen or not (past or "Actualidad" in m.group(3)):
             continue
         seen.add(m.group(1))
         g = re.search(r"\(([A-Z][A-Za-z\-]*)\)", m.group(3))

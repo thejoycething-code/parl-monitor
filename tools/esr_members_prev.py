@@ -54,7 +54,7 @@ SINCE = "2022-01-01"
 # region -> the earlier legislatures' own lists: (urls, parser, json?)
 OWN = {
     "es-ar": ([("https://www.cortesaragon.es/Quienes-somos.2250.0.html?&no_cache=1"
-                "&tx_t3comunicacion_pi3%5Bnumleg%5D=" + str(n)) for n in (11, 10)], esm.parse_aragon, False),
+                "&tx_t3comunicacion_pi3%5Bnumleg%5D=" + str(n)) for n in (11, 10)], lambda page: esm.parse_aragon(page, past=True), False),
     "es-cl": (["https://www.ccyl.es/Organizacion/DetalleGrupo?Legislatura=11&CodigoGrupoParlamentario=" + g
                for g in ("POPULAR", "SOCIALISTA", "VOX", "MIXTO")], esm.parse_castilla_leon, False),
     "es-cm": (["https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=10"],
