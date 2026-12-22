@@ -4,6 +4,7 @@ import os
 import sqlite3
 import sys
 import unittest
+import unittest.mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -72,6 +73,18 @@ class Match(unittest.TestCase):
         w = ("== Procuradores ==\n{| class=\"wikitable\"\n|-\n| [[Javier Teira|Teira Lafuente, Javier Bernardo]] "
              "|| || [[Partido Popular|PP]] || 2022 || 2026\n|}\n== Referencias ==\n")
         self.assertEqual(P.WIKI["es-cl"][1](w)[0]["name"], "Javier Bernardo Teira Lafuente")
+
+    def test_a_region_reads_each_of_its_wikipedia_articles(self):
+        asked = []
+
+        class Client:
+            def get_json(self, url, feed, slug, **kw):
+                asked.append(slug)
+                return {"parse": {"wikitext": ""}}
+        with unittest.mock.patch.dict(P.OWN, {}, clear=True), unittest.mock.patch.dict(P.WIKIDATA, {}, clear=True):
+            got = P.read_region(Client(), "es-md", log=lambda *a: None)
+        self.assertEqual(asked, ["es-md-prev-wiki", "es-md-prev-wiki-1"])
+        self.assertEqual(len(got), 2)
 
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
