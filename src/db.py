@@ -3638,6 +3638,7 @@ TABLES = (
     "pull_log",
     "division_whip",
     "de_judgments",
+    "de_rulings",                 # tools/country_courts.py de (22 December 2026)
     "de_petitions",
     "de_petition_snapshots",
     # The Petitionsausschuss's Sammelübersichten from DIP (29 October 2026,
@@ -4285,6 +4286,10 @@ def _init_db(conn):
     latam_elections.ensure_schema(conn)
     from src import latam_store
     latam_store.ensure_schema(conn)
+    # The Bundesverfassungsgericht's decisions (tools/country_courts.py de,
+    # 22 December 2026).
+    from src import de_store
+    de_store.ensure_schema(conn)
     from src import chamber_store
     chamber_store.ensure_schema(conn)
     # Ministers of the EU and the European editions (29 October 2026), one shared table.

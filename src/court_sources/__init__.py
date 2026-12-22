@@ -50,6 +50,7 @@ COUNTRIES = {
     "br": "br",     # Supremo Tribunal Federal: the weekly Informativo STF
     "ar": "ar",     # Corte Suprema: the Secretaría de Jurisprudencia's Novedades
     "mx": "mx",     # Suprema Corte: its comunicados (headlines only)
+    "de": "de",     # Bundesverfassungsgericht: BMJ open data, Rechtsprechung im Internet
 }
 
 # cc -> why the court is not collected (tools/country_courts.py --list).

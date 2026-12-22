@@ -45,6 +45,7 @@ from __future__ import annotations
 import datetime
 
 from src import agenda
+from src import courts
 from src import country_edition as ce
 
 BUNDESTAG = "5"              # abgeordnetenwatch's parliament id
@@ -227,10 +228,10 @@ def watchlist(config_dir=None):
 COUNTRY = ce.Country(
     cc="de", name="Germany", chamber="Bundestag", language="German",
     taxonomies=(("taxonomy-de.yaml", None),),
-    items=items,
+    items=courts.with_rulings("de", items),
     week_ahead=agenda.week_ahead_fn("de"),
     ahead_note=agenda.ahead_note_fn("de"),
-    kinds=("vote", "new", "moved", "question"),
+    kinds=("vote", "new", "moved", "question", "ruling"),
     watchlist=watchlist,
     members_note=("Bundestag recorded votes carry every member's position; the Fraktion is "
                   "the member's latest as stored."),

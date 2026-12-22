@@ -52,6 +52,11 @@ rc=0
   # the rest on later runs. Exit 3 (gaps recorded) is not a failure.
   python3 tools/de_petition_decisions.py --budget-seconds "$(bash tools/collector_budget.sh 600 "$SECONDS")" || [ $? -eq 3 ]
   python3 tools/de_courts.py
+  # The Constitutional Court's published decisions (22 December 2026,
+  # src/court_sources/de.py): the federal open data's table of contents, new
+  # BVerfG decisions only.
+  python3 tools/country_courts.py de --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+    || echo "  [gap] de-courts recorded gaps or failed; the next run retries"
   python3 tools/de_amendments.py
   # What a roll call is ON (16 October 2026, tools/amendment_text.py, src/amendtext_de.py):
   # the Drucksache's DIP text; exit 3 (gaps recorded) is not a failure.
