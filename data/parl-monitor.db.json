@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10417725440,
+  "bytes": 10422378496,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2021031660,
-  "manifest_sha256": "86c3b2acb1ea32587183966f389c345a87e191120a013c59e3e532e2c9b0e7f7",
+  "gz_total_bytes": 2021031700,
+  "manifest_sha256": "c24128bb613fcd88fb4347f8b12c3a122a1b8453995a4991d5dc56c8fa597424",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-22T23:00:32Z",
-  "sha256": "2543c04c75fee601db885e42663296a308e0f236247412a99d8818285cc7b8eb",
+  "published_utc": "2026-12-22T23:02:40Z",
+  "sha256": "57b388f37d114ef8b9d44b565421b1e557d4b746a072e9f8c003fcdac7e7170f",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -181,13 +181,13 @@
       "base_sha256": "6b6a5b3b7dabe195cb2f877e21a822d4c8986f265790d7c36262a573f3cdfb25",
       "bytes": 407535616,
       "delta": {
-        "asset": "store-core-delta-ecb2fa13cd786e23.db.gz",
-        "gz_bytes": 427443,
-        "gz_sha256": "ecb2fa13cd786e23649b6d1c09561dd7cc11966a94cfa9f64c57bce04e2ea818"
+        "asset": "store-core-delta-a0a36c3a2e3a7148.db.gz",
+        "gz_bytes": 427511,
+        "gz_sha256": "a0a36c3a2e3a7148c9b1e857aed06ccbc5d4f630df2dff315d3e96ee619c49ee"
       },
       "gz_bytes": 73182042,
       "gz_sha256": "e42dbeaeb4db85e06d1ba69cf7dc78c5db2df691920ba3c33d94e4d6b640da51",
-      "sha256": "36f52731ff232eee787af9498fff376403bd842c4e0b8acfe5864849ad0c4a38"
+      "sha256": "79f8550e2d158c5e978fe181f7210ef6c96a43b58acd00a74a038be31ae9860c"
     },
     "de": {
       "asset": "store-de-3fba610021cdff0a.db.gz",
@@ -276,10 +276,16 @@
     },
     "gt": {
       "asset": "store-gt-4bc97dbc1ae8acb3.db.gz",
-      "bytes": 107520000,
+      "base_sha256": "7263dae3c7e907bc46d5e9bad2b1a07f6b8d101a4746e52bd0823a7152c9d1af",
+      "bytes": 111398912,
+      "delta": {
+        "asset": "store-gt-delta-a707958910a8fd2f.db.gz",
+        "gz_bytes": 2012696,
+        "gz_sha256": "a707958910a8fd2f0acf9e23207a186c8e1cdfc3a25a1b7908a483055529f376"
+      },
       "gz_bytes": 18162293,
       "gz_sha256": "4bc97dbc1ae8acb33c7e1f7663b957e54f833ed85b7d6d7916a6ee03f659f3f2",
-      "sha256": "7263dae3c7e907bc46d5e9bad2b1a07f6b8d101a4746e52bd0823a7152c9d1af"
+      "sha256": "8f48abb3cdff276649a96364142e45b758db1ccb01c3275591a7f5561ca68fcc"
     },
     "hn": {
       "asset": "store-hn-397eb4fdae640ad9.db.gz",
@@ -459,11 +465,11 @@
       "sha256": "fd0a8b6512d2edf4eba20373a0bf197eb52e1bdb9f8723cf54166a20403c0bcc"
     },
     "runs": {
-      "asset": "store-runs-f6b4ed34501a3ac5.db.gz",
+      "asset": "store-runs-13a83dc904a112f5.db.gz",
       "bytes": 315392,
-      "gz_bytes": 98370,
-      "gz_sha256": "f6b4ed34501a3ac545d6ff560e7d58bbc37b6fd95e0134c8cf478acd2dbe2b13",
-      "sha256": "1036a7cd92b63dba141c72e3a884fca9fe7d56b61f61e3bf70ad02be417aa22f"
+      "gz_bytes": 98410,
+      "gz_sha256": "13a83dc904a112f58b2ddfe0bdd3d1f44afc080e537723d089adc7cc384b9d1f",
+      "sha256": "1abf7e2c862c277aa3c46d4adcab4a88811ef8e8fd6ca40b47ef85bbbb4e10ec"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -564,9 +570,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "ad3473424ce8abbfcaece2c300ed6d623a325d183168956a6b341b165e655839",
+  "store_sha": "b28c3c649666afec745b688c5cb6612087853d6d142bbdf3e0c1030a9e91db23",
   "tables": {
-    "_delta_applied": 2248,
+    "_delta_applied": 2249,
     "ad_spend": 1771,
     "amendment_text": 214548,
     "amendment_text_tries": 21519,
@@ -910,7 +916,7 @@
     "fr_votes": 4469436,
     "fr_votes_n": 4469436,
     "fundraising_series": 15,
-    "gaps": 81192,
+    "gaps": 81193,
     "gov_departments": 27,
     "gov_doc_runs": 965,
     "gov_doc_text_reads": 5675,
@@ -926,7 +932,7 @@
     "gt_initiatives": 858,
     "gt_members": 161,
     "gt_record_reads": 49,
-    "gt_rulings": 21198,
+    "gt_rulings": 26304,
     "gt_sessions": 1056,
     "gt_speeches": 59,
     "gt_vote_keys": 13578,
