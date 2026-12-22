@@ -30,6 +30,7 @@ import concurrent.futures
 import datetime
 import json
 import os
+import re
 import sys
 import time
 
@@ -123,10 +124,15 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     started = time.monotonic()
     meetings, moments, gaps = [], [], []
     try:
-        committees = ukc.parse_committees(
-            client.get_text(ukc.committees_url(base), FEED, slug + "-committees"))
+        raw = client.get_text(ukc.committees_url(base), FEED, slug + "-committees")
+        committees = ukc.parse_committees(raw)
     except FetchError as exc:
         return meetings, moments, ["{0}: committees unreadable ({1})".format(slug, exc)]
+    if not committees:
+        # an empty list is a gap, not a quiet council: Surrey's host answered a bot-check page, not the service
+        return meetings, moments, ["{0}: no committees in the service's answer ({1} bytes{2})".format(
+            slug, len(raw or ""), ", a bot check" if re.search(r"incapsula|captcha|cf-chl|just a moment", raw or "",
+                                                               re.I) else "")]
     today = datetime.date.today()
     for com in [c for c in committees if ukc.wanted(c) and ours(council, c)]:
         if time.monotonic() - started > budget_s:
