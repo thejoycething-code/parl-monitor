@@ -70,3 +70,12 @@ class Brazil(unittest.TestCase):
             got, _alike = lt.turns(words, asked)
             self.assertTrue(got and 605 < got[0][0] < 615, (asked, got))
             self.assertLess(got[0][1], 600 + 0.4 * 140, got)     # to "Devolvo a palavra ao presidente"
+
+    def test_a_word_like_the_name_is_not_the_name_again(self):
+        from src import es_youtube as yt
+        text = ("De imediato, nós ouviremos a palavra do senhor deputado Marcos Vinícius, primeiro signatário desta "
+                "frente. >> Obrigado, Giovan. " + "a todos aqui presentes " * 60 + "damos início aqui hoje. Passo a "
+                "palavra paraos meus colegas deputados também para que façam seus registros iniciais " + "x " * 40)
+        words = [(220 + i * 1.0, w) for i, w in enumerate(text.split())]
+        (a, b), = yt.turns_en(words, "Marcos Vinícius", marker=yt.mark_palavra)
+        self.assertTrue(230 < a < 240 and 480 < b < 490, (a, b))
