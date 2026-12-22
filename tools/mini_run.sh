@@ -294,7 +294,12 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         # over three hours, so us-states-ar-backfill and gt-diario-backfill
         # each queued behind one and gave up at LOCK_WAIT with nothing done.
         case "$JOB" in
-          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-4}" ;;
+          # Sixteen (22 December 2026, Chris: "ensure the Mini is running at
+          # capacity"): threads had been launching with MINI_BACKFILL_LANES=13
+          # to 18 by hand, and a backfill launched with the default waited
+          # behind four busy lanes while the processor sat 68% idle. Each lane
+          # is its own clone and store copy (APFS clones: little disk).
+          *-backfill) pool=backfill; lanes="${MINI_BACKFILL_LANES:-16}" ;;
           *) pool=collect; lanes="${MINI_COLLECT_LANES:-}"
              # Four collect lanes once the backfills are done (16 December
              # 2026, Chris: "Four collection lanes instead of two once the
@@ -315,6 +320,11 @@ if [ -z "${LOCK_SUFFIX:-}" ] && [ "${MINI_COLLECT:-1}" != 0 ] && [ -z "${JUDGE_P
         # "# mini_run: lane-pool NAME" gives the job one lane, NAME-1, that no
         # other job shares.
         own_pool=$(sed -n 's/^# mini_run: lane-pool \([a-z][a-z0-9]*\)$/\1/p' "$CLONE/jobs/$JOB.sh" 2>/dev/null | head -n 1)
+        # MINI_LANE_POOL=NAME puts one run in pool NAME instead (22 December
+        # 2026): a job sharing a pool with another that reads a different site
+        # (uk-tribunals on gov.uk behind ni-tribunals on its NI host) need not
+        # wait. Two jobs on ONE site stay in one pool.
+        case "${MINI_LANE_POOL:-}" in ''|*[!a-z0-9]*) ;; *) own_pool="$MINI_LANE_POOL" ;; esac
         [ -n "$own_pool" ] && { pool="$own_pool"; lanes=1; }
         # A re-exec (step 2) already holds its lane: the same PID, the same lane.
         best=1; best_load=

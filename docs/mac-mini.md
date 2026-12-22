@@ -974,7 +974,7 @@ same shape as the judges above:
 
 1. **Collect**, outside the writers' lock, in a lane of its own:
    `~/runner/lane-collect-N` (`MINI_COLLECT_LANES`, default 2) for scheduled
-   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 4) for
+   jobs, `~/runner/lane-backfill-N` (`MINI_BACKFILL_LANES`, default 16) for
    `*-backfill` jobs, so a scheduled job never waits behind a four-hour
    backfill. Each lane is its own clone and lock; the least busy lane is
    taken. The published store is pulled there as a copy and
@@ -1082,7 +1082,9 @@ settings (job_key) while a copy is queued or running, in a lane or under the
 writers' lock, steps aside at once (`already queued or running with the same
 settings (pid N)`). A save never steps aside.
 
-**Four backfill lanes** by default (`MINI_BACKFILL_LANES`), so a hand-run
+**Sixteen backfill lanes** by default since 22 December 2026 (four before;
+`MINI_BACKFILL_LANES`), and `MINI_LANE_POOL=NAME` moves one run out of its
+job's own lane pool when it reads a different site. So a hand-run
 backfill does not wait behind the nightly history drain. Two until 22
 November 2026: on 19 November the nightly history drain (lane 1) and the
 Brazil speeches drain (lane 2) each held a lane for over three hours, and
