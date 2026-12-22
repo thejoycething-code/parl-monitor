@@ -52,7 +52,7 @@ councils:
   trafford: {platform: moderngov, base: 'https://democratic.trafford.gov.uk/'}
   medway: {platform: moderngov, base: 'https://democracy.medway.gov.uk/'}
   dorset-council: {platform: moderngov, base: 'https://moderngov.dorsetcouncil.gov.uk/'}
-  central-bedfordshire: {platform: moderngov, base: 'https://centralbeds.moderngov.co.uk/'}
+  central-bedfordshire: {platform: moderngov, base: 'https://centralbeds.moderngov.co.uk/', disabled: true, note: 'API lists committees but no meetings since 2024; the web pages 403 the Mini (22 Dec 2026): a block, left alone'}
   leicestershire: {platform: moderngov, base: 'https://democracy.leics.gov.uk/'}
   shropshire: {platform: moderngov, base: 'https://shropshire.gov.uk/committee-services/'}
   bath-and-north-east-somerset: {platform: moderngov, base: 'https://democracy.bathnes.gov.uk/'}
