@@ -56,7 +56,7 @@
  },
  "https://capitol.tn.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-22",
   "reason": "<urlopen error [Errno 61] Connection refused>"
  },
  "https://coga.prod.acquia-sites.com": {
@@ -121,7 +121,7 @@
  },
  "https://olis.oregonlegislature.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-22",
   "reason": "<urlopen error timed out>"
  },
  "https://pub.njleg.state.nj.us": {
@@ -148,11 +148,6 @@
   "first": "2026-10-12",
   "last": "2026-12-22",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1082)>"
- },
- "https://sitl.diputados.gob.mx": {
-  "first": "2026-12-22",
-  "last": "2026-12-22",
-  "reason": "<urlopen error timed out>"
  },
  "https://webserver.rilin.state.ri.us": {
   "first": "2026-12-20",
@@ -183,11 +178,6 @@
   "first": "2026-12-20",
   "last": "2026-12-20",
   "reason": "<urlopen error [Errno 61] Connection refused>"
- },
- "https://www.cga.ct.gov": {
-  "first": "2026-12-20",
-  "last": "2026-12-20",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://www.chrisevansmp.com": {
   "first": "2026-11-22",
