@@ -111,6 +111,30 @@ class Store(unittest.TestCase):
         got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
         self.assertEqual(got, {"s#1": None, "s#2": None, "s#3": "w:C"})
 
+    def test_a_one_surname_fit_beside_the_fuller_form_of_the_same_speaker(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                     "VALUES ('es-as','w:C','Covadonga Tomé','eswiki',1)")
+        for sid, speaker, pid in (("t#1", "COVADONGA TOMÉ NESTAL", "w:C"), ("t#2", "TOMÉ NESTAL", None),
+                                  ("t#3", "TOMÉ ARIAS", None)):
+            conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role, person_id) VALUES (?,?,?,?,?)",
+                         (sid, "as:doc-1", speaker, "member", pid))
+        P.link_speeches(conn, log=lambda *a: None)
+        got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
+        self.assertEqual(got, {"t#1": "w:C", "t#2": None, "t#3": None})    # two speakers would take her: neither
+        conn.execute("DELETE FROM esr_speeches WHERE speech_id='t#3'")
+        P.link_speeches(conn, log=lambda *a: None)
+        self.assertEqual(conn.execute("SELECT person_id FROM esr_speeches WHERE speech_id='t#2'").fetchone()[0], "w:C")
+
+    def test_basque_ergative(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                     "VALUES ('es-pv','own:A','Amaia Martínez Grisaleña','own',1)")
+        conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role) VALUES "
+                     "('b#1','pv:doc-1','AMAIA MARTÍNEZ GRISALEÑAK','member')")
+        P.link_speeches(conn, log=lambda *a: None)
+        self.assertEqual(conn.execute("SELECT person_id FROM esr_speeches").fetchone()[0], "own:A")
+
     def test_the_wikidata_query_bounds_the_earlier_legislature(self):
         q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")
         self.assertIn("wd:Q42407451", q)
