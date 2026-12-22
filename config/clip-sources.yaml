@@ -2459,6 +2459,27 @@ gt:
     information request 727-2026 (tools/gt_chamber.py). The same information
     request channel could ask for the video files. docs/clip-options.md (research, 4 December 2026).
 
+gt-com:
+  name: Congreso de la República de Guatemala
+  # built without asking (Chris's standing rule): by name and day (5 December 2026), the session on the
+  # Congreso's own YouTube channel (src/es_youtube.py); www.congreso.gob.gt itself is not fetched
+  status: manual
+  agreement: null
+  route: attached-file
+  fetch: youtube
+  channel: UCg27KalFYqF2nRpR129L4Nw
+  credit: "Video: Congreso de la República de Guatemala"
+  post_credit: "Video: Congreso de la República de Guatemala (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+  source: "Congreso de la República de Guatemala (Facebook and YouTube); its committees on the same channel (22 December 2026)"
+  terms: >-
+    No reuse terms found; www.congreso.gob.gt is behind Incapsula for the
+    laptop. Speeches are read from the Diario de Sesiones PDFs sent under
+    information request 727-2026 (tools/gt_chamber.py). The same information
+    request channel could ask for the video files. docs/clip-options.md (research, 4 December 2026).
+
 # The rest of Latin America by name and day (5 December 2026), on each chamber's own YouTube channel, the
 # chair's "tiene la palabra" with the name after (src/es_youtube.py). Reuse terms not yet read: built under Chris's
 # standing rule ("Assume permission we don't need to email"), in house style.
@@ -2558,6 +2579,18 @@ pe:
   retention_days: 30
   language: es
 
+pe-com:
+  name: "Congreso de la República del Perú"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC9HLcODpEZuBRLSKXZx5igw
+  credit: "Video: Congreso de la República del Perú"
+  post_credit: "Video: Congreso de la República del Perú (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 ec:
   name: "Asamblea Nacional del Ecuador"
   status: manual
@@ -2594,7 +2627,31 @@ pa:
   retention_days: 30
   language: es
 
+pa-com:
+  name: "Asamblea Nacional de Panamá"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCt2lW_EYkj8swSLv6-Ec8Qg
+  credit: "Video: Asamblea Nacional de Panamá"
+  post_credit: "Video: Asamblea Nacional de Panamá (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
 sv:
+  name: "Asamblea Legislativa de El Salvador"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC-2FS9wRyGWheaIxYuC19Iw
+  credit: "Video: Asamblea Legislativa de El Salvador"
+  post_credit: "Video: Asamblea Legislativa de El Salvador (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+sv-com:
   name: "Asamblea Legislativa de El Salvador"
   status: manual
   route: attached-file
@@ -2631,6 +2688,18 @@ bo:
   language: es
 
 py-sen:
+  name: "Cámara de Senadores del Paraguay"
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCMXLvWR4z1Z4P4JvubxMQtg
+  credit: "Video: Cámara de Senadores del Paraguay"
+  post_credit: "Video: Cámara de Senadores del Paraguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+py-sen-com:
   name: "Cámara de Senadores del Paraguay"
   status: manual
   route: attached-file
@@ -5011,6 +5080,62 @@ us-mp-house:
 # The rest of Latin America on its chambers' own YouTube channels (5 December 2026, "Keep going on all
 # legislatures in all countries we operate"), as Uruguay's and Bolivia's deputies: src/es_youtube.py.
 cr:
+  name: Asamblea Legislativa de Costa Rica
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCWN0rIWneMdqRmZ4yHs5GuA
+  credit: "Video: Asamblea Legislativa de Costa Rica"
+  post_credit: "Video: Asamblea Legislativa de Costa Rica (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+uy-sen:
+  name: Cámara de Senadores del Uruguay
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCyM7oro5NhR5oPyMEFB_rUA
+  credit: "Video: Cámara de Senadores del Uruguay"
+  post_credit: "Video: Cámara de Senadores del Uruguay (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+bo-sen:
+  name: Cámara de Senadores de Bolivia
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCLPWAY7_UfAmQu1FbJhBh_Q
+  credit: "Video: Cámara de Senadores de Bolivia"
+  post_credit: "Video: Cámara de Senadores de Bolivia (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ni:
+  name: Asamblea Nacional de Nicaragua
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UC-HfoNoaBRBYKTnPaNsncYA
+  credit: "Video: Asamblea Nacional de Nicaragua"
+  post_credit: "Video: Asamblea Nacional de Nicaragua (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+ve:
+  name: Asamblea Nacional de Venezuela
+  status: manual
+  route: attached-file
+  fetch: youtube
+  channel: UCpqNgxhtBcCk4mVIqz26W2w
+  credit: "Video: Asamblea Nacional de Venezuela"
+  post_credit: "Video: Asamblea Nacional de Venezuela (YouTube)"
+  logo: true
+  retention_days: 30
+  language: es
+
+cr-com:
   name: Asamblea Legislativa de Costa Rica
   status: manual
   route: attached-file

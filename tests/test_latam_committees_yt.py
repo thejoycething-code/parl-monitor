@@ -104,3 +104,27 @@ class SpanishSenate(unittest.TestCase):
                           facts_fn=lambda v, lang=None: (datetime.date(2026, 9, 30), 3600.0))
         self.assertEqual("j", got[0]["video"])
         self.assertTrue(300 < got[0]["at"] < 310, got[0]["at"])
+
+
+class MoreChambers(unittest.TestCase):
+    """22 December 2026: Paraguay's Senate, Costa Rica, Panama, Guatemala, El Salvador and Peru stream committees on
+    their plenary's channel."""
+
+    def test_routed(self):
+        for cc in ("py-sen", "cr", "pa", "gt", "sv", "pe"):
+            self.assertEqual(cc + "-com", yt.committee_of(cc, "clip X at the committee on 16 December"))
+
+    def test_read_as_their_plenary(self):
+        for cc in ("py-sen-com", "cr-com", "pa-com", "gt-com", "sv-com", "pe-com"):
+            self.assertIn(cc, yt.LATAM_CHANNELS)
+            self.assertNotIn(cc, yt.HEAR_ON_REQUEST)
+
+    def test_dated_as_their_plenary(self):
+        day = datetime.date(2026, 12, 16)
+        self.assertEqual(["x"], [i for i, _t in yt.on_day(
+            [("x", "Comisión Permanente Ordinaria de Asuntos Económicos, 16 diciembre 2026")], day, "cr-com")])
+        self.assertEqual(["x"], [i for i, _t in yt.on_day([("x", "COMISIÓN DE INDUSTRIA Y COMERCIO- 16/12/2026")], day, "py-sen-com")])
+
+    def test_the_earlier_committees_keep_their_forms(self):
+        self.assertEqual(["com1"], [i for i, _t in yt.on_day([("com1", "COMISIÓN DE PRESUPUESTO 10-12-26")],
+                                                              datetime.date(2026, 12, 10), "ar-sen-com")])

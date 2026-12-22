@@ -1482,3 +1482,7 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Tóth Norbert, Legislative Committee, 17 December 2026.
 - **The Belgian Senate** (21 December 2026): senate.be answers a Cloudflare challenge, and no Senate channel was found
   elsewhere: blocked.
+- **Six more chambers' committees** (src/es_youtube.py COMMITTEE_OF, 22 December 2026): Paraguay's Senate (38 of its
+  last 100 streams), Costa Rica (37), Panama (19), Guatemala (13), El Salvador (11) and Peru (9) stream committees on
+  their plenary's own channel. Each reads as its plenary does (captions only, its date forms, its roster); the plenary's
+  terms are copied. Ecuador, Uruguay, the Dominican Republic, Honduras, Bolivia and Croatia's channels carry few or none.
