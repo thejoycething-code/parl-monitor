@@ -437,6 +437,27 @@ class BudgetVolumeTests(unittest.TestCase):
         self.assertNotIn("Dos", got["264"][0][0])
         self.assertEqual(got["265"][0][1], "Vox")
 
+    def test_a_series_running_on_from_the_volume_before_carries_its_group(self):
+        prev = "El Grupo Parlamentario Ciudadanos, al amparo del Reglamento, presenta\n000569\nJUSTIFICACIÓN: a.\n"
+        text = "C Congreso\n000571 ENMIENDA Nº 313\nTIPO DE ENMIENDA: ALTA\nJUSTIFICACIÓN: b.\n"
+        self.assertEqual(es.last_letter_group(prev), "Ciudadanos")
+        self.assertEqual(es.split_volume(text, 571, 892)["571"][0][1], "")
+        self.assertEqual(es.split_volume(text, 571, 892, "Ciudadanos")["571"][0][1], "Ciudadanos")
+
+    def test_carried_reads_the_cached_volume_before_only(self):
+        import json, os, tempfile
+        tmp = tempfile.mkdtemp()
+        r = es.SpainReader(FakeClient({}, set()))
+        r.ocr_dir = tmp
+        a = ("https://www.congreso.es/docu/pge2022/enmiendas/Enmiendas_Presupuestos_2022_TOMO_II_259-570.pdf", 259, 570)
+        b = ("https://www.congreso.es/docu/pge2022/enmiendas/Enmiendas_Presupuestos_2022_TOMO_III_571-892.pdf", 571, 892)
+        self.assertEqual(r._carried([a, b], b), "")
+        with open(r._cache_path(a[0]), "w", encoding="utf-8") as fh:
+            json.dump({"url": a[0], "engine": "scanner text layer",
+                       "pages": ["El Grupo Parlamentario Ciudadanos, al amparo de X, presenta\n"]}, fh)
+        self.assertEqual(r._carried([a, b], b), "Ciudadanos")
+        self.assertEqual(r._carried([a, b], a), "")
+
     def test_a_scanner_text_layer_is_marked_ocr_too(self):
         import tempfile
         r = self._reader(self.BODY, tempfile.mkdtemp())
