@@ -107,6 +107,10 @@ jobs:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
           VERCEL_ORG_ID: team_rpnwoDBcJ5Wz1K5P8UCTGY2k
           VERCEL_PROJECT_ID: prj_Cv2N8QJyqEKqdtphNT5X79sIVYsq
+          # The site's Blob inputs (debate pack choices, marks). The Mini gets this
+          # key from Proton Pass; without it here the backup would depend on the
+          # old website project (tools/blob_key.sh).
+          BLOB_READ_WRITE_TOKEN: ${{ secrets.BLOB_READ_WRITE_TOKEN }}
           SKIP_SUITE: ${{ inputs.skip_suite }}
         run: |
           bash jobs/deploy-tracker.sh 2>&1 | tee /tmp/deploy-tracker.log
