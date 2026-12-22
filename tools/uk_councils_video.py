@@ -81,6 +81,19 @@ def channel_listing(url, depth=120):
     return out
 
 
+def same_day(video_id, dated, slack=3):
+    """Was the video streamed or posted within `slack` days after the meeting (or the day before)?"""
+    from src import es_youtube as ey
+    try:
+        day, _secs = ey.video_facts(video_id, lang="en")
+    except (OSError, ValueError):
+        return False
+    if day is None:
+        return False
+    delta = (day - datetime.date.fromisoformat(dated)).days
+    return -1 <= delta <= slack
+
+
 def wanted_meetings(conn, since, only=None):
     rows = conn.execute(
         "SELECT m.council, m.meeting_id, m.committee_id, m.committee, m.dated, m.webcast, m.url, m.moments "
@@ -145,6 +158,11 @@ def do_meeting(conn, client, council, row, tax, wl, captions, folder, listings, 
     except FetchError as exc:
         note = "page refused" if "403" in str(exc) else "page unreadable"
     media = next((m for m in found if m.kind == "youtube"), None) or (found[0] if found else None)
+    if media is not None and media.kind == "youtube" and captions and not same_day(media.video_id, dated):
+        # a page can still list an earlier meeting's recording (Portsmouth, 22 December 2026: one video on
+        # two meetings' pages): a YouTube video is taken only when it was streamed or posted within days
+        note = "page's video is from another day"
+        media = next((m for m in found if m.kind != "youtube"), None)
     if media is None and council.get("youtube") and captions:
         if slug not in listings:
             listings[slug] = channel_listing(council["youtube"])

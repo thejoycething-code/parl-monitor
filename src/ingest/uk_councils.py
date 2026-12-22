@@ -110,7 +110,8 @@ _KEEP = re.compile(
     r"\bcouncil\b|cabinet|executive|scrutiny|overview|health|wellbeing|well-being|children|"
     r"young people|school|education|sacre|religious education|adult|social care|equalit|"
     r"communit|inclusion|policy|corporate parenting|families|public protection|safer|"
-    r"licensing committee$|licensing policy|culture|libraries|leisure", re.I)
+    r"licensing committee$|licensing policy|culture|libraries|leisure|combined authority|mayor|"
+    r"\bboard$|^(?:gmca|wmca|wyca|lcrca|symca|neca|weca|tvca|cpca|emcca|ynyca)\b", re.I)
 _SKIP = re.compile(
     r"planning|development control|development management|audit|pension|appeal|"
     r"appointment|disciplinary|personnel|employment|remuneration|standards|"
