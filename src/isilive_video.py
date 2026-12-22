@@ -212,6 +212,14 @@ def bc_sittings(day, get, categories=BC_HOUSE):
     return out
 
 
+def hear_url(url):
+    """The file a sitting is heard from: BC's HLS master names its lowest rendition's single fragmented MP4
+    ("..._0033.m3u8" -> "..._0033-240p.mp4"), which the hearer fetches whole (heard.WHOLE_FIRST); others as given."""
+    if "/VideoArchive/Media/MeetingStream/" in url and url.endswith(".m3u8"):
+        return url[:-len(".m3u8")] + "-240p.mp4"
+    return url
+
+
 def sittings(cc, day, get=_get):
     """[(key, url)]: each sitting that day (British Columbia sits mornings and afternoons apart)."""
     if cc in ("ca-bc", "ca-bc-supply"):

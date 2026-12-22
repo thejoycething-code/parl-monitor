@@ -28,6 +28,25 @@ MLX_PYTHON = os.path.join(os.path.expanduser("~"), "runner", "mlxw", "bin", "pyt
 MLX_MODEL = "mlx-community/whisper-large-v3-turbo"
 
 
+# Hosts whose files ffmpeg's TLS cannot read straight through (22 December 2026: BC's video archive stalls ffmpeg
+# 390 KB into a sitting's MP4, from the laptop and the Mini, where curl reads it at 5 MB/s): fetched whole first.
+WHOLE_FIRST = ("hansard.leg.bc.ca",)
+
+
+def _whole(url, path, chunk=1 << 20):
+    """The file at `url` saved to `path` (urllib, with config/tls's intermediates) -> path."""
+    import urllib.request
+    from src.http import tls_context
+    req = urllib.request.Request(url, headers={"User-Agent": _ua()})
+    with urllib.request.urlopen(req, timeout=60, context=tls_context()) as r, open(path, "wb") as fh:
+        while True:
+            b = r.read(chunk)
+            if not b:
+                break
+            fh.write(b)
+    return path
+
+
 class Queued(ValueError):
     """A sitting queued for hearing: the message says so, and when the clip will follow."""
 
@@ -145,6 +164,8 @@ def _audio(source, wav, ffmpeg):
         from src import us_relay
         if us_relay.carries(url):       # New Jersey's: only a GitHub runner reaches it
             url = us_relay.sound(url, os.path.join(os.path.dirname(wav), "source.ogg"), span=source.get("span"))
+        elif re.match(r"https?://([^/]+)", url) and re.match(r"https?://([^/]+)", url).group(1) in WHOLE_FIRST:
+            url = _whole(url, os.path.join(os.path.dirname(wav), "source" + os.path.splitext(url.split("?")[0])[1]))
     ua = ["-user_agent", _ua()] if re.match(r"https?://", url) else []   # a local file takes no user agent
     from src.http import ffmpeg_env       # intermediates a host leaves out (config/tls): BC's video archive;
     #                                       and a routed host's in-country proxy (config/geo_routes.yaml): Ohio

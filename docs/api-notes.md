@@ -2642,3 +2642,12 @@ select committee. The Hansard listing's houseLink still names the old host.
 
 media.parliament.tas.gov.au, which answered plainly on 20 December, timed out on connect from the laptop and the
 Mini alike (07:30 UTC). Left alone; tried again later.
+
+## BC's video archive and ffmpeg (22 December 2026)
+
+hansard.leg.bc.ca/VideoArchive serves each meeting as an HLS master over byte ranges of one fragmented MP4 per
+rendition. ffmpeg (with config/tls's bundle or without) stalls about 390 KB into the file from the start of a sitting,
+on the laptop and the Mini, while curl and urllib read it at about 5 MB/s, and a seek (-ss 1800) reads fine. The
+hearer had heard an 8-hour sitting as two words ("Thank you."). It now fetches the 240p rendition's MP4 whole
+(heard.WHOLE_FIRST, isilive_video.hear_url) and reads that file locally: Committee C of 26 May (28 minutes), 2,322
+words to 27:42. Clips still cut from the master with a seek.

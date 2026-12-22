@@ -308,3 +308,34 @@ class Certificates(unittest.TestCase):
                              today=datetime.date(2026, 12, 9), get=get, heard_words=lambda k: None, ask=ask,
                              ridings=BC_RIDINGS)
         self.assertEqual(["ca-bc-va-2026-05-05-1922", "ca-bc-va-2026-05-05-1923"], asked)
+
+
+class HearWhole(unittest.TestCase):
+    """22 December 2026: ffmpeg's TLS stalls 390 KB into BC's archive files, so the hearer fetches the lowest
+    rendition's single MP4 whole first."""
+
+    def test_the_lowest_rendition_is_heard(self):
+        self.assertEqual("https://hansard.leg.bc.ca/VideoArchive/Media/MeetingStream/1924/BCLEG_HOUSE_2605061329_0033-240p.mp4",
+                         iv.hear_url("https://hansard.leg.bc.ca/VideoArchive/Media/MeetingStream/1924/BCLEG_HOUSE_2605061329_0033.m3u8"))
+        self.assertEqual("https://example.org/a.mp4", iv.hear_url("https://example.org/a.mp4"))
+
+    def test_fetched_whole_then_read_locally(self):
+        import os
+        import tempfile
+        from unittest import mock
+        from src import heard
+        got = {}
+
+        def whole(url, path):
+            got["url"], got["path"] = url, path
+            return path
+
+        def run(cmd, **kw):
+            got["input"] = cmd[cmd.index("-i") + 1]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(heard, "_whole", whole), \
+                mock.patch.object(heard.subprocess, "run", run):
+            heard._audio({"url": "https://hansard.leg.bc.ca/VideoArchive/Media/MeetingStream/1/x-240p.mp4"},
+                         os.path.join(tmp, "sitting.wav"), "ffmpeg")
+        self.assertEqual(got["input"], got["path"])
+        self.assertTrue(got["path"].endswith("source.mp4"))
+
