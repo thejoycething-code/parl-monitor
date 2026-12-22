@@ -77,7 +77,11 @@ WIKI = {
     # (Carmona Osorio, Arce García: 22 December 2026)
     "es-md": [("XII Legislatura de la Asamblea de Madrid", esm.parse_wiki_pleno, "es"),
               ("Anexo:Diputados de la XIII legislatura de la Comunidad de Madrid", esm.parse_wiki_deputies_annex, "es")],
-    "es-as": ("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
+    # Asturias: both legislatures' annexes too, every deputy who sat (González Vegas, Braña Santos, Venta Cueli
+    # of the XII and Blanco Urizar of the XI were in no list: 22 December 2026)
+    "es-as": [("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
+              ("Anexo:Diputados de la XII legislatura de Asturias", esm.parse_wiki_deputies_annex, "es"),
+              ("Anexo:Diputados de la XI legislatura de Asturias", esm.parse_wiki_deputies_annex, "es")],
     "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
     "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
     "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_elected_table, "es"),   # a table
