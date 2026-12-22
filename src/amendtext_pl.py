@@ -423,6 +423,25 @@ def act_name(title):
     return _norm(m.group(1)) if m else None
 
 
+def same_act(vote_title, print_title):
+    """A vote's agenda title and a print's title are about the same bill (the
+    chair's prints for a 9th-term vote are checked against it): at least half
+    the vote title's own words (their first five letters, past the words
+    every report has) are in the print's title. Joined bills ("o poselskich
+    projektach ustaw: ...") and a shortened agenda title still agree."""
+    def words(t):
+        t = re.sub(r"^\s*Pkt\.?\s*\d+\.?\s*porz\.\s*dzien\.\s*", "", t or "")
+        return {w[:5] for w in re.findall(r"\w+", _norm(t)) if len(w) >= 5 and w[:5] not in _COMMON}
+    a, b = words(vote_title), words(print_title)
+    return bool(a and b) and len(a & b) >= max(1, len(a) / 2)
+
+
+_COMMON = {w[:5] for w in ("sprawozdanie", "komisji", "projekcie", "projektach", "projektu", "ustawy", "ustaw",
+                           "zmianie", "niektórych", "innych", "poselskim", "poselskich", "rządowym", "obywatelskim",
+                           "senatu", "uchwale", "sprawie", "przedstawionym", "prezydenta", "rzeczypospolitej",
+                           "polskiej", "dotyczących", "oraz", "dodatkowe")}
+
+
 def index_prints(index, term, sitting, title, kind):
     """The prints a past term's vote links to, [] when none or not unique.
     The titles _choose reads go with them ((number, title) pairs)."""
@@ -538,6 +557,7 @@ class PolandReader(amendtext.Reader):
         self._ocr = set()
         self._index = None
         self._chair = None
+        self._said = set()
 
     def taxonomy(self):
         if self._tax is None:
@@ -569,6 +589,7 @@ class PolandReader(amendtext.Reader):
             said = self._chair.get(k) if not prints else None
             if said:
                 prints = list(said.get("prints") or [])
+                self._said.add(k)
                 if not vote_numbers({"topic": tp}):     # the record's own numbers first
                     tp = "głosowanie nad " + said.get("q", "")
             if not prints and term is not None and int(term) < 9:
@@ -663,6 +684,12 @@ class PolandReader(amendtext.Reader):
                         self._past[(int(term), q)] = self._record(term, q).get("title") or ""
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
+            if row.get("key") in self._said and not any(
+                    same_act(row.get("vote_title"), self._past.get((int(term), q)))
+                    for q in row.get("prints") or [] if not q.endswith("-A")):
+                # The chair's prints are another act's: never read them.
+                return amendtext.unreadable(refs, "the chair's prints ({0}) are not this vote's act".format(
+                    ", ".join(row.get("prints") or [])))
             q, how = self._choose(row, kind)
             refs = [refs[0], "druk {0}".format(q) if q else "?" + how]
         if refs[1].startswith("?") and kind == "mniejszosc" and nums:

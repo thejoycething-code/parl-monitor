@@ -30,7 +30,8 @@ class ChairEvents(unittest.TestCase):
         self.assertEqual([e[0] for e in evs], ["odrzuceniem poprawek 1., 5. i 8.", "odrzuceniem 2. poprawki",
                                                "przyjęciem 75. wniosku mniejszości",
                                                "przyjęciem 76. wniosku mniejszości", "przyjęciem 9. poprawki"])
-        self.assertEqual(evs[0][1:], (449, [3, 8, 438], ["1108", "1110"]))
+        self.assertEqual(evs[0][1:4], (449, [3, 8, 438], ["1108", "1110"]))
+        self.assertEqual(evs[0][4], 30)
         self.assertEqual(evs[1][2], [1, 2, 443])            # the majority read out is not a count
         self.assertEqual(evs[4][2], [0, 4, 440])            # "Nikt nie był za"
 
@@ -58,3 +59,36 @@ class ChairEvents(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ChairPrintsOfThePoint(unittest.TestCase):
+    """A vote takes the prints named under its own point, never an earlier
+    point's (22 December 2026: 1,126 had the point before's)."""
+
+    TEXT = ("Przystępujemy do rozpatrzenia punktu 6. porządku dziennego: Sprawozdanie (druki nr 400 i 406). "
+            "Kto z pań i panów posłów jest za przyjęciem 1. poprawki, zechce nacisnąć przycisk. Głosowało 400 "
+            "posłów. 100 - za, 290 - przeciw, 10 się wstrzymało. Wyniki głosowania. Powracamy do rozpatrzenia "
+            "punktu 7. porządku dziennego: Sprawozdanie Komisji. Dodatkowe sprawozdanie komisji to druk nr 390-A. "
+            "Komisja wnosi o uchwalenie projektu ustawy z druku nr 390. Kto z pań i panów posłów jest za "
+            "przyjęciem 2. poprawki, zechce nacisnąć przycisk. Głosowało 401 posłów. 101 - za, 290 - przeciw, "
+            "10 się wstrzymało. Wyniki głosowania. Przystępujemy do rozpatrzenia punktu 8. porządku dziennego: "
+            "Sprawozdanie. Kto z pań i panów posłów jest za przyjęciem 3. poprawki, zechce nacisnąć przycisk. "
+            "Głosowało 402 posłów. 102 - za, 290 - przeciw, 10 się wstrzymało. Wyniki")
+
+    def test_prints_named_under_the_point_only(self):
+        evs = cv.events(self.TEXT)
+        self.assertEqual([(e[3], e[4]) for e in evs], [(["400", "406"], 6), (["390-A", "390"], 7), ([], 8)])
+
+
+class ChairPrintsChecked(unittest.TestCase):
+    def test_the_print_must_be_about_the_votes_bill(self):
+        self.assertTrue(pl.same_act(
+            "Pkt 28. porz. dzien. Sprawozdanie Komisji o poselskich projektach ustaw: o zmianie ustawy o ochronie "
+            "zwierząt oraz niektórych innych ustaw, o zmianie ustawy o ochronie zwierząt",
+            "Sprawozdanie Komisji Rolnictwa i Rozwoju Wsi o poselskim projekcie ustawy o zmianie ustawy o ochronie "
+            "zwierząt oraz o poselskim projekcie ustawy"))
+        self.assertFalse(pl.same_act(
+            "Pkt 15. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o zmianie ustawy o "
+            "Solidarnościowym Funduszu Wsparcia Osób Niepełnosprawnych oraz niektórych innych ustaw",
+            "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku "
+            "akcyzowym"))
