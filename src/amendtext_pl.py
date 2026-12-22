@@ -291,6 +291,16 @@ def items(text, start=None, scan=False):
                     expect = n
                     break
                 m = None
+        elif closed and not m and cur is not None and not ocr:
+            # A number the print itself leaves out (the 2020 budget's report
+            # goes 187) to 189), druk 9/204, 22 December 2026): after a closed
+            # item, the next printed number goes on.
+            for n in range(expect + 1, expect + 1 + SKIP):
+                m = _ITEM.match(s)
+                if m and int(m.group(1)) == n:
+                    expect = n
+                    break
+                m = None
         if m:
             ocr = ocr or not m.group(1).isdigit()
         if m and (not ocr or _INSTRUCTS.match(s[m.end():])):
@@ -439,7 +449,9 @@ def same_act(vote_title, print_title):
 _COMMON = {w[:5] for w in ("sprawozdanie", "komisji", "projekcie", "projektach", "projektu", "ustawy", "ustaw",
                            "zmianie", "niektórych", "innych", "poselskim", "poselskich", "rządowym", "obywatelskim",
                            "senatu", "uchwale", "sprawie", "przedstawionym", "prezydenta", "rzeczypospolitej",
-                           "polskiej", "dotyczących", "oraz", "dodatkowe")}
+                           "polskiej", "dotyczących", "oraz", "dodatkowe",
+                           # the reading the agenda names ("- trzecie czytanie", 9/204)
+                           "pierwsze", "drugie", "trzecie", "czytanie")}
 
 
 def index_prints(index, term, sitting, title, kind):

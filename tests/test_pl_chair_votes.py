@@ -92,3 +92,17 @@ class ChairPrintsChecked(unittest.TestCase):
             "Solidarnościowym Funduszu Wsparcia Osób Niepełnosprawnych oraz niektórych innych ustaw",
             "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy o zmianie ustawy o podatku "
             "akcyzowym"))
+
+
+class Budget2020(unittest.TestCase):
+    def test_the_reading_named_on_the_agenda_is_not_the_bill(self):
+        self.assertTrue(pl.same_act(
+            "Pkt 1. porz. dzien. Sprawozdanie Komisji o rządowym projekcie ustawy budżetowej na rok 2020 - trzecie "
+            "czytanie", "Sprawozdanie Komisji Finansów Publicznych o rządowym projekcie ustawy budżetowej na rok 2020."))
+
+    def test_a_number_the_print_leaves_out_does_not_end_the_list(self):
+        text = ("Komisja przedstawia następujące wnioski mniejszości:\n"
+                "187) W części 13 zmniejszyć wydatki o kwotę 10.000 tys. zł\n– poseł Z. Czernow\n\n"
+                "189) W części 13 zmniejszyć wydatki o kwotę 20.000 tys. zł\n– poseł Z. Czernow\n")
+        found = pl.items(text.replace("187)", "1)").replace("189)", "3)"), pl._MINORITY_START)
+        self.assertEqual(sorted(found), [1, 3])
