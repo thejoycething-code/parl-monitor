@@ -581,3 +581,17 @@ class PolandResolutionSheets(unittest.TestCase):
     def test_one_motion_after_a_paragraph(self):
         text = "następujący wniosek mniejszości: \n\nPo akapicie dziewiątym dodać nowy akapit w brzmieniu: \n„Sejm RP.”. \n– poseł A. B.\n"
         self.assertEqual(sorted(pl.items(text, pl._MINORITY_START)), [1])
+
+
+class PolandSheets2015(unittest.TestCase):
+    def test_sheet_titles(self):
+        for t in ("Do druku nr 551 - poprawki zgłoszone w czasie drugiego czytania",
+                  "Do druków nr 558 i 693 - zestawienie poprawek zgłoszonych w drugim czytaniu",
+                  "Do druku nr 20 - zgłoszone poprawki i wnioski."):
+            self.assertTrue(pl._SHEET_TITLE.search(t), t)
+        self.assertIsNone(pl._SHEET_TITLE.search("Do druku nr 551 - opinia BAS"))
+
+    def test_a_motion_to_reject_opens_a_sheet(self):
+        text = ("(druki nr 12 i 20)\n1) odrzucić projekt ustawy;\n– poseł S. Neumann w imieniu KP PO\n"
+                "2) wart. 1 skreślić pkt 1;\n– poseł S. Neumann w imieniu KP PO\n")
+        self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2])
