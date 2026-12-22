@@ -666,16 +666,18 @@ VOTES = [
          "positions.", est_requests=50),
     Plan("sv", "votes", "ready", "Asamblea Legislativa vote list and vote PDFs by legislature",
          "2012-05-18",
-         "--full-list per legislature; the 2015-2018 and 2018-2021 PDF layouts are untested (a "
-         "PDF it cannot read is a gap: the first run says); 2012-2015's CSV-like layout is "
-         "not read, so that legislature needs a parser first. About 300 MB of PDFs archived.",
+         "--full-list per legislature; a PDF it cannot read is a gap (the first run says); "
+         "2012-2015's comma-separated layout is read by parse_vote_csv. About 300 MB of PDFs archived.",
          periods=tuple(Period("leg-" + leg, s0, e0,
                               ("tools/sv_rollcalls.py", "--legislature", leg, "--full-list",
                                "--budget-seconds", B), 2000)
                        for leg, s0, e0 in (("2024-2027", "2024-05-01", WEEKLIES_FROM),
                                            ("2021-2024", "2021-05-01", "2024-04-30"),
                                            ("2018-2021", "2018-05-01", "2021-04-30"),
-                                           ("2015-2018", "2015-05-01", "2018-04-30"))),
+                                           ("2015-2018", "2015-05-01", "2018-04-30"),
+                                           # 22 December 2026: its comma-separated PDFs read
+                                           # (parse_vote_csv); the list holds them with documents.
+                                           ("2012-2015", "2012-05-01", "2015-04-30"))),
          # 14 December 2026: the sitting legislature's own past had no period, and the
          # weekly reads only new pages: the store holds no vote of Feb to Jun 2025.
          hosts=("www.asamblea.gob.sv",)),

@@ -479,3 +479,21 @@ class TwoNamesALineTests(unittest.TestCase):
                                           ("Mario Marroquín", "ARENA", "SI"),
                                           ("Rodrigo Avila", "ARENA", "No Votado"),
                                           ("Carlos Reyes", "SIN GRUPO", "SI")])
+
+
+class CsvLayoutTests(unittest.TestCase):
+    """2012-2015: the vote PDFs are comma-separated lines (5 April 2013, ACTAS)."""
+
+    def test_csv_vote(self):
+        from unittest import mock
+        lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",
+                 "1,Reyes Sigfrido,FMLN,Sí", "4,d`Aubuisson Roberto,ARENA,No", "33,Soto Rigoberto ,ARENA,Sí",
+                 "34,Peña Mariela,ARENA,No votó"]
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines[:6], lines[6:]]):
+            v = sv.parse_vote_pdf(b"%PDF")
+        self.assertEqual(v["vote_name"], "ACTAS")
+        self.assertEqual(v["started"], "2013-04-05T10:57:00")
+        self.assertEqual(v["totals"], {"SI": 2, "NO": 1, "ABST": 0, "No Votado": 1})
+        self.assertEqual(v["positions"], [("Reyes Sigfrido", "FMLN", "SI"), ("d`Aubuisson Roberto", "ARENA", "NO"),
+                                          ("Soto Rigoberto", "ARENA", "SI"), ("Peña Mariela", "ARENA", "No Votado")])
+        self.assertEqual(v["groups"], {"FMLN": [1, 0], "ARENA": [1, 1]})

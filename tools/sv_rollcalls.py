@@ -274,6 +274,8 @@ def parse_vote_pdf(raw):
     lines = [ln for p in pages for ln in p]
     if not lines:
         return None
+    if any(ln.startswith("List Votos,") for ln in lines[:8]):
+        return parse_vote_csv(lines)
     out = {"meeting": None, "vote_name": None, "started": None, "totals": {},
            "groups": {}, "positions": []}
     section = None
@@ -345,6 +347,41 @@ def parse_vote_pdf(raw):
         i += 1
     if "No Votado" not in out["totals"] and out["positions"]:
         out["totals"]["No Votado"] = sum(1 for p in out["positions"] if p[2] == "No Votado")
+    return out
+
+
+_CSV_POS = {"sí": "SI", "si": "SI", "no": "NO", "abstención": "ABST", "abstencion": "ABST"}
+_CSV_TOTALS = {"sí": "SI", "si": "SI", "no": "NO", "abstención": "ABST", "abstencion": "ABST",
+               "no votaron": "No Votado"}
+
+
+def parse_vote_csv(lines):
+    """The 2012-2015 legislature's vote PDFs: comma-separated lines.
+
+        ACTAS
+        05-04-2013 10:57
+        List Votos,60,0
+        Sí,60 / No,0 / Abstención,0 / No votaron,0
+        1,Reyes Sigfrido,FMLN,Sí        (seat, name as printed, party, vote)
+
+    Same dict as parse_vote_pdf; groups counted from the rows."""
+    out = {"meeting": None, "vote_name": lines[0].strip() or None, "started": None, "totals": {},
+           "groups": {}, "positions": []}
+    m = re.match(r"^(\d{2})-(\d{2})-(\d{4})\s+(\d{1,2}):(\d{2})", lines[1].strip() if len(lines) > 1 else "")
+    if m:
+        out["started"] = "{0}-{1}-{2}T{3:02d}:{4}:00".format(m.group(3), m.group(2), m.group(1),
+                                                             int(m.group(4)), m.group(5))
+    for ln in lines[2:]:
+        cells = [c.strip() for c in ln.split(",")]
+        if len(cells) == 2 and cells[0].lower() in _CSV_TOTALS and cells[1].isdigit():
+            out["totals"][_CSV_TOTALS[cells[0].lower()]] = int(cells[1])
+        elif len(cells) >= 4 and cells[0].isdigit() and cells[1]:
+            name, party = re.sub(r"\s+", " ", ",".join(cells[1:-2])).strip(), cells[-2]
+            position = _CSV_POS.get(cells[-1].lower(), "No Votado")
+            out["positions"].append((name, party, position))
+            g = out["groups"].setdefault(party, [0, 0])
+            if position in ("SI", "NO"):
+                g[0 if position == "SI" else 1] += 1
     return out
 
 
