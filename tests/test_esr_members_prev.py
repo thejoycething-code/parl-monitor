@@ -1,0 +1,82 @@
+"""tools/esr_members_prev.py: earlier legislatures' regional deputies (current=0) and speeches linked to one
+deputy. No network: an in-memory store."""
+import os
+import sqlite3
+import sys
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+import esr_members_prev as P  # noqa: E402
+from src import db, es_regions_store  # noqa: E402
+
+
+def store():
+    return es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+
+
+class Match(unittest.TestCase):
+    M = [("Fernando Ledesma Gelas", "own:1", 1, "own"),
+         ("María Belén González Moreno", "prev-own:7", 0, "prev-own"),
+         ("Pablo García Pérez", "wikidata:Q1", 0, "prev-wikidata"),
+         ("Ana López Ruiz", "own:2", 1, "own"), ("Juan López Ruiz", "own:3", 1, "own")]
+
+    def test_surnames_fit_one_full_list_row(self):
+        self.assertEqual(P.person_of(self.M, "LEDESMA GELAS"), "own:1")
+        self.assertEqual(P.person_of(self.M, "GONZÁLEZ MORENO"), "prev-own:7")
+
+    def test_surnames_alone_never_take_a_wikidata_row(self):
+        self.assertIsNone(P.person_of(self.M, "GARCÍA PÉREZ"))
+        self.assertEqual(P.person_of(self.M, "Pablo García Pérez"), "wikidata:Q1")
+
+    def test_two_people_fit_none(self):
+        self.assertIsNone(P.person_of(self.M, "LÓPEZ RUIZ"))
+        self.assertEqual(P.person_of(self.M, "Ana López Ruiz"), "own:2")
+
+    def test_one_word_is_no_one(self):
+        self.assertIsNone(P.person_of(self.M, "LEDESMA"))
+
+    def test_the_same_person_in_two_sources_prefers_the_current_row(self):
+        m = [("Fernando Ledesma Gelas", "prev-own:9", 0, "prev-own"), ("Fernando Ledesma Gelas", "own:1", 1, "own")]
+        self.assertEqual(P.person_of(m, "LEDESMA GELAS"), "own:1")
+
+
+class Store(unittest.TestCase):
+    def test_prev_rows_are_not_current_and_never_overwrite(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                     "VALUES ('es-ar','own:1','Fernando Ledesma Gelas','own',1)")
+        added = P.store_prev(conn, "es-ar", [{"key": "own:1", "name": "X Y Z"},
+                                             {"key": "own:5", "name": "Tomás Guitarte Gimeno", "party": "Teruel Existe"}],
+                             "prev-own", "u", "2026-12-22")
+        self.assertEqual(added, 1)
+        self.assertEqual(conn.execute("SELECT name, current FROM esr_members WHERE member_key='own:1'").fetchone(),
+                         ("Fernando Ledesma Gelas", 1))
+        self.assertEqual(conn.execute("SELECT current FROM esr_members WHERE member_key='own:5'").fetchone()[0], 0)
+
+    def test_link_fills_only_empty_person_ids_and_skips_the_government(self):
+        conn = store()
+        conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                     "VALUES ('es-ar','prev-own:5','Tomás Guitarte Gimeno','prev-own',0)")
+        for sid, speaker, role, pid in (("a#1", "GUITARTE GIMENO", "member", None),
+                                        ("a#2", "GUITARTE GIMENO", "government", None),
+                                        ("a#3", "GUITARTE GIMENO", "member", "kept:9"),
+                                        ("a#4", "NADIE NINGUNO", "member", None)):
+            conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role, person_id) VALUES (?,?,?,?,?)",
+                         (sid, "ar:doc-1", speaker, role, pid))
+        out = P.link_speeches(conn, log=lambda *a: None)
+        got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
+        self.assertEqual(got, {"a#1": "prev-own:5", "a#2": None, "a#3": "kept:9", "a#4": None})
+        self.assertEqual(out["es-ar"], (2, 1))
+
+    def test_the_wikidata_query_bounds_the_earlier_legislature(self):
+        q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")
+        self.assertIn("wd:Q42407451", q)
+        self.assertIn('"2026-02-08T00:00:00Z"', q)
+        self.assertIn('"2022-01-01T00:00:00Z"', q)
+
+
+if __name__ == "__main__":
+    unittest.main()

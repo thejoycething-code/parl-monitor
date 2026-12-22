@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Spain's regional deputies of the PREVIOUS legislatures (those that sat from January 2022 to each region's
+current one), into esr_members marked current=0, and each stored regional speech's speaker linked to one
+deputy (esr_speeches.person_id), 22 December 2026.
+
+The regional speeches go back to 2022 (tools/esr_chamber.py), but esr_members held the current deputies only,
+so a speaker of an earlier legislature matched no one. This reads, per region:
+
+  * the parliament's own list of the earlier legislature where it takes the legislature as a parameter
+    (Aragon, Castilla y Leon, Castilla-La Mancha, Canarias's API, Extremadura), with the parsers
+    src/esr_members.py already has for the current list;
+  * the Spanish (or Galician) Wikipedia's article on the earlier legislature (Madrid, Asturias, Galicia,
+    the Basque Country, Navarre), likewise;
+  * Wikidata: every P39 statement of the region's deputy position held at any time from 1 January 2022 to
+    the start of the current legislature (thin for some regions, so it is joined to the others, not a fallback).
+
+Rows are written with current=0 and source 'prev-own', 'prev-wiki' or 'prev-wikidata'; a key already stored
+(a deputy re-elected, under the same key) is left as it is. Nothing is deleted, and the weekly's own reads
+(tools/esr_members.py) never make these rows current: they upsert their own keys only.
+
+THE LINK (--link, offline): a speech's printed speaker, folded, against every stored deputy of its region
+(current or not), under src/esr_members.match_party's rule: one's words all among the other's, at least two
+in common, and exactly one person fitting; a speaker printed by two surnames alone is matched against full
+lists only (a parliament's own, Wikipedia's), never Wikidata's, which may lack the real speaker. Only a speech with no person_id is given one; one that fits no
+one, or two, keeps NULL. Speeches by the government's members (role 'government') are not linked.
+
+    python3 tools/esr_members_prev.py                 # read every region's earlier rosters, store
+    python3 tools/esr_members_prev.py --only es-ar    # one region
+    python3 tools/esr_members_prev.py --link          # link speeches only (no network)
+    python3 tools/esr_members_prev.py --dry-run       # read and print counts, store nothing
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime
+import os
+import sys
+from urllib.parse import quote, urlencode
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+
+from src import db, es_regions_store, esr_members as esm  # noqa: E402
+from src.http import FetchError  # noqa: E402
+
+import esr_members as cur  # noqa: E402
+
+FEED = esm.FEED
+SINCE = "2022-01-01"
+
+# region -> the earlier legislatures' own lists: (urls, parser, json?)
+OWN = {
+    "es-ar": ([("https://www.cortesaragon.es/Quienes-somos.2250.0.html?&no_cache=1"
+                "&tx_t3comunicacion_pi3%5Bnumleg%5D=" + str(n)) for n in (11, 10)], esm.parse_aragon, False),
+    "es-cl": (["https://www.ccyl.es/Organizacion/DetalleGrupo?Legislatura=11&CodigoGrupoParlamentario=" + g
+               for g in ("POPULAR", "SOCIALISTA", "VOX", "MIXTO")], esm.parse_castilla_leon, False),
+    "es-cm": (["https://www.cortesclm.es/web2/paginas/resul_diputados.php?legislatura=10"],
+              esm.parse_castilla_la_mancha, False),
+    "es-cn": (["https://www.parcan.es/api/diputados/por_legislatura/10/?format=json"], esm.parse_canarias_api, True),
+    "es-ex": (["https://www.asambleaex.es/dipslegis-11"], esm.parse_extremadura, False),
+}
+# region -> (article, parser, wiki language): the earlier legislature's article
+WIKI = {
+    "es-md": ("XII Legislatura de la Asamblea de Madrid", esm.parse_wiki_pleno, "es"),
+    "es-as": ("XI Legislatura de la Junta General del Principado de Asturias", esm.parse_wiki_asturias, "es"),
+    "es-ga": ("Lista de deputados da XI Lexislatura do Parlamento de Galicia", esm.parse_wiki_galicia, "gl"),
+    "es-pv": ("Anexo:Parlamentarios de la XII legislatura del País Vasco", esm.parse_wiki_pais_vasco, "es"),
+    "es-nc": ("Elecciones al Parlamento de Navarra de 2019", esm.parse_wiki_navarra, "es"),
+}
+# region -> (deputy position, first day of the current legislature); tools/esr_members.WIKIDATA's, and the
+# regions it reads from their own lists.
+WIKIDATA = dict(cur.WIKIDATA)
+WIKIDATA.update({"es-ct": ("Q18714088", "2024-05-12"), "es-md": ("Q22998436", "2023-05-28"),
+                 "es-mu": ("Q29996650", "2023-05-28"), "es-cm": ("Q22998723", "2023-05-28"),
+                 "es-cn": ("Q58337991", "2023-05-28"), "es-cb": ("Q43183194", "2023-05-28")})
+
+
+def wikidata_prev_query(position, since, before):
+    """Every holder of a deputy position whose statement ran at any time from `since` to `before`."""
+    return ("SELECT ?p ?pLabel ?gLabel ?ptyLabel WHERE {\n"
+            " ?p p:P39 ?st . ?st ps:P39 wd:%s .\n"
+            " OPTIONAL { ?st pq:P580 ?s } OPTIONAL { ?st pq:P582 ?e }\n"
+            " OPTIONAL { ?st pq:P2937 ?t . OPTIONAL { ?t wdt:P580 ?ts } OPTIONAL { ?t wdt:P582 ?te } }\n"
+            " FILTER(COALESCE(?s, ?ts) < \"%sT00:00:00Z\"^^xsd:dateTime &&\n"
+            "        COALESCE(?e, ?te, \"2100-01-01T00:00:00Z\"^^xsd:dateTime) >= \"%sT00:00:00Z\"^^xsd:dateTime)\n"
+            " OPTIONAL { ?st pq:P4100 ?g } OPTIONAL { ?p wdt:P102 ?pty }\n"
+            " SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,ca,eu,gl,en\". } }"
+            % (position, before, since))
+
+
+def read_region(client, region, log=print):
+    """[(rows, source, url)] for one region: every source that answered; a failed one is logged."""
+    out = []
+    if region in OWN:
+        urls, parse, is_json = OWN[region]
+        rows, seen = [], set()
+        for i, url in enumerate(urls):
+            try:
+                got = (parse(client.get_json(url, FEED, "%s-prev-own-%d" % (region, i))) if is_json
+                       else parse(client.get_text(url, FEED, "%s-prev-own-%d" % (region, i))))
+            except (FetchError, ValueError, TypeError) as e:
+                log("  [gap] %s: %s earlier list %s: %s" % (FEED, region, url, str(e)[:100]))
+                continue
+            for r in got:
+                if r["key"] not in seen:
+                    seen.add(r["key"])
+                    rows.append(r)
+        out.append((rows, "prev-own", urls[0]))
+    if region in WIKI:
+        article, parse, lang = WIKI[region]
+        api = cur.WIKI_API.replace("//es.", "//%s." % lang)
+        url = api + "?" + urlencode([("action", "parse"), ("page", article), ("prop", "wikitext|revid"),
+                                     ("format", "json"), ("formatversion", "2"), ("maxlag", "5")])
+        page = "https://%s.wikipedia.org/wiki/" % lang + quote(article.replace(" ", "_"))
+        try:
+            p = (client.get_json(url, FEED, region + "-prev-wiki") or {}).get("parse") or {}
+            out.append((parse(p.get("wikitext") or ""), "prev-wiki", page))
+        except FetchError as e:
+            log("  [gap] %s: %s earlier article: %s" % (FEED, region, str(e)[:100]))
+    if region in WIKIDATA:
+        position, before = WIKIDATA[region]
+        url = cur.SPARQL + "?format=json&query=" + quote(wikidata_prev_query(position, SINCE, before), safe="")
+        try:
+            out.append((esm.parse_wikidata(client.get_json(url, FEED, region + "-prev-wikidata")),
+                        "prev-wikidata", "https://www.wikidata.org/wiki/" + position))
+        except FetchError as e:
+            log("  [gap] %s: %s Wikidata: %s" % (FEED, region, str(e)[:100]))
+    return out
+
+
+def store_prev(conn, region, rows, source, url, today):
+    """Insert rows as not current; a key already stored is left alone. Returns rows added."""
+    n = 0
+    for r in rows:
+        cur_ = conn.execute(
+            "INSERT OR IGNORE INTO esr_members (region, member_key, name, party, grupo, source, source_url, current, "
+            "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,0,?,?)",
+            (region, r["key"], r["name"], r.get("party"), r.get("grupo"), source, url, today, today))
+        n += cur_.rowcount
+    return n
+
+
+THIN = ("wikidata", "prev-wikidata")
+
+
+def person_of(members, name):
+    """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
+    current row's key first, then a parliament's own; None when no one or two people fit."""
+    asked = set(esm.words(name))
+    if len(asked) < 2:
+        return None
+    fits = []
+    for row_name, key, current, source in members:
+        have = set(esm.words(row_name))
+        small, big = (asked, have) if len(asked) <= len(have) else (have, asked)
+        if len(asked & have) >= 2 and small <= big:
+            fits.append((row_name, key, current, source))
+    if len(asked) == 2:
+        # Surnames alone: only a parliament's or Wikipedia's full list, never Wikidata's thin one, where the
+        # real speaker may be missing and another deputy of the same two surnames would take the speech.
+        fits = [f for f in fits if f[3] not in THIN]
+    if len({esm.fold(n) for n, *_ in fits}) != 1:
+        return None
+    rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}
+    fits.sort(key=lambda f: (-int(f[2] or 0), rank.get(f[3], 9), f[1]))
+    return fits[0][1]
+
+
+def link_speeches(conn, log=print):
+    """Give each regional speech with no person_id the one deputy of its region its speaker fits. Returns
+    {region: (speeches looked at, linked)}."""
+    members = {}
+    for region, name, key, current, source in conn.execute(
+            "SELECT region, name, member_key, current, source FROM esr_members"):
+        members.setdefault(region, []).append((name, key, current, source))
+    out = {}
+    rows = conn.execute("SELECT speech_id, doc_id, speaker FROM esr_speeches "
+                        "WHERE person_id IS NULL AND COALESCE(role, '') <> 'government'").fetchall()
+    cache = {}
+    for sid, doc, speaker in rows:
+        region = "es-" + (doc or "").split(":", 1)[0]
+        if region not in members or not speaker:
+            continue
+        k = (region, speaker)
+        if k not in cache:
+            cache[k] = person_of(members[region], speaker)
+        seen, linked = out.get(region, (0, 0))
+        if cache[k]:
+            conn.execute("UPDATE esr_speeches SET person_id=? WHERE speech_id=? AND person_id IS NULL",
+                         (cache[k], sid))
+            linked += 1
+        out[region] = (seen + 1, linked)
+    conn.commit()
+    for region in sorted(out):
+        log("esr-members link %s: %d of %d speeches linked" % (region, out[region][1], out[region][0]))
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
+    ap.add_argument("--raw-dir")
+    ap.add_argument("--only", help="comma-separated regions")
+    ap.add_argument("--link", action="store_true", help="link speeches only (offline)")
+    ap.add_argument("--dry-run", action="store_true")
+    args = ap.parse_args(argv)
+    conn = None if args.dry_run else es_regions_store.ensure_schema(db.init_db(db.connect(args.db)))
+    gaps = 0
+    if not args.link:
+        client = cur.make_client(args.raw_dir)
+        today = datetime.date.today().isoformat()
+        regions = sorted(set(OWN) | set(WIKI) | set(WIKIDATA))
+        if args.only:
+            regions = [r for r in regions if r in args.only.split(",")]
+        for region in regions:
+            for rows, source, url in read_region(client, region, log=lambda m: print(m)):
+                added = 0 if conn is None else store_prev(conn, region, rows, source, url, today)
+                print("esr-members prev %s %s: %d read, %d added" % (region, source, len(rows), added))
+                if not rows:
+                    gaps += 1
+            if conn is not None:
+                conn.commit()
+    if conn is not None:
+        link_speeches(conn)
+        conn.close()
+    return 3 if gaps else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
