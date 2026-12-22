@@ -434,7 +434,7 @@ SITTING = {"gb-lon": r"plenary|mayor's question time", "de": r"Sitzung des Bunde
            "bo-sen": r"sesi[oó]n (ordinaria|extraordinaria)", "ni": r"sesi[oó]n (plenaria|ordinaria)|plenary session",
            "ve": r"sesi[oó]n (ordinaria|especial|extraordinaria) de la asamblea nacional",
            "eu": r".", "sk": r"N[aá]rodn[aá] rada Slovenskej republiky",
-           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "au-vic": r"^question time: legislative assembly - ", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
+           "pt": r"Reuni[aã]o Plen[aá]ria", "au-qld": r"Legislative Assembly Live", "au-nt": r"^question time \d{1,2}/\d{1,2}/\d{4} - nt legislative assembly$", "au-vic": r"^question time: legislative assembly - |^legislative assembly question time: ", "hr": r"sjednica Hrvatskoga sabora"}       # every stream is a debate; the channel's videos (explainers) come after them
 # one channel for both chambers: a sitting's title says whose it is ("MS House Floor", "MS Senate Floor")
 SITTING.update({
     "de-aus": r"\banhörung\b|\bausschuss|\bausschusses\b",

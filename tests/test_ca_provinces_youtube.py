@@ -164,3 +164,28 @@ class Victoria(unittest.TestCase):
         import re
         self.assertIsNone(re.search(yt.SITTING["au-vic"], "Question Time: Legislative Council - 24 September 2026",
                                     re.I))
+        self.assertTrue(yt.on_day([("2oQUZy7huX0", "Legislative Assembly Question Time: 22 December 2026")],
+                                  datetime.date(2026, 12, 22), "au-vic"))       # the 61st Parliament's titles
+        self.assertIsNone(re.search(yt.SITTING["au-vic"], "Legislative Council Question Time: 22 December 2026",
+                                    re.I))
+
+    def test_the_new_parliaments_members_for_its_sittings(self):
+        from src import au_qld
+        page = ('<table class="wikitable sortable"><tr><th>Portrait</th><th>Member</th><th>Party</th><th>Electorate'
+                '</th><th>Years in office</th><th>Ref</th></tr><tr><td></td><td>Bree Ambry (born ?)</td>'
+                '<td style="background:blue"></td><td>Liberal</td><td>Frankston</td><td>2026–current</td><td></td>'
+                '</tr><tr><td></td><td>Matthew Guy (born 1974)</td><td></td><td>Liberal</td><td>Bulleen</td>'
+                '<td>2014–present {{cite web|title=The Hon. Matthew Guy}}</td><td>[ 14 ]</td></tr></table>')
+        self.assertEqual([("Bree Ambry", "Frankston", "Liberal"), ("Matthew Guy", "Bulleen", "Liberal")],
+                         au_qld.parse_vic(page))
+        got = []
+        import tempfile, os
+        with tempfile.TemporaryDirectory() as folder:
+            old, au_qld.VIC_RAW = au_qld.VIC_RAW, folder
+            try:
+                for day in (datetime.date(2026, 9, 24), datetime.date(2026, 12, 22)):
+                    au_qld.roster(get=lambda url: got.append(url) or page.encode(), today=datetime.date(2026, 12, 22),
+                                  cc="au-vic", day=day)
+            finally:
+                au_qld.VIC_RAW = old
+        self.assertEqual([au_qld.VIC_URL, au_qld.VIC_URL_NEW], got)
