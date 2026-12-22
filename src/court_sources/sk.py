@@ -50,7 +50,7 @@ ROW = re.compile(r'<td>(\d+)/(\d{4})&nbsp;Z\.&nbsp;z\.</td>\s*<td><a href="(\d+)
 # rokovací poriadok") are not rulings and are skipped (ADMIN).
 TITLE = re.compile(r"^((?:Čiastočný\s+)?nález|(?:Opravné\s+)?uznesenie|Rozhodnutie)\s+"
                    r"Ústavného súdu Slovenskej republiky\s*"
-                   r"(?:(?:sp\.\s*zn\.|č\.\s*k\.)\s*(PL\.\s*ÚS\s*[\d/\-]+?)\s*)?"
+                   r"(?:(?:sp\.\s*zn\.|č\.\s*k\.)\s*(PL\.\s*ÚS\s*[\d/\-]+)\s*)?"
                    r"(?:zo?\s+(\d{1,2})\.\s*(\w+)\s+(\d{4}))?", re.S | re.I)
 ADMIN = re.compile(r"rokovac[ií]\s+poriad|Rozhodnutie\s+pléna", re.I)
 MONTHS = {m: i + 1 for i, m in enumerate(
