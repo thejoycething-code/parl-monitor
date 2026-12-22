@@ -236,7 +236,9 @@ def motion_item(text, expediente):
 
 
 _APPROVED_TEXT = re.compile(r"(?:ha\s+acordado\s+lo\s+siguiente|aprob[óo][^«]{0,300}?siguiente\s+texto)[^«]{0,160}«", re.I)
-_OPENS = re.compile(r"«(?=[^«»]{0,240}?\bel\s+Congreso\s+de\s+los\s+Diputados)", re.I)
+_OPENS = re.compile(r"«(?=[^«»]{0,240}?\b(?:el|del)\s+Congreso\s+de\s+los\s+Diputados)", re.I)
+# "presenta la siguiente Moción ..., por la que se insta a este Gobierno a que ...: «1. ..." (Amaiur, 2015)
+_LEAD_IN = re.compile(r"presenta\s+la\s+siguiente\s+Moci[óo]n[^«]{0,400}?\binsta\b[^«]{0,300}?:\s*«", re.I)
 _MOCION_QUOTE = re.compile(r"\bMoci[óo]n\.\s*«")
 _POR_TODO = re.compile(r"«(?=\s*Por\s+todo\s+ello[^«»]{0,160}?\b(?:insta|acuerda|manifiesta|reconoce|exige)\b)", re.I)
 _UNQUOTED = re.compile(r"(?m)^[ \t]*El Congreso de los Diputados\s+(?:insta|acuerda|manifiesta|reconoce|exige|"
@@ -277,7 +279,8 @@ def operative_text(item, tabled=False):
         return _quoted(t, ap.end() - 1) or None
     am = _AMENDMENTS.search(t)
     stop = am.start() if am else len(t)
-    m = (_MOCION_QUOTE.search(t, 0, stop) or _OPENS.search(t, 0, stop) or _POR_TODO.search(t, 0, stop))
+    m = (_MOCION_QUOTE.search(t, 0, stop) or _OPENS.search(t, 0, stop) or _POR_TODO.search(t, 0, stop)
+         or _LEAD_IN.search(t, 0, stop))
     if m:
         return _quoted(t, m.end() - 1) or None
     # unquoted: "El Congreso de los Diputados insta ..." opening a line, to the
@@ -304,7 +307,7 @@ def points(operative):
     t = operative or ""
     out, pos, n, starts = {}, 0, 1, []
     while True:
-        m = re.compile(r"(?:^|(?<=[:.;»”\"])\s*|\s)" + str(n) + r"\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"])").search(t, pos)
+        m = re.compile(r"(?:^|(?<=[:.;»”\"])\s*|\s)" + str(n) + r"\.\s+(?=[A-ZÁÉÍÓÚÑ«“\"]|\[…\]|\[\.\.\.\])").search(t, pos)
         if not m:
             break
         starts.append((n, m.start(), m.end()))

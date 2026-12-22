@@ -274,6 +274,37 @@ class BigPdfTests(unittest.TestCase):
         finally:
             filters.ZLIB_MAX_OUTPUT_LENGTH = saved
 
+
+class XLayoutTests(unittest.TestCase):
+    """2015 and 2021 layouts from the laptop probe of 22 December 2026 (D-631, D-655, D-205)."""
+
+    def test_el_pleno_del_congreso(self):
+        item = ("... presenta la siguiente Moción ... para su debate en Pleno.\nMoción\n«El Pleno del Congreso de los "
+                "Diputados expresa su voluntad de que las Cortes Generales adopten las siguientes medidas: 1. Suprimir "
+                "los coches oficiales. 2. Revisar las retribuciones. Asimismo, el Congreso de los Diputados insta al "
+                "Gobierno a: 3. Hacer público el gasto de las tarjetas. 4. Aplicar las dietas.» Palacio del Congreso de "
+                "los Diputados, 10 de marzo de 2015.\nA la Mesa del Congreso de los Diputados ... presenta la "
+                "siguiente enmienda ... «El Congreso de los Diputados insta al Gobierno a tomar medidas.»")
+        pts = es.points(es.operative_text(item, tabled=True))
+        self.assertEqual(sorted(pts), [1, 2, 3, 4])
+        self.assertTrue(pts[3].startswith("Hacer público"))
+
+    def test_a_quote_after_the_lead_in(self):
+        item = ("Amaiur presenta la siguiente Moción, consecuencia de interpelación urgente, por la que se insta a "
+                "este Gobierno a que antes del próximo Consejo Europeo: «1. Se reúna con los sectores. 2. Se dé un "
+                "debate monográfico.» Palacio del Congreso de los Diputados, 21 de abril de 2015.\nA la Mesa del "
+                "Congreso de los Diputados ... presenta la siguiente enmienda ... «El Congreso de los Diputados "
+                "insta al Gobierno a: a) Defender la transparencia.»")
+        self.assertEqual(es.points(es.operative_text(item, tabled=True)),
+                         {1: "Se reúna con los sectores.", 2: "Se dé un debate monográfico."})
+
+    def test_a_struck_point_keeps_the_count(self):
+        op = ("El Congreso de los Diputados insta al Gobierno español a: 1. Iniciar las acciones. 2. Garantizar el "
+              "deber. 3. […]. 4. Impulsar reformas. 5. Garantizar la igualdad.")
+        pts = es.points(op)
+        self.assertEqual(sorted(pts), [1, 2, 3, 4, 5])
+        self.assertEqual(pts[3], "[…].")
+
 class PartlyApprovedTests(unittest.TestCase):
     """A motion voted by points and passed in part: the text approved keeps
     only the points that passed, renumbered (173/000156, D-507, 2026)."""
