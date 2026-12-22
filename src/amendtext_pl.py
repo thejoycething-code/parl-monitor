@@ -1211,6 +1211,10 @@ class PolandReader(amendtext.Reader):
             # report is then the -A of the committee's report (druki 2697,
             # 2697-A i 2698: 2698-A, read below as "second-reading").
             extra = [p for p in prints if p.endswith("-A") and not re.match(r"\s*Autopoprawk", titles[p], re.I)]
+            # An additional report printed under a number of its own
+            # ("Sprawozdanie Komisji do Spraw Unii Europejskiej o zgłoszonych
+            # poprawkach do komisyjnego projektu uchwały", druk 7/1336, 7/1737)
+            extra = extra or [p for p in reports if re.search(r"\bo\s+zg[łl]oszon\w*\s+popraw[kc]", titles[p], re.I)]
             if len(extra) > 1:
                 # A government bill's own -A is its autopoprawka; the poprawki
                 # are the additional report, the -A of the committee's report

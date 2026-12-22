@@ -1301,3 +1301,13 @@ class PolandTwoAdditionalReportsLatestByTheVote2009(unittest.TestCase):
         self.assertIsNone(r._latest_by(6, ["1330-A", "1553-A"], "2009-01-10"))   # one is later than the vote
         r._prints[(6, "1553-A")] = {"deliveryDate": "2008-12-05"}
         self.assertIsNone(r._latest_by(6, ["1330-A", "1553-A"], "2009-02-12"))   # same day: no choice
+
+
+class PolandReportOnPoprawkiUnderItsOwnNumber2013(unittest.TestCase):
+    def test_a_report_on_the_poprawki_is_the_list(self):
+        r = pl.PolandReader(None)
+        r._past[(7, "1652")] = "Sprawozdanie Komisji do Spraw Unii Europejskiej w sprawie Informacji dla Sejmu i Senatu RP"
+        r._past[(7, "1737")] = ("Sprawozdanie Komisji do Spraw Unii Europejskiej o zgłoszonej poprawce do komisyjnego "
+                                "projektu uchwały w sprawie udziału Rzeczypospolitej Polskiej w pracach Unii Europejskiej")
+        row = {"term": 7, "prints": ["1652", "1737"], "date": "2013-09-27"}
+        self.assertEqual(r._choose(row, "poprawka"), ("1737", "list"))
