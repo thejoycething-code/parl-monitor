@@ -611,6 +611,7 @@ def load_index(path=INDEX):
 
 def _norm(text):
     t = (text or "").replace("\u2013", "-").replace("\u2014", "-").replace("\u00a0", " ")
+    t = re.sub(r"\s+-|-\s+", " - ", t)       # "ustawy -Kodeks" is "ustawy - Kodeks" (8/932)
     return " ".join(t.split()).strip(" .").lower()
 
 
@@ -685,6 +686,19 @@ def index_prints(index, term, sitting, title, kind):
             re.I | re.S) or re.match(r"()", "")).group(1)) == name for v in p.get("votes") or [])]
         if len(hit) != 1:
             return []
+    if not hit:
+        # The poprawki voted at a sitting before the bill's record lists it
+        # (second reading at 44, third at 57 "- kontynuacja": the animal
+        # protection act, 8/1509): the one bill with that agenda title,
+        # stage and "kontynuacja" aside, at any sitting.
+        def bare(t):
+            t = re.sub(r"^\s*pkt\.?\s*\d+\.?\s*(?:porz\.\s*dzien\.\s*)?", "", _norm(t))
+            return re.sub(r"(?:\s+-\s+(?:drugie|trzecie)\s+czytanie|\s+-\s+kontynuacja|\s+-\s+g[łl]osowanie)+$", "", t)
+        want_bare = bare(title)
+        if want_bare.startswith("sprawozdanie komisji o ") and "senatu" not in want_bare and len(want_bare) > 60:
+            hit = [p for p in procs if any(bare(v[1]) == want_bare for v in p.get("votes") or [])]
+            if len(hit) != 1:
+                hit = []
     out = []
     for p in hit:
         for n in p.get("reports") or []:
