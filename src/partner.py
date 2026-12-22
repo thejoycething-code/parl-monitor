@@ -821,6 +821,11 @@ def vercel_json():
     # follow the page to /connector.html (middleware.js shows it at the
     # connector's /).
     conf.update(connector_routes())
+    # No search engine indexes any page, even past the sign-in gate (22
+    # December 2026): the courts page carries judgments, and the Find Case Law
+    # licence application promises they are never indexed.
+    conf["headers"] = conf.get("headers", []) + [
+        {"source": "/(.*)", "headers": [{"key": "X-Robots-Tag", "value": "noindex, nofollow"}]}]
     return json.dumps(conf, indent=2) + "\n"
 
 
