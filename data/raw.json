@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 1664919335,
+      "bytes": 1664919376,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8004,11 +8004,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 106107,
-      "parts": 13,
+      "files": 106108,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-22T13:08:03Z",
-      "sha256": "14fbad0fe49b3d4153251fef7b180bc6414dbf8bf75c9e27a34f62ba6f335742"
+      "published_utc": "2026-12-22T13:15:53Z",
+      "sha256": "652590d064d38310e2dfa404ad9a1a4fff47e4b364456cc56f4bbf834065e53a"
     },
     "captions": {
       "bytes": 2236753,
