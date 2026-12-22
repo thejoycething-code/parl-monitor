@@ -45,7 +45,10 @@ concurrency:
 jobs:
   pull:
     runs-on: ubuntu-latest
-    timeout-minutes: 80
+    # 330 while the repo is public (22 December 2026 to 1 January 2027; Chris,
+    # "Make it public to 1 Jan and do all the building we can before then"):
+    # runs of up to five hours (seconds=18000) read the rest of the history.
+    timeout-minutes: 330
     env:
       PYTHONUNBUFFERED: "1"
     steps:
