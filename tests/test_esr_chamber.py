@@ -182,6 +182,14 @@ class Reader(unittest.TestCase):
                          ("cb:x", None)):
             cs.mark_read(self.conn, ch.CC, doc, "speeches", day, None, 1, 0, 10, "2026-12-14")
         self.assertEqual(ch.stale_dates(c, "ga"), {"ga:D120081", "ga:D120083"})
+        # a read again records its date (mark_read keeps the first one)
+        ch.store_doc(c, "ga", "ga:D120081", "2026-02-10", "u", ["nada"])
+        # a doc whose speeches carry a date takes theirs, offline
+        self.conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, date, chamber, text) VALUES "
+                          "('ga:D120083#1','ga:D120083','2026-03-04','ga','x')")
+        self.assertEqual(ch.stale_dates(c, "ga"), set())
+        self.assertEqual(dict(self.conn.execute("SELECT doc_id, date FROM esr_record_reads WHERE doc_id LIKE 'ga:%'")),
+                         {"ga:D120081": "2026-02-10", "ga:D120082": "2026-02-11", "ga:D120083": "2026-03-04"})
 
     def test_canarias_stores_on_our_ground_only_and_never_twice(self):
         doc = json.loads(text("cn-transcripts.json"))[0]

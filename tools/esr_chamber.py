@@ -244,6 +244,9 @@ def store_doc(ctx, region, doc_id, date, url, lines, version=None, turns=None):
             ctx.conn.execute("UPDATE esr_speeches SET date=? WHERE doc_id=? AND (date IS NULL OR date<>?)",
                              (date, doc_id, date))
         cs.mark_read(ctx.conn, CC, doc_id, "speeches", date, version, len(turns), kept, chars, ctx.today)
+        if date:      # and of the read itself (mark_read keeps a row's first date)
+            ctx.conn.execute("UPDATE esr_record_reads SET date=? WHERE doc_id=? AND (date IS NULL OR date<>?)",
+                             (date, doc_id, date))
         ctx.conn.commit()
     ctx.docs += 1
     ctx.turns += len(turns)
@@ -602,6 +605,11 @@ def pdf_links(page, base):
 def stale_dates(ctx, region):
     """Doc ids of the region stored with no date or one before 2019: read again, their speeches' date is
     corrected (store_doc)."""
+    if not ctx.dry_run:       # a doc whose speeches are dated needs no reading again: their date, offline
+        ctx.conn.execute("UPDATE esr_record_reads SET date=(SELECT MAX(s.date) FROM esr_speeches s WHERE "
+                         "s.doc_id=esr_record_reads.doc_id AND s.date >= '2019') WHERE doc_id LIKE ? AND "
+                         "(date IS NULL OR date < '2019') AND EXISTS (SELECT 1 FROM esr_speeches s WHERE "
+                         "s.doc_id=esr_record_reads.doc_id AND s.date >= '2019')", (region + ":%",))
     return {r[0] for r in ctx.conn.execute("SELECT doc_id FROM esr_record_reads WHERE doc_id LIKE ? "
                                            "AND (date IS NULL OR date < '2019')", (region + ":%",))}
 
