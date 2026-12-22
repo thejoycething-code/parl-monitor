@@ -300,3 +300,58 @@ class Cache(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+QUEBEC = """== Composition actuelle ==
+{| class="wikitable sortable"
+! scope=col | Nom
+! scope=col | Fonction
+|-
+| [[Paul St-Pierre Plamondon|Paul Saint-Pierre Plamondon]]
+|[[Premier ministre du Québec|Premier ministre]]
+Ministre responsable de la lutte contre l'itinérance
+|-
+|[[Nicolas Marceau]]
+|[[Ministère des Finances (Québec)|Ministre des Finances]]
+Ministre responsable des Infrastructures
+|-
+|[[Jean Pellerin]]
+|[[Ministère de l'Environnement|Ministre de l'Environnement, de la Lutte contre les changements climatiques, de la Faune et des Parcs]]
+|-
+|[[Alain Therrien]]
+|[[Président du Conseil du Trésor]]
+Leader parlementaire adjoint du gouvernement
+|}"""
+
+QC_QUESTION_PERIOD = (
+    "En question principale, le député de Drummondville. Monsieur le Président, le ministre des Finances a refait "
+    "surface. Réponse, monsieur le ministre des Finances. Monsieur le Président, notre cadre financier est solide "
+    "et prudent et nous allons de l'avant. En première complémentaire. Monsieur le Président, ça sent "
+    "l'augmentation pour les Québécois. Monsieur le ministre. Président, notre cadre est prudent et nous "
+    "aidons nos entreprises. En question principale, le député de Charlevoix. Monsieur le Président, le ministre "
+    "de l'Environnement se trouvait populaire. En réponse, monsieur le ministre de l'Environnement. Merci, "
+    "Monsieur le Président, nous avons agi rapidement sur ce dossier. Monsieur le premier ministre. Monsieur le "
+    "Président, je remercie le député pour sa question.")
+
+
+class Quebec(unittest.TestCase):
+    """22 December 2026: Quebec's President calls a minister by title in French."""
+
+    def test_the_cabinet(self):
+        cab = pm.parse_portfolio_table(QUEBEC)
+        self.assertEqual(["Ministre des Finances", "Ministre responsable des Infrastructures"], cab["Nicolas Marceau"])
+        self.assertEqual("Nicolas Marceau", pm.called(cab, "ministre des Finances"))
+        self.assertEqual("Jean Pellerin", pm.called(cab, "ministre de l'Environnement"))
+        self.assertEqual("Paul Saint-Pierre Plamondon", pm.called(cab, "premier ministre"))
+        self.assertEqual("Paul Saint-Pierre Plamondon", pm.whose(cab, "Paul St-Pierre Plamondon"))
+
+    def test_turns(self):
+        cab = pm.parse_portfolio_table(QUEBEC)
+        w = words(QC_QUESTION_PERIOD)
+        marceau = yt.turns_qc_minister(w, cab, "Nicolas Marceau")
+        self.assertEqual(2, len(marceau))      # the call by title, and the bare "Monsieur le ministre." after
+        self.assertTrue(all(w[k][1] != "Charlevoix." or not (a <= w[k][0] < b)
+                            for a, b in marceau for k in range(len(w))))   # neither runs into the next question
+        self.assertEqual(1, len(yt.turns_qc_minister(w, cab, "Jean Pellerin")))
+        self.assertEqual(1, len(yt.turns_qc_minister(w, cab, "Paul Saint-Pierre Plamondon")))
+        self.assertEqual([], yt.turns_qc_minister(w, cab, "Alain Therrien"))
