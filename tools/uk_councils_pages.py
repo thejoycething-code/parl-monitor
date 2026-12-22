@@ -43,7 +43,8 @@ def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
     out = []
     for slug, add in extra.items():
         row = dict(rows.get(slug) or {"slug": slug, "name": slug}, **(add or {}))
-        if row.get("platform") == "pages" and row.get("pages_list") and row.get("pages_meeting") \
+        if row.get("platform") == "pages" and row.get("pages_list") and (row.get("pages_meeting") or
+                                                                       row.get("pages_flat")) \
                 and not row.get("disabled"):
             out.append(row)
     return out
@@ -53,8 +54,18 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     slug = council["slug"]
     started = time.monotonic()
     last = min(until, datetime.date.today())
-    meetings, moments, gaps, refs = [], [], [], {}
+    meetings, moments, gaps, refs, flat = [], [], [], {}, {}
     for n, url in enumerate(council["pages_list"]):
+        if council.get("pages_flat"):
+            # one page per committee with every meeting's papers on it: {url: committee title}
+            try:
+                for m, docs in pages.parse_flat(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
+                                                                archive=False), url, council["pages_flat"][url]):
+                    refs.setdefault(m.url, m)
+                    flat[m.url] = docs
+            except FetchError as exc:
+                gaps.append("{0}: list {1} unreadable ({2})".format(slug, url, exc))
+            continue
         try:
             for m in pages.parse_list(client.get_text(url, FEED, "{0}-list{1}".format(slug, n), archive=False),
                                       url, council["pages_meeting"], council.get("pages_skip")):
@@ -69,7 +80,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
             break
         try:
-            papers = pages.parse_papers(client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url)
+            papers = flat[ref.url] if ref.url in flat else pages.parse_papers(
+                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url)
         except FetchError as exc:
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue

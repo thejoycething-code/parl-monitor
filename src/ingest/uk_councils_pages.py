@@ -21,7 +21,7 @@ import html
 import re
 import zlib
 from dataclasses import dataclass
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 
 _A = re.compile(r'<a[^>]*href="([^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 _MONTHS = {m.lower(): i for i, m in enumerate(
@@ -80,10 +80,10 @@ def parse_papers(page, base):
     out, seen = [], set()
     for href, label in _A.findall(page):
         url = urljoin(base, html.unescape(href))
-        if ".pdf" not in url.lower() or url in seen:
+        name = unquote(url.rsplit("/", 1)[-1])
+        if not name.lower().endswith(".pdf") or url in seen:
             continue
         text = _text(label)
-        name = url.rsplit("/", 1)[-1]
         if not (_DOCWORD.search(text) or _DOCWORD.search(name)) or re.search(r"agenda", name, re.I) and not \
                 _DOCWORD.search(name):
             continue
@@ -91,3 +91,18 @@ def parse_papers(page, base):
         title = re.sub(r"[-_]+", " ", re.sub(r"\.pdf$", "", name, flags=re.I))
         out.append((title, url))
     return out
+
+
+_FILE_DATE = re.compile(r"(20\d\d)[-_](\d\d)[-_](\d\d)")
+
+
+def parse_flat(page, base, title):
+    """A committee's one page holding every meeting's papers (Newry, Mourne and Down): [(Meeting, [(title, url)])],
+    the meeting's date from its minutes' file name ("council_minutes_2026-06-01.pdf")."""
+    by_day = {}
+    for name, url in parse_papers(page, base):
+        m = _FILE_DATE.search(name.replace(" ", "_")) or _FILE_DATE.search(unquote(url))
+        if m:
+            by_day.setdefault("%s-%s-%s" % m.groups(), []).append((name, url))
+    return [(Meeting(meeting_id("%s#%s" % (base, day)), day, title, "%s#%s" % (base.split("#")[0], day)), docs)
+            for day, docs in sorted(by_day.items(), reverse=True)]
