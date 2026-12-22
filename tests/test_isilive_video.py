@@ -221,21 +221,22 @@ BC_RIDINGS = [("Anna Kindy", "North Island"), ("David Eby", "Vancouver-Point Gre
 
 
 def bc_get(url):
-    for path, name in ((iv.BC_DAY % "20260528", "bc-20260528.json"), (iv.BC_STREAM % 15996, "bc-stream-15996.json"),
-                       (iv.BC_STREAM % 15997, "bc-stream-15997.json")):
+    for path, name in ((iv.BC_LIST % ("2026-05-05", 1), "bc-va-2026-05-05.html"),
+                       (iv.BC_WATCH % 1922, "bc-va-watch-1922.html"), (iv.BC_WATCH % 1923, "bc-va-watch-1923.html")):
         if url == path:
             return page(name)
     raise OSError("404 " + url)
 
 
 class BritishColumbia(unittest.TestCase):
-    """videoarchive.leg.bc.ca's Sliq Harmony archive, read 9 December 2026: each House sitting that day, the
-    morning's and the afternoon's apart, every one asked to be heard before the request waits."""
+    """The Hansard Video Archive (hansard.leg.bc.ca/VideoArchive), read 22 December 2026, where videoarchive.leg.bc.ca
+    moved: each House sitting that day, the morning's and the afternoon's apart, every one asked to be heard before
+    the request waits."""
 
     def test_both_sittings(self):
-        got = iv.sittings("ca-bc", datetime.date(2026, 5, 28), get=bc_get)
-        self.assertEqual(["ca-bc-2026-05-28-15996", "ca-bc-2026-05-28-15997"], [k for k, _u in got])
-        self.assertTrue(all(u.startswith("https://vod.leg.bc.ca/") and u.endswith(".m3u8") for _k, u in got), got)
+        got = iv.sittings("ca-bc", datetime.date(2026, 5, 5), get=bc_get)
+        self.assertEqual(["ca-bc-va-2026-05-05-1922", "ca-bc-va-2026-05-05-1923"], [k for k, _u in got])
+        self.assertTrue(all(u.startswith("https://hansard.leg.bc.ca/VideoArchive/Media/MeetingStream/19") and u.endswith(".m3u8") for _k, u in got), got)
 
     def test_every_sitting_queued(self):
         asked = []
@@ -243,23 +244,23 @@ class BritishColumbia(unittest.TestCase):
         def ask(key, source, label, tag=None, seconds=None):
             asked.append(key)
             raise heard.Queued("Queued: %s" % label)
-        self.assertEqual("ca-bc", fc.named_country("clip Anna Kindy in the British Columbia Legislature on 28 May"))
+        self.assertEqual("ca-bc", fc.named_country("clip Anna Kindy in the British Columbia Legislature on 5 May"))
         with self.assertRaises(heard.Queued):
-            fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 28 May"}, None,
+            fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 5 May"}, None,
                              today=datetime.date(2026, 12, 9), get=bc_get, heard_words=lambda k: None, ask=ask,
                              ridings=BC_RIDINGS)
-        self.assertEqual(["ca-bc-2026-05-28-15996", "ca-bc-2026-05-28-15997"], asked)
+        self.assertEqual(["ca-bc-va-2026-05-05-1922", "ca-bc-va-2026-05-05-1923"], asked)
 
     def test_found_in_the_afternoon(self):
         said = ("Thank you, Speaker. The member for North Island. Thank you, Speaker. My question is for the "
                 "minister of health about the clinic in Port Hardy and the families waiting there. Thank you. "
                 "The member for Kelowna Centre.").split()
         words = [(10.0 + 2 * i, w) for i, w in enumerate(said)]
-        req = fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 28 May"}, None,
+        req = fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 5 May"}, None,
                                today=datetime.date(2026, 12, 9), get=bc_get,
-                               heard_words=lambda k: words if k.endswith("15997") else [], ridings=BC_RIDINGS)
+                               heard_words=lambda k: words if k.endswith("1923") else [], ridings=BC_RIDINGS)
         self.assertEqual("ca-bc", req["country"])
-        self.assertIn("15997", req["source"]["mp4"])
+        self.assertIn("/1923/", req["source"]["mp4"])
         self.assertIn("Anna Kindy (the member for North Island)", req["found"])
 
 
@@ -277,3 +278,33 @@ class Certificates(unittest.TestCase):
                   encoding="utf-8") as fh:
             self.assertIn(fh.read().strip(), bundle)
         self.assertGreater(bundle.count("BEGIN CERTIFICATE"), 50)      # the roots too, not the intermediates alone
+
+    def test_the_next_day_is_not_this_one(self):
+        self.assertEqual([1922, 1923], [m for m, _t in iv.bc_meetings(page("bc-va-2026-05-05.html"), datetime.date(2026, 5, 5))])
+        self.assertEqual([1924], [m for m, _t in iv.bc_meetings(page("bc-va-2026-05-05.html"), datetime.date(2026, 5, 6))])
+
+    def test_a_day_the_archive_does_not_hold(self):
+        with self.assertRaises(ValueError) as e:
+            fc.isilive_floor({"text": "clip Anna Kindy in the British Columbia Legislature on 5 May"}, None,
+                             today=datetime.date(2026, 12, 9), get=lambda u: b"<html>Displaying 0 out of 0</html>",
+                             heard_words=lambda k: None, ridings=BC_RIDINGS)
+        self.assertIn("moved to hansard.leg.bc.ca", str(e.exception))
+
+    def test_the_committee_of_supply(self):
+        asked = []
+
+        def get(url):
+            if url == iv.BC_LIST % ("2026-05-05", 2):
+                return page("bc-va-2026-05-05.html").replace(b"House \xe2\x80\x94 Tuesday", b"Committee A \xe2\x80\x94 Tuesday")
+            if url.startswith(iv.BC_ARCHIVE + "/Meetings?"):
+                return b"<html></html>"
+            return bc_get(url)
+
+        def ask(key, source, label, tag=None, seconds=None):
+            asked.append(key)
+            raise heard.Queued("Queued: %s" % label)
+        with self.assertRaises(heard.Queued):
+            fc.isilive_floor({"text": "clip Anna Kindy at the British Columbia Committee of Supply on 5 May"}, None,
+                             today=datetime.date(2026, 12, 9), get=get, heard_words=lambda k: None, ask=ask,
+                             ridings=BC_RIDINGS)
+        self.assertEqual(["ca-bc-va-2026-05-05-1922", "ca-bc-va-2026-05-05-1923"], asked)

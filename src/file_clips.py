@@ -2328,12 +2328,17 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
     if not riding:
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
-    try:
-        found = iv.sittings(cc, last, get=get or iv._get)
+    supply = cc == "ca-bc" and uc.asked(text)        # BC's Committee of Supply (Committees A and C): its chair
+    try:                                             # calls by riding as the Speaker does
+        found = iv.sittings("ca-bc-supply" if supply else cc, last, get=get or iv._get)
     except OSError as e:
         raise ValueError("%s's webcasts didn't answer (%s)." % ("The " + house[4:], e))
     if not found:
-        raise ValueError("%s has no sitting on %s among its webcasts." % ("The " + house[4:], last.strftime("%-d %B")))
+        raise ValueError("%s has no %s on %s among its webcasts.%s" % (
+            "The " + house[4:], "Committee of Supply meeting" if supply else "sitting", last.strftime("%-d %B"),
+            " Its video archive moved to hansard.leg.bc.ca in December 2026 and so far holds the House to 6 May "
+            "2026 and Committees A and C to 26 May, with no select committee yet: attach the video instead."
+            if cc == "ca-bc" else ""))
     got, mp4, pending = [], found[0][1], None
     for k, url in found:          # every sitting that day is asked for before waiting (BC: morning and afternoon)
         words = (heard_words or heard.words)(k)
@@ -2366,8 +2371,9 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
            "source": {"mp4": mp4}, "from_s": lo, "to_s": hi, "start_s": 0.0, "end_s": 0.0,
            "topics": cd.topic_words(text), "shapes": cd.shapes(text), "whole": cd.whole(text), "clean": cd.clean(text),
            "settings": settings(cc, cfg), "link": mp4, "date": last.isoformat()}
-    req["found"] = "%s (the member for %s) in %s, %s, %s to %s into the sitting%s" % (
-        name, riding, house, last.strftime("%-d %B %Y"), clock(lo), clock(hi),
+    req["found"] = "%s (the member for %s) in %s%s, %s, %s to %s into the %s%s" % (
+        name, riding, house, " (Committee of Supply)" if supply else "", last.strftime("%-d %B %Y"), clock(lo),
+        clock(hi), "meeting" if supply else "sitting",
         " (%d turns: the longest)" % len(got) if len(got) > 1 else "") + warned(terms_warning(cfg))
     return req
 

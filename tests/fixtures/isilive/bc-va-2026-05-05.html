@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meeting Index - Hansard Video Archive</title>
+    
+    <link rel="shortcut icon" href="/VideoArchive/img/favicon.ico" />
+    <link rel="stylesheet" href="/VideoArchive/css/vendor.css?v=A5lcQKt6_RV1L-SnbIcuEgK0qd0c_I5vA-bKzYH_g6w" />
+    <link rel="stylesheet" href="/VideoArchive/css/site.css?v=OvRe4AVoNIuR-ff_t9OBfXJk1eE3o9C2VVmlUGLYq1c" />
+    
+</head>
+<body class="d-flex flex-column min-vh-100">
+    
+    <header>
+        <div class="container-fluid row h-100 px-lg-5 mx-0">
+            <div class="col-12 col-lg-4 d-flex justify-content-start align-items-center py-3">
+                <a href="/VideoArchive">
+                    <img id="labc-logo" src="/VideoArchive/img/LABC-Logo.png" class="img-fluid" />
+                </a>
+            </div>
+            <div class="col-12 col-lg-4 d-flex justify-content-start justify-content-lg-center align-items-center pb-3 py-lg-3">
+                <h1 class="text-nowrap fs-2 fw-normal my-0">Hansard Video Archive</h1>
+            </div>
+        </div>
+    </header>
+
+    <main role="main" class="flex-shrink-0">
+        <div class="row gx-0">
+            <div class="col-auto offcanvas-nav-panel">
+                <div id="offcanvas-nav" class="offcanvas offcanvas-start sticky-top vh-100 border-0" tabindex="-1" data-bs-scroll="true" data-bs-backdrop="false">
+                    <button class="offcanvas-btn position-absolute col-1 d-inline-flex float-end justify-content-center pt-2 d-xl-none vh-100 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas-nav">
+                        <i class="bi bi-list text-white"></i>
+                    </button>
+                    <nav class="navbar py-0">
+                        <ul class="navbar-nav vh-100 w-100 overflow-y-auto fs-5" id="nav-list">
+                            <li class="nav-item px-3 py-2"><a class="nav-link" href="/VideoArchive">Home</a></li>
+                            <li class="nav-item px-3 py-2"><a class="nav-link" href="/VideoArchive/Meetings">Meeting Index</a></li>
+                            <li class="nav-item px-3 py-2"><a class="nav-link" href="/VideoArchive/Calendar">Meeting Calendar</a></li>
+                                <li class="nav-item nav-button px-2 py-3">
+                                    <a class="btn btn-labc" href="/VideoArchive/Account/SignIn">Sign in</a>
+                                </li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="col px-0">
+                <div class="row gx-0 h-100">
+                    <div class="col-12">
+                        <div class="container px-3 my-5">
+                            
+
+<div class="page-header border-bottom mb-3">
+	<h1>Meeting Index</h1>
+</div>
+
+<div class="pb-3 border-bottom mb-3">
+    <form method="get" id="filterForm" action="/VideoArchive/Meetings">
+        <div class="dropdown mx-1">
+            <button class="btn btn-outline-labc dropdown-toggle w-100" type="button" data-bs-toggle="dropdown" data-bs-display="static" data-bs-auto-close="false" aria-expanded="false">
+                Sort and Filter
+            </button>
+            <div class="dropdown-menu position-static w-100">
+                <div class="row justify-content-between align-items-end gx-0 p-2">
+                    <div class="col-12 col-lg-4 p-1">
+                        <label class="form-label" for="SortBy">Sort by</label>
+                        <select class="form-select" data-val="true" data-val-required="The SortBy field is required." id="SortBy" name="SortBy"><option>Newest</option>
+<option selected="selected">Oldest</option>
+</select>
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="StartDate">Start date</label>
+                        <input type="date" id="StartDate" name="StartDate" value="2026-05-05" max="9999-12-31" class="form-control" />
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="EndDate">End date</label>
+                        <input type="date" id="EndDate" name="EndDate" max="9999-12-31" class="form-control" />
+                    </div>
+                    <div class="col-12 col-lg-8 p-1">
+                        <label class="form-label" for="CategoryId">Category</label>
+                        <select class="form-select" id="CategoryId" name="CategoryId">
+                            <option value="">[All]</option>
+                        <option selected="selected" value="1">House</option>
+<option value="2">Committee A</option>
+<option value="3">Committee C</option>
+<option value="18">Legislative Assembly Management Committee</option>
+<option value="19">Select Standing Committee on Aboriginal Affairs</option>
+<option value="20">Select Standing Committee on Agriculture, Fish and Food</option>
+<option value="4">Select Standing Committee on Children and Youth</option>
+<option value="5">Select Standing Committee on Crown Corporations</option>
+<option value="6">Select Standing Committee on Education</option>
+<option value="7">Select Standing Committee on Finance and Government Services</option>
+<option value="8">Select Standing Committee on Health</option>
+<option value="9">Select Standing Committee on Legislative Initiatives</option>
+<option value="10">Select Standing Committee on Parliamentary Reform, Ethical Conduct and Standing Orders  </option>
+<option value="11">Select Standing Committee on Private Bills and Private Members&#x27; Bills</option>
+<option value="12">Select Standing Committee on Public Accounts</option>
+<option value="21">Special Committee of Selection</option>
+<option value="13">Special Committee on Democratic and Electoral Reform</option>
+<option value="14">Special Committee on Police Complaints</option>
+<option value="15">Special Committee to Review Provisions of the Human Rights Code</option>
+<option value="16">Special Committee to Review Provisions of the Insurance (Vehicle) Act</option>
+<option value="17">Special Committee to Review the Lobbyists Transparency Act</option>
+<option value="24">Special Event</option>
+<option value="25">Testing</option>
+</select>
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="Location">Location</label>
+                        <select class="form-select" id="Location" name="Location">
+                            <option value="">[All]</option>
+                        <option value="Victoria">Victoria</option>
+</select>
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="VenueId">Venue</label>
+                        <select class="form-select" id="VenueId" name="VenueId">
+                            <option value="">[All]</option>
+                        <option value="1">House</option>
+<option value="2">Douglas Fir</option>
+<option value="3">Birch</option>
+</select>
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="ParliamentId">Parliament</label>
+                        <select class="form-select" id="ParliamentId" name="ParliamentId">
+                            <option value="">[All]</option>
+                        <option value="43">43</option>
+<option value="42">42</option>
+<option value="41">41</option>
+<option value="40">40</option>
+</select>
+                    </div>
+                    <div class="col-6 col-lg-4 p-1">
+                        <label class="form-label" for="SessionId">Session</label>
+                        <select class="form-select" disabled data-api-link="https://hansard.leg.bc.ca/VideoArchive/Api/GetSessionByParliament" id="SessionId" name="SessionId">
+                            <option value="">[All]</option>
+                        <option value="174">2</option>
+<option value="173">1</option>
+<option value="172">5</option>
+<option value="171">4</option>
+<option value="170">3</option>
+<option value="169">2</option>
+<option value="168">1</option>
+<option value="167">5</option>
+<option value="166">4</option>
+<option value="165">3</option>
+<option value="164">2</option>
+<option value="163">1</option>
+<option value="162">6</option>
+<option value="161">5</option>
+<option value="160">4</option>
+</select>
+                    </div>
+                    <div class="col p-1 pt-3">
+                        <a class="btn btn-danger w-100" href="">Clear Filters</a>
+                    </div>
+                    <div class="col p-1 pt-3">
+                        <button type="submit" class="btn btn-labc w-100">Filter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<p>Displaying 3 out of 3 meetings.</p>
+
+<div class="pagination-container"><ul class="pagination justify-content-left"><li class="PagedList-skipToFirst disabled page-item"><a class="page-link">««</a></li><li class="PagedList-skipToPrevious disabled page-item"><a class="page-link" rel="prev">« Previous</a></li><li class="active page-item"><span class="page-link">1</span></li><li class="PagedList-skipToNext disabled page-item"><a class="page-link" rel="next">Next »</a></li><li class="PagedList-skipToLast disabled page-item"><a class="page-link">»»</a></li></ul></div>
+
+<div class="panel-shadow mb-3">
+    <ul class="list-group-flush meeting-list p-0 m-0">
+            <li class="list-group-item px-3 py-2">
+                <a class="labc-link-title" href="/VideoArchive/Meetings/Details/1922">
+                    <h6 class="fw-bold mb-2">Hansard &#x2014; House &#x2014; Tuesday, May 5, 2026, a.m.</h6>
+                </a>
+
+                <div class="row row-cols-md-auto">
+                    <div class="col-12 col-md divider-end mb-1">Tuesday, May 05, 2026</div>
+                    <div class="col-12 col-md divider-end mb-1">10:00 a.m. &#x2013; 11:50 a.m.</div>
+                    <div class="col-12 col-md fst-italic mb-1">House, Victoria</div>
+                </div>
+
+                    <div class="mb-1">
+                            <a class="labc-link pe-3" href="/VideoArchive/Meetings/Watch/1922">Watch</a>
+
+                            <a class="labc-link" href="/VideoArchive/Meetings/Listen/1922">Listen</a>
+                    </div>
+            </li>
+            <li class="list-group-item px-3 py-2">
+                <a class="labc-link-title" href="/VideoArchive/Meetings/Details/1923">
+                    <h6 class="fw-bold mb-2">Hansard &#x2014; House &#x2014; Tuesday, May 5, 2026, p.m.</h6>
+                </a>
+
+                <div class="row row-cols-md-auto">
+                    <div class="col-12 col-md divider-end mb-1">Tuesday, May 05, 2026</div>
+                    <div class="col-12 col-md divider-end mb-1">1:30 p.m. &#x2013; 6:21 p.m.</div>
+                    <div class="col-12 col-md fst-italic mb-1">House, Victoria</div>
+                </div>
+
+                    <div class="mb-1">
+                            <a class="labc-link pe-3" href="/VideoArchive/Meetings/Watch/1923">Watch</a>
+
+                            <a class="labc-link" href="/VideoArchive/Meetings/Listen/1923">Listen</a>
+                    </div>
+            </li>
+            <li class="list-group-item px-3 py-2">
+                <a class="labc-link-title" href="/VideoArchive/Meetings/Details/1924">
+                    <h6 class="fw-bold mb-2">Hansard &#x2014; House &#x2014; Wednesday, May 6, 2026, p.m.</h6>
+                </a>
+
+                <div class="row row-cols-md-auto">
+                    <div class="col-12 col-md divider-end mb-1">Wednesday, May 06, 2026</div>
+                    <div class="col-12 col-md divider-end mb-1">1:30 p.m. &#x2013; 9:33 p.m.</div>
+                    <div class="col-12 col-md fst-italic mb-1">House, Victoria</div>
+                </div>
+
+                    <div class="mb-1">
+                            <a class="labc-link pe-3" href="/VideoArchive/Meetings/Watch/1924">Watch</a>
+
+                            <a class="labc-link" href="/VideoArchive/Meetings/Listen/1924">Listen</a>
+                    </div>
+            </li>
+    </ul>
+</div>
+
+<div class="pagination-container"><ul class="pagination justify-content-left"><li class="PagedList-skipToFirst disabled page-item"><a class="page-link">««</a></li><li class="PagedList-skipToPrevious disabled page-item"><a class="page-link" rel="prev">« Previous</a></li><li class="active page-item"><span class="page-link">1</span></li><li class="PagedList-skipToNext disabled page-item"><a class="page-link" rel="next">Next »</a></li><li class="PagedList-skipToLast disabled page-item"><a class="page-link">»»</a></li></ul></div>
+
+
+                        </div>
+                    </div>
+                    <div class="col-12 d-flex flex-column mt-auto">
+                        <footer class="footer">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-sm-8 info">
+                                        <p>Copyright © 2026 Legislative Assembly of British Columbia</p>
+                                        <p>Published by Hansard Services under the authority of the Speaker of the Legislative Assembly of British Columbia.</p>
+                                        <p>
+                                            The <i>Official Report of Debates (Hansard)</i> and webcasts of<br>
+                                            chamber proceedings are available at <a href="www.leg.bc.ca">www.leg.bc.ca</a>.
+                                        </p>
+                                        <p class="inquiries">For inquiries contact:</p>
+                                        <address>
+                                            Hansard Services<br>
+                                            612 Government Street, Victoria, BC V8V 1X4<br>
+                                            <a href="tel:250-387-3681">250-387-3681</a><br>
+                                            <a href="mailto:hansardservices@leg.bc.ca">hansardservices@leg.bc.ca</a>
+                                        </address>
+                                    </div>
+                                    <div class="col-sm-4 links">
+                                        <h4>Quick Links</h4>
+                                        <ul>
+                                            <li><a href="https://www.leg.bc.ca/parliamentary-business/overview/43rd-parliament/2nd-session/debate-transcripts">Read the Debates</a></li>
+                                            <li><a href="https://www.leg.bc.ca/parliamentary-business/broadcasts-and-webcasts">Watch the Debates</a></li>
+                                            <li><a href="https://www.leg.bc.ca/parliamentary-business/parliamentary-calendar">House Meeting Calendar</a></li>
+                                            <li><a href="https://www.leg.bc.ca/parliamentary-business/committees/committee-meetings">Committee Meeting Calendar</a></li>
+                                            <li><a href="https://www.leg.bc.ca/parliamentary-business/indexes-to-debate-transcripts">Hansard Indexes</a></li>
+                                            <li><a href="https://leg.bc.ca/learn/glossary">Glossary</a></li>
+                                            <li><a href="https://leg.bc.ca/parliamentary-business/overview/current">Session Overview</a></li>
+                                            <li><a href="https://leg.bc.ca/disclaimer">Disclaimer</a></li>
+                                            <li><a href="https://leg.bc.ca/copyright">Copyright</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </footer>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/VideoArchive/js/vendor.js?v=HpCbr3Ug_53XE3oG1NG-lazGdL9mGotwqTJL3TL1aJM" type="module"></script>
+    <script src="/VideoArchive/js/site.js?v=dHVVe8khVHeL8UwhE5lw_Hu8DE5ULtpb4ZwOb1_gh9I"></script>
+    
+    <script src="/VideoArchive/js/filtering.js?v=fJYU2m9NbdW9YbsQMR7nzMYJtkAXvzi2-SuQDvXmiHg" type="module"></script>
+
+</body>
+</html>

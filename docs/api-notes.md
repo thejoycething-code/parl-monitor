@@ -2628,3 +2628,17 @@ December 2026.
 - GOV.UK search `filter_organisations=teaching-regulation-agency&filter_content_store_document_type=decision`: 1,706 outcomes from May 2012. indexable_content holds only the notice (name, reference number, date of birth, outcome type); the panel's reasons are in the PDF attachment (content API `details.attachments`, content_type application/pdf). tools/uk_tra.py stores neither the reference number nor the date of birth.
 - Trial 22 Dec (newest 386 outcomes, back to mid-2025): 5 matched, of which 3 only on "religious education" (the subject taught), now a weak court term; 2 left (abortion and gender questions raised with pupils).
 - (later, 22 Dec) Decisions before about 2020 download as binary Word .doc files (OLE), not PDFs. The first Mini backfill skipped them as gaps: 1,120 listed, 265 read. tools/ni_tribunals.py now reads .doc files through textutil (Mini) or LibreOffice, and .docx directly. The type-of-claim names changed over the years: before about 2021 they are "Discrimination - Religious Belief/ Political opinion" (2010: 55, 2015: 20, 2020: 45); from about 2021 they are "Religious Belief/Political Opinion" and "FET - ...".
+
+## British Columbia's video archive moved (22 December 2026)
+
+videoarchive.leg.bc.ca (Sliq Harmony) answers its API paths with a 301 to a relocation notice pointing at
+https://hansard.leg.bc.ca/VideoArchive. That site's Meeting Index takes SortBy, StartDate and CategoryId (EndDate
+returned nothing whatever was asked); titles read "Hansard — House — Tuesday, May 5, 2026, a.m."; each Watch page
+names Media/MeetingStream/<id>/<file>.m3u8 (keyless, 240p to 1080p), and Media/MeetingAnnos/<id> answered []. It
+held 136 meetings: the House to 6 May 2026 (the Hansard listing runs to 28 May), Committees A and C to 26 May, and no
+select committee. The Hansard listing's houseLink still names the old host.
+
+## Tasmania's media host timed out (22 December 2026)
+
+media.parliament.tas.gov.au, which answered plainly on 20 December, timed out on connect from the laptop and the
+Mini alike (07:30 UTC). Left alone; tried again later.
