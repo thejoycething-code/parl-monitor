@@ -626,6 +626,21 @@ def index_prints(index, term, sitting, title, kind):
         return [[n, "Uchwała Senatu"] for n in hit[0].get("senate") or []]
     want = _norm(title)
     hit = [p for p in procs if any(v[0] == sitting and _norm(v[1]) == want for v in p.get("votes") or [])]
+    m = re.match(r"\s*Wyniki\s+głosowania\s+nad\s+popraw\w*.*?\bdo\s+(?:pilnego\s+)?projektu\s+ustawy\s+(.*)$",
+                 title or "", re.I | re.S)
+    if not hit and m:
+        # 2008's records name the bill, not the agenda item: "Wyniki
+        # głosowania nad poprawką nr 4. do pilnego projektu ustawy o zmianie
+        # ustawy o Służbie Celnej." (6/9) is the bill whose own record holds
+        # "Wyniki głosowania nad całością ... projektu ustawy" with that name.
+        def words(t):
+            return {w for w in re.findall(r"\w+", _norm(t)) if w != "o"}
+        name = words(m.group(1))
+        hit = [p for p in procs if any(v[0] == sitting and words((re.match(
+            r"\s*Wyniki\s+głosowania\s+nad\s+całością\s+(?:pilnego\s+)?projektu\s+ustawy\s+(.*)$", v[1] or "",
+            re.I | re.S) or re.match(r"()", "")).group(1)) == name for v in p.get("votes") or [])]
+        if len(hit) != 1:
+            return []
     out = []
     for p in hit:
         for n in p.get("reports") or []:

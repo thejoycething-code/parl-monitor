@@ -822,3 +822,15 @@ class PolandProcessBuiltFromPrints(unittest.TestCase):
                                "title": "Poselski projekt ustawy o organizacji TK"}, conn)
         self.assertEqual(got["reports"], ["1052", "1052-A"])
         self.assertEqual([v[0] for v in got["votes"]], [31, 32])
+
+
+class PolandWynikiTitles2008(unittest.TestCase):
+    def test_a_vote_record_naming_the_bill_links_to_its_reports(self):
+        index = {"6": {"processes": [
+            {"n": "207", "reports": ["236", "236-A"],
+             "votes": [[9, "Wyniki głosowania nad całością pilnego projektu ustawy o zmianie ustawy Służbie Celnej."]]},
+            {"n": "222", "reports": ["229", "229-A"],
+             "votes": [[9, "Wyniki głosowania nad całością pilnego projektu ustawy o zmianie ustawy o lekarzu sądowym."]]}]}}
+        title = "Wyniki głosowania nad poprawką nr 4. do pilnego projektu ustawy o zmianie ustawy o Służbie Celnej."
+        self.assertEqual([n for n, _ in pl.index_prints(index, 6, 9, title, "poprawka")], ["236", "236-A"])
+        self.assertEqual(pl.index_prints(index, 6, 10, title, "poprawka"), [])
