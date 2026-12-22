@@ -245,7 +245,7 @@ _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s?|przed\s+)?(?:art|u
                         r"odrzuci[ćc]\s+projekt|"                    # a motion to reject on a sheet (8/20-001)
                         r"(?:po|w)\s+dodawan\w*\s|"                 # "po dodawanym art. 31a" (9/2698-001)
                         r"na\s+(?:pocz[ąa]tku|ko[ńn]cu)\s|"
-                        r"tre[śs][ćc]i?\s+(?:projektu|uchwa[łl])|w\s+zmianie\s+\d)", re.I)     # "Treść projektu uchwały otrzymuje brzmienie:" (10/2830-001)   # "na początku trzeciego akapitu" (7/210-A)
+                        r"tre[śs][ćc]i?\s+(?:projektu|uchwa[łl])|w\s+zmianie\s+\d|dotychczasow\w*\s+(?:art|ust|pkt))", re.I)     # "Treść projektu uchwały otrzymuje brzmienie:" (10/2830-001)   # "na początku trzeciego akapitu" (7/210-A)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 FORCED_OCR_PAGES = 30        # longest typed print read again by OCR when its numbers are lost
 SKIP = 2                     # items misread in a row before a scan's list ends
@@ -325,6 +325,11 @@ def items(text, start=None, scan=False):
         # nadać brzmienie:" over "2) w art. 1 ...", 6/2184-A): the list's
         # first item is 1.
         for j in range(i0, min(i0 + 4, len(lines))):
+            if re.match(r"^\s*1[5S]\s+w\s?art", lines[j]) and any(
+                    re.match(r"^\s*2\)\s", x) for x in lines[j + 1:j + 30]):
+                # "1)" read as "15" ("15 wart. I w pkt 22", 10/2761-A)
+                lines[j] = re.sub(r"^(\s*)1[5S]\s+", r"\g<1>1) ", lines[j])
+                break
             if re.match(r"^\s*[\dlI|]{1,3}\s?\)", lines[j]):
                 # Only "I )" and "|)": an "l)" stays a letter-read one, its
                 # list then taking only changes as items.

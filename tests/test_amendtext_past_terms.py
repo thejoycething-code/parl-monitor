@@ -1040,3 +1040,15 @@ class PolandLonePoprawki2025(unittest.TestCase):
                 "Uzasadnienie\nSkrócenie vacatio legis.\n")
         self.assertEqual(pl.items(text, None, scan=True),
                          {1: "Art. 14 otrzymuje brzmienie: „Art. 14. Ustawa wchodzi w życie z dniem 1 stycznia 2026 r.”."})
+
+
+class PolandOcrFirstItemAndRenumbering2026(unittest.TestCase):
+    def test_one_read_as_fifteen_and_a_renumbered_article(self):
+        text = ("wnosi:\nWysoki Sejm raczy następujące poprawki:\n"
+                "15 wart. I w pkt 22 skreślić pkt 2;\n– KP Konfederacja Korony Polskiej\n– odrzucić\n"
+                "2) wart. 1 w pkt 22 skreślić wyrazy „lub usług”;\n– KP Konfederacja Korony Polskiej\n– odrzucić\n"
+                "3) dotychczasowy art. 2 oznaczyć jako art. 4 i nadać mu brzmienie:\n„Art. 4. Ustawa wchodzi w życie.”.\n"
+                "– KP KO\n– przyjąć\n")
+        got = pl.items(text, pl._POPR_START, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 3])
+        self.assertTrue(got[1].startswith("wart. I w pkt 22"))
