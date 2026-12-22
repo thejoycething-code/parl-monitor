@@ -18,3 +18,9 @@ councils:
   york-and-north-yorkshire: {platform: moderngov, base: 'https://yorknorthyorks-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
   bournemouth-christchurch-and-poole: {platform: moderngov, base: 'https://democracy.bcpcouncil.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
   st.-helens: {platform: moderngov, base: 'https://sthelens.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  # CMIS councils (tools/uk_councils_cmis.py, 22 December 2026): the calendar page each is read from.
+  birmingham: {platform: cmis, cmis_meetings: 'https://birmingham.cmis.uk.com/birmingham/Meetings.aspx'}
+  east-suffolk: {platform: cmis, cmis_meetings: 'https://eastsuffolk.cmis.uk.com/eastsuffolk/Meetings.aspx'}
+  castle-point: {platform: cmis, cmis_meetings: 'https://castlepoint.cmis.uk.com/castlepoint/Meetings.aspx'}
+  south-derbyshire: {platform: cmis, cmis_meetings: 'https://south-derbys.cmis.uk.com/southderbyshire/Meetings.aspx'}
+  midlothian: {platform: cmis, cmis_meetings: 'https://midlothian.cmis.uk.com/live/Meetings.aspx'}

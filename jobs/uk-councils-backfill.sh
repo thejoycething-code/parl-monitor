@@ -25,6 +25,9 @@ while [[ "$start" < "$to" || "$start" == "$to" ]]; do
   python3 tools/uk_councils_pull.py --from "$start" --to "$end" ${UKC_ONLY:+--only "$UKC_ONLY"} --gaps-ok || rc=1
   start=$(python3 -c "import datetime as d,sys;print(d.date.fromisoformat(sys.argv[1])+d.timedelta(days=1))" "$end")
 done
+# CMIS councils (Birmingham and others, tools/uk_councils_cmis.py): one pass, the calendar walked back month by month.
+python3 tools/uk_councils_cmis.py --from "$from" --to "$to" ${UKC_ONLY:+--only "$UKC_ONLY"} --budget-seconds 14400 \
+  --gaps-ok || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

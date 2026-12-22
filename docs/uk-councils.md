@@ -66,9 +66,19 @@ standards and licensing hearings.
    no homepage for. Hosts in `config/uk_councils_overrides.yaml`. Not found yet:
    Lancashire, Greater Lincolnshire, Devon and Torbay, Hull and East Yorkshire,
    Dorset.
-5. A CMIS reader (Birmingham, Glasgow, Essex, Cambridgeshire...). CMIS has no
-   web service: its meeting calendar is a Telerik scheduler filled by ASP.NET
-   postbacks (birmingham.cmis.uk.com, 22 December 2026), and minutes are PDFs,
-   so each site needs its own reading.
+5. CMIS (built 22 December 2026, `tools/uk_councils_cmis.py`, in the daily job
+   and the backfill): Birmingham, East Suffolk, Castle Point, South Derbyshire and
+   Midlothian, listed in the overrides with `platform: cmis` and `cmis_meetings:`.
+   No web service, but every CMIS site has the same calendar: the month's meetings
+   are in the Telerik scheduler's client state; the previous month is its own
+   postback ({"Command":"NavigateToPreviousPeriod"}); a meeting's page is the
+   click postback ({"Command":"Click","AppointmentID":<internalID>}). Read from a
+   meeting's papers: minutes, motions, amendments, written questions and answers
+   (PDFs, pdftotext). A meeting's pack holds the previous meeting's minutes, so
+   moments are keyed on the passage alone and counted once. Birmingham's first
+   60 days: 32 meetings, 17 moments (single-sex spaces questions, grooming gangs
+   motion). Still to add: Essex (cmis.essex.gov.uk, another layout), Glasgow
+   (403 to the cloud), Cambridgeshire, North Ayrshire, Moray, West Dunbartonshire
+   (hosts not found yet).
 6. The rest by population: Edinburgh, Belfast and the other Scottish and
    Northern Irish councils first.
