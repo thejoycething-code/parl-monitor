@@ -853,3 +853,23 @@ class PolandGarbledItemsFilledByOcr(unittest.TestCase):
         self.assertEqual(out.status, "ok")
         self.assertEqual(out.texts[0]["text"], "ocr 3")
         self.assertEqual(r._items[(6, "3321-A", "list")][0][1], "layer 1")
+
+
+class PolandTenthTermSheets2025(unittest.TestCase):
+    def test_a_dot_numbered_sheet(self):
+        text = ("Do druku nr 1973\nPoprawki\nzgłoszone w czasie drugiego czytania\n(druki nr 1856 i 1973)\n"
+                "1. Wart. 1 wpkt 9:\nl) wart. 85f skreślić ust. 5;\n2) w art. 85g skreślić ust. 1.\n– KP PiS\n"
+                "2. W art. 3 skreślić pkt 2.\n– KP PiS\nIl. W art. 21 po wyrazach „lekarza” dodać wyrazy „i komisji”.\n"
+                "– KP PiS\n")
+        got = pl.items(text, None, scan=True)
+        self.assertEqual(sorted(got), [1, 2, 11])
+        self.assertIn("85g", got[1])
+        self.assertEqual(pl._dot_items(["1. W art. 1 skreślić ust. 2.", "2. W art. 2 skreślić ust. 3."]), {})  # two: not a list
+
+    def test_a_clubs_lone_poprawka_after_its_covering_letter(self):
+        text = ("Do druku nr 2830\nW imieniu Klubu zgłaszam poprawkę\ndo projektu uchwały:\n(druk nr 2830)\n"
+                "Do przedstawienia poprawki upoważniam Panią Poseł.\nPoprawka do projektu uchwały\n(druk nr 2830)\n"
+                "Treść projektu uchwały otrzymuje brzmienie:\n„Sejm odrzuca Informację.”\nUZASADNIENIE\nCelem poprawki jest ...\n")
+        self.assertEqual(pl.items(text, None, scan=True),
+                         {1: "Treść projektu uchwały otrzymuje brzmienie: „Sejm odrzuca Informację.”"})
+        self.assertTrue(pl._SHEET_TITLE_SHORT.search("Do druku nr 2830 - poprawka do projektu"))
