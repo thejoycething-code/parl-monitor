@@ -51,8 +51,16 @@ PURPOSE_CHARS = amendtext.OPERATIVE_CHARS
 TERM_DIR = "https://www.parlament.hu/irom{1}/{0:0>5}/{0:0>5}"      # the term's own folder
 
 _NUMBER = re.compile(r"Iromány\s*száma\s*:\s*([A-Z])\s*/\s*(\d+)\s*/\s*(\d+)", re.I)
-_HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s+előtti|Részletes\s+vitát\s+"
-                      r"lezáró\s+bizottsági)\s+)?[Mm]ódosító\s*javaslat(?:\s*\d+)?\s*$", re.M)
+# Headings may come glued ("Zárószavazáselőttimódosítójavaslat", a spaceless
+# text layer) or with a reason after them ("Módosító javaslat
+# alaptörvény-ellenesség kiküszöbölése érdekében", the HHSZ 79. § (2)
+# amendment after a constitutional challenge).
+_HEADING = re.compile(r"^\s*(?:(?:Összegző|Túlterjeszkedő|Zárószavazás\s*előtti|Részletes\s*vitát\s*"
+                      r"lezáró\s*bizottsági)\s*)?[Mm]ódosító\s*javaslat(?:\s*\d+)?"
+                      r"(?:\s+[^\n]{1,80}?\s+érdekében)?\s*$", re.M)
+# No heading the text layer kept (an OCR scan garbles it): the first point
+# of the standard form opens the amendment.
+_FIRST_POINT = re.compile(r"^\s*Módosítópont\s*sorszáma\s*:", re.M)
 _REASONS = re.compile(r"^\s*Indokolás\s*$", re.M)
 _TITLE = re.compile(r"javaslat\s+címe\s*:\s*(.+?)(?:\n[A-ZÁÉÍÓÖŐÚÜŰ][^\n]{0,60}:|\n\s*Önálló|\n\s*A módosító|"
                     r"\n\s*(?:Összegző|Túlterjeszkedő)?\s*[Mm]ódosító)", re.S)
@@ -96,10 +104,14 @@ def purpose(text):
     """What the amendment changes: from its heading to "Indokolás"."""
     t = text or ""
     h = _HEADING.search(t)
-    if not h:
-        return ""
-    r = _REASONS.search(t, h.end())
-    return t[h.end():r.start() if r else len(t)].strip()
+    start = h.end() if h else None
+    if start is None:
+        p = _FIRST_POINT.search(t)
+        if not p:
+            return ""
+        start = p.start()
+    r = _REASONS.search(t, start)
+    return t[start:r.start() if r else len(t)].strip()
 
 
 def names_paper(text, izon):

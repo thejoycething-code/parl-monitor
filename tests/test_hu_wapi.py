@@ -561,6 +561,22 @@ class CommitteeCollecting(unittest.TestCase):
 
 
 class Amendments(unittest.TestCase):
+    def test_headings_the_probe_found(self):
+        # T/961/7 (2026): a reason after the heading; T/8032/10 (2019): a spaceless text layer;
+        # T/8021/6 (2019): an OCR scan with the heading garbled, read from its first point.
+        after = ("Önálló iromány száma: T/961\nMódosító javaslat alaptörvény-ellenesség kiküszöbölése érdekében\n"
+                 "Az Országgyűlés Törvényalkotási Bizottsága ... az alábbi módosító javaslatot terjeszti elő.\n"
+                 "Módosítópont sorszáma: 1.\nTörvény érintett rendelkezése: preambulum\nIndokolás\nMert.")
+        self.assertTrue(amendtext_hu.purpose(after).startswith("Az Országgyűlés Törvényalkotási"))
+        glued = ("Önálló iromány száma:T/8032.\nZárószavazáselőttimódosítójavaslat\nATörvényalkotási bizottság "
+                 "... terjesztielő.\nMódosítópont sorszáma: 1.\nIndokolás\nx")
+        self.assertTrue(amendtext_hu.purpose(glued).startswith("ATörvényalkotási bizottság"))
+        scan = ("Benyújtó: Dr. Harangozó Tamás (MSZP)\nl\\1údositújavaslat\nMódosítópont sorszáma: 1.\n"
+                "Törvényjavaslat érintett rendelkezése: 161. §\nIndokolás\nx")
+        self.assertTrue(amendtext_hu.purpose(scan).startswith("Módosítópont sorszáma: 1."))
+        report = "Zárószavazáselőttijelentés\nMódosítópont:T/8032/9/1.\nAmódosítójavaslatot(tal): -abizottságtámogatja"
+        self.assertEqual(amendtext_hu.purpose(report), "")
+
     def test_identity_and_purpose(self):
         t = fixture("amendment-T-324-5.txt", "r")
         self.assertEqual(amendtext_hu.own_number(t), ("T", "324", "5"))
