@@ -396,6 +396,12 @@ def senate_items(paras):
 # two, is no print (a gap). A bill missing from the file links no vote.
 
 INDEX = os.path.join(ROOT, "data", "pl-past-processes.json")
+# CHAIR (9th term, 2019-2023; 22 December 2026): 2,685 of its amendment votes
+# say only "głosowanie nad przyjęciem poprawki" and name no print. The chair
+# named both before each vote ("za odrzuceniem poprawek 1., 5. i 8.", "(druki
+# nr 1108 i 1110)"); tools/pl_chair_votes.py matched each to its vote by the
+# counts read out and wrote data/pl-chair-votes.json: {key: {q, prints}}.
+CHAIR = os.path.join(ROOT, "data", "pl-chair-votes.json")
 
 
 def load_index(path=INDEX):
@@ -531,6 +537,7 @@ class PolandReader(amendtext.Reader):
         self._past = {}
         self._ocr = set()
         self._index = None
+        self._chair = None
 
     def taxonomy(self):
         if self._tax is None:
@@ -555,8 +562,15 @@ class PolandReader(amendtext.Reader):
             "OR (term < 10 AND topic LIKE 'głosowanie nad %' AND (topic LIKE '%poprawk%' OR topic LIKE '%poprawek%' OR topic LIKE '%mniejszo%')) "
             "ORDER BY (areas IS NULL OR areas IN ('', '[]')), voted_at DESC, division_key DESC")
         out = []
+        if self._chair is None:
+            self._chair = load_index(CHAIR)
         for k, d, t, tp, pn, a, term, sitting in rows:
             prints = json.loads(pn or "[]")
+            said = self._chair.get(k) if not prints else None
+            if said:
+                prints = list(said.get("prints") or [])
+                if not vote_numbers({"topic": tp}):     # the record's own numbers first
+                    tp = "głosowanie nad " + said.get("q", "")
             if not prints and term is not None and int(term) < 9:
                 pairs = self.past_prints(int(term), sitting, t, kind_of({"topic": tp, "title": t}))
                 self._past.update({(int(term), n): title for n, title in pairs})
