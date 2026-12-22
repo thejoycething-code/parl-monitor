@@ -633,7 +633,7 @@ class SpainReader(amendtext.Reader):
         import json
         from src import ocr
         from src.prov_fetch import pdf_text
-        cache = os.path.join(self.ocr_dir, re.sub(r"[^\w.-]", "_", url.rsplit("/", 1)[-1]) + ".json")
+        cache = self._cache_path(url)
         if os.path.exists(cache):
             with open(cache, encoding="utf-8") as fh:
                 got = json.load(fh)
@@ -654,6 +654,24 @@ class SpainReader(amendtext.Reader):
         os.replace(cache + ".tmp", cache)
         return "\n".join(pages), engine
 
+    def _carried(self, vols, vol):
+        """The group whose series runs on into this volume: the last letter of
+        the volume before it by range, read from the cache only (never OCRed
+        for this; with no cached text nothing is carried)."""
+        before = [v for v in vols if v[2] < vol[1]]
+        if not before:
+            return ""
+        prev = max(before, key=lambda v: v[2])[0]
+        if not os.path.exists(self._cache_path(prev)):
+            return ""
+        try:
+            return last_letter_group(self._volume_text(prev)[0])
+        except Exception:                               # noqa: BLE001
+            return ""
+
+    def _cache_path(self, url):
+        return os.path.join(self.ocr_dir, re.sub(r"[^\w.-]", "_", url.rsplit("/", 1)[-1]) + ".json")
+
     def _from_volumes(self, key, nums, gkey, group):
         """{n: entry} for the amendment numbers read clearly from the budget's
         scanned volumes, and [why] for the rest."""
@@ -670,7 +688,7 @@ class SpainReader(amendtext.Reader):
             except Exception as exc:                    # noqa: BLE001
                 why.append("{0} ({1})".format(n, str(exc)[:80]))
                 continue
-            blocks = split_volume(text, vol[0][1], vol[0][2]).get(n, [])
+            blocks = split_volume(text, vol[0][1], vol[0][2], self._carried(vols, vol[0])).get(n, [])
             ok = [b for b, g in blocks if ocr_block_ok(b, gkey, g)]
             if len(ok) != 1:
                 why.append("{0} (the scan's text has {1} clear block(s) by the {2})".format(n, len(ok), group))
@@ -810,10 +828,19 @@ _LETTER = re.compile(r"Grupo\s+Parlamentario\s+(?P<g>[^\n,]{2,80}?)\s*,?\s*(?:a\
 MAX_OCR_BLOCK = 12000
 
 
-def split_volume(text, first, last):
+def last_letter_group(text):
+    """The group of a volume's last covering letter ("" if none)."""
+    got = [m.group("g") for m in _LETTER.finditer(text or "")]
+    return got[-1] if got else ""
+
+
+def split_volume(text, first, last, carried=""):
     """{n: [(block, group)]} of a scanned volume: each register stamp whose
     number falls in the volume's range, to the next such stamp (cut before
-    the next covering letter), with the group of the last letter before it."""
+    the next covering letter), with the group of the last letter before it.
+    A volume can open in the middle of a group's series, its letter in the
+    volume before (2022 TOMO_III goes on with Ciudadanos' "ENMIENDA Nº 313"
+    from TOMO_II): such stamps carry that volume's last letter's group."""
     stamps = [m for m in _STAMP.finditer(text or "") if first <= int(m.group(1)) <= last]
     letters = [(m.start(), m.group("g")) for m in _LETTER.finditer(text or "")]
     out = {}
@@ -823,7 +850,7 @@ def split_volume(text, first, last):
         cut = re.search(r"\bA\s+LA\s+MESA\b", block[20:], re.I)
         if cut:
             block = block[:20 + cut.start()]
-        group = ""
+        group = carried
         for pos, g in letters:
             if pos >= m.start():
                 break
