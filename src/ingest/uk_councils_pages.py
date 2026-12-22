@@ -72,7 +72,7 @@ def parse_list(page, base, meeting_re, skip_re=None):
         if not day:
             continue
         seen.add(url)
-        title = _TRAIL.sub("", _DATE.sub(" ", text)).strip(" -–,") or text
+        title = _TRAIL.sub("", _DATE.sub(" ", text)).strip(" -–,:") or text
         out.append(Meeting(meeting_id(url), day, " ".join(title.split()), url))
     return out
 
