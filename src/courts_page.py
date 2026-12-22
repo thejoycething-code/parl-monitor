@@ -364,7 +364,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             loose.hidden_html(hidden, "Supreme Court case") +
             '<p class="ct-foot">Every summary is the source\'s own words: for a Supreme Court case, the Court\'s statement of the issue; for other '
             'judgments, the passage of the judgment that matched our issues (the store keeps no headnote). Nothing is summarised by AI; the weekly judge only reads each Supreme Court case once to set aside any that is not, in fact, on our issues. '
-            'Judgments from <a href="https://caselaw.nationalarchives.gov.uk/" target="_blank" rel="noopener">Find Case Law</a>, The National Archives. '
+            'Judgments from <a href="https://caselaw.nationalarchives.gov.uk/" target="_blank" rel="noopener">Find Case Law</a>, The National Archives. A judgment Find Case Law takes down leaves this page at the next weekly check. '
             'Contains information licensed under the <a href="' + OJL + '" target="_blank" rel="noopener">Open Justice Licence v2.0</a>. '
             'Scottish opinions from the <a href="https://www.scotcourts.gov.uk/" target="_blank" rel="noopener">Scottish Courts and Tribunals Service</a>; '
             'Northern Ireland decisions from <a href="https://www.judiciaryni.uk/" target="_blank" rel="noopener">Judiciary NI</a>; employment tribunal '
