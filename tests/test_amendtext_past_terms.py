@@ -1077,3 +1077,16 @@ class PolandResolutionGivenNewWording2016(unittest.TestCase):
         got = pl.items(text, None, scan=True)
         self.assertEqual(sorted(got), [1, 2])
         self.assertTrue(got[1].startswith("uchwale nadać brzmienie"))
+
+
+class PolandLoneSheetTitledPoprawka2026(unittest.TestCase):
+    def test_do_druku_poprawka_do_projektu_is_the_sheet(self):
+        r = pl.PolandReader(None)
+        rec = {"additionalPrints": [{"number": "2829-001", "title": "Do druku nr 2829 - poprawka do projektu"}]}
+        r._record = lambda term, num: rec if num == "2829" else {}
+        seen = []
+        r._attachment = lambda term, num, rec, ext: (seen.append(num), ("u", b"%PDF-"))[1]
+        r._text = lambda raw, term, num, start: ("Treść projektu uchwały otrzymuje brzmienie:\n„Sejm przyjmuje.”\n- KP PiS\n", False)
+        found, src, url = r._read(10, "2829", "second-reading")
+        self.assertEqual(src, "2829-001")
+        self.assertEqual(seen, ["2829-001"])
