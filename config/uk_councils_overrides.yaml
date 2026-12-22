@@ -2,4 +2,19 @@
 # regenerates). Keyed by the council's slug; any key here replaces the
 # survey's. `disabled: true` stops the daily reading a council; `base:` points
 # it at a Modern.gov host the survey missed.
-councils: {}
+# Mayors and combined authorities, and two new unitaries GOV.UK names no homepage
+# for (22 December 2026).
+councils:
+  greater-manchester: {platform: moderngov, base: 'https://democracy.greatermanchester-ca.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  west-midlands: {platform: moderngov, base: 'https://governance.wmca.org.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  west-yorkshire: {platform: moderngov, base: 'https://westyorkshire.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  liverpool-city-region: {platform: moderngov, base: 'https://liverpoolcityregion-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  south-yorkshire-mayoral-combined-authority: {platform: moderngov, base: 'https://governance.southyorkshire-ca.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  north-east-msa: {platform: moderngov, base: 'https://northeast-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  west-of-england: {platform: moderngov, base: 'https://westofengland-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  tees-valley: {platform: moderngov, base: 'https://teesvalley-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  cambridgeshire-and-peterborough: {platform: moderngov, base: 'https://democracy.cambridgeshirepeterborough-ca.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  east-midlands-cca: {platform: moderngov, base: 'https://democracy.eastmidlands-cca.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  york-and-north-yorkshire: {platform: moderngov, base: 'https://yorknorthyorks-ca.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  bournemouth-christchurch-and-poole: {platform: moderngov, base: 'https://democracy.bcpcouncil.gov.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}
+  st.-helens: {platform: moderngov, base: 'https://sthelens.moderngov.co.uk/', note: 'found by hand 22 Dec 2026 (no GOV.UK homepage)'}

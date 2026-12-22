@@ -1634,6 +1634,20 @@ CREATE TABLE IF NOT EXISTS uk_council_moments (
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_uk_council_moments_sitting ON uk_council_moments(council, meeting_id);
+-- Each council meeting's recording, as tools/uk_councils_video.py found it
+-- (22 December 2026): one row per meeting looked at, kind 'none' when no
+-- recording was found, so a meeting is looked at once.
+CREATE TABLE IF NOT EXISTS uk_council_videos (
+  council TEXT NOT NULL,
+  meeting_id INTEGER NOT NULL,
+  kind TEXT NOT NULL,             -- youtube | vimeo | public-i | link | none
+  url TEXT NOT NULL,              -- '' for none
+  video_id TEXT,                  -- the YouTube id
+  caption_words INTEGER,          -- automatic caption words read (0: none)
+  note TEXT,
+  read_at TEXT NOT NULL,
+  PRIMARY KEY (council, meeting_id, url)
+) WITHOUT ROWID;
 -- Members' words on our ground from the published transcripts of Plenary and
 -- Mayor's Question Time (16 December 2026, tools/la_pull.py): one row per
 -- turn that passage-matches the taxonomy.
@@ -2853,6 +2867,7 @@ TABLES = (
     "la_speeches",
     "uk_council_meetings",
     "uk_council_moments",
+    "uk_council_videos",
     "uk_court_rulings",
     "member_aliases",
     "source_runs",

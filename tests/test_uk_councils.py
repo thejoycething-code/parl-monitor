@@ -193,3 +193,88 @@ class ConfigTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+PAGE = """<script>var mgMeetingMedia;
+mgMeetingMedia = new mgMediaPlayer(mgJQuery, "mgMeetingMedia", [{"Title":"Webcast for G&A 15 October 2026","Url":"https://vimeo.com/1240687077/d3f53b0c97?share=copy","Type":"Link","IsAudioFile":"False","IsYoutube":"False"},{"Title":"Council","Url":"https://www.youtube.com/embed/5araFqmR6pU","IsAudioFile":"False","IsYoutube":"True"}], {MediaSelectFunction: StopAllPlayers});</script>
+<a href="http://kent.public-i.tv/site/mg_bounce.php?mg_a_id=69225&amp;mg_m_id=9800&amp;language=en_GB">View the webcast</a>
+<a href="https://kent.public-i.tv/site/mg_bounce.php?mg_a_id=69226&amp;mg_m_id=9800&amp;language=en_GB">View the webcast</a>
+"""
+LANDED = '<meta property="og:url" content="https://kent.public-i.tv/core/portal/webcast_interactive/1038292/start_time/113000?force_language_code=en_GB">'
+
+
+class VideoTests(unittest.TestCase):
+    def test_the_meeting_page_names_its_recordings_and_item_times(self):
+        media, bounces = ukc.parse_media(PAGE)
+        self.assertEqual([m.kind for m in media], ["vimeo", "youtube", "public-i"])
+        self.assertEqual(media[1].video_id, "5araFqmR6pU")
+        self.assertEqual(sorted(bounces), [69225, 69226])
+        self.assertTrue(bounces[69225].startswith("https://kent.public-i.tv/site/mg_bounce.php?mg_a_id=69225&mg_m_id"))
+        self.assertEqual(ukc.public_i_start(LANDED),
+                         ("https://kent.public-i.tv/core/portal/webcast_interactive/1038292", 113))
+        self.assertEqual(ukc.parse_media("<html>nothing</html>"), ([], {}))
+
+    def test_what_was_said_and_who_said_it(self):
+        said = ("thank you chair I call councillor smith please councillor smith thank you chair I want to "
+                "talk about the abortion clinic on station road and the safe access zone that officers propose "
+                "for the area outside it").split()
+        words = [(100.0 + 2 * i, w) for i, w in enumerate(said)]
+        people = [ukc.Attendee("Councillor Jane Smith", "CON"), ukc.Attendee("Councillor Ann Brown", "LAB")]
+        windows = ukc.spoken_windows(words, seconds=20)
+        self.assertGreater(len(windows), 1)
+        self.assertEqual(" ".join(t for _a, _b, t in windows), " ".join(said))
+        at = ukc.first_heard(words, ["abortion", "safe access zone*"])
+        self.assertEqual(at, 100.0 + 2 * said.index("abortion"))
+        self.assertEqual(ukc.heard_speaker(words, at, people).name, "Councillor Jane Smith")
+        self.assertIsNone(ukc.heard_speaker(words, at, people, look_back=5))     # named too long before
+        twins = people + [ukc.Attendee("Councillor Bob Smith", "LAB")]
+        self.assertIsNone(ukc.heard_speaker(words, at, twins))                   # two Smiths: no guess
+
+    def test_a_channel_video_is_matched_by_date_and_committee(self):
+        import datetime
+        import uk_councils_video as video
+        day = datetime.date(2026, 9, 23)
+        self.assertTrue(video.title_matches("Full Council - Wednesday 23rd September 2026", day, "Council"))
+        self.assertTrue(video.title_matches("Council meeting 23.09.26", day, "Council"))
+        self.assertFalse(video.title_matches("Cabinet 23/09/2026", day, "Council"))
+        self.assertFalse(video.title_matches("Full Council 3 September 2026", day, "Council"))
+        self.assertTrue(video.title_matches("Health Scrutiny 23/09/2026", day, "Health Scrutiny Committee"))
+
+
+class FakeClient:
+    def __init__(self, pages):
+        self.pages = pages
+
+    def get_text(self, url, feed, slug, archive=True, **kw):
+        for key, body in self.pages.items():
+            if key in url:
+                return body
+        from src.http import FetchError
+        raise FetchError(url, feed, slug, 1, "HTTP Error 403: Forbidden")
+
+
+class VideoStepTests(unittest.TestCase):
+    def test_a_public_i_council_times_its_moments_by_agenda_item(self):
+        import uk_councils_video as video
+        tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+        wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+        page = PAGE.replace("new mgMediaPlayer", "old")     # Public-i links only
+        council = {"slug": "kent", "name": "Kent County Council", "base": "https://democracy.kent.gov.uk/"}
+        with tempfile.TemporaryDirectory() as d:
+            conn = db.init_db(db.connect(os.path.join(d, "t.db")))
+            url = "https://democracy.kent.gov.uk/ieListDocuments.aspx?CId=144&MId=9800"
+            pull.save(conn, [dict(council="kent", meeting_id=9800, committee_id=144, committee="County Council",
+                                  dated="2026-12-10", webcast=1, minutes_published=1, items=1, moments=1, url=url)],
+                      [dict(moment_id="ukc:kent:9800:69225:abc", council="kent", council_name="Kent", body="County Council",
+                            meeting_id=9800, meeting_date="2026-12-10", item_title="Motion", source_kind="minutes",
+                            source_url=url, speaker=None, party=None, role=None, quote="q", areas="[1]",
+                            matched_terms='["abortion"]', video_url=url, start_seconds=None)], "now")
+            rows = video.wanted_meetings(conn, "2026-01-01")
+            self.assertEqual(len(rows), 1)
+            client = FakeClient({"ieListDocuments": page, "mg_bounce": LANDED})
+            media, words, timed = video.do_meeting(conn, client, council, rows[0], tax, wl, False, d, {}, "now")
+            self.assertEqual((media.kind, words, timed), ("public-i", 0, 1))
+            got = conn.execute("SELECT video_url, start_seconds FROM uk_council_moments").fetchone()
+            self.assertEqual(tuple(got), ("https://kent.public-i.tv/core/portal/webcast_interactive/1038292/start_time/113000", 113))
+            self.assertEqual(video.wanted_meetings(conn, "2026-01-01"), [])        # looked at once
+            conn.close()

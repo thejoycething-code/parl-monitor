@@ -18,6 +18,19 @@ only. Other countries' councils stay out.
   every agenda item's minute through the issue filter. Passages on our ground
   become rows in `uk_council_moments`; the James Bot top-three alerts
   (`src/sitting_alerts.py`) read them, three per sitting (council + meeting).
+- `tools/uk_councils_video.py` runs after the pull in the same job. For each
+  meeting read that was webcast or has moments it finds the recording: the
+  Modern.gov meeting page's media list (YouTube, Vimeo, Public-i) and Public-i's
+  link for every agenda item; where the page refuses us (hosted
+  `*.moderngov.co.uk` sites answer 403 to pages, not to the web service) or names
+  nothing, the council's YouTube channel, by the meeting's date and a word of the
+  committee's name. A page's YouTube video is used only if it was streamed or
+  posted within days of the meeting. Minutes moments get a start time (Public-i:
+  their agenda item's; YouTube: the first time a matched term is heard). On
+  YouTube every ~40 seconds of automatic captions goes through the filter too;
+  a passage on our ground becomes a `video_captions` moment with its start
+  second and, when the chair named "Councillor <surname>" in the three minutes
+  before and one attendee has that surname, its speaker and party.
 - `jobs/uk-councils-backfill.sh` reads earlier months by hand (UKC_FROM, UKC_TO).
 
 Modern.gov answers the same public web service on every council:
@@ -45,10 +58,17 @@ standards and licensing hearings.
 
 1. The 205 Modern.gov councils, daily, minutes only (done).
 2. The 24 that refuse the cloud, from the Mini (automatic; refusals there are gap rows).
-3. Combined authorities and mayors (Greater Manchester, West Midlands...): most
-   run Modern.gov on their own domains; add their hosts as overrides.
-4. Video: council YouTube channels and Public-i webcasts, so a moment gets a
-   start time and James Bot can cut a clip.
-5. A CMIS reader (Birmingham, Glasgow, Essex, Cambridgeshire...).
+3. Video (done 22 December 2026, above).
+4. Mayors and combined authorities (done 22 December 2026): Greater Manchester,
+   West Midlands, West Yorkshire, Liverpool City Region, South Yorkshire, North
+   East, West of England, Tees Valley, Cambridgeshire and Peterborough, East
+   Midlands, York and North Yorkshire; plus BCP and St Helens, which GOV.UK names
+   no homepage for. Hosts in `config/uk_councils_overrides.yaml`. Not found yet:
+   Lancashire, Greater Lincolnshire, Devon and Torbay, Hull and East Yorkshire,
+   Dorset.
+5. A CMIS reader (Birmingham, Glasgow, Essex, Cambridgeshire...). CMIS has no
+   web service: its meeting calendar is a Telerik scheduler filled by ASP.NET
+   postbacks (birmingham.cmis.uk.com, 22 December 2026), and minutes are PDFs,
+   so each site needs its own reading.
 6. The rest by population: Edinburgh, Belfast and the other Scottish and
    Northern Irish councils first.
