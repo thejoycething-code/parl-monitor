@@ -620,3 +620,25 @@ class PolandOcrSheets2022(unittest.TestCase):
                 "„Art. 31a. x.”;\n– KP Lewica\n3) po dodawanym art. 31a dodać art. 31b w brzmieniu:\n„Art. 31b. y.”;\n"
                 "– KP Lewica\n")
         self.assertEqual(sorted(pl.items(text, None, scan=True)), [1, 2, 3])
+
+
+class PolandNoReportBills2020(unittest.TestCase):
+    def test_a_bill_passed_with_no_report_links_to_its_own_print(self):
+        index = {"9": {"processes": [{"n": "301", "title": "Rządowy projekt ustawy o zmianie niektórych ustaw",
+                                      "votes": [[8, "Pkt 3. porz. dzien. Pierwsze czytanie projektu"]]}]}}
+        self.assertEqual(pl.index_prints(index, 9, 8, "Pkt 3. porz. dzien. Pierwsze czytanie projektu", "poprawka"),
+                         [["301", "Rządowy projekt ustawy o zmianie niektórych ustaw"]])
+
+    def test_a_chair_placement_with_no_prints_is_not_checked_as_the_chairs(self):
+        r = pl.PolandReader(None)
+        r._chair = {"pl-9-8-20": {"prints": [], "q": "przyjęciem 3. poprawki"}}
+        r._index = {"9": {"processes": []}}
+
+        class Conn:
+            def execute(self, sql, *a):
+                if "pl_prints" in sql:
+                    return []
+                return [("pl-9-8-20", "2020-03-27", "Pkt 3. x", "głosowanie nad przyjęciem poprawki 3.", "[]", "[]", 9, 8)]
+        rows = r.candidates(Conn())
+        self.assertEqual(rows[0]["prints"], [])
+        self.assertNotIn("pl-9-8-20", r._said)
