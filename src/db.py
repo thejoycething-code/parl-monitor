@@ -1213,6 +1213,14 @@ CREATE TABLE IF NOT EXISTS uk_court_rulings (
   first_seen TEXT NOT NULL, last_seen TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_uk_court_rulings_decided ON uk_court_rulings(jurisdiction, decided);
+-- Find Case Law judgments read by the history back-fill (tools/fcl_backfill.py,
+-- 22 December 2026, held until The National Archives' licence): one row per
+-- judgment read, on our ground or not, so a re-run reads only what is new.
+-- The judgments on our ground are stored in items (feed 'judgment').
+CREATE TABLE IF NOT EXISTS fcl_read (
+  key TEXT PRIMARY KEY,           -- the neutral citation without spaces, or the URL
+  court TEXT, published TEXT, ours INTEGER, read_at TEXT
+);
 
 CREATE TABLE IF NOT EXISTS uksc_cases (
   case_id TEXT PRIMARY KEY,       -- 'UKSC/2025/0194'
@@ -2889,6 +2897,7 @@ TABLES = (
     "uk_council_moments",
     "uk_council_videos",
     "uk_court_rulings",
+    "fcl_read",
     "member_aliases",
     "source_runs",
     "sd_divisions",

@@ -351,6 +351,18 @@ jobs:
         if: always() && steps.fetch.outcome == 'success'
           && env.SKIP != '1'
         run: python3 tools/uk_tra.py --gaps-ok
+      - name: Pull coroners' prevention of future deaths reports
+        # Held until The National Archives grants the computational analysis
+        # licence (22 December 2026): the repository variable FCL_LICENSED=1,
+        # like the Mini's ~/runner/settings, switches it on (tools/uk_pfd.py).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1' && vars.FCL_LICENSED == '1'
+        run: python3 tools/uk_pfd.py --gaps-ok
+      - name: Pull judgments published on judiciary.uk
+        # Held the same way (tools/uk_judiciary.py).
+        if: always() && steps.fetch.outcome == 'success'
+          && env.SKIP != '1' && vars.FCL_LICENSED == '1'
+        run: python3 tools/uk_judiciary.py --gaps-ok
       - name: Check for Find Case Law takedowns
         # A judgment The National Archives takes down leaves our ground, the
         # courts page and the editions (tools/fcl_takedown.py, 22 December
