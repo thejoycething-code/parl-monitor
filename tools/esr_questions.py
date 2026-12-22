@@ -45,6 +45,7 @@ import io
 import json
 import os
 import re
+import sqlite3
 import subprocess
 import sys
 import time
@@ -2271,6 +2272,26 @@ PAST = {"dates": redate, "ga-dates": galicia_dates, "nc-dates": navarra_dates, "
                       first=GA_11_FIRST)}
 
 
+def stalest_first(conn, keys):
+    """The weekly's readers, the one read longest ago first (22 December 2026). Its 10-minute budget reaches about
+    eight of the twenty-one lists, always the same eight in a fixed order, so Castilla-La Mancha, Asturias,
+    Catalonia, Galicia and the rest were read only by backfills. Each list read to its end (or to its gap) is noted
+    in esr_reads as 'q-<key>'; one never read comes first, in READERS' order."""
+    try:
+        seen = {s[2:]: d or "" for s, d in conn.execute(
+            "SELECT source, last_seen FROM esr_reads WHERE source LIKE 'q-%'").fetchall()}
+    except sqlite3.Error:
+        seen = {}
+    return sorted(keys, key=lambda k: seen.get(k, ""))
+
+
+def note_read(conn, key, today, gaps):
+    """Note that one reader's list was read to its end (or to its gap) today."""
+    conn.execute("INSERT INTO esr_reads (source, last_seen, last_day, items, status) VALUES (?,?,NULL,NULL,?) "
+                 "ON CONFLICT(source) DO UPDATE SET last_seen=excluded.last_seen, status=excluded.status",
+                 ("q-" + key, today, "ok" if not gaps else "gap"))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -2288,16 +2309,20 @@ def main(argv=None):
               args.max_items, dry_run=args.dry_run)
     ctx.ct_from = ct_parts(args.ct_from)
     only = args.only.split(",") if args.only else list(READERS)
-    for region, fn in list(READERS.items()) + list(PAST.items()):
+    order = [(k, READERS[k]) for k in stalest_first(conn, list(READERS))] + list(PAST.items())
+    for region, fn in order:
         if region not in only:
             continue
         if ctx.budget.exhausted():
             ctx.left += 1
             continue
+        left, gaps = ctx.left, ctx.gaps
         try:
             fn(ctx)
         except Exception as e:                       # noqa: BLE001
             ctx.gap("{0} failed: {1}: {2}".format(region, type(e).__name__, str(e)[:160]))
+        if region in READERS and ctx.left == left and not ctx.budget.exhausted() and not args.dry_run:
+            note_read(conn, region, ctx.today, ctx.gaps - gaps)
         conn.commit()
     conn.close()
     print("esr-questions: {listed} listed, {kept} on our ground, {items} item page(s) asked; {gaps} gap(s); "
