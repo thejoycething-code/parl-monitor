@@ -1176,3 +1176,11 @@ class PolandSenateDocBesideALetter2024(unittest.TestCase):
         self.assertTrue(url.endswith("/416-uchwa%C5%82a.doc"))
         url, _ = r._attachment(10, "416", rec, ".doc")
         self.assertTrue(url.endswith("/416.doc"))
+
+
+class PolandMoverAfterAStrayDash2025(unittest.TestCase):
+    def test_dash_dash_posel_closes_the_motion(self):
+        text = ("Wnioski mniejszości:\n5) w art. 1 dodać pkt 8a w brzmieniu:\n„8a) uchyla się art. 33dk;”;\n"
+                "- – poseł K. Wnuk\n6) w art. 1 w pkt 10 skreślić wyrazy „oraz”;\n– poseł K. Wnuk\n")
+        self.assertTrue(pl._MOVER.match("- – poseł K. Wnuk"))
+        self.assertFalse(pl._MOVER.match("-–poseł"))

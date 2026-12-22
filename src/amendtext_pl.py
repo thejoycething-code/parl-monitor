@@ -86,7 +86,8 @@ _NUMS = re.compile(r"^\s*(?:poprawk[aiy]|wniose?k[ai]?\s+mniejszości)\s*(?:nr\.
 _SENAT_VOTE = re.compile(r"uchwa\w*\s+Senatu", re.I)
 
 # The end of a voted item: its mover, or the committee's recommendation.
-_MOVER = re.compile(r"^\s*[–_-]\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
+# A stray dash before it is OCR's ("- – poseł K. Wnuk", 10/1410).
+_MOVER = re.compile(r"^\s*[–_-](?:\s*[–-](?=\s))?\s*(?:pos(?:e[łl]|[łl]\w*)\b|KK?P\w*|KK\b|klub\w*|ko[łl]o\b|ko[łl]a\b|"
                     r"przyj[ąa][ćc]|odrzuci[ćc]|Komisj\w*|senator\w*|Prezydium|wnioskodaw\w*|Rz[ąa]d\w*|"
                     # the movers by initial ("– M. Suchoń, W. Wilk", druk 8/1896)
                     r"(?-i:[A-ZĄĆĘŁŃÓŚŹŻ]\.\s?[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+(?:-[A-ZĄĆĘŁŃÓŚŹŻ]\w+)?\s*(?:,|$)))", re.I)
