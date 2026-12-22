@@ -47,8 +47,8 @@ class PositionsTests(unittest.TestCase):
     def test_every_area_is_there_and_migration_never_gets_a_verdict(self):
         self.assertEqual(sorted(self.pos["areas"]), list(range(1, 14)))
         self.assertEqual(vv.settled(self.pos, 11), "none")
-        self.assertTrue(self.pos["version"].startswith("5 "))
-        self.assertEqual(self.pos["number"], 5)
+        self.assertTrue(self.pos["version"].startswith("6 "))
+        self.assertEqual(self.pos["number"], 6)
         for a, ar in self.pos["areas"].items():
             self.assertIn(ar["settled"], ("full", "partial", "none"), a)
             self.assertTrue(ar.get("positions"), a)
@@ -78,7 +78,7 @@ class PositionsTests(unittest.TestCase):
         for a in (4, 7, 10, 12):
             # Area 7 changed again in versions 4 (age-gating, 28 October 2026)
             # and 5 (22 December 2026).
-            self.assertEqual(self.pos["areas"][a]["changed_in"], 5 if a == 7 else 2, a)
+            self.assertEqual(self.pos["areas"][a]["changed_in"], 6 if a == 7 else 2, a)
             self.assertIn("Christopher, 20 October 2026",
                           [p["signed"] for p in self.pos["areas"][a]["positions"]], a)
         self.assertEqual({a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 2},
@@ -116,7 +116,7 @@ class PositionsTests(unittest.TestCase):
     def test_version_4_is_chris_s_line_against_age_gating(self):
         # 28 October 2026, decisions page: his answer on children online.
         a7 = self.pos["areas"][7]
-        self.assertEqual(a7["changed_in"], 5)
+        self.assertEqual(a7["changed_in"], 6)
         self.assertTrue(any(p["text"].startswith("We're against age-gating the internet")
                             and p["signed"] == "Chris, 28 October 2026" for p in a7["positions"]))
         self.assertEqual(vv.changed_since(self.pos, [6, 7], "3 (27 October 2026)"), [6, 7])
@@ -135,10 +135,25 @@ class PositionsTests(unittest.TestCase):
               for a, ar in self.pos["areas"].items()}
         self.assertEqual(sorted(a for a, t in v5.items() if t), [1, 3, 5, 6, 7, 9])
         self.assertEqual(sorted(a for a, ar in self.pos["areas"].items() if ar["changed_in"] == 5),
-                         [1, 3, 5, 6, 7, 9])
+                         [1, 3, 5, 6, 9])            # area 7 changed again in version 6
         self.assertEqual(len(v5[6]), 2)
         self.assertTrue(any("emergency contraception" in t for t in v5[1]))
         self.assertEqual(v5[3], v5[5])
+
+    def test_version_6_porn_bans_and_age_checks_are_not_scored(self):
+        doc = norm(read(os.path.join(ROOT, "docs", "positions-2026-12-22.md")))
+        self.assertIn(norm("Porn is a moral wrong but age checks are also bad. I think we definitely "
+                           "wouldn't score a MP negatively for voting in favour of a ban. Keep on "
+                           "profiles but don't score it."), doc)
+        a7 = self.pos["areas"][7]
+        self.assertTrue(any(p["text"] == "Keep on profiles but don't score it." and "UNCLEAR" in p["note"]
+                            for p in a7["positions"]))
+        un = vv.load_directions()["unscored"]
+        self.assertIn("10/2697", un["pl"])
+        self.assertIn("25.4892", un["ch"])
+        self.assertTrue(vv.is_unscored({"key": "x", "refs": ["10/2697"]}, un["pl"]))
+        self.assertFalse(vv.is_unscored({"key": "x", "refs": ["10/2121"]}, un["pl"]))
+        self.assertFalse(vv.is_unscored({"key": "x", "refs": []}, {}))
 
     def test_changed_since(self):
         self.assertEqual(vv.version_number("1 (20 October 2026)"), 1)
@@ -462,6 +477,26 @@ class ReofferTests(Base):
         # An answer still follows OFFERED AGAIN when its inputs change.
         self.add_text("pl-10-1-6", "Nowy tekst.")
         self.assertEqual(self.waiting(), {"pl-10-1-6": "inputs"})
+
+    def test_an_unscored_vote_has_no_verdict_and_is_not_offered(self):
+        # Chris, 22 December 2026 (porn bans and age checks): "Keep on
+        # profiles but don't score it." A stored answer is not used, and
+        # the vote is never offered to the judge.
+        self.answer_all({"pl:pl-10-1-5": ("YES", "medium", "7", "It protects speech.")})
+        self.assertIn("pl-10-1-5", vv.combined(self.conn, "pl", self.cfg))
+        real = vv.load_directions
+        def held(path=None):
+            d = real(path)
+            d["unscored"] = {"pl": {"pl-10-1-5": "held"}}
+            return d
+        vv.load_directions = held
+        try:
+            self.assertNotIn("pl-10-1-5", vv.combined(self.conn, "pl", self.cfg))
+            _rules, judge, counts = vv.plan(self.conn, "pl", self.cfg)
+            self.assertNotIn("pl-10-1-5", [r["key"] for r in judge])
+            self.assertGreaterEqual(counts["evidence"], 1)
+        finally:
+            vv.load_directions = real
 
     def test_the_column_is_added_to_an_older_table(self):
         c = sqlite3.connect(":memory:")

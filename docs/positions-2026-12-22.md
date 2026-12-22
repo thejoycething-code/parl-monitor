@@ -34,3 +34,21 @@ identity or sexual orientation in anti-discrimination law; gender-based and
 domestic violence laws (the Istanbul Convention stays deliberately unsigned);
 sex education where the bill says nothing about parents; online child abuse
 material laws other than chat control.
+
+## Version 6: porn bans and porn age checks, not scored
+
+Asked about Poland's online porn age-check bill (10/2697), which the Polish
+stance file had drafted as "with us" against his line on age-gating, Chris
+wrote in the thread the same day, verbatim:
+
+> It's a conflicting opinion. Porn is a moral wrong but age checks are also bad. I think we definitely wouldn't score a MP negatively for voting in favour of a ban. Keep on profiles but don't score it.
+
+Christopher, 22 December 2026.
+
+Applied to every country: votes on banning pornography or on age checks for
+pornography sites stay on profiles and get no verdict. The bills and votes
+already scored are listed under `unscored:` in config/bill_directions.yaml;
+the judge answers UNCLEAR on new ones (area 7, version 6). His position
+against wider age-gating of the internet is unchanged, and laws on child
+sexual abuse material, non-consensual images or exploitation are judged as
+before.

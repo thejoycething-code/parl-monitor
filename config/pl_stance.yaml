@@ -121,14 +121,16 @@ bill_directions:
     why: "Citizens' bill: compulsory religion or ethics, two hours a week, in every school; reverses the 2024-25 cuts to religion lessons."
     drafted: "Claude, 10 October 2026, from config/watchlist-pl.yaml"
   - key: "10/1006"
-    direction: with
-    status: draft
+    direction: hold
+    decided: "Chris, 22 December 2026: \"Keep on profiles but don't score it.\" (porn bans and porn age checks: not scored)"
+    status: needs_reading
     areas: [6, 7]
     why: "Citizens' bill: age verification for pornographic sites, blocking for refusal."
     drafted: "Claude, 10 October 2026, from config/watchlist-pl.yaml"
   - key: "10/2697"
-    direction: with
-    status: draft
+    direction: hold
+    decided: "Chris, 22 December 2026: \"Keep on profiles but don't score it.\" (porn bans and porn age checks: not scored)"
+    status: needs_reading
     areas: [6, 7]
     why: "Government bill on protecting minors from online pornography: age verification by digital service providers."
     drafted: "Claude, 10 October 2026, from config/watchlist-pl.yaml"

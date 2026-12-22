@@ -108,3 +108,63 @@ themes:
     source: "docs/country-decisions-2026-10-12.md"
     signed: "Chris, 12 October 2026"
     words: ["smacking", "corporal punishment", "physical punishment", "telesne trest", "fessee", "chatiment corporel", "castigo corporal", "castigo fisico"]
+
+# NOT SCORED (Chris, 22 December 2026, on Poland's online porn age-check bill 10/2697):
+# "It's a conflicting opinion. Porn is a moral wrong but age checks are also bad. I think we
+# definitely wouldn't score a MP negatively for voting in favour of a ban. Keep on profiles but
+# don't score it." Votes on banning pornography or on age checks for pornography sites, in every
+# country, stay on profiles and get NO verdict: no rule, no judge, and a judge answer already
+# stored is not used (src/vote_verdicts.py, load_directions `unscored`). A `key` is a vote, or a
+# bill whose every vote is held. Wider age-gating of the internet stays against us (area 7), and
+# laws on child sexual abuse material, non-consensual images or exploitation are judged as before.
+# The vote list was drawn on 22 December 2026 from stored verdicts whose reason is a porn age
+# check or porn block; the judge answers UNCLEAR on new ones (settled positions version 6).
+unscored:
+  - {cc: pl, key: "10/2697", why: "bill: online porn age checks"}
+  - {cc: pl, key: "10/1006", why: "bill: online porn age checks"}
+  - {cc: ch, key: "25.4892", why: "bill: age verification against online pornography for minors"}
+  - {cc: nl, key: "14000375-2145-423f-975b-1d1a3ad29eeb", why: "was no (judge): The motion asks the government to legally require age verification for online gambling and porn websites, which i"}
+  - {cc: mx, key: "dip-64-378", why: "was no (judge): Passing it would impose preventive controls on minors' access to pornography on internet platforms, which is age-"}
+  - {cc: uss, key: "ocd-vote/3dafc030-ed03-46d6-b6ba-f672616791da", why: "was no (judge): The bill requires age verification to use pornography websites, which is age-gating the internet that we oppose,"}
+  - {cc: uss, key: "ocd-vote/a18f640c-631f-463e-9028-a328fdb58ebd", why: "was no (judge): The bill requires age verification to use pornography websites, which is age-gating the internet that we oppose,"}
+  - {cc: uss, key: "ocd-vote/273fb660-f5ab-4b98-a1f4-4eecfae4798c", why: "was no (judge): Passing HB 2112 brings in age verification to access internet pornography, which the age-gating position opposes,"}
+  - {cc: uss, key: "ocd-vote/309d6d8a-167f-4b8b-986b-6e60e0d252ed", why: "was no (judge): Passing HB 2112 brings in age verification to access internet pornography, which the age-gating position opposes,"}
+  - {cc: uss, key: "ocd-vote/a4e1c85f-c4fb-4e24-b2e5-913b82786e66", why: "was no (judge): Passing HB 2112 brings in age verification to access internet pornography, which the age-gating position opposes,"}
+  - {cc: uss, key: "ocd-vote/ff4580fa-b473-4062-be98-539790d1173a", why: "was no (judge): Passing HB 2112 brings in age verification to access internet pornography, which the age-gating position opposes,"}
+  - {cc: uss, key: "ocd-vote/e0435cfd-9cff-4547-888b-2baa717d3e06", why: "was no (judge): Passing a bill requiring age verification for minors to view internet pornography brings in age checks to use the"}
+  - {cc: uss, key: "ocd-vote/7ae875d7-3752-4cf0-92e3-dbee5f2f6a76", why: "was no (judge): Passing a bill requiring age verification for minors to view internet pornography brings in age checks to use the"}
+  - {cc: uss, key: "ocd-vote/48e4528f-e4cf-47c0-a3f7-3be6de6e1d99", why: "was no (judge): Passing age verification for websites with harmful material brings in ID checks to use the internet, which offend"}
+  - {cc: uss, key: "ocd-vote/ae3f460f-d4fa-4d58-9d1d-0d248ebb8c3a", why: "was no (judge): Requiring age verification by websites with harmful material brings in ID checks to use the internet, which offen"}
+  - {cc: uss, key: "ocd-vote/6c7ce07d-3074-4f38-a616-5331b9fdbdb8", why: "was no (judge): Requiring age verification by websites with harmful material brings in ID checks to use the internet, which offen"}
+  - {cc: uss, key: "ocd-vote/721256a7-539e-4730-ad57-aa908003c8ff", why: "was no (judge): Passing HB 1053 requires age verification to reach websites with harmful material, which brings age-gating of the"}
+  - {cc: uss, key: "ocd-vote/524a8478-2562-4441-8b8c-e9af6b31e0ed", why: "was no (judge): Passing HB 1053 requires age verification to reach websites with harmful material, which brings age-gating of the"}
+  - {cc: uss, key: "ocd-vote/330c77bb-afff-4a68-91d1-8e9af9389a0f", why: "was no (judge): Yes passes the Protect Tennessee Minors Act, requiring age verification to access websites with harmful material,"}
+  - {cc: uss, key: "ocd-vote/8468dbc2-8655-4966-a6b1-657bf63d4c84", why: "was no (judge): Passing SB 1959 requires age verification before adult material is distributed, bringing in age checks for adults"}
+  - {cc: uss, key: "ocd-vote/a4847179-c6b4-46e8-85f6-7ed3b984042b", why: "was no (judge): Passing SB 1959 requires age verification before adult material is distributed, bringing in age checks for adults"}
+  - {cc: uss, key: "ocd-vote/6ab10ed2-a640-43be-8481-43719bb8c630", why: "was no (judge): The Oklahoma bill requires age verification before adult material is distributed, bringing in age checks to use t"}
+  - {cc: uss, key: "ocd-vote/a4be419e-c5ef-4ce5-96bd-b4790945dc23", why: "was no (judge): The bill requires age verification for websites with harmful content, which is against us under the age-verificat"}
+  - {cc: uss, key: "ocd-vote/ff3f9363-84f3-4944-9ac6-a48056f09185", why: "was no (judge): Passing HB 4867 requires age verification to use pornography websites, which is against us, as we oppose age-gati"}
+  - {cc: uss, key: "ocd-vote/9b8d5617-52fb-4978-9baa-5e9ebb3567ad", why: "was no (judge): Passing HB 4867 requires age verification to use pornography websites, which is against us, as we oppose age-gati"}
+  - {cc: uss, key: "ocd-vote/9867bd74-a3b2-45a4-959a-59de10b32446", why: "was no (judge): The bill requires age verification to access material harmful to minors, which offends our opposition to age chec"}
+  - {cc: uss, key: "ocd-vote/67623653-eeb0-4d4e-986e-53122b25986a", why: "was no (judge): HB 910 creates civil liability for distributing harmful material without age verification, which brings in age ve"}
+  - {cc: uss, key: "ocd-vote/343e3fa5-7991-4b76-b5e6-96518956adf7", why: "was no (judge): Yes passed SB 17 requiring age verification for material harmful to minors, which age-gates the internet and offe"}
+  - {cc: uss, key: "ocd-vote/943987f6-5a0d-4c1e-89a0-42e64397eb5c", why: "was no (judge): Passing Indiana SB 17 requires age verification before adults and children can access material harmful to minors"}
+  - {cc: uss, key: "ocd-vote/086c7cf8-d68f-4aae-8eb5-fbac0b96eeec", why: "was no (judge): Creates liability for harmful material online and requires age verification, bringing in ID checks to use the int"}
+  - {cc: uss, key: "ocd-vote/54f16613-34f0-424f-a2f4-da7c9824b312", why: "was no (judge): Creates liability for harmful material online and requires age verification, bringing in ID checks to use the int"}
+  - {cc: uss, key: "ocd-vote/4c9b8fba-6f29-4ad6-b875-42f62c601246", why: "was no (judge): Creates liability for harmful material online and requires age verification, bringing in ID checks to use the int"}
+  - {cc: uss, key: "ocd-vote/198326a5-b79e-4e8b-b5af-21b6cbbc6f92", why: "was no (judge): Creates liability for harmful material online and requires age verification, bringing in ID checks to use the int"}
+  - {cc: uss, key: "ocd-vote/f348e6bb-5a80-4016-a2ca-f9ba4c955f1e", why: "was no (judge): Creates liability for harmful material online and requires age verification, bringing in ID checks to use the int"}
+  - {cc: uss, key: "ocd-vote/1e39ad19-a85b-41fd-8217-a7820a9ced91", why: "was no (judge): The bill requires age verification to view online pornography, which is age-gating the internet and offends the p"}
+  - {cc: uss, key: "ocd-vote/a7512ac2-9c27-4312-a627-43af41f0c9dc", why: "was no (judge): Requiring age verification to view online pornography is age-gating the internet, which the position opposes, so"}
+  - {cc: uss, key: "ocd-vote/ac5cf7c1-eeea-464a-be64-fb15e9633292", why: "was no (judge): The Yes vote recommended SB 287, bringing in age verification for online pornography, which offends our free spee"}
+  - {cc: eu, key: "MTG-PL-2025-06-17-DEC-177018", why: "was no (judge): Adopting amendment 186 makes online age verification a legal requirement for pornography distribution, bringing i"}
+  - {cc: uss, key: "ocd-vote/3d2c62a3-b4c6-4003-914e-aeb4d5aa61a5", why: "was no (judge): The bill requires age verification to access sites with pornographic material for minors, and age checks to use t"}
+  - {cc: uss, key: "ocd-vote/fcc7a907-676c-454e-8d25-c1a15a6259aa", why: "was no (judge): The bill requires age verification to access sites with pornographic material for minors, and age checks to use t"}
+  - {cc: uss, key: "ocd-vote/34b04539-0efd-4ac1-86d5-eae497de37b2", why: "was no (judge): The bill requires age verification to access sites with pornographic material for minors, and age checks to use t"}
+  - {cc: ch, key: "nr-31266", why: "was yes (judge): The Ja lobby rejects motion 20.3374, which would make providers block porn for under-16s, in effect age-gating th"}
+  - {cc: fr, key: "an-16-2666", why: "was no (judge): Adopting it would add sanctions to the notice sent to porn sites that fail age verification, strengthening age-ga"}
+  - {cc: ch, key: "nr-28569", why: "was no (judge): Passing the motion orders access blocks on porn sites unless providers take protective measures for under-16s, wh"}
+  - {cc: uss, key: "ocd-vote/c361af49-2d21-4f51-873a-627792e9915a", why: "was no (judge): The Yes vote backs an age verification bill for online pornography, which puts age checks to use the internet aga"}
+  - {cc: uss, key: "ocd-vote/b62da6ca-3cb7-4846-8037-c1a7feb8c951", why: "was no (judge): The Act requires commercial websites to verify users' ages before showing harmful material, bringing in age check"}
+  - {cc: uss, key: "ocd-vote/6e889d19-3b97-4056-93e8-e14ecfd4a1f8", why: "was no (judge): Requires platforms publishing material harmful to minors to verify each person's age before access, which is the"}
+  - {cc: pl, key: "pl-10-72-95", why: "was no (judge): amendment vote on 10/2697"}
