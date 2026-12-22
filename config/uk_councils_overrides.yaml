@@ -122,5 +122,10 @@ councils:
   isle-of-anglesey: {platform: moderngov, base: 'https://democracy.anglesey.gov.wales/', note: 'found by hand 22 Dec 2026'}
   fylde: {platform: cmis, cmis_meetings: 'https://fylde.cmis.uk.com/fylde/MeetingsCalendar.aspx'}
   east-riding-of-yorkshire: {platform: pages, pages_list: ['https://www.eastriding.gov.uk/council/committees/minutes-and-agendas/?committee=the_cabinet'], pages_entries: true, note: 'one page lists every committee document (about 6 MB)'}
+  richmond-upon-thames: {platform: moderngov, base: 'https://cabnet.richmond.gov.uk/', note: 'found by hand 22 Dec 2026'}
+  torbay: {platform: moderngov, base: 'https://www.torbay.gov.uk/DemocraticServices/', note: 'found by hand 22 Dec 2026'}
+  bedford: {platform: moderngov, base: 'https://councillorsupport.bedford.gov.uk/', note: 'found by hand 22 Dec 2026'}
+  babergh: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Babergh', note: 'shares its host with Mid Suffolk; joint committees not read (22 Dec 2026)'}
+  mid-suffolk: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Mid Suffolk', note: 'shares its host with Babergh; joint committees not read (22 Dec 2026)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
