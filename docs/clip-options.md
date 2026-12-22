@@ -300,7 +300,8 @@ recognize the member for Parkdale-High Park"), so the member's riding comes from
 (prov_members) and the turn runs to the next call or a minister's ("Minister of Education."). The captions
 mishear ridings ("Ottawa West Virginia", "Hester Dundas"), so the riding heard must fit the member's better than
 any other riding on the roster. A test on one sitting each found 10 Ontario, 13 Alberta and 24 Manitoba members.
-Ministers answering, whom the Speaker calls by portfolio, aren't found by name yet. Terms as before: Alberta and
+Ministers answering, whom the Speaker calls by portfolio, are found by name since 22 December 2026 (below, "Ministers
+by portfolio"). Terms as before: Alberta and
 Manitoba trim-only, Ontario crediting the Assembly.
 
 ## The rest of Latin America by name (5 December 2026)
