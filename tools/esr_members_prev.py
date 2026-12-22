@@ -228,17 +228,27 @@ def link_speeches(conn, log=print):
     for region, speaker in speakers:
         if region in members:
             cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
+            if not cache[(region, speaker)] and region == "es-pv":
+                # Basque text puts the ergative on the last surname (MARTÍNEZ GRISALEÑAK, GIL VEGASEK)
+                for cut in ("k", "ek"):
+                    if not cache[(region, speaker)] and speaker[-len(cut):].lower() == cut:
+                        cache[(region, speaker)] = person_of(members[region], speaker[:-len(cut)], loose=False)
             if not cache[(region, speaker)]:
                 key = person_of(members[region], speaker)
                 if key:
                     loose.setdefault((region, key), []).append(speaker)
     # A one-surname fit stands only when no other speaker of the region takes the same deputy
-    # (GARCÍA GONZÁLEZ and GARCÍA RODRÍGUEZ cannot both be 'Sergio García')
-    taken = {(r, k) for (r, s), k in cache.items() if k}
-    taken |= {("es-" + (doc or "").split(":", 1)[0], pid) for doc, pid in conn.execute(
-        "SELECT DISTINCT doc_id, person_id FROM esr_speeches WHERE person_id IS NOT NULL")}
+    # (GARCÍA GONZÁLEZ and GARCÍA RODRÍGUEZ cannot both be 'Sergio García'), but for a fuller form of the
+    # same speaker (COVADONGA TOMÉ NESTAL beside TOMÉ NESTAL)
+    taken = {}
+    for (r, s), k in cache.items():
+        if k:
+            taken.setdefault((r, k), set()).add(s)
+    for doc, speaker, pid in conn.execute(
+            "SELECT DISTINCT doc_id, speaker, person_id FROM esr_speeches WHERE person_id IS NOT NULL"):
+        taken.setdefault(("es-" + (doc or "").split(":", 1)[0], pid), set()).add(speaker or "")
     for (region, key), names in loose.items():
-        if len(names) == 1 and (region, key) not in taken:
+        if len(names) == 1 and _one_person([names[0]] + sorted(taken.get((region, key), ()))):
             cache[(region, names[0])] = key
     for sid, doc, speaker in rows:
         region = "es-" + (doc or "").split(":", 1)[0]
