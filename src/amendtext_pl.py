@@ -389,8 +389,13 @@ def items(text, start=None, scan=False):
             # quoted article ("Przewodniczący Komisji może ...", 10/2563-A).
             break
         m = item_number(s, expect) if closed else None
-        if not closed and cur is not None and buf and buf[-1].rstrip().endswith(";") \
-                and (scan or sum(quote_depth(x) for x in buf) == 0):
+        last = next((x for x in reversed(buf) if not _PAGE_NUMBER.match(x.strip())), "") if buf else ""
+        if not closed and cur is not None and buf and (
+                last.rstrip().endswith(";") and (scan or sum(quote_depth(x) for x in buf) == 0)
+                # or "," in a typed text, every quotation closed ("1) w art. 3
+                # dodać wyrazy „Bankowego Funduszu Gwarancyjnego”," then "2)
+                # w art. 4 ...", the motions signed once, 6/1141)
+                or (not scan and last.rstrip().endswith(",") and sum(quote_depth(x) for x in buf) == 0)):
             # (In a scan OCR's quotation marks are no guide: "w art. 180” w
             # § 7" for 180^4, "„§ 1 albo § 1*;" for "§ 1”;", 10/762-002. The
             # number expected, opening a change, after a ";" serves.)
