@@ -460,3 +460,20 @@ class EndToEndTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TwoNamesALineTests(unittest.TestCase):
+    """2015-2021 PDFs print two names a line, the second after a tab and a
+    space (30 August 2018, PIEZA 16A); a tab alone may fall inside a name."""
+
+    def test_two_names_a_line_are_two_members(self):
+        from unittest import mock
+        lines = ["Resultados de Votos Totales", "SI:\t3\t76%", "NO:\t0\t0%", "ABST.\t0\t0%",
+                 "Resultados de Votos en Grupo", "ARENA", "SI:\t3", "NO:\t0",
+                 "Resultados de Votos Individuales", "ARENA", "SI:",
+                 "Alejandrina Castro\t Ana Larrave", "Mario\tMarroquín", "No se Votó", "Rodrigo Avila"]
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            v = sv.parse_vote_pdf(b"%PDF")
+        self.assertEqual(v["positions"], [("Alejandrina Castro", "ARENA", "SI"), ("Ana Larrave", "ARENA", "SI"),
+                                          ("Mario Marroquín", "ARENA", "SI"),
+                                          ("Rodrigo Avila", "ARENA", "No Votado")])

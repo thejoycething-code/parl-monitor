@@ -325,9 +325,16 @@ def parse_vote_pdf(raw):
             elif _is_party(bare, out["groups"]):
                 party, position = bare, None
             elif position and bare not in (".", ""):
-                own = next((p for p in _parties(out["groups"]) if bare.upper().endswith(" " + p)), None)
-                name = bare[:-len(own)].strip() if own else bare
-                out["positions"].append((name, own or party, position))
+                # 2015-2021: two names a line, the second after a tab and a
+                # space ('Alejandrina Castro\t Ana Larrave'); a tab alone may
+                # fall inside a name ('Mario\tMarroquín').
+                for one in re.split(r"\t (?=\S)", ln) if "\t " in ln else [ln]:
+                    bare = re.sub(r"\s+", " ", one.replace("\t", " ")).strip()
+                    if not bare or bare == ".":
+                        continue
+                    own = next((p for p in _parties(out["groups"]) if bare.upper().endswith(" " + p)), None)
+                    name = bare[:-len(own)].strip() if own else bare
+                    out["positions"].append((name, own or party, position))
         i += 1
     if "No Votado" not in out["totals"] and out["positions"]:
         out["totals"]["No Votado"] = sum(1 for p in out["positions"] if p[2] == "No Votado")
@@ -747,6 +754,11 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
 
 def pull_positions(conn, client, today, legislature, log=print, budget=None, limit=None):
     """Fetch and parse every stored vote's PDF not yet read. Returns (read, gaps)."""
+    # Votes read before two names a line were split (22 December 2026) hold
+    # about half their members, two names run together in each row: read again.
+    conn.execute("UPDATE sv_divisions SET positions=NULL WHERE legislature=? AND positions IS NOT NULL "
+                 "AND positions * 3 < 2 * (COALESCE(yes, 0) + COALESCE(no, 0) + COALESCE(abstain, 0))",
+                 (legislature,))
     rows = conn.execute(
         "SELECT division_key, pdf_url FROM sv_divisions WHERE legislature=? AND positions IS NULL "
         "AND pdf_url IS NOT NULL ORDER BY date DESC", (legislature,)).fetchall()
