@@ -307,6 +307,36 @@ class QldWaybackFallback(unittest.TestCase):
                          "https://www.parliament.qld.gov.au/documents/hansard/2014/2014_09_09_WEEKLY.pdf")
 
 
+class QldWaybackCutOff(unittest.TestCase):
+    """22 December 2026: the archive cut the 2014-09-09 Record off at 1 MB."""
+
+    def setUp(self):
+        self._was = S.HISTORY_SINCE
+
+    def tearDown(self):
+        S.HISTORY_SINCE = self._was
+
+    def test_a_cut_off_copy_is_read_again_in_parts(self):
+        S.HISTORY_SINCE = "2012-10-29"
+        parts = []
+
+        class Down:
+            def get_bytes(self, url, feed, slug, *a, **kw):
+                if url.startswith("https://web.archive.org/"):
+                    return b"%PDF-1.5 cut off"
+                raise FetchError(url, S.FEED, slug, 3, urllib.error.HTTPError(url, 504, "Gateway", {}, None))
+
+            def get_bytes_in_parts(self, url, feed, slug, **kw):
+                parts.append(url)
+                return b"%PDF-1.5 whole %%EOF"
+
+        conn = store()
+        from src import au_states_store
+        au_states_store.ensure_schema(conn)
+        S.pull_qld_votes(conn, Down(), "2013-06-01", S.load_taxonomy(None), drain.Budget(60))
+        self.assertTrue(parts and all(u.startswith("https://web.archive.org/web/2026id_/") for u in parts))
+
+
 class TasOlderNames(unittest.TestCase):
     """Tasmania's Hansard files before 2015 carry other names (18 December
     2026): 'HA Tues 25 November 2014', 'HA 06 May 2014', 'h29may1'."""
