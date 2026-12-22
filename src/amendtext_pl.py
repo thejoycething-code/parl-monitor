@@ -235,7 +235,10 @@ _ITEM_OCR = re.compile(r"^\s*(?:[.,·]\s+)?([\dlIO](?: ?[\dlIO]){0,2})\s?\)\s*(?
 # with its first letter.
 _INSTRUCTS = re.compile(r"(?:a\)\s*)?(?:wa\s?rt|(?:w\s?|po\s+|przed\s+)?(?:art|ust|pkt|rozdz|dzia[łl]|tyt|za[łl])|doda[ćj]|skre[śs]l|"
                         r"u[żz]yt|w\s+ca[łl]|nada[ćj]|w\s+projek|w\s+tytule|w\s+uzasadnien|w\s+ustawie|projekt\w*\s|"
-                        r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik)", re.I)
+                        r"(?:w\s+)?preambu|(?:w\s+)?akapi|(?:w\s+)?odno[śs]nik|"
+                        # a budget's changes ("W części 16 – ... zmniejszyć wydatki", 9/1616-A)
+                        r"w\s+cz[ęe][śs]ci\s+\d|w\s+za[łl][ąa]czniku|"
+                        r"w\s*:\s*$)", re.I)        # "2) w:" over its lettered changes (9/1036-A)
 OCR_PAGES = 120              # pages of a scanned print read by OCR
 SKIP = 2                     # items misread in a row before a scan's list ends
 _LONG_LINE = 400             # longer: the page's lines ran together in the text layer
@@ -275,6 +278,16 @@ def items(text, start=None, scan=False):
     and one whose number was misread is left out, the list going on at the
     next (up to SKIP on), rather than ending there."""
     lines = [x for l in (text or "").replace("\r", "").split("\n") for x in unrun(l)]
+    # A number alone on its line ("1)" over "a) w tytule ...", 9/1036-A; the
+    # budget's motions, 10/857) opens the item its next line starts.
+    joined_lines = []
+    for x in lines:
+        if joined_lines and re.match(r"^\s*[\dlIO]{1,3}\s?\)\s*$", joined_lines[-1]) and x.strip() \
+                and not x.startswith("=====PAGE"):
+            joined_lines[-1] = joined_lines[-1].rstrip() + " " + x.strip()
+        else:
+            joined_lines.append(x)
+    lines = joined_lines
     i0 = 0
     if start is not None:
         joined, pos = "", None
@@ -860,6 +873,11 @@ class PolandReader(amendtext.Reader):
                 return None, "two additional reports ({0})".format(", ".join(extra))
             if len(reports) == 1:
                 return reports[0], "second-reading"
+            bills = [p for p in prints if not p.endswith("-A")]
+            if not reports and len(bills) == 1 and titles[bills[0]]:
+                # A bill read straight to its second reading with no report
+                # (druk 9/368, 9/551): its poprawki sheet hangs on the bill.
+                return bills[0], "second-reading"
             return None, "no additional report and {0} report prints among {1}".format(
                 len(reports), ", ".join(prints) or "none")
         if len(reports) == 1:
@@ -1021,7 +1039,7 @@ class PolandReader(amendtext.Reader):
                     return items(text, _POPR_START, scan=scan), num + "-A", url
             if len(extra) != 1:
                 raise ValueError("report {0}: {1} print(s) of second-reading poprawki".format(num, len(extra)))
-            src_print = extra[0]["number"]
+            src_print = (extra[0]["number"] or "").split()[-1]       # "368\r\n368-A-002" (9/368)
             url, raw = self._attachment(term, src_print, extra[0], ".pdf")
             if raw is None:
                 raise ValueError("print {0} has no PDF".format(src_print))
