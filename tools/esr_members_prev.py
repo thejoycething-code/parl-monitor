@@ -174,6 +174,15 @@ def person_of(members, name, loose=True):
     """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
     current row's key first, then a parliament's own; None when no one or two people fit."""
     asked = set(esm.words(name))
+    said = esm.words(name)
+    if len(said) == 2 and said[0] == said[1]:
+        # The same surname twice (GÓMEZ GÓMEZ, CURBELO CURBELO): a full list's one name that has it twice
+        fits = [m for m in members if m[3] not in THIN and esm.words(m[0]).count(said[0]) >= 2]
+        if not fits or not _one_person([n for n, *_ in fits]):
+            return None
+        rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4}
+        fits.sort(key=lambda f: (-int(f[2] or 0), rank.get(f[3], 9), f[1]))
+        return fits[0][1]
     if len(asked) < 2:
         return None
     fits = []

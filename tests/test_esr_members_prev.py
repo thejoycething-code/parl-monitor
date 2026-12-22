@@ -50,6 +50,15 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(m2, "GONZÁLEZ VEGAS"))      # his fuller name is known, and not this
         self.assertEqual(P.person_of(m2, "GONZÁLEZ MENÉNDEZ"), "eswiki:P")
 
+    def test_the_same_surname_twice(self):
+        m = [("Pedro Gómez Gómez", "own:G", 1, "own"), ("Ana Gómez Ruiz", "own:A", 1, "own"),
+             ("Luis Curbelo Curbelo", "wd:C", 0, "prev-wikidata"),
+             ("Rosa Iglesias Iglesias", "own:R", 1, "own"), ("Juan Iglesias Iglesias", "own:J", 1, "own")]
+        self.assertEqual(P.person_of(m, "GÓMEZ GÓMEZ"), "own:G")
+        self.assertIsNone(P.person_of(m, "CURBELO CURBELO"))       # only Wikidata's thin list has him
+        self.assertIsNone(P.person_of(m, "IGLESIAS IGLESIAS"))     # two of them
+        self.assertIsNone(P.person_of(m, "GÓMEZ"))
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 
