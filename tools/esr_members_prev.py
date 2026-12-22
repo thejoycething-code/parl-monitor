@@ -167,7 +167,7 @@ def _one_person(names):
     return all(a <= b or b <= a for i, a in enumerate(sets) for b in sets[i + 1:])
 
 
-def person_of(members, name):
+def person_of(members, name, loose=True):
     """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
     current row's key first, then a parliament's own; None when no one or two people fit."""
     asked = set(esm.words(name))
@@ -183,7 +183,7 @@ def person_of(members, name):
         # Surnames alone: only a parliament's or Wikipedia's full list, never Wikidata's thin one, where the
         # real speaker may be missing and another deputy of the same two surnames would take the speech.
         fits = [f for f in fits if f[3] not in THIN]
-        if not fits:
+        if not fits and loose:
             # A list giving one surname only ('Covadonga Tomé' for TOMÉ NESTAL): the one two-word name whose
             # surname is the speaker's first, from a full list (22 December 2026, Asturias). Not a short form
             # whose fuller one is known ('Pablo González' is Pablo González Menéndez, never GONZÁLEZ VEGAS).
@@ -209,13 +209,28 @@ def link_speeches(conn, log=print):
     rows = conn.execute("SELECT speech_id, doc_id, speaker FROM esr_speeches "
                         "WHERE person_id IS NULL AND COALESCE(role, '') <> 'government'").fetchall()
     cache = {}
+    speakers = {("es-" + (doc or "").split(":", 1)[0], speaker) for _, doc, speaker in rows if speaker}
+    loose = {}
+    for region, speaker in speakers:
+        if region in members:
+            cache[(region, speaker)] = person_of(members[region], speaker, loose=False)
+            if not cache[(region, speaker)]:
+                key = person_of(members[region], speaker)
+                if key:
+                    loose.setdefault((region, key), []).append(speaker)
+    # A one-surname fit stands only when no other speaker of the region takes the same deputy
+    # (GARCÍA GONZÁLEZ and GARCÍA RODRÍGUEZ cannot both be 'Sergio García')
+    taken = {(r, k) for (r, s), k in cache.items() if k}
+    taken |= {("es-" + (doc or "").split(":", 1)[0], pid) for doc, pid in conn.execute(
+        "SELECT DISTINCT doc_id, person_id FROM esr_speeches WHERE person_id IS NOT NULL")}
+    for (region, key), names in loose.items():
+        if len(names) == 1 and (region, key) not in taken:
+            cache[(region, names[0])] = key
     for sid, doc, speaker in rows:
         region = "es-" + (doc or "").split(":", 1)[0]
         if region not in members or not speaker:
             continue
         k = (region, speaker)
-        if k not in cache:
-            cache[k] = person_of(members[region], speaker)
         seen, linked = out.get(region, (0, 0))
         if cache[k]:
             conn.execute("UPDATE esr_speeches SET person_id=? WHERE speech_id=? AND person_id IS NULL",

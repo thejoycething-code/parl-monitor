@@ -90,6 +90,18 @@ class Store(unittest.TestCase):
         self.assertEqual(got, {"a#1": "prev-own:5", "a#2": None, "a#3": "kept:9", "a#4": None})
         self.assertEqual(out["es-ar"], (2, 1))
 
+    def test_a_one_surname_fit_taken_by_two_speakers_links_neither(self):
+        conn = store()
+        for key, name in (("w:S", "Sergio García"), ("w:C", "Covadonga Tomé")):
+            conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
+                         "VALUES ('es-as',?,?,'eswiki',1)", (key, name))
+        for sid, speaker in (("s#1", "GARCÍA GONZÁLEZ"), ("s#2", "GARCÍA RODRÍGUEZ"), ("s#3", "TOMÉ NESTAL")):
+            conn.execute("INSERT INTO esr_speeches (speech_id, doc_id, speaker, role) VALUES (?,?,?,?)",
+                         (sid, "as:doc-1", speaker, "member"))
+        P.link_speeches(conn, log=lambda *a: None)
+        got = dict(conn.execute("SELECT speech_id, person_id FROM esr_speeches"))
+        self.assertEqual(got, {"s#1": None, "s#2": None, "s#3": "w:C"})
+
     def test_the_wikidata_query_bounds_the_earlier_legislature(self):
         q = P.wikidata_prev_query("Q42407451", "2022-01-01", "2026-02-08")
         self.assertIn("wd:Q42407451", q)
