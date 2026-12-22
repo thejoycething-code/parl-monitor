@@ -639,6 +639,23 @@ def judgments(conn):
     return [r for r in rows if not hidden_only(r)]
 
 
+def rulings(conn, today, days=28):
+    """The Bundesverfassungsgericht's DECISIONS on our ground, newest first
+    (de_rulings, tools/country_courts.py de, 22 December 2026): published
+    decisions dated in the last four weeks, from Rechtsprechung im Internet."""
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=days)).isoformat()
+    try:
+        rows = conn.execute(
+            "SELECT * FROM de_rulings WHERE date >= ? AND date <= ? AND areas IS NOT NULL "
+            "AND areas != '[]' AND {0} ORDER BY date DESC".format(degate.SHOWN_SQL),
+            (since, today)).fetchall()
+    except sqlite3.OperationalError as exc:
+        if "no such table" not in str(exc):
+            raise
+        return []
+    return [r for r in rows if not hidden_only(r)]
+
+
 def amendments(conn):
     try:
         rows = conn.execute(
@@ -1728,6 +1745,23 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
                 oneline(r["subject"] or "?")[:170].replace("|", "/")))
         lines.append("")
 
+    dec = rulings(conn, today)
+    if dec:
+        lines.append("## Decided by the Constitutional Court ({0})".format(len(dec)))
+        lines.append("")
+        lines.append("*Published decisions of the last four weeks, from the federal "
+                     "open data (Rechtsprechung im Internet). The tenor is the Court's "
+                     "own words.*")
+        lines.append("")
+        lines.append("| Date | Case | Areas | Subject | Tenor |")
+        lines.append("|---|---|---|---|---|")
+        for r in dec[:12]:
+            lines.append("| {0} | [{1}]({2}) | {3} | {4} | {5} |".format(
+                r["date"] or "?", (r["case_no"] or "?").replace("|", "/"), r["url"],
+                _areas(r, names) or "?", oneline(r["title"] or "?")[:170].replace("|", "/"),
+                oneline(r["decision"] or "-")[:200].replace("|", "/")))
+        lines.append("")
+
     # --- Who spoke, on our issues ---
     sp, (protos, first_read, last_read) = speeches(conn, today)
     # The session judge's English line on what each member argued (the 5CA
@@ -1842,7 +1876,8 @@ def _render_classic(conn, today, review=None, draft_until=None, board_next=None)
     pending = 0
     for table, label in (("de_vorgaenge", "Vorgänge (DIP)"),
                          ("de_documents", "Drucksachen (DIP)"),
-                         ("de_divisions", "Recorded votes")):
+                         ("de_divisions", "Recorded votes"),
+                         ("de_rulings", "Constitutional Court decisions")):
         total, matched, below, unscored = counted(table)
         pending += unscored
         lines.append("| {0} | {1} | {2} | {3} | {4} |".format(

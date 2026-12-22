@@ -981,6 +981,9 @@ FEEDS += [("{0}_rulings".format(cc), "last_seen", days, 4,
               ("nl", 7, "Hoge Raad", "Netherlands weekly"),
               ("be", 14, "Cour constitutionnelle", "Belgium weekly"),
               ("at", 31, "Verfassungsgerichtshof", "Austria weekly"),
+              # Germany (22 December 2026): only NEW decisions are written,
+              # and the Court publishes some most weeks; a month for recess.
+              ("de", 31, "Bundesverfassungsgericht", "Germany weekly"),
               ("ch", 7, "Bundesgericht", "Switzerland weekly"),
               # Poland 92 (5 December 2026): the Tribunal published no
               # judgment from 22 September to 5 December; the reader was

@@ -68,6 +68,9 @@ SOURCES = {
     "de_petitions": ("petition_id", ("title", "excerpt")),
     # The court's own description of the case is the substance.
     "de_judgments": ("case_no", ("subject",)),
+    # A decision's title line and headnotes say what was decided (de_rulings,
+    # tools/country_courts.py de, 22 December 2026).
+    "de_rulings": ("ruling_key", ("title", "summary")),
     # An amendment's own title is procedure, so the BILL it amends is what
     # tells the judge what is at stake.
     "de_amendments": ("doc_id", ("vorgang_titel", "titel")),
@@ -100,7 +103,7 @@ BUDGET_S = 900.0
 # a 2020 backlog must never delay this week's items from being judged.
 DATE_COL = {"de_documents": "datum", "de_vorgaenge": "datum", "de_divisions": "date",
             "de_agenda": "date", "de_speeches": "date", "de_petitions": "first_seen",
-            "de_judgments": "first_seen", "de_amendments": "datum",
+            "de_judgments": "first_seen", "de_rulings": "date", "de_amendments": "datum",
             "de_committee_reports": "datum"}
 
 

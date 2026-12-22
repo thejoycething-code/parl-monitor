@@ -271,6 +271,8 @@ class Timelines(Base):
         for cc, sql in cv.BILLS.items():
             conn = sqlite3.connect(":memory:")
             try:
+                if cc == "de":              # src/de_store.py holds only de_rulings
+                    raise ModuleNotFoundError(cc)
                 importlib.import_module("src.{0}_store".format(cc)).ensure_schema(conn)
             except ModuleNotFoundError:     # Germany, the EU: tables in src/db.py's schema
                 dbm.init_db(conn)

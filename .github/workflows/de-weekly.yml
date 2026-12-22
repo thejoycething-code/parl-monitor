@@ -146,6 +146,8 @@ jobs:
         run: python3 tools/de_petition_decisions.py --budget-seconds 300 || [ $? -eq 3 ]
       - name: Watch Karlsruhe (cases listed for decision)
         run: python3 tools/de_courts.py | tee /tmp/de-courts.log
+      - name: Read the Constitutional Court's new decisions (federal open data)
+        run: python3 tools/country_courts.py de --budget-seconds 300 || echo "  [gap] de-courts recorded gaps or failed; the next run retries"
       - name: Collect amendments to bills we watch
         run: python3 tools/de_amendments.py | tee /tmp/de-amendments.log
       - name: Read what each roll call is on (amendment text)
