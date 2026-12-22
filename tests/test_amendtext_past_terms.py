@@ -1164,3 +1164,15 @@ class PolandPopplerReread2026(unittest.TestCase):
         done = mock.Mock(stdout="one\ftwo\f".encode())
         with mock.patch.object(pl.subprocess, "run", return_value=done):
             self.assertEqual(pl.poppler_text(b"%PDF-"), "one\n=====PAGE\ntwo")
+
+
+class PolandSenateDocBesideALetter2024(unittest.TestCase):
+    def test_the_resolutions_doc_before_the_prints_own(self):
+        r = pl.PolandReader(None)
+        asked = []
+        r.client = type("C", (), {"get_bytes": lambda self, url, feed, slug, archive=False: asked.append(url) or b"x"})()
+        rec = {"attachments": ["416.pdf", "416.doc", "416-uchwała.doc"]}
+        url, _ = r._attachment(10, "416", rec, ".doc", prefer="uchwa")
+        self.assertTrue(url.endswith("/416-uchwa%C5%82a.doc"))
+        url, _ = r._attachment(10, "416", rec, ".doc")
+        self.assertTrue(url.endswith("/416.doc"))
