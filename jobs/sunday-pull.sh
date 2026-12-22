@@ -63,6 +63,7 @@ step python3 tools/pull_bill_stages.py # every board bill's stages for the Bills
 step python3 tools/pull_sis.py # SIs on our issues or under a board Act (26 Oct 2026)
 step python3 tools/pull_statements.py # statements to Parliament for the statements archive (26 Oct 2026)
 step python3 tools/pull_judgments.py # Supreme Court cases on our issues for the courts page (26 Oct 2026)
+step python3 tools/pull_judgments.py --court jcpc --years "$(( $(date +%Y) - 1 ))-$(date +%Y)" # Privy Council cases, this year and last (22 Dec 2026)
 step python3 tools/pull_committees.py --detail-minutes 15 # Westminster committee business, sessions, publications (26 Oct 2026)
 step python3 tools/pull_councils.py # councils, councillors and local results (25 Oct 2026)
 step python3 tools/pull_elections.py # elections to come and council by-elections (26 Oct 2026)

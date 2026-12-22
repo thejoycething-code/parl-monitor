@@ -9,6 +9,7 @@
 #     >> ~/runner/logs/uksc-backfill.log 2>&1 &
 #
 #     UKSC_YEARS   years to walk (default 2009-2024)
+#     UKSC_COURT   uksc (default) or jcpc, the Privy Council (22 December 2026)
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -21,7 +22,7 @@ export GITHUB_WORKFLOW="${GITHUB_WORKFLOW:-UK Supreme Court backfill}"
 export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
-python3 tools/pull_judgments.py --years "${UKSC_YEARS:-2009-2024}" || rc=1
+python3 tools/pull_judgments.py --court "${UKSC_COURT:-uksc}" --years "${UKSC_YEARS:-2009-2024}" || rc=1
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1
 exit $rc

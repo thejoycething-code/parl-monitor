@@ -41,7 +41,7 @@ import re
 
 HIDDEN = (11,)
 # (slug, label) for the court filter, in the page's order.
-GROUPS = (("uksc", "Supreme Court"), ("ca", "Court of Appeal"), ("hc", "High Court"),
+GROUPS = (("uksc", "Supreme Court"), ("jcpc", "Privy Council"), ("ca", "Court of Appeal"), ("hc", "High Court"),
           ("trib", "Tribunals"), ("scot", "Scottish courts"), ("ni", "Northern Ireland courts"))
 PENDING = ("permission to appeal granted", "appeal issued", "hearing listed", "awaiting judgment", "judgment scheduled")
 OJL = "https://caselaw.nationalarchives.gov.uk/open-justice-licence"
@@ -63,6 +63,8 @@ def court_group(court, ncn=None):
     """The filter group for a court, from its neutral citation first, then its name."""
     c = (ncn or "").upper()
     name = (court or "").lower()
+    if "UKPC" in c or "privy council" in name:
+        return "jcpc"
     if "UKSC" in c or "supreme court" in name:
         return "uksc"
     if re.search(r"\bNI[A-Z]+\b", c) or "northern ireland" in name:
@@ -165,9 +167,11 @@ def supreme_court(conn, hidden=None):
             continue
         status = (r["status"] or "").strip()
         low = status.lower()
-        row = {"c": "uksc", "cn": "Supreme Court", "n": r["ncn"] or "", "t": r["title"] or r["case_id"], "id": r["case_id"],
+        privy = (r["case_id"] or "").startswith("JCPC/")
+        row = {"c": "jcpc" if privy else "uksc", "cn": "Privy Council" if privy else "Supreme Court", "n": r["ncn"] or "",
+               "t": r["title"] or r["case_id"], "id": r["case_id"],
                "s": r["issue"] or "", "sl": "The Court's statement of the issue" if r["issue"] else "", "u": r["url"],
-               "ul": "The case on the Supreme Court's site", "a": ar, "st": status, "x": bool(r["restrictions"]),
+               "ul": "The case on the Privy Council's site" if privy else "The case on the Supreme Court's site", "a": ar, "st": status, "x": bool(r["restrictions"]),
                "ap": r["appealed"] or "", "rs": r["pta_reasons"] or ""}
         if r["judgment_date"]:
             row.update(k="judgment", d=r["judgment_date"], st="Judgment")
@@ -357,6 +361,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             'and the Northern Ireland courts\' decisions back to 2010; and Employment Tribunal and Employment Appeal Tribunal decisions on belief, '
             'sex and our other issues back to 2017; Upper Tribunal (Administrative Appeals Chamber) decisions on GOV.UK; and Northern Ireland '
             'Industrial Tribunal and Fair Employment Tribunal decisions on religious belief, political opinion and sexual orientation back to 2007. '
+            'Privy Council appeals (the Caribbean, Bermuda and other jurisdictions) on our issues back to 2009. '
             'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
             '<b>Not yet here</b>: judgments of the courts of England and Wales before September 2026, which wait on a licence from The National '
             'Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
@@ -371,7 +376,8 @@ def build(site_dir, conn, area_labels=None, today=None):
             'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a> and, for Northern '
             'Ireland, the <a href="https://www.employmenttribunalsni.co.uk/" target="_blank" rel="noopener">Office of the Industrial Tribunals and the '
             'Fair Employment Tribunal</a>. '
-            'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a>: contains public sector '
+            'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a> and Privy Council '
+            'cases from <a href="https://www.jcpc.uk/" target="_blank" rel="noopener">jcpc.uk</a>: contain public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
             'Migration-only cases are left out, as everywhere on the site.</p>'))
     path = os.path.join(site_dir, "courts.html")
