@@ -3,6 +3,7 @@
 import os
 import sys
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from src import amendtext_hu as hu  # noqa: E402
@@ -684,3 +685,19 @@ class PolandCovidSheets2020(unittest.TestCase):
         for t in ("Do druku nr 625 - poprawki po drugim czytaniu ustawy.",
                   "Do druku nr 1424 - poprawki do projektu ustawy zgłoszone w czasie drugiego czytania."):
             self.assertTrue(pl._SHEET_TITLE.search(t), t)
+
+
+class PolandChairPrintsTitled2019(unittest.TestCase):
+    def test_a_stand_in_title_is_replaced_by_the_prints_own(self):
+        r = pl.PolandReader(None)
+        r._said = {"pl-9-2-112"}
+        r._past[(9, "107")] = "Sprawozdanie Komisji"
+        own = "Sprawozdanie Komisji Sprawiedliwości o poselskim projekcie ustawy - Prawo o ustroju sądów powszechnych"
+        row = {"key": "pl-9-2-112", "term": 9, "prints": ["107"], "topic": "głosowanie nad przyjęciem 7. poprawki",
+               "vote_title": "Pkt 24. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy - Prawo o "
+                             "ustroju sądów powszechnych", "title": "x"}
+        with mock.patch.object(r, "_record", return_value={"title": own}), \
+                mock.patch.object(r, "_read", side_effect=ValueError("stop")):
+            out = r.fetch(row, ["poprawka 7", "druk 107"])
+        self.assertEqual(r._past[(9, "107")], own)
+        self.assertNotIn("not this vote's act", out.reason or "")
