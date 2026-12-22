@@ -868,6 +868,27 @@ WAYBACK_COMMITTEES = {
 }
 
 
+# 22 December 2026: the Corts Valencianes' X (2019-2023) in the archive from 2022: Diaris 121 and 122 (numbered 1210
+# and 1220 in the url), from 27 September 2022. Their ids carry the legislature (vc:10-1210), as the XI's numbers
+# will reach them.
+VC_PAST = (r"f_clave_dscv=X(?:%20|\+|\s)+0*(\d{1,4})(?:&|$)", 1200)
+
+
+def valencia_past(ctx):
+    pattern, first = VC_PAST
+    q = [("url", WAYBACK_ONLY["vc"][0]), ("matchType", "prefix"), ("filter", "statuscode:200"),
+         ("fl", "timestamp,original")]
+    try:
+        rows = parse_cdx(ctx.client.get_text(CDX + "?" + urllib.parse.urlencode(q), FEED, "vc-wayback-cdx-past",
+                                             timeout=180))
+    except FetchError as e:
+        ctx.gap("vc: Wayback index: {0}".format(str(e)[:120]))
+        return
+    items = [("vc:10-" + d.split(":", 1)[1], u) for d, u in wayback_items(rows, pattern, "vc")
+             if int(d.split(":", 1)[1]) >= first]
+    read_pdfs(ctx, "vc", items, WAYBACK_CUT["vc"])
+
+
 def wayback_only(ctx, region, past=False, spec=None):
     url, match, pattern, original = (spec or (WAYBACK_PAST if past else WAYBACK_ONLY)[region])[:4]
     first = WAYBACK_PAST[region][4] if past else 0
@@ -1195,6 +1216,7 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
         "ib-10": lambda ctx: balears(ctx, 10, 104), "ga-11": lambda ctx: galicia(ctx, 11, 68),
         "md-12": lambda ctx: wayback_only(ctx, "md", past=True), "nc-10": lambda ctx: wayback_only(ctx, "nc", past=True),
+        "vc-10": valencia_past,
         "ar-10": lambda ctx: aragon(ctx, AR_PAST.format("X", 2824), "ar-diarios-10", "2022", "2023"),
         "ar-11": lambda ctx: aragon(ctx, AR_PAST.format("XI", 3151), "ar-diarios-11", "2023", "2025"),
         "ex-10": lambda ctx: extremadura_past(ctx, 10, 66), "ex-11": lambda ctx: extremadura_past(ctx, 11),
