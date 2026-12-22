@@ -1,5 +1,6 @@
 """Provincial cabinets and the Speaker's calls by portfolio (22 December 2026)."""
 
+import datetime
 import json
 import os
 import tempfile
@@ -295,11 +296,26 @@ class Cache(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(tmp, "prov-ministers-ca-ab.json")))
 
     def test_no_source_no_cabinet(self):
-        self.assertEqual({}, pm.cabinet("ca-qc", get=lambda url: b""))
+        self.assertEqual({}, pm.cabinet("ca-sk", get=lambda url: b""))
 
+    def test_a_shuffle_is_remembered(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = (ALBERTA + ALBERTA.replace("Smith", "Smyth").replace("Nixon", "Nixen")).encode()
+            pm.cabinet("ca-ab", get=lambda url: page, folder=tmp, now=lambda: 1000.0)
+            self.assertTrue(pm.holds("ca-ab", datetime.date(2026, 12, 1), today=datetime.date(2026, 12, 22), folder=tmp))
+            moved = page.replace(b"Jason Nixon", b"Jason Nixxon")
+            pm.cabinet("ca-ab", get=lambda url: moved, folder=tmp, now=lambda: 1798000000.0)   # 23 December 2026
+            self.assertFalse(pm.holds("ca-ab", datetime.date(2026, 12, 1), today=datetime.date(2026, 12, 24),
+                                      folder=tmp))
+            self.assertTrue(pm.holds("ca-ab", datetime.date(2026, 12, 23), today=datetime.date(2026, 12, 24),
+                                     folder=tmp))
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_a_sitting_months_back_isnt_read_by_todays_cabinet(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertFalse(pm.holds("ca-nb", datetime.date(2026, 5, 28), today=datetime.date(2026, 12, 22),
+                                      folder=tmp))
+            self.assertTrue(pm.holds("ca-nb", datetime.date(2026, 12, 4), today=datetime.date(2026, 12, 22),
+                                     folder=tmp))
 
 
 QUEBEC = """== Composition actuelle ==
@@ -355,3 +371,71 @@ class Quebec(unittest.TestCase):
         self.assertEqual(1, len(yt.turns_qc_minister(w, cab, "Jean Pellerin")))
         self.assertEqual(1, len(yt.turns_qc_minister(w, cab, "Paul Saint-Pierre Plamondon")))
         self.assertEqual([], yt.turns_qc_minister(w, cab, "Alain Therrien"))
+
+
+NEW_BRUNSWICK = """{| class="wikitable"
+|-
+! Minister
+! Portfolio
+! Since
+|-
+| rowspan=3 | [[Susan Holt]]
+| Premier
+| rowspan=3 |November 2, 2024
+|-
+| President of the Executive Council
+|-
+| Minister responsible for Official Languages
+|-
+| rowspan=3 | [[Rob McKee]]
+| Minister of Justice
+| rowspan=3 | November 2, 2024
+|-
+| Attorney General
+|-
+| Minister responsible for Addictions and Mental Health Services
+|-
+| [[Claire Johnson]]
+| Minister of Education and Early Childhood Development
+| November 2, 2024
+|}"""
+
+NB_SITTING = (
+    "Can the minister point to concrete evidence that the policy does not work? I recognize the minister of "
+    "education. Thank you, Madam Speaker. We are implementing responsible use of technology. I recognize the "
+    "member for Riverview. Thank you, Madam Speaker. The minister has no plan. I recognize the Honourable the "
+    "Premier. Thank you very much, Madam Speaker. We have a plan. I recognize the Minister of Justice. Would we "
+    "have permission to revert to introduction of guests? Agreed. I recognize the, I recognize the, pardon, the "
+    "Minister Responsable for the Housing Corporation. Thank you, Madam Speaker. Welcome to our guests today.")
+
+
+class NewBrunswick(unittest.TestCase):
+    """22 December 2026: New Brunswick's Speaker, heard on the Mini: "I recognize the Minister of Justice." """
+
+    def test_rowspans(self):
+        cab = pm.parse_portfolio_table(NEW_BRUNSWICK)
+        self.assertEqual(["Premier", "President of the Executive Council", "Minister responsible for Official Languages"],
+                         cab["Susan Holt"])
+        self.assertIn("Attorney General", cab["Rob McKee"])
+        self.assertEqual(["Minister of Education and Early Childhood Development"], cab["Claire Johnson"])
+
+    def test_a_first_name_shortened(self):
+        cab = pm.parse_portfolio_table(NEW_BRUNSWICK)
+        self.assertEqual("Rob McKee", pm.whose(cab, "Robert McKee"))
+        self.assertIsNone(pm.whose({"Keith Chiasson": [], "Chuck Chiasson": []}, "Charles Chiasson"))
+
+    def test_turns(self):
+        cab = pm.parse_portfolio_table(NEW_BRUNSWICK)
+        w = words(NB_SITTING)
+        johnson = yt.turns_heard_minister(w, cab, "Claire Johnson")
+        self.assertEqual(1, len(johnson))
+        self.assertLess(johnson[0][1], next(t for t, x in w if x == "Riverview."))    # ends at the next call
+        self.assertEqual(1, len(yt.turns_heard_minister(w, cab, "Susan Holt")))
+        mckee = yt.turns_heard_minister(w, cab, "Rob McKee")
+        self.assertEqual(1, len(mckee))      # to the garbled call after it, not through the guests' welcome
+        self.assertLess(mckee[0][1], next(t for t, x in w if x == "Welcome"))
+
+
+if __name__ == "__main__":
+    unittest.main()
+

@@ -2312,7 +2312,16 @@ def recapp_floor(tag, conn, today=None, src=None, find=None):
     return req
 
 
-def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, ridings=None):
+HEARD_MINISTERS = {"ca-nb"}     # chambers heard on the Mini whose Speaker calls a minister by title
+
+
+def member_of(roster, riding, name):
+    """The roster's own name for the member sitting for `riding` ("Robert McKee" asked as "Rob McKee"), else `name`."""
+    return next((n for n, r in roster if r == riding), name)
+
+
+def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, ask=None, ridings=None,
+                  cabinet_fn=None):
     """A member's speech in New Brunswick's or Nunavut's Legislature by name and day: the sitting's own MP4
     (src/isilive_video.py), heard on the Mini on first request (src/heard.py) and read for the Speaker's call
     by riding -> the request, or raises heard.Queued while the sitting is being heard; None when the message
@@ -2342,6 +2351,11 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         return _sk_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
     if cc == "ca-nb" and uc.asked(text):
         return _nb_committee(tag, conn, text, last, name, roster, riding, src, get or iv._get, heard_words, ask)
+    if not riding and cc in HEARD_MINISTERS:     # a minister the roster lists by another first name ("Robert McKee",
+        from src import prov_ministers as pm     # the cabinet's "Rob McKee"): the one member of that surname
+        if heard_words is None and pm.whose(pm.cabinet(cc), name):    # (tests, which hear their own words, fetch none)
+            same = [r for n, r in roster if n.split()[-1:] == name.split()[-1:]]
+            riding = same[0] if len(same) == 1 else None
     if not riding:
         raise ValueError("I couldn't find %s among the sitting members of %s, whose Speaker calls them by riding. "
                          "Give their full name as the Assembly lists it." % (name, house))
@@ -2372,6 +2386,12 @@ def isilive_floor(tag, conn, today=None, src=None, get=None, heard_words=None, a
         else:
             mine = yt.turns_riding(words, riding, [r for _n, r in roster],       # BC's Speaker: "Member for
                                    called_only=cc != "ca-bc")                     # North Island." (no "I call")
+        if cc in HEARD_MINISTERS and not supply and (cabinet_fn or heard_words is None):   # a minister called by title
+            from src import prov_ministers as pm
+            cab = (cabinet_fn or pm.cabinet)(cc) if cabinet_fn or pm.holds(cc, last) else {}
+            who = pm.whose(cab, member_of(roster, riding, name))
+            if who:
+                mine = sorted(set(mine) | set(yt.turns_heard_minister(words, cab, who)))
         if mine and (not got or max(b - a for a, b in mine) > max(b - a for a, b in got)):
             got, mp4 = mine, url
     if not got and pending is not None:
