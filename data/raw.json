@@ -7878,14 +7878,16 @@
       "sha256": "845afb51a2b10b8d4ce3e686c4a9dde39ac1238e924237db91cf51d9f8c3eae9"
     },
     "2026-12-22": {
-      "bytes": 1464342,
+      "bytes": 1587951,
       "feeds": [
+        "au-states",
         "esr-chamber"
       ],
-      "files": 5,
+      "files": 78,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-22T00:09:31Z",
-      "sha256": "11cf3c25b3212b1407e2cd7348e7fd718e5446546325b346b4593c32f08a427a"
+      "published_utc": "2026-12-22T00:39:08Z",
+      "sha256": "230a8bd961d1f4ca84899a6263f74e788e6415f2980f7882f4462ad6ab9983ea"
     },
     "captions": {
       "bytes": 2236753,
