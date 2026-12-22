@@ -5,7 +5,7 @@ employment tribunals, which is where people sacked for their beliefs usually
 end up").
 
     python3 tools/uk_tribunals.py                      # the weekly: published in the last 3 weeks
-    python3 tools/uk_tribunals.py --since 2017-01-01   # the back-fill (jobs/uk-tribunals-backfill.sh)
+    python3 tools/uk_tribunals.py --since 2016-01-01   # the back-fill (jobs/uk-tribunals-backfill.sh)
     python3 tools/uk_tribunals.py --only eat --since 2017-01-01
 
 Each lane (a tribunal category, or a phrase for GOV.UK's full-text search) is
@@ -34,7 +34,8 @@ from src.ingest import uk_tribunals as ut  # noqa: E402
 
 FEED = "uk-tribunals"
 LOOK_BACK_DAYS = 21
-FIRST = "2017-01-01"            # GOV.UK's Employment Tribunal decisions start in February 2017
+FIRST = "2016-01-01"            # GOV.UK's Employment Tribunal decisions start in February 2017; the Upper
+                                # Tribunal's (utaac) in 2016 (229 published before 2017)
 
 
 def held(conn):
