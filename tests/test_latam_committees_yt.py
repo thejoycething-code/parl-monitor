@@ -178,3 +178,9 @@ class Regional(unittest.TestCase):
         from src import latam_turns as lt
         words = said("se va a pasar lista. Diputado Espinosa Wilca. Presente. Diputado Cipriani Thorne. Presente, buenas tardes.", 10)
         self.assertEqual([], lt.called(words))
+
+    def test_a_second_given_name_the_request_left_out(self):
+        from src import latam_turns as lt
+        self.assertGreaterEqual(lt.score(["gabriela", "daniza", "felix"], "Gabriela Félix"), lt.NEAR)
+        self.assertLess(lt.score(["gabriela", "daniza", "felix"], "Gabriela Félix"), 0.97)
+        self.assertLess(lt.score(["gabriela", "ruiz"], "Gabriela Félix"), lt.NEAR)

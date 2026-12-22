@@ -1493,7 +1493,8 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   so it no longer transcribes another committee's stream first. Paraná, Bahia, Nuevo León and Galicia's channels carry
   few or none; Puebla's are its Comisión Permanente, the plenary in recess.
 - **More regional committees** (22 December 2026, later): Santa Catarina, Pernambuco, Espírito Santo, Mato Grosso, the
-  State of Mexico, Chihuahua (54 of its last 100 streams), Yucatán, Sonora and Córdoba's Legislature, the same way.
+  State of Mexico, Chihuahua (54 of its last 100 streams), Yucatán, Sonora and the Buenos Aires City Legislature (ar-c;
+  not Córdoba, as first written), the same way.
   Pará, Amazonas, Veracruz, Michoacán and two Argentine provinces' channels carry none; Ceará's are joint "Reunião de
   Comissões Técnicas".
 - **British Columbia's archive moved** (22 December 2026): videoarchive.leg.bc.ca now answers only a relocation
