@@ -86,6 +86,18 @@ def _t(text):
     return " ".join((text or "").replace("\xa0", " ").split())
 
 
+SETTLED_DAYS = 90      # a speech still without text this long after its day never gets one
+
+
+def _settled(date, today):
+    import datetime
+    try:
+        return (datetime.date.fromisoformat(today[:10]) -
+                datetime.date.fromisoformat((date or "")[:10])).days > SETTLED_DAYS
+    except ValueError:
+        return False
+
+
 def split_label(label):
     """'Dr. Árvay Nikolett (TISZA)' -> ('Dr. Árvay Nikolett', 'TISZA')."""
     m = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", _t(label))
@@ -200,7 +212,7 @@ def speeches(run):
         if not wanted:
             run.log("  [ülésnap] {0} ({1}): no speech listed yet".format(doc_id, date))
             continue
-        titles, matched, done, chars = {}, 0, 0, 0
+        titles, matched, done, chars, no_text = {}, 0, 0, 0, 0
         for r in wanted:
             file_id = "{0}#{1}".format(doc_id, r["seq"])
             if cs.read_state(run.conn, CC, file_id)[1] == "read":
@@ -218,6 +230,15 @@ def speeches(run):
             done += 1
             got = parse_speech(one)
             if not got["text"]:
+                if _settled(date, run.today):
+                    # Months old and still no text (term 39's days 109-118, Sep-Oct
+                    # 2011: neither the W-API nor felicitas holds one; 22 December
+                    # 2026): read as empty, so later runs stop asking 1,300 times.
+                    no_text += 1
+                    if not run.dry_run:
+                        cs.mark_read(run.conn, CC, file_id, "speech-file", date, None, 1, 0, 0,
+                                     run.today)
+                    continue
                 # Listed, not transcribed yet: asked again next run.
                 done -= 1
                 continue
@@ -248,6 +269,9 @@ def speeches(run):
         run.read(doc_id, "speeches", date, None, len(wanted),
                  matched + ((prior[0] or 0) if prior else 0), chars,
                  "read" if complete else "partial")
+        if no_text:
+            run.gap("{0} ({1}): {2} speech(es) listed with no text in the W-API (felicitas has none "
+                    "either); read as empty".format(doc_id, date, no_text))
         run.log("  [ülésnap] {0} ({1}): {2} speech(es), {3} read this run, {4} on our ground{5}"
                 .format(doc_id, date, len(wanted), done, matched,
                         "" if complete else "; part-read, the rest next run"))

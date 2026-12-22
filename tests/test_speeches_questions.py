@@ -571,6 +571,37 @@ class HungaryTests(unittest.TestCase):
             if old is not None:
                 os.environ["HU_WAPI_TOKEN"] = old
 
+    def test_an_old_speech_with_no_text_is_read_as_empty_not_asked_again(self):
+        # 22 December 2026: term 39's days 109-118 list speeches whose text the
+        # W-API (and felicitas) never had; each run asked all 1,300 again.
+        import xml.etree.ElementTree as ET
+        from unittest import mock
+        import hu_chamber as hu
+        sittings = ET.fromstring('<ulesnapok><ulesnap><datum>2011.09.13.</datum><ulnap>110</ulnap>'
+                                 '</ulesnap></ulesnapok>')
+        day = ET.fromstring('<felszolalasok ulesnap="110" datum="2011.09.13."><esemeny>Napirend előtti'
+                            '<felszolalas><sorszam>10</sorszam><felszolalo>X Y (Jobbik)</felszolalo>'
+                            '<felsztip>napirend előtti felszólalás</felsztip></felszolalas></esemeny>'
+                            '</felszolalasok>')
+        empty = ET.fromstring('<felszolalas><felszolalo>X Y</felszolalo><felsz_szovege/></felszolalas>')
+        asked = []
+
+        def get(service, **params):
+            asked.append(service)
+            return {"ulesnap": sittings, "felszolalasok": day, "felszolalas": empty}[service]
+        run = Recorder("hu", store(), taxes=[])
+        run.since, run.term = "2011-01-01", 39
+        with mock.patch.object(hu.hu_wapi, "Wapi") as wapi:
+            wapi.return_value.token = "t"
+            wapi.return_value.get.side_effect = get
+            hu.speeches(run)
+            self.assertEqual(cs.read_state(run.conn, "hu", "39/110")[1], "read")
+            self.assertEqual(run.gaps, 1)
+            asked.clear()
+            hu.speeches(run)
+            self.assertNotIn("felszolalas", asked)
+        self.assertFalse(hu._settled("2026-10-01", "2026-10-21"))   # recent: asked again next run
+
     def test_job_exports_the_token_without_echoing_it(self):
         with open(os.path.join(ROOT, "jobs", "hu-weekly.sh")) as fh:
             job = fh.read()
