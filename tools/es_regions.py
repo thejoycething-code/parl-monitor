@@ -484,7 +484,7 @@ _LAW_HEAD = re.compile(r"^.*?\b(?:ley|decreto[- ]ley)\b(?:\s+foral)?(?:\s+(?:del
 _BILL_HEAD = re.compile(r"^.*?\b(?:proyecto|proposici[oó]n|iniciativa legislativa popular|decreto[- ]ley)\b"
                         r"(?:\s+de\s+ley)?(?:\s+foral)?\s*(?:\d+/\d{4}\s*)?[,.:]?\s*", re.I)
 _LINK_STOP = {"de", "del", "la", "las", "el", "los", "y", "e", "a", "en", "para", "por", "sobre", "con",
-              "al", "o", "u", "su", "sus", "que", "se"}
+              "al", "o", "u", "su", "sus", "que", "se", "pl", "ppl", "ley", "foral"}
 LINK_MIN = 0.8
 LAW_LINK_KINDS = ("proyecto de ley", "proposición de ley", "ilp", "decreto-ley")
 
@@ -493,7 +493,8 @@ def _link_words(text):
     import unicodedata
     t = unicodedata.normalize("NFKD", text or "")
     t = "".join(c for c in t if not unicodedata.combining(c)).casefold()
-    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in _LINK_STOP and len(w) > 1}
+    # numbers (expedientes, the laws a law amends) are left out: a bill's list prints them its own way
+    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in _LINK_STOP and len(w) > 1 and not re.search(r"\d", w)}
 
 
 def law_subject(title):
