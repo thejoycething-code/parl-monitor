@@ -1502,14 +1502,17 @@ def turns_heard_minister(words, cab, who):
     for n in range(len(sents) - 1):
         a, b = sents[n]
         toks = toks_of(a, b)
+        said = " ".join(toks)
+        recognised = re.search(r"\brecogni[sz](?:e|ing)(?: \w+){0,5}? (?:members?|number|minister|premier|leader"
+                               r"|government|opposition|deputy)\b", said)
         if b - a > 12:       # "I recognize the, I recognize the, pardon, the Minister Responsable for ...": a call
-            if {"recognize", "recognise"} & set(toks):              # all the same, if not one read
+            if recognised:                                          # all the same, if not one read
                 calls.append((a, sents[n + 1][0], None))
             continue
         named = False
         if toks[:2] in (["i", "recognize"], ["i", "recognise"]):
             toks, named = toks[2:], True
-        elif toks[:1] in (["recognizing"], ["recognising"]):
+        elif toks[:1] in (["recognizing"], ["recognising"], ["recognize"], ["recognise"]):
             toks, named = toks[1:], True
         while toks and toks[0] in ("the", "our", "a", "honourable", "honorable", "hon", "mr", "madam", "mister"):
             toks = toks[1:]
@@ -1518,10 +1521,10 @@ def turns_heard_minister(words, cab, who):
         nxt = " ".join(toks_of(*sents[n + 1])[:3])
         if not named and not nxt.startswith(CHAIR_EN):
             continue
-        if toks[0] in ("member", "leader") or toks[:3] == ["government", "house", "leader"]:
-            calls.append((a, sents[n + 1][0], None))
-        elif toks[0] in TITLE_OPEN | {"minister", "premier", "attorney"}:
+        if toks[0] in TITLE_OPEN | {"minister", "premier", "attorney"} and toks[:3] != ["government", "house", "leader"]:
             calls.append((a, sents[n + 1][0], " ".join(toks)))
+        elif named or toks[0] in ("member", "members", "leader") or toks[:3] == ["government", "house", "leader"]:
+            calls.append((a, sents[n + 1][0], None))      # Saskatchewan's "I recognize members from Regina Rosemont."
     found, last = set(), None
     for n, (_call, first, phrase) in enumerate(calls):
         if phrase is None:

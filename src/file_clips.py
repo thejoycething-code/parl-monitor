@@ -2312,7 +2312,7 @@ def recapp_floor(tag, conn, today=None, src=None, find=None):
     return req
 
 
-HEARD_MINISTERS = {"ca-nb"}     # chambers heard on the Mini whose Speaker calls a minister by title
+HEARD_MINISTERS = {"ca-nb", "ca-sk"}     # chambers heard on the Mini whose Speaker calls a minister by title
 
 
 def member_of(roster, riding, name):
