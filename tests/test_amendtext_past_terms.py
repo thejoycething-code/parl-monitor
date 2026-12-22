@@ -793,3 +793,32 @@ class PolandTwoActsOfOneName2008(unittest.TestCase):
     def test_senatu_w_ustawy_names_the_act(self):
         self.assertEqual(pl.act_name("Sprawozdanie Komisji o stanowisku Senatu w ustawy o swobodzie działalności"),
                          pl.act_name("Uchwała Senatu w sprawie ustawy o swobodzie działalności"))
+
+
+class PolandProcessBuiltFromPrints(unittest.TestCase):
+    def test_a_process_the_api_will_not_serve_is_built_from_its_prints_and_votes(self):
+        import importlib.util
+        import sqlite3
+        spec = importlib.util.spec_from_file_location(
+            "pl_past_processes_for_prints", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                                         "tools", "pl_past_processes.py"))
+        tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(tool)
+        prints = [{"number": "963", "processPrint": ["963"], "title": "Poselski projekt ustawy o organizacji TK."},
+                  {"number": "1052", "processPrint": ["963"], "title": "Sprawozdanie Komisji o poselskim projekcie ustawy o organizacji TK"},
+                  {"number": "1052-A", "processPrint": ["963"], "title": "Dodatkowe sprawozdanie Komisji o projekcie ustawy o organizacji TK"},
+                  {"number": "1115", "processPrint": ["1059"], "title": "Sprawozdanie Komisji o projekcie ustawy - Przepisy"}]
+        client = mock.Mock()
+        client.get_json.return_value = prints
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE pl_divisions (term, sitting, title)")
+        conn.executemany("INSERT INTO pl_divisions VALUES (8, ?, ?)", [
+            (31, "Pkt 7. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o organizacji TK"),
+            (32, "Pkt 2. porz. dzien. Sprawozdanie Komisji o poselskim projekcie ustawy o organizacji TK - trzecie czytanie"),
+            (33, "Pkt 3. porz. dzien. Sprawozdanie Komisji o uchwale Senatu w sprawie ustawy o organizacji TK"),
+            (31, "Pkt 8. porz. dzien. Sprawozdanie Komisji o projekcie ustawy o czymś innym")])
+        tool._PRINTS.clear()
+        got = tool.from_prints(client, "https://x/term8", 8, {"number": "963",
+                               "title": "Poselski projekt ustawy o organizacji TK"}, conn)
+        self.assertEqual(got["reports"], ["1052", "1052-A"])
+        self.assertEqual([v[0] for v in got["votes"]], [31, 32])
