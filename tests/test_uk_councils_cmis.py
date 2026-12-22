@@ -134,3 +134,46 @@ class ListViewTests(unittest.TestCase):
         self.assertIn('"valueAsString":"2026-10-01-00-00-00"',
                       f["dnn_ctr397_MeetingCalendarPublicList_monthYearPicker_dateInput_ClientState"])
         self.assertEqual(f["__EVENTTARGET"], picker)
+
+
+class EmptyMonthTests(unittest.TestCase):
+    """A month with no meetings (Midlothian's July) must not end the walk back through the calendar."""
+
+    @staticmethod
+    def calendar(appts):
+        return ('<form><input type="hidden" name="__VIEWSTATE" value="v" />'
+                '<script>$create(Telerik.Web.UI.RadScheduler, {"_uniqueId":"dnn$ctr397$MeetingCalendarPublic$'
+                'radSchedPublicMeetings","appointments":' + json.dumps(json.dumps(appts)) + ',"attributes":{}});'
+                '</script></form>')
+
+    @staticmethod
+    def appt(i, day, title="Midlothian Council"):
+        return {"id": i, "subject": "10:00 %s : Chamber" % title, "internalID": "x%d" % i,
+                "start": day.replace("-", "/") + " 10:00"}
+
+    def test_walks_past_an_empty_month(self):
+        months = [[self.appt(1, "2026-09-08")], [self.appt(2, "2026-08-20")], [],
+                  [self.appt(3, "2026-06-23")], [self.appt(4, "2026-05-12")]]
+        pages = [self.calendar(m) for m in months]
+
+        class Client:
+            def __init__(self):
+                self.k, self.clicked = 0, []
+
+            def get_text(self, *a, **k):
+                return pages[0]
+
+            def post_form(self, url, fields, *a, **k):
+                arg = fields["__EVENTARGUMENT"]
+                if "Click" in arg:
+                    self.clicked.append(json.loads(arg)["AppointmentID"])
+                    return "<p>no meeting page</p>"
+                self.k += 1
+                return pages[self.k] if self.k < len(pages) else pages[2]
+
+        client = Client()
+        council = {"slug": "midlothian", "cmis_meetings": BASE}
+        _m, _mo, gaps = tool.read_council(client, council, datetime.date(2026, 5, 1), datetime.date(2026, 9, 30),
+                                          set(), None, None, 600, log=lambda *a: None)
+        self.assertEqual(client.clicked, ["x1", "x2", "x3", "x4"])
+        self.assertEqual(len(gaps), 4)   # each fake meeting page is unreadable; none is skipped

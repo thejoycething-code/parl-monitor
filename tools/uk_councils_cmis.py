@@ -45,6 +45,7 @@ import uk_councils_pull as pull  # noqa: E402
 FEED = "uk-councils"
 MOMENTS_PER_DOC = 6
 MAX_MONTHS = 40
+EMPTY_MONTHS = 3      # empty calendar months in a row before the walk back stops
 
 
 def load_councils(path=pull.CONFIG, overrides=pull.OVERRIDES):
@@ -153,6 +154,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s, log=pri
     if cmis.month_picker(page) and not cmis.scheduler(page):
         return read_list_view(client, council, page, since, last, done, tax, wl, budget_s, started)
     seen = set()
+    empty, cursor = 0, last
     for _month in range(MAX_MONTHS):
         target = cmis.scheduler(page)
         appts = cmis.appointments(page)
@@ -197,8 +199,17 @@ def read_council(client, council, since, until, done, tax, wl, budget_s, log=pri
                 dated=appt.date, webcast=int(bool(mp.webcast)), minutes_published=int(bool(read)),
                 items=len(mp.docs), moments=len(found), url=page_url))
         oldest = min((a.date for a in appts), default=None)
-        if oldest is None or oldest <= since.isoformat():
-            break
+        if oldest is None:
+            # a month with no meetings (Midlothian has none in July) is a recess, not the end of the calendar:
+            # step on, counting the months, and stop only after EMPTY_MONTHS empty ones in a row
+            empty += 1
+            cursor = (cursor.replace(day=1) - datetime.timedelta(days=1)) if cursor else None
+            if empty >= EMPTY_MONTHS or cursor is None or cursor < since:
+                break
+        else:
+            empty, cursor = 0, datetime.date.fromisoformat(oldest)
+            if oldest <= since.isoformat():
+                break
         try:
             page = client.post_form(url, dict(fields, __EVENTTARGET=target, __EVENTARGUMENT=cmis.PREVIOUS),
                                     FEED, slug + "-cmis-calendar-prev")
