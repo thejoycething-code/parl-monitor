@@ -1,0 +1,145 @@
+{
+ "error": false,
+ "message": "Consulta correctamente",
+ "data": [
+  {
+   "_index": "sentencias",
+   "_type": "_doc",
+   "_id": "50093",
+   "_score": null,
+   "_ignored": [
+    "attachment.content.keyword",
+    "file.keyword"
+   ],
+   "_source": {
+    "nombre_demandado": "Registro Nacional de Identificación y Estado Civil (Reniec), y otro",
+    "nombre_demandante": "Andree Alonsso Martinot Serván",
+    "fundamentos": [
+     "4. Aunque el matrimonio de los recurrentes fue celebrado válidamente en Nueva York, colisiona con la noción de matrimonio contenida no solo en el Código Civil sino también en la Constitución Política del Perú. Al ser esta noción un precepto constitucional, conforma el orden público internacional. Así, la pretensión de la demanda cae fuera del ámbito de reconocimiento del Derecho peruano. [...]",
+     "17. Es indudable, entonces, que la Constitución leída a la luz del inciso 2 del artículo 17 de la Convención Americana; del inciso 1 del artículo 16 de la Declaración Universal: y, del inciso 2 del artículo 23 del Pacto Internacional- contiene la misma noción de matrimonio del Código Civil y la eleva al más alto rango jurídico. Al tener rango constitucional, la noción de matrimonio —según el Código Bustamante— es parte integrante del orden público internacional. Por tanto no puede reconocerse en el Perú un derecho adquirido en el extranjero que colisione con esta noción.",
+     "18. En la demanda se alega que no reconocer el \"matrimonio igualitario\" vulnera el derecho a la igualdad de los recurrentes. Sin embargo, el inciso 2 del artículo 2 de la Constitución, que establece el derecho a la igualdad, debe ser leído conjuntamente con el artículo 5, que contiene la noción de matrimonio antes señalada. Definir una institución o un concepto implica, inevitablemente, delimitar su contenido. Pretender que la definición del matrimonio —o, para el caso, la de cualquier otra institución o concepto no delimite su contenido implica vaciarla de este. El contenido de todo término, en efecto, está dado tanto por lo que queda dentro como por lo que queda fuera de su definición. Definir es delimitar. Pretender que los conceptos no estén definidos es destruir el lenguaje y la sociedad que se apoya en él.",
+     "19. Por otra parte, los demandantes sostienen que la Corte Interamericana de Derechos Humanos, al absolver una consulta formulada por Costa Rica, el 2017, ordenó establecer el \"matrimonio igualitario\" en todos los países americanos. Soslayan que tal opinión fue solicitada por Costa Rica para resolver un caso puntual, referido al cambio de nombre de una persona, que involucraba su identidad de género. Costa Rica no le pidió a la Corte Interamericana que legislara sobre el matrimonio entre personas del mismo sexo en Costa Rica ni menos en todos los países del hemisferio incluso en los que no han suscrito el Pacto de San José. Así lo hizo notar el voto singular del juez Eduardo Vio Grossi, que acompaña dicha opinión consultiva. Este dice que: la opinión consultiva no es vinculante para los Estados Parte de la Convención ni para los otros miembros de la Organización de los Estados Americanos, por lo que no procede que ordene la adopción de alguna conducta. (...) La competencia no contenciosa o consultiva de la Corte no consiste, entonces, en ordenar o disponer sino más bien convencer.",
+     "20. Esta opinión consultiva de la Corte Interamericana, lanzada urbi el orbi, constituyó un exceso evidente de los seis jueces que la suscribieron. Cinco años después de emitida, podemos constatar que ninguno de los treinticuatro países miembros de la Organización de Estados Americanos a los que estaba dirigido su supuesto mandato le ha hecho caso, salvo Ecuador, que es la excepción que confirma la regla. Ciertamente, algunos otros países americanos han reconocido el \"matrimonio igualitario\", pero lo han hecho por decisión de sus órganos de gobierno, no en acatamiento del supuesto mandato de la Corte Interamericana. El Perú no tiene, pues, por qué sentirse obligado por una opinión consultiva que jamás solicitó. [...]",
+     "22. Años atrás, el Congreso debatió un proyecto de ley para introducir la unión civil entre personas del mismo sexo, pero fue archivado el 2015 por decisión de la mayoría de los integrantes de la comisión dictaminadora. Si ahora se quiere ir aún más lejos e incorporar el \"matrimonio igualitario\" al Derecho peruano, debe hacerse una reforma constitucional siguiendo el procedimiento establecido en el artículo 206 de la propia Constitución. Esta propuesta debe ser votada en el Congreso de la República, integrado por 130 representantes directamente elegidos por el pueblo. Si la propuesta tiene más de 65 votos, debe hacerse luego un referéndum: si llega a tener 87 votos en el Congreso, puede obviarse el referéndum y sometérsela a una nueva votación en la legislatura siguiente. Si en esta segunda votación vuelva a obtener 87 votos o más —o si es aprobada en el referéndum—, el \"matrimonio igualitario\" debe ser reconocido y respetado por todos los peruanos.",
+     "23. Introducirlo por la ventana, a través de una resolución del Tribunal Constitucional, implicaría que los magistrados constitucionales usufructuemos y abusemos indebidamente del puesto que temporalmente ocupamos. Nosotros estamos aquí no para sustituir a los legisladores o constituyentes sino solo para hacer cumplir la Constitución Política del Perú.",
+     "24. Por lo antes señalado, la demanda es improcedente, al no existir en el Perú el derecho constitucional al matrimonio entre personas del mismo sexo, siendo de aplicación el artículo 7, inciso 1 del Código Procesal Constitucional, aprobado por la Ley 31307 (artículo 5, inciso 1 del anterior código, vigente cuando se presentó la demanda). [...]",
+     "27. Esta disposición busca evitar, por ejemplo, que una persona que ya figura como casada en el registro pretenda inscribir otro matrimonio. Por ello, tampoco podría ordenarse la inscripción de un matrimonio celebrado en el extranjero cuando ni siquiera se ha iniciado el procedimiento administrativo correspondiente. La exigencia del agotamiento de la vía previa o, cuando menos de su inicio cobra particular relevancia cuando se trata de inscripciones registrales, en los que se debe efectuar un acto de calificación como el descrito supra.",
+     "28. Por ello, en este caso también concurre la causal de improcedencia de la demanda contenida en el artículo 7, inciso 4 del Nuevo Código Procesal Constitucional (artículo 5, inciso 4 del anterior código), pues no se agotó la vía previa y no se ha acreditado que acontezca algunos de los supuestos de excepción al agotamiento de la misma previstos en el artículo 43 del mencionado código (artículo 46 del anterior código)."
+    ],
+    "numero_sentencia": "172/2022",
+    "sentencia_sala": {
+     "id": 3,
+     "nombre": "Pleno",
+     "slug": "pleno"
+    },
+    "id": 50093,
+    "sentencia_distrito": {
+     "id": 37,
+     "nombre": "Distrito Judicial de Lima",
+     "slug": "distrito-judicial-de-lima"
+    },
+    "url_archivo": "https://tc.gob.pe/jurisprudencia/2022/02743-2021-AA.pdf",
+    "slug": "02743-2021-aa-172-2022",
+    "fecha_publicacion": "2022-06-10",
+    "numero_expediente": "02743-2021-AA"
+   },
+   "sort": [
+    1654819200000
+   ]
+  },
+  {
+   "_index": "sentencias",
+   "_type": "_doc",
+   "_id": "50098",
+   "_score": null,
+   "_ignored": [
+    "attachment.content.keyword",
+    "file.keyword"
+   ],
+   "_source": {
+    "nombre_demandado": "Registro Nacional de Identificación y Estado Civil (Reniec)",
+    "nombre_demandante": "Susel Ana María Paredes Piqué y otra",
+    "fundamentos": [
+     "4. Aunque el matrimonio de las demandantes fue celebrado válidamente en Miami colisiona con la noción de matrimonio contenida no solo en el Código Civil, sino también en la Constitución Política del Perú. Al ser esta noción un precepto constitucional, conforma el orden público internacional. Así, la pretensión de la demanda cae fuera del ámbito de reconocimiento del Derecho peruano. [...]",
+     "14. Es indudable, entonces, que la Constitución —leída a la luz del inciso 1 del artículo 16 de la Declaración Universal; del inciso 2 del artículo 23 del Pacto Internacional; y, del inciso 2 del artículo 17 de la Convención Americana contiene la misma noción de matrimonio del Código Civil y la eleva al más alto rango jurídico. Al tener rango constitucional, la noción de matrimonio según el Código Bustamante— es parte integrante del orden público internacional. Por tanto, no puede reconocerse en el Perú un derecho adquirido en el extranjero que colisione con esta noción.",
+     "15. En la demanda se alega que no reconocer el \"matrimonio igualitario\" vulnera el derecho a la igualdad de las recurrentes. Sin embargo, el inciso 2 del artículo 2 de la Constitución, que establece el derecho a la igualdad, debe ser leído conjuntamente con el artículo 5, que contiene la noción de matrimonio antes precisada. Definir una institución o un concepto— implica delimitar su contenido. Pretender que la definición del matrimonio —o, para el caso, la de cualquier otra institución o concepto no delimite su contenido implica vaciarla de este. El contenido de todo término está dado tanto por lo que queda dentro como por lo que queda fuera de su definición.",
+     "16. Por otra parte, las demandantes sostienen que la Corte Interamericana de Derechos Humanos, al absolver una consulta formulada por Costa Rica, el 2017 ordenó establecer el \"matrimonio igualitario- en todos los países americanos. Soslayan que tal opinión fue solicitada por Costa Rica para resolver un caso puntual, referido al cambio de nombre de una persona, que involucraba su identidad de género. Costa Rica no le pidió a la Corte Interamericana que legislara sobre el matrimonio entre personas del mismo sexo en Costa Rica, ni menos en todos los países del hemisferio incluso en los que no han suscrito el Pacto de San José—. Así lo hizo notar el voto singular del juez Eduardo Vio Grossi [...].",
+     "17. Esta opinión consultiva de la Corte Interamericana, lanzada urbi el orbi, constituyó un exceso de los seis jueces que la suscribieron. Cinco años después de emitida, podemos constatar que ninguno de los treinticuatro países miembros de la Organización de Estados Americanos a los que estaba dirigido su \"mandato\" le ha hecho caso, salvo Ecuador, que es la excepción que confirma la regla. Ciertamente, algunos otros países americanos han reconocido el \"matrimonio igualitario\", pero lo han hecho por decisión de sus órganos de gobierno, no en acatamiento del \"mandato\" de la Corte Interamericana. El Perú no tiene, pues, por qué sentirse obligado por una opinión consultiva que jamás solicitó y que casi nadie le ha hecho caso. [...]",
+     "23. Años atrás, el Congreso debatió un proyecto de ley para introducir la unión civil entre personas del mismo sexo, pero fue archivado el 2015 por decisión de la mayoría de los integrantes de la comisión dictaminadora. Si ahora se quiere ir aún más lejos e incorporar el \"matrimonio igualitario\" al derecho peruano, debe hacerse una reforma constitucional siguiendo el procedimiento establecido en el artículo 206 de la propia Constitución. Esta propuesta debe ser votada en el Congreso de la República, integrado por 130 representantes directamente elegidos por el pueblo. Si la propuesta tiene más de 65 votos, debe hacerse luego un referéndum; si llega a tener 87 votos en el Congreso, puede obviarse el referéndum y sometérsela a una nueva votación en la legislatura siguiente. Si en esta segunda votación vuelva a obtener 87 votos o más —o si es aprobada en el referéndum—, el \"matrimonio igualitario\" debe ser reconocido y respetado por todos los peruanos.",
+     "24. Introducirlo por la ventana, a través de una resolución del Tribunal Constitucional, implicaría que los magistrados constitucionales usufructuemos y abusemos indebidamente del puesto que temporalmente ocupamos. Nosotros estamos aquí no para sustituir a los legisladores o constituyentes, sino solo para hacer cumplir la Constitución Política del Perú.",
+     "25. Por lo antes expresado, la demanda es improcedente, al no existir en el Perú el derecho constitucional al matrimonio entre personas del mismo sexo, siendo de aplicación el artículo 7, inciso 1 del Nuevo Código Procesal Constitucional, aprobado por la Ley 31307 (artículo 5, inciso 1 del anterior código, vigente cuando se presentó la demanda).",
+     "FUNDAMENTO DE VOTO DEL MAGISTRADO FERRERO COSTA 1. [...] Toca ahora preguntarnos, ¿por qué son diferentes la realidad del matrimonio heterosexual y la de la unión homosexual? La más elemental diferencia es que en el caso de las uniones heterosexuales, la complementariedad de los sexos permite que las relaciones sexuales entre hombre y mujer desemboquen en el nacimiento de nuevas personas (la descendencia conyugal), lo que dota a estas uniones de un peculiar e intenso valor social, a diferencia de las uniones que estructuralmente (no coyuntural o patológicamente) no pueden dar lugar al nacimiento de nuevas personas. La relevancia social de estas últimas es, por ello, mucho más limitada. En otras palabras, los nuevos ciudadanos, que aseguran la continuidad social, proceden de uniones entre personas de distinto sexo, no de uniones homosexuales. La transcendencia social de uno y otro fenómeno es, como resulta evidente, muy distinta, y el interés de la sociedad en uno u otro tipo de uniones es también diferente. Todo esto explica que la Declaración Universal de los Derechos Humanos, en su artículo 16.1, el Pacto Internacional de Derechos Civiles y Políticos (artículo 23.2) y la Convención Americana sobre Derechos Humanos, en su artículo 17.2, reconozcan al matrimonio como la unión de un hombre y una mujer. [...] Las demandantes acusan al RENIEC de discriminación. Como sabemos, la jurisprudencia de este Tribunal Constitucional señala que «es presupuesto inexorable para ingresar a evaluar una eventual afectación del principio-derecho de igualdad, previsto en el artículo 2.2 de la Constitución, que se proponga un término de comparación (tertium comparalionis) válido», conforme al cual las dos situaciones que se comparan deben «compartir una esencial identidad». Pues bien, las demandantes no aportan un término de comparación válido, ya que comparan dos situaciones distintas: su matrimonio (entre personas del mismo sexo) con los matrimonios heterosexuales, como son todos los inscritos en el registro civil del Perú. Otra situación se daría si ya existiera inscrito en el registro civil peruano un matrimonio celebrado en el extranjero entre personas del mismo sexo y, pese a ello, se negara la inscripción del matrimonio delas demandantes. Aquí sí podría presentarse una discriminación, pero no es el caso [...]."
+    ],
+    "numero_sentencia": "191/2022",
+    "sentencia_sala": {
+     "id": 3,
+     "nombre": "Pleno",
+     "slug": "pleno"
+    },
+    "id": 50098,
+    "sentencia_distrito": {
+     "id": 37,
+     "nombre": "Distrito Judicial de Lima",
+     "slug": "distrito-judicial-de-lima"
+    },
+    "url_archivo": "https://tc.gob.pe/jurisprudencia/2022/02653-2021-AA.pdf",
+    "slug": "02653-2021-aa-191-2022",
+    "fecha_publicacion": "2022-06-10",
+    "numero_expediente": "02653-2021-AA"
+   },
+   "sort": [
+    1654819200000
+   ]
+  },
+  {
+   "_index": "sentencias",
+   "_type": "_doc",
+   "_id": "73147",
+   "_score": null,
+   "_ignored": [
+    "attachment.content.keyword",
+    "file.keyword"
+   ],
+   "_source": {
+    "nombre_demandado": "Registro Nacional de Identidad y Registro Civil (Reniec)",
+    "nombre_demandante": "Oscar Ugarteche Galarza",
+    "fundamentos": [
+     "3. Este Tribunal Constitucional ha señalado que el proceso contencioso administrativo constituye una vía idónea en la que puede ventilarse este tipo de controversias relativas a resoluciones administrativas. En este sentido, al existir una vía judicial igualmente satisfactoria para cuestionar las resoluciones administrativas que son objeto de la presente demanda, la misma deberá ser declarada improcedente en aplicación del artículo 5, inciso 2 del Código Procesal Constitucional.",
+     "10. 10. No se trata pues, de un tratamiento peyorativo ni de discriminación frente a las personas del mismo sexo que se aman y deciden compartir un proyecto de vida merecen, las cuales merecen máximo respeto y consideración. Empero, ocurre que en el Perú no está consagrado el derecho fundamental al matrimonio entre personas del mismo sexo. Por lo tanto, para que pueda existir matrimonio entre personas del mismo sexo se requiere la modificación de la Constitución, según su procedimiento. O, en todo caso, a nivel del Código Civil podría darse una regulación especial a fin de dar algún tipo de tutela a este grupo de respetables personas, sin que la misma se denomine matrimonio, pudiendo llamarse, por ejemplo, unión civil o utilizarse otra denominación.",
+     "Introducirlo por la ventana, a través de una resolución del Tribunal Constitucional, implicaría que los magistrados constitucionales usufructuemos y abusemos indebidamente del puesto que temporalmente ocupamos. Nosotros no estamos aquí para establecer lo que nos parece bueno o conveniente —menos todavía, a la hora undécima, cuando nuestros mandatos están ya vencidos desde hace un año y medio. Nosotros estamos aquí no para sustituir a los legisladores o constituyentes sino solo para hacer cumplir la Constitución Política del Perú."
+    ],
+    "numero_sentencia": "676/2020",
+    "sentencia_sala": {
+     "id": 3,
+     "nombre": "Pleno",
+     "slug": "pleno"
+    },
+    "id": 73147,
+    "sentencia_distrito": {
+     "id": 37,
+     "nombre": "Distrito Judicial de Lima",
+     "slug": "distrito-judicial-de-lima"
+    },
+    "url_archivo": "https://tc.gob.pe/jurisprudencia/2020/01739-2018-AA.pdf",
+    "slug": "01739-2018-aa-676-2020",
+    "fecha_publicacion": "2020-11-11",
+    "numero_expediente": "01739-2018-AA"
+   },
+   "sort": [
+    1605052800000
+   ]
+  }
+ ],
+ "total": {
+  "value": 3,
+  "relation": "eq"
+ },
+ "searching_for_letter": true,
+ "pagination": {
+  "current_page": 1,
+  "total_item": 3,
+  "num_items": 10,
+  "num_pages": 1,
+  "show_pagination": 5
+ }
+}

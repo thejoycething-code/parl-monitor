@@ -1972,6 +1972,9 @@ ON_DEMAND = {
     "Argentina courts backfill": "run by hand on the Mac Mini (jobs/ar-courts-backfill.sh, "
                                  "20 December 2026): the Supreme Court's rulings 2010 on, "
                                  "the paged walk in a backfill lane; no cadence is expected.",
+    "Peru TC rulings backfill": "run by hand on the Mac Mini (jobs/pe-tc-rulings-backfill.sh, "
+                                "22 December 2026): the Constitutional Tribunal's judgments "
+                                "from its search, 1996 on; no cadence is expected.",
     "Ecuador court search backfill": "run by hand on the Mac Mini (jobs/ec-buscador-backfill.sh, "
                                      "22 December 2026): the Constitutional Court's register "
                                      "from its search service, 2008 on; no cadence is expected.",
