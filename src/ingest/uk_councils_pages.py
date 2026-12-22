@@ -227,7 +227,8 @@ def parse_entries(page, base):
             continue
         seen.add(entry)
         words = m.group(1).replace("_", " ").replace("-", " ").split()
-        title = " ".join(w if w in ("and", "of", "the") and i else w.capitalize() for i, w in enumerate(words))
+        title = " ".join(w.upper() if w in ("sacre", "osc", "cyp") else
+                         w if w in ("and", "of", "the") and i else w.capitalize() for i, w in enumerate(words))
         url = urljoin(base, href)
         out.append(Meeting(meeting_id(url), day, title, url))
     return out
