@@ -110,6 +110,8 @@ from urllib.parse import urlsplit, urlunsplit
 # Let's Encrypt's own copy of Root YR cross-signed by ISRG Root X1 (letsencrypt.org/certs/gen-y/; YR2 matches
 # the leaf's AIA file byte for byte). Root YR is on few trust lists yet, and East Lindsey, Boston and South
 # Holland's Modern.gov hosts send their leaf alone. Chains still end at ISRG Root X1, already trusted.
+# Same day: Thawte TLS RSA CA G1 (DigiCert's file from the leaf's AIA, cacerts.thawte.com; under DigiCert Global
+# Root G2, valid to 2027). Torridge's Modern.gov host sends its leaf alone.
 TLS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "tls")
 
 

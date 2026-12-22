@@ -147,5 +147,6 @@ councils:
   boston: {platform: moderngov, base: 'https://democracy.boston.gov.uk/', note: 'host sends its leaf certificate alone; verifies with the intermediates in config/tls (22 Dec 2026)'}
   south-holland: {platform: moderngov, base: 'https://democracy.sholland.gov.uk/', note: 'host sends its leaf certificate alone; verifies with the intermediates in config/tls (22 Dec 2026)'}
   flintshire: {platform: moderngov, base: 'https://committeemeetings.flintshire.gov.uk/', note: 'host sends its leaf certificate alone; verifies with the intermediates in config/tls (22 Dec 2026)'}
+  torridge: {platform: moderngov, base: 'https://democracy.torridge.gov.uk/', note: 'host sends its leaf certificate alone; verifies with the intermediates in config/tls (22 Dec 2026)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
