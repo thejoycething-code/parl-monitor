@@ -85,6 +85,7 @@ step python3 tools/la_pull.py --gaps-ok # London Assembly: Members, Plenary vote
 step python3 tools/uk_courts.py --gaps-ok # Scottish and NI court rulings (14 Dec 2026)
 step python3 tools/uk_tribunals.py --gaps-ok # employment tribunal and EAT decisions from GOV.UK (22 Dec 2026)
 step python3 tools/ni_tribunals.py --gaps-ok # NI Industrial and Fair Employment Tribunal decisions (22 Dec 2026)
+step python3 tools/uk_tra.py --gaps-ok # teacher misconduct panel outcomes from GOV.UK (22 Dec 2026)
 step python3 tools/backfill_debates_twfy.py --days 21 # Westminster speeches the term search misses, from the Hansard scrape (15 Dec 2026)
 step python3 tools/uk_oral_evidence.py --days 21 --gaps-ok # select committee questioning, from the Committees API transcripts (16 Dec 2026)
 

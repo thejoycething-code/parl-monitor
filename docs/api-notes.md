@@ -2622,3 +2622,8 @@ December 2026.
   days skipped, because those entries carry no page and were mistaken for days scanned for a
   missing number. Fixed 22 December 2026 ("day" and "scan" now told apart); those days are read on
   the next run that the servlet answers.
+
+## Teacher misconduct panel outcomes (GOV.UK), 22 December 2026
+
+- GOV.UK search `filter_organisations=teaching-regulation-agency&filter_content_store_document_type=decision`: 1,706 outcomes from May 2012. indexable_content holds only the notice (name, reference number, date of birth, outcome type); the panel's reasons are in the PDF attachment (content API `details.attachments`, content_type application/pdf). tools/uk_tra.py stores neither the reference number nor the date of birth.
+- Trial 22 Dec (newest 386 outcomes, back to mid-2025): 5 matched, of which 3 only on "religious education" (the subject taught), now a weak court term; 2 left (abortion and gender questions raised with pupils).
