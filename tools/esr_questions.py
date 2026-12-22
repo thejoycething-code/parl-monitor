@@ -1766,6 +1766,15 @@ def read_copy(read, raw):
 def archived_bulletins(ctx, region, prefix, pattern, read, parse, first="", slug=""):
     """Every bulletin the Wayback Machine holds under `prefix`, newest first, each read once. The PDFs (several
     GB in all) are not copied into our raw archive: each row names its copy there."""
+    if not ctx.dry_run:
+        # 22 December 2026: a question first met with its answer was stored with neither a date nor its answer;
+        # it takes the day of the bulletin that listed it with its answer, offline
+        ctx.conn.execute(
+            "UPDATE esr_questions SET answered=(SELECT MAX(r.date) FROM esr_record_reads r WHERE "
+            "REPLACE(r.version, 'id_/', '/')=esr_questions.url AND r.date IS NOT NULL) WHERE question_id LIKE ? "
+            "AND (date IS NULL OR date='') AND answered IS NULL AND EXISTS (SELECT 1 FROM esr_record_reads r WHERE "
+            "REPLACE(r.version, 'id_/', '/')=esr_questions.url AND r.date IS NOT NULL)", (region.split("-")[0] + ":%",))
+        ctx.conn.commit()
     q = urllib.parse.urlencode([("url", prefix), ("matchType", "prefix"), ("filter", "statuscode:200"),
                                 ("fl", "timestamp,original,length")])
     copies = None
@@ -1813,9 +1822,14 @@ def archived_bulletins(ctx, region, prefix, pattern, read, parse, first="", slug
         date, questions = parse(lines)
         kept = 0
         for r in questions:
+            if not r["date"] and date:
+                r["answered"] = date                      # listed with its answer: the bulletin's day
             held = ctx.conn.execute("SELECT date FROM esr_questions WHERE question_id=?", (r["question_id"],)).fetchone()
             if held and (held[0] or not r["date"]):
-                continue                                  # its answer: what was read when it was asked stays
+                if r.get("answered") and not ctx.dry_run:  # its answer: what was read when it was asked stays
+                    ctx.conn.execute("UPDATE esr_questions SET answered=? WHERE question_id=? AND answered IS NULL",
+                                     (r["answered"], r["question_id"]))
+                continue
             r["url"] = url.replace("id_/", "/", 1)
             kept += consider(ctx, r)
         if not ctx.dry_run:

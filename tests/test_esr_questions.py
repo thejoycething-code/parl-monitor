@@ -923,6 +923,32 @@ class CutCopies(unittest.TestCase):
         return [(int(v.split("2024010100")[1][:4]), s) for v, s in conn.execute(
             "SELECT version, status FROM esr_record_reads")]
 
+    def test_a_question_listed_with_its_answer_takes_the_bulletin_s_day_as_answered(self):
+        raw = small_pdf(["uno"])
+
+        class Client:
+            def get_text(self, url, feed, slug, **kw):
+                return "20240101000100 http://x/B120001.pdf 100\n"
+
+            def get_bytes(self, url, feed, slug, **kw):
+                return raw
+        conn = es_regions_store.ensure_schema(db.init_db(sqlite3.connect(":memory:")))
+        # held from an earlier bulletin: asked on 2 January; and one stored before with neither date nor answer
+        conn.execute("INSERT INTO esr_questions (question_id, date, title) VALUES ('ga:12/PRE-000001','2024-01-02','x')")
+        conn.execute("INSERT INTO esr_questions (question_id, date, url) VALUES "
+                     "('ga:12/PRE-000009', NULL, 'https://web.archive.org/web/1/http://x/B120000.pdf')")
+        conn.execute("INSERT INTO esr_record_reads (doc_id, date, version) VALUES "
+                     "('ga:b-0', '2024-01-20', 'https://web.archive.org/web/1id_/http://x/B120000.pdf')")
+        c = q.Ctx(conn, Client(), esr_chamber.taxonomies(), "2026-12-14", drain.Budget(600), 3, 50,
+                  log=lambda *_: None)
+        c.sleep = lambda *_: None
+        q.archived_bulletins(c, "ga", "x/B12", r"/B(12\d{4})\.pdf$", self.text_of, lambda lines: (
+            "2024-02-01", [{"question_id": "ga:12/PRE-000001", "kind": "written", "date": None, "title": "x"}]))
+        self.assertEqual(dict(conn.execute("SELECT question_id, answered FROM esr_questions")),
+                         {"ga:12/PRE-000001": "2024-02-01", "ga:12/PRE-000009": "2024-01-20"})
+        self.assertEqual(conn.execute("SELECT date FROM esr_questions WHERE question_id='ga:12/PRE-000001'").fetchone()[0],
+                         "2024-01-02")
+
     def test_a_refused_index_is_asked_again_then_a_gap(self):
         asked, said = [], []
 
