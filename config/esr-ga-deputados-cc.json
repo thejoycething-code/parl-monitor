@@ -1,0 +1,40 @@
+{
+ "_note": "The Parlamento de Galicia's own deputies page (/Composicion/Deputados) as Common Crawl kept it five times during the XI legislature (2020-2024), January 2022 to October 2023: the sitting deputies at each copy's date, those who came in during the term too. Each copy is its WARC record, fetched by byte range from data.commoncrawl.org. Read by tools/esr_members_prev.py (22 December 2026).",
+ "copies": [
+  {
+   "timestamp": "20231001191434",
+   "url": "https://www.parlamentodegalicia.gal/Composicion/Deputados",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2023-40/segments/1695233510924.74/warc/CC-MAIN-20231001173415-20231001203415-00703.warc.gz",
+   "offset": 1014110965,
+   "length": 9240
+  },
+  {
+   "timestamp": "20221130080233",
+   "url": "https://www.parlamentodegalicia.es/Composicion/Deputados",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-49/segments/1669446710733.87/warc/CC-MAIN-20221130060525-20221130090525-00285.warc.gz",
+   "offset": 991905837,
+   "length": 9240
+  },
+  {
+   "timestamp": "20221007185203",
+   "url": "http://www.parlamentodegalicia.es/Composicion/Deputados/",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-40/segments/1664030338244.64/warc/CC-MAIN-20221007175237-20221007205237-00033.warc.gz",
+   "offset": 88009426,
+   "length": 9246
+  },
+  {
+   "timestamp": "20220529081340",
+   "url": "http://www.parlamentodegalicia.gal/Composicion/Deputados",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-21/segments/1652663048462.97/warc/CC-MAIN-20220529072915-20220529102915-00726.warc.gz",
+   "offset": 95553626,
+   "length": 9130
+  },
+  {
+   "timestamp": "20220127175411",
+   "url": "http://www.parlamentodegalicia.gal/Composicion/Deputados/",
+   "warc": "https://data.commoncrawl.org/crawl-data/CC-MAIN-2022-05/segments/1642320305277.88/warc/CC-MAIN-20220127163150-20220127193150-00249.warc.gz",
+   "offset": 118976187,
+   "length": 9235
+  }
+ ]
+}

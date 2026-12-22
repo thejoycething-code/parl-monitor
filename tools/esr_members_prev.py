@@ -15,7 +15,7 @@ so a speaker of an earlier legislature matched no one. This reads, per region:
   * Wikidata: every P39 statement of the region's deputy position held at any time from 1 January 2022 to
     the start of the current legislature (thin for some regions, so it is joined to the others, not a fallback).
 
-Rows are written with current=0 and source 'prev-own', 'prev-wiki' or 'prev-wikidata'; a key another source
+Rows are written with current=0 and source 'prev-own', 'prev-own-cc' (Common Crawl), 'prev-wiki' or 'prev-wikidata'; a key another source
 stored (a deputy re-elected, under the same key) is left as it is, and the same source's row is refreshed. Nothing is deleted, and the weekly's own reads
 (tools/esr_members.py) never make these rows current: they upsert their own keys only.
 
@@ -75,6 +75,11 @@ OWN = {
     # The X (2019-2023): the parliament's list by group, its Wayback copy of 22 March 2023 (59 deputies)
     "es-ib": (["https://web.archive.org/web/20230322215703id_/https://www.parlamentib.es/Representants/"
                "Diputats.aspx?criteria=2"], esm.parse_balears, False),
+}
+# region -> (config file, parser): the parliament's own list as Common Crawl kept it, each copy its WARC record
+# fetched by byte range (22 December 2026: Galicia's XI, the deputies who came in during the term too)
+CC_OWN = {
+    "es-ga": (os.path.join(ROOT, "config", "esr-ga-deputados-cc.json"), esm.parse_galicia),
 }
 # region -> (article, parser, wiki language): the earlier legislature's article
 WIKI = {
@@ -166,6 +171,8 @@ def read_region(client, region, log=print):
                     seen.add(r["key"])
                     rows.append(r)
         out.append((rows, "prev-own", urls[0]))
+    if region in CC_OWN:
+        out.extend(read_cc_own(client, region, log))
     entries = WIKI.get(region, [])
     for i, (article, parse, lang) in enumerate(entries if isinstance(entries, list) else [entries]):
         api = cur.WIKI_API.replace("//es.", "//%s." % lang)
@@ -186,6 +193,33 @@ def read_region(client, region, log=print):
         except FetchError as e:
             log("  [gap] %s: %s Wikidata: %s" % (FEED, region, str(e)[:100]))
     return out
+
+
+def read_cc_own(client, region, log=print):
+    """[(rows, 'prev-own-cc', url)]: every Common Crawl copy of the region's own list, rows of all copies together
+    (one deputy once). A copy that cannot be read is logged as a gap."""
+    import json
+    from src.ingest.prov_pe import Unreadable, warc_body
+    path, parse = CC_OWN[region]
+    with open(path, encoding="utf-8") as f:
+        copies = json.load(f)["copies"]
+    rows, seen = [], set()
+    for i, c in enumerate(copies):
+        end = int(c["offset"]) + int(c["length"]) - 1
+        try:
+            record = client._ranged(c["warc"], FEED, "%s-prev-own-cc-%d" % (region, i),
+                                    "bytes={0}-{1}".format(c["offset"], end))
+            got = parse(warc_body(record, c["url"]).decode("utf-8", "replace"))
+        except (FetchError, Unreadable, OSError, ValueError) as e:
+            log("  [gap] %s: %s Common Crawl copy %s: %s" % (FEED, region, c["timestamp"], str(e)[:100]))
+            continue
+        for r in got:
+            if r["key"] not in seen:
+                seen.add(r["key"])
+                rows.append(r)
+    # its own source: a deputy Wikipedia already lists keeps that row (ranked after prev-wiki), so one person's
+    # speeches are not split between two keys; a deputy only Wikidata knew is now on a full list
+    return [(rows, "prev-own-cc", copies[0]["url"])] if copies else []
 
 
 def store_prev(conn, region, rows, source, url, today):
@@ -243,7 +277,7 @@ def person_of(members, name, loose=True):
         fits = [m for m in members if m[3] not in THIN and _words(m[0]).count(said[0]) >= 2]
         if not fits or not _one_person([n for n, *_ in fits]):
             return None
-        rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4}
+        rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "prev-own-cc": 3.5, "bulletin": 4}
         fits.sort(key=lambda f: (-int(f[2] or 0), rank.get(f[3], 9), f[1]))
         return fits[0][1]
     if len(asked) < 2:
@@ -274,7 +308,8 @@ def person_of(members, name, loose=True):
         fits = [f for f in fits if _words(f[0])[-len(said):] == said]
     if not fits or not _one_person([n for n, *_ in fits]):
         return None
-    rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}
+    rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "prev-own-cc": 3.5, "bulletin": 4, "wikidata": 5,
+            "prev-wikidata": 6}
     fits.sort(key=lambda f: (-int(f[2] or 0), rank.get(f[3], 9), f[1]))
     return fits[0][1]
 
@@ -417,7 +452,7 @@ def main(argv=None):
     if not args.link:
         client = cur.make_client(args.raw_dir)
         today = datetime.date.today().isoformat()
-        regions = sorted(set(OWN) | set(WIKI) | set(WIKIDATA))
+        regions = sorted(set(OWN) | set(CC_OWN) | set(WIKI) | set(WIKIDATA))
         if args.only:
             regions = [r for r in regions if r in args.only.split(",")]
         for region in regions:
