@@ -278,3 +278,13 @@ class VideoStepTests(unittest.TestCase):
             self.assertEqual(tuple(got), ("https://kent.public-i.tv/core/portal/webcast_interactive/1038292/start_time/113000", 113))
             self.assertEqual(video.wanted_meetings(conn, "2026-01-01"), [])        # looked at once
             conn.close()
+
+
+class SharedHostTests(unittest.TestCase):
+    def test_committee_prefix_splits_a_shared_host(self):
+        sh = {"committee_prefix": "South Hams"}
+        com = lambda t: ukc.Committee(id=1, title=t)
+        self.assertTrue(pull.ours(sh, com("South Hams Council")))
+        self.assertFalse(pull.ours(sh, com("West Devon Council")))
+        self.assertTrue(pull.ours({}, com("West Devon Council")))
+

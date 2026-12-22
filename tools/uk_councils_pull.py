@@ -109,6 +109,13 @@ def moments_for(council, meeting, committee, tax, wl):
     return out
 
 
+def ours(council, committee):
+    """committee_prefix: two councils on one Modern.gov host (South Hams and West Devon share
+    democracy.swdevon.gov.uk) each read only the committees whose names start with theirs."""
+    prefix = council.get("committee_prefix")
+    return not prefix or committee.title.lower().startswith(prefix.lower())
+
+
 def read_council(client, council, since, until, done, tax, wl, budget_s):
     """Everything new at one council: (meeting rows, moment rows, gaps)."""
     base = council["base"]
@@ -121,7 +128,7 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
     except FetchError as exc:
         return meetings, moments, ["{0}: committees unreadable ({1})".format(slug, exc)]
     today = datetime.date.today()
-    for com in [c for c in committees if ukc.wanted(c)]:
+    for com in [c for c in committees if ukc.wanted(c) and ours(council, c)]:
         if time.monotonic() - started > budget_s:
             gaps.append("{0}: stopped at its {1} s budget; the next run carries on".format(slug, budget_s))
             break
