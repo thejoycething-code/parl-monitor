@@ -1613,5 +1613,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   Council of New Brunswick" (its rowspan rows read). A roster's "Robert McKee" is the cabinet's "Rob McKee". Live,
   4 December: Susan Holt, Claire Johnson and Rob McKee. Not British Columbia: its archive holds the House to May
   2026, before its cabinet changed.
+- **Ministers by title in Saskatchewan** (22 December 2026, later): as New Brunswick ("I recognize the Minister of
+  Health."), cabinet from Wikipedia's "Executive Council of Saskatchewan" (its "<br /\n>" breaks read). A call is
+  any "I recognize ... member/minister/premier/leader" within five words, so "members from Regina Rosemont" ends a
+  turn and "to recognize we are a strong province" doesn't. Live, 10 December: Scott Moe, Jeremy Cockrill, Terry
+  Jenson. Limit: a member who stands without being called (the Leader of the Opposition's second question, heard
+  with no call) runs on in the minister's turn before it.
 - **Titles read only against the cabinet that held them** (22 December 2026): a sitting more than 120 days back, or
   before a shuffle the weekly cabinet cache saw, isn't read by title (prov_ministers.holds), in every route above.

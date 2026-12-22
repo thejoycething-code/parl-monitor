@@ -296,7 +296,7 @@ class Cache(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(tmp, "prov-ministers-ca-ab.json")))
 
     def test_no_source_no_cabinet(self):
-        self.assertEqual({}, pm.cabinet("ca-sk", get=lambda url: b""))
+        self.assertEqual({}, pm.cabinet("ca-mx", get=lambda url: b""))
 
     def test_a_shuffle_is_remembered(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -434,6 +434,39 @@ class NewBrunswick(unittest.TestCase):
         mckee = yt.turns_heard_minister(w, cab, "Rob McKee")
         self.assertEqual(1, len(mckee))      # to the garbled call after it, not through the guests' welcome
         self.assertLess(mckee[0][1], next(t for t, x in w if x == "Welcome"))
+
+
+SASKATCHEWAN = """{| class="wikitable"
+! Portfolio !! Minister
+|-
+| Minister of Justice and Attorney General<br /
+>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&Minister of Corrections, Policing and Public Safety
+| [[Tim McLeod]]
+|}"""
+
+
+class Saskatchewan(unittest.TestCase):
+    def test_a_break_split_over_two_lines(self):
+        self.assertEqual(["Minister of Justice", "Attorney General", "Minister of Corrections, Policing and Public Safety"],
+                         pm.parse_portfolio_table(SASKATCHEWAN)["Tim McLeod"])
+
+
+SK_SITTING = (
+    "I recognize the Minister of Social Services. Thank you, Mr. Speaker. We fund every child. I recognize "
+    "members from Regina Rosemont. If it was so, why is child poverty rising? I recognize the Minister of Social "
+    "Services. Mr. Speaker, the proposal is to recognize we are a strong, growing province, Mr. Speaker, and to "
+    "fund every family that asks. Thank you. Recognize member from Cumberland. Thank you, Mr. Speaker.")
+
+
+class SaskatchewanTurns(unittest.TestCase):
+    def test_calls(self):
+        cab = {"Terry Jenson": ["Minister of Social Services"]}
+        w = words(SK_SITTING)
+        got = yt.turns_heard_minister(w, cab, "Terry Jenson")
+        self.assertEqual(2, len(got))
+        self.assertLessEqual(got[0][1], next(t for t, x in w if x == "members"))   # "members from": a call
+        self.assertGreater(got[1][1], next(t for t, x in w if x == "growing"))       # "to recognize we are": not one
+        self.assertLessEqual(got[1][1], next(t for t, x in w if x == "Cumberland."))
 
 
 if __name__ == "__main__":

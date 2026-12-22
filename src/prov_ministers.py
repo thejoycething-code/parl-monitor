@@ -40,7 +40,8 @@ WIKI_COUNCIL = "https://en.wikipedia.org/w/api.php?action=parse&page=%s&prop=wik
 for _cc, _page in (("ca-pe", "Executive_Council_of_Prince_Edward_Island"), ("ca-yt", "Executive_Council_of_Yukon"),
                    ("ca-ns", "Executive_Council_of_Nova_Scotia"),
                    ("ca-nl", "Executive_Council_of_Newfoundland_and_Labrador"),
-                   ("au-nt", "Finocchiaro_ministry"), ("ca-nb", "Executive_Council_of_New_Brunswick")):        # nt.gov.au answers a bot check
+                   ("au-nt", "Finocchiaro_ministry"), ("ca-nb", "Executive_Council_of_New_Brunswick"),
+                   ("ca-sk", "Executive_Council_of_Saskatchewan")):        # nt.gov.au answers a bot check
     SOURCES[_cc] = WIKI_COUNCIL % _page
 # Quebec: the French Wikipedia's "Conseil exécutif du Québec", its Nom | Fonction table (quebec.ca's page moved)
 SOURCES["ca-qc"] = WIKI_COUNCIL.replace("en.wikipedia", "fr.wikipedia") % "Conseil_ex%C3%A9cutif_du_Qu%C3%A9bec"        # their Governments' pages refuse us (a bot check) or list no titles
@@ -167,7 +168,7 @@ def _portfolio_rows(table, before):
             name = re.sub(r"^Hon\.?\s+|,\s*MLA$", "", _wiki_plain(cells[who]))
             name = re.sub(r"\s*\(.*?\)$", "", name)
             carry, left = name, (int(spans[0]) - 1 if spans else 0)
-        text = re.sub(r"<br\s*/?>|\n\s*[*:]+\s*|\n|&nbsp;", "\n",
+        text = re.sub(r"<br\s*/?\s*>|\n\s*[*:]+\s*|\n|&nbsp;", "\n",       # Saskatchewan's "<br /\n>"
                       "\n".join(c for k, c in enumerate(cells) if k != who))
         titles = []
         for line in text.split("\n"):
