@@ -495,8 +495,33 @@ def parse_wiki_elected_table(wikitext):
         if key in seen:
             continue
         seen.add(key)
-        lista = re.sub(r"\{\{[^}]*\}\}", "", cells[-1]).strip() or None
+        lista = (_link_text(cells[-1])[0] if "[[" in cells[-1] else
+                 re.sub(r"\{\{[^}]*\}\}", "", cells[-1]).strip()) or None
         rows.append({"key": key, "name": name, "grupo": lista, "party": short_party(lista or "") or lista})
+    return rows
+
+
+def parse_wiki_deputies_annex(wikitext):
+    """"Anexo:Diputados de la X legislatura de Cantabria", "== Diputados ==": every deputy of the legislature,
+    'Surname, Forename' linked to the article | colour | party link | took seat | left."""
+    body = _section(wikitext, "Diputados")
+    t0 = body.find("{|")
+    rows, seen = [], set()
+    if t0 < 0:
+        return rows
+    for cells in _wiki_rows(body[t0:body.find("\n|}", t0)]):
+        if len(cells) < 3:
+            continue
+        name, article = _wiki_person(cells[0])
+        name = given_first(name)
+        if not name or not article:
+            continue
+        key = _wiki_key("eswiki:", name, article)
+        if key in seen:
+            continue
+        seen.add(key)
+        party = next((_link_text(c)[0] for c in cells[1:] if "[[" in c), None)
+        rows.append({"key": key, "name": name, "grupo": party or None, "party": short_party(party or "") or party})
     return rows
 
 

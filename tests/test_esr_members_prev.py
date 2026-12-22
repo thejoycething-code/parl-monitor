@@ -134,3 +134,20 @@ class ElectedTable(unittest.TestCase):
         self.assertEqual([(r["name"], r["party"]) for r in rows],
                          [("José Javier Esparza Abaurrea", "NA+"), ("Ramón Alzórriz Goñi", "PSN")])
         self.assertEqual(esm.parse_wiki_elected_table("no section"), [])
+
+
+class Annex(unittest.TestCase):
+    def test_cantabria_deputies_annex(self):
+        wt = ('== Diputados ==\n{| class="wikitable sortable"\n! Diputado\n! colspan="2" | Candidatura\n! Alta\n! Baja\n|-\n'
+              '| data-sort-value="Aguirre Perales Alvaro" | [[Álvaro Aguirre Perales|Aguirre Perales, Álvaro]]\n'
+              '| bgcolor="#1D84CE" data-sort-value="PP" | || data-sort-value="PP" | [[Partido Popular|PP]]\n'
+              '| align="center" | 20 de junio de 2019\n| align="center" | 21 de junio de 2023\n|}\n== Referencias ==\n')
+        self.assertEqual([(r["name"], r["party"]) for r in esm.parse_wiki_deputies_annex(wt)],
+                         [("Álvaro Aguirre Perales", "PP")])
+
+    def test_la_rioja_2019_party_is_a_link(self):
+        wt = ('== Diputados electos ==\n{| class = "wikitable sortable"\n! N.º\n|-\n'
+              '| align = "center" | 1 || [[Concha Andreu|Concepción Andreu Rodríguez]] || bgcolor = "#FF0000" | || '
+              'align = "center " | {{co|1}}[[Partido Socialista Obrero Español|PSOE]]\n|}\n')
+        self.assertEqual([(r["name"], r["party"]) for r in esm.parse_wiki_elected_table(wt)],
+                         [("Concepción Andreu Rodríguez", "PSOE")])
