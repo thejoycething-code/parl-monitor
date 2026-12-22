@@ -87,4 +87,5 @@ councils:
   norfolk: {platform: cmis, cmis_meetings: 'https://norfolkcc.cmis.uk.com/norfolkcc/CalendarofMeetings.aspx'}
   west-lothian: {platform: coins, coins_base: 'https://coins.westlothian.gov.uk/'}
   falkirk: {platform: coins, coins_base: 'https://coins.falkirk.gov.uk/'}
+  moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}
