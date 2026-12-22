@@ -117,7 +117,33 @@ def ensure_table(conn):
     conn.execute("CREATE TABLE IF NOT EXISTS stance ("
                  "ref TEXT PRIMARY KEY, stance INTEGER, why TEXT, "
                  "model TEXT, scored_at TEXT)")
+    conn.execute("CREATE TABLE IF NOT EXISTS stance_area ("
+                 "ref TEXT NOT NULL, area INTEGER NOT NULL, stance INTEGER, why TEXT, "
+                 "model TEXT, scored_at TEXT, PRIMARY KEY (ref, area))")
     conn.commit()
+
+
+def area_scores(conn):
+    """{ref: {area: (stance, why)}} from stance_area (src/db.py): the refs scored
+    issue by issue. A ref listed here counts only on the areas it has a non-zero
+    row for; on its other areas it is 0 ("not about this issue")."""
+    out = {}
+    for ref, area, st, why in conn.execute("SELECT ref, area, stance, why FROM stance_area"):
+        out.setdefault(ref, {})[int(area)] = (st, why)
+    return out
+
+
+def for_area(row, area, by_area):
+    """`row` (an mp_events + stance row) with its stance and why for `area`: the
+    ref's own row in stance_area when it was scored issue by issue, else as is.
+    Votes are never scored by area: a division sits on the areas its title does."""
+    per = by_area.get(row["ref"])
+    if per is None or row["kind"] == "vote":
+        return row
+    d = dict(row)
+    st, why = per.get(area, (0, "Not about this issue (scored issue by issue)"))
+    d["stance"], d["why"] = st, why
+    return d
 
 
 HIDDEN_AREAS = (11,)   # migration: collated, never campaigned, shown nowhere (partner.HIDDEN_AREAS)
@@ -1394,12 +1420,13 @@ def suggest_rows(conn, area, full_roster=False, overrides_cfg=None,
             return None
         return whip_note(r["line"], r["ref"], whip_map, free_titles)
 
+    by_area = area_scores(conn)
     per_member = {}
     for r in rows:
         areas = json.loads(r["areas"]) if r["areas"] else []
         if area not in areas:
             continue
-        per_member.setdefault(r["member_id"], []).append(r)
+        per_member.setdefault(r["member_id"], []).append(for_area(r, area, by_area))
 
     roster = {}
     if full_roster:
