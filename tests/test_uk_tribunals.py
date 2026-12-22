@@ -187,6 +187,13 @@ class StoreTests(unittest.TestCase):
 
 
 class RegateTests(unittest.TestCase):
+    def test_court_prose_terms_and_a_watched_party(self):
+        self.assertEqual(court_gate.regate_terms(["Law Commission"], [7], TAX, WL), [])
+        self.assertEqual(court_gate.regate_terms(["Article 7"], [7], TAX, WL), [])
+        self.assertEqual(court_gate.regate_terms(["reasonable chastisement"], [6], TAX, WL), [])
+        # The Named Person case: The Christian Institute as a party keeps it
+        self.assertEqual(court_gate.regate_terms(["Christian Institute", "Article 7"], [7], TAX, WL), [7])
+
     def test_items_narrowed_and_set_off_ground_reversibly(self):
         import regate_courts as rg
         conn = db.init_db(sqlite3.connect(":memory:"))
