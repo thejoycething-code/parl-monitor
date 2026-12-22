@@ -116,10 +116,11 @@ LEGISLATURE = 19
 # The XVII (2013-2018, 22 December 2026) prints the same ids too, but titles
 # its votes otherwise ("Pdl 3558-A - subem. 0.5.201.1", "odg 9/624-A/4"):
 # old_title puts them in the long form; 746 of its votes on our ground were
-# "unclear". The XVI's Allegato A carries no amendment ids and is not read. A
+# "unclear". The XVI (2008-2013, 22 December 2026) titles its votes as the
+# XVII does, but its Allegato A carries no ids: parse_allegato_xvi reads it. A
 # sitting ref is "seduta <n>" in the XIX (as stored since October) and
 # "seduta <leg>/<n>" in another.
-LEGISLATURES = (17, 18, 19)
+LEGISLATURES = (16, 17, 18, 19)
 ALLEGATO = "https://documenti.camera.it/leg{leg}/resoconti/assemblea/html/sed{sed:04d}/allegato_a.htm"
 FEED = "it-amendment-text"
 LOOKBACK = 25            # earlier sittings searched for a bill's amendment texts
@@ -308,7 +309,7 @@ def refs_of(title, key, bill_key=None, context_act=None):
     if not m or int(m.group("leg")) not in LEGISLATURES:
         return []
     leg = int(m.group("leg"))
-    if leg == 17:
+    if leg in (16, 17):
         title = old_title(title)
     t = " ".join(expand_short(title, bill_key, context_act).split())
     sed = "seduta {0}".format(int(m.group("sed"))) if leg == LEGISLATURE else \
@@ -522,6 +523,60 @@ def parse_allegato(page):
         out[m.group("id")] = _plain(page[m.end():end if end >= 0 else len(page)])
     for key, body in _unmarked_amendments(page):
         out.setdefault(key, body)
+    return out
+
+
+# THE XVI'S ALLEGATO A (22 December 2026) has no eme.* or si.* ids. A bill is
+# a <div id="AC235000" class="sezione"> (A.C. 2350, two digits of suffix), or
+# from 2011 a <div id="ac.3466-A" class="sezione">; its
+# amendments follow each "PROPOSTE EMENDATIVE RIFERITE ALL'ARTICOLO N" heading,
+# one <p> each, the text first and the number in bold with a space after each
+# point ("<strong>*3. 2022.</strong> Castellani."); an order of the day is a
+# <p id="si9-624-2" class="documento"> and the paragraphs after it. A number
+# printed twice with two different texts under one bill is left out, never
+# guessed.
+_XVI_BILL = re.compile(r"<div\s+id=\"(?:AC0*(?P<ac>\d+)|ac\.0*(?P<act>\d+)[^\"]*)\"\s+class=\"sezione\"\s*>")
+_XVI_HEAD = re.compile(r"<p\s+(?:id=\"[^\"]*\"\s+)?class=\"tipologia\"[^>]*>\s*PROPOST[AE]\s+EMENDATIV", re.I)
+_XVI_STOP = re.compile(r"<p\s+class=\"tipologia\"|<p\s+id=\"|<div\b|</div>", re.I)
+_XVI_PARA = re.compile(r"<p>(?P<body>.*?)</p>", re.I | re.S)
+_XVI_NUM = re.compile(r"<strong>\s*\**\s*(?P<nums>\d+(?:-[a-z]+)*(?:\.\s*\d+(?:-[a-z]+)*)+\.(?:\s*,\s*\**\s*"
+                      r"\d+(?:-[a-z]+)*(?:\.\s*\d+(?:-[a-z]+)*)+\.)*)\s*</strong>", re.I)
+_XVI_ODG = re.compile(r"<p\s+id=\"si9-0*(?P<ac>\d+)(?:-[A-Za-z]+)*-0*(?P<n>\d+)\"[^>]*class=\"documento\"[^>]*>", re.I)
+_XVI_ODG_END = re.compile(r"<p\s+id=\"si|<p\s+class=\"tipologia\"|<div\b|</div>", re.I)
+_XVI_OUTCOME = re.compile(r"<strong>\s*<em>\s*\((?:Approvato|Respinto|Ritirato|Inammissibile)[^<]*</em>\s*</strong>", re.I)
+
+
+def parse_allegato_xvi(page):
+    """{identifier: text} of an XVI Allegato A page, in parse_allegato's keys."""
+    out, bad = {}, set()
+
+    def put(key, text):
+        if key in out and " ".join(out[key].split()) != " ".join(text.split()):
+            bad.add(key)
+        out.setdefault(key, text)
+
+    bills = list(_XVI_BILL.finditer(page))
+    for i, b in enumerate(bills):
+        act = int(b.group("ac")) // 100 if b.group("ac") else int(b.group("act"))
+        body = page[b.end():bills[i + 1].start() if i + 1 < len(bills) else len(page)]
+        for h in _XVI_HEAD.finditer(body):
+            end = _XVI_STOP.search(body, h.end() + 1)
+            sec = body[body.find("</p>", h.end()) + 4:end.start() if end else len(body)]
+            for para in _XVI_PARA.finditer(sec):
+                m = _XVI_NUM.search(para.group("body"))
+                if not m:
+                    continue
+                text = _plain(_XVI_OUTCOME.sub("", para.group("body")))
+                for n in re.split(r"\s*,\s*", m.group("nums")):
+                    n = re.sub(r"[\s*]", "", n).strip(".").lower()
+                    if n:
+                        put("eme {0} ac {1}".format(n, act), text)
+        for o in _XVI_ODG.finditer(body):
+            end = _XVI_ODG_END.search(body, o.end())
+            put("si.9_ac.{0}_{1}".format(int(o.group("ac")), int(o.group("n"))),
+                _plain(body[o.end():end.start() if end else len(body)]))
+    for key in bad:
+        del out[key]
     return out
 
 
@@ -800,7 +855,7 @@ class ItalyReader(amendtext.Reader):
             "OR title LIKE 'PDL % - SUBEM %' OR title LIKE 'DDL % - ART AGG %' OR title LIKE 'PDL % - ART AGG %' "
             "OR title LIKE 'DDL % - ODG %' OR title LIKE 'PDL % - ODG %' "
             # the XVII's titles (old_title; 22 December 2026)
-            "OR (division_key LIKE 'camera-vs17%' AND (title LIKE 'DDL %' OR title LIKE 'PDL %' "
+            "OR ((division_key LIKE 'camera-vs17%' OR division_key LIKE 'camera-vs16%') AND (title LIKE 'DDL %' OR title LIKE 'PDL %' "
             "OR title LIKE 'T.U.%' OR title LIKE 'TU %'))) "
             "ORDER BY date DESC, division_key DESC")
         out = [dict(zip(("key", "date", "title", "areas", "bill_key"), r)) for r in rows]
@@ -820,7 +875,8 @@ class ItalyReader(amendtext.Reader):
             slug = "allegato-a-{0}".format(sed) if leg == LEGISLATURE else "allegato-a-{0}-{1}".format(leg, sed)
             try:
                 raw = self.client.get_bytes(url, FEED, slug, archive=False)
-                self._pages[cache] = parse_allegato(raw.decode("utf-8", "replace"))
+                page = raw.decode("utf-8", "replace")
+                self._pages[cache] = parse_allegato_xvi(page) if leg == 16 else parse_allegato(page)
             except Exception as exc:                    # noqa: BLE001 - a missing sitting is not fatal
                 if "404" in str(exc):
                     self._pages[cache] = {}

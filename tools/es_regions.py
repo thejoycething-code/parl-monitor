@@ -424,6 +424,59 @@ def pull_boe(conn, client, today, tax, budget, days=None):
     return read, stored, ours, gaps
 
 
+def pull_boe_range(conn, client, today, tax, budget, start, end):
+    """Back issues of the BOE, `start` to `end` (ISO dates), oldest first, for a backfill
+    (jobs/es-boe-backfill.sh, 22 December 2026). Resumes after the newest issue a backfill
+    has read (esr_reads source 'boe-backfill'), so a run that meets its time budget is
+    simply run again; the weekly's own pointer (source 'boe') is never moved.
+    Returns (issues read, acts stored, on our ground, gaps, issues left)."""
+    lo = datetime.date.fromisoformat(start)
+    hi = datetime.date.fromisoformat(end)
+    row = conn.execute("SELECT last_day FROM esr_reads WHERE source='boe-backfill'").fetchone()
+    if row and row[0]:
+        lo = max(lo, datetime.date.fromisoformat(row[0]) + datetime.timedelta(days=1))
+    days, d = [], lo
+    while d <= hi:
+        if d.weekday() != 6:   # the BOE does not publish on Sundays
+            days.append(d)
+        d += datetime.timedelta(days=1)
+    read = stored = ours = gaps = 0
+    for i, d in enumerate(days):
+        if budget.exhausted():
+            print(budget.disclose("BOE issue(s)", read))
+            return read, stored, ours, gaps, len(days) - i
+        ymd = d.strftime("%Y%m%d")
+        try:
+            text = client.get_text(BOE_SUMARIO.format(day=ymd), FEED, "boe-sumario-" + ymd,
+                                   headers={"Accept": "application/json"})
+        except RobotsRefused as e:
+            _gap(conn, today, "BOE: {0}".format(e.reason))
+            return read, stored, ours, gaps + 1, len(days) - i
+        except FetchError as e:
+            if "404" not in str(e.cause):
+                # A failed issue stops the run here, so the next run asks it again.
+                _gap(conn, today, "BOE sumario {0}: {1}".format(d.isoformat(), str(e.cause)[:120]))
+                conn.commit()
+                return read, stored, ours, gaps + 1, len(days) - i
+            data = None                         # no issue that day (a holiday): not a gap
+        else:
+            try:
+                data = json.loads(text)
+            except ValueError:
+                _gap(conn, today, "BOE sumario {0}: not JSON".format(d.isoformat()))
+                conn.commit()
+                return read, stored, ours, gaps + 1, len(days) - i
+        if data is not None:
+            read += 1
+            for law in parse_boe(data, d.isoformat()):
+                areas = store_law(conn, tax, law, today)
+                stored += 1
+                ours += on_our_ground(areas)
+        _read(conn, "boe-backfill", today, stored, "ok", d.isoformat())
+        conn.commit()
+    return read, stored, ours, gaps, 0
+
+
 # --- the regional parliaments' lists -------------------------------------------------
 
 def parse_an(text):
@@ -839,6 +892,9 @@ def main(argv=None):
                     help="store path (default: the shared store)")
     ap.add_argument("--sources", help="comma-separated: " + ",".join(SOURCE_ORDER))
     ap.add_argument("--boe-days", type=int, help="read this many days back from today")
+    ap.add_argument("--boe-from", help="with --boe-to: a backfill of BOE back issues (ISO dates), "
+                                       "resumed where the last one stopped; the weekly's pointer is left alone")
+    ap.add_argument("--boe-to", help="the backfill's last issue date (default: yesterday)")
     ap.add_argument("--boparl-months", type=int,
                     help="with --sources boparl: this many of its monthly issues, not the newest alone")
     ap.add_argument("--taxonomy", help="a taxonomy file (default config/taxonomy-es.yaml)")
@@ -875,7 +931,13 @@ def main(argv=None):
             _gap(conn, today, "time budget reached before {0}".format(src))
             gaps += 1
             break
-        if src == "boe":
+        if src == "boe" and args.boe_from:
+            end = args.boe_to or (datetime.date.fromisoformat(today) - datetime.timedelta(days=1)).isoformat()
+            r, s, o, g, left = pull_boe_range(conn, client, today, tax, budget, args.boe_from, end)
+            print("es-regions boe backfill: {0} issue(s) read, {1} regional act(s), {2} on our ground, "
+                  "{3} gap(s), {4} issue(s) left".format(r, s, o, g, left))
+            g += 1 if left else 0
+        elif src == "boe":
             r, s, o, g = pull_boe(conn, client, today, tax, budget, args.boe_days)
             print("es-regions boe: {0} issue(s) read, {1} regional act(s), {2} on our ground, "
                   "{3} gap(s)".format(r, s, o, g))

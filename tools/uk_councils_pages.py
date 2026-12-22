@@ -138,7 +138,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             continue
         try:
             papers = flat[ref.url] if ref.url in flat else pages.parse_papers(
-                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url, council.get("pages_doc"))
+                client.get_text(ref.url, FEED, "{0}-m{1}".format(slug, ref.id)), ref.url, council.get("pages_doc"),
+                council.get("pages_doc_skip"))
         except FetchError as exc:
             gaps.append("{0}: meeting {1} unreadable ({2})".format(slug, ref.url, exc))
             continue
