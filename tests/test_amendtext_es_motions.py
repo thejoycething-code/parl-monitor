@@ -55,7 +55,7 @@ def reader(pages, texts):
     r = es.SpainReader(FakeClient(pages, set(texts)))
     import src.prov_fetch as pf
     orig = pf.pdf_text
-    pf.pdf_text = lambda raw: texts[raw[5:].decode()]
+    pf.pdf_text = lambda raw, **_k: texts[raw[5:].decode()]
     return r, (pf, orig)
 
 
@@ -243,6 +243,36 @@ class XivLayoutTests(unittest.TestCase):
         op = es.operative_text(item)
         self.assertTrue(op.startswith("El Congreso de los Diputados insta al Gobierno de España"))
         self.assertEqual(es.points(op), {1: "Reconocer al personal interino.", 2: "Convocar los procesos."})
+
+
+class BigPdfTests(unittest.TestCase):
+    def test_the_stream_cap_is_raised_for_one_read_and_restored(self):
+        import zlib
+        from pypdf import filters
+        from src.prov_fetch import pdf_text, Unreadable
+        body = b"BT /F1 12 Tf 10 10 Td (Hola) Tj ET" + b" " * 5000
+        comp = zlib.compress(body)
+        objs = [b"<< /Type /Catalog /Pages 2 0 R >>", b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+                b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 200 200] /Contents 4 0 R "
+                b"/Resources << /Font << /F1 5 0 R >> >> >>",
+                b"<< /Length %d /Filter /FlateDecode >>\nstream\n" % len(comp) + comp + b"\nendstream",
+                b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>"]
+        out, offs = b"%PDF-1.4\n", []
+        for i, o in enumerate(objs, 1):
+            offs.append(len(out))
+            out += b"%d 0 obj\n" % i + o + b"\nendobj\n"
+        x = len(out)
+        out += b"xref\n0 6\n0000000000 65535 f \n" + b"".join(b"%010d 00000 n \n" % o for o in offs)
+        out += b"trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n" % x
+        saved = filters.ZLIB_MAX_OUTPUT_LENGTH
+        filters.ZLIB_MAX_OUTPUT_LENGTH = 100                       # smaller than the stream
+        try:
+            with self.assertRaises(Unreadable):
+                pdf_text(out)
+            self.assertIn("Hola", pdf_text(out, limit_mb=1))
+            self.assertEqual(filters.ZLIB_MAX_OUTPUT_LENGTH, 100)  # restored
+        finally:
+            filters.ZLIB_MAX_OUTPUT_LENGTH = saved
 
 class PartlyApprovedTests(unittest.TestCase):
     """A motion voted by points and passed in part: the text approved keeps

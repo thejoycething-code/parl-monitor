@@ -173,7 +173,7 @@ class SpainWholeInitiative(unittest.TestCase):
         self.assertEqual(r.refs(rows["congreso-15-11-3"]), [])        # "Resto": no numbers, not read
         import src.prov_fetch as pf
         real = pf.pdf_text
-        pf.pdf_text = lambda raw: ("Proposición de Ley Orgánica de modificación del Código Penal.\n"
+        pf.pdf_text = lambda raw, **_k: ("Proposición de Ley Orgánica de modificación del Código Penal.\n"
                                    "Exposición de motivos\nI El derecho de todos a la vida y a la integridad "
                                    "física y moral ...\nArtículo único.")
         try:

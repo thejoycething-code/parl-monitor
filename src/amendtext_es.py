@@ -149,6 +149,7 @@ def purpose_of(block):
 # operative text: of the text approved when one is printed, else of the
 # motion as tabled. A point that cannot be found is a gap, never guessed.
 
+BIG_PDF_MB = 600                # a budget bill's BOCG holds streams past pypdf's 75 MB cap
 ISSUE_CACHE = 12                # Serie D issues kept in memory (a vote's issues are read together)
 MAX_MOTION_ISSUES = 4
 _LEGISLATIVE = ("(d.initiative_key LIKE '%/121/%' OR d.initiative_key LIKE '%/122/%' "
@@ -471,7 +472,7 @@ class SpainReader(amendtext.Reader):
                     raw = b""
                 else:
                     raise
-            self._pubs[url] = pdf_text(raw) if raw[:5] == b"%PDF-" else ""
+            self._pubs[url] = pdf_text(raw, limit_mb=BIG_PDF_MB) if raw[:5] == b"%PDF-" else ""
         return url if exp in (self._pubs[url] or "") else None
 
     # -- the motions ---------------------------------------------------------------------
@@ -483,7 +484,7 @@ class SpainReader(amendtext.Reader):
             raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
             if raw[:5] != b"%PDF-":
                 raise ValueError("not a PDF: {0}".format(url.rsplit("/", 1)[-1]))
-            self._issues[url] = pdf_text(raw)
+            self._issues[url] = pdf_text(raw, limit_mb=BIG_PDF_MB)
             while len(self._issues) > ISSUE_CACHE:
                 self._issues.pop(next(iter(self._issues)))
         return self._issues[url]
@@ -561,7 +562,7 @@ class SpainReader(amendtext.Reader):
             if url not in self._pubs:
                 from src.prov_fetch import pdf_text
                 raw = self.client.get_bytes(url, FEED, "bocg-{0}".format(url.rsplit("/", 1)[-1]), archive=False)
-                self._pubs[url] = pdf_text(raw) if raw[:5] == b"%PDF-" else ""
+                self._pubs[url] = pdf_text(raw, limit_mb=BIG_PDF_MB) if raw[:5] == b"%PDF-" else ""
             text = " ".join(_HEADER.sub("\n", self._pubs[url] or "").split())
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "BOCG of {0}: {1}".format(refs[0], str(exc)[:140]))
@@ -593,7 +594,7 @@ class SpainReader(amendtext.Reader):
                 raise
             if raw[:5] != b"%PDF-":
                 break                                   # past the last publication: an HTML not-found page
-            text = pdf_text(raw)
+            text = pdf_text(raw, limit_mb=BIG_PDF_MB)
             if re.search(r"ENMIENDAS\s+E\s+[ÍI]NDICE\s+DE\s+ENMIENDAS|ENMIENDA\s+N[ÚU]M\.", text[:3000], re.I):
                 out.append((url, split_amendments(text)))
         self._pubs[base] = out
