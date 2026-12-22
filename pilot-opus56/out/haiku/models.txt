@@ -1,1 +1,0 @@
-haiku ran as: {'claude-haiku-5-5': 12}
