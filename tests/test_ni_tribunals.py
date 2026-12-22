@@ -76,9 +76,9 @@ class StoreTests(unittest.TestCase):
         self.assertTrue(tool.store(conn, ours, text, TAX, WL, "2026-12-22T04:00:00"))
         off = nt.Decision("99/24FET", "Ms C", "D Ltd", "Religious Belief/Political Opinion", "2024-06-01", "t")
         self.assertFalse(tool.store(conn, off, "Holiday pay and the rota. " + FILLER, TAX, WL, "2026-12-22T04:00:00"))
-        self.assertEqual(tool.held(conn), {"nit:12/24FET", "nit:99/24FET"})
+        self.assertEqual(tool.held(conn), {"nit:12/24FET:2024-05-01", "nit:99/24FET:2024-06-01"})
         row = conn.execute("SELECT jurisdiction, court, ncn, url, pdf_url, read FROM uk_court_rulings "
-                           "WHERE key='nit:12/24FET'").fetchone()
+                           "WHERE key='nit:12/24FET:2024-05-01'").fetchone()
         self.assertEqual(row, ("northern-ireland", "Fair Employment Tribunal", "12/24FET", nt.SEARCH, None, "read"))
         rows = courts_page.stored_rulings(conn)
         self.assertEqual(len(rows), 1)

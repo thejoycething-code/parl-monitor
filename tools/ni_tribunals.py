@@ -93,6 +93,7 @@ def store(conn, d, text, tax, wl, now):
 
 def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, stats, dry_run=False):
     label = "{0} {1}".format(year, claim)
+    print("  {0}".format(label), flush=True)
     s = Session(client)
     try:
         page = s.start()
@@ -101,10 +102,11 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
     except FetchError as exc:
         gaps.append("{0}: search not run ({1})".format(label, exc.cause))
         return
-    listed, n = nt.total(page), 1
+    listed, n, seen = nt.total(page), 1, 0
     while True:
         for d in nt.parse(page):
             stats["listed"] += 1
+            seen += 1
             if d.key in have:
                 continue
             if time.time() > deadline:
@@ -122,7 +124,7 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
                 hit = court_gate.classify(filt, tax, wl, d.title, text)
                 if hit:
                     stats["ours"] += 1
-                    print("  OURS {0} {1} {2} {3}".format(d.decided, d.case_id, d.title[:60], hit[1][:4]))
+                    print("  OURS {0} {1} {2} {3}".format(d.decided, d.case_id, d.title[:60], hit[1][:4]), flush=True)
                 continue
             stats["ours"] += store(conn, d, text, tax, wl, now)
             if stats["read"] % 25 == 0:
@@ -132,7 +134,7 @@ def pull_lane(conn, client, tax, wl, year, claim, now, gaps, deadline, have, sta
         if not dry_run:
             conn.commit()
         target = nt.next_page(page)
-        if not target:
+        if not target or (listed is not None and seen >= listed):
             return
         try:
             page = s.post(nt.postback(page, year, target), "page")

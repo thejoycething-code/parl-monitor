@@ -58,7 +58,9 @@ class Decision:
 
     @property
     def key(self):
-        return "nit:" + self.case_id
+        # One case can have two decisions (liability, then remedy) under one
+        # reference, so the date issued is part of the key.
+        return "nit:{0}:{1}".format(self.case_id, self.decided or "undated")
 
     @property
     def court(self):
