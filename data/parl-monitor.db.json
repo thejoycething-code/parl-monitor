@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10188087296,
+  "bytes": 10188103680,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2010704134,
-  "manifest_sha256": "1bbd1a491f66826fb0d9cad0ceaf350038d2affce6d394724e37e94526f86fe2",
+  "gz_total_bytes": 2010704191,
+  "manifest_sha256": "78fd81cec26a89fc3a107cb4fc3dbc8092e5c67d98a048fed4dcf4033e1451b3",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-22T11:01:29Z",
-  "sha256": "e3ef5dcbd54713206205a75b9a3274bfd4d8c1b05c89a72bcb6c6eed560c168e",
+  "published_utc": "2026-12-22T11:05:32Z",
+  "sha256": "4b8a7271f5c326c3771c84860c39df29ccafd6c6f8a8b57d15191c2a18f5e652",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -246,13 +246,13 @@
       "base_sha256": "e63618509d05a28e984399ccc9b954df013d3d1ba55ce8a2ae45dfebaf8faa2e",
       "bytes": 145195008,
       "delta": {
-        "asset": "store-esr-delta-85e39a7b6940bcb8.db.gz",
-        "gz_bytes": 8844072,
-        "gz_sha256": "85e39a7b6940bcb8aa12da0401094e6e322fcc92eec02069b40599168f22c243"
+        "asset": "store-esr-delta-879177732891937c.db.gz",
+        "gz_bytes": 10208252,
+        "gz_sha256": "879177732891937c7029ab92b122717643cf34b191f709d96b75604476ef7205"
       },
       "gz_bytes": 45095045,
       "gz_sha256": "4c0f4c6129caa4da6b6dd40ccfff96ac56c29553c9d2c28b2bbbc37779a14ca8",
-      "sha256": "18320f480c6f92cca102ae121585826aa729e87c7c842d0fe775fe89c2bb31b5"
+      "sha256": "995602b86cffb4ef9960e9c87c8edb83d1ebc773372630f6204fe5bbb2656225"
     },
     "eu": {
       "asset": "store-eu-06acc7e6b6b4698a.db.gz",
@@ -471,11 +471,11 @@
       "sha256": "72da372780e1878d350d863de76ae217a160795e0375ca6fc84c0926cc97f19b"
     },
     "runs": {
-      "asset": "store-runs-0e2f9d10ffb09ccf.db.gz",
+      "asset": "store-runs-9053729f5bdf1b32.db.gz",
       "bytes": 299008,
-      "gz_bytes": 93451,
-      "gz_sha256": "0e2f9d10ffb09ccfbb3e5e73962884dbcecfdd7e1a7e5808c557ded550ef72c3",
-      "sha256": "6e69de2dd2be8198037d4b317448d027f5244d7e5ea2580ae16b3d9f0d1fdd21"
+      "gz_bytes": 93508,
+      "gz_sha256": "9053729f5bdf1b32e9dcf809f589d2c239b7fa1ec669691bdf0fd456ff8fe8d3",
+      "sha256": "efb7486cf13597375617c978be5a4882c600dab1c469f95098b2a4904ff71b18"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -570,9 +570,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "357fe2d5cee125b5851963ede8c944183f0f8e8e1484ab7fd7c1b082a33684ae",
+  "store_sha": "c9f77fe965f1703d45043ad835e53550a6ea7d1a6d6a7c579b6cee39953d814b",
   "tables": {
-    "_delta_applied": 2120,
+    "_delta_applied": 2122,
     "ad_spend": 1771,
     "amendment_text": 197629,
     "amendment_text_tries": 22245,
