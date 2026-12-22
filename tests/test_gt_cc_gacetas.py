@@ -79,5 +79,22 @@ class Tests(unittest.TestCase):
         self.assertNotIn(got["gt-cc:1236-2022:2026-06-22"], (None, "[]"))
 
 
+    def test_older_layout_underscored_date_and_indented_summary(self):
+        text = (
+            "    INCONSTITUCIONALIDADES DE LEYES, REGLAMENTOS Y\n"
+            "            EXPEDIENTE 5953-2018\n"
+            "            Sentencia de 1 de octubre de 2019____________________________\n"
+            "            Inconstitucionalidad general parcial promovida por la Cámara de\n"
+            "            Industria, objetando los artículos 3 y 6 del Plan de Tasas.\n"
+            "            EXPEDIENTE 1-2027\n"
+            "            Sentencia de 1 de octubre de 2027\n"
+            "            Texto.\n")
+        got = g.cases(text)
+        self.assertEqual(got[0]["date"], "2019-10-01")
+        self.assertEqual(got[0]["section"], "Inconstitucionalidades de leyes, reglamentos y")
+        self.assertIn("objetando", got[0]["summary"])
+        self.assertFalse(g.plausible(got[1], "2026-12-22"))
+
+
 if __name__ == "__main__":
     unittest.main()

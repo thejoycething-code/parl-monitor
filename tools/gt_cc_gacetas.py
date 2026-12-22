@@ -61,13 +61,14 @@ PDF = re.compile(r'href="\s*(https?://[^"]*?/(?:SUMARIO|Sumario|Gaceta|GACETA)[^
 ISSUE = re.compile(r"(?:SUMARIO|Sumario|Gaceta|GACETA)[-_ ](?:Jurisprudencial[-_ ]|No\.?-?[-_ ]?)?(\d{3})")
 CASE = re.compile(r"^\s*EXPEDIENTES?\s+(.+?)\s*$")
 WHEN = re.compile(r"^\s*(Sentencia|Auto|Opini[oó]n(?: consultiva)?|Dictamen|Resoluci[oó]n)\s+"
-                  r"(?:de\s+)?(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})\s*$", re.I)
-OUTCOME = re.compile(r"^\s*([A-ZÁÉÍÓÚÑ ,]{4,60})\s*$")
+                  r"(?:de\s+)?(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})[\s_]*$", re.I)
+OUTCOME = re.compile(r"^\s*([A-ZÁÉÍÓÚÑ ,]{4,60}?)[\s_]*$")
 NOISE = re.compile(r"p[àá]g\.\s*\d+|^\s*\d{3}\s+[A-Za-zé]+\s*[-–]\s*[A-Za-zé]+\s+\d{4}\s*$|"
                    r"^\s*Corte de Constitucionalidad\s*/\s*Gaceta|Unidad de Gaceta", re.I)
-SECTION = re.compile(r"^\s{12,}((?:Amparo|Apelaci[oó]n|Inconstitucionalidad|Opini[oó]n|Opiniones|"
-                     r"Exhibici[oó]n|Dictamen|Ocurso|Recurso|Aclaraci[oó]n|Ampliaci[oó]n|Queja|"
-                     r"Contienda|Cuesti[oó]n)[^\n.]{0,90})$")
+SECTION = re.compile(r"^\s*((?:amparos?\s+en\s+[uú]nica\s+instancia|apelaci[oó]n(?:es)?\s+de\s+sentencias?\s+de\s+"
+                     r"(?:amparo|inconstitucionalidad)[^\n.]{0,40}|inconstitucionalidad(?:es)?\s+(?:de|en|general)"
+                     r"[^\n.]{0,70}|opini[oó]n(?:es)?\s+consultivas?|exhibici[oó]n(?:es)?\s+personal(?:es)?|"
+                     r"dict[aá]men(?:es)?))\s*$", re.I)
 APPLICANT = re.compile(r"\b(promovid[oa]s?|planteada?s?|instad[oa]s?|interpuest[oa]s?)\s+por\s+"
                        r"(?!el Estado|el Ministerio|la Procuradur)(.{3,300}?)(?=,?\s+contra\b)", re.S)
 
@@ -143,8 +144,14 @@ def cases(text):
             i = j
             continue
         s = SECTION.match(line)
-        if s and (cur is None or not cur["body"] or True):
+        # A heading, not the summary's own first line (Sumario 134 indents
+        # its summaries as deeply as its headings): never straight after a
+        # case's date, never a line that names who brought the case.
+        if s and not (cur is not None and not cur["body"]) \
+                and not re.search(r"\b(?:promovi|plantea|interpu|por\s)", s.group(1)):
             section = re.sub(r"\s+", " ", s.group(1)).strip()
+            if section.isupper():                   # older issues print headings in capitals
+                section = section[0] + section[1:].lower()
             if cur:
                 out.append(cur)
                 cur = None
@@ -158,6 +165,12 @@ def cases(text):
     for c in out:
         c["summary"] = no_applicant(re.sub(r"\s+", " ", " ".join(c.pop("body"))).strip())
     return [c for c in out if c["date"]]
+
+
+def plausible(case, today):
+    """A decision dated after the run (Gaceta 157 prints one '2027') is a
+    misprint: kept out rather than stored under a wrong year."""
+    return case["date"] <= today
 
 
 def row_of(case, issue, url):
@@ -206,7 +219,12 @@ def pull(conn, client, today, tax, latest=None, log=print):
             db.record_gap(conn, FEED, "issue {0}: no decisions read ({1})".format(issue, url), today)
             gaps += 1
         read += 1
-        for case in got:
+        bad = [c for c in got if not plausible(c, today)]
+        for c in bad:
+            db.record_gap(conn, FEED, "issue {0}: expediente {1} dated {2}, after today: "
+                          "misprint, not stored".format(issue, c["expediente"], c["date"]), today)
+            gaps += 1
+        for case in (c for c in got if plausible(c, today)):
             row = row_of(case, issue, url)
             is_new, areas = courts.upsert(conn, CC, row, tax, today)
             rows += 1
