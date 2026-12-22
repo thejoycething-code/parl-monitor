@@ -88,7 +88,7 @@ councils:
   west-lothian: {platform: coins, coins_base: 'https://coins.westlothian.gov.uk/'}
   falkirk: {platform: coins, coins_base: 'https://coins.falkirk.gov.uk/'}
   neath-port-talbot: {platform: moderngov, base: 'https://democracy.npt.gov.uk/'}
-  highland: {platform: pages, pages_list: ['https://www.highland.gov.uk/meetings'], pages_more: '?page={n}', pages_meeting: '/meetings/meeting/[0-9]+/[^/"?#]+$', pages_skip: 'planning|licensing|pension|valuation', pages_doc: '/download/meetings/id/'}
+  highland: {platform: pages, pages_list: ['https://www.highland.gov.uk/meetings'], pages_more: '?page={n1}', pages_meeting: '/meetings/meeting/[0-9]+/[^/"?#]+$', pages_skip: 'planning|licensing|pension|valuation', pages_doc: '/download/meetings/id/'}
   derby: {platform: cmis, cmis_meetings: 'https://democracy.derby.gov.uk/MeetingsCalendar.aspx'}
   bury: {platform: moderngov, base: 'https://councildecisions.bury.gov.uk/'}
   basildon: {platform: moderngov, base: 'https://www.basildonmeetings.info/'}
