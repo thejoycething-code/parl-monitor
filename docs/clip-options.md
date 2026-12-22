@@ -1551,8 +1551,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   are heard on the Mini, in Catalan. Their chairs name the member after "té la paraula" and thank the one before
   it, so they are read one way only (`CATALAN_COM`); Whisper hears Mallorca's "té sa paraula" and "té a paraula".
   Through the full chain (22 December, later): Carrió 25:45, Gomila 41:34 and Canyelles 52:10, once the committee named
-  was the one heard (a title's "COMISSIÓ ... hores" and the chamber's own name matched every committee) and its heard
-  words were read the Catalan way, not the Latin American one.
+  was the one heard (a title's "COMISSIÓ ... hores" and the chamber's own name matched every committee). Both routes
+  queue every committee stream of the day at once and read one already heard meanwhile (HEAR_ALL, as Hessen's): the
+  Parliament of Catalonia titles each "Comissions 21/12/26 10:00", and one still unheard had stopped the request
+  before the heard one holding the turn was read. Catalonia, through the full chain, 21 December (Salut, 2 h 53 min
+  heard in 632 s): David Cid 55:17 (4 turns), Anna Zapata 126:38.
   Heard on the Mini: the Balearic Assumptes Socials committee, 17 December (64 minutes, 8,345 words in 166 s),
   with every handover read: Carrió 7:52 and 37:42, Gomila 18:19 and 41:34, Álvarez 20:25, Boades 46:43 and
   Canyelles 52:11. Murcia's chair gives the floor once ("tiene la palabra
