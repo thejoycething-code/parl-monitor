@@ -210,6 +210,11 @@ def person_of(members, name, loose=True):
             sets = [set(esm.words(m[0])) for m in members]
             fits = [m for m, s in zip(members, sets) if m[3] not in THIN and len(s) == 2
                     and esm.words(m[0])[1] == first and not any(s < o for o in sets)]
+    if fits and not _one_person([n for n, *_ in fits]):
+        # Two people share the words but not their order (JIMÉNEZ DÍAZ: Mario Jesús Jiménez Díaz, not María
+        # Rocío Díaz Jiménez; DE MIGUEL PÉREZ: Irene de Miguel Pérez, not Luis Miguel Pérez Escanilla): the one
+        # whose name ends in the speaker's words, in that order (22 December 2026)
+        fits = [f for f in fits if esm.words(f[0])[-len(said):] == said]
     if not fits or not _one_person([n for n, *_ in fits]):
         return None
     rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}

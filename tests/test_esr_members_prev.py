@@ -59,6 +59,15 @@ class Match(unittest.TestCase):
         self.assertIsNone(P.person_of(m, "IGLESIAS IGLESIAS"))     # two of them
         self.assertIsNone(P.person_of(m, "GÓMEZ"))
 
+    def test_the_surnames_order_settles_two_people_with_the_same_words(self):
+        m = [("María Rocío Díaz Jiménez", "own:1", 1, "own"), ("Mario Jesús Jiménez Díaz", "own:2", 1, "own")]
+        self.assertEqual(P.person_of(m, "JIMÉNEZ DÍAZ"), "own:2")
+        self.assertEqual(P.person_of(m, "DÍAZ JIMÉNEZ"), "own:1")
+        m = [("Irene de Miguel Pérez", "own:3", 1, "own"), ("Luis Miguel Pérez Escanilla", "own:4", 0, "prev-own")]
+        self.assertEqual(P.person_of(m, "DE MIGUEL PÉREZ"), "own:3")
+        m = [("Ana Pérez Gil", "own:5", 1, "own"), ("Luis Pérez Gil", "own:6", 1, "own")]
+        self.assertIsNone(P.person_of(m, "PÉREZ GIL"))      # the same order: still two people
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 
