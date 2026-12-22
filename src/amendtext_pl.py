@@ -607,6 +607,21 @@ def senate_items(paras):
             buf.append(text.strip())
     if cur:
         out[cur] = " ".join(buf).strip()
+    if not out:
+        # ONE poprawka, unmarked ("wprowadza do jej tekstu następującą
+        # poprawkę:" then "–" and "w art. 1 skreśla się pkt 1.", 7/771): the
+        # paragraphs after the preamble, to the signature.
+        opened = False
+        for sty, text in paras:
+            t = (text or "").strip()
+            if _SENAT_END.match(text or ""):
+                break
+            if opened and t and t not in ("–", "-"):
+                buf.append(t)
+            elif re.search(r"następującą\s+poprawkę\s*:\s*$", t):
+                opened, buf = True, []
+        if opened and buf:
+            out[1] = " ".join(buf).strip()
     return out
 
 
