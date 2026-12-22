@@ -24,7 +24,11 @@ TITLES = {"senador", "senadora", "senado", "diputado", "diputada", "representant
           "ciudadana", "parlamentarios", "jefe", "jefa", "licenciado", "licenciada", "nacional", "deputado", "deputada", "doutor", "doutora", "nobre", "eminente", "ilustre", "nacionales", "ingeniero", "ingeniera",
           # the member's role in a committee, before the name (21 December 2026): "Passo a palavra ao relator, senador
           # Magno Malta", "tiene la palabra el ponente, representante ..."
-          "relator", "relatora", "ponente", "autor", "autora"}
+          "relator", "relatora", "ponente", "autor", "autora",
+          # ranks and ballot honorifics before the name (22 December 2026): "relator, deputado Coronel Alberto Feitosa",
+          # "deputado professor Cleiton", "Delegado Waldir", "Pastor Eurico", "Capitán ..."
+          "coronel", "capitao", "capitan", "tenente", "teniente", "sargento", "comandante", "delegado", "delegada",
+          "pastor", "pastora", "professor", "professora", "profesor", "profesora"}
 MEMBER = {"senador", "senadora", "senado", "diputado", "diputada", "representante", "legislador", "legisladora",
           "asambleista", "congresista", "deputado", "deputada"}
 FLOOR = {"palabra", "palavra", "voz"}
@@ -34,7 +38,7 @@ FILLERS = {"ao", "o", "os", "as", "da", "do", "dos", "para", "pra", "vossa", "ex
 CUES = {"tiene", "tienen", "tenga", "tendra", "concedo", "concede", "concedemos", "conceder", "concederle", "ofrezco",
         "ofrecemos", "ofrecer", "doy", "damos", "dar", "darle", "dando", "da", "otorga", "otorgo", "otorgamos",
         "otorgar", "otorgarle", "otorgara", "dejo", "dejamos", "cedo", "cedemos", "paso", "pasamos", "demosle", "demos", "sede",
-        "com", "passo", "passa", "tem", "dou", "darei", "daremos", "concedida", "convido", "hara", "hace", "usara", "corresponde", "sigue"}
+        "com", "passo", "passa", "tem", "dou", "devolvo", "devuelvo", "darei", "daremos", "concedida", "convido", "hara", "hace", "usara", "corresponde", "sigue"}
 NOT_THEM = {"presidente", "presidenta", "ministro", "ministra", "viceministro", "viceministra", "vicepresidente",
             "vicepresidenta", "secretario", "secretaria", "canciller", "gobernador", "gobernadora"}
 STOP = {"obrigado", "obrigada", "muito", "pelo", "pela", "seguido", "seguida", "depois", "sao", "senhor", "senhora",

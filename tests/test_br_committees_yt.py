@@ -61,3 +61,12 @@ class Brazil(unittest.TestCase):
                      + "o projeto " * 60 + "Concedo a palavra ao senador Girão para a leitura do relatório.", 1240)
         got, _alike = lt.turns(words, "Magno Malta")
         self.assertTrue(got and 1240 < got[0][0] < 1250, got)
+
+    def test_a_rank_before_the_name(self):
+        from src import latam_turns as lt
+        words = said("deputada Socorro Pimentel, eu passo a palavra ao relator, deputado Coronel Alberto Feitosa. >> Senhor "
+                     "presidente, " + "o parecer " * 60 + "Devolvo a palavra ao presidente da comissão.", 600)
+        for asked in ("Alberto Feitosa", "Coronel Alberto Feitosa"):
+            got, _alike = lt.turns(words, asked)
+            self.assertTrue(got and 605 < got[0][0] < 615, (asked, got))
+            self.assertLess(got[0][1], 600 + 0.4 * 140, got)     # to "Devolvo a palavra ao presidente"
