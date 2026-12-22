@@ -66,6 +66,8 @@ import io
 import json
 import os
 import re
+import shutil
+import subprocess
 import zipfile
 from urllib.parse import quote
 
@@ -1037,6 +1039,8 @@ class PolandReader(amendtext.Reader):
         self._past = {}
         self._ocr = set()
         self._forced = set()        # (term, print, how) read again by OCR
+        self._poppler_read = set()  # (term, print, how) read again by pdftotext
+        self._poppler = False
         self._force_ocr = False
         self._index = None
         self._chair = None
@@ -1194,7 +1198,7 @@ class PolandReader(amendtext.Reader):
 
     def _pdf_text(self, raw):
         from src.prov_fetch import pdf_text
-        text = pdf_text(raw)
+        text = poppler_text(raw) if self._poppler else pdf_text(raw)
         pages = text.split("=====PAGE")
         body = sum(len(p.strip()) for p in pages)
         if body < MIN_TEXT_PER_PAGE * max(1, len(pages)) // 3:
@@ -1287,12 +1291,49 @@ class PolandReader(amendtext.Reader):
             found, src_print, url = self._items[(term, num, how)]
         except Exception as exc:                        # noqa: BLE001 - fail loud
             return amendtext.unreadable(refs, "print {0}: {1}".format(num, str(exc)[:140]))
+        if not nums and (len(found) != 1 or 1 not in found) and (term, num, how) not in self._poppler_read \
+                and (term, src_print) not in self._ocr and shutil.which("pdftotext"):
+            # The same run-together text layer hides a lone poprawka's
+            # layout (7/1696-A with pypdf 6.14.2): Poppler's reading, if it
+            # finds the one item.
+            self._poppler_read.add((term, num, how))
+            self._poppler = True
+            try:
+                again = self._read(term, num, how)
+            except Exception:                           # noqa: BLE001 - keep the first reading
+                again = None
+            finally:
+                self._poppler = False
+            if again is not None and len(again[0]) == 1 and 1 in again[0]:
+                found = again[0]
+                self._items[(term, num, how)] = (found, src_print, url)
         if not nums:
             # "poprawka" with no number: the list's only item, or a gap.
             if len(found) != 1 or 1 not in found:
                 return amendtext.unreadable(refs, "no number, and print {0} has {1} items".format(src_print, len(found)))
             nums = [1]
         missing = [n for n in nums if not found.get(n)]
+        if missing and (term, src_print) not in self._ocr \
+                and (term, num, how) not in self._poppler_read and shutil.which("pdftotext"):
+            # A text layer pypdf ran together: the Mini's pinned 6.14.2 gives
+            # whole pages of a 2017 report as one line (druk 8/2113, 46
+            # minority motions read 1). Poppler's pdftotext reads it again,
+            # once, and its items fill the gaps.
+            self._poppler_read.add((term, num, how))
+            self._poppler = True
+            try:
+                again = self._read(term, num, how)
+            except Exception:                           # noqa: BLE001 - keep the first reading
+                again = None
+            finally:
+                self._poppler = False
+            if again is not None:
+                merged = dict(again[0])
+                merged.update({n: t for n, t in found.items() if t})
+                if len(merged) > len(found):
+                    found = merged
+                    self._items[(term, num, how)] = (found, src_print, url)
+                    missing = [n for n in nums if not found.get(n)]
         if missing and (term, src_print) not in self._ocr \
                 and (term, num, how) not in self._forced:
             # A text layer that lost the item numbers ("1) w art. 1 ..." then
@@ -1464,6 +1505,17 @@ class PolandReader(amendtext.Reader):
             return text, False
         self._ocr.add((term, num))
         return "=====PAGE".join(pages), True
+
+
+def poppler_text(raw, timeout=120):
+    """A PDF's text by Poppler's pdftotext, pages joined as pdf_text joins
+    them (its form feeds become "=====PAGE")."""
+    proc = subprocess.run(["pdftotext", "-enc", "UTF-8", "-", "-"], input=raw,
+                          capture_output=True, timeout=timeout, check=True)
+    pages = proc.stdout.decode("utf-8", "replace").split("\f")
+    if pages and not pages[-1].strip():
+        pages = pages[:-1]
+    return "\n=====PAGE\n".join(pages)
 
 
 def make_reader(client):
