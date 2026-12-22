@@ -1761,7 +1761,7 @@ def _hu_committee(tag, text, name, day, src, find=None):
     from src import hu_video as hv
     try:
         got, titles = (find or (lambda d, n, t: hv.committee_find(d, n, t, captions_fn=lambda v: hv.captions(v, tag=tag))))(
-            day, name, text)
+            day, name, text.replace(name, " "))
     except heard.Queued:
         raise
     except (OSError, ValueError) as e:

@@ -30,6 +30,11 @@ class Streams(unittest.TestCase):
         self.assertEqual(["tab"], [i for i, _t in got])
         self.assertEqual(2, len(titles))
 
+    def test_the_date_matches_no_committee(self):
+        got, _titles = hv.committee_videos(DAY, "clip at the Hungarian Parliament legislative committee on 17 December",
+                                           list_fn=lambda: LISTED)
+        self.assertEqual(["tab"], [i for i, _t in got])
+
     def test_every_committee_that_day_when_none_is_named(self):
         got, _titles = hv.committee_videos(DAY, "a Hungarian committee", list_fn=lambda: LISTED)
         self.assertEqual(["tab", "vizsg"], [i for i, _t in got])
@@ -64,6 +69,7 @@ class Request(unittest.TestCase):
     def test_a_committee_request(self):
         def find(day, name, text):
             self.assertEqual((DAY, "Dávid Héjj"), (day, name))
+            self.assertNotIn("Héjj", text)
             return [{"video": "tab", "title": LISTED[2][1], "from": 1462.0, "to": 1600.0}], [LISTED[2][1]]
         req = fc.hu_floor({"text": "clip Dávid Héjj at the Hungarian Parliament's legislative committee on 17 December"},
                           None, today=datetime.date(2026, 12, 21), src={}, find=find)
