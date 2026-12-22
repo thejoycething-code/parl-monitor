@@ -68,8 +68,17 @@ def title_matches(title, day, committee):
 
 
 def channel_listing(url, depth=120):
-    """[(id, title)] of a channel's newest live streams and uploads, by its own URL (@handle, /user/, /channel/)."""
+    """[(id, title)] of a channel's newest live streams and uploads, by its own URL (@handle, /user/, /channel/);
+    or of a playlist (".../playlist?list=", Devon's council and committee recordings); or of several (a list)."""
     from src import es_youtube as ey
+    if isinstance(url, (list, tuple)):
+        return [hit for one in url for hit in channel_listing(one, depth)]
+    if "list=" in url:
+        try:
+            text = ey._run(["--flat-playlist", "-I", "1:%d" % depth, "--print", "%(id)s\t%(title)s", url], lang="en")
+        except OSError:
+            return []
+        return [tuple(line.split("\t", 1)) for line in text.splitlines() if "\t" in line]
     base = re.sub(r"/(?:videos|streams|featured)?/?$", "", url.split("?")[0])
     out = []
     for tab in ("streams", "videos"):
