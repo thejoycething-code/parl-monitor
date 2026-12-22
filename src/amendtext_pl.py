@@ -994,7 +994,11 @@ class PolandReader(amendtext.Reader):
             # until 22 December 2026.
             try:
                 for q in row.get("prints") or []:
-                    if (int(term), q) not in self._past:
+                    # The index's stand-in title ("Sprawozdanie Komisji") is
+                    # no act's: the chair's prints are checked against the
+                    # print's own (9/107, the 2019 courts act).
+                    if (int(term), q) not in self._past or (row.get("key") in self._said and self._past[(
+                            int(term), q)] in ("Sprawozdanie Komisji", "Dodatkowe sprawozdanie Komisji")):
                         self._past[(int(term), q)] = self._record(term, q).get("title") or ""
             except Exception as exc:                    # noqa: BLE001 - a gap, never fatal
                 return amendtext.unreadable(refs, "print {0}: {1}".format(q, str(exc)[:140]))
