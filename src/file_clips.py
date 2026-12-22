@@ -1125,11 +1125,12 @@ def _prov_ridings(conn, cc):
         return []
 
 
-def _au_ridings(cc, roster=None):
-    """[(name, seat)] and {name: party} of a state Assembly's sitting members (src/au_qld.py: Queensland)."""
+def _au_ridings(cc, roster=None, day=None):
+    """[(name, seat)] and {name: party} of a state Assembly's sitting members (src/au_qld.py: Queensland), the
+    Assembly's of `day` (Victoria's changed with the 2026 election)."""
     from src import au_qld
     try:
-        rows = roster() if roster else au_qld.roster(cc=cc)
+        rows = roster() if roster else au_qld.roster(cc=cc, day=day)
     except OSError:
         return [], {}
     return [(n, seat) for n, seat, _p in rows], {n: p for n, _seat, p in rows}
@@ -1485,7 +1486,7 @@ def es_yt_floor(tag, conn, today=None, src=None, speeches=None, channel_of=None,
             raise ValueError("Which day? Give the sitting's date (\"clip %s on 11 November, %s\")." % (name, house))
         extra = {}
         if cc in yt.RIDING_CHANNELS:                # called by riding: the provincial roster's
-            ridings, parties = (_au_fed_ridings(conn) if cc == "au-hor" else _au_ridings(cc, roster)
+            ridings, parties = (_au_fed_ridings(conn) if cc == "au-hor" else _au_ridings(cc, roster, first)
                                 if cc.startswith("au-") else (_prov_ridings(conn, cc), {}))
             riding = esm_match(ridings, name)
             au_party = esm_match(sorted(parties.items()), name)

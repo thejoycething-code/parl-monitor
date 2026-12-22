@@ -1126,7 +1126,10 @@ and requested logins. Some with no online archive do have them".
   question, the member for Ringwood."), not a minister's "I thank the member for ..." nor a point of order;
   heard without captions, the answer follows unannounced, so a question runs at most 75 seconds. Seats from
   Wikipedia's list of the 2022 to 2026 Assembly. Tested: Will Fowles (Ringwood) and James Newbury (Brighton),
-  24 September 2026. The new Assembly (elected 28 November) needs the next list when its Question Times start.
+  24 September 2026. The 61st Parliament (elected 28 November; Speaker John Pesutto, "I call the member for
+  Dandenong.") titles its videos "Legislative Assembly Question Time: 22 December 2026", and a sitting from 28
+  November is read against Wikipedia's 2026 to 2030 list (au_qld.parse_vic, 88 members). Tested 22 December 2026:
+  Paul Ballinger, Gabrielle Williams, Steven Spyros, Loki Sangarya, David Hutchings, Rochelle Halstead, all found.
 
 ## US chambers that call members by place (11 December 2026)
 
