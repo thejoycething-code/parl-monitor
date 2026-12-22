@@ -42,7 +42,7 @@ import re
 HIDDEN = (11,)
 # (slug, label) for the court filter, in the page's order.
 GROUPS = (("uksc", "Supreme Court"), ("jcpc", "Privy Council"), ("ca", "Court of Appeal"), ("hc", "High Court"),
-          ("trib", "Tribunals"), ("scot", "Scottish courts"), ("ni", "Northern Ireland courts"))
+          ("trib", "Tribunals"), ("coroner", "Coroners' reports"), ("scot", "Scottish courts"), ("ni", "Northern Ireland courts"))
 PENDING = ("permission to appeal granted", "appeal issued", "hearing listed", "awaiting judgment", "judgment scheduled")
 OJL = "https://caselaw.nationalarchives.gov.uk/open-justice-licence"
 OGL = "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
@@ -139,14 +139,17 @@ def stored_rulings(conn):
         if not ar:
             continue
         tribunal = key.startswith(("et:", "eat:", "utaac:", "nit:", "tra:"))
+        coroner = key.startswith("pfd:")
         ul = ("Find it on the tribunal's decision search (case " + (ncn or "") + ")" if key.startswith("nit:")
               else "Read the outcome on GOV.UK" if key.startswith("tra:")
+              else "Read the report on the Judiciary's site" if coroner
               else "Read the decision on GOV.UK" if tribunal else "Read the judgment")
-        out.append({"k": "judgment", "c": "trib" if tribunal else court_group(court, ncn), "cn": court or "",
+        out.append({"k": "judgment", "c": "coroner" if coroner else "trib" if tribunal else court_group(court, ncn),
+                    "cn": court or "",
                     "n": ncn or "", "d": str(day)[:10], "t": " ".join((title or "").split()),
                     "s": " ".join((excerpt or "").split()), "sl": "Passage from the decision" if excerpt else "",
                     "u": url, "ul": ul,
-                    "a": ar, "st": "Decision" if tribunal else "Judgment"})
+                    "a": ar, "st": "Report" if coroner else "Decision" if tribunal else "Judgment"})
     return out
 
 
@@ -362,6 +365,7 @@ def build(site_dir, conn, area_labels=None, today=None):
             'sex and our other issues back to 2017; Upper Tribunal (Administrative Appeals Chamber) decisions on GOV.UK; and Northern Ireland '
             'Industrial Tribunal and Fair Employment Tribunal decisions on religious belief, political opinion and sexual orientation back to 2007. '
             'Privy Council appeals (the Caribbean, Bermuda and other jurisdictions) on our issues back to 2009. '
+            'Coroners\' prevention of future deaths reports on our issues back to 2013. '
             'Teacher misconduct panel outcomes (the Teaching Regulation Agency) on our issues back to 2012. '
             '<b>Not yet here</b>: judgments of the courts of England and Wales before September 2026, which wait on a licence from The National '
             'Archives to read them in bulk. <b>Pending</b>: Supreme Court appeals granted permission, listed, heard or '
@@ -375,7 +379,8 @@ def build(site_dir, conn, area_labels=None, today=None):
             'Northern Ireland decisions from <a href="https://www.judiciaryni.uk/" target="_blank" rel="noopener">Judiciary NI</a>; employment tribunal '
             'decisions from <a href="https://www.gov.uk/employment-tribunal-decisions" target="_blank" rel="noopener">GOV.UK</a> and, for Northern '
             'Ireland, the <a href="https://www.employmenttribunalsni.co.uk/" target="_blank" rel="noopener">Office of the Industrial Tribunals and the '
-            'Fair Employment Tribunal</a>. '
+            'Fair Employment Tribunal</a>; coroners\' reports from the <a href="https://www.judiciary.uk/prevention-of-future-death-reports/" '
+            'target="_blank" rel="noopener">Courts and Tribunals Judiciary</a>. '
             'Supreme Court cases from <a href="https://www.supremecourt.uk/" target="_blank" rel="noopener">supremecourt.uk</a> and Privy Council '
             'cases from <a href="https://www.jcpc.uk/" target="_blank" rel="noopener">jcpc.uk</a>: contain public sector '
             'information licensed under the <a href="' + OGL + '" target="_blank" rel="noopener">Open Government Licence v3.0</a>. '
