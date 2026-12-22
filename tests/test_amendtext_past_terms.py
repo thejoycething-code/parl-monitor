@@ -834,3 +834,22 @@ class PolandWynikiTitles2008(unittest.TestCase):
         title = "Wyniki głosowania nad poprawką nr 4. do pilnego projektu ustawy o zmianie ustawy o Służbie Celnej."
         self.assertEqual([n for n, _ in pl.index_prints(index, 6, 9, title, "poprawka")], ["236", "236-A"])
         self.assertEqual(pl.index_prints(index, 6, 10, title, "poprawka"), [])
+
+
+class PolandGarbledItemsFilledByOcr(unittest.TestCase):
+    def test_ocr_fills_a_gap_and_the_text_layer_s_items_stand(self):
+        r = pl.PolandReader(None)
+
+        def read(term, num, how):
+            if r._force_ocr:
+                return {n: "ocr %d" % n for n in range(1, 13)}, num, "u"
+            return {n: "layer %d" % n for n in (1, 2, 5, 6, 7, 10, 11, 12)}, num, "u"
+        r._read = read
+        r._choose = lambda row, kind: ("3321-A", "list")
+        r._past[(6, "3321-A")] = "Dodatkowe sprawozdanie Komisji"
+        row = {"key": "pl-6-72-123", "term": 6, "prints": ["3321-A"], "topic": "głosowanie nad przyjęciem poprawki 3.",
+               "title": "Sprawozdanie Komisji"}
+        out = r.fetch(row, ["poprawka 3", "druk 3321-A"])
+        self.assertEqual(out.status, "ok")
+        self.assertEqual(out.texts[0]["text"], "ocr 3")
+        self.assertEqual(r._items[(6, "3321-A", "list")][0][1], "layer 1")
