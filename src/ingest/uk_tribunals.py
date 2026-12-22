@@ -64,7 +64,7 @@ QUERIES = (
     '"gender critical"', "Forstater", '"philosophical belief"', '"religion or belief"', '"Christian"',
     '"gender reassignment"', '"gender identity"', "abortion", '"same-sex marriage"', '"pro-life"',
     '"conversion therapy"', '"freedom of religion"', '"single-sex"', '"biological sex"',
-    '"assisted dying"', "surrogacy",
+    '"assisted dying"', "surrogacy", '"transgender"',
 )
 
 
