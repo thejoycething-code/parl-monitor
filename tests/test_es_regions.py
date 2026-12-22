@@ -280,6 +280,28 @@ class Collect(unittest.TestCase):
         days = R.boe_days(self.conn, "2026-10-14")
         self.assertEqual(days[0].isoformat(), "2026-10-05")
 
+    def test_boe_backfill_resumes_and_leaves_the_weekly_pointer(self):
+        client = FakeClient(days={"20261006": fixture("boe-sumario-20261006.json")})
+        r, s, o, g, left = R.pull_boe_range(self.conn, client, TODAY, self.tax, drain.Budget(60),
+                                            "2026-10-05", "2026-10-07")
+        self.assertEqual((r, s, g, left), (1, 2, 0, 0))
+        self.assertIsNone(self.conn.execute("SELECT 1 FROM esr_reads WHERE source='boe'").fetchone())
+        self.assertEqual(self.conn.execute(
+            "SELECT last_day FROM esr_reads WHERE source='boe-backfill'").fetchone()[0], "2026-10-07")
+        client.asked[:] = []
+        r, s, o, g, left = R.pull_boe_range(self.conn, client, TODAY, self.tax, drain.Budget(60),
+                                            "2026-10-05", "2026-10-09")
+        self.assertEqual([u[-8:] for u in client.asked], ["20261008", "20261009"])   # resumed
+
+    def test_boe_backfill_stops_at_a_failed_issue(self):
+        class Down(FakeClient):
+            def get_text(self, url, feed, slug, headers=None, **kw):
+                raise FetchError(url, feed, slug, 4, OSError("timed out"))
+        r, s, o, g, left = R.pull_boe_range(self.conn, Down(), TODAY, self.tax, drain.Budget(60),
+                                            "2026-10-05", "2026-10-07")
+        self.assertEqual((r, g, left), (0, 1, 3))
+        self.assertIsNone(self.conn.execute("SELECT 1 FROM esr_reads WHERE source='boe-backfill'").fetchone())
+
     def test_boe_failure_is_a_gap(self):
         class Down(FakeClient):
             def get_text(self, url, feed, slug, headers=None, **kw):
