@@ -142,6 +142,15 @@ class GateTests(unittest.TestCase):
         self.assertEqual(court_gate.regate_terms(["abortion", "safe access zone*", "freedom of expression"], [1, 7], TAX, WL), [1])
         self.assertEqual(court_gate.regate_terms(["gender-critical belief"], [5], TAX, WL), [5])
 
+    def test_some_terms_never_carry_a_ruling_alone(self):
+        # 22 December 2026: a surrogate mother in a discrimination history, a
+        # smack in a contact case, a brothel in a medical history.
+        for term in ("surrogacy", "IVF", "smacking", "brothel*", "organ donation*"):
+            self.assertEqual(court_gate.regate_terms([term], [1, 9, 10], TAX, WL), [], term)
+        self.assertTrue(court_gate.regate_terms(["surrogacy", "gender-critical belief"], [5, 9], TAX, WL))
+        self.assertIsNone(self.classify(text("The claimant said her sister had acted as a surrogate mother through surrogacy. "
+                                             "Later the surrogacy arrangement ended.")))
+
 
 class StoreTests(unittest.TestCase):
     def test_an_employer_called_the_tavistock_is_not_our_ground(self):
