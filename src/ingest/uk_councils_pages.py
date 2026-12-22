@@ -107,6 +107,8 @@ def parse_papers(page, base, doc_re=None, skip_re=None):
     """[(title, url)] of the meeting's PDFs that are minutes, motions or questions. doc_re: addresses that are
     documents without ending in .pdf (Highland's "/download/meetings/id/88011/Download the Minutes")."""
     out, seen = [], set()
+    # single-quoted links (Wyre Forest's HREF='../docs/...')
+    page = re.sub(r"""\bhref='([^'"]*)'""", r'href="\1"', page, flags=re.I)
     # East Riding's download button carries the file in data-asset-directory-download, its href a dead page
     page = re.sub(r'(<a\b[^>]*?)href="[^"]*"([^>]*?)data-asset-directory-download="([^"]+)"',
                   r'\1href="\3"\2', page)
@@ -141,6 +143,7 @@ def page_text(page):
 
 
 _FILE_DATE = re.compile(r"(20\d\d)[-_.](\d\d)[-_.](\d\d)")
+_FILE_COMPACT = re.compile(r"_(20\d\d)(\d\d)(\d\d)_")  # Wyre Forest: doc61358_20260325_audit_committee_minute.pdf
 
 
 def docx_text(raw):
@@ -294,7 +297,8 @@ def parse_flat(page, base, title, doc_re=None):
     Newtownabbey's "06-Minutes-Full-Council-29-June-2026.pdf.aspx")."""
     by_day = {}
     for name, url in parse_papers(page, base, doc_re):
-        m = _FILE_DATE.search(name.replace(" ", "_")) or _FILE_DATE.search(unquote(url))
+        m = (_FILE_DATE.search(name.replace(" ", "_")) or _FILE_DATE.search(unquote(url))
+             or _FILE_COMPACT.search(unquote(url)))
         day = "%s-%s-%s" % m.groups() if m else uk_date(name.replace("_", " "))
         if day:
             by_day.setdefault(day, []).append((name, url))
