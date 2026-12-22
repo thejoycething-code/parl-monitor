@@ -186,6 +186,17 @@ MASKS = {"ve": re.compile(
     r"violaci[oó]n(?!\s+(?:sexual|agravada|a\s+(?:una?\s+)?(?:ni[ñn]|menor|mujer)))|"
     r"(?:(?:Tribunal|Juzgado|Juez|Jueza|Corte|Circuito|Sala|Fiscal[ií]a?|Circunscripci[oó]n|Defensor[ií]?a?)\b[^.;:]{0,90}?)"
     r"Protecci[oó]n (?:de(?:l)?|al?) Ni[ñn]o?s?,? ?(?:Ni[ñn]as)?,? ?(?:y|e)? ?(?:del )?Adolescentes?", re.I)}
+# Guatemala's Corte de Constitucionalidad (tools/gt_cc_gacetas.py, 22 December
+# 2026): most of its amparos are against criminal judgments, and the courts
+# below are named for violence against women ("Sala ... de Delitos de
+# Femicidio y Otras Formas de Violencia contra la Mujer y Violencia Sexual"),
+# which says nothing of the case; nor does a rape conviction under review.
+# Measured on Gaceta 160 (797 decisions): 27 of 43 matches were court names.
+MASKS["gt"] = re.compile(
+    r"(?:(?:Juzgado|Tribunal|Sala|Fiscal[ií]a|Juez|Jueza|Cámara)\b[^.;:]{0,160}?)?"
+    r"(?:Delitos?\s+de\s+)?Femicidio\s+y\s+(?:otras\s+)?Formas\s+de\s+Violencia\s+contra\s+la\s+Mujer"
+    r"(?:\s*,?\s*(?:y\s+)?Violencia\s+Sexual)?(?:\s*,?\s*(?:Explotaci[oó]n\s+y\s+)?Trata\s+de\s+Personas)?|"
+    r"delitos?\s+de\s+violaci[oó]n", re.I)
 
 
 def _masked(cc, text):

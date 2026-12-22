@@ -127,8 +127,14 @@ SCHEMA = (
     "CREATE INDEX IF NOT EXISTS gt_votes_member ON gt_votes (name_key)",
 )
 
+# The Corte de Constitucionalidad's decisions (tools/gt_cc_gacetas.py, 22
+# December 2026), in the shared court shape (src/courts.py).
+from src import courts as _courts  # noqa: E402
+
+SCHEMA = tuple(SCHEMA) + tuple(_courts.schema("gt"))
+
 TABLES = ("gt_members", "gt_initiatives", "gt_sessions", "gt_divisions", "gt_votes",
-          "gt_diario_votes")
+          "gt_diario_votes", "gt_rulings")
 
 
 def ensure_schema(conn):
