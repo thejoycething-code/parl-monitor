@@ -290,6 +290,15 @@ class VideoStepTests(unittest.TestCase):
             got = conn.execute("SELECT video_url, start_seconds FROM uk_council_moments").fetchone()
             self.assertEqual(tuple(got), ("https://kent.public-i.tv/core/portal/webcast_interactive/1038292/start_time/113000", 113))
             self.assertEqual(video.wanted_meetings(conn, "2026-01-01"), [])        # looked at once
+            video.save_video(conn, "kent", 9802, None, 0, None, "now")             # no recording found
+            pull.save(conn, [dict(council="kent", meeting_id=9802, committee_id=144, committee="County Council",
+                                  dated="2026-12-12", webcast=1, minutes_published=1, items=1, moments=0, url=url)],
+                      [], "now")
+            self.assertEqual(video.wanted_meetings(conn, "2026-01-01"), [])
+            self.assertEqual([r[1] for r in video.wanted_meetings(conn, "2026-01-01", retry_none=True)], [9802])
+            video.save_video(conn, "kent", 9802, media, 0, None, "now")            # found on the second look
+            self.assertEqual([r[0] for r in conn.execute(
+                "SELECT kind FROM uk_council_videos WHERE meeting_id = 9802")], ["public-i"])
             conn.close()
 
 
