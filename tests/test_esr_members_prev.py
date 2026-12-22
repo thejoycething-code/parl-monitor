@@ -68,6 +68,11 @@ class Match(unittest.TestCase):
         m = [("Ana Pérez Gil", "own:5", 1, "own"), ("Luis Pérez Gil", "own:6", 1, "own")]
         self.assertIsNone(P.person_of(m, "PÉREZ GIL"))      # the same order: still two people
 
+    def test_castilla_y_leon_s_annex_heads_its_table_procuradores(self):
+        w = ("== Procuradores ==\n{| class=\"wikitable\"\n|-\n| [[Javier Teira|Teira Lafuente, Javier Bernardo]] "
+             "|| || [[Partido Popular|PP]] || 2022 || 2026\n|}\n== Referencias ==\n")
+        self.assertEqual(P.WIKI["es-cl"][1](w)[0]["name"], "Javier Bernardo Teira Lafuente")
+
     def test_one_word_is_no_one(self):
         self.assertIsNone(P.person_of(self.M, "LEDESMA"))
 

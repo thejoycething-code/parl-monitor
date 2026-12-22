@@ -501,10 +501,11 @@ def parse_wiki_elected_table(wikitext):
     return rows
 
 
-def parse_wiki_deputies_annex(wikitext):
+def parse_wiki_deputies_annex(wikitext, heading="Diputados"):
     """"Anexo:Diputados de la X legislatura de Cantabria", "== Diputados ==": every deputy of the legislature,
-    'Surname, Forename' linked to the article | colour | party link | took seat | left."""
-    body = _section(wikitext, "Diputados")
+    'Surname, Forename' linked to the article | colour | party link | took seat | left. Castilla y León's
+    annexes head it "Procuradores"."""
+    body = _section(wikitext, heading)
     t0 = body.find("{|")
     rows, seen = [], set()
     if t0 < 0:
