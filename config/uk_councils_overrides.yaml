@@ -61,12 +61,12 @@ councils:
   caerphilly: {platform: moderngov, base: 'https://democracy.caerphilly.gov.uk/'}
   new-forest: {platform: moderngov, base: 'https://democracy.newforest.gov.uk/'}
   west-suffolk: {platform: moderngov, base: 'https://democracy.westsuffolk.gov.uk/'}
-  wealden: {platform: moderngov, base: 'https://meetings.wealden.gov.uk/'}
+  wealden: {youtube: 'https://www.youtube.com/channel/UCn9Qm_PfaQX78awfJbzQGkQ', platform: moderngov, base: 'https://meetings.wealden.gov.uk/'}
   west-berkshire: {platform: moderngov, base: 'https://decisionmaking.westberks.gov.uk/'}
   dacorum: {platform: moderngov, base: 'https://democracy.dacorum.gov.uk/'}
   knowsley: {platform: moderngov, base: 'https://councillors.knowsley.gov.uk/'}
   breckland: {platform: moderngov, base: 'https://democracy.breckland.gov.uk/'}
-  blackpool: {platform: moderngov, base: 'https://democracy.blackpool.gov.uk/'}
+  blackpool: {youtube: 'https://www.youtube.com/user/BlackpoolCouncil', platform: moderngov, base: 'https://democracy.blackpool.gov.uk/'}
   wrexham: {platform: moderngov, base: 'https://moderngov.wrexham.gov.uk/'}
   ipswich: {platform: moderngov, base: 'https://democracy.ipswich.gov.uk/'}
   tonbridge-and-malling: {platform: moderngov, base: 'https://democracy.tmbc.gov.uk/'}
@@ -107,9 +107,9 @@ councils:
   mid-and-east-antrim: {platform: pages, pages_list: ['https://www.midandeastantrim.gov.uk/Past-Meetings'], pages_rows: true}
   hull-and-east-yorkshire: {platform: pages, name: 'Hull and East Yorkshire Combined Authority', nation: England, pages_list: ['https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/15', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/8', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/21', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/16', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/9', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/22'], pages_titles: {'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/15': 'Executive Board', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/8': 'Executive Board', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/21': 'Executive Board', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/16': 'Overview and Scrutiny Committee', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/9': 'Overview and Scrutiny Committee', 'https://www.hullandeastyorkshire.gov.uk/directory/1/meetings/category/22': 'Overview and Scrutiny Committee'}, pages_meeting: '/directory-record/[0-9]+/20[0-9][0-9]-', pages_doc: '/downloads/file/[0-9]+/', note: 'one list page per committee per civic year: add the 2027/28 categories when they appear'}
   tendring: {platform: moderngov, base: 'https://tdcdemocracy.tendringdc.gov.uk/', note: 'found by hand 22 Dec 2026'}
-  rutland: {platform: moderngov, base: 'https://rutlandcounty.moderngov.co.uk/', note: 'found by hand 22 Dec 2026'}
+  rutland: {youtube: 'https://www.youtube.com/channel/UCytpUiHVJ7jJlGgJVpEfVgA', platform: moderngov, base: 'https://rutlandcounty.moderngov.co.uk/', note: 'found by hand 22 Dec 2026'}
   south-hams: {platform: moderngov, base: 'https://democracy.swdevon.gov.uk/', committee_prefix: 'South Hams', note: 'shares its host with West Devon (22 Dec 2026)'}
-  west-devon: {platform: moderngov, base: 'https://democracy.swdevon.gov.uk/', committee_prefix: 'West Devon', note: 'shares its host with South Hams (22 Dec 2026)'}
+  west-devon: {youtube: 'https://www.youtube.com/channel/UCDZEXV47SxBpXUDR6qbhtiA', platform: moderngov, base: 'https://democracy.swdevon.gov.uk/', committee_prefix: 'West Devon', note: 'shares its host with South Hams (22 Dec 2026)'}
   swindon: {platform: moderngov, base: 'https://ww5.swindon.gov.uk/moderngov/', note: 'found by hand 22 Dec 2026'}
   redcar-and-cleveland: {platform: moderngov, base: 'https://rcbc.moderngov.co.uk/', note: 'found by hand 22 Dec 2026'}
   warrington: {platform: cmis, cmis_meetings: 'https://cmis.warrington.gov.uk/cmis5/MeetingsCalendar.aspx'}
@@ -119,11 +119,11 @@ councils:
   kensington-and-chelsea: {platform: moderngov, base: 'https://www.rbkc.gov.uk/Committees/', note: 'found by hand 22 Dec 2026'}
   huntingdonshire: {platform: moderngov, base: 'https://democracy.huntingdonshire.gov.uk/moderngov/', note: 'found by hand 22 Dec 2026'}
   conwy: {platform: moderngov, base: 'https://modgovpub-eng.secure.conwy.gov.uk/', note: 'found by hand 22 Dec 2026'}
-  isle-of-anglesey: {platform: moderngov, base: 'https://democracy.anglesey.gov.wales/', note: 'found by hand 22 Dec 2026'}
+  isle-of-anglesey: {youtube: 'https://www.youtube.com/channel/UCd1YAI1NGvg58tf_0PkGiJQ', platform: moderngov, base: 'https://democracy.anglesey.gov.wales/', note: 'found by hand 22 Dec 2026'}
   fylde: {platform: cmis, cmis_meetings: 'https://fylde.cmis.uk.com/fylde/MeetingsCalendar.aspx'}
   east-riding-of-yorkshire: {platform: pages, pages_list: ['https://www.eastriding.gov.uk/council/committees/minutes-and-agendas/?committee=the_cabinet'], pages_entries: true, note: 'one page lists every committee document (about 6 MB)'}
   richmond-upon-thames: {platform: moderngov, base: 'https://cabnet.richmond.gov.uk/', note: 'found by hand 22 Dec 2026'}
-  torbay: {platform: moderngov, base: 'https://www.torbay.gov.uk/DemocraticServices/', note: 'found by hand 22 Dec 2026'}
+  torbay: {youtube: 'https://www.youtube.com/user/torbaycouncil', platform: moderngov, base: 'https://www.torbay.gov.uk/DemocraticServices/', note: 'found by hand 22 Dec 2026'}
   bedford: {platform: moderngov, base: 'https://councillorsupport.bedford.gov.uk/', note: 'found by hand 22 Dec 2026'}
   babergh: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Babergh', note: 'shares its host with Mid Suffolk; joint committees not read (22 Dec 2026)'}
   mid-suffolk: {platform: moderngov, base: 'https://baberghmidsuffolk.moderngov.co.uk/', committee_prefix: 'Mid Suffolk', note: 'shares its host with Babergh; joint committees not read (22 Dec 2026)'}
@@ -157,5 +157,23 @@ councils:
   nottinghamshire: {platform: cmis, cmis_meetings: 'https://www.nottinghamshire.gov.uk/dms/Meetings.aspx', note: 'nottinghamshire.moderngov.co.uk is dead (522); the council runs CMIS under /dms (22 Dec 2026)'}
   derry-strabane: {platform: moderngov, base: 'https://meetings.derrycityandstrabanedistrict.com/', note: 'meetings.derrystrabane.com is dead; the council links this host from its councillors page (22 Dec 2026)'}
   stratford-on-avon: {platform: pages, pages_list: ['https://www.stratford.gov.uk/council-democracy/council-meetings.cfm'], pages_headings: true, note: 'one page, current months only (no archive on the site); the daily keeps it from 22 Dec 2026'}
+# Council YouTube channels linked from their homepages, for the video step (22 December 2026).
+  doncaster: {youtube: 'https://www.youtube.com/channel/UChJN8o4iKHJLA3hOlOFJQoA', note: 'channel linked from its homepage (22 Dec 2026)'}
+  hackney: {youtube: 'https://www.youtube.com/user/hackneycouncil', note: 'channel linked from its homepage (22 Dec 2026)'}
+  wolverhampton: {youtube: 'https://www.youtube.com/user/WolverhamptonToday', note: 'channel linked from its homepage (22 Dec 2026)'}
+  merton: {youtube: 'https://www.youtube.com/user/MertonCouncil', note: 'channel linked from its homepage (22 Dec 2026)'}
+  worcestershire: {youtube: 'https://www.youtube.com/@worcscc', note: 'channel linked from its homepage (22 Dec 2026)'}
+  blackburn-with-darwen: {youtube: 'https://www.youtube.com/user/BwDCtube', note: 'channel linked from its homepage (22 Dec 2026)'}
+  kingston-upon-thames: {youtube: 'https://www.youtube.com/user/KingstonCouncil', note: 'channel linked from its homepage (22 Dec 2026)'}
+  southwark: {youtube: 'https://www.youtube.com/user/southwarkcouncil', note: 'channel linked from its homepage (22 Dec 2026)'}
+  erewash: {youtube: 'https://www.youtube.com/channel/UCWujrR7jb5C01gffUdNJODA', note: 'channel linked from its homepage (22 Dec 2026)'}
+  exeter: {youtube: 'https://www.youtube.com/user/CityCouncilExeter', note: 'channel linked from its homepage (22 Dec 2026)'}
+  mid-sussex: {youtube: 'https://www.youtube.com/channel/UCW9I9y-TZXZs6jOFmOgiPyQ', note: 'channel linked from its homepage (22 Dec 2026)'}
+  tewkesbury: {youtube: 'https://www.youtube.com/channel/UCcvsh753Y9PiWi5QcN8L3xg', note: 'channel linked from its homepage (22 Dec 2026)'}
+  east-devon: {youtube: 'https://www.youtube.com/user/eastdevoncouncil1', note: 'channel linked from its homepage (22 Dec 2026)'}
+  forest-of-dean: {youtube: 'https://www.youtube.com/channel/UCSbpIUr-_NjNcoub_uxLHHQ', note: 'channel linked from its homepage (22 Dec 2026)'}
+  south-kesteven: {youtube: 'https://www.youtube.com/@SouthKestevenGovUK', note: 'channel linked from its homepage (22 Dec 2026)'}
+  sutton: {youtube: 'https://www.youtube.com/@SuttonCouncilOfficial', note: 'channel linked from its homepage (22 Dec 2026)'}
+  swansea: {youtube: 'https://www.youtube.com/channel/UCjI6DNU_GUFMx11Ai95s0QA', note: 'channel linked from its homepage (22 Dec 2026)'}
   moray: {platform: cmis, cmis_meetings: 'https://moray.cmis.uk.com/moray/CouncilandGovernance/Meetings.aspx'}
   sunderland: {platform: cmis, cmis_meetings: 'https://committees.sunderland.gov.uk/committees/cmis5/Meetings.aspx'}

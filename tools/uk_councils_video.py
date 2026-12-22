@@ -95,14 +95,16 @@ def same_day(video_id, dated, slack=3):
     return -1 <= delta <= slack
 
 
-def wanted_meetings(conn, since, only=None, moments_only=False):
+def wanted_meetings(conn, since, only=None, moments_only=False, retry_none=False):
     """Meetings to look at, newest first. moments_only keeps those with moments on our ground (the history
-    backfill: a recording matters most where there is something to time)."""
+    backfill: a recording matters most where there is something to time). retry_none looks again at meetings
+    where no recording was found (after a council's YouTube channel is added to config/uk_councils_overrides.yaml)."""
     rows = conn.execute(
         "SELECT m.council, m.meeting_id, m.committee_id, m.committee, m.dated, m.webcast, m.url, m.moments "
         "FROM uk_council_meetings m WHERE m.dated >= ? AND m.minutes_published = 1 "
         "AND (m.webcast = 1 OR m.moments > 0) AND NOT EXISTS (SELECT 1 FROM uk_council_videos v "
-        "WHERE v.council = m.council AND v.meeting_id = m.meeting_id) ORDER BY m.dated DESC",
+        "WHERE v.council = m.council AND v.meeting_id = m.meeting_id" + (" AND v.kind != 'none'" if retry_none else "")
+        + ") ORDER BY m.dated DESC",
         (since,)).fetchall()
     return [r for r in rows if (not only or r[0] in only) and (not moments_only or (r[7] or 0) > 0)]
 
@@ -142,6 +144,10 @@ def spoken(council, meeting, ref, video_url, words, attendees, tax, wl):
 
 
 def save_video(conn, council, meeting_id, media, words, note, now):
+    if media:
+        # a recording found on a second look replaces the first look's "none"
+        conn.execute("DELETE FROM uk_council_videos WHERE council = ? AND meeting_id = ? AND kind = 'none'",
+                     (council, meeting_id))
     conn.execute(
         "INSERT INTO uk_council_videos (council, meeting_id, kind, url, video_id, caption_words, note, read_at) "
         "VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(council, meeting_id, url) DO UPDATE SET kind=excluded.kind, "
@@ -226,6 +232,7 @@ def main(argv=None):
     ap.add_argument("--gaps-ok", action="store_true")
     ap.add_argument("--from", dest="since", help="YYYY-MM-DD: meetings from this date (in place of --days)")
     ap.add_argument("--moments-only", action="store_true", help="only meetings with moments on our ground")
+    ap.add_argument("--retry-none", action="store_true", help="look again where no recording was found")
     ap.add_argument("--budget-seconds", type=int, default=0,
                     help="stop taking new meetings after this long (0: no limit); the next run carries on")
     args = ap.parse_args(argv)
@@ -236,7 +243,7 @@ def main(argv=None):
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     client = HttpClient(os.path.join(ROOT, "data", "raw"))
     since = args.since or (datetime.date.today() - datetime.timedelta(days=args.days)).isoformat()
-    rows = [r for r in wanted_meetings(conn, since, only, args.moments_only) if r[0] in councils][:args.limit]
+    rows = [r for r in wanted_meetings(conn, since, only, args.moments_only, args.retry_none) if r[0] in councils][:args.limit]
     stop_at = time.monotonic() + args.budget_seconds if args.budget_seconds else None
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     print("uk-councils video: {0} meeting(s) to look at".format(len(rows)))
