@@ -642,6 +642,49 @@ def cantabria(ctx, pages=CB_PAGES, committees=False):
     ctx.left += len([d for d, _ in todo if not ctx.done(d)])
 
 
+def cantabria_past(ctx, since="2022-01-01", first_page=20, pages=25):
+    """The X legislature's plenary Diarios (2019-2023: "-a10", "-fasc110"), listed after the XI's, newest
+    first, read back to `since` (22 December 2026: nothing of Cantabria before June 2023 had been read)."""
+    items, found = [], False
+    for n in range(first_page, first_page + pages):
+        try:
+            page = ctx.client.get_text(CB_LIST.format(n), FEED, "cb-diarios-{0}".format(n))
+        except FetchError as e:
+            ctx.gap("cb: the Diarios list page {0} did not answer ({1})".format(n, str(e)[:120]))
+            break
+        got = []
+        for m in re.finditer(r'href="(/publicaciones/diariodesesion/(diario-de-sesion-n(?:o|º|%C2%BA)-[^"/?#]+))"',
+                             page or "", re.I):
+            slug = re.sub(r"-n(?:º|%C2%BA)-", "-no-", m.group(2), flags=re.I)
+            if CB_OLD.search(slug) and not CB_COMMITTEE.search(slug) and ("cb:" + slug) not in [i[0] for i in items]:
+                got.append(("cb:" + slug, CB_HOST + m.group(1)))
+        if found and not got and not re.search(r'/diario-de-sesion-[^"]*10\b', page or ""):
+            break       # past the X: the IX's pages
+        found = found or bool(got)
+        items += got
+    todo = [(d, u) for d, u in items if not ctx.done(d)]
+    for doc_id, url in todo[:ctx.max_docs]:
+        if ctx.budget.exhausted():
+            break
+        try:
+            links = pdf_links(ctx.client.get_text(url, FEED, doc_id.replace(":", "-")[:80]), url)
+            lines = []
+            for i, link in enumerate(links):
+                lines += _pdf_lines(ctx.client.get_bytes(link, FEED, "{0}-{1}".format(doc_id.replace(":", "-")[:70], i)))
+        except FetchError as e:
+            ctx.gap("cb {0}: {1}".format(doc_id, str(e)[:120]))
+            continue
+        if not lines:
+            ctx.gap("cb {0}: no text in its PDFs".format(doc_id))
+            continue
+        date = esr_diario.first_date("\n".join(lines[:200]))
+        if date and date < since:
+            todo = todo[:todo.index((doc_id, url))]      # older ones are before `since` too: not left
+            break
+        store_doc(ctx, "cb", doc_id, date, url, lines)
+    ctx.left += len([d for d, _ in todo if not ctx.done(d)])
+
+
 def html_lines(page):
     """A page's text, one line per block, scripts and styles dropped."""
     body = re.sub(r"(?is)<(script|style)\b.*?</\1>", "", page or "")
@@ -1232,7 +1275,7 @@ PAST = {"an-12": lambda ctx: andalucia(ctx, 12), "cl-11": castilla_leon_past,
         "pv-com-12": lambda ctx: pais_vasco(ctx, leg=12, first=2022, last=2024, committees=True), "ex-com-12": lambda ctx: extremadura(ctx, 200, 22),
         "as-com-12": asturias_committees,
         "nc-com-11": lambda ctx: wayback_only(ctx, "nc", spec=WAYBACK_COMMITTEES["nc"]),
-        "cb-com-11": lambda ctx: cantabria(ctx, committees=True),
+        "cb-com-11": lambda ctx: cantabria(ctx, committees=True), "cb-10": cantabria_past,
         "cl-com-12": lambda ctx: castilla_leon_committees(ctx, 12), "cl-com-11": lambda ctx: castilla_leon_committees(ctx, 11),
         "cm-10": lambda ctx: castilla_la_mancha(ctx, 10, 64), "as-11": lambda ctx: asturias(ctx, 11, 91),
         "ri-10": lambda ctx: la_rioja(ctx, 10, 59), "cn-10": lambda ctx: canarias(ctx, 10, "2022"),
