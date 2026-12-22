@@ -186,7 +186,8 @@ def read_council(client, council, since, until, done, tax, wl, budget_s):
             # one table of past meetings, a row each with its papers (Mid and East Antrim)
             try:
                 for m, docs in pages.parse_rows(client.get_text(url, FEED, "{0}-list{1}".format(slug, n),
-                                                                archive=False), url, council.get("pages_doc")):
+                                                                archive=False), url, council.get("pages_doc"),
+                                                (council.get("pages_titles") or {}).get(url)):
                     refs.setdefault(m.url, m)
                     flat[m.url] = docs
             except FetchError as exc:

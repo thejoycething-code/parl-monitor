@@ -34,6 +34,7 @@ _MONTHS = {m.lower(): i for i, m in enumerate(
      "November", "December"], 1)}
 _DATE = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?[\s-]+(%s),?[\s-]+(\d{4})\b" % "|".join(_MONTHS), re.I)
 _TRAIL = re.compile(r"\s*\b(?:agenda|minutes|audio|video|view details|webcast|papers)\b.*$", re.I)
+_WRAPPED = re.compile(r"^https?://docs\.east-ayrshire\.gov\.uk/r\?f=https?://(docs\.east-ayrshire\.gov\.uk/.+)$", re.I)
 _DOCWORD = re.compile(r"minute|motion|question", re.I)
 
 
@@ -126,7 +127,13 @@ def parse_papers(page, base, doc_re=None, skip_re=None):
                   r'\1href="\3"\2', page)
     for href, label in _A.findall(page):
         # spaces in the address (Inverclyde's "/meetings/documents/20569/Complete PUBLIC Minute Book.pdf")
-        url = quote(urljoin(base, html.unescape(href)), safe=":/?=&%#;~+,@!$'()*[]")
+        href = html.unescape(href)
+        wrapped = _WRAPPED.match(href)
+        if wrapped:
+            # East Ayrshire's papers go through its own redirect, docs.east-ayrshire.gov.uk/r?f=<the file>: the
+            # file itself, asked over https
+            href = "https://" + wrapped.group(1)
+        url = quote(urljoin(base, href), safe=":/?=&%#;~+,@!$'()*[]")
         name = unquote(unquote(url.split("?")[0].rsplit("/", 1)[-1]))
         is_doc = name.lower().endswith((".pdf", ".docx")) or bool(doc_re and re.search(doc_re, url))
         if not is_doc or url in seen:
@@ -202,16 +209,36 @@ def parse_coded(page, base, codes):
     return out
 
 
-def parse_rows(page, base, doc_re=None):
+_SHORT_YEAR = re.compile(r"^\s*(\d{1,2})\s+([A-Za-z]{3,9})\s+(\d\d)\s*$")
+
+
+def short_year_date(text):
+    """"26 Nov 26" (East Ayrshire's meeting tables): the date; a year more than one ahead is last century's."""
+    m = _SHORT_YEAR.match(text or "")
+    month = [n for k, n in _MONTHS.items() if m and k.startswith(m.group(2).lower())] if m else []
+    if len(month) != 1:
+        return None
+    try:
+        year = 2000 + int(m.group(3))
+        if year > datetime.date.today().year + 1:
+            year -= 100   # "18 Apr 95"
+        return datetime.date(year, month[0], int(m.group(1))).isoformat()
+    except ValueError:
+        return None
+
+
+def parse_rows(page, base, doc_re=None, committee=None):
     """One table of past meetings, a row each: date, committee (in <strong>), time, papers (Mid and East Antrim's
-    /Past-Meetings): [(Meeting, [(title, url)])], the meeting's address the page plus "#<date>-<committee>"."""
+    /Past-Meetings): [(Meeting, [(title, url)])], the meeting's address the page plus "#<date>-<committee>".
+    committee: one committee's table, its name from the config, the row's first cell the date alone ("26 Nov 26")
+    and the rest its papers (East Ayrshire)."""
     out = []
     for row in re.findall(r"(?is)<tr\b.*?</tr>", page):
         cells = re.findall(r"(?is)<td\b[^>]*>(.*?)</td>", row)
         if len(cells) < 2:
             continue
-        day = uk_date(_text(cells[0]))
-        title = " ".join(_text(cells[1]).split())
+        day = uk_date(_text(cells[0])) or (short_year_date(_text(cells[0])) if committee else None)
+        title = committee or " ".join(_text(cells[1]).split())
         if not day or not title:
             continue
         docs = parse_papers(row, base, doc_re)

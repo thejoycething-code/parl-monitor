@@ -375,3 +375,25 @@ class IcalTests(unittest.TestCase):
 
     def test_the_configured_title_wins(self):
         self.assertEqual(pages.ical_events(self.FEED, "Council")[0].title, "Council")
+
+
+class EastAyrshireRowsTests(unittest.TestCase):
+    PAGE = ('<table><tr><th>Date</th></tr><tr><td>29 Oct 26</td><td><a href="https://docs.east-ayrshire.gov.uk/'
+            'r?f=http://docs.east-ayrshire.gov.uk/CRPADMMIN/2012%20AGENDAS/COUNCIL/29%20October%202026/Council%20'
+            'Agenda%20-%2029%20October%202026.pdf" title="Council Agenda">Agenda</a></td><td><a href="https://docs.'
+            'east-ayrshire.gov.uk/r?f=http://docs.east-ayrshire.gov.uk/CRPADMMIN/2012%20AGENDAS/COUNCIL/17%20'
+            'December%202026/East%20Ayrshire%20Council%20-%2029%20October%202026.pdf" title="x">Minutes</a></td>'
+            '</tr><tr><td>18 Apr 95</td><td><a href="/old/minutes.pdf">Minutes</a></td></tr></table>')
+
+    def test_short_year_dates(self):
+        self.assertEqual(pages.short_year_date("26 Nov 26"), "2026-11-26")
+        self.assertEqual(pages.short_year_date("18 Apr 95"), "1995-04-18")
+        self.assertIsNone(pages.short_year_date("3 Ju 26"))
+
+    def test_one_committee_table_and_the_redirect_unwrapped(self):
+        got = pages.parse_rows(self.PAGE, "https://www.east-ayrshire.gov.uk/MVC/Committees/Services/Index/364/8",
+                               None, "Council")
+        self.assertEqual([(m.date, m.title) for m, _ in got], [("2026-10-29", "Council"), ("1995-04-18", "Council")])
+        self.assertEqual(got[0][1], [("East Ayrshire Council   29 October 2026",
+                                      "https://docs.east-ayrshire.gov.uk/CRPADMMIN/2012%20AGENDAS/COUNCIL/17%20"
+                                      "December%202026/East%20Ayrshire%20Council%20-%2029%20October%202026.pdf")])
