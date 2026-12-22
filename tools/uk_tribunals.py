@@ -34,6 +34,11 @@ from src.ingest import uk_tribunals as ut  # noqa: E402
 
 FEED = "uk-tribunals"
 LOOK_BACK_DAYS = 21
+# Terms an employment case cannot rest on (22 December 2026, the held matches
+# read by hand): the Tavistock as an employer's name, a vet's euthanasia, a
+# nursery worker's smacking, a sick-note form (IHR), an agency's list of
+# crimes (organ harvesting).
+DROP = ("tavistock", "euthanasia", "smacking", "ihr", "organ harvesting")
 FIRST = "2016-01-01"            # GOV.UK's Employment Tribunal decisions start in February 2017; the Upper
                                 # Tribunal's (utaac) in 2016 (229 published before 2017)
 
@@ -44,7 +49,7 @@ def held(conn):
 
 
 def store(conn, d, tax, wl, now):
-    hit = court_gate.classify(filt, tax, wl, d.title, d.text)
+    hit = court_gate.classify(filt, tax, wl, d.title, d.text, drop=DROP)
     if hit:
         res, terms, excerpt = hit
         areas, tier = res.issue_areas, res.tier
@@ -112,6 +117,7 @@ def main(argv=None):
     ap.add_argument("--budget-seconds", type=int, default=3000)
     ap.add_argument("--gaps-ok", action="store_true",
                     help="exit 0 with gaps (recorded in the gaps table): the Sunday pull's step")
+    ap.add_argument("--regate", action="store_true", help="only narrow the held decisions by their stored terms")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     now = datetime.datetime.now().isoformat(timespec="seconds")
@@ -119,6 +125,12 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    if args.regate:
+        for prefix in ("et:", "eat:", "utaac:"):
+            held_ours, off = court_gate.regate_held(conn, prefix, tax, wl, DROP)
+            print("{0} re-gate: {1} held on our ground, {2} now off".format(prefix, held_ours, off))
+        conn.commit()
+        return 0
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"))
     deadline = time.time() + args.budget_seconds
     have, gaps = held(conn), []
