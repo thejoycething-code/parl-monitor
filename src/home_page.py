@@ -80,6 +80,7 @@ TOOLS = (
 GOVERNMENT = (
     ("§", "Bills", "/bills.html", None, False),           # Acts and SIs inside it (src/bills_page.py)
     ("▤", "Committees", "/committees.html", None, False),
+    ("☎", "Sitting alerts", "/alerts.html", None, False),   # James Bot's top three + UK council moments (src/alerts_page.py, 22 December 2026)
     ("✉", "Consultations", "/consultations.html", None, False),
     ("✍", "Early day motions", "/edms.html", None, False),
     ("❝", "Statements & publications", "/statements.html", None, False),
@@ -278,7 +279,7 @@ def shell(active, counts=None, built=None, edition=None):
 ACTIVE = (
     (r"^5ca(-.*)?\.html$", "/5ca.html"),
     (r"^(home|index)\.html$", "home"), (r"^politicians(/.*)?\.html$", "/politicians.html"),
-    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^consultations(/.*)?\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^meetings\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
+    (r"^(uk|sp|sd|ni)-votes\.html$", "/politicians.html"), (r"^(constituencies|councils)(/.*)?\.html$", "/constituencies.html"), (r"^bills(/.*)?\.html$", "/bills.html"), (r"^elections\.html$", "/elections.html"), (r"^committees\.html$", "/committees.html"), (r"^alerts\.html$", "/alerts.html"), (r"^consultations(/.*)?\.html$", "/consultations.html"), (r"^edms\.html$", "/edms.html"), (r"^statements\.html$", "/statements.html"), (r"^ministers\.html$", "/ministers.html"), (r"^meetings\.html$", "/ministers.html"), (r"^courts\.html$", "/courts.html"), (r"^sittings\.html$", "/sittings.html"), (r"^petitions\.html$", "/petitions.html"), (r"^debate-packs(/.*)?\.html$", "/debate-packs.html"), (r"^questions\.html$", "/questions.html"),
     (r"^vote-briefs(/.*)?\.html$", "/vote-briefs.html"), (r"^vote-forecast\.html$", "/vote-forecast.html"), (r"^vote-day/.*\.html$", "/bills.html"),
     (r"^today\.html$", "/today.html"), (r"^jobs\.html$", "/jobs.html"), (r"^check\.html$", "/today.html"),
     (r"^campaign-briefs(/.*)?\.html$", "/campaign-briefs.html"),
