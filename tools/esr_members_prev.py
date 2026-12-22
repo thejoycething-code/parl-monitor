@@ -20,7 +20,8 @@ Rows are written with current=0 and source 'prev-own', 'prev-wiki' or 'prev-wiki
 
 THE LINK (--link, offline): a speech's printed speaker, folded, against every stored deputy of its region
 (current or not), under src/esr_members.match_party's rule: one's words all among the other's, at least two
-in common, and exactly one person fitting. Only a speech with no person_id is given one; one that fits no
+in common, and exactly one person fitting; a speaker printed by two surnames alone is matched against full
+lists only (a parliament's own, Wikipedia's), never Wikidata's, which may lack the real speaker. Only a speech with no person_id is given one; one that fits no
 one, or two, keeps NULL. Speeches by the government's members (role 'government') are not linked.
 
     python3 tools/esr_members_prev.py                 # read every region's earlier rosters, store
@@ -141,6 +142,9 @@ def store_prev(conn, region, rows, source, url, today):
     return n
 
 
+THIN = ("wikidata", "prev-wikidata")
+
+
 def person_of(members, name):
     """members [(name, key, current, source)] -> the one person's key fitting `name` (match_party's rule), a
     current row's key first, then a parliament's own; None when no one or two people fit."""
@@ -153,6 +157,10 @@ def person_of(members, name):
         small, big = (asked, have) if len(asked) <= len(have) else (have, asked)
         if len(asked & have) >= 2 and small <= big:
             fits.append((row_name, key, current, source))
+    if len(asked) == 2:
+        # Surnames alone: only a parliament's or Wikipedia's full list, never Wikidata's thin one, where the
+        # real speaker may be missing and another deputy of the same two surnames would take the speech.
+        fits = [f for f in fits if f[3] not in THIN]
     if len({esm.fold(n) for n, *_ in fits}) != 1:
         return None
     rank = {"own": 0, "prev-own": 1, "eswiki": 2, "prev-wiki": 3, "bulletin": 4, "wikidata": 5, "prev-wikidata": 6}
