@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<committees>
+  <committeescount> 8</committeescount>
+  <committee>
+    <committeeid>144</committeeid>
+    <committeetitle>Audit Committee</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Governance and Decision Making Committees</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>260</committeeid>
+    <committeetitle>Children and Young People Overview and Scrutiny Committee</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>True</committeeexpired>
+  </committee>
+  <committee>
+    <committeeid>145</committeeid>
+    <committeetitle>Children and Young People Scrutiny Committee</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Scrutiny Committees</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>135</committeeid>
+    <committeetitle>Council</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Council Meetings</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>147</committeeid>
+    <committeetitle>Executive</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Executive Meetings</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>142</committeeid>
+    <committeetitle>Health Scrutiny Committee</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Scrutiny Committees</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>153</committeeid>
+    <committeetitle>Licensing Sub Committee Hearing Panel</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Regulatory Committees</committeecategory>
+  </committee>
+  <committee>
+    <committeeid>151</committeeid>
+    <committeetitle>Planning Committee</committeetitle>
+    <committeedeleted>False</committeedeleted>
+    <committeeexpired>False</committeeexpired>
+    <committeecategory>Regulatory Committees</committeecategory>
+  </committee>
+</committees>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<getmeetings>
+  <meetingscount> 10</meetingscount>
+  <committeescount> 1</committeescount>
+  <committee>
+    <committeeid>145</committeeid>
+    <committeetitle>Children and Young People Scrutiny Committee</committeetitle>
+    <committeemeetingcount> 10</committeemeetingcount>
+    <committeemeetings>
+      <meeting>
+        <meetingid>4992</meetingid>
+        <meetingdate>07/01/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>4993</meetingid>
+        <meetingdate>04/02/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>4994</meetingid>
+        <meetingdate>04/03/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5486</meetingid>
+        <meetingdate>03/06/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5487</meetingid>
+        <meetingdate>01/07/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5488</meetingid>
+        <meetingdate>22/07/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5489</meetingid>
+        <meetingdate>09/09/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5490</meetingid>
+        <meetingdate>07/10/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5491</meetingid>
+        <meetingdate>04/11/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+      <meeting>
+        <meetingid>5492</meetingid>
+        <meetingdate>02/12/2026</meetingdate>
+        <meetingstatus>Confirmed</meetingstatus>
+        <meetingtime>2.00 pm</meetingtime>
+        <iswebcast>False</iswebcast>
+      </meeting>
+    </committeemeetings>
+  </committee>
+</getmeetings>
