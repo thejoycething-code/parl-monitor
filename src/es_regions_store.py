@@ -195,6 +195,11 @@ def ensure_schema(conn):
     cols = {r[1] for r in conn.execute("PRAGMA table_info(esr_laws)")}
     if "bill_key" not in cols:
         conn.execute("ALTER TABLE esr_laws ADD COLUMN bill_key TEXT")
+    # esr_questions.person_id (22 December 2026): the first asker's deputy (esr_members.member_key), set by
+    # tools/esr_members_prev.link_questions; NULL when no one or two deputies fit
+    cols = {r[1] for r in conn.execute("PRAGMA table_info(esr_questions)")}
+    if "person_id" not in cols:
+        conn.execute("ALTER TABLE esr_questions ADD COLUMN person_id TEXT")
     conn.commit()
     return conn
 

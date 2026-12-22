@@ -36,6 +36,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import os
+import re
 import sys
 from urllib.parse import quote, urlencode
 
@@ -267,6 +268,43 @@ def link_speeches(conn, log=print):
     return out
 
 
+def first_asker(asker):
+    """The first named asker as 'Given Surnames': 'Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel' ->
+    'Noa Susana Díaz Varela'; 'Ortega Otero, Marina e 2 máis' -> 'Marina Ortega Otero'. A group or office
+    has no person and fits no deputy."""
+    first = (asker or "").split(";")[0].strip()
+    first = re.sub(r"\s+(?:e|y|i)\s+\d+\s+(?:m[aá]is|m[aá]s|m[eé]s)\.?$", "", first, flags=re.I)
+    first = re.split(r"\s+(?:e|y|i)\s+(?=[^,;]+,)", first, maxsplit=1)[0] if first.count(",") > 1 else first
+    return esm.given_first(first) if first else ""
+
+
+def link_questions(conn, log=print):
+    """Give each regional question with no person_id its first asker's deputy, by person_of's strict rule (no
+    one-surname fits). Returns {region: (questions looked at, linked)}."""
+    members = {}
+    for region, name, key, current, source in conn.execute(
+            "SELECT region, name, member_key, current, source FROM esr_members"):
+        members.setdefault(region, []).append((name, key, current, source))
+    out, cache = {}, {}
+    for qid, asker in conn.execute("SELECT question_id, asker FROM esr_questions WHERE person_id IS NULL").fetchall():
+        region = "es-" + (qid or "").split(":", 1)[0]
+        if region not in members:
+            continue
+        name = first_asker(asker)
+        if (region, name) not in cache:
+            cache[(region, name)] = person_of(members[region], name, loose=False) if name else None
+        seen, linked = out.get(region, (0, 0))
+        if cache[(region, name)]:
+            conn.execute("UPDATE esr_questions SET person_id=? WHERE question_id=? AND person_id IS NULL",
+                         (cache[(region, name)], qid))
+            linked += 1
+        out[region] = (seen + 1, linked)
+    conn.commit()
+    for region in sorted(out):
+        log("esr-members link %s: %d of %d questions linked" % (region, out[region][1], out[region][0]))
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -293,6 +331,7 @@ def main(argv=None):
                 conn.commit()
     if conn is not None:
         link_speeches(conn)
+        link_questions(conn)
         conn.close()
     return 3 if gaps else 0
 

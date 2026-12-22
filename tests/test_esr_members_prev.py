@@ -84,6 +84,30 @@ class Store(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT name, current FROM esr_members WHERE member_key='own:5'").fetchone(),
                          ("Tomás Guitarte Gimeno (fixed)", 0))
 
+    def test_first_asker(self):
+        self.assertEqual(P.first_asker("Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel"),
+                         "Noa Susana Díaz Varela")
+        self.assertEqual(P.first_asker("Ortega Otero, Marina e 2 máis"), "Marina Ortega Otero")
+        self.assertEqual(P.first_asker("Manuela Cañadas i Pinilla"), "Manuela Cañadas i Pinilla")
+        self.assertEqual(P.first_asker("Ana Pérez Gil; Luis Sanz Mora"), "Ana Pérez Gil")
+        self.assertEqual(P.first_asker(None), "")
+
+    def test_questions_take_their_first_asker_s_deputy(self):
+        conn = store()
+        for key, name in (("own:1", "Noa Susana Díaz Varela"), ("own:2", "Marina Ortega Otero"),
+                          ("own:3", "Luis Pérez Gil"), ("own:4", "Ana Pérez Gil")):
+            conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) VALUES (?,?,?,?,1)",
+                         ("es-ga", key, name, "own"))
+        for qid, asker, pid in (("ga:1", "Díaz Varela, Noa Susana e Álvarez Martínez, Luis Manuel", None),
+                                ("ga:2", "Ortega Otero, Marina e 2 máis", None),
+                                ("ga:3", "Pérez Gil", None),                   # two deputies fit: no one
+                                ("ga:4", "Ortega Otero, Marina", "kept:9")):
+            conn.execute("INSERT INTO esr_questions (question_id, asker, person_id) VALUES (?,?,?)", (qid, asker, pid))
+        out = P.link_questions(conn, log=lambda *a: None)
+        got = dict(conn.execute("SELECT question_id, person_id FROM esr_questions"))
+        self.assertEqual(got, {"ga:1": "own:1", "ga:2": "own:2", "ga:3": None, "ga:4": "kept:9"})
+        self.assertEqual(out["es-ga"], (3, 2))
+
     def test_link_fills_only_empty_person_ids_and_skips_the_government(self):
         conn = store()
         conn.execute("INSERT INTO esr_members (region, member_key, name, source, current) "
