@@ -105,7 +105,7 @@ _ACT_COMMON = {w[:5] for w in ("niektórych", "innych", "oraz", "ustawy", "ustaw
 # Or the list's own heading on a page of its own ("Wnioski mniejszości", 8/3461).
 _MINORITY_START = re.compile(r"wnio\s?s\w*\s+mniej\s?szo\s?\w*\s*:|^\s*Wnioski\s+mniejszo\w*\s*$|"
                              # no colon ("następujące wnioski mniejszości", 7/3767)
-                             r"następując\w*\s+wnioski\s+mniejszo\w*\s*$", re.I | re.M)
+                             r"następując\w*\s+wnios\w*\s+mniejszo\w*\s*$", re.I | re.M)
 _POPR_START = re.compile(r"(?:raczy|wnosi|wnoszą)\b[^\n]{0,80}?(?:następujące\s+)?poprawk\w*\s*:?|wnos(?:[i1l]|zą)\s*:", re.I)
 
 
@@ -310,6 +310,11 @@ def items(text, start=None, scan=False):
         headed = _headed(lines[i0:])
         if headed:
             return headed
+        if _unnumbered(lines[i0:]):
+            # ONE motion, unnumbered ("następujący wniosek mniejszości" then
+            # "art. 6-9 nadać brzmienie:", 6/1003): the points of its quoted
+            # article are not motions.
+            return _single(lines[i0:])
     out, cur, buf, closed, expect, ocr = {}, None, [], True, 1, scan
     for l in lines[i0:]:
         s = l.strip()
@@ -405,6 +410,22 @@ def _headed(lines):
         if buf:
             out[n] = " ".join(buf)
     return out
+
+
+def _unnumbered(lines):
+    """True when the list's first line is a change with no number and the
+    list closes (its mover) before any "1)" outside a quotation."""
+    body = [l.strip() for l in lines if l.strip() and not l.startswith("=====PAGE")]
+    if not body or item_number(body[0], 1) or not _INSTRUCTS.match(body[0]) or _SECTION_END.match(body[0]):
+        return False
+    depth = 0
+    for t in body:
+        if depth <= 0 and item_number(t, 1):
+            return False
+        if _MOVER.match(t) or _SIGNED.match(t) or _UWAGA.match(t) or (depth <= 0 and _SECTION_END.match(t)):
+            return True
+        depth += quote_depth(t)
+    return False
 
 
 def _single(lines):
