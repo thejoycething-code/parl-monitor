@@ -386,6 +386,12 @@ class BudgetVolumeTests(unittest.TestCase):
         self.assertEqual(es.volume_range(self.VOL), (1401, 1742))
         self.assertEqual(es.volume_range(".../TOMO_12_ENMIENDAS_3619_AL_3793.pdf"), (3619, 3793))
         self.assertIsNone(es.volume_range(".../Listado_enmiendas_PGE_2021.pdf"))
+        # a range starting with 2 kept whole (the Mini's check, 22 December 2026)
+        self.assertEqual(es.volume_range(".../PRESUPUESTOS_2021_TOMO_2_ENMIENDAS_293_A_622.pdf"), (293, 622))
+        self.assertEqual(es.volume_range(".../PRESUPUESTOS_2021_%20TOMO_1_ENMIENDAS_%201_AL_292.pdf"), (1, 292))
+        # 2022: Roman tomo, hyphenated range
+        self.assertEqual(es.volume_range(".../Enmiendas_Presupuestos_2022_TOMO_II_259-570.pdf"), (259, 570))
+        self.assertIsNone(es.volume_range(".../Listado_enmiendas_articulado.pdf"))
 
     def _reader(self, text, tmp):
         r = es.SpainReader(FakeClient({}, set()))
