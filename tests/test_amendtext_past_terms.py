@@ -341,3 +341,37 @@ class PolandSenateNoOpening(unittest.TestCase):
                 "1)  w art. 1 pkt 1 otrzymuje brzmienie: \n„1) treść”;\n2)  w art. 32 w ust. 1 skreśla się zdanie drugie; \n"
                 " MARSZAŁEK SENATU \n")
         self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2])
+
+
+class PolandSenate2007(unittest.TestCase):
+    PROCS = [{"n": "1568", "title": "Poselski projekt ustawy - Kodeks wyborczy", "senate_sittings": [82], "senate": ["3730"]},
+             {"n": "2713", "title": "Obywatelski projekt ustawy o zmianie ustawy - Ordynacja wyborcza do Sejmu "
+                                    "Rzeczypospolitej Polskiej i Senatu oraz wprowadzenie parytetu na listach",
+              "senate_sittings": [82], "senate": ["3732"]},
+             {"n": "3586", "title": "Komisyjny projekt ustawy - Przepisy wprowadzające ustawę - Kodeks wyborczy",
+              "senate_sittings": [82], "senate": ["3731"]},
+             {"n": "914", "title": "Komisyjny projekt ustawy o zmianie ustawy - Prawo o ruchu drogowym",
+              "senate_sittings": [41], "senate": ["1870"]},
+             {"n": "1717", "title": "Rządowy projekt ustawy o towarach paczkowanych", "senate_sittings": [41],
+              "senate": ["1933"]}]
+
+    def test_the_titles_most_alike(self):
+        index = {"6": {"processes": self.PROCS}}
+        title = "Pkt 13. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy Przepisy wprowadzające ustawę - Kodeks wyborczy"
+        self.assertEqual(pl.index_prints(index, 6, 82, title, "senat"), [["3731", "Uchwała Senatu"]])
+
+    def test_an_act_that_took_in_a_second_law(self):
+        index = {"6": {"processes": self.PROCS}}
+        title = ("Pkt 21. porz. dzien. Sprawozdanie Komisji o stanowisku Senatu w sprawie ustawy o zmianie ustawy - "
+                 "Prawo o ruchu drogowym oraz ustawy o ubezpieczeniach obowiązkowych")
+        self.assertEqual(pl.index_prints(index, 6, 41, title, "senat"), [["1870", "Uchwała Senatu"]])
+
+    def test_a_space_inside_a_straight_quotation_still_closes_it(self):
+        self.assertEqual(pl.quote_depth('a) w ust. 2 wyraz "wspierającej " zastępuje się wyrazem "wspieranej",'), 0)
+        self.assertEqual(pl.quote_depth('"Art. 1a. W ustawie'), 1)
+
+    def test_an_unclosed_straight_quotation_does_not_end_the_list(self):
+        text = ("Senat wprowadza do jej tekstu następujące poprawki: \n1)  w art. 10 dodaje się pkt 11a w brzmieniu: \n"
+                '"11a) wyrażanie opinii; \n2)  w art. 12 dodaje się ust. 6 w brzmieniu: \n"6. Kadencja wygasa."; \n'
+                '3)  w art. 15 skreśla się wyrazy "Programowej"; \n MARSZAŁEK SENATU \n')
+        self.assertEqual(sorted(pl.senate_pdf_items(text)), [1, 2, 3])
