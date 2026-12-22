@@ -52,3 +52,19 @@ the judge answers UNCLEAR on new ones (area 7, version 6). His position
 against wider age-gating of the internet is unchanged, and laws on child
 sexual abuse material, non-consensual images or exploitation are judged as
 before.
+
+## Version 7: age checks unscored, bans with us
+
+Version 6 read "bans" into the line above. Chris corrected it the same
+evening, verbatim:
+
+> Age checks are unscored. Bans are different. Banning the actual activity or sale of it would score positively
+
+Christopher, 22 December 2026.
+
+So a vote on age checks or blocks for pornography sites stays on profiles
+with no verdict (area 7), and a vote to ban pornography itself, or its sale,
+is with us (area 12). Every vote and bill listed `unscored:` in
+config/bill_directions.yaml on 22 December 2026 was checked again: all of
+them are age checks or access blocks for minors, none a ban, so the list
+stands.
