@@ -244,9 +244,15 @@ def asked(text):
     return bool(ROOM.search(text or ""))
 
 
+MONTHS = {fold(m) for m in HONAPOK} | {"january", "february", "march", "april", "may", "june", "july", "august",
+                                      "september", "october", "november", "december", "clip", "from"}
+
+
 def _words(text):
+    """The words that can name a committee: not the date both a request and every title carry (21 December 2026:
+    "december" matched every stream that day)."""
     ws = set(re.findall(r"[a-z]{4,}", fold(text)))
-    return (ws | {AS_ASKED[w] for w in ws if w in AS_ASKED}) - COMMON
+    return (ws | {AS_ASKED[w] for w in ws if w in AS_ASKED}) - COMMON - MONTHS
 
 
 def committee_videos(day, text="", list_fn=None):
