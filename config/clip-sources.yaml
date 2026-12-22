@@ -529,6 +529,28 @@ ca-ab:
   retention_days: 30
   language: en
 
+ca-ab-com:
+  status: manual
+  source: "Legislative Assembly of Alberta (Assembly Online, the Assembly's YouTube); its committees on the same channel (22 December 2026)"
+  terms: >-
+    Terms of use for audio and video recordings: excerpts for personal and
+    public non-commercial use; "may not be altered or modified, except for
+    length, or used in any form of undignified association"; not in
+    advertising for political party purposes or during general election or
+    by-election periods (laocommunications@assembly.ab.ca). Trim-only; not
+    during an Alberta election.
+  terms_url: "https://www.assembly.ab.ca/terms-of-use-for-audio-and-video-recordings"
+  credit: "Video: Legislative Assembly of Alberta"
+  edits: trim-only
+  logo: false
+  # By name and day as well (5 December 2026): every sitting on the Assembly's own YouTube channel, the
+  # Speaker's call by riding ("the member for ...") matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCJI0dlZn0CiOjnS8MuKLFVA
+  post_credit: "Video: Legislative Assembly of Alberta (YouTube)"
+  retention_days: 30
+  language: en
+
 ca-nl:
   status: manual
   source: "House of Assembly of Newfoundland and Labrador (assembly.nl.ca webcasts)"
@@ -589,6 +611,26 @@ ca-mb:
   retention_days: 30
   language: en
 
+ca-mb-com:
+  status: manual
+  source: "Legislative Assembly of Manitoba (ISILive video, the Assembly's YouTube); its committees on the same channel (22 December 2026)"
+  terms: >-
+    gov.mb.ca/legislature copyright: non-commercial use only; materials "may
+    not be altered or modified (except for length)" or used in any form of
+    undignified association; other uses need the Speaker's written
+    permission. Trim-only.
+  terms_url: "https://www.gov.mb.ca/legislature/copyright.html"
+  credit: "Video: Legislative Assembly of Manitoba"
+  edits: trim-only
+  logo: false
+  # By name and day as well (5 December 2026): every sitting on the Assembly's own YouTube channel, the
+  # Speaker's call by riding ("the member for ...") matched to the provincial roster (src/es_youtube.py)
+  fetch: youtube
+  channel: UCHMLIqXccBvj2zH2g3WwXpw
+  post_credit: "Video: Legislative Assembly of Manitoba (YouTube)"
+  retention_days: 30
+  language: en
+
 ca-bc:
   status: manual
   source: "Legislative Assembly of British Columbia (video.leg.bc.ca, @BCLegislatureChannel)"
@@ -616,6 +658,30 @@ ca-bc:
 ca-ns:
   status: manual
   source: "Nova Scotia House of Assembly (Legislative TV)"
+  terms: >-
+    Legislative TV terms (from search snippets; the site reset every
+    connection): educational and research purposes; original audio only;
+    not for political party advertising, election campaigns or any other
+    politically partisan activity. Ask first (LTV@novascotia.ca).
+  terms_url: "https://nslegislature.ca/legislative-business/legislative-tv"
+  basis: fair-dealing
+  fetch: youtube
+  channel: UC7uGg4Vl72PojfywgKz8gmA
+  override: >-
+    Chris, 9 December 2026: "Clip Quebec, BC, Nova Scotia and PEI under fair dealing".
+    By name and day from the Nova Scotia House of Assembly's own YouTube channel (captioned), the Speaker's call
+    by riding matched to the provincial roster (prov_members); requested clips only.
+  warning: >-
+    Legislative TV's terms bar political party advertising, election campaigns and other politically partisan activity; Chris cleared clips under fair dealing (9 December 2026). Check before posting.
+  credit: "Video: Nova Scotia House of Assembly"
+  post_credit: "Video: Nova Scotia House of Assembly (YouTube)"
+  logo: false
+  retention_days: 30
+  language: en
+
+ca-ns-com:
+  status: manual
+  source: "Nova Scotia House of Assembly (Legislative TV); its committees on the same channel (22 December 2026)"
   terms: >-
     Legislative TV terms (from search snippets; the site reset every
     connection): educational and research purposes; original audio only;

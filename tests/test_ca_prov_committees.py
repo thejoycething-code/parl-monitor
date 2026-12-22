@@ -1,0 +1,60 @@
+"""Canadian provincial committees on their Assembly's own channel, by name (22 December 2026): Alberta, Nova Scotia and
+Manitoba stream them beside the House; the chair introduces the members and calls "MLA Wazny" (heard "Emila Wazny")."""
+
+import datetime
+import unittest
+
+from src import es_youtube as yt
+from src import file_clips as fc
+
+ROSTER = [("Paul Wozney", "Sackville-Cobequid"), ("Susan Leblanc", "Dartmouth North"),
+          ("Tom Taggart", "Colchester North"), ("Trevor Boudreau", "Richmond"), ("Becky Druhan", "Lunenburg West")]
+TITLE = "Dec. 16, 2026 - Public Accounts Committee Proceedings"
+TEXT = ("My name is Susan Leblanc. I'm the MLA for Dartmouth North and I'm the chair of the committee. "
+        "Tom Taggart and I am the MLA for Colchester North. >> Trevor Boudreau, the MLA for Richmond. "
+        ">> Becky Druhan, MLA for Lunenburg West. >> Paul Wozney, MLA for Sackville-Cobequid. "
+        + "the deputy minister explains the program " * 40 + "and I will open the floor and call on Emila Wazny to "
+        "begin. Thank you, Chair. My question is about the appeals " + "and the waiting list " * 30
+        + "Thank you. MLA Taggart. Thank you, Chair. " + "words " * 60)
+
+
+def words():
+    return [(900 + i * 0.6, w) for i, w in enumerate(TEXT.split())]
+
+
+class Routes(unittest.TestCase):
+    def test_a_committee_request_goes_to_the_committees(self):
+        for cc in ("ca-ab", "ca-ns", "ca-mb"):
+            com = yt.committee_of(cc, "clip X at the committee on 16 December")
+            self.assertEqual(cc + "-com", com)
+            self.assertIn(com, yt.MLA_CALLED)
+            self.assertNotIn(com, yt.READ_AS_LATAM)
+            self.assertNotIn(com, yt.HEAR_ON_REQUEST)
+            self.assertTrue(yt.CHANNELS[com][1].endswith("(committees)"))
+        self.assertIn("Dec. 16, 2026", yt.date_forms(datetime.date(2026, 12, 16), "ca-ns-com"))
+
+    def test_the_member_called(self):
+        got = yt._turns_mla(words(), "Paul Wozney", [n for n, _r in ROSTER])
+        self.assertEqual(1, len(got))
+        a, b, heard = got[0]
+        self.assertTrue(heard.startswith("Wazny"), heard)
+        self.assertLess(b, a + 241)
+
+    def test_through_the_floor(self):
+        def find(cc, day, name, **kw):
+            self.assertEqual("ca-ns-com", cc)
+            self.assertEqual("Paul Wozney", name)
+            got = yt._turns_mla(words(), name, kw["roster"])
+            return [{"video": "vf-_9kn6pfA", "title": TITLE, "at": a, "end": b} for a, b, _h in got]
+        import sqlite3
+        conn = sqlite3.connect(":memory:")
+        conn.execute("CREATE TABLE prov_members (prov, name, riding, party, sitting)")
+        conn.executemany("INSERT INTO prov_members VALUES ('ns', ?, ?, 'NDP', 1)", ROSTER)
+        req = fc.es_yt_floor({"text": "clip Paul Wozney at the Nova Scotia Public Accounts Committee on 16 December"},
+                             conn, today=datetime.date(2026, 12, 22), speeches=find)
+        self.assertEqual("ca-ns-com", req["country"])
+        self.assertIn("Nova Scotia House of Assembly (committees)", req["found"])
+
+
+if __name__ == "__main__":
+    unittest.main()

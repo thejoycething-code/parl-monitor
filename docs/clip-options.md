@@ -1514,3 +1514,9 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   chair gives the floor to guests. The European regional channels checked the same morning (Lazio, Toscana, Veneto,
   Bavaria, Hessen, Wallonia, Flanders, Galicia) stream no committees, nor do the Polish Senate's (press conferences
   only) and the Sabor's.
+- **Alberta's, Nova Scotia's and Manitoba's committees** (22 December 2026): each Assembly streams its committees on
+  the House's own channel ("Dec. 16, 2026 - Public Accounts Committee Proceedings"), with English captions. The chair
+  introduces the members and calls "MLA Wazny" (heard "Emila Wazny"), so a turn is read as Saskatchewan's are
+  (isilive_video.turns_sk), against the province's roster, from the call to the next, held to four minutes.
+  Live: Paul Wozney, Nova Scotia Public Accounts, 16 December, 27:48; Peggy Wright, Alberta Legislative Offices,
+  10 December, 55:00. Ontario's channel carries no committees; Quebec's and Newfoundland's only a few.

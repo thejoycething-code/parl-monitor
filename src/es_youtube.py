@@ -679,7 +679,8 @@ def date_forms(day, cc=""):
         cc = cc[:-4]                 # Brazil's committees are dated as its plenary: "– 16/12/26"
     if str(cc).endswith("-com") and cc in COMMITTEE_OF.values():   # "COMISIÓN DE ACUERDOS 18-12-26", "- 2-12-26 -"
         mes = MESES[day.month - 1]           # and Colombia's Senate's "DICIEMBRE 10 de 2026", "DICIEMBRE 11 DE 2026"
-        plen = next((p for p, c in COMMITTEE_OF.items() if c == cc and (p in LIKE_PLENARY or p in REGIONAL_COM)), None)
+        plen = next((p for p, c in COMMITTEE_OF.items()
+                     if c == cc and (p in LIKE_PLENARY or p in REGIONAL_COM or c in MLA_CALLED)), None)
         return {"%d-%d-%02d" % (day.day, day.month, day.year % 100), day.strftime("%d-%m-%y"),
                 "%s %d de %d" % (mes, day.day, day.year), "%s %02d de %d" % (mes, day.day, day.year)} | date_forms(day) | (
                     date_forms(day, plen) if plen else set())    # and as its plenary's: Costa Rica's "16 diciembre 2026"
@@ -1549,7 +1550,8 @@ def speeches(cc, day, name, list_fn=listing, captions_fn=captions, facts_fn=vide
                 out += [{"video": video, "title": title, "at": a, "end": b, "heard": said}
                         for a, b, said in assembly_turns.turns(heard or [], name)]
                 continue
-            got = (turns_qc(heard, riding, ridings) if cc == "ca-qc"
+            got = ([(a, b) for a, b, _h in _turns_mla(heard or [], name, roster)] if cc in MLA_CALLED
+                   else turns_qc(heard, riding, ridings) if cc == "ca-qc"
                    else turns_riding(heard, riding, ridings, called_only=cc in SEARCH_ALL, change_only=cc in CHANGE_ONLY, asked_only=cc in ASKED_ONLY,
                                      member_from=cc in MEMBER_FROM)
                    if cc in RIDING_CHANNELS
@@ -1679,7 +1681,12 @@ COMMITTEE_OF = {"ar-sen": "ar-sen-com", "ar-dip": "ar-dip-com", "co": "co-com", 
                 "ar-c": "ar-c-com",
                 # and (22 December 2026, morning) "Reunião da Comissão de Constituição, Justiça e Redação - 16/12/2026"
                 # (Mato Grosso do Sul, weekly), "Reunião Ordinária - CCJ - Comissão de Constituição e Justiça" (Federal District)
-                "br-ms": "br-ms-com", "br-df": "br-df-com"}
+                "br-ms": "br-ms-com", "br-df": "br-df-com",
+                # Canadian provinces (22 December 2026): "December 10th, 2026 - Standing Committee on Legislative
+                # Offices" (Alberta), "Dec. 16, 2026 - Public Accounts Committee Proceedings" (Nova Scotia), "Standing
+                # Committee on Public Accounts - November 27, 2026" (Manitoba): the chair calls "MLA Wazny"
+                "ca-ab": "ca-ab-com", "ca-ns": "ca-ns-com", "ca-mb": "ca-mb-com"}
+MLA_CALLED = {"ca-ab-com", "ca-ns-com", "ca-mb-com"}     # read as Saskatchewan's (isilive_video.turns_sk)
 REGIONAL_COM = {"br-sp", "br-mg", "br-rs", "br-go", "mx-cmx", "mx-jal", "mx-gua",   # read exactly as their plenary
                 "br-sc", "br-pe", "br-es", "br-mt", "mx-mex", "mx-chh", "mx-yuc", "mx-son", "ar-c",
                 "br-ms", "br-df"}
@@ -1690,6 +1697,10 @@ for _plen, _com in COMMITTEE_OF.items():      # not `_base`: that is the yt-dlp 
     CHANNELS[_com] = (_ch, "%s (comisiones)" % _house, _lang)
     # "AUDIENCIA PÚBLICA COMISIÓN CUARTA DE SENADO" too; not the Chilean Senate's "Comisiones en 1 minuto" reel
     SITTING[_com] = r"^(?!.*\ben \d+ minutos?\b).*\bcomisi[oó]n(es)?\b"
+    if _lang == "en":               # a Canadian province's "... Committee Proceedings", read by name (MLA_CALLED)
+        CHANNELS[_com] = (_ch, "%s (committees)" % _house, _lang)
+        SITTING[_com] = r"\bcommittee\b"
+        continue
     if _lang == "pt":               # "Comissão de Agricultura avalia ...", "Subcomissão debate ...", "CPMI ..."
         CHANNELS[_com] = (_ch, "%s (comissões)" % _house, _lang)
         SITTING[_com] = r"\b(sub)?comiss[aã]o\b|\bcomiss[oõ]es\b|\bcpmi\b|\bcpi\b"
@@ -1713,6 +1724,11 @@ for _plen in LIKE_PLENARY:
     LATAM_CHANNELS[COMMITTEE_OF[_plen]] = CHANNELS[COMMITTEE_OF[_plen]]
 BOTH_WAYS.add("es-senado-com")
 SITTING["es-senado-com"] = r"^(?!.*sonido sala).*\bcomisi[oó]n\b"
+
+
+def _turns_mla(words, name, roster):
+    from src import isilive_video as iv
+    return iv.turns_sk(words, name, list(roster))[0]
 
 
 def committee_of(cc, text):
