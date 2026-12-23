@@ -21,6 +21,7 @@ def boxes(name):
 
 CLOSED = boxes("asistencia-2015-02-18.xml.gz")       # printed after the close, with its count
 OPEN = boxes("asistencia-2018-03-21.xml.gz")         # printed during the sitting
+VOTES = boxes("asistencia-2015-10-01.xml.gz")        # votes' titles wrap between the log-ins
 
 
 class Report(unittest.TestCase):
@@ -44,6 +45,14 @@ class Report(unittest.TestCase):
         self.assertEqual((rep["date"], rep["ended"], rep["delegates"], len(present)), ("2018-03-21", None, None, 150))
         self.assertIsNone(ha.lacks(rep, present))
 
+    def test_a_vote_title_is_not_a_name(self):
+        rep = ha.report(VOTES)
+        present = ha.deputies(rep)
+        self.assertEqual((rep["date"], rep["delegates"], len(present)), ("2015-10-01", 110, 110))
+        self.assertIsNone(ha.lacks(rep, present))
+        self.assertTrue(all("votacion" not in k for k in present))
+        self.assertIn("name/mauricio-montoya-contreras", present)
+
     def test_a_count_that_does_not_match_is_refused(self):
         rep = ha.report(CLOSED)
         rep["delegates"] = 144
@@ -55,6 +64,9 @@ class Report(unittest.TestCase):
     def test_dates_and_clocks(self):
         self.assertEqual(ha.date_of("SESION ORDINARIA DIA VIERNES 10 DE ENERO 2014"), "2014-01-10")
         self.assertEqual(ha.date_of("SESION 5 DE ABRIL DEL 2018"), "2018-04-05")
+        self.assertEqual(ha.date_of("SESION ORDINARIA MIERCOLES 3 DE SEPTIEMBRRE 2014"), "2014-09-03")   # as printed
+        self.assertEqual(ha.date_of("SESION ORDINARIA DIA JUEVES 27 NOVIEMBRE 2014"), "2014-11-27")
+        self.assertEqual(ha.times(["4:31:43", "PM", "Aprobada"]), ("16:31:43", None, None))
         self.assertEqual((ha.clock("12:01:32", "PM"), ha.clock("12:10:00", "AM"), ha.clock("8:50:10", "AM")),
                          ("12:01:32", "00:10:00", "08:50:10"))
 

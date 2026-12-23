@@ -47,13 +47,13 @@ from tools import hn_votes as hv  # noqa: E402
 
 CC = "hn"
 FEED = "hn-attendance"
-READER = "hna-1"
+READER = "hna-2"                 # hna-1 took a vote's wrapped title into a name
 FILES = os.path.join(ROOT, "config", "hn_attendance_files.txt")
 NAME, ROLE = 140, 260            # the columns' left edges, in points; the times stand from 400
 EVENTS = {"Inicio sesión:": "in", "Habla:": "spoke"}
 MONTHS = {m: i + 1 for i, m in enumerate(
     "ENERO FEBRERO MARZO ABRIL MAYO JUNIO JULIO AGOSTO SEPTIEMBRE OCTUBRE NOVIEMBRE DICIEMBRE".split())}
-_DATE = re.compile(r"\b(\d{1,2}) DE (" + "|".join(MONTHS) + r")(?: DE(?:L)?)? (\d{4})\b")
+_DATE = re.compile(r"\b(\d{1,2}) (?:DE )?([A-Z]{3,})(?: DE(?:L)?)? (\d{4})\b")   # 'SEPTIEMBRRE', '27 NOVIEMBRE' are printed
 _CLOCK = re.compile(r"^(\d{1,2}):(\d{2}):(\d{2})$")
 _SKIP = ("Informe conferencia", "Nombre Confer.", "Printed:", "Conference summary")
 
@@ -79,17 +79,21 @@ def seconds(span):
 
 def times(words):
     """The times of a row: (start, end or None, duration in seconds or None)."""
-    if len(words) >= 2 and _CLOCK.match(words[0]):
+    if len(words) >= 2 and _CLOCK.match(words[0]) and words[1].upper() in ("AM", "PM"):
         start = clock(words[0], words[1])
-        if len(words) >= 5 and _CLOCK.match(words[2]):
+        if (len(words) >= 5 and _CLOCK.match(words[2]) and words[3].upper() in ("AM", "PM")
+                and re.match(r"^\d+:\d{2}:\d{2}$", words[4])):
             return start, clock(words[2], words[3]), seconds(words[4])
         return start, None, None
     return None, None, None
 
 
 def date_of(sitting):
-    m = _DATE.search((sitting or "").upper())
-    return "{0}-{1:02d}-{2:02d}".format(m.group(3), MONTHS[m.group(2)], int(m.group(1))) if m else None
+    for m in _DATE.finditer((sitting or "").upper()):
+        month = next((n for name, n in MONTHS.items() if m.group(2)[:4] == name[:4]), None)
+        if month:
+            return "{0}-{1:02d}-{2:02d}".format(m.group(3), month, int(m.group(1)))
+    return None
 
 
 def report(boxes):
@@ -100,6 +104,8 @@ def report(boxes):
     for line in hv.rows(boxes):
         text = " ".join(w for _x, w in line)
         kind = next((k for k in EVENTS if text.startswith(k)), None)
+        if kind is None and line and line[0][0] < NAME and line[0][1].endswith(":") and not text.startswith(_SKIP):
+            kind = "other"           # 'Asunto:' (a vote) and the like: its title wraps too, and is not a name
         if text.startswith(("Inicio Conferencia", "Parada Conferencia")):
             out["sitting"] = out["sitting"] or " ".join(w for x, w in line if NAME < x < 400)
             start, end, _ = times([w for x, w in line if x >= 400])
@@ -107,7 +113,7 @@ def report(boxes):
             out["ended"] = end or out["ended"]
             current = None
         elif kind:
-            current = [EVENTS[kind], [w for x, w in line if NAME < x < ROLE], [w for x, w in line if ROLE <= x < 400],
+            current = [EVENTS.get(kind, kind), [w for x, w in line if NAME < x < ROLE], [w for x, w in line if ROLE <= x < 400],
                        [w for x, w in line if x >= 400]]
             out["rows"].append(current)
         elif (current and all(x < 400 for x, _w in line) and not any(re.search(r"\d", w) for _x, w in line)
@@ -204,6 +210,8 @@ def store(run, rep, present, url, path):
         "last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) ON CONFLICT(sitting_key) DO UPDATE SET last_seen=excluded.last_seen",
         (key, rep["date"], rep["sitting"], rep["started"], rep["ended"], rep["delegates"],
          int(rep["delegates"] is not None), url, run.today, run.today))
+    # A re-read replaces the sitting's rows: hna-1 misread some names (a vote's title wrapped into them).
+    run.conn.execute("DELETE FROM hn_attendance WHERE sitting_key=?", (key,))
     run.conn.executemany(
         "INSERT INTO hn_attendance (sitting_key, member_key, name, role, first_in, last_out, seconds, logins, spoke) "
         "VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(sitting_key, member_key) DO NOTHING",
