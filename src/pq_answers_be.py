@@ -327,6 +327,10 @@ class BelgiumReader(pq_answers.Reader):
             return pq_answers.unreadable("open-data record of question {0}: {1}".format(
                 key, str(exc)[:140]), [key, od_id])
         doc = od_fields(raw or b"")
+        if not doc:
+            # 23 December 2026: the open data answers 204, no content, for some 45
+            # records of the 54th legislature; the question's own page is read instead.
+            return None
         if od_key(doc) != key and not same_question_moved(doc, od_id, key, row.get("date")):
             return pq_answers.unreadable("open-data record {0} is not question {1}".format(
                 od_id, key), [key, od_id])
@@ -344,7 +348,10 @@ class BelgiumReader(pq_answers.Reader):
         key, url = str(row["key"]), row.get("url")
         od_id = od_id_of(pq_answers._jl(row.get("pq_refs")))
         if od_id:
-            return self._od(row, od_id)
+            got = self._od(row, od_id)
+            if got is not None or not url:
+                return got or pq_answers.unreadable(
+                    "the open data holds no record {0} for question {1}".format(od_id, key), [key, od_id])
         if not url or not dossier_id(url):
             return pq_answers.unreadable("question {0} has no page address stored".format(key), [key])
         first = "fr" if "language=fr" in url else "nl"
