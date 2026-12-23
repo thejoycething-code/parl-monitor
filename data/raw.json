@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 229373426,
+      "bytes": 229411095,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8070,6 +8070,7 @@
         "au-agenda",
         "au-states",
         "be-rollcalls",
+        "bills",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
@@ -8078,6 +8079,7 @@
         "ch-agenda",
         "ch-pq-answers",
         "ch-rollcalls",
+        "consultation",
         "de-agenda",
         "do-rollcalls",
         "ec-rollcalls",
@@ -8087,6 +8089,7 @@
         "esr-questions",
         "fr-agenda",
         "fr-rollcalls",
+        "hansard",
         "hn-rollcalls",
         "hr-pq-answers",
         "hr-questions",
@@ -8113,6 +8116,7 @@
         "pl-chamber",
         "pl-rollcalls",
         "pt-govdocs",
+        "si",
         "sk-agenda",
         "sk-rollcalls",
         "sv-rollcalls",
@@ -8123,11 +8127,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 16636,
-      "parts": 29,
+      "files": 16663,
+      "parts": 30,
       "published_by": "local",
-      "published_utc": "2026-12-23T07:03:19Z",
-      "sha256": "66afefdc08ccd70eba9bfe69c4f3297625861d19845f1c0e38230590352bead9"
+      "published_utc": "2026-12-23T07:21:17Z",
+      "sha256": "b86b9654a261e456403bb70cbd2ac02e7af9d62fd83a21d05e4564c2b052e800"
     },
     "captions": {
       "bytes": 2236753,
