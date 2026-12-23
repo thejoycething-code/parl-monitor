@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10459197440,
+  "bytes": 10459680768,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2041345720,
-  "manifest_sha256": "2788f72ffc168f6acc99824fdd0bc7f6a4739c56f81faafec08d5144733943bf",
+  "gz_total_bytes": 2041345754,
+  "manifest_sha256": "3c04a8dcf0c4826dcd8afa358981b6c7052aa608d76cd1ad8a988fb6345a002c",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-23T14:43:29Z",
-  "sha256": "b962467b2d717cb9df53a5e574384bb1571d36216286eed31c919a0d507492e6",
+  "published_utc": "2026-12-23T15:09:35Z",
+  "sha256": "823ae43be4e4d859edd29e48acd5b895165e6b4ffc7db960d94db392b1cd287d",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -181,13 +181,13 @@
       "base_sha256": "6b6a5b3b7dabe195cb2f877e21a822d4c8986f265790d7c36262a573f3cdfb25",
       "bytes": 408072192,
       "delta": {
-        "asset": "store-core-delta-3ad80532b11d3199.db.gz",
-        "gz_bytes": 566953,
-        "gz_sha256": "3ad80532b11d3199bf828be6ed235888fb7bcd599fbaedcf43483c19575b5248"
+        "asset": "store-core-delta-41ee7dcc6b6990ae.db.gz",
+        "gz_bytes": 567070,
+        "gz_sha256": "41ee7dcc6b6990ae6d9450001e0b5b22eb58754226d837a3171d4f6e28b99946"
       },
       "gz_bytes": 73182042,
       "gz_sha256": "e42dbeaeb4db85e06d1ba69cf7dc78c5db2df691920ba3c33d94e4d6b640da51",
-      "sha256": "dcaebfd903d4c40f3386aea42a208e011ab67fb7cee17c621edd7f88fcf966ab"
+      "sha256": "28a7a67c02907d37872ca482814bcbe7f9118f7f28ac5ef289f4a2e2e77332e0"
     },
     "de": {
       "asset": "store-de-3fba610021cdff0a.db.gz",
@@ -328,10 +328,16 @@
     },
     "ie": {
       "asset": "store-ie-10b79a25ad7c2ddc.db.gz",
-      "bytes": 196022272,
+      "base_sha256": "309b039d6522a32034f9ecd2cd672c32d3802d9ef6ef366ff46596a3aac73e03",
+      "bytes": 196501504,
+      "delta": {
+        "asset": "store-ie-delta-d07277eed3499ed8.db.gz",
+        "gz_bytes": 108992,
+        "gz_sha256": "d07277eed3499ed821d1ef8fa8053a83daa0666fa5bcaf6f6d670a7955e5dd36"
+      },
       "gz_bytes": 26811296,
       "gz_sha256": "10b79a25ad7c2ddc89209ef3eeb0294c1029c444483daad6fc03a4324b679095",
-      "sha256": "309b039d6522a32034f9ecd2cd672c32d3802d9ef6ef366ff46596a3aac73e03"
+      "sha256": "b4b4daed537d6908ad6f46632c8e4dbf6409ab3c0fa611bb6e9224d10d1a62c8"
     },
     "it": {
       "asset": "store-it-b190715c32d4599b.db.gz",
@@ -459,11 +465,11 @@
       "sha256": "40e8338bfa9a43ec7d8634e93488ce083045d692916c38abb69cfa356b145cb4"
     },
     "runs": {
-      "asset": "store-runs-bd09af0f973fcd01.db.gz",
+      "asset": "store-runs-44e96d10c2854178.db.gz",
       "bytes": 323584,
-      "gz_bytes": 101935,
-      "gz_sha256": "bd09af0f973fcd0182eff81fa0bb665ef2d4a9f7fb7d69536cc5112b375a97cd",
-      "sha256": "b4754d223ac203d4a1c179590bab59cf05aa0d385c03313b0d4c7b0eff1a6901"
+      "gz_bytes": 101969,
+      "gz_sha256": "44e96d10c2854178f215ba8b6ada98a79918f094071d1e8417c878cbd977198d",
+      "sha256": "d9c165f49a9c676c487cdcf6fd318029215e4558ff3c6117be078f8886a37bf4"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -564,9 +570,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "98a54abd23c28ec5a2f107474b509e669269229b2f8573d2f5c6a231327dde04",
+  "store_sha": "18dcd0512b4abe688f2769101e490c5a9544bdcc874cfcdfd6584a26287f8d26",
   "tables": {
-    "_delta_applied": 2343,
+    "_delta_applied": 2344,
     "ad_spend": 1771,
     "amendment_text": 215758,
     "amendment_text_tries": 21637,
@@ -910,7 +916,7 @@
     "fr_votes": 4474308,
     "fr_votes_n": 4474308,
     "fundraising_series": 15,
-    "gaps": 82592,
+    "gaps": 82594,
     "gov_departments": 27,
     "gov_doc_runs": 968,
     "gov_doc_text_reads": 5675,
@@ -984,7 +990,7 @@
     "ie_members": 583,
     "ie_official_reads": 0,
     "ie_questions": 10511,
-    "ie_rulings": 25,
+    "ie_rulings": 156,
     "ie_schedule": 574,
     "ie_schedule_days": 199,
     "ie_seat_articles": 43,
