@@ -715,6 +715,14 @@ MEMBERS = [
     Plan(cc, "members", "with-votes", "the term's roster, read by the votes plan")
     for cc in ("ie", "de", "fr", "pl", "pt", "sk", "us", "ec", "sp", "ni", "it", "br")
 ] + [
+    Plan("hn", "members", "ready", "The conference reports (who logged in, who spoke), as the Internet Archive "
+         "kept them", "2012",
+         "hn_attendance: the 425 PDFs of config/hn_attendance_files.txt, 2012 to 2018 (thin in 2016, none of "
+         "2017); the Congreso of today publishes no attendance by name. About four seconds a file.",
+         periods=(Period("conference-2012-2018", "2012-01-01", "2018-12-31",
+                         ("tools/hn_attendance.py", "--only", "attendance", "--since", "2012-01-01",
+                          "--until", "2018-12-31", "--budget-seconds", B), 425),),
+         hosts=("web.archive.org",)),
     Plan("uk", "members", "with-votes", "Members API, one member at a time",
          note="The votes, questions and speeches backfills resolve each member they meet "
               "through src/members.resolve (the Members API, cached in the store), so a 2011 "
