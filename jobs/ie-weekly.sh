@@ -200,6 +200,12 @@ TODAY=$(date +%Y-%m-%d)
 # is gaps recorded. Never fatal: a failure is a [gap] line.
 python3 tools/country_courts.py ie --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] ie-courts recorded gaps or failed; the next run retries"
+# Employment and equality decisions (tools/ie_wrc.py, 23 December 2026): the
+# Workplace Relations Commission's and Labour Court's decisions of the last
+# three weeks into ie_rulings (kind 'tribunal'), through the courts' gate, 3 s
+# a request. At most five minutes. Never fatal: a failure is a [gap] line.
+python3 tools/ie_wrc.py --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
+  || echo "  [gap] ie-wrc recorded gaps or failed; the next run retries"
 # Government consultations and publications (tools/gov_docs_step.sh,
 # tools/country_gov_docs.py, src/gov_docs.py, 16 October 2026): this
 # country's government consultations and publications on our ground into

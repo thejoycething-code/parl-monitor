@@ -1934,6 +1934,8 @@ ON_DEMAND = {
                                   "Senedd committee transcripts 2016 on; 16 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
+    "IE employment decisions backfill": "run by hand on the Mac Mini (jobs/ie-wrc-backfill.sh, 23 December "
+                                        "2026): the WRC's and Labour Court's decisions since 1996 (tools/ie_wrc.py)",
     "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
                                "15 December 2026): constitutional court rulings back to 2010 "
                                "(Belgium, Slovakia, Austria, the Netherlands, Croatia); no cadence is expected.",
