@@ -213,7 +213,9 @@ class VoteListFallbackTests(unittest.TestCase):
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions WHERE legislature="
                                       "'2021-2024'").fetchone()[0], 300)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 300)
-        self.assertEqual(len(client.asked), 2)
+        # two list pages, and the one-row ask for the list's oldest row (unread
+        # here, so the walk goes on: oldest_listed, 23 December 2026)
+        self.assertEqual(len(client.asked), 3)
 
     def test_main_records_the_gap_and_stops_cleanly(self):
         import io
@@ -240,6 +242,57 @@ class VoteListFallbackTests(unittest.TestCase):
         self.assertIn("refused (a block or a challenge)", gaps[0])
         self.assertIn("[gap]", out.getvalue())
         self.assertFalse(any("diputados" in str(u) for u in client.asked), "nothing else is asked")
+
+
+class LegislatureRangeTests(unittest.TestCase):
+    """23 December 2026: a 2012-2015 history run asked the session archive about
+    every unanswered day since 2012, newest first (2024, 2018 ...), and
+    re-walked the whole vote list though it holds nothing before 2017."""
+
+    def test_the_legislature_ends_before_the_next_takes_office(self):
+        self.assertEqual(sv.legislature_end("2012-2015"), "2015-04-30")
+        self.assertEqual(sv.legislature_end("2024-2027"), "2027-04-30")
+        self.assertIsNone(sv.legislature_end("x"))
+
+    def test_an_older_legislature_asks_only_its_own_days(self):
+        days = sv.days_to_read(store(), "2026-12-23", "2012-2015")
+        self.assertEqual((days[0], days[-1]), ("2015-04-30", "2012-05-01"))
+        self.assertEqual(len(days), (datetime.date(2015, 4, 30) - datetime.date(2012, 5, 1)).days + 1)
+
+    def test_the_sitting_legislature_still_runs_to_today(self):
+        days = sv.days_to_read(store(), "2026-12-23", "2024-2027")
+        self.assertEqual((days[0], days[-1]), ("2026-12-23", "2024-05-01"))
+
+    @staticmethod
+    def _page(leg, n, total):
+        return json.dumps({"recordsTotal": total, "data": [
+            {"documentofk": "%s-%d" % (leg, i), "fecha": "01/06/2018", "no_sesion": "1",
+             "legislatura": leg, "leyenda": "<a href='/v/%d.pdf'>PIEZA 1</a>" % i}
+            for i in range(n)]})
+
+    def test_a_legislature_older_than_the_list_is_not_walked(self):
+        said = []
+        client = FakeClient(gets={"start=0&length=500": self._page("2024-2027", 500, 6781),
+                                  "start=6780&length=1": self._page("2015-2018", 1, 6781)})
+        conn = store()
+        leg = sv.pull_vote_list(conn, client, "2026-12-23", "2012-2015", log=said.append, full=True)
+        self.assertEqual(leg, "2012-2015")
+        self.assertEqual(len(client.asked), 2)          # the first page and the last row only
+        self.assertIn("older than the oldest the site lists (2015-2018", said[-1])
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 0)
+
+    def test_a_listed_legislature_is_walked_as_before(self):
+        client = FakeClient(gets={"start=0&length=500": self._page("2015-2018", 300, 300),
+                                  "start=299&length=1": self._page("2015-2018", 1, 300)})
+        conn = store()
+        sv.pull_vote_list(conn, client, "2026-12-23", "2015-2018", log=lambda *a: None, full=True)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 300)
+
+    def test_an_unreadable_last_row_walks_the_list(self):
+        client = FakeClient(gets={"start=0&length=500": self._page("2015-2018", 300, 300)})
+        conn = store()
+        sv.pull_vote_list(conn, client, "2026-12-23", "2015-2018", log=lambda *a: None, full=True)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 300)
 
 
 class VotePdfTests(unittest.TestCase):
