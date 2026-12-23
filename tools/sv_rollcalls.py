@@ -805,7 +805,12 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
                  # or a party head or a page's head read as a member ('SIN GRUPO', 2021-24: one SI too many)
                  "OR division_key IN (SELECT division_key FROM sv_votes WHERE name IN "
                  "('SIN GRUPO', 'NO PARTIDARIO', 'Informe de la Votación', 'Empty Meeting') "
-                 "OR name LIKE 'Página %'))",
+                 "OR name LIKE 'Página %') "
+                 # or its header holds fewer members than its rows: 23 December
+                 # 2026, a lane merge put 1,504 pre-split headers back over
+                 # re-read votes (PR 2250 stops that); read those again
+                 "OR positions < (SELECT COUNT(*) FROM sv_votes v "
+                 "WHERE v.division_key = sv_divisions.division_key))",
                  (legislature,))
     rows = conn.execute(
         "SELECT division_key, pdf_url FROM sv_divisions WHERE legislature=? AND positions IS NULL "
