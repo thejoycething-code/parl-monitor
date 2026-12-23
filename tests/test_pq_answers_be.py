@@ -200,6 +200,32 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(a.status, "unreadable")
 
 
+class MovedDepartmentTests(unittest.TestCase):
+    """23 December 2026: a re-check of a question whose record now carries
+    another department number was refused as another question."""
+
+    def _read(self, key, date):
+        path = os.path.join(os.path.dirname(__file__), "fixtures", "be", "qrva_od_55--12-2338.xml")
+        raw = open(path, "rb").read()
+
+        class C:
+            def get_bytes(self, url, feed, slug, archive=True, headers=None):
+                return raw
+        row = {"key": key, "date": date, "url": None,
+               "pq_refs": json.dumps([key, "od:55--12-2338-2023202422771"])}
+        return be.BelgiumReader(C()).fetch(row)
+
+    def test_the_same_record_under_its_old_department_is_read(self):
+        a = self._read("55-1180-2338", "2024-03-29")
+        self.assertNotEqual(a.status, "unreadable")
+        self.assertEqual(a.refs[0], "55-1180-2338")
+        self.assertIn("55-1192-2338", a.refs)
+
+    def test_another_date_or_number_is_still_refused(self):
+        self.assertEqual(self._read("55-1180-2338", "2024-04-01").status, "unreadable")
+        self.assertEqual(self._read("55-1180-2339", "2024-03-29").status, "unreadable")
+
+
 class CandidateTests(unittest.TestCase):
     def test_on_ground_only(self):
         conn = db.init_db(db.connect(":memory:"))
