@@ -641,13 +641,27 @@ def _list_page(client, start, length):
     return payload
 
 
+def oldest_listed(client, total):
+    """The legislature of the vote list's last (oldest) row, or None when that
+    one-row page cannot be read. 23 December 2026: the list held 6,781 votes,
+    the oldest of July 2017 (2015-2018), so a 2012-2015 run re-walked all of
+    them every run and stored none."""
+    try:
+        rows = parse_vote_list(_list_page(client, max(0, total - 1), 1))
+    except (FetchError, ValueError):
+        return None
+    return (rows[-1]["legislature"] or None) if rows else None
+
+
 def pull_vote_list(conn, client, today, legislature=None, log=print, full=False):
     """Read the vote list newest first; store the current legislature's rows.
     Stops at the first page holding a vote already stored (unless `full`).
     A page that fails at LIST_PAGE rows is asked again at LIST_PAGE_FALLBACK,
     and the rest of the list is read at that size. If the first page fails
     at both sizes, VoteListUnavailable; a later page is a gap, and the run
-    goes on with what was read. Returns the legislature read."""
+    goes on with what was read. With `full` and a legislature older than the
+    oldest the list holds (oldest_listed), nothing is walked: it is logged
+    and returned. Returns the legislature read."""
     start = 0
     length = LIST_PAGE
     seen_old = False
@@ -675,10 +689,18 @@ def pull_vote_list(conn, client, today, legislature=None, log=print, full=False)
                 _gap(conn, today, detail)
                 log("  [gap] " + detail)
                 break
+        first_page = total is None
         total = total_of(payload) if total is None else total
         rows = parse_vote_list(payload)
         if not rows:
             break
+        if first_page and full and legislature and total:
+            conn.commit()                   # never hold the write lock across a request
+            oldest = oldest_listed(client, total)
+            if oldest and legislature < oldest:
+                log("  vote list: the {0} legislature is older than the oldest the site lists "
+                    "({1}, row {2}); not walked".format(legislature, oldest, total))
+                return legislature
         if legislature is None:
             legislature = rows[0]["legislature"]
         for v in rows:
@@ -709,9 +731,23 @@ def legislature_start(legislature):
     return "{0}-05-01".format(m.group(1)) if m else None
 
 
+def legislature_end(legislature):
+    """'2012-2015' -> '2015-04-30': the day before the next legislature takes
+    office (three years on, 1 May; Constitution, art. 124)."""
+    start = legislature_start(legislature)
+    if not start:
+        return None
+    d = datetime.date.fromisoformat(start)
+    return (d.replace(year=d.year + 3) - datetime.timedelta(days=1)).isoformat()
+
+
 def days_to_read(conn, today, legislature):
     """Every calendar day of the legislature the archive has not answered
-    for, plus the last REREAD_DAYS, newest first. Not only the vote days:
+    for, plus the last REREAD_DAYS, newest first, from the legislature's last
+    day (or today, if sooner) back to its first: an older legislature's run
+    asks only its own days (23 December 2026: a 2012-2015 run asked every
+    unanswered day since 2012, newest first, spent its requests on 2018 and
+    2024 and never reached its own). Not only the vote days:
     MEASURED on 9 October 2026, sessions 41 to 64 (late January to mid-July
     2025) and 98 published no recorded vote at all, yet the archive has
     their dictámenes and piezas."""
@@ -721,7 +757,8 @@ def days_to_read(conn, today, legislature):
     first = datetime.date.fromisoformat(start) if start else reread_from
     done = {r[0]: r[1] for r in conn.execute("SELECT day, archived FROM sv_vote_days")}
     out = []
-    d = today_d
+    end = legislature_end(legislature)
+    d = min(today_d, datetime.date.fromisoformat(end)) if end else today_d
     while d >= first:
         iso_d = d.isoformat()
         state = done.get(iso_d)
