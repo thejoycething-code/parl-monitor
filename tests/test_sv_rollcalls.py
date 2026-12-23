@@ -544,6 +544,12 @@ class ObjectStreamTests(unittest.TestCase):
     PDF 1.5) keep their pages in compressed object streams, so the reader
     found no pages and logged "no positions read"."""
 
+    def test_a_zero_filled_file_is_cut_short(self):
+        good = fixture("sv-180123_102302_-757750079.pdf")
+        self.assertFalse(sv.cut_short(good))
+        self.assertTrue(sv.cut_short(good[:5000] + b"\x00" * 4000))
+        self.assertFalse(sv.cut_short(b"<html>oops</html>"))
+
     def test_a_packed_vote_pdf_is_read(self):
         got = sv.parse_vote_pdf(fixture("sv-180123_102302_-757750079.pdf"))
         self.assertEqual(got["totals"], {"SI": 59, "NO": 0, "ABST": 0, "No Votado": 21})
