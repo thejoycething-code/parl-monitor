@@ -412,6 +412,19 @@ class EndToEndTests(unittest.TestCase):
         gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE feed='sv-rollcalls'").fetchone()[0]
         self.assertEqual(gaps, 8)
 
+    def test_a_header_short_of_its_rows_is_read_again(self):
+        conn = store()
+        client = self._client()
+        quiet = lambda *a: None  # noqa: E731
+        leg = sv.pull_vote_list(conn, client, "2026-10-09", log=quiet)
+        sv.pull_positions(conn, client, "2026-10-09", leg, log=quiet)
+        key = "sv-61C47464-E186-4899-91F0-21ABEA0FD8B8"
+        full = conn.execute("SELECT positions, yes FROM sv_divisions WHERE division_key=?", (key,)).fetchone()
+        conn.execute("UPDATE sv_divisions SET positions=positions-20, yes=1 WHERE division_key=?", (key,))
+        sv.pull_positions(conn, client, "2026-10-09", leg, log=quiet)
+        self.assertEqual(conn.execute("SELECT positions, yes FROM sv_divisions WHERE division_key=?",
+                                      (key,)).fetchone(), full)
+
     def test_a_day_still_missing_after_the_grace_is_a_gap(self):
         conn = store()
         client = FakeClient(posts={("historico-sesion-ajax", (("desde", "2026-10-07"), ("hasta", "2026-10-07"))):
