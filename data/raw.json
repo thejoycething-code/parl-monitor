@@ -8062,20 +8062,23 @@
       "sha256": "87d2d04451080058e7dd490e51b771266c91a3f6a48624911b3baa0a82008a1c"
     },
     "2026-12-23": {
-      "bytes": 38166085,
+      "bytes": 38917477,
       "feeds": [
         "es-amendment-text",
         "esr-questions",
         "hu-wapi",
         "mx-senate",
         "sv-rollcalls",
-        "uk-councils"
+        "uk-councils",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 1480,
-      "parts": 6,
+      "files": 1571,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-23T01:30:53Z",
-      "sha256": "c1f5a7c870c5e0c9d5fe45fc51d717490d4062bd81d7faa674c6e6e5532effab"
+      "published_utc": "2026-12-23T01:37:42Z",
+      "sha256": "44787f1e54d0d1aefa98dc25f4bce529357c4f11a68d5c54928320f192cccf73"
     },
     "captions": {
       "bytes": 2236753,
