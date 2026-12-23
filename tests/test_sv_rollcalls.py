@@ -465,6 +465,20 @@ class EndToEndTests(unittest.TestCase):
         gaps = conn.execute("SELECT COUNT(*) FROM gaps WHERE feed='sv-rollcalls'").fetchone()[0]
         self.assertEqual(gaps, 8)
 
+    def test_a_vote_pdf_missing_at_the_source_is_a_permanent_gap(self):
+        conn = store()
+        client = self._client()
+        quiet = lambda *a: None  # noqa: E731
+        leg = sv.pull_vote_list(conn, client, "2026-10-09", log=quiet)
+        missing = [r[0] for r in conn.execute("SELECT pdf_url FROM sv_divisions WHERE pdf_url NOT LIKE "
+                                              "'%61C47464%' AND pdf_url NOT LIKE '%A8688AB6%'")]
+        for url in missing[:3]:
+            client.gets[url.rsplit("/", 1)[-1]] = FetchError(url, "sv", "x", 1, "HTTP Error 404: Not Found")
+        perm = []
+        read, gaps = sv.pull_positions(conn, client, "2026-10-09", leg, log=quiet, perm=perm)
+        self.assertEqual((read, gaps), (2, 8))
+        self.assertEqual(len(perm), 3, "only the 404s; a fetch that failed otherwise is retried")
+
     def test_a_header_short_of_its_rows_is_read_again(self):
         conn = store()
         client = self._client()
