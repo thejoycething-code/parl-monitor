@@ -201,12 +201,19 @@ def _past_department(words, k):
     return k
 
 
+ORDER = {("pela", "ordem")}                     # a point of order: "a palavra, pela ordem, deputado ..."
+
+
 def _after(words, i):
     """The name that follows "la palabra", through its titles -> (words, index after it, title heard?)."""
     k, title, led = i + 1, False, False
     if _ends(words, i):                          # "tiene la palabra. Gracias, presidente": named before
         return [], k, False
-    while k < len(words) and k < i + 9 and (_f(words, k) in TITLES or _f(words, k) in FILLERS or _f(words, k) == "por"):
+    while k < len(words) and k < i + 9 and (_f(words, k) in TITLES or _f(words, k) in FILLERS or _f(words, k) == "por"
+                                            or (_f(words, k), _f(words, k + 1)) in ORDER):
+        if (_f(words, k), _f(words, k + 1)) in ORDER:
+            k += 2                               # "a palavra, pela ordem, deputado Sargento Lima" (Santa Catarina,
+            continue                             # 15 December 2026): a point of order, the member's turn all the same
         past = _past_department(words, k)
         if past > k:
             k, led = past, True

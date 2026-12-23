@@ -55,6 +55,15 @@ class Handovers(unittest.TestCase):
             self.assertEqual(self.names(text), [], text)
 
 
+class PointOfOrder(unittest.TestCase):                   # Santa Catarina, 15 December 2026
+    def test_the_floor_given_pela_ordem_names_the_member(self):
+        words = said("Concedo a palavra, pela ordem, deputado Sargento Lima. Senhor presidente, quero agradecer "
+                     + "a todos " * 80 + "Obrigado. Concedo a palavra ao deputado Mário Mota. Obrigado presidente.")
+        self.assertEqual([["lima"], ["mario", "mota"]], [n for _a, _b, n, _t in lt.handovers(words)])
+        got, _alike = lt.turns(words, "Sargento Lima")
+        self.assertTrue(got and got[0][0] < 5, got)
+
+
 class Turns(unittest.TestCase):
     ROSTER = ["Yamashiro Oré, Rafael Gustavo", "Morales Mansilla, Edison", "Flores Suárez, Juver Nilson"]
 
