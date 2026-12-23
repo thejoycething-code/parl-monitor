@@ -8062,10 +8062,13 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 182568502,
+      "bytes": 194407673,
       "feeds": [
+        "au-states",
+        "ch-pq-answers",
         "es-amendment-text",
         "esr-questions",
+        "hu-felicitas",
         "hu-gazette",
         "hu-govdocs",
         "hu-ministers",
@@ -8078,11 +8081,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 2554,
-      "parts": 15,
+      "files": 7414,
+      "parts": 16,
       "published_by": "local",
-      "published_utc": "2026-12-23T04:07:43Z",
-      "sha256": "29773b846b27c31e6a906526f3251fad5900063dd38ac5d12b20f3ddadd4998e"
+      "published_utc": "2026-12-23T04:22:06Z",
+      "sha256": "b8968162bdda29e305655e2e80074eedfd2b5d277f71ad1117d4e4f38022c5a5"
     },
     "captions": {
       "bytes": 2236753,
