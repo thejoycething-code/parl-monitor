@@ -28,6 +28,17 @@ search for "sabor" finds election results and budgets only).
   * A card withheld for personal or classified data ("Pitanje sadrži osobne
     ili klasificirane podatke ... nije javno dostupno", id 14500) has no
     subject or asker and is skipped.
+  * UNTITLED CARDS (23 December 2026). Most cards of 2010-11 and 2014-15
+    (and of the 2000s) have an asker, a date and the question's document but
+    no subject line (lblopisPitanjaValue empty; id 6000, 15 April 2015).
+    parse_question returns them with title None and untitled True, never
+    None, so the collector can read the question's own text: a written
+    card's PDF (PitanjeFonogram, a DocumentView entid; id 144) or an oral
+    card's per-question transcript (PitanjeFonogram, ZastupnickoPitanjeView;
+    id 6000). question_body and untitled_title cut that text to the question
+    itself. A card withheld (no asker, or the "nije javno dostupno" note)
+    is still None. Measured on the Mini's archive of 15,275 cards: 2,582
+    untitled with a PDF, 1,546 with a transcript or nothing, 2,822 withheld.
 
 THE LINK: the card's id, and the answer document the card itself links. No
 title is matched to anything.
@@ -111,9 +122,14 @@ def _list(value):
     return "; ".join(x.strip() for x in (value or "").split(";") if x.strip()) or None
 
 
+WITHHELD = "nije javno dostupno"
+
+
 def parse_question(page, qid):
     """One e-Doc question card as a record, or None when the card is empty (an
     id never used, or a question withheld for personal or classified data).
+    A card with an asker but no subject line comes back with title None and
+    untitled True (the module docstring, UNTITLED CARDS).
 
     Keys: question_id, kind ('written' / 'oral'), date, title, asker, party,
     addressee, answered (ISO date; 'untracked' for an oral question with no
@@ -125,7 +141,7 @@ def parse_question(page, qid):
         f.setdefault(name, _plain(frag))
     title = f.get("lblopisPitanjaValue") or ""
     asked_by = f.get("lblzastupnikValue") or ""
-    if not title or not asked_by:
+    if not asked_by or (not title and WITHHELD in (page or "")):
         return None
     m = _ASKER.match(asked_by)
     asker, party = (m.group("name").strip(), m.group("party").strip()) if m else (asked_by, None)
@@ -135,8 +151,8 @@ def parse_question(page, qid):
     answered = _date(f.get("lbldatumOdgovoraValue"))
     if not answered and kind == "oral" and not docs.get("OdgovorFonogram"):
         answered = "untracked"
-    return {"question_id": str(qid), "kind": kind,
-            "date": _date(f.get("lbldatumPostavljanjaValue")), "title": title, "text": None,
+    return {"question_id": str(qid), "kind": kind, "untitled": not title,
+            "date": _date(f.get("lbldatumPostavljanjaValue")), "title": title or None, "text": None,
             "asker": asker, "party": party, "addressee": _list(f.get("hledokumentiPitanja")),
             "answered": answered, "subject": _list(f.get("lblpodrucjeValue")),
             "signature": (f.get("lblsignaturaValue") or "").strip() or None,
@@ -144,6 +160,50 @@ def parse_question(page, qid):
             "question_doc": docs.get("PitanjeFonogram"), "answer_doc": docs.get("OdgovorFonogram"),
             "fonogram": (_FONOGRAM.search(page or "") or [None, None])[1],
             "answered_by": _list(f.get("hledokumentiOdgovora")), "url": VIEW.format(qid)}
+
+
+# -- untitled cards: the question's own text (23 December 2026) --------------------
+
+_HEADING = re.compile(r"(?im)^[ \t]*Z\s*A\s*S\s*T\s*U\s*P\s*N\s*I\s*[ČC]\s*K\s*O\s+"
+                      r"P\s*I\s*T\s*A\s*N\s*J\s*E[ \t]*:?[ \t]*$")
+_SENTENCE = re.compile(r"(.+?[.?!])(?=\s|$)", re.S)
+CLASSIFY_CHARS = 1500
+TITLE_CHARS = 300
+
+
+def question_body(text):
+    """The question itself out of its document's text: a written question's
+    PDF opens with the Sabor's covering letter to the minister and the
+    member's letter head (id 144: "U prilogu upućujem zastupničko pitanje
+    ..."), and the question follows its own heading "ZASTUPNIČKO PITANJE".
+    The text after the last such heading; the whole text when there is none."""
+    text = text or ""
+    heads = list(_HEADING.finditer(text))
+    body = text[heads[-1].end():] if heads else text
+    return "\n".join(" ".join(ln.split()) for ln in body.splitlines() if ln.strip())
+
+
+def untitled_title(body):
+    """A title for an untitled card: the first sentence of the question's own
+    text of at least eight words (an oral question opens "Hvala lijepo
+    gospodine potpredsjedniče."), clipped to TITLE_CHARS; None for no text."""
+    flat = " ".join((body or "").split())
+    if not flat:
+        return None
+    sentences = [s.strip() for s in _SENTENCE.findall(flat)] or [flat]
+    pick = next((s for s in sentences if len(s.split()) >= 8), sentences[0])
+    return pick if len(pick) <= TITLE_CHARS else pick[:TITLE_CHARS - 1].rstrip() + "…"
+
+
+def fonogram_question(page, asker):
+    """The asker's own words in an oral question's per-question transcript
+    (their turns, joined), or None when the transcript is another member's or
+    has none of theirs."""
+    head, _date_, ts = fonogram_turns(page)
+    if not ts or not head or not asker or _f(asker) not in _f(head):
+        return None
+    mine = [t["text"] for t in ts if _f(t["speaker"]) == _f(asker) and t["text"]]
+    return "\n".join(mine) or None
 
 
 def split_official(value):
