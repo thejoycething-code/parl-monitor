@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 5065707800,
+      "bytes": 5065707819,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8056,10 +8056,20 @@
         "whatson"
       ],
       "files": 171211,
-      "parts": 35,
+      "parts": 36,
       "published_by": "local",
-      "published_utc": "2026-12-22T23:55:38Z",
-      "sha256": "9f12e52cca846fe41e6d0a1b432dd3c4b10119aaeb70d40e8517048f935e5b38"
+      "published_utc": "2026-12-23T00:09:21Z",
+      "sha256": "18f2c0210f620f484ca550eb0085ea8dc29aa24ef5f36e10209f753735f50a8d"
+    },
+    "2026-12-23": {
+      "bytes": 1076330,
+      "feeds": [
+        "es-amendment-text"
+      ],
+      "files": 58,
+      "published_by": "local",
+      "published_utc": "2026-12-23T00:09:21Z",
+      "sha256": "fa94c61b7470fcd92c7fecec87ad73c1eec20be6021cece19d6b9f13034c653c"
     },
     "captions": {
       "bytes": 2236753,
