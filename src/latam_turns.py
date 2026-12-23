@@ -134,8 +134,13 @@ def called(words, roster=()):
     out = []
     for i in range(1, len(words) - 3):
         titled = _f(words, i) in MEMBER
-        start = i - 1 if titled and _f(words, i - 1) in ("si", "bien", "adelante") else i     # "Sí, diputada Moroa."
-        if not _ends(words, start - 1) or not titled and (not roster or not words[i][1][:1].isupper()) \
+        j = i - 1
+        while titled and j > i - 3 and _f(words, j) == "eh":
+            j -= 1                               # "Sí, adelante eh diputada Pérez Reyes." (Chihuahua, 17 December 2026)
+        start = j if titled and _f(words, j) in ("si", "bien", "adelante") else i     # "Sí, diputada Moroa."
+        # "Presidente Sí, adelante diputada ...": the member's aside, then the chair's "sí," with no stop before it
+        yes = titled and _f(words, start) == "adelante" and _f(words, start - 1) == "si" and words[start - 1][1].endswith(",")
+        if not (_ends(words, start - 1) or yes) or not titled and (not roster or not words[i][1][:1].isupper()) \
                 or titled and _ends(words, i):
             continue
         k, name = i + 1 if titled else i, []
@@ -150,7 +155,12 @@ def called(words, roster=()):
             k += 1
             if _ends(words, k - 1):
                 break
-        if not name or not _ends(words, k - 1):
+        invited = titled and start < i and _f(words, start) == "adelante"
+        # the transcript may run the invitation into the member's reply, unstopped (Chihuahua's Programación,
+        # Presupuesto y Hacienda Pública, 17 December 2026): "Sí, adelante diputada Pérez Reyes Gracias, solamente ..."
+        unstopped = invited and words[min(k, len(words) - 1)][1][:1].isupper() and _f(words, k) in (
+            "gracias", "muchas", "buenos", "buenas", "con")
+        if not name or not (_ends(words, k - 1) or unstopped):
             continue
         reply = [_f(words, j) for j in range(k, k + 7)]     # "Sí, comenzamos. Sí. Muy breve, presidente."
         if titled and start < i and _f(words, start) == "adelante":
