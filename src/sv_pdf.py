@@ -229,6 +229,10 @@ class _Doc:
         self._fonts[num] = f
         return f
 
+    def base_font(self, num):
+        m = re.search(rb"/BaseFont\s*/([^\s/<>\[]+)", self.objs.get(num, b""))
+        return m.group(1).decode("latin-1") if m else str(num)
+
     def pages(self):
         root = None
         for num, body in self.objs.items():
@@ -257,11 +261,63 @@ class _Doc:
         body = self.objs[num]
         res = self.deref(body, b"Resources") or body
         fdict = self.deref(res, b"Font")
-        fonts = {name.decode(): self.font(int(ref))
-                 for name, ref in re.findall(rb"/([^\s/<>]+)\s*(\d+)\s+0\s+R", fdict)}
+        refs_of = {name.decode(): int(ref)
+                   for name, ref in re.findall(rb"/([^\s/<>]+)\s*(\d+)\s+0\s+R", fdict)}
+        fonts = {name: self.font(ref) for name, ref in refs_of.items()}
+        _repair_cmaps({self.base_font(ref): fonts[name] for name, ref in refs_of.items()})
         m = re.search(rb"/Contents\s*(\[[^\]]*\]|\d+\s+0\s+R)", body)
         refs = [int(x) for x in re.findall(rb"(\d+)\s+0\s+R", m.group(1))] if m else []
         return b"\n".join(self.stream(r) for r in refs), fonts
+
+
+# THE ASAMBLEA'S "MEETING REPORTER" PDFs OF 2018-21 (23 December 2026) draw
+# with Calibri and Calibri,Bold as Identity-H fonts, glyph ids straight from
+# the system font, and ship ToUnicode maps that are wrong in two ways:
+#   * the bold font's map is shuffled ('SI:' reads 'SIs', 'Individuales'
+#     'Iadcvcduales'), the same glyph ids the regular font maps correctly;
+#     a shuffled map gives two different glyphs one letter, which a sound
+#     one does not, so a bold font with such clashes that its regular
+#     sibling resolves takes the sibling's map;
+#   * Calibri's 'ti' and 'tí' ligatures (glyphs 415 and 417) map to 't'
+#     alone ('Portllo', 'Martnez' for Portillo, Martínez).
+CALIBRI_LIGATURES = {415: "ti", 417: "tí"}
+
+
+def _family(base):
+    base = base.split("+", 1)[-1]
+    return re.split(r"[,-]", base, 1)[0], base != re.split(r"[,-]", base, 1)[0]
+
+
+def _clashes(cmap):
+    seen, out = {}, set()
+    for gid, ch in cmap.items():
+        if ch.isalpha() and len(ch) == 1:
+            if ch in seen:
+                out.update((gid, seen[ch]))
+            seen.setdefault(ch, gid)
+    return out
+
+
+def _repair_cmaps(by_base):
+    plain = {}
+    for base, f in by_base.items():
+        fam, styled = _family(base)
+        if f.cid and not styled:
+            plain[fam] = f
+    for base, f in by_base.items():
+        fam, styled = _family(base)
+        if not f.cid:
+            continue
+        if fam == "Calibri":
+            for gid, lig in CALIBRI_LIGATURES.items():
+                if f.cmap.get(gid) == "t":
+                    f.cmap[gid] = lig
+        sib = plain.get(fam)
+        if styled and sib is not None and sib is not f:
+            bad = _clashes(f.cmap)
+            if bad and any(g in sib.cmap and sib.cmap[g] != f.cmap[g] for g in bad) \
+                    and not _clashes({g: sib.cmap[g] for g in bad if g in sib.cmap}):
+                f.cmap = {g: sib.cmap.get(g, c) for g, c in f.cmap.items()}
 
 
 def _fragments(stream, fonts):
