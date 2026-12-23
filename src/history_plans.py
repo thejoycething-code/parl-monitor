@@ -982,7 +982,16 @@ QUESTIONS = [
          + (Period("sabor-11", "2024-05-15", WEEKLIES_FROM,
                    ("tools/hr_chamber.py", "--only", "questions", "--since", "2024-05-15",
                     "--until", WEEKLIES_FROM, "--budget-seconds", B), 5000,
-                   env={"HR_Q_FLOOR": "pitanja-floor-sabor-11"}),),
+                   env={"HR_Q_FLOOR": "pitanja-floor-sabor-11"}),
+            # 23 December 2026: cards with no subject line (2,582 with a PDF and
+            # 1,546 oral ones with a transcript in the Mini's archive, most of
+            # 2010-11 and 2014-15) were walked past unclassified; this window
+            # walks every id again from the top, reads only those, classified
+            # on the question's own text (tools/hr_chamber.untitled_text).
+            Period("untitled", "2010-01-01", WEEKLIES_FROM,
+                   ("tools/hr_chamber.py", "--only", "questions", "--since", "2010-01-01",
+                    "--until", WEEKLIES_FROM, "--budget-seconds", B), 20000,
+                   env={"HR_Q_FLOOR": "pitanja-floor-untitled"})),
          hosts=("edoc.sabor.hr",), after=answers("hr")),
     Plan("hu", "questions", "ready", "felicitas papers by term (K, I and every other paper)", "2006",
          "tools/hu_past_papers.py --term N: the public site's papers query takes the term "
