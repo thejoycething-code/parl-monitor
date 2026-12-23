@@ -255,9 +255,11 @@ def _capture_sql(n, name, d):
             q(pre + "_u"), t, old_k, new_k),
         "CREATE TRIGGER {0} AFTER DELETE ON {1} BEGIN {2} END".format(q(pre + "_d"), t, old_k),
     ]
-    if d["mode"] == "surrogate":
+    if d["mode"] in ("keyed", "surrogate"):
         # The row as it was before the job first touched it, so the merge can
-        # tell the job's own change of a row from another writer's row.
+        # tell the job's own change of a row from another writer's row
+        # (surrogate ids), and which columns the job really changed (keyed and
+        # surrogate: 23 December 2026, see _merged_rows).
         oldt = "{0}_old".format(pre)
         cols = d["cols"]
         first = note(oldt, cols, "OLD.{0}", key)
@@ -425,10 +427,13 @@ def _stage_captured(conn, n, name, cap_n, mode, key, views):
             "CREATE TABLE st.{0} AS SELECT {1} FROM {2} k WHERE NOT EXISTS "
             "(SELECT 1 FROM main.{3} m WHERE {4})".format(
                 de, ", ".join("k." + q(c) for c in key), keyt, t, _match("m", "k", key)))
-        if mode == "surrogate":
-            oldt = q("{0}_{1}_old".format(PREFIX, cap_n))
+        oldt = "{0}_{1}_old".format(PREFIX, cap_n)
+        if conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+                        (oldt,)).fetchone():
+            # A keyed table's old rows are there only when begin() ran with
+            # this code (a job begun before 23 December 2026 has none).
             conn.execute("CREATE TABLE st.{0} AS SELECT * FROM {1}".format(
-                q("old_{0}".format(n)), oldt))
+                q("old_{0}".format(n)), q(oldt)))
     rows = conn.execute("SELECT count(*) FROM st.{0}".format(up)).fetchone()[0]
     dels = conn.execute("SELECT count(*) FROM st.{0}".format(de)).fetchone()[0]
     return rows, dels
@@ -671,7 +676,7 @@ def _apply_all(conn, summary, log):
             if _count(conn, de):
                 conn.execute("DELETE FROM main.{0} WHERE ({1}) IN (SELECT {1} FROM {2})".format(
                     q(name), ", ".join(q(c) for c in key), de))
-            _upsert(conn, name, cols, key, up)
+            _upsert(conn, name, cols, key, _merged_rows(conn, name, cols, key, n, up))
         elif mode == "nokey":
             if name not in have:
                 raise Conflict("{0}: changed by the job but missing here".format(name))
@@ -705,6 +710,39 @@ def _apply_all(conn, summary, log):
     for (name,) in conn.execute("SELECT name FROM st._stage_drop").fetchall():
         if name in tables(conn):
             log("  {0}: dropped in the job's copy; kept here".format(name))
+
+
+def _merged_rows(conn, name, cols, key, n, up):
+    """The job's rows, with every column the job did not change taken from
+    this store instead.
+
+    23 December 2026: two El Salvador lanes began from the same store. The
+    first saved 4,154 re-read sv_divisions totals; the second had rewritten
+    the same rows (links and areas) from its older copy, and its merge put
+    every old total back, row by row, with no conflict. A column whose final
+    value in the job's copy IS its value when the job first touched the row
+    was not the job's change, so the latest store's value stands. Rows the
+    job inserted (no old row) and stages without old rows (begun with older
+    code) merge whole, as before."""
+    old = "st." + q("old_{0}".format(n))
+    if not conn.execute("SELECT 1 FROM st.sqlite_master WHERE type='table' AND name=?",
+                        ("old_{0}".format(n),)).fetchone():
+        return up
+    here = set(_target_cols(conn, name))
+    had = {r[1] for r in conn.execute("PRAGMA st.table_info({0})".format(q("old_{0}".format(n))))}
+    sets = [c for c in cols if c not in key and c in here and c in had]
+    if not sets:
+        return up
+    tmp = "temp." + q("_merge_{0}".format(n))
+    conn.execute("DROP TABLE IF EXISTS {0}".format(tmp))
+    conn.execute("CREATE TABLE {0} AS SELECT * FROM {1}".format(tmp, up))
+    conn.execute(
+        "UPDATE {0} AS u SET {1} FROM {2} AS o, main.{3} AS m WHERE {4} AND {5}".format(
+            tmp,
+            ", ".join("{0} = CASE WHEN o.{0} IS u.{0} THEN m.{0} ELSE u.{0} END".format(q(c))
+                      for c in sets),
+            old, q(name), _match("o", "u", key), _match("m", "u", key)))
+    return tmp
 
 
 def _count(conn, ref):

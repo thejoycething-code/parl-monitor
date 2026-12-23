@@ -75,6 +75,24 @@ class KeyedTests(Base):
                          [("br", "speeches", "2019", "done"), ("ni", "votes", "2020", "done")])
         self.assertEqual(out["rows"], 3)
 
+    def test_a_column_the_job_left_alone_keeps_another_writers_change(self):
+        # 23 December 2026: two El Salvador lanes from one store; the second
+        # rewrote rows (areas) and its merge put the first's totals back.
+        self.mine.execute("UPDATE speeches SET areas='[\"x\"]' WHERE speech_id='s1'")
+        self.mine.execute("UPDATE speeches SET text='two' WHERE speech_id='s2'")  # same value
+        self.theirs.execute("UPDATE speeches SET text='ONE', areas='[\"y\"]' WHERE speech_id='s1'")
+        self.theirs.execute("UPDATE speeches SET text='TWO' WHERE speech_id='s2'")
+        self.merge()
+        self.assertEqual(self.rows("SELECT speech_id, text, areas FROM speeches ORDER BY 1"),
+                         [("s1", "ONE", '["x"]'), ("s2", "TWO", "[]")])
+
+    def test_a_row_the_job_changed_then_changed_back_is_left_alone(self):
+        self.mine.execute("UPDATE speeches SET text='tmp' WHERE speech_id='s1'")
+        self.mine.execute("UPDATE speeches SET text='one' WHERE speech_id='s1'")
+        self.theirs.execute("UPDATE speeches SET text='theirs' WHERE speech_id='s1'")
+        self.merge()
+        self.assertEqual(self.rows("SELECT text FROM speeches WHERE speech_id='s1'"), [("theirs",)])
+
     def test_a_row_the_job_deleted_goes_and_no_other(self):
         self.mine.execute("DELETE FROM speeches WHERE speech_id='s2'")
         self.theirs.execute("INSERT INTO speeches VALUES ('t9', 'theirs', '[]')")
