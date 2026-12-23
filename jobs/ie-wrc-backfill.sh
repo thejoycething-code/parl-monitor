@@ -4,11 +4,14 @@
 # end, 3 s a request (about 3,000 decisions, two to three hours). Re-running is
 # safe: decisions held are not read again.
 #
-#   cd ~ && nohup ~/runner/parl-monitor/tools/mini_run.sh \
+#   cd ~ && JOB_TIMEOUT=15000 nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     ie-wrc-backfill >> ~/runner/logs/ie-wrc-backfill.log 2>&1 &
 #
 #     IE_WRC_SINCE   first date (default 1996-01-01)
 #     IE_WRC_BUDGET  seconds (default 14400)
+#     JOB_TIMEOUT    mini_run's limit: set it above IE_WRC_BUDGET (15000), or
+#                    mini_run's default of 3600 s stops the walk after an hour
+#                    and nothing is published
 # mini_run: collect-outside-lock
 set -o pipefail
 cd "$(dirname "$0")/.."
