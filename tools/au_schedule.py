@@ -98,8 +98,10 @@ OPEN_FOR_DISALLOWANCE = (
     "&$select=id,name,makingDate,collection,asMadeRegisteredAt"
     "&$expand=searchContexts($expand=openForDisallowance),authorisedBy($select=affectingTitleId)")
 SCRUTINY = FRL + "/titles('{0}')?$select=id,name&$expand=parliamentaryScrutiny"
-PARLIAMENTS = ("https://handbookapi.aph.gov.au/api/parliaments?$select=PID,Name,DateElection,"
-               "DateOpening,DateDissolution,ParliamentEnd&$orderby=PID%20desc&$top=2")
+# NO $select (23 December 2026): the Handbook's Azure gateway answers 403 to any query
+# carrying $select (its firewall rule, not a block on us; the same query without it
+# answers 200). parse_parliaments takes the fields it needs from the whole record.
+PARLIAMENTS = "https://handbookapi.aph.gov.au/api/parliaments?$orderby=PID%20desc&$top=2"
 PAGE_CAP = 500
 NO_DAY = "9999-12-31"
 HIDDEN_AREAS = (11,)

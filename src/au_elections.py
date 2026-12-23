@@ -45,8 +45,8 @@ import re
 
 FEED = "au-elections"
 INDEX_URL = "https://results.aec.gov.au/"
-HANDBOOK_PARLIAMENTS = ("https://handbookapi.aph.gov.au/api/parliaments?$select=PID,Name,DateElection,"
-                        "DateOpening,DateDissolution,ParliamentEnd")
+# No $select: the Handbook's gateway refuses it with a 403 (23 December 2026, tools/au_schedule.py).
+HANDBOOK_PARLIAMENTS = "https://handbookapi.aph.gov.au/api/parliaments"
 HANDBOOK_BYELECTIONS = ("https://handbookapi.aph.gov.au/api/recordsofservice?$filter=ROSTypeID%20eq%209%20and%20"
                         "contains(Text1,%27by-election%27)")
 FIRST_CSV_YEAR = 2004            # 2001 has no CSV downloads
