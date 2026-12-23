@@ -529,6 +529,12 @@ class Reader:
         nothing (20 December 2026)."""
         return True
 
+    def permanent(self, outcome):
+        """Whether a gap is the source's own, for good (23 December 2026): a
+        history run whose gaps are all permanent is done, its gaps still on
+        record and still retried by the weeklies. Only the reader knows."""
+        return False
+
     def fetch(self, row):
         raise NotImplementedError
 

@@ -147,6 +147,17 @@ class ReaderTest(unittest.TestCase):
         r = ch.make_reader(FakeClient([]))
         self.assertEqual(r.fetch({"key": "26.1", "business_id": 20260001}).status, "unreadable")
 
+    def test_a_long_closed_question_with_nothing_in_the_bulletin_is_permanent(self):
+        from src import pq_answers
+        o = pq_answers.Outcome("19.3545", "2019-05-02", "t", "unreadable")
+        o.gap = "could not read the answer (19.3545: closed with no response text; 0 Bulletin subject(s) for the business)"
+        self.assertTrue(ch._permanent(o, today="2026-12-23"))
+        o.gap = o.gap.replace("0 Bulletin subject(s) for the business", "no Federal Council turn under Bulletin subject 16332")
+        self.assertTrue(ch._permanent(o, today="2026-12-23"))
+        self.assertFalse(ch._permanent(o, today="2019-06-01"), "a recent one may still come")
+        o.gap = o.gap.replace("no Federal Council turn under", "no Bulletin transcript yet for")
+        self.assertFalse(ch._permanent(o, today="2026-12-23"), "a transcript can still come")
+
     def test_url_filter(self):
         url = ch.business_url([20263867, 20267930])
         self.assertIn("ID%20eq%2020263867%20or%20ID%20eq%2020267930", url)

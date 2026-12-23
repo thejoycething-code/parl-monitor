@@ -212,6 +212,19 @@ def od_key(doc):
     return "{0}-{1}-{2}".format(leg, dept.zfill(4), num.zfill(4))
 
 
+def same_question_moved(doc, od_id, key, date):
+    """Whether a record whose department number differs from the key's is
+    still the question: its own id is the one stored for it, and its
+    legislature, number and deposit date are the question's. 23 December
+    2026: 117 questions of early 2019 (Michel I to Michel II) re-read with a
+    department number other than the one they were filed under, so every
+    re-check was refused as another question."""
+    leg, _, num = (key.split("-") + ["", "", ""])[:3]
+    return bool(doc.get("SDOCNAME") == od_id and doc.get("LEGISL") == leg
+                and (doc.get("QUESTNUM") or "").zfill(4) == num
+                and date and _iso8(doc.get("DEPOTDAT")) == str(date)[:10])
+
+
 def od_page_id(doc):
     """The main site's dossier id for the question's page: '<leg>-<bulletin or
     Bxxx>-<DEPTNUM>-<QUESTNUM>-<DOCNAME>' (the page ignores the bulletin part)."""
@@ -318,10 +331,14 @@ class BelgiumReader(pq_answers.Reader):
             # 23 December 2026: the open data answers 204, no content, for some 45
             # records of the 54th legislature; the question's own page is read instead.
             return None
-        if od_key(doc) != key:
+        if od_key(doc) != key and not same_question_moved(doc, od_id, key, row.get("date")):
             return pq_answers.unreadable("open-data record {0} is not question {1}".format(
                 od_id, key), [key, od_id])
-        return od_answer(doc, row.get("url"))
+        a = od_answer(doc, row.get("url"))
+        if a.refs and a.refs[0] != key:
+            a.refs = [key] + [r for r in a.refs[1:] if r != key] + [od_key(doc) or ""]
+            a.refs = [r for r in a.refs if r]
+        return a
 
     def _page(self, url, key, lang):
         raw = self.client.get_bytes(url, FEED, "qrva-{0}-{1}".format(key, lang), archive=False)
