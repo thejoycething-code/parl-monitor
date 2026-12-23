@@ -1639,6 +1639,8 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   is read by its words ("Minister Respons Strategic Infrastructure, Energy and Supply Chain" is Caroline Wawzonek's).
   Day 109 of the first session: six of seven ministers found (Kuptana 11 answers, the Premier 9, Wawzonek 7 with her
   statement and bills, Rodgers 5, Cleveland 3, MacDonald 3; McKay wasn't asked).
+- **A point of order names the member** (23 December 2026): "a palavra, pela ordem, deputado Sargento Lima" (Santa
+  Catarina, 15 December). Tested live there: Mário Mota, Volnei Weber and, after this fix, Sargento Lima.
 - **Latin American chairs' "adelante" with a filler** (23 December 2026): "Sí, adelante eh diputada Pérez Reyes."
   (Chihuahua's Programación, Presupuesto y Hacienda Pública, 17 December) is a call, as is the same run into the
   member's "Gracias" with no stop. Tested live: Guatemala's Congreso (17 December: Guerrero, Aldana, Gutiérrez),
