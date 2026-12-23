@@ -538,6 +538,19 @@ class EndToEndTests(unittest.TestCase):
             self.assertIn(t, db.TABLES)
 
 
+
+class ObjectStreamTests(unittest.TestCase):
+    """23 December 2026: 69 vote PDFs of 2015-21 (Acrobat PDFMaker for Word,
+    PDF 1.5) keep their pages in compressed object streams, so the reader
+    found no pages and logged "no positions read"."""
+
+    def test_a_packed_vote_pdf_is_read(self):
+        got = sv.parse_vote_pdf(fixture("sv-180123_102302_-757750079.pdf"))
+        self.assertEqual(got["totals"], {"SI": 59, "NO": 0, "ABST": 0, "No Votado": 21})
+        self.assertEqual(len(got["positions"]), 80)
+        self.assertEqual(sum(1 for p in got["positions"] if p[2] == "SI"), 59)
+        self.assertIn(("Rodolfo Parker", "PDC", "No Votado"), got["positions"])
+
 if __name__ == "__main__":
     unittest.main()
 
