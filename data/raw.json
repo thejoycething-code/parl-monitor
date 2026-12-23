@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 195653046,
+      "bytes": 195759153,
       "feeds": [
         "au-states",
         "ch-pq-answers",
@@ -8082,11 +8082,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 7431,
-      "parts": 19,
+      "files": 7449,
+      "parts": 20,
       "published_by": "local",
-      "published_utc": "2026-12-23T04:51:49Z",
-      "sha256": "813818241fed7331fe46a51bb6d900a7047be1ab2da1950ac74a74ee23794221"
+      "published_utc": "2026-12-23T04:54:53Z",
+      "sha256": "76a8b999b0ca51abf77fcccd0f26736f5a90ff545b4d8b7cede8d968d63fee07"
     },
     "captions": {
       "bytes": 2236753,
