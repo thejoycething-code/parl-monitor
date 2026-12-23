@@ -45,7 +45,6 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Janis Irwin](janis-irwin-0910.md) | NDP | Edmonton-Highlands-Norwood | sitting | 6 | 33 | 46 |
 | [Brian Jean](brian-jean-0882.md) | UC | Fort McMurray-Lac La Biche | sitting | 7 | 35 | 2 |
 | [Jennifer Johnson](jennifer-johnson-0972.md) | UC | Lacombe-Ponoka | sitting | 7 | 34 | 4 |
-| [Matt Jones](matt-jones-0923.md) | UC | Calgary-South East | sitting | 7 | 27 | 5 |
 | [Kyle Kasawski](kyle-kasawski-0967.md) | NDP | Sherwood Park | sitting | 5 | 31 | 4 |
 | [Samir Kayande](samir-kayande-0968.md) | NDP | Calgary-Elbow | sitting | 3 | 11 | 3 |
 | [Adriana LaGrange](adriana-lagrange-0924.md) | UC | Red Deer-North | sitting | 7 | 40 | 36 |
@@ -172,6 +171,7 @@ Legislative Assembly of Alberta. One profile per member with a record on our gro
 | [Jeff Johnson](jeff-johnson-0778.md) | Jeff | Athabasca-Sturgeon-Redwater | former | 0 | 5 | 6 |
 | [Linda Johnson](linda-johnson-0801.md) | Linda | Calgary-Glenmore | former | 0 | 4 | 0 |
 | [Arthur J. Johnston](arthur-j-johnston-0734.md) | Arthur J. | Calgary-Hays | former | 0 | 1 | 0 |
+| [Matt Jones](matt-jones-0923.md) | UC | Calgary-South East | former | 7 | 27 | 5 |
 | [Darshan Kang](darshan-kang-0762.md) | Darshan | Calgary-McCall | former | 2 | 3 | 7 |
 | [Anam Kazim](anam-kazim-0903.md) | Anam | Calgary-Glenmore | former | 4 | 23 | 0 |
 | [Donna Kennedy-Glans](donna-kennedy-glans-0802.md) | Donna | Calgary-Varsity | former | 0 | 4 | 2 |

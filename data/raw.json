@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 317044438,
+      "bytes": 318004264,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8090,6 +8090,7 @@
         "br-chamber",
         "br-rollcalls",
         "ca-agenda",
+        "ca-regional-agenda",
         "ch-agenda",
         "ch-cantons",
         "ch-chamber",
@@ -8158,6 +8159,8 @@
         "pl-pq-answers",
         "pl-regions",
         "pl-rollcalls",
+        "prov-bc",
+        "prov-pe",
         "pt-agenda",
         "pt-govdocs",
         "pt-regional-agenda",
@@ -8177,11 +8180,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 23809,
-      "parts": 37,
+      "files": 23818,
+      "parts": 38,
       "published_by": "local",
-      "published_utc": "2026-12-23T10:58:47Z",
-      "sha256": "30343f417ea4cf786f22102aa01c016fb2c9b46acffec417eb6dad5b5aee3226"
+      "published_utc": "2026-12-23T11:32:46Z",
+      "sha256": "192c2bd7d68d41fdf1a6c814016f610c1b571f54541b3571099d564ce9d79e5c"
     },
     "captions": {
       "bytes": 2236753,

@@ -4,7 +4,7 @@ Alberta, Legislative Assembly of Alberta. From the parliamentary monitor's store
 
 - **Party:** UC; latest seen in the member list
 - **Constituency:** Calgary-South East
-- **Status:** sitting, on the legislature's current list
+- **Status:** former member
 - **Role:** Member of the Legislative Assembly (MLA)
 - **Source id:** `0923`
 
@@ -13,7 +13,7 @@ Alberta, Legislative Assembly of Alberta. From the parliamentary monitor's store
 Each Legislature the store holds them in, as its source gives the party and seat (a roster or member page; an undated party is the list's, not dated at any vote).
 
 - 30th Legislature: United Conservative, Calgary-South East; 16 April 2019 to now (member-page)
-- 31th Legislature: United Conservative, Calgary-South East; 16 April 2019 to now (member-page)
+- 31th Legislature: United Conservative, Calgary-South East; 16 April 2019 to 15 December 2026 (member-page)
 
 ## 5CA placement
 

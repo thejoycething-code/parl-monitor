@@ -16,7 +16,7 @@ Each Legislature the store holds them in, as its source gives the party and seat
 
 ## 5CA placement
 
-- Sex based rights (Manitoba): **+**: a vote, 18 months ago; strong (recorded vote, human-confirmed reading).
+- Sex based rights (Manitoba): **+**: a vote, 19 months ago; strong (recorded vote, human-confirmed reading).
 - From the provincial sheets (data/5ca/prov-5ca-mb-*.csv, tools/prov_5ca.py).
 
 ## Votes on our ground (3)
