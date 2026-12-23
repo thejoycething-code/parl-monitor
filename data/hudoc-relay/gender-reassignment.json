@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-22",
+ "fetched_on": "2026-12-23",
  "reply": {
   "message": null,
   "resultcount": 4,
@@ -12,7 +12,7 @@
      "doctype": "HEJUD",
      "itemid": "001-254053",
      "kpdate": "2026-12-17T00:00:00",
-     "rank": "6.526804",
+     "rank": "6.5258627",
      "respondent": "CZE"
     }
    },
@@ -24,7 +24,7 @@
      "doctype": "PR",
      "itemid": "003-8680204-12381813",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "17.271557",
+     "rank": "17.281597",
      "respondent": null
     }
    },
@@ -36,7 +36,7 @@
      "doctype": "HEJUD",
      "itemid": "001-253222",
      "kpdate": "2026-11-03T00:00:00",
-     "rank": "15.00015",
+     "rank": "15.004165",
      "respondent": "HUN"
     }
    },
@@ -48,12 +48,12 @@
      "doctype": "PR",
      "itemid": "003-8676117-12375063",
      "kpdate": "2026-10-28T00:00:00",
-     "rank": "16.235386",
+     "rank": "16.243557",
      "respondent": null
     }
    }
   ]
  },
- "start": "2026-09-23",
+ "start": "2026-09-24",
  "term": "gender reassignment"
 }
