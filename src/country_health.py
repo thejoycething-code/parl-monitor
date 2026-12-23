@@ -149,8 +149,12 @@ def cadence(job, pipelines=None, root=ROOT):
 
 # --- what the logs say -------------------------------------------------------
 
-def job_states(runs, jobs, now, running_job=None, pipelines=None, root=ROOT):
-    """{job: state} for each job named. runs: health_summary.read_mini_full."""
+def job_states(runs, jobs, now, running_job=None, pipelines=None, root=ROOT, sweep_oks=None):
+    """{job: state} for each job named. runs: health_summary.read_mini_full.
+    sweep_oks: health_summary.read_sweep_oks, {job: [started]} for its clean runs
+    inside a daily sweep; they count as good runs for staleness only, never as the
+    job's latest outcome (a failed weekly stays failed)."""
+    sweep_oks = sweep_oks or {}
     by_job = {}
     for job, started, outcome, gaps in runs or ():
         by_job.setdefault(job, []).append((started, outcome, gaps))
@@ -162,7 +166,7 @@ def job_states(runs, jobs, now, running_job=None, pipelines=None, root=ROOT):
         if mine:
             started, outcome, gaps = mine[-1]
             st.update(last=started, outcome=outcome, gaps=list(gaps))
-            oks = [s for s, o, _g in mine if o == "ok"]
+            oks = sorted([s for s, o, _g in mine if o == "ok"] + list(sweep_oks.get(job, ())))
             st["last_ok"] = oks[-1] if oks else None
             if outcome.startswith("FAILED"):
                 st["status"] = "failed"
@@ -388,7 +392,7 @@ def all_jobs():
     return jobs
 
 
-def section(runs, found, now, when, running_job=None, pipelines=None, root=ROOT):
+def section(runs, found, now, when, running_job=None, pipelines=None, root=ROOT, sweep_oks=None):
     """(lines of the "Country editions" section, the overdue items left for the
     general list). runs: read_mini_full (None when there are no logs); found:
     overdue_found (None when the store is unreadable)."""
@@ -400,7 +404,7 @@ def section(runs, found, now, when, running_job=None, pipelines=None, root=ROOT)
         out.append("• no Mini logs found, so the country jobs are unknown")
         states = None
     else:
-        states = job_states(runs, jobs, now, running_job, pipelines, root)
+        states = job_states(runs, jobs, now, running_job, pipelines, root, sweep_oks)
     editions = edition_ages(now.date(), root)
     for name, ccs, backfills in REGIONS:
         out += region_lines(name, ccs, backfills, states, editions, mine, now, when)
