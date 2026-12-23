@@ -1336,3 +1336,22 @@ class PolandAdditionalReportNeverPrinted2021(unittest.TestCase):
             raise RuntimeError("HTTP Error 503: Service Unavailable")
         r._record = record
         self.assertTrue(r._exists(9, "1774-A"))
+
+
+class PolandSenateWordListNumbersLost2010(unittest.TestCase):
+    TEXT = ("U C H W A Ł A\nSENATU RZECZYPOSPOLITEJ POLSKIEJ\n\nSenat, po rozpatrzeniu ustawy, wprowadza do jej "
+            "tekstu następujące poprawki:\n\n\n"
+            "w art. 1 w pkt 3 w lit. j, w pkt 17 skreśla się wyrazy \"w szczególności\";\n\n\n\n"
+            "w art. 1 w pkt 6:\na) w zdaniu wstępnym wyrazy \"ust. 1 i 2\" zastępuje się wyrazami \"ust. 1 - 3\",\n"
+            "b) po ust. 2 dodaje się ust. 3 w brzmieniu:\n\"3. Uprawnienie.\";\n\n\n\n"
+            "w art. 3 w pkt 5 wyrazy \"14-16\" zastępuje się wyrazami \"14, 15\".\n\n\n\n"
+            "\tMARSZAŁEK SENATU\n\nBogdan BORUSEWICZ\nUzasadnienie\n\nPoprawka nr 2 zmienia sposób.\n")
+
+    def test_blocks_after_blank_lines_are_the_poprawki(self):
+        got = pl.senate_doc_blocks(self.TEXT)
+        self.assertEqual(sorted(got), [1, 2, 3])
+        self.assertTrue(got[2].startswith("w art. 1 w pkt 6: a) w zdaniu"))
+        self.assertTrue(got[3].endswith("\"14, 15\"."))
+
+    def test_a_block_that_is_no_change_reads_nothing(self):
+        self.assertEqual(pl.senate_doc_blocks(self.TEXT.replace("w art. 3 w pkt 5", "Ponadto Senat")), {})
