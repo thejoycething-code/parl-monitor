@@ -22,6 +22,11 @@ its former site; the Internet Archive kept the files (tools/hn_votes.py, 15
 December 2026). hn_divisions and hn_votes hold those votes of 2012 to
 January 2014 and nothing later.
 
+ATTENDANCE, 2012 TO 2018. The same board printed a conference report for each
+sitting: every deputy's log-in and log-out, and each time they spoke. The
+Internet Archive kept 425 of them (tools/hn_attendance.py, 23 December 2026);
+hn_att_sittings holds one row a report and hn_attendance one a deputy.
+
 KEYS. A legislative file is keyed on the Congreso's own internal id
 (`legislativeProjectId`, 1319) and carries its public number
 (`EXP-2026-1241`), which is what the watchlist uses: a number is exact, a
@@ -150,6 +155,31 @@ SCHEMA = (
         position     TEXT NOT NULL,       -- 'Sí' / 'No' / 'Abstención'
         PRIMARY KEY (division_key, member_key)
     ) WITHOUT ROWID""",
+    """CREATE TABLE IF NOT EXISTS hn_att_sittings (
+        sitting_key  TEXT PRIMARY KEY,    -- 'hn-att-2015-02-18-<hash of the file>': one conference report
+        date         TEXT NOT NULL,
+        sitting      TEXT,                -- 'SESION ORDINARIA MIERCOLES 18 DE FEBRERO 2015', as printed
+        started      TEXT,                -- '15:53:48', the conference's
+        ended        TEXT,                -- NULL when the report was printed before the sitting closed
+        delegates    INTEGER,             -- the report's own count; NULL when printed before the close
+        complete     INTEGER,             -- 1 when the names read equal that count
+        url          TEXT,                -- the Internet Archive's copy
+        first_seen   TEXT,
+        last_seen    TEXT
+    )""",
+    """CREATE TABLE IF NOT EXISTS hn_attendance (
+        sitting_key  TEXT NOT NULL,
+        member_key   TEXT NOT NULL,       -- 'name/<words>', as hn_votes
+        name         TEXT,                -- as the report prints it
+        role         TEXT,                -- 'Diputado', '1er. Secretario', ... verbatim
+        first_in     TEXT,                -- '16:32:52', the first log-in
+        last_out     TEXT,                -- the last log-out; NULL when none is printed
+        seconds      INTEGER,             -- the durations printed, added up
+        logins       INTEGER,
+        spoke        INTEGER,             -- how many times the report has them speaking ('Habla:')
+        PRIMARY KEY (sitting_key, member_key)
+    ) WITHOUT ROWID""",
+    "CREATE INDEX IF NOT EXISTS hn_attendance_member ON hn_attendance (member_key)",
     "CREATE INDEX IF NOT EXISTS hn_divisions_date ON hn_divisions (date)",
     "CREATE INDEX IF NOT EXISTS hn_votes_member ON hn_votes (member_key)",
     "CREATE INDEX IF NOT EXISTS hn_agenda_items_room ON hn_agenda_items (room_id)",
@@ -158,7 +188,7 @@ SCHEMA = (
 )
 
 TABLES = ("hn_members", "hn_sessions", "hn_agenda_items", "hn_bills", "hn_news",
-          "hn_gazette", "hn_divisions", "hn_votes")
+          "hn_gazette", "hn_divisions", "hn_votes", "hn_att_sittings", "hn_attendance")
 
 
 def ensure_schema(conn):

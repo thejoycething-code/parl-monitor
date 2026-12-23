@@ -1363,6 +1363,8 @@ EXEMPT = {
                           "years pass with none, so an old last_seen is not a fault",
     "hn_divisions": "the Honduran Congreso's voting board of 2012 and 2013, read once from archived copies "
                     "(tools/hn_votes.py); nothing later was ever published",
+    "hn_att_sittings": "the Honduran Congreso's conference reports of 2012 to 2018 (who logged in), read once "
+                       "from archived copies (tools/hn_attendance.py); nothing later was ever published",
     "la_votes": "members' names on London Assembly votes, written with their la_divisions row",
     "uk_council_meetings": "UK council meetings read by tools/uk_councils_pull.py, one row per meeting; "
                            "holiday weeks add none (the UK councils heartbeat is the pipeline's own)",
