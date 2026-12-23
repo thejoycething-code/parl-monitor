@@ -76,6 +76,8 @@ sys.path.insert(0, ROOT)
 
 from src import db, drain, filter as filt, sv_pdf, sv_store  # noqa: E402
 from src import sweep  # noqa: E402  (daily sweeps, 16 December 2026)
+from src import chamber_store as cs  # noqa: E402
+from src import history_backfill as hb  # noqa: E402
 from src.http import FetchError, HttpClient  # noqa: E402
 from src.robots_guard import guard  # noqa: E402
 
@@ -847,8 +849,14 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
     return read, gaps
 
 
-def pull_positions(conn, client, today, legislature, log=print, budget=None, limit=None):
-    """Fetch and parse every stored vote's PDF not yet read. Returns (read, gaps)."""
+def pull_positions(conn, client, today, legislature, log=print, budget=None, limit=None, perm=None):
+    """Fetch and parse every stored vote's PDF not yet read. Returns (read, gaps).
+
+    `perm`, a list, collects the gaps that are the source's own (23 December
+    2026): a vote PDF the Assembly's own list links but its server answers
+    404 (37, the same ones every run since 9 December), or a PDF that prints
+    no names (82). Rereading records them again, so a history period whose
+    every gap is one of these is done."""
     # Votes read before two names a line were split (22 December 2026) hold
     # about half their members, two names run together in each row: read again.
     conn.execute("UPDATE sv_divisions SET positions=NULL WHERE legislature=? AND positions IS NOT NULL "
@@ -879,15 +887,21 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
         try:
             raw = client.get_bytes(url, FEED, key, archive=True)   # SV5
         except FetchError as exc:
-            _gap(conn, today, "vote PDF {0}: {1}".format(key, str(exc)[:200]))
+            gone = cs.not_found(exc)
+            _gap(conn, today, "vote PDF {0}: {1}{2}".format(
+                key, str(exc)[:200], " (missing at the source)" if gone else ""))
             log("  [gap] vote PDF {0}: {1}".format(key, str(exc)[:120]))
             gaps += 1
+            if gone and perm is not None:
+                perm.append(key)
             continue
         parsed = parse_vote_pdf(raw)
         if not parsed or not parsed["positions"]:
             _gap(conn, today, "vote PDF {0}: no positions read".format(key))
             log("  [gap] vote PDF {0}: no positions read".format(key))
             gaps += 1
+            if parsed is not None and perm is not None:
+                perm.append(key)            # a readable file that prints no names
             continue
         store_positions(conn, key, parsed)
         conn.commit()
@@ -994,14 +1008,18 @@ def main(argv=None):
     gaps += g
     print("  session archive: {0} sitting days read".format(read))
     if not args.index_only:
-        read, g = pull_positions(conn, client, today, leg, budget=budget, limit=args.limit)
-        gaps += g
+        perm = []
+        read, g = pull_positions(conn, client, today, leg, budget=budget, limit=args.limit, perm=perm)
         print("  vote PDFs: {0} read".format(read))
     n = link_divisions(conn)
     conn.commit()
     print("  linked {0} votes to their dictamen or pieza".format(n))
     summary(conn)
-    print("sv-rollcalls: done, {0} gap(s)".format(gaps))
+    print("sv-rollcalls: done, {0} gap(s)".format(gaps + g if not args.index_only else gaps))
+    if not args.index_only:
+        if gaps == 0 and g and len(perm) == g and not budget.exhausted():
+            print(hb.permanent_line(g, "vote PDFs missing or printing no names at the source"))
+        gaps += g
     return 3 if gaps else 0
 
 
