@@ -1,4 +1,13 @@
-"""Ireland: judgments of the Supreme Court and the Court of Appeal.
+"""Ireland: judgments of the Supreme Court, the Court of Appeal and (since 23
+December 2026) the High Court.
+
+THE HIGH COURT (23 December 2026, Chris: "What can we do to solve the Bailii
+gap"): BAILII's list has stalled since mid-October, and Irish Legal News is
+the one current source left. Of its last 75 case reports (20 July to 21
+December 2026) 35 were "High Court:" and 5 had no colon at all ("Supreme
+Court opines on ..."); the reader kept neither. It now keeps both, and
+BAILII's High Court rows too when its list moves again. MAX_DETAIL rose
+from 8 to 20 to match.
 
 WHY NOT courts.ie (3 November 2026): the Courts Service replaced its
 Judgments and Determinations site with https://judgments.courts.ie/ on 28
@@ -32,7 +41,7 @@ THE INTERIM SOURCES (probed 3 November 2026 from Chris's MacBook, honest UA):
     https://www.irishlegal.com/category/case-reports (robots.txt allows
     everything; no feed): about one report a working day across the Irish
     courts, a selection, not every judgment. The reader keeps the headlines
-    that begin "Supreme Court:" or "Court of Appeal:", reads each report (at
+    that begin "Supreme Court", "Court of Appeal" or "High Court", reads each report (at
     most MAX_DETAIL a run, THROTTLE apart) for its "About this case" box
     (Citation, Court, Judge) and its standfirst and opening paragraphs, which
     are the text classified (never shown in an edition). The box's judgment
@@ -58,28 +67,28 @@ from src import courts
 from src.http import FetchError
 from src.court_sources.ie_official import SOURCE as OFFICIAL_SOURCE
 
-COURT = "Supreme Court and Court of Appeal of Ireland"
+COURT = "Supreme Court, Court of Appeal and High Court of Ireland"
 SOURCE = "BAILII recent decisions (Ireland); Irish Legal News case reports"
 BAILII = "https://www.bailii.org"
 BAILII_LIST = BAILII + "/recent-decisions-ie.html"
 IL_LIST = "https://www.irishlegal.com/category/case-reports"
 THROTTLE = {"www.bailii.org": 5.0, "www.irishlegal.com": 5.0}
-COURTS = {"IESC": "Supreme Court", "IECA": "Court of Appeal"}
-IL_PREFIXES = ("Supreme Court", "Court of Appeal")
-MAX_DETAIL = 8
+COURTS = {"IESC": "Supreme Court", "IECA": "Court of Appeal", "IEHC": "High Court"}
+IL_PREFIXES = ("Supreme Court", "Court of Appeal", "High Court")
+MAX_DETAIL = 20
 MAX_IL_PAGES = 3
 STALE_DAYS = 21
 OPENING_CHARS = 2500
 MONTHS = {m: i for i, m in enumerate(("january february march april may june july august "
                                       "september october november december").split(), 1)}
-BAILII_ROW = re.compile(r'<li><a href="(/ie/cases/(IESC|IECA)/(\d{4})/\d{4}(?:IESC|IECA)(\d+)[^"]*)">'
+BAILII_ROW = re.compile(r'<li><a href="(/ie/cases/(IESC|IECA|IEHC)/(\d{4})/\d{4}(?:IESC|IECA|IEHC)(\d+)[^"]*)">'
                         r'(.*?)</a></li>', re.S)
-BAILII_TAIL = re.compile(r"\s*\((Approved|Unapproved)\)\s*\[\d{4}\]\s*IE(?:SC|CA)\s*\d+\s*"
+BAILII_TAIL = re.compile(r"\s*\((Approved|Unapproved)\)\s*\[\d{4}\]\s*IE(?:SC|CA|HC)\s*\d+\s*"
                          r"\((\d{1,2}) (\w+) (\d{4})\)\s*$")
 IL_ROW = re.compile(r'<div class="sfn-news-box__content">.*?<time datetime="(\d{4}-\d{2}-\d{2})"'
                     r'.*?<h3>\s*<a href="(https://www\.irishlegal\.com/articles/[^"]+)">(.*?)</a>', re.S)
 IL_FIELD = re.compile(r'<li><span class="text-uppercase">([^<:]+):?</span><div>(.*?)</div></li>', re.S)
-CITATION = re.compile(r"\[(\d{4})\]\s*(IESC|IECA)\s*(\d+)")
+CITATION = re.compile(r"\[(\d{4})\]\s*(IESC|IECA|IEHC)\s*(\d+)")
 
 
 def _plain(fragment):
@@ -133,6 +142,12 @@ def parse_il_list(page_html):
         court = headline.split(":", 1)[0].strip()
         if ":" in headline and court in IL_PREFIXES:
             got.append((date, url, headline))
+            continue
+        # "Supreme Court opines on causation ..." (23 December 2026: 5 of 75
+        # reports had no colon); "NI High Court: ..." never matches.
+        lead = next((c for c in IL_PREFIXES if headline.startswith(c + " ")), None)
+        if lead:
+            got.append((date, url, "{0}: {1}".format(lead, headline)))
     return got, (min(dates) if dates else None)
 
 

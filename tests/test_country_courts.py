@@ -434,6 +434,27 @@ class ReaderTests(unittest.TestCase):
         self.assertIn("interest rate variation clause", body)
         self.assertNotIn("www2.courts.ie", body)
 
+    def test_ie_high_court_and_headlines_without_a_colon(self):
+        from src.court_sources import ie
+        box = ('<div class="sfn-news-box__content"><time datetime="{0}"></time><h3> '
+               '<a href="https://www.irishlegal.com/articles/{1}">{2}</a></h3></div>')
+        page = "".join(box.format(*r) for r in (
+            ("2026-12-16", "a", "Supreme Court opines on causation in manslaughter cases"),
+            ("2026-12-15", "b", "High Court: Meta and WhatsApp fail to quash regulator decision"),
+            ("2026-12-11", "c", "NI Court of Appeal: Questions answered on safe access zones"),
+            ("2026-12-10", "d", "Circuit Court: Court grants decree of nullity"),
+            ("2026-12-09", "e", "NI High Court: Challenge fails")))
+        got, oldest = ie.parse_il_list(page)
+        self.assertEqual([h for _d, _u, h in got],
+                         ["Supreme Court: Supreme Court opines on causation in manslaughter cases",
+                          "High Court: Meta and WhatsApp fail to quash regulator decision"])
+        self.assertEqual(oldest, "2026-12-09")
+        listed = ie.parse_bailii('<li><a href="/ie/cases/IEHC/2026/2026IEHC859.html">Meta v '
+                                 'Coimisiún na Meán (Approved) [2026] IEHC 859 (15 December 2026)'
+                                 '</a></li>')
+        self.assertEqual([(r["ruling_key"], r["formation"], r["date"]) for r in listed],
+                         [("ie:2026_IEHC_859", "High Court", "2026-12-15")])
+
     def test_ie_read_merges_on_citation_and_never_asks_courts_ie(self):
         from src.court_sources import ie
         harte = ("https://www.irishlegal.com/articles/supreme-court-bank-of-ireland-prevails-"
