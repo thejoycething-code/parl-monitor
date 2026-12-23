@@ -2658,6 +2658,11 @@ CREATE TABLE IF NOT EXISTS gaps (edition TEXT, feed TEXT, detail TEXT);
 -- opens the store. It is applied by _migrate_gaps() below, after the
 -- duplicates are removed.
 CREATE TABLE IF NOT EXISTS discards (edition TEXT, item_id TEXT, title TEXT, matched_terms TEXT);
+-- Ireland (23 December 2026): one row per day tools/ie_judgments.py asked
+-- judgments.courts.ie, so it asks at most once a day (the access described to
+-- the Courts Service). Switched off until their written yes.
+CREATE TABLE IF NOT EXISTS ie_official_reads (date TEXT PRIMARY KEY, requests INTEGER NOT NULL,
+  rows INTEGER NOT NULL, gaps INTEGER NOT NULL, at TEXT NOT NULL);
 -- Government consultations and publications on our ground, every country
 -- edition but the UK (whose own table is govuk_docs): one shared table keyed
 -- (cc, doc_id), filled by tools/country_gov_docs.py through src/gov_docs.py and
@@ -2862,6 +2867,7 @@ TABLES = (
     "editions",
     "gaps",
     "discards",
+    "ie_official_reads",
     "upr_recommendations",
     "un_calendar",
     "un_documents",

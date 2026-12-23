@@ -449,6 +449,21 @@ OWNER_SCOPES = (
         "The website is not for automated use; use Open Data "
         "(opendata.camara.cl/camaradiputados/WServices/) instead. (Paraphrased.)",
         "docs/robots-runtime.md#owner-scopes"),
+    # Ireland: the Courts Service (23 December 2026). Conor O'Reilly (Org ICT)
+    # sees no issue in principle with the limited daily access we described,
+    # but asked us to hold off until he confirms in writing; our reply promised
+    # not to start before. So no courts.ie host is asked, by any path, until
+    # then. On his written yes this scope names the paths he allows (the
+    # judgment lists, judgment pages and summaries on judgments.courts.ie), in
+    # the same commit that sets src/court_sources/ie_official.ENABLED = 1.
+    Scope(
+        ("judgments.courts.ie", "www.courts.ie", "courts.ie", "www2.courts.ie", "ww2.courts.ie",
+         "highcourtsearch.courts.ie"),
+        (),
+        "Courts Service of Ireland: Conor O'Reilly, Org ICT (conororeilly@courts.ie)",
+        "2026-12-23",
+        "\"If you could hold off until I confirm in writing, I'd appreciate it.\"",
+        "docs/ie-judgments-reader.md"),
 )
 
 
