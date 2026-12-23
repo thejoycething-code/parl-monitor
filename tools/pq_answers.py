@@ -153,7 +153,12 @@ def main(argv=None):
         with open(args.json, "w") as fh:
             json.dump([o.__dict__ for o in outcomes], fh, ensure_ascii=False, indent=1)
     conn.close()
-    return 3 if any(o.gap for o in outcomes) and not args.report else 0
+    gaps = [o for o in outcomes if o.gap]
+    if gaps and not args.report and not any(o.status == "skipped" for o in outcomes) and all(
+            reader.permanent(o) for o in gaps):
+        from src import history_backfill
+        print(history_backfill.permanent_line(len(gaps), "answers the source never published"))
+    return 3 if gaps and not args.report else 0
 
 
 if __name__ == "__main__":

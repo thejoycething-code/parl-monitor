@@ -373,6 +373,9 @@ class _OralSwitzerland(SwitzerlandReader):
     """SwitzerlandReader, with a closed question with no response text looked
     up in the Bulletin (oral_from_transcript)."""
 
+    def permanent(self, outcome):
+        return _permanent(outcome)
+
     def _odata(self, entity, flt, slug):
         params = [("$filter", flt), ("$format", "json")]
         url = ODATA + entity + "?" + urllib.parse.urlencode(params, quote_via=urllib.parse.quote, safe="$',():/")
@@ -421,6 +424,26 @@ class _OralSwitzerland(SwitzerlandReader):
                                  asker_id=a.asker_id,
                                  refs=list(a.refs or [str(row["key"])]) + got["refs"],
                                  url=CURIA.format(got["language"] or "de", bid))
+
+
+# A closed question the Bulletin has no answer for, long after it closed, is
+# the source's own gap (23 December 2026: eleven, 2009-2025, kept the Swiss
+# answers' history period partial for ever). "No Bulletin transcript yet" is
+# not: a transcript can still come.
+SOURCE_GONE = re.compile(r"closed with no response text; (0 Bulletin subject\(s\) for the business|"
+                         r"no Federal Council turn under Bulletin subject)")
+SOURCE_GONE_DAYS = 180
+
+
+def _permanent(outcome, today=None):
+    if not outcome.gap or not SOURCE_GONE.search(outcome.gap):
+        return False
+    try:
+        asked = datetime.date.fromisoformat(str(outcome.date)[:10])
+    except ValueError:
+        return False
+    today = datetime.date.fromisoformat(today or pq_answers.today_iso())
+    return (today - asked).days > SOURCE_GONE_DAYS
 
 
 def make_reader(client):
