@@ -76,6 +76,27 @@ class ReadTests(unittest.TestCase):
                              known={"de:KVRE000012442": "x", "de:KVRE000000002": "y"})
         self.assertEqual((rows, gaps), ([], []))
 
+    def test_site_down_stores_the_archived_documents(self):
+        import gzip
+        import tempfile
+        tmp = tempfile.mkdtemp()
+        day = os.path.join(tmp, "2026-12-22")
+        os.makedirs(day)
+        with gzip.open(os.path.join(day, "de-courts_rii-kvre000000002.json.gz"), "wb") as fh:
+            fh.write(zipped(read("jb-KVRE000000002.xml")))
+
+        class Down(FakeClient):
+            raw_dir = tmp
+
+            def get_bytes(self, url, feed, slug, **kw):
+                raise de.FetchError(url, feed, slug, 1, ValueError("timed out"))
+        rows, gaps = de.read(Down(), "2010-01-01", "2026-12-23", log=lambda *a: None)
+        self.assertEqual([r["ruling_key"] for r in rows], ["de:KVRE000000002"])
+        self.assertEqual(len(gaps), 2)
+        rows, _ = de.read(Down(), "2010-01-01", "2026-12-23", log=lambda *a: None,
+                          known={"de:KVRE000000002": "x"})
+        self.assertEqual(rows, [])
+
     def test_store_has_the_table(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         conn.execute("SELECT COUNT(*) FROM de_rulings").fetchone()
