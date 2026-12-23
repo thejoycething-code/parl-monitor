@@ -111,6 +111,14 @@ def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_r
                 .format(courts.table(cc))).fetchall()}
         except Exception:                                   # noqa: BLE001
             kwargs["known"] = {}
+    if "sources" in inspect.signature(mod.read).parameters:
+        # {key: source} of the rows stored (23 December 2026, Ireland): a stopgap
+        # reader leaves alone a row the court's own site has already given.
+        try:
+            kwargs["sources"] = {r[0]: r[1] for r in conn.execute(
+                "SELECT ruling_key, source FROM {0}".format(courts.table(cc))).fetchall()}
+        except Exception:                                   # noqa: BLE001
+            kwargs["sources"] = {}
     # until (15 December 2026): the reader's window ends there instead of today, so a
     # reader that stops after a fixed number of pages (Austria's ten) can be walked
     # back a half-year at a time; rows are still stamped as seen today.

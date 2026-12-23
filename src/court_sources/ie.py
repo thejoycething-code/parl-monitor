@@ -12,6 +12,9 @@ and for written permission. Until one arrives this reader does not touch
 judgments.courts.ie, nor its other hosts (www2, ww2, highcourtsearch):
 going round the block is out of bounds. When the API or a permission
 comes, it replaces read() below; ruling keys ('ie:2026_IESC_44') stay.
+23 December 2026: that reader is built, switched off, in ie_official.py
+(tools/ie_judgments.py, daily); this one keeps running as it is and leaves
+alone any row the court's own site has given.
 
 THE INTERIM SOURCES (probed 3 November 2026 from Chris's MacBook, honest UA):
 
@@ -53,6 +56,7 @@ import re
 
 from src import courts
 from src.http import FetchError
+from src.court_sources.ie_official import SOURCE as OFFICIAL_SOURCE
 
 COURT = "Supreme Court and Court of Appeal of Ireland"
 SOURCE = "BAILII recent decisions (Ireland); Irish Legal News case reports"
@@ -145,8 +149,12 @@ def parse_il_article(page_html):
     return fields, courts.clip(text.strip(), OPENING_CHARS)
 
 
-def read(client, since, today, log=print, out_of_time=lambda: False, known=None):
+def read(client, since, today, log=print, out_of_time=lambda: False, known=None, sources=None):
     known = known or {}
+    # A judgment judgments.courts.ie has given (src/court_sources/ie_official.py,
+    # read daily once the Courts Service says yes) keeps the court's own title,
+    # date and link: the stopgap does not write over it.
+    official = {k for k, s in (sources or {}).items() if s == OFFICIAL_SOURCE}
     rows, gaps = {}, []
     # 1. BAILII: the complete list, while the Courts Service feeds it.
     try:
@@ -228,4 +236,4 @@ def read(client, since, today, log=print, out_of_time=lambda: False, known=None)
         judge = fields.get("Judge")
         row["summary"] = text + (" (Judgment by {0}.)".format(judge) if judge else "") \
             if text else row["summary"]
-    return list(rows.values()), gaps
+    return [r for r in rows.values() if r["ruling_key"] not in official], gaps
