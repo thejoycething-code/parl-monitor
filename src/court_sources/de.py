@@ -33,7 +33,10 @@ decision. Key 'de:<doknr>' (the documentation's own number, KVRE...).
 from __future__ import annotations
 
 import datetime
+import glob
+import gzip
 import io
+import os
 import re
 import xml.etree.ElementTree as ET
 import zipfile
@@ -129,12 +132,47 @@ def row_of(doc, gericht=None):
     }
 
 
+def from_archive(raw_dir, since, until, known=None):
+    """Rows from decision documents already in the raw archive.
+
+    23 December 2026: the first backfill fetched 215 decisions (archived
+    as de-courts_rii-<doknr>.json.gz), then the site stopped answering
+    before a row was stored, and the coverage check found de_rulings empty.
+    While the table of contents is unreadable, what was fetched is stored."""
+    known = known or {}
+    if not raw_dir or not os.path.isdir(raw_dir):
+        return []
+    seen, rows = set(), []
+    for path in sorted(glob.glob(os.path.join(raw_dir, "*", FEED + "_rii-*.json.gz")), reverse=True):
+        # The archive's slugs are lower case (src/http.slugify): rii-kvre000000002.
+        doknr = os.path.basename(path)[len(FEED) + 5:-len(".json.gz")].upper()
+        if doknr == "TOC" or doknr in seen or "de:" + doknr in known:
+            continue
+        seen.add(doknr)
+        try:
+            with gzip.open(path, "rb") as fh:
+                doc = parse_doc(unzip_doc(fh.read()))
+        except (OSError, EOFError, ValueError, zipfile.BadZipFile, ET.ParseError):
+            continue
+        r = row_of(doc)
+        if r and r["ruling_key"] in known:
+            continue
+        if r and r["date"] and since <= r["date"] <= until:
+            rows.append(r)
+    return rows
+
+
 def read(client, since, today, log=print, out_of_time=lambda: False, known=None):
     known = known or {}
     try:
         raw = client.get_bytes(TOC, FEED, "rii-toc", timeout=180, archive=False)
     except FetchError as exc:
-        return [], ["table of contents unreadable: {0}".format(str(exc)[:120])]
+        gaps = ["table of contents unreadable: {0}".format(str(exc)[:120])]
+        rows = from_archive(getattr(client, "raw_dir", None), since, today, known)
+        if rows:
+            gaps.append("{0} decision(s) stored from their archived documents instead".format(
+                len(rows)))
+        return rows, gaps
     items = [it for it in toc_items(raw, since, today) if "de:" + it[0] not in known]
     rows, gaps, failed = [], [], 0
     for n, (doknr, date, ger, az, link) in enumerate(items):
