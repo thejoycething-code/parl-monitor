@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 1976211404,
+      "bytes": 1976283290,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8122,6 +8122,7 @@
         "co-rollcalls",
         "consultation",
         "de-agenda",
+        "division",
         "do-agenda",
         "do-rollcalls",
         "do-senate-actas",
@@ -8213,11 +8214,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 34125,
-      "parts": 45,
+      "files": 34127,
+      "parts": 46,
       "published_by": "local",
-      "published_utc": "2026-12-23T17:11:15Z",
-      "sha256": "cc7bee5eb49b8cdbe196a6e5b7a2e7a45cec1d4ac6f3da03ec44128417c4c013"
+      "published_utc": "2026-12-23T19:00:20Z",
+      "sha256": "5fc9749aa4d7b1994fb8e3240903f059af4e66fec372776c8022eb308d303659"
     },
     "captions": {
       "bytes": 2236753,
