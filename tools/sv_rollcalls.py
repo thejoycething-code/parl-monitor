@@ -337,7 +337,7 @@ def parse_vote_pdf(raw):
                 # 2015-2021: two names a line, the second after a tab and a
                 # space ('Alejandrina Castro\t Ana Larrave'); a tab alone may
                 # fall inside a name ('Mario\tMarroquín').
-                for one in re.split(r"\t (?=\S)", ln) if "\t " in ln else [ln]:
+                for one in _two_names(ln):
                     bare = re.sub(r"\s+", " ", one.replace("\t", " ")).strip()
                     if not bare or bare == ".":
                         continue
@@ -353,6 +353,20 @@ def parse_vote_pdf(raw):
 _CSV_POS = {"sí": "SI", "si": "SI", "no": "NO", "abstención": "ABST", "abstencion": "ABST"}
 _CSV_TOTALS = {"sí": "SI", "si": "SI", "no": "NO", "abstención": "ABST", "abstencion": "ABST",
                "no votaron": "No Votado"}
+
+
+def _two_names(ln):
+    """A two-column list line's members. The second follows a tab and a
+    space; a tab and a space may also fall inside a name (5 September 2018:
+    'Cristina\t Cornejo\t Yanci Urbina' is Cristina Cornejo and Yanci
+    Urbina), so past two parts a one-word part joins the part after it."""
+    parts = re.split(r"\t (?=\S)", ln) if "\t " in ln else [ln]
+    while len(parts) > 2:
+        one = next((i for i, p in enumerate(parts[:-1]) if len(p.split()) == 1), None)
+        if one is None:
+            break
+        parts[one:one + 2] = [parts[one].strip() + " " + parts[one + 1]]
+    return parts
 
 
 def parse_vote_csv(lines):
@@ -810,7 +824,10 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
                  # 2026, a lane merge put 1,504 pre-split headers back over
                  # re-read votes (PR 2250 stops that); read those again
                  "OR positions < (SELECT COUNT(*) FROM sv_votes v "
-                 "WHERE v.division_key = sv_divisions.division_key))",
+                 "WHERE v.division_key = sv_divisions.division_key) "
+                 # or a one-word member: half a name split at a tab inside it
+                 # (23 December 2026, 'Cristina' and 'Cornejo')
+                 "OR division_key IN (SELECT division_key FROM sv_votes WHERE name NOT LIKE '% %'))",
                  (legislature,))
     rows = conn.execute(
         "SELECT division_key, pdf_url FROM sv_divisions WHERE legislature=? AND positions IS NULL "
