@@ -2666,3 +2666,13 @@ words to 27:42. Clips still cut from the master with a seek.
 - Virginia: `lis.virginia.gov/cgi-bin/legp604.exe?...+vot+...` now answers at `legacylis.virginia.gov`.
 - Wisconsin: docs.legis.wisconsin.gov timed out (TCP connect) from both the Air and the Mac Mini on
   22 December 2026, so its 271 totals-only roll calls (211 of them committee reports) are not read yet.
+
+## Parliamentary Handbook API refuses `$select` (23 December 2026)
+
+handbookapi.aph.gov.au (behind Microsoft-Azure-Application-Gateway/v2) answers
+403 Forbidden to any query carrying `$select` (for example
+`/api/parliaments?$select=PID,Name&$top=2`), while the same query without it,
+and `$orderby`, `$top`, `$skip` and `$filter`, answer 200. The Australia week
+ahead's Parliaments read (tools/au_schedule.py) and the elections step
+(src/au_elections.py) failed this way from about 11 December, so
+`au_parliaments` went 12 days stale. Both now ask for whole records.
