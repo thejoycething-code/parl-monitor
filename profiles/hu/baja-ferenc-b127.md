@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 36, 37, 38, 39)
-- **Years of service:** 19.9 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 19.9 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 28 June 1994 to 5 May 2014 (Országgyűlés; term 35, 36, 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 5 May 2014).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (801)
+## Votes on our ground (1074)
 
-Recorded positions (801): “nem\_szavazott” 417, “nem” 217, “igen” 127, “jelen\_nem\_szavazott” 24, “tartozkodott” 16.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 3, “nem\_szavazott” 2; parental rights and education: “nem\_szavazott” 197, “nem” 98, “igen” 42, “jelen\_nem\_szavazott” 13, “tartozkodott” 7; free speech and civil liberties: “nem\_szavazott” 86, “nem” 43, “igen” 28, “tartozkodott” 5, “jelen\_nem\_szavazott” 3; religious freedom: “nem\_szavazott” 67, “nem” 6, “jelen\_nem\_szavazott” 4, “igen” 3, “tartozkodott” 2; marriage and family: “nem” 54, “igen” 52, “nem\_szavazott” 51, “jelen\_nem\_szavazott” 3, “tartozkodott” 2; prostitution and trafficking: “igen” 6; watched only: “nem\_szavazott” 24, “nem” 9, “igen” 4, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 344 vote(s): with their party's majority 340, against it 4.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1074): “nem\_szavazott” 477, “nem” 351, “igen” 184, “jelen\_nem\_szavazott” 41, “tartozkodott” 21.
+By area (every vote): abortion: “nem” 18, “nem\_szavazott” 4, “igen” 1, “jelen\_nem\_szavazott” 1; assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 3, “nem\_szavazott” 2; parental rights and education: “nem\_szavazott” 198, “nem” 103, “igen” 43, “jelen\_nem\_szavazott” 13, “tartozkodott” 7; free speech and civil liberties: “nem\_szavazott” 95, “nem” 54, “igen” 36, “tartozkodott” 6, “jelen\_nem\_szavazott” 4; religious freedom: “nem\_szavazott” 79, “nem” 20, “igen” 9, “jelen\_nem\_szavazott” 6, “tartozkodott” 3; marriage and family: “nem” 134, “igen” 94, “nem\_szavazott” 87, “jelen\_nem\_szavazott” 16, “tartozkodott” 6; surrogacy and embryology: “nem” 12, “igen” 5, “jelen\_nem\_szavazott” 3; prostitution and trafficking: “igen” 8, “nem” 5, “nem\_szavazott” 5; organ donation: “nem” 9, “igen” 1, “nem\_szavazott” 1; watched only: “nem\_szavazott” 24, “nem” 9, “igen” 4, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 534 vote(s): with their party's majority 529, against it 5.
+With us or against us, on the 38 recorded vote(s) with a verdict: with us 25, against us 13 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,6 +41,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2014 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | abortion, tier 1 |
 | 13 Feb 2014 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -55,12 +56,11 @@ The latest 20:
 | 9 Dec 2013 | tartozkodott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
-| 9 Dec 2013 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 9 Dec 2013 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
-| 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
-| 2 Dec 2013 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Magyarország 2014. évi központi költségvetéséről | surrogacy and embryology, tier 1 |
 
-781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1054 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

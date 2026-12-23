@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 2 (term 37, 38)
-- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 13 May 2010 (Országgyűlés; term 37, 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,39 +26,39 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 13 May 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 22 February 2010).
 
-## Votes on our ground (118)
+## Votes on our ground (258)
 
-Recorded positions (118): “igen” 54, “nem” 51, “nem\_szavazott” 12, “tartozkodott” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 12, “igen” 3; parental rights and education: “nem” 28, “igen” 17; free speech and civil liberties: “igen” 6, “tartozkodott” 1; religious freedom: “igen” 2; marriage and family: “igen” 25, “nem” 11, “nem\_szavazott” 11; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 105 vote(s): with their party's majority 105, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (258): “nem” 155, “igen” 87, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+By area (every vote): abortion: “nem” 15; assisted dying: “igen” 1; sex-based rights: “nem” 12, “igen” 3; parental rights and education: “nem” 31, “igen” 17; free speech and civil liberties: “igen” 13, “nem” 9, “tartozkodott” 1; religious freedom: “nem” 5, “igen” 4, “jelen\_nem\_szavazott” 1; marriage and family: “nem” 81, “igen” 52, “nem\_szavazott” 13; surrogacy and embryology: “nem” 9, “igen” 4; prostitution and trafficking: “igen” 2, “nem\_szavazott” 1; organ donation: “nem” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 242 vote(s): with their party's majority 242, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Feb 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes szociális és munkaügyi tárgyú törvényeknek az új Polgári Törvénykönyv hatálybalépésével összefüggő… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Egyes szociális és munkaügyi tárgyú törvényeknek az új Polgári Törvénykönyv…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 15 Feb 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: Az egyes pénzügyi tárgyú törvényeknek az új Polgári Törvénykönyvvel összefüggő módosításáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Az egyes pénzügyi tárgyú törvényeknek az új Polgári Törvénykönyvvel összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A rehabilitációs járadékról szóló 2007. évi LXXXIV. törvény módosításáról | marriage and family, tier 1 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
 | 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A magánnyugdíjról és intézményeiről | marriage and family, tier 1 |
 | 7 Dec 2009 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 7 Dec 2009 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Teljes inkompetencia a kompetencia alapú tankönyvek kiadása terén? | parental rights and education, tier 2 |
-| 30 Nov 2009 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mélyrepülésben a mutyizó szocialista ejtőernyősök, avagy miért lopják meg a haldokló… | assisted dying, tier 2 |
-| 19 Oct 2009 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Újabb támadás a családok ellen? | marriage and family, tier 2 |
-| 28 Sep 2009 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért lehetetleníti el a szocialista kormány az egyházakkal való egyeztetést, s ily m… | religious freedom, tier 2 |
-| 21 Sep 2009 | igen | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A válság közepette egyedi kérelem alapján hogy kaphatott egy civil szervezet 500 mill… | free speech and civil liberties, tier 2 |
-| 29 Jun 2009 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociális t… | parental rights and education, tier 2 |
-| 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 29 Jun 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
+| 7 Dec 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A Polgári Törvénykönyvről szóló 2009. évi .... törvény hatálybalépéséről és végrehajtásáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A Polgári Törvénykönyvről szóló 2009. évi .... törvény hatálybalépéséről és végrehajtásáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A Polgári Törvénykönyvről szóló 2009. évi .... törvény hatálybalépéséről és…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: Az egyes egészségügyi tárgyú törvények módosításáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A 2011. évi népszámlálásról | religious freedom, tier 1 |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+238 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

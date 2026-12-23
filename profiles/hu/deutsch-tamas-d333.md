@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 July 2009
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 5 (term 34, 35, 36, 37, 38)
-- **Years of service:** 19.2 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 19.2 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 1990 to 13 July 2009 (Országgyűlés; term 34, 35, 36, 37, 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,39 +28,39 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 13 July 2009).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 29 June 2009).
 
-## Votes on our ground (101)
+## Votes on our ground (208)
 
-Recorded positions (101): “igen” 45, “nem” 40, “nem\_szavazott” 10, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 1.
-By area (every vote): sex-based rights: “nem” 11, “igen” 4; parental rights and education: “igen” 24, “nem” 13, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “igen” 2, “nem” 2, “nem\_szavazott” 2; religious freedom: “nem” 1; marriage and family: “igen” 14, “nem” 14, “nem\_szavazott” 7; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 84, against it 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (208): “igen” 118, “nem” 46, “nem\_szavazott” 22, “jelen\_nem\_szavazott” 13, “bejelentett\_hianyzo” 5, “tartozkodott” 4.
+By area (every vote): abortion: “igen” 6, “jelen\_nem\_szavazott” 1; sex-based rights: “nem” 11, “igen” 4; parental rights and education: “igen” 27, “nem” 13, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; free speech and civil liberties: “nem\_szavazott” 9, “igen” 7, “nem” 3; religious freedom: “igen” 4, “nem” 1, “nem\_szavazott” 1; marriage and family: “igen” 72, “nem” 20, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 9, “tartozkodott” 4, “bejelentett\_hianyzo” 3; surrogacy and embryology: “igen” 9, “nem” 2; prostitution and trafficking: “igen” 1, “nem\_szavazott” 1; organ donation: “igen” 3, “jelen\_nem\_szavazott” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 162, against it 2.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociális t… | parental rights and education, tier 2 |
+| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, marriage and family, tier 1 |
+| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, marriage and family, tier 1 |
+| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, marriage and family, tier 1 |
 | 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 29 Jun 2009 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | free speech and civil liberties, tier 1 |
+| 22 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Büntető Törvénykönyvről szóló 1978. évi IV. törvény módosításáról | free speech and civil liberties, religious freedom, prostitution and trafficking, tier 1 |
 | 15 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Az OGY nem veszi tárgysorozatba; on: A családok csődvédelméről szóló törvényjavaslat elkészítéséről | marriage and family, tier 2 |
 | 8 Jun 2009 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért bünteti a szocialista kormány a kisgyermekes édesanyákat? | marriage and family, tier 2 |
 | 25 May 2009 | nem | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociális t… | parental rights and education, tier 2 |
-| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 25 May 2009 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 18 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
+| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 25 May 2009 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
+| 25 May 2009 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+188 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (3)
 

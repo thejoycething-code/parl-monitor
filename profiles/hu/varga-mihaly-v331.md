@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 21 February 2025
 - **First elected:** 1990 (the first mandate in the record, from 2 May 1990; term 34)
 - **Terms served:** 9 (term 34, 35, 36, 37, 38, 39, 40, 41, 42)
-- **Years of service:** 34.6 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 34.6 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 26 September 1994 to 21 February 2025 (Országgyűlés; term 35, 36, 37, 38, 39, 40, 41, 42; Fidesz); 2 May 1990 to 27 June 1994 (Országgyűlés; term 34; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,9 +19,9 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 27 June 1994); Fid
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-16; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
@@ -30,22 +30,22 @@ Group spells, as the source dates them: Fidesz (2 May 1990 to 27 June 1994); Fid
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 20 December 2024).
 
-## Votes on our ground (1355)
+## Votes on our ground (1679)
 
-Recorded positions (1355): “igen” 542, “nem” 505, “bejelentett\_hianyzo” 176, “nem\_szavazott” 121, “jelen\_nem\_szavazott” 6, “tartozkodott” 5.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “nem” 18, “igen” 16, “bejelentett\_hianyzo” 8, “nem\_szavazott” 3; parental rights and education: “nem” 250, “igen” 151, “nem\_szavazott” 43, “bejelentett\_hianyzo” 41, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 125, “nem” 99, “bejelentett\_hianyzo” 36, “nem\_szavazott” 30, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 86, “nem” 40, “bejelentett\_hianyzo” 21, “nem\_szavazott” 6, “tartozkodott” 4; marriage and family: “igen” 150, “nem” 86, “bejelentett\_hianyzo” 59, “nem\_szavazott” 27, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “bejelentett\_hianyzo” 4; prostitution and trafficking: “igen” 16, “bejelentett\_hianyzo” 8, “nem” 8, “nem\_szavazott” 3; watched only: “igen” 34, “nem” 31, “nem\_szavazott” 8, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1047 vote(s): with their party's majority 1020, against it 27.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 25, against us 3 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1679): “igen” 713, “nem” 599, “bejelentett\_hianyzo” 197, “nem\_szavazott” 150, “tartozkodott” 11, “jelen\_nem\_szavazott” 9.
+By area (every vote): abortion: “igen” 16, “nem” 6, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “nem” 20, “igen” 16, “bejelentett\_hianyzo” 9, “nem\_szavazott” 3; parental rights and education: “nem” 252, “igen” 155, “nem\_szavazott” 45, “bejelentett\_hianyzo” 42, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 135, “nem” 116, “bejelentett\_hianyzo” 38, “nem\_szavazott” 34, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 108, “nem” 53, “bejelentett\_hianyzo” 24, “nem\_szavazott” 11, “tartozkodott” 4; marriage and family: “igen” 264, “nem” 145, “bejelentett\_hianyzo” 68, “nem\_szavazott” 42, “jelen\_nem\_szavazott” 6, “tartozkodott” 5; surrogacy and embryology: “igen” 11, “nem” 8, “bejelentett\_hianyzo” 7, “nem\_szavazott” 3; prostitution and trafficking: “igen” 24, “nem” 12, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4; organ donation: “igen” 10, “bejelentett\_hianyzo” 1, “nem” 1; watched only: “igen” 34, “nem” 30, “nem\_szavazott” 8, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1312 vote(s): with their party's majority 1279, against it 33.
+With us or against us, on the 161 recorded vote(s) with a verdict: with us 95, against us 66 (161 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az internetes agresszió visszaszorításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “összegző módosító javaslat egyszerű többséget igénylő része elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Dec 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az internetes agresszió visszaszorításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “összegző módosító javaslat minősített többséget igénylő része elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Dec 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az internetes agresszió visszaszorításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “összegző módosító javaslat egyszerű többséget igénylő része elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Dec 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az internetes agresszió visszaszorításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to the text “összegző módosító javaslat minősített többséget igénylő része elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 17 Dec 2024 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az internetes agresszió visszaszorításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 Dec 2024 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Egyházi személyeknek miért nincs feljelentési kötelezettségük pedofil bűncselekmények… | religious freedom, prostitution and trafficking, tier 2 |
 | 17 Dec 2024 | igen | Fidesz (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** · their vote meant: to pass HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) as a whole (by rule, from the vote's wording and the bill) | watched |
 | 17 Dec 2024 | igen | Fidesz (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizennegyedik módosítása · **watched** · their vote meant: to adopt the Legislative Committee's consolidated amendments (the part needing a two-thirds majority) to HU4 (every amendment to the Fundamental Law is triaged and read in full, whatever its words (Chris, 10 October…) (by rule, from the vote's wording and the bill) | watched |
@@ -62,7 +62,7 @@ The latest 20:
 | 5 Nov 2024 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A családi pótlék emelése hamis ígéret volt? Mikor emelik végre a családi támogatásoka… | marriage and family, tier 1 |
 | 5 Nov 2024 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tesz a "családbarát" Kormány a kórházakban hagyott babákért? | marriage and family, tier 2 |
 
-1335 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1659 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 28 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 41)
-- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 8 May 2018 to 28 May 2018 (Országgyűlés; term 41; Párbeszéd); 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: LMP (14 May 2010 to 11 February 2013); f
 
 - Recorded at votes in the store: LMP (first 14 May 2010, last 11 February 2013); független (first 12 February 2013, last 13 February 2014); Párbeszéd (first 8 May 2018, last 18 May 2018).
 
-## Votes on our ground (683)
+## Votes on our ground (816)
 
-Recorded positions (683): “bejelentett\_hianyzo” 244, “igen” 134, “nem\_szavazott” 128, “nem” 101, “jelen\_nem\_szavazott” 42, “tartozkodott” 34.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “igen” 1; sex-based rights: “igen” 4, “bejelentett\_hianyzo” 1, “tartozkodott” 1; parental rights and education: “bejelentett\_hianyzo” 152, “nem\_szavazott” 66, “igen” 32, “nem” 29, “tartozkodott” 22, “jelen\_nem\_szavazott” 11; free speech and civil liberties: “igen” 48, “bejelentett\_hianyzo” 43, “nem” 31, “nem\_szavazott” 26, “tartozkodott” 6, “jelen\_nem\_szavazott” 4; religious freedom: “bejelentett\_hianyzo” 22, “nem” 17, “igen” 15, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 12; marriage and family: “igen” 29, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 19, “nem\_szavazott” 19, “nem” 18, “tartozkodott” 8; prostitution and trafficking: “igen” 4; watched only: “nem” 12, “bejelentett\_hianyzo” 10, “igen” 6, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 183, against it 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (816): “bejelentett\_hianyzo” 276, “igen” 170, “nem\_szavazott” 155, “nem” 132, “jelen\_nem\_szavazott” 44, “tartozkodott” 39.
+By area (every vote): abortion: “nem” 6, “igen” 2, “bejelentett\_hianyzo” 1; sex-based rights: “igen” 4, “bejelentett\_hianyzo” 1, “tartozkodott” 1; parental rights and education: “bejelentett\_hianyzo” 153, “nem\_szavazott” 66, “igen” 33, “nem” 31, “tartozkodott” 22, “jelen\_nem\_szavazott” 11; free speech and civil liberties: “igen” 52, “bejelentett\_hianyzo” 46, “nem” 37, “nem\_szavazott” 27, “tartozkodott” 6, “jelen\_nem\_szavazott” 4; religious freedom: “bejelentett\_hianyzo” 30, “igen” 22, “nem” 22, “nem\_szavazott” 16, “jelen\_nem\_szavazott” 15, “tartozkodott” 2; marriage and family: “igen” 49, “nem\_szavazott” 41, “bejelentett\_hianyzo” 39, “nem” 32, “jelen\_nem\_szavazott” 19, “tartozkodott” 11; surrogacy and embryology: “bejelentett\_hianyzo” 3, “nem\_szavazott” 2, “igen” 1, “nem” 1; prostitution and trafficking: “igen” 7, “nem” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; organ donation: “igen” 2; watched only: “nem” 12, “bejelentett\_hianyzo” 10, “igen” 6, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 241 vote(s): with their party's majority 238, against it 3.
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 40, against us 11 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,6 +39,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2014 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | abortion, tier 1 |
 | 13 Feb 2014 | bejelentett\_hianyzo | független (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | igen | független (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -55,10 +56,9 @@ The latest 20:
 | 9 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
-| 9 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
-| 2 Dec 2013 | nem\_szavazott | független (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Magyarország 2014. évi központi költségvetéséről | surrogacy and embryology, tier 1 |
 
-663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+796 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

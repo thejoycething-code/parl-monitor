@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 16 October 2014
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 5 (term 35, 37, 38, 39, 40)
-- **Years of service:** 16.4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 16.4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 16 October 2014 (Országgyűlés; term 37, 38, 39, 40; MSZP); 28 June 1994 to 17 June 1998 (Országgyűlés; term 35; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,12 +27,12 @@ Group spells, as the source dates them: MSZP (28 June 1994 to 17 June 1998); MSZ
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 13 October 2014).
 
-## Votes on our ground (803)
+## Votes on our ground (1076)
 
-Recorded positions (803): “nem\_szavazott” 601, “nem” 111, “igen” 80, “jelen\_nem\_szavazott” 8, “tartozkodott” 2, “bejelentett\_hianyzo” 1.
-By area (every vote): abortion: “nem\_szavazott” 2; assisted dying: “igen” 1; sex-based rights: “nem” 13, “nem\_szavazott” 6, “igen” 2; parental rights and education: “nem\_szavazott” 287, “nem” 47, “igen” 20, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “nem\_szavazott” 136, “nem” 15, “igen” 13, “jelen\_nem\_szavazott” 1; religious freedom: “nem\_szavazott” 79, “igen” 2, “nem” 1; marriage and family: “nem\_szavazott” 80, “igen” 42, “nem” 35, “jelen\_nem\_szavazott” 5; prostitution and trafficking: “nem\_szavazott” 4, “igen” 2; watched only: “nem\_szavazott” 35, “nem” 3, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 191 vote(s): with their party's majority 190, against it 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1076): “nem\_szavazott” 702, “nem” 232, “igen” 122, “jelen\_nem\_szavazott” 15, “tartozkodott” 4, “bejelentett\_hianyzo” 1.
+By area (every vote): abortion: “nem” 18, “nem\_szavazott” 4, “igen” 2; assisted dying: “igen” 1; sex-based rights: “nem” 13, “nem\_szavazott” 6, “igen” 2; parental rights and education: “nem\_szavazott” 289, “nem” 52, “igen” 20, “jelen\_nem\_szavazott” 2, “tartozkodott” 2; free speech and civil liberties: “nem\_szavazott” 146, “nem” 25, “igen” 20, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; religious freedom: “nem\_szavazott” 100, “nem” 9, “igen” 6, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem\_szavazott” 143, “nem” 112, “igen” 74, “jelen\_nem\_szavazott” 7, “tartozkodott” 1; surrogacy and embryology: “nem” 9, “nem\_szavazott” 6, “igen” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “nem\_szavazott” 12, “igen” 4, “nem” 2; organ donation: “nem” 9, “igen” 1, “nem\_szavazott” 1; watched only: “nem\_szavazott” 35, “nem” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 354 vote(s): with their party's majority 352, against it 2.
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 21, against us 13 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,6 +42,7 @@ The latest 20:
 | 11 Jun 2014 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hatodik módosítása · **watched** | watched |
 | 13 Feb 2014 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | abortion, tier 1 |
 | 13 Feb 2014 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -57,9 +58,8 @@ The latest 20:
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
-| 9 Dec 2013 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
 
-783 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1056 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

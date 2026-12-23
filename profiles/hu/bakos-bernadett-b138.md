@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 2022 to 8 May 2026 (Országgyűlés; term 42; LMP / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,8 @@ Group spells, as the source dates them: LMP (2 May 2022 to 15 February 2025); f�
 
 ## 5CA placement
 
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-13; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
@@ -30,7 +31,7 @@ Group spells, as the source dates them: LMP (2 May 2022 to 15 February 2025); f�
 Recorded positions (178): “nem” 65, “igen” 48, “bejelentett\_hianyzo” 39, “tartozkodott” 18, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 1.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “nem” 4, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “igen” 1; parental rights and education: “igen” 15, “bejelentett\_hianyzo” 12, “nem” 12, “tartozkodott” 3; free speech and civil liberties: “nem” 11, “igen” 6, “bejelentett\_hianyzo” 4, “tartozkodott” 1; religious freedom: “bejelentett\_hianyzo” 6, “igen” 5, “nem” 4; marriage and family: “nem” 25, “bejelentett\_hianyzo” 22, “igen” 20, “tartozkodott” 12, “nem\_szavazott” 6; surrogacy and embryology: “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 4, “nem” 3, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; watched only: “nem” 9, “bejelentett\_hianyzo” 3, “igen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 75, against it 0.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 15, against us 6 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,9 +71,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 64 of 66 recorded vote(s) (2 excused or on leave), 2025-12-17 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 54 of 55 recorded vote(s) (1 excused or on leave), 2026-02-02 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

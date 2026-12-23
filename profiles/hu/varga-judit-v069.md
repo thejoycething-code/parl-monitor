@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 16 February 2024
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 1.8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 1.8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 2022 to 16 February 2024 (Országgyűlés; term 42; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,8 +19,7 @@ Group spells, as the source dates them: Fidesz (2 May 2022 to 16 February 2024).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-23; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 2 rest on speech readings.
+- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +30,7 @@ Group spells, as the source dates them: Fidesz (2 May 2022 to 16 February 2024).
 Recorded positions (67): “igen” 45, “bejelentett\_hianyzo” 10, “nem” 7, “nem\_szavazott” 5.
 By area (every vote): sex-based rights: “igen” 2, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; parental rights and education: “igen” 4, “bejelentett\_hianyzo” 1, “nem” 1; free speech and civil liberties: “igen” 8, “bejelentett\_hianyzo” 2; religious freedom: “igen” 7, “bejelentett\_hianyzo” 1; marriage and family: “igen” 20, “bejelentett\_hianyzo” 7, “nem\_szavazott” 4, “nem” 3; watched only: “igen” 6, “nem” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +38,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Hungary Helps Programról · their vote meant: voting Yes supported passing, as a whole, the bill on the Hungary Helps Programme (read by the free session judge) | religious freedom, tier 1 |
 | 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: voting Yes supported passing, as a whole, the bill amending the central budget's chapter structure for the Sovereignty Protection Office (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · their vote meant: voting Yes supported the combined amendments to the bill on the central budget's chapter structure, linked to the Sovereignty Protection Office (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A központi költségvetés címrendjének a Szuverenitásvédelmi Hivatallal összefüggő módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes supported the combined amendments to the bill on the central budget's chapter structure, linked to the Sovereignty Protection Office (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Dec 2023 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |
 | 13 Dec 2023 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |
 | 13 Dec 2023 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A köznevelés területén alkalmazandó diszkriminációellenes intézkedésekről | parental rights and education, tier 2 |

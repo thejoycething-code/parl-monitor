@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 10 July 2020
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 4 (term 36, 37, 39, 41)
-- **Years of service:** 11.8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 11.8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 8 May 2018 to 10 July 2020 (Országgyűlés; term 41; Fidesz); 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Fidesz); 27 August 2004 to 15 May 2006 (Országgyűlés; term 37; Fidesz); 18 June 1998 to 14 May 2002 (Országgyűlés; term 36; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -21,19 +21,22 @@ Group spells, as the source dates them: Fidesz (18 June 1998 to 14 May 2002); Fi
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-06-16; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- religious freedom (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-12; weak (automatic verdict, not signed off)).
+- sex-based rights (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-08; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 3 July 2020).
 
-## Votes on our ground (833)
+## Votes on our ground (982)
 
-Recorded positions (833): “igen” 406, “nem” 386, “jelen\_nem\_szavazott” 27, “nem\_szavazott” 8, “bejelentett\_hianyzo” 4, “tartozkodott” 2.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 8, “nem” 1; parental rights and education: “nem” 202, “igen” 119, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “igen” 111, “nem” 87, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 67, “nem” 32, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 95, “nem” 50, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 7, “nem” 2, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 21, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 792 vote(s): with their party's majority 790, against it 2.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (982): “nem” 469, “igen” 466, “jelen\_nem\_szavazott” 29, “nem\_szavazott” 9, “bejelentett\_hianyzo” 7, “tartozkodott” 2.
+By area (every vote): abortion: “nem” 6, “igen” 2, “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 8, “nem” 1; parental rights and education: “nem” 205, “igen” 121, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “igen” 114, “nem” 100, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1; religious freedom: “igen” 83, “nem” 46, “jelen\_nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 130, “nem” 99, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 3, “nem\_szavazott” 3; surrogacy and embryology: “nem” 9; prostitution and trafficking: “igen” 13, “nem” 6, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; organ donation: “igen” 1, “nem” 1; watched only: “nem” 22, “igen” 21, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 935 vote(s): with their party's majority 933, against it 2.
+With us or against us, on the 135 recorded vote(s) with a verdict: with us 74, against us 61 (135 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,14 +56,14 @@ The latest 20:
 | 3 Jun 2020 | nem\_szavazott | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támogatásáról sz… | free speech and civil liberties, tier 2 |
 | 3 Jun 2020 | nem\_szavazott | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és támoga… | free speech and civil liberties, tier 2 |
 | 2 Jun 2020 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: Országgyűlési beszámoló a Nemzeti Média- és Hírközlési Hatóság Médiatanácsá… | free speech and civil liberties, tier 2 |
-| 19 May 2020 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes közigazgatási tárgyú törvények módosításáról, valamint ingyenes vagyonjuttatásról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
+| 19 May 2020 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes közigazgatási tárgyú törvények módosításáról, valamint ingyenes vagyonjuttatásról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 19 May 2020 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének megerősítéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, religious freedom, tier 2 |
 | 19 May 2020 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének megerősítéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, religious freedom, tier 2 |
 | 19 May 2020 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének megerősítéséről | parental rights and education, religious freedom, tier 2 |
 | 19 May 2020 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyházak szociális és gyermekvédelmi ellátások terén betöltött szerepének megerősítéséről | parental rights and education, religious freedom, tier 2 |
 | 19 May 2020 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A büntetőeljárásról szóló törvény és más kapcsolódó törvények módosításáról” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-813 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+962 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

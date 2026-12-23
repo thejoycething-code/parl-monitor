@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 6 (term 37, 38, 39, 40, 41, 42)
-- **Years of service:** 24 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 24 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 8 May 2026 (Országgyűlés; term 37, 38, 39, 40, 41, 42; Fidesz / KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,22 +20,23 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 May 2006); KDN
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
 - marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-20; weak (automatic verdict, not signed off)).
-- parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-06-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-11; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- sex-based rights (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-11; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-08; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 10 March 2026).
 
-## Votes on our ground (1414)
+## Votes on our ground (1738)
 
-Recorded positions (1414): “igen” 768, “nem” 562, “bejelentett\_hianyzo” 43, “nem\_szavazott” 23, “jelen\_nem\_szavazott” 11, “tartozkodott” 7.
-By area (every vote): abortion: “nem” 1, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 31, “nem” 17, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 270, “igen” 203, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 5; free speech and civil liberties: “igen” 173, “nem” 109, “bejelentett\_hianyzo” 9, “nem\_szavazott” 4; religious freedom: “igen” 110, “nem” 45, “tartozkodott” 5, “bejelentett\_hianyzo” 2; marriage and family: “igen” 233, “nem” 104, “nem\_szavazott” 10, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 25, “nem” 8, “nem\_szavazott” 2; watched only: “igen” 41, “nem” 38, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1330 vote(s): with their party's majority 1326, against it 4.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 31, against us 7 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1738): “igen” 941, “nem” 674, “bejelentett\_hianyzo” 49, “nem\_szavazott” 41, “jelen\_nem\_szavazott” 23, “tartozkodott” 10.
+By area (every vote): abortion: “igen” 17, “nem” 6, “nem\_szavazott” 1; assisted dying: “igen” 1, “nem” 1; sex-based rights: “igen” 31, “nem” 20, “tartozkodott” 2, “bejelentett\_hianyzo” 1; parental rights and education: “nem” 273, “igen” 208, “bejelentett\_hianyzo” 22, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 6; free speech and civil liberties: “igen” 187, “nem” 126, “bejelentett\_hianyzo” 12, “nem\_szavazott” 4; religious freedom: “igen” 136, “nem” 59, “tartozkodott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; marriage and family: “igen” 337, “nem” 171, “nem\_szavazott” 25, “bejelentett\_hianyzo” 16, “jelen\_nem\_szavazott” 11, “tartozkodott” 3; surrogacy and embryology: “igen” 16, “nem” 11, “jelen\_nem\_szavazott” 3; prostitution and trafficking: “igen” 33, “nem” 13, “nem\_szavazott” 3; organ donation: “igen” 9, “nem” 3; watched only: “igen” 41, “nem” 37, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1615 vote(s): with their party's majority 1609, against it 6.
+With us or against us, on the 188 recorded vote(s) with a verdict: with us 107, against us 81 (188 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +54,7 @@ The latest 20:
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Reformátu… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi R… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi… | religious freedom, tier 2 |
-| 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek véde… | parental rights and education, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek vé… | parental rights and education, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
@@ -62,7 +63,7 @@ The latest 20:
 | 18 Nov 2025 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1394 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1718 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -82,9 +83,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 42 of 66 recorded vote(s) (24 excused or on leave), 2025-12-17 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 32 of 55 recorded vote(s) (23 excused or on leave), 2026-02-02 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

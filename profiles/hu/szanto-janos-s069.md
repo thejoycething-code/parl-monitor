@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 3 June 2008
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2.1 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 2.1 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 16 May 2006 to 3 June 2008 (Országgyűlés; term 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -25,17 +25,19 @@ Group spells, as the source dates them: MSZP (16 May 2006 to 3 June 2008).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 2 June 2008).
 
-## Votes on our ground (50)
+## Votes on our ground (95)
 
-Recorded positions (50): “nem” 14, “igen” 13, “nem\_szavazott” 13, “jelen\_nem\_szavazott” 10.
-By area (every vote): sex-based rights: “nem” 12, “igen” 2, “nem\_szavazott” 1; parental rights and education: “jelen\_nem\_szavazott” 9, “igen” 4, “nem” 1; free speech and civil liberties: “nem\_szavazott” 4, “igen” 2; religious freedom: “nem\_szavazott” 1; marriage and family: “nem\_szavazott” 7, “igen” 5, “jelen\_nem\_szavazott” 1, “nem” 1; prostitution and trafficking: “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 27 vote(s): with their party's majority 27, against it 0.
+Recorded positions (95): “nem” 36, “nem\_szavazott” 33, “igen” 15, “jelen\_nem\_szavazott” 11.
+By area (every vote): abortion: “nem” 5; sex-based rights: “nem” 12, “igen” 2, “nem\_szavazott” 1; parental rights and education: “jelen\_nem\_szavazott” 9, “igen” 4, “nem” 4; free speech and civil liberties: “nem\_szavazott” 4, “igen” 2; religious freedom: “nem\_szavazott” 3; marriage and family: “nem\_szavazott” 23, “nem” 12, “igen” 7, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “nem\_szavazott” 2; prostitution and trafficking: “nem\_szavazott” 1; organ donation: “nem” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 51, against it 0.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 2 Jun 2008 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az élelmiszerláncról és hatósági felügyeletéről | surrogacy and embryology, tier 1 |
+| 2 Jun 2008 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: Az élelmiszerláncról és hatósági felügyeletéről | surrogacy and embryology, tier 1 |
 | 26 May 2008 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: Az adatvédelmi biztos 2007. évi tevékenységéről szóló beszámoló elfogadásáról | free speech and civil liberties, tier 2 |
 | 13 May 2008 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Bővül-e az adófizetők döntési szabadsága az egyházak és a civil szervezetek finanszír… | free speech and civil liberties, religious freedom, tier 2 |
 | 21 Apr 2008 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A kormány 3011/2008-as, titkos szolgálati titkot képező határozatáról, amely lehetővé… | free speech and civil liberties, tier 2 |
@@ -47,17 +49,15 @@ The latest 20:
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
-| 3 Dec 2007 | igen | MSZP (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról · their vote meant: voting Igen agreed to send the bill on registered cohabitation to detailed debate (read by the free session judge) | marriage and family, tier 1 |
-| 12 Nov 2007 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért bünteti a kormány a többgyerekes családokat? | marriage and family, tier 2 |
-| 17 Sep 2007 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Kövessék meg a civil szervezeteket! | free speech and civil liberties, tier 2 |
-| 25 Jun 2007 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
 
-30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

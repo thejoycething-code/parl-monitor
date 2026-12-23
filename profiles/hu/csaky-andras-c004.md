@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 13 May 2010
 - **First elected:** 1998 (the first mandate in the record, from 18 June 1998; term 36)
 - **Terms served:** 3 (term 36, 37, 38)
-- **Years of service:** 11.9 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 11.9 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 18 June 1998 to 13 May 2010 (Országgyűlés; term 36, 37, 38; MDF / MDF / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,39 +26,39 @@ Group spells, as the source dates them: MDF (18 June 1998 to 15 March 2009); fü
 
 - Recorded at votes in the store: MDF (first 16 May 2006, last 9 March 2009); független (first 16 March 2009, last 22 February 2010).
 
-## Votes on our ground (118)
+## Votes on our ground (258)
 
-Recorded positions (118): “igen” 50, “nem” 43, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 6, “tartozkodott” 5, “nem\_szavazott” 4.
-By area (every vote): assisted dying: “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 12, “nem” 2, “tartozkodott” 1; parental rights and education: “igen” 25, “nem” 18, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 3, “nem” 3, “jelen\_nem\_szavazott” 1; religious freedom: “jelen\_nem\_szavazott” 1, “nem” 1; marriage and family: “nem” 19, “bejelentett\_hianyzo” 10, “igen” 9, “nem\_szavazott” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 41, against it 6.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (258): “igen” 141, “nem” 62, “bejelentett\_hianyzo” 25, “jelen\_nem\_szavazott” 11, “tartozkodott” 11, “nem\_szavazott” 8.
+By area (every vote): abortion: “igen” 15; assisted dying: “jelen\_nem\_szavazott” 1; sex-based rights: “igen” 12, “nem” 2, “tartozkodott” 1; parental rights and education: “igen” 27, “nem” 18, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 8, “bejelentett\_hianyzo” 7, “nem” 6, “jelen\_nem\_szavazott” 1, “tartozkodott” 1; religious freedom: “igen” 6, “jelen\_nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “nem” 1; marriage and family: “igen” 76, “nem” 32, “bejelentett\_hianyzo” 18, “tartozkodott” 9, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “igen” 11, “nem” 2; prostitution and trafficking: “bejelentett\_hianyzo” 1, “igen” 1, “jelen\_nem\_szavazott” 1; organ donation: “igen” 4, “nem” 4, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 97 vote(s): with their party's majority 90, against it 7.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Feb 2010 | jelen\_nem\_szavazott | független (at the vote) | Határozathozatal módosítókról; on: Egyes szociális és munkaügyi tárgyú törvényeknek az új Polgári Törvénykönyv hatálybalépésével összefüggő… | marriage and family, tier 1 |
+| 15 Feb 2010 | nem | független (at the vote) | Határozathozatal módosítókról; on: Az egyes pénzügyi tárgyú törvényeknek az új Polgári Törvénykönyvvel összefüggő módosításáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 14 Dec 2009 | jelen\_nem\_szavazott | független (at the vote) | önálló indítvány elfogadva; on: A gyermekek eladásáról, a gyermekprostitúcióról és a gyermekpornográfiáról szóló, a Gyermek jogairól szóló… | prostitution and trafficking, tier 1 |
+| 14 Dec 2009 | igen | független (at the vote) | Határozathozatal módosítókról; on: A rehabilitációs járadékról szóló 2007. évi LXXXIV. törvény módosításáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A rehabilitációs járadékról szóló 2007. évi LXXXIV. törvény módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
 | 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
 | 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
 | 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: Az anyakönyvi eljárásról | marriage and family, tier 1 |
+| 14 Dec 2009 | bejelentett\_hianyzo | független (at the vote) | Határozathozatal módosítókról; on: A magánnyugdíjról és intézményeiről | marriage and family, tier 1 |
 | 7 Dec 2009 | nem | független (at the vote) | Részletes vitára bocsátás; on: Az anyakönyvi eljárásról | marriage and family, tier 2 |
-| 7 Dec 2009 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Teljes inkompetencia a kompetencia alapú tankönyvek kiadása terén? | parental rights and education, tier 2 |
-| 30 Nov 2009 | jelen\_nem\_szavazott | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mélyrepülésben a mutyizó szocialista ejtőernyősök, avagy miért lopják meg a haldokló… | assisted dying, tier 2 |
-| 19 Oct 2009 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Újabb támadás a családok ellen? | marriage and family, tier 2 |
-| 28 Sep 2009 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért lehetetleníti el a szocialista kormány az egyházakkal való egyeztetést, s ily m… | religious freedom, tier 2 |
-| 21 Sep 2009 | nem | független (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A válság közepette egyedi kérelem alapján hogy kaphatott egy civil szervezet 500 mill… | free speech and civil liberties, tier 2 |
-| 29 Jun 2009 | nem | független (at the vote) | önálló indítvány elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociális t… | parental rights and education, tier 2 |
-| 29 Jun 2009 | igen | független (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
-| 29 Jun 2009 | nem | független (at the vote) | Határozathozatal módosítókról; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvény, valamint egyes szociáli… | parental rights and education, tier 2 |
+| 7 Dec 2009 | nem | független (at the vote) | Határozathozatal módosítókról; on: A Polgári Törvénykönyvről szóló 2009. évi .... törvény hatálybalépéséről és végrehajtásáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | nem | független (at the vote) | Határozathozatal módosítókról; on: A Polgári Törvénykönyvről szóló 2009. évi .... törvény hatálybalépéséről és végrehajtásáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | nem | független (at the vote) | Határozathozatal módosítókról; on: Az egyes egészségügyi tárgyú törvények módosításáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2009 | igen | független (at the vote) | Határozathozatal módosítókról; on: A 2011. évi népszámlálásról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+238 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 26 May 2014
 - **First elected:** 2014 (the first mandate in the record, from 6 May 2014; term 40)
 - **Terms served:** 1 (term 40)
-- **Years of service:** 0.1 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 0.1 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 6 May 2014 to 26 May 2014 (Országgyűlés; term 40; független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 

@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 21 June 2017
 - **First elected:** 1994 (the first mandate in the record, from 28 June 1994; term 35)
 - **Terms served:** 6 (term 35, 36, 37, 38, 39, 40)
-- **Years of service:** 21.9 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 21.9 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 16 June 2003 to 21 June 2017 (Országgyűlés; term 37, 38, 39, 40; Fidesz / KDNP); 28 June 1994 to 14 May 2002 (Országgyűlés; term 35, 36; KDNP / független / Fidesz / Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: KDNP (28 June 1994 to 21 July 1997); fü
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 15 June 2017).
 
-## Votes on our ground (994)
+## Votes on our ground (1298)
 
-Recorded positions (994): “igen” 412, “nem” 344, “nem\_szavazott” 130, “bejelentett\_hianyzo” 67, “jelen\_nem\_szavazott” 36, “tartozkodott” 5.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 13, “nem” 12, “bejelentett\_hianyzo” 3, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 142, “igen” 130, “nem\_szavazott” 119, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 18; free speech and civil liberties: “igen” 107, “nem” 89, “bejelentett\_hianyzo” 14, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 57, “nem” 28, “jelen\_nem\_szavazott” 9, “bejelentett\_hianyzo” 5, “tartozkodott” 3, “nem\_szavazott” 2; marriage and family: “igen” 98, “nem” 65, “bejelentett\_hianyzo” 20, “jelen\_nem\_szavazott” 9, “nem\_szavazott” 3; prostitution and trafficking: “igen” 7, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; watched only: “nem” 23, “igen” 20, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 755 vote(s): with their party's majority 747, against it 8.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1298): “igen” 572, “nem” 445, “nem\_szavazott” 133, “bejelentett\_hianyzo” 94, “jelen\_nem\_szavazott” 47, “tartozkodott” 7.
+By area (every vote): abortion: “igen” 17, “nem” 7; assisted dying: “nem” 1; sex-based rights: “igen” 13, “nem” 13, “bejelentett\_hianyzo” 5, “tartozkodott” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 145, “igen” 134, “nem\_szavazott” 119, “jelen\_nem\_szavazott” 21, “bejelentett\_hianyzo” 19; free speech and civil liberties: “igen” 118, “nem” 101, “bejelentett\_hianyzo” 21, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 2; religious freedom: “igen” 80, “nem” 41, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 6, “nem\_szavazott” 3, “tartozkodott” 3; marriage and family: “igen” 201, “nem” 130, “bejelentett\_hianyzo” 33, “jelen\_nem\_szavazott” 16, “nem\_szavazott” 3, “tartozkodott” 2; surrogacy and embryology: “igen” 10, “nem” 10, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 14, “bejelentett\_hianyzo” 4, “nem” 3, “jelen\_nem\_szavazott” 2; organ donation: “igen” 6, “jelen\_nem\_szavazott” 2, “nem” 2, “nem\_szavazott” 2; watched only: “nem” 23, “igen” 20, “bejelentett\_hianyzo” 6, “nem\_szavazott” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1015 vote(s): with their party's majority 1004, against it 11.
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 52, against us 55 (107 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,15 +41,16 @@ The latest 20:
 |---|---|---|---|---|
 | 15 Jun 2017 | nem\_szavazott | KDNP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
 | 14 Jun 2017 | nem\_szavazott | KDNP (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a konzuli védelemről szóló 2001. évi XLVI. törvény m… | marriage and family, tier 2 |
+| 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2018. évi központi költségvetésének megalapozásáról | free speech and civil liberties, tier 1 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes állami tulajdonú ingatlanok ingyenes egyházi tulajdonba adásáról | religious freedom, tier 2 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes állami tulajdonú ingatlanok ingyenes egyházi tulajdonba adásáról | religious freedom, tier 2 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: to pass the text “A külföldről támogatott szervezetek átláthatóságáról” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting Yes (Igen) approved the Legislative Committee's consolidated amendment to the bill on organisations supported from abroad (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting Yes (Igen) approved one point of the consolidated amendment to the bill on organisations supported from abroad, which had been singled out for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
+| 13 Jun 2017 | nem | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A külföldről támogatott szervezetek átláthatóságáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No (Nem) opposed keeping that committee-rejected amendment to the bill on organisations supported from abroad up for a separate vote (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A Magyar Honvédségnek az Iszlám Állam elnevezésű terrorszervezet elleni nemzetközi fellépésben való további… | religious freedom, tier 2 |
 | 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekv… | parental rights and education, tier 2 |
 | 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekv… | parental rights and education, tier 2 |
@@ -58,9 +59,8 @@ The latest 20:
 | 13 Jun 2017 | jelen\_nem\_szavazott | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A gyermekek védelméről és a gyámügyi igazgatásról szóló 1997. évi XXXI. törvénynek a gyermekvédel… | parental rights and education, tier 2 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bírósági vég… | free speech and civil liberties, tier 2 |
 | 13 Jun 2017 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bírósági vég… | free speech and civil liberties, tier 2 |
-| 13 Jun 2017 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A titkos információgyűjtés szabályainak az új büntetőeljárási törvénnyel összefüggő, továbbá a bí… | free speech and civil liberties, tier 2 |
 
-974 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1278 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

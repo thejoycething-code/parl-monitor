@@ -12,7 +12,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Serving since:** 9 May 2026 (Országgyűlés; term 43; TISZA; the current unbroken run of periods, as the source dates them)
 - **First elected:** 2026 (the first mandate in the record, from 9 May 2026; term 43)
 - **Terms served:** 1 (term 43)
-- **Years of service:** 0.6 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 0.6 (the days of every mandate added up, to 23 December 2026)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
 Group spells, as the source dates them: TISZA (9 May 2026 to now).
@@ -23,25 +23,30 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: TISZA (first 9 May 2026, last 14 December 2026).
+- Recorded at votes in the store: TISZA (first 9 May 2026, last 22 December 2026).
 
-## Votes on our ground (90)
+## Votes on our ground (95)
 
-Recorded positions (90): “igen” 73, “nem” 14, “bejelentett\_hianyzo” 3.
-By area (every vote): abortion: “igen” 2; parental rights and education: “igen” 10, “nem” 1; free speech and civil liberties: “igen” 43, “nem” 7; religious freedom: “igen” 1; marriage and family: “igen” 12, “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “igen” 3, “nem” 2; watched only: “igen” 3, “nem” 3, “bejelentett\_hianyzo” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 86, against it 1.
+Recorded positions (95): “igen” 78, “nem” 14, “bejelentett\_hianyzo” 3.
+By area (every vote): abortion: “igen” 2; parental rights and education: “igen” 10, “nem” 1; free speech and civil liberties: “igen” 44, “nem” 7; religious freedom: “igen” 1; marriage and family: “igen” 16, “bejelentett\_hianyzo” 1, “nem” 1; prostitution and trafficking: “igen” 3, “nem” 2; watched only: “igen” 3, “nem” 3, “bejelentett\_hianyzo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 91, against it 1.
 With us or against us, on the 12 recorded vote(s) with a verdict: with us 6, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | igen | TISZA (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény, valamint a nemzetiség…](https://www.parlament.hu/irom43/01160/01160.pdf) | marriage and family, tier 2 |
+| 22 Dec 2026 | igen | TISZA (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény, valamint a nemzetis…](https://www.parlament.hu/irom43/01160/01160.pdf) | marriage and family, tier 2 |
+| 22 Dec 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény, valamint a…](https://www.parlament.hu/irom43/01160/01160.pdf) | marriage and family, tier 2 |
+| 22 Dec 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény, valamint…](https://www.parlament.hu/irom43/01160/01160.pdf) | marriage and family, tier 2 |
+| 16 Dec 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Független Közmédia Testület 2027. évi egységes költségvetéséről](https://www.parlament.hu/irom43/01339/01339.pdf) | free speech and civil liberties, tier 2 |
 | 14 Dec 2026 | igen | TISZA (at the vote) | [beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2025. évi tevékenysé…](https://www.parlament.hu/irom43/00030/00030.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | igen | TISZA (at the vote) | [önálló indítvány egyszerű többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV.…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | igen | TISZA (at the vote) | [önálló indítvány minősített többséget igénylő része elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXX…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
 | 7 Dec 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat elfogadva; on: A médiaszolgáltatásokról és a tömegkommunikációról szóló 2010. évi CLXXXV. törvénynek a közszolgá…](https://www.parlament.hu/irom43/01111/01111.pdf) | free speech and civil liberties, tier 2 |
-| 24 Nov 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módos…](https://www.parlament.hu/irom43/00929/00929.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
-| 24 Nov 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését ér…](https://www.parlament.hu/irom43/00929/00929.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 24 Nov 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését érintő módos…](https://www.parlament.hu/irom43/00929/00929.pdf) | marriage and family, tier 2 |
+| 24 Nov 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat elfogadva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetését ér…](https://www.parlament.hu/irom43/00929/00929.pdf) | marriage and family, tier 2 |
 | 24 Nov 2026 | nem | TISZA (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a családokat érintő kedvezmények átalakítását és az adójóváírás bevezetésé…](https://www.parlament.hu/irom43/00929/00929.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 24 Nov 2026 | igen | TISZA (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) · **against their party's majority** (derived from the roll call) | free speech and civil liberties, tier 2 |
 | 24 Nov 2026 | nem | TISZA (at the vote) | [önálló indítvány elutasítva; on: A Független Közmédia Testület tagjainak megválasztásáról](https://www.parlament.hu/irom43/01152/01152.pdf) | free speech and civil liberties, tier 2 |
@@ -51,13 +56,8 @@ The latest 20:
 | 3 Nov 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat elfogadva; on: A cégnyilvánosságról, a bírósági cégeljárásról és a végelszámolásról szóló 2006. évi V. törvény é…](https://www.parlament.hu/irom43/00790/00790.pdf) | free speech and civil liberties, tier 2 |
 | 3 Nov 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Független Közmédia Testület tagjának megválasztásáról](https://www.parlament.hu/irom43/00957/00957.pdf) | free speech and civil liberties, tier 2 |
 | 2 Nov 2026 | igen | TISZA (at the vote) | [Országgyűlés az interpellációs választ elfogadta; on: Miért a magyar édesanyákon akar takarékoskodni a kormány?](https://www.parlament.hu/irom43/00946/00946.pdf) | marriage and family, tier 2 |
-| 19 Oct 2026 | igen | TISZA (at the vote) | [önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjának megválasztásáról](https://www.parlament.hu/irom43/00874/00874.pdf) | free speech and civil liberties, tier 2 |
-| 13 Oct 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerős…](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to adopt the part of the Legislative Committee's consolidated amendment that needs only a simple majority, on the child-rights and safety bill (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 13 Oct 2026 | igen | TISZA (at the vote) | [összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának meger…](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: yes voted to adopt the part of the Legislative Committee's consolidated amendment that needs a qualified majority, on the child-rights and safety bill (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 13 Oct 2026 | nem | TISZA (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: no voted against maintaining that minority amendment, so the author's amendment was not kept for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 13 Oct 2026 | nem | TISZA (at the vote) | [módosító javaslat fenntartása elutasítva; on: Egyes törvényeknek a gyermekek jogainak és biztonságának megerősítését célzó módosításáról](https://www.parlament.hu/irom43/00680/00680.pdf) · their vote meant: no voted against maintaining that minority amendment, so the author's amendment was not kept for a House vote (read by the free session judge) | prostitution and trafficking, tier 1 |
 
-70 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -78,9 +78,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 524 of 547 recorded vote(s) (1 absent, 15 excused or on leave, 7 present, not voting), 2026-05-09 to 2026-12-14.
+- **Plenary votes** (derived): cast a vote in 652 of 675 recorded vote(s) (1 absent, 15 excused or on leave, 7 present, not voting), 2026-05-09 to 2026-12-22.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

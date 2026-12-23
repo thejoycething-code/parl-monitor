@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 12 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 12 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 5 May 2014 (Országgyűlés; term 37, 38, 39; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 5 May 2014).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (801)
+## Votes on our ground (1074)
 
-Recorded positions (801): “nem” 384, “igen” 365, “tartozkodott” 16, “nem\_szavazott” 15, “bejelentett\_hianyzo” 11, “jelen\_nem\_szavazott” 10.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 10, “nem” 10, “nem\_szavazott” 1; parental rights and education: “nem” 204, “igen” 133, “tartozkodott” 10, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 82, “nem” 79, “nem\_szavazott” 4; religious freedom: “igen” 48, “nem” 30, “tartozkodott” 4; marriage and family: “igen” 88, “nem” 54, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 7, “bejelentett\_hianyzo” 3, “tartozkodott” 2; prostitution and trafficking: “igen” 5, “nem\_szavazott” 1; watched only: “igen” 18, “nem” 18, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 749 vote(s): with their party's majority 741, against it 8.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1074): “igen” 521, “nem” 485, “tartozkodott” 20, “jelen\_nem\_szavazott” 19, “nem\_szavazott” 16, “bejelentett\_hianyzo” 13.
+By area (every vote): abortion: “igen” 17, “nem” 7; assisted dying: “nem” 1; sex-based rights: “igen” 10, “nem” 10, “nem\_szavazott” 1; parental rights and education: “nem” 206, “igen” 137, “tartozkodott” 10, “bejelentett\_hianyzo” 8, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 96, “nem” 94, “nem\_szavazott” 4, “tartozkodott” 1; religious freedom: “igen” 69, “nem” 42, “tartozkodott” 4, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; marriage and family: “igen” 186, “nem” 121, “jelen\_nem\_szavazott” 14, “nem\_szavazott” 8, “tartozkodott” 5, “bejelentett\_hianyzo” 3; surrogacy and embryology: “igen” 10, “nem” 6, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 12, “nem” 5, “nem\_szavazott” 1; organ donation: “igen” 8, “nem” 3; watched only: “igen” 18, “nem” 18, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1006 vote(s): with their party's majority 991, against it 15.
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 58, against us 55 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,6 +41,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2014 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között · their vote meant: a Yes vote accepted the answer to an interpellation on alleged contradictions between the Fundamental Law and the foetal protection act (read by the free session judge) | abortion, tier 1 |
 | 13 Feb 2014 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -57,10 +58,9 @@ The latest 20:
 | 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
-| 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
-| 2 Dec 2013 | igen | Fidesz (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | bejelentett\_hianyzo | Fidesz (at the vote) | Határozathozatal módosítókról; on: Magyarország 2014. évi központi költségvetéséről | surrogacy and embryology, tier 1 |
 
-781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1054 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

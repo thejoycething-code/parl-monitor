@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 19 September 2022
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 0.4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 2022 to 19 September 2022 (Országgyűlés; term 42; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,7 +18,8 @@ Group spells, as the source dates them: Jobbik (2 May 2022 to 19 September 2022)
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-07-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -29,6 +30,7 @@ Not placed on any 5CA sheet (data/5ca/hu-5ca-*.csv).
 Recorded positions (17): “nem” 14, “igen” 2, “tartozkodott” 1.
 By area (every vote): sex-based rights: “nem” 1; parental rights and education: “nem” 1; free speech and civil liberties: “nem” 3; marriage and family: “nem” 4, “igen” 2; watched only: “nem” 5, “tartozkodott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 16 vote(s): with their party's majority 16, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -40,7 +42,7 @@ Every vote:
 | 19 Jul 2022 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének tizenegyedik módosítása · **watched** | watched |
 | 19 Jul 2022 | nem | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének tizenegyedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
 | 19 Jul 2022 | nem | Jobbik (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Magyarország Alaptörvényének tizenegyedik módosítása · **watched** · their vote meant: against passing it (by rule, from the vote's wording and the bill) | watched |
-| 12 Jul 2022 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2023. évi központi költségvetéséről · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Magyarország 2023. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 12 Jul 2022 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2023. évi központi költségvetéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Magyarország 2023. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 12 Jul 2022 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2023. évi központi költségvetéséről · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Magyarország 2023. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 21 Jun 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mi lesz a kormány elszabotált demográfiai földprogramjából? | marriage and family, tier 2 |
 | 14 Jun 2022 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Hajlandó-e egy évtized után felülvizsgálni a kormány a tankötelezettségi korhatárt? | parental rights and education, tier 2 |

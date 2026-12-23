@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 2 (term 38, 39)
-- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 16 May 2006 to 5 May 2014 (Országgyűlés; term 38, 39; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: KDNP (16 May 2006 to 5 May 2014).
 
 - Recorded at votes in the store: KDNP (first 16 May 2006, last 13 February 2014).
 
-## Votes on our ground (801)
+## Votes on our ground (1074)
 
-Recorded positions (801): “nem” 403, “igen” 355, “bejelentett\_hianyzo” 19, “nem\_szavazott” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 6.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 8, “tartozkodott” 2; parental rights and education: “nem” 223, “igen” 109, “bejelentett\_hianyzo” 17, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 87, “nem” 76, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 48, “nem” 26, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 94, “nem” 64, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; prostitution and trafficking: “igen” 6; watched only: “igen” 19, “nem” 17, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 758 vote(s): with their party's majority 754, against it 4.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1074): “igen” 513, “nem” 498, “bejelentett\_hianyzo” 25, “nem\_szavazott” 16, “tartozkodott” 12, “jelen\_nem\_szavazott” 10.
+By area (every vote): abortion: “igen” 17, “nem” 7; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 8, “tartozkodott” 2; parental rights and education: “nem” 226, “igen” 113, “bejelentett\_hianyzo” 17, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3; free speech and civil liberties: “igen” 102, “nem” 88, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 70, “nem” 38, “tartozkodott” 5, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 186, “nem” 125, “bejelentett\_hianyzo” 14, “nem\_szavazott” 5, “tartozkodott” 4, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “igen” 11, “nem” 9; prostitution and trafficking: “igen” 14, “nem” 4; organ donation: “igen” 8, “nem” 3; watched only: “igen” 19, “nem” 17, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1011 vote(s): with their party's majority 1006, against it 5.
+With us or against us, on the 124 recorded vote(s) with a verdict: with us 69, against us 55 (124 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,6 +41,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2014 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között · their vote meant: a Yes vote accepted the answer to an interpellation on alleged contradictions between the Fundamental Law and the foetal protection act (read by the free session judge) | abortion, tier 1 |
 | 13 Feb 2014 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -55,12 +56,11 @@ The latest 20:
 | 9 Dec 2013 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | jelen\_nem\_szavazott | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
-| 9 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 9 Dec 2013 | igen | KDNP (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | igen | KDNP (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
-| 9 Dec 2013 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
-| 2 Dec 2013 | igen | KDNP (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | nem | KDNP (at the vote) | Határozathozatal módosítókról; on: Magyarország 2014. évi központi költségvetéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-781 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1054 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (5)
 

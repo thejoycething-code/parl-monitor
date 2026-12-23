@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 23 September 2012
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 2.4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 2.4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 23 September 2012 (Országgyűlés; term 39; LMP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -25,11 +25,12 @@ Group spells, as the source dates them: LMP (14 May 2010 to 23 September 2012).
 
 - Recorded at votes in the store: LMP (first 14 May 2010, last 17 September 2012).
 
-## Votes on our ground (431)
+## Votes on our ground (505)
 
-Recorded positions (431): “nem\_szavazott” 143, “igen” 128, “nem” 77, “bejelentett\_hianyzo” 54, “tartozkodott” 19, “jelen\_nem\_szavazott” 10.
-By area (every vote): sex-based rights: “igen” 4, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 114, “igen” 36, “nem” 21, “tartozkodott” 9, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 50, “nem” 35, “nem\_szavazott” 20, “bejelentett\_hianyzo” 14, “tartozkodott” 5, “jelen\_nem\_szavazott” 1; religious freedom: “bejelentett\_hianyzo” 19, “igen” 17, “nem” 9, “jelen\_nem\_szavazott” 6, “nem\_szavazott” 6, “tartozkodott” 1; marriage and family: “igen” 37, “nem” 20, “bejelentett\_hianyzo” 12, “tartozkodott” 6, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1; prostitution and trafficking: “bejelentett\_hianyzo” 1, “igen” 1, “nem\_szavazott” 1; watched only: “nem” 3, “bejelentett\_hianyzo” 1, “igen” 1, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 202, against it 2.
+Recorded positions (505): “igen” 159, “nem\_szavazott” 147, “nem” 99, “bejelentett\_hianyzo” 62, “tartozkodott” 26, “jelen\_nem\_szavazott” 12.
+By area (every vote): abortion: “nem” 5, “igen” 2; sex-based rights: “igen” 4, “bejelentett\_hianyzo” 1; parental rights and education: “nem\_szavazott” 114, “igen” 37, “nem” 22, “tartozkodott” 9, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 53, “nem” 39, “nem\_szavazott” 20, “bejelentett\_hianyzo” 16, “tartozkodott” 6, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 22, “bejelentett\_hianyzo” 19, “nem” 14, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 6, “tartozkodott” 3; marriage and family: “igen” 58, “nem” 29, “bejelentett\_hianyzo” 14, “tartozkodott” 10, “jelen\_nem\_szavazott” 5, “nem\_szavazott” 5; surrogacy and embryology: “bejelentett\_hianyzo” 2, “igen” 1; prostitution and trafficking: “nem” 5, “bejelentett\_hianyzo” 3, “igen” 2, “nem\_szavazott” 1; watched only: “nem” 3, “bejelentett\_hianyzo” 1, “igen” 1, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 251, against it 6.
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 31, against us 10 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,6 +39,9 @@ The latest 20:
 | 12 Jul 2012 | nem | LMP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 12 Jul 2012 | nem | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 12 Jul 2012 | nem | LMP (at the vote) | önálló indítvány elfogadva; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
+| 12 Jul 2012 | nem | LMP (at the vote) | Határozathozatal módosítókról; on: Magyarország 2013. évi központi költségvetéséről · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, marriage and family, tier 1 |
+| 12 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: Magyarország 2013. évi központi költségvetéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Magyarország 2013. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: Az egyes rendészeti feladatokat ellátó személyek tevékenységéről, valamint egyes törvényeknek az iskolak… · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Az egyes rendészeti feladatokat ellátó személyek tevékenységéről, valamint egyes…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
@@ -52,11 +56,8 @@ The latest 20:
 | 6 Jul 2012 | tartozkodott | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 | 6 Jul 2012 | nem | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
-| 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
-| 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
-| 6 Jul 2012 | igen | LMP (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelésről szóló 2011. évi CXC. törvény módosításáról | parental rights and education, tier 2 |
 
-411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+485 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

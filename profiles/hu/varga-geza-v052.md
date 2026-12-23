@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 May 2014
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 1 (term 39)
-- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 5 May 2014 (Országgyűlés; term 39; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -27,12 +27,12 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 5 May 2014).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 13 February 2014).
 
-## Votes on our ground (683)
+## Votes on our ground (816)
 
-Recorded positions (683): “igen” 334, “nem” 200, “tartozkodott” 85, “bejelentett\_hianyzo” 27, “nem\_szavazott” 21, “jelen\_nem\_szavazott” 16.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 5, “tartozkodott” 1; parental rights and education: “igen” 166, “nem” 89, “tartozkodott” 47, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 76, “nem” 48, “tartozkodott” 20, “nem\_szavazott” 13, “jelen\_nem\_szavazott” 1; religious freedom: “nem” 38, “igen” 26, “jelen\_nem\_szavazott” 10, “tartozkodott” 4, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; marriage and family: “igen” 59, “nem” 27, “bejelentett\_hianyzo” 19, “tartozkodott” 9, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 3, “tartozkodott” 1; watched only: “igen” 16, “nem” 8, “tartozkodott” 6, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 534 vote(s): with their party's majority 533, against it 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (816): “igen” 396, “nem” 221, “tartozkodott” 105, “bejelentett\_hianyzo” 40, “nem\_szavazott” 35, “jelen\_nem\_szavazott” 19.
+By area (every vote): abortion: “igen” 6, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1; sex-based rights: “igen” 5, “tartozkodott” 1; parental rights and education: “igen” 169, “nem” 90, “tartozkodott” 47, “bejelentett\_hianyzo” 7, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 1; free speech and civil liberties: “igen” 81, “nem” 48, “tartozkodott” 25, “nem\_szavazott” 14, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1; religious freedom: “nem” 43, “igen” 34, “jelen\_nem\_szavazott” 11, “bejelentett\_hianyzo” 7, “tartozkodott” 7, “nem\_szavazott” 5; marriage and family: “igen” 97, “nem” 40, “bejelentett\_hianyzo” 23, “tartozkodott” 21, “nem\_szavazott” 9, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 4, “nem\_szavazott” 2, “nem” 1; prostitution and trafficking: “igen” 7, “nem” 3, “tartozkodott” 3, “bejelentett\_hianyzo” 2; organ donation: “igen” 2; watched only: “igen” 16, “nem” 8, “tartozkodott” 6, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 617 vote(s): with their party's majority 616, against it 1.
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 55, against us 32 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,6 +40,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Feb 2014 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Ellentmondások az Alaptörvény és a Magzatvédelmi törvény között | abortion, tier 1 |
 | 13 Feb 2014 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Az Európa több országát érintő lehallgatási botrány magyarországi szálainak, valamint a külföldi befolyássz… | free speech and civil liberties, tier 2 |
+| 6 Feb 2014 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Az Országgyűlésről szóló 2012. évi XXXVI. törvény és azzal összefüggő egyéb törvények…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 17 Dec 2013 | nem | Jobbik (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | nem | Jobbik (at the vote) | Határozathozatal módosítókról; on: A nemzeti köznevelés tankönyvellátásáról | parental rights and education, tier 2 |
 | 17 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
@@ -54,12 +55,11 @@ The latest 20:
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
 | 9 Dec 2013 | tartozkodott | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
-| 9 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 9 Dec 2013 | igen | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó megf… | marriage and family, tier 2 |
 | 9 Dec 2013 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Egyes törvényeknek a gyermekgondozási ellátások átalakításával, valamint a szociális hozzájárulási adó m… | marriage and family, tier 2 |
-| 9 Dec 2013 | nem | Jobbik (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mikorra válik valóra a kis- és közepes családi birtokok túlsúlya a földterületek hasz… | marriage and family, tier 2 |
-| 2 Dec 2013 | jelen\_nem\_szavazott | Jobbik (at the vote) | Részletes vitára bocsátás; on: Egyes törvényeknek a gyermekek védelme érdekében történő módosításáról | parental rights and education, tier 2 |
+| 9 Dec 2013 | igen | Jobbik (at the vote) | Határozathozatal módosítókról; on: Magyarország 2014. évi központi költségvetéséről · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Magyarország 2014. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 
-663 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+796 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

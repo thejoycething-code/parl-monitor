@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 17 October 2018
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 4 (term 38, 39, 40, 41)
-- **Years of service:** 12.4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 12.4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 16 May 2006 to 17 October 2018 (Országgyűlés; term 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,24 +28,25 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 17 October 2018).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 16 October 2018).
 
-## Votes on our ground (1042)
+## Votes on our ground (1353)
 
-Recorded positions (1042): “nem” 301, “igen” 265, “nem\_szavazott” 258, “bejelentett\_hianyzo” 171, “jelen\_nem\_szavazott” 44, “tartozkodott” 3.
-By area (every vote): abortion: “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 11, “nem” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 145, “nem\_szavazott” 122, “igen” 69, “bejelentett\_hianyzo” 63, “jelen\_nem\_szavazott” 32, “tartozkodott” 2; free speech and civil liberties: “igen” 75, “nem\_szavazott” 73, “nem” 52, “bejelentett\_hianyzo” 31, “jelen\_nem\_szavazott” 2; religious freedom: “igen” 51, “nem” 35, “nem\_szavazott” 8, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 5, “tartozkodott” 1; marriage and family: “igen” 64, “nem” 53, “bejelentett\_hianyzo” 44, “nem\_szavazott” 40, “jelen\_nem\_szavazott” 5; surrogacy and embryology: “bejelentett\_hianyzo” 2; prostitution and trafficking: “bejelentett\_hianyzo” 7, “nem\_szavazott” 3, “igen” 1; watched only: “nem” 22, “igen” 17, “nem\_szavazott” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 566 vote(s): with their party's majority 565, against it 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1353): “igen” 384, “nem” 357, “nem\_szavazott” 343, “bejelentett\_hianyzo” 199, “jelen\_nem\_szavazott” 60, “tartozkodott” 10.
+By area (every vote): abortion: “igen” 12, “nem\_szavazott” 5, “nem” 4, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “nem” 12, “bejelentett\_hianyzo” 11, “igen” 11, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 147, “nem\_szavazott” 124, “igen” 71, “bejelentett\_hianyzo” 65, “jelen\_nem\_szavazott” 32, “tartozkodott” 2; free speech and civil liberties: “igen” 87, “nem\_szavazott” 81, “nem” 64, “bejelentett\_hianyzo” 32, “jelen\_nem\_szavazott” 3; religious freedom: “igen” 65, “nem” 43, “nem\_szavazott” 22, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 6, “tartozkodott” 2; marriage and family: “igen” 137, “nem\_szavazott” 90, “nem” 86, “bejelentett\_hianyzo” 65, “jelen\_nem\_szavazott” 16, “tartozkodott” 6; surrogacy and embryology: “igen” 11, “nem” 5, “bejelentett\_hianyzo” 4, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “bejelentett\_hianyzo” 11, “nem\_szavazott” 11, “igen” 2, “nem” 1; organ donation: “igen” 9, “jelen\_nem\_szavazott” 1, “nem” 1, “nem\_szavazott” 1; watched only: “nem” 21, “igen” 17, “nem\_szavazott” 11, “bejelentett\_hianyzo” 9, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 741 vote(s): with their party's majority 736, against it 5.
+With us or against us, on the 104 recorded vote(s) with a verdict: with us 62, against us 42 (104 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Oct 2018 | igen | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A Magyarország szuverenitásának megvédéséről és a Magyarországgal szembeni rágalmak visszauta… · **against their party's majority** (derived from the roll call) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “A Magyarország szuverenitásának megvédéséről és a Magyarországgal szembeni rágalmak…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 15 Oct 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A Családok Évében jár-e egy nagymama mellé egy nagypapa is a családba? | marriage and family, tier 2 |
 | 20 Jul 2018 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A sportról szóló 2004. évi I. törvény és az egyesülési jogról, a közhasznú jogállásról, valamint a civil sz… | free speech and civil liberties, tier 2 |
 | 20 Jul 2018 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A sportról szóló 2004. évi I. törvény és az egyesülési jogról, a közhasznú jogállásról, valamint… | free speech and civil liberties, tier 2 |
 | 20 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 20 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 20 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A gyülekezési jogról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jul 2018 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A gyülekezési jogról · their vote meant: to pass the text “önálló indítvány elfogadva” as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jul 2018 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A gyülekezési jogról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “összegző módosító javaslat elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 20 Jul 2018 | igen | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: A gyülekezési jogról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “összegző módosító javaslat külön szavazásra kért pontja elfogadva” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -55,12 +56,11 @@ The latest 20:
 | 17 Jul 2018 | igen | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elfogadva; on: Az információs önrendelkezési jogról és az információszabadságról sz… | free speech and civil liberties, tier 2 |
 | 17 Jul 2018 | nem | Fidesz (at the vote) | összegző módosító javaslat külön szavazásra kért pontja elutasítva; on: Az információs önrendelkezési jogról és az információszabadságról s… | free speech and civil liberties, tier 2 |
 | 17 Jul 2018 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvényne… | free speech and civil liberties, tier 2 |
+| 16 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2019. évi központi költségvetéséről · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 16 Jul 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2019. évi központi költségvetéséről · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 25 Jun 2018 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A választások véget értek, a kilakoltatási moratórium lejárt: ismét utcára tehetőek a… | marriage and family, tier 2 |
-| 20 Jun 2018 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
-| 20 Jun 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hetedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
-| 20 Jun 2018 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország Alaptörvényének hetedik módosítása · **watched** · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | watched |
 
-1022 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1333 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

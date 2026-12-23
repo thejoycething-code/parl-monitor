@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2009 (the first mandate in the record, from 14 April 2009; term 38)
 - **Terms served:** 2 (term 38, 40)
-- **Years of service:** 5.1 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 5.1 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 6 May 2014 to 7 May 2018 (Országgyűlés; term 40; MSZP); 14 April 2009 to 13 May 2010 (Országgyűlés; term 38; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: MSZP (14 April 2009 to 13 May 2010); MSZ
 
 - Recorded at votes in the store: MSZP (first 14 April 2009, last 21 March 2018).
 
-## Votes on our ground (265)
+## Votes on our ground (344)
 
-Recorded positions (265): “igen” 97, “nem” 90, “nem\_szavazott” 42, “tartozkodott” 20, “jelen\_nem\_szavazott” 15, “bejelentett\_hianyzo” 1.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “igen” 5, “nem\_szavazott” 4, “tartozkodott” 3; parental rights and education: “igen” 54, “nem” 34, “tartozkodott” 10, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 26, “igen” 15, “tartozkodott” 5, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2; religious freedom: “nem” 11, “igen” 9, “nem\_szavazott” 4, “tartozkodott” 1; marriage and family: “nem” 18, “igen” 16, “nem\_szavazott” 15, “jelen\_nem\_szavazott” 4, “tartozkodott” 3, “bejelentett\_hianyzo” 1; surrogacy and embryology: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “nem\_szavazott” 4, “igen” 2; watched only: “jelen\_nem\_szavazott” 7, “igen” 4, “nem\_szavazott” 4, “nem” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 187 vote(s): with their party's majority 185, against it 2.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (344): “igen” 132, “nem” 126, “nem\_szavazott” 44, “tartozkodott” 25, “jelen\_nem\_szavazott” 16, “bejelentett\_hianyzo” 1.
+By area (every vote): abortion: “nem” 8; assisted dying: “igen” 1; sex-based rights: “igen” 8, “nem\_szavazott” 4, “tartozkodott” 3; parental rights and education: “igen” 55, “nem” 34, “tartozkodott” 10, “nem\_szavazott” 6, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “nem” 32, “igen” 22, “tartozkodott” 6, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2; religious freedom: “nem” 17, “igen” 11, “nem\_szavazott” 5, “tartozkodott” 1; marriage and family: “nem” 40, “igen” 36, “nem\_szavazott” 16, “tartozkodott” 6, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 1; surrogacy and embryology: “igen” 6, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 5, “nem\_szavazott” 4; organ donation: “nem” 3, “tartozkodott” 1; watched only: “jelen\_nem\_szavazott” 7, “igen” 4, “nem\_szavazott” 4, “nem” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 258 vote(s): with their party's majority 256, against it 2.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 13, against us 4 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +44,10 @@ The latest 20:
 | 19 Feb 2018 | bejelentett\_hianyzo | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik az állam a földgázt használó családokon? | marriage and family, tier 2 |
 | 12 Dec 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a Yes vote backed putting a proposal to amend the 2010 press freedom and media laws onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 12 Dec 2017 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
+| 12 Dec 2017 | igen | MSZP (at the vote) | zárószavazás előtti módosító javaslat elfogadva; on: A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról · their vote meant: to adopt the amendment or part put to the vote (“zárószavazás előtti módosító javaslat elfogadva”) on the text “A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 12 Dec 2017 | nem | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A közigazgatási bürokráciacsökkentéssel és az egyes hatósági eljárások egyszerűsítésével összefüg… · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 11 Dec 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
+| 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról | marriage and family, tier 1 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről | marriage and family, tier 1 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról | marriage and family, tier 1 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról | marriage and family, tier 1 |
@@ -52,15 +55,12 @@ The latest 20:
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról | marriage and family, tier 1 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | önálló indítvány elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal szembeni foko… | prostitution and trafficking, tier 2 |
 | 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal sze… | prostitution and trafficking, tier 2 |
+| 28 Nov 2017 | nem\_szavazott | MSZP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2016. évi központi költségvetéséről szóló 2015. évi C. törvény végrehajtásáról | religious freedom, tier 1 |
 | 14 Nov 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszü… | free speech and civil liberties, tier 2 |
 | 30 Oct 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? | surrogacy and embryology, tier 1 |
 | 17 Oct 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** | watched |
-| 3 Oct 2017 | igen | MSZP (at the vote) | önálló indítvány elfogadva; on: Az egyrészről az Európai Unió és tagállamai, másrészről az Afganisztáni Iszlám Köztársaság közötti partners… | religious freedom, tier 2 |
-| 3 Oct 2017 | igen | MSZP (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a Yes vote backed putting a proposal to amend the 2010 press freedom law onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 18 Sep 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
-| 18 Sep 2017 | nem\_szavazott | MSZP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-245 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+324 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

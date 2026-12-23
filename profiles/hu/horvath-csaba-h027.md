@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 October 2010
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 38, 39)
-- **Years of service:** 8.4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 8.4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 7 October 2010 (Országgyűlés; term 37, 38, 39; MSZP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: MSZP (15 May 2002 to 7 October 2010).
 
 - Recorded at votes in the store: MSZP (first 16 May 2006, last 4 October 2010).
 
-## Votes on our ground (145)
+## Votes on our ground (291)
 
-Recorded positions (145): “nem” 74, “igen” 62, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 4.
-By area (every vote): assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 4; parental rights and education: “nem” 37, “igen” 21, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 7, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 32, “nem” 29, “nem\_szavazott” 3, “jelen\_nem\_szavazott” 2; prostitution and trafficking: “igen” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 133, against it 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (291): “nem” 181, “igen” 96, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 6.
+By area (every vote): abortion: “nem” 15; assisted dying: “igen” 1; sex-based rights: “nem” 16, “igen” 4; parental rights and education: “nem” 41, “igen” 21, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 13, “nem” 10, “jelen\_nem\_szavazott” 2, “nem\_szavazott” 2; religious freedom: “nem” 6, “igen” 4, “jelen\_nem\_szavazott” 4; marriage and family: “nem” 100, “igen” 60, “nem\_szavazott” 4, “jelen\_nem\_szavazott” 2; surrogacy and embryology: “nem” 9, “igen” 4; prostitution and trafficking: “igen” 3; organ donation: “nem” 9.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 277 vote(s): with their party's majority 273, against it 4.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 8, against us 4 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,15 +50,15 @@ The latest 20:
 | 28 Jun 2010 | nem | MSZP (at the vote) | Sürgős kihirdetés kérése; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi ig… | parental rights and education, marriage and family, tier 2 |
 | 28 Jun 2010 | nem | MSZP (at the vote) | önálló indítvány elfogadva; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámügyi… | parental rights and education, marriage and family, tier 2 |
 | 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
-| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
-| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 28 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
 | 28 Jun 2010 | nem | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
 | 21 Jun 2010 | nem | MSZP (at the vote) | Sürgősség elfogadva; on: Az egyenlő bánásmódról és az esélyegyenlőség előmozdításáról szóló 2003. évi CXXV. törvény, valamint egyes kapcsol… | sex-based rights, tier 2 |
-| 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
-| 14 Jun 2010 | igen | MSZP (at the vote) | Határozathozatal módosítókról; on: A családok támogatásáról szóló 1998. évi LXXXIV. törvénynek, valamint a gyermekek védelméről és a gyámüg… | parental rights and education, marriage and family, tier 2 |
+| 21 Jun 2010 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | religious freedom, tier 1 |
+| 21 Jun 2010 | jelen\_nem\_szavazott | MSZP (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság Alkotmányáról szóló 1949. évi XX. törvény módosításáról | religious freedom, tier 1 |
 
-125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+271 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (1)
 

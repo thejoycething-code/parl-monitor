@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 5 (term 37, 38, 39, 40, 41)
-- **Years of service:** 20 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 20 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 15 May 2002 to 1 May 2022 (Országgyűlés; term 37, 38, 39, 40, 41; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,23 +19,24 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 1 May 2022).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-08; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - religious freedom (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-19; weak (automatic verdict, not signed off)).
 - sex-based rights (Országgyűlés): **+** (with us): from votes or bills a named person signed off (a vote, 20 years ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-08; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 10 March 2022).
 
-## Votes on our ground (1236)
+## Votes on our ground (1560)
 
-Recorded positions (1236): “igen” 631, “nem” 545, “bejelentett\_hianyzo” 26, “jelen\_nem\_szavazott” 15, “nem\_szavazott” 14, “tartozkodott” 5.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “nem” 1; sex-based rights: “igen” 19, “nem” 15, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3; parental rights and education: “nem” 270, “igen” 187, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 152, “nem” 109, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 2; religious freedom: “igen” 95, “nem” 45, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 161, “nem” 91, “bejelentett\_hianyzo” 10, “nem\_szavazott” 7, “jelen\_nem\_szavazott” 4; surrogacy and embryology: “igen” 4; prostitution and trafficking: “igen” 18, “nem” 7, “bejelentett\_hianyzo” 1; watched only: “nem” 34, “igen” 30, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1176 vote(s): with their party's majority 1172, against it 4.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 27, against us 4 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1560): “igen” 820, “nem” 669, “bejelentett\_hianyzo” 26, “jelen\_nem\_szavazott” 21, “nem\_szavazott” 14, “tartozkodott” 10.
+By area (every vote): abortion: “igen” 17, “nem” 6, “jelen\_nem\_szavazott” 1; assisted dying: “nem” 1; sex-based rights: “igen” 19, “nem” 18, “nem\_szavazott” 4, “bejelentett\_hianyzo” 3; parental rights and education: “nem” 274, “igen” 192, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 1, “tartozkodott” 1; free speech and civil liberties: “igen” 166, “nem” 128, “bejelentett\_hianyzo” 6, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 2, “tartozkodott” 1; religious freedom: “igen” 123, “nem” 60, “tartozkodott” 4, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 283, “nem” 167, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 7, “tartozkodott” 4; surrogacy and embryology: “igen” 15, “nem” 13, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 27, “nem” 12, “bejelentett\_hianyzo” 1; organ donation: “igen” 9, “nem” 2, “jelen\_nem\_szavazott” 1; watched only: “nem” 33, “igen” 30, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1489 vote(s): with their party's majority 1485, against it 4.
+With us or against us, on the 173 recorded vote(s) with a verdict: with us 99, against us 74 (173 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,10 +60,10 @@ The latest 20:
 | 18 Oct 2021 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
 | 20 Sep 2021 | igen | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Hungary Helps Ügynökség Nonprofit Zrt. 2020. évi tevékenységéről és működ… · their vote meant: voting Yes agreed to take a decision on the Hungary Helps Agency's report on its 2020 activities and operation (read by the free session judge) | religious freedom, tier 1 |
 | 15 Jun 2021 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tehát akkor tényleg úgy fejezik be 2022-ben a kormányzásukat, hogy egyetlen évben sem… · their vote meant: voting Yes accepted the government's reply to an interpellation asking whether family allowance, childcare benefit and maternity support would go unraised until 2022 (read by the free session judge) | marriage and family, tier 1 |
-| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
+| 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… · their vote meant: voting Nem opposed keeping that minority amendment up for a final vote, so the amendment was not carried forward (read by the free session judge) | parental rights and education, prostitution and trafficking, tier 1 |
 
-1216 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1540 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

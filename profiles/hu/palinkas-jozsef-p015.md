@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 6 May 2008
 - **First elected:** 2006 (the first mandate in the record, from 16 May 2006; term 38)
 - **Terms served:** 1 (term 38)
-- **Years of service:** 2 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 2 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 16 May 2006 to 6 May 2008 (Országgyűlés; term 38; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: Fidesz (16 May 2006 to 6 May 2008).
 
 - Recorded at votes in the store: Fidesz (first 16 May 2006, last 5 May 2008).
 
-## Votes on our ground (48)
+## Votes on our ground (91)
 
-Recorded positions (48): “nem” 23, “igen” 21, “nem\_szavazott” 2, “tartozkodott” 2.
-By area (every vote): sex-based rights: “nem” 10, “igen” 5; parental rights and education: “igen” 8, “nem” 5, “tartozkodott” 1; free speech and civil liberties: “igen” 2, “nem” 1, “nem\_szavazott” 1; marriage and family: “nem” 7, “igen” 5, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 43, against it 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (91): “igen” 52, “nem” 31, “tartozkodott” 6, “nem\_szavazott” 2.
+By area (every vote): abortion: “igen” 5; sex-based rights: “nem” 10, “igen” 5; parental rights and education: “igen” 11, “nem” 5, “tartozkodott” 1; free speech and civil liberties: “igen” 2, “nem” 1, “nem\_szavazott” 1; religious freedom: “igen” 2; marriage and family: “igen” 26, “nem” 13, “tartozkodott” 5, “nem\_szavazott” 1; prostitution and trafficking: “igen” 1; organ donation: “nem” 2, “igen” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 83 vote(s): with their party's majority 82, against it 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,22 +43,22 @@ The latest 20:
 | 10 Dec 2007 | tartozkodott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról | marriage and family, tier 1 |
 | 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “Határozathozatal módosítókról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A bejegyzett élettársi kapcsolatról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | tartozkodott | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról | marriage and family, tier 1 |
+| 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A közpénzekből nyújtott támogatások átláthatóságáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A közpénzekből nyújtott támogatások átláthatóságáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A közpénzekből nyújtott támogatások átláthatóságáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A közpénzekből nyújtott támogatások átláthatóságáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A közpénzekből nyújtott támogatások átláthatóságáról · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A közpénzekből nyújtott támogatások átláthatóságáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 3 Dec 2007 | nem | Fidesz (at the vote) | Részletes vitára bocsátás; on: A bejegyzett élettársi kapcsolatról · their vote meant: voting Nem refused to send the bill on registered cohabitation to detailed debate (read by the free session judge) | marriage and family, tier 1 |
-| 12 Nov 2007 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért bünteti a kormány a többgyerekes családokat? | marriage and family, tier 2 |
-| 17 Sep 2007 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Kövessék meg a civil szervezeteket! | free speech and civil liberties, tier 2 |
-| 25 Jun 2007 | tartozkodott | Fidesz (at the vote) | önálló indítvány elfogadva; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
-| 18 Jun 2007 | nem | Fidesz (at the vote) | Határozathozatal módosítókról; on: A tankönyvpiac rendjéről szóló 2001. évi XXXVII. törvény módosításáról | parental rights and education, tier 2 |
+| 27 Nov 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság 2008. évi költségvetéséről · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A Magyar Köztársaság 2008. évi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 27 Nov 2007 | igen | Fidesz (at the vote) | Határozathozatal módosítókról; on: A Magyar Köztársaság 2008. évi költségvetéséről · their vote meant: to adopt the amendment or part put to the vote (“Határozathozatal módosítókról”) on the text “A Magyar Köztársaság 2008. évi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Questions on our ground (2)
 

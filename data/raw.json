@@ -8062,11 +8062,15 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 178323114,
+      "bytes": 182568260,
       "feeds": [
         "es-amendment-text",
         "esr-questions",
+        "hu-gazette",
+        "hu-govdocs",
+        "hu-ministers",
         "hu-wapi",
+        "member-intel",
         "mx-senate",
         "sv-rollcalls",
         "uk-councils",
@@ -8074,11 +8078,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 1970,
-      "parts": 13,
+      "files": 2553,
+      "parts": 14,
       "published_by": "local",
-      "published_utc": "2026-12-23T03:03:48Z",
-      "sha256": "9ff7ba5cf7a7d318a312d9b441a03a3c7854e2934c6605d901f1fa357357d9b2"
+      "published_utc": "2026-12-23T03:29:49Z",
+      "sha256": "ba6763826292bfdb45d0beaf83a9a9a8cf070c257aecc3b8ffc6d3fb43a7ff8d"
     },
     "captions": {
       "bytes": 2236753,
@@ -8146,17 +8150,17 @@
       "sha256": "d1a5d1c5d775d2cea9141516c60db2aa3dd6f76738be63a157becc66b7af012a"
     },
     "hu-captions": {
-      "bytes": 858402,
+      "bytes": 858637,
       "feeds": [
         "2026-11-05/",
         "2026-12-02/",
         "2026-12-15/"
       ],
       "files": 3,
-      "parts": 3,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-16T03:13:34Z",
-      "sha256": "57512f2bd94146d6293e1337ff1b6b6bb703a23834c27507edb9cfbcc70ee3c4"
+      "published_utc": "2026-12-23T03:29:49Z",
+      "sha256": "e334d64047aa5dfeff86af2e20b309068d71226ee1f90554c4b344b98fabb3ac"
     },
     "member-photos": {
       "bytes": 50606662,

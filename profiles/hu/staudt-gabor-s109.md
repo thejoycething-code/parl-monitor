@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 31 January 2019
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 3 (term 39, 40, 41)
-- **Years of service:** 8.7 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 8.7 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 31 January 2019 (Országgyűlés; term 39, 40, 41; Jobbik)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Jobbik (14 May 2010 to 31 January 2019).
 
 - Recorded at votes in the store: Jobbik (first 14 May 2010, last 3 January 2019).
 
-## Votes on our ground (951)
+## Votes on our ground (1126)
 
-Recorded positions (951): “igen” 435, “nem” 236, “tartozkodott” 125, “bejelentett\_hianyzo” 88, “nem\_szavazott” 39, “jelen\_nem\_szavazott” 28.
-By area (every vote): abortion: “igen” 1, “nem\_szavazott” 1; sex-based rights: “igen” 8, “nem” 4, “tartozkodott” 3, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 191, “nem” 92, “tartozkodott” 64, “bejelentett\_hianyzo” 29, “jelen\_nem\_szavazott” 8, “nem\_szavazott” 8; free speech and civil liberties: “igen” 89, “nem” 58, “bejelentett\_hianyzo” 50, “tartozkodott” 28, “nem\_szavazott” 7; religious freedom: “nem” 44, “igen” 41, “nem\_szavazott” 11, “jelen\_nem\_szavazott” 10, “tartozkodott” 9; marriage and family: “igen” 80, “nem” 37, “tartozkodott” 19, “bejelentett\_hianyzo” 15, “nem\_szavazott” 8, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 5, “nem” 2, “bejelentett\_hianyzo” 1, “tartozkodott” 1; watched only: “igen” 40, “nem” 7, “nem\_szavazott” 4, “tartozkodott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 670 vote(s): with their party's majority 669, against it 1.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1126): “igen” 519, “nem” 272, “tartozkodott” 152, “bejelentett\_hianyzo” 107, “nem\_szavazott” 47, “jelen\_nem\_szavazott” 29.
+By area (every vote): abortion: “igen” 6, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; sex-based rights: “igen” 8, “bejelentett\_hianyzo” 4, “nem” 4, “tartozkodott” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “igen” 193, “nem” 92, “tartozkodott” 64, “bejelentett\_hianyzo” 30, “nem\_szavazott” 10, “jelen\_nem\_szavazott” 9; free speech and civil liberties: “igen” 98, “nem” 59, “bejelentett\_hianyzo” 50, “tartozkodott” 35, “nem\_szavazott” 8; religious freedom: “nem” 59, “igen” 50, “tartozkodott” 14, “nem\_szavazott” 12, “jelen\_nem\_szavazott” 10, “bejelentett\_hianyzo” 4; marriage and family: “igen” 132, “nem” 56, “tartozkodott” 34, “bejelentett\_hianyzo” 23, “nem\_szavazott” 13, “jelen\_nem\_szavazott” 6; surrogacy and embryology: “igen” 7, “bejelentett\_hianyzo” 2, “nem” 2, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; prostitution and trafficking: “igen” 10, “bejelentett\_hianyzo” 5, “nem” 5, “tartozkodott” 2; organ donation: “igen” 3; watched only: “igen” 39, “nem” 7, “nem\_szavazott” 4, “tartozkodott” 4, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 789, against it 1.
+With us or against us, on the 114 recorded vote(s) with a verdict: with us 69, against us 45 (114 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,7 +42,7 @@ The latest 20:
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A gyermekvállalás fokozottabb elismerése érdekében szükséges egyes intézkedésekről | marriage and family, tier 2 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: A Hungary Helps Programról | religious freedom, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A Hungary Helps Programról | religious freedom, tier 1 |
-| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról | parental rights and education, tier 2 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról | parental rights and education, marriage and family, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes szociális, gyermekvédelmi tárgyú, valamint egyéb kapcsolódó törvények módosításáról | parental rights and education, tier 2 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallás… | religious freedom, tier 1 |
@@ -54,13 +54,13 @@ The latest 20:
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: A lelkiismereti és vallásszabadság jogáról, valamint az egyházak, vallásfelekezetek és vallási kö… | religious freedom, tier 1 |
 | 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | önálló indítvány elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
-| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | marriage and family, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes családtámogatási és nyugdíjbiztosítási tárgyú törvények módosításáról | parental rights and education, marriage and family, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes büntetőjogi tárgyú és más kapcsolódó törvények módosításáról | marriage and family, tier 1 |
+| 12 Dec 2018 | nem\_szavazott | Jobbik (at the vote) | összegző módosító javaslat elfogadva; on: Egyes büntetőjogi tárgyú és más kapcsolódó törvények módosításáról | marriage and family, tier 1 |
 | 27 Nov 2018 | igen | Jobbik (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A demokrácia helyreállítása érdekében a családi pótlék emeléséről valamint az iskola… · their vote meant: yes supported placing the bill raising the family allowance and adding a school-start payment on the agenda; the House refused (read by the free session judge) | marriage and family, tier 1 |
 | 27 Nov 2018 | tartozkodott | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
-| 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
-| 27 Nov 2018 | igen | Jobbik (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyesülési jogról, a közhasznú jogállásról, valamint a civil szervezetek működéséről és tá… | free speech and civil liberties, tier 2 |
 
-931 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1106 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

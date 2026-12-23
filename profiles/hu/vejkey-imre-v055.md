@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 8 May 2026
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 4 (term 39, 40, 41, 42)
-- **Years of service:** 16 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 16 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 8 May 2026 (Országgyűlés; term 39, 40, 41, 42; KDNP)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -33,12 +33,12 @@ Group spells, as the source dates them: KDNP (14 May 2010 to 8 May 2026).
 
 - Recorded at votes in the store: KDNP (first 14 May 2010, last 10 March 2026).
 
-## Votes on our ground (1296)
+## Votes on our ground (1480)
 
-Recorded positions (1296): “igen” 736, “nem” 541, “bejelentett\_hianyzo” 10, “tartozkodott” 5, “jelen\_nem\_szavazott” 4.
-By area (every vote): abortion: “igen” 1, “nem” 1; assisted dying: “igen” 1; sex-based rights: “igen” 27, “nem” 9; parental rights and education: “nem” 267, “igen” 195; free speech and civil liberties: “igen” 173, “nem” 113, “bejelentett\_hianyzo” 2; religious freedom: “igen” 108, “nem” 43, “bejelentett\_hianyzo” 5, “tartozkodott” 4; marriage and family: “igen” 215, “nem” 89, “bejelentett\_hianyzo” 3, “jelen\_nem\_szavazott” 3, “tartozkodott” 1; surrogacy and embryology: “igen” 5; prostitution and trafficking: “igen” 25, “nem” 8; watched only: “nem” 41, “igen” 40, “jelen\_nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1277 vote(s): with their party's majority 1275, against it 2.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 31, against us 7 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1480): “igen” 811, “nem” 642, “bejelentett\_hianyzo” 15, “jelen\_nem\_szavazott” 5, “tartozkodott” 5, “nem\_szavazott” 2.
+By area (every vote): abortion: “nem” 7, “igen” 2; assisted dying: “igen” 1; sex-based rights: “igen” 27, “nem” 12; parental rights and education: “nem” 271, “igen” 197; free speech and civil liberties: “igen” 176, “nem” 126, “bejelentett\_hianyzo” 2, “nem\_szavazott” 2; religious freedom: “igen” 126, “nem” 57, “bejelentett\_hianyzo” 7, “tartozkodott” 4, “nem\_szavazott” 1; marriage and family: “igen” 262, “nem” 145, “bejelentett\_hianyzo” 5, “jelen\_nem\_szavazott” 4, “tartozkodott” 1; surrogacy and embryology: “nem” 12, “igen” 5; prostitution and trafficking: “igen” 32, “nem” 12, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; organ donation: “igen” 2, “nem” 1; watched only: “igen” 40, “nem” 40, “jelen\_nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1453 vote(s): with their party's majority 1451, against it 2.
+With us or against us, on the 191 recorded vote(s) with a verdict: with us 106, against us 85 (191 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi Reformátu… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi R… | religious freedom, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyes állami tulajdonban álló ingatlanoknak a Magyarországi… | religious freedom, tier 2 |
-| 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő egyes törvén… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A kisgyermekkel otthon lévők szövetkezete alanyi körének kiterjesztésével összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek véde… | parental rights and education, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | önálló indítvány minősített többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek vé… | parental rights and education, tier 2 |
 | 10 Dec 2025 | igen | KDNP (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyer… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A magyar állampolgárságról szóló 1993. évi LV. törvény és a gyermekek védelméről és a…” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, tier 1 |
@@ -65,7 +65,7 @@ The latest 20:
 | 18 Nov 2025 | igen | KDNP (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mit tervez a kormány a szociális és gyermekvédelmi intézményrendszer megerősítése érd… | parental rights and education, tier 2 |
 | 18 Nov 2025 | igen | KDNP (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2024. évi központi költségvetéséről szóló 2023. évi LV. törvény…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
-1276 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1460 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (11)
 
@@ -100,9 +100,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 63 of 66 recorded vote(s) (3 excused or on leave), 2025-12-17 to 2026-03-10.
+- **Plenary votes** (derived): cast a vote in 53 of 55 recorded vote(s) (2 excused or on leave), 2026-02-02 to 2026-03-10.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-14. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the vote records (the W-API's, karzat's before it) list 'nem szavazott', announced and excused absences, and 'jelen, nem szavazott'); the 365 days to 2026-12-22. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

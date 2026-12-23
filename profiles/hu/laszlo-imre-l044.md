@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 29 October 2019
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 1.5 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 1.5 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 8 May 2018 to 29 October 2019 (Országgyűlés; term 41; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -19,19 +19,20 @@ Group spells, as the source dates them: DK (8 May 2018 to 29 October 2019).
 ## 5CA placement
 
 - free speech and civil liberties (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
-- marriage and family (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-12; weak (automatic verdict, not signed off)).
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-01; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-08; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: DK (first 8 May 2018, last 21 October 2019).
 
-## Votes on our ground (97)
+## Votes on our ground (108)
 
-Recorded positions (97): “nem\_szavazott” 37, “nem” 28, “igen” 22, “tartozkodott” 9, “jelen\_nem\_szavazott” 1.
-By area (every vote): sex-based rights: “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 6, “igen” 3, “nem” 2; free speech and civil liberties: “nem” 14, “igen” 11, “tartozkodott” 8, “nem\_szavazott” 7; religious freedom: “nem\_szavazott” 10, “nem” 6, “tartozkodott” 1; marriage and family: “igen” 8, “nem\_szavazott” 7, “nem” 6, “jelen\_nem\_szavazott” 1; watched only: “nem\_szavazott” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 49 vote(s): with their party's majority 49, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (108): “nem\_szavazott” 40, “nem” 32, “igen” 26, “tartozkodott” 9, “jelen\_nem\_szavazott” 1.
+By area (every vote): sex-based rights: “nem\_szavazott” 1; parental rights and education: “nem\_szavazott” 7, “igen” 3, “nem” 2; free speech and civil liberties: “nem” 14, “igen” 11, “nem\_szavazott” 9, “tartozkodott” 8; religious freedom: “nem\_szavazott” 11, “nem” 8, “tartozkodott” 1; marriage and family: “igen” 10, “nem\_szavazott” 10, “nem” 8, “jelen\_nem\_szavazott” 1; surrogacy and embryology: “igen” 2; watched only: “nem\_szavazott” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 57 vote(s): with their party's majority 57, against it 0.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,10 +41,14 @@ The latest 20:
 | 21 Oct 2019 | nem\_szavazott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért támogat a kormány egy háborút egy nemzeti kisebbség ellen, amelynek ráadásul ke… | marriage and family, tier 2 |
 | 12 Jul 2019 | nem | DK (at the vote) | önálló indítvány elfogadva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellátásáról szóló… | parental rights and education, tier 2 |
 | 12 Jul 2019 | igen | DK (at the vote) | zárószavazás előtti módosító javaslat elfogadva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankö… | parental rights and education, tier 2 |
+| 12 Jul 2019 | nem | DK (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes adótörvények és más kapcsolódó törvények módosításáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 8 Jul 2019 | nem | DK (at the vote) | összegző módosító javaslat elfogadva; on: Magyarország 2020. évi központi költségvetéséről · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 8 Jul 2019 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2020. évi központi költségvetéséről · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Magyarország 2020. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 8 Jul 2019 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2020. évi központi költségvetéséről · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Magyarország 2020. évi központi költségvetéséről” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 8 Jul 2019 | nem\_szavazott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nácibarátok a NAT körül? | parental rights and education, tier 2 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | önálló indítvány elfogadva; on: A babaváró támogatás igénylésével, valamint a nagycsaládosok személygépkocsi-szerzési támogatásával kapcsol… | marriage and family, tier 1 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | összegző módosító javaslat elfogadva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellátásá… | parental rights and education, tier 2 |
-| 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellá… | parental rights and education, tier 2 |
+| 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellá… | parental rights and education, tier 1 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A közneveléssel összefüggő egyes törvények módosításáról és a nemzeti köznevelés tankönyvellá… | parental rights and education, tier 2 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A médiaszolgáltatással kapcsolatos egyes törvények módosításáról | free speech and civil liberties, tier 2 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A médiaszolgáltatással kapcsolatos egyes törvények módosításáról | free speech and civil liberties, tier 2 |
@@ -53,12 +58,8 @@ The latest 20:
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | összegző módosító javaslat elfogadva; on: A médiaszolgáltatással kapcsolatos egyes törvények módosításáról | free speech and civil liberties, tier 2 |
 | 2 Jul 2019 | nem\_szavazott | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: A médiaszolgáltatással kapcsolatos egyes törvények módosításáról | free speech and civil liberties, tier 2 |
 | 1 Jul 2019 | igen | DK (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság tisztségviselőinek és ta… | free speech and civil liberties, tier 2 |
-| 1 Jul 2019 | igen | DK (at the vote) | önálló indítvány elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsa tagjait jelölő eseti bizottság létrehozásáról | free speech and civil liberties, tier 2 |
-| 24 Jun 2019 | nem\_szavazott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Mégis hogyan segíti a családokat a jövő évi költségvetés? | marriage and family, tier 2 |
-| 24 Jun 2019 | nem\_szavazott | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: A nők elleni erőszakról szóló Isztambuli Egyezmény: eredmények és kihívások | sex-based rights, tier 1 |
-| 17 Jun 2019 | nem | DK (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Nyaraljunk itthon, kivéve a rászoruló idősek, fogyatékosok és nagycsaládosok!? Avagy… | marriage and family, tier 2 |
 
-77 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

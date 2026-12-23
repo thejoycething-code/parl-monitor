@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 1 May 2022
 - **First elected:** 2018 (the first mandate in the record, from 8 May 2018; term 41)
 - **Terms served:** 1 (term 41)
-- **Years of service:** 4 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 4 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 8 May 2018 to 1 May 2022 (Országgyűlés; term 41; Jobbik / független)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -24,19 +24,19 @@ Group spells, as the source dates them: Jobbik (8 May 2018 to 27 May 2020); füg
 - prostitution and trafficking (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
 - religious freedom (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 5 of these 7 rest on speech readings.
+- surrogacy and embryology (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-08; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
 
 - Recorded at votes in the store: Jobbik (first 8 May 2018, last 19 May 2020); független (first 2 June 2020, last 10 March 2022).
 
-## Votes on our ground (221)
+## Votes on our ground (237)
 
-Recorded positions (221): “igen” 82, “nem” 42, “bejelentett\_hianyzo” 31, “nem\_szavazott” 29, “tartozkodott” 29, “jelen\_nem\_szavazott” 8.
-By area (every vote): sex-based rights: “nem” 3, “igen” 2, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “igen” 14, “tartozkodott” 8, “bejelentett\_hianyzo” 5, “nem\_szavazott” 3, “nem” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 19, “nem” 18, “bejelentett\_hianyzo” 12, “tartozkodott” 5, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 12, “nem\_szavazott” 12, “tartozkodott” 7, “nem” 5, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; marriage and family: “igen” 28, “nem” 11, “bejelentett\_hianyzo” 10, “nem\_szavazott” 10, “tartozkodott” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “nem” 2; prostitution and trafficking: “igen” 8, “tartozkodott” 5, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 9, “bejelentett\_hianyzo” 2, “nem” 2, “nem\_szavazott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (237): “igen” 87, “nem” 46, “bejelentett\_hianyzo” 35, “nem\_szavazott” 31, “tartozkodott” 30, “jelen\_nem\_szavazott” 8.
+By area (every vote): sex-based rights: “nem” 3, “igen” 2, “tartozkodott” 2, “nem\_szavazott” 1; parental rights and education: “igen” 14, “tartozkodott” 8, “bejelentett\_hianyzo” 5, “nem\_szavazott” 4, “nem” 2, “jelen\_nem\_szavazott” 1; free speech and civil liberties: “igen” 20, “nem” 18, “bejelentett\_hianyzo” 12, “tartozkodott” 6, “nem\_szavazott” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 12, “nem\_szavazott” 12, “tartozkodott” 8, “nem” 7, “jelen\_nem\_szavazott” 3, “bejelentett\_hianyzo” 2; marriage and family: “igen” 31, “bejelentett\_hianyzo” 14, “nem” 13, “nem\_szavazott” 13, “tartozkodott” 8, “jelen\_nem\_szavazott” 3; surrogacy and embryology: “igen” 2, “nem” 2; prostitution and trafficking: “igen” 8, “tartozkodott” 5, “nem” 1, “nem\_szavazott” 1; watched only: “igen” 8, “bejelentett\_hianyzo” 2, “nem” 2, “nem\_szavazott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 75 vote(s): with their party's majority 75, against it 0.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 19, against us 4 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 | 15 Jun 2021 | tartozkodott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | sex-based rights, parental rights and education, marriage and family, prostitution and trafficking, tier 1 |
 | 15 Jun 2021 | tartozkodott | független (at the vote) | módosító javaslat fenntartása elutasítva; on: A pedofil bűnelkövetőkkel szembeni szigorúbb fellépésről, valamint a gyermekek védelme érdeké… | parental rights and education, prostitution and trafficking, tier 1 |
 
-201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+217 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

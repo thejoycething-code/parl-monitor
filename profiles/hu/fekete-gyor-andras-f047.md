@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 25 November 2024
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 2.6 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 2.6 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 2022 to 25 November 2024 (Országgyűlés; term 42; Momentum)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -20,7 +20,9 @@ Group spells, as the source dates them: Momentum (2 May 2022 to 25 November 2024
 
 - free speech and civil liberties (Országgyűlés): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (2 items)).
 - marriage and family (Országgyűlés): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 2 of these 2 rest on speech readings.
+- parental rights and education (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-11; weak (automatic verdict, not signed off)).
+- sex-based rights (Országgyűlés): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-11; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -31,6 +33,7 @@ Group spells, as the source dates them: Momentum (2 May 2022 to 25 November 2024
 Recorded positions (102): “nem” 48, “bejelentett\_hianyzo” 19, “igen” 16, “nem\_szavazott” 11, “tartozkodott” 7, “jelen\_nem\_szavazott” 1.
 By area (every vote): assisted dying: “nem” 1; sex-based rights: “bejelentett\_hianyzo” 1, “igen” 1, “nem” 1, “tartozkodott” 1; parental rights and education: “bejelentett\_hianyzo” 11, “igen” 4, “nem” 4, “nem\_szavazott” 2, “tartozkodott” 1; free speech and civil liberties: “nem” 9, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1, “igen” 1; religious freedom: “nem” 6, “igen” 1, “nem\_szavazott” 1, “tartozkodott” 1; marriage and family: “nem” 17, “igen” 11, “nem\_szavazott” 6, “tartozkodott” 6, “bejelentett\_hianyzo” 3; prostitution and trafficking: “nem” 3, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2; watched only: “nem” 8, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 62 vote(s): with their party's majority 62, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

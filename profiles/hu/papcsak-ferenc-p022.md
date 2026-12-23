@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 5 August 2015
 - **First elected:** 2002 (the first mandate in the record, from 15 May 2002; term 37)
 - **Terms served:** 3 (term 37, 39, 40)
-- **Years of service:** 9.2 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 9.2 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 5 August 2015 (Országgyűlés; term 39, 40; Fidesz); 15 May 2002 to 15 May 2006 (Országgyűlés; term 37; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -26,12 +26,12 @@ Group spells, as the source dates them: Fidesz (15 May 2002 to 15 May 2006); Fid
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 6 July 2015).
 
-## Votes on our ground (752)
+## Votes on our ground (897)
 
-Recorded positions (752): “nem” 368, “igen” 344, “nem\_szavazott” 14, “bejelentett\_hianyzo” 10, “jelen\_nem\_szavazott” 9, “tartozkodott” 7.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 6, “nem” 4, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 210, “igen” 119, “bejelentett\_hianyzo” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 90, “nem” 79, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 50, “nem” 25, “tartozkodott” 5, “nem\_szavazott” 3; marriage and family: “igen” 75, “nem” 42, “jelen\_nem\_szavazott” 4, “nem\_szavazott” 1, “tartozkodott” 1; prostitution and trafficking: “igen” 5; watched only: “nem” 19, “igen” 18, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 712 vote(s): with their party's majority 702, against it 10.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (897): “nem” 450, “igen” 399, “nem\_szavazott” 16, “bejelentett\_hianyzo” 14, “jelen\_nem\_szavazott” 11, “tartozkodott” 7.
+By area (every vote): abortion: “nem” 7, “igen” 2; sex-based rights: “igen” 6, “nem” 5, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1; parental rights and education: “nem” 213, “igen” 120, “bejelentett\_hianyzo” 8, “nem\_szavazott” 5, “jelen\_nem\_szavazott” 2; free speech and civil liberties: “igen” 93, “nem” 90, “nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “jelen\_nem\_szavazott” 1; religious freedom: “igen” 62, “nem” 39, “nem\_szavazott” 5, “tartozkodott” 5, “jelen\_nem\_szavazott” 1; marriage and family: “igen” 106, “nem” 89, “jelen\_nem\_szavazott” 5, “bejelentett\_hianyzo” 2, “nem\_szavazott” 1, “tartozkodott” 1; surrogacy and embryology: “nem” 8, “bejelentett\_hianyzo” 1; prostitution and trafficking: “igen” 13, “nem” 4; organ donation: “igen” 1, “nem” 1; watched only: “nem” 19, “igen” 18, “jelen\_nem\_szavazott” 1, “tartozkodott” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 849 vote(s): with their party's majority 837, against it 12.
+With us or against us, on the 121 recorded vote(s) with a verdict: with us 64, against us 57 (121 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,12 +53,12 @@ The latest 20:
 | 30 Jun 2015 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: A kapcsolati erőszak elleni hatékony fellépést elősegítő nemzeti stratégiai célok meghatározá… | sex-based rights, tier 2 |
 | 30 Jun 2015 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egye… | marriage and family, tier 2 |
 | 30 Jun 2015 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes törvények mó… | marriage and family, tier 2 |
-| 30 Jun 2015 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes tö… | marriage and family, tier 2 |
+| 30 Jun 2015 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő egyes tö… · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “Az anyakönyvi eljárásról szóló 2010. évi I. törvény és a közfoglalkoztatással összefüggő…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 23 Jun 2015 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az Európa Tanácsnak a gyermekek szexuális kizsákmányolás és szexuális zaklatás elleni védelméről szóló Egye… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt the independent motion to promulgate the Council of Europe child protection convention and amend some laws (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Tervezik-e áttekinteni és ésszerűen csökkenteni a túlterjeszkedő Nemzeti alaptanterv,… | parental rights and education, tier 2 |
-| 8 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | beszámolóról történő határozathozatalra felkérés elfogadva; on: A Nemzeti Média- és Hírközlési Hatóság Médiatanácsának 2014. évi tevékenysé… | free speech and civil liberties, tier 2 |
+| 16 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az adózással összefüggő egyes törvények módosításáról | marriage and family, tier 1 |
+| 16 Jun 2015 | bejelentett\_hianyzo | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Magyarország 2016. évi központi költségvetéséről | surrogacy and embryology, tier 1 |
 
-732 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

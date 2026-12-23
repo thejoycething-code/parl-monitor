@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 30 January 2023
 - **First elected:** 2022 (the first mandate in the record, from 2 May 2022; term 42)
 - **Terms served:** 1 (term 42)
-- **Years of service:** 0.8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 0.8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 2 May 2022 to 30 January 2023 (Országgyűlés; term 42; DK)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -18,8 +18,8 @@ Group spells, as the source dates them: DK (2 May 2022 to 30 January 2023).
 
 ## 5CA placement
 
-- marriage and family (Országgyűlés): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hu-5ca-*.csv): 1 of these 1 rest on speech readings.
+- marriage and family (Országgyűlés): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hu-5ca-*.csv).
 
 ## Party history
 
@@ -30,6 +30,7 @@ Group spells, as the source dates them: DK (2 May 2022 to 30 January 2023).
 Recorded positions (34): “nem” 19, “bejelentett\_hianyzo” 7, “igen” 6, “tartozkodott” 2.
 By area (every vote): sex-based rights: “bejelentett\_hianyzo” 1; parental rights and education: “nem” 1; free speech and civil liberties: “nem” 5; religious freedom: “nem” 5; marriage and family: “nem” 8, “igen” 6, “tartozkodott” 2; watched only: “bejelentett\_hianyzo” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,10 +40,10 @@ The latest 20:
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány elfogadva; on: A belső piaci médiaszolgáltatások közös keretének létrehozásáról (az európai tömegtájékoztatás szabadságáró… | free speech and civil liberties, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2021. évi központi költségvetéséről szóló 2020. évi XC. törvény végrehajtásáról · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 Dec 2022 | tartozkodott | DK (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes törvények bürokráciacsökkentéssel és jogharmonizációval összefüggő módosításáról | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
-| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 7 Dec 2022 | igen | DK (at the vote) | módosító javaslat fenntartása elutasítva; on: Egyes foglalkoztatási tárgyú törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt a minority amendment (rejected in committee, kept to a vote by its author) to the text “Egyes foglalkoztatási tárgyú törvények módosításáról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | összegző módosító javaslat minősített többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |
 | 7 Dec 2022 | nem | DK (at the vote) | önálló indítvány egyszerű többséget igénylő része elfogadva; on: Az egyházakat érintő egyes törvények módosításáról | religious freedom, tier 2 |

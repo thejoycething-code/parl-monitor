@@ -10,7 +10,7 @@ Hungary, Országgyűlés. From the parliamentary monitor's store; positions are 
 - **Last period ended:** 7 May 2018
 - **First elected:** 2010 (the first mandate in the record, from 14 May 2010; term 39)
 - **Terms served:** 2 (term 39, 40)
-- **Years of service:** 8 (the days of every mandate added up, to 16 December 2026)
+- **Years of service:** 8 (the days of every mandate added up, to 23 December 2026)
 - **Periods:** 14 May 2010 to 7 May 2018 (Országgyűlés; term 39, 40; Fidesz)
 - **What the source covers:** every mandate in each member's own record on the Országgyűlés's W-API (kepviselo: each term since 1990, the earliest held here from 28 June 1985), read by tools/hu_rollcalls.py. It holds every term from 1990: service before then is not in it.
 
@@ -28,12 +28,12 @@ Group spells, as the source dates them: Fidesz (14 May 2010 to 7 May 2018).
 
 - Recorded at votes in the store: Fidesz (first 14 May 2010, last 21 March 2018).
 
-## Votes on our ground (897)
+## Votes on our ground (1065)
 
-Recorded positions (897): “nem” 441, “igen” 423, “jelen\_nem\_szavazott” 20, “nem\_szavazott” 7, “tartozkodott” 4, “bejelentett\_hianyzo” 2.
-By area (every vote): abortion: “igen” 1, “nem” 1; sex-based rights: “igen” 11, “nem” 6, “nem\_szavazott” 1; parental rights and education: “nem” 236, “igen” 136, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; free speech and civil liberties: “igen” 110, “nem” 97, “bejelentett\_hianyzo” 1, “nem\_szavazott” 1; religious freedom: “igen” 61, “nem” 37, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; marriage and family: “igen” 96, “nem” 54, “jelen\_nem\_szavazott” 3, “nem\_szavazott” 3; surrogacy and embryology: “igen” 2; prostitution and trafficking: “igen” 8, “jelen\_nem\_szavazott” 1; watched only: “nem” 29, “igen” 23, “jelen\_nem\_szavazott” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 864 vote(s): with their party's majority 860, against it 4.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 10, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1065): “nem” 534, “igen” 489, “jelen\_nem\_szavazott” 27, “nem\_szavazott” 7, “bejelentett\_hianyzo” 4, “tartozkodott” 4.
+By area (every vote): abortion: “nem” 7, “igen” 2; sex-based rights: “igen” 11, “nem” 8, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; parental rights and education: “nem” 240, “igen” 137, “jelen\_nem\_szavazott” 12, “nem\_szavazott” 2, “bejelentett\_hianyzo” 1; free speech and civil liberties: “igen” 113, “nem” 109, “bejelentett\_hianyzo” 1, “jelen\_nem\_szavazott” 1, “nem\_szavazott” 1; religious freedom: “igen” 79, “nem” 51, “tartozkodott” 4, “jelen\_nem\_szavazott” 2; marriage and family: “igen” 131, “nem” 107, “jelen\_nem\_szavazott” 7, “nem\_szavazott” 3, “bejelentett\_hianyzo” 2; surrogacy and embryology: “nem” 9, “igen” 2, “jelen\_nem\_szavazott” 1; prostitution and trafficking: “igen” 16, “nem” 5, “jelen\_nem\_szavazott” 1; organ donation: “igen” 2, “nem” 1; watched only: “nem” 29, “igen” 23, “jelen\_nem\_szavazott” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1023 vote(s): with their party's majority 1018, against it 5.
+With us or against us, on the 131 recorded vote(s) with a verdict: with us 70, against us 61 (131 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,23 +44,23 @@ The latest 20:
 | 19 Feb 2018 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért nyerészkedik az állam a földgázt használó családokon? | marriage and family, tier 2 |
 | 12 Dec 2017 | bejelentett\_hianyzo | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… | free speech and civil liberties, tier 1 |
 | 12 Dec 2017 | bejelentett\_hianyzo | Fidesz (at the vote) | önálló indítvány elfogadva; on: A nemzeti köznevelésről szóló 2011. évi. CXC. törvény módosításáról | parental rights and education, tier 2 |
+| 12 Dec 2017 | bejelentett\_hianyzo | Fidesz (at the vote) | zárószavazás előtti módosító javaslat elfogadva; on: A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról | marriage and family, tier 1 |
+| 12 Dec 2017 | bejelentett\_hianyzo | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A közigazgatási bürokráciacsökkentéssel és az egyes hatósági eljárások egyszerűsítésével összefüg… | marriage and family, tier 1 |
 | 11 Dec 2017 | nem\_szavazott | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Milyen eredményeket ért el a kormány a nők elleni - és kapcsolati erőszak megelőzésév… | sex-based rights, tier 2 |
+| 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A fiatalok életkezdési támogatásának kiterjesztésével kapcsolatos törvénymódosításokról” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 28 Nov 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A családtámogatások bővítésének szükségességéről · their vote meant: a No vote opposed putting onto the parliamentary agenda a proposal on the need to expand family benefits (read by the free session judge) | marriage and family, tier 1 |
-| 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
-| 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | nem | Fidesz (at the vote) | módosító javaslat fenntartása elutasítva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no voted against maintaining that minority amendment to the family support bill (read by the free session judge) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: yes voted to pass the bill amending family support and other laws as a whole (read by the free session judge) | marriage and family, tier 1 |
-| 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · their vote meant: yes voted to adopt the Legislative Committee's consolidated amendments to the family support bill (read by the free session judge) | marriage and family, tier 1 |
+| 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: Az egyes családtámogatási tárgyú, valamint egyéb törvények módosításáról · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted to adopt the Legislative Committee's consolidated amendments to the family support bill (read by the free session judge) | marriage and family, tier 1 |
 | 28 Nov 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal szembeni foko… | prostitution and trafficking, tier 2 |
 | 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A tizenkettedik életévüket be nem töltött gyermekek sérelmére elkövetett szexuális erőszakkal sze… | prostitution and trafficking, tier 2 |
+| 28 Nov 2017 | igen | Fidesz (at the vote) | összegző módosító javaslat elfogadva; on: A Magyarország 2016. évi központi költségvetéséről szóló 2015. évi C. törvény végrehajtásáról · their vote meant: to adopt the Legislative Committee's consolidated amendments to the text “A Magyarország 2016. évi központi költségvetéséről szóló 2015. évi C. törvény…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 14 Nov 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A civil szervezetek önkényes, hátrányos vagy ésszerűtlen megkülönböztetésének megszü… | free speech and civil liberties, tier 2 |
 | 30 Oct 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért akarja a kormány ellehetetleníteni a lombikkezeléseket végző magánintézeteket? · their vote meant: a Yes vote accepted the reply to an MP's question asking why the government wants to make private IVF clinics unworkable (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 17 Oct 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: Magyarország Alaptörvényének hetedik módosításáról · **watched** · their vote meant: a No vote opposed putting the seventh amendment to Hungary's Fundamental Law on the agenda (read by the free session judge) | watched |
-| 3 Oct 2017 | igen | Fidesz (at the vote) | önálló indítvány elfogadva; on: Az egyrészről az Európai Unió és tagállamai, másrészről az Afganisztáni Iszlám Köztársaság közötti partners… | religious freedom, tier 2 |
-| 3 Oct 2017 | nem | Fidesz (at the vote) | Országgyűlés a tárgysorozatba vételt elutasította; on: A sajtószabadságról és a médiatartalmak alapvető szabályairól szóló 2010. évi CIV. t… · their vote meant: a No vote opposed putting a proposal to amend the 2010 press freedom law onto the parliamentary agenda (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Miért titkos a leendő Nemzeti Alaptanterv? | parental rights and education, tier 2 |
-| 18 Sep 2017 | igen | Fidesz (at the vote) | Országgyűlés az interpellációs választ elfogadta; on: Iskolakezdés - a családoknak hitelfelvétel, a pedagógusoknak elmaradt béremelés? | marriage and family, tier 2 |
 
-877 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1045 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
