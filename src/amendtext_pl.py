@@ -875,6 +875,35 @@ _PAGE_MARK = re.compile(r"^\s*[–-]\s*\d{1,3}\s*[–-]\s*$")
 _SPECKS = re.compile(r"^(?:[.|_\-–—;«»©®]\s*|[A-ZĄĆĘŁŃÓŚŹŻ]\s+){1,2}(?=\d{1,3}\s*[)\]}])")
 
 
+def senate_doc_blocks(text):
+    """{n: poprawka} of an old Word resolution read with its list numbers
+    lost (macOS textutil, 6/2716): after "wprowadza do jej tekstu następujące
+    poprawki:", each block after two or more blank lines is the next
+    poprawka, when every block opens as a change does. {} otherwise."""
+    lines = (text or "").replace("\r", "").split("\n")
+    pos = next((i for i, l in enumerate(lines) if _SENAT_START.search(l)), None)
+    if pos is None:
+        return {}
+    blocks, cur, blank = [], [], 0
+    for l in lines[pos + 1:]:
+        s = l.strip()
+        if _SENAT_END.match(s):
+            break
+        if not s:
+            blank += 1
+            continue
+        if blank >= 2 and cur:
+            blocks.append(cur)
+            cur = []
+        blank = 0
+        cur.append(s)
+    if cur:
+        blocks.append(cur)
+    if not blocks or not all(_INSTRUCTS.match(b[0]) for b in blocks):
+        return {}
+    return {n: " ".join(b) for n, b in enumerate(blocks, 1)}
+
+
 def senate_pdf_items(text, scan=False):
     found = _senate_pdf_items(text, scan)
     if not scan:
@@ -999,16 +1028,24 @@ def quote_depth(s):
 def old_word_text(raw):
     """An old binary Word .doc's text: macOS textutil (the Mini), else
     LibreOffice; "" when this machine has neither."""
-    from src.au_states_votes import NoReader, doc_paragraphs
-    try:
-        return "\n".join(doc_paragraphs(raw))
-    except NoReader:
-        pass
-    except Exception:                                   # noqa: BLE001 - unreadable file: no text
-        return ""
     import shutil
     import subprocess
     import tempfile
+    mac = shutil.which("textutil")
+    if mac:
+        # Its lines as they come, blank ones kept: textutil drops Word's own
+        # list numbers ("1)" ...), and the blank lines are then all that
+        # part one poprawka from the next (6/2716, senate_doc_blocks).
+        with tempfile.TemporaryDirectory() as d:
+            src = os.path.join(d, "in.doc")
+            with open(src, "wb") as fh:
+                fh.write(raw)
+            try:
+                out = subprocess.run([mac, "-convert", "txt", "-stdout", src], capture_output=True,
+                                     timeout=120, check=True).stdout.decode("utf-8", "replace")
+            except (OSError, subprocess.SubprocessError):
+                return ""
+        return out.replace("\r", "\n").replace("\u2028", "\n").replace("\f", "\n")
     tool = shutil.which("soffice") or shutil.which("libreoffice")
     if not tool:
         return ""
@@ -1509,7 +1546,8 @@ class PolandReader(amendtext.Reader):
                     # Word .doc beside it ("2716-uchwała.doc", 6/2716).
                     d_url, d_raw = self._attachment(term, num, rec, ".doc", prefer="uchwa")
                     if d_raw is not None:
-                        found = senate_pdf_items(old_word_text(d_raw))
+                        d_text = old_word_text(d_raw)
+                        found = senate_pdf_items(d_text) or senate_doc_blocks(d_text)
                         if found:
                             url = d_url
             src_print = num
