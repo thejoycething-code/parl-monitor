@@ -12,6 +12,7 @@ import json
 import os
 import sys
 import unittest
+import unittest.mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -194,6 +195,22 @@ class FetchTests(unittest.TestCase):
         a = be.BelgiumReader(client).fetch({"key": "56-1454-0196", "url": URL})
         self.assertEqual(len(client.asked), 1)
         self.assertEqual((a.status, a.language), ("unanswered", "fr"))
+
+    def test_an_empty_open_data_record_falls_back_to_the_page(self):
+        class Empty(FakeClient):
+            def get_bytes(self, url, feed, slug, archive=True, headers=None):
+                if be.OD_HOST in url:
+                    self.asked.append(url)
+                    return b""                                  # 204, no content
+                return FakeClient.get_bytes(self, url, feed, slug, archive, headers)
+        refs = json.dumps(["56-1454-0196", "od:56-B185-4-0196-2018201926883"])
+        client = Empty({"fr": PAGE_UNANSWERED})
+        row = {"key": "56-1454-0196", "url": URL, "pq_refs": refs}
+        reader = be.BelgiumReader(client)
+        with unittest.mock.patch.object(be, "od_id_of", return_value="56-B185-4-0196-2018201926883"):
+            a = reader.fetch(row)
+            self.assertEqual((a.status, len(client.asked)), ("unanswered", 2))
+            self.assertEqual(reader.fetch(dict(row, url=None)).status, "unreadable")
 
     def test_no_url_is_unreadable(self):
         a = be.BelgiumReader(FakeClient({})).fetch({"key": "56-1-1", "url": None})
