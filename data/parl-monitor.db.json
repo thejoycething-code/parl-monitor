@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10443296768,
+  "bytes": 10443300864,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2039721541,
-  "manifest_sha256": "58afc919f704d71f790af9e57590f7deedc365c9e0b884623042c1581b3b4d35",
+  "gz_total_bytes": 2039721546,
+  "manifest_sha256": "f16496ed25d3a7e660c4c3327ba15756920dc825f4fe841ba1ae775c7e394b87",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-23T08:08:23Z",
-  "sha256": "b7b4971ee8a35e73eed9a47954b0ce2f1992db226b711a418f9de5a2d860c3cf",
+  "published_utc": "2026-12-23T08:38:00Z",
+  "sha256": "b195c8bea4240ae3f9c67bb3298d9a107947dcf743b97f3c9b8701e3d923b39e",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -465,11 +465,11 @@
       "sha256": "c9b8016f9b8d09d7bb588c7401497c2090a30c6b682882b3984f5a77da65a381"
     },
     "runs": {
-      "asset": "store-runs-cf28c067022ee6f4.db.gz",
+      "asset": "store-runs-627945c836e3e799.db.gz",
       "bytes": 323584,
-      "gz_bytes": 100954,
-      "gz_sha256": "cf28c067022ee6f486aa650355596487cb2d0188270ba45c0bf2f681a6abac48",
-      "sha256": "a2858f6cffcfc5d7439068dbc548d61bb33d02a656ac05fb89f55f253d888b54"
+      "gz_bytes": 100959,
+      "gz_sha256": "627945c836e3e799b63087599b3756cdfde57307f47e589bb36191d1ff0ab028",
+      "sha256": "10f387caa57a6243e27f4945fd823634d1706a37c8f6143ba095e3c1b9b2bf56"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -513,15 +513,15 @@
     "un": {
       "asset": "store-un-c120bf56554a031a.db.gz",
       "base_sha256": "bb964367119ec4e1d1cbf37dc95e3ce436811f1d535fa169b053c109cdac1e2d",
-      "bytes": 56369152,
+      "bytes": 56373248,
       "delta": {
-        "asset": "store-un-delta-e8d5a468fb9f89b5.db.gz",
-        "gz_bytes": 254015,
-        "gz_sha256": "e8d5a468fb9f89b5d5bac1af63d0f8c2bf1ff878903ad71fee9e06f0bcd13f2d"
+        "asset": "store-un-delta-c22cf2253cd08177.db.gz",
+        "gz_bytes": 254543,
+        "gz_sha256": "c22cf2253cd08177cd9e334f816fb3ccb28fe8df29a5b753ae84fa36f6579cdd"
       },
       "gz_bytes": 13518332,
       "gz_sha256": "c120bf56554a031a26c8d2132248d623298249d27c69205dd3073418355da2c0",
-      "sha256": "a59264d4de60a8bb938d3b72c8f1446805c79e0d33caf2904a3d739f184fbab7"
+      "sha256": "55329395b9e92344989476d804f1d6e3910c5c618e3c282a9c11dac51c322a6c"
     },
     "us": {
       "asset": "store-us-14ac3884c65cef5c.db.gz",
@@ -570,7 +570,7 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "f1f8acf33f40bfe0b30087162e177fec3a7f2ab5d7f624b90021a2c0590d8a48",
+  "store_sha": "d738ccab8a2b4dbccb7a8f2e454b575b383238c7b7eccdfd013cee2e70e50f80",
   "tables": {
     "_delta_applied": 2313,
     "ad_spend": 1771,
@@ -1261,10 +1261,10 @@
     "uk_petitions": 1195,
     "uk_sis": 85,
     "uksc_cases": 2571,
-    "un_calendar": 179,
+    "un_calendar": 180,
     "un_delegates": 76763,
     "un_diplomats": 4221,
-    "un_documents": 229,
+    "un_documents": 230,
     "un_missions": 252,
     "un_people": 382,
     "un_resolutions": 6493,
