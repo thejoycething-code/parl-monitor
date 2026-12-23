@@ -140,6 +140,26 @@ class _Doc:
     def __init__(self, data):
         self.objs = {int(m.group(1)): m.group(2) for m in _OBJ.finditer(data)}
         self._fonts = {}
+        self._unpack_object_streams()
+
+    def _unpack_object_streams(self):
+        """Objects packed in compressed object streams (/Type /ObjStm: PDF 1.5
+        files from Acrobat PDFMaker for Word, the Asamblea's 2015-21 votes,
+        23 December 2026) join the plain ones; a plain object wins."""
+        for num, body in list(self.objs.items()):
+            if not re.search(rb"/Type\s*/ObjStm\b", body[:400]):
+                continue
+            n = re.search(rb"/N\s+(\d+)", body)
+            first = re.search(rb"/First\s+(\d+)", body)
+            data = self.stream(num)
+            if not (n and first and data):
+                continue
+            first = int(first.group(1))
+            nums = [int(v) for v in re.findall(rb"\d+", data[:first])]
+            pairs = list(zip(nums[0::2], nums[1::2]))[:int(n.group(1))]
+            for i, (onum, off) in enumerate(pairs):
+                end = pairs[i + 1][1] if i + 1 < len(pairs) else len(data) - first
+                self.objs.setdefault(onum, data[first + off:first + end])
 
     def stream(self, num):
         body = self.objs.get(num, b"")
