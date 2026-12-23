@@ -326,6 +326,13 @@ class RunTests(unittest.TestCase):
         self.assertEqual({k[2]: v["status"] for k, v in rows.items()},
                          {"t9": "done", "t8": "done"})
 
+    def test_zero_left_for_later_is_finished(self):
+        line = ("sk-pq-answers: 65 question(s), 64 answered, 0 could not be read, 0 left for later, "
+                "0 with nothing at the source\n")
+        self.assertIsNone(hb.UNFINISHED.search(line))
+        self.assertIsNotNone(hb.UNFINISHED.search(line.replace("0 left", "12 left")))
+        self.assertIsNotNone(hb.UNFINISHED.search("3734 left for later runs"))
+
     def test_a_drain_plan_stops_quietly_at_its_request_cap(self):
         self.p = plan([(9, "2019-11-12", "2023-11-12"), (8, "2015-11-12", "2019-11-11"),
                        (7, "2011-11-08", "2015-11-11")], drain_cap=450)

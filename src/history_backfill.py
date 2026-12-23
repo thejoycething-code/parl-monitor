@@ -114,7 +114,10 @@ SLOW_HOSTS = {
 
 # A collector's line that says it stopped before finishing its period.
 UNFINISHED = re.compile(
-    r"time budget \(|the rest drains|rest next run|; next run|next run again|left for later|"
+    r"time budget \(|the rest drains|rest next run|; next run|next run again|"
+    # "0 left for later" (tools/pq_answers.py's summary of a finished run, 23
+    # December 2026: Slovakia's answers stayed partial for ever) is not unfinished.
+    r"(?<![\w,])(?<!\b0 )left for later|"
     r"wait(?:s)? for next|did not finish|stopped by the time budget|stopped by the budget|"
     r"budget (?:spent|reached|exhausted)", re.I)
 # PERMANENT GAPS (27 October 2026: Chris approved the Slovak/Austrian
