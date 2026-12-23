@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 208367576,
+      "bytes": 211064431,
       "feeds": [
         "au-states",
         "ch-pq-answers",
@@ -8075,6 +8075,9 @@
         "hu-govdocs",
         "hu-ministers",
         "hu-wapi",
+        "it-allegato-b",
+        "it-rollcalls",
+        "it-senato-dump",
         "member-intel",
         "mx-senate",
         "pe-chamber",
@@ -8084,11 +8087,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 10478,
-      "parts": 24,
+      "files": 10605,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-23T05:38:50Z",
-      "sha256": "9245da494a38b2e73bbe8df0d1dd8a5a5c44712413f81e52ef306a4ef70b526f"
+      "published_utc": "2026-12-23T05:41:20Z",
+      "sha256": "dab26628efd021f01b49f0bc1817fe2ef0d8ff7d82ff245d6152f03e78d40444"
     },
     "captions": {
       "bytes": 2236753,
