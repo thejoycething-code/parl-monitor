@@ -497,6 +497,15 @@ class TwoNamesALineTests(unittest.TestCase):
 class CsvLayoutTests(unittest.TestCase):
     """2012-2015: the vote PDFs are comma-separated lines (5 April 2013, ACTAS)."""
 
+    def test_a_tab_inside_one_of_two_names(self):
+        self.assertEqual(sv._two_names("Cristina\t Cornejo\t Yanci Urbina"),
+                         ["Cristina Cornejo", "Yanci Urbina"])
+        self.assertEqual(sv._two_names("Carlos\t Mendoza\t Francisco Zablah"),
+                         ["Carlos Mendoza", "Francisco Zablah"])
+        self.assertEqual(sv._two_names("Carlos Reyes\t Claudia Zamora"),
+                         ["Carlos Reyes", "Claudia Zamora"])
+        self.assertEqual(sv._two_names("Victor Suazo"), ["Victor Suazo"])
+
     def test_csv_vote(self):
         from unittest import mock
         lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",
