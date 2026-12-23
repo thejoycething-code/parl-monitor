@@ -9,6 +9,13 @@ Court opines on ..."); the reader kept neither. It now keeps both, and
 BAILII's High Court rows too when its list moves again. MAX_DETAIL rose
 from 8 to 20 to match.
 
+BAILII WAS NEVER STALLED (23 December 2026): its list was current all along
+(updated that day, Supreme Court to 1 December, High Court to 14 December).
+From mid-October its rows stopped carrying "(Approved)", which BAILII_TAIL
+required, so every newer row lost its date and was dropped, and the stale
+warning blamed the Courts Service. The tag is optional now, and a row
+without a readable date is reported as a gap.
+
 WHY NOT courts.ie (3 November 2026): the Courts Service replaced its
 Judgments and Determinations site with https://judgments.courts.ie/ on 28
 October 2026 (judgments were taken down on 21 October); www.courts.ie/
@@ -83,7 +90,7 @@ MONTHS = {m: i for i, m in enumerate(("january february march april may june jul
                                       "september october november december").split(), 1)}
 BAILII_ROW = re.compile(r'<li><a href="(/ie/cases/(IESC|IECA|IEHC)/(\d{4})/\d{4}(?:IESC|IECA|IEHC)(\d+)[^"]*)">'
                         r'(.*?)</a></li>', re.S)
-BAILII_TAIL = re.compile(r"\s*\((Approved|Unapproved)\)\s*\[\d{4}\]\s*IE(?:SC|CA|HC)\s*\d+\s*"
+BAILII_TAIL = re.compile(r"\s*(?:\((Approved|Unapproved)\)\s*)?\[\d{4}\]\s*IE(?:SC|CA|HC)\s*\d+\s*"
                          r"\((\d{1,2}) (\w+) (\d{4})\)\s*$")
 IL_ROW = re.compile(r'<div class="sfn-news-box__content">.*?<time datetime="(\d{4}-\d{2}-\d{2})"'
                     r'.*?<h3>\s*<a href="(https://www\.irishlegal\.com/articles/[^"]+)">(.*?)</a>', re.S)
@@ -180,6 +187,14 @@ def read(client, since, today, log=print, out_of_time=lambda: False, known=None,
         listed = []
         gaps.append("BAILII's recent Irish decisions unreadable: {0}".format(str(exc)[:140]))
     else:
+        undated = [r["case_no"] for r in listed if not r["date"]]
+        if undated:
+            # 23 December 2026: from mid-October BAILII dropped "(Approved)"
+            # from its rows; the tail no longer matched, every newer row lost
+            # its date and was dropped, and the list looked stalled at 13
+            # October for two months. A row without a date is a gap, never silence.
+            gaps.append("BAILII's recent Irish decisions: {0} row(s) without a readable date "
+                        "(its markup changed?), e.g. {1}".format(len(undated), undated[0]))
         if not listed:
             gaps.append("BAILII's recent Irish decisions: no Supreme Court or Court of Appeal "
                         "row (its markup changed?)")
