@@ -144,6 +144,44 @@ def read_mini_full(logs):
     return sorted((r for r in runs if r[0] != SELF), key=lambda r: r[1])
 
 
+# A WEEKLY RUN INSIDE A DAILY SWEEP (23 December 2026): tools/sweep_region.py runs each
+# country's weekly in daily mode and logs "== es-weekly: exit 0 in 2294s" in the sweep's
+# own log, not a mini_run start/done pair in es-weekly.log. Without these the country
+# section called Spain, France and Brazil "stale" (last ok 11 days ago) though their
+# collectors had run cleanly every morning.
+SWEEP_MEMBER = re.compile(r"^== ([a-z0-9-]+): exit 0 in \d+s")
+
+
+def sweep_oks(lines):
+    """{job: [started]} for each sweep member that exited 0, dated by its sweep's start."""
+    out, started = {}, None
+    for line in lines:
+        m = START.match(line)
+        if m:
+            started = _ts(m.group(1))
+            continue
+        m = SWEEP_MEMBER.match(line)
+        if m and started:
+            out.setdefault(m.group(1), []).append(started)
+    return out
+
+
+def read_sweep_oks(logs):
+    """sweep_oks over every sweep-*.log (the last 400 kB of each); {} when there are none."""
+    out = {}
+    if not os.path.isdir(logs):
+        return out
+    for name in sorted(os.listdir(logs)):
+        if not (name.startswith("sweep-") and name.endswith(".log")):
+            continue
+        path = os.path.join(logs, name)
+        with open(path, encoding="utf-8", errors="replace") as handle:
+            handle.seek(max(0, os.path.getsize(path) - 400_000))
+            for job, times in sweep_oks(handle.read().splitlines()).items():
+                out.setdefault(job, []).extend(times)
+    return out
+
+
 def read_mini(logs, since, full=None):
     full = read_mini_full(logs) if full is None else full
     if full is None:
@@ -729,7 +767,8 @@ def main(argv=None):
     try:
         import coverage
         countries, rest = country_health.section(full, found, now, london, running,
-                                                 coverage.PIPELINES, ROOT)
+                                                 coverage.PIPELINES, ROOT,
+                                                 sweep_oks=read_sweep_oks(logs))
         moved = 0 if found is None else len(found) - len(rest)
     except Exception as exc:                                # noqa: BLE001
         countries = ["\n*Country editions (new countries)*",

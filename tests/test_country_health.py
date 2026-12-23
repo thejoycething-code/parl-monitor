@@ -99,6 +99,18 @@ class StateTests(unittest.TestCase):
     def setUp(self):
         self.states = ch.job_states(runs(), ch.all_jobs(), NOW)
 
+    def test_a_clean_sweep_run_keeps_a_weekly_fresh_but_not_its_failure(self):
+        lines = ["2026-10-11T05:45:01Z mini_run sweep-europe (ref main, timeout 10800s)",
+                 "== it-weekly",
+                 "== it-weekly: exit 0 in 1393s",
+                 "== ch-weekly: exit 3 in 100s"]
+        oks = hs.sweep_oks(lines)
+        self.assertEqual(list(oks), ["it-weekly"])
+        states = ch.job_states(runs(), ch.all_jobs(), NOW, sweep_oks=oks)
+        self.assertFalse(states["it-weekly"].get("stale"))
+        self.assertTrue(states["ch-weekly"].get("stale"))
+        self.assertEqual(states["pt-weekly"]["status"], "failed")
+
     def test_ok_failed_stale_none(self):
         self.assertEqual(self.states["pl-weekly"]["status"], "ok")
         self.assertEqual(self.states["pt-weekly"]["status"], "failed")
