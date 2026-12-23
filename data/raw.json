@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 157628278,
+      "bytes": 157638183,
       "feeds": [
         "es-amendment-text",
         "esr-questions",
@@ -8074,11 +8074,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 1929,
-      "parts": 10,
+      "files": 1932,
+      "parts": 11,
       "published_by": "local",
-      "published_utc": "2026-12-23T02:25:21Z",
-      "sha256": "51c37d437a10fb6c718dda1f60d3c0746543938a5c5ad5418f69f3735fdd3e1c"
+      "published_utc": "2026-12-23T02:41:44Z",
+      "sha256": "581a00124b640c35ec9e944d155323619e02774b20f436114064e77f563e50ef"
     },
     "captions": {
       "bytes": 2236753,
