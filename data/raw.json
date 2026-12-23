@@ -8062,17 +8062,18 @@
       "sha256": "87d2d04451080058e7dd490e51b771266c91a3f6a48624911b3baa0a82008a1c"
     },
     "2026-12-23": {
-      "bytes": 8698524,
+      "bytes": 9367177,
       "feeds": [
         "es-amendment-text",
         "esr-questions",
-        "hu-wapi"
+        "hu-wapi",
+        "mx-senate"
       ],
-      "files": 1298,
-      "parts": 3,
+      "files": 1331,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-23T00:32:52Z",
-      "sha256": "8f6f5c4f8ebc6541e7801c1d6c0cafa5c94752c201ee5bf478a576e029ce3882"
+      "published_utc": "2026-12-23T01:25:11Z",
+      "sha256": "a18f5c378b1a87404bcdf6d73cf29fa74adb9eaa14c1d07cb912d07eab2b0743"
     },
     "captions": {
       "bytes": 2236753,
