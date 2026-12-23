@@ -8062,16 +8062,17 @@
       "sha256": "87d2d04451080058e7dd490e51b771266c91a3f6a48624911b3baa0a82008a1c"
     },
     "2026-12-23": {
-      "bytes": 1747792,
+      "bytes": 8698524,
       "feeds": [
         "es-amendment-text",
+        "esr-questions",
         "hu-wapi"
       ],
-      "files": 381,
-      "parts": 2,
+      "files": 1298,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-23T00:12:33Z",
-      "sha256": "4c10ea2c1f3854dd36b22b011e0348bd2c115a2454e23049f19628d85dd371e8"
+      "published_utc": "2026-12-23T00:32:52Z",
+      "sha256": "8f6f5c4f8ebc6541e7801c1d6c0cafa5c94752c201ee5bf478a576e029ce3882"
     },
     "captions": {
       "bytes": 2236753,
