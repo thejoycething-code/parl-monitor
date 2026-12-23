@@ -849,6 +849,14 @@ def pull_days(conn, client, today, legislature, tax=None, log=print, budget=None
     return read, gaps
 
 
+def cut_short(raw):
+    """Whether a PDF ends before its end-of-file mark, padded with zeros:
+    the server's own copy is broken (23 December 2026: sv-58247063, the same
+    bytes in every archived download from 9 to 23 December)."""
+    raw = raw or b""
+    return raw.startswith(b"%PDF") and b"%%EOF" not in raw[-2048:] and raw.rstrip(b"\x00") != raw
+
+
 def pull_positions(conn, client, today, legislature, log=print, budget=None, limit=None, perm=None):
     """Fetch and parse every stored vote's PDF not yet read. Returns (read, gaps).
 
@@ -897,11 +905,13 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
             continue
         parsed = parse_vote_pdf(raw)
         if not parsed or not parsed["positions"]:
-            _gap(conn, today, "vote PDF {0}: no positions read".format(key))
+            cut = parsed is None and cut_short(raw)
+            _gap(conn, today, "vote PDF {0}: no positions read{1}".format(
+                key, " (the file is cut short at the source)" if cut else ""))
             log("  [gap] vote PDF {0}: no positions read".format(key))
             gaps += 1
-            if parsed is not None and perm is not None:
-                perm.append(key)            # a readable file that prints no names
+            if (parsed is not None or cut) and perm is not None:
+                perm.append(key)            # a readable file that prints no names, or a broken one
             continue
         store_positions(conn, key, parsed)
         conn.commit()
