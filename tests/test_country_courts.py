@@ -455,6 +455,30 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual([(r["ruling_key"], r["formation"], r["date"]) for r in listed],
                          [("ie:2026_IEHC_859", "High Court", "2026-12-15")])
 
+    def test_ie_bailii_rows_without_approved(self):
+        # 23 December 2026: BAILII dropped "(Approved)" from mid-October; the
+        # list looked stalled at 13 October while it ran to mid-December.
+        from src.court_sources import ie
+        listed = ie.parse_bailii(text("ie_bailii_recent_2026-12-23.html"))
+        by = {r["ruling_key"]: r for r in listed}
+        self.assertEqual(by["ie:2026_IESC_51"]["date"], "2026-12-01")
+        self.assertEqual(by["ie:2026_IESC_51"]["title"],
+                         "Minister for Justice v Patrick Sparling, Daniel O'Brien and James Coffey")
+        self.assertEqual(by["ie:2026_IEHC_875"]["date"], "2026-12-14")
+        self.assertEqual(by["ie:2026_IESC_42"]["date"], "2026-10-13")   # still "(Approved)"
+        self.assertFalse([r for r in listed if not r["date"]])
+        client = FakeClient([("bailii.org/recent-decisions-ie", text("ie_bailii_recent_2026-12-23.html")),
+                             ("category/case-reports", "<html></html>")])
+        rows, gaps = ie.read(client, "2026-11-01", "2026-12-23")
+        self.assertIn("ie:2026_IEHC_875", {r["ruling_key"] for r in rows})
+        self.assertFalse([g for g in gaps if "nothing newer" in g or "without a readable date" in g])
+        _rows, gaps = ie.read(FakeClient([("bailii.org/recent-decisions-ie",
+                                           '<li><a href="/ie/cases/IESC/2026/2026IESC52.html">X v Y '
+                                           '[2026] IESC 52 (Dec 2026)</a></li>'),
+                                          ("category/case-reports", "<html></html>")]),
+                              "2026-11-01", "2026-12-23")
+        self.assertTrue([g for g in gaps if "without a readable date" in g])
+
     def test_ie_read_merges_on_citation_and_never_asks_courts_ie(self):
         from src.court_sources import ie
         harte = ("https://www.irishlegal.com/articles/supreme-court-bank-of-ireland-prevails-"
