@@ -7878,7 +7878,7 @@
       "sha256": "e2999ac7c38e7451b62e5ed73de9a9594bde757dd263d0076a475e024973445d"
     },
     "2026-12-22": {
-      "bytes": 5070215518,
+      "bytes": 5070215524,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8056,13 +8056,13 @@
         "whatson"
       ],
       "files": 173492,
-      "parts": 37,
+      "parts": 38,
       "published_by": "local",
-      "published_utc": "2026-12-23T00:12:33Z",
-      "sha256": "87d2d04451080058e7dd490e51b771266c91a3f6a48624911b3baa0a82008a1c"
+      "published_utc": "2026-12-23T02:25:21Z",
+      "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 155886428,
+      "bytes": 157628278,
       "feeds": [
         "es-amendment-text",
         "esr-questions",
@@ -8074,11 +8074,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 1785,
-      "parts": 9,
+      "files": 1929,
+      "parts": 10,
       "published_by": "local",
-      "published_utc": "2026-12-23T02:11:59Z",
-      "sha256": "3efd279aecdec3fdf44edd69887e1b5edcd90ca250db56f110c71abb8c17c3ce"
+      "published_utc": "2026-12-23T02:25:21Z",
+      "sha256": "51c37d437a10fb6c718dda1f60d3c0746543938a5c5ad5418f69f3735fdd3e1c"
     },
     "captions": {
       "bytes": 2236753,
