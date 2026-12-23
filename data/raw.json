@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 315658755,
+      "bytes": 317044438,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8084,6 +8084,7 @@
         "be-rollcalls",
         "be-senators",
         "bills",
+        "bluesky",
         "bo-rollcalls",
         "br-agenda",
         "br-chamber",
@@ -8176,11 +8177,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 23736,
-      "parts": 36,
+      "files": 23809,
+      "parts": 37,
       "published_by": "local",
-      "published_utc": "2026-12-23T10:06:32Z",
-      "sha256": "02826e7713b6c50a35c3183b9a829374963b3dd2ffc338f965334b0a9d9ef4e7"
+      "published_utc": "2026-12-23T10:58:47Z",
+      "sha256": "30343f417ea4cf786f22102aa01c016fb2c9b46acffec417eb6dad5b5aee3226"
     },
     "captions": {
       "bytes": 2236753,
