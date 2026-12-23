@@ -1564,6 +1564,9 @@ ON_DEMAND = {
                           "issue by issue into stance_area (tools/import_area_scores.py), from the profiles review",
     "Captions backfill": "Mac Mini only, by hand (jobs/captions-backfill.sh, 13 December 2026): the provisional "
                          "record of sitting days from the chambers' broadcast captions (Hungary, Portugal, Yukon)",
+    "IE judgments daily": "Mac Mini only, by hand until the Courts Service says yes (jobs/ie-judgments.sh, 23 "
+                          "December 2026): judgments.courts.ie's new judgments, switched off (src/court_sources/"
+                          "ie_official.py)",
     "Votes set aside": "Mac Mini only, by hand (jobs/votes-set-aside.sh, 11 December 2026): duplicate vote rows "
                        "moved to their side tables (src/votes_set_aside.py), or put back",
     "Peru votes corrections": "Mac Mini only, by hand (jobs/pe-votes-correct.sh, 15 December 2026): listed positions "
