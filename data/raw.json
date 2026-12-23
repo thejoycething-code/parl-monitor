@@ -8062,7 +8062,7 @@
       "sha256": "7db82d675166ed5be76356d30039414f2dcefaf209e16893b41ca18440b4dbd9"
     },
     "2026-12-23": {
-      "bytes": 315136881,
+      "bytes": 315658755,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8071,6 +8071,11 @@
         "at-regional-agenda",
         "at-rollcalls",
         "au-agenda",
+        "au-committees",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-secleg",
         "au-states",
         "be-agenda",
         "be-chamber",
@@ -8171,11 +8176,11 @@
         "us-senate-record",
         "whatson"
       ],
-      "files": 23629,
-      "parts": 35,
+      "files": 23736,
+      "parts": 36,
       "published_by": "local",
-      "published_utc": "2026-12-23T09:54:41Z",
-      "sha256": "98bc91c2365be731747db7c9cb773c4f69ac200ba6c57cdf780d1ad60e18125b"
+      "published_utc": "2026-12-23T10:06:32Z",
+      "sha256": "02826e7713b6c50a35c3183b9a829374963b3dd2ffc338f965334b0a9d9ef4e7"
     },
     "captions": {
       "bytes": 2236753,
