@@ -438,11 +438,48 @@ Q_OLD_STREAK_HISTORY = 600
 # (HR_Q_FLOOR names it), e.g. the 11th Sabor's questions, which the first
 # window walked past as tabled after its --until.
 Q_FLOOR_ENV = "HR_Q_FLOOR"
+# UNTITLED CARDS (23 December 2026). Cards with no subject line (most of
+# 2010-11 and 2014-15) are classified on the question's own text: a written
+# card's PDF (OCR 'hrv' where it is a scan; without OCR a gap, never a
+# guess), an oral card's per-question transcript. The first since-2010 walk
+# passed them all by, so a window with this floor walks every id again and
+# reads only untitled cards, skipping any card already stored.
+Q_UNTITLED_FLOOR = "pitanja-floor-untitled"
+OCR_MOD = None              # src/ocr by default; a test's stand-in otherwise
 
 
 def q_frontier(page):
     ids = [int(x) for x in re.findall(r"ZastupnickoPitanjeKarticaView\.aspx\?id=(\d+)", page or "")]
     return max(ids) if ids else None
+
+
+def untitled_text(run, q):
+    """(text, why) for an untitled card: its question's own words, from the
+    question's PDF or the oral question's transcript. text None when there is
+    nothing to read; why names a document that could not be read (a gap)."""
+    from src import pq_scan
+    if q.get("question_doc"):
+        try:
+            raw = run.client.get_bytes(pqa_hr.DOC.format(q["question_doc"]), Q_FEED,
+                                       "pitanje-doc-{0}".format(q["question_doc"]))
+            text, _method = pq_scan.pdf_text(raw, "hrv", OCR_MOD)
+        except FetchError as exc:
+            return None, "question {0}'s document unreadable: {1}".format(q["question_id"],
+                                                                           str(exc)[:100])
+        except pq_scan.Unreadable as exc:
+            return None, "question {0}'s document: {1}".format(q["question_id"], str(exc)[:120])
+        return pqa_hr.question_body(text) or None, None
+    if q.get("fonogram"):
+        try:
+            page = run.client.get_text(pqa_hr.FONO.format(q["fonogram"]), Q_FEED,
+                                       "pitanje-fonogram-{0}".format(q["question_id"]))
+        except FetchError as exc:
+            return None, "question {0}'s transcript unreadable: {1}".format(q["question_id"],
+                                                                             str(exc)[:100])
+        text = pqa_hr.fonogram_question(page, q.get("asker"))
+        return (text, None) if text else (None, "question {0}'s transcript has none of {1}'s "
+                                          "words".format(q["question_id"], q.get("asker")))
+    return None, None
 
 
 def questions(run):
@@ -454,8 +491,11 @@ def questions(run):
     down from just above it until Q_OLD_STREAK ids in a row were tabled
     before --since. Classified on the question's own subject line ("vezano
     uz ..."), as Poland's and Portugal's titles are; the Sabor's policy fields
-    ("Obrazovanje i znanost") are context, never matched. Whether and when it
-    was answered is recorded; the answer is read by src/pq_answers_hr.py."""
+    ("Obrazovanje i znanost") are context, never matched. A card with no
+    subject line is classified on its question's own TEXT instead (the first
+    pqa_hr.CLASSIFY_CHARS of it, untitled_text), never on the policy fields,
+    and stored with the first sentence of that text as its title. Whether and
+    when it was answered is recorded; the answer is read by src/pq_answers_hr.py."""
     run.client.enable_gzip(HOST)
     try:
         newest = q_frontier(run.client.get_text(Q_LIST, Q_FEED, "pitanja"))
@@ -468,18 +508,24 @@ def questions(run):
     walked, stored, matched, old, top = 0, 0, 0, 0, newest + Q_LOOKAHEAD
     until = getattr(run, "until", None)
     cap, streak, floor_doc = Q_MAX, Q_OLD_STREAK, Q_FLOOR_DOC
+    untitled_only, untitled_read = False, 0
     if until:
         floor_doc = os.environ.get(Q_FLOOR_ENV) or Q_FLOOR_DOC
+        untitled_only = floor_doc == Q_UNTITLED_FLOOR
         row = run.conn.execute("SELECT segments FROM hr_record_reads WHERE doc_id=?",
                                (floor_doc,)).fetchone()
         if row and row[0]:
             top = int(row[0]) - 1
         cap, streak = Q_MAX_BACKFILL, Q_OLD_STREAK_HISTORY
+    stored_ids = ({str(r[0]) for r in run.conn.execute("SELECT question_id FROM hr_questions")}
+                  if untitled_only else set())
     low = top + 1
     for qid in range(top, max(0, top - cap), -1):
         if run.out_of_time("questions", walked):
             break
         low = qid
+        if str(qid) in stored_ids:
+            continue                    # stored already: the untitled window never reads it again
         walked += 1
         try:
             page = run.client.get_text(Q_VIEW.format(qid), Q_FEED, "pitanje-{0}".format(qid))
@@ -499,8 +545,21 @@ def questions(run):
         old = 0
         if until and q["date"] and q["date"] > until:
             continue
+        if untitled_only and not q.get("untitled"):
+            continue
         stored += 1
-        m = cs.classify_question(run.taxes, q["title"])
+        if q.get("untitled"):
+            text, why = untitled_text(run, q)
+            if why:
+                run.gap(why)
+            if not text:
+                continue
+            untitled_read += 1
+            q["text"] = text
+            q["title"] = pqa_hr.untitled_title(text)
+            m = cs.classify_question(run.taxes, text[:pqa_hr.CLASSIFY_CHARS])
+        else:
+            m = cs.classify_question(run.taxes, q["title"])
         if not m:
             continue
         matched += 1
@@ -516,7 +575,9 @@ def questions(run):
     run.read("pitanja:{0}:{1}".format(run.since, run.today), "questions", run.today, None,
              stored, matched, 0)
     run.log("  [pitanja] ids {0} down: {1} card(s) read, {2} tabled since {3}, {4} on our "
-            "ground".format(top, walked, stored, run.since, matched))
+            "ground; {5} untitled card(s) read from their text{6}".format(
+                top, walked, stored, run.since, matched, untitled_read,
+                " (untitled cards only)" if untitled_only else ""))
 
 
 if __name__ == "__main__":
