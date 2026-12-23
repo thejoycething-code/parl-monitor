@@ -28,7 +28,7 @@
 
 *Presented to the House this week, or opened for signature. One line per text: a drive presented by many members is one line. The takeaway is the judge's why-line where scored. Presenting a petition does not mean a member endorses it.*
 
-- · [e-8060](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060), e-petition, 51 signature(s): *Unscored.* Whereas: Recent legislative and executive measures, including Bill C-22 and Bill C-39, expand federal surveillance, restrict digital freedoms, and grant sweepi… *Presented by Lianne Rood. Areas: Free speech, privacy and civil liberties.*
+- **[2]** [e-8060](https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8060), e-petition, 51 signature(s): Its demand to repeal C-22 and C-39 censorship and surveillance powers squarely overlaps our free speech and online safety work; flag for the weekly edition. *Presented by Lianne Rood. Areas: Free speech, privacy and civil liberties.*
 
 ## Secondary legislation
 
@@ -64,7 +64,7 @@
 
 - **2027-03-17** (85 days): MAID for mental illness as the sole underlying condition comes into force, under the delay C-62 enacted in 2024, unless Parliament acts again.
 - **2029-10-15** (1028 days): The fixed date of the next general election (Canada Elections Act s.56.1: the third Monday of October in the fourth calendar year after the 2025 election), earlier if the House is dissolved first. Every bill not given Royal Assent dies at the dissolution. **10 live bill(s) on our ground today.**
-- *Sittings:* Week ahead (the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper): read 22 December 2026, 44 point(s), 2 on our ground or watched; the agenda reaches 2 February 2027. House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-23; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called. The last House sitting read is 2026-12-09, the last Senate sitting 2026-12-16.
+- *Sittings:* Week ahead (the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper): read 23 December 2026, 44 point(s), 2 on our ground or watched; the agenda reaches 2 February 2027. House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-24; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called. The last House sitting read is 2026-12-09, the last Senate sitting 2026-12-16.
 - *Prorogation and dissolution:* At a prorogation, government bills die unless the House reinstates them by motion, and private members' bills carry over at their stage (Standing Order 86.1); at a dissolution every bill dies. The edition treats a bill of an earlier session without Royal Assent as fallen, whatever its status says.
 
 ### Bills that moved this week (0)
@@ -111,10 +111,11 @@
 - **Senate**, [2026-12-16](https://sencanada.ca/en/content/sen/chamber/451/debates/116db_2026-12-16-e): The Senate - Motion for Adjournment, to Authorize Committees to Meet During Adjournment o…. 1 speech(es) by Hon. Patti LaBoucane-Benson (GRO 1). *Areas: Assisted dying.*
   - Hon. Patti LaBoucane-Benson (GRO): LaBoucane-Benson moved a motion authorising Senate committees to meet during the adjournment, including a study of Bill C-41 on medical assistance in dying by the Legal and Constitutional Affairs Committee.
 
-### Committees: witnesses on our ground (none this week; last 30 days: 270 testimony)
+### Committees: witnesses on our ground (none this week; last 30 days: 277 testimony)
 
 *Who testified, for whom, with a link to the evidence; never the text. 0 committee meeting(s) read this week, 0 member intervention(s) on our ground in them.*
 
+- **HUMA** [meeting 61](https://www.ourcommons.ca/DocumentViewer/en/45-1/HUMA/meeting-61/evidence), 2026-12-08: Bill S-209; Subject Matter of Supplementary Estimates (B), 2026-27. Witnesses: Adrienne Montani (First Call Child and Youth Advocacy Society); Matthew Johnson (MediaSmarts). *Areas: Free speech, privacy and civil liberties.*
 - **FEWO** [meeting 61](https://www.ourcommons.ca/DocumentViewer/en/45-1/FEWO/meeting-61/evidence), 2026-12-07: Impact of Artificial Intelligence on Women, Girls and 2SLGBTQIA+ Individuals; State of Fe…. Witnesses: Mark Schaan (Department of Industry). *Areas: Parental rights education, Free speech, privacy and civil liberties.*
 - **Senate RIDR** [meeting 33](https://sencanada.ca/en/content/sen/committee/451/ridr/33ev-58046-e), 2026-12-07: Examine and report on Canada’s Black Justice Strategy; Examine and report on the health,…. Witnesses: Annie Pullen Sansfaçon (As an Individual). *Areas: Gender medicine children, Sex based rights.*
 - **JUST** [meeting 50](https://www.ourcommons.ca/DocumentViewer/en/45-1/JUST/meeting-50/evidence), 2026-12-03: Bill C-29; Bill C-41. Witnesses: Jim Mann (As an Individual); Neil Belanger (Indigenous Disability Canada); Claire Hafner (Alzheimer Society of Canada). *Areas: Assisted dying.*
@@ -176,11 +177,11 @@
 
 ### Coverage
 
-- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 2 row(s) on our ground or watched to Sun 28 Feb; agenda read Tue 22 Dec (agenda run 2026-12-22), 44 point(s), 2 on our ground or watched.
-- The agenda's own state: House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-23; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called.
+- Countdown: the tables read the shared agenda (country_agenda, src/agendas/ca.py: the House's committee notices, Projected Order of Business and sitting calendar; the Senate's committee schedule and Order Paper), 2 row(s) on our ground or watched to Sun 28 Feb; agenda read Wed 23 Dec (agenda run 2026-12-23), 44 point(s), 2 on our ground or watched.
+- The agenda's own state: House committees: 0 meeting(s) noticed; the House's latest Projected Order of Business is for 2026-12-09, past; the House sits on 0 day(s) to 2027-02-24; Senate committees: 0 meeting(s) scheduled; the Senate's Order Paper for 2027-02-02: 44 bill item(s) that may be called.
 - Big dates are rows the free session judge scored 3 (1 of 2 row(s) read so far); a row it has not read shows on its tier and is never a big date.
-- **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-22, 480 in the window, 12 on our ground.
-- **Collected:** 4199 House and 570 Senate divisions (164 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1201 Senate sittings read, 4702 committee meetings read, House and Senate (10514 witness testimonies on our ground; 880 committee reports), 6580 petitions (1705 judged), 1536 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-21.
+- **Secondary legislation:** Canada Gazette Parts I and II (mirrored) and the Scrutiny of Regulations committee's minutes: read 2026-12-23, 480 in the window, 12 on our ground.
+- **Collected:** 4199 House and 570 Senate divisions (164 on our ground, members' votes with their caucus at the vote), 2920 bills (211 this session), 1836 House and 1201 Senate sittings read, 4705 committee meetings read, House and Senate (10521 witness testimonies on our ground; 880 committee reports), 6580 petitions (1706 judged), 1536 Gazette issues, 1025 Supreme Court judgments and 196 leave decisions. Last pull: 2026-12-23.
 - **Read with a lag:** the Debates (Hansard) are read when the House publishes them, so the last sitting or two of a week can arrive next week; the Supreme Court's pages stop at Lexum's bot check and resume next run.
 - **Not collected:** the full House Order Paper (only the next sitting's Projected Order of Business), bill texts (PDF), the text of written-question responses, provincial legislatures and courts (CanLII needs a key).
 - **Unscored:** testimony, committee reports and the Gazette. The judge scores petitions and Supreme Court judgments (tools/ca_triage.py) and, since 22 October 2026, divisions, bills, debates and written questions (tools/edition_judge.py).
