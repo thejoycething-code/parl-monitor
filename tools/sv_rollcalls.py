@@ -362,7 +362,18 @@ def _two_names(ln):
     space; a tab and a space may also fall inside a name (5 September 2018:
     'Cristina\t Cornejo\t Yanci Urbina' is Cristina Cornejo and Yanci
     Urbina), so past two parts a one-word part joins the part after it."""
-    parts = re.split(r"\t (?=\S)", ln) if "\t " in ln else [ln]
+    if "\t " in ln:
+        parts = re.split(r"\t (?=\S)", ln)
+    else:
+        # The 2018-21 Meeting Reporter files put a bare tab between the two
+        # (23 December 2026: 'Alberto Romero\tAlejandrina Castro'); a bare
+        # tab also ends a 2024-27 'NAME\tPARTY' line or falls inside a name
+        # ('Mario\tMarroquín'), so it splits only between two names of two
+        # words or more, neither a party.
+        cells = ln.split("\t")
+        if len(cells) == 2 and all(len(c.split()) >= 2 and not _is_party(c.strip()) for c in cells):
+            return [c.strip() for c in cells]
+        parts = [ln]
     while len(parts) > 2:
         one = next((i for i, p in enumerate(parts[:-1]) if len(p.split()) == 1), None)
         if one is None:

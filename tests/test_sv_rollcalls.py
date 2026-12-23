@@ -544,6 +544,18 @@ class ObjectStreamTests(unittest.TestCase):
     PDF 1.5) keep their pages in compressed object streams, so the reader
     found no pages and logged "no positions read"."""
 
+    def test_a_meeting_reporter_file_with_broken_glyph_maps_is_read(self):
+        # 2018-21: the bold font's map is shuffled ('SIs'), Calibri's 'ti'
+        # ligature maps to 't', and two names share a line split by a bare tab.
+        got = sv.parse_vote_pdf(fixture("sv-DC21093D-7607-4DB1-A03B-A984248BD535.pdf"))
+        self.assertEqual(sum(1 for p in got["positions"] if p[2] == "SI"), 78)
+        self.assertEqual(sum(v[0] for v in got["groups"].values()), 78)
+        names = [p[0] for p in got["positions"]]
+        self.assertIn("Portillo Cuadra", names)
+        self.assertIn("Alberto Romero", names)
+        self.assertIn("Alejandrina Castro", names)
+        self.assertTrue(all(len(n.split()) <= 3 for n in names), names)
+
     def test_a_zero_filled_file_is_cut_short(self):
         good = fixture("sv-180123_102302_-757750079.pdf")
         self.assertFalse(sv.cut_short(good))
