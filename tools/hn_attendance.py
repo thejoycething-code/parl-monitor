@@ -25,7 +25,8 @@ a sitting is complete when the names read equal that count. One printed
 before the close has no count and is stored as incomplete.
 
 The log shows who logged in, not who was absent: a deputy not in a report did
-not log in at that sitting. A deputy who logged in twice has one row, with
+not log in at that sitting. The guests' seats ('Invitado1', 'Invitado2') count among the delegates but are
+not stored. A deputy who logged in twice has one row, with
 their first log-in, their last log-out and the durations added up.
 
 Exit codes as every chamber collector: 0, 3 (stored with gaps), 1.
@@ -47,13 +48,13 @@ from tools import hn_votes as hv  # noqa: E402
 
 CC = "hn"
 FEED = "hn-attendance"
-READER = "hna-2"                 # hna-1 took a vote's wrapped title into a name
+READER = "hna-3"                 # hna-1 took a vote's wrapped title into a name; hna-2 counted guests' seats as one
 FILES = os.path.join(ROOT, "config", "hn_attendance_files.txt")
 NAME, ROLE = 140, 260            # the columns' left edges, in points; the times stand from 400
 EVENTS = {"Inicio sesión:": "in", "Habla:": "spoke"}
 MONTHS = {m: i + 1 for i, m in enumerate(
     "ENERO FEBRERO MARZO ABRIL MAYO JUNIO JULIO AGOSTO SEPTIEMBRE OCTUBRE NOVIEMBRE DICIEMBRE".split())}
-_DATE = re.compile(r"\b(\d{1,2}) (?:DE )?([A-Z]{3,})(?: DE(?:L)?)? (\d{4})\b")   # 'SEPTIEMBRRE', '27 NOVIEMBRE' are printed
+_DATE = re.compile(r"\b(\d{1,2}) (?:DE )?([A-Z]{3,})(?: DE(?:L)?)? ?(\d{4})\b")   # 'SEPTIEMBRRE', '27 NOVIEMBRE' are printed
 _CLOCK = re.compile(r"^(\d{1,2}):(\d{2}):(\d{2})$")
 _SKIP = ("Informe conferencia", "Nombre Confer.", "Printed:", "Conference summary")
 
@@ -132,11 +133,20 @@ def report(boxes):
     return out
 
 
+def guest(name, role):
+    """The guests' seats ('Invitado1', 'Invitado2'): counted among the delegates, not deputies."""
+    return (role or "").startswith("Invitado") or re.match(r"^Invitado\d*$", name or "") is not None
+
+
+def guests(rep):
+    return {name for kind, name, role, *_ in rep["rows"] if kind == "in" and guest(name, role)}
+
+
 def deputies(rep):
     """One row a deputy who logged in: {member_key: {...}}."""
     out = {}
     for kind, name, role, start, end, spent in rep["rows"]:
-        if kind != "in" or not name:
+        if kind != "in" or not name or guest(name, role):
             continue
         d = out.setdefault(hv.member_key(name), {"name": name, "role": role, "first_in": start, "last_out": end,
                                                   "seconds": None, "logins": 0, "spoke": 0})
@@ -160,8 +170,9 @@ def lacks(rep, present):
         return "no date in the sitting's name: " + (rep["sitting"] or "")[:60]
     if any(not r[3] for r in rep["rows"] if r[0] == "in"):
         return "a log-in without its time"
-    if rep["delegates"] is not None and rep["delegates"] != len(present):
-        return "the report counts {0} delegates, the names {1}".format(rep["delegates"], len(present))
+    seats = len(present) + len(guests(rep))
+    if rep["delegates"] is not None and rep["delegates"] != seats:
+        return "the report counts {0} delegates, the names {1}".format(rep["delegates"], seats)
     return None
 
 
