@@ -274,6 +274,19 @@ class Regional(unittest.TestCase):
         self.assertTrue(got and 930 < got[0][0] < 945, got)       # the only Roger in the roster
         self.assertEqual([], lt.turns(words, "Roger Torres")[0])  # a given name alone, with no roster: never
 
+    def test_adelante_run_into_the_reply_unstopped(self):
+        from src import latam_turns as lt
+        words = said("si es de aprobarse el dictamen. Presidente Sí, adelante diputada Pérez Reyes Gracias, solamente "
+                     "para efectos de información " + "de las personas " * 30 + "Gracias, diputada. Pasamos al punto.", 500)
+        self.assertEqual([["perez", "reyes"]], [n for _i, _k, n, _t in lt.called(words)])
+        got, _alike = lt.turns(words, "Ana Georgina Pérez Reyes")
+        self.assertTrue(got and 500 < got[0][0] < 510, got)
+        # and as the Mini heard it the second time: "Presidenta. Sí, adelante eh diputada Pérez Reyes. Gracias."
+        words = said("Presidenta. Sí, adelante eh diputada Pérez Reyes. Gracias. Solamente para efectos " + "de ella " * 30, 0)
+        self.assertEqual([["perez", "reyes"]], [n for _i, _k, n, _t in lt.called(words)])
+        # but not a title and name in the chair's own sentence: "adelante diputada Pérez Reyes con su propuesta"
+        self.assertEqual([], lt.called(said("Sí, adelante diputada Pérez Reyes con su propuesta de hoy.", 0)))
+
 
 class MurciaGroupCalls(unittest.TestCase):
     """22 December 2026: Murcia's committee chair calls each group's member without "la palabra"."""

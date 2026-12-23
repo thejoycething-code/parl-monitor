@@ -1639,6 +1639,11 @@ Archives audiovisuelles credit), and the reply says so. Live test: Pouria Amirsh
   is read by its words ("Minister Respons Strategic Infrastructure, Energy and Supply Chain" is Caroline Wawzonek's).
   Day 109 of the first session: six of seven ministers found (Kuptana 11 answers, the Premier 9, Wawzonek 7 with her
   statement and bills, Rodgers 5, Cleveland 3, MacDonald 3; McKay wasn't asked).
+- **Latin American chairs' "adelante" with a filler** (23 December 2026): "Sí, adelante eh diputada Pérez Reyes."
+  (Chihuahua's Programación, Presupuesto y Hacienda Pública, 17 December) is a call, as is the same run into the
+  member's "Gracias" with no stop. Tested live: Guatemala's Congreso (17 December: Guerrero, Aldana, Gutiérrez),
+  Peru's new Cámara de Diputados (21 December: Cipriani, Meneses, Palomino), Jalisco's Estudios Legislativos
+  (17 December: Norma López) and Chihuahua (Pérez Reyes, after this fix); test requests only.
 - **Catalonia's floor** (23 December 2026): the Parlament's channel posts "Plens 18/12/26 09:00" beside "Conferències
   de premsa", "Actes institucionals" and "Ponències" the same day; a request for the floor now reads only the Plens
   (a test request had read, and queued for hearing, a press conference first).
