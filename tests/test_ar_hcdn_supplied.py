@@ -101,7 +101,8 @@ class RunTests(unittest.TestCase):
 
 class LooseMatchTests(unittest.TestCase):
     ROSTER = {"SAND, NANCY": ["dip/1"], "BARBARO, HECTOR CACHO": ["dip/2"], "GUEVARA, FRANCISCO": ["dip/3"],
-              "GUTIERREZ, CARLOS": ["dip/4"], "GUTIERREZ, RAMIRO": ["dip/5"], "GUEVARA, CRISTINA ROSALIA": ["dip/6"]}
+              "GUTIERREZ, CARLOS": ["dip/4"], "GUTIERREZ, RAMIRO": ["dip/5"], "GUEVARA, CRISTINA ROSALIA": ["dip/6"],
+              "DEL CAO, NICOLAS": ["dip/7"], "IBAEZ, MARIA CECILIA": ["dip/8"], "CANO, JOSE MANUEL": ["dip/9"]}
     PROV = {"dip/4": "CORDOBA", "dip/5": "BUENOS AIRES"}
 
     def test_both_surnames_and_extra_given_names(self):
@@ -114,6 +115,16 @@ class LooseMatchTests(unittest.TestCase):
         self.assertIsNone(S.loose_match(name, self.ROSTER))
         self.assertEqual(S.loose_match(name, self.ROSTER, province="Buenos Aires", provinces=self.PROV),
                          "GUTIERREZ, RAMIRO")
+
+    def test_a_roster_name_that_lost_its_enye(self):
+        # Data CP writes Ñ as N; the roster dropped it (24 December 2026).
+        self.assertEqual(S.loose_match("DEL CANO, Nicolas", self.ROSTER), "DEL CAO, NICOLAS")
+        self.assertEqual(S.loose_match("IBANEZ, Maria Cecilia", self.ROSTER), "IBAEZ, MARIA CECILIA")
+        # Only an N comes out, the given name must still fit, and a surname
+        # that fits as printed wins.
+        self.assertIsNone(S.loose_match("DEL CANO, Hector", self.ROSTER))
+        self.assertIsNone(S.loose_match("CAO, Nicolas", self.ROSTER))
+        self.assertEqual(S.loose_match("CANO, Jose", self.ROSTER), "CANO, JOSE MANUEL")
 
     def test_no_shared_given_name_is_no_match(self):
         self.assertIsNone(S.loose_match("SAND GIORASI, Aracely", self.ROSTER))

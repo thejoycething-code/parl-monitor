@@ -104,6 +104,24 @@ class RunTests(unittest.TestCase):
         times = D.chamber_times(os.path.join(ROOT, "data", "ar", "datacp"))
         self.assertEqual(times, {"4140": ("05:52", 13), "4141": ("05:55", 14), "4146": ("08:51", 19)})
 
+    def test_a_vote_stored_short_of_names_is_read_again_when_they_match(self):
+        name = self.conn.execute("SELECT name FROM ar_members WHERE member_key='dip/T0'").fetchone()[0]
+        self.conn.execute("DELETE FROM ar_members WHERE member_key='dip/T0'")   # the test roster only
+        first = D.run(self.conn, self.dir, "2026-12-24", log=quiet)
+        self.assertEqual(first["dropped"], 2)   # the same deputy, unmatched in both votes
+        before = {k: self.conn.execute("SELECT count(*) FROM ar_votes WHERE division_key=?", (k,)).fetchone()[0]
+                  for k in ("dip-acta-datacp-4140", "dip-acta-datacp-4141")}
+        self.conn.execute("INSERT INTO ar_members (member_key, chamber, name) VALUES ('dip/T0', 'diputados', ?)",
+                          (name,))
+        again = D.run(self.conn, self.dir, "2026-12-25", log=quiet)
+        self.assertEqual((again["stored"], again["refilled"], again["dropped"]), (0, 2, 0))
+        for k, n in before.items():
+            self.assertEqual(n, 11)
+            self.assertEqual(self.conn.execute("SELECT count(*) FROM ar_votes WHERE division_key=?",
+                                               (k,)).fetchone()[0], 12)
+        third = D.run(self.conn, self.dir, "2026-12-26", log=quiet)
+        self.assertEqual((third["stored"], third["refilled"], third["held"]), (0, 0, 2))
+
     def test_unmatched_names_are_counted_never_guessed(self):
         st = D.run(self.conn, self.dir, "2026-12-24", log=quiet)
         # 4141's deputies are not in this roster, except any who also voted in 4140.
