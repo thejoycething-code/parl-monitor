@@ -2676,3 +2676,17 @@ and `$orderby`, `$top`, `$skip` and `$filter`, answer 200. The Australia week
 ahead's Parliaments read (tools/au_schedule.py) and the elections step
 (src/au_elections.py) failed this way from about 11 December, so
 `au_parliaments` went 12 days stale. Both now ask for whole records.
+
+## UPR Info database (24 December 2026)
+
+`https://upr-info-database.uwazi.io/api/search` is an open Uwazi instance
+(keyless JSON; the cloud and the Mini both reach it). Recommendations are
+template `5d8ce04361cde0408222e9a8`, states `5d8cdec361cde0408222d3ec`;
+filter one state with `filters={"state_under_review":{"values":[<sharedId>]}}`,
+`limit` up to 2000 with `from` for paging. From the third cycle a
+recommendation's `title` is the report's paragraph number, written as a
+number, so `134.170` arrives as `134.17`; first- and second-cycle rows are
+titled `N/A`. `metadata.response` is Supported, Noted or Accepted in Part.
+Spellings differ from the reports ("Korea, Republic of", "Türkiye").
+tools/upr_info_answers.py fills only recommendations our addendum reader left
+'examined', and only on an unambiguous match.
