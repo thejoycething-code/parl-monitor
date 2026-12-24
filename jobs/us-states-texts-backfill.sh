@@ -36,8 +36,9 @@ if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
 r=0
 python3 tools/us_states_wy_votes.py || r=$?
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
-# Montana, Alaska and Virginia's totals-only roll calls by name (22 December 2026).
-for st in mt ak va; do
+# Montana, Alaska and Virginia's totals-only roll calls by name (22 December 2026);
+# Wisconsin's from its journals, read through the GitHub relay (24 December 2026).
+for st in mt ak va wi; do
   r=0
   python3 tools/us_states_${st}_votes.py || r=$?
   if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi

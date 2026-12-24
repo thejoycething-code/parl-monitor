@@ -48,3 +48,6 @@ github:
   - {host: www.house.texas.gov, via: github}
   - {host: lso.legislature.idaho.gov, via: github}  # Idaho's list of the House's recordings
   - {host: insession.idaho.gov, via: github, media: true}  # and the recordings
+  # Wisconsin (24 December 2026): docs.legis.wisconsin.gov times out from the UK and Tor's US exits, and answers
+  # GitHub's US runners; its journals name the committee roll calls Open States holds as totals only.
+  - {host: docs.legis.wisconsin.gov, via: github}
