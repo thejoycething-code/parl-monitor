@@ -8221,14 +8221,18 @@
       "sha256": "5fc9749aa4d7b1994fb8e3240903f059af4e66fec372776c8022eb308d303659"
     },
     "2026-12-24": {
-      "bytes": 62416,
+      "bytes": 613071,
       "feeds": [
-        "mx-senate"
+        "mx-senate",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 2,
+      "files": 45,
+      "parts": 2,
       "published_by": "local",
-      "published_utc": "2026-12-24T01:39:35Z",
-      "sha256": "4006a23358e436fc95bcdd31fb083712a4979955c9793235cffc5258fa9b879c"
+      "published_utc": "2026-12-24T01:42:06Z",
+      "sha256": "2101c8fef040f8813fe7612f24afd93c305c56df3f7837db66f685302c20a458"
     },
     "captions": {
       "bytes": 2236753,
