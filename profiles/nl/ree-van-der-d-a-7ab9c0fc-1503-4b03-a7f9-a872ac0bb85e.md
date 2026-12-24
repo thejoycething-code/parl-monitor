@@ -30,7 +30,7 @@ Recorded positions (2): “Tegen” 1, “Voor” 1.
 DERIVED positions (99, from the group's vote, X5; not recorded per member): “Tegen” 67, “Voor” 32.
 By area (every vote): abortion: “Tegen” 6, “Voor” 2; assisted dying: “Tegen” 9, “Voor” 1; sex-based rights: “Tegen” 1; parental rights and education: “Tegen” 4, “Voor” 2; free speech and civil liberties: “Tegen” 32, “Voor” 14; religious freedom: “Tegen” 9, “Voor” 5; marriage and family: “Tegen” 2; prostitution and trafficking: “Voor” 4, “Tegen” 3; organ donation: “Voor” 6, “Tegen” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 1, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

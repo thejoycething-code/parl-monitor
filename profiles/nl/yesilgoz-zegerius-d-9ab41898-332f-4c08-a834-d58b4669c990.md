@@ -17,13 +17,14 @@ Group spells, as the source dates them: VVD (23 March 2017 to 1 September 2021);
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-03; weak (automatic verdict, not signed off)).
-- conversion practices (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-09; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-09; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (718)
@@ -32,7 +33,7 @@ Recorded positions (10): “Tegen” 7, “Voor” 3.
 DERIVED positions (708, from the group's vote, X5; not recorded per member): “Voor” 367, “Tegen” 341.
 By area (every vote): abortion: “Tegen” 53, “Voor” 30; assisted dying: “Voor” 23, “Tegen” 21; gender medicine and children: “Voor” 16, “Tegen” 11; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 64, “Tegen” 37; parental rights and education: “Voor” 43, “Tegen” 38; free speech and civil liberties: “Tegen” 43, “Voor” 34; religious freedom: “Tegen” 56, “Voor” 48; marriage and family: “Voor” 48, “Tegen” 42; surrogacy and embryology: “Tegen” 17, “Voor” 9; prostitution and trafficking: “Voor” 68, “Tegen” 46; organ donation: “Voor” 9, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

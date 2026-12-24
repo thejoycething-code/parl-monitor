@@ -23,13 +23,13 @@ Group spells, as the source dates them: D66 (17 June 2010 to 31 October 2015).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (269)
+## Votes on our ground (275)
 
 Recorded positions (5): “Tegen” 2, “Voor” 2, “Niet deelgenomen” 1.
-DERIVED positions (264, from the group's vote, X5; not recorded per member): “Voor” 167, “Tegen” 97.
-By area (every vote): abortion: “Voor” 8, “Tegen” 4; assisted dying: “Voor” 19, “Tegen” 8; gender medicine and children: “Voor” 4; sex-based rights: “Voor” 15, “Tegen” 2; parental rights and education: “Voor” 19, “Tegen” 9; free speech and civil liberties: “Voor” 7, “Tegen” 1; religious freedom: “Voor” 21, “Tegen” 18; marriage and family: “Voor” 43, “Tegen” 39, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 3, “Tegen” 2; prostitution and trafficking: “Voor” 38, “Tegen” 19; organ donation: “Voor” 2.
+DERIVED positions (270, from the group's vote, X5; not recorded per member): “Voor” 171, “Tegen” 99.
+By area (every vote): abortion: “Voor” 8, “Tegen” 4; assisted dying: “Voor” 19, “Tegen” 8; gender medicine and children: “Voor” 4; sex-based rights: “Voor” 15, “Tegen” 2; parental rights and education: “Voor” 21, “Tegen” 10; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 21, “Tegen” 19; marriage and family: “Voor” 44, “Tegen” 39, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 4, “Voor” 4; prostitution and trafficking: “Voor” 39, “Tegen” 19; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 16 Jun 2015 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid De Graaf over sluiten van alle bestaande moskeeën](https://www.tweedekamer.nl/zoeken?qry=2015Z11071) | religious freedom, tier 2 |
 | 16 Jun 2015 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid De Graaf over regelgeving om de vestiging van nieuwe moskeeën te verbieden](https://www.tweedekamer.nl/zoeken?qry=2015Z11070) | religious freedom, tier 2 |
 
-249 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+255 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

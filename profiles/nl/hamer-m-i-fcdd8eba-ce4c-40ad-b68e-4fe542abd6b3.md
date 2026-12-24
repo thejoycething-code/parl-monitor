@@ -23,18 +23,19 @@ Group spells, as the source dates them: PvdA (19 May 1998 to 9 September 2014).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (228)
+## Votes on our ground (233)
 
 Recorded positions (5): “Voor” 4, “Tegen” 1.
-DERIVED positions (223, from the group's vote, X5; not recorded per member): “Voor” 146, “Tegen” 77.
-By area (every vote): abortion: “Voor” 8, “Tegen” 5; assisted dying: “Voor” 15, “Tegen” 9; gender medicine and children: “Voor” 2, “Tegen” 1; sex-based rights: “Voor” 12, “Tegen” 3; parental rights and education: “Voor” 17, “Tegen” 4; free speech and civil liberties: “Voor” 5, “Tegen” 1; religious freedom: “Voor” 16, “Tegen” 13; marriage and family: “Tegen” 36, “Voor” 35; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 41, “Tegen” 8; organ donation: “Voor” 4.
+DERIVED positions (228, from the group's vote, X5; not recorded per member): “Voor” 151, “Tegen” 77.
+By area (every vote): abortion: “Voor” 8, “Tegen” 5; assisted dying: “Voor” 15, “Tegen” 9; gender medicine and children: “Voor” 2, “Tegen” 1; sex-based rights: “Voor” 12, “Tegen” 3; parental rights and education: “Voor” 19, “Tegen” 4; free speech and civil liberties: “Voor” 7, “Tegen” 1; religious freedom: “Voor” 17, “Tegen” 13; marriage and family: “Tegen” 36, “Voor” 36; surrogacy and embryology: “Voor” 4, “Tegen” 3; prostitution and trafficking: “Voor” 42, “Tegen” 8; organ donation: “Voor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 3 Jul 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Jadnanansing over versoepeling van artikel 48 WPO](https://www.tweedekamer.nl/zoeken?qry=2014Z12367) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Jadnanansing over versoepeling van artikel 48 WPO” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 1 Jul 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Agema over maatregelen ter voorkoming van loverboyslachtoffers](https://www.tweedekamer.nl/zoeken?qry=2014Z12031) · their vote meant: no meant opposing the motion on measures to prevent loverboy victims, attached to the youth care budget (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 24 Jun 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Sjoerdsma en Gesthuizen over geen terughoudendheid bij het beoordelen van een asielaanvraag ten aanzien van seksuele ger…](https://www.tweedekamer.nl/zoeken?qry=2014Z11511) · their vote meant: no meant opposing the motion that asylum claims based on sexual orientation should be assessed without restraint (read by the free session judge) | sex-based rights, tier 1 |
 | 3 Jun 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Segers en Rebel over een prioriteit maken van de bestrijding van mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2014Z09613) · their vote meant: yes backed adopting a motion asking for combating human trafficking to be made a priority (read by the free session judge) | prostitution and trafficking, tier 1 |
@@ -42,7 +43,7 @@ The latest 20:
 | 27 May 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Voorstel van wet van de leden Bergkamp, Van Ark, Yücel, Jasper van Dijk en Klaver tot wijziging van de Algemene wet gelijke behandeling in…](https://www.tweedekamer.nl/zoeken?qry=2010Z12411) · their vote meant: yes passed the members' bill as a whole, which cancels the single-fact construction in the General Equal Treatment Act (read by the free session judge) | sex-based rights, religious freedom, tier 1 |
 | 20 May 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Veen over onderzoek naar alternatieve locaties voor de behandeling van genderdysforie](https://www.tweedekamer.nl/zoeken?qry=2014Z08726) · their vote meant: yes backed adopting a motion asking for research into alternative locations for treating gender dysphoria (read by the free session judge) | gender medicine and children, tier 1 |
 | 20 May 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Pia Dijkstra en Voortman over een plan voor toekomstbestendige transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2014Z08723) · their vote meant: yes backed adopting a motion calling for a plan to make transgender healthcare future-proof (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
-| 22 Apr 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Ypma over binnenlandse adoptie door pleegouders](https://www.tweedekamer.nl/zoeken?qry=2014Z07119) | marriage and family, tier 2 |
+| 22 Apr 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Ypma over binnenlandse adoptie door pleegouders](https://www.tweedekamer.nl/zoeken?qry=2014Z07119) · their vote meant: to adopt the motion “Motie: Motie van het lid Ypma over binnenlandse adoptie door pleegouders” (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 | 25 Mar 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Amendement van het lid Segers waarmee een minderjarige moeder in het huwelijk kan treden.; on: Wijziging van Boek 1 en Boek 10 van het Burg…](https://www.tweedekamer.nl/zoeken?qry=2014Z05200) · their vote meant: a No vote rejected Segers's amendment, leaving the forced-marriage bill's marriage-age rules unchanged (read by the free session judge) | marriage and family, tier 1 |
 | 25 Mar 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Oosten c.s. over niet erkennen van in het buitenland gesloten huwelijken tussen neef en nicht](https://www.tweedekamer.nl/zoeken?qry=2014Z05165) · their vote meant: yes backed adopting a motion asking that marriages between cousins concluded abroad not be recognised (read by the free session judge) | marriage and family, tier 1 |
 | 25 Mar 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Helder over geen nieuwe buitenlandse partner voor wegens huwelijksdwang veroordeelden](https://www.tweedekamer.nl/zoeken?qry=2014Z05163) · their vote meant: no voted against adopting that motion on barring new foreign partners for people convicted of forced marriage (read by the free session judge) | marriage and family, tier 1 |
@@ -54,9 +55,8 @@ The latest 20:
 | 11 Mar 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Voortman ter vervanging van nr. 14 waardoor het recht op kinderbijslag vervalt voor gezinnen met een inkom…](https://www.tweedekamer.nl/zoeken?qry=2014Z04251) | marriage and family, tier 2 |
 | 11 Mar 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van de leden Van Weyenberg en Tellegen over het meer lonend maken van meer uren werken](https://www.tweedekamer.nl/zoeken?qry=2014Z04245) · bill's areas | marriage and family, tier 2 |
 | 11 Mar 2014 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Karabulut over een voorstel voor het inkomensafhankelijk maken van de kinderbijslag](https://www.tweedekamer.nl/zoeken?qry=2014Z04243) | marriage and family, tier 2 |
-| 11 Mar 2014 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Karabulut over verbetering van de inkomenspositie van ouders](https://www.tweedekamer.nl/zoeken?qry=2014Z04242) · bill's areas | marriage and family, tier 2 |
 
-208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

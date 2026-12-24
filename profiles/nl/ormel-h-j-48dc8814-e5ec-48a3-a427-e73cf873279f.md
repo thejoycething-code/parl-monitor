@@ -22,13 +22,13 @@ Group spells, as the source dates them: CDA (27 July 2005 to 19 September 2012).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (130)
+## Votes on our ground (132)
 
 Recorded positions (4): “Tegen” 2, “Voor” 2.
-DERIVED positions (126, from the group's vote, X5; not recorded per member): “Tegen” 66, “Voor” 60.
-By area (every vote): abortion: “Tegen” 5, “Voor” 2; assisted dying: “Tegen” 10, “Voor” 10; sex-based rights: “Tegen” 6, “Voor” 1; parental rights and education: “Voor” 9, “Tegen” 8; free speech and civil liberties: “Tegen” 2, “Voor” 2; religious freedom: “Tegen” 7, “Voor” 7; marriage and family: “Tegen” 12, “Voor” 9; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Tegen” 21, “Voor” 20; organ donation: “Tegen” 1, “Voor” 1.
+DERIVED positions (128, from the group's vote, X5; not recorded per member): “Tegen” 68, “Voor” 60.
+By area (every vote): abortion: “Tegen” 5, “Voor” 2; assisted dying: “Tegen” 10, “Voor” 10; sex-based rights: “Tegen” 6, “Voor” 1; parental rights and education: “Tegen” 9, “Voor” 9; free speech and civil liberties: “Tegen” 3, “Voor” 2; religious freedom: “Tegen” 8, “Voor” 7; marriage and family: “Tegen” 12, “Voor” 9; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Tegen” 22, “Voor” 20; organ donation: “Tegen” 1, “Voor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,18 +44,18 @@ The latest 20:
 | 19 Jun 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Berndsen c.s. over een diagnostisch centrum](https://www.tweedekamer.nl/zoeken?qry=2012Z11795) · bill's areas · their vote meant: no opposed Berndsen and others' motion on a diagnostic centre, debated under human trafficking (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 19 Jun 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Elissen over de B9-regeling](https://www.tweedekamer.nl/zoeken?qry=2011Z24575) · bill's areas · their vote meant: no opposed Elissen's motion on the B9 residence regulation for trafficking victims (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 16 May 2012 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie Voordewind over het belang van een langetermijnvisie op het verbeteren van de mensenrechten en de godsdienstvrijheid in Afghanistan](https://www.tweedekamer.nl/zoeken?qry=2012Z10069) · their vote meant: yes supported Voordewind's motion on a long-term vision for improving human rights and religious freedom in Afghanistan (read by the free session judge) | religious freedom, tier 1 |
+| 26 Apr 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Amendement van het lid Dibi over het component Kennis van de Nederlandse Grondrechten; on: Wijziging van de Wet inburgering en enkele ander…](https://www.tweedekamer.nl/zoeken?qry=2012Z07426) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 20 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Voordewind over het onderscheid tussen gezinshereniging regulier en asiel](https://www.tweedekamer.nl/zoeken?qry=2012Z05366) · bill's areas · their vote meant: voting no opposed Voordewind's motion on that distinction, so it was not adopted (read by the free session judge) | marriage and family, tier 1 |
 | 20 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Schouw over een gemeenschappelijk Europees asielbeleid](https://www.tweedekamer.nl/zoeken?qry=2012Z05361) · bill's areas | marriage and family, tier 2 |
 | 20 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Dibi/Schouw over niet verder aanscherpen van voorgenomen immigratieregels](https://www.tweedekamer.nl/zoeken?qry=2012Z05360) · bill's areas | marriage and family, tier 2 |
 | 20 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Dibi over schattingen van het aantal huwelijks- en gezinsmigranten](https://www.tweedekamer.nl/zoeken?qry=2012Z05359) | marriage and family, tier 2 |
 | 20 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Dille over het daderprofiel van loverboys](https://www.tweedekamer.nl/zoeken?qry=2012Z05228) · their vote meant: voting no opposed Dille's motion on the offender profile of loverboys, so it was not adopted (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 13 Mar 2012 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Gew. motie Van Gerven over de problematiek van mensen met een stervenswens (tvv 32647-12)](https://www.tweedekamer.nl/zoeken?qry=2012Z04717) · bill's areas | assisted dying, tier 2 |
-| 13 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van de leden Dijkstra en Voortman over informatie over abortus op de website van het Centrum voor Jeugd en Gezin](https://www.tweedekamer.nl/zoeken?qry=2012Z04173) · their vote meant: voting no opposed that motion on abortion information for the Centre for Youth and Family website, so it was not adopted (read by the free session judge) | abortion, tier 1 |
+| 13 Mar 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van de leden Dijkstra en Voortman over informatie over abortus op de website van het Centrum voor Jeugd en Gezin](https://www.tweedekamer.nl/zoeken?qry=2012Z04173) · their vote meant: voting no opposed that motion on abortion information for the Centre for Youth and Family website, so it was not adopted (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 14 Feb 2012 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie Voordewind over prostitutiegerelateerde mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2012Z02527) · their vote meant: a No vote declined to back the Voordewind motion on trafficking linked to prostitution, so it was not adopted (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 14 Feb 2012 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie Van der Staaij/Wiegman-van Meppelen Scheppink over de levenseindekliniek](https://www.tweedekamer.nl/zoeken?qry=2012Z02366) · their vote meant: a Yes vote backed the Van der Staaij and Wiegman-van Meppelen Scheppink motion on the end-of-life clinic, debated under the heading of ending life (read by the free session judge) | assisted dying, tier 1 |
-| 14 Feb 2012 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Motie Smilde over ambulante euthanasieteams](https://www.tweedekamer.nl/zoeken?qry=2012Z02364) · their vote meant: a Yes vote backed the Smilde motion on mobile euthanasia teams, debated under the heading of ending life (read by the free session judge) | assisted dying, tier 1 |
 
-110 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

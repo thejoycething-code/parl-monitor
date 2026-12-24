@@ -26,13 +26,13 @@ Group spells, as the source dates them: D66 (30 November 2006 to 9 October 2018)
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (519)
+## Votes on our ground (525)
 
 Recorded positions (9): “Voor” 5, “Tegen” 4.
-DERIVED positions (510, from the group's vote, X5; not recorded per member): “Voor” 313, “Tegen” 197.
-By area (every vote): abortion: “Voor” 19, “Tegen” 11; assisted dying: “Voor” 29, “Tegen” 18; gender medicine and children: “Voor” 7; sex-based rights: “Voor” 23, “Tegen” 3; parental rights and education: “Voor” 30, “Tegen” 17; free speech and civil liberties: “Voor” 51, “Tegen” 17; religious freedom: “Tegen” 41, “Voor” 37; marriage and family: “Voor” 56, “Tegen” 54; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 67, “Tegen” 38; organ donation: “Voor” 12, “Tegen” 2.
+DERIVED positions (516, from the group's vote, X5; not recorded per member): “Voor” 317, “Tegen” 199.
+By area (every vote): abortion: “Voor” 19, “Tegen” 11; assisted dying: “Voor” 29, “Tegen” 18; gender medicine and children: “Voor” 7; sex-based rights: “Voor” 23, “Tegen” 3; parental rights and education: “Voor” 32, “Tegen” 18; free speech and civil liberties: “Voor” 52, “Tegen” 18; religious freedom: “Tegen” 42, “Voor” 37; marriage and family: “Voor” 57, “Tegen” 54; surrogacy and embryology: “Tegen” 5, “Voor” 4; prostitution and trafficking: “Voor” 68, “Tegen” 38; organ donation: “Voor” 12, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 26 Jun 2018 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Van der Molen en Yeşilgöz-Zegerius over vrijheid van meningsuiting voor eenieder die werkt voor media](https://www.tweedekamer.nl/zoeken?qry=2018Z11793) · their vote meant: a Yes vote backed a motion affirming freedom of expression for everyone working for the media (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 19 Jun 2018 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Nader gewijzigde motie van het lid Van Nispen c.s. over kwantitatief en periodiek wetenschappelijk onderzoek (t.v.v. 34843-29)](https://www.tweedekamer.nl/zoeken?qry=2018Z11472) · bill's areas | prostitution and trafficking, tier 2 |
 
-499 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+505 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (16)
 

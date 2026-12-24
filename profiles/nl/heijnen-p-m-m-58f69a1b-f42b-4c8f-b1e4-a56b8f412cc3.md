@@ -23,13 +23,13 @@ Group spells, as the source dates them: PvdA (1 March 2007 to 31 August 2013).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (182)
+## Votes on our ground (184)
 
 Recorded positions (5): “Voor” 4, “Tegen” 1.
-DERIVED positions (177, from the group's vote, X5; not recorded per member): “Voor” 125, “Tegen” 52.
-By area (every vote): abortion: “Voor” 7, “Tegen” 5; assisted dying: “Voor” 15, “Tegen” 8; gender medicine and children: “Tegen” 1; sex-based rights: “Voor” 10, “Tegen” 1; parental rights and education: “Voor” 16, “Tegen” 3; free speech and civil liberties: “Voor” 5, “Tegen” 1; religious freedom: “Voor” 15, “Tegen” 8; marriage and family: “Voor” 23, “Tegen” 20; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 37, “Tegen” 7; organ donation: “Voor” 4.
+DERIVED positions (179, from the group's vote, X5; not recorded per member): “Voor” 127, “Tegen” 52.
+By area (every vote): abortion: “Voor” 7, “Tegen” 5; assisted dying: “Voor” 15, “Tegen” 8; gender medicine and children: “Tegen” 1; sex-based rights: “Voor” 10, “Tegen” 1; parental rights and education: “Voor” 17, “Tegen” 3; free speech and civil liberties: “Voor” 6, “Tegen” 1; religious freedom: “Voor” 16, “Tegen” 8; marriage and family: “Voor” 23, “Tegen” 20; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 38, “Tegen” 7; organ donation: “Voor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 2 Apr 2013 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Implementatie van de richtlijn 2011/36/EU van het Europees Parlement en de Raad inzake de voorkoming en bestrijding van mensenhandel, de be…](https://www.tweedekamer.nl/zoeken?qry=2012Z12226) · their vote meant: a Yes vote passed the bill implementing the EU directive on preventing and combating human trafficking and protecting its victims, as a whole (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 26 Mar 2013 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Pia Dijkstra ter vervanging van nr. 7 over een evaluatie van voorliggende wetswijziging; on: Wijziging van…](https://www.tweedekamer.nl/zoeken?qry=2013Z05625) · bill's areas · their vote meant: a Yes vote adopted an amended amendment requiring an evaluation of the organ donation law change now before the House (read by the free session judge) | organ donation, tier 1 |
 
-162 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

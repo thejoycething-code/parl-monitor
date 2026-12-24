@@ -24,16 +24,17 @@ Group spells, as the source dates them: SP (30 November 2006 to 22 December 2010
 - parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-17; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-01; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-20; weak (automatic verdict, not signed off)).
+- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (745)
+## Votes on our ground (749)
 
 Recorded positions (9): “Voor” 6, “Tegen” 3.
-DERIVED positions (736, from the group's vote, X5; not recorded per member): “Voor” 561, “Tegen” 175.
-By area (every vote): abortion: “Voor” 63, “Tegen” 15; assisted dying: “Voor” 48, “Tegen” 10; gender medicine and children: “Voor” 16, “Tegen” 2; conversion practices: “Voor” 3; sex-based rights: “Voor” 51, “Tegen” 13; parental rights and education: “Voor” 61, “Tegen” 22; free speech and civil liberties: “Voor” 69, “Tegen” 16; religious freedom: “Voor” 63, “Tegen” 51; marriage and family: “Voor” 114, “Tegen” 34; surrogacy and embryology: “Voor” 11, “Tegen” 2; prostitution and trafficking: “Voor” 83, “Tegen” 15; organ donation: “Voor” 17, “Tegen” 2.
+DERIVED positions (740, from the group's vote, X5; not recorded per member): “Voor” 563, “Tegen” 177.
+By area (every vote): abortion: “Voor” 63, “Tegen” 15; assisted dying: “Voor” 48, “Tegen” 10; gender medicine and children: “Voor” 16, “Tegen” 2; conversion practices: “Voor” 3; sex-based rights: “Voor” 51, “Tegen” 13; parental rights and education: “Voor” 63, “Tegen” 23; free speech and civil liberties: “Voor” 69, “Tegen” 17; religious freedom: “Voor” 63, “Tegen” 52; marriage and family: “Voor” 114, “Tegen” 34; surrogacy and embryology: “Voor” 11, “Tegen” 5; prostitution and trafficking: “Voor” 84, “Tegen” 15; organ donation: “Voor” 17, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +61,7 @@ The latest 20:
 | 25 Feb 2021 | Voor (DERIVED) | SP (group's vote on the day, X5) | [Gewijzigde motie van de leden Bergkamp en Van den Berge over vervolgonderzoek naar voor- en nadelen van invoering van eenvoudige adoptie (t…](https://www.tweedekamer.nl/zoeken?qry=2021Z03535) | marriage and family, tier 2 |
 | 11 Feb 2021 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Van Toorenburg c.s. over verlagen van de drempel voor grootouders om tot omgang te kunnen verzoeken](https://www.tweedekamer.nl/zoeken?qry=2021Z03019) · bill's areas | marriage and family, tier 2 |
 
-725 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+729 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

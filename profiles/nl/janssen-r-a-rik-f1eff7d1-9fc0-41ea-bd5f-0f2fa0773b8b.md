@@ -7,17 +7,17 @@ Netherlands, Tweede Kamer. From the parliamentary monitor's store; positions are
 
 ## Length of service
 
-- Not in the service source read (nl-fractiezetels, 14 December 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
+- Not in the service source read (nl-fractiezetels, 24 December 2026: every Tweede Kamer fractie seat the gegevensmagazijn records (the earliest from 1 November 1977)): nothing is said about this member's service.
 
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1520)
+## Votes on our ground (1527)
 
 Recorded positions (1): “Voor” 1.
-DERIVED positions (1519, from the group's vote, X5; not recorded per member): “Voor” 1105, “Tegen” 414.
-By area (every vote): abortion: “Voor” 102, “Tegen” 35; assisted dying: “Voor” 82, “Tegen” 17; gender medicine and children: “Voor” 26, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 117, “Tegen” 39; parental rights and education: “Voor” 129, “Tegen” 48; free speech and civil liberties: “Voor” 154, “Tegen” 66; religious freedom: “Voor” 113, “Tegen” 87; marriage and family: “Voor” 182, “Tegen” 50; surrogacy and embryology: “Voor” 36, “Tegen” 22; prostitution and trafficking: “Voor” 197, “Tegen” 57; organ donation: “Voor” 23, “Tegen” 3.
+DERIVED positions (1526, from the group's vote, X5; not recorded per member): “Voor” 1110, “Tegen” 416.
+By area (every vote): abortion: “Voor” 102, “Tegen” 35; assisted dying: “Voor” 82, “Tegen” 17; gender medicine and children: “Voor” 26, “Tegen” 10; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 117, “Tegen” 39; parental rights and education: “Voor” 131, “Tegen” 49; free speech and civil liberties: “Voor” 155, “Tegen” 67; religious freedom: “Voor” 113, “Tegen” 88; marriage and family: “Voor” 183, “Tegen” 50; surrogacy and embryology: “Voor” 37, “Tegen” 25; prostitution and trafficking: “Voor” 198, “Tegen” 57; organ donation: “Voor” 24, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -25,6 +25,7 @@ The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Motie van het lid Vervuurt c.s. over routes uitwerken voor het verhogen van het aantal stamceldonoren](https://www.tweedekamer.nl/zoeken?qry=2026Z28758) · their vote meant: to adopt the motion “Motie: Motie van het lid Vervuurt c.s. over routes uitwerken voor het verhogen van het…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, organ donation, tier 1 |
 | 10 Dec 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Amendement van het lid Schilder ter vervanging van nr. 110 over middelen voor het opsporen van kinderpornografisch materiaal; on: Vaststell…](https://www.tweedekamer.nl/zoeken?qry=2026Z28070) | prostitution and trafficking, tier 2 |
 | 10 Dec 2026 | Voor (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Flach en Moorman ter vervanging van nr. 39 over middelen voor de doorontwikkeling en borging van de jaarlijkse Staa…](https://www.tweedekamer.nl/zoeken?qry=2026Z27965) · bill's areas · their vote meant: to adopt amendment 39 to the text “["Vaststelling van de begrotingsstaten van het Ministerie van Sociale Zaken en…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Motie van de leden Diederik van Dijk en Bikker over bevorderen dat DUUP-middelen daadwerkelijk en uitsluitend worden ingezet voor begeleidi…](https://www.tweedekamer.nl/zoeken?qry=2026Z27894) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
@@ -44,9 +45,8 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van het lid Vondeling over intrekking van het Nederlanderschap op grond van gedragingen die blijk geven van lidmaatschap van een…](https://www.tweedekamer.nl/zoeken?qry=2026Z25726) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 23 over het mogelijk maken van een naturalisatiestop; on: Intrekking…](https://www.tweedekamer.nl/zoeken?qry=2026Z25479) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
-| 8 Dec 2026 | Tegen (DERIVED) | SP (group's vote, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1500 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1507 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -24,13 +24,13 @@ Group spells, as the source dates them: VVD (3 June 2003 to 8 November 2011).
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (94)
+## Votes on our ground (95)
 
 Recorded positions (4): “Tegen” 2, “Voor” 2.
-DERIVED positions (90, from the group's vote, X5; not recorded per member): “Tegen” 54, “Voor” 36.
-By area (every vote): abortion: “Tegen” 3, “Voor” 1; assisted dying: “Tegen” 10, “Voor” 3; sex-based rights: “Tegen” 6, “Voor” 1; parental rights and education: “Voor” 9, “Tegen” 5; free speech and civil liberties: “Tegen” 3; religious freedom: “Tegen” 6, “Voor” 4; marriage and family: “Tegen” 8, “Voor” 7; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Tegen” 14, “Voor” 14; organ donation: “Tegen” 2.
+DERIVED positions (91, from the group's vote, X5; not recorded per member): “Tegen” 55, “Voor” 36.
+By area (every vote): abortion: “Tegen” 3, “Voor” 1; assisted dying: “Tegen” 10, “Voor” 3; sex-based rights: “Tegen” 6, “Voor” 1; parental rights and education: “Voor” 9, “Tegen” 5; free speech and civil liberties: “Tegen” 3; religious freedom: “Tegen” 6, “Voor” 4; marriage and family: “Tegen” 8, “Voor” 7; surrogacy and embryology: “Tegen” 1; prostitution and trafficking: “Tegen” 15, “Voor” 14; organ donation: “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,6 +38,7 @@ The latest 20:
 |---|---|---|---|---|
 | 8 Nov 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie Dibi over kinderpornozaken die op de plank liggen](https://www.tweedekamer.nl/zoeken?qry=2011Z21790) | prostitution and trafficking, tier 2 |
 | 8 Nov 2011 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Wijziging van de Leerplichtwet 1969, de Wet educatie en beroepsonderwijs, de Wet op het onderwijstoezicht en de Wet op het voortgezet onder…](https://www.tweedekamer.nl/zoeken?qry=2011Z06272) | parental rights and education, tier 2 |
+| 1 Nov 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigd amendement van het lid Spekman ter vervanging van nr. 23 over het opnemen in de wet dat groepen die op humanitaire gronden worden…](https://www.tweedekamer.nl/zoeken?qry=2011Z21438) · bill's areas · their vote meant: a No vote meant keeping the Aliens Act unchanged, so humanitarian exemptions would not extend to the entry ban (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Oct 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Wolbert over het wereldwijd garanderen van palliatieve AWBZ-zorg](https://www.tweedekamer.nl/zoeken?qry=2011Z18871) | assisted dying, tier 2 |
 | 4 Oct 2011 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Venrooy-van Ark over palliatieve zorg in het buitenland](https://www.tweedekamer.nl/zoeken?qry=2011Z18869) | assisted dying, tier 2 |
 | 4 Oct 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie Kooiman en Van Gent over kinderbijslag inkomensafhankelijk maken](https://www.tweedekamer.nl/zoeken?qry=2011Z18725) | marriage and family, tier 2 |
@@ -52,12 +53,11 @@ The latest 20:
 | 30 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Heijnen en Schouw over inwinnen van nadere informatie (herdruk)](https://www.tweedekamer.nl/zoeken?qry=2011Z14578) · bill's areas | sex-based rights, tier 2 |
 | 30 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Heijnen/Schouw over gestand doen van de uitspraak](https://www.tweedekamer.nl/zoeken?qry=2011Z14577) · bill's areas | sex-based rights, tier 2 |
 | 28 Jun 2011 | Voor | VVD (at the vote) | [Amendement van het lid Van Veldhoven c.s ter vervanging van nr. 18 over het door middel van een door de minister te verlenen ontheffing toe…](https://www.tweedekamer.nl/zoeken?qry=2011Z14216) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
-| 28 Jun 2011 | Tegen | VVD (at the vote) | [Gewijzigd amendement van het lid Ormel c.s. ter vervanging van nr. 11 over het invoeren van een vergunningplicht voor het ritueel slachten…](https://www.tweedekamer.nl/zoeken?qry=2011Z14183) | religious freedom, tier 2 |
+| 28 Jun 2011 | Tegen | VVD (at the vote) | [Gewijzigd amendement van het lid Ormel c.s. ter vervanging van nr. 11 over het invoeren van een vergunningplicht voor het ritueel slachten…](https://www.tweedekamer.nl/zoeken?qry=2011Z14183) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 28 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Gew. motie Wolbert/Dijkstra over hospices en bijna-thuishuizen (t.v.v. 29509-39)](https://www.tweedekamer.nl/zoeken?qry=2011Z14086) | assisted dying, tier 2 |
 | 28 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Van Dam c.s. over extra maatregelen voor dierenwelzijn](https://www.tweedekamer.nl/zoeken?qry=2011Z13713) · bill's areas | religious freedom, tier 2 |
-| 28 Jun 2011 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie-Dibi c.s. over dierenwelzijn vanaf de geboorte](https://www.tweedekamer.nl/zoeken?qry=2011Z13711) · bill's areas | religious freedom, tier 2 |
 
-74 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+75 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

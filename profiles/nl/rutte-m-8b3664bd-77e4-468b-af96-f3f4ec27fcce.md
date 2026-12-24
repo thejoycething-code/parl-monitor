@@ -29,7 +29,7 @@ Group spells, as the source dates them: VVD (30 January 2003 to 26 May 2003); VV
 
 Recorded positions (3): “Niet deelgenomen” 2, “Tegen” 1.
 DERIVED positions (127, from the group's vote, X5; not recorded per member): “Tegen” 67, “Voor” 60.
-By area (every vote): abortion: “Tegen” 10, “Voor” 4; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 6; parental rights and education: “Tegen” 3, “Voor” 2; free speech and civil liberties: “Voor” 7, “Tegen” 4; religious freedom: “Tegen” 11, “Voor” 6; marriage and family: “Tegen” 23, “Voor” 20, “Niet deelgenomen” 2; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 3.
+By area (every vote): abortion: “Tegen” 10, “Voor” 4; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 4, “Tegen” 2; sex-based rights: “Voor” 8, “Tegen” 6; parental rights and education: “Tegen” 3, “Voor” 2; free speech and civil liberties: “Voor” 7, “Tegen” 4; religious freedom: “Tegen” 11, “Voor” 6; marriage and family: “Tegen” 23, “Voor” 20, “Niet deelgenomen” 2; surrogacy and embryology: “Tegen” 4, “Voor” 1; prostitution and trafficking: “Voor” 8, “Tegen” 5; organ donation: “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 

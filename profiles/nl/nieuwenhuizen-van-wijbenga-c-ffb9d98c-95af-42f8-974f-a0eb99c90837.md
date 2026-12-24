@@ -23,13 +23,13 @@ Group spells, as the source dates them: VVD (17 June 2010 to 30 June 2014).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (221)
+## Votes on our ground (225)
 
 Recorded positions (5): “Tegen” 3, “Voor” 2.
-DERIVED positions (216, from the group's vote, X5; not recorded per member): “Tegen” 134, “Voor” 82.
-By area (every vote): abortion: “Tegen” 9, “Voor” 3; assisted dying: “Tegen” 19, “Voor” 4; gender medicine and children: “Voor” 2, “Tegen” 1; sex-based rights: “Tegen” 10, “Voor” 5; parental rights and education: “Voor” 13, “Tegen” 8; free speech and civil liberties: “Tegen” 4, “Voor” 2; religious freedom: “Tegen” 19, “Voor” 10; marriage and family: “Tegen” 45, “Voor” 24; surrogacy and embryology: “Tegen” 3, “Voor” 1; prostitution and trafficking: “Tegen” 24, “Voor” 24; organ donation: “Voor” 2.
+DERIVED positions (220, from the group's vote, X5; not recorded per member): “Tegen” 136, “Voor” 84.
+By area (every vote): abortion: “Tegen” 9, “Voor” 3; assisted dying: “Tegen” 19, “Voor” 4; gender medicine and children: “Voor” 2, “Tegen” 1; sex-based rights: “Tegen” 10, “Voor” 5; parental rights and education: “Voor” 13, “Tegen” 9; free speech and civil liberties: “Tegen” 5, “Voor” 3; religious freedom: “Tegen” 20, “Voor” 10; marriage and family: “Tegen” 45, “Voor” 25; surrogacy and embryology: “Tegen” 6, “Voor” 1; prostitution and trafficking: “Tegen” 25, “Voor” 24; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 27 May 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Voorstel van wet van de leden Bergkamp, Van Ark, Yücel, Jasper van Dijk en Klaver tot wijziging van de Algemene wet gelijke behandeling in…](https://www.tweedekamer.nl/zoeken?qry=2010Z12411) · their vote meant: yes passed the members' bill as a whole, which cancels the single-fact construction in the General Equal Treatment Act (read by the free session judge) | sex-based rights, religious freedom, tier 1 |
 | 20 May 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Veen over onderzoek naar alternatieve locaties voor de behandeling van genderdysforie](https://www.tweedekamer.nl/zoeken?qry=2014Z08726) · their vote meant: yes backed adopting a motion asking for research into alternative locations for treating gender dysphoria (read by the free session judge) | gender medicine and children, tier 1 |
 | 20 May 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van de leden Pia Dijkstra en Voortman over een plan voor toekomstbestendige transgenderzorg](https://www.tweedekamer.nl/zoeken?qry=2014Z08723) · their vote meant: yes backed adopting a motion calling for a plan to make transgender healthcare future-proof (read by the free session judge) | gender medicine and children, sex-based rights, tier 1 |
-| 22 Apr 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ypma over binnenlandse adoptie door pleegouders](https://www.tweedekamer.nl/zoeken?qry=2014Z07119) | marriage and family, tier 2 |
+| 22 Apr 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Ypma over binnenlandse adoptie door pleegouders](https://www.tweedekamer.nl/zoeken?qry=2014Z07119) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 | 25 Mar 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Segers waarmee een minderjarige moeder in het huwelijk kan treden.; on: Wijziging van Boek 1 en Boek 10 van het Burg…](https://www.tweedekamer.nl/zoeken?qry=2014Z05200) · their vote meant: a No vote rejected Segers's amendment, leaving the forced-marriage bill's marriage-age rules unchanged (read by the free session judge) | marriage and family, tier 1 |
 | 25 Mar 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Oosten c.s. over niet erkennen van in het buitenland gesloten huwelijken tussen neef en nicht](https://www.tweedekamer.nl/zoeken?qry=2014Z05165) · their vote meant: yes backed adopting a motion asking that marriages between cousins concluded abroad not be recognised (read by the free session judge) | marriage and family, tier 1 |
 | 25 Mar 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Helder over geen nieuwe buitenlandse partner voor wegens huwelijksdwang veroordeelden](https://www.tweedekamer.nl/zoeken?qry=2014Z05163) · their vote meant: no voted against adopting that motion on barring new foreign partners for people convicted of forced marriage (read by the free session judge) | marriage and family, tier 1 |
@@ -56,7 +56,7 @@ The latest 20:
 | 11 Mar 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Karabulut over verbetering van de inkomenspositie van ouders](https://www.tweedekamer.nl/zoeken?qry=2014Z04242) · bill's areas | marriage and family, tier 2 |
 | 11 Mar 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Karabulut over uitstellen van de afschaffing van de ouderschapsverlofkorting](https://www.tweedekamer.nl/zoeken?qry=2014Z04240) · bill's areas | marriage and family, tier 2 |
 
-201 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+205 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

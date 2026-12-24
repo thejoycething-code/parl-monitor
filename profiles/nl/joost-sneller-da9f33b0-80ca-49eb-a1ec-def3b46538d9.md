@@ -16,29 +16,29 @@ Group spells, as the source dates them: D66 (31 October 2017 to now).
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-25; weak (automatic verdict, not signed off)).
-- conversion practices (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-09; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-26; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-17; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-07; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-10; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-09-22; weak (automatic verdict, not signed off)).
 - sex-based rights (Tweede Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-27; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1110)
+## Votes on our ground (1111)
 
 Recorded positions (28): “Tegen” 16, “Voor” 9, “Niet deelgenomen” 3.
-DERIVED positions (1082, from the group's vote, X5; not recorded per member): “Voor” 640, “Tegen” 442.
-By area (every vote): abortion: “Voor” 64, “Tegen” 54, “Niet deelgenomen” 3; assisted dying: “Voor” 34, “Tegen” 20; gender medicine and children: “Voor” 21, “Tegen” 11; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 97, “Tegen” 39; parental rights and education: “Voor” 87, “Tegen” 49; free speech and civil liberties: “Tegen” 87, “Voor” 79; religious freedom: “Voor” 77, “Tegen” 64; marriage and family: “Voor” 82, “Tegen” 57; surrogacy and embryology: “Tegen” 33, “Voor” 28; prostitution and trafficking: “Voor” 106, “Tegen” 64; organ donation: “Voor” 11, “Tegen” 2.
+DERIVED positions (1083, from the group's vote, X5; not recorded per member): “Voor” 641, “Tegen” 442.
+By area (every vote): abortion: “Voor” 64, “Tegen” 54, “Niet deelgenomen” 3; assisted dying: “Voor” 34, “Tegen” 20; gender medicine and children: “Voor” 21, “Tegen” 11; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 97, “Tegen” 39; parental rights and education: “Voor” 87, “Tegen” 49; free speech and civil liberties: “Tegen” 87, “Voor” 79; religious freedom: “Voor” 77, “Tegen” 64; marriage and family: “Voor” 82, “Tegen” 57; surrogacy and embryology: “Tegen” 33, “Voor” 29; prostitution and trafficking: “Voor” 106, “Tegen” 64; organ donation: “Voor” 12, “Tegen” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 2, against us 17 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 3, against us 18 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Dec 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Motie van het lid Vervuurt c.s. over routes uitwerken voor het verhogen van het aantal stamceldonoren](https://www.tweedekamer.nl/zoeken?qry=2026Z28758) · their vote meant: to adopt the motion “Motie: Motie van het lid Vervuurt c.s. over routes uitwerken voor het verhogen van het…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, organ donation, tier 1 |
 | 10 Dec 2026 | Voor (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van het lid Schilder ter vervanging van nr. 110 over middelen voor het opsporen van kinderpornografisch materiaal; on: Vaststell…](https://www.tweedekamer.nl/zoeken?qry=2026Z28070) | prostitution and trafficking, tier 2 |
 | 10 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Flach en Moorman ter vervanging van nr. 39 over middelen voor de doorontwikkeling en borging van de jaarlijkse Staa…](https://www.tweedekamer.nl/zoeken?qry=2026Z27965) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 10 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Motie van de leden Diederik van Dijk en Bikker over bevorderen dat DUUP-middelen daadwerkelijk en uitsluitend worden ingezet voor begeleidi…](https://www.tweedekamer.nl/zoeken?qry=2026Z27894) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
@@ -58,9 +58,8 @@ The latest 20:
 | 8 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van het lid Vondeling over intrekking van het Nederlanderschap op grond van gedragingen die blijk geven van lidmaatschap van een…](https://www.tweedekamer.nl/zoeken?qry=2026Z25726) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 23 over het mogelijk maken van een naturalisatiestop; on: Intrekking…](https://www.tweedekamer.nl/zoeken?qry=2026Z25479) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 8 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 21 over het schrappen van de derde-generatieregel; on: Intrekking van…](https://www.tweedekamer.nl/zoeken?qry=2026Z25478) · bill's areas | free speech and civil liberties, tier 2 |
-| 8 Dec 2026 | Tegen (DERIVED) | D66 (group's vote on the day, X5) | [Amendement van de leden Markuszower en Lammers ter vervanging van nr. 20 over het doen niet vervallen van de bevoegdheid verkrijging of ver…](https://www.tweedekamer.nl/zoeken?qry=2026Z25477) · bill's areas | free speech and civil liberties, tier 2 |
 
-1090 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1091 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (13)
 
@@ -83,11 +82,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **vaste commissie voor Justitie en Veiligheid**: took part in 19 of 44 debate(s), 2025-11-24 to 2026-12-09.
+- **vaste commissie voor Justitie en Veiligheid**: took part in 20 of 44 debate(s), 2025-11-24 to 2026-12-09.
 - **vaste commissie voor Financiën**: took part in 0 of 26 debate(s), 2025-11-17 to 2026-12-03.
 - **vaste commissie voor Binnenlandse Zaken**: took part in 9 of 23 debate(s), 2025-12-17 to 2026-12-14.
 - **vaste commissie voor Buitenlandse Handel en Ontwikkelingssamenwerking**: took part in 0 of 19 debate(s), 2026-03-12 to 2026-11-19.
-- **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 18 debate(s), 2025-12-09 to 2026-12-07.
+- **vaste commissie voor Buitenlandse Zaken**: took part in 0 of 19 debate(s), 2025-12-09 to 2026-12-07.
 - **vaste commissie voor Asiel en Migratie**: took part in 0 of 17 debate(s), 2025-12-09 to 2026-12-14.
 - **vaste commissie voor Defensie**: took part in 0 of 13 debate(s) as a substitute (Plv. lid), 2025-11-26 to 2026-10-29.
 - **vaste commissie voor Economische Zaken**: took part in 0 of 9 debate(s), 2026-03-19 to 2026-12-16.

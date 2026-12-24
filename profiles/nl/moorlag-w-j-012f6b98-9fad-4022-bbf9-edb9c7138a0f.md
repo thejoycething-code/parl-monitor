@@ -18,6 +18,7 @@ Group spells, as the source dates them: PvdA (25 October 2017 to 30 March 2021).
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-08; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-24; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-17; weak (automatic verdict, not signed off)).
@@ -33,6 +34,7 @@ Recorded positions (1): “Voor” 1.
 DERIVED positions (344, from the group's vote, X5; not recorded per member): “Voor” 269, “Tegen” 75.
 By area (every vote): abortion: “Voor” 44, “Tegen” 6; assisted dying: “Voor” 13; gender medicine and children: “Voor” 12, “Tegen” 1; conversion practices: “Voor” 3; sex-based rights: “Voor” 40, “Tegen” 3; parental rights and education: “Voor” 43, “Tegen” 8; free speech and civil liberties: “Voor” 15, “Tegen” 14; religious freedom: “Tegen” 28, “Voor” 27; marriage and family: “Voor” 46, “Tegen” 12; surrogacy and embryology: “Voor” 6, “Tegen” 2; prostitution and trafficking: “Voor” 35, “Tegen” 3; organ donation: “Voor” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -22,7 +22,7 @@ Not placed on any 5CA sheet (data/5ca/nl-5ca-*.csv).
 Recorded positions (7): “Tegen” 5, “Niet deelgenomen” 1, “Voor” 1.
 DERIVED positions (243, from the group's vote, X5; not recorded per member): “Voor” 149, “Tegen” 48, “Niet deelgenomen” 46.
 By area (every vote): abortion: “Tegen” 14, “Voor” 11, “Niet deelgenomen” 9; assisted dying: “Voor” 6, “Tegen” 3; gender medicine and children: “Voor” 6, “Tegen” 1; sex-based rights: “Voor” 18, “Tegen” 2, “Niet deelgenomen” 1; parental rights and education: “Niet deelgenomen” 15, “Voor” 12, “Tegen” 6; free speech and civil liberties: “Voor” 27, “Tegen” 11, “Niet deelgenomen” 6; religious freedom: “Voor” 13, “Niet deelgenomen” 5, “Tegen” 2; marriage and family: “Voor” 31, “Niet deelgenomen” 8, “Tegen” 6; surrogacy and embryology: “Voor” 10, “Tegen” 4; prostitution and trafficking: “Voor” 23, “Tegen” 7, “Niet deelgenomen” 3; organ donation: “Voor” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

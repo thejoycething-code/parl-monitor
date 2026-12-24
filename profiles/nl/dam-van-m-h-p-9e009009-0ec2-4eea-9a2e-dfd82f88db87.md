@@ -24,13 +24,13 @@ Group spells, as the source dates them: PvdA (30 January 2003 to 3 November 2015
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (275)
+## Votes on our ground (281)
 
 Recorded positions (5): “Voor” 4, “Tegen” 1.
-DERIVED positions (270, from the group's vote, X5; not recorded per member): “Voor” 172, “Tegen” 98.
-By area (every vote): abortion: “Voor” 8, “Tegen” 5; assisted dying: “Voor” 19, “Tegen” 9; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Voor” 13, “Tegen” 4; parental rights and education: “Voor” 22, “Tegen” 6; free speech and civil liberties: “Voor” 6, “Tegen” 2; religious freedom: “Voor” 20, “Tegen” 19; marriage and family: “Tegen” 45, “Voor” 40; surrogacy and embryology: “Voor” 4, “Tegen” 1; prostitution and trafficking: “Voor” 47, “Tegen” 10; organ donation: “Voor” 4.
+DERIVED positions (276, from the group's vote, X5; not recorded per member): “Voor” 178, “Tegen” 98.
+By area (every vote): abortion: “Voor” 8, “Tegen” 5; assisted dying: “Voor” 19, “Tegen” 9; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Voor” 13, “Tegen” 4; parental rights and education: “Voor” 25, “Tegen” 6; free speech and civil liberties: “Voor” 8, “Tegen” 2; religious freedom: “Voor” 21, “Tegen” 19; marriage and family: “Tegen” 45, “Voor” 41; surrogacy and embryology: “Voor” 5, “Tegen” 3; prostitution and trafficking: “Voor” 48, “Tegen” 10; organ donation: “Voor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 16 Jun 2015 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid De Graaf over sluiten van alle bestaande moskeeën](https://www.tweedekamer.nl/zoeken?qry=2015Z11071) | religious freedom, tier 2 |
 | 16 Jun 2015 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid De Graaf over regelgeving om de vestiging van nieuwe moskeeën te verbieden](https://www.tweedekamer.nl/zoeken?qry=2015Z11070) | religious freedom, tier 2 |
 
-255 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+261 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

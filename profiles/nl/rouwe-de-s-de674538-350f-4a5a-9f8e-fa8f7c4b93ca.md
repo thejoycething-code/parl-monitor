@@ -23,11 +23,11 @@ Group spells, as the source dates them: CDA (1 March 2007 to 19 May 2015).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (250)
+## Votes on our ground (256)
 
 Recorded positions (5): “Niet deelgenomen” 4, “Voor” 1.
-DERIVED positions (245, from the group's vote, X5; not recorded per member): “Voor” 125, “Tegen” 120.
-By area (every vote): abortion: “Tegen” 9, “Voor” 4; assisted dying: “Voor” 18, “Tegen” 10; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Tegen” 12, “Voor” 12; free speech and civil liberties: “Tegen” 4, “Voor” 3; religious freedom: “Voor” 16, “Tegen” 12, “Niet deelgenomen” 3; marriage and family: “Tegen” 43, “Voor” 33, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 30, “Tegen” 23; organ donation: “Voor” 3, “Tegen” 1.
+DERIVED positions (251, from the group's vote, X5; not recorded per member): “Voor” 127, “Tegen” 124.
+By area (every vote): abortion: “Tegen” 9, “Voor” 4; assisted dying: “Voor” 18, “Tegen” 10; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Tegen” 15, “Voor” 12; free speech and civil liberties: “Tegen” 5, “Voor” 4; religious freedom: “Voor” 16, “Tegen” 13, “Niet deelgenomen” 3; marriage and family: “Tegen” 43, “Voor” 34, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 4, “Tegen” 3; prostitution and trafficking: “Voor” 30, “Tegen” 24; organ donation: “Voor” 3, “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
@@ -56,7 +56,7 @@ The latest 20:
 | 14 Oct 2014 | Tegen (DERIVED) | CDA (group's vote on the day, X5) | [Motie van het lid Siderius over de opname van ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2014Z17753) | marriage and family, tier 2 |
 | 14 Oct 2014 | Voor (DERIVED) | CDA (group's vote on the day, X5) | [Amendement van het lid Siderius dat regelt dat de leeftijdsgrens van het kind voor de opname van ouderschapsverlof wordt verhoogd naar zest…](https://www.tweedekamer.nl/zoeken?qry=2014Z17647) | marriage and family, tier 2 |
 
-230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+236 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

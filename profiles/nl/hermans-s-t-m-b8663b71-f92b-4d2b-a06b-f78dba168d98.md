@@ -24,7 +24,6 @@ Group spells, as the source dates them: VVD (23 March 2017 to 1 July 2024).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-13; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-25; weak (automatic verdict, not signed off)).
-- sex-based rights (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
@@ -34,7 +33,7 @@ Recorded positions (9): “Tegen” 5, “Niet deelgenomen” 2, “Voor” 2.
 DERIVED positions (665, from the group's vote, X5; not recorded per member): “Voor” 354, “Tegen” 311.
 By area (every vote): abortion: “Tegen” 50, “Voor” 41, “Niet deelgenomen” 2; assisted dying: “Voor” 22, “Tegen” 9; gender medicine and children: “Voor” 15, “Tegen” 11; conversion practices: “Voor” 3; sex-based rights: “Voor” 43, “Tegen” 30; parental rights and education: “Voor” 51, “Tegen” 39; free speech and civil liberties: “Tegen” 45, “Voor” 33; religious freedom: “Tegen” 50, “Voor” 34; marriage and family: “Voor” 58, “Tegen” 49; surrogacy and embryology: “Tegen” 12, “Voor” 10; prostitution and trafficking: “Voor” 65, “Tegen” 33; organ donation: “Voor” 5, “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 1, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

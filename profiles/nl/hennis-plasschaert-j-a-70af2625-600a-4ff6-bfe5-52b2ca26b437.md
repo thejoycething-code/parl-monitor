@@ -25,13 +25,13 @@ Group spells, as the source dates them: VVD (17 June 2010 to 4 November 2012); V
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (220)
+## Votes on our ground (222)
 
 Recorded positions (6): “Tegen” 4, “Voor” 2.
-DERIVED positions (214, from the group's vote, X5; not recorded per member): “Tegen” 143, “Voor” 71.
-By area (every vote): abortion: “Tegen” 12, “Voor” 1; assisted dying: “Tegen” 18, “Voor” 5; gender medicine and children: “Voor” 2; sex-based rights: “Tegen” 8, “Voor” 6; parental rights and education: “Tegen” 13, “Voor” 10; free speech and civil liberties: “Tegen” 12, “Voor” 4; religious freedom: “Tegen” 23, “Voor” 8; marriage and family: “Tegen” 30, “Voor” 12; surrogacy and embryology: “Tegen” 2; prostitution and trafficking: “Tegen” 32, “Voor” 28.
+DERIVED positions (216, from the group's vote, X5; not recorded per member): “Tegen” 145, “Voor” 71.
+By area (every vote): abortion: “Tegen” 12, “Voor” 1; assisted dying: “Tegen” 18, “Voor” 5; gender medicine and children: “Voor” 2; sex-based rights: “Tegen” 8, “Voor” 6; parental rights and education: “Tegen” 14, “Voor” 10; free speech and civil liberties: “Tegen” 13, “Voor” 4; religious freedom: “Tegen” 24, “Voor” 8; marriage and family: “Tegen” 30, “Voor” 12; surrogacy and embryology: “Tegen” 4; prostitution and trafficking: “Tegen” 33, “Voor” 28.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 22 May 2018 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Van Nispen over een onafhankelijk centraal meldpunt](https://www.tweedekamer.nl/zoeken?qry=2018Z08907) · bill's areas | prostitution and trafficking, tier 2 |
 | 22 May 2018 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Diertens c.s. over uitwisselen van kennis en meldingen](https://www.tweedekamer.nl/zoeken?qry=2018Z08906) · bill's areas | prostitution and trafficking, tier 2 |
 
-200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+202 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (10)
 

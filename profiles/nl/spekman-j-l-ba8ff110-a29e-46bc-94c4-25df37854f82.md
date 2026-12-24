@@ -23,13 +23,13 @@ Group spells, as the source dates them: PvdA (30 November 2006 to 24 January 201
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (107)
+## Votes on our ground (108)
 
 Recorded positions (4): “Voor” 3, “Tegen” 1.
-DERIVED positions (103, from the group's vote, X5; not recorded per member): “Voor” 85, “Tegen” 18.
-By area (every vote): abortion: “Voor” 3, “Tegen” 2; assisted dying: “Voor” 11, “Tegen” 3; sex-based rights: “Voor” 7; parental rights and education: “Voor” 14, “Tegen” 3; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 9, “Tegen” 2; marriage and family: “Tegen” 8, “Voor” 8; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 31, “Tegen” 2; organ donation: “Voor” 2.
+DERIVED positions (104, from the group's vote, X5; not recorded per member): “Voor” 86, “Tegen” 18.
+By area (every vote): abortion: “Voor” 3, “Tegen” 2; assisted dying: “Voor” 11, “Tegen” 3; sex-based rights: “Voor” 7; parental rights and education: “Voor” 14, “Tegen” 3; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 9, “Tegen” 2; marriage and family: “Tegen” 8, “Voor” 8; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 32, “Tegen” 2; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,13 +50,13 @@ The latest 20:
 | 10 Nov 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie Peters c.s. over technologieën gebruikt voor schending van privacy en meningsvrijheid](https://www.tweedekamer.nl/zoeken?qry=2011Z22686) · their vote meant: yes voted to adopt Peters's motion on technologies used to breach privacy and freedom of expression (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 8 Nov 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie Dibi over kinderpornozaken die op de plank liggen](https://www.tweedekamer.nl/zoeken?qry=2011Z21790) | prostitution and trafficking, tier 2 |
 | 8 Nov 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Wijziging van de Leerplichtwet 1969, de Wet educatie en beroepsonderwijs, de Wet op het onderwijstoezicht en de Wet op het voortgezet onder…](https://www.tweedekamer.nl/zoeken?qry=2011Z06272) | parental rights and education, tier 2 |
+| 1 Nov 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Spekman ter vervanging van nr. 23 over het opnemen in de wet dat groepen die op humanitaire gronden worden…](https://www.tweedekamer.nl/zoeken?qry=2011Z21438) · bill's areas · their vote meant: yes voted to adopt Spekman's amended amendment to the Aliens Act, exempting from the entry ban the groups already exempted from illegal-stay rules on humanitarian grounds (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 4 Oct 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie-Wolbert over het wereldwijd garanderen van palliatieve AWBZ-zorg](https://www.tweedekamer.nl/zoeken?qry=2011Z18871) | assisted dying, tier 2 |
 | 4 Oct 2011 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie-Venrooy-van Ark over palliatieve zorg in het buitenland](https://www.tweedekamer.nl/zoeken?qry=2011Z18869) | assisted dying, tier 2 |
 | 4 Oct 2011 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Motie Kooiman en Van Gent over kinderbijslag inkomensafhankelijk maken](https://www.tweedekamer.nl/zoeken?qry=2011Z18725) | marriage and family, tier 2 |
 | 4 Oct 2011 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Wijziging van de Wet op het kindgebonden budget in verband met bezuiniging op het kindgebonden budget](https://www.tweedekamer.nl/zoeken?qry=2011Z11822) | marriage and family, tier 2 |
-| 27 Sep 2011 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Wijziging van de Algemene wet gelijke behandeling, het Burgerlijk Wetboek, de Wet gelijke behandeling op grond van handicap of chronische z…](https://www.tweedekamer.nl/zoeken?qry=2008Z10374) | sex-based rights, tier 2 |
 
-87 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+88 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

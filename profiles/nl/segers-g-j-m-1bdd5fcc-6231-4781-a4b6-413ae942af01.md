@@ -19,6 +19,7 @@ Group spells, as the source dates them: ChristenUnie (20 September 2012 to 24 Ja
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-01; weak (automatic verdict, not signed off)).
 - conversion practices (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-26; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-22; weak (automatic verdict, not signed off)).
+- gender medicine and children (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-25; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-12-06; weak (automatic verdict, not signed off)).
 - parental rights and education (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-05-11; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-22; weak (automatic verdict, not signed off)).
@@ -27,13 +28,13 @@ Group spells, as the source dates them: ChristenUnie (20 September 2012 to 24 Ja
 - surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (822)
+## Votes on our ground (826)
 
 Recorded positions (11): “Tegen” 8, “Voor” 3.
-DERIVED positions (811, from the group's vote, X5; not recorded per member): “Voor” 472, “Tegen” 339.
-By area (every vote): abortion: “Voor” 50, “Tegen” 47; assisted dying: “Voor” 35, “Tegen” 10; gender medicine and children: “Tegen” 14, “Voor” 10; conversion practices: “Tegen” 3; sex-based rights: “Tegen” 41, “Voor” 34; parental rights and education: “Voor” 45, “Tegen” 42; free speech and civil liberties: “Voor” 65, “Tegen” 41; religious freedom: “Tegen” 68, “Voor” 56; marriage and family: “Voor” 100, “Tegen” 69; surrogacy and embryology: “Tegen” 8, “Voor” 7; prostitution and trafficking: “Voor” 81, “Tegen” 22; organ donation: “Voor” 13, “Tegen” 5.
+DERIVED positions (815, from the group's vote, X5; not recorded per member): “Voor” 473, “Tegen” 342.
+By area (every vote): abortion: “Voor” 50, “Tegen” 47; assisted dying: “Voor” 35, “Tegen” 10; gender medicine and children: “Tegen” 14, “Voor” 10; conversion practices: “Tegen” 3; sex-based rights: “Tegen” 41, “Voor” 34; parental rights and education: “Voor” 45, “Tegen” 44; free speech and civil liberties: “Voor” 66, “Tegen” 41; religious freedom: “Tegen” 68, “Voor” 56; marriage and family: “Voor” 100, “Tegen” 70; surrogacy and embryology: “Tegen” 9, “Voor” 9; prostitution and trafficking: “Voor” 81, “Tegen” 22; organ donation: “Voor” 13, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 3, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +61,7 @@ The latest 20:
 | 22 Nov 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Sylvana Simons over sekswerk beschouwen en beschermen als volwaardige branche en de arbeidsgerelateerde aspecten onderbre…](https://www.tweedekamer.nl/zoeken?qry=2022Z22397) · their vote meant: a Tegen vote opposed that motion, so sex work was not treated as a full industry in this way (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 22 Nov 2022 | Tegen (DERIVED) | ChristenUnie (group's vote on the day, X5) | [Motie van het lid Sylvana Simons over de naleving van het demonstratierecht jaarlijks laten toetsen door onafhankelijke mensenrechtenorgani…](https://www.tweedekamer.nl/zoeken?qry=2022Z22395) | free speech and civil liberties, tier 2 |
 
-802 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+806 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (14)
 

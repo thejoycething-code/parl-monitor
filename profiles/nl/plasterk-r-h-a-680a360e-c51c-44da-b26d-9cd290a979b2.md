@@ -22,21 +22,21 @@ Group spells, as the source dates them: PvdA (17 June 2010 to 4 November 2012).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (140)
+## Votes on our ground (142)
 
 Recorded positions (5): “Voor” 3, “Niet deelgenomen” 1, “Tegen” 1.
-DERIVED positions (135, from the group's vote, X5; not recorded per member): “Voor” 101, “Tegen” 34.
-By area (every vote): abortion: “Voor” 4, “Tegen” 2; assisted dying: “Voor” 12, “Tegen” 7; sex-based rights: “Voor” 7; parental rights and education: “Voor” 14, “Tegen” 3; free speech and civil liberties: “Voor” 4; religious freedom: “Voor” 11, “Tegen” 3; marriage and family: “Voor” 19, “Tegen” 15, “Niet deelgenomen” 1; surrogacy and embryology: “Voor” 1; prostitution and trafficking: “Voor” 35, “Tegen” 6.
+DERIVED positions (137, from the group's vote, X5; not recorded per member): “Voor” 103, “Tegen” 34.
+By area (every vote): abortion: “Voor” 4, “Tegen” 2; assisted dying: “Voor” 12, “Tegen” 7; sex-based rights: “Voor” 7; parental rights and education: “Voor” 15, “Tegen” 3; free speech and civil liberties: “Voor” 5; religious freedom: “Voor” 12, “Tegen” 3; marriage and family: “Voor” 19, “Tegen” 15, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 2, “Voor” 1; prostitution and trafficking: “Voor” 36, “Tegen” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Bontes ter vervanging van nr. 13 over het opheffen van het onderscheid wat er in het wetsvoorstel wordt ge…](https://www.tweedekamer.nl/zoeken?qry=2012Z17942) · bill's areas | marriage and family, tier 2 |
+| 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Bontes ter vervanging van nr. 13 over het opheffen van het onderscheid wat er in het wetsvoorstel wordt ge…](https://www.tweedekamer.nl/zoeken?qry=2012Z17942) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 | 30 Oct 2012 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Gewijzigd amendement van het lid Hennis-Plasschaert c.s. ter vervanging van nr. 11 over het verzoeken om vervangende toestemming voor erken…](https://www.tweedekamer.nl/zoeken?qry=2012Z17936) · bill's areas | marriage and family, tier 2 |
-| 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Amendement van het lid Segers ter introductie van een regeling voor de vaststelling van het biologische ouderschap; on: Wijziging van Boek…](https://www.tweedekamer.nl/zoeken?qry=2012Z17885) · bill's areas | marriage and family, tier 2 |
+| 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Amendement van het lid Segers ter introductie van een regeling voor de vaststelling van het biologische ouderschap; on: Wijziging van Boek…](https://www.tweedekamer.nl/zoeken?qry=2012Z17885) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 | 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Amendement van het lid Van Vliet over het beperken van kinderbijslag tot gezinnen die minder van 100.000 Euro verdienen; on: Het niet index…](https://www.tweedekamer.nl/zoeken?qry=2012Z17871) | marriage and family, tier 2 |
 | 30 Oct 2012 | Tegen (DERIVED) | PvdA (group's vote on the day, X5) | [Amendement van het lid Van Vliet over het beperken van de kinderbijslag tot twee kinderen; on: Het niet indexeren van het basiskinderbijsla…](https://www.tweedekamer.nl/zoeken?qry=2012Z17866) | marriage and family, tier 2 |
 | 30 Oct 2012 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Wijziging van Boek 1 van het Burgerlijk Wetboek in verband met het juridisch ouderschap van de vrouwelijke partner van de moeder anders dan…](https://www.tweedekamer.nl/zoeken?qry=2011Z19302) | marriage and family, tier 2 |
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Jul 2012 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Ferrier over de positie van christelijke minderheden](https://www.tweedekamer.nl/zoeken?qry=2012Z12538) · their vote meant: yes supported Ferrier's motion on the position of Christian minorities, debated alongside Omtzigt's note on the Mor Gabriel monastery and Syriac Christians in Turkey (read by the free session judge) | religious freedom, tier 1 |
 | 5 Jul 2012 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Arib c.s. over de bedenktijd voor slachtoffers van mensenhandel](https://www.tweedekamer.nl/zoeken?qry=2012Z11797) · their vote meant: yes supported Arib and others' motion on a reflection period for victims of human trafficking (read by the free session judge) | abortion, prostitution and trafficking, tier 1 |
 
-120 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

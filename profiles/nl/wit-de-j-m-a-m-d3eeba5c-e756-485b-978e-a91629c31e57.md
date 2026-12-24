@@ -24,13 +24,13 @@ Group spells, as the source dates them: SP (19 May 1998 to 1 April 2014).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (220)
+## Votes on our ground (224)
 
 Recorded positions (5): “Voor” 3, “Tegen” 2.
-DERIVED positions (215, from the group's vote, X5; not recorded per member): “Voor” 146, “Tegen” 69.
-By area (every vote): abortion: “Voor” 9, “Tegen” 4; assisted dying: “Voor” 18, “Tegen” 6; gender medicine and children: “Tegen” 1; sex-based rights: “Tegen” 8, “Voor” 3; parental rights and education: “Voor” 13, “Tegen” 8; free speech and civil liberties: “Voor” 5, “Tegen” 1; religious freedom: “Voor” 17, “Tegen” 10; marriage and family: “Voor” 44, “Tegen” 26; surrogacy and embryology: “Voor” 3, “Tegen” 1; prostitution and trafficking: “Voor” 39, “Tegen” 8; organ donation: “Voor” 4.
+DERIVED positions (219, from the group's vote, X5; not recorded per member): “Voor” 149, “Tegen” 70.
+By area (every vote): abortion: “Voor” 9, “Tegen” 4; assisted dying: “Voor” 18, “Tegen” 6; gender medicine and children: “Tegen” 1; sex-based rights: “Tegen” 8, “Voor” 3; parental rights and education: “Voor” 14, “Tegen” 8; free speech and civil liberties: “Voor” 6, “Tegen” 2; religious freedom: “Voor” 17, “Tegen” 11; marriage and family: “Voor” 45, “Tegen” 26; surrogacy and embryology: “Tegen” 3, “Voor” 3; prostitution and trafficking: “Voor” 40, “Tegen” 8; organ donation: “Voor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 11 Mar 2014 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Amendement van het lid Pieter Heerma dat het verlagen van de afbouwgrens van het kindgebonden budget, de niet-indexering van de kinderbijsl…](https://www.tweedekamer.nl/zoeken?qry=2014Z04197) | marriage and family, tier 2 |
 | 11 Mar 2014 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Amendement van het lid Voortman waarmee de gratis schoolboeken worden afgeschaft en ouders via de Wet op het kindgebonden budget worden gec…](https://www.tweedekamer.nl/zoeken?qry=2014Z04191) | marriage and family, tier 2 |
 
-200 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+204 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

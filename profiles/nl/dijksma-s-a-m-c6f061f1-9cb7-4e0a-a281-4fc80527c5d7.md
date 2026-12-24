@@ -25,13 +25,13 @@ Group spells, as the source dates them: PvdA (17 May 1994 to 21 February 2007); 
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2010-11-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (173)
+## Votes on our ground (174)
 
 Recorded positions (5): “Voor” 3, “Tegen” 2.
-DERIVED positions (168, from the group's vote, X5; not recorded per member): “Voor” 130, “Tegen” 38.
-By area (every vote): abortion: “Voor” 9, “Tegen” 3; assisted dying: “Voor” 14, “Tegen” 3; sex-based rights: “Voor” 12; parental rights and education: “Voor” 17, “Tegen” 5; free speech and civil liberties: “Tegen” 7, “Voor” 6; religious freedom: “Voor” 16, “Tegen” 9; marriage and family: “Voor” 12, “Tegen” 9; surrogacy and embryology: “Voor” 2; prostitution and trafficking: “Voor” 48, “Tegen” 5.
+DERIVED positions (169, from the group's vote, X5; not recorded per member): “Voor” 131, “Tegen” 38.
+By area (every vote): abortion: “Voor” 9, “Tegen” 3; assisted dying: “Voor” 14, “Tegen” 3; sex-based rights: “Voor” 12; parental rights and education: “Voor” 17, “Tegen” 5; free speech and civil liberties: “Tegen” 7, “Voor” 6; religious freedom: “Voor” 16, “Tegen” 9; marriage and family: “Voor” 12, “Tegen” 9; surrogacy and embryology: “Voor” 2; prostitution and trafficking: “Voor” 49, “Tegen” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Van Nispen c.s. over het EOKM kinderporno laten opsporen](https://www.tweedekamer.nl/zoeken?qry=2018Z05502) | prostitution and trafficking, tier 2 |
 | 3 Apr 2018 | Voor (DERIVED) | PvdA (group's vote on the day, X5) | [Motie van het lid Kuiken over informatie uit Bibob-onderzoeken](https://www.tweedekamer.nl/zoeken?qry=2018Z05187) · bill's areas · their vote meant: to adopt the motion “Motie: Motie van het lid Kuiken over informatie uit Bibob-onderzoeken” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
-153 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

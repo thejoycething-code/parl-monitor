@@ -24,13 +24,13 @@ Group spells, as the source dates them: VVD (17 June 2010 to 19 March 2015).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-03-19; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (242)
+## Votes on our ground (248)
 
 Recorded positions (5): “Tegen” 2, “Voor” 2, “Niet deelgenomen” 1.
-DERIVED positions (237, from the group's vote, X5; not recorded per member): “Tegen” 143, “Voor” 94.
-By area (every vote): abortion: “Tegen” 9, “Voor” 3; assisted dying: “Tegen” 19, “Voor” 7; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Voor” 16, “Tegen” 8; free speech and civil liberties: “Tegen” 4, “Voor” 3; religious freedom: “Tegen” 20, “Voor” 11; marriage and family: “Tegen” 50, “Voor” 24, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 3, “Voor” 1; prostitution and trafficking: “Voor” 27, “Tegen” 25; organ donation: “Voor” 2.
+DERIVED positions (243, from the group's vote, X5; not recorded per member): “Tegen” 145, “Voor” 98.
+By area (every vote): abortion: “Tegen” 9, “Voor” 3; assisted dying: “Tegen” 19, “Voor” 7; gender medicine and children: “Tegen” 2, “Voor” 2; sex-based rights: “Tegen” 11, “Voor” 6; parental rights and education: “Voor” 18, “Tegen” 9; free speech and civil liberties: “Tegen” 5, “Voor” 4; religious freedom: “Tegen” 21, “Voor” 11; marriage and family: “Tegen” 50, “Voor” 25, “Niet deelgenomen” 1; surrogacy and embryology: “Tegen” 6, “Voor” 1; prostitution and trafficking: “Voor” 27, “Tegen” 26; organ donation: “Voor” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,9 +55,9 @@ The latest 20:
 | 14 Oct 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Motie van het lid Siderius over de opname van ouderschapsverlof](https://www.tweedekamer.nl/zoeken?qry=2014Z17753) | marriage and family, tier 2 |
 | 14 Oct 2014 | Tegen (DERIVED) | VVD (group's vote on the day, X5) | [Amendement van het lid Siderius dat regelt dat de leeftijdsgrens van het kind voor de opname van ouderschapsverlof wordt verhoogd naar zest…](https://www.tweedekamer.nl/zoeken?qry=2014Z17647) | marriage and family, tier 2 |
 | 7 Oct 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van het lid Straus c.s. (t.v.v. 31135 nr. 44) over de ongelijkheid tussen openbaar en bijzonder onderwijs](https://www.tweedekamer.nl/zoeken?qry=2014Z17424) · their vote meant: yes meant adopting the amended motion on inequality between public and privately governed schools, attached to the schools plan (read by the free session judge) | parental rights and education, tier 1 |
-| 25 Sep 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Subamendement van de leden Bergkamp en Pia Dijkstra dat regelt dat Wlz-uitvoerders bij het contracteren van zorgaanbieders naast de godsdie…](https://www.tweedekamer.nl/zoeken?qry=2014Z15560) | sex-based rights, tier 2 |
+| 7 Oct 2014 | Voor (DERIVED) | VVD (group's vote on the day, X5) | [Gewijzigde motie van de leden Ypma en Straus (t.v.v. 31135, nr. 38) over het toelatingsbeleid](https://www.tweedekamer.nl/zoeken?qry=2014Z17404) · bill's areas · their vote meant: to adopt the motion “Motie: Gewijzigde motie van de leden Ypma en Straus (t.v.v. 31135, nr. 38) over het…” (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-222 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+228 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -17,7 +17,6 @@ Group spells, as the source dates them: SP (2 April 2014 to 11 November 2025).
 
 - abortion (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - assisted dying (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-07-03; weak (automatic verdict, not signed off)).
-- conversion practices (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-09-09; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
 - gender medicine and children (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-02-27; weak (automatic verdict, not signed off)).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-02; weak (automatic verdict, not signed off)).
@@ -28,13 +27,13 @@ Group spells, as the source dates them: SP (2 April 2014 to 11 November 2025).
 - surrogacy and embryology (Tweede Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
-## Votes on our ground (1108)
+## Votes on our ground (1110)
 
 Recorded positions (18): “Voor” 9, “Tegen” 8, “Niet deelgenomen” 1.
-DERIVED positions (1090, from the group's vote, X5; not recorded per member): “Voor” 831, “Tegen” 259.
-By area (every vote): abortion: “Voor” 92, “Tegen” 33, “Niet deelgenomen” 1; assisted dying: “Voor” 60, “Tegen” 11; gender medicine and children: “Voor” 25, “Tegen” 9; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 100, “Tegen” 22; parental rights and education: “Voor” 96, “Tegen” 30; free speech and civil liberties: “Voor” 125, “Tegen” 42; religious freedom: “Voor” 79, “Tegen” 66; marriage and family: “Voor” 126, “Tegen” 21; surrogacy and embryology: “Voor” 20, “Tegen” 9; prostitution and trafficking: “Voor” 140, “Tegen” 34; organ donation: “Voor” 20, “Tegen” 3.
+DERIVED positions (1092, from the group's vote, X5; not recorded per member): “Voor” 832, “Tegen” 260.
+By area (every vote): abortion: “Voor” 92, “Tegen” 33, “Niet deelgenomen” 1; assisted dying: “Voor” 60, “Tegen” 11; gender medicine and children: “Voor” 25, “Tegen” 9; conversion practices: “Voor” 7, “Tegen” 1; sex-based rights: “Voor” 100, “Tegen” 22; parental rights and education: “Voor” 97, “Tegen” 31; free speech and civil liberties: “Voor” 125, “Tegen” 42; religious freedom: “Voor” 79, “Tegen” 66; marriage and family: “Voor” 126, “Tegen” 21; surrogacy and embryology: “Voor” 20, “Tegen” 10; prostitution and trafficking: “Voor” 140, “Tegen” 34; organ donation: “Voor” 20, “Tegen” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 4, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 5, against us 10 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +60,7 @@ The latest 20:
 | 30 Sep 2025 | Voor (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Wijen-Nass over een aanzienlijk hogere strafmaat voor huwelijken onder dwang](https://www.tweedekamer.nl/zoeken?qry=2025Z17521) | sex-based rights, marriage and family, tier 2 |
 | 30 Sep 2025 | Tegen (DERIVED) | SP (group's vote on the day, X5) | [Motie van het lid Van Meijeren over onderzoeken welke motieven ten grondslag liggen aan moord- en doodslagzaken in Nederland](https://www.tweedekamer.nl/zoeken?qry=2025Z17520) · bill's areas | sex-based rights, tier 2 |
 
-1088 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1090 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (1)
 

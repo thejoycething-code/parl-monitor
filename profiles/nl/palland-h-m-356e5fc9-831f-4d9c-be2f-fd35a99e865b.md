@@ -23,6 +23,7 @@ Group spells, as the source dates them: CDA (29 May 2019 to 5 December 2023).
 - marriage and family (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-03; weak (automatic verdict, not signed off)).
 - religious freedom (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-18; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Tweede Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/nl-5ca-*.csv).
 
 ## Votes on our ground (465)
@@ -31,7 +32,7 @@ Recorded positions (7): “Tegen” 3, “Voor” 3, “Niet deelgenomen” 1.
 DERIVED positions (458, from the group's vote, X5; not recorded per member): “Voor” 264, “Tegen” 194.
 By area (every vote): abortion: “Voor” 35, “Tegen” 34, “Niet deelgenomen” 1; assisted dying: “Voor” 12, “Tegen” 7; gender medicine and children: “Tegen” 8, “Voor” 8; conversion practices: “Voor” 1; sex-based rights: “Voor” 30, “Tegen” 19; parental rights and education: “Voor” 42, “Tegen” 32; free speech and civil liberties: “Tegen” 30, “Voor” 27; religious freedom: “Tegen” 28, “Voor” 27; marriage and family: “Voor” 46, “Tegen” 29; surrogacy and embryology: “Tegen” 11, “Voor” 9; prostitution and trafficking: “Voor” 44, “Tegen” 7; organ donation: “Voor” 2, “Tegen” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
