@@ -1,33 +1,17 @@
 {
  "agenda": [],
  "cc": "it",
- "date": "2026-12-23",
- "debates": [
-  {
-   "agenda_point": false,
-   "areas": [
-    5,
-    6,
-    9
-   ],
-   "chamber": null,
-   "debate_id": "2d25100891e9",
-   "speakers": 2,
-   "speeches": 2,
-   "tier": 1,
-   "title": "Svolgimento di interrogazioni a risposta immediata: Chiarimenti e intendimenti in merito al divieto di accreditamento della retribuzione su conti correnti cointestati - n. 3-03094",
-   "url": "https://www.camera.it/leg19/410?idSeduta=0767&tipo=stenografico#sed0767.stenografico.tit00050.sub00100.int00060"
-  }
- ],
- "documents": 2,
+ "date": "2026-12-24",
+ "debates": [],
+ "documents": 1,
  "gaps": [
-  "dati.camera.it sittings since 2026-12-22 unreadable: HTTP Error 503: Service Unavailable",
-  "dati.camera.it sittings since 2026-12-01 unreadable: HTTP Error 503: Service Unavailable"
+  "dati.camera.it sittings since 2026-12-23 unreadable: HTTP Error 503: Service Unavailable",
+  "dati.camera.it sittings since 2026-12-02 unreadable: HTTP Error 503: Service Unavailable"
  ],
  "key": null,
  "key_speakers": 5,
  "live": false,
  "published": true,
- "read_at": "2026-12-23T16:57",
+ "read_at": "2026-12-24T16:57",
  "source": "resoconto stenografico (Camera dei deputati)"
 }
