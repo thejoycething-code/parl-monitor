@@ -280,3 +280,47 @@ class PerAreaGateTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class OfflineRefsTests(unittest.TestCase):
+    """24 December 2026: refs() for a vote not fetched now is asked offline."""
+
+    def test_only_the_vote_fetched_now_gets_refs_online(self):
+        conn = store()
+        seen = {}
+
+        class Spy(FakeReader):
+            def refs(self, row):
+                seen.setdefault(row["key"], []).append(self.offline)
+                return FakeReader.refs(self, row)
+
+        reader = Spy(TEXTS)
+        at.run(conn, reader, log=lambda *a: None)
+        self.assertEqual(seen["v1"], [False])            # read the first time: online
+        seen.clear()
+        at.run(conn, reader, log=lambda *a: None)
+        self.assertEqual(seen["v1"], [True])             # cached: offline
+        self.assertEqual(seen["v3"], [False])            # unreadable, asked again: online
+        seen.clear()
+        at.run(conn, reader, log=lambda *a: None, limit=0)
+        self.assertEqual(seen["v3"], [True])             # over the limit: offline, no fetch
+        self.assertFalse(reader.offline)
+
+    def test_poland_asks_no_print_record_offline(self):
+        from src import amendtext_pl
+
+        class Client:
+            calls = 0
+
+            def get_json(self, *a, **k):
+                Client.calls += 1
+                return {"deliveryDate": "2020-01-01"}
+
+        r = amendtext_pl.PolandReader(Client())
+        r.offline = True
+        self.assertTrue(r._exists(9, "1774-A"))
+        self.assertIsNone(r._latest_by(6, ["1330-A", "1553-A"], "2009-02-12"))
+        self.assertEqual(Client.calls, 0)
+        r.offline = False
+        self.assertTrue(r._exists(9, "1774-A"))
+        self.assertEqual(Client.calls, 1)
