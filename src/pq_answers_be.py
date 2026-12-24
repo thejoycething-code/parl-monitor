@@ -294,6 +294,9 @@ def od_id_of(refs):
     return None
 
 
+FAILED = object()      # a bulletin that could not be fetched this time
+
+
 class BelgiumReader(pq_answers.Reader):
     cc, table, key_col = "be", "be_questions", "question_id"
     member_table, member_key = "be_members", "member_key"
@@ -315,6 +318,12 @@ class BelgiumReader(pq_answers.Reader):
             conn, "SELECT q.question_id AS key, q.date, q.title, q.text, q.areas, q.url, "
             "p.refs AS pq_refs FROM be_questions q LEFT JOIN pq_answers p "
             "ON p.cc='be' AND p.question_key=q.question_id")
+        from src import qrva_bulletin as qb
+        self._anchors = []
+        for u, d in conn.execute("SELECT url, date FROM be_questions WHERE url LIKE '%-B___-%'"):
+            at = qb.where(dossier_id(u) or "")
+            if at and at[1] is not None:
+                self._anchors.append((at[0], d, at[1]))
         return rows or pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, date, title, text, areas, url FROM be_questions")
 
@@ -372,7 +381,7 @@ class BelgiumReader(pq_answers.Reader):
             lang = first
         a = answer_from(page, key, url, lang)
         if a.status == "unreadable" and "no question table" in (a.reason or ""):
-            return self._bulletins(key, url, lang) or a
+            return self._bulletins(key, url, lang, row.get("date")) or a
         return a
 
     # 24 December 2026: some pages answer the firewall's 'Request Rejected' every
@@ -381,26 +390,38 @@ class BelgiumReader(pq_answers.Reader):
     BULLETINS_AHEAD = 80
 
     def _bulletin(self, leg, num):
+        """A bulletin's columns; None when the legislature has no such bulletin
+        (404, or not a PDF); FAILED when it could not be fetched this time, which
+        is never cached and never read as the end of the legislature."""
         cache = self.__dict__.setdefault("_bulletin_cache", {})
         if (leg, num) not in cache:
             from src import qrva_bulletin as qb
             try:
                 raw = self.client.get_bytes(qb.PDF.format(leg, num), FEED, "qrva-bulletin-{0}-{1}".format(leg, num),
-                                            archive=False)
-                cache[(leg, num)] = qb.columns(qb.boxes(raw)) if raw and raw[:4] == b"%PDF" else None
-            except Exception:                           # noqa: BLE001 - past the legislature's last
-                cache[(leg, num)] = None
+                                            timeout=300, archive=False)
+            except Exception as exc:                    # noqa: BLE001
+                if getattr(getattr(exc, "cause", None), "code", None) != 404:
+                    return FAILED
+                raw = None
+            cache[(leg, num)] = qb.columns(qb.boxes(raw)) if raw and raw[:4] == b"%PDF" else None
         return cache[(leg, num)]
 
-    def _bulletins(self, key, url, lang):
+    def _bulletins(self, key, url, lang, date=None):
         from src import qrva_bulletin as qb
         at = qb.where(dossier_id(url) or "")
         if not at:
             return None
         leg, first, number = at
-        seen, missing = None, 0
+        if first is None:                               # 'Bxxx': start near questions of the same days
+            first = qb.estimate(getattr(self, "_anchors", []), leg, date or "")
+            if first is None:
+                return None
+        seen, missing, failed = None, 0, []
         for num in range(first, first + self.BULLETINS_AHEAD):
             cols = self._bulletin(leg, num)
+            if cols is FAILED:
+                failed.append(num)
+                continue
             if cols is None:
                 missing += 1
                 if missing >= 2:                        # the legislature's bulletins have run out
@@ -418,6 +439,9 @@ class BelgiumReader(pq_answers.Reader):
             got, num = seen
             return pq_answers.Answer("unanswered", question_text=got["question"], url=qb.PDF.format(leg, num),
                                      language=got["language"], refs=[key, dossier_id(url), "B{0:03d}".format(num)])
+        if failed:
+            return pq_answers.unreadable("bulletin(s) {0} of legislature {1} could not be fetched".format(
+                ", ".join("B{0:03d}".format(n) for n in failed[:5]), leg), [key])
         return None
 
 
