@@ -2,7 +2,7 @@
  "about": "The Cámara de Diputados' committee agenda (www.hcdn.gob.ar/comisiones/agenda/) as the scheduled Argentina monitor on the Mac Mini last read it (tools/ar_hcdn_actas.py, src/agendas/ar_hcdn.py; AR4). Read into country_agenda by src/agendas/ar.py fill_from_store.",
  "details": {},
  "meetings": [],
- "read_on": "2026-12-23",
+ "read_on": "2026-12-24",
  "status": "no-meetings",
  "url": "https://www.hcdn.gob.ar/comisiones/agenda/"
 }

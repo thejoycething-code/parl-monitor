@@ -21,7 +21,7 @@
  },
  "https://alerjln1.alerj.rj.gov.br": {
   "first": "2026-12-12",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://alison.legislature.state.al.us": {
@@ -146,7 +146,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-23",
+  "last": "2026-12-24",
   "reason": "500"
  },
  "https://webserver.rilegislature.gov": {
