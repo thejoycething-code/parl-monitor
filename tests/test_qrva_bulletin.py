@@ -1,0 +1,90 @@
+"""Belgium: written questions and answers from the Chamber's printed bulletins (src/qrva_bulletin.py)."""
+
+import gzip
+import os
+import sys
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+
+from src import pq_answers_be as be, qrva_bulletin as qb  # noqa: E402
+
+with gzip.open(os.path.join(ROOT, "tests", "fixtures", "be", "qrva_bulletin_53_151_pages.xml.gz"), "rt",
+               encoding="utf-8") as fh:
+    PAGES = fh.read()                      # QRVA 53 151 (10 March 2014), pages 64-65 and 97-98
+REJECTED = (b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. "
+            b"Please consult with your administrator.</body></html>")
+URL = ("https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=53"
+       "&dossierID=53-B151-{0}.xml")
+
+
+class BulletinTests(unittest.TestCase):
+    def setUp(self):
+        self.cols = qb.columns(PAGES)
+
+    def test_where(self):
+        self.assertEqual(qb.where("53-B151-0670-1251-2013201416282"), (53, 151, "2013201416282"))
+        self.assertIsNone(qb.where("54--7-3118-2018201926114"))
+
+    def test_an_answered_question(self):
+        got = qb.find(self.cols, "2013201416344", "nl")
+        self.assertTrue(got["answered"])
+        self.assertEqual(got["answered_on"], "2014-03-07")
+        self.assertTrue(got["question"].startswith("Vraag nr. 127 van de heer volksvertegenwoordiger Theo Francken"))
+        self.assertTrue(got["answer"].endswith("te bewaren.\"."))                       # the next minister's heading cut
+        self.assertTrue(got["minister"].startswith("Antwoord van de eerste minister van 07 maart 2014"))
+        fr = qb.find(self.cols, "2013201416344", "fr")
+        self.assertTrue(fr["answer"].endswith("colloque singulier.\"."))
+
+    def test_a_late_question(self):
+        got = qb.find(self.cols, "2013201416282", "nl")
+        self.assertFalse(got["answered"])
+        self.assertIn("De handel in organen.", got["question"])
+        self.assertNotIn("ZITTINGSPERIODE", got["question"])                              # running heads left out
+        self.assertIsNone(qb.find(self.cols, "2013201499999", "nl"))
+
+
+class ReaderTests(unittest.TestCase):
+    def reader(self, bulletins):
+        asked = []
+
+        class Client:
+            def get_bytes(self, url, feed, slug, archive=True, headers=None):
+                asked.append(url)
+                if "showpage.cfm" in url:
+                    return REJECTED
+                if url in bulletins:
+                    return b"%PDF-1.5 " + url.encode()
+                raise RuntimeError("404")
+        return be.BelgiumReader(Client()), asked
+
+    def test_a_rejected_page_is_read_from_the_bulletin(self):
+        reader, asked = self.reader({qb.PDF.format(53, 151)})
+        with mock.patch.object(qb, "boxes", return_value=PAGES):
+            a = reader.fetch({"key": "53-0665-0127", "url": URL.format("0665-0127-2013201416344")})
+        self.assertEqual((a.status, a.answered, a.language), ("answered", "2014-03-07", "nl"))
+        self.assertEqual(a.url, "https://www.lachambre.be/QRVA/pdf/53/53K0151.pdf")
+        self.assertIn("B151", a.refs)
+        self.assertEqual(asked[-1], qb.PDF.format(53, 151))                               # found in the first
+
+    def test_a_question_never_answered_in_the_bulletins(self):
+        reader, asked = self.reader({qb.PDF.format(53, 151), qb.PDF.format(53, 152)})
+        with mock.patch.object(qb, "boxes", return_value=PAGES):
+            a = reader.fetch({"key": "53-0670-1251", "url": URL.format("0670-1251-2013201416282")})
+        self.assertEqual(a.status, "unanswered")
+        self.assertIn("De handel in organen.", a.question_text)
+        self.assertEqual([u for u in asked if "QRVA" in u][-2:],
+                         [qb.PDF.format(53, 153), qb.PDF.format(53, 154)])                # two missing: the end
+
+    def test_bulletins_are_fetched_once(self):
+        reader, asked = self.reader({qb.PDF.format(53, 151)})
+        with mock.patch.object(qb, "boxes", return_value=PAGES):
+            reader.fetch({"key": "53-0665-0127", "url": URL.format("0665-0127-2013201416344")})
+            reader.fetch({"key": "53-0665-0127", "url": URL.format("0665-0127-2013201416344")})
+        self.assertEqual(sum(u == qb.PDF.format(53, 151) for u in asked), 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

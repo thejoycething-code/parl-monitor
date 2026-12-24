@@ -370,7 +370,55 @@ class BelgiumReader(pq_answers.Reader):
                     lang, key, str(exc)[:140]), [key])
         else:
             lang = first
-        return answer_from(page, key, url, lang)
+        a = answer_from(page, key, url, lang)
+        if a.status == "unreadable" and "no question table" in (a.reason or ""):
+            return self._bulletins(key, url, lang) or a
+        return a
+
+    # 24 December 2026: some pages answer the firewall's 'Request Rejected' every
+    # time (25 questions of 2014-18); the printed bulletins hold the same question
+    # and its answer (src/qrva_bulletin.py).
+    BULLETINS_AHEAD = 80
+
+    def _bulletin(self, leg, num):
+        cache = self.__dict__.setdefault("_bulletin_cache", {})
+        if (leg, num) not in cache:
+            from src import qrva_bulletin as qb
+            try:
+                raw = self.client.get_bytes(qb.PDF.format(leg, num), FEED, "qrva-bulletin-{0}-{1}".format(leg, num),
+                                            archive=False)
+                cache[(leg, num)] = qb.columns(qb.boxes(raw)) if raw and raw[:4] == b"%PDF" else None
+            except Exception:                           # noqa: BLE001 - past the legislature's last
+                cache[(leg, num)] = None
+        return cache[(leg, num)]
+
+    def _bulletins(self, key, url, lang):
+        from src import qrva_bulletin as qb
+        at = qb.where(dossier_id(url) or "")
+        if not at:
+            return None
+        leg, first, number = at
+        seen, missing = None, 0
+        for num in range(first, first + self.BULLETINS_AHEAD):
+            cols = self._bulletin(leg, num)
+            if cols is None:
+                missing += 1
+                if missing >= 2:                        # the legislature's bulletins have run out
+                    break
+                continue
+            missing = 0
+            got = qb.find(cols, number, lang)
+            if got and got["answered"]:
+                return pq_answers.Answer("answered", question_text=got["question"], answer_text=got["answer"],
+                                         answered=got["answered_on"], answered_by=got["minister"],
+                                         url=qb.PDF.format(leg, num), language=lang,
+                                         refs=[key, dossier_id(url), "B{0:03d}".format(num)])
+            seen = seen or (got and (got, num))
+        if seen:
+            got, num = seen
+            return pq_answers.Answer("unanswered", question_text=got["question"], url=qb.PDF.format(leg, num),
+                                     language=lang, refs=[key, dossier_id(url), "B{0:03d}".format(num)])
+        return None
 
 
 def make_reader(client):
