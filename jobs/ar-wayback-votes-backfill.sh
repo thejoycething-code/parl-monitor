@@ -26,6 +26,12 @@ r=0
 python3 tools/ar_hcdn_supplied.py || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] ar-hcdn-supplied: a file could not be read"
 elif [ "$r" -ne 0 ]; then rc=$r; fi
+# Then Data CP's nominal votes (data/ar/datacp, CC BY 4.0; no network but the
+# same deputies list): tools/ar_datacp.py.
+r=0
+python3 tools/ar_datacp.py || r=$?
+if [ "$r" -eq 3 ]; then echo "  [gap] ar-datacp: a file could not be read"
+elif [ "$r" -ne 0 ]; then rc=$r; fi
 r=0
 python3 tools/ar_wayback_votes.py --budget-seconds 9000 || r=$?
 if [ "$r" -eq 3 ]; then echo "  [gap] ar-wayback-votes: pages remain or gaps; what it read is saved"
