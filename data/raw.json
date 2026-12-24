@@ -8221,8 +8221,10 @@
       "sha256": "9233b9c3e1657c48acf5e0708d9574a8061fc18979c2371f7a484408af0b4cd7"
     },
     "2026-12-24": {
-      "bytes": 92855704,
+      "bytes": 93044849,
       "feeds": [
+        "ar-hcdn-supplied",
+        "ar-wayback-votes",
         "at-ris",
         "hr-pq-answers",
         "hr-questions",
@@ -8235,11 +8237,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 993,
-      "parts": 5,
+      "files": 996,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-24T02:21:06Z",
-      "sha256": "56a195221393418071ca256ce642076ed935e60b51e445a90f2534dbbf29b2e5"
+      "published_utc": "2026-12-24T02:23:01Z",
+      "sha256": "5c56033595ec41590d308a14fbfda4504512a60b23247bc45d2eb4e49fd73579"
     },
     "captions": {
       "bytes": 2236753,
