@@ -8222,7 +8222,7 @@
       "sha256": "19d7a0fb6a914a9a208b451b826e1f52ed1cc4797f2c0ef8f1094c7b92ead6fe"
     },
     "2026-12-24": {
-      "bytes": 208383368,
+      "bytes": 208383578,
       "feeds": [
         "ar-agenda",
         "ar-hcdn-supplied",
@@ -8330,11 +8330,11 @@
         "us-states-wy-votes",
         "uy-rollcalls"
       ],
-      "files": 10398,
-      "parts": 21,
+      "files": 10401,
+      "parts": 22,
       "published_by": "local",
-      "published_utc": "2026-12-24T07:46:05Z",
-      "sha256": "c0e13c8ba89171251d6e2bd26eb82240dbfb44d2a1d056baa7cf9f355987f8fe"
+      "published_utc": "2026-12-24T07:52:43Z",
+      "sha256": "05d7a7e3feb27c6e39c0f11c5f11cef294124ccf97c960dc8a1630f61d5b72e0"
     },
     "captions": {
       "bytes": 2236753,
