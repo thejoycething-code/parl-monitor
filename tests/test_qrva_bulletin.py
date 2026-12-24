@@ -4,6 +4,9 @@ import gzip
 import os
 import sys
 import unittest
+from urllib.error import HTTPError
+
+from src.http import FetchError
 from unittest import mock
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -78,17 +81,19 @@ class BulletinTests(unittest.TestCase):
 
 
 class ReaderTests(unittest.TestCase):
-    def reader(self, bulletins):
+    def reader(self, bulletins, flaky=()):
         asked = []
 
         class Client:
-            def get_bytes(self, url, feed, slug, archive=True, headers=None):
+            def get_bytes(self, url, feed, slug, archive=True, headers=None, timeout=None):
                 asked.append(url)
                 if "showpage.cfm" in url:
                     return REJECTED
+                if url in flaky:
+                    raise RuntimeError("timed out")
                 if url in bulletins:
                     return b"%PDF-1.5 " + url.encode()
-                raise RuntimeError("404")
+                raise FetchError(url, feed, slug, 1, HTTPError(url, 404, "Not Found", {}, None))
         return be.BelgiumReader(Client()), asked
 
     def test_a_rejected_page_is_read_from_the_bulletin(self):
@@ -108,6 +113,18 @@ class ReaderTests(unittest.TestCase):
         self.assertIn("De handel in organen.", a.question_text)
         self.assertEqual([u for u in asked if "QRVA" in u][-2:],
                          [qb.PDF.format(53, 153), qb.PDF.format(53, 154)])                # two missing: the end
+
+    def test_a_failed_fetch_is_neither_the_end_nor_cached(self):
+        b151, b152 = qb.PDF.format(53, 151), qb.PDF.format(53, 152)
+        reader, asked = self.reader({b151}, flaky={b151})
+        with mock.patch.object(qb, "boxes", return_value=PAGES):
+            a = reader.fetch({"key": "53-0665-0127", "url": URL.format("0665-0127-2013201416344")})
+            self.assertEqual(a.status, "unreadable")
+            self.assertIn("B151", a.reason)
+            flaky_free, _ = self.reader({b151})
+            reader.client = flaky_free.client
+            again = reader.fetch({"key": "53-0665-0127", "url": URL.format("0665-0127-2013201416344")})
+        self.assertEqual(again.status, "answered")
 
     def test_bulletins_are_fetched_once(self):
         reader, asked = self.reader({qb.PDF.format(53, 151)})
