@@ -277,3 +277,19 @@ def test_amendment_linked_votes_are_read_through_their_bill_history():
     later = [u for call in asked[2:] for u in call]
     assert len(later) == 1 and later[0].rsplit("hist", 1)[1] in ("207246", "207250")
     assert stats["stored"] == 5
+
+
+def test_reading_stops_at_the_budget_and_stores_what_it_read(monkeypatch):
+    monkeypatch.setattr(wi, "BATCH", 1)          # one page a run, so the fixture's pages take several
+    conn = store()
+    ticks = iter([0, 0, 10, 10, 10, 10])
+    asked = []
+
+    def fetch(urls):
+        asked.append(list(urls))
+        return {u: SENATE if "2021" in u else PAGE for u in urls}
+
+    held = len(list(wi.held(conn)))
+    stats = wi.run(conn, fetch=fetch, log=lambda *a: None, budget_s=5, clock=lambda: next(ticks, 99))
+    assert len(asked) == 1                       # the first batch, then the budget was spent
+    assert stats["stored"] >= 1 and stats["held"] == held
