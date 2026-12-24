@@ -366,19 +366,33 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
         t = tried.get(str(r["key"]), "")
         return (not on_ground(r), t) if ground_first else (t, not on_ground(r))
     for row in sorted(reader.candidates(conn), key=order):
-        refs = reader.refs(row)
-        if not refs:
-            continue
         key = str(row["key"])
         lk = cached(conn, reader.cc, key, reader.version)
         if lk is not None and getattr(reader, "stale", None) and reader.stale(lk):
             lk = None                                   # a read the reader now knows was wrong
-        if lk is None and recent and tried.get(key, "") >= recent:
+        waiting = lk is None and bool(recent) and tried.get(key, "") >= recent
+        over = lk is None and (budget_seconds is not None and clock() - start > budget_seconds
+                               or limit is not None and fetched >= limit)
+        # REFS WITHOUT THE NETWORK unless this vote is fetched now (24 December
+        # 2026). A reader's refs() may ask the source to choose a document (the
+        # Sejm's print records: whether a -A exists, which report came last),
+        # and it was asked for every candidate, the cached, the waiting and the
+        # over-budget ones too: Poland's daily step ran 40 minutes past its
+        # 5-minute budget on 23 and 24 December, one slow Sejm request a vote.
+        # Whether refs() is empty never depends on those answers, so a vote
+        # that is not fetched now gets its refs offline.
+        reader.offline = lk is not None or waiting or over
+        try:
+            refs = reader.refs(row)
+        finally:
+            reader.offline = False
+        if not refs:
+            continue
+        if waiting:
             waited += 1
             continue
         if lk is None:
-            over = budget_seconds is not None and clock() - start > budget_seconds
-            if over or (limit is not None and fetched >= limit):
+            if over:
                 out.append(Outcome(key, row.get("date"), row.get("title"), "skipped"))
                 continue
             fetched += 1
@@ -447,6 +461,7 @@ class Reader:
     """Base for a country reader; see the module docstring."""
 
     cc = None
+    offline = False       # set by run() while refs() is asked for a vote it will not fetch
     version = "1"         # bump when the link or the purpose rule changes: cached reads are redone
     table = None          # the division table
     key_col = None        # its key column

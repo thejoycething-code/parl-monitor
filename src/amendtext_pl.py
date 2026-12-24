@@ -1311,6 +1311,10 @@ class PolandReader(amendtext.Reader):
 
     def _record(self, term, num):
         key = (term, num)
+        if key not in self._prints and self.offline:
+            # refs() for a vote not fetched now (amendtext.run): no request.
+            # _exists then says "there" and _latest_by makes no choice.
+            raise LookupError("print {0}/{1}: not asked (offline)".format(term, num))
         if key not in self._prints:
             self._prints[key] = self.client.get_json(API.format(term=term, num=num), FEED, "print-{0}".format(num),
                                                      archive=False) or {}
