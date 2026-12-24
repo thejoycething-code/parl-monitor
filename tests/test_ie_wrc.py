@@ -113,5 +113,28 @@ class Lanes(unittest.TestCase):
         self.assertEqual(got, {"ie:wrc:A": "[]", "ie:wrc:B": "[]", "ie:wrc:C": "[3]"})
 
 
+class IrishCourtsNarrowing(unittest.TestCase):
+    def test_weak_terms_lend_nothing(self):
+        from src import courts
+        tax = courts.load_taxonomy("ie")
+        # Abuse-image extradition: nothing left.
+        self.assertEqual(courts.narrow("ie", tax, [7], ["pornograph*"], 2), ([], [], None))
+        # A minor's termination: abortion stays, mental capacity goes.
+        areas, terms, _tier = courts.narrow("ie", tax, [1, 2], ["abortion", "termination of pregnancy",
+                                                                 "mental capacity"], 1)
+        self.assertEqual((areas, terms), ([1], ["abortion", "termination of pregnancy"]))
+        # Another country is untouched.
+        self.assertEqual(courts.narrow("fr", tax, [7], ["pornograph*"], 2), ([7], ["pornograph*"], 2))
+
+    def test_reclassify_keeps_tribunal_rows(self):
+        from src import courts
+        conn = db.init_db(db.connect(":memory:"))
+        conn.execute("INSERT INTO ie_rulings (ruling_key, court, kind, title, areas, matched_terms, tier) "
+                     "VALUES ('ie:wrc:X', 'Workplace Relations Commission', 'tribunal', 'A v B', '[8]', "
+                     "'[\"Christian belief\"]', 2)")
+        courts.reclassify(conn, "ie", courts.load_taxonomy("ie"))
+        self.assertEqual(conn.execute("SELECT areas FROM ie_rulings").fetchone()[0], "[8]")
+
+
 if __name__ == "__main__":
     unittest.main()

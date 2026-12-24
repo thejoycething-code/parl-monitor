@@ -198,6 +198,11 @@ TODAY=$(date +%Y-%m-%d)
 # ground. At most five minutes of what the hour leaves
 # (tools/collector_budget.sh); robots.txt asked for every request; exit 3
 # is gaps recorded. Never fatal: a failure is a [gap] line.
+# The courts' narrowing (src/courts.IE_WEAK, 24 December 2026) re-applied to
+# every stored ruling first, offline, so a change to the list reaches rows read
+# before it; then the employment decisions resting only on src/ie_wrc DROP terms.
+python3 tools/country_courts.py ie --reclassify || echo "  [gap] ie-courts reclassify failed"
+python3 tools/ie_wrc.py --regate || echo "  [gap] ie-wrc re-gate failed"
 python3 tools/country_courts.py ie --budget-seconds "$(bash tools/collector_budget.sh 300 "$SECONDS")" \
   || echo "  [gap] ie-courts recorded gaps or failed; the next run retries"
 # Employment and equality decisions (tools/ie_wrc.py, 23 December 2026): the

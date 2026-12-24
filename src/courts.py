@@ -203,6 +203,52 @@ def _masked(cc, text):
     return MASKS[cc].sub(" ", text) if text and cc in MASKS else text
 
 
+# Terms a court ruling cannot rest on, per country (24 December 2026, Ireland:
+# the 81 Irish Legal News and BAILII rulings held on our ground after the
+# archive backfill, read by hand). Ireland's courts write in English, so the
+# UK courts' list (src/court_gate.WEAK) applies, plus what the Irish matches
+# showed: a will's or a ward's mental capacity, a cohabitant's civil
+# partnership claim, child abuse image prosecutions and extraditions, a
+# sentencing appeal's social media or sex education, a smack, an IVF
+# negligence claim, a hospice's CCTV, the media regulator as a party, and the
+# immigration words of asylum and deportation cases. A ruling with any other
+# matched term keeps its areas from those terms.
+IE_WEAK = (
+    "mental capacity", "civil partnership*", "pornograph*", "anorexia", "hospice", "sex education",
+    "changing room*", "social media", "contracepti*", "Down syndrome", "chaplain*", "ePrivacy",
+    "Coimisiún na Meán", "sex work*", "smacking", "IVF", "fertility treatment", "asylum",
+    "asylum seeker*", "refugee*", "deportation*", "immigration", "citizenship", "migration",
+)
+
+
+def _weak_terms(cc):
+    if cc != "ie":
+        return None
+    from src import court_gate
+    return court_gate.WEAK | {t.lower() for t in IE_WEAK}
+
+
+def narrow(cc, tax, areas, terms, tier):
+    """(areas, terms, tier) without the terms a ruling of `cc` cannot rest on;
+    unchanged for a country with no list."""
+    weak = _weak_terms(cc)
+    if weak is None or not areas:
+        return areas, terms, tier
+    from src import court_gate
+    by_term = {}
+    for one in (tax if isinstance(tax, (list, tuple)) else [tax]):
+        for term, got in court_gate._term_areas(one, empty_watchlist()).items():
+            by_term.setdefault(term, set()).update(got)
+    kept = [t for t in terms if str(t).lower() not in weak]
+    left = set()
+    for t in kept:
+        left |= by_term.get(str(t).lower(), set())
+    left &= set(areas)
+    if not left:
+        return [], [], None
+    return sorted(left), kept, tier
+
+
 def classify(tax, title, *texts):
     """(areas, matched_terms, tier) for a ruling: the taxonomy over its title
     and the classified text. Accents fold in src/filter.py (X3)."""
@@ -232,8 +278,8 @@ def upsert(conn, cc, row, tax, today):
     """Insert or refresh one ruling. Returns (new, areas). `row` carries the
     table's columns (ruling_key, court, kind, case_no, date, title, summary,
     decision, formation, url, source); classification happens here."""
-    areas, terms, tier = classify(tax, row.get("title"), _masked(cc, row.get("summary")),
-                                  _masked(cc, row.get("decision")))
+    areas, terms, tier = narrow(cc, tax, *classify(tax, row.get("title"), _masked(cc, row.get("summary")),
+                                                   _masked(cc, row.get("decision"))))
     t = table(cc)
     before = conn.execute("SELECT 1 FROM {0} WHERE ruling_key=?".format(t),
                           (row["ruling_key"],)).fetchone()
@@ -258,9 +304,11 @@ def reclassify(conn, cc, tax):
     """Re-derive every stored ruling's areas offline (after a taxonomy change)."""
     t = table(cc)
     n = 0
+    # A tribunal row (Ireland's employment decisions, tools/ie_wrc.py) is gated
+    # by its own reader on the whole decision, which is not stored: kept.
     for key, title, summary, decision in conn.execute(
-            "SELECT ruling_key, title, summary, decision FROM {0}".format(t)).fetchall():
-        areas, terms, tier = classify(tax, title, _masked(cc, summary), _masked(cc, decision))
+            "SELECT ruling_key, title, summary, decision FROM {0} WHERE kind <> 'tribunal'".format(t)).fetchall():
+        areas, terms, tier = narrow(cc, tax, *classify(tax, title, _masked(cc, summary), _masked(cc, decision)))
         conn.execute("UPDATE {0} SET areas=?, matched_terms=?, tier=? WHERE ruling_key=?".format(t),
                      (json.dumps(areas), json.dumps(terms, ensure_ascii=False), tier, key))
         n += 1
