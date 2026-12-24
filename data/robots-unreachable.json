@@ -71,7 +71,7 @@
  },
  "https://docs.legis.wisconsin.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://documents.parliament.qld.gov.au": {
@@ -111,7 +111,7 @@
  },
  "https://nebraskalegislature.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://olis.leg.state.or.us": {
@@ -126,7 +126,7 @@
  },
  "https://pub.njleg.state.nj.us": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://sapl.al.ma.leg.br": {
@@ -148,6 +148,11 @@
   "first": "2026-10-12",
   "last": "2026-12-23",
   "reason": "500"
+ },
+ "https://webserver.rilegislature.gov": {
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "reason": "<urlopen error timed out>"
  },
  "https://webserver.rilin.state.ri.us": {
   "first": "2026-12-20",
@@ -216,7 +221,7 @@
  },
  "https://www.legislation.act.gov.au": {
   "first": "2026-12-17",
-  "last": "2026-12-24",
+  "last": "2026-12-23",
   "reason": "999"
  },
  "https://www.legislature.ohio.gov": {
