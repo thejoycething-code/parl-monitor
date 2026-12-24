@@ -22,7 +22,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (297): “Afirmativo” 225, “En Contra” 51, “Abstención” 21.
 By area (every vote): abortion: “Afirmativo” 42, “Abstención” 7, “En Contra” 7; assisted dying: “Afirmativo” 7, “En Contra” 1; sex-based rights: “Afirmativo” 76, “En Contra” 7, “Abstención” 2; parental rights and education: “Afirmativo” 20, “En Contra” 3, “Abstención” 2; free speech and civil liberties: “Afirmativo” 15, “En Contra” 8; religious freedom: “Afirmativo” 20, “En Contra” 7; marriage and family: “Afirmativo” 36, “En Contra” 24; prostitution and trafficking: “Afirmativo” 29, “Abstención” 10, “En Contra” 1; organ donation: “Afirmativo” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 266 vote(s): with their party's majority 264, against it 2.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 24, against us 24 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 20, against us 27 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 29 Jan 2021 | En Contra | PC (on the day, militancias) | Boletín N° 12192-25 1.- En votación el artículo 1, con las modificaciones propuestas tanto por la Comisión de Seguridad Ciudadana como por… | free speech and civil liberties |
 | 29 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 12192-25 inciso tercero del artículo 9°; los artículos 12 y 14 y los artículos 218 bis y 219, contenidos en los numerales 1) y 2… | free speech and civil liberties |
 | 29 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 12192-25 con la salvedad del inciso tercero del artículo 9°; de los artículos 12 y 14, y de los artículos 218 bis y 219, conteni… | free speech and civil liberties |
-| 21 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 13787-04 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
+| 21 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 13787-04 | parental rights and education |
 | 21 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 13853-13 En votación las modificaciones incorporadas por el Senado respecto del proyecto de ley, iniciado en mensaje, que “Estab… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 14 Jan 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 11750-04 En votación particular el artículo 7, que ha pasado a ser 9°, cuya votación separada ha sido solicitada, en los término… | sex-based rights, prostitution and trafficking, tier 2 |
 

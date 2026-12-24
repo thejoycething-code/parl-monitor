@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - RN (Renovación Nacional): 11 March 2018 to 10 March 2022 (the Cámara's militancias)
 - IND (Independientes): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (501)
+## Votes on our ground (506)
 
-Recorded positions (501): “Afirmativo” 291, “En Contra” 190, “Abstención” 20.
-By area (every vote): abortion: “En Contra” 32, “Afirmativo” 25, “Abstención” 2; assisted dying: “En Contra” 26, “Afirmativo” 25, “Abstención” 1; gender medicine and children: “Afirmativo” 5, “En Contra” 2; sex-based rights: “Afirmativo” 91, “En Contra” 59, “Abstención” 12; parental rights and education: “En Contra” 61, “Afirmativo” 18, “Abstención” 2; free speech and civil liberties: “Afirmativo” 38, “En Contra” 11, “Abstención” 1; religious freedom: “Afirmativo” 10, “Abstención” 1; marriage and family: “Afirmativo” 53, “Abstención” 2, “En Contra” 1; prostitution and trafficking: “Afirmativo” 55, “En Contra” 5, “Abstención” 2; organ donation: “Afirmativo” 4.
+Recorded positions (506): “Afirmativo” 294, “En Contra” 191, “Abstención” 21.
+By area (every vote): abortion: “En Contra” 32, “Afirmativo” 25, “Abstención” 3; assisted dying: “En Contra” 26, “Afirmativo” 25, “Abstención” 1; gender medicine and children: “Afirmativo” 5, “En Contra” 2; sex-based rights: “Afirmativo” 91, “En Contra” 59, “Abstención” 12; parental rights and education: “En Contra” 61, “Afirmativo” 18, “Abstención” 2; free speech and civil liberties: “Afirmativo” 39, “En Contra” 12, “Abstención” 1; religious freedom: “Afirmativo” 11, “Abstención” 1; marriage and family: “Afirmativo” 53, “Abstención” 2, “En Contra” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 55, “En Contra” 5, “Abstención” 2; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 285 vote(s): with their party's majority 277, against it 8.
-With us or against us, on the 85 recorded vote(s) with a verdict: with us 73, against us 12 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 79 recorded vote(s) with a verdict: with us 61, against us 18 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-481 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+486 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

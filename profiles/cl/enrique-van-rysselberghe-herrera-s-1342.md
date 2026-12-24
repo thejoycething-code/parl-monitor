@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -18,7 +18,8 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (10): “Si” 9, “No” 1.
 By area (every vote): abortion: “Si” 2; assisted dying: “Si” 1; sex-based rights: “Si” 3; parental rights and education: “Si” 2; marriage and family: “No” 1, “Si” 1; prostitution and trafficking: “Si” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 10 vote(s): with their party's majority 10, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -31,9 +32,9 @@ Every vote:
 | 14 Nov 2023 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica el Título II del Libro II del Código del Trabajo De la protección a la mate… | abortion, tier 2 |
 | 18 Apr 2023 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Proyecto de reforma constitucional, en primer trámite constitucional, que modifica la Carta Fundamental, en materia de paridad en el Consej… | sex-based rights, tier 2 |
 | 25 Oct 2022 | No | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación enmiendas acordadas por mayoría formuladas al proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos… | marriage and family, tier 2 |
-| 12 Oct 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… | parental rights and education, tier 2 |
+| 12 Oct 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 | 28 Sep 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación del proyecto de acuerdo que modifica el Reglamento del Senado con el objeto de crear la Comisión Permanente de la Mujer y la Igu… | sex-based rights, tier 2 |
-| 2 Aug 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Castro González, Chahuán y Macaya, en pri… | parental rights and education, tier 2 |
+| 2 Aug 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Castro González, Chahuán y Macaya, en pri… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 
 ## Committees and groups (4)
 

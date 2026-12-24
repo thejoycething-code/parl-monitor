@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 14 April 2023 to 14 May 2024 (the Cámara's militancias)
 - DEM (Partido Demócratas Chile): 15 May 2024 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (165)
+## Votes on our ground (168)
 
-Recorded positions (165): “Afirmativo” 66, “No Vota” 40, “En Contra” 33, “Abstención” 26.
-By area (every vote): abortion: “Afirmativo” 8, “Abstención” 5, “En Contra” 1; gender medicine and children: “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 28, “Abstención” 20, “En Contra” 5, “No Vota” 1; parental rights and education: “No Vota” 38, “En Contra” 15, “Afirmativo” 3; free speech and civil liberties: “En Contra” 12, “Afirmativo” 8; religious freedom: “Afirmativo” 3; marriage and family: “Afirmativo” 10, “Abstención” 2, “No Vota” 1; prostitution and trafficking: “Afirmativo” 16, “Abstención” 9, “En Contra” 1, “No Vota” 1.
+Recorded positions (168): “Afirmativo” 69, “No Vota” 40, “En Contra” 33, “Abstención” 26.
+By area (every vote): abortion: “Afirmativo” 9, “Abstención” 5, “En Contra” 1; gender medicine and children: “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 28, “Abstención” 20, “En Contra” 5, “No Vota” 1; parental rights and education: “No Vota” 38, “En Contra” 15, “Afirmativo” 3; free speech and civil liberties: “En Contra” 12, “Afirmativo” 9; religious freedom: “Afirmativo” 4; marriage and family: “Afirmativo” 10, “Abstención” 2, “No Vota” 1; prostitution and trafficking: “Afirmativo” 16, “Abstención” 9, “En Contra” 1, “No Vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 50, against it 5.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 15, against us 3 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | No Vota | DEM (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | No Vota | DEM (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+148 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

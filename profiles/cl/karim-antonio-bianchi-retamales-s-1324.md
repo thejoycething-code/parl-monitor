@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -18,6 +18,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (9): “Si” 7, “No” 2.
 By area (every vote): abortion: “Si” 2; assisted dying: “No” 1; sex-based rights: “Si” 2; parental rights and education: “No” 1; free speech and civil liberties: “Si” 1; marriage and family: “Si” 1; prostitution and trafficking: “Si” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -25,13 +26,13 @@ Every vote:
 |---|---|---|---|---|
 | 16 Apr 2024 | Si | Independiente (on the day, BCN) | Proyecto de acuerdo de los Honorables Senadores señoras Núñez, Allende, Aravena, Carvajal, Ebensperger, Gatica, Pascual, Provoste, Rincón y… | abortion, tier 2 |
 | 24 Jan 2024 | No | Independiente (on the day, BCN) | Proyecto de ley, que regula el cumplimiento alternativo de penas privativas de libertad, para condenados que padezcan enfermedad terminal o… | assisted dying, tier 2 |
-| 3 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… | free speech and civil liberties, tier 2 |
+| 3 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 12 Dec 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo y otros cuerpos legales, en materia de prevención, i… | prostitution and trafficking |
 | 14 Nov 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica el Título II del Libro II del Código del Trabajo De la protección a la mate… | abortion, tier 2 |
 | 5 Apr 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que establece un régimen de protección, y reparación integral en favor de las víctimas… | sex-based rights, tier 2 |
 | 28 Sep 2022 | Si | Independiente (on the day, BCN) | Aprobación del proyecto de acuerdo que modifica el Reglamento del Senado con el objeto de crear la Comisión Permanente de la Mujer y la Igu… | sex-based rights, tier 2 |
-| 2 Aug 2022 | No | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Castro González, Chahuán y Macaya, en pri… | parental rights and education, tier 2 |
-| 15 Jun 2022 | Si | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para establecer la mayo… | marriage and family, tier 2 |
+| 2 Aug 2022 | No | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, iniciado en Moción de los Honorables Senadores señores Castro González, Chahuán y Macaya, en pri… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
+| 15 Jun 2022 | Si | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para establecer la mayo… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Committees and groups (2)
 

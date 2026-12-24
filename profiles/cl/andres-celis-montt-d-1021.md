@@ -16,12 +16,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - RN (Renovación Nacional): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - RN (Renovación Nacional): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (433)
+## Votes on our ground (437)
 
-Recorded positions (433): “Afirmativo” 253, “En Contra” 132, “No Vota” 31, “Abstención” 17.
-By area (every vote): abortion: “Afirmativo” 19, “En Contra” 9; assisted dying: “Afirmativo” 32, “En Contra” 25, “No Vota” 1; gender medicine and children: “No Vota” 5, “Afirmativo” 4, “En Contra” 2; sex-based rights: “Afirmativo” 78, “En Contra” 40, “Abstención” 9, “No Vota” 5; parental rights and education: “En Contra” 46, “Afirmativo” 16, “No Vota” 6, “Abstención” 1; free speech and civil liberties: “Afirmativo” 34, “No Vota” 8, “En Contra” 7, “Abstención” 3; religious freedom: “Afirmativo” 6, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 46, “Abstención” 4, “En Contra” 3, “No Vota” 3; surrogacy and embryology: “No Vota” 7; prostitution and trafficking: “Afirmativo” 46, “En Contra” 7, “Abstención” 3, “No Vota” 1; organ donation: “Afirmativo” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 384 vote(s): with their party's majority 373, against it 11.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 55, against us 15 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (437): “Afirmativo” 256, “En Contra” 133, “No Vota” 31, “Abstención” 17.
+By area (every vote): abortion: “Afirmativo” 19, “En Contra” 10; assisted dying: “Afirmativo” 32, “En Contra” 25, “No Vota” 1; gender medicine and children: “No Vota” 5, “Afirmativo” 4, “En Contra” 2; sex-based rights: “Afirmativo” 78, “En Contra” 40, “Abstención” 9, “No Vota” 5; parental rights and education: “En Contra” 46, “Afirmativo” 16, “No Vota” 6, “Abstención” 1; free speech and civil liberties: “Afirmativo” 35, “No Vota” 8, “En Contra” 7, “Abstención” 3; religious freedom: “Afirmativo” 7, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 46, “Abstención” 4, “En Contra” 3, “No Vota” 3; surrogacy and embryology: “No Vota” 7, “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 46, “En Contra” 7, “Abstención” 3, “No Vota” 1; organ donation: “Afirmativo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 388 vote(s): with their party's majority 377, against it 11.
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 39, against us 15 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,11 +48,11 @@ The latest 20:
 | 12 Nov 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | No Vota | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… | gender medicine and children, tier 2 |
 
-413 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+417 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 125 sitting(s) (39 excused or with a reason given), 2026-01-05 to 2026-12-16.
+- **Plenary**: present at 76 of 129 sitting(s) (43 excused or with a reason given), 2026-01-05 to 2026-12-22.
 - **Salud**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

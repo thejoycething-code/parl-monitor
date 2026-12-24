@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -20,6 +20,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (11): “Si” 10, “Abstencion” 1.
 By area (every vote): abortion: “Si” 1; assisted dying: “Si” 1; sex-based rights: “Si” 2, “Abstencion” 1; parental rights and education: “Si” 1; free speech and civil liberties: “Si” 1; marriage and family: “Si” 3; surrogacy and embryology: “Si” 1; prostitution and trafficking: “Si” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -28,14 +29,14 @@ Every vote:
 | 16 Apr 2024 | Si | Independiente (on the day, BCN) | Proyecto de acuerdo de los Honorables Senadores señoras Núñez, Allende, Aravena, Carvajal, Ebensperger, Gatica, Pascual, Provoste, Rincón y… | abortion, tier 2 |
 | 24 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de ley, que regula el cumplimiento alternativo de penas privativas de libertad, para condenados que padezcan enfermedad terminal o… | assisted dying, tier 2 |
 | 10 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código Civil y otras leyes, regulando el régimen patrimonial de la soci… | sex-based rights, marriage and family, tier 2 |
-| 3 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… | free speech and civil liberties, tier 2 |
+| 3 Jan 2024 | Si | Independiente (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 12 Dec 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo y otros cuerpos legales, en materia de prevención, i… | prostitution and trafficking |
 | 18 Apr 2023 | Abstencion | Independiente (on the day, BCN) | Proyecto de reforma constitucional, en primer trámite constitucional, que modifica la Carta Fundamental, en materia de paridad en el Consej… | sex-based rights, tier 2 |
 | 5 Apr 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que establece un régimen de protección, y reparación integral en favor de las víctimas… | sex-based rights, tier 2 |
 | 22 Mar 2023 | Si | Independiente (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en el ser humano, su ge… | surrogacy and embryology, tier 1 |
 | 25 Oct 2022 | Si | Independiente (on the day, BCN) | Aprobación enmiendas acordadas por mayoría formuladas al proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos… | marriage and family, tier 2 |
-| 12 Oct 2022 | Si | Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… | parental rights and education, tier 2 |
-| 15 Jun 2022 | Si | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para establecer la mayo… | marriage and family, tier 2 |
+| 12 Oct 2022 | Si | Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
+| 15 Jun 2022 | Si | Independiente (on the day, BCN) | Aprobación en general del proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos legales para establecer la mayo… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Committees and groups (3)
 

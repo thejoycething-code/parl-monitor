@@ -7,21 +7,22 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 ## Length of service
 
-- **Serving since:** 11 March 2018 (Cámara de Diputadas y Diputados; RN; the current unbroken run of periods, as the source dates them)
+- **Last period ended:** 17 December 2026
+- **Periods:** 11 March 2018 to 17 December 2026 (Cámara de Diputadas y Diputados; RN)
 - **What the source covers:** the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## Party history
 
 - RN (Renovación Nacional): 11 March 2018 to 10 March 2022 (the Cámara's militancias)
 - RN (Renovación Nacional): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
-- RN (Renovación Nacional): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
+- RN (Renovación Nacional): 11 March 2026 to 17 December 2026 (the Cámara's militancias)
 
-## Votes on our ground (403)
+## Votes on our ground (406)
 
-Recorded positions (403): “Afirmativo” 215, “En Contra” 111, “No Vota” 49, “Abstención” 28.
-By area (every vote): abortion: “Afirmativo” 16, “En Contra” 9, “Abstención” 3; assisted dying: “Afirmativo” 30, “En Contra” 25, “Abstención” 2; gender medicine and children: “Afirmativo” 8, “No Vota” 1; sex-based rights: “Afirmativo” 60, “En Contra” 32, “Abstención” 10; parental rights and education: “No Vota” 38, “En Contra” 25, “Afirmativo” 16, “Abstención” 7; free speech and civil liberties: “Afirmativo” 23, “En Contra” 11, “Abstención” 2; religious freedom: “Afirmativo” 6, “Abstención” 2; marriage and family: “Afirmativo” 40, “En Contra” 10, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 6, “En Contra” 1; prostitution and trafficking: “Afirmativo” 43, “No Vota” 9, “Abstención” 4, “En Contra” 4; organ donation: “Afirmativo” 1, “En Contra” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 326 vote(s): with their party's majority 319, against it 7.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 58, against us 12 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (406): “Afirmativo” 217, “En Contra” 112, “No Vota” 49, “Abstención” 28.
+By area (every vote): abortion: “Afirmativo” 16, “En Contra” 10, “Abstención” 3; assisted dying: “Afirmativo” 30, “En Contra” 25, “Abstención” 2; gender medicine and children: “Afirmativo” 8, “No Vota” 1; sex-based rights: “Afirmativo” 60, “En Contra” 32, “Abstención” 10; parental rights and education: “No Vota” 38, “En Contra” 25, “Afirmativo” 16, “Abstención” 7; free speech and civil liberties: “Afirmativo” 24, “En Contra” 11, “Abstención” 2; religious freedom: “Afirmativo” 6, “Abstención” 2; marriage and family: “Afirmativo” 40, “En Contra” 10, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 7, “En Contra” 1; prostitution and trafficking: “Afirmativo” 43, “No Vota” 9, “Abstención” 4, “En Contra” 4; organ donation: “Afirmativo” 1, “En Contra” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 329 vote(s): with their party's majority 322, against it 7.
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 45, against us 11 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 12 Nov 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | Afirmativo | RN (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, tier 2 |
 
-383 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+386 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

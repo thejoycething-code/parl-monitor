@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - UDI (Unión Demócrata Independiente): 11 March 2022 to 29 June 2025 (the Cámara's militancias)
 - PNL (Partido Nacional Libertario): 30 June 2025 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (268)
+## Votes on our ground (273)
 
-Recorded positions (268): “Afirmativo” 118, “En Contra” 86, “No Vota” 49, “Abstención” 15.
-By area (every vote): abortion: “En Contra” 12, “Afirmativo” 9; assisted dying: “Afirmativo” 24, “En Contra” 24; gender medicine and children: “Afirmativo” 2, “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 28, “En Contra” 19, “Abstención” 11, “No Vota” 7; parental rights and education: “No Vota” 38, “En Contra” 22, “Afirmativo” 13, “Abstención” 2; free speech and civil liberties: “En Contra” 12, “Afirmativo” 10, “No Vota” 1; religious freedom: “Afirmativo” 2, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 20, “No Vota” 4, “En Contra” 1; prostitution and trafficking: “Afirmativo” 27, “Abstención” 5, “No Vota” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 190, against it 13.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 39, against us 10 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (273): “Afirmativo” 121, “En Contra” 88, “No Vota” 49, “Abstención” 15.
+By area (every vote): abortion: “En Contra” 13, “Afirmativo” 9; assisted dying: “Afirmativo” 24, “En Contra” 24; gender medicine and children: “Afirmativo” 2, “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 28, “En Contra” 19, “Abstención” 11, “No Vota” 7; parental rights and education: “No Vota” 38, “En Contra” 22, “Afirmativo” 13, “Abstención” 2; free speech and civil liberties: “En Contra” 13, “Afirmativo” 11, “No Vota” 1; religious freedom: “Afirmativo” 3, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 20, “No Vota” 4, “En Contra” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 27, “Abstención” 5, “No Vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 208 vote(s): with their party's majority 195, against it 13.
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 27, against us 12 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-248 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+253 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

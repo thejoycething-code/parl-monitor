@@ -15,12 +15,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - UDI (Unión Demócrata Independiente): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (199)
+## Votes on our ground (204)
 
-Recorded positions (199): “En Contra” 91, “Afirmativo” 80, “Abstención” 24, “No Vota” 4.
-By area (every vote): abortion: “En Contra” 6, “Afirmativo” 5, “Abstención” 3; gender medicine and children: “No Vota” 3, “Afirmativo” 2, “En Contra” 2; sex-based rights: “Afirmativo” 31, “Abstención” 14, “En Contra” 14, “No Vota” 3; parental rights and education: “En Contra” 59, “Afirmativo” 8, “Abstención” 6, “No Vota” 1; free speech and civil liberties: “En Contra” 11, “Afirmativo” 10, “Abstención” 2; religious freedom: “Afirmativo” 3, “En Contra” 1; marriage and family: “Afirmativo” 11, “Abstención” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 25, “Abstención” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 169, against it 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (204): “En Contra” 92, “Afirmativo” 83, “Abstención” 25, “No Vota” 4.
+By area (every vote): abortion: “En Contra” 6, “Afirmativo” 5, “Abstención” 4; gender medicine and children: “No Vota” 3, “Afirmativo” 2, “En Contra” 2; sex-based rights: “Afirmativo” 31, “Abstención” 14, “En Contra” 14, “No Vota” 3; parental rights and education: “En Contra” 59, “Afirmativo” 8, “Abstención” 6, “No Vota” 1; free speech and civil liberties: “En Contra” 12, “Afirmativo” 11, “Abstención” 2; religious freedom: “Afirmativo” 4, “En Contra” 1; marriage and family: “Afirmativo” 11, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 25, “Abstención” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 173, against it 1.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 17, against us 3 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | UDI (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-179 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+184 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

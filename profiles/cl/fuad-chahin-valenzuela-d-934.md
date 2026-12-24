@@ -21,7 +21,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (142): “Afirmativo” 116, “En Contra” 18, “Abstención” 8.
 By area (every vote): abortion: “Afirmativo” 37, “En Contra” 9, “Abstención” 2; sex-based rights: “Afirmativo” 7; parental rights and education: “Afirmativo” 15, “En Contra” 3, “Abstención” 1; free speech and civil liberties: “Afirmativo” 3, “En Contra” 1; religious freedom: “Afirmativo” 20, “En Contra” 4, “Abstención” 1; marriage and family: “Afirmativo” 25, “Abstención” 5, “En Contra” 4; prostitution and trafficking: “Afirmativo” 26, “En Contra” 2; organ donation: “Afirmativo” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 131, against it 3.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 16, against us 8 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 17, against us 7 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,8 +32,8 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
 | 2 Aug 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 9895-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
-| 20 Jul 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
-| 2 May 2017 | En Contra | DC (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
+| 20 Jul 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 2 May 2017 | En Contra | DC (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 | 3 Jan 2017 | Afirmativo | DC (on the day, militancias) | Boletín N° 10009-11 | organ donation |
 | 11 Aug 2016 | Afirmativo | DC (on the day, militancias) | Boletín N° 10682-10 | free speech and civil liberties |
 | 4 Aug 2016 | Afirmativo | DC (on the day, militancias) | Boletín N° 10009-11 | organ donation |

@@ -15,11 +15,11 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - IND (Independientes): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (174)
+## Votes on our ground (179)
 
-Recorded positions (174): “En Contra” 67, “No Vota” 52, “Afirmativo” 42, “Abstención” 13.
-By area (every vote): abortion: “En Contra” 9, “Afirmativo” 5; gender medicine and children: “No Vota” 3; sex-based rights: “En Contra” 29, “Afirmativo” 14, “Abstención” 9, “No Vota” 8; parental rights and education: “No Vota” 39, “En Contra” 17, “Afirmativo” 1; free speech and civil liberties: “En Contra” 14, “Afirmativo” 6, “Abstención” 1, “No Vota” 1; religious freedom: “Afirmativo” 2, “No Vota” 1; marriage and family: “Afirmativo” 9, “No Vota” 4, “Abstención” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 16, “Abstención” 6, “En Contra” 3, “No Vota” 1.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (179): “En Contra” 69, “No Vota” 52, “Afirmativo” 44, “Abstención” 14.
+By area (every vote): abortion: “En Contra” 10, “Afirmativo” 5; gender medicine and children: “No Vota” 3; sex-based rights: “En Contra” 29, “Afirmativo” 14, “Abstención” 9, “No Vota” 8; parental rights and education: “No Vota” 39, “En Contra” 17, “Afirmativo” 1; free speech and civil liberties: “En Contra” 15, “Afirmativo” 7, “Abstención” 1, “No Vota” 1; religious freedom: “Afirmativo” 3, “No Vota” 1; marriage and family: “Afirmativo” 9, “No Vota” 4, “Abstención” 1, “En Contra” 1; surrogacy and embryology: “Abstención” 1; prostitution and trafficking: “Afirmativo” 16, “Abstención” 6, “En Contra” 3, “No Vota” 1.
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 20 Jan 2026 | No Vota | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | No Vota | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-154 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+159 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

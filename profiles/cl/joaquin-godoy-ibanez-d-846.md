@@ -22,7 +22,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (135): “Afirmativo” 115, “En Contra” 17, “Abstención” 3.
 By area (every vote): abortion: “Afirmativo” 41, “En Contra” 3; sex-based rights: “Afirmativo” 10, “En Contra” 2; parental rights and education: “Afirmativo” 8, “Abstención” 1, “En Contra” 1; free speech and civil liberties: “Afirmativo” 6, “Abstención” 1; religious freedom: “Afirmativo” 15, “En Contra” 7; marriage and family: “Afirmativo” 27, “En Contra” 11, “Abstención” 1; prostitution and trafficking: “Afirmativo” 23, “Abstención” 1; organ donation: “Afirmativo” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 92 vote(s): with their party's majority 91, against it 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 9, against us 8 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,7 +35,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
 | 2 Aug 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9895-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
-| 20 Jul 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
+| 20 Jul 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 3 Jan 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 10009-11 | organ donation |
 | 11 Aug 2016 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 10682-10 | free speech and civil liberties |
 | 17 Mar 2016 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 9895-11 nuevo artículo transitorio propuesto por la Comisión de Hacienda | abortion |

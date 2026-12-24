@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -18,7 +18,8 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (50): “Si” 46, “No” 4.
 By area (every vote): abortion: “Si” 5, “No” 1; assisted dying: “No” 1; sex-based rights: “Si” 18, “No” 2; parental rights and education: “Si” 2; free speech and civil liberties: “Si” 2; marriage and family: “Si” 10; surrogacy and embryology: “Si” 1; prostitution and trafficking: “Si” 7; organ donation: “Si” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +35,7 @@ The latest 20:
 | 22 Mar 2023 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en el ser humano, su ge… | surrogacy and embryology, tier 1 |
 | 25 Oct 2022 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación enmiendas acordadas por mayoría formuladas al proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos… | marriage and family, tier 2 |
 | 28 Sep 2022 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación del proyecto de acuerdo que modifica el Reglamento del Senado con el objeto de crear la Comisión Permanente de la Mujer y la Igu… | sex-based rights, tier 2 |
-| 7 Dec 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitaci… | marriage and family, tier 1 |
+| 7 Dec 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación del informe de la Comisión Mixta, constituida para resolver las divergencias suscitadas entre ambas Cámaras durante la tramitaci… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 | 29 Sep 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación de los literales b) y c) del artículo 5° proyecto de ley que modifica la ley Nº14.908, Sobre abandono de familia y pago de pensi… | marriage and family, tier 2 |
 | 29 Sep 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Rechazo de indicación formulada al artículo 36, que modifica el número 18 del artículo 1 del proyecto de ley que modifica la ley Nº14.908,… | marriage and family, tier 2 |
 | 8 Sep 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación en general y en particular del proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 18.290, de Tránsito, a… | parental rights and education, tier 2 |
@@ -43,7 +44,7 @@ The latest 20:
 | 3 Aug 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación de frase que incorpora el ordinal ii) de la letra b) del número 22 del proyecto de ley, iniciado en Moción de los Honorables Sen… · their vote meant: to pass the text “Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 3 Aug 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación del inciso cuarto, del artículo 4 del número 8 del proyecto de ley, iniciado en Moción de los Honorables Senadores señor Insulza… · their vote meant: to pass the text “Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
 | 3 Aug 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Rechazo del artículo 3 ter, contenido en el número 6 del artículo primero del proyecto de ley, iniciado en Moción de los Honorables Senador… · their vote meant: to pass the text “Proyecto de ley que modifica y fortalece la ley N° 20.609, que establece medidas contra…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 21 Jul 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación de los artículos relativos a filiación y adopción respecto de los cuales se pidió votación separada del proyecto de ley que modi… · their vote meant: to approve the text “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 21 Jul 2021 | Si | Partido Demócrata Cristiano (on the day, BCN) | Aprobación de los artículos relativos a filiación y adopción respecto de los cuales se pidió votación separada del proyecto de ley que modi… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Modifica diversos cuerpos legales para regular, en igualdad de condiciones, el matrimonio…” in its articles (after its approval in general) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
 30 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

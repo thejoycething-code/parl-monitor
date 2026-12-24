@@ -21,7 +21,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (291): “Afirmativo” 221, “En Contra” 66, “Abstención” 4.
 By area (every vote): abortion: “Afirmativo” 35, “En Contra” 11; assisted dying: “Afirmativo” 42, “En Contra” 16; sex-based rights: “Afirmativo” 78, “En Contra” 8, “Abstención” 2; parental rights and education: “Afirmativo” 5, “En Contra” 2; free speech and civil liberties: “Afirmativo” 15, “En Contra” 10, “Abstención” 1; religious freedom: “Afirmativo” 2, “En Contra” 2; marriage and family: “Afirmativo” 24, “En Contra” 18; prostitution and trafficking: “Afirmativo” 27, “En Contra” 3, “Abstención” 1; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 219 vote(s): with their party's majority 219, against it 0.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 21, against us 48 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 12, against us 41 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -29,21 +29,21 @@ The latest 20:
 |---|---|---|---|---|
 | 19 Jan 2022 | Afirmativo | RD (on the day, militancias) | Boletín N° 14665-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… | sex-based rights, tier 2 |
 | 19 Jan 2022 | Abstención | RD (on the day, militancias) | Boletín N° 10787-06 | prostitution and trafficking |
-| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. | marriage and family |
+| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 23 Nov 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11422-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 12 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 12038-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 23 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14132-07 Artículo único del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género, en su segundo in… | sex-based rights, tier 2 |
 | 23 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 11024-07 | assisted dying |
 | 22 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 7341-15 Modificaciones del Senado al proyecto de ley, originado en mociones refundidas, que “Modifica la ley N° 18.290, de Tráns… | parental rights and education, tier 2 |
-| 9 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protecció… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death (read by the free session judge) | assisted dying, tier 1 |
+| 9 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protecció… · their vote meant: voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death (read by the free session judge) | assisted dying, tier 1 |
 | 1 Sep 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14074-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 18 Aug 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 13679-07 En votación particular el texto propuesto por la Comisión de Mujeres y Equidad de Género, tanto en su primer como en su… | sex-based rights, prostitution and trafficking, tier 2 |
 | 17 Aug 2021 | Afirmativo | RD (on the day, militancias) | Boletín N° 14159-11 Proposición de la Comisión Mixta recaída en el proyecto de ley, iniciado en moción, que “Establece un estándar especial… | abortion, tier 2 |

@@ -24,7 +24,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (337): “Afirmativo” 268, “En Contra” 67, “Abstención” 2.
 By area (every vote): abortion: “Afirmativo” 53, “En Contra” 8; assisted dying: “Afirmativo” 38, “En Contra” 16, “Abstención” 1; sex-based rights: “Afirmativo” 87, “En Contra” 14; parental rights and education: “Afirmativo” 11, “En Contra” 4, “Abstención” 1; free speech and civil liberties: “Afirmativo” 23, “En Contra” 4; religious freedom: “Afirmativo” 3, “En Contra” 2; marriage and family: “Afirmativo” 32, “En Contra” 20; prostitution and trafficking: “Afirmativo” 31, “En Contra” 5; organ donation: “Afirmativo” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 333 vote(s): with their party's majority 315, against it 18.
-With us or against us, on the 79 recorded vote(s) with a verdict: with us 28, against us 51 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 66 recorded vote(s) with a verdict: with us 22, against us 44 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -35,16 +35,16 @@ The latest 20:
 | 13 Dec 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14440-07 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, prostitution and trafficking |
 | 30 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 12038-34 Texto del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su primer informe. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
 | 30 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
-| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. | marriage and family |
+| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 23 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 11422-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 4 Nov 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14609-05 Resto de la Partida 27, MINISTERIO DE LA MUJER Y LA EQUIDAD DE GÉNERO | sex-based rights, tier 2 |
 | 4 Nov 2021 | En Contra | PPD (on the day, militancias) | Boletín N° 14609-05 Indicación N° 4 Partida 27 del diputado Jackson Giorgio y otros - Votación Separada Partida 27 MINISTERIO DE LA MUJER Y… | sex-based rights, tier 2 |
 | 12 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | Afirmativo | PPD (on the day, militancias) | Boletín N° 12038-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |

@@ -24,7 +24,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (305): “Afirmativo” 188, “En Contra” 106, “Abstención” 11.
 By area (every vote): abortion: “En Contra” 28, “Afirmativo” 19, “Abstención” 3; assisted dying: “Afirmativo” 26, “En Contra” 26, “Abstención” 1; sex-based rights: “Afirmativo” 33, “En Contra” 27, “Abstención” 6; parental rights and education: “Afirmativo” 12, “En Contra” 9, “Abstención” 1; free speech and civil liberties: “Afirmativo” 7; religious freedom: “Afirmativo” 19, “En Contra” 8; marriage and family: “Afirmativo” 57, “En Contra” 18, “Abstención” 1; prostitution and trafficking: “Afirmativo” 34, “Abstención” 1; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 293 vote(s): with their party's majority 289, against it 4.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 64, against us 13 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 55, against us 8 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,14 +36,14 @@ The latest 20:
 | 7 Dec 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Proposición de la Comisión Mixta recaída en el proyecto de ley, originado en mensaje, que “Modifica diversos cuerpos le… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected the joint committee's final text of the bill allowing same-sex couples to marry on equal terms by changing several laws (read by the free session judge) | marriage and family, tier 1 |
 | 30 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 12038-34 Texto del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su primer informe. · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
 | 30 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
-| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. | marriage and family |
+| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 23 Nov 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 11422-07 · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 12 Oct 2021 | Abstención | UDI (on the day, militancias) | Boletín N° 12148-11 | abortion |
 | 5 Oct 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | En Contra | UDI (on the day, militancias) | Boletín N° 12038-34 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |

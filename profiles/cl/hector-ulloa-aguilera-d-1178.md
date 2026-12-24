@@ -15,11 +15,11 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - IND (Independientes): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (249)
+## Votes on our ground (254)
 
-Recorded positions (249): “Afirmativo” 204, “En Contra” 31, “Abstención” 12, “No Vota” 2.
-By area (every vote): abortion: “Afirmativo” 9, “En Contra” 4, “Abstención” 1; assisted dying: “Afirmativo” 1; gender medicine and children: “En Contra” 7, “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 56, “En Contra” 14, “Abstención” 1; parental rights and education: “Afirmativo” 79, “En Contra” 3, “Abstención” 1; free speech and civil liberties: “Afirmativo” 28, “En Contra” 2, “Abstención” 1; religious freedom: “Afirmativo” 3, “Abstención” 1; marriage and family: “Afirmativo” 16, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 5, “En Contra” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 27, “Abstención” 6, “En Contra” 6.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 15, against us 6 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (254): “Afirmativo” 209, “En Contra” 31, “Abstención” 12, “No Vota” 2.
+By area (every vote): abortion: “Afirmativo” 10, “En Contra” 4, “Abstención” 1; assisted dying: “Afirmativo” 1; gender medicine and children: “En Contra” 7, “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 56, “En Contra” 14, “Abstención” 1; parental rights and education: “Afirmativo” 79, “En Contra” 3, “Abstención” 1; free speech and civil liberties: “Afirmativo” 30, “En Contra” 2, “Abstención” 1; religious freedom: “Afirmativo” 4, “Abstención” 1; marriage and family: “Afirmativo” 16, “En Contra” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 6, “En Contra” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 27, “Abstención” 6, “En Contra” 6.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 18, against us 11 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,11 +46,11 @@ The latest 20:
 | 12 Nov 2026 | En Contra | IND (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | En Contra | IND (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, tier 2 |
 
-229 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+234 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 121 of 125 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-12-16.
+- **Plenary**: present at 125 of 129 sitting(s) (4 excused or with a reason given), 2026-01-05 to 2026-12-22.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -22,7 +22,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (348): “Afirmativo” 230, “En Contra” 106, “Abstención” 12.
 By area (every vote): abortion: “Afirmativo” 38, “En Contra” 22, “Abstención” 3; assisted dying: “Afirmativo” 28, “En Contra” 24, “Abstención” 2; sex-based rights: “Afirmativo” 39, “En Contra” 39, “Abstención” 6; parental rights and education: “Afirmativo” 16, “En Contra” 10; free speech and civil liberties: “Afirmativo” 18, “En Contra” 5, “Abstención” 1; religious freedom: “Afirmativo” 19, “En Contra” 6; marriage and family: “Afirmativo” 58, “En Contra” 8, “Abstención” 1; prostitution and trafficking: “Afirmativo” 33, “Abstención” 1, “En Contra” 1; organ donation: “Afirmativo” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 333, against it 3.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 60, against us 14 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 44, against us 9 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -30,7 +30,7 @@ The latest 20:
 |---|---|---|---|---|
 | 12 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | RN (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | En Contra | RN (on the day, militancias) | Boletín N° 12038-34 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |

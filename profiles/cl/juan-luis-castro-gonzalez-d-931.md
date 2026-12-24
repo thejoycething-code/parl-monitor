@@ -22,7 +22,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (337): “Afirmativo” 273, “En Contra” 62, “Abstención” 2.
 By area (every vote): abortion: “Afirmativo” 49, “En Contra” 7, “Abstención” 1; assisted dying: “Afirmativo” 45, “En Contra” 9; sex-based rights: “Afirmativo” 80, “En Contra” 8, “Abstención” 1; parental rights and education: “Afirmativo” 18, “En Contra” 4; free speech and civil liberties: “Afirmativo” 21, “En Contra” 8; religious freedom: “Afirmativo” 17, “En Contra” 8; marriage and family: “Afirmativo” 41, “En Contra” 25; prostitution and trafficking: “Afirmativo” 29, “En Contra” 3; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 333 vote(s): with their party's majority 323, against it 10.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 19, against us 58 (77 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 16, against us 46 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,10 +31,10 @@ The latest 20:
 | 13 Dec 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 14440-07 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, prostitution and trafficking |
 | 30 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 12038-34 Texto del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su primer informe. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
 | 30 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
-| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. | marriage and family |
+| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 23 Nov 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 11422-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 12 Oct 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 4 Oct 2021 | Afirmativo | PS (on the day, militancias) | Boletín N° 12245-18 | marriage and family |

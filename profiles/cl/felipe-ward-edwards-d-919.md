@@ -33,8 +33,8 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | UDI (on the day, militancias) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
 | 2 Aug 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
-| 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
-| 2 May 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
+| 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 2 May 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 | 3 Jan 2017 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10009-11 | organ donation |
 | 11 Aug 2016 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10682-10 | free speech and civil liberties |
 | 4 Aug 2016 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10009-11 | organ donation |

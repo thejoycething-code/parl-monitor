@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -19,7 +19,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (10): “Si” 9, “No” 1.
 By area (every vote): abortion: “Si” 1; assisted dying: “No” 1; sex-based rights: “Si” 4; parental rights and education: “Si” 1; free speech and civil liberties: “Si” 1; marriage and family: “Si” 1; surrogacy and embryology: “Si” 2; prostitution and trafficking: “Si” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -29,7 +29,7 @@ Every vote:
 | 29 Jan 2025 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, iniciado en Moción de los Honorables Senadores señoras Núñez y Órdenes, y señores Castro González, Gahona y Macaya, en pri… | surrogacy and embryology, tier 2 |
 | 24 Jan 2024 | No | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, que regula el cumplimiento alternativo de penas privativas de libertad, para condenados que padezcan enfermedad terminal o… | assisted dying, tier 2 |
 | 10 Jan 2024 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código Civil y otras leyes, regulando el régimen patrimonial de la soci… | sex-based rights, marriage and family, tier 2 |
-| 3 Jan 2024 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… | free speech and civil liberties, tier 2 |
+| 3 Jan 2024 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de Ley que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales. (Bol… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 12 Dec 2023 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que modifica el Código del Trabajo y otros cuerpos legales, en materia de prevención, i… | prostitution and trafficking |
 | 14 Nov 2023 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica el Título II del Libro II del Código del Trabajo De la protección a la mate… | abortion, tier 2 |
 | 18 Apr 2023 | Si | Partido Demócrata Cristiano (on the day, BCN) | Proyecto de reforma constitucional, en primer trámite constitucional, que modifica la Carta Fundamental, en materia de paridad en el Consej… | sex-based rights, tier 2 |

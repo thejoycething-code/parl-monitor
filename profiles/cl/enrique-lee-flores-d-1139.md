@@ -16,11 +16,11 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PRI (Partido Regionalista Independiente): 11 March 2022 to 28 August 2024 (the Cámara's militancias)
 - IND (Independientes): 29 August 2024 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (195)
+## Votes on our ground (198)
 
-Recorded positions (195): “Afirmativo” 88, “Abstención” 59, “En Contra” 41, “No Vota” 7.
-By area (every vote): abortion: “Afirmativo” 7, “Abstención” 4, “En Contra” 3; gender medicine and children: “No Vota” 3, “Abstención” 2; sex-based rights: “Afirmativo” 35, “Abstención” 17, “En Contra” 4, “No Vota” 4; parental rights and education: “Abstención” 33, “En Contra” 23, “Afirmativo” 17, “No Vota” 1; free speech and civil liberties: “En Contra” 12, “Afirmativo” 8, “Abstención” 1, “No Vota” 1; religious freedom: “Abstención” 1, “Afirmativo” 1, “No Vota” 1; marriage and family: “Afirmativo” 12, “Abstención” 2; prostitution and trafficking: “Afirmativo” 25, “Abstención” 2.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (198): “Afirmativo” 91, “Abstención” 59, “En Contra” 41, “No Vota” 7.
+By area (every vote): abortion: “Afirmativo” 7, “Abstención” 4, “En Contra” 3; gender medicine and children: “No Vota” 3, “Abstención” 2; sex-based rights: “Afirmativo” 35, “Abstención” 17, “En Contra” 4, “No Vota” 4; parental rights and education: “Abstención” 33, “En Contra” 23, “Afirmativo” 17, “No Vota” 1; free speech and civil liberties: “En Contra” 12, “Afirmativo” 9, “Abstención” 1, “No Vota” 1; religious freedom: “Afirmativo” 2, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 12, “Abstención” 2; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 25, “Abstención” 2.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 12, against us 4 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 20 Jan 2026 | Abstención | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Abstención | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-175 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+178 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

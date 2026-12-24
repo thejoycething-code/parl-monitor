@@ -18,12 +18,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 11 March 2022 to 6 March 2023 (the Cámara's militancias)
 - PAH (Partido Acción Humanista): 7 March 2023 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (423)
+## Votes on our ground (428)
 
-Recorded positions (423): “Afirmativo” 338, “En Contra” 76, “No Vota” 9.
-By area (every vote): abortion: “Afirmativo” 25, “En Contra” 10; assisted dying: “Afirmativo” 41, “En Contra” 17; gender medicine and children: “En Contra” 4, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 108, “En Contra” 17, “No Vota” 4; parental rights and education: “Afirmativo” 75, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 40, “En Contra” 5; religious freedom: “Afirmativo” 2, “En Contra” 1, “No Vota” 1; marriage and family: “Afirmativo” 30, “En Contra” 19, “No Vota” 4; prostitution and trafficking: “Afirmativo” 40, “En Contra” 10; organ donation: “Afirmativo” 1.
+Recorded positions (428): “Afirmativo” 342, “En Contra” 77, “No Vota” 9.
+By area (every vote): abortion: “Afirmativo” 26, “En Contra” 10; assisted dying: “Afirmativo” 41, “En Contra” 17; gender medicine and children: “En Contra” 4, “Afirmativo” 2, “No Vota” 1; sex-based rights: “Afirmativo” 108, “En Contra” 17, “No Vota” 4; parental rights and education: “Afirmativo” 75, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 41, “En Contra” 6; religious freedom: “Afirmativo” 3, “En Contra” 1, “No Vota” 1; marriage and family: “Afirmativo” 30, “En Contra” 19, “No Vota” 4; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 40, “En Contra” 10; organ donation: “Afirmativo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
-With us or against us, on the 71 recorded vote(s) with a verdict: with us 29, against us 42 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 23, against us 36 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | PAH (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-403 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

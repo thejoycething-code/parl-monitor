@@ -21,7 +21,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (269): “Afirmativo” 215, “En Contra” 47, “Abstención” 7.
 By area (every vote): abortion: “Afirmativo” 42, “En Contra” 4, “Abstención” 2; assisted dying: “Afirmativo” 40, “En Contra” 17; sex-based rights: “Afirmativo” 84, “En Contra” 7, “Abstención” 4; parental rights and education: “Afirmativo” 5, “En Contra” 1; free speech and civil liberties: “Afirmativo” 8; religious freedom: “Afirmativo” 4, “En Contra” 2; marriage and family: “Afirmativo” 19, “En Contra” 18, “Abstención” 1; prostitution and trafficking: “Afirmativo” 22, “En Contra” 1; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 260 vote(s): with their party's majority 258, against it 2.
-With us or against us, on the 71 recorded vote(s) with a verdict: with us 21, against us 50 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 13, against us 39 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +36,7 @@ The latest 20:
 | 4 Nov 2021 | En Contra | PC (on the day, militancias) | Boletín N° 14609-05 Indicación N° 4 Partida 27 del diputado Jackson Giorgio y otros - Votación Separada Partida 27 MINISTERIO DE LA MUJER Y… | sex-based rights, tier 2 |
 | 12 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | Afirmativo | PC (on the day, militancias) | Boletín N° 12038-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |

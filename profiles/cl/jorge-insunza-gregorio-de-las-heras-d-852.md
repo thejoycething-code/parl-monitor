@@ -21,13 +21,13 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (23): “Afirmativo” 19, “En Contra” 4.
 By area (every vote): abortion: “Afirmativo” 2; sex-based rights: “Afirmativo” 8, “En Contra” 3; parental rights and education: “En Contra” 1; free speech and civil liberties: “Afirmativo” 1; religious freedom: “Afirmativo” 3; marriage and family: “Afirmativo” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 21 Apr 2015 | Afirmativo | PPD (on the day, militancias) | Boletín N° 10002-07 | free speech and civil liberties |
+| 21 Apr 2015 | Afirmativo | PPD (on the day, militancias) | Boletín N° 10002-07 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 28 Jan 2015 | Afirmativo | PPD (on the day, militancias) | Boletín N° 9287-06 | sex-based rights |
 | 5 Nov 2014 | Afirmativo | PPD (on the day, militancias) | Boletín N° 9603-13 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 5 Nov 2014 | Afirmativo | PPD (on the day, militancias) | Boletín N° 9603-13 Indicación de los diputados señores Saffirio, León, Arriagada, Torres y de la diputada señora Provoste para agregar en e… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |

@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 19 April 2023 to 16 March 2025 (the Cámara's militancias)
 - PSC (Partido Social Cristiano): 17 March 2025 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (180)
+## Votes on our ground (184)
 
-Recorded positions (180): “Afirmativo” 92, “En Contra” 63, “Abstención” 20, “No Vota” 5.
-By area (every vote): abortion: “Afirmativo” 13, “En Contra” 1; gender medicine and children: “Afirmativo” 5, “Abstención” 1, “En Contra” 1; sex-based rights: “Afirmativo” 43, “Abstención” 8, “En Contra” 6, “No Vota” 4; parental rights and education: “En Contra” 41, “Afirmativo” 9, “Abstención” 6; free speech and civil liberties: “En Contra” 11, “Afirmativo” 8, “Abstención” 1, “No Vota” 1; religious freedom: “Afirmativo” 3, “Abstención” 1; marriage and family: “Afirmativo” 9, “Abstención” 2, “No Vota” 2, “En Contra” 1; prostitution and trafficking: “Afirmativo” 24, “En Contra” 3, “Abstención” 2.
+Recorded positions (184): “Afirmativo” 95, “En Contra” 63, “Abstención” 21, “No Vota” 5.
+By area (every vote): abortion: “Afirmativo” 13, “En Contra” 1; gender medicine and children: “Afirmativo” 5, “Abstención” 1, “En Contra” 1; sex-based rights: “Afirmativo” 43, “Abstención” 8, “En Contra” 6, “No Vota” 4; parental rights and education: “En Contra” 41, “Afirmativo” 9, “Abstención” 6; free speech and civil liberties: “En Contra” 11, “Afirmativo” 9, “Abstención” 2, “No Vota” 1; religious freedom: “Afirmativo” 4, “Abstención” 1; marriage and family: “Afirmativo” 9, “Abstención” 2, “No Vota” 2, “En Contra” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 24, “En Contra” 3, “Abstención” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 99 vote(s): with their party's majority 96, against it 3.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 16, against us 4 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | En Contra | PSC (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | En Contra | PSC (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-160 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

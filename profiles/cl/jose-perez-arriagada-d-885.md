@@ -25,7 +25,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (293): “Afirmativo” 238, “En Contra” 43, “Abstención” 12.
 By area (every vote): abortion: “Afirmativo” 38, “En Contra” 6, “Abstención” 4; assisted dying: “Afirmativo” 8, “Abstención” 2; sex-based rights: “Afirmativo” 68, “En Contra” 19, “Abstención” 5; parental rights and education: “Afirmativo” 18, “En Contra” 6; free speech and civil liberties: “Afirmativo” 16, “En Contra” 3, “Abstención” 2; religious freedom: “Afirmativo” 21, “En Contra” 5; marriage and family: “Afirmativo” 55, “En Contra” 9; prostitution and trafficking: “Afirmativo” 40, “En Contra” 3, “Abstención” 1; organ donation: “Afirmativo” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 276 vote(s): with their party's majority 267, against it 9.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 30, against us 21 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 25, against us 24 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,13 +37,13 @@ The latest 20:
 | 30 Nov 2021 | Abstención | PR (on the day, militancias) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… | abortion, sex-based rights, tier 2 |
 | 12 Oct 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 28 Sep 2021 | Abstención | PR (on the day, militancias) | Boletín N° 12038-34 | abortion |
 | 23 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14132-07 Artículo único del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género, en su segundo in… | sex-based rights, tier 2 |
 | 23 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 11024-07 | assisted dying |
 | 22 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 7341-15 Modificaciones del Senado al proyecto de ley, originado en mociones refundidas, que “Modifica la ley N° 18.290, de Tráns… | parental rights and education, tier 2 |
-| 9 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protecció… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death (read by the free session judge) | assisted dying, tier 1 |
+| 9 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 12507-11 Modificaciones incorporadas por el Senado en el proyecto de ley, iniciado en mensaje, sobre “Reconocimiento y protecció… · their vote meant: voting Yes approved the Senate's amendments to the bill on rights for people with terminal illnesses and a good death (read by the free session judge) | assisted dying, tier 1 |
 | 1 Sep 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14074-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 18 Aug 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 13679-07 En votación particular el texto propuesto por la Comisión de Mujeres y Equidad de Género, tanto en su primer como en su… | sex-based rights, prostitution and trafficking, tier 2 |
 | 17 Aug 2021 | Afirmativo | PR (on the day, militancias) | Boletín N° 14159-11 Proposición de la Comisión Mixta recaída en el proyecto de ley, iniciado en moción, que “Establece un estándar especial… | abortion, tier 2 |

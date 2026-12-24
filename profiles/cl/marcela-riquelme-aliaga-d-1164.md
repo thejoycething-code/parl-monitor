@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - FA (Frente Amplio): 3 July 2024 to 10 June 2025 (the Cámara's militancias)
 - IND (Independientes): 11 June 2025 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (196)
+## Votes on our ground (200)
 
-Recorded positions (196): “Afirmativo” 169, “En Contra” 18, “No Vota” 6, “Abstención” 3.
-By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; gender medicine and children: “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 48, “En Contra” 10, “No Vota” 2, “Abstención” 1; parental rights and education: “Afirmativo” 71, “En Contra” 2, “No Vota” 1; free speech and civil liberties: “Afirmativo” 22, “Abstención” 1; religious freedom: “Afirmativo” 2, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 9, “Abstención” 2, “En Contra” 1, “No Vota” 1; prostitution and trafficking: “Afirmativo” 23, “En Contra” 6.
+Recorded positions (200): “Afirmativo” 172, “En Contra” 19, “No Vota” 6, “Abstención” 3.
+By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; gender medicine and children: “En Contra” 2, “No Vota” 2; sex-based rights: “Afirmativo” 48, “En Contra” 10, “No Vota” 2, “Abstención” 1; parental rights and education: “Afirmativo” 71, “En Contra” 2, “No Vota” 1; free speech and civil liberties: “Afirmativo” 23, “Abstención” 1, “En Contra” 1; religious freedom: “Afirmativo” 3, “Abstención” 1, “No Vota” 1; marriage and family: “Afirmativo” 9, “Abstención” 2, “En Contra” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 23, “En Contra” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 12, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 14, against us 7 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+180 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

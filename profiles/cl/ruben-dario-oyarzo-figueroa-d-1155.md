@@ -16,12 +16,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PDG (Partido de la Gente): 11 March 2022 to 15 April 2024 (the Cámara's militancias)
 - IND (Independientes): 16 April 2024 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (204)
+## Votes on our ground (209)
 
-Recorded positions (204): “Afirmativo” 159, “En Contra” 23, “Abstención” 20, “No Vota” 2.
-By area (every vote): abortion: “Afirmativo” 13, “Abstención” 1; gender medicine and children: “Afirmativo” 3, “En Contra” 3, “Abstención” 1; sex-based rights: “Afirmativo” 46, “Abstención” 12, “En Contra” 6, “No Vota” 1; parental rights and education: “Afirmativo” 58, “En Contra” 16; free speech and civil liberties: “Afirmativo” 21, “Abstención” 1, “No Vota” 1; religious freedom: “Afirmativo” 4; marriage and family: “Afirmativo” 10, “Abstención” 3; prostitution and trafficking: “Afirmativo” 22, “Abstención” 6, “En Contra” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 93 vote(s): with their party's majority 92, against it 1.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (209): “Afirmativo” 162, “En Contra” 23, “Abstención” 22, “No Vota” 2.
+By area (every vote): abortion: “Afirmativo” 13, “Abstención” 2; gender medicine and children: “Afirmativo” 3, “En Contra” 3, “Abstención” 1; sex-based rights: “Afirmativo” 46, “Abstención” 12, “En Contra” 6, “No Vota” 1; parental rights and education: “Afirmativo” 58, “En Contra” 16; free speech and civil liberties: “Afirmativo” 22, “Abstención” 2, “No Vota” 1; religious freedom: “Afirmativo” 5; marriage and family: “Afirmativo” 10, “Abstención” 3; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 22, “Abstención” 6, “En Contra” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 94 vote(s): with their party's majority 93, against it 1.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 17, against us 6 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | IND (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-184 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+189 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

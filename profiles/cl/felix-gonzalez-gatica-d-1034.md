@@ -18,11 +18,11 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - IND (Independientes): 3 July 2024 to 11 August 2025 (the Cámara's militancias)
 - PEV (Partido Ecologista Verde): 12 August 2025 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (419)
+## Votes on our ground (424)
 
-Recorded positions (419): “Afirmativo” 343, “En Contra” 68, “Abstención” 5, “No Vota” 3.
-By area (every vote): abortion: “Afirmativo” 19, “En Contra” 5, “Abstención” 2; assisted dying: “Afirmativo” 41, “En Contra” 17; gender medicine and children: “Afirmativo” 3, “En Contra” 3; sex-based rights: “Afirmativo” 103, “En Contra” 15, “No Vota” 1; parental rights and education: “Afirmativo” 71, “En Contra” 6, “No Vota” 2; free speech and civil liberties: “Afirmativo” 40, “En Contra” 5, “Abstención” 2; religious freedom: “Afirmativo” 6, “En Contra” 2; marriage and family: “Afirmativo” 36, “En Contra” 20; prostitution and trafficking: “Afirmativo” 41, “En Contra” 5, “Abstención” 1; organ donation: “Afirmativo” 2.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 36, against us 44 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (424): “Afirmativo” 347, “En Contra” 69, “Abstención” 5, “No Vota” 3.
+By area (every vote): abortion: “Afirmativo” 20, “En Contra” 5, “Abstención” 2; assisted dying: “Afirmativo” 41, “En Contra” 17; gender medicine and children: “Afirmativo” 3, “En Contra” 3; sex-based rights: “Afirmativo” 103, “En Contra” 15, “No Vota” 1; parental rights and education: “Afirmativo” 71, “En Contra” 6, “No Vota” 2; free speech and civil liberties: “Afirmativo” 41, “En Contra” 6, “Abstención” 2; religious freedom: “Afirmativo” 7, “En Contra” 2; marriage and family: “Afirmativo” 36, “En Contra” 20; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 41, “En Contra” 5, “Abstención” 1; organ donation: “Afirmativo” 2.
+With us or against us, on the 63 recorded vote(s) with a verdict: with us 28, against us 35 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | PEV (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | PEV (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-399 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+404 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

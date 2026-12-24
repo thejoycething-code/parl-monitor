@@ -15,12 +15,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PREP (Partido Republicano): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 - PREP (Partido Republicano): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (239)
+## Votes on our ground (244)
 
-Recorded positions (239): “En Contra” 139, “Afirmativo” 72, “Abstención” 15, “No Vota” 13.
-By area (every vote): abortion: “En Contra” 8, “Afirmativo” 4; assisted dying: “En Contra” 1; gender medicine and children: “Afirmativo” 10, “En Contra” 2; sex-based rights: “En Contra” 29, “Afirmativo” 22, “Abstención” 7, “No Vota” 5; parental rights and education: “En Contra” 74, “Afirmativo” 6, “No Vota” 3; free speech and civil liberties: “En Contra” 16, “Afirmativo” 8, “No Vota” 4, “Abstención” 3; religious freedom: “Afirmativo” 2, “No Vota” 1; marriage and family: “Afirmativo” 9, “En Contra” 7, “No Vota” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 4, “No Vota” 3; prostitution and trafficking: “Afirmativo” 23, “Abstención” 8, “En Contra” 8.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 211 vote(s): with their party's majority 211, against it 0.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 15, against us 4 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (244): “En Contra” 141, “Afirmativo” 74, “Abstención” 16, “No Vota” 13.
+By area (every vote): abortion: “En Contra” 9, “Afirmativo” 4; assisted dying: “En Contra” 1; gender medicine and children: “Afirmativo” 10, “En Contra” 2; sex-based rights: “En Contra” 29, “Afirmativo” 22, “Abstención” 7, “No Vota” 5; parental rights and education: “En Contra” 74, “Afirmativo” 6, “No Vota” 3; free speech and civil liberties: “En Contra” 17, “Afirmativo” 9, “No Vota” 4, “Abstención” 3; religious freedom: “Afirmativo” 3, “No Vota” 1; marriage and family: “Afirmativo” 9, “En Contra” 7, “No Vota” 2, “Abstención” 1; surrogacy and embryology: “Afirmativo” 4, “No Vota” 3, “Abstención” 1; prostitution and trafficking: “Afirmativo” 23, “Abstención” 8, “En Contra” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 215 vote(s): with their party's majority 215, against it 0.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 19, against us 6 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,11 +47,11 @@ The latest 20:
 | 12 Nov 2026 | Afirmativo | PREP (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | Afirmativo | PREP (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, tier 2 |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+224 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 109 of 125 sitting(s) (15 excused or with a reason given), 2026-01-05 to 2026-12-16.
+- **Plenary**: present at 113 of 129 sitting(s) (15 excused or with a reason given), 2026-01-05 to 2026-12-22.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

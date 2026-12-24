@@ -34,7 +34,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | IND (on the day, militancias) | Boletín N° 9245-07 22 que pasaría a ser 23 con la salvedad de su inciso cuarto. | prostitution and trafficking |
 | 9 Aug 2017 | Afirmativo | IND (on the day, militancias) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
 | 2 Aug 2017 | En Contra | IND (on the day, militancias) | Boletín N° 9895-11 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
-| 2 May 2017 | En Contra | AMPL (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… | abortion, tier 2 |
+| 2 May 2017 | En Contra | AMPL (on the day, militancias) | Boletín N° 10315-18 inciso segundo del artículo 8 que pasaría a ser 9, con la siguiente indicación renovada por el Ejecutivo: Para modifica… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 | 3 Jan 2017 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 10009-11 | organ donation |
 | 11 Aug 2016 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 10682-10 | free speech and civil liberties |
 | 12 Apr 2016 | Afirmativo | AMPL (on the day, militancias) | Boletín N° 7606-07 Artículo único con indicación. | prostitution and trafficking |

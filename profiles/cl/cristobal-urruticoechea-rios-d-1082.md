@@ -19,12 +19,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PNL (Partido Nacional Libertario): 18 June 2025 to 10 March 2026 (the Cámara's militancias)
 - PNL (Partido Nacional Libertario): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (431)
+## Votes on our ground (435)
 
-Recorded positions (431): “En Contra” 192, “Afirmativo” 182, “Abstención” 31, “No Vota” 26.
-By area (every vote): abortion: “Afirmativo” 16, “En Contra” 13, “Abstención” 2; assisted dying: “Afirmativo” 27, “En Contra” 26, “Abstención” 4, “No Vota” 1; gender medicine and children: “No Vota” 6, “Afirmativo” 4, “En Contra” 2; sex-based rights: “En Contra” 43, “Afirmativo” 40, “Abstención” 18, “No Vota” 6; parental rights and education: “En Contra” 75, “Afirmativo” 9, “Abstención” 1, “No Vota” 1; free speech and civil liberties: “Afirmativo” 27, “En Contra” 26, “Abstención” 1; religious freedom: “Afirmativo” 4, “Abstención” 1; marriage and family: “Afirmativo” 38, “En Contra” 13, “Abstención” 3, “No Vota” 3; surrogacy and embryology: “Afirmativo” 3, “No Vota” 2, “Abstención” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 36, “No Vota” 10, “Abstención” 7, “En Contra” 6; organ donation: “Afirmativo” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 321 vote(s): with their party's majority 320, against it 1.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 58, against us 11 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (435): “En Contra” 194, “Afirmativo” 184, “Abstención” 31, “No Vota” 26.
+By area (every vote): abortion: “Afirmativo” 16, “En Contra” 14, “Abstención” 2; assisted dying: “Afirmativo” 27, “En Contra” 26, “Abstención” 4, “No Vota” 1; gender medicine and children: “No Vota” 6, “Afirmativo” 4, “En Contra” 2; sex-based rights: “En Contra” 43, “Afirmativo” 40, “Abstención” 18, “No Vota” 6; parental rights and education: “En Contra” 75, “Afirmativo” 9, “Abstención” 1, “No Vota” 1; free speech and civil liberties: “Afirmativo” 28, “En Contra” 27, “Abstención” 1; religious freedom: “Afirmativo” 5, “Abstención” 1; marriage and family: “Afirmativo” 38, “En Contra” 13, “Abstención” 3, “No Vota” 3; surrogacy and embryology: “Afirmativo” 3, “No Vota” 2, “Abstención” 1, “En Contra” 1; prostitution and trafficking: “Afirmativo” 36, “No Vota” 10, “Abstención” 7, “En Contra” 6; organ donation: “Afirmativo” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 325 vote(s): with their party's majority 324, against it 1.
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 49, against us 7 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,11 +51,11 @@ The latest 20:
 | 12 Nov 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | No Vota | PNL (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… | gender medicine and children, tier 2 |
 
-411 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+415 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 121 of 125 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-12-16.
+- **Plenary**: present at 125 of 129 sitting(s) (3 excused or with a reason given), 2026-01-05 to 2026-12-22.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

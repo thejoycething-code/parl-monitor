@@ -27,7 +27,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (318): “Afirmativo” 203, “En Contra” 100, “Abstención” 15.
 By area (every vote): abortion: “Afirmativo” 29, “En Contra” 27, “Abstención” 2; assisted dying: “Afirmativo” 6, “Abstención” 2, “En Contra” 2; sex-based rights: “En Contra” 43, “Afirmativo” 41, “Abstención” 8; parental rights and education: “Afirmativo” 16, “En Contra” 9; free speech and civil liberties: “Afirmativo” 20, “En Contra” 9; religious freedom: “Afirmativo” 17, “En Contra” 8; marriage and family: “Afirmativo” 56, “En Contra” 11; prostitution and trafficking: “Afirmativo” 33, “Abstención” 5, “En Contra” 4; organ donation: “Afirmativo” 4, “Abstención” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 303 vote(s): with their party's majority 299, against it 4.
-With us or against us, on the 42 recorded vote(s) with a verdict: with us 35, against us 7 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 43 recorded vote(s) with a verdict: with us 35, against us 8 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 29 Jan 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 12192-25 1.- En votación el artículo 1, con las modificaciones propuestas tanto por la Comisión de Seguridad Ciudadana como por… | free speech and civil liberties |
 | 29 Jan 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 12192-25 inciso tercero del artículo 9°; los artículos 12 y 14 y los artículos 218 bis y 219, contenidos en los numerales 1) y 2… | free speech and civil liberties |
 | 29 Jan 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 12192-25 con la salvedad del inciso tercero del artículo 9°; de los artículos 12 y 14, y de los artículos 218 bis y 219, conteni… | free speech and civil liberties |
-| 21 Jan 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 13787-04 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
+| 21 Jan 2021 | Afirmativo | UDI (on the day, militancias) | Boletín N° 13787-04 | parental rights and education |
 
 298 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

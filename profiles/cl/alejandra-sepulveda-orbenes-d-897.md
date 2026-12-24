@@ -24,7 +24,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (355): “Afirmativo” 286, “En Contra” 64, “Abstención” 5.
 By area (every vote): abortion: “Afirmativo” 54, “En Contra” 6, “Abstención” 3; assisted dying: “Afirmativo” 41, “En Contra” 15; sex-based rights: “Afirmativo” 77, “En Contra” 12, “Abstención” 1; parental rights and education: “Afirmativo” 23, “En Contra” 4; free speech and civil liberties: “Afirmativo” 21, “En Contra” 8; religious freedom: “Afirmativo” 7, “En Contra” 2; marriage and family: “Afirmativo” 43, “En Contra” 17, “Abstención” 1; prostitution and trafficking: “Afirmativo” 29, “En Contra” 5, “Abstención” 1; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 149, against it 4.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 33, against us 47 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 26, against us 39 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,14 +34,14 @@ The latest 20:
 | 19 Jan 2022 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 10787-06 | prostitution and trafficking |
 | 30 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 12038-34 Texto del proyecto en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su primer informe. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
 | 30 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 12038-34 Artículo único del proyecto, en los términos propuestos por la Comisión de Mujeres y Equidad de Género en su segundo in… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, sex-based rights, tier 2 |
-| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. | marriage and family |
-| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. | marriage and family |
+| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Nuevo artículo 10 del proyecto, propuesto por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Artículo 5 del proyecto (6 del Senado), con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 Artículo 1 del proyecto, con las modificaciones propuestas por la Comisión de Constitución. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 artículos 6 y 7. · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 23 Nov 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 11422-07 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 12 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 12148-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 5 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 14218-35 | sex-based rights |
-| 5 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el proyecto de ley, originado en mensaje, que “Modifica la ley Nº14.908, S… | marriage and family, tier 2 |
 | 5 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 14077-18 Modificaciones incorporadas por el Senado en el artículo 36, contenido en el numeral 18 (que corresponde al número 11 d… | marriage and family |
 | 4 Oct 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 12245-18 | marriage and family |
 | 28 Sep 2021 | Afirmativo | FRVS (on the day, militancias) | Boletín N° 12038-34 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |

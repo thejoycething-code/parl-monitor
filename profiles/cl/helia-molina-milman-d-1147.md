@@ -15,12 +15,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - PPD (Partido Por la Democracia): 11 March 2022 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (163)
+## Votes on our ground (165)
 
-Recorded positions (163): “Afirmativo” 98, “No Vota” 40, “En Contra” 22, “Abstención” 3.
-By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; gender medicine and children: “En Contra” 4, “Afirmativo” 2, “Abstención” 1; sex-based rights: “Afirmativo” 36, “En Contra” 10, “Abstención” 2; parental rights and education: “No Vota” 38, “Afirmativo” 17, “Abstención” 1, “En Contra” 1; free speech and civil liberties: “Afirmativo” 18, “En Contra” 1; religious freedom: “Afirmativo” 3, “No Vota” 1; marriage and family: “Afirmativo” 10, “En Contra” 2, “Abstención” 1; prostitution and trafficking: “Afirmativo” 18, “En Contra” 7, “No Vota” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 85, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (165): “Afirmativo” 100, “No Vota” 40, “En Contra” 22, “Abstención” 3.
+By area (every vote): abortion: “Afirmativo” 10, “En Contra” 5; gender medicine and children: “En Contra” 4, “Afirmativo” 2, “Abstención” 1; sex-based rights: “Afirmativo” 36, “En Contra” 10, “Abstención” 2; parental rights and education: “No Vota” 38, “Afirmativo” 17, “Abstención” 1, “En Contra” 1; free speech and civil liberties: “Afirmativo” 19, “En Contra” 1; religious freedom: “Afirmativo” 3, “No Vota” 1; marriage and family: “Afirmativo” 10, “En Contra” 2, “Abstención” 1; prostitution and trafficking: “Afirmativo” 18, “En Contra” 7, “No Vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 86, against it 0.
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 8, against us 6 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 20 Jan 2026 | No Vota | PPD (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | No Vota | PPD (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-143 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

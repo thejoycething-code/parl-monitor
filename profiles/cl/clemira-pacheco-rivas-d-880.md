@@ -33,7 +33,7 @@ The latest 20:
 | 9 Aug 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 9245-07 con la salvedad de las normas que requieren quorum especial para su aprobación. | prostitution and trafficking |
 | 2 Aug 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 9895-11 · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
-| 20 Jul 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
+| 20 Jul 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 3 Jan 2017 | Afirmativo | PS (on the day, militancias) | Boletín N° 10009-11 | organ donation |
 | 1 Dec 2016 | Afirmativo | PS (on the day, militancias) | Boletín N° 10763-13 | marriage and family |
 | 4 Aug 2016 | Afirmativo | PS (on the day, militancias) | Boletín N° 10009-11 | organ donation |

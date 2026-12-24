@@ -8,7 +8,7 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 ## Length of service
 
-- Not in the service source read (cl-militancias, 17 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
+- Not in the service source read (cl-militancias, 24 December 2026: the Cámara's militancias (dated party spells it records for each sitting deputy's time in the chamber), joined end to end; senators not read): nothing is said about this member's service.
 
 ## Party history
 
@@ -18,7 +18,8 @@ Chile, Senado. From the parliamentary monitor's store; positions are as the reco
 
 Recorded positions (8): “Si” 7, “No” 1.
 By area (every vote): abortion: “Si” 1; assisted dying: “Si” 1; sex-based rights: “Si” 2; parental rights and education: “Si” 1; marriage and family: “No” 1; surrogacy and embryology: “Si” 1; prostitution and trafficking: “Si” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -31,7 +32,7 @@ Every vote:
 | 5 Apr 2023 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Proyecto de ley, en segundo trámite constitucional, que establece un régimen de protección, y reparación integral en favor de las víctimas… | sex-based rights, tier 2 |
 | 22 Mar 2023 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Proyecto de ley, en primer trámite constitucional, que modifica la ley N° 20.120, sobre la investigación científica en el ser humano, su ge… | surrogacy and embryology, tier 1 |
 | 25 Oct 2022 | No | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación enmiendas acordadas por mayoría formuladas al proyecto de ley, en segundo trámite constitucional, que modifica diversos cuerpos… | marriage and family, tier 2 |
-| 12 Oct 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… | parental rights and education, tier 2 |
+| 12 Oct 2022 | Si | Partido Unión Demócrata Independiente (on the day, BCN) | Aprobación del proyecto de ley que autoriza la búsqueda activa de casos en la comunidad y el diagnóstico precoz del Covid-19 en mayores de… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education, tier 2 |
 
 ## Committees and groups (4)
 

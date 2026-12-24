@@ -21,7 +21,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (118): “Afirmativo” 85, “En Contra” 33.
 By area (every vote): abortion: “En Contra” 23, “Afirmativo” 22; sex-based rights: “Afirmativo” 7; parental rights and education: “Afirmativo” 13, “En Contra” 7; free speech and civil liberties: “Afirmativo” 5, “En Contra” 1; religious freedom: “Afirmativo” 5; marriage and family: “Afirmativo” 13, “En Contra” 2; prostitution and trafficking: “Afirmativo” 24, “En Contra” 1; organ donation: “Afirmativo” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 118 vote(s): with their party's majority 115, against it 3.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 19, against us 1 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 21, against us 1 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -29,7 +29,7 @@ The latest 20:
 |---|---|---|---|---|
 | 2 Aug 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 incisos cuarto, quinto y sexto del artículo 119 del Código Sanitario contenidos en el número 1) del artículo 1°. | abortion |
-| 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… | abortion |
+| 20 Jul 2017 | En Contra | UDI (on the day, militancias) | Boletín N° 9895-11 En votación las enmiendas incorporadas en el Senado, con la salvedad de los incisos cuarto, quinto y sexto del artículo… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 1 Dec 2016 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10763-13 | marriage and family |
 | 11 Aug 2016 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10682-10 | free speech and civil liberties |
 | 4 Aug 2016 | Afirmativo | UDI (on the day, militancias) | Boletín N° 10009-11 | organ donation |

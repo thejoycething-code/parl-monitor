@@ -17,12 +17,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - RD (Revolución Democrática): 11 March 2022 to 2 July 2024 (the Cámara's militancias)
 - FA (Frente Amplio): 3 July 2024 to 10 March 2026 (the Cámara's militancias)
 
-## Votes on our ground (339)
+## Votes on our ground (341)
 
-Recorded positions (339): “Afirmativo” 273, “En Contra” 62, “No Vota” 3, “Abstención” 1.
-By area (every vote): abortion: “Afirmativo” 18, “En Contra” 9; assisted dying: “Afirmativo” 41, “En Contra” 16; gender medicine and children: “En Contra” 3; sex-based rights: “Afirmativo” 86, “En Contra” 14, “No Vota” 1; parental rights and education: “Afirmativo” 58, “En Contra” 3; free speech and civil liberties: “Afirmativo” 26, “No Vota” 1; religious freedom: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; marriage and family: “Afirmativo” 23, “En Contra” 19, “Abstención” 1; prostitution and trafficking: “Afirmativo” 43, “En Contra” 9; organ donation: “Afirmativo” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 335 vote(s): with their party's majority 333, against it 2.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 25, against us 42 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (341): “Afirmativo” 275, “En Contra” 62, “No Vota” 3, “Abstención” 1.
+By area (every vote): abortion: “Afirmativo” 19, “En Contra” 9; assisted dying: “Afirmativo” 41, “En Contra” 16; gender medicine and children: “En Contra” 3; sex-based rights: “Afirmativo” 86, “En Contra” 14, “No Vota” 1; parental rights and education: “Afirmativo” 58, “En Contra” 3; free speech and civil liberties: “Afirmativo” 26, “No Vota” 1; religious freedom: “Afirmativo” 4, “En Contra” 2, “No Vota” 1; marriage and family: “Afirmativo” 23, “En Contra” 19, “Abstención” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 43, “En Contra” 9; organ donation: “Afirmativo” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 337 vote(s): with their party's majority 335, against it 2.
+With us or against us, on the 48 recorded vote(s) with a verdict: with us 17, against us 31 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 20 Jan 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 6 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 | 20 Jan 2026 | Afirmativo | FA (on the day, militancias) | Boletín N° 16781-04 Enmienda del Senado que agrega un nuevo número 5 al artículo 2 del proyecto, cuya votación separada ha sido solicitada… | parental rights and education |
 
-319 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+321 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

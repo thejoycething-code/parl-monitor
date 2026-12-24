@@ -15,12 +15,12 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 
 - PS (Partido Socialista): 11 March 2022 to 5 May 2025 (the Cámara's militancias)
 
-## Votes on our ground (144)
+## Votes on our ground (149)
 
-Recorded positions (144): “Afirmativo” 126, “En Contra” 16, “Abstención” 1, “No Vota” 1.
-By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; gender medicine and children: “Afirmativo” 2, “En Contra” 1; sex-based rights: “Afirmativo” 44, “En Contra” 7, “Abstención” 1; parental rights and education: “Afirmativo” 34, “En Contra” 1; free speech and civil liberties: “Afirmativo” 21; religious freedom: “Afirmativo” 2; marriage and family: “Afirmativo” 8, “No Vota” 1; prostitution and trafficking: “Afirmativo” 22, “En Contra” 7.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 142 vote(s): with their party's majority 142, against it 0.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (149): “Afirmativo” 130, “En Contra” 17, “Abstención” 1, “No Vota” 1.
+By area (every vote): abortion: “Afirmativo” 10, “En Contra” 5; gender medicine and children: “Afirmativo” 2, “En Contra” 1; sex-based rights: “Afirmativo” 44, “En Contra” 7, “Abstención” 1; parental rights and education: “Afirmativo” 34, “En Contra” 1; free speech and civil liberties: “Afirmativo” 22, “En Contra” 1; religious freedom: “Afirmativo” 3; marriage and family: “Afirmativo” 8, “No Vota” 1; surrogacy and embryology: “Afirmativo” 1; prostitution and trafficking: “Afirmativo” 22, “En Contra” 7.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 147, against it 0.
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 13, against us 8 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 16 Oct 2024 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Numeral 9) del artículo 1° del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitada… | parental rights and education |
 | 16 Oct 2024 | Afirmativo | PS (on the day, militancias) | Boletín N° 16781-04 Numeral 8) del artículo 1° del texto propuesto por la Comisión de Educación, cuya votación separada ha sido solicitada… | parental rights and education |
 
-124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+129 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

@@ -16,11 +16,11 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 - PAH (Partido Acción Humanista): 7 March 2023 to 10 March 2026 (the Cámara's militancias)
 - PAH (Partido Acción Humanista): 11 March 2026 to 10 March 2030 (the Cámara's militancias)
 
-## Votes on our ground (235)
+## Votes on our ground (239)
 
-Recorded positions (235): “Afirmativo” 195, “En Contra” 34, “No Vota” 5, “Abstención” 1.
-By area (every vote): abortion: “Afirmativo” 9, “En Contra” 5; assisted dying: “Afirmativo” 1; gender medicine and children: “En Contra” 8, “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 48, “En Contra” 15; parental rights and education: “Afirmativo” 78, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 26, “En Contra” 4; religious freedom: “Afirmativo” 2, “No Vota” 1; marriage and family: “Afirmativo” 12, “En Contra” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 7; prostitution and trafficking: “Afirmativo” 30, “En Contra” 6, “No Vota” 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 12, against us 5 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (239): “Afirmativo” 198, “En Contra” 35, “No Vota” 5, “Abstención” 1.
+By area (every vote): abortion: “Afirmativo” 10, “En Contra” 5; assisted dying: “Afirmativo” 1; gender medicine and children: “En Contra” 8, “Afirmativo” 3, “No Vota” 1; sex-based rights: “Afirmativo” 48, “En Contra” 15; parental rights and education: “Afirmativo” 78, “En Contra” 4, “No Vota” 1; free speech and civil liberties: “Afirmativo” 26, “En Contra” 5; religious freedom: “Afirmativo” 3, “No Vota” 1; marriage and family: “Afirmativo” 12, “En Contra” 2, “Abstención” 1, “No Vota” 1; surrogacy and embryology: “Afirmativo” 8; prostitution and trafficking: “Afirmativo” 30, “En Contra” 6, “No Vota” 1.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,11 +47,11 @@ The latest 20:
 | 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Glosa complementaria Desglose presupuestario nacional. Para agregar, entre las gl… | gender medicine and children, tier 2 |
 | 12 Nov 2026 | En Contra | PAH (on the day, militancias) | Boletín N° 18702-05 de la diputada Urqueta Eileen Part 16 Trazabilidad del gasto en tratamientos hormonales en menores de 18 años. Para agr… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, tier 2 |
 
-215 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary**: present at 111 of 125 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-12-16.
+- **Plenary**: present at 115 of 129 sitting(s) (14 excused or with a reason given), 2026-01-05 to 2026-12-22.
 - **Salud**: attended 5 of 5 sitting(s), 2026-01-06 to 2026-03-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

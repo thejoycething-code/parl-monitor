@@ -23,7 +23,7 @@ Chile, Cámara de Diputadas y Diputados. From the parliamentary monitor's store;
 Recorded positions (222): “Afirmativo” 133, “En Contra” 77, “Abstención” 7, “No Vota” 5.
 By area (every vote): abortion: “En Contra” 21, “Afirmativo” 20, “Abstención” 3; assisted dying: “En Contra” 1; gender medicine and children: “Afirmativo” 5; sex-based rights: “Afirmativo” 18, “En Contra” 18, “Abstención” 2; parental rights and education: “Afirmativo” 17, “En Contra” 12, “No Vota” 3; free speech and civil liberties: “Afirmativo” 11, “En Contra” 4, “Abstención” 1; religious freedom: “Afirmativo” 18, “En Contra” 7; marriage and family: “Afirmativo” 27, “En Contra” 16, “Abstención” 1; surrogacy and embryology: “No Vota” 5, “Afirmativo” 2; prostitution and trafficking: “Afirmativo” 31, “En Contra” 6, “Abstención” 1; organ donation: “Afirmativo” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 207, against it 3.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 27, against us 5 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 31, against us 5 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 104 of 107 sitting(s) (2 excused or with a reason given), 2026-03-11 to 2026-12-16.
+- **Plenary**: present at 108 of 111 sitting(s) (2 excused or with a reason given), 2026-03-11 to 2026-12-22.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
