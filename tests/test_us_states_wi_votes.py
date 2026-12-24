@@ -162,7 +162,8 @@ def test_batches_stay_within_one_relay_run():
     calls = []
     wi.read_pages(["https://docs.legis.wisconsin.gov/document/journals/2025/hist%d" % i for i in range(40)],
                   lambda urls: calls.append(len(urls)) or {}, log=lambda *a: None)
-    assert calls == [15, 15, 10] and wi.BATCH == us_relay.MOST
+    assert calls == [wi.BATCH] * (40 // wi.BATCH) + ([40 % wi.BATCH] if 40 % wi.BATCH else [])
+    assert 1 <= wi.BATCH <= us_relay.MOST
 
 
 def test_the_host_is_one_the_relay_reads():
@@ -211,3 +212,68 @@ def test_a_joint_committee_names_each_member_in_their_own_chamber():
     vote = {"session": "2025", "chamber": "upper"}
     assert wi.person_for(wi.people_index(conn), vote, "HYSELL", "lower") == "p-hysell"
     assert wi.person_for(wi.people_index(conn), vote, "HYSELL") is None
+
+
+HISTORY = ("<table class='history'><tr><th>Date / House</th></tr>"
+           '<tr class="historyRow"><td class="date">7/2/2025 <abbr class="house" title="Assembly">Asm.</abbr></td>'
+           '<td class="entry"><a href="/document/amends/2025/REG/AB50-ASA2-AA24">Assembly Amendment 24</a> to Assembly '
+           'Substitute Amendment 2 laid on table, <a href="/document/votes/2025/av0083">Ayes 2, Noes 1</a></td>'
+           '<td class="journal"><a href="https://docs.legis.wisconsin.gov/document/journals/2025/hist207246">212</a>'
+           '</td></tr>'
+           '<tr class="historyRow"><td class="date">7/2/2025 <abbr class="house" title="Assembly">Asm.</abbr></td>'
+           '<td class="entry">Assembly Amendment 2 to Assembly Substitute Amendment 2 laid on table, Ayes 2, Noes 1'
+           '</td><td class="journal"><a href="/document/journals/2025/hist207250">213</a></td></tr></table>')
+
+FLOOR_DAY = ("<html><body>" + entry(
+    "207246", "Representative Green moved that Assembly Amendment 24 be laid on the table. The roll was taken. "
+    "The result follows:", "Ayes - Representatives Tusler and B. Jacobson - 2.", "Noes - Representative Hysell - 1.",
+    "Absent or not voting - None - 0.") + "</body></html>")
+PART = ("<html><body>" + entry(
+    "207250", "The roll was taken. The result follows:", "Ayes - Representatives Tusler and Hysell - 2.",
+    "Noes - Representative B. Jacobson - 1.") + "</body></html>")
+
+
+def test_history_rows_link_each_action_to_its_entry():
+    rows = wi.history_rows(HISTORY)
+    assert rows[0][:2] == ("2025-07-02", "lower") and rows[0][3] == "207246"
+    vote = {"date": "2025-07-02", "chamber": "lower",
+            "motion": "Assembly Amendment 24 to Assembly Substitute Amendment 2 laid on table, Ayes 2, Noes 1"}
+    assert wi.entry_for(vote, rows) == "207246"
+    assert wi.entry_for(dict(vote, date="2025-07-03"), rows) is None
+    assert wi.entry_for(dict(vote, motion="Assembly Amendment 2"), rows) is None     # a prefix of no whole action
+    assert wi.bill_page({"session": "2017 Regular Session", "bill": "SJR 117"}) == (
+        "https://docs.legis.wisconsin.gov/2017/proposals/sjr117")
+
+
+def test_amendment_linked_votes_are_read_through_their_bill_history():
+    conn = store()
+    conn.execute("INSERT INTO uss_bills (bill_id, bill_key, state, session, identifier) VALUES ('b50','WI/2025/AB50','wi','2025','AB 50')")
+    for vid, n, url in (("v-a24", 24, "AB50-ASA2-AA24"), ("v-a2", 2, "AB50-ASA2-AA2")):
+        conn.execute("INSERT INTO uss_votes (vote_id, bill_id, state, session, date, chamber, motion, yes, no, other, "
+                     "url) VALUES (?,?,?,?,?,?,?,?,?,?,?)",
+                     (vid, "b50", "wi", "2025", "2025-07-02", "lower",
+                      "Assembly Amendment %d to Assembly Substitute Amendment 2 laid on table, Ayes 2, Noes 1" % n,
+                      2, 1, 0, "https://docs.legis.wisconsin.gov/document/amends/2025/REG/" + url))
+    conn.commit()
+    asked = []
+
+    def fetch(urls):
+        asked.append(list(urls))
+        out = {}
+        for u in urls:
+            if u.endswith("/proposals/ab50"):
+                out[u] = HISTORY
+            elif u.endswith("hist207250"):
+                out[u] = PART            # the long day's other part
+            else:
+                out[u] = SENATE if "2021" in u else (FLOOR_DAY if "2072" in u else PAGE)
+        return out
+
+    stats = wi.run(conn, fetch=fetch, log=lambda *a: None)
+    assert any(u.endswith("/proposals/ab50") for u in asked[0])
+    assert [r[:2] for r in names(conn, "v-a24")] == [("TUSLER", "yes"), ("JACOBSON, B", "yes"), ("HYSELL", "no")]
+    assert [r[:2] for r in names(conn, "v-a2")] == [("TUSLER", "yes"), ("HYSELL", "yes"), ("JACOBSON, B", "no")]
+    # One of the two is the day's seed; the other part is asked for by its own link, in a round of its own.
+    later = [u for call in asked[2:] for u in call]
+    assert len(later) == 1 and later[0].rsplit("hist", 1)[1] in ("207246", "207250")
+    assert stats["stored"] == 5
