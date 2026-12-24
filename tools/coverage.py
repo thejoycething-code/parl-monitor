@@ -2065,6 +2065,9 @@ ON_DEMAND = {
                                 "December 2026): the held state roll calls' amendments and bill "
                                 "digests, links from Open States' bulk files and texts from the "
                                 "states' sites; no cadence is expected.",
+    "US states WI votes": "Mac Mini only, by hand (jobs/us-states-wi-votes-backfill.sh, 24 "
+                          "December 2026): Wisconsin's totals-only roll calls named from the "
+                          "journals through the GitHub relay; no cadence is expected.",
     "US states voter links": "Mac Mini only, by hand (jobs/us-states-voter-link-backfill.sh, 25 "
                              "November 2026): state positions named without an id linked to "
                              "past legislators from Open States' people repository; no cadence "
