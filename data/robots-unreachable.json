@@ -76,8 +76,8 @@
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
-  "last": "2026-12-23",
-  "reason": "504"
+  "last": "2026-12-24",
+  "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
  },
  "https://edziennik.gdansk.uw.gov.pl": {
   "first": "2026-12-13",
