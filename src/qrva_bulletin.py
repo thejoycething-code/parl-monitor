@@ -30,7 +30,7 @@ HOST = "https://www.lachambre.be"
 PDF = HOST + "/QRVA/pdf/{0}/{0}K{1:04d}.pdf"
 _WORD = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
 _PAGE = re.compile(r'<page width="([\d.]+)" height="([\d.]+)">')
-_DOSSIER = re.compile(r"^(\d+)-B(\d{3})-\d+-\d+-(\d{13})$")
+_DOSSIER = re.compile(r"^(\d+)-B(\d{3}|xxx)-\d+-\d+-(\d{13})$")
 _DO = re.compile(r"^DO (\d{13})$")
 _SECTION = re.compile(r"^(I|II|III|IV)\. ")
 _ANSWER = {"fr": re.compile(r"^Réponse (du|de la|de l)\b"), "nl": re.compile(r"^Antwoord van\b")}
@@ -47,9 +47,21 @@ MONTHS = {"janvier": 1, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 
 
 
 def where(dossier):
-    """(legislature, bulletin, DO number) of a dossier id, or None."""
+    """(legislature, bulletin, DO number) of a dossier id, or None; bulletin
+    None where the page names none ('Bxxx')."""
     m = _DOSSIER.match(dossier or "")
-    return (int(m.group(1)), int(m.group(2)), m.group(3)) if m else None
+    if not m:
+        return None
+    return int(m.group(1)), (None if m.group(2) == "xxx" else int(m.group(2))), m.group(3)
+
+
+def estimate(anchors, leg, date, margin=3):
+    """The bulletin to start looking in for a question of `leg` asked on `date`
+    whose page names no bulletin: the latest bulletin of a question of the same
+    legislature asked on or before that day, less a margin. anchors: [(leg, date,
+    bulletin), ...]. None without one."""
+    before = [b for l, d, b in anchors if l == leg and d and d <= date]
+    return max(1, max(before) - margin) if before else None
 
 
 def boxes(raw):

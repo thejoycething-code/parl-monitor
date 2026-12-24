@@ -315,6 +315,12 @@ class BelgiumReader(pq_answers.Reader):
             conn, "SELECT q.question_id AS key, q.date, q.title, q.text, q.areas, q.url, "
             "p.refs AS pq_refs FROM be_questions q LEFT JOIN pq_answers p "
             "ON p.cc='be' AND p.question_key=q.question_id")
+        from src import qrva_bulletin as qb
+        self._anchors = []
+        for u, d in conn.execute("SELECT url, date FROM be_questions WHERE url LIKE '%-B___-%'"):
+            at = qb.where(dossier_id(u) or "")
+            if at and at[1] is not None:
+                self._anchors.append((at[0], d, at[1]))
         return rows or pq_answers.on_ground_rows(
             conn, "SELECT question_id AS key, date, title, text, areas, url FROM be_questions")
 
@@ -372,7 +378,7 @@ class BelgiumReader(pq_answers.Reader):
             lang = first
         a = answer_from(page, key, url, lang)
         if a.status == "unreadable" and "no question table" in (a.reason or ""):
-            return self._bulletins(key, url, lang) or a
+            return self._bulletins(key, url, lang, row.get("date")) or a
         return a
 
     # 24 December 2026: some pages answer the firewall's 'Request Rejected' every
@@ -392,12 +398,16 @@ class BelgiumReader(pq_answers.Reader):
                 cache[(leg, num)] = None
         return cache[(leg, num)]
 
-    def _bulletins(self, key, url, lang):
+    def _bulletins(self, key, url, lang, date=None):
         from src import qrva_bulletin as qb
         at = qb.where(dossier_id(url) or "")
         if not at:
             return None
         leg, first, number = at
+        if first is None:                               # 'Bxxx': start near questions of the same days
+            first = qb.estimate(getattr(self, "_anchors", []), leg, date or "")
+            if first is None:
+                return None
         seen, missing = None, 0
         for num in range(first, first + self.BULLETINS_AHEAD):
             cols = self._bulletin(leg, num)

@@ -70,6 +70,13 @@ class BulletinTests(unittest.TestCase):
                          ("nl", True, "2014-03-03", "Het antwoord."))
 
 
+    def test_a_page_with_no_bulletin_starts_near_its_neighbours(self):
+        self.assertEqual(qb.where("54-Bxxx-0863-1328-2018201927001"), (54, None, "2018201927001"))
+        anchors = [(54, "2018-10-23", 176), (54, "2018-11-30", 181), (53, "2018-11-30", 161)]
+        self.assertEqual(qb.estimate(anchors, 54, "2018-12-05"), 178)
+        self.assertIsNone(qb.estimate(anchors, 54, "2010-01-01"))
+
+
 class ReaderTests(unittest.TestCase):
     def reader(self, bulletins):
         asked = []
