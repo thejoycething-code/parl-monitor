@@ -69,9 +69,19 @@ def record(q, leg, date):
             "url": ic.ACT.format(leg, number), "text": q["text"][:ic.QUESTION_WORDS]}
 
 
+def sitting_date(conn, leg, sitting):
+    """The sitting's day from its stenographic record (tools/it_chamber.py
+    reads, feed 'speeches'), for the 16 pages of the 16th legislature whose
+    Allegato B heading prints none (24 December 2026)."""
+    row = conn.execute("SELECT date FROM it_record_reads WHERE feed='speeches' AND doc_id=? AND date IS NOT NULL",
+                       ("{0}/{1:04d}".format(leg, sitting),)).fetchone()
+    return row[0] if row else None
+
+
 def store_page(conn, taxes, leg, sitting, page, today):
     """(questions, on our ground and new, answers dated) of one page."""
     date, questions, answered = ab.read(page)
+    date = date or sitting_date(conn, leg, sitting)
     if not date:
         raise ValueError("no date in the heading")
     new = 0
