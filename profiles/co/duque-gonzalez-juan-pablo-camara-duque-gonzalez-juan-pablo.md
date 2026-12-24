@@ -12,9 +12,9 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 |---|---|---|---|---|
 |  | PARIDAD DE GÉNERO EN LAS ALTAS CORTES | camara/2026/428 | author | sex-based rights |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Primera (Integrante).
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Primera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

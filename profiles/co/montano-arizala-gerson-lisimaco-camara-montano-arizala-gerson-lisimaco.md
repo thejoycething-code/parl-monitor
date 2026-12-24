@@ -9,19 +9,20 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 
 Recorded positions (8): “yes” 7, “no” 1.
 By area (every vote): abortion: “no” 1, “yes” 1; conversion practices: “yes” 3; sex-based rights: “yes” 6.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUA… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUA… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAM… | conversion practices, sex-based rights, tier 1 |
-| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Bloque de artículos con proposiciones avaladas 1,2,3,5,6: VIOLENCIA CONTRA LA MUJER… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Título y Pregunta: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio de la cual se… | sex-based rights, tier 2 |
 | 29 Mar 2023 | no | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
-| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 
 ## Notes
 

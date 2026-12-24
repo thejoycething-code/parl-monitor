@@ -6,16 +6,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** ARAUCA
 - **Source id:** `camara/perez pineda oscar dario`
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “yes” 1.
-By area (every vote): sex-based rights: “yes” 1.
+Recorded positions (2): “yes” 2.
+By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2025 | yes | CENTRO DEMOCRÁTICO (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… · their vote meant: voting Sí approved adding a new article to the bill on women's care without re-victimisation, which makes gender-violence training compulsory for public servants and contractors (read by the free session judge) | sex-based rights, tier 1 |
+| 16 Jun 2023 | yes | CENTRO DEMOCRÁTICO (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (5)
 

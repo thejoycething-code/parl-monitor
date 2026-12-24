@@ -11,9 +11,9 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+- **Committees:** Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

@@ -5,16 +5,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Party:** not given by the source
 - **Source id:** `camara/herrera rodriguez irma luz`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 4.
-By area (every vote): sex-based rights: “yes” 3; marriage and family: “yes” 1.
+Recorded positions (5): “yes” 5.
+By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 3; marriage and family: “yes” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 14 May 2024 | yes | not known (as listed, not at the vote) | PL.190-2023C PROGRAMA NACIONAL DE ESTERILIZACIÓN DE GATOS Y PERROS - ART. 5,6,8,11,12,13,14,15,16 PONENCIA: PROGRAMA NACIONAL DE ESTERILIZA… | marriage and family, tier 2 |
+| 16 Jun 2023 | yes | not known (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Bloque de artículos con proposiciones avaladas 1,2,3,5,6: VIOLENCIA CONTRA LA MUJER… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | not known (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Título y Pregunta: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio de la cual se… | sex-based rights, tier 2 |

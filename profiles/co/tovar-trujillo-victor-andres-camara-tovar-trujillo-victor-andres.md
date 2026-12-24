@@ -5,17 +5,19 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Party:** not given by the source
 - **Source id:** `camara/tovar trujillo victor andres`
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “no” 1, “yes” 1.
-By area (every vote): abortion: “no” 1, “yes” 1.
+Recorded positions (3): “yes” 2, “no” 1.
+By area (every vote): abortion: “yes” 2, “no” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 16 Jun 2023 | yes | not known (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
 | 29 Mar 2023 | no | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
-| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+| 29 Mar 2023 | yes | not known (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 
 ## Notes
 

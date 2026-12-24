@@ -9,13 +9,14 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 
 Recorded positions (4): “no” 2, “yes” 2.
 By area (every vote): conversion practices: “no” 2, “yes” 1; sex-based rights: “no” 2, “yes” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2025 | yes | not known (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… · their vote meant: voting Sí approved adding a new article to the bill on women's care without re-victimisation, which makes gender-violence training compulsory for public servants and contractors (read by the free session judge) | sex-based rights, tier 1 |
-| 20 Mar 2024 | no | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUA… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | no | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - TÍTULO Y PREGUNTA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEXUA… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | no | not known (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | yes | not known (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
 

@@ -6,12 +6,13 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** QUINDIO
 - **Source id:** `camara/grisales suarez miguel angel`
 
-## Bills and items on our ground they authored or introduced (2)
+## Bills and items on our ground they authored or introduced (3)
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
 | 20 Jul 2026 | REFORMA POLÍTICA | camara/2026/22 | author | sex-based rights |
 | 20 Jul 2026 | AMPLIACIÓN DE LA LICENCIA DE PATERNIDAD | camara/2026/14 | author | abortion, marriage and family |
+| 14 Apr 2026 | PROTECCIÓN AL CONSUMIDOR EN SERVICIOS DIGITALES | camara/2026/549 | author | free speech and civil liberties |
 
 ## Committees and groups (2)
 

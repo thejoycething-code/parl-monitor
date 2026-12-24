@@ -10,6 +10,7 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 
 Recorded positions (4): “yes” 3, “no” 1.
 By area (every vote): conversion practices: “yes” 3, “no” 1; sex-based rights: “yes” 3, “no” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -18,7 +19,7 @@ Every vote:
 | 20 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAM… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | no | CONSERVADOR (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
-| 19 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… | conversion practices, sex-based rights, tier 1 |
+| 19 Mar 2024 | yes | CONSERVADOR (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 
 ## Committees and groups (2)
 

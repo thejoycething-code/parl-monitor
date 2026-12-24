@@ -10,16 +10,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 
 Recorded positions (5): “yes” 4, “no” 1.
 By area (every vote): abortion: “no” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 2; marriage and family: “yes” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 14 May 2024 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.190-2023C PROGRAMA NACIONAL DE ESTERILIZACIÓN DE GATOS Y PERROS - ART. 5,6,8,11,12,13,14,15,16 PONENCIA: PROGRAMA NACIONAL DE ESTERILIZA… | marriage and family, tier 2 |
-| 19 Mar 2024 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… | conversion practices, sex-based rights, tier 1 |
+| 19 Mar 2024 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 24 May 2023 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
 | 29 Mar 2023 | no | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
-| 29 Mar 2023 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+| 29 Mar 2023 | yes | CITREP 8 -ASOMONTEMARIA (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 
 ## Committees and groups (3)
 

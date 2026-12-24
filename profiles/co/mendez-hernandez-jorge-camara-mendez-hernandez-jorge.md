@@ -6,10 +6,11 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** SAN ANDRES Y PROVIDENCIA
 - **Source id:** `camara/mendez hernandez jorge`
 
-## Votes on our ground (6)
+## Votes on our ground (7)
 
-Recorded positions (6): “yes” 4, “no” 2.
-By area (every vote): abortion: “yes” 1; conversion practices: “no” 2, “yes” 1; sex-based rights: “no” 2, “yes” 2; marriage and family: “yes” 1.
+Recorded positions (7): “yes” 5, “no” 2.
+By area (every vote): abortion: “yes” 2; conversion practices: “no” 2, “yes” 1; sex-based rights: “no” 2, “yes” 2; marriage and family: “yes” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -19,12 +20,13 @@ Every vote:
 | 14 May 2024 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.190-2023C PROGRAMA NACIONAL DE ESTERILIZACIÓN DE GATOS Y PERROS - ART. 5,6,8,11,12,13,14,15,16 PONENCIA: PROGRAMA NACIONAL DE ESTERILIZA… | marriage and family, tier 2 |
 | 20 Mar 2024 | no | CAMBIO RADICAL (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
-| 19 Mar 2024 | no | CAMBIO RADICAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… | conversion practices, sex-based rights, tier 1 |
-| 29 Mar 2023 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+| 19 Mar 2024 | no | CAMBIO RADICAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
+| 16 Jun 2023 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
+| 29 Mar 2023 | yes | CAMBIO RADICAL (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Vicepresidente).
+- **Committees:** Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Vicepresidente).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

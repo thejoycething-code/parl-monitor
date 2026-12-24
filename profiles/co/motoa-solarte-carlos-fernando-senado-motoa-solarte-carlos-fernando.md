@@ -9,14 +9,14 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (17): “yes” 14, “no” 3.
 By area (every vote): assisted dying: “yes” 2; sex-based rights: “yes” 3; parental rights and education: “yes” 3; free speech and civil liberties: “yes” 2; religious freedom: “yes” 1; marriage and family: “no” 3, “yes” 2; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 1; organ donation: “yes” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
-| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… | assisted dying, tier 2 |
 | 11 Dec 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 64 de 2023 Senado, 316 de 2023 Cámara por medio de la cual se permite el divorcio por… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes approved the conciliation report on the bill allowing divorce by the sole will of either spouse (read by the free session judge) | marriage and family, tier 1 |
 | 13 Nov 2024 | no | not known (as listed, not at the vote) | A la proposición modificativa al artículo 15 presentada por la honorable Senadora Karina Espinosa Oliver al Proyecto de Ley número 297 de 2… | marriage and family, tier 1 |
 | 13 Nov 2024 | no | not known (as listed, not at the vote) | A la proposición modificativa al artículo 15 presentada por la honorable Senadora Clara Eugenia López Obregón y Aída Marina Quilcué Vivas a… | marriage and family, tier 1 |

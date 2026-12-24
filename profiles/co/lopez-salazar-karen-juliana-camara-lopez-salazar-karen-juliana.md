@@ -6,10 +6,11 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** ANTIOQUIA
 - **Source id:** `camara/lopez salazar karen juliana`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 3, “no” 1.
-By area (every vote): abortion: “yes” 1; conversion practices: “no” 1, “yes” 1; sex-based rights: “no” 1, “yes” 1; marriage and family: “yes” 1.
+Recorded positions (5): “yes” 4, “no” 1.
+By area (every vote): abortion: “yes” 2; conversion practices: “no” 1, “yes” 1; sex-based rights: “no” 1, “yes” 1; marriage and family: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -18,7 +19,8 @@ Every vote:
 | 14 May 2024 | yes | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL.190-2023C PROGRAMA NACIONAL DE ESTERILIZACIÓN DE GATOS Y PERROS - ART. 5,6,8,11,12,13,14,15,16 PONENCIA: PROGRAMA NACIONAL DE ESTERILIZA… | marriage and family, tier 2 |
 | 20 Mar 2024 | yes | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | no | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
-| 29 Mar 2023 | yes | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… | abortion, tier 2 |
+| 16 Jun 2023 | yes | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
+| 29 Mar 2023 | yes | CITREP 16 YO SOY URABÁ (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE - Proposición con la que termina el informe de ponencia: ADOPCIÓN EN EL VIENTRE Por medio de la cual s… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -26,9 +28,9 @@ Every vote:
 |---|---|---|---|---|
 | 23 Sep 2025 | LEY PROTECCION INTEGRAL DE VIOLENCIA DIGITAL | camara/2025/359 | author | sex-based rights, free speech and civil liberties |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
+- **Committees:** Comisión de Paz y Posconflicto (Integrante); Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Tercera (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

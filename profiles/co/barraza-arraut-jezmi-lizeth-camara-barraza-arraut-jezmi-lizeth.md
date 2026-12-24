@@ -10,15 +10,16 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 
 Recorded positions (5): “no” 3, “yes” 2.
 By area (every vote): abortion: “no” 1; conversion practices: “no” 2, “yes” 2; sex-based rights: “no” 2, “yes” 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 20 Mar 2024 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULO NUEVO HR. DANIEL PEÑUELA Y OTROS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAM… | conversion practices, sex-based rights, tier 1 |
-| 20 Mar 2024 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS… | conversion practices, sex-based rights, tier 1 |
+| 20 Mar 2024 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - ARTICULOS PONENCIA Y CON PROPOSICIONES AVALADAS: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | no | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
-| 19 Mar 2024 | no | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… | conversion practices, sex-based rights, tier 1 |
+| 19 Mar 2024 | no | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIÓN DE ARCHIVO: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices, sex-based rights, tier 1 |
 | 29 Mar 2023 | no | PARTIDO LIBERAL (as listed, not at the vote) | PL.037-2021C- ADOPCIÓN EN EL VIENTRE -Proposicion Suspension debate H.R Dalley Pedraza: ADOPCIÓN EN EL VIENTRE Por medio de la cual se auto… | abortion, tier 2 |
 
 ## Bills and items on our ground they authored or introduced (2)

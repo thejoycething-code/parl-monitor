@@ -6,16 +6,17 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** CÓRDOBA
 - **Source id:** `camara/barguil cubillos nicolas antonio`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “yes” 4.
-By area (every vote): sex-based rights: “yes” 4.
+Recorded positions (5): “yes” 5.
+By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 4.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2025 | yes | CONSERVADOR (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… · their vote meant: voting Sí approved adding a new article to the bill on women's care without re-victimisation, which makes gender-violence training compulsory for public servants and contractors (read by the free session judge) | sex-based rights, tier 1 |
+| 16 Jun 2023 | yes | CONSERVADOR (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
 | 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Bloque de artículos con proposiciones avaladas 1,2,3,5,6: VIOLENCIA CONTRA LA MUJER… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA-Informe como termina la ponencia: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio… | sex-based rights, tier 2 |
 | 24 May 2023 | yes | CONSERVADOR (as listed, not at the vote) | PLE.320-2022C- VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA- Título y Pregunta: VIOLENCIA CONTRA LA MUJER VIDA POLÍTICA Por medio de la cual se… | sex-based rights, tier 2 |

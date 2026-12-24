@@ -12,9 +12,9 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 | 13 Aug 2026 | PROHIBICIÓN DE LA MATERNIDAD SUBROGADA | camara/2026/215 | author | abortion, surrogacy and embryology, **watched** |
 |  | LEY ÉL ES ÉL Y ELLA ES ELLA | camara/2026/367 | author | sex-based rights, parental rights and education, **watched** |
 
-## Committees and groups (3)
+## Committees and groups (4)
 
-- **Committees:** Comisión de Vigilancia y Seguimiento a los Organismos de Control Público (Vicepresidente); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Integrante).
+- **Committees:** Comisión de Vigilancia y Seguimiento a los Organismos de Control Público (Vicepresidente); Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

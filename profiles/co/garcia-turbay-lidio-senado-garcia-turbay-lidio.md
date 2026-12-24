@@ -16,8 +16,8 @@ Every vote:
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
-| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
-| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… | abortion, marriage and family, tier 2 |
+| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… | assisted dying, tier 2 |
+| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, marriage and family, tier 2 |
 | 6 Jun 2024 | yes | not known (as listed, not at the vote) | A LA OMISIÓN DE LA LECTURA DEL BLOQUE DEL ARTICULADO, BLOQUE DEL ARTICULADO CON PROPOSICIÓN MODIFICATIV A AL ARTÍCULO 2 TÍTULO Y QUE SEA LE… | religious freedom, tier 1 |
 | 29 May 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 261 de 2022 Senado, 190 de 2023 Cámara por la cual se crea el programa nacional de es… | marriage and family, tier 2 |
 | 9 Jul 2021 | yes | not known (as listed, not at the vote) | Proyecto de Ley número 314 de 2020 Senado, 220 de 2019 Cámara: ALERTAS TEMPRANAS POR LA CUAL SE CREA EL SISTEMA NACIONAL DE ALERTAS TEMPRAN… | sex-based rights, prostitution and trafficking, tier 2 |

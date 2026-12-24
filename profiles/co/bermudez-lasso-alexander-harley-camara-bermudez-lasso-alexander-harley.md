@@ -6,10 +6,10 @@ Colombia, Cámara de Representantes. From the parliamentary monitor's store; pos
 - **Constituency or region:** GUAVIARE
 - **Source id:** `camara/bermudez lasso alexander harley`
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “yes” 2, “no” 1.
-By area (every vote): conversion practices: “no” 1, “yes” 1; sex-based rights: “yes” 2, “no” 1.
+Recorded positions (4): “yes” 3, “no” 1.
+By area (every vote): abortion: “yes” 1; conversion practices: “no” 1, “yes” 1; sex-based rights: “yes” 2, “no” 1.
 
 Every vote:
 
@@ -18,6 +18,7 @@ Every vote:
 | 15 Dec 2025 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL.193/24 ATENCIO NMUJERES SIN REVICTIMIZACIÓN - ARTICULO NUEVO: ATENCIÓN MUJERES SIN REVICTIMIZACIÓN Por medio de la cual se establece la… · their vote meant: voting Sí approved adding a new article to the bill on women's care without re-victimisation, which makes gender-violence training compulsory for public servants and contractors (read by the free session judge) | sex-based rights, tier 1 |
 | 20 Mar 2024 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL,272-2022C INCONVERTIBLES - INFORME DE PONENCIA: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENTACIÓN SEX… | conversion practices, sex-based rights, tier 1 |
 | 20 Mar 2024 | no | PARTIDO LIBERAL (as listed, not at the vote) | PL.272-2022C INCONVERTIBLES - PROPOSICIONES DE ELIMINACIÓN: INCONVERTIBLES POR MEDIO DEL CUAL SE PROHÍBEN LOS ESFUERZOS DE CAMBIO DE ORIENT… | conversion practices, sex-based rights, tier 1 |
+| 16 Jun 2023 | yes | PARTIDO LIBERAL (as listed, not at the vote) | PL.240-2022C REFORMA LEY 397 DE1997 - INFORME DE CONCILIACIÓN: REFORMA LEY 397 DE1997 Por medio de la cual se reforma la ley 397 de 1997, s… | abortion, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -9,6 +9,7 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (16): “yes” 13, “no” 3.
 By area (every vote): abortion: “no” 1, “yes” 1; assisted dying: “no” 1; sex-based rights: “yes” 6; parental rights and education: “yes” 2; religious freedom: “yes” 1; marriage and family: “yes” 6, “no” 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -17,7 +18,7 @@ Every vote:
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 247 de 2024 Senado por medio de la cual se adop… | sex-based rights, tier 2 |
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
 | 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
-| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… | abortion, marriage and family, tier 2 |
+| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, marriage and family, tier 2 |
 | 13 Nov 2024 | no | not known (as listed, not at the vote) | A la proposición modificativa al artículo 15 presentada por la honorable Senadora Karina Espinosa Oliver al Proyecto de Ley número 297 de 2… | marriage and family, tier 1 |
 | 13 Nov 2024 | yes | not known (as listed, not at the vote) | A la proposición modificativa al artículo 15 presentada por la honorable Senadora Clara Eugenia López Obregón y Aída Marina Quilcué Vivas a… | marriage and family, tier 1 |
 | 4 Sep 2024 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones 2º, 5º, 6º, 10 y 15 avaladas, el título y que hag… | parental rights and education, tier 1 |
@@ -29,7 +30,7 @@ Every vote:
 | 4 Apr 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 46 de 2023 Senado por medio de la cual se crea… | sex-based rights, tier 2 |
 | 4 Apr 2024 | no | not known (as listed, not at the vote) | A los impedimentos presentados por las honorables Senadoras Soledad Tamayo Tamayo y Laura Ester Fortich Sánchez al Proyecto de Ley número 1… | abortion, marriage and family, tier 2 |
 | 21 Nov 2023 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones avalas al artículo 1º presentada por el Senador Ó… | sex-based rights, tier 2 |
-| 15 Nov 2023 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023 Senado por medio de la cual se perm… · **watched** | marriage and family, tier 1 |
+| 15 Nov 2023 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el Informe de Ponencia del Proyecto de Ley número 064 de 2023 Senado por medio de la cual se perm… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
 
 ## Notes
 

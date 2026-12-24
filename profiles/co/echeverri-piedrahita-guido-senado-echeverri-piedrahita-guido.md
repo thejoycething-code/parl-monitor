@@ -9,14 +9,14 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (18): “yes” 13, “no” 5.
 By area (every vote): abortion: “no” 2, “yes” 1; assisted dying: “yes” 2, “no” 1; sex-based rights: “yes” 8; religious freedom: “yes” 1; marriage and family: “no” 4, “yes” 4; prostitution and trafficking: “yes” 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 2°, 4º, 10, 13, 16… | sex-based rights, tier 2 |
-| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 1 Apr 2025 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, bloque del articulado con las proposiciones modificativas a los artículos 2º y 4º avaladas títul… | assisted dying, tier 2 |
 | 26 Mar 2025 | no | not known (as listed, not at the vote) | A los Impedimentos presentados por los honorables Senadores Carlos Julio González Villa y Andrés Felipe Guerra Hoyos al Proyecto de Ley núm… | assisted dying, tier 2 |
 | 6 Jun 2024 | yes | not known (as listed, not at the vote) | A LA OMISIÓN DE LA LECTURA DEL BLOQUE DEL ARTICULADO, BLOQUE DEL ARTICULADO CON PROPOSICIÓN MODIFICATIV A AL ARTÍCULO 2 TÍTULO Y QUE SEA LE… | religious freedom, tier 1 |
 | 21 May 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 62 de 2023 Senado por medio del cual se dictan… | sex-based rights, marriage and family, tier 2 |

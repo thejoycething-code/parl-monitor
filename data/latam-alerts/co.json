@@ -51,18 +51,45 @@
    "old": "PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO",
    "title": "POR MEDIO DE LA CUAL SE ESTABLECEN MEDIDAS DE PROTECCIÓN DE LOS NIÑOS, NIÑAS Y ADOLESCENTES FRENTE A LAS INTERVENCIONES MÉDICAS DE AFIRMACIÓN DE GÉNERO Y SE DICTAN OTRAS DISPOSICIONES - LEY LAURA, NIÑOS, NO EXPERIMENTO",
    "url": "https://leyes.senado.gov.co/api/get_detalle_pdly.php?id=10135"
+  },
+  {
+   "areas": [
+    1
+   ],
+   "cc": "co",
+   "date": "2026-12-24",
+   "key": "camara/2026/114",
+   "new": "Archivado",
+   "old": "Trámite en Comisión",
+   "title": "PROTECCIÓN CONSTITUCIONAL DE LA VIDA EN GESTACIÓN",
+   "url": "https://www.camara.gov.co/proteccion-constitucional-de-la-vida-en-gestacion/"
+  },
+  {
+   "areas": [
+    1,
+    10
+   ],
+   "cc": "co",
+   "date": "2026-12-24",
+   "key": "camara/2026/215",
+   "new": "Trámite en Plenaria",
+   "old": "Trámite en Comisión",
+   "title": "PROHIBICIÓN DE LA MATERNIDAD SUBROGADA",
+   "url": "https://www.camara.gov.co/prohibicion-de-la-maternidad-subrogada/"
   }
  ],
  "seeded": "2026-10-11",
  "sent": {
+  "co|moved|camara/2026/114|Trámite en Comisión → Archivado": "2026-12-24",
+  "co|moved|camara/2026/215|Trámite en Comisión → Trámite en Plenaria": "2026-12-24",
   "co|moved|camara/2026/367|Trámite en Comisión → Otro": "2026-11-26",
   "co|moved|camara/2026/53|Trámite en Comisión → Retirado": "2026-11-12",
   "co|moved|senado/2026/158|PENDIENTE RENDIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO": "2026-11-05",
   "co|moved|senado/2026/211|PENDIENTE DISCUTIR PONENCIA PARA PRIMER DEBATE EN SENADO → PENDIENTE RENDIR PONENCIA PARA SEGUNDO DEBATE EN SENADO": "2026-11-26"
  },
  "status": {
-  "camara/2026/114": "Trámite en Comisión",
-  "camara/2026/215": "Trámite en Comisión",
+  "camara/2026/114": "Archivado",
+  "camara/2026/215": "Trámite en Plenaria",
   "camara/2026/273": "Trámite en Comisión",
   "camara/2026/361": "Trámite en Comisión",
   "camara/2026/367": "Otro",

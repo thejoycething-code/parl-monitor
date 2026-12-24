@@ -27,9 +27,9 @@ Every vote:
 |---|---|---|---|---|
 | 3 Aug 2026 | EDUCACIÓN CÍVICA Y CIUDADANA | camara/2026/163 | author | parental rights and education |
 
-## Committees and groups (2)
+## Committees and groups (3)
 
-- **Committees:** Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Integrante).
+- **Committees:** Comisión Legal Afrocolombiana (Integrante); Comisión Legal para la Protección de los Derechos de las Comunidades Negras o Población Afrocolombiana. (Integrante); Comisión Séptima (Integrante).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

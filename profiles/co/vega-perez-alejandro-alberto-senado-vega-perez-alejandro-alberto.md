@@ -9,12 +9,13 @@ Colombia, Senado. From the parliamentary monitor's store; positions are as the r
 
 Recorded positions (8): “yes” 7, “no” 1.
 By area (every vote): abortion: “yes” 1; sex-based rights: “yes” 5; marriage and family: “yes” 4, “no” 1; prostitution and trafficking: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… | abortion, marriage and family, tier 2 |
+| 13 Nov 2024 | yes | not known (as listed, not at the vote) | Al Informe de Conciliación del Proyecto de Ley Orgánica Número 105 de 2023 Senado, 425 de 2024 Cámara por medio de la cual se crea la modal… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, marriage and family, tier 2 |
 | 29 May 2024 | yes | not known (as listed, not at the vote) | Al informe de conciliación del Proyecto de Ley número 261 de 2022 Senado, 190 de 2023 Cámara por la cual se crea el programa nacional de es… | marriage and family, tier 2 |
 | 21 May 2024 | yes | not known (as listed, not at the vote) | A la proposición positiva con que termina el informe de ponencia del Proyecto de Ley número 62 de 2023 Senado por medio del cual se dictan… | sex-based rights, marriage and family, tier 2 |
 | 21 May 2024 | yes | not known (as listed, not at the vote) | A la omisión de la lectura del articulado, el bloque del articulado con las proposiciones modificativas a los artículos 1º, 2º, 4º, 5º, 6º,… | sex-based rights, marriage and family, tier 2 |
