@@ -76,13 +76,18 @@
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
-  "last": "2026-12-24",
-  "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+  "last": "2026-12-23",
+  "reason": "504"
  },
  "https://edziennik.gdansk.uw.gov.pl": {
   "first": "2026-12-13",
   "last": "2026-12-13",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ "https://files.diariodarepublica.pt": {
+  "first": "2026-12-23",
+  "last": "2026-12-23",
+  "reason": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
  },
  "https://ilga.gov": {
   "first": "2026-12-20",
