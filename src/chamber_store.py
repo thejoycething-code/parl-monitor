@@ -967,5 +967,10 @@ def main(cc, steps, argv=None, lookback_days=21, budget_seconds=900.0, doc=None,
         # backfill there and no older year was ever tried (14 December 2026).
         # A host that refuses us still stops it, by the breaker's own line.
         past = (args.until or args.term) and not broke
+        if past and not run.stopped and run.only_permanent_gaps():
+            # Every gap the source's own (a Diario taken down with no copy,
+            # 24 December 2026): the history backfill closes the period.
+            from src import history_backfill as hb
+            print(hb.permanent_line(run.gaps, "documents gone from the source"))
         return 3 if (run.docs or run.speeches or run.questions or past) else 1
     return 0
