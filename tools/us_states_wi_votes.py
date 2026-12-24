@@ -16,8 +16,11 @@ chamber, since the day's page holds every entry of it, at most 15 pages a run.
 An entry gives the vote only when its Ayes and Noes lists name exactly the tally Open States holds. Names are
 stored as Open States stores Wisconsin's ("JACOBSON, B", "TUSLER"), and each gets the person Open States gives
 that name in the same session and chamber, or the chamber's one legislator of that surname; otherwise it is
-kept unlinked. A roll call linking an amendment or a committee record (most are floor votes on the budget) has
-no entry to read: a gap. Nothing is deleted: a held vote has no names to replace.
+kept unlinked. A roll call linking an amendment or a committee record (most are floor votes on the budget) is
+found in its bill's history (/2025/proposals/ab50), whose action of the same day and chamber reading exactly as
+Open States' motion links the journal entry (24 December 2026); a long day's journal comes in parts, so an entry
+not on its day's first page is asked for by its own link. Nothing is deleted: a held vote has no names to
+replace.
 
     python3 tools/us_states_wi_votes.py [--dry-run]       # exit 3: some not matched (gaps, not failures)
 """
@@ -47,7 +50,11 @@ FLOOR = re.compile(r"\b(Ayes|Noes|Absent or not voting|Paired)\s*[-\u2013\u2014]
 CHAMBER = {"representative": "lower", "representatives": "lower", "senator": "upper", "senators": "upper"}
 BILL_ONLY = re.compile(r"^(?:Assembly|Senate) (?:Joint |Concurrent )?(?:Bill|Resolution) \d+\s*$")
 OPTION = {"Ayes": "yes", "Noes": "no", "Absent or not voting": "not voting", "Paired": "paired"}
-BATCH = 15     # src/us_relay.MOST
+# The site answers slowly, and one page that fails fails its whole run: small runs (src/us_relay.MOST is 15).
+BATCH = int(os.environ.get("WI_RELAY_BATCH") or 6)
+HOUSE = {"asm.": "lower", "sen.": "upper"}
+ROW = re.compile(r"<tr\b.*?</tr>", re.S | re.I)
+ROW_HIST = re.compile(r'href="(?:https?://docs\.legis\.wisconsin\.gov)?/document/journals/\d{4}/hist(\d+)"', re.I)
 
 
 def page_text(page_html):
@@ -170,12 +177,52 @@ def hist_url(url):
 
 
 def held(conn):
-    for vid, session, date, chamber, yes, no, other, url in conn.execute(
-            "SELECT vote_id, session, date, chamber, yes, no, other, url FROM uss_votes "
-            "WHERE state = 'wi' AND COALESCE(positions, 0) = 0 AND COALESCE(yes, 0) + COALESCE(no, 0) > 0 "
-            "ORDER BY date").fetchall():
+    for vid, session, date, chamber, yes, no, other, url, motion, ident in conn.execute(
+            "SELECT v.vote_id, v.session, v.date, v.chamber, v.yes, v.no, v.other, v.url, v.motion, b.identifier "
+            "FROM uss_votes v LEFT JOIN uss_bills b ON b.bill_id = v.bill_id "
+            "WHERE v.state = 'wi' AND COALESCE(v.positions, 0) = 0 AND COALESCE(v.yes, 0) + COALESCE(v.no, 0) > 0 "
+            "ORDER BY v.date").fetchall():
         yield {"vote_id": vid, "session": str(session or ""), "date": date or "", "chamber": chamber,
-               "yes": yes or 0, "no": no or 0, "other": other or 0, "url": url}
+               "yes": yes or 0, "no": no or 0, "other": other or 0, "url": url, "motion": motion or "",
+               "bill": ident or ""}
+
+
+def fold(s):
+    return " ".join(re.sub(r"[^a-z0-9 ]", " ", (s or "").lower()).split())
+
+
+def bill_page(vote):
+    """The bill's history page: session "2025" (or "2017 Regular Session") and "SB 45" -> /2025/proposals/sb45."""
+    year = re.match(r"^(\d{4})", vote["session"])
+    ident = re.sub(r"\s+", "", vote["bill"]).lower()
+    if not year or not re.match(r"^[a-z]+\d+$", ident):
+        return None
+    return "https://{0}/{1}/proposals/{2}".format(HOST, year.group(1), ident)
+
+
+def history_rows(page_html):
+    """[(ISO date, chamber, folded text, hist id)] of a bill's history: "7/2/2025 | Asm. | Assembly Amendment 24
+    to Assembly Substitute Amendment 2 laid on table, Ayes 53, Noes 45 | 212", the action linked to its entry."""
+    out = []
+    for row in ROW.findall(page_html or ""):
+        hist = ROW_HIST.search(row)
+        text = page_text(row)
+        m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{4})\s+(Asm\.|Sen\.)\s+(.*)$", text)
+        if not hist or not m:
+            continue
+        day = "{0}-{1:02d}-{2:02d}".format(m.group(3), int(m.group(1)), int(m.group(2)))
+        out.append((day, HOUSE[m.group(4).lower()], fold(m.group(5)), hist.group(1)))
+    return out
+
+
+def entry_for(vote, rows):
+    """The hist id of the one history action of the vote's day and chamber whose text is its motion."""
+    want = fold(vote["motion"])
+    if not want:
+        return None
+    hits = {r[3] for r in rows if r[0] == vote["date"] and (not vote["chamber"] or r[1] == vote["chamber"])
+            and re.fullmatch(re.escape(want) + r"(?: \d+)?", r[2])}     # the journal's page number may follow
+    return hits.pop() if len(hits) == 1 else None
 
 
 def people_index(conn):
@@ -217,7 +264,7 @@ def plan(votes):
     return seeds, readable, other
 
 
-def read_pages(urls, fetch, client=None, log=print):
+def read_pages(urls, fetch, client=None, log=print, slug="wi-journal-"):
     """{url: page html} through the relay, BATCH at a time; a batch that fails is left out (a gap)."""
     got = {}
     urls = sorted(set(urls))
@@ -226,12 +273,12 @@ def read_pages(urls, fetch, client=None, log=print):
         try:
             pages = fetch(part)
         except (OSError, ValueError, RuntimeError) as exc:
-            log("  [gap] WI: {0} journal page(s) not read through GitHub ({1})".format(len(part), exc))
+            log("  [gap] WI: {0} page(s) not read through GitHub ({1})".format(len(part), exc))
             continue
         for url, text in pages.items():
             got[url] = text
             if client is not None:
-                client.archive(text.encode("utf-8"), FEED, "wi-journal-" + url.rsplit("/", 1)[-1])
+                client.archive(text.encode("utf-8"), FEED, slug + url.rsplit("/", 1)[-1])
     return got
 
 
@@ -240,18 +287,40 @@ def run(conn, client=None, fetch=None, dry_run=False, log=print):
     votes = list(held(conn))
     stats["held"] = len(votes)
     seeds, readable, other = plan(votes)
-    stats["gaps"] += len(other)
-    if other:
-        log("  [gap] WI: {0} roll call(s) link no journal entry (an amendment or a record)".format(len(other)))
     if fetch is None:
         from src import us_relay
         fetch = us_relay.fetch
+    # A roll call that links an amendment or a record: its bill's history names the journal entry.
+    bills = {}
+    for v in other:
+        bills.setdefault(bill_page(v), []).append(v)
+    histories = read_pages([u for u in bills if u], fetch, client, log, "wi-bill-") if other else {}
+    unplaced = 0
+    for url, vs in bills.items():
+        rows = history_rows(histories.get(url)) if url in histories else []
+        for v in vs:
+            hist = entry_for(v, rows) if rows else None
+            if not hist:
+                unplaced += 1
+                continue
+            link = "https://{0}/document/journals/{1}/hist{2}".format(HOST, v["session"][:4], hist)
+            seeds.setdefault((v["date"], v["chamber"], v["session"][:4]), link)
+            readable.append((v, link, hist))
+    stats["gaps"] += unplaced
+    if unplaced:
+        log("  [gap] WI: {0} roll call(s) link no journal entry, and their bill's history gave none".format(unplaced))
     pages = read_pages(seeds.values(), fetch, client, log) if readable else {}
-    # Each page is the whole day's journal of one chamber: index its entries once.
+    # A page is the day's journal of one chamber, or a long day's part of it: index its entries once.
     by_hist = {}
     for text in pages.values():
         for hist, entry in entries(text).items():
             by_hist.setdefault(hist, entry)
+    # A long day's journal comes in parts: an entry not on its day's first page is asked for by its own link.
+    again = sorted({link for v, link, hist in readable if hist not in by_hist and link not in pages})
+    if again:
+        for text in read_pages(again, fetch, client, log).values():
+            for hist, entry in entries(text).items():
+                by_hist.setdefault(hist, entry)
     index = people_index(conn)
     for v, link, hist in readable:
         entry = by_hist.get(hist)
