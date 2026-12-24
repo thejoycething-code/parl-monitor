@@ -204,7 +204,7 @@ def store_member(conn, m, today):
          parties[-1]["party"] if parties else None, latest.get("represents"),
          latest.get("start"), latest.get("end"), today, today))
     for i, s in enumerate(ships):
-        for p in s["parties"] or _carried_party(ships, i):
+        for p in s["parties"] or _carried_party(ships, i) or _carried_stored(conn, m["code"], s):
             if not p["start"]:
                 continue
             conn.execute("INSERT INTO ie_member_parties (member_code, house_key, party, start_date, "
@@ -218,9 +218,11 @@ def store_member(conn, m, today):
 # 2013, Gabrielle McFadden, Ruth Coppinger, Michael Fitzmaurice and Paul
 # Murphy 2014, Bobby Aylward 2015): their membership has an empty party
 # list, so about 1,700 of their votes stored with no party. Such a
-# membership takes the first party of the member's NEXT membership, when it
-# starts within CARRY_DAYS of this one's end (they sat on into the next
-# House, or the Seanad weeks later, for the same party). The label is the
+# membership takes the first party of the member's NEXT membership (in the
+# same record, or among the spells already stored from the next House's
+# roster, which is the usual case), when it starts within CARRY_DAYS of
+# this one's end (they sat on into the next House, or the Seanad weeks
+# later, for the same party). The label is the
 # next House's ('Anti-Austerity Alliance - People Before Profit' for
 # Coppinger and Murphy, elected in 2014 for the Anti-Austerity Alliance).
 CARRY_DAYS = 120
@@ -242,6 +244,23 @@ def _carried_party(ships, i):
     if not 0 <= gap <= CARRY_DAYS:
         return []
     return [{"party": spells[0]["party"], "start": s["start"], "end": s["end"]}]
+
+
+def _carried_stored(conn, code, s):
+    """_carried_party from the member's stored spells: a House's roster
+    carries only that House's membership, so the next House's party is
+    found among the spells an earlier read of its roster stored."""
+    if not s.get("start") or not s.get("end"):
+        return []
+    try:
+        end = datetime.date.fromisoformat(s["end"][:10])
+    except ValueError:
+        return []
+    upto = (end + datetime.timedelta(days=CARRY_DAYS)).isoformat()
+    row = conn.execute("SELECT party FROM ie_member_parties WHERE member_code=? AND start_date>? "
+                       "AND start_date<=? ORDER BY start_date LIMIT 1",
+                       (code, s["end"][:10], upto)).fetchone()
+    return [{"party": row[0], "start": s["start"], "end": s["end"]}] if row else []
 
 
 def fill_parties(conn):
