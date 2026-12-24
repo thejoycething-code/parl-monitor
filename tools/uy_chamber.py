@@ -355,7 +355,10 @@ def speeches(run):
         try:
             said = turns(lines_of(*pdf_texts(raw)))
         except Exception as exc:                    # noqa: BLE001 - a broken PDF is a gap
-            run.gap("Diario {0} ({1}): no text ({2})".format(diario, date, str(exc)[:80]))
+            # An Internet Archive copy cut short (its 5 MB limit, 18 December
+            # 2026) never mends: the site's own file is gone.
+            run.gap("Diario {0} ({1}): no text ({2})".format(diario, date, str(exc)[:80]),
+                    permanent="web.archive.org/" in (url or "") and bool(date and date < REMOVED_BEFORE))
             continue
         process(run, doc_id, date, url, said, members)
         run.conn.commit()

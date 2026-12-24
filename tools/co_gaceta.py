@@ -83,7 +83,11 @@ HOST = "www.redjurista.com"
 URL = "https://www.redjurista.com/Compilaciones2018/gacetasCongreso/{year}/gc_{number:04d}_{year}.pdf"
 HEAD_BYTES = 256 * 1024
 TAIL_BYTES = 512 * 1024
-MAX_PDF = 220 * 1024 * 1024      # the largest seen was 130 MB (Gaceta 815 of 2026)
+# The largest seen was 130 MB (Gaceta 815 of 2026) until Gaceta 971 of 2016, a
+# plenary acta of 1.26 GB that every history run downloaded whole and then
+# refused (24 December 2026). The cap is checked after the download, so it
+# only spared the parse; pypdf reads a page at a time.
+MAX_PDF = 1536 * 1024 * 1024
 # Where the scan starts. ucmr-52df ends with the sitting of 25 September
 # 2024, and an acta is never printed before its sitting, so 2024's issues
 # from about September on (2024 ran to 2,269) and every later year in full.
