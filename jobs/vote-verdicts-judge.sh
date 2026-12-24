@@ -46,8 +46,10 @@ python3 tools/vote_verdicts.py --rules || { echo "  [gap] the vote-verdict rules
 if [ "${JUDGE_PHASE:-}" = save ]; then
   python3 tools/judge_stage.py apply
   jrc=$?
-  [ "$jrc" -eq 4 ] && exit 0  # nothing scored since the last save: nothing to publish
-  [ "$jrc" -eq 0 ] || rc=1
+  # Exit 4: nothing scored since the last save. The rules above still ran on
+  # the real store, so it is published all the same (24 December 2026: leaving
+  # before the push failed the run as "changed the store but did not publish it").
+  [ "$jrc" -eq 0 ] || [ "$jrc" -eq 4 ] || rc=1
 else
   SESSION_JUDGE_PROMPT="$(python3 -c 'import sys; sys.path.insert(0, "."); from src import vote_verdicts; print(vote_verdicts.VERDICT_PROMPT)')" \
     bash tools/session_judge.sh tools/vote_verdicts.py "${VOTE_VERDICTS_DAILY_MAX:-100}" 25
