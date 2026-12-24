@@ -58,7 +58,8 @@ class Parsers(unittest.TestCase):
         t = tool()
         self.assertEqual(t.list_url("gender identity"),
                          "https://www.workplacerelations.ie/en/search/?decisions=1&SearchButton=&"
-                         "Search.Query=gender+identity")
+                         "Search.Query=%22gender+identity%22")
+        self.assertTrue(t.list_url("religion").endswith("Search.Query=religion"))
         self.assertTrue(t.list_url("x", 3).endswith("&pageNumber=3"))
 
 
