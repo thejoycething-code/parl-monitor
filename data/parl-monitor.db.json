@@ -4,12 +4,12 @@
   "bytes": 10457427968,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2041346645,
-  "manifest_sha256": "5b84e0b6de1a7c61e04508444d86557123ffd689534b060f14618771c431e22e",
+  "gz_total_bytes": 2041346667,
+  "manifest_sha256": "ffa4fe64cbce014597be13849322c3c8dd064ef6e650246a5ef203ef02bced24",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-24T03:18:06Z",
-  "sha256": "e5c227b79e4bce65c3a3498fad4a301b02f2c6106187613f060b38c30a6f9cba",
+  "published_utc": "2026-12-24T03:23:12Z",
+  "sha256": "dbad7915c177848ada05cd8f0f9e4c6f871dec81af784f95ea2b627868ce4c70",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -329,15 +329,15 @@
     "ie": {
       "asset": "store-ie-10b79a25ad7c2ddc.db.gz",
       "base_sha256": "309b039d6522a32034f9ecd2cd672c32d3802d9ef6ef366ff46596a3aac73e03",
-      "bytes": 198262784,
+      "bytes": 198299648,
       "delta": {
-        "asset": "store-ie-delta-8a696edbe2267c6c.db.gz",
-        "gz_bytes": 363518,
-        "gz_sha256": "8a696edbe2267c6c1e407f1ad51bb99f7a7c351fadd2b9c6326560c448c1790c"
+        "asset": "store-ie-delta-fbcac817f917ac7f.db.gz",
+        "gz_bytes": 402276,
+        "gz_sha256": "fbcac817f917ac7fd62ab31d8c2fd41cfd24c24c3dae16af026c6d8f8d7fad54"
       },
       "gz_bytes": 26811296,
       "gz_sha256": "10b79a25ad7c2ddc89209ef3eeb0294c1029c444483daad6fc03a4324b679095",
-      "sha256": "c626e7c736e3bd41142d5f6b41b29d249d2aec483189e2c0ebf71e72b2114b71"
+      "sha256": "a46e9137dd06a2c06b37cddf264533032b6b446e501d85e830d15e054005d8c4"
     },
     "it": {
       "asset": "store-it-b190715c32d4599b.db.gz",
@@ -465,11 +465,11 @@
       "sha256": "94b84c3634cd5848dbaba3242a9874a6da0c0aa57ef934e71969e0d3f1d64c9b"
     },
     "runs": {
-      "asset": "store-runs-394896041a6ca3b9.db.gz",
+      "asset": "store-runs-1dad87126e232358.db.gz",
       "bytes": 331776,
-      "gz_bytes": 102860,
-      "gz_sha256": "394896041a6ca3b99b756cbb18802cd1d113eea9a6e3bff16ec754f8110d9d95",
-      "sha256": "2950b80453f24aed020a44bee3cafe78bb3267b73d981a7b9882dd14feedc09b"
+      "gz_bytes": 102882,
+      "gz_sha256": "1dad87126e232358fbe0b9ddac24109b339977b10fc7c3940aa611b44fec4783",
+      "sha256": "60f403583b403e0aca7d887501b6314b8c0d5fa958797c62ff51f5bacab908ac"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -570,7 +570,7 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "1eadaff915fe31a9e142f7ebde9977917ec8b9b72b2e069e550ce9e2ce4f8b27",
+  "store_sha": "cff1182064c1573d37692d5919602dd1fe3addb5fc3673882b27e0e0b0d8bb68",
   "tables": {
     "_delta_applied": 2362,
     "ad_spend": 1771,
@@ -986,7 +986,7 @@
     "ie_divisions": 7596,
     "ie_elections": 3,
     "ie_gov_posts": 82,
-    "ie_member_parties": 1221,
+    "ie_member_parties": 1227,
     "ie_members": 583,
     "ie_official_reads": 0,
     "ie_questions": 10511,
@@ -1219,7 +1219,7 @@
     "sk_votes": 3716321,
     "social_scan": 695,
     "social_seen": 577673,
-    "source_runs": 223,
+    "source_runs": 224,
     "sp_affiliations": 978,
     "sp_agenda": 450,
     "sp_bills": 477,
