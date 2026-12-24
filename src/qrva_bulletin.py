@@ -90,25 +90,32 @@ def language(lines):
     return "nl" if re.search(r"\bVraag nr\.", head) else "fr" if re.search(r"\bQuestion n°", head) else None
 
 
-def blocks(lines, lang=None):
-    """{DO number: [lines]} of one column; where a number is printed twice
-    (listed late, then answered), the answered block."""
+def blocks(lines):
+    """{DO number: [[lines], ...]} of one column. One question sent to several
+    ministers keeps its DO number and takes a number of each minister's ('Vraag
+    nr. 1220' to Justice, 'nr. 1341' to the Interior): each is a block."""
     out, current = {}, None
     for text in lines:
         do = _DO.match(text)
         if do:
-            n = do.group(1)
-            if n in out and answered_at(out[n], lang or language(out[n])) is not None:
-                current = None
-            else:
-                out[n] = []
-                current = out[n]
+            current = []
+            out.setdefault(do.group(1), []).append(current)
             continue
         if _SECTION.match(text) and len(text) > 40:
             current = None
         elif current is not None and not _HEAD.match(text) and not _RUNNING.search(text):
             current.append(text)
     return out
+
+
+def number_of(lines):
+    m = re.search(r"\b(?:Vraag nr\.|Question n°)\s*(\d+)", " ".join(lines[:2]))
+    return int(m.group(1)) if m else None
+
+
+def asker_language(lines):
+    m = re.search(r"\((N|Fr|D)\.\)", " ".join(lines[:4]))
+    return {"N": "nl", "Fr": "fr", "D": "fr"}.get(m.group(1)) if m else None
 
 
 def answered_at(lines, lang):
@@ -155,14 +162,21 @@ def read(lines, lang):
             "answered_on": date_of(joined(head)), "minister": joined(head).rstrip(":")}
 
 
-def find(bulletin_text, number, lang):
-    """The block of DO `number` in a bulletin's columns, in `lang` where printed, read; or None."""
+def find(bulletin_text, number, lang=None, question=None):
+    """The block of DO `number` (and of that minister's question number, where
+    given) in a bulletin, read in `lang`, or else in the asker's own language;
+    the answered one where it is printed twice (listed late, then answered). None
+    when the bulletin does not print it."""
     found = {}
     for side in ("left", "right"):
-        block = blocks(bulletin_text[side]).get(number)
-        if block:
-            found[language(block)] = block
+        for block in blocks(bulletin_text[side]).get(number, []):
+            if question is not None and number_of(block) != int(question):
+                continue
+            tongue = language(block)
+            if tongue and (tongue not in found or answered_at(block, tongue) is not None):
+                found[tongue] = block
     if not found:
         return None
-    use = lang if lang in found else next((k for k in found if k), None)
-    return read(found[use], use) if use else None
+    own = asker_language(next(iter(found.values())))
+    use = next((k for k in (lang, own, "nl", "fr") if k in found), None)
+    return dict(read(found[use], use), language=use)

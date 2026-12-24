@@ -57,6 +57,19 @@ class BulletinTests(unittest.TestCase):
         self.assertFalse(nl["answered"])
 
 
+    def test_one_question_to_two_ministers(self):
+        cols = {"left": ["DO 2013201415941", "Question n° 1341 de monsieur le député Theo Francken",
+                         "du 09 janvier 2014 (N.) à la ministre de l'Intérieur:", "Les étrangers."],
+                "right": ["DO 2013201415941", "Vraag nr. 1341 van de heer volksvertegenwoordiger",
+                          "Theo Francken van 09 januari 2014 (N.) aan de minister van Binnenlandse Zaken:",
+                          "De vreemdelingen.", "Antwoord van de minister van Binnenlandse Zaken van 3 maart 2014, op de",
+                          "vraag nr. 1341 van 09 januari 2014:", "Het antwoord."]}
+        self.assertIsNone(qb.find(cols, "2013201415941", None, "1220"))             # Justice's number: not this block
+        got = qb.find(cols, "2013201415941", None, "1341")
+        self.assertEqual((got["language"], got["answered"], got["answered_on"], got["answer"]),
+                         ("nl", True, "2014-03-03", "Het antwoord."))
+
+
 class ReaderTests(unittest.TestCase):
     def reader(self, bulletins):
         asked = []

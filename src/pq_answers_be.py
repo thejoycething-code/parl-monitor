@@ -407,17 +407,17 @@ class BelgiumReader(pq_answers.Reader):
                     break
                 continue
             missing = 0
-            got = qb.find(cols, number, lang)
+            got = qb.find(cols, number, None, key.rsplit("-", 1)[-1])
             if got and got["answered"]:
                 return pq_answers.Answer("answered", question_text=got["question"], answer_text=got["answer"],
                                          answered=got["answered_on"], answered_by=got["minister"],
-                                         url=qb.PDF.format(leg, num), language=lang,
+                                         url=qb.PDF.format(leg, num), language=got["language"],
                                          refs=[key, dossier_id(url), "B{0:03d}".format(num)])
             seen = seen or (got and (got, num))
         if seen:
             got, num = seen
             return pq_answers.Answer("unanswered", question_text=got["question"], url=qb.PDF.format(leg, num),
-                                     language=lang, refs=[key, dossier_id(url), "B{0:03d}".format(num)])
+                                     language=got["language"], refs=[key, dossier_id(url), "B{0:03d}".format(num)])
         return None
 
 
