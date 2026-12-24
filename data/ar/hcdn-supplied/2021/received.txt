@@ -1,5 +1,30 @@
 # 2021 actas, Dra. Sandra Pastran, 23 Dec 2026, in three emails
-# part 1: 2021-1.zip (27 MB) and part 2: one zip (28 MB): over the Gmail reader's 12 MB limit, not yet read
+# part 1 (2021-1.zip, 27 MB) and part 2 (2021-2.zip, 28 MB): over the Gmail reader's limit; saved by hand
+# 24 Dec 2026. Scanned PDFs (no text layer). All held but 4140, 4141 and 4146 (27 Oct 2021, 05:52,
+# 05:55, 08:51), which are stored from Data CP's rows (data/ar/datacp/) with the time and acta
+# number read from these scans; the three scans are kept in data/ar/datacp/actas/.
+# part 1:
+acta_online_4128.pdf
+acta_online_4129.pdf
+acta_online_4130.pdf
+acta_online_4131.pdf
+acta_online_4132.pdf
+acta_online_4133.pdf
+acta_online_4134.pdf
+acta_online_4135.pdf
+acta_online_4136.pdf
+acta_online_4137.pdf
+# part 2:
+acta_online_4138.pdf
+acta_online_4139.pdf
+acta_online_4140.pdf
+acta_online_4141.pdf
+acta_online_4142.pdf
+acta_online_4143.pdf
+acta_online_4144.pdf
+acta_online_4145.pdf
+acta_online_4146.pdf
+acta_online_4147.pdf
 # part 3 (msg 1a2a374abcb857e5):
 acta_online_4084.pdf
 acta_online_4085.pdf
