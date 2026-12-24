@@ -28,7 +28,10 @@ same ayes, noes and abstentions: the Chamber lists most votes under two ids
 carries the same totals. A vote the Wayback reader marked 'held' by its
 time alone is not held here: on 27 October 2021 three distinct votes (ids
 4140, 4141, 4146) were skipped that way. Stored votes are never deleted or
-overwritten.
+overwritten. The one exception is a vote stored from Data CP itself whose
+note says some names went unmatched: it is read again under its own key, so
+that names the matcher has learnt since (a roster name that lost its Ñ,
+24 December 2026) get their positions; rows are upserted, never deleted.
 
 STORED. As tools/ar_hcdn_supplied.py stores an emailed acta: key
 'dip-acta-datacp-<id>', source_url the Chamber's own vote page (url_acta),
@@ -129,6 +132,22 @@ def chamber_times(folder):
     return out
 
 
+def short_votes(conn):
+    """{id} of the votes stored from Data CP (under 'dip-acta-datacp-<id>')
+    whose note says some names were unmatched."""
+    out = set()
+    for key, payload in conn.execute("SELECT read_key, payload FROM ar_reads WHERE kind='datacp'"):
+        try:
+            p = json.loads(payload or "{}")
+        except ValueError:
+            continue
+        vid = key.split("/", 1)[-1]
+        if p.get("dropped") and conn.execute("SELECT 1 FROM ar_divisions WHERE division_key=?",
+                                             ("dip-acta-datacp-" + vid,)).fetchone():
+            out.add(vid)
+    return out
+
+
 def held_ids(conn):
     """{id} of every Diputados division stored under a key ending in its id."""
     out = set()
@@ -166,7 +185,9 @@ def run(conn, folder, today, log=print, deputies=None):
     roster, terms, held = A.roster_index(conn), W._ad().terms_index(conn), W.held_times(conn)
     provinces = S.member_provinces(conn)
     ids, sums, clocks = held_ids(conn), held_totals(conn), chamber_times(folder)
-    stats = {"files": 0, "votes_in": 0, "stored": 0, "held": 0, "positions": 0, "dropped": 0, "gaps": 0}
+    own_short = short_votes(conn)
+    stats = {"files": 0, "votes_in": 0, "stored": 0, "held": 0, "refilled": 0, "positions": 0, "dropped": 0,
+             "gaps": 0}
     unmatched = {}
     for path in files_in(folder):
         stats["files"] += 1
@@ -179,7 +200,12 @@ def run(conn, folder, today, log=print, deputies=None):
         for vid in sorted(votes, key=int):
             v = votes[vid]
             stats["votes_in"] += 1
-            if vid in ids or (v["date"] and totals(v["counts"]) in sums.get(v["date"], set())):
+            if vid in own_short:
+                # Stored from Data CP with names unmatched then: read it again
+                # under its own key, so a name the matcher now knows gets its
+                # position (rows upserted; nothing deleted).
+                stats["refilled"] += 1
+            elif vid in ids or (v["date"] and totals(v["counts"]) in sums.get(v["date"], set())):
                 stats["held"] += 1
                 continue
             clock, number = clocks.get(vid, (None, None))
@@ -201,14 +227,15 @@ def run(conn, folder, today, log=print, deputies=None):
                                     "file": os.path.basename(path)})
             ids.add(vid)
             sums.setdefault(v["date"], set()).add(totals(v["counts"]))
-            stats["stored"] += 1
+            if vid not in own_short:
+                stats["stored"] += 1
             stats["positions"] += n
             stats["dropped"] += lost
             log("  stored Data CP vote {0}: {1}, {2} deputies ({3} unmatched): {4}".format(
                 vid, v["date"], n, lost, (v["title"] or "")[:60]))
     for name, k in sorted(unmatched.items(), key=lambda x: -x[1])[:20]:
         log("  unmatched: {0} ({1} vote(s))".format(name, k))
-    if stats["stored"]:
+    if stats["stored"] or stats["refilled"]:
         arr.reclassify(conn, tax)
     conn.commit()
     return stats
@@ -225,7 +252,8 @@ def main(argv=None):
     conn = ar_store.ensure_schema(db.init_db(db.connect(args.db)))
     stats = run(conn, args.dir, today, deputies=None if args.offline else _S().deputies_csv())
     conn.close()
-    print("ar-datacp: {files} file(s), {votes_in} votes read ({stored} stored, {held} already held), "
+    print("ar-datacp: {files} file(s), {votes_in} votes read ({stored} stored, {refilled} read again for "
+          "unmatched names, {held} already held), "
           "{positions} deputy votes, {dropped} unmatched names; {gaps} gap(s)".format(**stats))
     return GAPS_EXIT if stats["gaps"] else 0
 

@@ -171,15 +171,23 @@ def loose_match(name, roster, dated=None, terms=None, province=None, provinces=N
     sur, given = [x.strip() for x in key.split(",", 1)]
     first = sur.split()[0] if sur.split() else ""
     gwords = set(given.split())
-    hits = []
+    # Some roster names lost their Ñ ('DEL CAO, NICOLAS', 'IBAEZ, MARIA
+    # CECILIA') where a source writes it as N ('DEL CANO', 'IBANEZ'): the
+    # printed surname with one N taken out is that surname. Tried only when
+    # nothing fits as printed, and with the same given-name and one-fit rules.
+    lost_enye = {sur[:i] + sur[i + 1:] for i, ch in enumerate(sur) if ch == "N"}
+    hits, enye = [], []
     for cand in roster:
         if "," not in cand or len(roster[cand]) != 1:
             continue
         cs, cg = [x.strip() for x in cand.split(",", 1)]
-        if cs not in (sur, first):
+        if not gwords & set(cg.split()):
             continue
-        if gwords & set(cg.split()):
+        if cs in (sur, first):
             hits.append(cand)
+        elif cs in lost_enye:
+            enye.append(cand)
+    hits = hits or enye
     if len(hits) > 1 and province and provinces:
         # 'GUTIÉRREZ, Carlos Ramiro' (Buenos Aires) fits 'GUTIERREZ, CARLOS'
         # (Córdoba) and 'GUTIERREZ, RAMIRO' (Buenos Aires): the province decides.
