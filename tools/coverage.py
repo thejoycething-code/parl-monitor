@@ -1934,6 +1934,8 @@ ON_DEMAND = {
                                   "Senedd committee transcripts 2016 on; 16 Dec 2026)",
     "UK Supreme Court backfill": "run by hand on the Mac Mini (jobs/uksc-backfill.sh, "
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
+    "IE courts re-sift": "Mac Mini only, by hand (jobs/ie-courts-regate.sh, 24 December 2026): Irish court rulings "
+                         "and employment decisions re-sifted offline (src/courts.IE_WEAK, tools/ie_wrc.py DROP)",
     "IE employment decisions backfill": "run by hand on the Mac Mini (jobs/ie-wrc-backfill.sh, 23 December "
                                         "2026): the WRC's and Labour Court's decisions since 1996 (tools/ie_wrc.py)",
     "IE members backfill": "run by hand on the Mac Mini (jobs/ie-members-backfill.sh, 24 December "

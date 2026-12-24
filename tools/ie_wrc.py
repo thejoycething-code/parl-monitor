@@ -74,7 +74,9 @@ DROP = ("tavistock", "euthanasia", "smacking", "ihr", "organ harvesting",
         # 24 December 2026, the backfill's matches read by hand: a WRC time
         # limit ("14-day rule", a hostel's CCTV), a cabin crew member's
         # transplant (disability), not organ trafficking.
-        "14-day rule", "organ transplant*", "organ donor*")
+        "14-day rule", "organ transplant*", "organ donor*",
+        # A fertility clinic's employee (Murphy v The Sims Clinic, 2021).
+        "IVF", "egg donation")
 ROW = re.compile(r'<a href="(/en/cases/[^"]+)" title="([^"]+)">.*?<span class="date">\s*(\d{1,2})/(\d{1,2})/'
                  r'(\d{4})\s*</span>.*?<p class="description" title="([^"]*)"', re.S)
 
