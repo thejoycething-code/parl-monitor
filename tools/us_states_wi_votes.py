@@ -43,6 +43,9 @@ HOST = "docs.legis.wisconsin.gov"
 HIST = re.compile(r"/document/journals/(\d{4})/hist(\d+)$")
 ANCHOR = re.compile(r'<a\b[^>]*href="/document/journals/\d{4}/hist(\d+)"[^>]*>\s*hist\d+\s*</a>', re.I)
 LIST = re.compile(r"\b(Ayes|Noes|Absent or not voting|Paired)\s*:\s*(\d+)\b")
+FLOOR = re.compile(r"\b(Ayes|Noes|Absent or not voting|Paired)\s*[-\u2013\u2014]\s*(.*?)\s*[-\u2013\u2014]\s*(\d+)\s*\.")
+CHAMBER = {"representative": "lower", "representatives": "lower", "senator": "upper", "senators": "upper"}
+BILL_ONLY = re.compile(r"^(?:Assembly|Senate) (?:Joint |Concurrent )?(?:Bill|Resolution) \d+\s*$")
 OPTION = {"Ayes": "yes", "Noes": "no", "Absent or not voting": "not voting", "Paired": "paired"}
 BATCH = 15     # src/us_relay.MOST
 
@@ -54,11 +57,26 @@ def page_text(page_html):
 def entries(page_html):
     """{hist id: entry text} of a journal page: the text after each entry's hist link, up to the next."""
     page_html = re.sub(r"<(script|style)\b.*?</\1>", " ", page_html or "", flags=re.S | re.I)
+    # The journal sets a word across two spans at times ("Sen</span><span>ators", "No</span><span>es").
+    page_html = re.sub(r"(?<=[A-Za-z])(?:</?(?:span|b|i|em|strong|font|u)\b[^>]*>)+(?=[a-z])", "", page_html)
     marks = list(ANCHOR.finditer(page_html))
-    out = {}
+    out, order = {}, []
     for i, m in enumerate(marks):
         end = marks[i + 1].start() if i + 1 < len(marks) else len(page_html)
-        out.setdefault(m.group(1), page_text(page_html[m.end():end]))
+        if m.group(1) not in out:
+            out[m.group(1)] = page_text(page_html[m.end():end])
+            order.append(m.group(1))
+    # A Senate committee report lists several bills, each its own entry ("hist224689 Assembly Bill 674"), then
+    # the one vote they share: an entry that is only a bill's name takes the lists of the entry after it.
+    shared = None
+    for hist in reversed(order):
+        text = out[hist]
+        if LIST.search(text):
+            shared = text[LIST.search(text).start():]
+        elif shared and BILL_ONLY.match(text):
+            out[hist] = text + " " + shared
+        else:
+            shared = None
     return out
 
 
@@ -73,22 +91,35 @@ def label(name):
 
 
 def split_names(text):
-    """ "Representatives Tusler, B. Jacobson, and Sortwell" -> ["Tusler", "B. Jacobson", "Sortwell"]."""
-    text = re.sub(r"^(?:Representatives?|Senators?)\s+", "", (text or "").strip())
+    """ "Representatives Tusler, B. Jacobson, and Sortwell" -> ["Tusler", "B. Jacobson", "Sortwell"]; a joint
+    committee's "Senator Marklein and Representative Born; Senators Testin and Quinn" -> four, each with the
+    chamber its title gives (split_names_chambers)."""
+    return [n for n, _ in split_names_chambers(text)]
+
+
+def split_names_chambers(text):
     out = []
-    for piece in re.split(r",", text):
-        piece = re.sub(r"^\s*and\s+", "", piece.strip())
-        for part in re.split(r"\s+and\s+", piece):
-            part = part.strip()
-            if part:
-                out.append(part)
+    if (text or "").strip().lower() in ("", "none"):
+        return out
+    chamber = None
+    for group in re.split(r";", text or ""):
+        for piece in re.split(r",", group):
+            piece = re.sub(r"^\s*and\s+", "", piece.strip())
+            for part in re.split(r"\s+and\s+", piece):
+                part = part.strip()
+                m = re.match(r"^(Representatives?|Senators?)\s+", part)
+                if m:
+                    chamber = CHAMBER[m.group(1).lower()]
+                    part = part[m.end():].strip()
+                if part:
+                    out.append((part, chamber))
     return out
 
 
 def names_segment(text):
     """The names after a list's count: "- Representatives Tusler, B. Jacobson, and Sortwell. ..." up to the full
     stop that ends them (an initial's stop, "B.", does not)."""
-    m = re.match(r"\s*-\s*", text)
+    m = re.match(r"\s*[-\u2013\u2014]\s*", text)
     if not m:
         return ""
     text = text[m.end():]
@@ -99,8 +130,9 @@ def names_segment(text):
 
 
 def lists(text):
-    """{option: [journal names]} and {option: count} from one entry. Only the first of each list counts (an
-    entry holds one vote)."""
+    """{option: [(journal name, chamber)]} and {option: count} from one entry, in the committee form ("Ayes: 5 -
+    Representatives ...") or the floor form ("Ayes - Senators ... - 12."). Only the first of each list counts
+    (an entry holds one vote)."""
     names, counts = {}, {}
     marks = list(LIST.finditer(text or ""))
     for i, m in enumerate(marks):
@@ -109,7 +141,13 @@ def lists(text):
             continue
         end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
         counts[o] = int(m.group(2))
-        names[o] = split_names(names_segment(text[m.end():end])) if counts[o] else []
+        names[o] = split_names_chambers(names_segment(text[m.end():end])) if counts[o] else []
+    if not counts:
+        for m in FLOOR.finditer(text or ""):
+            o = OPTION[m.group(1)]
+            if o not in counts:
+                counts[o] = int(m.group(3))
+                names[o] = split_names_chambers(m.group(2))
     return names, counts
 
 
@@ -120,7 +158,7 @@ def rows_for(text, vote):
         return None
     if any(len(names.get(o, [])) != counts[o] for o in counts):
         return None
-    return [(label(n), o) for o in ("yes", "no", "not voting", "paired") for n in names.get(o, [])]
+    return [(label(n), o, c) for o in ("yes", "no", "not voting", "paired") for n, c in names.get(o, [])]
 
 
 def hist_url(url):
@@ -152,10 +190,13 @@ def people_index(conn):
     return seen, family
 
 
-def person_for(index, vote, name):
+def person_for(index, vote, name, chamber=None):
+    """The person for a printed name: the vote's chamber, unless the name's own title gives the other one (a
+    joint committee's Senators and Representatives)."""
     seen, family = index
-    for hits in (seen.get((vote["session"], vote["chamber"], name)),
-                 family.get((vote["chamber"], name)) if "," not in name else None):
+    chamber = chamber or vote["chamber"]
+    for hits in (seen.get((vote["session"], chamber, name)),
+                 family.get((chamber, name)) if "," not in name else None):
         if hits and len(hits) == 1:
             return next(iter(hits))
         if hits:
@@ -229,9 +270,9 @@ def run(conn, client=None, fetch=None, dry_run=False, log=print):
         conn.execute("UPDATE uss_votes SET positions = ?, positions_ok = ? WHERE vote_id = ?",
                      (len(rows), ok, v["vote_id"]))
         conn.execute("DELETE FROM uss_vote_people WHERE vote_id = ?", (v["vote_id"],))
-        for i, (name, option) in enumerate(rows):
+        for i, (name, option, chamber) in enumerate(rows):
             conn.execute("INSERT INTO uss_vote_people (vote_id, seq, voter_name, person_id, option) "
-                         "VALUES (?,?,?,?,?)", (v["vote_id"], i, name, person_for(index, v, name), option))
+                         "VALUES (?,?,?,?,?)", (v["vote_id"], i, name, person_for(index, v, name, chamber), option))
         conn.commit()
         stats["stored"] += 1
         stats["trusted"] += 1 if ok else 0

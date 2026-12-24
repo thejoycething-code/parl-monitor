@@ -93,10 +93,10 @@ def test_entries_split_at_each_hist_link_and_ignore_scripts():
 def test_lists_keep_initials_and_stop_at_the_full_stop():
     names_, counts = wi.lists(wi.entries(PAGE)["218700"] + " AMANDA NEDWESKI Chairperson")
     assert counts == {"yes": 4, "no": 1}
-    assert names_["yes"] == ["Tusler", "Donovan", "Gustafson"]
-    assert names_["no"] == ["Hysell"]
+    assert [x[0] for x in names_["yes"]] == ["Tusler", "Donovan", "Gustafson"]
+    assert names_["no"] == [("Hysell", "lower")]
     n, c = wi.lists(wi.entries(SENATE)["141803"])
-    assert n["yes"] == ["Habush Sinykin", "Kapenga", "L. Johnson"]
+    assert [x[0] for x in n["yes"]] == ["Habush Sinykin", "Kapenga", "L. Johnson"]
     assert c == {"yes": 3, "no": 1, "not voting": 1}
 
 
@@ -168,3 +168,46 @@ def test_batches_stay_within_one_relay_run():
 def test_the_host_is_one_the_relay_reads():
     assert "docs.legis.wisconsin.gov" in us_relay.hosts()
     assert us_relay.allowed("https://docs.legis.wisconsin.gov/document/journals/2025/hist218613")
+
+
+SHARED = ("<html><body>"
+          + entry("224689", "Assembly Bill 674") + entry("225039", "Assembly Bill 737",
+                                                        "Ay<b>es</b>: 3 - Sen<i>ators</i> LeMahieu, Felzkowski and Feyen.",
+                                                        "Noes: 2 \u2013 Senators Hesselbein and Smith.",
+                                                        "Placed the following on the Senate Calendar.")
+          + entry("224700", "Senate Bill 5 Relating to: something else.") + "</body></html>")
+
+FLOOR_PAGE = ("<html><body>" + entry(
+    "148499", "The question was: Shall Senate Bill 75 be withdrawn? The ayes and noes were demanded and the vote "
+    "was: ayes, 2; noes, 1; absent or not voting, 0; as follows:",
+    "Ayes - Senators Agard and L. Taylor - 2.", "Noes - Senator Kapenga - 1.",
+    "Absent or not voting \u2013 None - 0 .", "Refused to withdraw.") + "</body></html>")
+
+JOINT = ("<html><body>" + entry(
+    "207114", "Passage as amended:",
+    "Ayes: 3 - Senator Marklein and Representative Born; Senators Testin.",
+    "Noes: 1 - Representatives Hysell.") + "</body></html>")
+
+
+def test_bills_listed_before_a_shared_vote_take_its_lists():
+    got = wi.entries(SHARED)
+    rows = wi.rows_for(got["224689"], {"yes": 3, "no": 2})
+    assert [r[:2] for r in rows] == [("LEMAHIEU", "yes"), ("FELZKOWSKI", "yes"), ("FEYEN", "yes"),
+                                     ("HESSELBEIN", "no"), ("SMITH", "no")]
+    assert wi.rows_for(got["225039"], {"yes": 3, "no": 2}) == rows
+    assert "Ayes" not in got["224700"]      # an entry with a title of its own takes nothing
+
+
+def test_the_floor_form_is_read():
+    rows = wi.rows_for(wi.entries(FLOOR_PAGE)["148499"], {"yes": 2, "no": 1})
+    assert [r[:2] for r in rows] == [("AGARD", "yes"), ("TAYLOR, L", "yes"), ("KAPENGA", "no")]
+
+
+def test_a_joint_committee_names_each_member_in_their_own_chamber():
+    rows = wi.rows_for(wi.entries(JOINT)["207114"], {"yes": 3, "no": 1})
+    assert rows == [("MARKLEIN", "yes", "upper"), ("BORN", "yes", "lower"), ("TESTIN", "yes", "upper"),
+                    ("HYSELL", "no", "lower")]
+    conn = store()
+    vote = {"session": "2025", "chamber": "upper"}
+    assert wi.person_for(wi.people_index(conn), vote, "HYSELL", "lower") == "p-hysell"
+    assert wi.person_for(wi.people_index(conn), vote, "HYSELL") is None
