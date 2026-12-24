@@ -272,52 +272,45 @@ class _Doc:
 
 # THE ASAMBLEA'S "MEETING REPORTER" PDFs OF 2018-21 (23 December 2026) draw
 # with Calibri and Calibri,Bold as Identity-H fonts, glyph ids straight from
-# the system font, and ship ToUnicode maps that are wrong in two ways:
-#   * the bold font's map is shuffled ('SI:' reads 'SIs', 'Individuales'
-#     'Iadcvcduales'), the same glyph ids the regular font maps correctly;
-#     a shuffled map gives two different glyphs one letter, which a sound
-#     one does not, so a bold font with such clashes that its regular
-#     sibling resolves takes the sibling's map;
-#   * Calibri's 'ti' and 'tí' ligatures (glyphs 415 and 417) map to 't'
-#     alone ('Portllo', 'Martnez' for Portillo, Martínez).
-CALIBRI_LIGATURES = {415: "ti", 417: "tí"}
+# the system font, and ship ToUnicode maps that are often wrong: shuffled
+# ('SI:' reads 'SIs', 'Individuales' 'Iadcvcduales'; in some files both
+# fonts, spaces reading 'g'), and Calibri's 'ti' and 'tí' ligatures (glyphs
+# 415 and 417) mapped to 't' alone ('Portllo' for Portillo). The glyph ids
+# are the same in every file and in both weights, so a Calibri map that
+# disagrees with Calibri's own glyph order takes that order. CALIBRI_GIDS is
+# read from a file whose regular map is sound (sv-DC21093D, 7 June 2018),
+# checked against its printed totals and members' names.
+CALIBRI_GIDS = {
+    3: " ", 4: "A", 6: "Á", 17: "B", 18: "C", 24: "D", 28: "E", 38: "F", 39: "G", 44: "H",
+    47: "I", 58: "J", 60: "K", 62: "L", 68: "M", 69: "N", 75: "O", 77: "Ó", 87: "P", 89: "Q",
+    90: "R", 94: "S", 100: "T", 104: "U", 115: "V", 116: "W", 122: "Y", 127: "Z",
+    258: "a", 260: "á", 271: "b", 272: "c", 282: "d", 286: "e", 288: "é", 296: "f", 336: "g",
+    346: "h", 349: "i", 351: "í", 361: "j", 364: "i", 367: "l", 373: "m", 374: "n", 377: "ñ",
+    381: "o", 383: "ó", 393: "p", 395: "q", 396: "r", 400: "s", 410: "t", 415: "ti", 417: "tí",
+    437: "u", 439: "ú", 448: "v", 454: "x", 455: "y", 460: "z",
+    855: ":", 856: ".", 876: "/", 1004: "0", 1005: "1", 1006: "2", 1007: "3", 1008: "4",
+    1009: "5", 1010: "6", 1011: "7", 1012: "8", 1013: "9", 1081: "%"}
+# How many of a font's mapped glyphs may disagree with Calibri's order
+# before the map is taken as shuffled ('ti' and 'tí' mapped to 't' are
+# always put right).
+CALIBRI_MISMATCH = 3
 
 
 def _family(base):
     base = base.split("+", 1)[-1]
-    return re.split(r"[,-]", base, 1)[0], base != re.split(r"[,-]", base, 1)[0]
-
-
-def _clashes(cmap):
-    seen, out = {}, set()
-    for gid, ch in cmap.items():
-        if ch.isalpha() and len(ch) == 1:
-            if ch in seen:
-                out.update((gid, seen[ch]))
-            seen.setdefault(ch, gid)
-    return out
+    return re.split(r"[,-]", base, 1)[0]
 
 
 def _repair_cmaps(by_base):
-    plain = {}
     for base, f in by_base.items():
-        fam, styled = _family(base)
-        if f.cid and not styled:
-            plain[fam] = f
-    for base, f in by_base.items():
-        fam, styled = _family(base)
-        if not f.cid:
+        if not f.cid or _family(base) != "Calibri":
             continue
-        if fam == "Calibri":
-            for gid, lig in CALIBRI_LIGATURES.items():
-                if f.cmap.get(gid) == "t":
-                    f.cmap[gid] = lig
-        sib = plain.get(fam)
-        if styled and sib is not None and sib is not f:
-            bad = _clashes(f.cmap)
-            if bad and any(g in sib.cmap and sib.cmap[g] != f.cmap[g] for g in bad) \
-                    and not _clashes({g: sib.cmap[g] for g in bad if g in sib.cmap}):
-                f.cmap = {g: sib.cmap.get(g, c) for g, c in f.cmap.items()}
+        for gid, lig in (("415", "ti"), ("417", "tí")):
+            if f.cmap.get(int(gid)) == "t":
+                f.cmap[int(gid)] = lig
+        off = [g for g, c in f.cmap.items() if g in CALIBRI_GIDS and CALIBRI_GIDS[g] != c]
+        if len(off) >= CALIBRI_MISMATCH:
+            f.cmap = {g: CALIBRI_GIDS.get(g, c) for g, c in f.cmap.items()}
 
 
 def _fragments(stream, fonts):
