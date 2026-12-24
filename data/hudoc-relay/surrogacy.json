@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-23",
+ "fetched_on": "2026-12-24",
  "reply": {
   "message": null,
   "resultcount": 4,
@@ -12,7 +12,7 @@
      "doctype": "CLIN",
      "itemid": "002-14765",
      "kpdate": "2026-12-17T00:00:00",
-     "rank": "11.206138",
+     "rank": "11.070395",
      "respondent": "CZE"
     }
    },
@@ -24,7 +24,7 @@
      "doctype": "HEJUD",
      "itemid": "001-254053",
      "kpdate": "2026-12-17T00:00:00",
-     "rank": "11.439618",
+     "rank": "11.292541",
      "respondent": "CZE"
     }
    },
@@ -36,7 +36,7 @@
      "doctype": "ADVPRO16OPENG",
      "itemid": "003-8667592-12360928",
      "kpdate": "2026-10-20T00:00:00",
-     "rank": "5.53277",
+     "rank": "5.464441",
      "respondent": "LUX"
     }
    },
@@ -48,12 +48,12 @@
      "doctype": "ADVPRO16OPENG",
      "itemid": "003-8648077-12325389",
      "kpdate": "2026-09-29T00:00:00",
-     "rank": "5.817889",
+     "rank": "5.745375",
      "respondent": "UKR"
     }
    }
   ]
  },
- "start": "2026-09-24",
+ "start": "2026-09-25",
  "term": "surrogacy"
 }

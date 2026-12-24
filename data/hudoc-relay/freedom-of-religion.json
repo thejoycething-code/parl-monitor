@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-23",
+ "fetched_on": "2026-12-24",
  "reply": {
   "message": null,
   "resultcount": 3,
@@ -12,7 +12,7 @@
      "doctype": "HEDEC",
      "itemid": "001-254153",
      "kpdate": "2026-11-19T00:00:00",
-     "rank": "11.886985",
+     "rank": "11.887737",
      "respondent": "ROU"
     }
    },
@@ -24,7 +24,7 @@
      "doctype": "HEDEC",
      "itemid": "001-254070",
      "kpdate": "2026-11-10T00:00:00",
-     "rank": "6.56901",
+     "rank": "6.56856",
      "respondent": "TUR"
     }
    },
@@ -36,12 +36,12 @@
      "doctype": "HEJUD",
      "itemid": "001-252514",
      "kpdate": "2026-10-01T00:00:00",
-     "rank": "12.997226",
+     "rank": "12.998155",
      "respondent": "ARM"
     }
    }
   ]
  },
- "start": "2026-09-24",
+ "start": "2026-09-25",
  "term": "freedom of religion"
 }
