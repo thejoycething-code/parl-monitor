@@ -1936,6 +1936,8 @@ ON_DEMAND = {
                                  "the Court's case pages 2009 on; 15 Dec 2026)",
     "IE employment decisions backfill": "run by hand on the Mac Mini (jobs/ie-wrc-backfill.sh, 23 December "
                                         "2026): the WRC's and Labour Court's decisions since 1996 (tools/ie_wrc.py)",
+    "IE members backfill": "run by hand on the Mac Mini (jobs/ie-members-backfill.sh, 24 December "
+                           "2026): one House's members, filling stored votes' parties from their spells",
     "Country courts backfill": "run by hand on the Mac Mini (jobs/country-courts-backfill.sh, "
                                "15 December 2026): constitutional court rulings back to 2010 "
                                "(Belgium, Slovakia, Austria, the Netherlands, Croatia); no cadence is expected.",
