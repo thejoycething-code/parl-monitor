@@ -296,6 +296,19 @@ def fetch(run, diario, url):
         return run.client.get_bytes(copy, FEED, "d{0}".format(diario), timeout=TIMEOUT, archive=False), copy
 
 
+# Files before this day were taken off the site (checked 15 and 18 December
+# 2026; www.diputados.gub.uy now refuses the Mini, so the 404 no longer shows).
+REMOVED_BEFORE = "2020-02-15"
+
+
+def removed(run, diario, date):
+    """True for a Diario of before February 2020 the site no longer holds and
+    the Internet Archive never copied: gone for good, not owed. Only once the
+    Archive's list was read, so a failed list never closes a day."""
+    return bool(date and date < REMOVED_BEFORE and getattr(run, "copies", None)
+                and diario not in run.copies)
+
+
 # --- the run -----------------------------------------------------------------------------
 
 def due(conn, doc_id):
@@ -337,7 +350,7 @@ def speeches(run):
             raw, url = fetch(run, diario, url)
         except FetchError as exc:
             run.gap("Diario {0} ({1}) is unreadable: {2}".format(diario, date, str(exc)[:100]),
-                    permanent=cs.not_found(exc))
+                    permanent=cs.not_found(exc) or removed(run, diario, date))
             continue
         try:
             said = turns(lines_of(*pdf_texts(raw)))

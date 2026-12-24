@@ -125,6 +125,13 @@ class RunTests(unittest.TestCase):
         self.assertEqual(uc.fetch(run, 4220, "http://x/d4220.pdf"), (b"%PDF", copy))
         self.assertEqual(sum("/cdx/" in u for u in asked), 1)            # its list is asked for once
 
+    def test_a_removed_diario_with_no_copy_is_gone_for_good(self):
+        run = SimpleNamespace(copies={4220: "copy"})
+        self.assertTrue(uc.removed(run, 4221, "2018-05-02"))             # before Feb 2020, never copied
+        self.assertFalse(uc.removed(run, 4220, "2018-05-02"))            # the archive has it
+        self.assertFalse(uc.removed(run, 4421, "2021-05-02"))            # newer files are still owed
+        self.assertFalse(uc.removed(SimpleNamespace(copies={}), 4221, "2018-05-02"))   # list unread
+
     def test_the_archive_holds_some_diarios_under_another_name(self):
         base = "http://www.diputados.gub.uy/wp-content/uploads/"
         copies = uc.archived("20250910204231 {0}2018/10/Diario-4180_S034DEFINITIVO.pdf\n"
