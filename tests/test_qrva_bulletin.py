@@ -14,6 +14,9 @@ from src import pq_answers_be as be, qrva_bulletin as qb  # noqa: E402
 with gzip.open(os.path.join(ROOT, "tests", "fixtures", "be", "qrva_bulletin_53_151_pages.xml.gz"), "rt",
                encoding="utf-8") as fh:
     PAGES = fh.read()                      # QRVA 53 151 (10 March 2014), pages 64-65 and 97-98
+with gzip.open(os.path.join(ROOT, "tests", "fixtures", "be", "qrva_bulletin_54_125_pages.xml.gz"), "rt",
+               encoding="utf-8") as fh:
+    PAGES_54 = fh.read()                   # QRVA 54 125 (2017): the asker's language printed left
 REJECTED = (b"<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. "
             b"Please consult with your administrator.</body></html>")
 URL = ("https://www.lachambre.be/kvvcr/showpage.cfm?section=qrva&language=nl&cfm=qrvaXml.cfm?legislat=53"
@@ -44,6 +47,14 @@ class BulletinTests(unittest.TestCase):
         self.assertIn("De handel in organen.", got["question"])
         self.assertNotIn("ZITTINGSPERIODE", got["question"])                              # running heads left out
         self.assertIsNone(qb.find(self.cols, "2013201499999", "nl"))
+
+
+    def test_the_askers_language_stands_left_in_the_54th(self):
+        cols = qb.columns(PAGES_54)
+        nl, fr = qb.find(cols, "2016201716728", "nl"), qb.find(cols, "2016201716728", "fr")
+        self.assertTrue(nl["question"].startswith("Vraag nr. 1188 van mevrouw de volksvertegenwoordiger Els Van Hoof"))
+        self.assertTrue(fr["question"].startswith("Question n° 1188 de madame la députée Els Van Hoof"))
+        self.assertFalse(nl["answered"])
 
 
 class ReaderTests(unittest.TestCase):

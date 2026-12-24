@@ -62,12 +62,14 @@ def boxes(raw):
 
 
 def columns(xml):
-    """{'fr': [line, ...], 'nl': [line, ...]}: each column's printed lines, in order."""
-    out = {"fr": [], "nl": []}
+    """{'left': [line, ...], 'right': [line, ...]}: each column's printed lines, in
+    order. Which language stands left is the question's: the asker's own (the
+    53rd legislature printed French left throughout, the 54th the asker's first)."""
+    out = {"left": [], "right": []}
     for page in xml.split("<page ")[1:]:
         size = _PAGE.match("<page " + page)
         middle = float(size.group(1)) / 2 if size else 297.6
-        for lang, side in (("fr", lambda x: x < middle), ("nl", lambda x: x >= middle)):
+        for lang, side in (("left", lambda x: x < middle), ("right", lambda x: x >= middle)):
             words = sorted((float(y0) + float(y1), float(x0), html.unescape(w))
                            for x0, y0, _x1, y1, w in _WORD.findall(page) if side(float(x0)))
             line, at = [], None
@@ -83,7 +85,12 @@ def columns(xml):
     return out
 
 
-def blocks(lines, lang):
+def language(lines):
+    head = " ".join(lines[:2])
+    return "nl" if re.search(r"\bVraag nr\.", head) else "fr" if re.search(r"\bQuestion n°", head) else None
+
+
+def blocks(lines, lang=None):
     """{DO number: [lines]} of one column; where a number is printed twice
     (listed late, then answered), the answered block."""
     out, current = {}, None
@@ -91,7 +98,7 @@ def blocks(lines, lang):
         do = _DO.match(text)
         if do:
             n = do.group(1)
-            if n in out and answered_at(out[n], lang) is not None:
+            if n in out and answered_at(out[n], lang or language(out[n])) is not None:
                 current = None
             else:
                 out[n] = []
@@ -105,6 +112,8 @@ def blocks(lines, lang):
 
 
 def answered_at(lines, lang):
+    if lang not in _ANSWER:
+        return None
     return next((i for i, t in enumerate(lines) if _ANSWER[lang].match(t)), None)
 
 
@@ -147,6 +156,13 @@ def read(lines, lang):
 
 
 def find(bulletin_text, number, lang):
-    """The block of DO `number` in a bulletin's columns, read, or None."""
-    block = blocks(bulletin_text[lang], lang).get(number)
-    return read(block, lang) if block else None
+    """The block of DO `number` in a bulletin's columns, in `lang` where printed, read; or None."""
+    found = {}
+    for side in ("left", "right"):
+        block = blocks(bulletin_text[side]).get(number)
+        if block:
+            found[language(block)] = block
+    if not found:
+        return None
+    use = lang if lang in found else next((k for k in found if k), None)
+    return read(found[use], use) if use else None
