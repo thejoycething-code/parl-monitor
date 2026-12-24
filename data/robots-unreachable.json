@@ -1,7 +1,7 @@
 {
  "ftp://www.arkleg.state.ar.us": {
   "first": "2026-12-21",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error ftp error: timed out>"
  },
  "http://webserver.rilegislature.gov": {
@@ -14,24 +14,14 @@
   "last": "2026-12-22",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
- "https://alaleg.gov": {
-  "first": "2026-12-20",
-  "last": "2026-12-21",
-  "reason": "<urlopen error [Errno 65] No route to host>"
- },
  "https://alerjln1.alerj.rj.gov.br": {
   "first": "2026-12-12",
   "last": "2026-12-23",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
- "https://alison.legislature.state.al.us": {
-  "first": "2026-12-20",
-  "last": "2026-12-21",
-  "reason": "<urlopen error [Errno 65] No route to host>"
- },
  "https://alisondb.legislature.state.al.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://app.parlamento.pt:443": {
@@ -41,7 +31,7 @@
  },
  "https://beta.ilga.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error Tunnel connection failed: 503 Service Unavailable (resolve failed)>"
  },
  "https://bip.sejmik.kielce.pl": {
@@ -56,12 +46,12 @@
  },
  "https://capitol.tn.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error [Errno 61] Connection refused>"
  },
  "https://coga.prod.acquia-sites.com": {
   "first": "2026-12-21",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://data.niassembly.gov.uk": {
@@ -71,7 +61,7 @@
  },
  "https://docs.legis.wisconsin.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://documents.parliament.qld.gov.au": {
@@ -86,7 +76,7 @@
  },
  "https://ilga.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
  },
  "https://legislacion.congresoedomex.gob.mx": {
@@ -101,7 +91,7 @@
  },
  "https://malegislature.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://nautilus.parlement-wallon.be": {
@@ -111,22 +101,22 @@
  },
  "https://nebraskalegislature.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://olis.leg.state.or.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
  "https://olis.oregonlegislature.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://pub.njleg.state.nj.us": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://sapl.al.ma.leg.br": {
@@ -136,7 +126,7 @@
  },
  "https://search-prod.lis.state.oh.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://service.salzburg.gv.at": {
@@ -149,14 +139,19 @@
   "last": "2026-12-23",
   "reason": "500"
  },
+ "https://webserver.rilegislature.gov": {
+  "first": "2026-12-24",
+  "last": "2026-12-24",
+  "reason": "<urlopen error timed out>"
+ },
  "https://webserver.rilin.state.ri.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://webserver1.lsb.state.ok.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
  },
  "https://www.almg.gov.br": {
@@ -176,7 +171,7 @@
  },
  "https://www.capitol.tn.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error [Errno 61] Connection refused>"
  },
  "https://www.cga.ct.gov": {
@@ -211,7 +206,7 @@
  },
  "https://www.legis.state.wv.us": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f"
  },
  "https://www.legislation.act.gov.au": {
@@ -221,12 +216,12 @@
  },
  "https://www.legislature.ohio.gov": {
   "first": "2026-12-20",
-  "last": "2026-12-21",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  },
  "https://www.njleg.state.nj.us": {
   "first": "2026-12-20",
-  "last": "2026-12-20",
+  "last": "2026-12-24",
   "reason": "<urlopen error timed out>"
  }
 }
