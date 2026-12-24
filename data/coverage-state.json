@@ -1,14 +1,4 @@
 {
-  "empty:de_rulings": {
-    "first": "2026-12-23",
-    "reported": "2026-12-23",
-    "reported_age": null
-  },
-  "feed:au_parliaments": {
-    "first": "2026-12-23",
-    "reported": "2026-12-23",
-    "reported_age": 12
-  },
   "feed:eu_agenda": {
     "first": "2026-12-23",
     "reported": "2026-12-23",
