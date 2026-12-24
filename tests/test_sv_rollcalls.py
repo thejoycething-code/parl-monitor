@@ -556,6 +556,15 @@ class ObjectStreamTests(unittest.TestCase):
         self.assertIn("Alejandrina Castro", names)
         self.assertTrue(all(len(n.split()) <= 3 for n in names), names)
 
+    def test_both_fonts_shuffled_take_calibris_own_glyph_order(self):
+        # 24 August 2018: spaces read 'g', 'ARENA' 'A ENA', in both fonts.
+        got = sv.parse_vote_pdf(fixture("sv-C7035547-5984-49D9-B33F-1E09BB5219F5.pdf"))
+        self.assertEqual(got["totals"]["SI"], 65)
+        self.assertEqual(sum(1 for p in got["positions"] if p[2] == "SI"), 65)
+        self.assertEqual(len(got["positions"]), 82)
+        self.assertIn("ARENA", got["groups"])
+        self.assertIn("Portillo Cuadra", [p[0] for p in got["positions"]])
+
     def test_a_zero_filled_file_is_cut_short(self):
         good = fixture("sv-180123_102302_-757750079.pdf")
         self.assertFalse(sv.cut_short(good))
