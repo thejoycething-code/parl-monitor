@@ -70,7 +70,11 @@ LANES = (
 # Words an employment decision cannot rest on (the UK tribunals' list, 22
 # December 2026, plus Ireland's own): a vet's euthanasia, a nursery worker's
 # smacking, the Tavistock as an employer.
-DROP = ("tavistock", "euthanasia", "smacking", "ihr", "organ harvesting")
+DROP = ("tavistock", "euthanasia", "smacking", "ihr", "organ harvesting",
+        # 24 December 2026, the backfill's matches read by hand: a WRC time
+        # limit ("14-day rule", a hostel's CCTV), a cabin crew member's
+        # transplant (disability), not organ trafficking.
+        "14-day rule", "organ transplant*", "organ donor*")
 ROW = re.compile(r'<a href="(/en/cases/[^"]+)" title="([^"]+)">.*?<span class="date">\s*(\d{1,2})/(\d{1,2})/'
                  r'(\d{4})\s*</span>.*?<p class="description" title="([^"]*)"', re.S)
 
@@ -151,11 +155,29 @@ def store(conn, row, text, tax, wl, today):
     return bool(areas)
 
 
-def pull_lane(client, query, since, until, have, read_case, gaps, deadline, log=print):
+def regate(conn, drop=DROP):
+    """Held decisions whose every stored term is one this source cannot rest
+    on go off our ground (areas '[]'); nothing is deleted. Returns how many."""
+    drop = {d.lower() for d in drop}
+    n = 0
+    for key, terms in conn.execute("SELECT ruling_key, matched_terms FROM {0} WHERE ruling_key LIKE "
+                                   "'ie:wrc:%' AND areas <> '[]'".format(courts.table("ie"))).fetchall():
+        got = [t.lower() for t in json.loads(terms or "[]")]
+        if got and all(t in drop for t in got):
+            conn.execute("UPDATE {0} SET areas='[]', tier=NULL WHERE ruling_key=?".format(
+                courts.table("ie")), (key,))
+            n += 1
+    conn.commit()
+    return n
+
+
+def pull_lane(client, query, since, until, have, read_case, gaps, deadline, log=print,
+              max_pages=None):
     """Walk one lane newest first; read_case(row) for each decision not held.
     Returns (listed, read)."""
     listed = got = 0
-    for page in range(1, MAX_PAGES + 1):
+    max_pages = max_pages or MAX_PAGES
+    for page in range(1, max_pages + 1):
         if time.monotonic() > deadline:
             gaps.append("{0!r}: out of time at page {1}; the next run carries on".format(query, page))
             return listed, got
@@ -181,7 +203,7 @@ def pull_lane(client, query, since, until, have, read_case, gaps, deadline, log=
                 got += 1
         if min(r["date"] for r in rows) < since:              # newest first: the rest is older
             return listed, got
-    gaps.append("{0!r}: stopped at the {1}-page cap".format(query, MAX_PAGES))
+    gaps.append("{0!r}: stopped at the {1}-page cap".format(query, max_pages))
     return listed, got
 
 
@@ -192,6 +214,9 @@ def main(argv=None):
     ap.add_argument("--until", default=datetime.date.today().isoformat())
     ap.add_argument("--budget-seconds", type=int, default=1800)
     ap.add_argument("--lanes", help="comma-separated phrases instead of LANES")
+    ap.add_argument("--max-pages", type=int, help="a lane's walk back (default MAX_PAGES)")
+    ap.add_argument("--regate", action="store_true",
+                    help="only take off our ground held decisions resting on DROP terms (offline)")
     ap.add_argument("--dry-run", action="store_true", help="read and report, store nothing")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
@@ -199,6 +224,10 @@ def main(argv=None):
     since = max(args.since or (datetime.date.today()
                                - datetime.timedelta(days=LOOK_BACK_DAYS)).isoformat(), FIRST)
     conn = db.init_db(db.connect(":memory:" if args.dry_run else args.db))
+    if args.regate:
+        print("ie-wrc re-gate: {0} held decision(s) taken off our ground".format(regate(conn)))
+        conn.close()
+        return 0
     tax = filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     from src.http import HttpClient
@@ -223,7 +252,8 @@ def main(argv=None):
 
     lanes = tuple(x.strip() for x in args.lanes.split(",")) if args.lanes else LANES
     for q in lanes:
-        n, _got = pull_lane(client, q, since, args.until, have, read_case, gaps, deadline)
+        n, _got = pull_lane(client, q, since, args.until, have, read_case, gaps, deadline,
+                            max_pages=args.max_pages)
         stats["listed"] += n
         conn.commit()
     print("ie employment decisions {0}..{1}: {2} listed, {3} read, {4} on our ground{5}".format(

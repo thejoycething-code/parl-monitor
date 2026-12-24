@@ -99,6 +99,18 @@ class Lanes(unittest.TestCase):
                                  "2026-11-12", t.SOURCE))
         self.assertIsInstance(json.loads(r[5]), list)
 
+    def test_regate_takes_off_drop_only_rows(self):
+        t = tool()
+        conn = db.init_db(db.connect(":memory:"))
+        for key, terms in (("ie:wrc:A", ["14-day rule"]), ("ie:wrc:B", ["organ donor*", "organ transplant*"]),
+                           ("ie:wrc:C", ["Christian belief", "14-day rule"])):
+            conn.execute("INSERT INTO ie_rulings (ruling_key, court, kind, areas, matched_terms, tier) "
+                         "VALUES (?, 'Workplace Relations Commission', 'tribunal', '[3]', ?, 2)",
+                         (key, json.dumps(terms)))
+        self.assertEqual(t.regate(conn), 2)
+        got = dict(conn.execute("SELECT ruling_key, areas FROM ie_rulings").fetchall())
+        self.assertEqual(got, {"ie:wrc:A": "[]", "ie:wrc:B": "[]", "ie:wrc:C": "[3]"})
+
 
 if __name__ == "__main__":
     unittest.main()
