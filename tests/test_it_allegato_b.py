@@ -2,6 +2,7 @@
 tools/it_allegato_b.py, and the weekly's fallback in tools/it_chamber.py),
 against pages cut from documenti.camera.it on 13 December 2026."""
 
+import re
 import os
 import sqlite3
 import sys
@@ -107,6 +108,17 @@ class Walking(unittest.TestCase):
         self.assertEqual(tuple(self.conn.execute("SELECT title, party, answered FROM it_questions WHERE "
                                                  "question_id='19/4/04749'").fetchone()),
                          ("kept", "LEGA", "2026-12-01"))
+
+    def test_a_heading_with_no_date_takes_the_sittings_record(self):
+        undated = re.sub(r"(?i)(luned|marted|mercoled|gioved|venerd|sabato|domenica)\S*\s+\d{1,2}\s+\w+\s+\d{4}",
+                         "", page("leg16-sed0300.htm"))
+        self.assertIsNone(ab.read(undated)[0])
+        self.assertEqual(self.walk(Client({300: undated}), leg=16, first=300, last=300)["gaps"], 1)
+        self.conn.execute("DELETE FROM it_record_reads WHERE feed='allegato-b'")
+        self.conn.execute("INSERT INTO it_record_reads (feed, doc_id, date, status) VALUES "
+                          "('speeches', '16/0300', '2010-04-21', 'read')")
+        n = self.walk(Client({300: undated}), leg=16, first=300, last=300)
+        self.assertEqual((n["read"], n["gaps"]), (1, 0))
 
     def test_a_past_legislature_marks_its_absent_pages_once(self):
         client = Client({300: page("leg16-sed0300.htm")})
