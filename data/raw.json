@@ -8222,7 +8222,7 @@
       "sha256": "19d7a0fb6a914a9a208b451b826e1f52ed1cc4797f2c0ef8f1094c7b92ead6fe"
     },
     "2026-12-24": {
-      "bytes": 243184254,
+      "bytes": 243222848,
       "feeds": [
         "ar-agenda",
         "ar-argdatos",
@@ -8255,6 +8255,7 @@
         "be-regions",
         "be-rollcalls",
         "be-senators",
+        "bills",
         "bo-chamber",
         "bo-questions",
         "bo-rollcalls",
@@ -8284,6 +8285,7 @@
         "co-petitions",
         "co-rollcalls",
         "co-rulings",
+        "consultation",
         "de-agenda",
         "do-agenda",
         "do-rollcalls",
@@ -8304,6 +8306,7 @@
         "fr-agenda",
         "fr-rollcalls",
         "gt-rollcalls",
+        "hansard",
         "hn-chamber",
         "hn-rollcalls",
         "holyrood",
@@ -8362,6 +8365,7 @@
         "pt-govdocs",
         "pt-regional-agenda",
         "pt-rollcalls",
+        "si",
         "sk-agenda",
         "sk-parlamentsr-export",
         "sk-rollcalls",
@@ -8381,13 +8385,14 @@
         "us-states-wi-votes",
         "us-states-wy-votes",
         "uy-rollcalls",
-        "uy-secleg"
+        "uy-secleg",
+        "whatson"
       ],
-      "files": 12590,
-      "parts": 37,
+      "files": 12617,
+      "parts": 38,
       "published_by": "local",
-      "published_utc": "2026-12-24T14:08:42Z",
-      "sha256": "003626b0b4803c5fc542dff083b586ab3941ec0beed396d93d4d691e8f70c0ba"
+      "published_utc": "2026-12-24T17:11:12Z",
+      "sha256": "eeda047c43713dec70c024adc81a0e1de56e03a2557d9c1b7b72e9eb1bc213f9"
     },
     "captions": {
       "bytes": 2236753,
