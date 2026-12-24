@@ -324,3 +324,37 @@ class OfflineRefsTests(unittest.TestCase):
         r.offline = False
         self.assertTrue(r._exists(9, "1774-A"))
         self.assertEqual(Client.calls, 1)
+
+
+class RefusalTests(unittest.TestCase):
+    def test_a_source_refusing_us_is_left_for_later_not_marked_missed(self):
+        from unittest import mock
+        conn = store()
+        r = FakeReader({})
+        lines = []
+
+        def fetch(row, refs):
+            if row["key"] == "v1":
+                return at.unreadable(refs, "print 12: HTTP Error 403: Forbidden")
+            if row["key"] == "v2":
+                return at.unreadable(refs, "the bill's text: x.gov skipped this run after 3 failed reads in a row")
+            return at.unreadable(refs, "a scan")
+        with mock.patch.object(r, "fetch", side_effect=fetch):
+            out = at.run(conn, r, log=lines.append)
+        by = {o.key: o.status for o in out}
+        self.assertEqual(by["v1"], "skipped")
+        self.assertEqual(by["v2"], "skipped")
+        self.assertEqual(by["v3"], "unreadable")
+        self.assertEqual(set(at.tries(conn, r.cc)), {"v3"})        # only the real miss is noted
+        gaps = [d for (d,) in conn.execute("SELECT detail FROM gaps WHERE feed = 'xx-amendment-text'")]
+        self.assertEqual(len(gaps), 1)
+        self.assertIn("v3", gaps[0])
+        self.assertTrue(any("2 of them refused by the source" in x for x in lines))
+
+    def test_refused(self):
+        self.assertTrue(at.refused(at.unreadable([], "HTTPError: HTTP Error 429: Too Many Requests")))
+        self.assertTrue(at.refused(at.unreadable([], "HTTP Error 503: Service Unavailable")))
+        self.assertTrue(at.refused(at.unreadable([], "print 9/12: www.nrsr.sk not asked: 3 refusals in a row")))
+        self.assertFalse(at.refused(at.unreadable([], "HTTP Error 404: Not Found")))
+        self.assertFalse(at.refused(at.unreadable([], "point(s) 311 not in joint report 597470")))
+        self.assertFalse(at.refused(at.Lookup("ok")))
