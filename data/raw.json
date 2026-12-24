@@ -8222,7 +8222,7 @@
       "sha256": "19d7a0fb6a914a9a208b451b826e1f52ed1cc4797f2c0ef8f1094c7b92ead6fe"
     },
     "2026-12-24": {
-      "bytes": 209867502,
+      "bytes": 209979449,
       "feeds": [
         "ar-agenda",
         "ar-hcdn-supplied",
@@ -8303,6 +8303,7 @@
         "nl-rollcalls",
         "nl-sweep",
         "pa-rollcalls",
+        "pe-chamber",
         "pe-rollcalls",
         "pga",
         "pl-agenda",
@@ -8333,11 +8334,11 @@
         "us-states-wy-votes",
         "uy-rollcalls"
       ],
-      "files": 10449,
-      "parts": 24,
+      "files": 10454,
+      "parts": 25,
       "published_by": "local",
-      "published_utc": "2026-12-24T08:41:32Z",
-      "sha256": "5db04dbde745b689ffec5c991a950506a703b02a7702e9e6ab8d91ee5d15f45a"
+      "published_utc": "2026-12-24T08:47:19Z",
+      "sha256": "9d4164d6227889b70da3c5078385bf24f28245ad9b9543052855fab583b3af21"
     },
     "captions": {
       "bytes": 2236753,
