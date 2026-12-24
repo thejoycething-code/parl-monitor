@@ -28,6 +28,11 @@
 #                    date, not the weekly cap (default "pl ar br"; empty to skip)
 #     COURTS_AT_YEARS  Austria's years, a half-year a read (default 2010-2026;
 #                      empty to skip)
+#     COURTS_BUDGET  seconds each COURTS_CC reader may read before it stops and
+#                    stores what it has (default none). 24 December 2026: Germany's
+#                    host answered for eight minutes, then hung every connect, and
+#                    the job's 6 h timeout killed the reader before it returned its
+#                    rows, so the 75 decisions it had fetched were never stored.
 #
 # Collects OUTSIDE the writers' lock (tools/mini_run.sh step 0c): in a lane of
 # its own, on a copy of the store; the lock only to merge and publish.
@@ -41,7 +46,8 @@ export PYTHONUNBUFFERED=1
 python3 tools/raw_state.py --pull || exit 1
 rc=0
 for cc in ${COURTS_CC:-be sk fr}; do
-  python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}"
+  python3 tools/country_courts.py "$cc" --since "${COURTS_SINCE:-2010-01-01}" \
+    ${COURTS_BUDGET:+--budget-seconds "$COURTS_BUDGET"}
   case $? in
     0) ;;
     3) echo "  [gap] $cc-courts recorded gaps (gaps table); publishing what it stored. Not a failure." ;;
