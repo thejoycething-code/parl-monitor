@@ -63,7 +63,7 @@ FIRST = "1996-01-01"
 MAX_PAGES = 200                  # a lane's walk back; "religion" was 68 pages on 23 December 2026
 TEXT_CHARS = 60000               # what the gate reads of one decision
 LANES = (
-    "religion", "religious", "belief", "Catholic", "Christian", "Muslim", "church",
+    "religion", "religious", "religious belief", "philosophical belief", "Catholic", "Christian", "Muslim", "church",
     "transgender", "gender identity", "gender recognition", "abortion", "termination of pregnancy",
     "conscientious objection", "freedom of expression",
 )
@@ -99,6 +99,12 @@ def body_of(ref):
 
 
 def list_url(query, page=1):
+    """A phrase is searched in quotes (24 December 2026): unquoted, the search
+    matches any of its words, so "termination of pregnancy" listed almost every
+    dismissal ("termination" of employment) and used four hours for one match;
+    quoted it lists two decisions."""
+    if " " in query.strip() and not query.startswith('"'):
+        query = '"{0}"'.format(query.strip())
     url = "{0}/en/search/?decisions=1&SearchButton=&Search.Query={1}".format(BASE, quote_plus(query))
     return url if page == 1 else url + "&pageNumber={0}".format(page)
 
