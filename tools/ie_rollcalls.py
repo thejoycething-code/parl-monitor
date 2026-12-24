@@ -203,14 +203,63 @@ def store_member(conn, m, today):
          int(hk.split("/")[1]) if hk.split("/")[1].isdigit() else None,
          parties[-1]["party"] if parties else None, latest.get("represents"),
          latest.get("start"), latest.get("end"), today, today))
-    for s in ships:
-        for p in s["parties"]:
+    for i, s in enumerate(ships):
+        for p in s["parties"] or _carried_party(ships, i):
             if not p["start"]:
                 continue
             conn.execute("INSERT INTO ie_member_parties (member_code, house_key, party, start_date, "
                          "end_date) VALUES (?,?,?,?,?) ON CONFLICT(member_code, house_key, party, "
                          "start_date) DO UPDATE SET end_date=excluded.end_date",
                          (m["code"], s["house_key"], p["party"], p["start"], p["end"]))
+
+
+# A BY-ELECTION SEAT WITH NO PARTY (24 December 2026). The Oireachtas holds
+# no party spell for the 31st Dail's by-election winners (Helen McEntee
+# 2013, Gabrielle McFadden, Ruth Coppinger, Michael Fitzmaurice and Paul
+# Murphy 2014, Bobby Aylward 2015): their membership has an empty party
+# list, so about 1,700 of their votes stored with no party. Such a
+# membership takes the first party of the member's NEXT membership, when it
+# starts within CARRY_DAYS of this one's end (they sat on into the next
+# House, or the Seanad weeks later, for the same party). The label is the
+# next House's ('Anti-Austerity Alliance - People Before Profit' for
+# Coppinger and Murphy, elected in 2014 for the Anti-Austerity Alliance).
+CARRY_DAYS = 120
+
+
+def _carried_party(ships, i):
+    s = ships[i]
+    if not s.get("start") or not s.get("end") or i + 1 >= len(ships):
+        return []
+    nxt = ships[i + 1]
+    spells = sorted((p for p in nxt.get("parties") or [] if p.get("start")), key=lambda p: p["start"])
+    if not nxt.get("start") or not spells:
+        return []
+    try:
+        gap = (datetime.date.fromisoformat(nxt["start"][:10]) -
+               datetime.date.fromisoformat(s["end"][:10])).days
+    except ValueError:
+        return []
+    if not 0 <= gap <= CARRY_DAYS:
+        return []
+    return [{"party": spells[0]["party"], "start": s["start"], "end": s["end"]}]
+
+
+def fill_parties(conn):
+    """Give every stored vote with no party the party a spell now covers
+    (a spell stored after the vote was). Returns the votes filled."""
+    book = PartyBook(conn)
+    rows = conn.execute(
+        "SELECT v.division_key, v.member_code, d.date, d.chamber, d.house_key FROM ie_votes v "
+        "JOIN ie_divisions d ON d.division_key = v.division_key WHERE v.party IS NULL").fetchall()
+    n = 0
+    for key, code, date, chamber, hk in rows:
+        party = book.at(code, date, None if chamber == "committee" else hk)
+        if party:
+            conn.execute("UPDATE ie_votes SET party=? WHERE division_key=? AND member_code=?",
+                         (party, key, code))
+            n += 1
+    conn.commit()
+    return n
 
 
 def pull_members(conn, client, today, houses, log=print):
@@ -806,6 +855,9 @@ def main():
         gaps += g
         print("ie-rollcalls: {0} member(s) of the {1}th Dail and {2}th Seanad, {3} gap(s)".format(
             n, args.dail, args.seanad, g))
+        filled = fill_parties(conn)
+        if filled:
+            print("ie-rollcalls: {0} stored vote(s) given the party a spell now covers".format(filled))
     if not args.no_bills:
         read, ours, g = pull_bills(conn, client, today, since=args.since, current=current,
                                    tax=tax, wl=wl, budget=budget)

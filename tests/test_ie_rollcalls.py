@@ -153,6 +153,43 @@ class MemberTests(unittest.TestCase):
         self.assertIn("no members", conn.execute("SELECT detail FROM gaps").fetchone()[0])
 
 
+class ByElectionPartyTests(unittest.TestCase):
+    """24 December 2026: the 31st Dail's by-election winners have no party
+    spell at the source; they take the next House's first party."""
+
+    REC = {"member": {"memberCode": "Helen-McEntee.D.2013-03-27", "fullName": "Helen McEntee",
+                      "memberships": [
+        {"membership": {"house": {"uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/31"},
+                        "dateRange": {"start": "2013-03-27", "end": "2016-03-09"}, "parties": []}},
+        {"membership": {"house": {"uri": "https://data.oireachtas.ie/ie/oireachtas/house/dail/32"},
+                        "dateRange": {"start": "2016-03-10", "end": "2020-01-14"},
+                        "parties": [{"party": {"showAs": "Fine Gael",
+                                               "dateRange": {"start": "2016-03-10", "end": "2020-01-14"}}}]}}]}}
+
+    def test_a_by_election_seat_takes_the_next_houses_party(self):
+        conn = store()
+        ier.store_member(conn, ier.parse_member(self.REC), "2026-12-24")
+        self.assertEqual(ier.PartyBook(conn).at("Helen-McEntee.D.2013-03-27", "2014-06-01", "dail/31"),
+                         "Fine Gael")
+
+    def test_a_long_break_carries_nothing(self):
+        rec = copy.deepcopy(self.REC)
+        rec["member"]["memberships"][1]["membership"]["dateRange"]["start"] = "2017-01-01"
+        conn = store()
+        ier.store_member(conn, ier.parse_member(rec), "2026-12-24")
+        self.assertIsNone(ier.PartyBook(conn).at("Helen-McEntee.D.2013-03-27", "2014-06-01", "dail/31"))
+
+    def test_stored_votes_with_no_party_are_filled(self):
+        conn = store()
+        conn.execute("INSERT INTO ie_divisions (division_key, chamber, house_key, date) "
+                     "VALUES ('dail/31/2014-06-01/vote_1', 'dail', 'dail/31', '2014-06-01')")
+        conn.execute("INSERT INTO ie_votes (division_key, member_code, position, party) VALUES "
+                     "('dail/31/2014-06-01/vote_1', 'Helen-McEntee.D.2013-03-27', 'ta', NULL)")
+        ier.store_member(conn, ier.parse_member(self.REC), "2026-12-24")
+        self.assertEqual(ier.fill_parties(conn), 1)
+        self.assertEqual(conn.execute("SELECT party FROM ie_votes").fetchone()[0], "Fine Gael")
+
+
 class BillTests(unittest.TestCase):
     def test_current_is_not_alive_when_the_bill_lapsed(self):
         # Voluntary Assisted Dying Bill 2024: 'Current' in the API, lapsed at
