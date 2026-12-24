@@ -109,6 +109,20 @@ def unreadable(refs, reason):
     return Lookup("unreadable", refs=list(refs or []), reason=scrub(reason))
 
 
+# A source that REFUSED us, not a text that could not be read (24 December
+# 2026: nrsr.sk began answering the Mini 403 Forbidden, and 836 Slovak votes
+# were marked missed, put behind the never-asked and recorded as gaps). A
+# refusal is left for a later run, as the budget leaves a vote: no miss noted,
+# no gap recorded.
+REFUSED = re.compile(r"HTTP Error (?:401|403|407|429|503)\b|\b(?:Forbidden|Too Many Requests|Service Unavailable)\b"
+                     r"|skipped this run after \d+ failed|\bnot asked: ", re.I)     # src/http.HostClosed
+
+
+def refused(lk):
+    """True when an unreadable lookup is the source refusing us (try again later)."""
+    return lk is not None and lk.status == "unreadable" and bool(REFUSED.search(lk.reason or ""))
+
+
 def clip(text, n=TEXT_CHARS):
     text = " ".join((text or "").split()) if n <= OPERATIVE_CHARS else (text or "").strip()
     return text[:n]
@@ -358,7 +372,7 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     # missed within RETRY_DAYS; the weekly still asks every one.
     from src import sweep
     recent = _recent_cutoff(today) if sweep.daily() else None
-    waited = 0
+    waited = refusals = 0
     # ground_first (a backfill after a reader fix, 22 December 2026): every vote
     # on our ground comes before any other, the ones missed before included, so
     # a fix reaches the held votes without waiting behind thousands never asked.
@@ -400,6 +414,10 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
                 lk = reader.fetch(row, refs)
             except Exception as exc:                    # noqa: BLE001 - fail loud, never fatal
                 lk = unreadable(refs, "{0}: {1}".format(type(exc).__name__, str(exc)[:160]))
+            if refused(lk):
+                refusals += 1
+                out.append(Outcome(key, row.get("date"), row.get("title"), "skipped"))
+                continue
             if lk.status == "ok":
                 store(conn, reader.cc, key, lk, today,
                       reader.version_for(lk) if hasattr(reader, "version_for") else reader.version)
@@ -451,6 +469,9 @@ def run(conn, reader, budget_seconds=None, limit=None, apply=True, record_gaps=T
     if skipped:
         log("  {0}: {1} vote(s) left for the next run (budget/limit); read next week".format(
             reader.cc.upper(), skipped))
+    if refusals:
+        log("  {0}: {1} of them refused by the source (HTTP 403, 429 or 503, or a host skipped); "
+            "asked again next run, no gap recorded".format(reader.cc.upper(), refusals))
     if waited:
         log("  {0}: {1} vote(s) missed in the last {2} days not asked again today (daily sweep)".format(
             reader.cc.upper(), waited, RETRY_DAYS))
