@@ -28,7 +28,7 @@ Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 18 May 2023 | Sí | GPlu (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=18/05/2023) | organ donation, tier 2 |
+| 18 May 2023 | Sí | GPlu (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de las personas donantes en vivo de órganos para su…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=18/05/2023) · their vote meant: to pass the text “Proposición de Ley del Grupo Parlamentario Socialista, para la mejora de la protección de…” as a whole (by rule, from the vote's wording and the bill) | organ donation, tier 1 |
 
 ## Notes
 

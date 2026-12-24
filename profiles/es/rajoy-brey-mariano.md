@@ -18,11 +18,11 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
 - Recorded at votes in the store: GP (first 11 January 2012, last 12 June 2018).
 
-## Votes on our ground (145)
+## Votes on our ground (188)
 
-Recorded positions (145): “No vota” 143, “No” 1, “Sí” 1.
-By area (every vote): abortion: “No vota” 23; assisted dying: “No vota” 5; gender medicine and children: “No vota” 1; sex-based rights: “No vota” 58, “Sí” 1; parental rights and education: “No vota” 2; free speech and civil liberties: “No vota” 42; religious freedom: “No vota” 4; marriage and family: “No vota” 7, “No” 1; prostitution and trafficking: “No vota” 2; organ donation: “No vota” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+Recorded positions (188): “No vota” 183, “Sí” 4, “No” 1.
+By area (every vote): abortion: “No vota” 28; assisted dying: “No vota” 8; gender medicine and children: “No vota” 1; sex-based rights: “No vota” 61, “Sí” 1; parental rights and education: “No vota” 5; free speech and civil liberties: “No vota” 67, “Sí” 3; religious freedom: “No vota” 6; marriage and family: “No vota” 9, “No” 1; surrogacy and embryology: “No vota” 1; prostitution and trafficking: “No vota” 18; organ donation: “No vota” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
 
 The latest 20:
 
@@ -39,7 +39,8 @@ The latest 20:
 | 30 Nov 2017 | No vota | GP (at the vote) | [Propuesta de los Grupos Parlamentarios Socialista, Confederal de Unidos Podemos-En Comú Podem-En Marea, Ciudadanos, de Esquerra Republicana…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) | sex-based rights, tier 2 |
 | 30 Nov 2017 | No vota | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la reforma de la Ley 3/2007, de 15 de marzo, reguladora de la rectificación reg…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) | gender medicine and children, sex-based rights, tier 1 |
 | 23 Nov 2017 | No vota | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa a que el Gobierno apruebe por Decreto-Ley, en caso de prórroga presupues…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=23/11/2017) | sex-based rights, tier 2 |
-| 17 Oct 2017 | No vota | GP (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, tier 2 |
+| 23 Nov 2017 | No vota | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa al acuerdo de refuerzo de las medidas de la Alta Inspección…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=23/11/2017) · bill's areas | free speech and civil liberties, tier 1 |
+| 17 Oct 2017 | No vota | GP (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 56. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 57. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 58. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
@@ -47,9 +48,8 @@ The latest 20:
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 9. Acuerdo de la Comisión de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 10. Acuerdo de la Comisión d…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Votos particulares 11, 14, 16 a 18, 25, 33,…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
-| 28 Sep 2017 | No vota | GP (at the vote) | [Votos particulares del Grupo Parlamentario Confederal de Unidos Podemos-En Comú Podem-En Marea Voto particular 15.. Acuerdo de la Comisión…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 
-125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

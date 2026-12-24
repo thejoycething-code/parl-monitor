@@ -5,7 +5,7 @@ Spain, Congreso de los Diputados. From the parliamentary monitor's store; positi
 - **Party:** Grupo Parlamentario Socialista; latest seen in the member list
 - **Constituency or region:** Toledo
 - **Electoral list:** PSOE
-- **Status:** not on the source's current list
+- **Status:** sitting, on the source's current list
 - **Source id:** `Tolón Jaime, Milagros`
 
 ## Length of service

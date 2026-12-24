@@ -18,12 +18,12 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
 - Recorded at votes in the store: GP (first 11 January 2012, last 13 December 2017).
 
-## Votes on our ground (137)
+## Votes on our ground (180)
 
-Recorded positions (137): “No” 66, “No vota” 38, “Sí” 29, “Abstención” 4.
-By area (every vote): abortion: “No vota” 16, “No” 4, “Sí” 2, “Abstención” 1; assisted dying: “No” 2, “No vota” 1, “Sí” 1; gender medicine and children: “No vota” 1; sex-based rights: “No” 30, “No vota” 12, “Sí” 10, “Abstención” 2; parental rights and education: “Abstención” 1, “No vota” 1; free speech and civil liberties: “No” 27, “Sí” 9, “No vota” 5; religious freedom: “No” 2, “No vota” 1, “Sí” 1; marriage and family: “Sí” 3, “No vota” 2, “Abstención” 1, “No” 1; prostitution and trafficking: “No vota” 1, “Sí” 1; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 95, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (180): “No” 77, “No vota” 62, “Sí” 37, “Abstención” 4.
+By area (every vote): abortion: “No vota” 19, “No” 6, “Sí” 2, “Abstención” 1; assisted dying: “No” 4, “No vota” 2, “Sí” 1; gender medicine and children: “No vota” 1; sex-based rights: “No” 32, “No vota” 13, “Sí” 10, “Abstención” 2; parental rights and education: “No vota” 2, “Sí” 2, “Abstención” 1; free speech and civil liberties: “No” 32, “No vota” 20, “Sí” 16, “Abstención” 1; religious freedom: “No” 2, “No vota” 2, “Sí” 2; marriage and family: “No vota” 3, “Sí” 3, “No” 2, “Abstención” 1; surrogacy and embryology: “No” 1; prostitution and trafficking: “No vota” 12, “No” 4, “Sí” 2; organ donation: “No vota” 2, “Sí” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 114, against it 0.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 6, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,7 +32,8 @@ The latest 20:
 | 30 Nov 2017 | No vota | GP (at the vote) | [Propuesta de los Grupos Parlamentarios Socialista, Confederal de Unidos Podemos-En Comú Podem-En Marea, Ciudadanos, de Esquerra Republicana…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) | sex-based rights, tier 2 |
 | 30 Nov 2017 | No vota | GP (at the vote) | [Proposición de Ley del Grupo Parlamentario Socialista, para la reforma de la Ley 3/2007, de 15 de marzo, reguladora de la rectificación reg…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=30/11/2017) | gender medicine and children, sex-based rights, tier 1 |
 | 23 Nov 2017 | No vota | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa a que el Gobierno apruebe por Decreto-Ley, en caso de prórroga presupues…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=23/11/2017) | sex-based rights, tier 2 |
-| 17 Oct 2017 | Abstención | GP (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, tier 2 |
+| 23 Nov 2017 | No vota | GP (at the vote) | [Proposición no de Ley del Grupo Parlamentario Popular en el Congreso, relativa al acuerdo de refuerzo de las medidas de la Alta Inspección…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=23/11/2017) · bill's areas | free speech and civil liberties, tier 1 |
+| 17 Oct 2017 | Abstención | GP (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 56. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 57. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 58. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
@@ -48,9 +49,8 @@ The latest 20:
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Socialista Voto particular 43. Acuerdo de la Comisión de Igualdad, en relación con el Informe de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Socialista Voto particular 46. Acuerdo de la Comisión de Igualdad, en relación con el Informe de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Socialista Voto particular 49. Acuerdo de la Comisión de Igualdad, en relación con el Informe de…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
-| 28 Sep 2017 | No | GP (at the vote) | [Votos particulares del Grupo Parlamentario Socialista Resto de votos particulares. Acuerdo de la Comisión de Igualdad, en relación con el I…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 
-117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+160 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

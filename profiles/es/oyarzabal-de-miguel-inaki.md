@@ -1,9 +1,12 @@
-# OYARZÁBAL DE MIGUEL, IÑAKI
+# Oyarzábal de Miguel, Iñaki
 
-Spain. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
+Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
 - **Party:** not given by the source
-- **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
+- **Constituency or region:** Araba/Álava
+- **Electoral list:** PP
+- **Status:** sitting, on the source's current list
+- **Source id:** `Oyarzábal de Miguel, Iñaki`
 
 ## Length of service
 
@@ -12,6 +15,10 @@ Spain. From the parliamentary monitor's store; positions are as the record gives
 ## 5CA placement
 
 Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: GPP (first 8 February 2017, last 6 February 2019).
 
 ## Votes on our ground (2)
 

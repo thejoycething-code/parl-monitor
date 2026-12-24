@@ -211,7 +211,7 @@
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
-  "last": "2026-12-12",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
  },
  "https://www.legis.state.wv.us": {

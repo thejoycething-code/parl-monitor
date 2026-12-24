@@ -18,18 +18,18 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
 - Recorded at votes in the store: GS (first 15 March 2016, last 7 November 2017).
 
-## Votes on our ground (38)
+## Votes on our ground (48)
 
-Recorded positions (38): “Sí” 26, “No” 7, “Abstención” 5.
-By area (every vote): abortion: “Sí” 2; assisted dying: “Abstención” 1; sex-based rights: “Sí” 19, “Abstención” 4, “No” 3; parental rights and education: “No” 1; free speech and civil liberties: “No” 2, “Sí” 2; religious freedom: “Sí” 2; marriage and family: “Sí” 2, “No” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 33, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (48): “Sí” 34, “No” 9, “Abstención” 5.
+By area (every vote): abortion: “Sí” 2; assisted dying: “Sí” 2, “Abstención” 1, “No” 1; sex-based rights: “Sí” 19, “Abstención” 4, “No” 3; parental rights and education: “No” 1, “Sí” 1; free speech and civil liberties: “Sí” 7, “No” 4; religious freedom: “Sí” 2; marriage and family: “Sí” 3, “No” 1; prostitution and trafficking: “No” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 43, against it 0.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Oct 2017 | No | GS (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, tier 2 |
+| 17 Oct 2017 | No | GS (at the vote) | [Del Grupo Parlamentario Ciudadanos, sobre el adoctrinamiento ideológico en los centros educativos en España.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=17/10/2017) | parental rights and education, free speech and civil liberties, tier 1 |
 | 28 Sep 2017 | No | GS (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 56. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | Abstención | GS (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 57. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | Sí | GS (at the vote) | [Votos particulares del Grupo Parlamentario Mixto Voto particular 58. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la S…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
@@ -50,7 +50,7 @@ The latest 20:
 | 28 Sep 2017 | Sí | GS (at the vote) | [Votación del informe de la Subcomisión Votación del Informe. Acuerdo de la Comisión de Igualdad, en relación con el Informe de la Subcomisi…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 | 28 Sep 2017 | Sí | GS (at the vote) | [Votación de las resoluciones aprobadas por la Comisión, en base a los votos particulares formulados por los grupos parlamentarios Resolució…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=12&targetDate=28/09/2017) | sex-based rights, tier 2 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+28 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

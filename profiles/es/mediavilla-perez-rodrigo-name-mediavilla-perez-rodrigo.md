@@ -18,13 +18,14 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 Recorded positions (2): “No” 1, “Sí” 1.
 By area (every vote): abortion: “No” 1; sex-based rights: “Sí” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 22 Jun 2022 | Sí | GPP (at the vote) | [Proyecto de Ley. Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y la no discriminación, de modific…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=22/06/2022) · their vote meant: to pass the text “Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 6 Apr 2022 | No | GPP (at the vote) | [Resto de la Proposición de Ley. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=06/04/2022) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 Apr 2022 | No | GPP (at the vote) | [Resto de la Proposición de Ley. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=06/04/2022) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Notes
 

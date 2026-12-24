@@ -18,6 +18,7 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 Recorded positions (4): “Sí” 3, “No vota” 1.
 By area (every vote): abortion: “Sí” 1; sex-based rights: “Sí” 2; marriage and family: “No vota” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -26,7 +27,7 @@ Every vote:
 | 9 Feb 2023 | No vota | GPIC (at the vote) | [Moción en sus propios términos. Moción por la que se insta al Gobierno a la adopción de determinadas medidas para paliar el déficit de prof…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=09/02/2023) | marriage and family, tier 2 |
 | 8 Feb 2023 | Sí | GPIC (at the vote) | [Resto del proyecto de ley. Proyecto de Ley para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=08/02/2023) | sex-based rights, tier 1 |
 | 22 Jun 2022 | Sí | GPIC (at the vote) | [Proyecto de Ley. Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y la no discriminación, de modific…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=22/06/2022) · their vote meant: to pass the text “Proposición de Ley Orgánica complementaria de la Ley integral para la igualdad de trato y…” as a whole (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |
-| 6 Apr 2022 | Sí | GPIC (at the vote) | [Resto de la Proposición de Ley. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=06/04/2022) · their vote meant: to pass the text “Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 6 Apr 2022 | Sí | GPIC (at the vote) | [Resto de la Proposición de Ley. Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de noviembre, del Código…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=06/04/2022) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass the text “Proposición de Ley Orgánica por la que se modifica la Ley Orgánica 10/1995, de 23 de…” as a whole (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Notes
 

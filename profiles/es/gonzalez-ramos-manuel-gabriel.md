@@ -18,12 +18,12 @@ Not placed on any 5CA sheet (data/5ca/es-5ca-*.csv).
 
 - Recorded at votes in the store: GS (first 11 January 2012, last 24 March 2022).
 
-## Votes on our ground (231)
+## Votes on our ground (299)
 
-Recorded positions (231): “Sí” 127, “No” 87, “Abstención” 15, “No vota” 2.
-By area (every vote): abortion: “Sí” 18, “No” 11, “Abstención” 2, “No vota” 1; assisted dying: “Sí” 12, “No” 11, “Abstención” 1; gender medicine and children: “Sí” 1; sex-based rights: “Sí” 62, “No” 30, “Abstención” 5; parental rights and education: “No” 1, “Sí” 1; free speech and civil liberties: “No” 28, “Sí” 25, “Abstención” 7; religious freedom: “Sí” 4, “No” 1; marriage and family: “No” 4, “Sí” 4, “No vota” 2; prostitution and trafficking: “Sí” 2, “No” 1; organ donation: “Sí” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 214 vote(s): with their party's majority 214, against it 0.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 9, against us 18 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (299): “Sí” 148, “No” 115, “Abstención” 19, “No vota” 17.
+By area (every vote): abortion: “Sí” 21, “No” 11, “No vota” 3, “Abstención” 2; assisted dying: “Sí” 14, “No” 12, “Abstención” 1; gender medicine and children: “Sí” 1; sex-based rights: “Sí” 63, “No” 31, “Abstención” 7, “No vota” 1; parental rights and education: “No” 5, “Sí” 4, “No vota” 1; free speech and civil liberties: “No” 48, “Sí” 38, “No vota” 10, “Abstención” 8; religious freedom: “Sí” 5, “No” 2, “No vota” 1; marriage and family: “No” 6, “Sí” 5, “No vota” 2, “Abstención” 1; surrogacy and embryology: “Sí” 1; prostitution and trafficking: “Sí” 11, “No vota” 6, “No” 4; organ donation: “Sí” 3, “No vota” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 263 vote(s): with their party's majority 263, against it 0.
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 25, against us 42 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,6 +31,8 @@ The latest 20:
 |---|---|---|---|---|
 | 24 Mar 2022 | Sí | GS (at the vote) | [Proposición de Ley del Grupo Parlamentario Popular en el Congreso, de modificación del Real Decreto Legislativo 2/2015, de 23 de octubre, p…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=24/03/2022) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, marriage and family, tier 2 |
 | 10 Mar 2022 | Sí | GS (at the vote) | [Proposición no de Ley de los Grupos Parlamentarios Socialista y Vasco (EAJ-PNV), relativa a encomendar al Defensor del Pueblo la creación d…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=10/03/2022) | religious freedom, tier 2 |
+| 17 Feb 2022 | No | GS (at the vote) | [Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Gobierno a través del Minis…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=17/02/2022) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting the motion (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 15 Feb 2022 | No | GS (at the vote) | [Proposición de Ley Orgánica del Grupo Parlamentario Popular en el Congreso, de mejora del régimen de protección de la víctima del delito.](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=15/02/2022) · bill's areas · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 3 Feb 2022 | No | GS (at the vote) | [Moción consecuencia de interpelación urgente del Grupo Parlamentario VOX, sobre las medidas que va a adoptar el Ministerio de Igualdad para…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=03/02/2022) | sex-based rights, tier 2 |
 | 3 Feb 2022 | No | GS (at the vote) | [Votación de las enmiendas. Votación de la enmienda 7 del Grupo Parlamentario Vasco (EAJ-PNV). Proposición de Ley Orgánica por la que se mod…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=03/02/2022) · their vote meant: voting no opposed amendment 7 from the Basque PNV group, so the bill's text stayed as it stood on that point (read by the free session judge) | abortion, tier 1 |
 | 3 Feb 2022 | No | GS (at the vote) | [Votación de las enmiendas. Votación en bloque de las enmiendas presentadas por el Grupo Parlamentario Popular en el Congreso. Proposición d…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=03/02/2022) · their vote meant: voting no opposed the Popular Group's block of amendments, so the bill's text stayed as it stood on those points (read by the free session judge) | abortion, tier 1 |
@@ -47,10 +49,8 @@ The latest 20:
 | 23 Dec 2021 | Sí | GS (at the vote) | [Votación de conjunto. Votación de conjunto de la Proposición de Ley Orgánica de mejora de la protección de las personas huérfanas víctimas…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=23/12/2021) | sex-based rights, tier 2 |
 | 14 Dec 2021 | Sí | GS (at the vote) | [Proposición no de Ley del Grupo Parlamentario Socialista, relativa al impulso de un grupo de estudios sobre la implantación de un euro digi…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=14/12/2021) | free speech and civil liberties, tier 2 |
 | 25 Nov 2021 | Sí | GS (at the vote) | [Sección 30 (Ministerio de Igualdad) Votación del Dictamen de la Sección 30 (Ministerio de Igualdad).](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=25/11/2021) | sex-based rights, tier 2 |
-| 24 Nov 2021 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmiendas 456 y 457. Sección 30 (Ministerio de Igualdad); on: Sección 30 (Mini…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=24/11/2021) | sex-based rights, tier 2 |
-| 24 Nov 2021 | No | GS (at the vote) | [Enmiendas presentadas por el Grupo Parlamentario Ciudadanos. Enmiendas 460 y 730. Sección 30 (Ministerio de Igualdad); on: Sección 30 (Mini…](https://www.congreso.es/es/opendata/votaciones?p_p_id=votaciones&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&targetLegislatura=XIV&targetDate=24/11/2021) | sex-based rights, tier 2 |
 
-211 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+279 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

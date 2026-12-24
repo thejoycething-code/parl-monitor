@@ -2,8 +2,10 @@
 
 Spain, Congreso de los Diputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Spain members](index.md).
 
-- **Party:** GCUP-EC-GC; latest seen in the member list
-- **Status:** not on the source's current list
+- **Party:** not given by the source
+- **Constituency or region:** Alicante/Alacant
+- **Electoral list:** COMPROMIS-EUPV-PODEM-ERPV
+- **Status:** sitting, on the source's current list
 - **Source id:** `Pérez Díaz, María Teresa`
 
 ## Length of service
