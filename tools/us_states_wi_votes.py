@@ -32,6 +32,7 @@ import html
 import os
 import re
 import sys
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -52,6 +53,9 @@ BILL_ONLY = re.compile(r"^(?:Assembly|Senate) (?:Joint |Concurrent )?(?:Bill|Res
 OPTION = {"Ayes": "yes", "Noes": "no", "Absent or not voting": "not voting", "Paired": "paired"}
 # The site answers slowly, and one page that fails fails its whole run: small runs (src/us_relay.MOST is 15).
 BATCH = int(os.environ.get("WI_RELAY_BATCH") or 6)
+# Seconds of relay reading before the rest is left for the next run, so a job always stores what it read
+# (24 December 2026: a slow site ran one into its timeout with nothing stored). Read runs are kept six hours.
+BUDGET_S = int(os.environ.get("WI_BUDGET_S") or 2400)
 HOUSE = {"asm.": "lower", "sen.": "upper"}
 ROW = re.compile(r"<tr\b.*?</tr>", re.S | re.I)
 ROW_HIST = re.compile(r'href="(?:https?://docs\.legis\.wisconsin\.gov)?/document/journals/\d{4}/hist(\d+)"', re.I)
@@ -264,12 +268,16 @@ def plan(votes):
     return seeds, readable, other
 
 
-def read_pages(urls, fetch, client=None, log=print, slug="wi-journal-"):
-    """{url: page html} through the relay, BATCH at a time; a batch that fails is left out (a gap)."""
+def read_pages(urls, fetch, client=None, log=print, slug="wi-journal-", deadline=None, clock=time.monotonic):
+    """{url: page html} through the relay, BATCH at a time; a batch that fails is left out (a gap), and so is
+    every batch once the deadline has passed."""
     got = {}
     urls = sorted(set(urls))
     for i in range(0, len(urls), BATCH):
         part = urls[i:i + BATCH]
+        if deadline is not None and clock() > deadline:
+            log("  [gap] WI: {0} page(s) left for the next run (reading budget spent)".format(len(urls) - i))
+            break
         try:
             pages = fetch(part)
         except (OSError, ValueError, RuntimeError) as exc:
@@ -282,7 +290,7 @@ def read_pages(urls, fetch, client=None, log=print, slug="wi-journal-"):
     return got
 
 
-def run(conn, client=None, fetch=None, dry_run=False, log=print):
+def run(conn, client=None, fetch=None, dry_run=False, log=print, budget_s=None, clock=time.monotonic):
     stats = {"held": 0, "matched": 0, "stored": 0, "trusted": 0, "gaps": 0}
     votes = list(held(conn))
     stats["held"] = len(votes)
@@ -294,7 +302,8 @@ def run(conn, client=None, fetch=None, dry_run=False, log=print):
     bills = {}
     for v in other:
         bills.setdefault(bill_page(v), []).append(v)
-    histories = read_pages([u for u in bills if u], fetch, client, log, "wi-bill-") if other else {}
+    deadline = clock() + (BUDGET_S if budget_s is None else budget_s)
+    histories = read_pages([u for u in bills if u], fetch, client, log, "wi-bill-", deadline, clock) if other else {}
     unplaced = 0
     for url, vs in bills.items():
         rows = history_rows(histories.get(url)) if url in histories else []
@@ -309,7 +318,7 @@ def run(conn, client=None, fetch=None, dry_run=False, log=print):
     stats["gaps"] += unplaced
     if unplaced:
         log("  [gap] WI: {0} roll call(s) link no journal entry, and their bill's history gave none".format(unplaced))
-    pages = read_pages(seeds.values(), fetch, client, log) if readable else {}
+    pages = read_pages(seeds.values(), fetch, client, log, deadline=deadline, clock=clock) if readable else {}
     # A page is the day's journal of one chamber, or a long day's part of it: index its entries once.
     by_hist = {}
     for text in pages.values():
@@ -318,7 +327,7 @@ def run(conn, client=None, fetch=None, dry_run=False, log=print):
     # A long day's journal comes in parts: an entry not on its day's first page is asked for by its own link.
     again = sorted({link for v, link, hist in readable if hist not in by_hist and link not in pages})
     if again:
-        for text in read_pages(again, fetch, client, log).values():
+        for text in read_pages(again, fetch, client, log, deadline=deadline, clock=clock).values():
             for hist, entry in entries(text).items():
                 by_hist.setdefault(hist, entry)
     index = people_index(conn)

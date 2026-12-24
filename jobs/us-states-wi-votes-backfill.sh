@@ -4,7 +4,9 @@
 # pages come through the GitHub relay (src/us_relay.py; docs.legis.wisconsin.gov
 # answers only GitHub's US runners), a few short relay runs. The state texts
 # backfill (jobs/us-states-texts-backfill.sh) runs the same reader; this is it
-# alone, for a rerun that need not wait for the texts.
+# alone, for a rerun that need not wait for the texts. The reader stops asking
+# after WI_BUDGET_S (40 minutes) and stores what it read; runs it read are kept
+# six hours, so a rerun goes on from there.
 #
 #   cd ~ && JOB_TIMEOUT=3600 nohup ~/runner/parl-monitor/tools/mini_run.sh \
 #     us-states-wi-votes-backfill >> ~/runner/logs/us-states-wi-votes-backfill.log 2>&1 &
