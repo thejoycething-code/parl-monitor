@@ -172,6 +172,18 @@ class ByElectionPartyTests(unittest.TestCase):
         self.assertEqual(ier.PartyBook(conn).at("Helen-McEntee.D.2013-03-27", "2014-06-01", "dail/31"),
                          "Fine Gael")
 
+    def test_the_next_houses_stored_spell_is_carried(self):
+        # A House's roster holds only its own membership.
+        only31 = copy.deepcopy(self.REC)
+        only31["member"]["memberships"] = only31["member"]["memberships"][:1]
+        only32 = copy.deepcopy(self.REC)
+        only32["member"]["memberships"] = only32["member"]["memberships"][1:]
+        conn = store()
+        ier.store_member(conn, ier.parse_member(only32), "2026-12-24")
+        ier.store_member(conn, ier.parse_member(only31), "2026-12-24")
+        self.assertEqual(ier.PartyBook(conn).at("Helen-McEntee.D.2013-03-27", "2014-06-01", "dail/31"),
+                         "Fine Gael")
+
     def test_a_long_break_carries_nothing(self):
         rec = copy.deepcopy(self.REC)
         rec["member"]["memberships"][1]["membership"]["dateRange"]["start"] = "2017-01-01"
