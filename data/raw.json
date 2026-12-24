@@ -8222,7 +8222,7 @@
       "sha256": "19d7a0fb6a914a9a208b451b826e1f52ed1cc4797f2c0ef8f1094c7b92ead6fe"
     },
     "2026-12-24": {
-      "bytes": 129438934,
+      "bytes": 129571807,
       "feeds": [
         "ar-agenda",
         "ar-hcdn-supplied",
@@ -8254,6 +8254,7 @@
         "ie-rollcalls",
         "it-agenda",
         "it-rollcalls",
+        "legislation-gov-uk",
         "member-intel",
         "member-service",
         "mx-senate",
@@ -8289,11 +8290,11 @@
         "us-states-wy-votes",
         "uy-rollcalls"
       ],
-      "files": 8655,
-      "parts": 18,
+      "files": 8658,
+      "parts": 19,
       "published_by": "local",
-      "published_utc": "2026-12-24T06:58:41Z",
-      "sha256": "ae5b53ebbc7c53a6e0a807d25cd5c0d8ce68fb031ee76838dc69a14c5cbc0829"
+      "published_utc": "2026-12-24T07:05:15Z",
+      "sha256": "2f6c70270907faf8d61d07b39a1b5abbdd9964d480a6aad17d21b3983970a4d4"
     },
     "captions": {
       "bytes": 2236753,
