@@ -8396,12 +8396,13 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 703147991,
+      "bytes": 707543424,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
         "ar-argdatos",
         "ar-chamber",
+        "ar-courts",
         "ar-govdocs",
         "ar-hcdn-actas",
         "ar-hcdn-supplied",
@@ -8456,6 +8457,7 @@
         "co-rollcalls",
         "consultation",
         "de-agenda",
+        "de-courts",
         "division",
         "do-agenda",
         "do-amendment-text",
@@ -8512,6 +8514,7 @@
         "niassembly",
         "nl-agenda",
         "nl-chamber",
+        "nl-courts",
         "nl-eerstekamer",
         "nl-rollcalls",
         "nl-sweep",
@@ -8565,11 +8568,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 12080,
-      "parts": 20,
+      "files": 12256,
+      "parts": 21,
       "published_by": "local",
-      "published_utc": "2026-12-25T15:22:51Z",
-      "sha256": "372620205d0e743295deaa17706c8326f6d588b6a42c041864ac24df3d6c3f16"
+      "published_utc": "2026-12-25T16:03:15Z",
+      "sha256": "5a62be8085acc2752b91055b24abb0eafba9c70d1dbbfcdd27772532212d2ecc"
     },
     "captions": {
       "bytes": 2236753,
