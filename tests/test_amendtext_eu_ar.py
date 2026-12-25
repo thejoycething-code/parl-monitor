@@ -343,3 +343,35 @@ class DashedRefTests(unittest.TestCase):
     def test_other_dashes_stay(self):
         from src import amendtext_eu as eu
         self.assertEqual(eu.ref_dashes("Report – A9-0030/2024 – § 3"), "Report – A9-0030/2024 – § 3")
+
+
+class DeletionTests(unittest.TestCase):
+    """25 December 2026: "Paragraph 34 deleted" carries the paragraph it deletes."""
+
+    def reader(self, mo):
+        r = eu.EPReader(FakeClient())
+        r._motion = lambda ident: (mo, "https://example/motion_en.docx")
+        return r
+
+    def test_the_deleted_paragraph_is_attached(self):
+        mo = {"paragraphs": {34: "34.Calls for safe and legal access to abortion;"}, "recitals": {"P": "P.whereas y;"},
+              "citations": [], "points": {}}
+        r = self.reader(mo)
+        got = r._deleted_passage({"ref": "A9-0376/2023"}, {"article": "Paragraph 34", "words": "deleted"})
+        self.assertIn("abortion", got["text"])
+        self.assertTrue(got["label"].startswith("the text it deletes: § 34 of A9-0376/2023"))
+        got = r._deleted_passage({"ref": "RC-B9-0166/2021"}, {"article": "Recital P", "words": "deleted"})
+        self.assertIn("whereas y", got["text"])
+
+    def test_not_a_deletion(self):
+        r = self.reader({"paragraphs": {34: "x"}, "recitals": {}, "citations": [], "points": {}})
+        self.assertIsNone(r._deleted_passage({"ref": "A9-0376/2023"},
+                                             {"article": "Paragraph 34", "words": "Calls for x;"}))
+
+    def test_a_stored_deletion_is_read_once_more(self):
+        r = eu.EPReader(FakeClient())
+        one = amendtext.Lookup("ok", refs=[], texts=[{"kind": "amendment", "purpose": "deleted"}], version="eu-1")
+        self.assertTrue(r.stale(one))
+        self.assertEqual(r.version_for(one), "eu-1.del")
+        again = amendtext.Lookup("ok", refs=[], texts=[{"kind": "amendment", "purpose": "deleted"}], version="eu-1.del")
+        self.assertFalse(r.stale(again))

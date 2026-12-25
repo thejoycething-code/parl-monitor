@@ -567,8 +567,62 @@ class EPReader(amendtext.Reader):
             " ({0})".format(a["article"]) if a["article"] else "") + (
             " [{0} text; no English version yet]".format(lang) if lang != "en" else "")
         text = " ".join(x for x in (a["article"], a["words"]) if x)
-        return amendtext.Lookup("ok", refs=refs, texts=[amendtext.entry(
-            label, "amendment", "{0}#{1}".format(am_id, row["number"]), url, a["words"], text)])
+        texts = [amendtext.entry(label, "amendment", "{0}#{1}".format(am_id, row["number"]), url, a["words"], text)]
+        gone = self._deleted_passage(row, a)
+        if gone:
+            texts.append(gone)
+        return amendtext.Lookup("ok", refs=refs, texts=texts)
+
+    @staticmethod
+    def _lone_deletion(lookup):
+        texts = lookup.texts or []
+        return (len(texts) == 1 and texts[0].get("kind") == "amendment"
+                and fold_words(texts[0].get("purpose")) == "deleted")
+
+    def stale(self, lookup):
+        """A stored deletion ("Paragraph N deleted") read before the passage it
+        deletes was attached (25 December 2026): read once more."""
+        return lookup.version == self.version and self._lone_deletion(lookup)
+
+    def version_for(self, lookup):
+        """A deletion whose passage could not be read is stored as "eu-1.del",
+        so it is not read again every run."""
+        return self.version + ".del" if self._lone_deletion(lookup) else self.version
+
+    def _deleted_passage(self, row, a):
+        """An amendment that deletes a paragraph, recital or citation says only
+        "deleted": the passage it deletes, from the motion, is what the vote is
+        about (25 December 2026: 75 unclear votes had a text of under 100
+        characters, most of them "Paragraph N deleted"). None when the
+        amendment is not a deletion or the passage cannot be read."""
+        if fold_words(a.get("words")) != "deleted":
+            return None
+        m = DELETES.match(a.get("article") or "")
+        if not m:
+            return None
+        kind = KIND[m.group(1).lower()]
+        num = m.group(2).upper() if kind == "Recital" else m.group(2)
+        point = m.group(3)
+        try:
+            mo, url = self._motion(doc_id(row["ref"]))
+        except Exception as exc:                        # noqa: BLE001
+            self._refused(exc)
+            return None
+        words = passage(mo, kind, num, point)
+        if not words:
+            return None
+        label = "the text it deletes: {0} {1}{2} of {3}".format(kind, num, ", point " + point if point else "",
+                                                               row["ref"])
+        return amendtext.entry(label, "paragraph", "{0}#{1}-{2}".format(doc_id(row["ref"]), kind, num), url,
+                               words, words, purpose_chars=amendtext.OPERATIVE_CHARS)
+
+
+DELETES = re.compile(r"^\s*(Paragraph|Recital|Citation)\s+(\d{1,3}|[A-Z]{1,3})\b"
+                     r"(?:\s*[-–]\s*(?:point|indent)\s*\(?([a-z]{1,3})\)?)?\s*$", re.I)
+
+
+def fold_words(text):
+    return " ".join(re.sub(r"[^\w\s]", " ", str(text or "")).lower().split())
 
 
 def make_reader(client):
