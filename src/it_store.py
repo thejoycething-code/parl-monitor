@@ -219,6 +219,31 @@ SCHEMA = (
         linked_on    TEXT,
         PRIMARY KEY (division_key, number)
     ) WITHOUT ROWID""",
+    # The articles of the bills Italian votes name (25 December 2026,
+    # src/it_article_texts.py): the Senate's prints of each bill, from the
+    # Senate's AkomaNtosoBulkData repository, one row per article.
+    """CREATE TABLE IF NOT EXISTS it_bill_articles (
+        act          TEXT NOT NULL,      -- the Senate stage whose print it is: '18/S.1200'
+        print_kind   TEXT NOT NULL,      -- ddlcomm (committee text) / ddlmess (as approved) / ddlpres (as presented)
+        file_path    TEXT NOT NULL,      -- the file in the repository
+        article      TEXT NOT NULL,      -- '5', '7-bis'
+        heading      TEXT,
+        text         TEXT,
+        url          TEXT,               -- the file on github.com
+        first_seen   TEXT,
+        last_seen    TEXT,
+        PRIMARY KEY (act, print_kind, article)
+    ) WITHOUT ROWID""",
+    # Which article each vote names, and the print it is read from.
+    """CREATE TABLE IF NOT EXISTS it_article_votes (
+        division_key TEXT PRIMARY KEY,
+        article      TEXT NOT NULL,      -- the article the title names (an article vote) or amends
+        status       TEXT NOT NULL,      -- linked / no_senate_print / not_in_print / not_read
+        act          TEXT,               -- it_bill_articles.act, when linked
+        print_kind   TEXT,
+        label        TEXT,               -- what the judge is told the text is
+        linked_on    TEXT
+    ) WITHOUT ROWID""",
     """CREATE TABLE IF NOT EXISTS it_senate_amend_acts (
         act          TEXT PRIMARY KEY,   -- '19/S.824'
         id_fase      INTEGER,

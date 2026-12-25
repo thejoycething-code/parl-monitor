@@ -1,0 +1,177 @@
+"""The articles of the bills that Italian votes name (25 December 2026).
+
+THE GAP. 862 Italian votes on our ground were judged UNCLEAR because the
+record named an article and nothing else: "Articolo 5 - Votazione Articolo 5
+DDL n. 2657", or an amendment that "deletes letter b of comma 1 of article
+2". The amendment texts are stored (src/amendtext_it.py, src/it_amendments.py);
+the article they change, or the article put to the vote, was not.
+
+THE SOURCE. The Senate publishes every print of every bill it examines in
+Akoma Ntoso, in its own repository on GitHub (SenatoDellaRepubblica/
+AkomaNtosoBulkData, the one tools/it_senato_amendments.py reads; a documented
+machine endpoint, no bot check). An act's folder (Leg18/Atto00051600) holds
+ddlpres (the bill as presented: for a bill coming from the Camera, the text
+the Camera approved), ddlcomm (the committee's text, for the Assembly) and
+ddlmess (the text the Senate approved and sent on), each with <article>
+elements. The Camera's own prints are not used: dati.camera.it's SPARQL
+answered 503 on 25 December 2026 and its pages are not a machine source.
+
+WHICH PRINT. A bill's stages share the Senate's idDdl (it_bills.id_ddl; the
+Camera stage C.1455 and the Senate stage S.1200 are both 47156). For a vote:
+
+  * in the Senate on act S.N: the committee's text if its print carries the
+    articles, else the text as approved (ddlmess), else, only when the
+    committee printed no text at all, the bill as presented;
+  * in the Camera: the Senate's print of the same bill. When the Senate
+    stage came after the Camera's, its ddlpres is the text the Camera
+    approved; when it came before, its ddlmess is the text the Camera
+    received. A bill that never reached the Senate has no print here.
+
+The label says which print it is, so the judge knows it read a near text,
+not the exact one put. An article is found by its number ("5", "7-bis");
+a print without that number is a gap, never another article.
+"""
+
+from __future__ import annotations
+
+import re
+import xml.etree.ElementTree as ET
+
+from src import it_amendments as ia
+
+TEXT_CHARS = 6000          # one article's text, at most, as stored
+JUDGE_CHARS = 3000         # as the judge is shown it
+
+_LATIN = r"(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|nonies|decies|undecies|duodecies|terdecies)"
+# "Articolo 5", "ARTICOLO 12 - Votazione ...", "T.U. Pdl 1142-A - articolo 3",
+# "mantenimento art. 5"; never "art. agg." (an article-adding amendment) or
+# "articolo prem." (the premise).
+_ARTICLE = re.compile(r"(?:^|[\s\-–(])(?:articolo|art\.)\s*(\d+(?:\s*-\s*" + _LATIN + r")?)\b(?!\s*\.\d)", re.I)
+# "em. 2.100", "Emendamento 7-bis.1", "Ddl 1540-A – em. 2.100 - em. 4..."
+_AMEND = re.compile(r"\b(?:em\.|emm\.|emendamento|subemendamento)\s*(\d+(?:-" + _LATIN + r")?)\.\d", re.I)
+
+
+def norm_article(num):
+    """'7 - bis' -> '7-bis'; '5.' -> '5'."""
+    s = re.sub(r"\s+", "", str(num or "")).lower().strip(".")
+    s = re.sub(r"^art(?:icolo|\.)?", "", s)
+    return s or None
+
+
+def article_named(title):
+    """(article, 'article' | 'amendment') the vote's title names, or None.
+    An article vote names it; an amendment numbered N.x amends article N."""
+    t = title or ""
+    m = _ARTICLE.search(t)      # "art. agg." and "articolo prem." have no number after them
+    if m:
+        return norm_article(m.group(1)), "article"
+    m = _AMEND.search(t)
+    if m:
+        return norm_article(m.group(1)), "amendment"
+    return None
+
+
+def parse_articles(raw):
+    """[(article, heading, text)] of an Akoma Ntoso bill print, in order;
+    [] when the print carries no <article> elements."""
+    try:
+        root = ET.fromstring(raw if isinstance(raw, (bytes, bytearray)) else raw.encode("utf-8"))
+    except ET.ParseError:
+        return []
+    out = []
+    for el in root.iter():
+        if ia._local(el.tag) != "article":
+            continue
+        num = heading = None
+        for ch in el:
+            name = ia._local(ch.tag)
+            if name == "num" and num is None:
+                num = ia._text_of(ch)
+            elif name == "heading" and heading is None:
+                heading = ia._text_of(ch).strip("() ")
+        if not num:
+            continue
+        paras = []
+        for ch in el:
+            if ia._local(ch.tag) in ("num", "heading"):
+                continue
+            txt = ia._text_of(ch)
+            if txt:
+                paras.append(txt)
+        out.append((norm_article(num), heading or None, "\n".join(paras)[:TEXT_CHARS]))
+    return out
+
+
+PRINTS = ("ddlcomm", "ddlmess", "ddlpres")
+
+
+def prints_in_tree(data, folder):
+    """{print kind: [path in repo]} of an act folder's tree answer, newest file last."""
+    out = {}
+    for t in data.get("tree") or []:
+        path = str(t.get("path", ""))
+        if t.get("type") != "blob" or not path.endswith(".xml"):
+            continue
+        top = path.split("/", 1)[0]
+        if top in PRINTS:
+            out.setdefault(top, []).append("{0}/{1}".format(folder, path))
+    for k in out:
+        out[k].sort()
+    return out
+
+
+def choose_print(chamber, available, senate_after_camera=None):
+    """The print kind to read for a vote, from the kinds whose newest file
+    carries articles ({kind: True/False}: False = printed, but no articles).
+    None when no print fits (module docstring, WHICH PRINT)."""
+    has = {k for k, v in available.items() if v}
+    if chamber == "senato":
+        if "ddlcomm" in has:
+            return "ddlcomm"
+        if "ddlmess" in has:
+            return "ddlmess"
+        if "ddlcomm" not in available and "ddlpres" in has:
+            return "ddlpres"
+        return None
+    # the Camera
+    if senate_after_camera is True:
+        return "ddlpres" if "ddlpres" in has else None
+    if senate_after_camera is False:
+        return "ddlmess" if "ddlmess" in has else None
+    return None
+
+
+LABELS = {
+    ("senato", "ddlcomm"): "the committee's text the Senate debated ({act})",
+    ("senato", "ddlmess"): "the text as the Senate approved it ({act})",
+    ("senato", "ddlpres"): "the bill as presented to the Senate ({act})",
+    ("camera", "ddlpres"): "the text as the Camera approved it (the Senate's print, {act})",
+    ("camera", "ddlmess"): "the text the Senate sent to the Camera ({act})",
+}
+
+
+def label(chamber, kind, act, article, heading, how):
+    what = "Article {0}".format(article) + (" ({0})".format(heading) if heading else "")
+    lead = "the article this amendment changes, " if how == "amendment" else ""
+    return "{0}{1}, from {2}".format(lead, what, LABELS[(chamber, kind)].format(act=act))
+
+
+def chamber_of(division_key):
+    return "senato" if str(division_key).startswith("senato") else "camera"
+
+
+def texts_for(conn, division_key, chars=JUDGE_CHARS):
+    """'label: text' for the judge, or None (src/vote_verdicts.amendment_texts)."""
+    try:
+        row = conn.execute(
+            "SELECT v.label, a.text FROM it_article_votes v JOIN it_bill_articles a "
+            "ON a.act = v.act AND a.print_kind = v.print_kind AND a.article = v.article "
+            "WHERE v.division_key = ? AND v.status = 'linked'", (str(division_key),)).fetchone()
+    except Exception:                                       # noqa: BLE001 - pre-migration store
+        return None
+    if not row or not row[1]:
+        return None
+    body = " ".join(str(row[1]).split())
+    if len(body) > chars:
+        body = body[:chars].rsplit(" ", 1)[0] + " ..."
+    return "{0}: {1}".format(row[0], body)

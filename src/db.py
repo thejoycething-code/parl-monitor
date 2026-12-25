@@ -3155,6 +3155,9 @@ TABLES = (
     "it_senate_amendments",
     "it_senate_amendment_votes",
     "it_senate_amend_acts",
+    # Bill articles for Italian votes (25 December 2026, src/it_article_texts.py).
+    "it_bill_articles",
+    "it_article_votes",
     # The Constituencies page (tools/pull_it_seat_results.py, 29 October 2026), src/it_store.py.
     "it_seat_results",
     "it_seat_lists",
