@@ -112,6 +112,27 @@ def fetch_stages(client, ids):
     return out
 
 
+def fetch_id_fase(client, acts):
+    """{'18/S.1200': 51600} for Senate acts named by number (the lead bill of a
+    joint committee text)."""
+    out = {}
+    for act in acts:
+        leg, fase = act.split("/", 1)
+        q = ("PREFIX osr: <http://dati.senato.it/osr/>\n"
+             "SELECT ?fase ?f WHERE {{ ?d a osr:Ddl ; osr:fase ?fase ; osr:idFase ?f ; osr:legislatura {0} . "
+             "FILTER(CONTAINS(STR(?fase), \"{1}\")) }}").format(int(leg), fase.replace('"', ""))
+        url = isa.SENATO_SPARQL + "?" + urllib.parse.urlencode(
+            {"query": q, "format": "application/sparql-results+json"})
+        raw = client.get_bytes(url, FEED, "stages", archive=False)
+        for b in (json.loads(raw.decode("utf-8"), strict=False).get("results") or {}).get("bindings") or []:
+            try:
+                if b["fase"]["value"].strip() == fase:
+                    out[act] = int(b["f"]["value"])
+            except (KeyError, TypeError, ValueError):
+                continue
+    return out
+
+
 def stage_for(vote, stages, bills):
     """(senate stage, senate_after_camera or None) for a vote, or (None, None)."""
     act = vote["bill_key"]
@@ -137,6 +158,7 @@ class Prints:
         self.conn, self.client, self.api, self.today, self.log = conn, client, api, today, log
         self.trees = {}
         self.fetched = 0
+        self.lead = {}          # act -> the lead act of its joint committee text (iat.lead_act)
 
     def stored(self, act, kind):
         return {r[0]: (r[1], r[2]) for r in self.conn.execute(
@@ -174,6 +196,8 @@ class Prints:
             raw = self.client.get_bytes(ia.RAW_URL.format(path=path), FEED, "print", archive=False)
             self.fetched += 1
             arts = iat.parse_articles(raw)
+            if kind == "ddlcomm" and not arts:
+                self.lead[stage["act"]] = iat.lead_act(raw, stage["act"].split("/", 1)[0])
             for num, heading, text in arts:
                 self.conn.execute(
                     "INSERT INTO it_bill_articles (act, print_kind, file_path, article, heading, text, url, "
@@ -187,13 +211,14 @@ class Prints:
         return out
 
 
-def link(conn, vote, status, today, stage=None, kind=None, how=None):
+def link(conn, vote, status, today, stage=None, kind=None, how=None, joint_of=None):
     article = vote["named"][0]
     lab = None
     if status == "linked":
         h = conn.execute("SELECT heading FROM it_bill_articles WHERE act=? AND print_kind=? AND article=?",
                          (stage["act"], kind, article)).fetchone()
-        lab = iat.label(iat.chamber_of(vote["division_key"]), kind, stage["act"], article, h[0] if h else None, how)
+        lab = iat.label(iat.chamber_of(vote["division_key"]), kind, stage["act"], article, h[0] if h else None,
+                        how, joint_of)
     conn.execute(
         "INSERT INTO it_article_votes (division_key, article, status, act, print_kind, label, linked_on) "
         "VALUES (?,?,?,?,?,?,?) ON CONFLICT(division_key) DO UPDATE SET article=excluded.article, "
@@ -232,6 +257,7 @@ def main(argv=None, client=None, today=None, clock=time.monotonic):
     api = isa.Api(client, args.max_api, os.environ.get("GITHUB_TOKEN") or None)
     prints = Prints(conn, client, api, today)
     start = clock()
+    leads = {}
     counts = {"linked": 0, "no_senate_print": 0, "not_in_print": 0, "not_read": 0}
     # newest votes first: the current term's are the most asked
     for v in sorted(todo, key=lambda v: str(v.get("date") or ""), reverse=True):
@@ -255,9 +281,28 @@ def main(argv=None, client=None, today=None, clock=time.monotonic):
             continue
         kind = iat.choose_print(iat.chamber_of(v["division_key"]), avail, after)
         article = v["named"][0]
+        joint_of = None
+        lead = prints.lead.get(stage["act"])
+        if (kind is None and iat.chamber_of(v["division_key"]) == "senato" and lead and lead != stage["act"]):
+            # the joint text of several bills: the lead bill's text as approved
+            lead_stage = leads.get(lead)
+            if lead not in leads:
+                try:
+                    got = fetch_id_fase(client, [lead])
+                except (FetchError, ValueError):
+                    got = {}
+                lead_stage = leads[lead] = ({"act": lead, "id_fase": got[lead], "ramo": "S"}
+                                            if got.get(lead) else None)
+            if lead_stage:
+                try:
+                    avail2 = prints.available(lead_stage)
+                except FetchError:
+                    avail2 = None
+                if avail2 and avail2.get("ddlmess"):
+                    joint_of, stage, kind = stage["act"], lead_stage, "ddlmess"
         if kind and conn.execute("SELECT 1 FROM it_bill_articles WHERE act=? AND print_kind=? AND article=?",
                                  (stage["act"], kind, article)).fetchone():
-            link(conn, v, "linked", today, stage, kind, v["named"][1])
+            link(conn, v, "linked", today, stage, kind, v["named"][1], joint_of)
             counts["linked"] += 1
         else:
             link(conn, v, "not_in_print", today, stage, kind)

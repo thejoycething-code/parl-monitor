@@ -158,3 +158,16 @@ class RunTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class JointTextTests(unittest.TestCase):
+    """25 December 2026: a committee's joint text of several bills names its lead bill."""
+
+    def test_lead_act_of_a_joint_text(self):
+        raw = (b'<an:FRBRWork><an:FRBRthis value="/akn/it/bill/senato/Ddl/2019-07-11/1200, 174, 229 e 662-A/'
+               b'bis/main"/></an:FRBRWork>')
+        self.assertEqual(iat.lead_act(raw, "18"), "18/S.1200")
+
+    def test_a_print_of_one_bill_has_no_lead(self):
+        raw = b'<an:FRBRthis value="/akn/it/bill/senato/Ddl/2019-04-08/1200/!main"/>'
+        self.assertIsNone(iat.lead_act(raw, "18"))

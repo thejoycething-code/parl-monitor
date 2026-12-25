@@ -104,6 +104,23 @@ def parse_articles(raw):
 
 PRINTS = ("ddlcomm", "ddlmess", "ddlpres")
 
+_JOINT = re.compile(r"/Ddl/[\d-]+/(\d+)\s*,")
+
+
+def lead_act(raw, leg):
+    """'18/S.1200' when a committee print is the joint text of several bills
+    (FRBRthis ".../Ddl/2019-07-11/1200, 174, 229 ... e 662-A/bis/main"), else
+    None. The Assembly votes the joint text; when the committee's print
+    carries no articles, the lead bill's text as approved is read
+    (25 December 2026: 118 votes on S.174, absorbed into S.1200)."""
+    try:
+        text = raw.decode("utf-8", "replace") if isinstance(raw, (bytes, bytearray)) else str(raw)
+    except Exception:                                       # noqa: BLE001
+        return None
+    m = re.search(r'FRBRthis\s+value="([^"]+)"', text)
+    j = _JOINT.search(m.group(1)) if m else None
+    return "{0}/S.{1}".format(int(leg), int(j.group(1))) if j else None
+
 
 def prints_in_tree(data, folder):
     """{print kind: [path in repo]} of an act folder's tree answer, newest file last."""
@@ -150,10 +167,11 @@ LABELS = {
 }
 
 
-def label(chamber, kind, act, article, heading, how):
+def label(chamber, kind, act, article, heading, how, joint_of=None):
     what = "Article {0}".format(article) + (" ({0})".format(heading) if heading else "")
     lead = "the article this amendment changes, " if how == "amendment" else ""
-    return "{0}{1}, from {2}".format(lead, what, LABELS[(chamber, kind)].format(act=act))
+    where = "{0}, the joint text with {1}".format(act, joint_of) if joint_of else act
+    return "{0}{1}, from {2}".format(lead, what, LABELS[(chamber, kind)].format(act=where))
 
 
 def chamber_of(division_key):
