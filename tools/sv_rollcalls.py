@@ -352,7 +352,18 @@ def pick_vote(votes, label=None):
     if len(votes) == 1:
         return votes[0]
     chosen = None
-    if label and re.search(r"\b(DT|DISPENSA)\b.*\b(FS|FONDO)\b", fold(label).upper()):
+    up = fold(label or "").upper()
+    names = [fold(v["vote_name"] or "").upper() for v in votes]
+    if len(votes) == 2 and (re.search(r"\b(DT|DISPENSA)\b.*\b(FS|SF|FONDO)\b", up)
+                            or classify_label(up)[0] == "pieza"
+                            or re.search(r"\bDISPENSA\b", names[0]) or re.search(r"\bFONDO\b", names[1])) \
+            and not re.search(r"\bFONDO\b", names[0]) and not re.search(r"\bDISPENSA\b", names[1]):
+        # a pieza's two votes in one file, a minute or so apart: the
+        # dispensa de trámite, then the FONDO vote that decides it (44 of
+        # 2012-2015 print one or neither title; 25 December 2026)
+        if not re.search(r"\b(DT|DISPENSA)\b", up) or re.search(r"\b(FS|SF|FONDO)\b", up):
+            return dict(votes[1], votes_in_file=2)
+    if label and re.search(r"\b(DT|DISPENSA)\b.*\b(FS|SF|FONDO)\b", up):
         # one list row for both votes of a pieza ('PIEZA 16A DT-FS'): the
         # FONDO vote decides it, the dispensa only lets it be taken that day
         fondo = [v for v in votes if re.search(r"\bFONDO\b|\bFS\b", fold(v["vote_name"] or "").upper())]
@@ -381,6 +392,7 @@ def _parse_report(lines):
     section = None
     party = None
     position = None
+    page_head = False
     i = 0
     while i < len(lines):
         ln = lines[i]
@@ -427,8 +439,16 @@ def _parse_report(lines):
             if re.match(r"^(?:Página|Page)\s+\d+\s*/\s*\d+$", bare) or bare in (
                     "Informe de la Votación", "Voting Report", out["meeting"], out["vote_name"]) \
                     or (out["vote_name"] and out["vote_name"].startswith(bare) and len(bare) > 12):
+                page_head = True
                 i += 1
                 continue
+            # the rest of a vote title that runs over two lines in the page's
+            # head ('... DICTAMEN No.79,' then 'FAVORABLE', 25 December 2026)
+            if page_head and out["vote_name"] and bare and bare in out["vote_name"] \
+                    and "\t" not in ln:
+                i += 1
+                continue
+            page_head = False
             if bare in _POS or (head in _POS and len(cells) == 1):
                 position = _POS.get(bare) or _POS[head]
             elif _is_party(bare, out["groups"]):
@@ -472,6 +492,16 @@ def _two_names(ln):
         if len(cells) == 2 and all(len(c.split()) >= 2 and not _is_party(c.strip()) for c in cells):
             return [c.strip() for c in cells]
         parts = [ln]
+    # a tab inside a word ('Marta Batre\t s', 2017): the fragment joins it
+    parts = [p for p in parts if p.strip()]
+    k = 1
+    while k < len(parts):
+        if re.fullmatch(r"[a-záéíóúñ]{1,3}", parts[k].strip()):
+            parts[k - 1:k + 1] = [parts[k - 1].rstrip() + parts[k].strip()]
+        else:
+            k += 1
+    if len(parts) == 1:
+        return [parts[0].strip()]
     if len(parts) == 2 and all(len(p.split()) == 1 for p in parts):
         return [" ".join(p.strip() for p in parts)]   # 'Jaime\t Valdes' (2017)
     while len(parts) > 2:
