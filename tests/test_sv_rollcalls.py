@@ -645,6 +645,36 @@ class CsvLayoutTests(unittest.TestCase):
             self.assertEqual(len(v["positions"]), 2)
             self.assertEqual(v["totals"]["SI"], 2)
 
+    def test_two_report_votes_in_one_file_keep_their_own_names(self):
+        from unittest import mock
+
+        def vote(stage, names):
+            return (["Informe de la Votación", "Reunión:\tSESIÓN PLENARIA ORDINARIA No86",
+                     'Nombre de Voto:\tPIEZA "16A" ' + stage, "Inicio de los votos:\t25/08/2016 05:27:14 p.m.",
+                     "Resultados de Votos Totales", "SI:\t%d\t100%%" % len(names), "NO:\t0\t0%",
+                     "Resultados de Votos Individuales", "ARENA", "SI:"] + names)
+        lines = vote("DISPENSA DE TRAMITE", ["Ana Vilma de Escobar", "Rodrigo Avila"]) + \
+            vote("FONDO DE LO SOLICITADO", ["Ana Vilma de Escobar"])
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            fs = sv.parse_vote_pdf(b"%PDF", "PIEZA 16A FS.")
+            dt = sv.parse_vote_pdf(b"%PDF", "PIEZA 16A DISPENSA DE TRAMITE")
+            none = sv.parse_vote_pdf(b"%PDF")
+        self.assertEqual([p[0] for p in fs["positions"]], ["Ana Vilma de Escobar"])
+        self.assertEqual(fs["totals"]["SI"], 1)
+        self.assertEqual(len(dt["positions"]), 2)
+        self.assertEqual((none["positions"], none["ambiguous"]), ([], 2))
+
+    def test_two_csv_votes_in_one_file_keep_their_own_names(self):
+        from unittest import mock
+        lines = ["PIEZA 13A DISPENSA DE TRAMITE", "14-06-2012 10:04", "List Votos,2,0", "Sí,2", "No,0",
+                 "1,Reyes Sigfrido,FMLN,Sí", "2,Romero Alberto,ARENA,Sí",
+                 "PIEZA 13A FONDO", "14-06-2012 10:05", "List Votos,1,0", "Sí,1", "No,0",
+                 "1,Reyes Sigfrido,FMLN,Sí"]
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            fs = sv.parse_vote_pdf(b"%PDF", "PIEZA 13A FS")
+        self.assertEqual(fs["vote_name"], "PIEZA 13A FONDO")
+        self.assertEqual(fs["positions"], [("Reyes Sigfrido", "FMLN", "SI")])
+
     def test_csv_vote(self):
         from unittest import mock
         lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",

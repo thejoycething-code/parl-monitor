@@ -250,7 +250,7 @@ def pieza_key(legislature, sitting, orden):
 
 # --- the vote PDF --------------------------------------------------------------------
 
-def parse_vote_pdf(raw):
+def parse_vote_pdf(raw, label=None):
     """The vote PDF as a dict, or None when no text could be read.
 
     {meeting, vote_name, started, totals: {SI, NO, ABST, No Votado},
@@ -277,7 +277,84 @@ def parse_vote_pdf(raw):
     if not lines:
         return None
     if _csv_header(lines) is not None:
-        return parse_vote_csv(lines)
+        votes = [parse_vote_csv(b) for b in _csv_blocks(lines)]
+    else:
+        votes = [_parse_report(b) for b in _report_blocks(lines)]
+        if len({v["vote_name"] for v in votes}) == 1:
+            votes = [_parse_report(lines)]      # one vote whose pages repeat its head
+    return pick_vote(votes, label)
+
+
+def _report_blocks(lines):
+    """A report PDF can hold two or more votes, each from its own
+    'Reunión:'/'Meeting:' line (25 December 2026: 144 of the 2012-2018 files,
+    mostly a pieza's DISPENSA DE TRÁMITE and FONDO votes in one file; read as
+    one, the names of both were stored under one vote's totals). A block
+    starts at that line, or at the 'Informe de la Votación' just above it."""
+    starts = [i for i, ln in enumerate(lines)
+              if ln.split("\t")[0].strip() in ("Meeting:", "Reunión:")]
+    if len(starts) < 2:
+        return [lines]
+    cut = []
+    for i in starts:
+        j = i
+        while j > 0 and i - j < 2 and lines[j - 1].strip() not in ("Informe de la Votación", "Voting Report"):
+            j -= 1
+        cut.append(j - 1 if j > 0 and lines[j - 1].strip() in ("Informe de la Votación", "Voting Report") else i)
+    cut[0] = 0
+    return [lines[a:b] for a, b in zip(cut, cut[1:] + [len(lines)])]
+
+
+def _csv_blocks(lines):
+    """The 2012-2015 files with two or more votes: a new block starts at the
+    first title line after a block's member rows."""
+    blocks, cur, rows = [], [], False
+    for ln in lines:
+        cells = [c.strip() for c in ln.split(",")]
+        is_row = len(cells) >= 4 and cells[0].isdigit()
+        if rows and not is_row and ln.strip():
+            blocks.append(cur)
+            cur, rows = [], False
+        cur.append(ln)
+        rows = rows or is_row
+    blocks.append(cur)
+    return [b for b in blocks if _csv_header(b) is not None] or [lines]
+
+
+def _vote_key(text):
+    return classify_label(re.sub(r"[\"“”']", "", text or ""))[:3]
+
+
+def pick_vote(votes, label=None):
+    """The one vote of a file, or the one of several that the list row names:
+    same kind, number and stage (DT/FS) from classify_label, else the most
+    words in common. Several and none chosen: the first vote's header with no
+    positions and `ambiguous` set, so no names are stored under the wrong
+    vote."""
+    votes = [v for v in votes if v]
+    if not votes:
+        return None
+    if len(votes) == 1:
+        return votes[0]
+    chosen = None
+    if label:
+        want = _vote_key(label)
+        same = [v for v in votes if want[0] != "other" and _vote_key(v["vote_name"]) == want]
+        if len(same) == 1:
+            chosen = same[0]
+        else:
+            words = _words(label)
+            scored = sorted(((len(words & _words(v["vote_name"] or "")), n) for n, v in enumerate(votes)),
+                            reverse=True)
+            if scored[0][0] and scored[0][0] > scored[1][0]:
+                chosen = votes[scored[0][1]]
+    if chosen is None:
+        out = dict(votes[0], positions=[], ambiguous=len(votes))
+        return out
+    return dict(chosen, votes_in_file=len(votes))
+
+
+def _parse_report(lines):
     out = {"meeting": None, "vote_name": None, "started": None, "totals": {},
            "groups": {}, "positions": []}
     section = None
@@ -924,13 +1001,17 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
                  "WHERE v.division_key = sv_divisions.division_key) "
                  # or a one-word member: half a name split at a tab inside it
                  # (23 December 2026, 'Cristina' and 'Cornejo')
-                 "OR division_key IN (SELECT division_key FROM sv_votes WHERE name NOT LIKE '% %'))",
+                 "OR division_key IN (SELECT division_key FROM sv_votes WHERE name NOT LIKE '% %') "
+                 # or more members than its totals: two votes of one file read
+                 # as one (25 December 2026, 144 of 2012-2018)
+                 "OR (yes IS NOT NULL AND positions > COALESCE(yes, 0) + COALESCE(no, 0) "
+                 "+ COALESCE(abstain, 0) + COALESCE(not_voted, 0)))",
                  (legislature,))
     rows = conn.execute(
-        "SELECT division_key, pdf_url FROM sv_divisions WHERE legislature=? AND positions IS NULL "
+        "SELECT division_key, pdf_url, label FROM sv_divisions WHERE legislature=? AND positions IS NULL "
         "AND pdf_url IS NOT NULL ORDER BY date DESC", (legislature,)).fetchall()
     read = gaps = 0
-    for key, url in rows:
+    for key, url, label in rows:
         if budget and budget.exhausted():
             log(budget.disclose("vote PDFs", read))
             break
@@ -947,7 +1028,13 @@ def pull_positions(conn, client, today, legislature, log=print, budget=None, lim
             if gone and perm is not None:
                 perm.append(key)
             continue
-        parsed = parse_vote_pdf(raw)
+        parsed = parse_vote_pdf(raw, label)
+        if parsed and parsed.get("ambiguous"):
+            _gap(conn, today, "vote PDF {0}: {1} votes in one file, none plainly the list's "
+                 "'{2}'".format(key, parsed["ambiguous"], label))
+            log("  [gap] vote PDF {0}: {1} votes in one file".format(key, parsed["ambiguous"]))
+            gaps += 1
+            continue
         if not parsed or not parsed["positions"]:
             cut = parsed is None and cut_short(raw)
             _gap(conn, today, "vote PDF {0}: no positions read{1}".format(
