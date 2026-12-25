@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 19660770,
+      "bytes": 26158202,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8444,17 +8444,18 @@
         "sk-agenda",
         "sk-rollcalls",
         "sv-rollcalls",
+        "uk-councils",
         "us-division-brief",
         "us-record",
         "us-schedule",
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 438,
-      "parts": 5,
+      "files": 6024,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-25T06:46:42Z",
-      "sha256": "261834f5d972504c9785a29a3fcaef1053946bd17019d065229e14b78eb697a1"
+      "published_utc": "2026-12-25T06:53:11Z",
+      "sha256": "f153681a21efcb90f29d78fa23f001a5fe40e13c362a9ff5de4a54d102b65a68"
     },
     "captions": {
       "bytes": 2236753,
