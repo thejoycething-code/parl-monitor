@@ -675,6 +675,45 @@ class CsvLayoutTests(unittest.TestCase):
         self.assertEqual(fs["vote_name"], "PIEZA 13A FONDO")
         self.assertEqual(fs["positions"], [("Reyes Sigfrido", "FMLN", "SI")])
 
+    def test_a_line_inside_one_csv_list_does_not_cut_it(self):
+        from unittest import mock
+        lines = ["ACTAS", "18-05-2012 10:04", "List Votos,3,0", "Sí,3", "No,0",
+                 "1,Reyes Sigfrido,FMLN,Sí", "Página 1", "2,Romero Alberto,ARENA,Sí", "3,de Escobar Ana",
+                 "Vilma,ARENA,Sí"]
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            v = sv.parse_vote_pdf(b"%PDF", "ACTAS")
+        self.assertEqual(len(v["positions"]), 2)
+        self.assertNotIn("ambiguous", v)
+
+    def test_a_dt_fs_row_keeps_the_fondo_vote_and_its_own_names(self):
+        from unittest import mock
+
+        def vote(name, names):
+            return (["Asunto: PIEZA 20A; Solicitud del Diputado", "de reforma"] +
+                    ["Nombre de Voto:\t" + name, "Reunión:\tSESIÓN PLENARIA ORDINARIA No 64",
+                     "Resultados de Votos Totales", "SI:\t%d\t60%%" % len(names), "NO:\t0\t0%",
+                     "Resultados de Votos Individuales", "PDC", "SI:"] + names)
+        lines = vote("VOTACION", ["Rodolfo Parker", "Mario Ponce"]) + \
+            vote("FONDO DE LO SOLICITADO", ["Rodolfo Parker"])
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            v = sv.parse_vote_pdf(b"%PDF", "PIEZA 20A DT-FS")
+            dt = sv.parse_vote_pdf(b"%PDF", "PIEZA 20A DISPENSA")
+        self.assertEqual(v["vote_name"], "FONDO DE LO SOLICITADO")
+        self.assertEqual(v["positions"], [("Rodolfo Parker", "PDC", "SI")])
+        self.assertEqual(dt["ambiguous"], 2)        # 'VOTACION' names neither stage
+
+    def test_two_one_word_halves_are_one_name(self):
+        self.assertEqual(sv._two_names("Jaime\t Valdes"), ["Jaime Valdes"])
+
+    def test_a_csv_seat_printed_twice_counts_once(self):
+        from unittest import mock
+        lines = ["ACTAS", "31-05-2012 16:21", "List Votos,2,0", "Sí,2", "No,0",
+                 "2,Romero Alberto,ARENA,Sí", "53,Mata Guillermo,FMLN,Sí", "LEGISLATURA 2012-2015",
+                 "53,Mata Guillermo,FMLN,Sí"]
+        with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+            v = sv.parse_vote_pdf(b"%PDF", "ACTAS")
+        self.assertEqual(len(v["positions"]), 2)
+
     def test_csv_vote(self):
         from unittest import mock
         lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",
