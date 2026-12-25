@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 153567535,
+      "bytes": 157698243,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8502,18 +8502,31 @@
         "sv-rollcalls",
         "uk-councils",
         "uncal",
+        "us-courts",
         "us-division-brief",
+        "us-elections",
+        "us-federal-register",
+        "us-ministers",
         "us-record",
+        "us-regional-agenda",
         "us-schedule",
+        "us-seats",
         "us-senate-record",
+        "us-senate-watchvote",
+        "us-states",
+        "us-states-ak-votes",
+        "us-states-ks-votes",
+        "us-states-mt-votes",
+        "us-states-va-votes",
+        "us-states-wy-votes",
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 7778,
-      "parts": 4,
+      "files": 8078,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-25T09:42:37Z",
-      "sha256": "d74a08e52a38982b26bf3479a64a4602af05be9b5c444d4e3d35799d9d9ea736"
+      "published_utc": "2026-12-25T11:19:31Z",
+      "sha256": "e9844a122b751ee5548c426e5ceb8fa08c6813a1f3b2bdc628206ab76594eb26"
     },
     "captions": {
       "bytes": 2236753,

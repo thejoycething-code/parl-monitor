@@ -155,6 +155,17 @@
   "sha": "740d21face59d7d6495a6198e2555b264d339a7cea8503decf0d13c0ac309604",
   "title": "H.R. 11258: Abortion Justice Act of 2026"
  },
+ "us-h-r-11521-alternative-education-opportunity-act-119-hr-11521": {
+  "changelog": [
+   "2026-12-25 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "41a9171d086eb67a00beb7f76308ebbc524772edbaddc528411d9a910e3abe09",
+  "generated": "2026-12-25",
+  "key": "119/hr/11521",
+  "ready": false,
+  "sha": "41f7ffc234d9cb3146929e3dac44076ae8bfcc43e8093fcbfcbece0f9b6d7119",
+  "title": "H.R. 11521: Alternative Education Opportunity Act of 2026"
+ },
  "us-h-r-11521-to-amend-the-internal-revenue-code-of-119-hr-11521": {
   "changelog": [
    "2026-12-18 tools/country_briefs.py drafted every cell"
@@ -165,6 +176,17 @@
   "ready": false,
   "sha": "9425aa8e327dfe712256dfd8f96c2ab7a31d9ee93c39de023d815d49f0e07150",
   "title": "H.R. 11521: To amend the Internal Revenue Code of 1986 to include homeschool expenses as qualified elementary or secondary education expenses for purposes of the qualified elementary and secondary education scholarships credit."
+ },
+ "us-h-r-11558-privacy-standards-for-online-safety-ac-119-hr-11558": {
+  "changelog": [
+   "2026-12-25 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "16e1553636c2fab65b5bed8de278c1542d497f39d1867c32b70c24a58f76b3ec",
+  "generated": "2026-12-25",
+  "key": "119/hr/11558",
+  "ready": false,
+  "sha": "b34b019c13cb2158b27f24cbc9bb3df5b80603b481bd6ca18bac1fe3822895bb",
+  "title": "H.R. 11558: Privacy Standards for Online Safety Act"
  },
  "us-h-r-1520-charlotte-woodward-organ-transplant-dis-119-hr-1520": {
   "changelog": [
@@ -259,13 +281,14 @@
   "changelog": [
    "2026-10-21 tools/country_briefs.py drafted every cell",
    "2026-12-14 tools/country_briefs.py refreshed by the builder",
-   "2026-12-18 tools/country_briefs.py refreshed by the builder"
+   "2026-12-18 tools/country_briefs.py refreshed by the builder",
+   "2026-12-25 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "f5ede088b76fba5ab8e2897f9f97a9221d6e3232a3e9d6ee3b3d017fb7cc96b6",
+  "content": "2a1f735f349f706644d51371d1b519f5605c572fd94d77eb3d5f4cce129dd145",
   "generated": "2026-10-21",
   "key": "119/s/4009",
   "ready": false,
-  "sha": "c8f5df701e4443756d1fd775a7c91d53cb442bd60f0dc89a9e0cd3f9d231276c",
+  "sha": "cd64e0326694e2e6ff1624c8afba1543bcb2cfcd73be510caf70a8e3b3e313f5",
   "title": "S. 4009: Falun Gong and Victims of Forced Organ Harvesting Protection Act"
  },
  "us-s-4407-chatbot-act-119-s-4407": {
