@@ -276,7 +276,7 @@ def parse_vote_pdf(raw):
     lines = [ln for p in pages for ln in p]
     if not lines:
         return None
-    if any(ln.startswith("List Votos,") for ln in lines[:8]):
+    if _csv_header(lines) is not None:
         return parse_vote_csv(lines)
     out = {"meeting": None, "vote_name": None, "started": None, "totals": {},
            "groups": {}, "positions": []}
@@ -382,6 +382,24 @@ def _two_names(ln):
     return parts
 
 
+CSV_HEAD_LINES = 20
+_CSV_HEAD = re.compile(r"^(?:List\s+)?Votos,\d+,\d+\s*$")
+_CSV_DATE = re.compile(r"^(\d{2})-(\d{2})-(\d{4})\s+(\d{1,2}):(\d{2})")
+
+
+def _csv_header(lines):
+    """Index of the 2012-2015 list header ("List Votos,62,0" or "Votos,71,0")
+    when a date line comes before it, else None."""
+    dated = False
+    for i, ln in enumerate(lines[:CSV_HEAD_LINES]):
+        text = ln.strip()
+        if _CSV_DATE.match(text):
+            dated = True
+        elif _CSV_HEAD.match(text):
+            return i if dated else None
+    return None
+
+
 def parse_vote_csv(lines):
     """The 2012-2015 legislature's vote PDFs: comma-separated lines.
 
@@ -391,14 +409,24 @@ def parse_vote_csv(lines):
         Sí,60 / No,0 / Abstención,0 / No votaron,0
         1,Reyes Sigfrido,FMLN,Sí        (seat, name as printed, party, vote)
 
-    Same dict as parse_vote_pdf; groups counted from the rows."""
-    out = {"meeting": None, "vote_name": lines[0].strip() or None, "started": None, "totals": {},
-           "groups": {}, "positions": []}
-    m = re.match(r"^(\d{2})-(\d{2})-(\d{4})\s+(\d{1,2}):(\d{2})", lines[1].strip() if len(lines) > 1 else "")
-    if m:
-        out["started"] = "{0}-{1}-{2}T{3:02d}:{4}:00".format(m.group(3), m.group(2), m.group(1),
-                                                             int(m.group(4)), m.group(5))
-    for ln in lines[2:]:
+    The title can run over several lines (98 of them, 25 December 2026), and
+    mid-2013 files head the list "Votos,71,0" without "List" (20): the header
+    is looked for in the first CSV_HEAD_LINES lines, the title is every line
+    before the date line. Same dict as parse_vote_pdf; groups counted from
+    the rows."""
+    head = _csv_header(lines)
+    head = 2 if head is None else head
+    title, started = [], None
+    for ln in lines[:head]:
+        m = _CSV_DATE.match(ln.strip())
+        if m and started is None:
+            started = "{0}-{1}-{2}T{3:02d}:{4}:00".format(m.group(3), m.group(2), m.group(1),
+                                                         int(m.group(4)), m.group(5))
+        elif started is None and ln.strip():
+            title.append(ln.strip())
+    out = {"meeting": None, "vote_name": " ".join(title) or None, "started": started,
+           "totals": {}, "groups": {}, "positions": []}
+    for ln in lines[head:]:
         cells = [c.strip() for c in ln.split(",")]
         if len(cells) == 2 and cells[0].lower() in _CSV_TOTALS and cells[1].isdigit():
             out["totals"][_CSV_TOTALS[cells[0].lower()]] = int(cells[1])
