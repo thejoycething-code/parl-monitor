@@ -244,9 +244,62 @@ def oldp_row(case):
     }
 
 
+DUMP_ENV = "DE_OLDP_DUMP"
+
+
+def dump_cases(path):
+    """The BVerfG records of Open Legal Data's own bulk download, as
+    tools/de_oldp_dump.py writes them: one JSON record a line, gzipped, each
+    with the API record's fields and its content."""
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        for line in fh:
+            line = line.strip()
+            if line:
+                yield json.loads(line)
+
+
+def from_dump(path, since, until, known, cases):
+    """(rows, gaps) from the bulk download: every decision in the window not
+    held yet. No request is made; the text is in the record."""
+    rows, gaps, bad = [], [], 0
+    for c in dump_cases(path):
+        d = c.get("date") or ""
+        if not (since <= d <= until):
+            continue
+        ecli = (c.get("ecli") or "").strip()
+        if not ecli or "de:ecli:" + ecli in known:
+            continue
+        if (first_az(c.get("file_number")), d) in cases:
+            continue
+        r = oldp_row(c)
+        if r:
+            rows.append(r)
+        else:
+            bad += 1
+    if bad:
+        gaps.append("{0} Open Legal Data download record(s) gave no row".format(bad))
+    return rows, gaps
+
+
 def from_oldp(client, since, until, known, cases, log=print, out_of_time=lambda: False):
     """(rows, gaps) from Open Legal Data: the BVerfG's decisions in the window
-    not held yet, newest first, at most MAX_DETAIL records a run."""
+    not held yet, newest first, at most MAX_DETAIL records a run. With
+    DE_OLDP_DUMP naming the bulk download's BVerfG file (Open Legal Data asks
+    bulk readers to take its Hugging Face download, not the API), it is read
+    first and the API is asked only for what the download does not hold."""
+    dump = os.environ.get(DUMP_ENV)
+    if dump and os.path.exists(dump):
+        rows, gaps = from_dump(dump, since, until, known, cases)
+        log("  Open Legal Data download: {0} decision(s) in the window not held".format(len(rows)))
+        held = dict(known)
+        held.update((r["ruling_key"], 1) for r in rows)
+        more, more_gaps = from_oldp_api(client, since, until, held,
+                                        cases, log=log, out_of_time=out_of_time)
+        return rows + more, gaps + more_gaps
+    return from_oldp_api(client, since, until, known, cases, log=log, out_of_time=out_of_time)
+
+
+def from_oldp_api(client, since, until, known, cases, log=print, out_of_time=lambda: False):
     todo, page, gaps = [], 1, []
     while True:
         url = ("{0}?court={1}&ordering=-date&page_size={2}&page={3}&date_after={4}&date_before={5}"
