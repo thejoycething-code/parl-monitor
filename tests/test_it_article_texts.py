@@ -171,3 +171,24 @@ class JointTextTests(unittest.TestCase):
     def test_a_print_of_one_bill_has_no_lead(self):
         raw = b'<an:FRBRthis value="/akn/it/bill/senato/Ddl/2019-04-08/1200/!main"/>'
         self.assertIsNone(iat.lead_act(raw, "18"))
+
+
+class RoomForTheArticleTests(unittest.TestCase):
+    """25 December 2026: a long amendment text no longer clips the article away."""
+
+    def test_the_article_keeps_room(self):
+        from unittest import mock
+        from src import country5ca as c5
+        long_am = "emendamento " + "parola " * 400
+        with mock.patch.object(c5, "amendment_text", return_value=long_am), \
+                mock.patch.object(iat, "texts_for", return_value="Article 4 (Tutela): testo dell'articolo."):
+            got = vv.amendment_texts(sqlite3.connect(":memory:"), "it", {"key": "k"})
+        self.assertIn("Article 4 (Tutela)", got)
+        self.assertLessEqual(len(got), vv.TEXT_CHARS + 1)
+
+    def test_a_text_that_fits_is_unchanged(self):
+        from unittest import mock
+        from src import country5ca as c5
+        with mock.patch.object(c5, "amendment_text", return_value="emendamento breve"), \
+                mock.patch.object(iat, "texts_for", return_value="Article 4: testo."):
+            self.assertEqual(vv.amendment_texts(sqlite3.connect(":memory:"), "it", {"key": "k"}), "emendamento breve | Article 4: testo.")

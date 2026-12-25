@@ -1987,7 +1987,17 @@ def amendment_texts(conn, cc, row, chars=TEXT_CHARS):
         from src import it_article_texts as iat
         art = iat.texts_for(conn, row["key"])
         if art:
-            parts.append(art)
+            # Room for the article (25 December 2026): a long amendment text
+            # filled all 1,500 characters and the article was clipped away
+            # (40 of the first 571 linked votes). The amendment keeps what
+            # the article leaves, the article at most half; a text that fits
+            # is unchanged.
+            other = " | ".join(parts)
+            if other and len(other) + 3 + len(clean(art)) > chars:
+                room = chars - 3 - min(len(clean(art)), chars // 2)
+                other = clip(other, room)
+                art = clip(art, chars - 3 - len(other))
+            parts = [x for x in (other, art) if x]
     return clip(" | ".join(parts), chars) if parts else None
 
 
