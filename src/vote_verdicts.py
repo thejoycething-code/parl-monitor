@@ -264,6 +264,10 @@ HIDDEN_AREAS = (11,)
 MAX_REASON = 400
 QUESTION_CHARS = 500
 TEXT_CHARS = 1500
+# Countries whose judge reads the stored text, not its 600-character purpose
+# (25 December 2026): a Hungarian amendment is one long consolidated text and
+# the purpose cut it off before what it changes (850 unclear votes).
+FULL_TEXT_CCS = {"hu"}
 
 SCHEMA_SQL = """CREATE TABLE IF NOT EXISTS vote_verdicts (
   cc TEXT NOT NULL,
@@ -1970,6 +1974,8 @@ def amendment_texts(conn, cc, row, chars=TEXT_CHARS):
         try:
             for t in json.loads(got[0]) or []:
                 body = clean(t.get("purpose") or t.get("text"))
+                if cc in FULL_TEXT_CCS and len(clean(t.get("text"))) > len(body):
+                    body = clean(t.get("text"))
                 if body:
                     parts.append("{0}: {1}".format(clean(t.get("label")) or "text", body))
         except (TypeError, ValueError):
