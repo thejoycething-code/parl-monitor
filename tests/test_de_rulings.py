@@ -150,6 +150,33 @@ class ReadTests(unittest.TestCase):
                          "es20261202_2bve001525.html")
         self.assertIsNone(de.court_page("ECLI:DE:BGH:2020:1", "2020-01-01"))
 
+    def test_bulk_download_is_read_before_the_api(self):
+        import gzip as gz, json as js, tempfile
+        case = js.loads(gz.decompress(read("oldp_d326153.json.gz")))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = os.path.join(tmp, "bverfg.jsonl.gz")
+            with gz.open(path, "wt", encoding="utf-8") as fh:
+                fh.write(js.dumps(case) + "\n")
+            asked = []
+
+            class Api:
+                def get_bytes(self, url, *a, **k):
+                    asked.append(url)
+                    return b'{"results": [], "next": null}'
+
+            os.environ[de.DUMP_ENV] = path
+            try:
+                rows, gaps = de.from_oldp(Api(), "2020-01-01", "2020-12-31", {}, set(), log=lambda *a: None)
+                again, _ = de.from_oldp(Api(), "2020-01-01", "2020-12-31", {rows[0]["ruling_key"]: 1},
+                                        set(), log=lambda *a: None)
+            finally:
+                del os.environ[de.DUMP_ENV]
+        self.assertEqual([r["ruling_key"] for r in rows], ["de:ecli:" + case["ecli"]])
+        self.assertIn("§ 217", rows[0]["decision"])
+        self.assertEqual(gaps, [])
+        self.assertTrue(all("/api/cases/?" in u for u in asked))   # the list only, no detail fetch
+        self.assertEqual(again, [])
+
     def test_store_has_the_table(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         conn.execute("SELECT COUNT(*) FROM de_rulings").fetchone()
