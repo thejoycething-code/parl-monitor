@@ -106,6 +106,21 @@ class PlanTests(unittest.TestCase):
         for wd in range(1, 8):
             self.assertEqual("nl-weekly" in sweep_plan.plan("europe", wd), wd not in days)
 
+    def test_a_paused_member_is_left_out_until_its_date(self):
+        table = {"ch-weekly": ("2027-01-01", "closed")}
+        self.assertEqual(sweep_plan.paused("ch-weekly", "2026-12-25", table), "closed")
+        self.assertIsNone(sweep_plan.paused("ch-weekly", "2027-01-01", table))
+        self.assertIsNone(sweep_plan.paused("nl-weekly", "2026-12-25", table))
+        days = sweep_plan.weekly_days("ch-weekly")
+        wd = next(d for d in range(1, 8) if d not in days)
+        self.assertIn("ch-weekly", sweep_plan.plan("europe", wd))            # no date: no pause
+        self.assertIn("ch-weekly", sweep_plan.plan("europe", wd, today="2027-01-02"))
+        for j, (until, why) in sweep_plan.PAUSED.items():
+            self.assertRegex(until, r"^\d{4}-\d\d-\d\d$")
+            self.assertTrue(why)
+            if "2026-12-25" < until:
+                self.assertNotIn(j, sweep_plan.plan("europe", wd, today="2026-12-25"))
+
     def test_members_are_real_jobs_with_plists_and_no_github_halves(self):
         seen = set()
         for region, jobs in sweep_plan.REGIONS.items():
