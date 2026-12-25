@@ -211,7 +211,7 @@ LATAM_POSITIONS = {
            "LEFT JOIN ec_roster ro ON ro.name_key = v.name_key WHERE v.division_key=?", None),
     "do": ("SELECT COALESCE(name, member_key), party, position FROM do_votes WHERE division_key=?",
            None),
-    "sv": ("SELECT name, party, position FROM sv_votes WHERE division_key=?", None),
+    "sv": ("SELECT name, party, position FROM sv_votes WHERE division_key=? AND division_key IN (SELECT division_key FROM sv_divisions WHERE positions > 0)", None),
     "gt": ("SELECT v.name, m.bloque, v.position FROM gt_votes v LEFT JOIN gt_members m "
            "ON m.name_key = v.name_key WHERE v.division_key=?", X6),
 }
