@@ -286,39 +286,54 @@ def parse_vote_pdf(raw, label=None):
 
 
 def _report_blocks(lines):
-    """A report PDF can hold two or more votes, each from its own
-    'Reunión:'/'Meeting:' line (25 December 2026: 144 of the 2012-2018 files,
-    mostly a pieza's DISPENSA DE TRÁMITE and FONDO votes in one file; read as
-    one, the names of both were stored under one vote's totals). A block
-    starts at that line, or at the 'Informe de la Votación' just above it."""
-    starts = [i for i, ln in enumerate(lines)
-              if ln.split("\t")[0].strip() in ("Meeting:", "Reunión:")]
-    if len(starts) < 2:
+    """A report PDF can hold two or more votes, each with its own
+    'Nombre de Voto:'/'Vote name:' line (25 December 2026: 144 of the
+    2012-2018 files, mostly a pieza's DISPENSA DE TRÁMITE and FONDO votes in
+    one file; read as one, the names of both were stored under one vote's
+    totals). A vote starts at that line, or at the 'Asunto:', 'Informe de la
+    Votación' or 'Reunión:' line a few lines above it: the 'Asunto:' text of
+    the second vote otherwise ran on as names of the first."""
+    names = [i for i, ln in enumerate(lines)
+             if ln.split("\t")[0].strip() in ("Vote name:", "Nombre de Voto:")]
+    if len(names) < 2:
         return [lines]
-    cut = []
-    for i in starts:
-        j = i
-        while j > 0 and i - j < 2 and lines[j - 1].strip() not in ("Informe de la Votación", "Voting Report"):
-            j -= 1
-        cut.append(j - 1 if j > 0 and lines[j - 1].strip() in ("Informe de la Votación", "Voting Report") else i)
-    cut[0] = 0
-    return [lines[a:b] for a, b in zip(cut, cut[1:] + [len(lines)])]
+    heads = ("Asunto", "Vote subject", "Informe de la Votación", "Voting Report", "Reunión:", "Meeting:")
+    starts = [0]
+    for n in names[1:]:
+        k = n
+        for back in range(n - 1, max(starts[-1], n - 9), -1):
+            if lines[back].strip().startswith(heads):
+                k = back
+        starts.append(k)
+    return [lines[a:b] for a, b in zip(starts, starts[1:] + [len(lines)])]
 
 
 def _csv_blocks(lines):
-    """The 2012-2015 files with two or more votes: a new block starts at the
-    first title line after a block's member rows."""
-    blocks, cur, rows = [], [], False
-    for ln in lines:
-        cells = [c.strip() for c in ln.split(",")]
-        is_row = len(cells) >= 4 and cells[0].isdigit()
-        if rows and not is_row and ln.strip():
-            blocks.append(cur)
-            cur, rows = [], False
-        cur.append(ln)
-        rows = rows or is_row
-    blocks.append(cur)
-    return [b for b in blocks if _csv_header(b) is not None] or [lines]
+    """The 2012-2015 files with two or more votes: each later vote starts at
+    the first title line above its date line, after the member rows above
+    (a header "List Votos,N,M" or "Votos,N,M" with a date line before it).
+    Lines that are not member rows inside one list (a wrapped name, a page's
+    foot) do not start a vote: 25 December 2026, splitting there cut three
+    2012 lists to 1, 27 and 12 names."""
+    heads = [i for i, ln in enumerate(lines) if _CSV_HEAD.match(ln.strip())]
+    starts = [0]
+    for h in heads[1:]:
+        d = next((k for k in range(h - 1, starts[-1], -1) if _CSV_DATE.match(lines[k].strip())), None)
+        if d is None:
+            continue
+        k = d
+        while k > starts[-1] and not _is_csv_row(lines[k - 1]):
+            k -= 1
+        if k > starts[-1]:
+            starts.append(k)
+    if len(starts) < 2:
+        return [lines]
+    return [lines[a:b] for a, b in zip(starts, starts[1:] + [len(lines)])]
+
+
+def _is_csv_row(ln):
+    cells = [c.strip() for c in ln.split(",")]
+    return len(cells) >= 4 and cells[0].isdigit()
 
 
 def _vote_key(text):
@@ -337,6 +352,12 @@ def pick_vote(votes, label=None):
     if len(votes) == 1:
         return votes[0]
     chosen = None
+    if label and re.search(r"\b(DT|DISPENSA)\b.*\b(FS|FONDO)\b", fold(label).upper()):
+        # one list row for both votes of a pieza ('PIEZA 16A DT-FS'): the
+        # FONDO vote decides it, the dispensa only lets it be taken that day
+        fondo = [v for v in votes if re.search(r"\bFONDO\b|\bFS\b", fold(v["vote_name"] or "").upper())]
+        if len(fondo) == 1:
+            return dict(fondo[0], votes_in_file=len(votes))
     if label:
         want = _vote_key(label)
         same = [v for v in votes if want[0] != "other" and _vote_key(v["vote_name"]) == want]
@@ -451,6 +472,8 @@ def _two_names(ln):
         if len(cells) == 2 and all(len(c.split()) >= 2 and not _is_party(c.strip()) for c in cells):
             return [c.strip() for c in cells]
         parts = [ln]
+    if len(parts) == 2 and all(len(p.split()) == 1 for p in parts):
+        return [" ".join(p.strip() for p in parts)]   # 'Jaime\t Valdes' (2017)
     while len(parts) > 2:
         one = next((i for i, p in enumerate(parts[:-1]) if len(p.split()) == 1), None)
         if one is None:
@@ -503,11 +526,13 @@ def parse_vote_csv(lines):
             title.append(ln.strip())
     out = {"meeting": None, "vote_name": " ".join(title) or None, "started": started,
            "totals": {}, "groups": {}, "positions": []}
+    seats = set()
     for ln in lines[head:]:
         cells = [c.strip() for c in ln.split(",")]
         if len(cells) == 2 and cells[0].lower() in _CSV_TOTALS and cells[1].isdigit():
             out["totals"][_CSV_TOTALS[cells[0].lower()]] = int(cells[1])
-        elif len(cells) >= 4 and cells[0].isdigit() and cells[1]:
+        elif len(cells) >= 4 and cells[0].isdigit() and cells[1] and cells[0] not in seats:
+            seats.add(cells[0])     # 31 May 2012 prints part of its list twice
             name, party = re.sub(r"\s+", " ", ",".join(cells[1:-2])).strip(), cells[-2]
             position = _CSV_POS.get(cells[-1].lower(), "No Votado")
             out["positions"].append((name, party, position))
