@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 157698243,
+      "bytes": 157699481,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8469,6 +8469,7 @@
         "it-regions",
         "it-rollcalls",
         "it-secleg",
+        "it-senato-amendments",
         "legislation-gov-uk",
         "member-intel",
         "member-service",
@@ -8522,11 +8523,11 @@
         "uy-rollcalls",
         "whatson"
       ],
-      "files": 8078,
-      "parts": 5,
+      "files": 8079,
+      "parts": 6,
       "published_by": "local",
-      "published_utc": "2026-12-25T11:19:31Z",
-      "sha256": "e9844a122b751ee5548c426e5ceb8fa08c6813a1f3b2bdc628206ab76594eb26"
+      "published_utc": "2026-12-25T11:53:49Z",
+      "sha256": "ff2e23e769330894a3c4c57709bdcf3f3c7cc35d1c8413f52e9cd62811730bf2"
     },
     "captions": {
       "bytes": 2236753,
