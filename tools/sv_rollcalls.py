@@ -512,8 +512,8 @@ def _two_names(ln):
     return parts
 
 
-CSV_HEAD_LINES = 20
-_CSV_HEAD = re.compile(r"^(?:List\s+)?Votos,\d+,\d+\s*$")
+CSV_HEAD_LINES = 40     # a 23-line title (25 September 2014)
+_CSV_HEAD = re.compile(r"^(?:List\s+)?Votos,\d+(?:,\d+)?\s*$")   # "Votos,75" (June 2013)
 _CSV_DATE = re.compile(r"^(\d{2})-(\d{2})-(\d{4})\s+(\d{1,2}):(\d{2})")
 
 

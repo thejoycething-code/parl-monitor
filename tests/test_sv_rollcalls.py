@@ -741,6 +741,15 @@ class CsvLayoutTests(unittest.TestCase):
             v = sv.parse_vote_pdf(b"%PDF")
         self.assertEqual([p[0] for p in v["positions"]], ["Alma Cruz", "Ana Alvarenga", "Francisco Zablah"])
 
+    def test_a_one_number_header_and_a_very_long_title(self):
+        from unittest import mock
+        for title, head in ((["COMISION DE HACIENDA DICTAMEN No158 FAVORABLE"], "Votos,1"),
+                            (["linea %d del titulo" % n for n in range(23)], "List Votos,1,0")):
+            lines = title + ["13-06-2013 10:19", head, "Sí,1", "No,0", "1,Reyes Sigfrido,FMLN,Sí"]
+            with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+                v = sv.parse_vote_pdf(b"%PDF", "DICTAMEN")
+            self.assertEqual(v["positions"], [("Reyes Sigfrido", "FMLN", "SI")])
+
     def test_csv_vote(self):
         from unittest import mock
         lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",
