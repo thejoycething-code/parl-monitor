@@ -631,6 +631,20 @@ class CsvLayoutTests(unittest.TestCase):
                          ["Carlos Reyes", "Claudia Zamora"])
         self.assertEqual(sv._two_names("Victor Suazo"), ["Victor Suazo"])
 
+    def test_csv_vote_with_a_long_title_and_no_list_word(self):
+        from unittest import mock
+        title = ["DICTAMEN No. 18, FAVORABLE, a la iniciativa del", "Presidente de la Republica",
+                 "por medio del Ministro", "de la Defensa", "MINUSMA", "Expediente", "No. 1772-10-2014-1."]
+        for head in ("List Votos,2,0", "Votos,2,0"):
+            lines = title + ["08-01-2015 13:02", head, "Sí,2", "No,0", "Abstención,0", "No votaron,0",
+                             "1,Reyes Sigfrido,FMLN,Sí", "2,Romero Alberto,ARENA,Sí"]
+            with mock.patch.object(sv.sv_pdf, "pdf_lines", return_value=[lines]):
+                v = sv.parse_vote_pdf(b"%PDF")
+            self.assertEqual(v["started"], "2015-01-08T13:02:00")
+            self.assertTrue(v["vote_name"].startswith("DICTAMEN No. 18") and v["vote_name"].endswith("1772-10-2014-1."))
+            self.assertEqual(len(v["positions"]), 2)
+            self.assertEqual(v["totals"]["SI"], 2)
+
     def test_csv_vote(self):
         from unittest import mock
         lines = ["ACTAS", "05-04-2013 10:57", "List Votos,3,0", "Sí,2", "No,1", "Abstención,0", "No votaron,1",
