@@ -28,6 +28,19 @@ it for the backfill); a document already held is not fetched again.
 WHAT IS CLASSIFIED: the title line and the headnotes (the narrowest text
 that says what was decided), never the reasons. The tenor is kept as the
 decision. Key 'de:<doknr>' (the documentation's own number, KVRE...).
+
+WHEN THE TOC DOES NOT ANSWER (25 December 2026): rechtsprechung-im-internet.de
+has not answered the Mini since 22 December. Open Legal Data
+(de.openlegaldata.io, a free, keyless API built from the same rii documents)
+answers it, and holds 4,141 BVerfG decisions from 5 January 2010. Its list
+gives date, file number, type and ECLI, 1,000 a page; a decision's own record
+gives the text as HTML (Leitsatz, Tenor, Gründe), but no titelzeile. So such a
+row is classified on the headnotes, or, for the many Kammer decisions that
+have none, on the first paragraph of the reasons (which says what the case is
+about), never on the reasons as a whole. Key 'de:ecli:<ECLI>'; its link is the
+Court's own page for the decision, built from the ECLI. A decision already
+held from rii (same first file number and date) is not stored again, and rii
+leaves alone one held from here.
 """
 
 from __future__ import annotations
@@ -35,7 +48,9 @@ from __future__ import annotations
 import datetime
 import glob
 import gzip
+import html as htmllib
 import io
+import json
 import os
 import re
 import xml.etree.ElementTree as ET
@@ -55,7 +70,13 @@ MAX_DETAIL = 60
 # about four minutes, then the host (and its sister gesetze-im-internet.de)
 # stopped answering our address. Six seconds a decision is ~10 an hour per
 # minute of patience: the full 5,800 back to 2010 over two nights.
-THROTTLE = {"www.rechtsprechung-im-internet.de": 6.0}
+THROTTLE = {"www.rechtsprechung-im-internet.de": 6.0, "de.openlegaldata.io": 2.0}
+OLDP = "https://de.openlegaldata.io/api/cases/"
+OLDP_COURT = 3                      # the API's id for the Bundesverfassungsgericht
+OLDP_SOURCE = "Open Legal Data (de.openlegaldata.io), from rechtsprechung-im-internet.de"
+OLDP_PAGE = 1000
+COURT_PAGE = "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/{0}/{1}/{2}_{3}.html"
+_ECLI = re.compile(r"^ECLI:DE:BVerfG:(\d{4}):([a-z]{2}\d{8})\.([0-9a-z]+)$")
 DOKNR = re.compile(r"jb-([A-Z0-9]+)\.zip$")
 
 
@@ -162,8 +183,118 @@ def from_archive(raw_dir, since, until, known=None):
     return rows
 
 
-def read(client, since, today, log=print, out_of_time=lambda: False, known=None):
+def first_az(case_no):
+    """'2 BvR 2347/15, 2 BvR 651/16' -> '2 BvR 2347/15' (spacing as printed)."""
+    return re.sub(r"\s+", " ", (case_no or "").split(",")[0]).strip() or None
+
+
+def court_page(ecli, date):
+    """The Court's own page for a decision, from its ECLI; None if the ECLI
+    is not the Court's usual shape."""
+    m = _ECLI.match(ecli or "")
+    if not m:
+        return None
+    month = m.group(2)[6:8] if m.group(2)[2:6] == m.group(1) else (date or "")[5:7]
+    return COURT_PAGE.format(m.group(1), month, m.group(2), m.group(3)) if month else None
+
+
+_SECTION = re.compile(r"<h2[^>]*>\s*(Leitsatz|Leitsätze|Tenor|Gründe)\s*</h2>(.*?)"
+                      r"(?=<h2[^>]*>\s*(?:Leitsatz|Leitsätze|Tenor|Gründe)\s*</h2>|</section>\s*<section|$)",
+                      re.S)
+
+
+def _flat(fragment):
+    fragment = re.sub(r'<a class="border-number-link".*?</a>', " ", fragment or "", flags=re.S)
+    return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
+
+
+def oldp_sections(content):
+    """{'leitsatz', 'tenor', 'first'}: the headnotes, the operative part and
+    the reasons' first paragraph of 40 characters or more, as text."""
+    got = {}
+    for name, body in _SECTION.findall(content or ""):
+        got.setdefault("leitsatz" if name.startswith("Leits") else name.lower(), body)
+    first = ""
+    for para in re.findall(r"<p[^>]*>(.*?)</p>", got.get("gründe", ""), re.S):
+        text = _flat(para)
+        if len(text) >= 40:
+            first = text
+            break
+    return {"leitsatz": _flat(got.get("leitsatz")), "tenor": _flat(got.get("tenor")), "first": first}
+
+
+def oldp_row(case):
+    """A de_rulings row from one Open Legal Data case record (with content)."""
+    ecli = (case.get("ecli") or "").strip()
+    if not ecli:
+        return None
+    parts = oldp_sections(case.get("content"))
+    az = (case.get("file_number") or "").strip() or None
+    kind = (case.get("type") or "").strip()
+    date = case.get("date")
+    title = "BVerfG, {0} vom {1} - {2}".format(kind or "Entscheidung", date, first_az(az) or "")
+    return {
+        "ruling_key": "de:ecli:" + ecli, "court": COURT, "kind": "ruling", "case_no": az,
+        "date": date, "title": courts.clip(title, 400),
+        "summary": courts.clip(parts["leitsatz"] or parts["first"] or title, 4000),
+        "decision": courts.clip(parts["tenor"], 600) if parts["tenor"] else None,
+        "formation": kind or None,
+        "url": court_page(ecli, date) or "https://de.openlegaldata.io/case/" + str(case.get("slug") or ""),
+        "source": OLDP_SOURCE,
+    }
+
+
+def from_oldp(client, since, until, known, cases, log=print, out_of_time=lambda: False):
+    """(rows, gaps) from Open Legal Data: the BVerfG's decisions in the window
+    not held yet, newest first, at most MAX_DETAIL records a run."""
+    todo, page, gaps = [], 1, []
+    while True:
+        url = ("{0}?court={1}&ordering=-date&page_size={2}&page={3}&date_after={4}&date_before={5}"
+               .format(OLDP, OLDP_COURT, OLDP_PAGE, page, since, until))
+        try:
+            listing = json.loads(client.get_bytes(url, FEED, "oldp-list-{0}-{1}".format(since, page),
+                                                  timeout=120, archive=False))
+        except (FetchError, ValueError) as exc:
+            gaps.append("Open Legal Data list page {0} unreadable: {1}".format(page, str(exc)[:120]))
+            break
+        for c in listing.get("results") or []:
+            ecli = (c.get("ecli") or "").strip()
+            if not ecli or "de:ecli:" + ecli in known:
+                continue
+            if (first_az(c.get("file_number")), c.get("date")) in cases:
+                continue                                # held from rii
+            todo.append(c)
+        if not listing.get("next"):
+            break
+        page += 1
+    rows, failed = [], 0
+    for n, c in enumerate(todo):
+        if n >= MAX_DETAIL:
+            gaps.append("{0} decision(s) left for the next run (cap {1})".format(len(todo) - n, MAX_DETAIL))
+            break
+        if out_of_time():
+            gaps.append("budget spent; {0} decision(s) left for the next run".format(len(todo) - n))
+            break
+        try:
+            case = json.loads(client.get_bytes("{0}{1}/".format(OLDP, c["id"]), FEED,
+                                               "oldp-{0}".format(c["id"]), timeout=120))
+        except (FetchError, ValueError) as exc:
+            failed += 1
+            if failed <= 3:
+                gaps.append("Open Legal Data case {0} ({1}, {2}) unreadable: {3}".format(
+                    c.get("id"), c.get("file_number"), c.get("date"), str(exc)[:100]))
+            continue
+        r = oldp_row(case)
+        if r:
+            rows.append(r)
+    if failed > 3:
+        gaps.append("{0} Open Legal Data records unreadable in all".format(failed))
+    return rows, gaps
+
+
+def read(client, since, today, log=print, out_of_time=lambda: False, known=None, cases=None):
     known = known or {}
+    cases = cases or set()
     try:
         raw = client.get_bytes(TOC, FEED, "rii-toc", timeout=180, archive=False)
     except FetchError as exc:
@@ -172,8 +303,13 @@ def read(client, since, today, log=print, out_of_time=lambda: False, known=None)
         if rows:
             gaps.append("{0} decision(s) stored from their archived documents instead".format(
                 len(rows)))
-        return rows, gaps
-    items = [it for it in toc_items(raw, since, today) if "de:" + it[0] not in known]
+        held = set(cases) | {(first_az(r["case_no"]), r["date"]) for r in rows}
+        more, more_gaps = from_oldp(client, since, today, known, held, log=log, out_of_time=out_of_time)
+        if more:
+            gaps.append("{0} decision(s) read from Open Legal Data instead".format(len(more)))
+        return rows + more, gaps + more_gaps
+    items = [it for it in toc_items(raw, since, today) if "de:" + it[0] not in known
+             and (first_az(it[3]), it[1]) not in cases]
     rows, gaps, failed = [], [], 0
     for n, (doknr, date, ger, az, link) in enumerate(items):
         if n >= MAX_DETAIL:
