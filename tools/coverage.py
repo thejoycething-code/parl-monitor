@@ -1387,6 +1387,13 @@ EXEMPT = {
                             "one line per change with what stood before; no source writes it",
     "ch_canton_divisions_set_aside": "Bern's votes stored more than once, moved out of the live table by hand "
                                      "(jobs/votes-set-aside.sh) and kept; their dates are those of the stored rows",
+    # 25 December 2026: bill articles for Italian votes, read by hand on the
+    # Mini (jobs/it-article-texts-backfill.sh, ON_DEMAND "Italy article texts").
+    "it_bill_articles": "the articles of the Senate's bill prints that Italian votes name "
+                        "(tools/it_article_texts.py), a by-hand read on the Mac Mini; a print "
+                        "is read once, so no staleness to watch",
+    "it_article_votes": "which article each Italian vote names and the print it is read from "
+                        "(tools/it_article_texts.py), a by-hand link on the Mac Mini; no cadence",
     # 25 November 2026: past state legislators, read by hand on the Mini
     # (jobs/us-states-voter-link-backfill.sh, ON_DEMAND "US states voter links").
     "uss_people_past": "past state legislators from Open States' people repository "
@@ -2067,6 +2074,9 @@ ON_DEMAND = {
                                 "December 2026): the held state roll calls' amendments and bill "
                                 "digests, links from Open States' bulk files and texts from the "
                                 "states' sites; no cadence is expected.",
+    "Italy article texts": "Mac Mini only, by hand (jobs/it-article-texts-backfill.sh, 25 "
+                           "December 2026): the articles of the bills Italian votes name, from "
+                           "the Senate's prints on GitHub; no cadence is expected.",
     "US states WI votes": "Mac Mini only, by hand (jobs/us-states-wi-votes-backfill.sh, 24 "
                           "December 2026): Wisconsin's totals-only roll calls named from the "
                           "journals through the GitHub relay; no cadence is expected.",

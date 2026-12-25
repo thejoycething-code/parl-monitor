@@ -1981,6 +1981,13 @@ def amendment_texts(conn, cc, row, chars=TEXT_CHARS):
         it = c5.amendment_text(conn, cc, row["key"], chars)
         if it:
             parts.append(it)
+    if cc == "it":
+        # The article the vote put, or the one its amendment changes, from
+        # the Senate's prints (src/it_article_texts.py, 25 December 2026).
+        from src import it_article_texts as iat
+        art = iat.texts_for(conn, row["key"])
+        if art:
+            parts.append(art)
     return clip(" | ".join(parts), chars) if parts else None
 
 
