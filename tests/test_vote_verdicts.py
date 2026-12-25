@@ -954,3 +954,24 @@ class JobTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HungaryFullTextTests(unittest.TestCase):
+    """25 December 2026: the judge reads a Hungarian amendment's stored text, not its purpose."""
+
+    def _conn(self, cc):
+        import sqlite3 as _s
+        conn = _s.connect(":memory:")
+        conn.execute("CREATE TABLE amendment_text (cc TEXT, division_key TEXT, texts TEXT)")
+        texts = [{"label": "T/21/27", "purpose": "1. Az egységes javaslat 2. §-a", "text":
+                  "1. Az egységes javaslat 2. §-a a következők szerint módosul: nevelési ellátásra jogosult a szülő."}]
+        conn.execute("INSERT INTO amendment_text VALUES (?, 'k', ?)", (cc, json.dumps(texts)))
+        return conn
+
+    def test_hungary_reads_the_text(self):
+        got = vv.amendment_texts(self._conn("hu"), "hu", {"key": "k"})
+        self.assertIn("nevelési ellátásra", got)
+
+    def test_others_read_the_purpose(self):
+        got = vv.amendment_texts(self._conn("pl"), "pl", {"key": "k"})
+        self.assertNotIn("nevelési ellátásra", got)
