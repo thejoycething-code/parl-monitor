@@ -1296,9 +1296,10 @@ SPECS = {
     "sv": Spec(
         "sv", "SELECT member_id, name, party, 'Asamblea Legislativa', department, NULL "
               "FROM sv_members",
-        sql_positions("SELECT NULL, name, party, position FROM sv_votes WHERE division_key = ?"),
+        sql_positions("SELECT NULL, name, party, position FROM sv_votes WHERE division_key = ?"
+                      " AND division_key IN (SELECT division_key FROM sv_divisions WHERE positions > 0)"),
         vote_parties="SELECT NULL, v.name, v.party, MIN(d.date), MAX(d.date) FROM sv_votes v "
-                     "JOIN sv_divisions d USING (division_key) GROUP BY 2, 3",
+                     "JOIN sv_divisions d USING (division_key) WHERE d.positions > 0 GROUP BY 2, 3",
         extra="SELECT member_id, 'Seat', cargo FROM sv_members",
         party_note="The party the vote PDF names at each vote. The PDFs print names only, "
                    "matched to the member list by name (a short form such as 'ADOLFO RIVAS' only "

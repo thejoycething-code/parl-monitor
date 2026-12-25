@@ -754,3 +754,24 @@ class CsvLayoutTests(unittest.TestCase):
         self.assertEqual(v["positions"], [("Reyes Sigfrido", "FMLN", "SI"), ("d`Aubuisson Roberto", "ARENA", "NO"),
                                           ("Soto Rigoberto", "ARENA", "SI"), ("Peña Mariela", "ARENA", "No Votado")])
         self.assertEqual(v["groups"], {"FMLN": [1, 0], "ARENA": [1, 1]})
+
+
+class UnreadVoteRowsTests(unittest.TestCase):
+    """25 December 2026: six two-vote files the list does not tell apart keep
+    their old mixed rows (never deleted); positions NULL or 0 keeps them out
+    of the 5CA sheet, the vote brief and member profiles."""
+
+    def test_rows_of_a_vote_not_read_as_one_are_not_used(self):
+        from src import country5ca, country_vote_brief, member_profiles
+        conn = store()
+        for key, positions in (("sv-a", 2), ("sv-b", 0), ("sv-c", None)):
+            conn.execute("INSERT INTO sv_divisions (division_key, legislature, positions) VALUES (?,?,?)",
+                         (key, "2012-2015", positions))
+            conn.execute("INSERT INTO sv_votes (division_key, name, party, position) VALUES (?,?,?,?)",
+                         (key, "Reyes Sigfrido", "FMLN", "SI"))
+        sqls = [country5ca.SPECS["sv"].positions_sql, country_vote_brief.LATAM_POSITIONS["sv"][0]]
+        for sql in sqls:
+            got = {k: len(conn.execute(sql, (k,)).fetchall()) for k in ("sv-a", "sv-b", "sv-c")}
+            self.assertEqual(got, {"sv-a": 1, "sv-b": 0, "sv-c": 0})
+        run = member_profiles.SPECS["sv"].positions
+        self.assertEqual([len(run(conn, k)) for k in ("sv-a", "sv-b", "sv-c")], [1, 0, 0])

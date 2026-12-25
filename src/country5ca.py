@@ -638,7 +638,10 @@ SPECS = {
         "NULL AS result, v.yes, v.no, v.abstain FROM sv_divisions v "
         "LEFT JOIN sv_dictamenes d ON d.dictamen_key = v.item_key "
         "LEFT JOIN sv_piezas p ON p.pieza_key = v.item_key",
-        "SELECT name AS member_id, name, party, position FROM sv_votes WHERE division_key=?",
+        "SELECT name AS member_id, name, party, position FROM sv_votes WHERE division_key=?"
+        # a vote whose PDF could not be read as one vote (positions NULL or 0:
+        # two votes in one file, 25 December 2026) keeps its old rows, unused
+        " AND division_key IN (SELECT division_key FROM sv_divisions WHERE positions > 0)",
         "SELECT name AS member_id, name, party, 'al' AS chamber, 1 AS sitting FROM sv_members",
         ("SI",), ("NO",), ("ABST",),
         refs=lambda r: [x for x in (r["expediente"], r["item_key"]) if x], labels=("Sí", "No"),
