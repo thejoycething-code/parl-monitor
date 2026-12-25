@@ -325,3 +325,21 @@ class EPMotionTests(unittest.TestCase):
         self.assertIsNone(got["c"]["ref"])                              # no reference that sitting: a gap
         self.assertNotIn("b", got)                                       # not on our ground
         self.assertNotIn("d", got)
+
+
+class DashedRefTests(unittest.TestCase):
+    """25 December 2026: labels since December 2024 print references with en dashes."""
+
+    def test_en_dash_references_read(self):
+        from src import amendtext_eu as eu
+        lab = eu.ref_dashes("The need for EU support towards a just transition and reconstruction in Syria — "
+                            "RC–B10–0157/2025 – After recital P – Am 14")
+        self.assertEqual(eu.parse_label(lab), ("RC-B10-0157/2025", 14, None))
+        lab = eu.ref_dashes("European Central Bank – annual report 2024 — A10–0003/2025 – Anouk Van Brug – "
+                            "After § 26 – Am 2")
+        self.assertEqual(eu.parse_label(lab), ("A10-0003/2025", 2, None))
+        self.assertEqual(eu.doc_id("RC-B10-0157/2025"), "RC-10-2025-0157")
+
+    def test_other_dashes_stay(self):
+        from src import amendtext_eu as eu
+        self.assertEqual(eu.ref_dashes("Report – A9-0030/2024 – § 3"), "Report – A9-0030/2024 – § 3")

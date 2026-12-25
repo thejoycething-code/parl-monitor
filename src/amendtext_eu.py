@@ -77,6 +77,17 @@ def doc_id(ref):
     return "{0}-{1}-{2}-{3}".format("RC" if rc else kind, term, year, num)
 
 
+_DASHED_REF = re.compile(r"\b(?:(RC)[–‑])?([AB]\d{1,2})[–‑](\d{4}/\d{4})")
+
+
+def ref_dashes(label):
+    """'RC–B10–0157/2025' -> 'RC-B10-0157/2025': since December 2024 the
+    Parliament's labels print references with en dashes (25 December 2026:
+    172 votes, 166 of them unclear for want of their text). Only the dashes
+    inside a reference change; '– Am 14' stays as it is."""
+    return _DASHED_REF.sub(lambda m: ("RC-" if m.group(1) else "") + m.group(2) + "-" + m.group(3), label or "")
+
+
 def parse_label(label):
     """(document reference, amendment number, part or None), or None."""
     m = LABEL.search(label or "")
@@ -412,7 +423,7 @@ class EPReader(amendtext.Reader):
         for key, date, label, areas in conn.execute(
                 "SELECT vote_id, date, label, areas FROM eu_divisions "
                 "ORDER BY date DESC, vote_id DESC"):
-            label = label or ""
+            label = ref_dashes(label or "")
             head = label.split("—", 1)[0].strip()
             for ref in ANY_REF.findall(label):
                 titled.setdefault((date, head), set()).add(ref)
