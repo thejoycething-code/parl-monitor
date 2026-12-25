@@ -8396,9 +8396,17 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 17294838,
+      "bytes": 17937819,
       "feeds": [
         "at-ris",
+        "au-agenda",
+        "au-elections",
+        "au-govdocs",
+        "au-rollcalls",
+        "au-schedule",
+        "au-seat-results",
+        "au-secleg",
+        "au-states",
         "hu-felicitas",
         "it-allegato-b",
         "it-pq-answers",
@@ -8409,11 +8417,11 @@
         "us-record",
         "us-senate-record"
       ],
-      "files": 280,
-      "parts": 3,
+      "files": 310,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-25T01:35:27Z",
-      "sha256": "bde746b899232b4b6982d32823bf8c44cfa27da8a3837abd1b0ffc066ccb552a"
+      "published_utc": "2026-12-25T02:31:19Z",
+      "sha256": "b3a5d08ce0469c2668f6f7357d951bbe9a367ccea4b80be003f65c1ade0772e1"
     },
     "captions": {
       "bytes": 2236753,

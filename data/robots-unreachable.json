@@ -139,6 +139,11 @@
   "last": "2026-12-21",
   "reason": "<urlopen error timed out>"
  },
+ "https://search.parliament.tas.gov.au": {
+  "first": "2026-12-25",
+  "last": "2026-12-25",
+  "reason": "<urlopen error timed out>"
+ },
  "https://service.salzburg.gv.at": {
   "first": "2026-11-14",
   "last": "2026-12-24",
