@@ -92,10 +92,63 @@ class ReadTests(unittest.TestCase):
                 raise de.FetchError(url, feed, slug, 1, ValueError("timed out"))
         rows, gaps = de.read(Down(), "2010-01-01", "2026-12-23", log=lambda *a: None)
         self.assertEqual([r["ruling_key"] for r in rows], ["de:KVRE000000002"])
-        self.assertEqual(len(gaps), 2)
+        self.assertEqual(len(gaps), 3)                     # TOC, archive used, Open Legal Data down too
+        self.assertTrue(gaps[2].startswith("Open Legal Data list page 1 unreadable"))
         rows, _ = de.read(Down(), "2010-01-01", "2026-12-23", log=lambda *a: None,
                           known={"de:KVRE000000002": "x"})
         self.assertEqual(rows, [])
+
+    def test_site_down_reads_open_legal_data_and_skips_what_rii_gave(self):
+        import gzip
+        import json
+
+        def fx(name):
+            with gzip.open(os.path.join(FIX, name), "rb") as fh:
+                return fh.read()
+
+        class Down(FakeClient):
+            raw_dir = None
+
+            def get_bytes(self, url, feed, slug, **kw):
+                self.urls.append(url)
+                if url.startswith(de.OLDP + "?"):
+                    return fx("oldp_l2020.json.gz")
+                if url == de.OLDP + "326153/":
+                    return fx("oldp_d326153.json.gz")
+                if url == de.OLDP + "326346/":
+                    return fx("oldp_d326346.json.gz")
+                raise de.FetchError(url, feed, slug, 1, ValueError("timed out"))
+        client = Down()
+        rows, gaps = de.read(client, "2020-02-26", "2020-02-26", log=lambda *a: None)
+        self.assertEqual([r["ruling_key"] for r in rows],
+                         ["de:ecli:ECLI:DE:BVerfG:2020:rs20200226.2bvr234715",
+                          "de:ecli:ECLI:DE:BVerfG:2020:lk20200226.1bvl000120"])
+        judgment = rows[0]
+        self.assertEqual(judgment["url"], "https://www.bundesverfassungsgericht.de/SharedDocs/"
+                         "Entscheidungen/DE/2020/02/rs20200226_2bvr234715.html")
+        self.assertIn("§ 217", judgment["summary"])
+        self.assertIn("verletzt die Beschwerdeführer", judgment["decision"])
+        areas = courts.classify(courts.load_taxonomy("de"), judgment["title"], judgment["summary"],
+                                judgment["decision"])[0]
+        self.assertIn(2, areas)                            # assisted suicide
+        self.assertIn("2 decision(s) read from Open Legal Data instead", gaps)
+        # held from rii (same first file number and day), or already from here: not again
+        rows, _ = de.read(Down(), "2020-02-26", "2020-02-26", log=lambda *a: None,
+                          known={"de:ecli:ECLI:DE:BVerfG:2020:lk20200226.1bvl000120": "x"},
+                          cases={("2 BvR 2347/15", "2020-02-26")})
+        self.assertEqual(rows, [])
+
+    def test_rii_leaves_alone_a_decision_held_from_open_legal_data(self):
+        rows, _ = de.read(FakeClient(), "2010-01-01", "2026-12-22", log=lambda *a: None,
+                          cases={(de.first_az(az), d) for _k, d, _g, az, _l in
+                                 de.toc_items(read("rii-toc-sample.xml"), "2010-01-01", "2026-12-22")})
+        self.assertEqual(rows, [])
+
+    def test_court_page_from_ecli(self):
+        self.assertEqual(de.court_page("ECLI:DE:BVerfG:2026:es20261202.2bve001525", "2026-12-02"),
+                         "https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/"
+                         "es20261202_2bve001525.html")
+        self.assertIsNone(de.court_page("ECLI:DE:BGH:2020:1", "2020-01-01"))
 
     def test_store_has_the_table(self):
         conn = db.init_db(sqlite3.connect(":memory:"))

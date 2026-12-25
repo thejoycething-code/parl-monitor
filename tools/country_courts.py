@@ -45,6 +45,7 @@ import argparse
 import datetime
 import inspect
 import os
+import re
 import sys
 import time
 
@@ -119,6 +120,15 @@ def collect(conn, cc, client, today, since=None, deadline=None, log=print, dry_r
                 "SELECT ruling_key, source FROM {0}".format(courts.table(cc))).fetchall()}
         except Exception:                                   # noqa: BLE001
             kwargs["sources"] = {}
+    if "cases" in inspect.signature(mod.read).parameters:
+        # {(first case number, date)} of the rows stored (25 December 2026,
+        # Germany): two sources of one court's decisions store each only once.
+        try:
+            kwargs["cases"] = {(re.sub(r"\s+", " ", (r[0] or "").split(",")[0]).strip() or None, r[1])
+                               for r in conn.execute("SELECT case_no, date FROM {0}".format(
+                                   courts.table(cc))).fetchall()}
+        except Exception:                                   # noqa: BLE001
+            kwargs["cases"] = set()
     # until (15 December 2026): the reader's window ends there instead of today, so a
     # reader that stops after a fixed number of pages (Austria's ten) can be walked
     # back a half-year at a time; rows are still stamped as seen today.
