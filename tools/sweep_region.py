@@ -138,12 +138,16 @@ def main(argv=None):
     if args.only:
         jobs = [j for j in args.only.split(",") if j]
     else:
-        wd = args.weekday
-        if wd is None:
-            import datetime
-            from zoneinfo import ZoneInfo
-            wd = datetime.datetime.now(ZoneInfo("Europe/London")).isoweekday()
-        jobs = sweep_plan.plan(args.region, wd)
+        import datetime
+        from zoneinfo import ZoneInfo
+        now = datetime.datetime.now(ZoneInfo("Europe/London"))
+        wd = args.weekday or now.isoweekday()
+        today = now.date().isoformat()
+        for j in sweep_plan.REGIONS[args.region]:
+            why = sweep_plan.paused(j, today)
+            if why:
+                print("daily sweep {0}: {1} paused: {2}".format(args.region, j, why), flush=True)
+        jobs = sweep_plan.plan(args.region, wd, today=today)
     print("daily sweep {0}: {1} job(s), {2} at a time: {3}".format(
         args.region, len(jobs), args.parallel, " ".join(jobs) or "none"), flush=True)
     for sig in (signal.SIGTERM, signal.SIGINT, signal.SIGHUP):
