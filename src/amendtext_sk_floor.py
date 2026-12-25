@@ -72,7 +72,9 @@ _FLOOR = re.compile(r"z\s+rozpravy\s*[-–]?\s*(?:posl\.\s*|poslan\w*\s+)?(?P<re
 _INITIAL = re.compile(r"^(?:[A-ZÁ-Ž][a-zá-ž]?\.\s*)+")
 _ORDINAL = re.compile(r"(?:(?P<a>\d+)\.\s*návrh(?!ov)|návrh\w*\s*č\.\s*(?P<b>\d+))", re.I)
 _POINTS = re.compile(r"\bbod\w*\s*(?:č\.\s*)?(?P<nums>\d+(?:\s*(?:,|\ba\b|až|-|–)\s*\d+)*)", re.I)
-_HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*\s+(?:a\s+doplňujúc\w*\s+)?návrh\w*\s+"
+# "pozmeňujúci a doplňujúci návrh", or with a comma: "pozmeňujúci, doplňujúci
+# návrh k vládnemu návrhu zákona" (Vitteková, 8 December 2015).
+_HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*(?:\s*,\s*doplňujúc\w*|\s+a\s+doplňujúc\w*)?\s+návrh\w*\s+"
                       r"(?:poslan\w*|k\s+(?:vládnemu\s+)?návrhu\s+(?:ústavného\s+)?zákona)", re.I)
 # An MP who reads a proposal out without its formal heading: "Preto by som
 # teraz prečítala môj návrh. V čl. I sa ..." (the proposal text must start
@@ -80,6 +82,13 @@ _HEADING = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*\s+(?:a\s+doplňuj�
 _INFORMAL = re.compile(r"(?:preč[ií]ta\w*|predkladám|podávam|predlož\w*|da[lť]\w*)\s+(?:\w+\s+){0,3}?(?:pozme\w+\s+(?:a\s+doplňujúc\w*\s+)?)?"
                        r"návrh\w*[.:]?\s+(?:(?:ktorý|ktorým|ktoré)\s+znie[:.]?\s+)?(?:Po\s+prvé[.,:]?\s+)?(?=(?:V\s+čl\.|V\s+článku|V\s+§|Čl\.|Článok|"
                        r"\d\.\s+V\s|1\.\s))", re.I)
+# A heading that points at the bill under debate instead of naming it:
+# "predniesť pozmeňujúci návrh k predkladanému zákonu" (Jurzyca, 12 October
+# 2016). Read only in a speech with no formal heading, on this bill
+# (about_bill), when it is the only one (25 December 2026).
+_DEICTIC = re.compile(r"(?:pozme[ňn]ujúc|pozme[ňn]ovac)\w*(?:\s*,\s*doplňujúc\w*|\s+a\s+doplňujúc\w*)?\s+návrh\w*\s+"
+                      r"k\s+(?:predkladanému|predloženému|prerokúvanému|prerokovávanému|tomuto|uvedenému)\s+"
+                      r"(?:vládnemu\s+)?(?:návrhu\s+)?(?:ústavného\s+)?zákon\w*", re.I)
 _TITLE_STOP = {"ktorym", "meni", "dopla", "zakon", "zakona", "zmene", "doplneni", "niektorych", "zakonov",
                "neskorsich", "predpisov", "zneni", "vladny", "navrh", "ktorou", "ustavny", "ustavneho"}
 _OPENER = r"(?:V\s|Za\s|Čl\.|Čl\s|Článok|Doterajš|Príloh|Názov|Vypúšťa|Nad\s|Pod\s|Zákon\s|Slová|Text\s|Poznámk)"
@@ -152,7 +161,8 @@ def same_bill(window, title, tlac):
         return True
     laws = re.findall(r"č\.\s*(\d+/\d{4})", title or "")
     if laws:
-        return any(re.search(r"c\.\s*{0}\b".format(re.escape(x)), w) for x in laws[:1])
+        # "zákon 448/2008 Z. z." as read out, without "č." (Gaborčáková, 28 November 2016)
+        return any(re.search(r"(?<![\d/]){0}\b".format(re.escape(x)), w) for x in laws[:1])
     words = [x for x in re.findall(r"\w{5,}", fold(re.sub(r"^.*?návrh\w*\s+zákona", "", title or "", flags=re.I)))][:8]
     return bool(words) and sum(1 for x in words if x in w) >= max(3, len(words) * 3 // 4)
 
@@ -164,7 +174,7 @@ def about_bill(text, title, tlac):
     if tlac and re.search(r"tla\w*\s+(?:c\.\s*)?{0}\b".format(re.escape(str(tlac))), w):
         return True
     laws = re.findall(r"č\.\s*(\d+/\d{4})", title or "")
-    if laws and re.search(r"c\.\s*{0}\b".format(re.escape(laws[0])), w):
+    if laws and re.search(r"(?<![\d/]){0}\b".format(re.escape(laws[0])), w):
         return True
     words = [x for x in re.findall(r"\w{5,}", fold(re.sub(r"^.*?návrh\w*\s+zákona", "", title or "", flags=re.I)))
              if x not in _TITLE_STOP][:6]
@@ -190,8 +200,11 @@ def proposals(speeches, title, tlac):
                 out.append((sp, h, end))
         if not kept:
             # no formal heading: one proposal read out informally, in a speech on this bill
+            deictic = list(_DEICTIC.finditer(text))
             informal = list(_INFORMAL.finditer(text))
-            if len(informal) == 1 and about_bill(text, title, tlac):
+            if len(deictic) == 1 and about_bill(text, title, tlac):
+                out.append((sp, deictic[0].start(), len(text)))
+            elif len(informal) == 1 and about_bill(text, title, tlac):
                 out.append((sp, informal[0].start(), len(text)))
     return out
 

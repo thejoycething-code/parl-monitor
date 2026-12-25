@@ -176,3 +176,33 @@ class FetchTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MatchingFixesTests(unittest.TestCase):
+    """25 December 2026: three ways movers' proposals were missed, from a
+    sample of 30 unread votes."""
+
+    def test_a_heading_with_a_comma(self):
+        text = ("Môj pozmeňujúci, doplňujúci návrh k vládnemu návrhu zákona, ktorým sa mení a dopĺňa zákon "
+                "č. 300/2005 Z. z. Trestný zákon. 1. V čl. I sa vypúšťa bod 2.")
+        self.assertEqual([m.start() for m in fl._HEADING.finditer(text)], [4])
+
+    def test_the_law_read_out_without_its_number_sign(self):
+        title = "Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 448/2008 Z. z. o sociálnych službách"
+        self.assertTrue(fl.same_bill("k vládnemu návrhu zákona, ktorým sa mení a dopĺňa zákon 448/2008 Z. z.",
+                                     title, "242"))
+        self.assertFalse(fl.same_bill("k vládnemu návrhu zákona, ktorým sa mení zákon 1448/2008 Z. z.",
+                                      title, "242"))
+
+    def test_a_heading_that_points_at_the_bill_under_debate(self):
+        title = ("Vládny návrh zákona, ktorým sa mení a dopĺňa zákon č. 523/2004 Z. z. o rozpočtových pravidlách "
+                 "verejnej správy")
+        sp = {"id": "j", "snapshot": "2016-10-12", "transcript": (
+            "Mojím cieľom je predniesť pozmeňujúci návrh k predkladanému zákonu o rozpočtových pravidlách "
+            "verejnej správy. 1. V čl. I sa za bod 3 vkladá nový bod 4.")}
+        got = fl.proposals([sp], title, "178")
+        self.assertEqual(len(got), 1)
+        self.assertTrue(sp["transcript"][got[0][1]:].startswith("pozmeňujúci návrh k predkladanému"))
+        # not in a speech on another bill
+        other = dict(sp, transcript=sp["transcript"].replace("o rozpočtových pravidlách verejnej správy", "o lesoch"))
+        self.assertEqual(fl.proposals([other], title, "178"), [])
