@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 149896511,
+      "bytes": 150092093,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8440,6 +8440,7 @@
         "fr-pq-answers",
         "fr-rollcalls",
         "hn-rollcalls",
+        "holyrood",
         "hr-agenda",
         "hr-pq-answers",
         "hr-questions",
@@ -8490,11 +8491,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 7625,
-      "parts": 7,
+      "files": 7636,
+      "parts": 8,
       "published_by": "local",
-      "published_utc": "2026-12-25T06:57:35Z",
-      "sha256": "226d9f04ff7d18c9474fa793761683ec2c265ad2fb916ec3426bf5d341cffcb7"
+      "published_utc": "2026-12-25T07:10:03Z",
+      "sha256": "cce4ced2ee763134fdbd260b71e17d66a163da950dd01aaa4961d4d19fb7eef9"
     },
     "captions": {
       "bytes": 2236753,
