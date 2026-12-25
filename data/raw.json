@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 691670241,
+      "bytes": 693928046,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -8469,6 +8469,7 @@
         "esr-chamber",
         "esr-members",
         "esr-questions",
+        "eu-amendment-text",
         "fr-agenda",
         "fr-pq-answers",
         "fr-rollcalls",
@@ -8564,11 +8565,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 11966,
-      "parts": 14,
+      "files": 12065,
+      "parts": 15,
       "published_by": "local",
-      "published_utc": "2026-12-25T14:00:25Z",
-      "sha256": "f2e71c81f9da3d4d786bef56723251b05e4ab55633a4d72fd9e1691f46ce4c05"
+      "published_utc": "2026-12-25T14:02:55Z",
+      "sha256": "cdd20b3e52b641ba4b724d517a573b3f7303fff168085848aadd73a55ae7341c"
     },
     "captions": {
       "bytes": 2236753,
