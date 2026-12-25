@@ -728,7 +728,12 @@ def pull_vote_list(conn, client, today, legislature=None, log=print, full=False)
         # newest first). Not "any other": an older legislature's history run
         # (--legislature 2021-2024) opens on a page of the current one, and
         # stopped there with nothing stored (8 December 2026).
-        past = any((v["legislature"] or "") < legislature for v in rows)
+        # By DATE, not by the label: one row of 2017 is labelled 2009-2012
+        # (offset 4485, 25 December 2026), and that label alone stopped every
+        # 2015-2018 walk at July 2017, so nothing older was ever stored.
+        begins = legislature_start(legislature)
+        past = any(v["date"] and begins and v["date"] < begins for v in rows) if begins else \
+            any((v["legislature"] or "") < legislature for v in rows)
         start += length
         if past or (seen_old and not full) or len(rows) < length or (total and start >= total):
             break

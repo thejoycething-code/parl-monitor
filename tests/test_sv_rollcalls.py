@@ -198,8 +198,9 @@ class VoteListFallbackTests(unittest.TestCase):
 
     def test_an_older_legislature_reads_past_the_current_ones_pages(self):
         def page(leg, n, first):
+            fecha = "01/03/2021" if leg == "2018-2021" else "01/06/2022"
             return json.dumps({"recordsTotal": 1200, "data": [
-                {"documentofk": "%s-%d" % (leg, first + i), "fecha": "01/06/2022", "no_sesion": "1",
+                {"documentofk": "%s-%d" % (leg, first + i), "fecha": fecha, "no_sesion": "1",
                  "legislatura": leg, "leyenda": "<a href='/v/%d.pdf'>PIEZA 1</a>" % (first + i)}
                 for i in range(n)]})
         older = json.loads(page("2021-2024", 300, 500))
@@ -287,6 +288,23 @@ class LegislatureRangeTests(unittest.TestCase):
         conn = store()
         sv.pull_vote_list(conn, client, "2026-12-23", "2015-2018", log=lambda *a: None, full=True)
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 300)
+
+    def test_a_mislabelled_row_does_not_stop_the_walk(self):
+        """25 December 2026: one 2017 vote is labelled 2009-2012 (row 4485), and
+        that label ended every 2015-2018 and 2012-2015 walk there."""
+        def rows(leg, n, first, fecha):
+            return [{"documentofk": "%s-%d" % (leg, first + i), "fecha": fecha, "no_sesion": "1",
+                     "legislatura": leg, "leyenda": "<a href='/v/%d.pdf'>PIEZA 1</a>" % (first + i)}
+                    for i in range(n)]
+        page1 = rows("2015-2018", 499, 0, "05/09/2017") + rows("2009-2012", 1, 999, "05/09/2017")
+        page2 = rows("2015-2018", 100, 500, "30/06/2016")
+        client = FakeClient(gets={
+            "start=0&length=500": json.dumps({"recordsTotal": 600, "data": page1}),
+            "start=500&length=500": json.dumps({"recordsTotal": 600, "data": page2}),
+            "start=599&length=1": json.dumps({"recordsTotal": 600, "data": page2[-1:]})})
+        conn = store()
+        sv.pull_vote_list(conn, client, "2026-12-25", "2015-2018", log=lambda *a: None, full=True)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM sv_divisions").fetchone()[0], 599)
 
     def test_an_unreadable_last_row_walks_the_list(self):
         client = FakeClient(gets={"start=0&length=500": self._page("2015-2018", 300, 300)})
