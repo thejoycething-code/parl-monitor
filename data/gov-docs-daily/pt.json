@@ -42,20 +42,6 @@
    "title": "Resolução da Assembleia da República n.º 290/2026: Recomenda ao Governo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2026/1386, relativo à análise dos investimentos estrangeiros na União Europeia.",
    "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/290-2026-1197651189"
   },
-  "dr2c:aviso/28793-2026-1196476891": {
-   "body": "Finanças - Entidade Orçamental",
-   "closing_date": null,
-   "doc_id": "dr2c:aviso/28793-2026-1196476891",
-   "doc_type": "publication",
-   "published": "2026-11-19",
-   "refs": [],
-   "seen": "2026-11-19",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Abertura de procedimento concursal para recrutamento e seleção para o cargo de direção intermédia de 1.º grau de diretor(a) do Departamento de Acompanhamento Setorial das Finanças, dos Negócios Estrangeiros e do Ambiente e Energia, da Entidade Orçamental.",
-   "title": "Aviso n.º 28793/2026/2: Abertura de procedimento concursal para recrutamento e seleção para o cargo de direção intermédia de 1.º grau de diretor(a) do Departamento de Acompanhamento Setorial das Finanças, dos Negócios Estrangeiros e do Ambiente e Energia, da Entidade Orçamental.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/aviso/28793-2026-1196476891"
-  },
   "dr2c:aviso/28927-2026-1196568850": {
    "body": "Finanças - Entidade Orçamental",
    "closing_date": null,
@@ -125,20 +111,6 @@
    "summary": "Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "title": "Despacho (extrato) n.º 14689/2026: Presidência do Conselho de Ministros - Agência para a Integração, Migrações e Asilo, IP Consolidação definitiva da mobilidade na categoria da técnica superior Dora Faria Calejo Machado Pires.",
    "url": "https://diariodarepublica.pt/dr/detalhe/despacho-extrato/14689-2026-1201986680"
-  },
-  "dr2c:despacho/14181-2026-1196476885": {
-   "body": "Presidência do Conselho de Ministros - Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração",
-   "closing_date": null,
-   "doc_id": "dr2c:despacho/14181-2026-1196476885",
-   "doc_type": "regulation",
-   "published": "2026-11-19",
-   "refs": [],
-   "seen": "2026-11-19",
-   "source": "dr2c",
-   "status": "Diário da República, Série II-C",
-   "summary": "Altera o Despacho n.º 7776/2025, de 10 de julho, que designa Pedro Miguel Marques Rainho chefe do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "title": "Despacho n.º 14181/2026: Altera o Despacho n.º 7776/2025, de 10 de julho, que designa Pedro Miguel Marques Rainho chefe do Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração.",
-   "url": "https://diariodarepublica.pt/dr/detalhe/despacho/14181-2026-1196476885"
   },
   "dr2c:despacho/14257-2026-1196996217": {
    "body": "Presidência do Conselho de Ministros - Gabinete do Secretário de Estado Adjunto e da Presidência e Imigração",
@@ -562,5 +534,5 @@
   }
  },
  "keep_days": 35,
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
