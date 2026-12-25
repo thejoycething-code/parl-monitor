@@ -50,7 +50,7 @@
 
 - **Senate vote** on PN937-3: On the Nomination PN1479-14 and PN1430-8 and PN1273-2 and PN1479-13 a…, Nomination Confirmed 50-47.
 - **[0]** [H.R. 3100](https://www.congress.gov/bill/119th-congress/house-bill/3100) CHILD Act of 2026: to the president.
-- 4 floor speech(es) on our ground in the Congressional Record, among them Richard Blumenthal (D-CT) on S.Res. 979.
+- 4 floor speech(es) on our ground in the Congressional Record, among them Adam B. Schiff (D-CA) on S.Res. 979.
 - **1 comment period(s) on our ground close within 14 days**, the first on 2027-01-04: Removing Gender Ideology From National Standards To Prevent, Detect, and Respon….
 
 ### Dates that matter
@@ -59,7 +59,8 @@
 
 ### Recorded votes this week (1)
 
-- · **Senate**, [Senate vote 331](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm), 2026-12-20: On the Nomination PN1479-14 and PN1430-8 and PN1273-2 and PN1479-13 and PN1489-…. **Nomination Confirmed** 50-47; R 50-0, D 0-45, I 0-2. *Areas: Freedom of religion (matched on own text).*
+- **[2]** **Senate**, [Senate vote 331](https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm), 2026-12-20: On the Nomination PN1479-14 and PN1430-8 and PN1273-2 and PN1479-13 and PN1489-…. **Nomination Confirmed** 50-47; R 50-0, D 0-45, I 0-2. *Areas: Freedom of religion (matched on own text).*
+  - *En bloc confirmations include Daniel Zimmerman of North Carolina. Check his record on life, religious liberty and family, as judicial confirmations shape those cases.*
 
 ### Bills that moved this week (1)
 
@@ -160,10 +161,10 @@ _...and 82 more._
 
 #### This week (4, from 3 day(s) of the Record)
 
-- · **Richard Blumenthal (D-CT)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): "It requires that States offering a sports betting program meet minimum standards with respect to advertising, affordability, and artificial intelligence, as I mentioned earlier. I…" [172 Cong. Rec. S6766](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6766-2). *Areas: Free speech, privacy and civil liberties (matched on own words).*
-- · **Amy Klobuchar (D-MN)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): "Another nominee--confirmed on Wednesday--graduated from law school only 8 years ago. He has fewer than 5 years of litigation experience. He has never tried a civil or a criminal c…" [172 Cong. Rec. S6779](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6779). *Areas: Abortion (matched on own words).*
-- · **Adam B. Schiff (D-CA)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): "Adkisson's representation in private and government practice shows a deep, far-right, partisan ideology. While in private practice, Mr. Adkisson worked against reproductive rights…" [172 Cong. Rec. S6779](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6779). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
-- · **Cory A. Booker (D-NJ)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): "The spirit of America would die if it was just pieces of paper. The spirit of America is the spirit of a people, and that spirit only lives when people persist in bringing it forw…" [172 Cong. Rec. S6794](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6794). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- **[2]** **Adam B. Schiff (D-CA)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): Schiff criticises nominee Adkisson's past work against reproductive rights and for a state ad ban. Log for the judicial-record file; it signals future opposition on abortion cases. [172 Cong. Rec. S6779](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6779). *Areas: Abortion, Free speech, privacy and civil liberties (matched on own words).*
+- **[1]** **Richard Blumenthal (D-CT)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): Blumenthal's sports betting speech includes age verification, an online-safety theme, but concerns gambling rather than CitizenGO's core areas. Background only. [172 Cong. Rec. S6766](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6766-2). *Areas: Free speech, privacy and civil liberties (matched on own words).*
+- **[1]** **Amy Klobuchar (D-MN)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): Klobuchar's speech attacks a nominee's experience, not abortion policy; the abortion matches are incidental. Background only unless the nominee's Roe or abortion record emerges. [172 Cong. Rec. S6779](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6779). *Areas: Abortion (matched on own words).*
+- **[1]** **Cory A. Booker (D-NJ)**, Senate, 2026-12-19 on [S.Res. 979](https://www.congress.gov/bill/119th-congress/senate-resolution/979): Booker's floor speech on the executive resolution frames free speech and intimidation in general terms. Background only; no specific policy in CitizenGO's areas. [172 Cong. Rec. S6794](https://www.govinfo.gov/app/details/CREC-2026-12-19/CREC-2026-12-19-pt1-PgS6794). *Areas: Free speech, privacy and civil liberties (matched on own words).*
 
 #### Most often on our ground on the floor, 119th Congress
 
@@ -218,7 +219,7 @@ _...and 82 more._
 
 ### The states
 
-*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (2 bill(s)), the Missouri House's XML exports (25 bill(s)), the Texas Legislative Council's FTP (11 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
+*The fifty state legislatures, through Open States: bills on our ground that were signed, vetoed, passed a chamber or were introduced this week, by state, the live fights first: a state ranks by its strongest bill (the furthest step, then the judge's score). Matched on the title, the state's subject terms and its abstract, where the state gives them (many give neither). Same-day additions this week from California's leginfo downloads (2 bill(s)), the Massachusetts Legislature's API (80 bill(s)), the Missouri House's XML exports (25 bill(s)), the New Jersey Legislature's data downloads (5 bill(s)), the Texas Legislative Council's FTP (11 bill(s)), merged with Open States' rows and replaced by them once its files catch up.*
 
 **0 signed into law, 0 passed a chamber, 8 introduced**, in 9 state(s).
 
@@ -229,47 +230,55 @@ _...and 82 more._
 
 #### Florida
 
-- · [FL SB 114](https://flsenate.gov/Session/Bill/2027/114/ByCategory): Parental Rights. *Introduced 2026-12-21; areas: Abortion, Parental rights education.*
+- **[3]** [FL SB 114](https://flsenate.gov/Session/Bill/2027/114/ByCategory): Parental Rights. *Introduced 2026-12-21; areas: Abortion, Parental rights education.*
+  - *Florida parental rights bill revises minors' contraceptive access and requires parental consent for some services. Likely trigger: mobilise Florida supporters before committee hearings.*
 
 #### Missouri
 
-- · [MO HB 680](https://www.house.mo.gov/BillContent.aspx?bill=HB680&year=2027&code=R&style=new): Establishes written parental consent requirements for individualized education programs (IEPs). *Introduced 2026-12-21; areas: Parental rights education.*
+- **[2]** [MO HB 680](https://www.house.mo.gov/BillContent.aspx?bill=HB680&year=2027&code=R&style=new): Establishes written parental consent requirements for individualized education programs (IEPs). *Introduced 2026-12-21; areas: Parental rights education.*
+  - *Written parental consent for IEPs strengthens parental rights in education. Prefiled, so track for introduction and prepare supporter messaging on parental control.*
 
 #### Montana
 
-- · [MT LC 4646](https://bills.legmt.gov/#/lc/bill/3/LC4646): Revise medical aid In dying laws. *Introduced 2026-12-21; areas: Assisted dying.*
+- **[2]** [MT LC 4646](https://bills.legmt.gov/#/lc/bill/3/LC4646): Revise medical aid In dying laws. *Introduced 2026-12-21; areas: Assisted dying.*
+  - *Montana draft revising medical aid in dying laws targets assisted suicide. Drafter assigned, not yet filed; prepare opposition before introduction.*
 
 #### Texas
 
-- · [TX HB 1591](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1591): Relating to the care provided to sexual assault survivors by health care facilities. *Introduced 2026-12-21; areas: Abortion.*
-
-#### Wyoming
-
-- · [WY HB 36](https://wyoleg.gov/Legislation/2027/HB0036): Euthanasia of animals-gas chambers. *Introduced 2026-12-19; areas: Assisted dying.*
+- **[2]** [TX HB 1591](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1591): Relating to the care provided to sexual assault survivors by health care facilities. *Introduced 2026-12-21; areas: Abortion.*
+  - *Texas bill tagged Abortion concerns care for sexual assault survivors at health facilities. Obtain the text; it may govern post-assault abortion or emergency contraception access.*
 
 #### New Hampshire
 
-- · [NH HB 142](https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0413&sy=2027&sortoption=&txtsessionyear=2027): relative to options for end of life care. *Introduced 2026-12-21; areas: Assisted dying.*
+- **[2]** [NH HB 142](https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0413&sy=2027&sortoption=&txtsessionyear=2027): relative to options for end of life care. *Introduced 2026-12-21; areas: Assisted dying.*
+  - *Vague end-of-life title, due for introduction in January 2027, may carry assisted dying provisions. Obtain the text at introduction and prepare an opposition response.*
 
 #### Utah
 
-- · [UT SB 91](https://le.utah.gov/~2027/bills/static/SB0091.html): Sentencing for Child Sexual Abuse Offenses. *Introduced 2026-12-22; areas: Parental rights education.*
+- **[1]** [UT SB 91](https://le.utah.gov/~2027/bills/static/SB0091.html): Sentencing for Child Sexual Abuse Offenses. *Introduced 2026-12-22; areas: Parental rights education.*
+  - *Child sexual abuse sentencing is a criminal-justice matter outside CitizenGO's areas. Note for child-protection tracking; no action needed.*
 
 #### Washington
 
-- · [WA HB 1120](https://app.leg.wa.gov/billsummary/?BillNumber=1120&Year=2027&Initiative=false): Requiring Washington state's participation in the federal tax credit program that incentivizes contributions… *Introduced 2026-12-21; areas: Parental rights education.*
+- **[1]** [WA HB 1120](https://app.leg.wa.gov/billsummary/?BillNumber=1120&Year=2027&Initiative=false): Requiring Washington state's participation in the federal tax credit program that incentivizes contributions… *Introduced 2026-12-21; areas: Parental rights education.*
+  - *Washington scholarship tax credit participation is a school-choice funding matter, outside core CitizenGO areas. Background only; watch for parental-rights amendments.*
+
+#### Wyoming
+
+- **[0]** [WY HB 36](https://wyoleg.gov/Legislation/2027/HB0036): Euthanasia of animals-gas chambers. *Introduced 2026-12-19; areas: Assisted dying.*
+  - *Wyoming bill on gas-chamber animal euthanasia is outside CitizenGO's areas. No human-life or assisted-dying issue engaged; no action needed.*
 
 ### Coverage
 
 - Countdown: the tables read the shared agenda (country_agenda, src/agendas/us.py: the House's committee calendar, the Clerk's next sitting, the Senate's committee and floor schedules and the Congressional Record's next Senate meeting, read by tools/us_schedule.py), 1 row(s) on our ground or watched to Sun 28 Feb; agenda read Fri 25 Dec (agenda run 2026-12-25), 2 point(s), 0 on our ground or watched.
 - Big dates are rows the free session judge scored 3 (1 of 1 row(s) read so far); a row it has not read shows on its tier and is never a big date.
 - **Secondary legislation:** Federal Register rules and Congressional Review Act resolutions (mirrored): read 2026-12-25, 3469 in the window, 28 on our ground.
-- **Collected:** 137001 bills and resolutions (6534 on our ground), 10943 House and 6299 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-18.
+- **Collected:** 137001 bills and resolutions (6534 on our ground), 10943 House and 6299 Senate roll calls, every member's position on each, every cosponsorship. Last pull: 2026-12-25.
 - **The week ahead** (tools/us_schedule.py): the House floor list, House and Senate committee hearings and markups, and the Senate's next sitting, keyed on bill numbers.
 - **House amendment purposes** come first from the BILLSTATUS bulk files (keyless, a few days behind the floor), then from Congress.gov for what they have not explained (with a key): 3651 of 3645 House amendment votes carry one (74 from Congress.gov). A Senate amendment vote carries its purpose in the vote file (172 of 463). An amendment vote without one, or with only "In the nature of a substitute", still takes its bill's areas.
 - **Executive and Court:** 98671 Federal Register documents since 20 January 2025 (536 on our ground); 1150 Supreme Court opinions and 129 certiorari grants (67 on our ground).
 - **Floor debate** (tools/us_record.py): 3377 day(s) of the Congressional Record read (2010-01-05 to 2026-12-24), 342304 member speech(es) read, 14057 on our ground kept with an excerpt. "Floor N" on a bill line counts the Record's segments about or opening on that bill.
-- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21777 bills on our ground kept from 50 state(s), 28535 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-25.
+- **State legislatures** (Open States; since 13 October 2026 also LegiScan's free API where a key is set, and the Kansas, California and Texas legislatures' own feeds, for the last day Open States' files lag): 21777 bills on our ground kept from 50 state(s), 28537 recorded votes with every legislator's position; 50 of 50 legislatures read, the last on 2026-12-25.
 - **Not yet collected:** Federal Register notices (only presidential documents and rules are read), and Supreme Court dockets beyond the granted cases.
 - **Migration** is matched and stored but not shown, as in every edition here.
 - Specification and decisions: [docs/us-scope.md](https://github.com/thejoycething-code/parl-monitor/blob/main/docs/us-scope.md).
