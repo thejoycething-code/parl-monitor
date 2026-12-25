@@ -2077,6 +2077,9 @@ ON_DEMAND = {
     "Italy article texts": "Mac Mini only, by hand (jobs/it-article-texts-backfill.sh, 25 "
                            "December 2026): the articles of the bills Italian votes name, from "
                            "the Senate's prints on GitHub; no cadence is expected.",
+    "NSW mover speeches": "Mac Mini only, by hand (jobs/nsw-mover-speech-backfill.sh, 25 "
+                          "December 2026): the mover's second-reading speech from the NSW "
+                          "Hansard API as context for votes with no text; no cadence is expected.",
     "US states WI votes": "Mac Mini only, by hand (jobs/us-states-wi-votes-backfill.sh, 24 "
                           "December 2026): Wisconsin's totals-only roll calls named from the "
                           "journals through the GitHub relay; no cadence is expected.",
