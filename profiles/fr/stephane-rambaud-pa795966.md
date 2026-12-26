@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 15 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (276)
 
 Recorded positions (276): “pour” 203, “contre” 68, “abstention” 5.
 By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “pour” 188, “contre” 35, “abstention” 3; sex-based rights: “pour” 6, “abstention” 2; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 14, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 270 vote(s): with their party's majority 266, against it 4.
-With us or against us, on the 213 recorded vote(s) with a verdict: with us 195, against us 18 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 209 recorded vote(s) with a verdict: with us 196, against us 13 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (22)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 12 May 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission des affaires européennes (Membre, since 15 October 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission des affaires européennes (Membre, since 15 October 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 22 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 27 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Eau et biodiversité (Membre, since 22 January 2025); Énergies durables et hydrogène (Membre, since 22 January 2025); Francophonie (Membre, since 22 January 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 27 January 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 27 January 2025); Groupe d'études à vocation internationale sur la Libye (Membre, since 27 January 2025); Littoral (Membre, since 22 January 2025); Polices municipales (Membre, since 22 January 2025); Prisons et conditions carcérales (Membre, since 22 January 2025); Réseaux sociaux (Membre, since 22 January 2025); Sahara occidental (Membre, since 22 January 2025); Sécurité privée (Membre, since 22 January 2025); Villes et banlieues (Membre, since 22 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 24 October 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Co-rapporteur, since 29 January 2025); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Membre, since 29 January 2025).
@@ -88,18 +88,18 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 84 of 149 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 27 of 71 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 27 of 75 sitting(s) (1 excused or with a reason given), 2024-12-02 to 2026-12-17.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 9 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 9 of 43 sitting(s), 2024-12-19 to 2025-05-28.
-- **Commission des affaires européennes**: attended 18 of 42 sitting(s), 2025-07-02 to 2026-12-09.
+- **Commission des affaires européennes**: attended 18 of 43 sitting(s), 2025-07-02 to 2026-12-16.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Délégation aux outre-mer**: attended 6 of 23 sitting(s), 2024-10-31 to 2026-11-19.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

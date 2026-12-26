@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 29 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 29 October 2024, last 15 December 2026).
 
 ## Votes on our ground (378)
 
 Recorded positions (378): “pour” 298, “contre” 74, “abstention” 6.
 By area (every vote): assisted dying: “pour” 291, “contre” 59, “abstention” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “pour” 2, “contre” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 372 vote(s): with their party's majority 368, against it 4.
-With us or against us, on the 344 recorded vote(s) with a verdict: with us 334, against us 10 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 342 recorded vote(s) with a verdict: with us 334, against us 8 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +38,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jun 2026 | contre | RN (at the vote) | [l'article 7 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7729) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -59,12 +59,11 @@ The latest 20:
 
 358 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (8)
+## Committees and groups (7)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 10 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 29 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Mission d'information sur la stratégie de développement économique des outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la stratégie de développement économique des outre-mer (Membre, since 2 April 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -82,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 80 of 223 sitting(s) (141 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires sociales**: attended 80 of 225 sitting(s) (143 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 10 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 4 of 29 sitting(s), 2025-03-05 to 2025-07-02.

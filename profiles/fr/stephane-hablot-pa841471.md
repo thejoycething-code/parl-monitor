@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 30 November 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 15 December 2026).
 
 ## Votes on our ground (153)
 
 Recorded positions (153): “contre” 98, “pour” 53, “abstention” 2.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 88, “pour” 34, “abstention” 1; free speech and civil liberties: “pour” 9, “contre” 8, “abstention” 1; marriage and family: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 150 vote(s): with their party's majority 145, against it 5.
-With us or against us, on the 132 recorded vote(s) with a verdict: with us 11, against us 121 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 134 recorded vote(s) with a verdict: with us 13, against us 121 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 104 of 172 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 104 of 174 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 6 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 23 sitting(s), 2026-07-21 to 2026-12-08.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 2 of 25 sitting(s), 2026-07-21 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2024-10-31 to 2026-09-29.
 - **Commission des affaires européennes**: attended 6 of 7 sitting(s), 2025-04-09 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 6 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-02-04.

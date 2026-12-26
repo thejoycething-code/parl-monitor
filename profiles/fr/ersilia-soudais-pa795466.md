@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (355)
 
 Recorded positions (355): “contre” 214, “pour” 136, “abstention” 5.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 206, “pour” 70, “abstention” 3; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 39, “contre” 4, “abstention” 1; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 350 vote(s): with their party's majority 348, against it 2.
-With us or against us, on the 268 recorded vote(s) with a verdict: with us 43, against us 225 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 266 recorded vote(s) with a verdict: with us 41, against us 225 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 24 November 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission du développement durable et de l'aménagement du territoire (Membre, since 17 December 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 19 December 2024)** (on our ground: the study group on racial and religious discrimination); **Racisme et discriminations raciales ou religieuses (Secrétaire, since 10 February 2025)** (on our ground: the study group on racial and religious discrimination); Antisémitisme (Membre, since 19 December 2024); Antisémitisme (Secrétaire, since 11 February 2025); Condition et bien-être des animaux (Membre, since 19 December 2024); Déserts médicaux et accès aux soins (Membre, since 19 December 2024); Gens du voyage (Membre, since 19 December 2024); Gens du voyage (Président, since 28 January 2025); Prisons et conditions carcérales (Membre, since 19 December 2024).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Expertise France (Membre titulaire, since 27 November 2024).
 
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 72 of 131 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-10.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 35 of 63 sitting(s), 2025-11-12 to 2026-04-08.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 13 of 15 sitting(s), 2025-03-26 to 2026-12-16.
 - **Commission des affaires économiques**: attended 8 of 14 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-10-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 13 sitting(s), 2025-03-26 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 12 sitting(s), 2024-10-30 to 2026-10-23.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 3 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires sociales**: attended 6 of 7 sitting(s), 2025-05-07 to 2026-01-13.

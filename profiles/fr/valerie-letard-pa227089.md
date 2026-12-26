@@ -21,7 +21,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LIOT (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (19)
 
@@ -114,7 +114,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 53 of 156 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 54 of 159 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 5 sitting(s), 2024-10-02 to 2024-10-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-07-07 to 2026-07-07.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle**: attended 1 of 1 sitting(s), 2026-12-08 to 2026-12-08.

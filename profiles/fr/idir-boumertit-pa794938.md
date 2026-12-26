@@ -27,20 +27,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (185)
 
 Recorded positions (185): “contre” 115, “pour” 51, “abstention” 19.
 By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 103, “pour” 28, “abstention” 18; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 7, “pour” 7; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 160, against it 6.
-With us or against us, on the 102 recorded vote(s) with a verdict: with us 23, against us 79 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 27, against us 79 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** | assisted dying, tier 1 |
 | 30 Jun 2026 | abstention | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** | assisted dying, tier 1 |
@@ -55,7 +55,7 @@ The latest 20:
 | 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1676 de Mme Amiot après l'article 20 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3623) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant adopting amendment 1676, added after Article 20 of the 2026 social security financing bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | abstention | LFI-NFP (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
-| 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | contre | LFI-NFP (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 36 de Mme Missoffe à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2267) | marriage and family, tier 2 |
@@ -71,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 10 December 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 16 December 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 19 December 2024)** (on our ground: the study group on racial and religious discrimination); Amiante (Membre, since 15 July 2025); Insertion professionnelle des jeunes (Membre, since 11 February 2025); Logement et écoconstruction (Membre, since 11 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 19 December 2024); Villes et banlieues (Membre, since 19 December 2024).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
 
@@ -101,8 +101,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 78 of 208 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-07.
-- **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2025-01-14 to 2025-01-29.
+- **Commission des affaires culturelles et de l'éducation**: attended 79 of 210 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires sociales**: attended 3 of 7 sitting(s), 2025-01-14 to 2026-12-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2026-05-06 to 2026-11-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-29 to 2024-11-06.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-05-27 to 2026-05-27.

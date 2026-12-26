@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 7 June 2024); GDR (first 8 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 7 June 2024); GDR (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (216)
 
 Recorded positions (216): “contre” 122, “pour” 87, “abstention” 7.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 107, “pour” 44, “abstention” 4; free speech and civil liberties: “pour” 29, “contre” 9, “abstention” 2; marriage and family: “pour” 5, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 107, against it 5.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 15, against us 82 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 135 recorded vote(s) with a verdict: with us 25, against us 110 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 63 of 200 sitting(s) (121 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 66 of 206 sitting(s) (124 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Délégation aux outre-mer**: attended 8 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 19 sitting(s) (4 excused or with a reason given), 2024-10-31 to 2026-10-23.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s), 2024-10-30 to 2026-07-08.

@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 4 June 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (233)
 
 Recorded positions (233): “contre” 162, “pour” 70, “abstention” 1.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 157, “pour” 46, “abstention” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “pour” 8, “contre” 4; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 228 vote(s): with their party's majority 224, against it 4.
-With us or against us, on the 201 recorded vote(s) with a verdict: with us 14, against us 187 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 203 recorded vote(s) with a verdict: with us 15, against us 188 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 2 Dec 2026 | pour | ECOS (at the vote) | [l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femme…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10283) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the amendment or part put to the vote (“l'article premier de la proposition de loi autorisant le diagnostic…”) on the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 7 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | ECOS (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7818) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 2 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 95 of 270 sitting(s) (55 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 95 of 273 sitting(s) (58 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s) (43 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (9 excused or with a reason given), 2025-07-09 to 2025-12-10.

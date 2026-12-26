@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (594)
 
 Recorded positions (594): “contre” 363, “pour” 204, “abstention” 27.
 By area (every vote): abortion: “pour” 10, “contre” 3; assisted dying: “contre” 332, “pour” 114, “abstention” 22; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 32, “contre” 10, “abstention” 4; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 24, “contre” 6; surrogacy and embryology: “contre” 9, “pour” 7, “abstention” 1; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 558 vote(s): with their party's majority 554, against it 4.
-With us or against us, on the 390 recorded vote(s) with a verdict: with us 53, against us 337 (73 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 402 recorded vote(s) with a verdict: with us 52, against us 350 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 2 Dec 2026 | contre | ECOS (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | contre | ECOS (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 7 Oct 2026 | abstention | ECOS (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas | free speech and civil liberties, tier 1 |
-| 7 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | ECOS (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 120 of 207 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-07.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 44 sitting(s), 2024-10-02 to 2026-10-27.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 125 of 213 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-17.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 4 of 45 sitting(s), 2024-10-02 to 2026-12-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 12 of 12 sitting(s), 2024-10-18 to 2026-10-26.
 - **Commission des affaires sociales**: attended 7 of 10 sitting(s), 2025-02-19 to 2026-12-09.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2025-01-29 to 2025-06-11.

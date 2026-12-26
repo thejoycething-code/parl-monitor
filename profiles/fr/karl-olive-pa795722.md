@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 4 June 2024); EPR (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (55)
 
 Recorded positions (55): “contre” 34, “pour” 13, “abstention” 8.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 24, “abstention” 8, “pour” 7; sex-based rights: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 5, “pour” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 47 vote(s): with their party's majority 36, against it 11.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 14, against us 18 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 14, against us 21 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 61 of 195 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 62 of 196 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2024-10-09 to 2025-03-04.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 3 of 3 sitting(s), 2026-02-05 to 2026-03-31.

@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (6): “abstention” 3, “contre” 3.
 By area (every vote): abortion: “contre” 2; religious freedom: “abstention” 3; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -33,8 +34,8 @@ Every vote:
 | 11 Apr 2023 | abstention | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité; on: Proposition de loi pou…](https://www.senat.fr/scrutin-public/2022/scr2022-271.html) | religious freedom, tier 1 |
 | 11 Apr 2023 | abstention | Les Républicains (at the vote) | [sur les amendements identiques n° 24, présenté par M. Thomas Dossus et les membres du groupe Écologiste - Solidarité et Territoires, n° 25…](https://www.senat.fr/scrutin-public/2022/scr2022-270.html) | religious freedom, tier 1 |
 | 11 Apr 2023 | abstention | Les Républicains (at the vote) | [sur l'article 1er de la proposition de loi pour une école de la liberté, de l'égalité des chances et de la laïcité; on: Proposition de loi…](https://www.senat.fr/scrutin-public/2022/scr2022-269.html) | religious freedom, tier 1 |
-| 1 Feb 2023 | contre | Les Républicains (at the vote) | [sur l'amendement n° 1 rectifié bis, présenté par M. Philippe Bas, de rédaction globale de l'article unique de la proposition de loi constit…](https://www.senat.fr/scrutin-public/2022/scr2022-119.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 1 Feb 2023 | contre | Les Républicains (at the vote) | [sur la motion n° 2, présentée par M. Stéphane Ravier, tendant à opposer la question préalable à la proposition de loi constitutionnelle, ad…](https://www.senat.fr/scrutin-public/2022/scr2022-118.html) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 1 Feb 2023 | contre | Les Républicains (at the vote) | [sur l'amendement n° 1 rectifié bis, présenté par M. Philippe Bas, de rédaction globale de l'article unique de la proposition de loi constit…](https://www.senat.fr/scrutin-public/2022/scr2022-119.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 1 Feb 2023 | contre | Les Républicains (at the vote) | [sur la motion n° 2, présentée par M. Stéphane Ravier, tendant à opposer la question préalable à la proposition de loi constitutionnelle, ad…](https://www.senat.fr/scrutin-public/2022/scr2022-118.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against the motion, so the debate goes on (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 
 ## Notes
 

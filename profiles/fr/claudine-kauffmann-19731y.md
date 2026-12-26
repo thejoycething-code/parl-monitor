@@ -13,17 +13,20 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: NI (first 18 October 2017, last 23 July 2020).
 
-## Votes on our ground (41)
+## Votes on our ground (46)
 
-Recorded positions (41): “nonVotant” 32, “pour” 7, “contre” 2.
-By area (every vote): abortion: “nonVotant” 3; sex-based rights: “nonVotant” 5; parental rights and education: “nonVotant” 1; religious freedom: “nonVotant” 4, “pour” 2, “contre” 1; marriage and family: “nonVotant” 4; surrogacy and embryology: “nonVotant” 18, “pour” 5, “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (46): “nonVotant” 35, “pour” 9, “contre” 2.
+By area (every vote): abortion: “nonVotant” 5; sex-based rights: “nonVotant” 5; parental rights and education: “nonVotant” 1; religious freedom: “nonVotant” 5, “pour” 3, “contre” 1; marriage and family: “nonVotant” 4; surrogacy and embryology: “nonVotant” 18, “pour” 5, “contre” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 7, against it 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +53,7 @@ The latest 20:
 | 23 Jan 2020 | nonVotant | NI (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | nonVotant | NI (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) | marriage and family, surrogacy and embryology, tier 1 |
 
-21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

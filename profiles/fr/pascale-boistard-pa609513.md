@@ -16,21 +16,31 @@ Group spells, as the source dates them: SRC (26 June 2012 to 26 September 2014);
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-07-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 26 September 2012, last 17 September 2014).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 17 September 2014).
 
-## Votes on our ground (1)
+## Votes on our ground (6)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): marriage and family: “abstention” 1; surrogacy and embryology: “abstention” 1.
+Recorded positions (6): “pour” 5, “abstention” 1.
+By area (every vote): marriage and family: “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 4 Dec 2013 | pour | SRC (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote adopted the whole bill strengthening the fight against the prostitution system at first reading (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 16 Jul 2013 | pour | SRC (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour voted to pass the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 3 Feb 2013 | pour | SRC (at the vote) | [les amendements n° 1613 de Mme Buffet et n° 2705 de M. Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux c…](https://www.assemblee-nationale.fr/dyn/14/scrutins/126) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote backed adopting the Buffet and Coronado amendments opening medically assisted procreation to female couples (read by the free session judge) | marriage and family, surrogacy and embryology, tier 1 |
 | 3 Feb 2013 | abstention | SRC (at the vote) | [l'amendement n° 2157 de M.Sergio Coronado avant l'article 1er bis du projet de loi portant ouverture du mariage aux couples de personnes de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/125) | marriage and family, surrogacy and embryology, tier 1 |
 
 ## Notes

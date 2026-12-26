@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (1294)
 
 Recorded positions (1294): “pour” 960, “contre” 284, “abstention” 50.
 By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “pour” 898, “contre” 218, “abstention” 45; sex-based rights: “pour” 5; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 28, “contre” 19, “abstention” 3; religious freedom: “contre” 2, “pour” 1; marriage and family: “contre” 37, “pour” 10; surrogacy and embryology: “pour” 9, “contre” 4, “abstention” 2; prostitution and trafficking: “pour” 8; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1244 vote(s): with their party's majority 1242, against it 2.
-With us or against us, on the 936 recorded vote(s) with a verdict: with us 892, against us 44 (76 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 989 recorded vote(s) with a verdict: with us 944, against us 45 (129 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,19 +87,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 178 of 252 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 180 of 254 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **PO847238**: attended 2 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-01-13 to 2025-01-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-10-29 to 2025-10-29.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à l'aide à mourir**: attended 1 of 1 sitting(s), 2026-06-02 to 2026-06-02.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale**: attended 0 of 1 sitting(s), 2026-12-15 to 2026-12-15.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi sur la profession d'infirmier**: attended 0 of 1 sitting(s), 2025-06-03 to 2025-06-03.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en oeuvre d'une procédure de déblocage exceptionnelle**: attended 0 of 1 sitting(s), 2026-12-08 to 2026-12-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à interdire les dispositifs électroniques de vapotage à usage unique**: attended 0 of 1 sitting(s), 2025-01-23 to 2025-01-23.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant**: attended 0 of 1 sitting(s), 2026-12-08 to 2026-12-08.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de financement de la sécurité sociale pour 2025**: attended 1 of 1 sitting(s), 2024-11-27 to 2024-11-27.
-- 4 more body(ies) in the store.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

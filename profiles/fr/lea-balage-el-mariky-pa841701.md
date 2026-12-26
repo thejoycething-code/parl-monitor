@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (357)
 
 Recorded positions (357): “contre” 252, “pour” 104, “abstention” 1.
 By area (every vote): assisted dying: “contre” 234, “pour” 52; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 35, “contre” 3; surrogacy and embryology: “contre” 11, “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 345 vote(s): with their party's majority 344, against it 1.
-With us or against us, on the 288 recorded vote(s) with a verdict: with us 25, against us 263 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 284 recorded vote(s) with a verdict: with us 22, against us 262 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 113 of 201 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 115 of 207 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 8 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 20 sitting(s) (1 excused or with a reason given), 2025-07-02 to 2025-12-10.

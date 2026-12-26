@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 4 June 2024); DR (first 22 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 4 June 2024); DR (first 22 October 2024, last 16 December 2026).
 
 ## Votes on our ground (170)
 
 Recorded positions (170): “pour” 95, “contre” 63, “abstention” 12.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 87, “contre” 45, “abstention” 11; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 15, “pour” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 157 vote(s): with their party's majority 151, against it 6.
-With us or against us, on the 111 recorded vote(s) with a verdict: with us 90, against us 21 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 114 recorded vote(s) with a verdict: with us 95, against us 19 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 82 of 198 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 82 of 199 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-11-10 to 2026-11-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-12-03 to 2024-12-03.
 

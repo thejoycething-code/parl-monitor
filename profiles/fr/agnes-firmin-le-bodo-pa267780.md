@@ -23,20 +23,21 @@ Group spells, as the source dates them: LC (27 June 2017 to 28 November 2017); U
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-04; weak (automatic verdict, not signed off)).
 - sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 29 November 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 27 September 2019); UDI-A-I (first 1 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 22 February 2022); HOR (first 13 February 2024, last 7 June 2024); HOR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 29 November 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 27 September 2019); UDI-A-I (first 1 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 22 February 2022); HOR (first 13 February 2024, last 7 June 2024); HOR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (991)
 
 Recorded positions (991): “contre” 788, “pour” 183, “abstention” 20.
 By area (every vote): abortion: “contre” 6, “pour” 3, “abstention” 2; assisted dying: “contre” 691, “pour” 130, “abstention” 17; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 22, “pour” 8, “abstention” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “contre” 12, “pour” 1; surrogacy and embryology: “contre” 67, “pour” 27; prostitution and trafficking: “pour” 5; organ donation: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 790 vote(s): with their party's majority 760, against it 30.
-With us or against us, on the 634 recorded vote(s) with a verdict: with us 98, against us 536 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 730 recorded vote(s) with a verdict: with us 147, against us 583 (155 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -125,9 +126,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 100 of 201 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 103 of 207 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 44 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-10-27.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 11 of 45 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-12-15.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission des affaires sociales**: attended 23 of 37 sitting(s), 2025-03-12 to 2026-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 32 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-10-13.

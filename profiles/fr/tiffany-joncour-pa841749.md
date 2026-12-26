@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 15 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (773)
 
 Recorded positions (773): “pour” 581, “contre” 164, “abstention” 28.
 By area (every vote): assisted dying: “pour” 562, “contre” 110, “abstention” 25; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 4, “abstention” 1, “contre” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 36, “pour” 10; surrogacy and embryology: “pour” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 745 vote(s): with their party's majority 745, against it 0.
-With us or against us, on the 593 recorded vote(s) with a verdict: with us 564, against us 29 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 586 recorded vote(s) with a verdict: with us 561, against us 25 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 65 of 223 sitting(s) (65 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 65 of 226 sitting(s) (65 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 4 of 39 sitting(s), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 6 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

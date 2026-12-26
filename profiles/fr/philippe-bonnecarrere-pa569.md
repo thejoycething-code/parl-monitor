@@ -20,14 +20,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 23 October 2024, last 10 December 2026).
+- Recorded at votes in the store: NI (first 23 October 2024, last 16 December 2026).
 
 ## Votes on our ground (162)
 
 Recorded positions (162): “contre” 97, “pour” 63, “abstention” 2.
 By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “contre” 56, “pour” 52; free speech and civil liberties: “contre” 28, “pour” 7; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 67 vote(s): with their party's majority 46, against it 21.
-With us or against us, on the 120 recorded vote(s) with a verdict: with us 69, against us 51 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 121 recorded vote(s) with a verdict: with us 71, against us 50 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 42 of 124 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 45 of 130 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-12-17.
 - **Commission de la défense nationale et des forces armées**: attended 35 of 90 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 8 of 52 sitting(s) (5 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.

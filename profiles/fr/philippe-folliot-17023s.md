@@ -17,19 +17,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UCI (first 15 October 2020, last 10 December 2026).
+- Recorded at votes in the store: UCI (first 15 October 2020, last 17 December 2026).
 
-## Votes on our ground (136)
+## Votes on our ground (137)
 
-Recorded positions (136): “contre” 68, “pour” 36, “nonVotant” 26, “abstention” 6.
-By area (every vote): abortion: “contre” 18, “pour” 6, “abstention” 4; assisted dying: “contre” 19, “nonVotant” 13, “pour” 10; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “contre” 3, “pour” 1; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 8, “pour” 7, “nonVotant” 2; marriage and family: “contre” 2, “pour” 2, “abstention” 1; surrogacy and embryology: “nonVotant” 11, “contre” 7, “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 98, against it 5.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 26, against us 4 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (137): “contre” 69, “pour” 36, “nonVotant” 26, “abstention” 6.
+By area (every vote): abortion: “contre” 18, “pour” 6, “abstention” 4; assisted dying: “contre” 19, “nonVotant” 13, “pour” 10; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “contre” 3, “pour” 1; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 2; religious freedom: “contre” 8, “pour” 7, “nonVotant” 2; marriage and family: “contre” 2, “pour” 2, “abstention” 1; surrogacy and embryology: “nonVotant” 11, “contre” 7, “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 104 vote(s): with their party's majority 99, against it 5.
+With us or against us, on the 46 recorded vote(s) with a verdict: with us 37, against us 9 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | contre | UCI (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | pour | UCI (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to declare there is no need to debate the assisted dying bill at this new reading, so the Senate ends its consideration of it without examining the articles (read by the free session judge) | assisted dying, tier 1 |
 | 16 Jun 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) · their vote meant: to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
@@ -49,9 +50,8 @@ The latest 20:
 | 11 May 2026 | contre | UCI (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | pour | UCI (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 79 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 May 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

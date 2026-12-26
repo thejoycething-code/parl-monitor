@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (135)
 
 Recorded positions (135): “contre” 109, “pour” 26.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 70, “pour” 14; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 27, “pour” 6; religious freedom: “contre” 6; marriage and family: “pour” 1; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 135 vote(s): with their party's majority 135, against it 0.
-With us or against us, on the 81 recorded vote(s) with a verdict: with us 13, against us 68 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 90 recorded vote(s) with a verdict: with us 18, against us 72 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 38 of 160 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 38 of 162 sitting(s) (3 excused or with a reason given), 2025-11-06 to 2026-12-16.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des affaires sociales**: attended 3 of 5 sitting(s), 2024-07-20 to 2024-10-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2024-10-16 to 2024-10-16.

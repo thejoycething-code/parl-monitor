@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (8): “pour” 5, “contre” 2, “abstention” 1.
 By area (every vote): assisted dying: “abstention” 1, “contre” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 5, against it 2.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -41,8 +41,8 @@ Every vote:
 | 13 May 2020 | pour | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | pour | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Pour meant approving the whole bioethics bill at its first reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
-| 13 Nov 2017 | contre | LAREM (at the vote) | [l'amendement n°990 de Mme Bareigts à l'article 29 et état B de la seconde partie du projet de loi de finances pour 2018 (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/243) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 9 Jul 2019 | pour | LAREM (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 13 Nov 2017 | contre | LAREM (at the vote) | [l'amendement n°990 de Mme Bareigts à l'article 29 et état B de la seconde partie du projet de loi de finances pour 2018 (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/243) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

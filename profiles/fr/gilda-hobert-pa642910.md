@@ -20,12 +20,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RRDP (first 17 March 2015, last 28 June 2016).
+- Recorded at votes in the store: RRDP (first 20 May 2014, last 22 November 2016).
 
-## Votes on our ground (2)
+## Votes on our ground (3)
 
-Recorded positions (2): “abstention” 2.
-By area (every vote): assisted dying: “abstention” 1; prostitution and trafficking: “abstention” 1.
+Recorded positions (3): “abstention” 2, “pour” 1.
+By area (every vote): assisted dying: “abstention” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
 
 Every vote:
 
@@ -33,6 +34,7 @@ Every vote:
 |---|---|---|---|---|
 | 6 Apr 2016 | abstention | RRDP (at the vote) | [l'ensemble de la proposition de loi visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituée…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1265) | prostitution and trafficking, tier 1 |
 | 17 Mar 2015 | abstention | RRDP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 11 Mar 2015 | pour | RRDP (at the vote) | [l'amendement n° 560 de M. Touraine et les amendements identiques après l'article 3 de la proposition de loi de MM. Alain Claeys et Jean Leo…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1063) | assisted dying, tier 2 |
 
 ## Notes
 

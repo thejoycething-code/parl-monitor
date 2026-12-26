@@ -13,17 +13,21 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-07; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-12-11; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: SER (first 4 October 2006, last 19 July 2007); RDSE (first 14 December 2010, last 8 September 2011); UCI (first 18 October 2011, last 23 July 2020).
 
-## Votes on our ground (125)
+## Votes on our ground (135)
 
-Recorded positions (125): “pour” 47, “contre” 41, “abstention” 26, “nonVotant” 11.
-By area (every vote): abortion: “abstention” 3, “nonVotant” 2, “contre” 1, “pour” 1; assisted dying: “contre” 4, “pour” 2, “nonVotant” 1; sex-based rights: “contre” 4, “pour” 1; parental rights and education: “nonVotant” 1; religious freedom: “abstention” 4, “nonVotant” 2, “pour” 2; marriage and family: “pour” 32, “contre” 6, “abstention” 4, “nonVotant” 3; surrogacy and embryology: “contre” 24, “abstention” 14, “pour” 6, “nonVotant” 2; prostitution and trafficking: “contre” 4, “pour” 3, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 83, against it 5.
+Recorded positions (135): “pour” 49, “contre” 47, “abstention” 27, “nonVotant” 12.
+By area (every vote): abortion: “abstention” 3, “contre” 3, “nonVotant” 3, “pour” 2; assisted dying: “contre” 4, “pour” 2, “nonVotant” 1; sex-based rights: “contre” 4, “pour” 1; parental rights and education: “contre” 1, “nonVotant” 1; free speech and civil liberties: “contre” 1; religious freedom: “abstention” 5, “pour” 3, “nonVotant” 2; marriage and family: “pour” 32, “contre” 6, “abstention” 4, “nonVotant” 3; surrogacy and embryology: “contre” 24, “abstention” 14, “pour” 6, “nonVotant” 2; prostitution and trafficking: “contre” 5, “pour” 3, “abstention” 2; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 90, against it 6.
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 41, against us 16 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,16 +45,16 @@ The latest 20:
 | 28 Jan 2020 | abstention | UCI (at the vote) | [sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et plusieurs de ses collègues, n° 100 rectifié ter, présen…](https://www.senat.fr/scrutin-public/2019/scr2019-86.html) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 296, présenté par le Gouvernement, à l'article 15 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioé…](https://www.senat.fr/scrutin-public/2019/scr2019-85.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | pour | UCI (at the vote) | [sur l'article 14 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-84.html) · their vote meant: to adopt article 14 of the text “sur l'article 14 du projet de loi, adopté par l'Assemblée nationale, relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 28 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 101 rectifié ter, présenté par Mme Chantal Deseyne et plusieurs de ses collègues, n° 177, présenté par M.…](https://www.senat.fr/scrutin-public/2019/scr2019-83.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 101 rectifié ter, présenté par Mme Chantal Deseyne et plusieurs de ses collègues, n° 177, présenté par M.…](https://www.senat.fr/scrutin-public/2019/scr2019-83.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | nonVotant | UCI (at the vote) | [sur l'amendement n° 214 rectifié, présenté par Mme Éliane Assassi et plusieurs de ses collègues, tendant à supprimer l'article 17 du projet…](https://www.senat.fr/scrutin-public/2019/scr2019-82.html) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | abstention | UCI (at the vote) | [sur l'amendement n° 291, présenté par le Gouvernement, tendant à supprimer l'article 10 ter du projet de loi, adopté par l'Assemblée nation…](https://www.senat.fr/scrutin-public/2019/scr2019-81.html) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | abstention | UCI (at the vote) | [sur les amendements identiques n° 204 rectifié bis, présenté par Mme Eliane Assassi et plusieurs de ses collègues, et n° 288, présenté par…](https://www.senat.fr/scrutin-public/2019/scr2019-80.html) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | pour | UCI (at the vote) | [sur l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-79.html) · their vote meant: to adopt article 4 of the text “sur l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | pour | UCI (at the vote) | [sur l'amendement n° 333, présenté par Mme Muriel Jourda au nom de la commission spéciale sur la bioéthique, à l'article 4 bis du projet de…](https://www.senat.fr/scrutin-public/2019/scr2019-78.html) · their vote meant: to adopt amendment 333 to the text “sur l'amendement n° 333, présenté par Mme Muriel Jourda au nom de la commission spéciale…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 23 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 23 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
+| 23 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 23 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 
-105 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+115 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

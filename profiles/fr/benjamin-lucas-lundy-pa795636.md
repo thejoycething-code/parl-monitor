@@ -19,8 +19,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; consistent (2 items)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “contre” 87, “pour” 35, “abstention” 1.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 83, “pour” 23; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 4; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 119, against it 0.
-With us or against us, on the 104 recorded vote(s) with a verdict: with us 5, against us 99 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 105 recorded vote(s) with a verdict: with us 5, against us 100 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 40 of 80 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-05-06.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 46 sitting(s), 2026-01-22 to 2026-05-21.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 43 of 43 sitting(s), 2025-03-20 to 2025-07-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 17 of 39 sitting(s), 2026-04-15 to 2026-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 33 sitting(s), 2024-10-29 to 2026-10-08.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 33 sitting(s), 2026-04-15 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-27 to 2025-03-26.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-02-04 to 2026-12-01.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-11-18.

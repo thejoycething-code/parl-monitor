@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (144)
 
 Recorded positions (144): “pour” 79, “contre” 61, “abstention” 4.
 By area (every vote): assisted dying: “pour” 69, “contre” 18, “abstention” 4; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 29, “pour” 3; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 140, against it 0.
-With us or against us, on the 91 recorded vote(s) with a verdict: with us 80, against us 11 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 88 recorded vote(s) with a verdict: with us 80, against us 8 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 140 of 198 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 141 of 199 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 2 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
-- **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2026-01-13 to 2026-06-04.
+- **Commission des affaires sociales**: attended 3 of 3 sitting(s), 2026-01-13 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-02-24.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 1 of 1 sitting(s), 2025-01-22 to 2025-01-22.

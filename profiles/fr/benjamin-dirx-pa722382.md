@@ -18,20 +18,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 28 May 2024); EPR (first 22 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 28 May 2024); EPR (first 22 October 2024, last 15 December 2026).
 
 ## Votes on our ground (69)
 
 Recorded positions (69): “pour” 36, “contre” 32, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “pour” 5, “abstention” 1, “contre” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 2; religious freedom: “pour” 21, “contre” 6; marriage and family: “contre” 20; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 68 vote(s): with their party's majority 67, against it 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 4, against us 11 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 5, against us 16 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 325 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 118 of 327 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 4 of 5 sitting(s), 2025-06-04 to 2026-05-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 5 sitting(s), 2026-04-27 to 2026-04-29.
 - **Commission des affaires économiques**: attended 1 of 2 sitting(s), 2025-05-28 to 2026-04-08.

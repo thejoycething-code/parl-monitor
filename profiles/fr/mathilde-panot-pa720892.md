@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (5 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (475)
 
 Recorded positions (475): “contre” 325, “pour” 139, “abstention” 11.
 By area (every vote): abortion: “pour” 19, “contre” 4; assisted dying: “contre” 296, “pour” 68, “abstention” 1; gender medicine and children: “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 2, “abstention” 1; free speech and civil liberties: “pour” 9, “contre” 8; religious freedom: “pour” 28, “contre” 16, “abstention” 9; marriage and family: “pour” 1; surrogacy and embryology: “pour” 9; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 461, against it 0.
-With us or against us, on the 377 recorded vote(s) with a verdict: with us 29, against us 348 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 387 recorded vote(s) with a verdict: with us 29, against us 358 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 13 of 181 sitting(s) (164 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 13 of 183 sitting(s) (166 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 4 of 13 sitting(s), 2024-10-24 to 2026-10-28.
 - **Commission des affaires sociales**: attended 6 of 11 sitting(s) (4 excused or with a reason given), 2025-05-02 to 2026-05-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 7 sitting(s), 2024-10-19 to 2026-01-30.

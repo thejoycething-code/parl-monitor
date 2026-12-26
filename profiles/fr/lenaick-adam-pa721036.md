@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## 5CA placement
 
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +28,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (34): “pour” 19, “contre” 13, “abstention” 2.
 By area (every vote): free speech and civil liberties: “contre” 4, “pour” 3; religious freedom: “pour” 17, “contre” 10, “abstention” 1; surrogacy and embryology: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,8 +36,8 @@ The latest 20:
 |---|---|---|---|---|
 | 16 Feb 2021 | abstention | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 13 Feb 2021 | pour | LAREM (at the vote) | [l'article 44 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3419) · bill's areas | religious freedom |
-| 13 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
-| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 13 Feb 2021 | contre | LAREM (at the vote) | [l'amendement n° 831 de M. Diard et les amendements identiques suivants après article 39 du projet de loi confortant le respect des principe…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3418) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 10 Feb 2021 | pour | LAREM (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LAREM (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |

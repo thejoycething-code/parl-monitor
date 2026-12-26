@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (490)
 
 Recorded positions (490): “contre” 323, “pour” 155, “abstention” 12.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 316, “pour” 105, “abstention” 12; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 11; marriage and family: “pour” 25; surrogacy and embryology: “pour” 6, “contre” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 478 vote(s): with their party's majority 477, against it 1.
-With us or against us, on the 377 recorded vote(s) with a verdict: with us 33, against us 344 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 372 recorded vote(s) with a verdict: with us 31, against us 341 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 171 sitting(s) (3 excused or with a reason given), 2024-10-28 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 173 sitting(s) (3 excused or with a reason given), 2024-10-28 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 44 of 64 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-11-18.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s) (2 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 11 of 38 sitting(s), 2026-02-25 to 2026-06-17.

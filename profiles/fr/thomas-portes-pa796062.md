@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (277)
 
 Recorded positions (277): “contre” 198, “pour” 75, “abstention” 4.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 188, “pour” 45, “abstention” 4; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 2; surrogacy and embryology: “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 273 vote(s): with their party's majority 272, against it 1.
-With us or against us, on the 245 recorded vote(s) with a verdict: with us 19, against us 226 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 243 recorded vote(s) with a verdict: with us 16, against us 227 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 62 of 187 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 64 of 193 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 16 sitting(s), 2024-10-16 to 2026-07-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 12 sitting(s), 2024-10-02 to 2026-10-06.
 - **Commission des affaires sociales**: attended 4 of 11 sitting(s), 2025-04-02 to 2026-05-19.

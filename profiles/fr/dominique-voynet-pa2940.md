@@ -20,14 +20,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (377)
 
 Recorded positions (377): “contre” 252, “pour” 108, “abstention” 17.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 235, “pour” 48, “abstention” 13; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 11, “abstention” 3, “contre” 2; marriage and family: “pour” 34, “contre” 1; surrogacy and embryology: “contre” 11, “pour” 8; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 357 vote(s): with their party's majority 357, against it 0.
-With us or against us, on the 294 recorded vote(s) with a verdict: with us 22, against us 272 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 290 recorded vote(s) with a verdict: with us 19, against us 271 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 23 of 39 sitting(s) (12 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 26 of 33 sitting(s) (1 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Commission des affaires économiques**: attended 16 of 19 sitting(s), 2025-01-13 to 2026-05-06.
-- **Commission des affaires culturelles et de l'éducation**: attended 1 of 11 sitting(s) (2 excused or with a reason given), 2026-10-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 14 sitting(s) (5 excused or with a reason given), 2026-10-20 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-09-24 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 8 sitting(s), 2025-01-29 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 4 of 7 sitting(s), 2024-11-13 to 2026-11-25.

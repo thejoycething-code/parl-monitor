@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); NI (first 15 October 2024, last 2 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); NI (first 15 October 2024, last 14 December 2026).
 
 ## Votes on our ground (115)
 
 Recorded positions (115): “pour” 71, “contre” 36, “abstention” 8.
 By area (every vote): abortion: “abstention” 1; assisted dying: “pour” 64, “contre” 35, “abstention” 5; sex-based rights: “pour” 6; free speech and civil liberties: “abstention” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 78 vote(s): with their party's majority 63, against it 15.
-With us or against us, on the 67 recorded vote(s) with a verdict: with us 49, against us 18 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 69 recorded vote(s) with a verdict: with us 51, against us 18 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 84 of 198 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 84 of 199 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2026-04-27 to 2026-12-16.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2026-02-04 to 2026-02-04.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-02-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-04-27 to 2026-04-28.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2025-02-18 to 2025-02-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-05-19 to 2026-05-19.
 

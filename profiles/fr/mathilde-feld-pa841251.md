@@ -20,20 +20,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
+- sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (498)
 
 Recorded positions (498): “contre” 350, “pour” 137, “abstention” 11.
 By area (every vote): assisted dying: “contre” 328, “pour” 89, “abstention” 7; sex-based rights: “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 20, “contre” 9, “abstention” 3; marriage and family: “pour” 22, “contre” 3; surrogacy and embryology: “contre” 8, “pour” 6; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 487 vote(s): with their party's majority 487, against it 0.
-With us or against us, on the 409 recorded vote(s) with a verdict: with us 44, against us 365 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 407 recorded vote(s) with a verdict: with us 44, against us 363 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,12 +62,11 @@ The latest 20:
 
 478 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (7)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 27 October 2026).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 4 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026).
 - **Cross-party groups:** Vigne, vin et œnologie (Membre, since 27 January 2025); Vigne, vin et œnologie (Vice-Président, since 19 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Secrétaire, since 3 October 2024).
-- **Other bodies:** Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Co-rapporteur, since 4 June 2025); Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Membre, since 4 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -92,9 +91,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 8 of 32 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 10 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2025-01-29 to 2026-06-04.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-06-03 to 2026-12-16.
 - **Commission des affaires économiques**: attended 6 of 7 sitting(s), 2025-02-19 to 2026-04-08.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 2 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 6 sitting(s), 2025-06-03 to 2026-11-04.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2025-11-05 to 2025-11-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-10-08 to 2026-05-27.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-10-14 to 2026-10-14.

@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-09; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (948)
 
 Recorded positions (948): “pour” 739, “contre” 175, “abstention” 34.
 By area (every vote): abortion: “pour” 4, “contre” 3, “abstention” 1; assisted dying: “pour” 718, “contre” 169, “abstention” 31; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 4, “abstention” 1; marriage and family: “contre” 2; surrogacy and embryology: “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 914 vote(s): with their party's majority 910, against it 4.
-With us or against us, on the 707 recorded vote(s) with a verdict: with us 673, against us 34 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 760 recorded vote(s) with a verdict: with us 724, against us 36 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 2 Dec 2026 | pour | RN (at the vote) | [l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10273) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 125 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | pour | RN (at the vote) | [l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10272) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 6 (to delete the provision) to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | RN (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | RN (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 162 of 251 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires sociales**: attended 163 of 253 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 4 of 52 sitting(s) (2 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **PO847238**: attended 13 of 32 sitting(s) (2 excused or with a reason given), 2024-12-11 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 7 of 29 sitting(s), 2025-03-05 to 2025-07-02.

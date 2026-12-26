@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (625)
 
 Recorded positions (625): “contre” 439, “pour” 180, “abstention” 6.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 419, “pour” 125, “abstention” 6; sex-based rights: “pour” 6; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 20, “contre” 6; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 8, “pour” 7; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 619 vote(s): with their party's majority 618, against it 1.
-With us or against us, on the 474 recorded vote(s) with a verdict: with us 50, against us 424 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 475 recorded vote(s) with a verdict: with us 51, against us 424 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 93 of 143 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 93 of 145 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 4 of 38 sitting(s), 2024-10-15 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission des affaires économiques**: attended 12 of 18 sitting(s), 2025-05-16 to 2026-12-02.

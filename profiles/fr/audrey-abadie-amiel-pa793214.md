@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 17 November 2025, last 9 December 2026).
+- Recorded at votes in the store: LIOT (first 17 November 2025, last 16 December 2026).
 
 ## Votes on our ground (642)
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 51 of 113 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-12-09.
+- **Commission des affaires sociales**: attended 52 of 115 sitting(s) (2 excused or with a reason given), 2025-11-13 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-05-06 to 2026-05-06.

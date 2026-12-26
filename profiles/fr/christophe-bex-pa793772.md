@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (439)
 
 Recorded positions (439): “contre” 303, “pour” 122, “abstention” 14.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 291, “pour” 104, “abstention” 12; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 4; marriage and family: “pour” 5, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 425 vote(s): with their party's majority 425, against it 0.
-With us or against us, on the 346 recorded vote(s) with a verdict: with us 51, against us 295 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 348 recorded vote(s) with a verdict: with us 51, against us 297 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 61 of 183 sitting(s) (49 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 61 of 184 sitting(s) (49 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 8 sitting(s), 2025-11-05 to 2026-10-05.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s), 2024-10-02 to 2025-04-11.
 - **Commission des affaires économiques**: attended 4 of 6 sitting(s), 2025-02-19 to 2026-11-25.

@@ -14,23 +14,23 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: SER (first 14 October 2014, last 11 April 2019); RDSE (first 2 May 2019, last 21 July 2026).
 
-## Votes on our ground (197)
+## Votes on our ground (206)
 
-Recorded positions (197): “contre” 91, “pour” 87, “abstention” 17, “nonVotant” 2.
-By area (every vote): abortion: “contre” 18, “pour” 14, “abstention” 3; assisted dying: “pour” 25, “contre” 20, “abstention” 3, “nonVotant” 1; gender medicine and children: “contre” 3, “abstention” 1, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 8, “abstention” 1; parental rights and education: “pour” 3, “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “contre” 13, “pour” 6, “abstention” 4, “nonVotant” 1; marriage and family: “contre” 5, “pour” 4; surrogacy and embryology: “contre” 24, “pour” 20, “abstention” 1; prostitution and trafficking: “contre” 4, “pour” 4, “abstention” 2; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 173, against it 4.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 7, against us 33 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (206): “contre” 93, “pour” 93, “abstention” 18, “nonVotant” 2.
+By area (every vote): abortion: “contre” 18, “pour” 16, “abstention” 4; assisted dying: “pour” 25, “contre” 20, “abstention” 3, “nonVotant” 1; gender medicine and children: “contre” 3, “abstention” 1, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 8, “abstention” 1; parental rights and education: “pour” 3, “contre” 2, “abstention” 1; free speech and civil liberties: “contre” 3, “pour” 2, “abstention” 1; religious freedom: “contre” 14, “pour” 7, “abstention” 4, “nonVotant” 1; marriage and family: “contre” 5, “pour” 4; surrogacy and embryology: “contre” 24, “pour” 20, “abstention” 1; prostitution and trafficking: “pour” 5, “contre” 4, “abstention” 2; organ donation: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 179, against it 6.
+With us or against us, on the 101 recorded vote(s) with a verdict: with us 21, against us 80 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 11 May 2026 | pour | RDSE (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | contre | RDSE (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

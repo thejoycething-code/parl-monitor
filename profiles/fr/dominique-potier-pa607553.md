@@ -19,7 +19,7 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-04; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
@@ -28,14 +28,14 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 12 February 2013, last 2 July 2015); SER (first 21 June 2016, last 21 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 7 June 2024); SOC (first 8 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 8 June 2016, last 22 November 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 7 June 2024); SOC (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (704)
+## Votes on our ground (710)
 
-Recorded positions (704): “pour” 467, “contre” 185, “abstention” 52.
-By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “pour” 399, “contre” 149, “abstention” 39; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 10, “contre” 6, “abstention” 4; religious freedom: “contre” 8, “pour” 8, “abstention” 3; marriage and family: “pour” 32, “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 17, “pour” 11, “abstention” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 644 vote(s): with their party's majority 145, against it 499.
-With us or against us, on the 476 recorded vote(s) with a verdict: with us 439, against us 37 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (710): “pour” 472, “contre” 186, “abstention” 52.
+By area (every vote): abortion: “pour” 4, “contre” 3, “abstention” 1; assisted dying: “pour” 401, “contre” 150, “abstention” 39; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 10, “contre” 6, “abstention” 4; religious freedom: “contre” 8, “pour” 8, “abstention” 3; marriage and family: “pour” 32, “abstention” 2, “contre” 1; surrogacy and embryology: “contre” 17, “pour” 11, “abstention” 3; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 650 vote(s): with their party's majority 150, against it 500.
+With us or against us, on the 537 recorded vote(s) with a verdict: with us 492, against us 45 (95 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +62,7 @@ The latest 20:
 | 27 Jun 2026 | abstention | SOC (at the vote) | [l'amendement n° 1278 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7810) · **watched** | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | SOC (at the vote) | [l'amendement n° 1112 de M. Bernhardt et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de lo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7809) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-684 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+690 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (6)
 
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 138 of 294 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 138 of 297 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 16 sitting(s), 2024-10-16 to 2026-11-25.
 - **Commission des affaires européennes**: attended 4 of 6 sitting(s), 2024-10-16 to 2026-07-01.
 - **Commission des affaires sociales**: attended 4 of 6 sitting(s), 2024-10-30 to 2026-04-15.

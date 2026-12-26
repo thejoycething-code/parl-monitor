@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (126)
 
@@ -87,8 +87,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 101 of 288 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-08.
-- **Commission des affaires européennes**: attended 16 of 71 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-09.
+- **Commission des affaires économiques**: attended 101 of 291 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 16 of 72 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 11 of 13 sitting(s), 2025-01-15 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-10-28 to 2025-11-08.
 - **Commission des affaires sociales**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.

@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (185)
 
 Recorded positions (185): “contre” 103, “pour” 78, “abstention” 4.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 85, “pour” 34, “abstention” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 6, “contre” 2; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 18, “contre” 9, “abstention” 1; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 175, against it 0.
-With us or against us, on the 117 recorded vote(s) with a verdict: with us 23, against us 94 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 24, against us 99 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 19 November 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Filière brassicole (Membre, since 14 January 2025); Filière brassicole (Vice-Président, since 18 February 2025); Jeu vidéo (Membre, since 14 January 2025); Jeu vidéo (Vice-Président, since 12 February 2025); Prisons et conditions carcérales (Membre, since 14 January 2025); Prisons et conditions carcérales (Vice-Président, since 11 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 103 of 195 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 199 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-12-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
@@ -95,9 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 0 of 3 sitting(s), 2026-11-18 to 2026-11-18.
 - **Commission des affaires étrangères**: attended 0 of 3 sitting(s), 2026-03-24 to 2026-03-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2024-07-20 to 2025-06-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 2 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 2 of 2 sitting(s), 2025-02-05 to 2025-02-05.
-- **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 1 sitting(s), 2024-12-19 to 2024-12-19.
-- 4 more body(ies) in the store.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

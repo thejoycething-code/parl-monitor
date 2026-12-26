@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “contre” 92, “pour” 34, “abstention” 8.
 By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 88, “pour” 22, “abstention” 8; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 121, against it 5.
-With us or against us, on the 109 recorded vote(s) with a verdict: with us 21, against us 88 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 22, against us 91 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 89 of 139 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 141 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 14 of 19 sitting(s), 2024-11-27 to 2026-07-01.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 5 sitting(s), 2024-10-09 to 2026-06-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2024-10-16 to 2026-03-30.

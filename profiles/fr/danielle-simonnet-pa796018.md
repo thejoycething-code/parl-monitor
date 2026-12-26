@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (914)
 
 Recorded positions (914): “contre” 670, “pour” 238, “abstention” 6.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 660, “pour” 215, “abstention” 5; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 8, “contre” 2; marriage and family: “pour” 5, “contre” 3; prostitution and trafficking: “contre” 2, “abstention” 1, “pour” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 865 vote(s): with their party's majority 853, against it 12.
-With us or against us, on the 708 recorded vote(s) with a verdict: with us 53, against us 655 (55 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 750 recorded vote(s) with a verdict: with us 60, against us 690 (97 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 85 of 145 sitting(s), 2025-04-09 to 2026-12-09.
+- **Commission des affaires sociales**: attended 85 of 147 sitting(s), 2025-04-09 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 46 of 134 sitting(s), 2024-07-20 to 2026-10-23.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 8 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des affaires économiques**: attended 9 of 18 sitting(s), 2024-10-22 to 2026-11-04.

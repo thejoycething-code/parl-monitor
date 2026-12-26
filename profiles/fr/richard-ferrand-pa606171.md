@@ -16,17 +16,22 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; conflicting (1 item point the other way)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (3 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 22 November 2012, last 9 February 2016); LAREM (first 4 July 2017, last 15 December 2021).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 21 June 2016, last 22 November 2016); LAREM (first 4 July 2017, last 15 December 2021).
 
-## Votes on our ground (256)
+## Votes on our ground (264)
 
-Recorded positions (256): “nonVotant” 253, “contre” 3.
-By area (every vote): abortion: “nonVotant” 13; assisted dying: “nonVotant” 2, “contre” 1; gender medicine and children: “nonVotant” 3; conversion practices: “nonVotant” 2; sex-based rights: “nonVotant” 14; parental rights and education: “nonVotant” 9; free speech and civil liberties: “nonVotant” 19, “contre” 1; religious freedom: “nonVotant” 88, “contre” 1; marriage and family: “nonVotant” 14; surrogacy and embryology: “nonVotant” 112; prostitution and trafficking: “nonVotant” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (264): “nonVotant” 253, “contre” 7, “pour” 4.
+By area (every vote): abortion: “nonVotant” 13, “contre” 1; assisted dying: “contre” 2, “nonVotant” 2; gender medicine and children: “nonVotant” 3; conversion practices: “nonVotant” 2; sex-based rights: “nonVotant” 14; parental rights and education: “nonVotant” 9; free speech and civil liberties: “nonVotant” 19, “contre” 1; religious freedom: “nonVotant” 88, “contre” 1; marriage and family: “nonVotant” 14, “pour” 2, “contre” 1; surrogacy and embryology: “nonVotant” 112, “pour” 2; prostitution and trafficking: “nonVotant” 2; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 9, against it 2.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +58,7 @@ The latest 20:
 | 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas | religious freedom |
 | 29 Jun 2021 | nonVotant | LAREM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas | religious freedom, tier 1 |
 
-236 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+244 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

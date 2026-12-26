@@ -19,19 +19,21 @@ Group spells, as the source dates them: UMP (17 December 2012 to 1 June 2015); L
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 3 February 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 11 October 2016); HOR (first 14 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 23 January 2013, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); HOR (first 14 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (234)
+## Votes on our ground (241)
 
-Recorded positions (234): “contre” 100, “pour” 83, “abstention” 51.
-By area (every vote): assisted dying: “pour” 79, “contre” 63, “abstention” 50; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “contre” 34, “pour” 2, “abstention” 1; surrogacy and embryology: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 160 vote(s): with their party's majority 128, against it 32.
-With us or against us, on the 140 recorded vote(s) with a verdict: with us 97, against us 43 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (241): “contre” 105, “pour” 85, “abstention” 51.
+By area (every vote): assisted dying: “pour” 80, “contre” 64, “abstention” 50; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; marriage and family: “contre” 36, “pour” 2, “abstention” 1; surrogacy and embryology: “contre” 2, “pour” 1; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 167 vote(s): with their party's majority 135, against it 32.
+With us or against us, on the 145 recorded vote(s) with a verdict: with us 102, against us 43 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,11 +60,11 @@ The latest 20:
 | 27 Jun 2026 | abstention | HOR (at the vote) | [l'amendement n° 1111 de M. Bernhardt de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7804) · **watched** | assisted dying, tier 1 |
 | 27 Jun 2026 | abstention | HOR (at the vote) | [l'amendement n° 1277 de M. Meurin de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7803) · **watched** | assisted dying, tier 1 |
 
-214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+221 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (14)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 16 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Secrétaire, since 3 October 2024).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 24 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Chrétiens d'Orient (Vice-Président, since 12 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Antisémitisme (Membre, since 24 January 2025); Eau et biodiversité (Membre, since 24 January 2025); Polices municipales (Membre, since 24 January 2025); Polices municipales (Vice-Président, since 25 February 2025); Villes et banlieues (Membre, since 24 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 - **Other bodies:** Comité national de l'eau (Membre titulaire, since 6 November 2024); Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -99,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 33 of 77 sitting(s), 2026-03-30 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 35 of 81 sitting(s), 2026-03-30 to 2026-12-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 51 of 76 sitting(s), 2024-07-20 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 22 of 33 sitting(s), 2025-11-19 to 2026-03-25.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.

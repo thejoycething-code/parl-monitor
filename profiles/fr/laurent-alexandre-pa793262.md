@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (434)
 
 Recorded positions (434): “contre” 284, “pour” 140, “abstention” 10.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 274, “pour” 86, “abstention” 10; sex-based rights: “pour” 6, “contre” 1; free speech and civil liberties: “pour” 5, “contre” 4; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 21, “contre” 1; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 424 vote(s): with their party's majority 420, against it 4.
-With us or against us, on the 312 recorded vote(s) with a verdict: with us 42, against us 270 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 313 recorded vote(s) with a verdict: with us 37, against us 276 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 112 of 280 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 114 of 283 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 4 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 7 of 29 sitting(s) (3 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 11 of 24 sitting(s), 2026-06-09 to 2026-12-09.

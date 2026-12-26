@@ -18,23 +18,22 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (119)
 
 Recorded positions (119): “pour” 59, “contre” 52, “abstention” 8.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 33, “pour” 6, “abstention” 3; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 19, “contre” 10, “abstention” 3; religious freedom: “pour” 11, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “pour” 10, “contre” 2; prostitution and trafficking: “abstention” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 111, against it 0.
-With us or against us, on the 64 recorded vote(s) with a verdict: with us 17, against us 47 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 17, against us 48 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 72 of 209 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 73 of 212 sitting(s) (70 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 42 sitting(s), 2025-01-16 to 2025-05-28.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2024-11-06 to 2026-10-21.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 5 sitting(s), 2025-05-28 to 2026-11-09.

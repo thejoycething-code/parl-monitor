@@ -25,14 +25,14 @@ Group spells, as the source dates them: GDR (1 April 2025 to now).
 
 ## Party history
 
-- Recorded at votes in the store: GDR (first 1 April 2025, last 11 December 2026).
+- Recorded at votes in the store: GDR (first 1 April 2025, last 18 December 2026).
 
 ## Votes on our ground (46)
 
 Recorded positions (46): “pour” 34, “contre” 11, “abstention” 1.
 By area (every vote): assisted dying: “pour” 26, “contre” 8, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “pour” 5, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 38, against it 0.
-With us or against us, on the 36 recorded vote(s) with a verdict: with us 19, against us 17 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 20, against us 17 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 108 of 208 sitting(s), 2025-04-01 to 2026-12-08.
+- **Commission des affaires économiques**: attended 108 of 211 sitting(s), 2025-04-01 to 2026-12-16.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s), 2025-05-27 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 5 sitting(s), 2026-02-24 to 2026-07-02.

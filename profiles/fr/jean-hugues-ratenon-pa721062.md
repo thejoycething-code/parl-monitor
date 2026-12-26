@@ -22,18 +22,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 16 January 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 16 January 2022); LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (348)
 
 Recorded positions (348): “contre” 208, “pour” 128, “abstention” 12.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 183, “pour” 77, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 22, “contre” 13, “abstention” 4; religious freedom: “contre” 7, “pour” 4, “abstention” 2; marriage and family: “pour” 12; surrogacy and embryology: “pour” 6, “abstention” 1, “contre” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 335 vote(s): with their party's majority 335, against it 0.
-With us or against us, on the 261 recorded vote(s) with a verdict: with us 50, against us 211 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 268 recorded vote(s) with a verdict: with us 52, against us 216 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +48,7 @@ The latest 20:
 | 2 Dec 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au b…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10280) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 4 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 2 Dec 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10279) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 9 Oct 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | abstention | LFI-NFP (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | contre | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | LFI-NFP (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -70,7 +71,7 @@ The latest 20:
 
 ## Committees and groups (6)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 25 November 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 17 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Délégation aux outre-mer (Vice-Président, since 2 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
 - **Inquiries:** Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul (Membre, since 20 July 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -91,12 +92,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 43 of 196 sitting(s) (150 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 43 of 197 sitting(s) (151 excused or with a reason given), 2024-07-20 to 2026-12-15.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 25 sitting(s), 2026-07-21 to 2026-12-16.
 - **Délégation aux outre-mer**: attended 5 of 24 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-19.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 23 sitting(s), 2026-07-21 to 2026-12-08.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 13 sitting(s) (1 excused or with a reason given), 2024-11-04 to 2026-12-16.
 - **Commission des affaires économiques**: attended 3 of 12 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 11 sitting(s) (1 excused or with a reason given), 2024-11-04 to 2026-10-13.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 6 sitting(s) (3 excused or with a reason given), 2024-11-27 to 2025-02-12.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-02-19 to 2026-10-29.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s), 2025-06-04 to 2025-06-04.

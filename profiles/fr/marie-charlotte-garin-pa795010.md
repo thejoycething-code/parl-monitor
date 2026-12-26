@@ -19,26 +19,26 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- conversion practices (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- conversion practices (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- gender medicine and children (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 5 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 5 June 2024); ECOS (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (226)
 
 Recorded positions (226): “contre” 137, “pour” 83, “abstention” 6.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 118, “pour” 33, “abstention” 2; sex-based rights: “pour” 7, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “pour” 9, “abstention” 1, “contre” 1; marriage and family: “pour” 15; surrogacy and embryology: “contre” 10, “pour” 6; prostitution and trafficking: “contre” 2, “pour” 2, “abstention” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 219 vote(s): with their party's majority 214, against it 5.
-With us or against us, on the 151 recorded vote(s) with a verdict: with us 19, against us 132 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 156 recorded vote(s) with a verdict: with us 18, against us 138 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 73 of 206 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 19 of 44 sitting(s), 2024-10-02 to 2026-10-27.
+- **Commission des affaires sociales**: attended 74 of 208 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 19 of 45 sitting(s), 2024-10-02 to 2026-12-15.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 14 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 14 sitting(s), 2024-11-20 to 2026-12-09.

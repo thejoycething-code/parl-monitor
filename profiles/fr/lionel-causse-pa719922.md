@@ -20,20 +20,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-31; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 12 July 2022, last 7 June 2024); EPR (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (138)
 
 Recorded positions (138): “contre” 77, “pour” 60, “abstention” 1.
 By area (every vote): abortion: “contre” 6, “pour” 6, “abstention” 1; assisted dying: “contre” 33, “pour” 15; gender medicine and children: “pour” 2; conversion practices: “pour” 1; sex-based rights: “pour” 4, “contre” 1; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “pour” 4, “contre” 1; religious freedom: “pour” 18, “contre” 11; marriage and family: “contre” 5, “pour” 2; surrogacy and embryology: “contre” 25, “pour” 12; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 137 vote(s): with their party's majority 126, against it 11.
-With us or against us, on the 50 recorded vote(s) with a verdict: with us 12, against us 38 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 24, against us 62 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 62 of 152 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 62 of 154 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2024-09-25 to 2024-09-25.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2024-11-27 to 2025-05-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2025-10-20 to 2025-10-22.

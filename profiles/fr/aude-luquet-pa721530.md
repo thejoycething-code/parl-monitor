@@ -20,6 +20,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-07; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-26; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -31,7 +33,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 Recorded positions (40): “pour” 29, “contre” 10, “abstention” 1.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 3; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 7, “contre” 3; marriage and family: “pour” 3; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 37, against it 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 2, against us 9 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

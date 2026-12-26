@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 11 July 2022, last 6 June 2024); DR (first 15 October 2024, last 10 December 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 6 June 2024); DR (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (141)
 
 Recorded positions (141): “pour” 97, “contre” 36, “abstention” 8.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 81, “contre” 20, “abstention” 6; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “contre” 11, “pour” 1; surrogacy and embryology: “pour” 6, “contre” 3, “abstention” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 124, against it 8.
-With us or against us, on the 95 recorded vote(s) with a verdict: with us 82, against us 13 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 101 recorded vote(s) with a verdict: with us 89, against us 12 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 176 of 321 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 178 of 323 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 5 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 15 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2024-10-02 to 2026-11-25.

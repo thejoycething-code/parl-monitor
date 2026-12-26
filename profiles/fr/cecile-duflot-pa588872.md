@@ -20,7 +20,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 3 July 2012, last 3 May 2016); NI (first 22 June 2016, last 22 November 2016).
+- Recorded at votes in the store: ECOLO (first 3 July 2012, last 19 May 2016); NI (first 9 June 2016, last 22 November 2016).
 
 ## Votes on our ground (1)
 

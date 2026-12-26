@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025);
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 15 October 2025, last 10 December 2026).
+- Recorded at votes in the store: EPR (first 15 October 2025, last 16 December 2026).
 
 ## Votes on our ground (198)
 
 Recorded positions (198): “contre” 161, “pour” 37.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 117, “pour” 21; free speech and civil liberties: “contre” 30, “pour” 7; religious freedom: “contre” 9, “pour” 1; surrogacy and embryology: “contre” 4, “pour” 4; prostitution and trafficking: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 198 vote(s): with their party's majority 198, against it 0.
-With us or against us, on the 162 recorded vote(s) with a verdict: with us 12, against us 150 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 164 recorded vote(s) with a verdict: with us 14, against us 150 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 2 Dec 2026 | pour | EPR (at the vote) | [l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/10278) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 7 to the text “Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 13 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to delete article 62 (priority examination) from the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 85 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-12-09.
-- **Commission des affaires européennes**: attended 15 of 33 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-12-09.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 55 of 87 sitting(s) (3 excused or with a reason given), 2025-10-15 to 2026-12-16.
+- **Commission des affaires européennes**: attended 15 of 34 sitting(s) (2 excused or with a reason given), 2025-11-18 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 3 of 5 sitting(s), 2025-11-19 to 2026-04-08.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2026-06-24 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-11-12 to 2026-05-26.

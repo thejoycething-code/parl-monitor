@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 10 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 31 July 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (168)
 
 Recorded positions (168): “contre” 85, “pour” 78, “abstention” 5.
 By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 49, “pour” 28, “abstention” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “contre” 12, “abstention” 3, “pour” 3; marriage and family: “pour” 3, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 30, “contre” 16; prostitution and trafficking: “pour” 3; organ donation: “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 157 vote(s): with their party's majority 137, against it 20.
-With us or against us, on the 58 recorded vote(s) with a verdict: with us 14, against us 44 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 92 recorded vote(s) with a verdict: with us 20, against us 72 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 148 of 194 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 150 of 196 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 6 of 6 sitting(s), 2024-11-13 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2025-04-01 to 2025-05-14.

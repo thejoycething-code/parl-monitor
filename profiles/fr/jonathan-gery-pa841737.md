@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (296)
 
 Recorded positions (296): “pour” 200, “contre” 81, “abstention” 15.
 By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “pour” 182, “contre” 45, “abstention” 9; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 15, “pour” 2; surrogacy and embryology: “pour” 8, “contre” 4, “abstention” 3; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 281 vote(s): with their party's majority 272, against it 9.
-With us or against us, on the 220 recorded vote(s) with a verdict: with us 195, against us 25 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 213 recorded vote(s) with a verdict: with us 193, against us 20 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 117 of 190 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-09-30.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s) (7 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 2 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission de la défense nationale et des forces armées**: attended 15 of 25 sitting(s), 2026-10-01 to 2026-12-02.
+- **Commission de la défense nationale et des forces armées**: attended 16 of 26 sitting(s), 2026-10-01 to 2026-12-16.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-12-08 to 2026-12-08.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir le droit de visite des parlementaires et des bâtonniers dans les lieux de privation de liberté**: attended 1 of 1 sitting(s), 2026-04-14 to 2026-04-14.
 

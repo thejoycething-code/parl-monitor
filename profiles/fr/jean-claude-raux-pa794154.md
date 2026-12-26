@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (344)
 
 Recorded positions (344): “contre” 224, “pour” 113, “abstention” 7.
 By area (every vote): abortion: “pour” 8, “contre” 3; assisted dying: “contre” 209, “pour” 75, “abstention” 6; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 5, “contre” 2; religious freedom: “pour” 9, “contre” 2, “abstention” 1; marriage and family: “pour” 4, “contre” 2; surrogacy and embryology: “pour” 6, “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 335 vote(s): with their party's majority 332, against it 3.
-With us or against us, on the 275 recorded vote(s) with a verdict: with us 38, against us 237 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 280 recorded vote(s) with a verdict: with us 37, against us 243 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 135 of 208 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 137 of 211 sitting(s), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 8 of 39 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 11 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des affaires sociales**: attended 13 of 16 sitting(s), 2025-03-26 to 2026-10-14.

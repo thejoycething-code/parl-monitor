@@ -19,18 +19,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: SER (first 4 October 2006, last 27 November 2008); CRCE-K (first 3 December 2008, last 23 December 2009).
 
-## Votes on our ground (3)
+## Votes on our ground (4)
 
-Recorded positions (3): “pour” 2, “contre” 1.
-By area (every vote): sex-based rights: “pour” 1; marriage and family: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+Recorded positions (4): “pour” 3, “contre” 1.
+By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Jun 2008 | pour | SER (at the vote) | [sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline, Robert Badinter et les membres du groupe socialiste, ap…](https://www.senat.fr/scrutin-public/2007/scr2007-102.html) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 423 to the text “sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 4 Oct 2007 | pour | SER (at the vote) | [sur le sous-amendement n° 67, présenté par Mmes Alima Boumediene-Thiery, Marie-Christine Blandin, Dominique Voynet et plusieurs de leurs co…](https://www.senat.fr/scrutin-public/2007/scr2007-9.html) | sex-based rights, tier 2 |
-| 3 Oct 2007 | contre | SER (at the vote) | [sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet de loi, adopté par l'Assemblée nationale après déc…](https://www.senat.fr/scrutin-public/2007/scr2007-8.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 3 Oct 2007 | contre | SER (at the vote) | [sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet de loi, adopté par l'Assemblée nationale après déc…](https://www.senat.fr/scrutin-public/2007/scr2007-8.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 4 Oct 2006 | pour | SER (at the vote) | [sur la motion n° 35, présentée par Mmes Josiane Mathon-Poinat, Nicole Borvo Cohen-Seat, Eliane Assassi et les membres du groupe communiste…](https://www.senat.fr/scrutin-public/2006/scr2006-1.html) | marriage and family, tier 2 |
 
 ## Notes

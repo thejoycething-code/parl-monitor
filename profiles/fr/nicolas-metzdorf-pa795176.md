@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 15 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (241)
 
 Recorded positions (241): “contre” 199, “pour” 41, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 142, “pour” 28, “abstention” 1; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 31, “pour” 7; religious freedom: “contre” 3; marriage and family: “contre” 16, “pour” 1; surrogacy and embryology: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 240 vote(s): with their party's majority 234, against it 6.
-With us or against us, on the 190 recorded vote(s) with a verdict: with us 29, against us 161 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 192 recorded vote(s) with a verdict: with us 30, against us 162 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 44 of 246 sitting(s) (187 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 44 of 248 sitting(s) (189 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 0 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 8 of 24 sitting(s), 2024-10-02 to 2026-11-19.

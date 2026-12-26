@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 14 December 2022, last 6 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (1121)
 
 Recorded positions (1121): “contre” 871, “pour” 239, “abstention” 11.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 863, “pour” 220, “abstention” 7; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 4, “abstention” 3, “contre” 1; religious freedom: “pour” 8, “contre” 3, “abstention” 1; surrogacy and embryology: “contre” 4, “pour” 4; prostitution and trafficking: “contre” 1; organ donation: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1106 vote(s): with their party's majority 1101, against it 5.
-With us or against us, on the 924 recorded vote(s) with a verdict: with us 73, against us 851 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 950 recorded vote(s) with a verdict: with us 73, against us 877 (80 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,7 +68,7 @@ The latest 20:
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 8 December 2026).
 - **Cross-party groups:** Gestion des déchets, économie circulaire et économie verte (Membre, since 19 December 2024); Ruralité (Membre, since 19 December 2024); Ruralité (Vice-Président, since 26 March 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Président, since 3 October 2024).
-- **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Co-rapporteur, since 10 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
+- **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Mission d’information sur la coordination entre l’État et les collectivités territoriales en matière de sécurité des personnes et des biens (Co-rapporteur, since 27 October 2026); Mission d’information sur la coordination entre l’État et les collectivités territoriales en matière de sécurité des personnes et des biens (Membre, since 27 October 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 105 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 54 of 107 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 29 of 50 sitting(s) (1 excused or with a reason given), 2025-03-18 to 2026-10-14.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 12 of 34 sitting(s) (1 excused or with a reason given), 2025-03-12 to 2026-12-07.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 31 of 32 sitting(s) (1 excused or with a reason given), 2024-10-03 to 2026-10-13.

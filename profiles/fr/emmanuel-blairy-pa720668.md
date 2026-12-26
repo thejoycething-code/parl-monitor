@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (11 January 2022 to 28 June 2022); RN
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 14 January 2022, last 23 February 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: NI (first 14 January 2022, last 23 February 2022); RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (159)
 
 Recorded positions (159): “pour” 127, “contre” 26, “abstention” 6.
 By area (every vote): abortion: “contre” 6, “pour” 2; assisted dying: “pour” 116, “contre” 19, “abstention” 5; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 147, against it 6.
-With us or against us, on the 125 recorded vote(s) with a verdict: with us 120, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 130 recorded vote(s) with a verdict: with us 125, against us 5 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 152 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 65 of 154 sitting(s) (26 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 0 of 5 sitting(s), 2026-09-29 to 2026-09-30.
 - **Groupe d'études à vocation internationale France-Syrie**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-10-07.
 - **Groupe d'études à vocation internationale sur la Biélorussie**: attended 0 of 3 sitting(s), 2025-02-11 to 2025-06-03.

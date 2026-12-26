@@ -23,19 +23,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (940)
 
 Recorded positions (940): “contre” 670, “pour” 251, “abstention” 19.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 658, “pour” 216, “abstention” 16; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 26, “contre” 9, “abstention” 3; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 920 vote(s): with their party's majority 915, against it 5.
-With us or against us, on the 708 recorded vote(s) with a verdict: with us 62, against us 646 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 741 recorded vote(s) with a verdict: with us 72, against us 669 (86 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,10 +100,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 173 of 239 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 175 of 241 sitting(s), 2024-07-20 to 2026-12-16.
 - **PO847238**: attended 4 of 33 sitting(s), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 2 of 30 sitting(s), 2025-03-20 to 2025-05-07.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 23 sitting(s), 2026-07-21 to 2026-12-08.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 25 sitting(s), 2026-07-21 to 2026-12-16.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 18 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-11-05 to 2026-01-08.
 - **Commission des affaires étrangères**: attended 5 of 5 sitting(s), 2025-04-30 to 2026-05-06.

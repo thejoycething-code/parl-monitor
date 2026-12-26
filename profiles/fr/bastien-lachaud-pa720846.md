@@ -31,14 +31,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 25 January 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 25 January 2022); LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (606)
 
 Recorded positions (606): “contre” 461, “pour” 137, “abstention” 8.
 By area (every vote): abortion: “pour” 11, “contre” 3; assisted dying: “contre” 435, “pour” 69, “abstention” 5; gender medicine and children: “pour” 1; conversion practices: “pour” 3; sex-based rights: “pour” 2; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 8, “pour” 3; religious freedom: “pour” 17, “contre” 4; marriage and family: “pour” 4; surrogacy and embryology: “pour” 30, “contre” 12, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 576 vote(s): with their party's majority 575, against it 1.
-With us or against us, on the 490 recorded vote(s) with a verdict: with us 22, against us 468 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 519 recorded vote(s) with a verdict: with us 24, against us 495 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 57 of 184 sitting(s) (58 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 5 of 55 sitting(s), 2025-02-05 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 57 of 185 sitting(s) (59 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 5 of 56 sitting(s), 2025-02-05 to 2026-12-16.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 6 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.

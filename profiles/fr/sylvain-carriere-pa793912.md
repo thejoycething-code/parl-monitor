@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (653)
 
 Recorded positions (653): “contre” 449, “pour” 190, “abstention” 14.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 423, “pour” 122, “abstention” 10; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 24, “contre” 14, “abstention” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 7, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 11, “contre” 3; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 639 vote(s): with their party's majority 639, against it 0.
-With us or against us, on the 519 recorded vote(s) with a verdict: with us 59, against us 460 (61 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 523 recorded vote(s) with a verdict: with us 62, against us 461 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,11 +64,10 @@ The latest 20:
 
 633 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (14)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 18 June 2026).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 15 January 2025); Handicap et inclusion (Membre, since 19 December 2024); Impact des changements climatiques (Membre, since 19 December 2024); Littoral (Membre, since 19 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 19 December 2024); Pauvreté, précarité, non-recours aux droits et sans-abri (Vice-Président, since 5 February 2025); Thermalisme (Membre, since 19 December 2024); Thermalisme (Secrétaire, since 11 March 2025); Tourisme et patrimoine (Membre, since 15 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 19 December 2024); Vigne, vin et œnologie (Membre, since 19 December 2024); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Secrétaire, since 17 June 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 86 of 136 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 88 of 138 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 10 of 28 sitting(s) (4 excused or with a reason given), 2024-09-18 to 2026-06-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 5 of 5 sitting(s), 2024-10-30 to 2026-11-04.

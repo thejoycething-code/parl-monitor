@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (497)
 
 Recorded positions (497): “contre” 311, “pour” 174, “abstention” 12.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 285, “pour” 108, “abstention” 9; sex-based rights: “pour” 7, “contre” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 31, “contre” 14, “abstention” 2; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 5, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 485 vote(s): with their party's majority 481, against it 4.
-With us or against us, on the 353 recorded vote(s) with a verdict: with us 53, against us 300 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 370 recorded vote(s) with a verdict: with us 63, against us 307 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -75,7 +75,7 @@ The latest 20:
 
 ## Committees and groups (19)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission chargée de l'application de l'article 26 de la Constitution (Membre suppléant, since 9 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026); Commission spéciale chargée de vérifier et d'apurer les comptes (Vice-Président, since 27 October 2026).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 28 January 2025)** (on our ground: the study group on racial and religious discrimination); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 20 December 2024); Conditions d’accueil des migrants et mineurs non accompagnés (Vice-Président, since 18 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 28 January 2025); Économie, sécurité et souveraineté numériques (Vice-Président, since 18 February 2025); Montagne (Membre, since 20 December 2024); Prisons et conditions carcérales (Membre, since 20 December 2024); Prisons et conditions carcérales (Président, since 28 January 2025); Santé mentale (Membre, since 20 December 2024); Santé mentale (Secrétaire, since 18 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil d’orientation des infrastructures (Membre titulaire, since 6 November 2024); Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
 
@@ -95,15 +95,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 128 of 213 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 129 of 217 sitting(s), 2024-07-20 to 2026-12-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 13 sitting(s), 2024-10-17 to 2026-10-29.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 4 of 8 sitting(s), 2024-10-23 to 2025-12-09.
+- **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2026-03-25 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 4 sitting(s), 2025-04-02 to 2026-06-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-12-09 to 2025-12-10.
 - **Commission des affaires sociales**: attended 2 of 3 sitting(s), 2025-04-11 to 2025-04-11.
-- **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2026-03-25 to 2026-05-20.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 1 of 1 sitting(s), 2024-12-19 to 2024-12-19.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir le droit de visite des parlementaires et des bâtonniers dans les lieux de privation de liberté**: attended 1 of 1 sitting(s), 2026-04-14 to 2026-04-14.

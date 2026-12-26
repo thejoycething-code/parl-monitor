@@ -17,11 +17,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-24; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Party history
 
@@ -32,7 +35,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (534): “nonVotant” 297, “contre” 161, “pour” 74, “abstention” 2.
 By area (every vote): abortion: “contre” 5, “pour” 4, “nonVotant” 1; assisted dying: “nonVotant” 294, “contre” 132, “pour” 36, “abstention” 2; conversion practices: “pour” 3; sex-based rights: “pour” 1; parental rights and education: “contre” 2; free speech and civil liberties: “contre” 5, “pour” 3; religious freedom: “pour” 18, “contre” 9; marriage and family: “contre” 6, “pour” 2; surrogacy and embryology: “pour” 8, “contre” 3, “nonVotant” 1; prostitution and trafficking: “contre” 2, “pour” 1; organ donation: “nonVotant” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 234 vote(s): with their party's majority 221, against it 13.
-With us or against us, on the 58 recorded vote(s) with a verdict: with us 12, against us 46 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 106 recorded vote(s) with a verdict: with us 32, against us 74 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

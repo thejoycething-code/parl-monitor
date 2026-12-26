@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (14 April 2026 to 14 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 28 April 2026, last 9 December 2026).
+- Recorded at votes in the store: RN (first 28 April 2026, last 16 December 2026).
 
 ## Votes on our ground (137)
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 80 of 104 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 106 sitting(s) (1 excused or with a reason given), 2026-05-12 to 2026-12-16.
 - **Commission des affaires sociales**: attended 3 of 6 sitting(s), 2026-04-15 to 2026-05-06.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

@@ -18,8 +18,9 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +31,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (35): “pour” 19, “contre” 13, “abstention” 3.
 By area (every vote): assisted dying: “contre” 1, “pour” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 11, “contre” 6, “abstention” 3; surrogacy and embryology: “contre” 4, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 20, against it 3.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,10 +52,10 @@ The latest 20:
 | 4 Feb 2021 | pour | AGIR-E (at the vote) | [l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3361) · bill's areas | religious freedom |
 | 4 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1781 de M. Lagarde à l'article 4 du projet de loi confortant le respect des principes de la République (première lecture).;…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3360) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | AGIR-E (at the vote) | [l'article premier ter du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3357) · bill's areas | religious freedom |
-| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas | religious freedom |
-| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 20 de Mme Genevard après l'article premier du projet de loi confortant le respect des principes de la République (première…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3352) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 3 Feb 2021 | contre | AGIR-E (at the vote) | [l'amendement n° 1613 de M. Ciotti après l'article premier du projet de loi confortant le respect des principes de la République (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3351) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 3 Feb 2021 | abstention | AGIR-E (at the vote) | [l'article premier du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3350) · bill's areas | religious freedom |
-| 4 Nov 2020 | contre | AGIR-E (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Nov 2020 | contre | AGIR-E (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 13 May 2020 | pour | LT (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

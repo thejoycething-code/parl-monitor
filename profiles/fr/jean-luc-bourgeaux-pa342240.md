@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (1 August 2020 to 1 August 2020); LR 
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 22 September 2020, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 22 September 2020, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (95)
 
 Recorded positions (95): “pour” 52, “contre” 39, “abstention” 4.
 By area (every vote): abortion: “pour” 2, “abstention” 1; assisted dying: “pour” 37, “contre” 19, “abstention” 2; conversion practices: “pour” 2; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “contre” 16, “pour” 5; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 82, against it 9.
-With us or against us, on the 47 recorded vote(s) with a verdict: with us 27, against us 20 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 58 recorded vote(s) with a verdict: with us 41, against us 17 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 123 of 286 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 124 of 289 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 11 sitting(s), 2024-10-22 to 2026-12-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 5 sitting(s), 2024-11-13 to 2024-12-04.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2026-04-08 to 2026-11-25.

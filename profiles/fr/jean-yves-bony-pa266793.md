@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (20 July 2007 to 23 July 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 28 May 2024); DR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 28 May 2024); DR (first 15 October 2024, last 15 December 2026).
 
 ## Votes on our ground (152)
 
 Recorded positions (152): “pour” 97, “contre” 45, “abstention” 10.
 By area (every vote): abortion: “contre” 5, “pour” 5; assisted dying: “pour” 76, “contre” 31, “abstention” 9; gender medicine and children: “contre” 1; conversion practices: “pour” 3; sex-based rights: “pour” 5, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 3, “pour” 1; surrogacy and embryology: “contre” 3, “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 142 vote(s): with their party's majority 138, against it 4.
-With us or against us, on the 106 recorded vote(s) with a verdict: with us 86, against us 20 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 88, against us 21 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 153 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 84 of 155 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

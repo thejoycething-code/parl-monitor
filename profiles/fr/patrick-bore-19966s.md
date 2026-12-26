@@ -13,7 +13,12 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-01-20; weak (automatic verdict, not signed off)).
+- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-06; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-07; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
@@ -24,13 +29,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (45): “contre” 27, “pour” 18.
 By area (every vote): abortion: “contre” 13, “pour” 4; assisted dying: “pour” 3; parental rights and education: “contre” 1; religious freedom: “pour” 3, “contre” 1; surrogacy and embryology: “contre” 12, “pour” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 45 vote(s): with their party's majority 45, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 29 Jun 2021 | pour | Les Républicains (at the vote) | [sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets; on: Prop…](https://www.senat.fr/scrutin-public/2020/scr2020-148.html) · bill's areas | abortion |
+| 29 Jun 2021 | pour | Les Républicains (at the vote) | [sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets; on: Prop…](https://www.senat.fr/scrutin-public/2020/scr2020-148.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 28 Jun 2021 | pour | Les Républicains (at the vote) | [sur l'amendement n° A-1, présenté en seconde délibération par le Gouvernement, à l'article 68 du projet de loi, adopté par l'Assemblée nati…](https://www.senat.fr/scrutin-public/2020/scr2020-147.html) · bill's areas | abortion |
 | 28 Jun 2021 | contre | Les Républicains (at the vote) | [sur les amendements identiques n° 198, présenté par Mme Marie-Claude Varaillas et les membres du groupe communiste républicain citoyen et é…](https://www.senat.fr/scrutin-public/2020/scr2020-146.html) · bill's areas | abortion |
 | 25 Jun 2021 | contre | Les Républicains (at the vote) | [sur l'amendement n° 2181, présenté par le Gouvernement, à l'article 68 du projet de loi, adopté par l'Assemblée nationale après engagement…](https://www.senat.fr/scrutin-public/2020/scr2020-145.html) · bill's areas | abortion |

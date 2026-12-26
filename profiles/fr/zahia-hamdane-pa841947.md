@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (359)
 
 Recorded positions (359): “contre” 246, “pour” 103, “abstention” 10.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 238, “pour” 77, “abstention” 9; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 13, “contre” 3; marriage and family: “pour” 6, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 349 vote(s): with their party's majority 348, against it 1.
-With us or against us, on the 286 recorded vote(s) with a verdict: with us 40, against us 246 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 280 recorded vote(s) with a verdict: with us 36, against us 244 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 157 of 230 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 158 of 232 sitting(s), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 14 of 38 sitting(s), 2024-10-15 to 2026-12-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 4 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des affaires économiques**: attended 2 of 6 sitting(s), 2024-11-20 to 2025-12-03.

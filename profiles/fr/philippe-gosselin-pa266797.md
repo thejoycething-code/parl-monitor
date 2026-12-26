@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 October 2012, last 24 June 2014); LES-REP (first 16 December 2015, last 11 October 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 27 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 30 May 2024); DR (first 15 October 2024, last 16 December 2026).
 
-## Votes on our ground (453)
+## Votes on our ground (484)
 
-Recorded positions (453): “pour” 279, “contre” 133, “abstention” 41.
-By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 99, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 4, “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 9, “contre” 2; religious freedom: “pour” 4, “contre” 3; marriage and family: “abstention” 2, “pour” 2, “contre” 1; surrogacy and embryology: “contre” 17, “pour” 10, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 409 vote(s): with their party's majority 404, against it 5.
-With us or against us, on the 270 recorded vote(s) with a verdict: with us 255, against us 15 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (484): “pour” 300, “contre” 143, “abstention” 41.
+By area (every vote): abortion: “contre” 10, “pour” 2, “abstention” 1; assisted dying: “pour” 248, “contre” 101, “abstention” 37; sex-based rights: “pour” 2; parental rights and education: “pour” 23, “contre” 3, “abstention” 1; free speech and civil liberties: “pour” 9, “contre” 2; religious freedom: “pour” 4, “contre” 3; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 20, “pour” 13, “abstention” 1; prostitution and trafficking: “contre” 2, “pour” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 440 vote(s): with their party's majority 434, against it 6.
+With us or against us, on the 292 recorded vote(s) with a verdict: with us 273, against us 19 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +63,7 @@ The latest 20:
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 115 de M. Bentz à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7481) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 115 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 1370 de M. de Lépinau à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: F…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7480) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 1370 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-433 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+464 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (4)
 
@@ -115,7 +115,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 104 of 215 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 104 of 221 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s) (33 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s) (17 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 1 of 47 sitting(s) (5 excused or with a reason given), 2026-02-18 to 2026-07-08.

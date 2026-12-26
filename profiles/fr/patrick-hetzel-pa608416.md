@@ -19,23 +19,24 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 
 - abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (1 item point the other way)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (100 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 19 February 2015); LES-REP (first 15 July 2015, last 6 April 2016); LR (first 4 July 2017, last 24 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); R-UMP (first 11 December 2012, last 11 December 2012); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 24 February 2022); LR (first 12 July 2022, last 7 June 2024); DR (first 8 October 2024, last 16 December 2026).
 
-## Votes on our ground (1415)
+## Votes on our ground (1428)
 
-Recorded positions (1415): “pour” 971, “contre” 385, “abstention” 59.
-By area (every vote): abortion: “contre” 13, “pour” 7, “abstention” 1; assisted dying: “pour” 888, “contre” 261, “abstention” 48; gender medicine and children: “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “pour” 10, “contre” 5; religious freedom: “contre” 31, “pour” 17, “abstention” 7; marriage and family: “contre” 11, “pour” 5; surrogacy and embryology: “contre” 72, “pour” 47, “abstention” 2; prostitution and trafficking: “pour” 2, “abstention” 1; organ donation: “pour” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1317 vote(s): with their party's majority 1307, against it 10.
-With us or against us, on the 961 recorded vote(s) with a verdict: with us 918, against us 43 (82 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1428): “pour” 978, “contre” 391, “abstention” 59.
+By area (every vote): abortion: “contre” 13, “pour” 7, “abstention” 1; assisted dying: “pour” 888, “contre” 262, “abstention” 48; gender medicine and children: “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 6, “contre” 3; free speech and civil liberties: “pour” 10, “contre” 5; religious freedom: “contre” 31, “pour” 17, “abstention” 7; marriage and family: “contre” 13, “pour” 6; surrogacy and embryology: “contre” 74, “pour” 48, “abstention” 2; prostitution and trafficking: “pour” 2, “abstention” 1, “contre” 1; organ donation: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1330 vote(s): with their party's majority 1319, against it 11.
+With us or against us, on the 1081 recorded vote(s) with a verdict: with us 1031, against us 50 (202 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 | 27 Jun 2026 | contre | DR (at the vote) | [l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7818) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DR (at the vote) | [l'amendement n° 1 de M. Philippe Vigier à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7817) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-1395 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1408 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (7)
 
@@ -103,7 +104,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 74 of 171 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 75 of 177 sitting(s) (1 excused or with a reason given), 2024-09-04 to 2026-12-17.
 - **Commission des affaires sociales**: attended 45 of 54 sitting(s), 2025-02-19 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 3 sitting(s), 2024-07-20 to 2025-05-28.

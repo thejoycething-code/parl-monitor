@@ -18,19 +18,23 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 5 February 2013, last 10 February 2016); SER (first 21 June 2016, last 21 June 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); NI (first 12 July 2022, last 26 July 2022); LIOT (first 4 October 2022, last 4 June 2024).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 12 September 2018, last 23 February 2022); NI (first 12 July 2022, last 26 July 2022); LIOT (first 4 October 2022, last 4 June 2024).
 
-## Votes on our ground (47)
+## Votes on our ground (54)
 
-Recorded positions (47): “pour” 27, “contre” 14, “abstention” 6.
-By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 3, “abstention” 2, “pour” 2; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “contre” 5, “pour” 4, “abstention” 2; marriage and family: “abstention” 1, “pour” 1; surrogacy and embryology: “pour” 10, “contre” 4; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 36 vote(s): with their party's majority 33, against it 3.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 1, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (54): “pour” 30, “contre” 18, “abstention” 6.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 6, “pour” 3, “abstention” 2; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “contre” 5, “pour” 4, “abstention” 2; marriage and family: “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 10, “contre” 5; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 43 vote(s): with their party's majority 39, against it 4.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 6, against us 17 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +47,7 @@ The latest 20:
 | 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 7 Mar 2023 | pour | LIOT (at the vote) | [l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à étendre le champ d'application de la peine complémentai…](https://www.assemblee-nationale.fr/dyn/16/scrutins/1127) · bill's areas · their vote meant: to adopt amendment 4 to the text “l'amendement n° 4 de Mme Regol à l'article unique de la proposition de loi visant à…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 24 Nov 2022 | pour | LIOT (at the vote) | [l'ensemble de la proposition de loi constitutionnelle visant à protéger et à garantir le droit fondamental à l'interruption volontaire de g…](https://www.assemblee-nationale.fr/dyn/16/scrutins/629) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote approved the whole constitutional bill that would protect and guarantee abortion and contraception as fundamental rights (read by the free session judge) | abortion, tier 1 |
-| 24 Nov 2022 | pour | LIOT (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · their vote meant: a Pour vote adopted amendment 231 by M. Balanant and identical amendments, which redraft the whole constitutional bill (read by the free session judge) | abortion, tier 1 |
+| 24 Nov 2022 | pour | LIOT (at the vote) | [l'amendement n° 231 de rédaction globale de M. Balanant et l'amendement identique suivant à l'article unique de la proposition de loi const…](https://www.assemblee-nationale.fr/dyn/16/scrutins/628) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Pour vote adopted amendment 231 by M. Balanant and identical amendments, which redraft the whole constitutional bill (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | pour | LIOT (at the vote) | [le sous-amendement n° 588 de Mme Battistel à l'amendement n° 231 de rédaction globale de M. Balanant et à l'amendement identique suivant à…](https://www.assemblee-nationale.fr/dyn/16/scrutins/627) · their vote meant: a Pour vote adopted sub-amendment 588 by Mme Battistel, which changes M. Balanant's amendment 231 redrafting the whole bill (read by the free session judge) | abortion, tier 1 |
 | 24 Nov 2022 | contre | LIOT (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article unique de la proposition de loi constitut…](https://www.assemblee-nationale.fr/dyn/16/scrutins/626) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Contre vote opposed deleting that article, so the bill's single article stayed in place (read by the free session judge) | abortion, tier 1 |
 | 23 Feb 2022 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting pour gave final approval to the bill strengthening the right to abortion as a whole (read by the free session judge) | abortion, tier 1 |
@@ -57,7 +61,7 @@ The latest 20:
 | 9 Jun 2021 | pour | SOC (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3804) · their vote meant: voting Pour adopted article 14 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 8 Jun 2021 | pour | SOC (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Pour adopted article 2 of the bioethics bill on its second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-27 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

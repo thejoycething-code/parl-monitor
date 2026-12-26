@@ -16,22 +16,26 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-03-17; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 3 July 2012, last 8 March 2016); SER (first 21 June 2016, last 22 November 2016).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (2)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): surrogacy and embryology: “abstention” 1.
+Recorded positions (2): “abstention” 1, “pour” 1.
+By area (every vote): assisted dying: “pour” 1; surrogacy and embryology: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 21 Jun 2016 | abstention | SER (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) | surrogacy and embryology, tier 1 |
+| 17 Mar 2015 | pour | SRC (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 ## Notes
 

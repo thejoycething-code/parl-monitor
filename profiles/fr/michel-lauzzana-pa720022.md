@@ -21,21 +21,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-04; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 14 January 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 14 January 2022); RE (first 12 July 2022, last 6 June 2024); EPR (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1076)
 
 Recorded positions (1076): “contre” 903, “pour” 162, “abstention” 11.
 By area (every vote): abortion: “contre” 3, “pour” 2; assisted dying: “contre” 856, “pour” 135, “abstention” 11; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 2; free speech and civil liberties: “contre” 32, “pour” 5; religious freedom: “pour” 6, “contre” 4; marriage and family: “contre” 2; surrogacy and embryology: “pour” 8, “contre” 4; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1063 vote(s): with their party's majority 1029, against it 34.
-With us or against us, on the 867 recorded vote(s) with a verdict: with us 74, against us 793 (63 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 897 recorded vote(s) with a verdict: with us 78, against us 819 (93 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 171 of 243 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 173 of 245 sitting(s), 2024-07-20 to 2026-12-16.
 - **PO847238**: attended 10 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 28 sitting(s), 2025-03-18 to 2025-07-02.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 4 sitting(s), 2026-04-01 to 2026-04-15.

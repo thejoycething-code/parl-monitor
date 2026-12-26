@@ -17,25 +17,30 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-04; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 25 September 2012, last 5 May 2015); LES-REP (first 15 July 2015, last 27 June 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 28 May 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 4 June 2024).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 24 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 28 May 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 23 February 2022); LIOT (first 12 July 2022, last 4 June 2024).
 
-## Votes on our ground (22)
+## Votes on our ground (28)
 
-Recorded positions (22): “pour” 11, “contre” 7, “abstention” 4.
-By area (every vote): abortion: “pour” 2, “abstention” 1, “contre” 1; assisted dying: “contre” 4; sex-based rights: “pour” 4; free speech and civil liberties: “pour” 3; religious freedom: “abstention” 2, “pour” 1; surrogacy and embryology: “contre” 2, “abstention” 1, “pour” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 17, against it 0.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (28): “pour” 13, “contre” 11, “abstention” 4.
+By area (every vote): abortion: “pour” 2, “abstention” 1, “contre” 1; assisted dying: “contre” 4; sex-based rights: “pour” 4; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “abstention” 2, “pour” 1; marriage and family: “contre” 2; surrogacy and embryology: “contre” 3, “pour” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 10, against us 5 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) | assisted dying, tier 2 |
+| 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 925 de Mme Frédérique Meunier à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (pr…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4042) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 63 de Mme Dogor-Such à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4041) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 Jun 2024 | contre | LIOT (at the vote) | [l'amendement n° 387 de Mme Genevard et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des ma…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4040) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jan 2024 | pour | LIOT (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
@@ -46,7 +51,7 @@ The latest 20:
 | 8 Jun 2021 | contre | UDI\_I (at the vote) | [l'article 2 du projet de loi relatif à la bioéthique (nouvelle lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3801) · their vote meant: voting Contre opposed adopting article 2, leaving that article as it stood (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | abstention | UDI\_I (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | UDI\_I (at the vote) | [l'amendement n° 1007 de M. David Habib à l'article 18 du projet de loi confortant le respect des principes de la République (première lectu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3384) · bill's areas | religious freedom |
-| 4 Nov 2020 | pour | UDI\_I (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: to adopt amendment 130 to the text “l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Nov 2020 | pour | UDI\_I (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 130 to the text “l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 8 Oct 2020 | contre | UDI\_I (at the vote) | [l'article 1er de la proposition de loi visant à renforcer le droit à l'avortement (première lecture).; on: Renforcement du droit à l'avorte…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2948) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Contre meant rejecting article 1, so it would not stand as part of the bill (read by the free session judge) | abortion, tier 1 |
 | 8 Oct 2020 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Pour meant backing Mme Ménard's amendment to delete article 1 of the bill strengthening the right to abortion, and the identical amendments that follow (read by the free session judge) | abortion, surrogacy and embryology, tier 1 |
 | 13 May 2020 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -56,7 +61,7 @@ The latest 20:
 | 15 Oct 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | contre | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Contre meant opposing approval of the whole bioethics bill at its first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+8 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

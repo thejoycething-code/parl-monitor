@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 November 2025, last 10 December 2026).
+- Recorded at votes in the store: HOR (first 13 November 2025, last 16 December 2026).
 
 ## Votes on our ground (370)
 
 Recorded positions (370): “pour” 206, “contre” 134, “abstention” 30.
 By area (every vote): assisted dying: “pour” 194, “contre” 101, “abstention” 30; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 3; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “contre” 10, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 290 vote(s): with their party's majority 185, against it 105.
-With us or against us, on the 305 recorded vote(s) with a verdict: with us 222, against us 83 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 300 recorded vote(s) with a verdict: with us 222, against us 78 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 53 of 76 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 55 of 78 sitting(s) (4 excused or with a reason given), 2025-11-19 to 2026-12-16.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 3 of 33 sitting(s) (1 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **Commission des affaires économiques**: attended 5 of 6 sitting(s), 2026-05-04 to 2026-11-09.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: UMP (25 July 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (194)
 
 Recorded positions (194): “pour” 142, “contre” 47, “abstention” 5.
 By area (every vote): abortion: “pour” 5, “abstention” 1, “contre” 1; assisted dying: “pour” 125, “contre” 27, “abstention” 4; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 16, “pour” 3; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 189 vote(s): with their party's majority 188, against it 1.
-With us or against us, on the 153 recorded vote(s) with a verdict: with us 143, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 156 recorded vote(s) with a verdict: with us 148, against us 8 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -106,7 +106,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 117 of 274 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires économiques**: attended 118 of 277 sitting(s) (13 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 9 of 10 sitting(s) (1 excused or with a reason given), 2025-02-05 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 3 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 5 sitting(s), 2025-09-09 to 2026-10-21.

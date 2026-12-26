@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (290)
 
 Recorded positions (290): “contre” 192, “pour” 93, “abstention” 5.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 185, “pour” 66, “abstention” 4; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 8, “contre” 4; religious freedom: “pour” 8; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 285 vote(s): with their party's majority 283, against it 2.
-With us or against us, on the 235 recorded vote(s) with a verdict: with us 34, against us 201 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 237 recorded vote(s) with a verdict: with us 35, against us 202 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 133 of 212 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-07.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 139 of 218 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 14 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 26 of 44 sitting(s), 2026-01-22 to 2026-06-09.

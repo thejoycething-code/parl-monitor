@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (205)
 
 Recorded positions (205): “contre” 140, “pour” 62, “abstention” 3.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 133, “pour” 47, “abstention” 2; sex-based rights: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; religious freedom: “pour” 4, “contre” 1; marriage and family: “contre” 2, “pour” 2; surrogacy and embryology: “pour” 4, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 202 vote(s): with their party's majority 201, against it 1.
-With us or against us, on the 187 recorded vote(s) with a verdict: with us 33, against us 154 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 182 recorded vote(s) with a verdict: with us 29, against us 153 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,11 +61,10 @@ The latest 20:
 
 185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (8)
 
 - **Committees:** Commission des affaires économiques (Membre, since 10 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant (Membre titulaire, since 7 December 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 10 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 10 February 2025); Vie associative, éducation populaire et bénévolat (Membre, since 10 February 2025); Villes et banlieues (Membre, since 10 February 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
 - **Other bodies:** Conseil national des politiques de lutte contre la pauvreté et l'exclusion sociale (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 111 of 267 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 111 of 270 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires sociales**: attended 9 of 11 sitting(s), 2025-05-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 9 of 10 sitting(s), 2024-11-04 to 2026-11-04.

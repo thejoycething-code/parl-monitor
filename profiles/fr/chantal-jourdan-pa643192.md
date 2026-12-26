@@ -28,14 +28,14 @@ Group spells, as the source dates them: SOC (3 August 2020 to 21 June 2022); NI 
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 15 September 2020, last 26 January 2022); SOC (first 19 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 15 September 2020, last 26 January 2022); SOC (first 19 July 2022, last 13 March 2024); SOC-A (first 20 October 2023, last 3 June 2024); SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (578)
 
 Recorded positions (578): “contre” 428, “pour” 138, “abstention” 12.
 By area (every vote): abortion: “pour” 7, “contre” 3, “abstention” 1; assisted dying: “contre” 416, “pour” 104, “abstention” 9; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 7, “contre” 3, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 13, “contre” 5; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 563 vote(s): with their party's majority 558, against it 5.
-With us or against us, on the 486 recorded vote(s) with a verdict: with us 50, against us 436 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 486 recorded vote(s) with a verdict: with us 47, against us 439 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 68 of the bill on responding to sexual and sexist violence against women and children as it stood, without amendment 684 (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 104 of 143 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 106 of 145 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 16 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2024-10-24 to 2026-06-10.
 - **Commission des affaires économiques**: attended 15 of 22 sitting(s), 2024-09-24 to 2026-06-03.
@@ -103,6 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-06-03 to 2025-06-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-11-12 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-05-13 to 2025-05-13.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale**: attended 0 of 1 sitting(s), 2026-12-15 to 2026-12-15.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 1 sitting(s), 2024-10-03 to 2024-10-03.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

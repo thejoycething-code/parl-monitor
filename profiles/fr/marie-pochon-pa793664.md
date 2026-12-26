@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 30 May 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (91)
 
 Recorded positions (91): “pour” 47, “contre” 33, “abstention” 11.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “pour” 22, “contre” 17, “abstention” 11; free speech and civil liberties: “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 1; surrogacy and embryology: “contre” 11, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 80 vote(s): with their party's majority 80, against it 0.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 15, against us 33 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 45 recorded vote(s) with a verdict: with us 11, against us 34 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,9 +63,9 @@ The latest 20:
 
 71 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (30)
+## Committees and groups (31)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 11 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 11 November 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 11 November 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 11 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale (Membre titulaire, since 11 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 20 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 15 January 2025); Conditions d’accueil des migrants et mineurs non accompagnés (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Eau et biodiversité (Membre, since 15 January 2025); Élevage et pastoralisme (Membre, since 15 January 2025); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Forêt et filière bois (Membre, since 15 January 2025); Forêt et filière bois (Secrétaire, since 18 February 2025); Groupe d’études à vocation internationale Corée du Nord (Membre, since 20 February 2025); Groupe d'études à vocation internationale France-Syrie (Membre, since 5 February 2025); Groupe d'études à vocation internationale France-Syrie (Vice-Président, since 5 February 2025); Impact des changements climatiques (Membre, since 15 January 2025); Kurdes (Membre, since 15 January 2025); Kurdes (Secrétaire, since 5 March 2025); Langues et cultures régionales (Membre, since 15 January 2025); Langues et cultures régionales (Vice-Président, since 12 February 2025); Montagne (Membre, since 15 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 15 January 2025); Ruralité (Membre, since 15 January 2025); Ruralité (Vice-Président, since 26 March 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 15 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Secrétaire, since 4 March 2025); Vigne, vin et œnologie (Membre, since 15 January 2025).
 - **Other bodies:** Comité de pilotage de l'Observatoire de la formation des prix et des marges des produits alimentaires (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Commission supérieure du numérique et des postes (Membre titulaire, since 27 November 2024).
 
@@ -113,7 +113,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 83 of 137 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 85 of 139 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 27 of 34 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-12-02.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 12 sitting(s), 2024-10-28 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 9 sitting(s), 2025-03-03 to 2026-07-08.

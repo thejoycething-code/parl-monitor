@@ -19,18 +19,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-09-24; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 25 January 2022); RE (first 12 July 2022, last 14 May 2024); DEM (first 28 October 2024, last 10 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 25 January 2022); RE (first 12 July 2022, last 14 May 2024); DEM (first 28 October 2024, last 16 December 2026).
 
 ## Votes on our ground (25)
 
 Recorded positions (25): “pour” 14, “contre” 10, “abstention” 1.
 By area (every vote): assisted dying: “pour” 10, “contre” 5; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 16, against it 8.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 15, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 84 of 235 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 85 of 237 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-10-21 to 2026-06-10.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 3 sitting(s), 2025-04-30 to 2026-02-04.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

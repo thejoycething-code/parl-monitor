@@ -13,18 +13,24 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-28; weak (automatic verdict, not signed off)).
+- assisted dying (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 years ago; strong (recorded vote, signed reading)).
+- marriage and family (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-06; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-07; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: SER (first 4 October 2006, last 22 February 2017); RDPI (first 4 July 2017, last 30 September 2021).
 
-## Votes on our ground (177)
+## Votes on our ground (188)
 
-Recorded positions (177): “contre” 102, “pour” 62, “abstention” 13.
-By area (every vote): abortion: “contre” 11, “pour” 9, “abstention” 4; assisted dying: “contre” 5, “pour” 4, “abstention” 1; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “abstention” 1, “pour” 1; religious freedom: “contre” 8, “abstention” 2, “pour” 2; marriage and family: “contre” 35, “pour” 11; surrogacy and embryology: “contre” 35, “pour” 28, “abstention” 3; prostitution and trafficking: “contre” 6, “abstention” 2, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 164 vote(s): with their party's majority 159, against it 5.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (188): “contre” 108, “pour” 67, “abstention” 13.
+By area (every vote): abortion: “contre” 14, “pour” 10, “abstention” 4; assisted dying: “contre” 5, “pour” 4, “abstention” 1; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 9, “pour” 3, “abstention” 2; marriage and family: “contre” 35, “pour” 11; surrogacy and embryology: “contre” 35, “pour” 28, “abstention” 3; prostitution and trafficking: “contre” 7, “abstention” 2, “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 175 vote(s): with their party's majority 170, against it 5.
+With us or against us, on the 91 recorded vote(s) with a verdict: with us 22, against us 69 (90 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +57,7 @@ The latest 20:
 | 12 Apr 2021 | contre | RDPI (at the vote) | [sur l'amendement n° 285 rectifié bis, présenté par Mme Valérie Boyer et plusieurs de ses collègues, tendant à modifier l'intitulé du projet…](https://www.senat.fr/scrutin-public/2020/scr2020-111.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 12 Apr 2021 | contre | RDPI (at the vote) | [sur l'amendement n° 232 rectifié quater, présenté par M. Stéphane Artano et plusieurs de ses collègues, à l'article 47 du projet de loi, ad…](https://www.senat.fr/scrutin-public/2020/scr2020-107.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

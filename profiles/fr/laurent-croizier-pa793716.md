@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (131)
 
 Recorded positions (131): “contre” 110, “pour” 18, “abstention” 3.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 90, “pour” 10, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 8, “pour” 4; religious freedom: “contre” 7, “pour” 1; marriage and family: “abstention” 1; prostitution and trafficking: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 126, against it 1.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 12, against us 62 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 89 recorded vote(s) with a verdict: with us 20, against us 69 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 102 of 208 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 103 of 211 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 11 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 10 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 8 sitting(s), 2025-06-18 to 2026-07-15.

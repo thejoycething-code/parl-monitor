@@ -19,16 +19,18 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: RDSE (first 4 October 2006, last 24 July 2014).
 
-## Votes on our ground (71)
+## Votes on our ground (73)
 
-Recorded positions (71): “nonVotant” 28, “contre” 25, “pour” 14, “abstention” 4.
-By area (every vote): sex-based rights: “pour” 3, “abstention” 1, “contre” 1, “nonVotant” 1; religious freedom: “pour” 1; marriage and family: “nonVotant” 27, “contre” 11, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 13, “pour” 7, “abstention” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 39, against it 0.
+Recorded positions (73): “nonVotant” 28, “contre” 26, “pour” 15, “abstention” 4.
+By area (every vote): abortion: “contre” 1; sex-based rights: “pour” 3, “abstention” 1, “contre” 1, “nonVotant” 1; free speech and civil liberties: “pour” 1; religious freedom: “pour” 1; marriage and family: “nonVotant” 27, “contre” 11, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 13, “pour” 7, “abstention” 2; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 40, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 2, against us 13 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 17 Apr 2014 | contre | RDSE (at the vote) | [sur l'amendement n° 13 rectifié quater, présenté par M. Jean-Jacques Hyest et plusieurs de ses collègues, tendant à supprimer l'article 5 q…](https://www.senat.fr/scrutin-public/2013/scr2013-167.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 270 rectifié, présenté par M. Bruno Retaillea et plusieurs de ses collègues, à l'article 4 bis du projet de loi, adopté…](https://www.senat.fr/scrutin-public/2012/scr2012-162.html) | marriage and family, tier 2 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 75 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-161.html) | marriage and family, tier 2 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 69 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-160.html) | marriage and family, tier 2 |
@@ -37,20 +39,19 @@ The latest 20:
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 71 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement Populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-157.html) | marriage and family, tier 2 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 39 rectifié bis, présenté par M. Patrice Gélard et les membres du groupe Union pour un Mouvement Populaire et sur l'ame…](https://www.senat.fr/scrutin-public/2012/scr2012-156.html) | marriage and family, tier 2 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'article 3 du projet de loi, adopté par l'Assemblée nationale, ouvrant le mariage aux couples de personnes de même sexe](https://www.senat.fr/scrutin-public/2012/scr2012-155.html) | marriage and family, tier 2 |
-| 11 Apr 2013 | contre | RDSE (at the vote) | [sur l'amendement n° 172 rectifié ter, présenté par M. François Zocchetto et plusieurs de ses collègues, à l'article 3 du projet de loi, ado…](https://www.senat.fr/scrutin-public/2012/scr2012-154.html) | marriage and family, tier 2 |
+| 11 Apr 2013 | contre | RDSE (at the vote) | [sur l'amendement n° 172 rectifié ter, présenté par M. François Zocchetto et plusieurs de ses collègues, à l'article 3 du projet de loi, ado…](https://www.senat.fr/scrutin-public/2012/scr2012-154.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 11 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'article 2 du projet de loi, adopté par l'Assemblée nationale, ouvrant le mariage aux couples de personnes de même sexe](https://www.senat.fr/scrutin-public/2012/scr2012-153.html) | marriage and family, tier 2 |
 | 10 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 174 rectifié ter, présenté par M. François Zocchetto et plusieurs de ses collègues et l'amendement n° 210 rectifié, pré…](https://www.senat.fr/scrutin-public/2012/scr2012-152.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'article 1er bis A du projet de loi, adopté par l'Assemblée nationale, ouvrant le mariage aux couples de personnes de même sexe](https://www.senat.fr/scrutin-public/2012/scr2012-151.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 84 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-150.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 16 rectifié bis, présenté par M. Patrice Gélard et les membres du groupe Union pour un Mouvement Populaire, tendant à s…](https://www.senat.fr/scrutin-public/2012/scr2012-149.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'article 1er du projet de loi, adopté par l'Assemblée nationale, ouvrant le mariage aux couples de personnes de même sexe](https://www.senat.fr/scrutin-public/2012/scr2012-148.html) | marriage and family, tier 2 |
-| 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 15 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-147.html) | marriage and family, tier 2 |
+| 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 15 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-147.html) | marriage and family, tier 1 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 204 rectifié, présenté par MM. Alain Milon et Louis Pinton, à l'article 1er du projet de loi, adopté par l'Assemblée na…](https://www.senat.fr/scrutin-public/2012/scr2012-146.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 14 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un Mouvement populaire, MM. Philippe…](https://www.senat.fr/scrutin-public/2012/scr2012-145.html) | marriage and family, tier 2 |
 | 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 13 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un mouvement populaire, et MM. Philip…](https://www.senat.fr/scrutin-public/2012/scr2012-144.html) | marriage and family, tier 2 |
-| 9 Apr 2013 | nonVotant | RDSE (at the vote) | [sur l'amendement n° 12 rectifié bis, présenté par M. Patrice Gélard, les membres du groupe Union pour un mouvement populaire, et MM. Philip…](https://www.senat.fr/scrutin-public/2012/scr2012-143.html) | marriage and family, tier 2 |
 
-51 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+53 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 28 May 2024); HOR (first 14 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 28 May 2024); HOR (first 14 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (125)
 
 Recorded positions (125): “contre” 72, “pour” 43, “abstention” 10.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 33, “pour” 32, “abstention” 10; free speech and civil liberties: “contre” 6, “pour” 5; marriage and family: “contre” 32, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 114 vote(s): with their party's majority 107, against it 7.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 26, against us 43 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 26, against us 44 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 51 of 191 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 51 of 192 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 7 of 10 sitting(s), 2025-03-12 to 2026-03-30.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s), 2024-10-09 to 2024-10-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 1 sitting(s), 2025-04-08 to 2025-04-08.

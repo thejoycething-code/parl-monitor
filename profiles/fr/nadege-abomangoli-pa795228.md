@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (419)
 
 Recorded positions (419): “contre” 274, “pour” 116, “nonVotant” 25, “abstention” 4.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 259, “pour” 61, “nonVotant” 25, “abstention” 4; sex-based rights: “pour” 6; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 21, “contre” 2; surrogacy and embryology: “contre” 5; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 390 vote(s): with their party's majority 389, against it 1.
-With us or against us, on the 307 recorded vote(s) with a verdict: with us 22, against us 285 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 308 recorded vote(s) with a verdict: with us 21, against us 287 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -126,11 +126,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 40 of 176 sitting(s) (133 excused or with a reason given), 2024-09-11 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 41 of 178 sitting(s) (134 excused or with a reason given), 2024-09-11 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 7 of 52 sitting(s), 2025-12-18 to 2026-04-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 1 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 2 of 20 sitting(s), 2025-10-07 to 2026-10-27.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 2 of 21 sitting(s), 2025-10-07 to 2026-12-15.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission des affaires culturelles et de l'éducation**: attended 3 of 11 sitting(s) (6 excused or with a reason given), 2024-10-09 to 2026-10-21.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 9 sitting(s), 2025-06-18 to 2025-07-03.

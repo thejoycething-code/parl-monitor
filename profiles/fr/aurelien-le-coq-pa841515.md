@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (170)
 
 Recorded positions (170): “contre” 98, “pour” 71, “abstention” 1.
 By area (every vote): assisted dying: “contre” 95, “pour” 31, “abstention” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 9, “contre” 2; marriage and family: “pour” 29.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 169 vote(s): with their party's majority 168, against it 1.
-With us or against us, on the 119 recorded vote(s) with a verdict: with us 15, against us 104 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 114 recorded vote(s) with a verdict: with us 11, against us 103 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 151 de M. Clouet et l'amendement identique suivant de rétablissement de l'article 20 sexies (supprimé) de la proposition de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5509) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 151 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 162 (rect.) de M. Clouet à l'article 20 bis A de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5508) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 162 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'article 19 de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5507) · **watched** · their vote meant: to adopt article 19 of DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 18 Feb 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de Mme Dombre Coste et les amendements identiques suivants à l'article 19 de la proposition de loi visant à garantir l'ég…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5506) · **watched** · their vote meant: to adopt amendment 7 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 17 Feb 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visant à garantir l'égal accès de tous à l'accompagn…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5479) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | pour | LFI-NFP (at the vote) | [le sous-amendement n° 229 de Mme Dombre Coste à l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visa…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5478) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 229 to DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 17 Feb 2026 | contre | LFI-NFP (at the vote) | [le sous-amendement n° 222 de Mme Pollet à l'amendement n° 219 du Gouvernement à l'article 10 (supprimé) de la proposition de loi visant à g…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5477) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 5 November 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -90,12 +90,12 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires économiques**: attended 4 of 12 sitting(s), 2025-01-22 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2024-11-20 to 2025-10-08.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-20 to 2026-10-28.
+- **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s), 2025-03-12 to 2025-03-12.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2024-10-30 to 2024-10-30.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 1 sitting(s), 2025-05-13 to 2025-05-13.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2024**: attended 1 of 1 sitting(s), 2024-12-03 to 2024-12-03.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances de fin de gestion pour 2025**: attended 1 of 1 sitting(s), 2025-11-27 to 2025-11-27.
-- 2 more body(ies) in the store.
+- 3 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

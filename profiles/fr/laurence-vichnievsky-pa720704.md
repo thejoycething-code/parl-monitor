@@ -16,7 +16,8 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- religious freedom (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 1 rest on speech readings.
 
 ## Party history
 
@@ -27,7 +28,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (47): “contre” 22, “pour” 22, “abstention” 3.
 By area (every vote): abortion: “abstention” 1, “contre” 1, “pour” 1; assisted dying: “pour” 2, “contre” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 16, “pour” 15, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 39, against it 5.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 1, against us 9 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,8 +43,8 @@ The latest 20:
 | 24 Feb 2022 | pour | DEM (at the vote) | [l'ensemble de la proposition de loi relative au choix du nom issu de la filiation (lecture définitive).; on: Garantir l’égalité et la liber…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4419) · their vote meant: voting pour gave final approval to the bill guaranteeing equality and freedom in assigning and choosing a child's surname by parentage (read by the free session judge) | marriage and family, tier 1 |
 | 23 Feb 2022 | contre | DEM (at the vote) | [l'ensemble de la proposition de loi visant à renforcer le droit à l'avortement (lecture définitive).; on: Renforcement du droit à l'avortem…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4414) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting contre opposed final approval of the bill strengthening the right to abortion as a whole (read by the free session judge) | abortion, tier 1 |
 | 30 Nov 2021 | abstention | DEM (at the vote) | [l'article premier de la proposition de loi visant à renforcer le droit à l'avortement (deuxième lecture).; on: Renforcement du droit à l'av…](https://www.assemblee-nationale.fr/dyn/15/scrutins/4199) | abortion, tier 1 |
-| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
-| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas · **against their party's majority** (derived from the roll call) | religious freedom |
+| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 408 de Mme Genevard et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3861) · bill's areas · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 224 de Mme Lorho et les amendements identiques suivants à l'article 2 quater du projet de loi confortant le respect des pri…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3860) · bill's areas · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | contre | DEM (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | contre | DEM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (lecture définitive).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/3855) · **against their party's majority** (derived from the roll call) · their vote meant: voting No opposed final approval of the whole bioethics bill at its definitive reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |

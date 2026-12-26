@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (26 April 2026 to 26 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 5 May 2026, last 9 December 2026).
+- Recorded at votes in the store: RN (first 5 May 2026, last 16 December 2026).
 
 ## Votes on our ground (69)
 
@@ -78,7 +78,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 24 of 71 sitting(s), 2026-04-27 to 2026-12-07.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 25 of 77 sitting(s), 2026-04-27 to 2026-12-17.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2026-06-03 to 2026-10-13.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2026-06-10 to 2026-06-10.

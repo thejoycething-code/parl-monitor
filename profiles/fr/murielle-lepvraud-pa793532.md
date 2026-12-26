@@ -21,7 +21,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (475)
 
 Recorded positions (475): “contre” 333, “pour” 132, “abstention” 10.
 By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 326, “pour” 101, “abstention” 9; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 6, “contre” 1; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “abstention” 1, “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 464 vote(s): with their party's majority 464, against it 0.
-With us or against us, on the 392 recorded vote(s) with a verdict: with us 40, against us 352 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 388 recorded vote(s) with a verdict: with us 38, against us 350 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 49 of 92 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 51 of 94 sitting(s) (3 excused or with a reason given), 2025-01-29 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 34 of 70 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-11-25.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 16 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 4 of 24 sitting(s), 2026-06-09 to 2026-12-09.

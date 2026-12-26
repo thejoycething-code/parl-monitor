@@ -21,18 +21,19 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-30; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (386)
 
 Recorded positions (386): “contre” 272, “pour” 104, “abstention” 10.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 237, “pour” 87, “abstention” 8; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 32, “pour” 9, “abstention” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 371 vote(s): with their party's majority 355, against it 16.
-With us or against us, on the 260 recorded vote(s) with a verdict: with us 50, against us 210 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 276 recorded vote(s) with a verdict: with us 58, against us 218 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -103,9 +104,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 84 of 206 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 84 of 209 sitting(s) (20 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s) (1 excused or with a reason given), 2025-06-24 to 2026-02-11.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 12 of 44 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-10-27.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 12 of 45 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 11 sitting(s), 2025-06-18 to 2026-10-29.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2024-11-20 to 2025-06-18.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 1 of 10 sitting(s) (1 excused or with a reason given), 2025-03-11 to 2025-04-08.

@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 14 December 2026).
 
 ## Votes on our ground (507)
 
 Recorded positions (507): “contre” 380, “pour” 105, “abstention” 22.
 By area (every vote): abortion: “pour” 4; assisted dying: “contre” 376, “pour” 96, “abstention” 20; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 4, “abstention” 1, “pour” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 485 vote(s): with their party's majority 482, against it 3.
-With us or against us, on the 434 recorded vote(s) with a verdict: with us 40, against us 394 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 431 recorded vote(s) with a verdict: with us 38, against us 393 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -121,7 +121,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 88 of 286 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 88 of 288 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 33 sitting(s) (9 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 3 of 32 sitting(s) (18 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s) (4 excused or with a reason given), 2026-06-09 to 2026-12-09.

@@ -21,19 +21,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-14; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 6 June 2024); NI (first 31 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 6 June 2024); NI (first 31 October 2024, last 15 December 2026).
 
 ## Votes on our ground (94)
 
 Recorded positions (94): “pour” 37, “abstention” 30, “contre” 27.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “abstention” 24, “contre” 23, “pour” 18; conversion practices: “pour” 1; sex-based rights: “pour” 9, “abstention” 1; parental rights and education: “pour” 2; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 3, “abstention” 2, “contre” 1; surrogacy and embryology: “abstention” 2, “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 44, against it 11.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 25 of 198 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 25 of 199 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 1 of 20 sitting(s) (3 excused or with a reason given), 2026-09-07 to 2026-10-01.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.

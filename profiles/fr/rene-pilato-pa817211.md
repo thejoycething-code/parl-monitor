@@ -19,20 +19,21 @@ Group spells, as the source dates them: LFI - NUPES (30 January 2023 to 9 June 2
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 6 February 2023, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 6 February 2023, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (1220)
 
 Recorded positions (1220): “contre” 897, “pour” 292, “abstention” 31.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 882, “pour” 240, “abstention” 27; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 24, “contre” 9, “abstention” 3; religious freedom: “pour” 15, “contre” 2; surrogacy and embryology: “pour” 10, “contre” 3; prostitution and trafficking: “abstention” 1, “pour” 1; organ donation: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1184 vote(s): with their party's majority 1172, against it 12.
-With us or against us, on the 904 recorded vote(s) with a verdict: with us 72, against us 832 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 949 recorded vote(s) with a verdict: with us 82, against us 867 (111 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (9)
 
-- **Committees:** Commission des affaires économiques (Membre, since 25 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Commission des affaires économiques (Membre, since 17 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre titulaire, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 19 December 2024); Économie, sécurité et souveraineté numériques (Membre, since 19 December 2024); Gestion des déchets, économie circulaire et économie verte (Membre, since 4 November 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'orientation pour la prévention des risques naturels majeurs (Membre titulaire, since 6 November 2024).
 
@@ -84,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 114 of 283 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-08.
-- **Commission des affaires sociales**: attended 33 of 34 sitting(s), 2025-03-25 to 2026-11-24.
+- **Commission des affaires économiques**: attended 114 of 284 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-15.
+- **Commission des affaires sociales**: attended 34 of 35 sitting(s), 2025-03-25 to 2026-12-16.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 0 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires culturelles et de l'éducation**: attended 5 of 6 sitting(s), 2025-03-19 to 2026-11-10.

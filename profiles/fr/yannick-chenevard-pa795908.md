@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 12 July 2022, last 29 May 2024); EPR (first 14 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 12 July 2022, last 29 May 2024); EPR (first 14 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (44)
 
 Recorded positions (44): “contre” 33, “pour” 11.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 8, “pour” 2; free speech and civil liberties: “contre” 23, “pour” 6; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 37, against it 7.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 14, against us 9 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 16, against us 11 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 25 Feb 2026 | contre | EPR (at the vote) | [l'article 4 de la proposition de loi relative au droit à l'aide à mourir (seconde délibération) (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5723) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 25 Feb 2026 | contre | EPR (at the vote) | [le sous-amendement n° 6 de Mme Gruet à l'amendement n° 3 de M. Valletoux à l'article 2 de la proposition de loi relative au droit à l'aide…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5719) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5192) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 83 de Mme Belluco après l'article 7 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5191) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 101 de M. Delaporte à l'article 6 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5190) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 9 de M. Saint-Martin et les amendements identiques suivants de suppression de l'article 6 de la proposition de loi visant à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5189) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | pour | EPR (at the vote) | [l'amendement n° 112 de Mme Genetet de suppression de l'article 4 bis de la proposition de loi visant à protéger les mineurs des risques aux…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5188) · **watched** · their vote meant: to adopt amendment 112 (to delete the provision) to DLR5L17N53187 (the under-15 social media rule and age checks) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -58,7 +58,7 @@ The latest 20:
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 115 de M. Portier après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5180) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 94 de Mme Belluco après l'article 3 de la proposition de loi visant à protéger les mineurs des risques auxquels les expose…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5179) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 14 de M. Arenas et les amendements identiques suivants de rétablissement de l'article 3 (supprimé) de la proposition de loi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5178) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
-| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5177) · **watched** · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 26 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 80 de Mme Belluco de rétablissement de l'article 2 (supprimé) de la proposition de loi visant à protéger les mineurs des ri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5177) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 139 of 191 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 140 of 192 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 1 of 6 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-02-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2025-03-25 to 2025-03-26.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.

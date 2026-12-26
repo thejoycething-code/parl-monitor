@@ -17,10 +17,12 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-30; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-30; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
@@ -31,7 +33,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (155): “nonVotant” 83, “contre” 47, “pour” 24, “abstention” 1.
 By area (every vote): abortion: “pour” 3, “contre” 2, “nonVotant” 1; assisted dying: “nonVotant” 44, “contre” 18, “pour” 7; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1, “nonVotant” 1; religious freedom: “contre” 10, “pour” 8; marriage and family: “nonVotant” 36, “contre” 4; surrogacy and embryology: “contre” 17, “pour” 4, “abstention” 1, “nonVotant” 1; prostitution and trafficking: “nonVotant” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 71 vote(s): with their party's majority 70, against it 1.
-With us or against us, on the 25 recorded vote(s) with a verdict: with us 4, against us 21 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 6, against us 33 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

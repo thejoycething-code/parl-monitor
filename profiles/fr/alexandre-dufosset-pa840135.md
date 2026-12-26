@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (277)
 
 Recorded positions (277): “pour” 110, “contre” 95, “abstention” 72.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 103, “contre” 76, “abstention” 71; sex-based rights: “abstention” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 11, “pour” 1; marriage and family: “contre” 6, “pour” 2; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 205 vote(s): with their party's majority 139, against it 66.
-With us or against us, on the 165 recorded vote(s) with a verdict: with us 88, against us 77 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 162 recorded vote(s) with a verdict: with us 87, against us 75 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 78 of 191 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 78 of 193 sitting(s) (3 excused or with a reason given), 2025-10-02 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 55 of 90 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 5 of 33 sitting(s) (4 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-11-19.

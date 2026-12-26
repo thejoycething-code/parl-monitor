@@ -27,14 +27,14 @@ Group spells, as the source dates them: LR (1 December 2023 to 9 June 2024); NI 
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 December 2023, last 5 June 2024); DR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LR (first 4 December 2023, last 5 June 2024); DR (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (312)
 
 Recorded positions (312): “pour” 233, “contre” 75, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 220, “contre” 60, “abstention” 4; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 13, “pour” 2; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 306 vote(s): with their party's majority 300, against it 6.
-With us or against us, on the 249 recorded vote(s) with a verdict: with us 228, against us 21 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 251 recorded vote(s) with a verdict: with us 233, against us 18 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,8 +92,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 131 of 236 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 44 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-10-27.
+- **Commission des affaires sociales**: attended 132 of 238 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 3 of 45 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-15.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 43 sitting(s) (7 excused or with a reason given), 2025-09-03 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 7 of 39 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **PO847238**: attended 4 of 33 sitting(s) (10 excused or with a reason given), 2024-10-09 to 2026-07-08.

@@ -18,22 +18,22 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 17 months ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-15; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
 Recorded positions (588): “contre” 424, “pour” 154, “abstention” 10.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 413, “pour” 108, “abstention” 9; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 30, “contre” 8, “abstention” 1; marriage and family: “pour” 8, “contre” 3; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 576 vote(s): with their party's majority 568, against it 8.
-With us or against us, on the 486 recorded vote(s) with a verdict: with us 38, against us 448 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 484 recorded vote(s) with a verdict: with us 40, against us 444 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 58 of 208 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 59 of 211 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 7 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 18 of 22 sitting(s), 2024-10-29 to 2026-10-26.

@@ -20,19 +20,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LC (2
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (9 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (1 item point the other way)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (3 items point the other way)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 24 November 2026).
+- Recorded at votes in the store: UDI (first 3 July 2012, last 24 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 17 October 2018); LT (first 19 October 2018, last 29 July 2020); DEM (first 5 October 2020, last 8 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 22 October 2024, last 24 November 2026).
 
-## Votes on our ground (924)
+## Votes on our ground (933)
 
-Recorded positions (924): “contre” 774, “pour” 147, “abstention” 3.
-By area (every vote): abortion: “contre” 4, “pour” 2; assisted dying: “contre” 747, “pour” 103, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 6, “pour” 2, “abstention” 1; religious freedom: “pour” 33, “contre” 9, “abstention” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 9, “pour” 7; organ donation: “contre” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 882 vote(s): with their party's majority 857, against it 25.
-With us or against us, on the 726 recorded vote(s) with a verdict: with us 73, against us 653 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (933): “contre” 779, “pour” 151, “abstention” 3.
+By area (every vote): abortion: “contre” 4, “pour” 3; assisted dying: “contre” 748, “pour” 104, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 6, “pour” 2, “abstention” 1; religious freedom: “pour” 33, “contre” 9, “abstention” 1; marriage and family: “contre” 3, “pour” 1; surrogacy and embryology: “contre” 10, “pour” 8; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 891 vote(s): with their party's majority 866, against it 25.
+With us or against us, on the 781 recorded vote(s) with a verdict: with us 100, against us 681 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,26 +62,7 @@ The latest 20:
 | 27 Jun 2026 | pour | DEM (at the vote) | [l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7800) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 15 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | contre | DEM (at the vote) | [l'amendement n° 948 de M. Juvin à l'article 15 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7799) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-904 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Declared interests (10)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Activité de consultant | philippe vigier | missions | non rémunéré | 2024-06 to 2024-07 |
-| Activité professionnelle (cinq dernières années) | laboratoire d'analyses medicales | biologiste | rémunéré | 2019-01 to 2023-12 |
-| Activité professionnelle (cinq dernières années) | ministere de l'interieur | ministre delegue aux outre mer | rémunéré | 2023-07 to 2024-01 |
-| Mandat électif | depute de la 4 eme circonscription d'eure et loir |  | rémunéré | 2024-02 to 2024-06 |
-| Participation à un organe dirigeant | Association les champs du possible | president | non rémunéré | 2019-01 to 2023-11 |
-| Participation à un organe dirigeant | sasu la bastinde | gerant | non rémunéré | 2018-06 to 2024-07 |
-| Participation à un organe dirigeant | sci | cogerant | non rémunéré | 2018-01 to 2024-07 |
-| Participation financière | credit mutuel | 1 % du capital |  |  |
-| Participation financière | sasu la bastinde | 100 % du capital |  |  |
-| Participation financière | sci | 1 % du capital |  |  |
-
-From the declaration lodged with the HATVP on 19 June 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/vigier-philippe).
-
-The register's own words; nothing here is a judgement of the interest.
+913 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 

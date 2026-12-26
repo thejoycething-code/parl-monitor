@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 21 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 10 December 2026).
+- Recorded at votes in the store: RE (first 21 July 2022, last 28 May 2024); EPR (first 23 October 2024, last 15 December 2026).
 
 ## Votes on our ground (12)
 
 Recorded positions (12): “contre” 9, “pour” 3.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 2; sex-based rights: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 10, against it 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 2, against us 5 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -41,10 +41,10 @@ Every vote:
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 30 Jun 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7894) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 21 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5093) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 21 by Mme Voynet, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 19 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5092) | religious freedom, tier 2 |
-| 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 2 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 2 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5091) · their vote meant: voting No rejected amendment 2 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | contre | EPR (at the vote) | [l'amendement n° 1 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5090) | religious freedom, tier 2 |
 | 30 Jan 2024 | pour | RE (at the vote) | [l’ensemble du projet de loi constitutionnelle relatif à la liberté de recourir à l’interruption volontaire de grossesse (première lecture).…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3289) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting for the constitutional bill as a whole, which would enshrine the freedom to resort to abortion in the constitution (read by the free session judge) | abortion, tier 1 |
 | 16 Jan 2023 | pour | RE (at the vote) | [l'amendement n° 66 (rect.) du Gouvernement et les amendements identiques suivants à l'article premier de la proposition de loi créant une a…](https://www.assemblee-nationale.fr/dyn/16/scrutins/834) | sex-based rights, tier 2 |
@@ -71,7 +71,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 11 of 185 sitting(s) (172 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 11 of 186 sitting(s) (173 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 4 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Délégation aux outre-mer**: attended 3 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 9 sitting(s) (8 excused or with a reason given), 2025-05-07 to 2025-05-21.

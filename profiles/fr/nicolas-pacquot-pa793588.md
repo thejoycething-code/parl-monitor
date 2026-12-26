@@ -17,6 +17,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-07; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-28; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
@@ -30,14 +31,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 Recorded positions (25): “contre” 16, “pour” 9.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 16, “pour” 4; free speech and civil liberties: “pour” 1; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 1, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 156 de M. Hetzel et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4085) | assisted dying, tier 2 |
-| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 156 de M. Hetzel et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4085) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 7 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 75 de M. Bazin et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des malades…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4084) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 2115 de Mme Rousseau après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (p…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3989) | assisted dying, tier 2 |
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 2076 de M. Guedj après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (premi…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3988) | assisted dying, tier 2 |
 | 29 May 2024 | contre | RE (at the vote) | [l'amendement n° 1659 de Mme Corneloup après l'article 1er bis du projet de loi relatif à l'accompagnement des malades et de la fin de vie (…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3987) | assisted dying, tier 2 |

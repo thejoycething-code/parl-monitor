@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (152)
 
 Recorded positions (152): “pour” 104, “contre” 43, “abstention” 5.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 27, “pour” 16, “abstention” 3; sex-based rights: “pour” 5; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 25, “contre” 9, “abstention” 2; religious freedom: “pour” 7, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 140, against it 3.
-With us or against us, on the 53 recorded vote(s) with a verdict: with us 27, against us 26 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 31, against us 26 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -101,7 +101,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 67 of 182 sitting(s) (108 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 68 of 184 sitting(s) (109 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 5 of 23 sitting(s) (3 excused or with a reason given), 2025-04-08 to 2026-10-14.

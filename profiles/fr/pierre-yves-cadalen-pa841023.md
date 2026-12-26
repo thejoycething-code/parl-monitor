@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (390)
 
 Recorded positions (390): “contre” 258, “pour” 127, “abstention” 5.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 250, “pour” 90, “abstention” 5; parental rights and education: “pour” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 18, “contre” 1; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 385 vote(s): with their party's majority 384, against it 1.
-With us or against us, on the 306 recorded vote(s) with a verdict: with us 25, against us 281 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 303 recorded vote(s) with a verdict: with us 22, against us 281 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 27 November 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires étrangères (Membre, since 17 December 2026).
 - **Cross-party groups:** Amiante (Membre, since 19 September 2025); Amiante (Secrétaire, since 4 November 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 2 April 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); Conseil national de la transition écologique (Membre titulaire, since 6 November 2024); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Co-rapporteur, since 29 January 2025); Mission d'information sur la géopolitique de l’eau douce au XXIe siècle (Membre, since 29 January 2025).
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 0 of 18 sitting(s), 2025-10-07 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 13 of 16 sitting(s), 2024-10-31 to 2026-10-20.
 - **Commission des affaires sociales**: attended 13 of 14 sitting(s), 2024-11-20 to 2026-06-24.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 10 sitting(s), 2025-02-12 to 2026-11-25.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 12 sitting(s), 2025-02-12 to 2026-12-16.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2025-04-08 to 2026-05-20.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 4 sitting(s), 2024-11-13 to 2025-06-11.

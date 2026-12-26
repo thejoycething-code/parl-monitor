@@ -32,14 +32,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (255)
 
 Recorded positions (255): “contre” 149, “pour” 98, “abstention” 8.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 128, “pour” 39, “abstention” 2; gender medicine and children: “pour” 2; conversion practices: “pour” 2; sex-based rights: “pour” 4, “contre” 2; parental rights and education: “abstention” 3, “pour” 2; free speech and civil liberties: “pour” 8, “contre” 6; religious freedom: “contre” 2, “pour” 2; marriage and family: “pour” 3, “contre” 2, “abstention” 1; surrogacy and embryology: “pour” 33, “contre” 9, “abstention” 2; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 223 vote(s): with their party's majority 223, against it 0.
-With us or against us, on the 162 recorded vote(s) with a verdict: with us 6, against us 156 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 199 recorded vote(s) with a verdict: with us 17, against us 182 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,8 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 88 of 203 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-12-09.
-- **Commission des affaires européennes**: attended 21 of 79 sitting(s), 2024-10-02 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 91 of 209 sitting(s) (3 excused or with a reason given), 2024-09-04 to 2026-12-17.
+- **Commission des affaires européennes**: attended 21 of 80 sitting(s), 2024-10-02 to 2026-12-16.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 2 of 19 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 18 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires étrangères**: attended 2 of 6 sitting(s), 2024-07-20 to 2026-11-25.

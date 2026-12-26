@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 12 July 2022, last 6 June 2024); RN (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (319)
 
 Recorded positions (319): “pour” 195, “contre” 100, “abstention” 24.
 By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 1; assisted dying: “pour” 178, “contre” 50, “abstention” 19; sex-based rights: “pour” 5, “abstention” 2, “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 295 vote(s): with their party's majority 294, against it 1.
-With us or against us, on the 165 recorded vote(s) with a verdict: with us 155, against us 10 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 168 recorded vote(s) with a verdict: with us 160, against us 8 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (12)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 20 July 2024)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre suppléant, since 2 December 2026).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (Membre titulaire, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (Membre suppléant, since 2 December 2026).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 1 February 2025); Déserts médicaux et accès aux soins (Membre, since 13 January 2025); Polices municipales (Membre, since 13 January 2025); Ruralité (Membre, since 13 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 13 January 2025); Sécurité privée (Membre, since 13 January 2025); Sécurité routière (Membre, since 13 January 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Mission d'information sur l’évaluation de la mise en œuvre de la loi n° 2025-532 du 13 juin 2025 visant à sortir la France du piège du narcotrafic (Membre, since 8 January 2026).
@@ -87,12 +87,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 224 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 105 of 228 sitting(s) (18 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 9 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 4 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2025-11-05 to 2025-11-05.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-11-05 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 1 sitting(s), 2025-07-10 to 2025-07-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi organique fixant le statut du procureur de la République anti-criminalité organisée**: attended 1 of 1 sitting(s), 2025-04-10 to 2025-04-10.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative au renforcement de la sûreté dans les transports**: attended 0 of 1 sitting(s), 2025-03-06 to 2025-03-06.

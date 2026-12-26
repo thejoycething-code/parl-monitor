@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 18 July 2022, last 5 June 2024); LIOT (first 26 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LIOT (first 18 July 2022, last 5 June 2024); LIOT (first 26 October 2024, last 16 December 2026).
 
 ## Votes on our ground (9)
 
@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 21 of 178 sitting(s) (153 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 2 of 80 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 21 of 180 sitting(s) (155 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 2 of 81 sitting(s) (16 excused or with a reason given), 2024-10-16 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 58 sitting(s), 2025-11-12 to 2026-04-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 1 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Délégation aux outre-mer**: attended 5 of 24 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-11-19.

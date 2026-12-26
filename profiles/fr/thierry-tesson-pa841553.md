@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (280)
 
 Recorded positions (280): “pour” 185, “contre” 85, “abstention” 10.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 176, “contre” 40, “abstention” 10; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2; religious freedom: “contre” 11, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 270 vote(s): with their party's majority 270, against it 0.
-With us or against us, on the 192 recorded vote(s) with a verdict: with us 185, against us 7 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 187 recorded vote(s) with a verdict: with us 183, against us 4 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,12 +61,11 @@ The latest 20:
 
 260 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (14)
+## Committees and groups (13)
 
 - **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des affaires culturelles et de l'éducation (Membre, since 4 April 2026).
 - **Cross-party groups:** Filière brassicole (Membre, since 6 February 2025); Industries de défense (Membre, since 6 February 2025); Industries de défense (Secrétaire, since 11 February 2025); Villes et banlieues (Membre, since 6 February 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Membre, since 26 May 2026); Mission d'information sur le maillage scolaire à l'épreuve du défi démographique (Vice-Président, since 9 June 2026); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Membre, since 15 July 2026); Mission d’information sur les mesures et dispositifs mis en œuvre par l’État pour renforcer la protection des personnels éducatifs à la suite de l’assassinat de Samuel Paty (Rapporteur, since 15 July 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 66 of 124 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-04-01.
-- **Commission des affaires culturelles et de l'éducation**: attended 37 of 63 sitting(s), 2025-10-15 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 39 of 66 sitting(s), 2025-10-15 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 23 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 1 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.

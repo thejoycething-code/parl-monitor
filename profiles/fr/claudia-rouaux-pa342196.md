@@ -22,19 +22,20 @@ Group spells, as the source dates them: NI (12 February 2020 to 19 February 2020
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-07; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 3 March 2020, last 23 February 2022); SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 3 March 2020, last 23 February 2022); SOC (first 11 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (896)
 
 Recorded positions (896): “contre” 692, “pour” 195, “abstention” 9.
 By area (every vote): abortion: “pour” 8, “contre” 3; assisted dying: “contre” 666, “pour” 172, “abstention” 7; sex-based rights: “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 5, “pour” 3, “abstention” 1; religious freedom: “contre” 2, “abstention” 1; surrogacy and embryology: “contre” 10, “pour” 6; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 879 vote(s): with their party's majority 875, against it 4.
-With us or against us, on the 766 recorded vote(s) with a verdict: with us 64, against us 702 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 779 recorded vote(s) with a verdict: with us 67, against us 712 (83 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +58,7 @@ The latest 20:
 | 13 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt amendment 684 to article 68 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | contre | SOC (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | SOC (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 15 Jul 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
@@ -65,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (10)
 
-- **Committees:** Commission des affaires économiques (Membre, since 8 December 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 18 December 2026).
 - **Cross-party groups:** Cancer (Membre, since 15 January 2025); Groupe d'études à vocation internationale sur les Iles du Pacifique (Membre, since 1 April 2026); Groupe d'études à vocation internationale Taïwan (Membre, since 7 February 2025); Groupe d'études à vocation internationale Taïwan (Secrétaire, since 19 February 2025); Îles anglo-normandes (Membre, since 7 February 2025); Maladie de Lyme (Membre, since 30 January 2025); Vigne, vin et œnologie (Membre, since 30 January 2025).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Instance nationale du supportérisme (Membre titulaire, since 6 November 2024).
 
@@ -88,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 72 of 208 sitting(s) (64 excused or with a reason given), 2024-07-20 to 2026-12-07.
-- **Commission des affaires économiques**: attended 5 of 10 sitting(s), 2025-03-05 to 2026-12-08.
+- **Commission des affaires économiques**: attended 5 of 13 sitting(s), 2025-03-05 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 10 sitting(s), 2024-11-06 to 2026-10-12.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 2 sitting(s), 2026-10-21 to 2026-10-21.

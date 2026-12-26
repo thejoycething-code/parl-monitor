@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (198)
 
 Recorded positions (198): “pour” 135, “contre” 50, “abstention” 13.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “pour” 112, “contre” 35, “abstention” 10; sex-based rights: “pour” 6; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 10, “abstention” 1, “contre” 1; religious freedom: “contre” 12, “pour” 1; marriage and family: “contre” 1; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “pour” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 185 vote(s): with their party's majority 182, against it 3.
-With us or against us, on the 130 recorded vote(s) with a verdict: with us 121, against us 9 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 130 recorded vote(s) with a verdict: with us 123, against us 7 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 64 of 223 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 64 of 226 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 23 of 63 sitting(s), 2025-11-12 to 2026-04-08.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Délégation aux droits des enfants**: attended 13 of 39 sitting(s), 2024-10-02 to 2026-12-02.

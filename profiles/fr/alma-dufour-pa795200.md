@@ -19,20 +19,21 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 10 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 4 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (224)
 
 Recorded positions (224): “contre” 148, “pour” 74, “abstention” 2.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 134, “pour” 40, “abstention” 2; sex-based rights: “pour” 6, “contre” 2; free speech and civil liberties: “pour” 5, “contre” 1; religious freedom: “pour” 10, “contre” 1; surrogacy and embryology: “contre” 8, “pour” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 222, against it 0.
-With us or against us, on the 175 recorded vote(s) with a verdict: with us 28, against us 147 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 179 recorded vote(s) with a verdict: with us 30, against us 149 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 19 of 190 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 19 of 191 sitting(s) (35 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 43 sitting(s), 2025-03-20 to 2025-07-09.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des affaires économiques**: attended 9 of 17 sitting(s), 2024-11-06 to 2026-09-22.

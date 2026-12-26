@@ -19,19 +19,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; neutral (spoke, no stance)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (358)
 
 Recorded positions (358): “contre” 260, “pour” 97, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 253, “pour” 59; free speech and civil liberties: “pour” 16, “contre” 5, “abstention” 1; marriage and family: “pour” 20, “contre” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 356 vote(s): with their party's majority 356, against it 0.
-With us or against us, on the 307 recorded vote(s) with a verdict: with us 32, against us 275 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 309 recorded vote(s) with a verdict: with us 33, against us 276 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,12 +61,12 @@ The latest 20:
 
 338 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (12)
+## Committees and groups (10)
 
 - **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 21 October 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 20 June 2025).
 - **Cross-party groups:** Impact des changements climatiques (Membre, since 31 January 2025); Logement et écoconstruction (Membre, since 31 January 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 31 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Vice-Président, since 12 February 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024).
-- **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Vice-président, since 10 February 2026).
+- **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -99,11 +100,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 134 of 312 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 134 of 314 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 3 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 15 of 32 sitting(s), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 13 sitting(s), 2025-06-25 to 2026-10-14.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 3 sitting(s), 2026-02-04 to 2026-11-03.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 4 of 5 sitting(s), 2026-02-04 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 2 sitting(s), 2025-11-19 to 2026-10-20.
 - **Commission des affaires économiques**: attended 2 of 2 sitting(s), 2025-02-04 to 2026-04-08.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.

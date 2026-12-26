@@ -19,19 +19,22 @@ Group spells, as the source dates them: UMP (5 July 2004 to 19 June 2007); NI (2
 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 17 March 2015); LES-REP (first 15 July 2015, last 5 April 2016); DR (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); R-UMP (first 11 December 2012, last 11 December 2012); LES-REP (first 2 June 2015, last 22 November 2016); DR (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (26)
+## Votes on our ground (31)
 
-Recorded positions (26): “contre” 18, “pour” 7, “abstention” 1.
-By area (every vote): assisted dying: “contre” 4, “pour” 4, “abstention” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 25 vote(s): with their party's majority 25, against it 0.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 8, against us 5 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (31): “contre” 22, “pour” 8, “abstention” 1.
+By area (every vote): assisted dying: “contre” 4, “pour” 4, “abstention” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 2; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 12, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,11 +57,11 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 6 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5099) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 5 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5098) | religious freedom, tier 2 |
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 20 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5097) | religious freedom, tier 2 |
-| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5096) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 4 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 4 de M. Le Gall et l'amendement identique suivant à l'article unique de la proposition de résolution européenne visant à in…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5096) · their vote meant: voting No rejected amendment 4 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 | 22 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) | religious freedom, tier 2 |
-| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
+| 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 3 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5094) · their vote meant: voting No rejected amendment 3 by M. Le Gall, leaving the resolution on the Muslim Brotherhood as it stood (read by the free session judge) | religious freedom, tier 1 |
 
-6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+11 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
@@ -118,7 +121,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires étrangères**: attended 0 of 138 sitting(s) (138 excused or with a reason given), 2024-09-11 to 2026-04-15.
-- **Commission de la défense nationale et des forces armées**: attended 2 of 45 sitting(s) (43 excused or with a reason given), 2025-10-02 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 2 of 46 sitting(s) (44 excused or with a reason given), 2025-10-02 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2026-01-14 to 2026-01-14.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2024-07-20 to 2024-07-20.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 1 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2024-10-09.

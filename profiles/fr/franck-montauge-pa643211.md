@@ -20,7 +20,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 29 April 2014, last 29 April 2014).
+- Recorded at votes in the store: SRC (first 17 September 2013, last 29 April 2014).
+
+## Votes on our ground (1)
+
+Recorded positions (1): “pour” 1.
+By area (every vote): prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 4 Dec 2013 | pour | SRC (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote adopted the whole bill strengthening the fight against the prostitution system at first reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 
 ## Bills and items on our ground they authored or introduced (2)
 

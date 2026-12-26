@@ -20,18 +20,26 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 25 February 2014); LES-REP (first 9 June 2015, last 9 February 2016).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); R-UMP (first 11 December 2012, last 11 December 2012); LES-REP (first 2 June 2015, last 22 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (7)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): prostitution and trafficking: “abstention” 1.
+Recorded positions (7): “contre” 3, “pour” 3, “abstention” 1.
+By area (every vote): abortion: “pour” 1; assisted dying: “pour” 1; marriage and family: “contre” 2; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Jun 2016 | pour | LES-REP (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour meant approving, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 17 Mar 2015 | pour | UMP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 26 Nov 2014 | pour | UMP (at the vote) | [la proposition de résolution visant à réaffirmer le droit fondamental à l'Interruption Volontaire de Grossesse en France et en Europe.; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/975) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote adopted a non-binding resolution reaffirming the fundamental right to abortion (IVG) in France and Europe (read by the free session judge) | abortion, tier 1 |
 | 4 Dec 2013 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
+| 16 Jul 2013 | contre | UMP (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre voted against passing the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | contre | UMP (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | contre | UMP (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

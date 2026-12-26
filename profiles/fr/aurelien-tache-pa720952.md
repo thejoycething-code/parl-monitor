@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 May 2020); EDS (first 26 May 2020, last 16 October 2020); NI (first 20 October 2020, last 23 February 2022); ECOLO (first 12 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 May 2020); EDS (first 26 May 2020, last 16 October 2020); NI (first 20 October 2020, last 23 February 2022); ECOLO (first 12 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (58)
 
 Recorded positions (58): “pour” 40, “contre” 16, “abstention” 2.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “abstention” 1, “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 7, “contre” 2, “abstention” 1; religious freedom: “contre” 2; marriage and family: “pour” 17, “contre” 1; surrogacy and embryology: “pour” 5, “contre” 1; prostitution and trafficking: “contre” 2; organ donation: “contre” 5.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 44, against it 2.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 5, against us 13 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 31 recorded vote(s) with a verdict: with us 12, against us 19 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 70 of 180 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 71 of 182 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 2 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 0 of 54 sitting(s), 2025-06-18 to 2025-11-27.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 5 of 47 sitting(s), 2026-02-18 to 2026-07-08.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “contre” 66, “pour” 57.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 60, “pour” 33; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “pour” 16; surrogacy and embryology: “contre” 4, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 123 vote(s): with their party's majority 121, against it 2.
-With us or against us, on the 87 recorded vote(s) with a verdict: with us 17, against us 70 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 85 recorded vote(s) with a verdict: with us 17, against us 68 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 78 of 178 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 78 of 179 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires sociales**: attended 9 of 15 sitting(s), 2025-02-12 to 2026-12-02.
 - **Commission des affaires étrangères**: attended 5 of 12 sitting(s) (3 excused or with a reason given), 2025-02-18 to 2026-02-04.

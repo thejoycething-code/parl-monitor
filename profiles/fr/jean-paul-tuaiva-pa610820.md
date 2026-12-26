@@ -16,22 +16,30 @@ Group spells, as the source dates them: UDI (26 June 2012 to 20 June 2017).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-07-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: UDI (first 3 July 2012, last 8 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (5)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1.
+Recorded positions (5): “contre” 3, “abstention” 1, “pour” 1.
+By area (every vote): assisted dying: “abstention” 1; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 17 Mar 2015 | abstention | UDI (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 16 Jul 2013 | contre | UDI (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre voted against passing the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | contre | UDI (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | contre | UDI (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 4 Feb 2013 | pour | UDI (at the vote) | [l'article 3 du projet de loi portant ouverture du mariage aux couples de personnes de même sexe (transmission du nom de famille en cas d'ad…](https://www.assemblee-nationale.fr/dyn/14/scrutins/160) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

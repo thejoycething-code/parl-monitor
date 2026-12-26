@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 29 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (209)
 
 Recorded positions (209): “contre” 136, “pour” 53, “abstention” 20.
 By area (every vote): assisted dying: “contre” 118, “pour” 42, “abstention” 17; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 6, “abstention” 1; marriage and family: “abstention” 1; surrogacy and embryology: “contre” 9, “pour” 5; prostitution and trafficking: “pour” 3, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 118 vote(s): with their party's majority 116, against it 2.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 29, against us 123 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 149 recorded vote(s) with a verdict: with us 29, against us 120 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 80 of 146 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 148 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 43 of 52 sitting(s) (8 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 16 of 32 sitting(s) (1 excused or with a reason given), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 13 of 20 sitting(s), 2026-09-07 to 2026-10-01.

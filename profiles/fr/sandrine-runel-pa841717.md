@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (759)
 
 Recorded positions (759): “contre” 606, “pour” 142, “abstention” 11.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 598, “pour” 132, “abstention” 10; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 7, “pour” 4, “abstention” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 747 vote(s): with their party's majority 743, against it 4.
-With us or against us, on the 674 recorded vote(s) with a verdict: with us 45, against us 629 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 666 recorded vote(s) with a verdict: with us 42, against us 624 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,9 +99,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 115 of 224 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 116 of 226 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 0 of 33 sitting(s), 2026-01-06 to 2026-06-02.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 23 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-12-08.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 25 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-12-16.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 17 sitting(s), 2024-11-14 to 2026-11-10.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 7 sitting(s), 2024-11-27 to 2026-11-18.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2025-11-19 to 2026-10-21.

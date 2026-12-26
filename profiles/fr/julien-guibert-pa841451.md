@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (458)
 
 Recorded positions (458): “pour” 325, “contre” 112, “abstention” 21.
 By area (every vote): abortion: “abstention” 2, “contre” 1; assisted dying: “pour” 297, “contre” 57, “abstention” 15; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 3; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 36, “pour” 8; surrogacy and embryology: “pour” 12, “contre” 3, “abstention” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 437 vote(s): with their party's majority 433, against it 4.
-With us or against us, on the 331 recorded vote(s) with a verdict: with us 305, against us 26 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 325 recorded vote(s) with a verdict: with us 302, against us 23 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 77 of 150 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 79 of 152 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2026-05-05 to 2026-11-25.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 4 sitting(s), 2026-09-29 to 2026-09-30.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à réduire l’impact environnemental de l’industrie textile**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.

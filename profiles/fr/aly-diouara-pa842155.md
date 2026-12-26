@@ -20,19 +20,19 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LFI-NF
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; thin (only 1 evidence item on record)).
+- religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (45)
 
 Recorded positions (45): “pour” 36, “contre” 8, “abstention” 1.
 By area (every vote): abortion: “pour” 1; assisted dying: “abstention” 1, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “pour” 30, “contre” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 22 Jan 2026 | contre | LFI-NFP (at the vote) | [l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musulmans sur la liste européenne des…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5106) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 18 de Mme Voynet à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5105) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
-| 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant adopting amendment 1624, added after Article 26 of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
+| 9 Nov 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: voting Yes meant adopting amendment 1624, added after Article 26 of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement de suppression n° 3 de M. Christophle à l'article premier de la proposition de loi visant à renforcer les prérogatives des off…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2744) | marriage and family, tier 2 |
 | 26 Jun 2025 | contre | LFI-NFP (at the vote) | [l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de l'état-civil et du ministère public pour lutt…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2742) | marriage and family, tier 2 |
 | 26 Jun 2025 | pour | LFI-NFP (at the vote) | [l'amendement n° 29 de Mme Balage El Mariky à l'article 1er A de la proposition de loi visant à renforcer les prérogatives des officiers de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2741) | marriage and family, tier 2 |
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 42 of 206 sitting(s) (24 excused or with a reason given), 2024-07-20 to 2026-12-07.
+- **Commission des affaires culturelles et de l'éducation**: attended 42 of 209 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 0 of 4 sitting(s) (1 excused or with a reason given), 2026-10-07 to 2026-12-08.
 - **Commission des affaires économiques**: attended 1 of 4 sitting(s), 2025-03-12 to 2025-06-25.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2024-12-04 to 2026-06-10.

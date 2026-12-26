@@ -18,24 +18,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-14; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 29 September 2020, last 23 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (473)
 
 Recorded positions (473): “contre” 372, “pour” 93, “abstention” 8.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 295, “pour” 46, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “pour” 5, “contre” 2; free speech and civil liberties: “contre” 11, “pour” 8; religious freedom: “contre” 17, “pour” 6, “abstention” 3; marriage and family: “contre” 33, “pour” 2; surrogacy and embryology: “pour” 12, “contre” 9, “abstention” 1; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 461 vote(s): with their party's majority 440, against it 21.
-With us or against us, on the 297 recorded vote(s) with a verdict: with us 39, against us 258 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 326 recorded vote(s) with a verdict: with us 51, against us 275 (68 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 172 of 304 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 173 of 306 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 21 of 64 sitting(s) (1 excused or with a reason given), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Délégation aux droits des enfants**: attended 15 of 39 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-12-02.

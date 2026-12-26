@@ -17,23 +17,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
+- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-10; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-06; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-28; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 12 July 2022, last 5 June 2024); DR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (161)
 
 Recorded positions (161): “pour” 104, “contre” 50, “abstention” 7.
 By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “pour” 71, “contre” 22, “abstention” 4; conversion practices: “pour” 1; sex-based rights: “pour” 3; parental rights and education: “pour” 4; free speech and civil liberties: “pour” 5, “contre” 4, “abstention” 1; religious freedom: “contre” 16, “pour” 9, “abstention” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 7, “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 153, against it 1.
-With us or against us, on the 89 recorded vote(s) with a verdict: with us 81, against us 8 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 91, against us 8 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 72 of 183 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 73 of 185 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 12 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 12 of 32 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-11-25.

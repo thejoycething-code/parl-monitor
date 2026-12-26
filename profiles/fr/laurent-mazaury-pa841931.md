@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 22 October 2024, last 10 December 2026).
+- Recorded at votes in the store: LIOT (first 22 October 2024, last 16 December 2026).
 
 ## Votes on our ground (156)
 
@@ -60,7 +60,7 @@ The latest 20:
 
 ## Committees and groups (21)
 
-- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires étrangères (Membre, since 16 May 2026); Commission des affaires européennes (Membre, since 20 September 2024); Commission des affaires européennes (Vice-Président, since 2 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
+- **Committees:** **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission chargée de l'application de l'article 26 de la Constitution (Membre titulaire, since 9 October 2026); Commission des affaires étrangères (Membre, since 19 December 2026); Commission des affaires européennes (Membre, since 20 September 2024); Commission des affaires européennes (Vice-Président, since 2 October 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre suppléant, since 3 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Vice-Président, since 8 April 2025); Commission spéciale chargée de vérifier et d'apurer les comptes (Membre, since 9 October 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 16 January 2025); Aéronautique et espace (Vice-Président, since 11 February 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Vice-Président, since 7 February 2025); Industries de défense (Co-Président, since 28 January 2025); Industries de défense (Membre, since 16 January 2025); Ouïghours (Membre, since 16 January 2025); Ouïghours (Vice-Président, since 12 March 2025); Polices municipales (Membre, since 7 July 2025); Prisons et conditions carcérales (Membre, since 16 January 2025); Villes et banlieues (Membre, since 16 January 2025); Villes et banlieues (Vice-Président, since 11 March 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 125 of 192 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 54 of 82 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 126 of 193 sitting(s) (41 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 55 of 83 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s) (4 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission de la défense nationale et des forces armées**: attended 7 of 7 sitting(s), 2024-11-13 to 2026-09-30.
@@ -90,9 +90,10 @@ The register's own words; nothing here is a judgement of the interest.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des affaires économiques**: attended 3 of 6 sitting(s), 2025-02-18 to 2026-10-07.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 1 of 6 sitting(s), 2026-04-02 to 2026-04-27.
+- **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 1 sitting(s), 2026-01-20 to 2026-01-20.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 1 sitting(s), 2026-12-10 to 2026-12-10.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant à offrir des réponses immédiates aux phénomènes troublant l'ordre public, la sécurité et la tranquillité de nos concitoyens**: attended 0 of 1 sitting(s), 2026-07-20 to 2026-07-20.
+- 1 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

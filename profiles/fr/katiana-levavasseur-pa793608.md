@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 12 July 2022, last 7 June 2024); RN (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (518)
 
 Recorded positions (518): “pour” 394, “contre” 100, “abstention” 24.
 By area (every vote): abortion: “pour” 6, “contre” 2, “abstention” 1; assisted dying: “pour” 368, “contre” 94, “abstention” 20; sex-based rights: “pour” 5; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 9, “contre” 3, “abstention” 1; marriage and family: “contre” 1; surrogacy and embryology: “pour” 4, “abstention” 2; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 494 vote(s): with their party's majority 489, against it 5.
-With us or against us, on the 389 recorded vote(s) with a verdict: with us 364, against us 25 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 398 recorded vote(s) with a verdict: with us 374, against us 24 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 31 of 123 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 32 of 129 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-17.
 - **Commission des affaires sociales**: attended 23 of 93 sitting(s), 2024-07-20 to 2025-09-30.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s), 2024-10-31 to 2025-04-01.

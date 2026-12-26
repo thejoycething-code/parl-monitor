@@ -21,19 +21,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 3 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 15 October 2024, last 21 July 2026); PO0 (first 2 December 2024, last 2 December 2024); HOR (first 6 October 2026, last 16 December 2026).
 
 ## Votes on our ground (509)
 
 Recorded positions (509): “contre” 403, “pour” 106.
 By area (every vote): abortion: “pour” 13, “contre” 9; assisted dying: “contre” 339, “pour” 59; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 2; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 4; religious freedom: “pour” 9, “contre” 4; marriage and family: “contre” 29, “pour” 2; surrogacy and embryology: “contre” 17, “pour” 14; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 507 vote(s): with their party's majority 500, against it 7.
-With us or against us, on the 384 recorded vote(s) with a verdict: with us 46, against us 338 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 400 recorded vote(s) with a verdict: with us 55, against us 345 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +65,7 @@ The latest 20:
 
 ## Committees and groups (8)
 
-- **Committees:** **Commission des affaires sociales (Membre, since 3 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
+- **Committees:** **Commission des affaires sociales (Membre, since 17 December 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** Autisme (Membre, since 16 January 2025); Handicap et inclusion (Membre, since 16 January 2025); Insertion professionnelle des jeunes (Membre, since 16 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 16 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -88,13 +89,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 119 of 225 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 120 of 226 sitting(s), 2024-07-20 to 2026-12-15.
 - **Délégation aux droits des enfants**: attended 9 of 39 sitting(s) (4 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 10 of 27 sitting(s), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 2 of 10 sitting(s), 2026-06-17 to 2026-07-22.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 4 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 9 sitting(s), 2024-11-05 to 2026-10-29.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s), 2026-02-04 to 2026-12-02.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 7 sitting(s), 2026-02-04 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 0 of 2 sitting(s), 2025-04-09 to 2025-04-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s), 2024-10-09 to 2026-01-26.
 - **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 1 sitting(s), 2026-07-21 to 2026-07-21.

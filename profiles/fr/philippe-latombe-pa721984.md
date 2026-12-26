@@ -20,20 +20,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-30; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 10 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 2 July 2020); DEM (first 5 October 2020, last 23 February 2022); DEM (first 11 July 2022, last 5 June 2024); DEM (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (76)
 
 Recorded positions (76): “contre” 34, “pour” 33, “abstention” 9.
 By area (every vote): abortion: “pour” 6; assisted dying: “pour” 11, “contre” 7, “abstention” 2; gender medicine and children: “contre” 1; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 12, “pour” 10, “abstention” 5; religious freedom: “contre” 9, “pour” 3, “abstention” 2; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 52, against it 14.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 7, against us 21 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 45 recorded vote(s) with a verdict: with us 17, against us 28 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 75 of 189 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 77 of 195 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 36 of 47 sitting(s) (11 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 1 of 33 sitting(s), 2025-01-14 to 2025-06-10.

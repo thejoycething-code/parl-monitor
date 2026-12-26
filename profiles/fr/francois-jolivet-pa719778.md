@@ -20,18 +20,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-10; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-09; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 16 February 2022); HOR (first 11 July 2022, last 29 May 2024); HOR (first 14 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 16 February 2022); HOR (first 11 July 2022, last 29 May 2024); HOR (first 14 October 2024, last 16 December 2026).
 
 ## Votes on our ground (132)
 
 Recorded positions (132): “contre” 72, “pour” 55, “abstention” 5.
 By area (every vote): abortion: “contre” 7, “pour” 2; assisted dying: “contre” 39, “pour” 22, “abstention” 1; gender medicine and children: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “pour” 18, “contre” 5; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 17, “pour” 8, “abstention” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 95, against it 32.
-With us or against us, on the 61 recorded vote(s) with a verdict: with us 13, against us 48 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 29, against us 55 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +96,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 159 of 335 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 159 of 337 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s) (3 excused or with a reason given), 2026-02-25 to 2026-06-17.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 4 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires économiques**: attended 10 of 11 sitting(s), 2025-01-13 to 2026-12-08.

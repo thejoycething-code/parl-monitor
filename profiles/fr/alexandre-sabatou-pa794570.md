@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 15 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (133)
 
 Recorded positions (133): “pour” 66, “contre” 43, “abstention” 24.
 By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 45, “contre” 22, “abstention” 20; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 6, “abstention” 1, “contre” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “pour” 7, “contre” 3; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 90, against it 19.
-With us or against us, on the 72 recorded vote(s) with a verdict: with us 44, against us 28 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 75 recorded vote(s) with a verdict: with us 48, against us 27 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -96,8 +96,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 71 of 227 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-11.
-- **Commission des affaires européennes**: attended 13 of 79 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-09.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 71 of 229 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 13 of 80 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 21 of 75 sitting(s) (14 excused or with a reason given), 2025-10-02 to 2026-06-10.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s) (9 excused or with a reason given), 2026-02-18 to 2026-07-08.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 9 of 39 sitting(s) (8 excused or with a reason given), 2024-10-03 to 2026-12-10.

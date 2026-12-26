@@ -23,19 +23,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); NI (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 7 June 2024); NI (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (559)
 
 Recorded positions (559): “contre” 391, “pour” 160, “abstention” 8.
 By area (every vote): abortion: “pour” 5, “contre” 4; assisted dying: “contre” 358, “pour” 108, “abstention” 6; gender medicine and children: “contre” 1; conversion practices: “pour” 2; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 4; religious freedom: “pour” 10, “contre” 7; marriage and family: “pour” 14, “contre” 1; surrogacy and embryology: “contre” 15, “pour” 12, “abstention” 2; prostitution and trafficking: “contre” 2, “pour” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 290 vote(s): with their party's majority 255, against it 35.
-With us or against us, on the 389 recorded vote(s) with a verdict: with us 42, against us 347 (60 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 431 recorded vote(s) with a verdict: with us 43, against us 388 (102 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires sociales**: attended 35 of 107 sitting(s) (67 excused or with a reason given), 2024-10-16 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 38 of 82 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2025-09-30.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 41 of 55 sitting(s) (9 excused or with a reason given), 2026-01-27 to 2026-07-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 40 sitting(s), 2024-10-22 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 17 of 46 sitting(s), 2024-10-22 to 2026-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 20 of 26 sitting(s), 2024-07-20 to 2026-10-26.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-11-20 to 2026-05-05.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 3 of 3 sitting(s), 2026-03-31 to 2026-05-06.

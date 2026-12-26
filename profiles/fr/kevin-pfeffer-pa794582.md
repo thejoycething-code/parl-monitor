@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (333)
 
 Recorded positions (333): “contre” 158, “pour” 109, “abstention” 66.
 By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 1; assisted dying: “contre” 87, “pour” 72, “abstention” 59; sex-based rights: “abstention” 2, “contre” 1, “pour” 1; free speech and civil liberties: “pour” 23, “contre” 20, “abstention” 3; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 34, “pour” 3; prostitution and trafficking: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 267 vote(s): with their party's majority 201, against it 66.
-With us or against us, on the 144 recorded vote(s) with a verdict: with us 57, against us 87 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 148 recorded vote(s) with a verdict: with us 64, against us 84 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 100 of 190 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 101 of 192 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 6 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires européennes**: attended 1 of 3 sitting(s), 2026-05-20 to 2026-06-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 3 sitting(s), 2025-07-09 to 2026-12-02.

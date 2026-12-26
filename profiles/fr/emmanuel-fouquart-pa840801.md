@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (171)
 
 Recorded positions (171): “pour” 96, “contre” 67, “abstention” 8.
 By area (every vote): assisted dying: “pour” 78, “contre” 28, “abstention” 6; sex-based rights: “abstention” 2; marriage and family: “contre” 35, “pour” 10; surrogacy and embryology: “pour” 5, “contre” 4; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 154, against it 9.
-With us or against us, on the 95 recorded vote(s) with a verdict: with us 85, against us 10 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 94 recorded vote(s) with a verdict: with us 83, against us 11 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 181 of 334 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 182 of 336 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 25 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 9 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 6 of 10 sitting(s), 2026-06-23 to 2026-07-15.

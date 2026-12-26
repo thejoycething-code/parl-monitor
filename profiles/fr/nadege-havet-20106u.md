@@ -14,28 +14,29 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RDPI (first 15 October 2020, last 10 December 2026).
+- Recorded at votes in the store: RDPI (first 15 October 2020, last 17 December 2026).
 
-## Votes on our ground (136)
+## Votes on our ground (137)
 
-Recorded positions (136): “contre” 66, “pour” 54, “abstention” 16.
-By area (every vote): abortion: “contre” 15, “pour” 10, “abstention” 3; assisted dying: “contre” 24, “pour” 18; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 4; parental rights and education: “pour” 2, “abstention” 1, “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “abstention” 9, “contre” 7, “pour” 1; marriage and family: “contre” 3, “pour” 2; surrogacy and embryology: “contre” 11, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 120 vote(s): with their party's majority 119, against it 1.
-With us or against us, on the 38 recorded vote(s) with a verdict: with us 11, against us 27 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (137): “contre” 67, “pour” 54, “abstention” 16.
+By area (every vote): abortion: “contre” 15, “pour” 10, “abstention” 3; assisted dying: “contre” 24, “pour” 18; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 4; parental rights and education: “pour” 2, “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 3, “abstention” 2, “pour” 1; religious freedom: “abstention” 9, “contre” 7, “pour” 1; marriage and family: “contre” 3, “pour” 2; surrogacy and embryology: “contre” 11, “pour” 9, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 121 vote(s): with their party's majority 120, against it 1.
+With us or against us, on the 64 recorded vote(s) with a verdict: with us 12, against us 52 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | contre | RDPI (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | contre | RDPI (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to refuse that motion, so the Senate goes on to debate and vote on the assisted dying bill at its new reading (read by the free session judge) | assisted dying, tier 1 |
 | 16 Jun 2026 | pour | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) · their vote meant: to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
@@ -55,9 +56,8 @@ The latest 20:
 | 11 May 2026 | contre | RDPI (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | contre | RDPI (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | pour | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 May 2026 | abstention | RDPI (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) | religious freedom, tier 1 |
 
-116 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

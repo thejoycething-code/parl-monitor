@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (88)
 
 Recorded positions (88): “contre” 58, “pour” 26, “abstention” 4.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 55, “pour” 15, “abstention” 4; sex-based rights: “pour” 5; free speech and civil liberties: “contre” 1; marriage and family: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 84 vote(s): with their party's majority 84, against it 0.
-With us or against us, on the 65 recorded vote(s) with a verdict: with us 5, against us 60 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 5, against us 65 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 303 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 129 of 305 sitting(s) (4 excused or with a reason given), 2024-10-16 to 2026-12-16.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission des affaires étrangères**: attended 4 of 12 sitting(s), 2024-07-20 to 2026-05-27.
 - **Commission des affaires culturelles et de l'éducation**: attended 6 of 8 sitting(s), 2024-10-09 to 2026-06-10.

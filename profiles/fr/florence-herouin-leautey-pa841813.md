@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (373)
 
 Recorded positions (373): “contre” 311, “pour” 57, “abstention” 5.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 301, “pour” 45, “abstention” 5; sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 2; surrogacy and embryology: “contre” 9, “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 368 vote(s): with their party's majority 365, against it 3.
-With us or against us, on the 323 recorded vote(s) with a verdict: with us 10, against us 313 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 321 recorded vote(s) with a verdict: with us 9, against us 312 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -102,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 109 of 215 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 111 of 218 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 27 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 3 of 39 sitting(s), 2024-10-02 to 2026-12-02.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 0 of 24 sitting(s), 2026-06-09 to 2026-12-09.

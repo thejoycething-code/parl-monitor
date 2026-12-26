@@ -19,21 +19,20 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 5 June 2024); GDR (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 5 June 2024); GDR (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (87)
 
 Recorded positions (87): “contre” 53, “pour” 32, “abstention” 2.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 47, “pour” 20, “abstention” 1; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 72, against it 1.
-With us or against us, on the 49 recorded vote(s) with a verdict: with us 7, against us 42 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 9, against us 42 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (5)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 27 November 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 17 December 2026).
 - **Cross-party groups:** Illettrisme et illectronisme (Membre, since 12 February 2025); Illettrisme et illectronisme (Vice-Président, since 19 February 2025); Langues et cultures régionales (Membre, since 12 February 2025).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024).
 
@@ -92,11 +91,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 41 of 209 sitting(s) (166 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 41 of 210 sitting(s) (167 excused or with a reason given), 2024-07-20 to 2026-12-15.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 3 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 0 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Délégation aux outre-mer**: attended 12 of 24 sitting(s), 2024-10-02 to 2026-11-19.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 21 sitting(s), 2024-11-04 to 2026-10-26.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 23 sitting(s), 2024-11-04 to 2026-12-16.
 - **Commission des affaires économiques**: attended 8 of 14 sitting(s) (2 excused or with a reason given), 2024-12-04 to 2026-10-07.
 - **Commission des affaires sociales**: attended 6 of 8 sitting(s) (2 excused or with a reason given), 2024-10-21 to 2026-06-03.
 - **Commission des affaires étrangères**: attended 1 of 2 sitting(s) (1 excused or with a reason given), 2026-11-04 to 2026-11-10.

@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (24 May 2026 to 7 June 2026); HOR (8 
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 16 June 2026, last 9 December 2026).
+- Recorded at votes in the store: HOR (first 16 June 2026, last 16 December 2026).
 
 ## Votes on our ground (4)
 
@@ -42,13 +42,14 @@ Every vote:
 
 ## Committees and groups (1)
 
-- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 9 June 2026).
+- **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 17 December 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 21 of 36 sitting(s), 2026-06-09 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 23 of 38 sitting(s), 2026-06-09 to 2026-12-16.
+- **Commission des affaires sociales**: attended 1 of 1 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (13 November 2025 to 13 November 2025
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 November 2025, last 10 December 2026).
+- Recorded at votes in the store: HOR (first 13 November 2025, last 16 December 2026).
 
 ## Votes on our ground (57)
 
 Recorded positions (57): “pour” 26, “contre” 23, “abstention” 8.
 By area (every vote): assisted dying: “pour” 20, “contre” 14, “abstention” 8; free speech and civil liberties: “pour” 1; religious freedom: “contre” 9, “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 37, against it 11.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 26, against us 14 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 26, against us 11 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 57 of 89 sitting(s) (15 excused or with a reason given), 2025-11-19 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 58 of 90 sitting(s) (15 excused or with a reason given), 2025-11-19 to 2026-12-16.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 9 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Commission des affaires étrangères**: attended 3 of 4 sitting(s), 2026-02-24 to 2026-12-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-07-15 to 2026-07-16.

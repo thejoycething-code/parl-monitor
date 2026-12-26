@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); LIOT (
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 14 October 2024, last 10 December 2026).
+- Recorded at votes in the store: LIOT (first 14 October 2024, last 16 December 2026).
 
 ## Votes on our ground (217)
 
 Recorded positions (217): “pour” 108, “contre” 101, “abstention” 8.
 By area (every vote): abortion: “pour” 3; assisted dying: “pour” 92, “contre” 56, “abstention” 7; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 32, “pour” 8; religious freedom: “contre” 13, “pour” 1; prostitution and trafficking: “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 127 vote(s): with their party's majority 71, against it 56.
-With us or against us, on the 167 recorded vote(s) with a verdict: with us 104, against us 63 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 168 recorded vote(s) with a verdict: with us 106, against us 62 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 97 of 216 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 99 of 219 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 15 of 39 sitting(s) (11 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 28 of 28 sitting(s), 2024-12-11 to 2026-11-18.
 - **Commission des affaires économiques**: attended 14 of 17 sitting(s), 2025-03-12 to 2026-09-22.

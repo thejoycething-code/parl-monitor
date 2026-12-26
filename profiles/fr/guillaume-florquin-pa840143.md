@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (242)
 
 Recorded positions (242): “pour” 180, “contre” 55, “abstention” 7.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 173, “contre” 38, “abstention” 7; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 4, “pour” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 234, against it 1.
-With us or against us, on the 194 recorded vote(s) with a verdict: with us 176, against us 18 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 188 recorded vote(s) with a verdict: with us 174, against us 14 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,12 +60,11 @@ The latest 20:
 
 222 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (14)
 
 - **Committees:** **Commission des affaires sociales (Membre, since 13 February 2026)** (on our ground: the social affairs committee (end of life, bioethics, abortion)).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 5 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Discriminations et LGBTQI-phobies (Membre, since 11 March 2025)** (on our ground: the study group on LGBTQI discrimination); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 12 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); Alzheimer et maladies neurodégénératives (Membre, since 15 January 2025); Cheval (Membre, since 15 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 24 March 2026); Francophonie (Membre, since 15 January 2025); Industries du luxe (Membre, since 5 March 2025); Longévité et adaptation de la société au vieillissement (Membre, since 25 March 2025); Thermalisme (Membre, since 15 January 2025); Thermalisme (Secrétaire, since 11 March 2025); Tourisme et patrimoine (Membre, since 15 January 2025).
 - **Delegations:** Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 14 February 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Vice-Président, since 17 June 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -86,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 148 of 245 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 149 of 247 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires étrangères**: attended 4 of 6 sitting(s), 2026-02-03 to 2026-02-11.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

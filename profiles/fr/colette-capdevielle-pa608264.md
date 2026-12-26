@@ -24,18 +24,19 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 6 February 2013, last 9 February 2016); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016); SOC (first 8 October 2024, last 18 December 2026).
 
-## Votes on our ground (574)
+## Votes on our ground (588)
 
-Recorded positions (574): “contre” 433, “pour” 134, “abstention” 7.
-By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 420, “pour” 82, “abstention” 2; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 8, “contre” 5, “abstention” 1; marriage and family: “pour” 37, “contre” 5, “abstention” 1; surrogacy and embryology: “abstention” 1, “pour” 1; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 567 vote(s): with their party's majority 564, against it 3.
-With us or against us, on the 477 recorded vote(s) with a verdict: with us 31, against us 446 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (588): “contre” 439, “pour” 142, “abstention” 7.
+By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “contre” 420, “pour” 83, “abstention” 2; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “contre” 4; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 8, “contre” 5, “abstention” 1; marriage and family: “pour” 39, “contre” 7, “abstention” 1; surrogacy and embryology: “pour” 3, “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 4, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 581 vote(s): with their party's majority 578, against it 3.
+With us or against us, on the 485 recorded vote(s) with a verdict: with us 35, against us 450 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,7 +63,7 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 5 de M. Simion de rétablissement de l'article 17 (supprimé) de la proposition de loi relative au droit à l'aide à mourir (n…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7806) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 5 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'amendement n° 4 de M. Simion et l'amendement identique suivant de rétablissement de l'article 17 (supprimé) de la proposition de loi rela…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7805) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 4 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-554 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+568 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -97,8 +98,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 107 of 206 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 17 of 69 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 110 of 212 sitting(s) (17 excused or with a reason given), 2024-07-20 to 2026-12-17.
+- **Commission des affaires européennes**: attended 17 of 70 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 0 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s) (1 excused or with a reason given), 2024-12-19 to 2025-05-28.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 15 of 19 sitting(s), 2026-09-16 to 2026-10-01.

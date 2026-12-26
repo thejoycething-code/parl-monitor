@@ -17,20 +17,22 @@ Group spells, as the source dates them: NI (22 July 2012 to 23 July 2012); SRC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-07-16; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 24 February 2022).
+- Recorded at votes in the store: SRC (first 9 October 2012, last 29 April 2014); NG (first 4 July 2017, last 31 July 2018); SOC (first 26 September 2018, last 24 February 2022).
 
-## Votes on our ground (20)
+## Votes on our ground (22)
 
-Recorded positions (20): “pour” 9, “abstention” 7, “contre” 4.
-By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “abstention” 6, “contre” 3, “pour” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (22): “pour” 11, “abstention” 7, “contre” 4.
+By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2, “abstention” 1; religious freedom: “abstention” 6, “contre” 3, “pour” 3; marriage and family: “pour” 1; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,9 +53,11 @@ Every vote:
 | 13 May 2020 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | pour | SOC (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · their vote meant: voting Pour meant approving the whole bioethics bill at its first reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 9 Jul 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 9 Jul 2019 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 12 Jul 2018 | abstention | NG (at the vote) | [l'amendement n° 1269 de M. Mélenchon avant l'article premier du projet de loi constitutionnelle pour une démocratie plus représentative, re…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1030) · bill's areas | religious freedom, tier 1 |
-| 11 Jul 2018 | pour | NG (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · their vote meant: to adopt amendment 907 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 11 Jul 2018 | pour | NG (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 907 to the text “Démocratie plus représentative, responsable et efficace” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+
+2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -19,11 +19,12 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 - Recorded at votes in the store: NI (first 23 July 2007, last 23 July 2007); SER (first 25 July 2007, last 9 December 2010).
 
-## Votes on our ground (7)
+## Votes on our ground (8)
 
-Recorded positions (7): “pour” 6, “contre” 1.
-By area (every vote): sex-based rights: “pour” 6; marriage and family: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 7 vote(s): with their party's majority 7, against it 0.
+Recorded positions (8): “pour” 7, “contre” 1.
+By area (every vote): sex-based rights: “pour” 6; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,8 +35,9 @@ Every vote:
 | 24 Jun 2010 | pour | SER (at the vote) | [sur l'amendement n° 26, présenté par M. Roland Courteau et les membres du groupe socialiste, apparentés et rattachés à l'article 12 de la p…](https://www.senat.fr/scrutin-public/2009/scr2009-236.html) | sex-based rights, tier 2 |
 | 23 Jun 2010 | pour | SER (at the vote) | [sur l'amendement n° 32, présenté par M. Jean-Étienne Antoinette et les membres du groupe socialiste, apparentés et rattachés, tendant à ins…](https://www.senat.fr/scrutin-public/2009/scr2009-234.html) | sex-based rights, tier 2 |
 | 23 Jun 2010 | pour | SER (at the vote) | [sur l'amendement n° 9 rectifié, présenté par Mme Françoise Laborde et plusieurs de ses collègues, à l'article 1er de la proposition de loi,…](https://www.senat.fr/scrutin-public/2009/scr2009-233.html) | sex-based rights, tier 2 |
+| 19 Jun 2008 | pour | SER (at the vote) | [sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline, Robert Badinter et les membres du groupe socialiste, ap…](https://www.senat.fr/scrutin-public/2007/scr2007-102.html) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 423 to the text “sur l'amendement n° 423 rectifié, présenté par MM. Bernard Frimat, David Assouline…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 4 Oct 2007 | pour | SER (at the vote) | [sur le sous-amendement n° 67, présenté par Mmes Alima Boumediene-Thiery, Marie-Christine Blandin, Dominique Voynet et plusieurs de leurs co…](https://www.senat.fr/scrutin-public/2007/scr2007-9.html) | sex-based rights, tier 2 |
-| 3 Oct 2007 | contre | SER (at the vote) | [sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet de loi, adopté par l'Assemblée nationale après déc…](https://www.senat.fr/scrutin-public/2007/scr2007-8.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 3 Oct 2007 | contre | SER (at the vote) | [sur l'amendement n° 203, présenté par M. Jean-Jacques Hyest, à l'article 5 bis du projet de loi, adopté par l'Assemblée nationale après déc…](https://www.senat.fr/scrutin-public/2007/scr2007-8.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
 ## Notes
 

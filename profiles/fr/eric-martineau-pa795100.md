@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 6 June 2024); DEM (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (469)
 
 Recorded positions (469): “contre” 368, “pour” 92, “abstention” 9.
 By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 319, “pour” 67, “abstention” 8; sex-based rights: “contre” 2, “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 22, “pour” 10, “abstention” 1; religious freedom: “pour” 1; marriage and family: “contre” 20, “pour” 2; prostitution and trafficking: “pour” 3, “contre” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 455 vote(s): with their party's majority 451, against it 4.
-With us or against us, on the 348 recorded vote(s) with a verdict: with us 53, against us 295 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 357 recorded vote(s) with a verdict: with us 53, against us 304 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 129 of 197 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 132 of 203 sitting(s), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 25 of 30 sitting(s), 2024-10-09 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 21 sitting(s), 2024-12-03 to 2026-12-10.

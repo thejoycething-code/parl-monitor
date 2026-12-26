@@ -21,14 +21,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 7 June 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (267)
 
 Recorded positions (267): “contre” 172, “pour” 89, “abstention” 6.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 162, “pour” 59, “abstention” 4; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “abstention” 1, “contre” 1; marriage and family: “pour” 21, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 257 vote(s): with their party's majority 254, against it 3.
-With us or against us, on the 190 recorded vote(s) with a verdict: with us 19, against us 171 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 203 recorded vote(s) with a verdict: with us 23, against us 180 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,16 +86,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 85 of 201 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-07.
-- **Commission des affaires européennes**: attended 10 of 67 sitting(s), 2024-10-02 to 2026-12-02.
+- **Commission des affaires culturelles et de l'éducation**: attended 86 of 204 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 10 of 68 sitting(s), 2024-10-02 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 33 of 64 sitting(s), 2025-11-12 to 2026-04-27.
+- **Commission des affaires sociales**: attended 22 of 32 sitting(s), 2024-11-06 to 2026-12-16.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 7 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission des affaires sociales**: attended 21 of 31 sitting(s), 2024-11-06 to 2026-10-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 20 sitting(s), 2024-10-17 to 2026-12-09.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 7 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires économiques**: attended 1 of 3 sitting(s), 2026-01-28 to 2026-01-28.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2026-11-23 to 2026-11-23.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-01-14 to 2026-01-14.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-01-14 to 2026-12-16.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer l’effectivité des droits voisins des éditeurs et des agences de presse**: attended 0 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi relatif à la restitution de biens culturels provenant d'États qui, du fait d'une appropriation illicite, en ont été privés**: attended 1 of 1 sitting(s), 2026-04-30 to 2026-04-30.
 

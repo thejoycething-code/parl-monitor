@@ -14,9 +14,12 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
+- assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +31,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (136): “contre” 63, “pour” 40, “abstention” 33.
 By area (every vote): abortion: “contre” 15, “pour” 10, “abstention” 3; assisted dying: “abstention” 19, “contre” 18, “pour” 5; gender medicine and children: “pour” 3, “contre” 2; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 4; parental rights and education: “pour” 2, “abstention” 1, “contre” 1; free speech and civil liberties: “contre” 3, “abstention” 1, “pour” 1; religious freedom: “contre” 9, “abstention” 7, “pour” 1; marriage and family: “contre” 3, “pour” 2; surrogacy and embryology: “contre” 11, “pour” 8, “abstention” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 103 vote(s): with their party's majority 103, against it 0.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 11, against us 13 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 12, against us 37 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

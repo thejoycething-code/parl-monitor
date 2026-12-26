@@ -24,18 +24,19 @@ Group spells, as the source dates them: NI (17 November 2018 to 18 November 2018
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UDI-AGIR (first 20 November 2018, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 28 April 2026, last 9 December 2026).
+- Recorded at votes in the store: UDI-AGIR (first 20 November 2018, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); AGIR-E (first 27 May 2020, last 23 February 2022); NI (first 23 July 2022, last 23 July 2022); RE (first 25 July 2022, last 5 June 2024); EPR (first 28 April 2026, last 16 December 2026).
 
 ## Votes on our ground (147)
 
 Recorded positions (147): “contre” 98, “pour” 48, “abstention” 1.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 76, “pour” 11, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 8; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 9, “pour” 6; religious freedom: “pour” 8, “contre” 5; marriage and family: “pour” 2; surrogacy and embryology: “pour” 5, “contre” 2; prostitution and trafficking: “contre” 3, “pour” 3; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 146 vote(s): with their party's majority 140, against it 6.
-With us or against us, on the 65 recorded vote(s) with a verdict: with us 4, against us 61 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 86 recorded vote(s) with a verdict: with us 7, against us 79 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,7 +73,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 24 of 44 sitting(s), 2026-04-22 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 24 of 45 sitting(s) (1 excused or with a reason given), 2026-04-22 to 2026-12-16.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 4 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 2 sitting(s), 2026-05-26 to 2026-05-26.

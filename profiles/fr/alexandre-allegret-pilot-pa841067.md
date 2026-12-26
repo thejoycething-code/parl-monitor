@@ -18,8 +18,8 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-18; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
-- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 14 months ago; thin (only 1 evidence item on record)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 6 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 15 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 7 December 2026).
+- Recorded at votes in the store: UDR (first 22 October 2024, last 9 July 2025); PO0 (first 2 December 2024, last 2 December 2024); UDR (first 8 September 2025, last 16 December 2026).
 
 ## Votes on our ground (486)
 
 Recorded positions (486): “pour” 362, “contre” 109, “abstention” 15.
 By area (every vote): abortion: “pour” 2, “contre” 1; assisted dying: “pour” 346, “contre” 61, “abstention” 15; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 8; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 451 vote(s): with their party's majority 448, against it 3.
-With us or against us, on the 387 recorded vote(s) with a verdict: with us 373, against us 14 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 382 recorded vote(s) with a verdict: with us 371, against us 11 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -119,8 +119,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 3 of 39 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 8 of 36 sitting(s) (8 excused or with a reason given), 2025-03-05 to 2026-11-04.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 23 sitting(s), 2026-07-21 to 2026-12-08.
-- **Commission des affaires sociales**: attended 1 of 3 sitting(s) (1 excused or with a reason given), 2025-04-11 to 2026-12-09.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 25 sitting(s), 2026-07-21 to 2026-12-16.
+- **Commission des affaires sociales**: attended 1 of 5 sitting(s) (3 excused or with a reason given), 2025-04-11 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 2 of 3 sitting(s), 2025-06-18 to 2025-06-18.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.

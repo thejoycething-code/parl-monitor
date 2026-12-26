@@ -27,12 +27,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (1): “pour” 1.
 By area (every vote): free speech and civil liberties: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Mar 2024 | pour | HOR (at the vote) | [l'amendement n° 55 de Mme Morel à l'article 4 A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à améliorer l'…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3558) · bill's areas · their vote meant: to adopt amendment 55 to the text “Projet de loi visant à renforcer la lutte contre les dérives sectaires” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
+| 20 Mar 2024 | pour | HOR (at the vote) | [l'amendement n° 55 de Mme Morel à l'article 4 A du projet de loi visant à renforcer la lutte contre les dérives sectaires et à améliorer l'…](https://www.assemblee-nationale.fr/dyn/16/scrutins/3558) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 55 to the text “Projet de loi visant à renforcer la lutte contre les dérives sectaires” (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 
 ## Notes
 

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (370)
 
 Recorded positions (370): “contre” 267, “pour” 94, “abstention” 9.
 By area (every vote): assisted dying: “contre” 263, “pour” 76, “abstention” 7; sex-based rights: “pour” 3; parental rights and education: “abstention” 1, “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 12, “contre” 1; prostitution and trafficking: “abstention” 2, “contre” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 353 vote(s): with their party's majority 350, against it 3.
-With us or against us, on the 324 recorded vote(s) with a verdict: with us 30, against us 294 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 320 recorded vote(s) with a verdict: with us 26, against us 294 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 92 of 174 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 93 of 176 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 85 of 116 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 35 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 23 of 39 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-12-02.

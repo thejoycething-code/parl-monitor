@@ -26,7 +26,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Dem (
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 11 July 2022, last 5 June 2024); DEM (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: DEM (first 11 July 2022, last 5 June 2024); DEM (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (139)
 
@@ -62,11 +62,10 @@ The latest 20:
 
 119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (16)
+## Committees and groups (15)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 9 December 2026); Commission du développement durable et de l'aménagement du territoire (Secrétaire, since 9 December 2026).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 26 March 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 22 January 2025); Cheval (Membre, since 22 January 2025); Commerce, artisanat et métiers d'art (Membre, since 5 March 2025); Énergies durables et hydrogène (Membre, since 22 January 2025); Filière brassicole (Membre, since 22 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 22 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 15 May 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 22 January 2025); Spectacle vivant (Membre, since 22 January 2025); Tourisme et patrimoine (Membre, since 22 January 2025); Vigne, vin et œnologie (Membre, since 22 January 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -87,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 95 of 142 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 144 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 5 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 20 of 24 sitting(s), 2024-10-23 to 2026-12-08.

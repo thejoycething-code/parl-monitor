@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 10 December 2026); PO0 (first 16 April 2026, last 16 April 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 16 December 2026); PO0 (first 16 April 2026, last 16 April 2026).
 
 ## Votes on our ground (842)
 
 Recorded positions (842): “pour” 630, “contre” 181, “abstention” 31.
 By area (every vote): assisted dying: “pour” 622, “contre” 129, “abstention” 31; sex-based rights: “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “contre” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 811 vote(s): with their party's majority 809, against it 2.
-With us or against us, on the 673 recorded vote(s) with a verdict: with us 652, against us 21 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 666 recorded vote(s) with a verdict: with us 648, against us 18 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,9 +93,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 95 of 197 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 95 of 198 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 4 of 47 sitting(s), 2026-01-22 to 2026-06-09.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 23 sitting(s), 2026-07-21 to 2026-12-08.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 1 of 25 sitting(s), 2026-07-21 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s), 2025-01-15 to 2025-11-05.
 - **Commission des affaires économiques**: attended 3 of 4 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires étrangères**: attended 4 of 4 sitting(s), 2024-11-13 to 2026-09-30.

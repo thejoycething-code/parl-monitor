@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (149)
 
 Recorded positions (149): “contre” 116, “pour” 32, “abstention” 1.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 88, “pour” 13; sex-based rights: “pour” 1; parental rights and education: “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 25, “pour” 8; marriage and family: “pour” 1; surrogacy and embryology: “pour” 3; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 144, against it 4.
-With us or against us, on the 100 recorded vote(s) with a verdict: with us 16, against us 84 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 19, against us 88 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 126 of 203 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-10-21.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 17 of 33 sitting(s) (1 excused or with a reason given), 2024-11-26 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 18 of 39 sitting(s) (1 excused or with a reason given), 2024-11-26 to 2026-12-17.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 9 of 31 sitting(s) (1 excused or with a reason given), 2024-11-06 to 2026-10-13.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 9 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 7 of 10 sitting(s), 2026-06-23 to 2026-07-15.

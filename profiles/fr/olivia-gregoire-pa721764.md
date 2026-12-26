@@ -20,20 +20,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 July 2020); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 July 2020); RE (first 4 March 2024, last 4 March 2024); EPR (first 9 October 2024, last 15 December 2026).
 
 ## Votes on our ground (89)
 
 Recorded positions (89): “pour” 40, “contre” 39, “abstention” 10.
 By area (every vote): abortion: “contre” 2; assisted dying: “pour” 19, “abstention” 10, “contre” 5; sex-based rights: “pour” 1; parental rights and education: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 23, “pour” 10; religious freedom: “contre” 4, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 6, “contre” 2; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 79 vote(s): with their party's majority 62, against it 17.
-With us or against us, on the 40 recorded vote(s) with a verdict: with us 28, against us 12 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 49 recorded vote(s) with a verdict: with us 34, against us 15 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,7 +42,7 @@ The latest 20:
 |---|---|---|---|---|
 | 9 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 684 de Mme Legrain à l'article 68 de la proposition de loi apportant une réponse intégrale au phénomène des violences sexue…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8667) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 68 of the bill on responding to sexual and sexist violence against women and children as it stood, without amendment 684 (read by the free session judge) | abortion, parental rights and education, tier 1 |
 | 9 Oct 2026 | contre | EPR (at the vote) | [l'amendement n° 244 de M. Ménagé et les amendements identiques suivants de suppression de l'article 62 (examen prioritaire) de la propositi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8641) · bill's areas · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No vote kept article 62 (priority examination) in the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
-| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | EPR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | EPR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 2 Jul 2026 | pour | EPR (at the vote) | [l'amendement n° 310 de M. Molac à l'article 3 du projet de loi sur la justice criminelle et le respect des victimes (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7934) · bill's areas · their vote meant: voting Yes meant adopting amendment 310 to article 3 of the criminal justice and victims' respect bill (read by the free session judge) | surrogacy and embryology, tier 1 |
@@ -88,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires économiques**: attended 46 of 217 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-09-30.
-- **Commission des affaires étrangères**: attended 5 of 18 sitting(s), 2025-02-18 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 5 of 20 sitting(s), 2025-02-18 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 7 sitting(s), 2025-05-07 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 7 sitting(s), 2025-03-25 to 2026-09-23.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 6 sitting(s), 2025-04-29 to 2026-01-28.

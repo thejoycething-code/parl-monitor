@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 23 October 2024, last 9 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 23 October 2024, last 16 December 2026).
 
 ## Votes on our ground (189)
 
 Recorded positions (189): “pour” 120, “contre” 56, “abstention” 13.
 By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “pour” 109, “contre” 35, “abstention” 11; free speech and civil liberties: “contre” 4, “pour” 4, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 176 vote(s): with their party's majority 173, against it 3.
-With us or against us, on the 86 recorded vote(s) with a verdict: with us 71, against us 15 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 97 recorded vote(s) with a verdict: with us 84, against us 13 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 62 of 191 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 64 of 194 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 12 of 26 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-02-11.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.

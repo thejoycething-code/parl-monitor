@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 14 October 2024, last 9 December 2026).
+- Recorded at votes in the store: HOR (first 14 October 2024, last 16 December 2026).
 
 ## Votes on our ground (216)
 
 Recorded positions (216): “pour” 144, “contre” 71, “abstention” 1.
 By area (every vote): assisted dying: “pour” 139, “contre” 52, “abstention” 1; sex-based rights: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 1; religious freedom: “contre” 16, “pour” 1; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 206 vote(s): with their party's majority 114, against it 92.
-With us or against us, on the 148 recorded vote(s) with a verdict: with us 114, against us 34 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 141 recorded vote(s) with a verdict: with us 112, against us 29 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 106 of 151 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 106 of 153 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 13 of 32 sitting(s) (14 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission des affaires économiques**: attended 2 of 5 sitting(s), 2026-05-05 to 2026-05-06.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 2 sitting(s), 2025-12-03 to 2025-12-03.

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (484)
 
 Recorded positions (484): “pour” 353, “contre” 123, “abstention” 8.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 338, “contre” 63, “abstention” 6; free speech and civil liberties: “contre” 11, “pour” 4; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 33, “pour” 3; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 2; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 476 vote(s): with their party's majority 475, against it 1.
-With us or against us, on the 383 recorded vote(s) with a verdict: with us 366, against us 17 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 379 recorded vote(s) with a verdict: with us 365, against us 14 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,11 +60,10 @@ The latest 20:
 
 464 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (6)
+## Committees and groups (5)
 
 - **Committees:** Commission des affaires culturelles et de l'éducation (Membre, since 20 July 2024).
 - **Cross-party groups:** Condition et bien-être des animaux (Membre, since 9 December 2025); Longévité et adaptation de la société au vieillissement (Membre, since 28 January 2025); Longévité et adaptation de la société au vieillissement (Vice-Président, since 18 February 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 111 of 223 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 112 of 226 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 1 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 3 of 7 sitting(s), 2024-11-05 to 2024-11-19.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2026-04-28 to 2026-11-04.

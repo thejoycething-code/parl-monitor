@@ -18,12 +18,13 @@ Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); Dem
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 2 April 2026, last 10 December 2026).
+- Recorded at votes in the store: DEM (first 2 April 2026, last 16 December 2026).
 
 ## Votes on our ground (29)
 
@@ -69,8 +70,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 32 of 52 sitting(s), 2026-03-31 to 2026-12-09.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 22 sitting(s) (5 excused or with a reason given), 2026-09-22 to 2026-12-08.
+- **Commission des affaires étrangères**: attended 32 of 54 sitting(s), 2026-03-31 to 2026-12-16.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 24 sitting(s) (5 excused or with a reason given), 2026-09-22 to 2026-12-16.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2026-05-04 to 2026-05-06.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 4 sitting(s), 2026-05-19 to 2026-07-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 3 sitting(s), 2026-06-17 to 2026-09-29.

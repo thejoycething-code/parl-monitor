@@ -16,26 +16,29 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- marriage and family (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-18; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Indépendants (first 18 October 2017, last 10 December 2026).
+- Recorded at votes in the store: Les Indépendants (first 18 October 2017, last 17 December 2026).
 
-## Votes on our ground (177)
+## Votes on our ground (183)
 
-Recorded positions (177): “contre” 75, “pour” 60, “abstention” 25, “nonVotant” 17.
-By area (every vote): abortion: “contre” 12, “nonVotant” 8, “pour” 6, “abstention” 5; assisted dying: “contre” 27, “pour” 14, “abstention” 1; gender medicine and children: “nonVotant” 4, “contre” 1; conversion practices: “abstention” 2, “contre” 1; sex-based rights: “pour” 5, “nonVotant” 3, “contre” 1; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 11, “pour” 8, “abstention” 5; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 17, “pour” 15, “abstention” 11, “nonVotant” 2; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 126, against it 6.
-With us or against us, on the 41 recorded vote(s) with a verdict: with us 33, against us 8 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (183): “contre” 78, “pour” 61, “abstention” 25, “nonVotant” 19.
+By area (every vote): abortion: “contre” 14, “nonVotant” 8, “pour” 6, “abstention” 5; assisted dying: “contre” 27, “pour” 14, “abstention” 1; gender medicine and children: “nonVotant” 4, “contre” 1; conversion practices: “abstention” 2, “contre” 1; sex-based rights: “pour” 5, “nonVotant” 3, “contre” 1; parental rights and education: “pour” 3, “contre” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 11, “pour” 9, “abstention” 5, “nonVotant” 1; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 17, “pour” 15, “abstention” 11, “nonVotant” 2; prostitution and trafficking: “nonVotant” 1, “pour” 1; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 130, against it 6.
+With us or against us, on the 72 recorded vote(s) with a verdict: with us 51, against us 21 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | contre | Les Indépendants (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N53187 (the under-15 social media rule and age checks) as a whole (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | contre | Les Indépendants (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to refuse that motion, so the Senate goes on to debate and vote on the assisted dying bill at its new reading (read by the free session judge) | assisted dying, tier 1 |
 | 16 Jun 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) · their vote meant: to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
@@ -55,9 +58,8 @@ The latest 20:
 | 11 May 2026 | contre | Les Indépendants (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | pour | Les Indépendants (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 79 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 11 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 May 2026 | abstention | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) | religious freedom, tier 1 |
 
-157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+163 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (18)
 

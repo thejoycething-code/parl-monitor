@@ -19,6 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -26,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 11 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 11 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (438)
 
 Recorded positions (438): “contre” 293, “pour” 141, “abstention” 4.
 By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 285, “pour” 78, “abstention” 4; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 38, “contre” 3; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 434 vote(s): with their party's majority 434, against it 0.
-With us or against us, on the 323 recorded vote(s) with a verdict: with us 20, against us 303 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 334 recorded vote(s) with a verdict: with us 19, against us 315 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 102 of 294 sitting(s) (179 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 103 of 296 sitting(s) (180 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 6 of 10 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-11-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s) (3 excused or with a reason given), 2024-10-29 to 2026-11-04.
 - **Commission des affaires sociales**: attended 5 of 7 sitting(s) (1 excused or with a reason given), 2024-11-20 to 2026-02-04.

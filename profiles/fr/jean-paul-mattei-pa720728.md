@@ -20,19 +20,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-30; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-30; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 23 September 2020); DEM (first 6 October 2020, last 15 February 2022); DEM (first 11 July 2022, last 6 June 2024); DEM (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (366)
 
 Recorded positions (366): “contre” 264, “pour” 98, “abstention” 4.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 239, “pour” 45, “abstention” 4; gender medicine and children: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “pour” 6, “contre” 5; religious freedom: “pour” 38, “contre” 20; marriage and family: “pour” 1; surrogacy and embryology: “pour” 6; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 360 vote(s): with their party's majority 353, against it 7.
-With us or against us, on the 245 recorded vote(s) with a verdict: with us 43, against us 202 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 273 recorded vote(s) with a verdict: with us 53, against us 220 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,10 +65,9 @@ The latest 20:
 
 346 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (4)
+## Committees and groups (2)
 
 - **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 4 June 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre titulaire, since 8 December 2026).
-- **Other bodies:** Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Co-rapporteur, since 4 June 2025); Mission d'information relative au coût, à la légitimité et à l'efficacité des dispositifs d'aides publiques aux entreprises (Membre, since 4 June 2025).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -91,9 +94,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 163 of 323 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 163 of 325 sitting(s) (35 excused or with a reason given), 2024-07-29 to 2026-12-16.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 32 of 38 sitting(s), 2026-02-25 to 2026-06-17.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 8 of 15 sitting(s), 2024-07-20 to 2026-06-03.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 9 of 16 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-02-12 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.

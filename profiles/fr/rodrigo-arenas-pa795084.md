@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (282)
 
 Recorded positions (282): “contre” 175, “pour” 100, “abstention” 7.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 157, “pour” 23, “abstention” 4; sex-based rights: “pour” 3; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 25, “contre” 11, “abstention” 3; marriage and family: “pour” 38, “contre” 4; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 274 vote(s): with their party's majority 274, against it 0.
-With us or against us, on the 205 recorded vote(s) with a verdict: with us 14, against us 191 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 210 recorded vote(s) with a verdict: with us 18, against us 192 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 93 of 214 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 93 of 217 sitting(s), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 3 of 38 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 0 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.

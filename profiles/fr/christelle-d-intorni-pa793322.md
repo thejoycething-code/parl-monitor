@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 10 December 2026).
+- Recorded at votes in the store: LR (first 12 July 2022, last 28 May 2024); UDR (first 22 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 15 December 2026).
 
 ## Votes on our ground (273)
 
 Recorded positions (273): “pour” 188, “contre” 78, “abstention” 7.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 168, “contre” 30, “abstention” 4; sex-based rights: “abstention” 1; free speech and civil liberties: “contre” 14, “pour” 14, “abstention” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 3; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 263, against it 2.
-With us or against us, on the 186 recorded vote(s) with a verdict: with us 180, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 190 recorded vote(s) with a verdict: with us 182, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +39,7 @@ The latest 20:
 |---|---|---|---|---|
 | 13 Oct 2026 | pour | UDR (at the vote) | [l'amendement n° 2 de Mme Thiébault-Martinez à l'article 28 de la proposition de loi apportant une réponse intégrale au phénomène des violen…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8698) · bill's areas · their vote meant: yes voted to adopt amendment 2 to article 28 of the bill giving a comprehensive response to sexual and sexist violence against women and children, at second reading (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 Oct 2026 | pour | UDR (at the vote) | [l'amendement n° 1160 de Mme Melchior après l'article 28 bis de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8570) · bill's areas · their vote meant: a Yes vote was a vote to add amendment 1160 after article 28 bis of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 7 Oct 2026 | pour | UDR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
+| 7 Oct 2026 | pour | UDR (at the vote) | [l'amendement n° 1274 (rect.) du Gouvernement à l'article 25 de la proposition de loi apportant une réponse intégrale au phénomène des viole…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8565) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote was a vote to adopt government amendment 1274 to article 25 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 6 Oct 2026 | pour | UDR (at the vote) | [l'amendement n° 728 de Mme de Pélichy et les amendements identiques suivants après l'article 17 de la proposition de loi apportant une répo…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8542) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes vote added amendment 728 and identical amendments after article 17 of the bill on responding to sexual and sexist violence against women and children (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 21 Jul 2026 | abstention | UDR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux (texte…](https://www.assemblee-nationale.fr/dyn/17/scrutins/8431) · **watched** | free speech and civil liberties, tier 1 |
 | 15 Jul 2026 | contre | UDR (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/8280) · **watched** · **with us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -67,12 +67,11 @@ The latest 20:
 | 13 May 2025 | [Relancer la natalité](https://www.assemblee-nationale.fr/dyn/17/dossiers/relancer_natalite_2_17e) | DLR5L17N52074 | first author (initiator of the dossier) | marriage and family |
 | 4 Jul 2023 | [Relancer la natalité](https://www.assemblee-nationale.fr/dyn/16/dossiers/realncer_natalite) | DLR5L16N48259 | first author (initiator of the dossier) | marriage and family |
 
-## Committees and groups (13)
+## Committees and groups (12)
 
 - **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 4 August 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 20 July 2024).
 - **Cross-party groups:** Antisémitisme (Membre, since 30 January 2025); Condition et bien-être des animaux (Membre, since 29 January 2025); Déserts médicaux et accès aux soins (Membre, since 29 January 2025); Polices municipales (Membre, since 29 January 2025); Polices municipales (Vice-Président, since 25 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 29 January 2025); Vigne, vin et œnologie (Membre, since 29 January 2025).
 - **Delegations:** **Délégation aux droits des enfants (Membre, since 20 September 2024)** (on our ground: the children's rights delegation).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -118,7 +117,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 42 of 194 sitting(s) (98 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 42 of 196 sitting(s) (100 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s) (1 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Délégation aux droits des enfants**: attended 0 of 39 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 3 of 32 sitting(s) (3 excused or with a reason given), 2025-03-25 to 2025-09-04.

@@ -20,20 +20,22 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 5 April 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 4 January 2022); LIOT (first 25 July 2022, last 28 May 2024); LIOT (first 12 November 2024, last 9 December 2026).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 4 June 2019); UDI-I (first 12 June 2019, last 24 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 4 January 2022); LIOT (first 25 July 2022, last 28 May 2024); LIOT (first 12 November 2024, last 16 December 2026).
 
-## Votes on our ground (16)
+## Votes on our ground (21)
 
-Recorded positions (16): “pour” 8, “abstention” 4, “contre” 4.
-By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “contre” 4, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 1; surrogacy and embryology: “abstention” 2; prostitution and trafficking: “abstention” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 8, against it 4.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (21): “pour” 10, “contre” 7, “abstention” 4.
+By area (every vote): abortion: “abstention” 1, “pour” 1; assisted dying: “contre” 4, “pour” 3; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3; religious freedom: “pour” 1; marriage and family: “contre” 2; surrogacy and embryology: “abstention” 2, “contre” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 17 vote(s): with their party's majority 13, against it 4.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -51,8 +53,14 @@ Every vote:
 | 13 May 2020 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre les contenus haineux sur internet (lecture définitive).; on: Lutte contre la hai…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2742) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted the bill to tackle hateful online content as a whole at its final reading (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 15 Oct 2019 | pour | UDI-A-I (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | abstention | UDI-A-I (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) | surrogacy and embryology, tier 1 |
-| 9 Jul 2019 | pour | UDI-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 9 Jul 2019 | pour | UDI-I (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 21 Jun 2016 | pour | LES-REP (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour meant approving, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 17 Mar 2015 | pour | UMP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 4 Dec 2013 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
+| 16 Jul 2013 | contre | UMP (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre voted against passing the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | contre | UMP (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+
+1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (20)
 
@@ -111,7 +119,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 60 of 207 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 60 of 213 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 20 of 23 sitting(s), 2024-10-16 to 2026-10-28.
 - **Commission des affaires économiques**: attended 17 of 17 sitting(s), 2024-09-18 to 2026-05-13.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 15 sitting(s), 2024-09-24 to 2026-07-01.

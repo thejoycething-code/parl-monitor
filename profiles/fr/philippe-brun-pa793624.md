@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-25; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 12 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 6 June 2024); SOC (first 8 October 2024, last 21 July 2026); NI (first 8 October 2026, last 18 December 2026).
 
 ## Votes on our ground (43)
 
 Recorded positions (43): “contre” 20, “pour” 20, “abstention” 3.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 9, “contre” 4, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “contre” 4, “pour” 4; surrogacy and embryology: “contre” 6, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 6, against us 16 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 27 recorded vote(s) with a verdict: with us 8, against us 19 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,10 +58,10 @@ The latest 20:
 | 25 Feb 2026 | abstention | SOC (at the vote) | [l'ensemble de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5729) · **watched** | assisted dying, tier 1 |
 | 25 Feb 2026 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 Dec 2025 | pour | SOC (at the vote) | [l'amendement n° 525 de Mme Erodi à l'article 17 et annexe (précédemment réservé) du projet de loi de financement de la sécurité sociale pou…](https://www.assemblee-nationale.fr/dyn/17/scrutins/4576) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes adopted amendment 525 by Mme Erodi to article 17 and its annex of the 2026 social security financing bill on second reading (read by the free session judge) | abortion, tier 1 |
-| 9 Nov 2025 | pour | SOC (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes meant adopting amendment 1624, added after Article 26 of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
+| 9 Nov 2025 | pour | SOC (at the vote) | [l'amendement n° 1624 de M. Pilato après l'article 26 du projet de loi de financement de la sécurité sociale pour 2026 (première lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/3656) · bill's areas · their vote meant: voting Yes meant adopting amendment 1624, added after Article 26 of the 2026 social security financing bill (read by the free session judge) | abortion, tier 1 |
 | 5 Jun 2025 | pour | SOC (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | contre | SOC (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
-| 5 Jun 2025 | pour | SOC (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | SOC (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -95,7 +95,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 320 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 128 of 322 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-11-19 to 2025-07-02.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 3 sitting(s), 2026-09-30 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-07-02 to 2025-07-02.

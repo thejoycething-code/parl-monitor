@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (592)
 
 Recorded positions (592): “pour” 442, “contre” 119, “abstention” 31.
 By area (every vote): abortion: “pour” 4, “contre” 3, “abstention” 2; assisted dying: “pour” 414, “contre” 77, “abstention” 26; sex-based rights: “pour” 6, “abstention” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2, “abstention” 1; marriage and family: “contre” 33, “pour” 9; surrogacy and embryology: “pour” 5, “contre” 4, “abstention” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 561 vote(s): with their party's majority 547, against it 14.
-With us or against us, on the 436 recorded vote(s) with a verdict: with us 416, against us 20 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 438 recorded vote(s) with a verdict: with us 417, against us 21 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 93 of 245 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 93 of 247 sitting(s) (16 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux droits des enfants**: attended 6 of 39 sitting(s), 2024-10-02 to 2026-12-02.
 - **Commission des affaires économiques**: attended 0 of 1 sitting(s), 2025-05-16 to 2025-05-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 0 of 1 sitting(s), 2026-02-11 to 2026-02-11.

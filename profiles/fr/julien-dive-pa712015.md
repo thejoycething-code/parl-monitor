@@ -26,14 +26,14 @@ Group spells, as the source dates them: Les Républicains (21 March 2016 to 20 J
 
 ## Party history
 
-- Recorded at votes in the store: LES-REP (first 30 June 2016, last 30 June 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LES-REP (first 5 April 2016, last 22 November 2016); LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 16 December 2026).
 
-## Votes on our ground (99)
+## Votes on our ground (100)
 
-Recorded positions (99): “pour” 51, “contre” 38, “abstention” 10.
-By area (every vote): abortion: “abstention” 3, “pour” 2, “contre” 1; assisted dying: “pour” 25, “contre” 5, “abstention” 3; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 22, “pour” 5, “abstention” 3; religious freedom: “contre” 9, “pour” 4; surrogacy and embryology: “pour” 7, “contre” 2, “abstention” 1; prostitution and trafficking: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 89 vote(s): with their party's majority 82, against it 7.
-With us or against us, on the 43 recorded vote(s) with a verdict: with us 33, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (100): “pour” 52, “contre” 38, “abstention” 10.
+By area (every vote): abortion: “abstention” 3, “pour” 2, “contre” 1; assisted dying: “pour” 25, “contre” 5, “abstention” 3; sex-based rights: “pour” 6; free speech and civil liberties: “contre” 22, “pour” 5, “abstention” 3; religious freedom: “contre” 9, “pour” 4; surrogacy and embryology: “pour” 8, “contre” 2, “abstention” 1; prostitution and trafficking: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 90 vote(s): with their party's majority 83, against it 7.
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 38, against us 12 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +60,7 @@ The latest 20:
 | 24 Jun 2026 | pour | DR (at the vote) | [l'amendement n° 756 de Mme Blin et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7556) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt amendment 756 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | abstention | DR (at the vote) | [l'amendement n° 1326 de M. Bloch à l’article 4 de la proposition de loi relative au droit à l’aide à mourir (nouvelle lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7555) · **watched** | assisted dying, tier 1 |
 
-79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -97,8 +97,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 116 of 296 sitting(s) (17 excused or with a reason given), 2024-09-04 to 2026-12-08.
-- **Commission des affaires européennes**: attended 7 of 78 sitting(s), 2024-10-02 to 2026-12-09.
+- **Commission des affaires économiques**: attended 117 of 299 sitting(s) (17 excused or with a reason given), 2024-09-04 to 2026-12-16.
+- **Commission des affaires européennes**: attended 7 of 79 sitting(s), 2024-10-02 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.

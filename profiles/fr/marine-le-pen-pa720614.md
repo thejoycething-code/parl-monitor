@@ -22,20 +22,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 28 June 2022); RN (2
 - free speech and civil liberties (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (4 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 7 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 4 July 2017, last 16 January 2022); RN (first 11 July 2022, last 3 June 2024); RN (first 24 October 2024, last 9 December 2026).
+- Recorded at votes in the store: NI (first 4 July 2017, last 16 January 2022); RN (first 11 July 2022, last 3 June 2024); RN (first 24 October 2024, last 16 December 2026).
 
 ## Votes on our ground (58)
 
 Recorded positions (58): “contre” 34, “pour” 21, “abstention” 3.
 By area (every vote): abortion: “contre” 5, “pour” 4, “abstention” 2; assisted dying: “pour” 8, “contre” 7; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 3, “abstention” 1; marriage and family: “contre” 17; surrogacy and embryology: “contre” 3, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 51, against it 1.
-With us or against us, on the 24 recorded vote(s) with a verdict: with us 21, against us 3 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 26, against us 4 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 6 of 194 sitting(s) (174 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 6 of 196 sitting(s) (176 excused or with a reason given), 2024-07-20 to 2026-12-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -14,27 +14,28 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 22 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 27 January 2025, last 10 December 2026).
+- Recorded at votes in the store: Les Républicains (first 27 January 2025, last 17 December 2026).
 
-## Votes on our ground (40)
+## Votes on our ground (41)
 
-Recorded positions (40): “contre” 28, “pour” 12.
-By area (every vote): abortion: “pour” 1; assisted dying: “contre” 19, “pour” 4; sex-based rights: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 37, against it 3.
+Recorded positions (41): “contre” 29, “pour” 12.
+By area (every vote): abortion: “pour” 1; assisted dying: “contre” 19, “pour” 4; sex-based rights: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 4, “pour” 1; religious freedom: “pour” 2, “contre” 1; marriage and family: “contre” 2, “pour” 2; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 41 vote(s): with their party's majority 38, against it 3.
 With us or against us, on the 19 recorded vote(s) with a verdict: with us 18, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | contre | Les Républicains (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 31 Mar 2026 | contre | Les Républicains (at the vote) | [sur l'amendement n° 32, présenté par le Gouvernement, à l'article 1er de la proposition de loi visant à protéger les mineurs des risques au…](https://www.senat.fr/scrutin-public/2025/scr2025-219.html) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
 | 11 Feb 2026 | contre | Les Républicains (at the vote) | [sur l'amendement n° 9 rectifié, présenté par Mme Monique de Marco et les membres du groupe Écologiste - Solidarité et Territoires, à l'arti…](https://www.senat.fr/scrutin-public/2025/scr2025-189.html) · their vote meant: rejecting amendment 9 to article 4 of the academic freedom bill, leaving that article as it stood (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 11 Feb 2026 | pour | Les Républicains (at the vote) | [sur l'amendement n° 5 rectifié quinquies, présenté par M. Max Brisson et plusieurs de ses collègues, tendant à supprimer l'article 2 de la…](https://www.senat.fr/scrutin-public/2025/scr2025-188.html) · their vote meant: adopting amendment 5, which deletes article 2 from the bill on recognising and protecting the academic freedom of university staff, teachers and researchers (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -54,9 +55,8 @@ The latest 20:
 | 21 Jan 2026 | pour | Les Républicains (at the vote) | [sur l'amendement n° 72 rectifié quater, présenté par Mme Anne Chain-Larché et plusieurs de ses collègues, à l'article 3 de la proposition d…](https://www.senat.fr/scrutin-public/2025/scr2025-159.html) · **watched** · their vote meant: to adopt amendment 72 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Jan 2026 | pour | Les Républicains (at the vote) | [sur les amendements identiques n° 11 rectifié ter, présenté par M. Francis Szpiner et plusieurs de ses collègues, et n° 96 rectifié quater,…](https://www.senat.fr/scrutin-public/2025/scr2025-158.html) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 11 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 21 Jan 2026 | contre | Les Républicains (at the vote) | [sur l'article 4 de la proposition de loi relative au droit à l'aide à mourir; on: Fin de vie](https://www.senat.fr/scrutin-public/2025/scr2025-157.html) · **watched** · **against their party's majority** (derived from the roll call) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 21 Jan 2026 | contre | Les Républicains (at the vote) | [sur l'amendement n° 165 rectifié bis, présenté par M. Bernard Fialaire et plusieurs de ses collègues, à l'article 4 de la proposition de lo…](https://www.senat.fr/scrutin-public/2025/scr2025-156.html) · **watched** · **with us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+21 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

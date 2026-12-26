@@ -17,21 +17,23 @@ Group spells, as the source dates them: RRDP (26 June 2012 to 20 June 2017); NI 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (2 items point the other way)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RRDP (first 9 October 2012, last 9 February 2016); NI (first 4 July 2017, last 9 October 2018); LT (first 23 October 2018, last 14 January 2022); NI (first 12 July 2022, last 4 August 2022); DEM (first 6 October 2022, last 7 June 2024); DEM (first 9 October 2024, last 14 April 2026).
+- Recorded at votes in the store: RRDP (first 3 July 2012, last 24 November 2016); NI (first 4 July 2017, last 9 October 2018); LT (first 23 October 2018, last 14 January 2022); NI (first 12 July 2022, last 4 August 2022); DEM (first 6 October 2022, last 7 June 2024); DEM (first 9 October 2024, last 14 April 2026).
 
-## Votes on our ground (751)
+## Votes on our ground (763)
 
-Recorded positions (751): “contre” 626, “pour” 120, “abstention” 5.
-By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 618, “pour” 108, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “abstention” 1, “pour” 1; religious freedom: “pour” 3, “contre” 2; surrogacy and embryology: “pour” 2; organ donation: “contre” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 715 vote(s): with their party's majority 688, against it 27.
-With us or against us, on the 568 recorded vote(s) with a verdict: with us 83, against us 485 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (763): “contre” 630, “pour” 128, “abstention” 5.
+By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “contre” 619, “pour” 111, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 4, “abstention” 1, “pour” 1; religious freedom: “contre” 4, “pour” 4; marriage and family: “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; organ donation: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 727 vote(s): with their party's majority 699, against it 28.
+With us or against us, on the 625 recorded vote(s) with a verdict: with us 102, against us 523 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +60,7 @@ The latest 20:
 | 24 Feb 2026 | pour | DEM (at the vote) | [l'article 16 de la proposition de loi relative au droit à l'aide à mourir (deuxième lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/5711) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 16 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Feb 2026 | contre | DEM (at the vote) | [l'amendement n° 506 de Mme Mansouri et les amendements identiques suivants de suppression de l'article 16 de la proposition de loi relative…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5710) · **watched** · **against us** (confirmed reading) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-731 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+743 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (3)
 

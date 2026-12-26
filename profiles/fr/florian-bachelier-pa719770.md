@@ -19,6 +19,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-29; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -30,7 +31,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 Recorded positions (39): “pour” 25, “contre” 14.
 By area (every vote): abortion: “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 6, “contre” 2; marriage and family: “contre” 3; surrogacy and embryology: “pour” 15, “contre” 12.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 38 vote(s): with their party's majority 32, against it 6.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 6, against us 12 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,9 +54,9 @@ The latest 20:
 | 31 Jul 2020 | pour | LAREM (at the vote) | [l'article 19 bis A du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2851) · their vote meant: a Yes voted to adopt article 19 bis A of the bioethics bill into the text (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 110 de M. Breton et les amendements identiques suivants à l'article 19 bis A du projet de loi relatif à la bioéthique (deux…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2850) · their vote meant: a No voted to reject amendment 110 and its identical companion amendments, keeping article 19 bis A of the bioethics bill unchanged (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jul 2020 | pour | LAREM (at the vote) | [l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2839) · their vote meant: a Yes voted to adopt article 4 of the bioethics bill into the text (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 30 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 508 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2837) · their vote meant: a No voted to reject amendment 508, keeping article 4 of the bioethics bill unchanged (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 30 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 508 de M. Saulignac à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2837) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted to reject amendment 508, keeping article 4 of the bioethics bill unchanged (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 30 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 408 de M. Chiche à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2836) · their vote meant: a No voted to reject amendment 408, keeping article 4 of the bioethics bill unchanged (read by the free session judge) | marriage and family, surrogacy and embryology, tier 1 |
-| 30 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 930 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2835) · their vote meant: a No voted to reject amendment 930, keeping article 4 of the bioethics bill unchanged (read by the free session judge) | marriage and family, surrogacy and embryology, tier 1 |
+| 30 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 930 de Mme Obono à l'article 4 du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2835) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No voted to reject amendment 930, keeping article 4 of the bioethics bill unchanged (read by the free session judge) | marriage and family, surrogacy and embryology, tier 1 |
 
 19 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -23,20 +23,20 @@ Group spells, as the source dates them: NI (28 September 2020 to 28 September 20
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 8 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 5 October 2020, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 5 October 2020, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (782)
 
 Recorded positions (782): “contre” 583, “pour” 172, “abstention” 27.
 By area (every vote): abortion: “contre” 6, “pour” 6; assisted dying: “contre” 550, “pour” 131, “abstention” 10; gender medicine and children: “abstention” 1; sex-based rights: “pour” 2, “abstention” 1; parental rights and education: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “abstention” 15, “contre” 15, “pour” 15; surrogacy and embryology: “pour” 14, “contre” 10, “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 737 vote(s): with their party's majority 730, against it 7.
-With us or against us, on the 628 recorded vote(s) with a verdict: with us 50, against us 578 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 646 recorded vote(s) with a verdict: with us 53, against us 593 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,12 +65,11 @@ The latest 20:
 
 762 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (10)
+## Committees and groups (8)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 13 November 2026); Commission du développement durable et de l'aménagement du territoire (Vice-président, since 13 November 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse (Membre suppléant, since 19 June 2025); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale (Membre titulaire, since 10 December 2026).
 - **Cross-party groups:** Économie sociale et solidaire et responsabilité sociétale des entreprises (Co-Président, since 28 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 15 January 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 20 September 2024); Office parlementaire d'évaluation des choix scientifiques et technologiques (Vice-Président, since 21 October 2026).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Rapporteur, since 17 June 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -93,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 99 of 148 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 101 of 150 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 6 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 42 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 23 of 39 sitting(s) (5 excused or with a reason given), 2024-10-03 to 2026-12-10.
@@ -104,8 +103,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-05-14 to 2025-05-14.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2025-12-17 to 2025-12-17.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi relative à la raison impérative d'intérêt public majeur de la liaison autoroutière entre Castres et Toulouse**: attended 0 of 1 sitting(s), 2025-06-25 to 2025-06-25.
-- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de simplification de la vie économique**: attended 1 of 1 sitting(s), 2026-01-20 to 2026-01-20.
-- 1 more body(ies) in the store.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale**: attended 1 of 1 sitting(s), 2026-12-15 to 2026-12-15.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

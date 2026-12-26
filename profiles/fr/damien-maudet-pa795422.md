@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (248)
 
 Recorded positions (248): “contre” 184, “pour” 57, “abstention” 7.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 169, “pour” 33, “abstention” 7; sex-based rights: “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 13, “contre” 2; surrogacy and embryology: “contre” 5, “pour” 2; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 241 vote(s): with their party's majority 240, against it 1.
-With us or against us, on the 208 recorded vote(s) with a verdict: with us 18, against us 190 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 205 recorded vote(s) with a verdict: with us 16, against us 189 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ The latest 20:
 
 ## Committees and groups (3)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 3 December 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); Conseil d'administration de l'Agence nationale de sécurité du médicament et des produits de santé (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 75 of 260 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-12-11.
-- **Commission des affaires sociales**: attended 55 of 63 sitting(s), 2024-10-16 to 2026-12-02.
+- **Commission des affaires sociales**: attended 56 of 64 sitting(s), 2024-10-16 to 2026-12-16.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2024-10-22 to 2026-12-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 5 sitting(s) (2 excused or with a reason given), 2024-10-29 to 2026-10-21.

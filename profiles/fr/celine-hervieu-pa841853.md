@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (231)
 
 Recorded positions (231): “contre” 169, “pour” 55, “abstention” 7.
 By area (every vote): assisted dying: “contre” 152, “pour” 38, “abstention” 7; free speech and civil liberties: “pour” 13, “contre” 11; religious freedom: “pour” 3; surrogacy and embryology: “contre” 6; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 222 vote(s): with their party's majority 217, against it 5.
-With us or against us, on the 176 recorded vote(s) with a verdict: with us 14, against us 162 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 177 recorded vote(s) with a verdict: with us 16, against us 161 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 93 of 196 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 93 of 199 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 1 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 6 of 39 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-12-02.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 17 sitting(s), 2025-10-07 to 2025-12-02.

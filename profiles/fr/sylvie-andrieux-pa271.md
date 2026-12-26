@@ -16,21 +16,31 @@ Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-03-17; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 2 February 2013, last 9 April 2013); NI (first 10 February 2016, last 10 February 2016).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 28 May 2013); NI (first 25 June 2013, last 8 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (6)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): marriage and family: “abstention” 1.
+Recorded positions (6): “pour” 4, “abstention” 1, “contre” 1.
+By area (every vote): assisted dying: “pour” 1; marriage and family: “pour” 2, “abstention” 1; surrogacy and embryology: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 3, against it 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Jun 2016 | contre | NI (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre meant rejecting, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 17 Mar 2015 | pour | NI (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 16 Jul 2013 | pour | NI (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour voted to pass the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 2 Feb 2013 | abstention | SRC (at the vote) | [les amendements n° 2977 de M. Poisson, n° 3056 de M. Hetzel, n° 3554 de M. Breton et n° 4258 de M. Le Fur avant l'article 1er bis du projet…](https://www.assemblee-nationale.fr/dyn/14/scrutins/114) | marriage and family, tier 2 |
 
 ## Notes

@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (529)
 
 Recorded positions (529): “contre” 344, “pour” 171, “abstention” 14.
 By area (every vote): abortion: “pour” 7, “contre” 3; assisted dying: “contre” 316, “pour” 88, “abstention” 10; free speech and civil liberties: “pour” 24, “contre” 14, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 35, “contre” 3; surrogacy and embryology: “contre” 6, “pour” 1; prostitution and trafficking: “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 514 vote(s): with their party's majority 514, against it 0.
-With us or against us, on the 392 recorded vote(s) with a verdict: with us 34, against us 358 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 394 recorded vote(s) with a verdict: with us 37, against us 357 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 87 of 186 sitting(s) (21 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 87 of 187 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 37 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 15 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.

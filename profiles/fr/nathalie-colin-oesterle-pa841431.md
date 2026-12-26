@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); HOR (1
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: HOR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (337)
 
 Recorded positions (337): “contre” 158, “pour” 138, “abstention” 41.
 By area (every vote): abortion: “abstention” 1, “contre” 1; assisted dying: “contre” 144, “pour” 132, “abstention” 40; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 10; marriage and family: “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 282 vote(s): with their party's majority 237, against it 45.
-With us or against us, on the 241 recorded vote(s) with a verdict: with us 148, against us 93 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 233 recorded vote(s) with a verdict: with us 146, against us 87 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 143 of 252 sitting(s), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 11 of 82 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-09.
+- **Commission des affaires sociales**: attended 144 of 254 sitting(s), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 11 of 83 sitting(s) (7 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 3 of 49 sitting(s) (1 excused or with a reason given), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 7 of 45 sitting(s), 2026-02-11 to 2026-07-01.
 - **Délégation aux droits des enfants**: attended 12 of 38 sitting(s) (8 excused or with a reason given), 2024-10-15 to 2026-12-02.

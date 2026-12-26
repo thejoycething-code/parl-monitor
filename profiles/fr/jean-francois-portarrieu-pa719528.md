@@ -21,19 +21,19 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 February 2022); HOR (first 11 July 2022, last 30 May 2024); HOR (first 31 October 2024, last 24 November 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 15 February 2022); HOR (first 11 July 2022, last 30 May 2024); HOR (first 31 October 2024, last 16 December 2026).
 
 ## Votes on our ground (93)
 
 Recorded positions (93): “pour” 47, “contre” 40, “abstention” 6.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 29, “pour” 12, “abstention” 5; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “pour” 7, “contre” 4; religious freedom: “pour” 22, “contre” 4; surrogacy and embryology: “abstention” 1, “contre” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 86 vote(s): with their party's majority 81, against it 5.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 11, against us 33 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 10, against us 37 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,31 +70,29 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (13)
+## Declared interests (11)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Mandat électif | conseiller municipal Toulouse |  | rémunéré | 2022-06 to now |
-| Mandat électif | conseiller Toulouse Métropole |  | rémunéré | 2022-06 to now |
+| Mandat électif | conseiller municipal Toulouse |  | rémunéré | 2026-06 to now |
+| Mandat électif | conseiller Toulouse Métropole |  | rémunéré | 2026-06 to now |
 | Mandat électif | Député de Haute-Garonne |  | rémunéré | 2022-06 to now |
 | Participation à un organe dirigeant | ANEV | co-président de l'association | non rémunéré | 2024-12 to now |
-| Participation à un organe dirigeant | AUAT | Membre de l'agence d'urbanisme au titre de mon mandat d'élu à Toulouse Métropole | non rémunéré | 2020-07 to 2024-07 |
+| Participation à un organe dirigeant | AUAT | Membre de l'agence d'urbanisme au titre de mon mandat d'élu à Toulouse Métropole | non rémunéré | 2020-07 to now |
 | Participation à un organe dirigeant | Centre de congrès Pierre-Baudis | Représenant de la Mairie de Toulouse au conseil d'administration | non rémunéré | 2020-07 to 2022-09 |
 | Participation à un organe dirigeant | Conseil supérieur de l'avaition civile | Membre du CSAC (Journal officiel du 7 décembre) | non rémunéré | 2024-12 to now |
-| Participation à un organe dirigeant | EPFL du Grand Toulouse | Etablissement public foncier | non rémunéré | 2020-06 to now |
-| Participation à un organe dirigeant | SEM CTV | DG de cette SEM qui était actionnaire d'une télévision locale à Toulouse | non rémunéré | 2012-01 to 2014-03 |
 | Participation à un organe dirigeant | SMEAT | membre du SMEAT en tant que représentant de Toulouse Métrople | non rémunéré | 2020-07 to now |
 | Participation à un organe dirigeant | SPL Agence d'attractivité de Toulouse Métropole | Représentant de la mairie de Toulouse | non rémunéré | 2020-07 to now |
 | Participation à un organe dirigeant | Tisséo Collectivité (SMTC) | membre du conseil syndical | non rémunéré | 2020-07 to 2022-09 |
 | Participation à un organe dirigeant | Tisséo Voyageurs | Membre du conseil d'administration | non rémunéré | 2020-07 to 2022-09 |
 
-From the declaration lodged with the HATVP on 20 June 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/portarrieu-jean-francois).
+From the declaration lodged with the HATVP on 16 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/portarrieu-jean-francois).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 80 of 186 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 80 of 188 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 4 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires économiques**: attended 2 of 3 sitting(s), 2025-04-30 to 2025-05-21.

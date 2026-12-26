@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (209)
 
 Recorded positions (209): “pour” 105, “contre” 99, “abstention” 5.
 By area (every vote): abortion: “pour” 9, “contre” 2; assisted dying: “contre” 79, “pour” 32, “abstention” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 22, “contre” 12, “abstention” 3; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 24, “contre” 3; surrogacy and embryology: “pour” 3; prostitution and trafficking: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 204 vote(s): with their party's majority 204, against it 0.
-With us or against us, on the 134 recorded vote(s) with a verdict: with us 25, against us 109 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 135 recorded vote(s) with a verdict: with us 25, against us 110 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 101 of 170 sitting(s), 2024-07-20 to 2026-10-29.
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 56 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 58 sitting(s) (5 excused or with a reason given), 2024-10-31 to 2026-12-16.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 43 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires économiques**: attended 1 of 6 sitting(s), 2026-06-17 to 2026-11-04.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 5 sitting(s) (3 excused or with a reason given), 2026-06-03 to 2026-10-06.

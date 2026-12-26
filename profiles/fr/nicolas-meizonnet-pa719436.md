@@ -21,11 +21,10 @@ Group spells, as the source dates them: NI (1 February 2020 to 28 June 2022); RN
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 8 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
@@ -36,7 +35,7 @@ Group spells, as the source dates them: NI (1 February 2020 to 28 June 2022); RN
 Recorded positions (219): “pour” 118, “contre” 84, “abstention” 17.
 By area (every vote): abortion: “contre” 14, “pour” 7, “abstention” 1; assisted dying: “pour” 58, “contre” 21, “abstention” 2; sex-based rights: “pour” 5; free speech and civil liberties: “pour” 6, “abstention” 2, “contre” 2; religious freedom: “pour” 35, “abstention” 12, “contre” 6; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “contre” 7, “pour” 5; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 166 vote(s): with their party's majority 159, against it 7.
-With us or against us, on the 71 recorded vote(s) with a verdict: with us 67, against us 4 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 102 recorded vote(s) with a verdict: with us 94, against us 8 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,18 +63,6 @@ The latest 20:
 | 22 Jun 2026 | contre | RN (at the vote) | [l'article premier de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7437) · **watched** · **with us** (confirmed reading) · their vote meant: rejected the first article of the assisted dying bill at new reading (read by the free session judge) | assisted dying, tier 1 |
 
 199 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Declared interests (3)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Fonction bénévole | AIMER LE GARD SERVIR LA FRANCE ! Parti politique enregistré auprès de la CNCCFP le 20/02/2023 | Président |  |  |
-| Mandat électif | Député |  | rémunéré | 2022-06 to 2024-06 |
-| Participation à un organe dirigeant | AIMER LE GARD SERVIR LA FRANCE ! | Président | non rémunéré | 2023-02 to 2024-08 |
-
-From the declaration lodged with the HATVP on 18 September 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/meizonnet-nicolas-17348).
-
-The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 

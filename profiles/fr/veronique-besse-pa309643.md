@@ -20,19 +20,21 @@ Group spells, as the source dates them: NI (24 January 2005 to 19 June 2012); NI
 - abortion (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 20 November 2012, last 11 October 2016); NI (first 21 July 2022, last 3 June 2024); NI (first 14 October 2024, last 1 December 2026).
+- Recorded at votes in the store: NI (first 3 July 2012, last 22 November 2016); NI (first 21 July 2022, last 3 June 2024); NI (first 14 October 2024, last 15 December 2026).
 
-## Votes on our ground (192)
+## Votes on our ground (228)
 
-Recorded positions (192): “pour” 141, “contre” 46, “abstention” 5.
-By area (every vote): abortion: “contre” 1; assisted dying: “pour” 137, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 1; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 111 vote(s): with their party's majority 55, against it 56.
-With us or against us, on the 141 recorded vote(s) with a verdict: with us 126, against us 15 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (228): “pour” 171, “contre” 52, “abstention” 5.
+By area (every vote): abortion: “contre” 1; assisted dying: “pour” 137, “contre” 29, “abstention” 4; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “pour” 29, “contre” 5; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 84, against it 56.
+With us or against us, on the 152 recorded vote(s) with a verdict: with us 140, against us 12 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +61,7 @@ The latest 20:
 | 24 Jun 2026 | pour | NI (at the vote) | [l’amendement n° 30 de M. Hetzel et les amendements identiques suivants de suppression de l’article 3 de la proposition de loi relative au d…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7495) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 30 (to delete the provision) to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 23 Jun 2026 | pour | NI (at the vote) | [l'amendement n° 153 de Mme Hamelet à l'article 2 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7476) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 153 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+208 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -98,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 70 of 194 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 70 of 196 sitting(s) (10 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 0 of 29 sitting(s), 2025-03-05 to 2025-07-02.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 2 of 10 sitting(s) (1 excused or with a reason given), 2026-06-23 to 2026-07-15.

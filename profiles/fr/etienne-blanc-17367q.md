@@ -24,7 +24,7 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (136): “contre” 81, “pour” 55.
 By area (every vote): abortion: “contre” 21, “pour” 7; assisted dying: “contre” 26, “pour” 16; gender medicine and children: “contre” 3, “pour” 2; conversion practices: “pour” 3; sex-based rights: “contre” 3, “pour” 1; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 10, “contre” 7; marriage and family: “pour” 3, “contre” 2; surrogacy and embryology: “contre” 13, “pour” 8; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 136 vote(s): with their party's majority 122, against it 14.
-With us or against us, on the 44 recorded vote(s) with a verdict: with us 39, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 70 recorded vote(s) with a verdict: with us 59, against us 11 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -17,25 +17,24 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (380)
 
 Recorded positions (380): “pour” 238, “contre” 110, “abstention” 32.
 By area (every vote): abortion: “abstention” 3, “pour” 3, “contre” 2; assisted dying: “pour” 211, “contre” 67, “abstention” 26; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 5, “contre” 3, “abstention” 1; marriage and family: “contre” 34, “pour” 3; surrogacy and embryology: “pour” 7, “contre” 4, “abstention” 2; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 347 vote(s): with their party's majority 337, against it 10.
-With us or against us, on the 219 recorded vote(s) with a verdict: with us 193, against us 26 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 230 recorded vote(s) with a verdict: with us 205, against us 25 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,12 +63,12 @@ The latest 20:
 
 360 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (10)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026).
 - **Cross-party groups:** Déserts médicaux et accès aux soins (Membre, since 15 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Énergies durables et hydrogène (Membre, since 15 January 2025); Énergies durables et hydrogène (Vice-Président, since 5 March 2025); Forêt et filière bois (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Président, since 2 October 2026).
 - **Delegations:** Délégation française à l'Assemblée parlementaire de l'Organisation pour la Sécurité et la Coopération en Europe (O.S.C.E.) (Membre, since 27 November 2026).
-- **Other bodies:** Conseil national de la transition écologique (Membre titulaire, since 6 November 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
+- **Other bodies:** Conseil national de la transition écologique (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -91,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 153 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 82 of 155 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 3 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à renforcer la sécurité des professionnels de santé**: attended 1 of 1 sitting(s), 2025-05-20 to 2025-05-20.

@@ -18,14 +18,26 @@
    "2026-10-31 tools/country_briefs.py refreshed by the builder",
    "2026-11-07 tools/country_briefs.py refreshed by the builder",
    "2026-12-05 tools/country_briefs.py refreshed by the builder",
-   "2026-12-12 tools/country_briefs.py refreshed by the builder"
+   "2026-12-12 tools/country_briefs.py refreshed by the builder",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d1b5590f4ed9fee1d31b4a202cd34f5f2458b1a30ea16c184621434337136eac",
+  "content": "99941f9235f3959dd6faa9bdbd4f96c31d1435e27fb776df392e8201c1301f97",
   "generated": "2026-10-17",
   "key": "DLR5L17N55079",
   "ready": false,
-  "sha": "19f660248626c74321254154cda96e711bb7542e266805360f0f1d3396776070",
+  "sha": "111a568b7d81d131d4a8260781529067bc37f2fd61b05325bd86eb007b3b3900",
   "title": "Autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation"
+ },
+ "fr-debat-sur-la-liberte-d-expression-le-pluralisme-ruanr5l17s2027ids31145pt53831": {
+  "changelog": [
+   "2026-12-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "47066e3b488537d0052b457cc4db2a3217dc41d4eb172c8f57eaf7c008f5bf9b",
+  "generated": "2026-12-26",
+  "key": "RUANR5L17S2027IDS31145PT53831",
+  "ready": false,
+  "sha": "7518ca9d7e0f120c245feeb349bf3af4e5331fb7e54a8b35d0a449d83a58d712",
+  "title": "Débat sur la liberté d’expression, le pluralisme et la régulation des médias"
  },
  "fr-discussion-de-la-proposition-de-loi-visant-a-aut-ruanr5l17s2027ids31104pt53673": {
   "changelog": [
@@ -79,13 +91,14 @@
   "changelog": [
    "2026-11-28 tools/country_briefs.py drafted every cell",
    "2026-12-05 tools/country_briefs.py refreshed by the builder",
-   "2026-12-12 tools/country_briefs.py refreshed by the builder"
+   "2026-12-12 tools/country_briefs.py refreshed by the builder",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "ccbdb40452fd51f43a9829071910c7c57be5ec6568e1f824e901a01bd0327dd5",
+  "content": "9ceda38aba1127318d593db8bd95a27c755cd9f0da67173d300e46698cfa0304",
   "generated": "2026-11-28",
   "key": "DLR5L17N55023",
   "ready": false,
-  "sha": "d5582f58ebbc5d7bec69a80395be44e189a23f045e34ebe53be74512a6e4cc41",
+  "sha": "e4bc7eee76972842bfe81c77ccc57523b7ccd6c377c34b44d71321fc7b720e0f",
   "title": "Faire de l’Union européenne le cadre d’une interdiction effective des mécanismes addictifs conçus et promus par les réseaux sociaux et plateformes numériques à l’égard des enfants et jeunes mineurs"
  },
  "fr-la-necessite-pour-l-union-europeenne-de-se-doter-dlr5l17n55124": {
@@ -151,6 +164,17 @@
   "ready": false,
   "sha": "7f84727d6a0feb100154fb775b559b1cfb567ad0157b4fae3289c03eddde0894",
   "title": "Proposition de loi visant à faciliter l'accès à l'interruption volontaire de grossesse"
+ },
+ "fr-proposition-de-loi-visant-a-imposer-systematique-sen-ppl26-285": {
+  "changelog": [
+   "2026-12-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "f9c79225408db2d611e67f46c5ae208e9dfef6443c88e50acd6ecf77bf8866bf",
+  "generated": "2026-12-26",
+  "key": "SEN-ppl26-285",
+  "ready": false,
+  "sha": "5d94380935cb759abf3ba9f31f1e52e54a9e1e6dfff83e5b7c7468c5f5df285d",
+  "title": "proposition de loi visant à imposer systématiquement l'étourdissement réversible et non létal avant l'abattage rituel des animaux"
  },
  "fr-proposition-de-resolution-en-application-de-l-ar-sen-ppr26-137": {
   "changelog": [

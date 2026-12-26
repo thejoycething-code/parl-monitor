@@ -17,20 +17,24 @@ Group spells, as the source dates them: UDF (25 June 2002 to 19 June 2007); NI (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (5 items point the other way)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-03-17; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (1 item point the other way)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 3 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UDI (first 23 January 2013, last 8 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 11 June 2019); UDI-I (first 12 June 2019, last 25 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 3 February 2022).
+- Recorded at votes in the store: UDI (first 3 July 2012, last 24 November 2016); LC (first 4 July 2017, last 28 November 2017); UDI-AGIR (first 7 December 2017, last 11 June 2019); UDI-I (first 12 June 2019, last 25 September 2019); UDI-A-I (first 8 October 2019, last 26 May 2020); UDI\_I (first 27 May 2020, last 3 February 2022).
 
-## Votes on our ground (40)
+## Votes on our ground (46)
 
-Recorded positions (40): “pour” 26, “contre” 11, “abstention” 3.
-By area (every vote): abortion: “contre” 2, “pour” 2; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 20, “contre” 5, “abstention” 3; surrogacy and embryology: “contre” 3, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 29 vote(s): with their party's majority 28, against it 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (46): “pour” 30, “contre” 13, “abstention” 3.
+By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 3, “contre” 1; religious freedom: “pour” 20, “contre” 5, “abstention” 3; marriage and family: “pour” 2; surrogacy and embryology: “contre” 4, “pour” 2; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 32, against it 3.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 6, against us 11 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,14 +54,14 @@ The latest 20:
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement de suppression n° 1 de M. Cordier et les amendements identiques suivants à l'article 21 du projet de loi confortant le respect…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3395) · bill's areas | religious freedom |
 | 11 Feb 2021 | abstention | UDI\_I (at the vote) | [l'amendement n° 2504 de Mme Avia et l'amendement identique suivant après l'article 19 bis du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3391) · bill's areas | religious freedom |
 | 11 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1629 (rect.) de M. Ciotti à l'article 19 bis du projet de loi confortant le respect des principes de la République (premièr…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3389) · bill's areas | religious freedom |
-| 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
+| 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le respect des principes de la République (première lectur…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3388) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 1917 to the text “l'amendement n° 1917 de M. Ravier après l'article 19 du projet de loi confortant le…” (by rule, from the vote's wording and the bill) | free speech and civil liberties, religious freedom, tier 1 |
 | 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 19 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3387) · bill's areas | religious freedom |
 | 10 Feb 2021 | abstention | UDI\_I (at the vote) | [l'article 18 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3386) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 18 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3385) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 5 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répu…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3363) · bill's areas | religious freedom |
 | 4 Feb 2021 | pour | UDI\_I (at the vote) | [l'article 4 bis du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3362) · bill's areas | religious freedom |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+26 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

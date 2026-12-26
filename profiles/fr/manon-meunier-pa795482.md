@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (116)
 
 Recorded positions (116): “contre” 63, “pour” 46, “abstention” 7.
 By area (every vote): abortion: “pour” 5, “contre” 2; assisted dying: “contre” 58, “pour” 25, “abstention” 7; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 12, “contre” 2; marriage and family: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 108, against it 1.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 9, against us 61 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 68 recorded vote(s) with a verdict: with us 7, against us 61 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 116 of 287 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 116 of 290 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 11 of 12 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 9 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 6 of 6 sitting(s), 2025-05-06 to 2026-04-29.

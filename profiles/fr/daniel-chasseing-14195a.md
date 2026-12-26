@@ -14,24 +14,27 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 ## 5CA placement
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
-- assisted dying (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
+- assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- marriage and family (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-18; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Les Républicains (first 14 October 2014, last 4 August 2017); Les Indépendants (first 18 October 2017, last 21 July 2026).
 
-## Votes on our ground (197)
+## Votes on our ground (206)
 
-Recorded positions (197): “contre” 92, “pour” 74, “abstention” 21, “nonVotant” 10.
-By area (every vote): abortion: “contre” 17, “pour” 9, “nonVotant” 7, “abstention” 2; assisted dying: “contre” 27, “pour” 15, “abstention” 7; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 5, “nonVotant” 3, “contre” 1; parental rights and education: “pour” 4, “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “pour” 10, “contre” 8, “abstention” 6; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 25, “pour” 15, “abstention” 5; prostitution and trafficking: “pour” 6, “contre” 4; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 155 vote(s): with their party's majority 142, against it 13.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 28, against us 11 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (206): “contre” 98, “pour” 75, “abstention” 21, “nonVotant” 12.
+By area (every vote): abortion: “contre” 20, “pour” 9, “nonVotant” 7, “abstention” 2; assisted dying: “contre” 27, “pour” 15, “abstention” 7; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 5, “nonVotant” 3, “contre” 1; parental rights and education: “pour” 4, “contre” 2; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 11, “contre” 8, “abstention” 6, “nonVotant” 1; marriage and family: “pour” 4, “contre” 3, “abstention” 2; surrogacy and embryology: “contre” 25, “pour” 15, “abstention” 5; prostitution and trafficking: “pour” 6, “contre” 4, “nonVotant” 1; organ donation: “pour” 2, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 162 vote(s): with their party's majority 149, against it 13.
+With us or against us, on the 96 recorded vote(s) with a verdict: with us 59, against us 37 (64 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +61,7 @@ The latest 20:
 | 11 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | pour | Les Indépendants (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-177 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+186 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

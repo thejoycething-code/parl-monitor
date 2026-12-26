@@ -27,12 +27,13 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 Recorded positions (1): “contre” 1.
 By area (every vote): prostitution and trafficking: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 13 Nov 2017 | contre | LAREM (at the vote) | [l'amendement n°990 de Mme Bareigts à l'article 29 et état B de la seconde partie du projet de loi de finances pour 2018 (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/243) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 13 Nov 2017 | contre | LAREM (at the vote) | [l'amendement n°990 de Mme Bareigts à l'article 29 et état B de la seconde partie du projet de loi de finances pour 2018 (première lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/243) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

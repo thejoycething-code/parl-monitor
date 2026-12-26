@@ -16,7 +16,7 @@ Group spells, as the source dates them: NI (8 April 2026 to 8 April 2026); LFI-N
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 weeks ago; neutral (spoke, no stance)).
+- assisted dying (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (8 April 2026 to 8 April 2026); LFI-N
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 11 December 2026).
+- Recorded at votes in the store: LFI-NFP (first 8 April 2026, last 18 December 2026).
 
 ## Votes on our ground (6)
 
@@ -45,16 +45,15 @@ Every vote:
 | 1 Jun 2026 | contre | LFI-NFP (at the vote) | [l'amendement n° 117 de M. Tesson à l'article 4 de la proposition de loi visant à protéger les enfants et à lutter contre les violences en m…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7216) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No rejected amendment 117, tabled by M. Tesson, leaving article 4 of the bill as it stood (read by the free session judge) | parental rights and education, tier 1 |
 | 1 Jun 2026 | pour | LFI-NFP (at the vote) | [l'amendement n° 184 du Gouvernement à l'article 3 de la proposition de loi visant à protéger les enfants et à lutter contre les violences e…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7215) · bill's areas · their vote meant: voting Yes adopted the Government's amendment 184 to article 3 of the bill protecting children and combating violence in schools (read by the free session judge) | parental rights and education, tier 1 |
 
-## Committees and groups (3)
+## Committees and groups (2)
 
 - **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 10 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi visant la relance et la décentralisation du logement (Membre titulaire, since 1 December 2026).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 79 of 107 sitting(s), 2026-04-09 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 81 of 109 sitting(s), 2026-04-09 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 12 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2026-09-16 to 2026-12-08.
 - **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-10-16 to 2026-10-16.

@@ -18,8 +18,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (2 items point the other way)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 12 July 2022, last 4 June 2024); GDR (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (168)
 
 Recorded positions (168): “pour” 113, “contre” 35, “abstention” 20.
 By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “pour” 41, “abstention” 15, “contre” 15; sex-based rights: “pour” 6; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 29, “contre” 10, “abstention” 3; religious freedom: “pour” 10, “contre” 2; marriage and family: “pour” 18, “contre” 3, “abstention” 1; prostitution and trafficking: “contre” 3, “pour” 2, “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 88 vote(s): with their party's majority 81, against it 7.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 56, against us 19 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 83 recorded vote(s) with a verdict: with us 62, against us 21 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 118 of 218 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 120 of 221 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 2 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission d'enquête sur le traitement judiciaire des violences sexuelles incestueuses parentales commises contre les enfants et la situation des parents protecteurs, notamment des mères protectrices**: attended 0 of 45 sitting(s), 2026-02-11 to 2026-07-01.

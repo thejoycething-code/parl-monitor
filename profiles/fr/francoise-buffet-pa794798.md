@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (264)
 
 Recorded positions (264): “contre” 220, “pour” 44.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 148, “pour” 24; free speech and civil liberties: “contre” 38, “pour” 10; marriage and family: “contre” 20, “pour” 1; surrogacy and embryology: “contre” 9, “pour” 6; prostitution and trafficking: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 264 vote(s): with their party's majority 261, against it 3.
-With us or against us, on the 170 recorded vote(s) with a verdict: with us 24, against us 146 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 182 recorded vote(s) with a verdict: with us 31, against us 151 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,8 +88,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 83 of 285 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 23 sitting(s), 2026-07-21 to 2026-12-08.
+- **Commission des affaires économiques**: attended 83 of 288 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 0 of 25 sitting(s), 2026-07-21 to 2026-12-16.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 8 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 6 sitting(s), 2025-03-19 to 2025-12-03.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 4 sitting(s), 2025-11-12 to 2026-05-12.

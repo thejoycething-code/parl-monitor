@@ -16,22 +16,31 @@ Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 4 December 2013, last 25 November 2014).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 21 June 2016, last 22 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (6)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): prostitution and trafficking: “abstention” 1.
+Recorded positions (6): “pour” 4, “abstention” 1, “contre” 1.
+By area (every vote): marriage and family: “pour” 3; surrogacy and embryology: “contre” 1, “pour” 1; prostitution and trafficking: “abstention” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Jun 2016 | contre | SER (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre meant rejecting, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Dec 2013 | abstention | SRC (at the vote) | [l'ensemble de la proposition de loi renforçant la lutte contre le système prostitutionnel (première lecture).](https://www.assemblee-nationale.fr/dyn/14/scrutins/738) | prostitution and trafficking, tier 1 |
+| 16 Jul 2013 | pour | SRC (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour voted to pass the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | pour | SRC (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 5 Feb 2013 | pour | SRC (at the vote) | [l'amendement n° 1787 de M. Le Fur et les amendements identiques à l'article 4 du projet de loi portant ouverture du mariage aux couples de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/177) · their vote meant: to adopt amendment 1787 to the text “l'amendement n° 1787 de M. Le Fur et les amendements identiques à l'article 4 du projet…” (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 
 ## Notes
 

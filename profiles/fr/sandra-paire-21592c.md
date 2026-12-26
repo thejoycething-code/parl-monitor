@@ -15,7 +15,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 - assisted dying (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -27,7 +27,7 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 Recorded positions (24): “contre” 17, “pour” 7.
 By area (every vote): assisted dying: “contre” 13, “pour” 3; free speech and civil liberties: “pour” 1; religious freedom: “contre” 4, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 10, against us 8 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

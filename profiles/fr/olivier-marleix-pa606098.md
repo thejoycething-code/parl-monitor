@@ -19,19 +19,22 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 - abortion (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 4 rest on speech readings.
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-31; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 5 May 2015); LES-REP (first 26 January 2016, last 11 October 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 5 June 2024); DR (first 22 October 2024, last 2 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 23 February 2022); LR (first 11 July 2022, last 5 June 2024); DR (first 22 October 2024, last 2 July 2025); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (109)
+## Votes on our ground (118)
 
-Recorded positions (109): “pour” 56, “contre” 52, “abstention” 1.
-By area (every vote): abortion: “contre” 5, “pour” 3; assisted dying: “pour” 34, “contre” 12, “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 3, “contre” 1; marriage and family: “contre” 3, “pour” 1; surrogacy and embryology: “contre” 33, “pour” 12; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 108 vote(s): with their party's majority 107, against it 1.
-With us or against us, on the 34 recorded vote(s) with a verdict: with us 32, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (118): “contre” 59, “pour” 58, “abstention” 1.
+By area (every vote): abortion: “contre” 6, “pour” 4; assisted dying: “pour” 34, “contre” 14, “abstention” 1; sex-based rights: “pour” 3; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “pour” 3, “contre” 1; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “contre” 34, “pour” 13; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 114, against it 3.
+With us or against us, on the 69 recorded vote(s) with a verdict: with us 63, against us 6 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +61,7 @@ The latest 20:
 | 19 May 2025 | pour | DR (at the vote) | [l'amendement n° 24 de M. Hetzel et les amendements identiques suivants à l'article 4 de la proposition de loi relative au droit à l'aide à…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1846) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 24 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 19 May 2025 | pour | DR (at the vote) | [l'amendement n° 2471 de Mme Ranc à l'article 4 de la proposition de loi relative au droit à l'aide à mourir (première lecture).; on: Fin de…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1839) · **watched** · **with us** (confirmed reading) · their vote meant: to adopt amendment 2471 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-89 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+98 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

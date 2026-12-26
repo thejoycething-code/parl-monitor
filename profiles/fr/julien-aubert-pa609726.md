@@ -19,19 +19,22 @@ Group spells, as the source dates them: UMP (26 June 2012 to 1 June 2015); Les R
 - abortion (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
+- marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (6 items)).
+- prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (27 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 4 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 21 November 2012, last 10 March 2015); LES-REP (first 26 January 2016, last 11 October 2016); LR (first 4 July 2017, last 23 February 2022).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (55)
+## Votes on our ground (64)
 
-Recorded positions (55): “contre” 29, “pour” 21, “abstention” 5.
-By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “pour” 1; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 9, “contre” 5, “abstention” 3; marriage and family: “abstention” 2, “pour” 1; surrogacy and embryology: “contre” 20, “pour” 6.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 50 vote(s): with their party's majority 49, against it 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (64): “contre” 34, “pour” 25, “abstention” 5.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 2; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 2, “pour” 2; religious freedom: “pour” 9, “contre” 5, “abstention” 3; marriage and family: “abstention” 2, “contre” 2, “pour” 2; surrogacy and embryology: “contre” 21, “pour” 7; prostitution and trafficking: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 59 vote(s): with their party's majority 58, against it 1.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 29, against us 4 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +61,7 @@ The latest 20:
 | 10 Feb 2021 | pour | LR (at the vote) | [l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3383) · bill's areas | religious freedom |
 | 10 Feb 2021 | pour | LR (at the vote) | [l'amendement n° 1261 de Mme Goulet à l'article 17 du projet de loi confortant le respect des principes de la République (première lecture).…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3382) · bill's areas | religious freedom |
 
-35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+44 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

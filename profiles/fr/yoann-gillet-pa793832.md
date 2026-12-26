@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (412)
 
 Recorded positions (412): “contre” 164, “pour” 155, “abstention” 93.
 By area (every vote): abortion: “pour” 4, “abstention” 3, “contre” 2; assisted dying: “pour” 104, “contre” 90, “abstention” 82; sex-based rights: “pour” 6, “abstention” 2; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 27, “contre” 21, “abstention” 6; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 37, “pour” 10; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 319 vote(s): with their party's majority 251, against it 68.
-With us or against us, on the 165 recorded vote(s) with a verdict: with us 74, against us 91 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 87, against us 91 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,11 +71,12 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (9)
+## Declared interests (10)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité professionnelle (cinq dernières années) | COMMUNE DE BEAUCAIRE | Directeur de cabinet | rémunéré | 2019-01 to 2022-08 |
+| Fonction bénévole | AFE MARINE LE PEN 2027 | Directeur adjointe la campagne présidentielle de Marine Le Pen - Élection présidentielle 2027 |  |  |
 | Fonction bénévole | ASSOCIATION DES ELUS FN DE NIMES | Président |  |  |
 | Fonction bénévole | ASSOCIATION RASSEMBLEMENT NATIONAL DE L'ASSEMBLEE NATIONALE | Vice-président |  |  |
 | Fonction bénévole | RASSEMBLEMENT NATIONAL | Délégué départemental (Fédération du Gard) |  |  |
@@ -85,13 +86,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Participation à un organe dirigeant | Syndicat mixte SCOT SUD DU GARD | Membre du CA | non rémunéré | 2019-01 to 2022-08 |
 | Participation à un organe dirigeant | Syndicat mixte SITOM Sud GArd | Membre du conseil | non rémunéré | 2019-01 to 2020-03 |
 
-From the declaration lodged with the HATVP on 3 February 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/gillet-yoann).
+From the declaration lodged with the HATVP on 19 August 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/gillet-yoann).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 108 of 219 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 109 of 225 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête sur les dysfonctionnements obstruant l’accès à une justice adaptée aux besoins des justiciables ultramarins**: attended 3 of 54 sitting(s) (21 excused or with a reason given), 2025-06-18 to 2025-11-27.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s) (2 excused or with a reason given), 2025-01-14 to 2025-06-10.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 1 of 31 sitting(s) (19 excused or with a reason given), 2024-11-06 to 2026-10-13.

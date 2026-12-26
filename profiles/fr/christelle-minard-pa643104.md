@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2025 to 24 July 2025); DR (25
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 8 September 2025, last 1 December 2026).
+- Recorded at votes in the store: DR (first 8 September 2025, last 16 December 2026).
 
 ## Votes on our ground (396)
 
 Recorded positions (396): “pour” 300, “contre” 82, “abstention” 14.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 294, “contre” 67, “abstention” 14; free speech and civil liberties: “pour” 1; religious freedom: “contre” 14, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1; organ donation: “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 382 vote(s): with their party's majority 376, against it 6.
-With us or against us, on the 353 recorded vote(s) with a verdict: with us 330, against us 23 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 347 recorded vote(s) with a verdict: with us 329, against us 18 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -105,7 +105,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 65 of 159 sitting(s) (26 excused or with a reason given), 2025-10-02 to 2026-12-08.
+- **Commission des affaires économiques**: attended 66 of 162 sitting(s) (26 excused or with a reason given), 2025-10-02 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 7 sitting(s), 2025-10-22 to 2026-11-25.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 0 of 2 sitting(s) (2 excused or with a reason given), 2025-09-24 to 2025-09-24.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 2 sitting(s), 2026-01-14 to 2026-04-28.

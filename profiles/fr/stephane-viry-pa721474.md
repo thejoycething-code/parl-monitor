@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 16 January 2022); LR (first 11 July 2022, last 5 June 2024); LIOT (first 22 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 16 January 2022); LR (first 11 July 2022, last 5 June 2024); LIOT (first 22 October 2024, last 15 December 2026).
 
 ## Votes on our ground (89)
 
 Recorded positions (89): “contre” 43, “pour” 40, “abstention” 6.
 By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “contre” 18, “pour” 15, “abstention” 3; sex-based rights: “pour” 13, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 16, “pour” 6, “abstention” 3; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “contre” 7, “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 57, against it 4.
-With us or against us, on the 41 recorded vote(s) with a verdict: with us 10, against us 31 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 47 recorded vote(s) with a verdict: with us 13, against us 34 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 94 of 226 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 94 of 228 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s) (4 excused or with a reason given), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 4 of 33 sitting(s) (4 excused or with a reason given), 2026-01-06 to 2026-06-02.

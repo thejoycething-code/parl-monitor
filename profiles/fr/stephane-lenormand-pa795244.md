@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (3 items point the other way)).
@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LIOT 
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 11 July 2022, last 6 June 2024); LIOT (first 22 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LIOT (first 11 July 2022, last 6 June 2024); LIOT (first 22 October 2024, last 16 December 2026).
 
 ## Votes on our ground (462)
 
 Recorded positions (462): “contre” 378, “pour” 74, “abstention” 10.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “contre” 364, “pour” 52, “abstention” 6; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 4, “contre” 2, “abstention” 1; marriage and family: “pour” 5, “abstention” 2, “contre” 2; surrogacy and embryology: “contre” 9, “pour” 3, “abstention” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 147 vote(s): with their party's majority 145, against it 2.
-With us or against us, on the 402 recorded vote(s) with a verdict: with us 33, against us 369 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 408 recorded vote(s) with a verdict: with us 37, against us 371 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,11 +66,11 @@ The latest 20:
 
 442 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (8)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 8 September 2026).
 - **Delegations:** Délégation aux outre-mer (Membre de droit, since 20 September 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
-- **Other bodies:** Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026); Office franco-québécois pour la jeunesse (Membre titulaire, since 6 November 2024).
+- **Other bodies:** Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Co-rapporteur, since 2 April 2026); Mission d'information sur la situation de l'audiovisuel dans les outre-mer (Membre, since 2 April 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Co-rapporteur, since 12 February 2026); Mission flash sur l’impact des taxes et redevances qui s’appliquent au transport aérien desservant les outre-mer (Membre, since 12 February 2026); Office franco-québécois pour la jeunesse (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 148 sitting(s) (94 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 150 sitting(s) (96 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux outre-mer**: attended 9 of 24 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-06-18 to 2026-05-20.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 0 of 7 sitting(s) (7 excused or with a reason given), 2024-11-05 to 2024-11-19.

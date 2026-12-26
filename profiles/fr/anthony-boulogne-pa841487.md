@@ -16,20 +16,20 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## 5CA placement
 
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (260)
 
 Recorded positions (260): “pour” 125, “contre” 85, “abstention” 50.
 By area (every vote): assisted dying: “pour” 110, “contre” 51, “abstention” 50; free speech and civil liberties: “pour” 3, “contre” 2; marriage and family: “contre” 31, “pour” 10; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 164, against it 46.
-With us or against us, on the 152 recorded vote(s) with a verdict: with us 96, against us 56 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 153 recorded vote(s) with a verdict: with us 96, against us 57 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,9 +87,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 338 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 125 of 340 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 4 of 43 sitting(s), 2025-03-20 to 2025-07-09.
-- **Commission des affaires européennes**: attended 3 of 24 sitting(s), 2026-04-08 to 2026-12-09.
+- **Commission des affaires européennes**: attended 3 of 25 sitting(s), 2026-04-08 to 2026-12-16.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.

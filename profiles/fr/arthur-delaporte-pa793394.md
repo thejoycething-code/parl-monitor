@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 - abortion (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 14 December 2022, last 3 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (645)
 
 Recorded positions (645): “contre” 462, “pour” 164, “abstention” 19.
 By area (every vote): abortion: “pour” 9, “contre” 1; assisted dying: “contre” 432, “pour” 101, “abstention” 9; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 19, “contre” 15, “abstention” 8; religious freedom: “pour” 12, “contre” 4, “abstention” 1; marriage and family: “pour” 15, “contre” 1; surrogacy and embryology: “contre” 9, “abstention” 1; prostitution and trafficking: “pour” 2; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 621 vote(s): with their party's majority 619, against it 2.
-With us or against us, on the 521 recorded vote(s) with a verdict: with us 49, against us 472 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 522 recorded vote(s) with a verdict: with us 49, against us 473 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -102,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires économiques**: attended 20 of 103 sitting(s) (23 excused or with a reason given), 2024-10-24 to 2026-09-30.
 - **Commission des affaires sociales**: attended 35 of 79 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-05-27.
-- **Commission des affaires culturelles et de l'éducation**: attended 19 of 40 sitting(s) (1 excused or with a reason given), 2024-10-23 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 22 of 43 sitting(s) (1 excused or with a reason given), 2024-10-23 to 2026-12-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 23 of 36 sitting(s), 2024-10-22 to 2026-12-02.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 32 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s), 2024-10-02 to 2026-11-19.

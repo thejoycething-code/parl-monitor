@@ -21,20 +21,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-11-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 28 May 2024); EPR (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 28 May 2024); EPR (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (265)
 
 Recorded positions (265): “contre” 214, “pour” 51.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 179, “pour” 26; gender medicine and children: “contre” 1; sex-based rights: “pour” 3, “contre” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 26, “pour” 8; religious freedom: “contre” 4, “pour” 4; marriage and family: “pour” 2; surrogacy and embryology: “contre” 3, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 265 vote(s): with their party's majority 262, against it 3.
-With us or against us, on the 216 recorded vote(s) with a verdict: with us 38, against us 178 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 225 recorded vote(s) with a verdict: with us 41, against us 184 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 81 of 130 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 83 of 132 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 5 of 20 sitting(s) (4 excused or with a reason given), 2025-11-13 to 2026-12-10.
 - **Commission des affaires économiques**: attended 5 of 9 sitting(s), 2025-03-25 to 2025-06-04.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 9 sitting(s), 2025-07-15 to 2026-10-14.

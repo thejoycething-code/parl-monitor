@@ -20,14 +20,14 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 22 October 2025, last 9 December 2026).
+- Recorded at votes in the store: DR (first 22 October 2025, last 16 December 2026).
 
 ## Votes on our ground (29)
 
 Recorded positions (29): “contre” 18, “pour” 10, “abstention” 1.
 By area (every vote): assisted dying: “pour” 8, “contre” 6; free speech and civil liberties: “pour” 1; religious freedom: “contre” 12, “abstention” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,8 +86,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 53 of 105 sitting(s), 2025-10-02 to 2026-12-09.
-- **Commission des affaires européennes**: attended 7 of 30 sitting(s), 2025-11-18 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 54 of 107 sitting(s), 2025-10-02 to 2026-12-16.
+- **Commission des affaires européennes**: attended 7 of 31 sitting(s), 2025-11-18 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-10-07 to 2026-10-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-09-29 to 2026-09-29.

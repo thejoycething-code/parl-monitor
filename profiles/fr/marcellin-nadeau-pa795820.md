@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 19 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (29)
 
 Recorded positions (29): “contre” 14, “pour” 13, “abstention” 2.
 By area (every vote): abortion: “pour” 3, “contre” 1; assisted dying: “contre” 12, “pour” 4, “abstention” 2; free speech and civil liberties: “pour” 1; marriage and family: “pour” 4, “contre” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 21, against it 1.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 6, against us 15 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 6, against us 16 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 141 sitting(s) (105 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 143 sitting(s) (107 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux outre-mer**: attended 1 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 10 sitting(s), 2025-02-05 to 2026-11-25.
 - **PO853879**: attended 1 of 5 sitting(s), 2024-12-17 to 2025-06-24.

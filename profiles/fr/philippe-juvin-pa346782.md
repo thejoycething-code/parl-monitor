@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LR (2
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 11 July 2022, last 7 June 2024); DR (first 22 October 2024, last 16 December 2026).
 
 ## Votes on our ground (794)
 
 Recorded positions (794): “pour” 568, “contre” 191, “abstention” 35.
 By area (every vote): abortion: “pour” 2; assisted dying: “pour” 564, “contre” 191, “abstention” 35; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2; religious freedom: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 738 vote(s): with their party's majority 725, against it 13.
-With us or against us, on the 602 recorded vote(s) with a verdict: with us 562, against us 40 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 639 recorded vote(s) with a verdict: with us 600, against us 39 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -108,7 +108,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 193 of 335 sitting(s) (56 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 194 of 337 sitting(s) (57 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 22 of 23 sitting(s), 2024-10-21 to 2025-05-02.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-09-29.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 2 of 2 sitting(s), 2026-05-06 to 2026-05-06.

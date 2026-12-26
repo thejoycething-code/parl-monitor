@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (536)
 
 Recorded positions (536): “pour” 378, “contre” 144, “abstention” 14.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 365, “contre” 90, “abstention” 11; sex-based rights: “abstention” 2, “contre” 1; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 3, “contre” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 36, “pour” 8; surrogacy and embryology: “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 522 vote(s): with their party's majority 518, against it 4.
-With us or against us, on the 448 recorded vote(s) with a verdict: with us 420, against us 28 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 445 recorded vote(s) with a verdict: with us 419, against us 26 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 59 of 182 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-02.
+- **Commission des affaires étrangères**: attended 59 of 184 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 49 of 55 sitting(s), 2026-01-27 to 2026-07-01.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 16 sitting(s), 2024-10-18 to 2025-01-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 11 sitting(s), 2025-02-12 to 2026-11-09.

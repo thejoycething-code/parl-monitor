@@ -30,14 +30,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 23 February 2022); LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “contre” 61, “pour” 53, “abstention” 9.
 By area (every vote): abortion: “pour” 6, “contre” 2; assisted dying: “contre” 31, “pour” 13, “abstention” 1; gender medicine and children: “pour” 1; sex-based rights: “pour” 2; parental rights and education: “abstention” 1; free speech and civil liberties: “contre” 5, “pour” 4; religious freedom: “contre” 17, “pour” 17, “abstention” 6; surrogacy and embryology: “pour” 13, “abstention” 1, “contre” 1; organ donation: “contre” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 95 vote(s): with their party's majority 95, against it 0.
-With us or against us, on the 55 recorded vote(s) with a verdict: with us 11, against us 44 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 74 recorded vote(s) with a verdict: with us 14, against us 60 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,13 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 307 of 336 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 309 of 338 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 16 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission spéciale chargée d’examiner la proposition de loi organique portant réforme du financement de l’audiovisuel public**: attended 1 of 7 sitting(s), 2024-11-05 to 2024-11-19.
-- **Commission des affaires culturelles et de l'éducation**: attended 3 of 3 sitting(s), 2025-10-08 to 2026-05-13.
+- **Commission des affaires culturelles et de l'éducation**: attended 4 of 4 sitting(s), 2025-10-08 to 2026-12-16.
 - **Commission des affaires européennes**: attended 3 of 3 sitting(s), 2024-11-20 to 2026-12-02.
 - **Commission des affaires étrangères**: attended 3 of 3 sitting(s), 2025-10-15 to 2026-09-29.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-06-02 to 2026-06-02.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2026-06-02 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-04-09 to 2026-04-09.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-04-01 to 2026-04-01.

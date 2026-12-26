@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 14 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 14 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (439)
 
 Recorded positions (439): “pour” 325, “contre” 98, “abstention” 16.
 By area (every vote): abortion: “pour” 4, “contre” 2, “abstention” 1; assisted dying: “pour” 295, “contre” 54, “abstention” 10; sex-based rights: “pour” 6, “contre” 1; free speech and civil liberties: “pour” 7, “abstention” 3, “contre” 2; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 21; surrogacy and embryology: “pour” 5, “contre” 4, “abstention” 2; prostitution and trafficking: “pour” 6; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 423 vote(s): with their party's majority 417, against it 6.
-With us or against us, on the 342 recorded vote(s) with a verdict: with us 308, against us 34 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 343 recorded vote(s) with a verdict: with us 311, against us 32 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ The latest 20:
 
 ## Committees and groups (13)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission des affaires européennes (Membre, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 20 July 2024); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre suppléant, since 8 December 2026).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Comité d'évaluation et de contrôle des politiques publiques (Vice-Président, since 3 October 2024); Commission des affaires européennes (Membre, since 9 October 2026); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre suppléant, since 8 December 2026).
 - **Cross-party groups:** Attractivité économique et export (Membre, since 20 February 2025); Déserts médicaux et accès aux soins (Membre, since 12 February 2025); Économie, sécurité et souveraineté numériques (Membre, since 12 February 2025); Ruralité (Membre, since 12 February 2025); Simplification administrative (Membre, since 12 February 2025).
 - **Delegations:** Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024).
 - **Other bodies:** Comité de surveillance du Fonds de solidarité vieillesse (Membre titulaire, since 6 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
@@ -95,8 +95,9 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 163 of 338 sitting(s), 2024-07-20 to 2026-12-11.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 12 of 32 sitting(s), 2025-03-25 to 2025-09-04.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 5 of 18 sitting(s), 2024-10-03 to 2026-11-10.
-- **Commission des affaires européennes**: attended 4 of 13 sitting(s), 2026-02-18 to 2026-12-09.
+- **Commission des affaires européennes**: attended 4 of 14 sitting(s), 2026-02-18 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 4 of 4 sitting(s), 2026-03-31 to 2026-04-01.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2025-10-08 to 2025-10-08.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.

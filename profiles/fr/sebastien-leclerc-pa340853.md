@@ -17,6 +17,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-12; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
@@ -28,7 +29,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (12): “pour” 7, “abstention” 3, “contre” 2.
 By area (every vote): sex-based rights: “pour” 2; parental rights and education: “pour” 1; free speech and civil liberties: “abstention” 1, “contre” 1, “pour” 1; religious freedom: “pour” 2; surrogacy and embryology: “abstention” 2, “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -43,8 +44,8 @@ Every vote:
 | 1 Oct 2019 | abstention | LR (at the vote) | [l'amendement n° 80 de M. Breton et les amendements identiques suivants à l'article 3 du projet de loi relatif à la bioéthique (première lec…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2105) | surrogacy and embryology, tier 1 |
 | 1 Oct 2019 | pour | LR (at the vote) | [l'amendement n° 2580 de M. Brindeau à l'article 3 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2104) · their vote meant: voting Pour meant backing amendment 2580 by M. Brindeau to article 3 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Jul 2019 | pour | LR (at the vote) | [l'amendement n° 51 de Mme Tabarot à l'article 3 du projet de loi relatif à la création de l'Agence nationale du sport et à diverses disposi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2048) · bill's areas · their vote meant: to adopt amendment 51 to the text “Agence nationale du sport et organisation des J.O. 2024” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
-| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
-| 12 Feb 2019 | pour | LR (at the vote) | [l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école de la confiance (première lecture).; on: Ecole de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1670) · bill's areas · their vote meant: to adopt amendment 103 to the text “l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 12 Feb 2019 | pour | LR (at the vote) | [l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école de la confiance (première lecture).; on: Ecole de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1670) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 103 to the text “l'amendement n° 103 de M. Ciotti après l'article premier du projet de loi pour une école…” (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 11 Jul 2018 | abstention | LR (at the vote) | [l'amendement n° 907 de M. Pajot et l'amendement identique suivant avant l'article premier du projet de loi constitutionnelle pour une démoc…](https://www.assemblee-nationale.fr/dyn/15/scrutins/1012) · bill's areas | free speech and civil liberties, tier 1 |
 
 ## Notes

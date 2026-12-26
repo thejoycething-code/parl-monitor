@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 18 July 2022, last 28 May 2024); HOR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: HOR (first 18 July 2022, last 28 May 2024); HOR (first 15 October 2024, last 15 December 2026).
 
 ## Votes on our ground (50)
 
@@ -63,7 +63,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 16 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Gens du voyage (Membre, since 16 January 2025); Gens du voyage (Vice-Président, since 20 February 2025); Polices municipales (Membre, since 16 January 2025); Polices municipales (Secrétaire, since 25 February 2025); Sécurité privée (Membre, since 16 January 2025); Sécurité privée (Vice-Président, since 4 March 2025); Vigne, vin et œnologie (Membre, since 16 January 2025); Vigne, vin et œnologie (Vice-Président, since 19 February 2025).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024).
 
@@ -110,8 +110,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 95 of 190 sitting(s) (9 excused or with a reason given), 2025-01-14 to 2026-12-09.
-- **Commission des affaires économiques**: attended 14 of 48 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2025-01-13.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 97 of 194 sitting(s) (9 excused or with a reason given), 2025-01-14 to 2026-12-17.
+- **Commission des affaires économiques**: attended 14 of 49 sitting(s) (2 excused or with a reason given), 2024-07-20 to 2026-12-15.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 7 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 1 of 20 sitting(s) (2 excused or with a reason given), 2025-07-02 to 2025-12-10.

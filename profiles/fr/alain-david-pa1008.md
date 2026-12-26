@@ -22,19 +22,21 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); NG (2
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 4 months ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-03-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-12; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: NG (first 4 July 2017, last 1 August 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 11 July 2022, last 12 March 2024); SOC-A (first 20 October 2023, last 5 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (110)
 
 Recorded positions (110): “pour” 58, “contre” 48, “abstention” 4.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 35, “pour” 23; gender medicine and children: “pour” 1; conversion practices: “pour” 2; sex-based rights: “pour” 8; free speech and civil liberties: “abstention” 3, “pour” 3, “contre” 2; religious freedom: “contre” 3, “pour” 2, “abstention” 1; marriage and family: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 13, “contre” 6; prostitution and trafficking: “pour” 4; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 98 vote(s): with their party's majority 95, against it 3.
-With us or against us, on the 59 recorded vote(s) with a verdict: with us 8, against us 51 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 72 recorded vote(s) with a verdict: with us 10, against us 62 (31 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 156 of 194 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 156 of 196 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 3 sitting(s), 2025-02-18 to 2026-09-30.
 - **Commission des affaires économiques**: attended 3 of 3 sitting(s), 2024-10-23 to 2026-09-30.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

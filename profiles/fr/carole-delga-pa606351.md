@@ -16,21 +16,27 @@ Group spells, as the source dates them: SRC (26 June 2012 to 3 July 2014); SRC (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 4 June 2014, last 9 February 2016).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016).
 
-## Votes on our ground (21)
+## Votes on our ground (26)
 
-Recorded positions (21): “nonVotant” 21.
-By area (every vote): parental rights and education: “nonVotant” 21; marriage and family: “nonVotant” 1; surrogacy and embryology: “nonVotant” 3.
+Recorded positions (26): “nonVotant” 21, “pour” 4, “contre” 1.
+By area (every vote): parental rights and education: “nonVotant” 21; marriage and family: “pour” 2, “nonVotant” 1; surrogacy and embryology: “nonVotant” 3, “contre” 1, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 5 vote(s): with their party's majority 5, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 1, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Jun 2016 | contre | SER (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre meant rejecting, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 27 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°21 de M. Gosselin et amendement identique n°316 de M. Breton à l'article 16 de la proposition de loi relative à l'autorité p…](https://www.assemblee-nationale.fr/dyn/14/scrutins/848) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'article 12 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : autorité parentale et inté…](https://www.assemblee-nationale.fr/dyn/14/scrutins/834) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n°56 et les amendements identiques n° 74, 169, 332, 359, 496, 575 et 706 sur l'article 12 de la proposition de loi relative à…](https://www.assemblee-nationale.fr/dyn/14/scrutins/833) | parental rights and education, tier 2 |
@@ -50,9 +56,8 @@ The latest 20:
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 123 et les amendements identiques158, 419, 426, 512, 566 et 719, à l'article 11 de la proposition de loi relative à l'autor…](https://www.assemblee-nationale.fr/dyn/14/scrutins/819) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 20 et les amendements identiques à l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de…](https://www.assemblee-nationale.fr/dyn/14/scrutins/818) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 16 de M. Gosselin et les amendements identiques à l'article 10 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/817) | parental rights and education, tier 2 |
-| 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 19 de M. Gosselin et les amendements identiques à l'article 10 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/816) | parental rights and education, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+6 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

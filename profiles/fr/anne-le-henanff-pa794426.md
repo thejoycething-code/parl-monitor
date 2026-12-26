@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-05-27; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-02; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-05; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 Recorded positions (53): “contre” 34, “pour” 17, “nonVotant” 2.
 By area (every vote): abortion: “pour” 2, “contre” 1, “nonVotant” 1; assisted dying: “contre” 14, “pour” 11; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 11, “pour” 3; marriage and family: “contre” 4; surrogacy and embryology: “nonVotant” 1; prostitution and trafficking: “contre” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 47, against it 4.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 12, against us 7 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 12, against us 13 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (240)
 
 Recorded positions (240): “pour” 169, “contre” 63, “abstention” 8.
 By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 143, “contre” 46, “abstention” 7; sex-based rights: “pour” 6; free speech and civil liberties: “pour” 9, “abstention” 1, “contre” 1; religious freedom: “contre” 12, “pour” 2; marriage and family: “contre” 2; prostitution and trafficking: “pour” 6; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 232 vote(s): with their party's majority 231, against it 1.
-With us or against us, on the 164 recorded vote(s) with a verdict: with us 148, against us 16 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 169 recorded vote(s) with a verdict: with us 157, against us 12 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 129 of 305 sitting(s), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 129 of 308 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 8 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 6 of 20 sitting(s), 2025-07-02 to 2025-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-04 to 2026-11-04.

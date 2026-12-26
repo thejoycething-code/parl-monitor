@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 14 October 2024, last 2 December 2026).
+- Recorded at votes in the store: RN (first 14 October 2024, last 16 December 2026).
 
 ## Votes on our ground (379)
 
 Recorded positions (379): “pour” 280, “contre” 80, “abstention” 19.
 By area (every vote): assisted dying: “pour” 272, “contre” 47, “abstention” 16; sex-based rights: “abstention” 2, “contre” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “contre” 13, “pour” 1; marriage and family: “contre” 14, “pour” 2; surrogacy and embryology: “contre” 2, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 359 vote(s): with their party's majority 357, against it 2.
-With us or against us, on the 299 recorded vote(s) with a verdict: with us 285, against us 14 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 294 recorded vote(s) with a verdict: with us 283, against us 11 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,7 +64,7 @@ The latest 20:
 
 ## Committees and groups (11)
 
-- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 1 October 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre titulaire, since 8 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
+- **Committees:** Comité d'évaluation et de contrôle des politiques publiques (Membre, since 20 September 2024); Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion du projet de loi de finances pour 2027 (Membre titulaire, since 8 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025).
 - **Cross-party groups:** Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 28 January 2025); Chasse et pêche (Membre, since 28 January 2025); Simplification administrative (Co-Président, since 28 January 2025); Simplification administrative (Membre, since 28 January 2025).
 - **Delegations:** Délégation aux outre-mer (Membre, since 20 September 2024).
 - **Other bodies:** Commission départementale de coopération intercommunale (Membre titulaire, since 6 December 2024); Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024).
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 1 of 18 sitting(s), 2024-10-03 to 2026-11-10.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 7 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission des affaires sociales**: attended 5 of 8 sitting(s), 2025-04-11 to 2026-02-11.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2025-03-05 to 2025-03-05.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2025-03-05 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-04-09 to 2026-04-09.
 - **Commission des affaires économiques**: attended 1 of 1 sitting(s), 2026-04-08 to 2026-04-08.
 - **Commission des affaires étrangères**: attended 1 of 1 sitting(s), 2025-10-15 to 2025-10-15.

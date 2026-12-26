@@ -29,7 +29,7 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 Recorded positions (6): “pour” 5, “contre” 1.
 By area (every vote): sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 4, against it 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -39,8 +39,8 @@ Every vote:
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à agir contre les violences au sein de la famille (première lecture).; on: Violences au sein de…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2147) · bill's areas | sex-based rights |
 | 15 Oct 2019 | pour | LR (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2146) · **against their party's majority** (derived from the roll call) · their vote meant: voting Pour meant approving the whole bioethics bill at its first reading in the National Assembly (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 27 Sep 2019 | pour | LR (at the vote) | [l'amendement n° 2559 (rect.) de Mme Firmin Le Bodo après l'article 2 du projet de loi relatif à la bioéthique (première lecture).; on: Bioé…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2103) · their vote meant: voting Pour meant backing amendment 2559, as rectified, by Mme Firmin Le Bodo, to add a provision after article 2 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 27 Sep 2019 | pour | LR (at the vote) | [l'amendement n° 2231 de M. Touraine après l'article 2 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2102) · **against their party's majority** (derived from the roll call) · their vote meant: voting Pour meant backing amendment 2231 by M. Touraine to add a provision after article 2 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas | free speech and civil liberties |
+| 27 Sep 2019 | pour | LR (at the vote) | [l'amendement n° 2231 de M. Touraine après l'article 2 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2102) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Pour meant backing amendment 2231 by M. Touraine to add a provision after article 2 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 9 Jul 2019 | pour | LR (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre la haine sur internet (première lecture).; on: Lutte contre la haine sur internet](https://www.assemblee-nationale.fr/dyn/15/scrutins/2039) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 
 ## Notes
 

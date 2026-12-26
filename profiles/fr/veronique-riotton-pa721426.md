@@ -20,22 +20,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (5 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-12-04; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 7 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 6 June 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (234)
 
 Recorded positions (234): “contre” 156, “pour” 75, “abstention” 3.
 By area (every vote): abortion: “contre” 4, “pour” 3, “abstention” 1; assisted dying: “contre” 83, “pour” 16; sex-based rights: “pour” 6, “contre” 4; parental rights and education: “contre” 3, “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 37, “pour” 13; religious freedom: “pour” 19, “contre” 13, “abstention” 2; marriage and family: “contre” 5, “pour” 1; surrogacy and embryology: “pour” 14, “contre” 13; prostitution and trafficking: “pour” 4, “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 230 vote(s): with their party's majority 222, against it 8.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 22, against us 71 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 31, against us 92 (52 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,12 +65,12 @@ The latest 20:
 
 214 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (21)
+## Committees and groups (19)
 
-- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 2 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre suppléant, since 24 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 10 July 2025).
+- **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission du développement durable et de l'aménagement du territoire (Membre, since 17 December 2026); Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal (Membre suppléant, since 24 November 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 10 July 2025).
 - **Cross-party groups:** Alzheimer et maladies neurodégénératives (Membre, since 15 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 15 January 2025); Élevage et pastoralisme (Membre, since 4 March 2025); Enjeux frontaliers et transfrontaliers (Membre, since 15 January 2025); Gens du voyage (Membre, since 15 January 2025); Gestion des déchets, économie circulaire et économie verte (Membre, since 15 January 2025); Handicap et inclusion (Membre, since 15 January 2025); Logement et écoconstruction (Membre, since 15 January 2025); Logement et écoconstruction (Vice-Président, since 4 March 2025); Montagne (Membre, since 4 December 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Président, since 2 October 2024)** (on our ground: the women's rights delegation); Groupe français de l'Union interparlementaire (U.I.P.) (Membre, since 15 October 2024); Groupe français de l'Union interparlementaire (U.I.P.) (Vice-Président, since 15 October 2024).
-- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Président, since 10 February 2026).
+- **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -88,13 +89,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 - **Commission des affaires culturelles et de l'éducation**: attended 38 of 105 sitting(s) (31 excused or with a reason given), 2024-07-20 to 2026-07-15.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 79 sitting(s) (8 excused or with a reason given), 2024-12-04 to 2026-12-10.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 30 of 44 sitting(s), 2024-10-02 to 2026-10-27.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 31 of 45 sitting(s), 2024-10-02 to 2026-12-15.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 7 of 20 sitting(s), 2026-09-07 to 2026-10-01.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 15 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-12-01.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 11 of 16 sitting(s) (2 excused or with a reason given), 2024-11-20 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 10 of 11 sitting(s), 2025-05-07 to 2025-11-09.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 6 of 11 sitting(s), 2025-07-09 to 2026-10-14.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 6 sitting(s), 2025-01-22 to 2026-06-24.
-- **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-05-12 to 2026-06-09.
+- **Commission des affaires sociales**: attended 4 of 5 sitting(s), 2026-05-12 to 2026-12-16.
 - **Commission des affaires étrangères**: attended 2 of 2 sitting(s), 2025-12-03 to 2025-12-03.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 1 of 1 sitting(s), 2024-10-22 to 2024-10-22.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à mettre fin au devoir conjugal**: attended 1 of 1 sitting(s), 2026-11-26 to 2026-11-26.

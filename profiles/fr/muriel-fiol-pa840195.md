@@ -21,7 +21,7 @@ Group spells, as the source dates them: RN (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 8 October 2026, last 10 December 2026).
+- Recorded at votes in the store: RN (first 8 October 2026, last 16 December 2026).
 
 ## Votes on our ground (6)
 
@@ -50,8 +50,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 28 of 32 sitting(s), 2026-10-12 to 2026-12-08.
+- **Commission des affaires sociales**: attended 30 of 34 sitting(s), 2026-10-12 to 2026-12-16.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 2 of 2 sitting(s), 2026-11-09 to 2026-12-09.
+- **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi simplifiant l’ouverture des débits de boissons en zone rurale**: attended 1 of 1 sitting(s), 2026-12-15 to 2026-12-15.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 29 February 2024, last 28 May 2024); EPR (first 14 October 2024, last 10 December 2026).
+- Recorded at votes in the store: RE (first 29 February 2024, last 28 May 2024); EPR (first 14 October 2024, last 16 December 2026).
 
 ## Votes on our ground (142)
 
 Recorded positions (142): “contre” 117, “pour” 23, “abstention” 2.
 By area (every vote): abortion: “contre” 1; assisted dying: “contre” 104, “pour” 18, “abstention” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 11, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 140 vote(s): with their party's majority 139, against it 1.
-With us or against us, on the 128 recorded vote(s) with a verdict: with us 16, against us 112 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 130 recorded vote(s) with a verdict: with us 16, against us 114 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 78 of 122 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 78 of 124 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.
 

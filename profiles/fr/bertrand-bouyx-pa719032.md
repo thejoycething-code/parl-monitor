@@ -21,20 +21,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- religious freedom (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 11 July 2022, last 14 February 2024); HOR (first 5 March 2024, last 29 May 2024); HOR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 3 February 2022); RE (first 11 July 2022, last 14 February 2024); HOR (first 5 March 2024, last 29 May 2024); HOR (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (517)
 
 Recorded positions (517): “contre” 382, “pour” 130, “abstention” 5.
 By area (every vote): abortion: “contre” 3, “pour” 2, “abstention” 1; assisted dying: “contre” 277, “pour” 64, “abstention” 3; gender medicine and children: “pour” 1; conversion practices: “pour” 3; sex-based rights: “pour” 7, “contre” 4; parental rights and education: “contre” 5, “pour” 5; free speech and civil liberties: “contre” 30, “pour” 15, “abstention” 1; religious freedom: “pour” 26, “contre” 20; marriage and family: “contre” 34, “pour” 2; surrogacy and embryology: “contre” 12, “pour” 6; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 488 vote(s): with their party's majority 474, against it 14.
-With us or against us, on the 303 recorded vote(s) with a verdict: with us 43, against us 260 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 330 recorded vote(s) with a verdict: with us 52, against us 278 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,12 +65,11 @@ The latest 20:
 
 497 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (17)
 
 - **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires étrangères (Membre, since 20 February 2025).
 - **Cross-party groups:** Antisémitisme (Membre, since 3 February 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 3 February 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Vice-Président, since 2 April 2025); Cheval (Membre, since 3 February 2025); Déserts médicaux et accès aux soins (Membre, since 3 February 2025); Déserts médicaux et accès aux soins (Secrétaire, since 10 June 2025); Francophonie (Membre, since 3 February 2025); Groupe d'études à vocation internationale sur la Biélorussie (Membre, since 3 February 2025); Groupe d'études à vocation internationale sur la Biélorussie (Vice-Président, since 18 February 2025); Îles anglo-normandes (Membre, since 3 February 2025); Îles anglo-normandes (Secrétaire, since 4 March 2025); Littoral (Membre, since 3 February 2025).
 - **Delegations:** Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Membre titulaire, since 15 October 2024); Délégation française à l'Assemblée parlementaire du Conseil de l'Europe (Président, since 23 November 2024).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -89,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 105 of 192 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 107 of 194 sitting(s) (43 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s) (3 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 8 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission des affaires économiques**: attended 7 of 7 sitting(s), 2025-02-18 to 2026-05-06.

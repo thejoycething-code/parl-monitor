@@ -22,22 +22,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
 - marriage and family (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; conflicting (2 items point the other way)).
-- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 21 months ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 22 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
-- sex-based rights (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
+- sex-based rights (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (4 items)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (5 items point the other way)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 7 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 7 June 2024); DR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (1260)
 
 Recorded positions (1260): “pour” 841, “contre” 335, “abstention” 84.
 By area (every vote): abortion: “contre” 10, “pour” 4, “abstention” 2; assisted dying: “pour” 772, “contre” 216, “abstention” 67; gender medicine and children: “contre” 2; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “contre” 3, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 6, “abstention” 2; religious freedom: “contre” 32, “pour” 11, “abstention” 4; marriage and family: “contre” 10, “pour” 4; surrogacy and embryology: “contre” 70, “pour” 46, “abstention” 9; prostitution and trafficking: “pour” 1; organ donation: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1152 vote(s): with their party's majority 1146, against it 6.
-With us or against us, on the 808 recorded vote(s) with a verdict: with us 772, against us 36 (74 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 914 recorded vote(s) with a verdict: with us 873, against us 41 (180 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -123,7 +123,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 218 of 252 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 220 of 254 sitting(s) (28 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s) (33 excused or with a reason given), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 10 of 33 sitting(s) (16 excused or with a reason given), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 16 of 30 sitting(s) (2 excused or with a reason given), 2025-03-05 to 2026-07-08.

@@ -22,19 +22,20 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 9 February 2022); RE (first 12 July 2022, last 29 May 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (277)
 
 Recorded positions (277): “contre” 206, “pour” 70, “abstention” 1.
 By area (every vote): abortion: “contre” 2, “pour” 2; assisted dying: “contre” 152, “pour” 42; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 31, “pour” 9; religious freedom: “pour” 11, “contre” 10; surrogacy and embryology: “contre” 10, “pour” 5, “abstention” 1; prostitution and trafficking: “contre” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 276 vote(s): with their party's majority 273, against it 3.
-With us or against us, on the 169 recorded vote(s) with a verdict: with us 24, against us 145 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 175 recorded vote(s) with a verdict: with us 25, against us 150 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,12 +64,11 @@ The latest 20:
 
 257 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (7)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 5 November 2026).
 - **Cross-party groups:** Énergies durables et hydrogène (Membre, since 19 February 2025); Industries de défense (Membre, since 19 February 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 19 February 2025).
 - **Delegations:** Assemblée parlementaire de l'Union pour la Méditerranée (Membre, since 15 October 2024); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 11 June 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Président, since 17 June 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 146 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 93 of 148 sitting(s) (13 excused or with a reason given), 2024-09-24 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 38 of 42 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission des affaires économiques**: attended 9 of 13 sitting(s), 2024-10-15 to 2026-04-15.
 - **Commission de la défense nationale et des forces armées**: attended 3 of 5 sitting(s), 2024-07-20 to 2026-06-24.

@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-09; weak (automatic verdict, not signed off)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); AD (19
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 26 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 9 December 2026).
+- Recorded at votes in the store: UDR (first 26 October 2024, last 9 July 2025); UDR (first 8 September 2025, last 15 December 2026).
 
 ## Votes on our ground (328)
 
 Recorded positions (328): “pour” 232, “contre” 89, “abstention” 7.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 209, “contre” 35, “abstention” 5; sex-based rights: “abstention” 1; free speech and civil liberties: “pour” 11, “contre” 6, “abstention” 1; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 32, “pour” 3; surrogacy and embryology: “pour” 5; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 307 vote(s): with their party's majority 305, against it 2.
-With us or against us, on the 234 recorded vote(s) with a verdict: with us 219, against us 15 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 230 recorded vote(s) with a verdict: with us 219, against us 11 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 56 of 177 sitting(s) (25 excused or with a reason given), 2024-07-20 to 2026-05-26.
-- **Commission des affaires économiques**: attended 13 of 55 sitting(s) (3 excused or with a reason given), 2025-03-12 to 2026-12-08.
+- **Commission des affaires économiques**: attended 13 of 58 sitting(s) (3 excused or with a reason given), 2025-03-12 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Mission d'information sur le maillage scolaire à l'épreuve du défi démographique**: attended 1 of 24 sitting(s), 2026-06-09 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 15 sitting(s), 2026-06-03 to 2026-06-30.

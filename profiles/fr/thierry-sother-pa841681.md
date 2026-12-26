@@ -16,24 +16,24 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## 5CA placement
 
-- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 8 weeks ago; thin (only 1 evidence item on record)).
+- abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-06; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 2 months ago; thin (only 1 evidence item on record)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 3 months ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 6 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (475)
 
 Recorded positions (475): “contre” 371, “pour” 90, “abstention” 14.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 355, “pour” 68, “abstention” 10; parental rights and education: “abstention” 1; free speech and civil liberties: “pour” 18, “contre” 16, “abstention” 4; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 458 vote(s): with their party's majority 444, against it 14.
-With us or against us, on the 410 recorded vote(s) with a verdict: with us 30, against us 380 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 411 recorded vote(s) with a verdict: with us 32, against us 379 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -98,10 +98,10 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 67 of 173 sitting(s) (9 excused or with a reason given), 2024-07-20 to 2026-10-28.
-- **Commission des affaires européennes**: attended 25 of 73 sitting(s) (2 excused or with a reason given), 2024-10-02 to 2026-12-09.
+- **Commission des affaires européennes**: attended 25 of 74 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les effets psychologiques de TikTok sur les mineurs**: attended 20 of 32 sitting(s), 2025-03-25 to 2025-09-04.
-- **Commission des affaires culturelles et de l'éducation**: attended 12 of 17 sitting(s), 2024-10-29 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 13 of 20 sitting(s), 2024-10-29 to 2026-12-16.
 - **Commission des affaires sociales**: attended 4 of 8 sitting(s), 2025-06-23 to 2026-02-25.
 - **Commission des affaires économiques**: attended 3 of 8 sitting(s), 2025-04-09 to 2026-11-03.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-06-03 to 2026-12-02.

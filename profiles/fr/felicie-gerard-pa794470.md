@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 5 June 2024); HOR (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 5 June 2024); HOR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (58)
 
 Recorded positions (58): “contre” 39, “pour” 14, “abstention” 5.
 By area (every vote): abortion: “contre” 3, “pour” 3, “abstention” 1; assisted dying: “contre” 14, “pour” 2; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 5, “pour” 4; religious freedom: “contre” 12; surrogacy and embryology: “abstention” 4, “contre” 2; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 53 vote(s): with their party's majority 52, against it 1.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 6, against us 13 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 9, against us 17 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +91,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 130 of 337 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 130 of 339 sitting(s) (7 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 1 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 1 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-06-18 to 2025-06-18.

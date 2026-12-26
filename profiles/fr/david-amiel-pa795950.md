@@ -18,7 +18,8 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- free speech and civil liberties (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 3 rest on speech readings.
 
 ## Party history
 
@@ -29,7 +30,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 Recorded positions (40): “contre” 21, “pour” 16, “nonVotant” 2, “abstention” 1.
 By area (every vote): abortion: “contre” 3, “pour” 2, “nonVotant” 1; assisted dying: “contre” 10, “pour” 8, “abstention” 1; sex-based rights: “contre” 3, “pour” 2; free speech and civil liberties: “contre” 3; marriage and family: “contre” 2; surrogacy and embryology: “pour” 3, “nonVotant” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 37 vote(s): with their party's majority 32, against it 5.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,11 +51,11 @@ The latest 20:
 | 5 May 2025 | pour | EPR (at the vote) | [l'ensemble de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premiè…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1553) | surrogacy and embryology, tier 2 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'article 2 de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail (premi…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1552) | surrogacy and embryology, tier 2 |
 | 5 May 2025 | pour | EPR (at the vote) | [l'article premier de la proposition de loi visant à protéger les personnes engagées dans un projet parental des discriminations au travail…](https://www.assemblee-nationale.fr/dyn/17/scrutins/1551) | surrogacy and embryology, tier 2 |
-| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2206 de M. Delautrette et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4080) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 6 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2206 de M. Delautrette et les amendements identiques suivants à l'article 6 du projet de loi relatif à l'accompagnement des…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4080) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 6 Jun 2024 | pour | RE (at the vote) | [l'amendement n° 555 de Mme Petex et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des malad…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4062) · **against their party's majority** (derived from the roll call) | assisted dying, tier 2 |
 | 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 3336 de M. de Lépinau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première l…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4060) | assisted dying, tier 2 |
-| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) | assisted dying, tier 2 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2024 | contre | RE (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
 20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

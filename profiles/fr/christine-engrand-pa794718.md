@@ -31,7 +31,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (102): “pour” 77, “contre” 20, “abstention” 5.
 By area (every vote): abortion: “pour” 4, “abstention” 1, “contre” 1; assisted dying: “pour” 65, “contre” 17, “abstention” 2; sex-based rights: “pour” 6, “abstention” 2; free speech and civil liberties: “pour” 2, “contre” 1; marriage and family: “contre” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 64 vote(s): with their party's majority 49, against it 15.
-With us or against us, on the 76 recorded vote(s) with a verdict: with us 61, against us 15 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 62, against us 16 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 91 of 172 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 91 of 174 sitting(s) (15 excused or with a reason given), 2024-11-27 to 2026-12-16.
 - **Commission des affaires économiques**: attended 2 of 23 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2025-02-18.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 4 sitting(s), 2024-10-29 to 2024-11-13.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2025-02-18 to 2026-09-30.

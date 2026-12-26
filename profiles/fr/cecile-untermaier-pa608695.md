@@ -17,29 +17,34 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- assisted dying (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-06-05; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
+- marriage and family (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-04-06; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- sex-based rights (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 3 of these 4 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 6 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 18 July 2013, last 10 February 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 20 July 2022, last 12 March 2024); SOC-A (first 24 October 2023, last 5 June 2024).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 18 September 2018, last 23 February 2022); SOC (first 20 July 2022, last 12 March 2024); SOC-A (first 24 October 2023, last 5 June 2024).
 
-## Votes on our ground (56)
+## Votes on our ground (66)
 
-Recorded positions (56): “pour” 28, “contre” 21, “abstention” 7.
-By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 5, “contre” 4; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 5, “contre” 2; free speech and civil liberties: “contre” 5, “pour” 3, “abstention” 1; religious freedom: “contre” 9, “pour” 9, “abstention” 5; surrogacy and embryology: “pour” 2; prostitution and trafficking: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 40, against it 2.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 0, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (66): “pour” 35, “contre” 24, “abstention” 7.
+By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 6, “contre” 4; gender medicine and children: “contre” 1; conversion practices: “pour” 1; sex-based rights: “pour” 5, “contre” 2; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 5, “pour” 3, “abstention” 1; religious freedom: “contre” 9, “pour” 9, “abstention” 5; marriage and family: “pour” 2; surrogacy and embryology: “pour” 3, “contre” 1; prostitution and trafficking: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 52 vote(s): with their party's majority 50, against it 2.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 11, against us 18 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · their vote meant: to adopt amendment 419 to the text “l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
-| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) | assisted dying, tier 2 |
-| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 417 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4054) · their vote meant: to adopt amendment 417 to the text “l'amendement n° 417 de Mme Rilhac et les amendements identiques suivants à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4056) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 419 to the text “l'amendement n° 419 de Mme Rilhac et les amendements identiques suivants à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
+| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 2131 de Mme Rousseau à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première le…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4055) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
+| 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 417 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mala…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4054) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 417 to the text “l'amendement n° 417 de Mme Rilhac et les amendements identiques suivants à l'article 5 du…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 5 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 1456 de Mme Rilhac et les amendements identiques suivants à l'article 5 du projet de loi relatif à l'accompagnement des mal…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4053) | assisted dying, tier 2 |
 | 4 Jun 2024 | pour | SOC-A (at the vote) | [l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4039) · **against their party's majority** (derived from the roll call) · their vote meant: to adopt amendment 2992 to the text “l'amendement n° 2992 de M. Dharréville à l'article 5 du projet de loi relatif à…” (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 4 Jun 2024 | contre | SOC-A (at the vote) | [l'amendement n° 52 de M. Bazin à l'article 5 du projet de loi relatif à l'accompagnement des malades et de la fin de vie (première lecture)…](https://www.assemblee-nationale.fr/dyn/16/scrutins/4038) | assisted dying, tier 2 |
@@ -58,7 +63,7 @@ The latest 20:
 | 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 407 de M. Ciotti et les amendements identiques suivants à l'article 2 ter du projet de loi confortant le respect des princi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3859) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 29 Jun 2021 | contre | SOC (at the vote) | [l'amendement n° 572 de M. Ravier à l'article 2 ter du projet de loi confortant le respect des principes de la République (nouvelle lecture)…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3858) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 
-36 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+46 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 

@@ -35,7 +35,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 Recorded positions (146): “contre” 70, “pour” 56, “abstention” 20.
 By area (every vote): abortion: “pour” 5, “abstention” 2, “contre” 2; assisted dying: “contre” 53, “pour” 38, “abstention” 17; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 4, “abstention” 1, “contre” 1; religious freedom: “contre” 7, “pour” 1; marriage and family: “contre” 7, “pour” 2; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 89, against it 37.
-With us or against us, on the 70 recorded vote(s) with a verdict: with us 23, against us 47 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 37, against us 47 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 180 of 338 sitting(s), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 180 of 340 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 15 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 0 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 2 of 39 sitting(s), 2024-10-03 to 2026-12-10.

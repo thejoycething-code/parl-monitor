@@ -19,7 +19,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-02; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
+- Recorded at votes in the store: RN (first 11 July 2022, last 7 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 16 April 2026).
 
 ## Votes on our ground (771)
 
 Recorded positions (771): “pour” 518, “contre” 220, “abstention” 33.
 By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 2; assisted dying: “pour” 453, “contre” 145, “abstention” 22; sex-based rights: “pour” 6, “abstention” 2, “contre” 1; parental rights and education: “abstention” 1, “contre” 1; free speech and civil liberties: “pour” 27, “contre” 16, “abstention” 3; religious freedom: “contre” 15, “pour” 2; marriage and family: “contre” 36, “pour” 8; surrogacy and embryology: “pour” 12, “contre” 4, “abstention” 3; prostitution and trafficking: “pour” 7, “abstention” 1, “contre” 1; organ donation: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 738 vote(s): with their party's majority 733, against it 5.
-With us or against us, on the 492 recorded vote(s) with a verdict: with us 455, against us 37 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 523 recorded vote(s) with a verdict: with us 487, against us 36 (96 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -65,21 +65,23 @@ The latest 20:
 
 ## Committees and groups (27)
 
-- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 23 May 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 1 October 2026).
+- **Committees:** Commission des finances, de l'économie générale et du contrôle budgétaire (Membre, since 17 December 2026); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Membre, since 18 March 2025); Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (Secrétaire, since 1 October 2026).
 - **Cross-party groups:** **Chrétiens d'Orient (Membre, since 18 February 2025)** (on our ground: a study group on Christians in the East or the Holy See); **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 28 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Aéronautique et espace (Membre, since 8 January 2025); Arctique, Antarctique, Terres australes et antarctiques françaises et grands fonds océaniques (Membre, since 8 January 2025); Chasse et pêche (Membre, since 8 January 2025); Cheval (Membre, since 28 January 2025); Cinéma et production audiovisuelle (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Économie, sécurité et souveraineté numériques (Membre, since 8 January 2025); Enjeux frontaliers et transfrontaliers (Membre, since 8 January 2025); Enjeux frontaliers et transfrontaliers (Président, since 28 January 2025); Forêt et filière bois (Membre, since 8 January 2025); Francophonie (Membre, since 8 January 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 8 January 2025); Industries de défense (Membre, since 8 January 2025); Industries du luxe (Membre, since 8 January 2025); Montagne (Membre, since 8 January 2025); Prisons et conditions carcérales (Membre, since 8 January 2025); Sécurité privée (Membre, since 10 April 2025); Sécurité routière (Membre, since 8 January 2025); Thermalisme (Membre, since 16 April 2025); Vigne, vin et œnologie (Membre, since 8 January 2025).
 - **Delegations:** Office parlementaire d'évaluation des choix scientifiques et technologiques (Membre, since 28 May 2025); Section française de l'Assemblée parlementaire de la francophonie (A.P.F.) (Membre, since 7 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (3)
+## Declared interests (5)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité de consultant | Auto entrepreneur | Conseil auprès des élus | rémunéré | 2021-09 to 2022-06 |
 | Activité professionnelle (cinq dernières années) | Rassemblement National | Adjoint du Délégué National à l'animation et à la mobilisation | rémunéré | 2019-01 to 2022-06 |
 | Mandat électif | Député |  | rémunéré | 2022-06 to 2024-06 |
+| Participation à un organe dirigeant | SASU Les éditions du Sapeur | Président | non rémunéré | 2026-09 to now |
+| Participation financière | SASU Les éditions du Sapeur | 100 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 2 October 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/salmon-emeric-24315).
+From the declaration lodged with the HATVP on 15 September 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/salmon-emeric-24315).
 
 The register's own words; nothing here is a judgement of the interest.
 
@@ -92,8 +94,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 8 of 24 sitting(s) (1 excused or with a reason given), 2025-06-05 to 2026-12-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 9 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 5 of 11 sitting(s), 2024-11-07 to 2025-04-08.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 6 of 6 sitting(s), 2025-03-03 to 2026-12-16.
 - **Commission des affaires économiques**: attended 2 of 4 sitting(s), 2025-11-04 to 2026-05-20.
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 4 sitting(s), 2025-03-03 to 2026-07-08.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 3 of 3 sitting(s), 2024-11-20 to 2025-02-12.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-04-09 to 2026-04-09.

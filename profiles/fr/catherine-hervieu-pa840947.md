@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (243)
 
 Recorded positions (243): “contre” 133, “pour” 108, “abstention” 2.
 By area (every vote): abortion: “pour” 3; assisted dying: “contre” 126, “pour” 56, “abstention” 2; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 38, “contre” 4; surrogacy and embryology: “pour” 3, “contre” 2; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 241 vote(s): with their party's majority 239, against it 2.
-With us or against us, on the 161 recorded vote(s) with a verdict: with us 31, against us 130 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 159 recorded vote(s) with a verdict: with us 30, against us 129 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission de la défense nationale et des forces armées**: attended 118 of 185 sitting(s) (50 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission de la défense nationale et des forces armées**: attended 118 of 186 sitting(s) (51 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux collectivités territoriales et à la décentralisation**: attended 21 of 32 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-10-13.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 13 of 23 sitting(s) (1 excused or with a reason given), 2025-04-08 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 7 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.

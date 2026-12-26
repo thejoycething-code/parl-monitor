@@ -19,22 +19,23 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; neutral (spoke, no stance)).
 - parental rights and education (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - sex-based rights (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 5 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (39)
 
 Recorded positions (39): “pour” 19, “contre” 15, “abstention” 5.
 By area (every vote): abortion: “pour” 6, “contre” 3; assisted dying: “abstention” 5, “contre” 5, “pour” 2; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 7, “contre” 4; prostitution and trafficking: “pour” 3, “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 31, against it 3.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 7, against us 10 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -78,28 +79,30 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (9)
+## Declared interests (11)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité de consultant | MEDIASCOP | DIRECTEUR CONSEIL | rémunéré | 2019-01 to 2022-06 |
-| Activité professionnelle (cinq dernières années) | Maison d'édition | droits d'auteur | rémunéré | 2019-09 to 2019-10 |
 | Activité professionnelle (cinq dernières années) | NEXT RADIO TV | Journaliste | rémunéré | 2019-09 to 2021-05 |
-| Mandat électif | conseiller regional |  | rémunéré | 2022-06 to now |
+| Fonction bénévole | FDVA | membre du collège départemental consultatif de la commission régionale |  |  |
+| Mandat électif | conseiller regional |  | rémunéré | 2022-06 to 2026-04 |
+| Mandat électif | Conseillère de Paris |  | non rémunéré | 2026-03 to now |
 | Mandat électif | Députée |  | rémunéré | 2022-06 to 2024-06 |
-| Participation à un organe dirigeant | MEDIASCOP | Présidente | non rémunéré | 2019-01 to now |
+| Mandat électif | Députée de Paris |  | rémunéré | 2024-07 to now |
+| Participation à un organe dirigeant | L'INTERNATIONALE | Présidente | non rémunéré | 2019-01 to now |
 | Participation à un organe dirigeant | SCI | Gérant | non rémunéré | 2023-02 to now |
-| Participation financière | MEDIASCOP | 100 % du capital |  |  |
-| Participation financière | SCI | 50 % du capital |  |  |
+| Participation financière | L'INTERNATIONALE | 100 % du capital |  |  |
+| Participation financière | SCI | 99 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 17 November 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/chikirou-sophia-24207).
+From the declaration lodged with the HATVP on 23 May 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/chikirou-sophia-24207).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 73 of 184 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-09.
-- **Commission des affaires européennes**: attended 18 of 75 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 73 of 186 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-16.
+- **Commission des affaires européennes**: attended 18 of 76 sitting(s) (3 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 0 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 0 of 41 sitting(s), 2025-01-16 to 2025-05-20.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.

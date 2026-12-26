@@ -25,7 +25,7 @@ Group spells, as the source dates them: NI (27 March 2026 to 27 March 2026); EPR
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 31 March 2026, last 10 December 2026).
+- Recorded at votes in the store: EPR (first 31 March 2026, last 16 December 2026).
 
 ## Votes on our ground (114)
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 44 of 78 sitting(s), 2026-04-01 to 2026-12-09.
+- **Commission des affaires sociales**: attended 45 of 80 sitting(s), 2026-04-01 to 2026-12-16.
 - **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-04-15 to 2026-04-15.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 1 sitting(s), 2026-05-20 to 2026-05-20.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

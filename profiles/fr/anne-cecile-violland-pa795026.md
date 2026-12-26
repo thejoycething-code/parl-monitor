@@ -18,7 +18,7 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (12 items)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 months ago; thin (only 1 evidence item on record)).
 - sex-based rights (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; neutral (spoke, no stance)).
@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); HOR (
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: HOR (first 11 July 2022, last 30 May 2024); HOR (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (188)
 
 Recorded positions (188): “contre” 115, “pour” 69, “abstention” 4.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 82, “pour” 50, “abstention” 2; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 29, “pour” 6, “abstention” 2; religious freedom: “contre” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 174 vote(s): with their party's majority 153, against it 21.
-With us or against us, on the 106 recorded vote(s) with a verdict: with us 42, against us 64 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 111 recorded vote(s) with a verdict: with us 44, against us 67 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -63,12 +63,12 @@ The latest 20:
 
 168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (18)
+## Committees and groups (16)
 
-- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 3 December 2026).
+- **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 17 December 2026).
 - **Cross-party groups:** Eau et biodiversité (Co-Président, since 28 January 2025); Eau et biodiversité (Membre, since 23 January 2025); Économie sociale et solidaire et responsabilité sociétale des entreprises (Membre, since 23 January 2025); Élevage et pastoralisme (Membre, since 23 January 2025); Élevage et pastoralisme (Secrétaire, since 4 March 2025); Enjeux frontaliers et transfrontaliers (Membre, since 23 January 2025); Groupe d'études à vocation internationale Taïwan (Membre, since 23 November 2026); Impact des changements climatiques (Membre, since 23 January 2025); Santé mentale (Membre, since 23 January 2025); Santé mentale (Vice-Président, since 18 February 2025); Thermalisme (Membre, since 17 April 2025).
 - **Delegations:** **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Membre, since 20 September 2024)** (on our ground: the women's rights delegation); **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes (Vice-Président, since 2 October 2024)** (on our ground: the women's rights delegation).
-- **Other bodies:** Comité de suivi chargé de veiller au suivi de la mise en œuvre et à l'évaluation des mesures de soutien financier aux entreprises confrontées à l'épidémie de covid-19 et aux perturbations économiques engendrées par les conséquences de l'agression de la Russie contre l'Ukraine (Membre titulaire, since 27 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024); mission d'information sur les éco-organismes et les éco-contributions (Co-rapporteur, since 10 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026).
+- **Other bodies:** Comité de suivi chargé de veiller au suivi de la mise en œuvre et à l'évaluation des mesures de soutien financier aux entreprises confrontées à l'épidémie de covid-19 et aux perturbations économiques engendrées par les conséquences de l'agression de la Russie contre l'Ukraine (Membre titulaire, since 27 November 2024); Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -77,7 +77,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
 | Activité professionnelle (cinq dernières années) | Violland Anne-Cécile | Psychologue | rémunéré | 2016-01 to 2022-06 |
-| Mandat électif | Conseillère communautaire de la Communauté de communes du pays d'Evian |  | non rémunéré | 2022-07 to now |
+| Mandat électif | Conseillère communautaire Communauté de communes du Pays d'Evian et Vallée d'abondance |  | non rémunéré | 2022-06 to 2026-04 |
 | Mandat électif | Conseillère municipale de Neuvecelle |  | non rémunéré | 2022-07 to now |
 | Mandat électif | députée |  | rémunéré | 2022-06 to 2024-06 |
 | Participation à un organe dirigeant | ASSOCIATION POUR LA PROTECTION DE L'IMPLUVIUM DE L'EAU D'EVIAN DU PAYS DE GAVOT ET L'AMELIORATION DE SON CADRE DE VIE | Délégué de la commune de Neuvecelle | non rémunéré | 2016-01 to 2022-07 |
@@ -93,21 +93,21 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Participation financière | SNC SALAZIE LOCATION 2140 | 14 % du capital |  |  |
 | Participation financière | SNC TERNES I 8 | 16 % du capital |  |  |
 
-From the declaration lodged with the HATVP on 12 March 2025; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/violland-anne-cecile-24285).
+From the declaration lodged with the HATVP on 8 October 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/violland-anne-cecile-24285).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
 - **Commission du développement durable et de l'aménagement du territoire**: attended 97 of 152 sitting(s) (19 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 45 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-12-15.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 44 sitting(s) (16 excused or with a reason given), 2025-07-09 to 2025-12-10.
-- **Délégation de l'Assemblée nationale aux droits des femmes et à l'égalité des chances entre les hommes et les femmes**: attended 16 of 44 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-10-27.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 1 of 43 sitting(s) (4 excused or with a reason given), 2025-03-20 to 2025-07-09.
 - **Commission des affaires européennes**: attended 4 of 5 sitting(s), 2025-02-05 to 2025-12-03.
 - **PO853879**: attended 1 of 5 sitting(s) (2 excused or with a reason given), 2024-12-17 to 2025-06-24.
+- **Commission des affaires sociales**: attended 3 of 4 sitting(s), 2026-12-02 to 2026-12-16.
 - **Commission des affaires économiques**: attended 4 of 4 sitting(s), 2025-11-26 to 2026-05-05.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 4 of 4 sitting(s), 2025-10-21 to 2026-01-08.
-- **Commission des affaires sociales**: attended 1 of 2 sitting(s), 2026-12-02 to 2026-12-02.
 - **Commission mixte paritaire chargée de proposer un texte sur les dispositions restant en discussion de la proposition de loi visant à réduire l’impact environnemental de l’industrie textile**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

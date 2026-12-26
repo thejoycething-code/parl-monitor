@@ -21,20 +21,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 23 February 2022); RE (first 11 July 2022, last 7 June 2024); EPR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (1156)
 
 Recorded positions (1156): “pour” 700, “contre” 421, “abstention” 35.
 By area (every vote): abortion: “contre” 7, “pour” 3, “abstention” 2; assisted dying: “pour” 638, “contre” 326, “abstention” 30; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2, “pour” 1; free speech and civil liberties: “contre” 41, “pour” 9; religious freedom: “pour” 31, “contre” 18; marriage and family: “pour” 2; surrogacy and embryology: “contre” 26, “pour” 15, “abstention” 3; prostitution and trafficking: “contre” 4, “pour” 2; organ donation: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1116 vote(s): with their party's majority 482, against it 634.
-With us or against us, on the 774 recorded vote(s) with a verdict: with us 625, against us 149 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 846 recorded vote(s) with a verdict: with us 672, against us 174 (147 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 202 of 248 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 203 of 250 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des pouvoirs publics face à la multiplication des plans de licenciements**: attended 0 of 42 sitting(s), 2025-03-26 to 2025-07-09.
 - **Commission d'enquête visant à lever les incertitudes budgétaires en matière de sécurité sociale**: attended 32 of 33 sitting(s), 2026-01-06 to 2026-06-02.
 - **PO847238**: attended 4 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.

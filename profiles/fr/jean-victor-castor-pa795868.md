@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); GDR -
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 11 July 2022, last 3 June 2024); GDR (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (24)
 
 Recorded positions (24): “pour” 15, “contre” 8, “abstention” 1.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 5, “abstention” 1, “pour” 1; religious freedom: “pour” 8, “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 22 vote(s): with their party's majority 22, against it 0.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 0, against us 9 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 0, against us 10 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 139 sitting(s) (116 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 16 of 141 sitting(s) (118 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 4 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Délégation aux outre-mer**: attended 13 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 10 of 11 sitting(s) (1 excused or with a reason given), 2024-10-30 to 2026-10-21.

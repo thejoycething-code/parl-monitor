@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 6 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (408)
 
 Recorded positions (408): “contre” 254, “pour” 143, “abstention” 11.
 By area (every vote): abortion: “pour” 7, “contre” 2; assisted dying: “contre” 234, “pour” 87, “abstention” 11; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 24, “contre” 10; religious freedom: “pour” 14, “contre” 2; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “contre” 1; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 397 vote(s): with their party's majority 396, against it 1.
-With us or against us, on the 315 recorded vote(s) with a verdict: with us 48, against us 267 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 320 recorded vote(s) with a verdict: with us 46, against us 274 (47 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -64,11 +64,10 @@ The latest 20:
 
 388 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (13)
+## Committees and groups (11)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 25 November 2026).
 - **Cross-party groups:** Chasse et pêche (Membre, since 22 December 2024); Déserts médicaux et accès aux soins (Membre, since 22 December 2024); Élevage et pastoralisme (Membre, since 22 December 2024); Élevage et pastoralisme (Vice-Président, since 4 March 2025); Impact des changements climatiques (Membre, since 22 December 2024); Logement et écoconstruction (Membre, since 22 December 2024); Montagne (Membre, since 6 January 2025); Montagne (Vice-Président, since 5 March 2025); Ruralité (Membre, since 6 January 2025); Thermalisme (Membre, since 3 January 2025).
-- **Other bodies:** mission d'information sur les éco-organismes et les éco-contributions (Membre, since 4 February 2026); mission d'information sur les éco-organismes et les éco-contributions (Vice-président, since 10 February 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -85,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 115 of 145 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 117 of 147 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 0 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 6 of 44 sitting(s) (2 excused or with a reason given), 2025-07-09 to 2025-12-10.
 - **Commission des affaires économiques**: attended 5 of 8 sitting(s), 2024-10-23 to 2026-01-28.

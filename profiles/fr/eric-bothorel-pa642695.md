@@ -22,18 +22,20 @@ Group spells, as the source dates them: NI (6 May 2017 to 26 June 2017); LaREM (
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-10; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-31; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 25 January 2022); RE (first 11 July 2022, last 3 June 2024); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 25 January 2022); RE (first 11 July 2022, last 3 June 2024); EPR (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (490)
 
 Recorded positions (490): “contre” 375, “pour” 108, “abstention” 7.
 By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 313, “pour” 52, “abstention” 1; sex-based rights: “pour” 2; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 18, “abstention” 2; religious freedom: “contre” 8, “pour” 5, “abstention” 2; marriage and family: “pour” 3, “contre” 1; surrogacy and embryology: “pour” 22, “contre” 20, “abstention” 2; prostitution and trafficking: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 458, against it 24.
-With us or against us, on the 337 recorded vote(s) with a verdict: with us 48, against us 289 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 373 recorded vote(s) with a verdict: with us 58, against us 315 (79 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 29 of 117 sitting(s), 2025-10-02 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 30 of 120 sitting(s), 2025-10-02 to 2026-12-16.
 - **Commission des affaires sociales**: attended 12 of 72 sitting(s), 2025-01-27 to 2026-05-20.
 - **Commission des affaires économiques**: attended 18 of 54 sitting(s) (5 excused or with a reason given), 2024-07-20 to 2026-06-24.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 10 of 47 sitting(s), 2026-02-18 to 2026-07-08.

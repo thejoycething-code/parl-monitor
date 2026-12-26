@@ -21,20 +21,23 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-06-01; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 6 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 9 February 2016, last 9 February 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 13 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 24 November 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 13 September 2018, last 23 February 2022); SOC (first 12 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 7 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
-## Votes on our ground (817)
+## Votes on our ground (825)
 
-Recorded positions (817): “contre” 614, “pour” 190, “abstention” 13.
-By area (every vote): abortion: “pour” 7, “contre” 4; assisted dying: “contre” 593, “pour” 158, “abstention” 7; gender medicine and children: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 4; parental rights and education: “contre” 3, “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 4, “abstention” 2, “pour” 2; religious freedom: “abstention” 4, “pour” 4, “contre” 2; marriage and family: “contre” 1; surrogacy and embryology: “pour” 12, “contre” 9; prostitution and trafficking: “pour” 2, “contre” 1; organ donation: “contre” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 800 vote(s): with their party's majority 797, against it 3.
-With us or against us, on the 639 recorded vote(s) with a verdict: with us 47, against us 592 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (825): “contre” 615, “pour” 197, “abstention” 13.
+By area (every vote): abortion: “pour” 8, “contre” 4; assisted dying: “contre” 593, “pour” 160, “abstention” 7; gender medicine and children: “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 4; parental rights and education: “contre” 3, “abstention” 1, “pour” 1; free speech and civil liberties: “contre” 4, “abstention” 2, “pour” 2; religious freedom: “abstention” 4, “pour” 4, “contre” 2; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “pour” 13, “contre” 10; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “contre” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 808 vote(s): with their party's majority 805, against it 3.
+With us or against us, on the 692 recorded vote(s) with a verdict: with us 56, against us 636 (103 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +64,7 @@ The latest 20:
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'article 19 bis de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7815) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 27 Jun 2026 | pour | SOC (at the vote) | [l'article 19 de la proposition de loi relative au droit à l'aide à mourir (nouvelle lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/7814) · **watched** · **against us** (confirmed reading) · their vote meant: to adopt article 19 of DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-797 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+805 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (15)
 
@@ -89,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 132 of 300 sitting(s) (161 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 132 of 302 sitting(s) (163 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires sociales**: attended 6 of 19 sitting(s) (13 excused or with a reason given), 2025-04-09 to 2026-02-05.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **PO853879**: attended 4 of 5 sitting(s), 2024-12-17 to 2025-06-24.

@@ -19,21 +19,23 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 
 - abortion (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- free speech and civil liberties (Assemblée nationale): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-06-05; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (3 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 10 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 16 September 2020); DEM (first 28 September 2020, last 9 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 15 October 2024, last 16 December 2026).
 
 ## Votes on our ground (705)
 
 Recorded positions (705): “contre” 571, “pour” 131, “abstention” 3.
 By area (every vote): abortion: “contre” 3, “pour” 3; assisted dying: “contre” 521, “pour” 85, “abstention” 1; sex-based rights: “pour” 1; parental rights and education: “contre” 2; free speech and civil liberties: “pour” 4, “contre” 3; religious freedom: “pour” 21, “contre” 13; marriage and family: “contre” 15, “pour” 1; surrogacy and embryology: “contre” 22, “pour” 17, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 689 vote(s): with their party's majority 672, against it 17.
-With us or against us, on the 510 recorded vote(s) with a verdict: with us 69, against us 441 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 558 recorded vote(s) with a verdict: with us 84, against us 474 (85 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +102,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 172 of 239 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 172 of 241 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires économiques**: attended 12 of 19 sitting(s), 2024-10-15 to 2026-11-18.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 5 of 7 sitting(s), 2025-02-05 to 2026-05-19.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 3 sitting(s), 2025-02-19 to 2026-11-04.

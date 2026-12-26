@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 8 October 2024, last 10 December 2026).
+- Recorded at votes in the store: EPR (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (369)
 
 Recorded positions (369): “contre” 316, “pour” 49, “abstention” 4.
 By area (every vote): abortion: “abstention” 1; assisted dying: “contre” 309, “pour” 46, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 6, “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 364 vote(s): with their party's majority 359, against it 5.
-With us or against us, on the 348 recorded vote(s) with a verdict: with us 27, against us 321 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 346 recorded vote(s) with a verdict: with us 27, against us 319 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 51 of 112 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-12-08.
+- **Commission des affaires sociales**: attended 53 of 114 sitting(s) (1 excused or with a reason given), 2025-11-13 to 2026-12-16.
 - **Commission des affaires économiques**: attended 5 of 13 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-04-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 5 sitting(s) (1 excused or with a reason given), 2024-10-02 to 2026-10-21.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 4 sitting(s), 2026-07-01 to 2026-12-10.

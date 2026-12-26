@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (793)
 
 Recorded positions (793): “pour” 651, “contre” 117, “abstention” 25.
 By area (every vote): abortion: “contre” 1; assisted dying: “pour” 636, “contre” 111, “abstention” 22; sex-based rights: “abstention” 2; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 3, “contre” 1; marriage and family: “pour” 2; surrogacy and embryology: “pour” 5, “contre” 3, “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 768 vote(s): with their party's majority 767, against it 1.
-With us or against us, on the 696 recorded vote(s) with a verdict: with us 677, against us 19 (43 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 690 recorded vote(s) with a verdict: with us 673, against us 17 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 101 of 223 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 102 of 226 sitting(s) (1 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur la neutralité, le fonctionnement et le financement de l’audiovisuel public**: attended 36 of 64 sitting(s), 2025-11-12 to 2026-04-27.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 5 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 7 of 14 sitting(s), 2025-12-09 to 2026-02-11.

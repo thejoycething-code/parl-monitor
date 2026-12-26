@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RN (first 11 July 2022, last 6 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (394)
 
 Recorded positions (394): “pour” 265, “contre” 111, “abstention” 18.
 By area (every vote): abortion: “pour” 4, “abstention” 2, “contre” 2; assisted dying: “pour” 236, “contre” 56, “abstention” 13; free speech and civil liberties: “pour” 5, “contre” 3; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 37, “pour” 10; surrogacy and embryology: “pour” 4, “abstention” 3; prostitution and trafficking: “pour” 4; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 376 vote(s): with their party's majority 376, against it 0.
-With us or against us, on the 254 recorded vote(s) with a verdict: with us 241, against us 13 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 263 recorded vote(s) with a verdict: with us 251, against us 12 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 146 of 248 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires sociales**: attended 147 of 250 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 2 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 5 of 44 sitting(s), 2025-07-09 to 2025-12-10.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 3 sitting(s), 2026-11-24 to 2026-11-25.

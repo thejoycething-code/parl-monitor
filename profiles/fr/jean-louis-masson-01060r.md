@@ -13,17 +13,21 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-28; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-23; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: NI (first 4 October 2006, last 18 July 2023).
 
-## Votes on our ground (194)
+## Votes on our ground (205)
 
-Recorded positions (194): “nonVotant” 98, “pour” 48, “contre” 37, “abstention” 11.
-By area (every vote): abortion: “nonVotant” 25, “contre” 4, “pour” 1; assisted dying: “contre” 4, “nonVotant” 3, “pour” 2, “abstention” 1; gender medicine and children: “nonVotant” 1; conversion practices: “nonVotant” 3; sex-based rights: “contre” 7, “nonVotant” 4; parental rights and education: “nonVotant” 3; religious freedom: “nonVotant” 8, “contre” 5, “pour” 4; marriage and family: “pour” 36, “contre” 7, “nonVotant” 4; surrogacy and embryology: “nonVotant” 44, “abstention” 10, “contre” 9, “pour” 4; prostitution and trafficking: “nonVotant” 5, “contre” 3, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 81 vote(s): with their party's majority 80, against it 1.
+Recorded positions (205): “nonVotant” 102, “pour” 48, “contre” 43, “abstention” 12.
+By area (every vote): abortion: “nonVotant” 28, “contre” 5, “pour” 1; assisted dying: “contre” 4, “nonVotant” 3, “pour” 2, “abstention” 1; gender medicine and children: “nonVotant” 1; conversion practices: “nonVotant” 3; sex-based rights: “contre” 7, “nonVotant” 4; parental rights and education: “nonVotant” 3, “contre” 1; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “nonVotant” 9, “contre” 6, “pour” 4; marriage and family: “pour” 36, “contre” 7, “nonVotant” 4; surrogacy and embryology: “nonVotant” 44, “abstention” 10, “contre” 9, “pour” 4; prostitution and trafficking: “nonVotant” 5, “contre” 4, “pour” 1; organ donation: “abstention” 1, “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 87 vote(s): with their party's majority 86, against it 1.
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 45, against us 9 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,11 +50,11 @@ The latest 20:
 | 7 Dec 2021 | nonVotant | NI (at the vote) | [sur l'ensemble de la proposition de loi, adoptée par l'Assemblée nationale après engagement de la procédure accélérée, interdisant les prat…](https://www.senat.fr/scrutin-public/2021/scr2021-56.html) | conversion practices, tier 2 |
 | 7 Dec 2021 | nonVotant | NI (at the vote) | [sur l'amendement n° 7 rectifié sexies, présenté par Mme Jacqueline Eustache-Brinio et plusieurs de ses collègues, à l'article 3 de la propo…](https://www.senat.fr/scrutin-public/2021/scr2021-55.html) | gender medicine and children, conversion practices, tier 1 |
 | 7 Dec 2021 | nonVotant | NI (at the vote) | [sur l'amendement n° 1 rectifié sexies, présenté par Mme Jacqueline Eustache-Brinio et plusieurs de ses collègues, tendant à modifier l'inti…](https://www.senat.fr/scrutin-public/2021/scr2021-54.html) | conversion practices, tier 2 |
-| 29 Jun 2021 | pour | NI (at the vote) | [sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets; on: Prop…](https://www.senat.fr/scrutin-public/2020/scr2020-148.html) · bill's areas | abortion |
+| 29 Jun 2021 | pour | NI (at the vote) | [sur l'ensemble du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets; on: Prop…](https://www.senat.fr/scrutin-public/2020/scr2020-148.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 28 Jun 2021 | nonVotant | NI (at the vote) | [sur l'amendement n° A-1, présenté en seconde délibération par le Gouvernement, à l'article 68 du projet de loi, adopté par l'Assemblée nati…](https://www.senat.fr/scrutin-public/2020/scr2020-147.html) · bill's areas | abortion |
 | 28 Jun 2021 | nonVotant | NI (at the vote) | [sur les amendements identiques n° 198, présenté par Mme Marie-Claude Varaillas et les membres du groupe communiste républicain citoyen et é…](https://www.senat.fr/scrutin-public/2020/scr2020-146.html) · bill's areas | abortion |
 
-174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+185 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

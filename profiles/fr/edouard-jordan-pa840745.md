@@ -22,7 +22,7 @@ Group spells, as the source dates them: NI (21 April 2026 to 21 April 2026); RN 
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 4 May 2026, last 10 December 2026).
+- Recorded at votes in the store: RN (first 4 May 2026, last 16 December 2026).
 
 ## Votes on our ground (129)
 
@@ -68,8 +68,8 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 33 of 69 sitting(s), 2026-04-28 to 2026-12-08.
-- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 5 of 23 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-12-08.
+- **Commission des affaires économiques**: attended 34 of 72 sitting(s), 2026-04-28 to 2026-12-16.
+- **Commission d'enquête sur le coût réel des aides sociales et les effets de désincitation au travail engendrés par leur cumul**: attended 5 of 25 sitting(s) (1 excused or with a reason given), 2026-07-21 to 2026-12-16.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s), 2026-09-23 to 2026-10-12.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 2 sitting(s), 2026-06-16 to 2026-07-07.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.

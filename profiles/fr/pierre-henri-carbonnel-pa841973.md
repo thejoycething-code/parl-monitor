@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (13 October 2025 to 13 October 2025);
 
 ## Party history
 
-- Recorded at votes in the store: UDR (first 16 October 2025, last 10 December 2026).
+- Recorded at votes in the store: UDR (first 16 October 2025, last 16 December 2026).
 
 ## Votes on our ground (244)
 
 Recorded positions (244): “pour” 172, “contre” 64, “abstention” 8.
 By area (every vote): assisted dying: “pour” 169, “contre” 39, “abstention” 5; free speech and civil liberties: “contre” 9, “abstention” 1, “pour” 1; religious freedom: “contre” 15, “pour” 2; surrogacy and embryology: “abstention” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 235, against it 0.
-With us or against us, on the 204 recorded vote(s) with a verdict: with us 185, against us 19 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 200 recorded vote(s) with a verdict: with us 186, against us 14 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 89 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 38 of 91 sitting(s) (1 excused or with a reason given), 2025-10-15 to 2026-12-16.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -25,7 +25,7 @@ Group spells, as the source dates them: SOC (25 June 2002 to 19 June 2007); NI (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 9 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (70)
 
@@ -86,7 +86,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 64 of 193 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 64 of 195 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 1 sitting(s), 2025-10-02 to 2025-10-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

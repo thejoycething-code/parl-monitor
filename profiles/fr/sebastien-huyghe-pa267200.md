@@ -20,20 +20,21 @@ Group spells, as the source dates them: UMP (25 June 2002 to 19 June 2007); NI (
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-05; weak (automatic verdict, not signed off)).
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-09; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 April 2013, last 25 February 2014); LES-REP (first 26 January 2016, last 26 January 2016); LR (first 4 July 2017, last 24 February 2022); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 24 February 2022); EPR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024); DR (first 15 December 2026, last 16 December 2026).
 
-## Votes on our ground (317)
+## Votes on our ground (322)
 
-Recorded positions (317): “pour” 198, “contre” 109, “abstention” 10.
-By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 170, “contre” 54, “abstention” 8; gender medicine and children: “contre” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 24, “pour” 6, “abstention” 1; religious freedom: “contre” 20, “pour” 14; marriage and family: “pour” 1; surrogacy and embryology: “contre” 6, “pour” 5, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 307 vote(s): with their party's majority 136, against it 171.
-With us or against us, on the 227 recorded vote(s) with a verdict: with us 190, against us 37 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (322): “pour” 200, “contre” 112, “abstention” 10.
+By area (every vote): abortion: “contre” 3, “pour” 1; assisted dying: “pour” 171, “contre” 54, “abstention” 8; gender medicine and children: “contre” 1; sex-based rights: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 24, “pour” 6, “abstention” 1; religious freedom: “contre” 20, “pour” 14; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “contre” 7, “pour” 6, “abstention” 1; prostitution and trafficking: “contre” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 312 vote(s): with their party's majority 141, against it 171.
+With us or against us, on the 238 recorded vote(s) with a verdict: with us 203, against us 35 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +61,7 @@ The latest 20:
 | 24 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 42 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7560) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 42 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 | 24 Jun 2026 | pour | EPR (at the vote) | [l'amendement n° 41 de M. Hetzel et l'amendement identique suivant à l’article 4 de la proposition de loi relative au droit à l’aide à mouri…](https://www.assemblee-nationale.fr/dyn/17/scrutins/7559) · **watched** · **against their party's majority** (derived from the roll call) · **with us** (confirmed reading) · their vote meant: to adopt amendment 41 to DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
 
-297 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+302 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (1)
 
@@ -126,7 +127,7 @@ The register's own words; nothing here is a judgement of the interest.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 6 of 20 sitting(s), 2026-09-07 to 2026-10-01.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 4 of 10 sitting(s), 2025-03-11 to 2025-04-08.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 5 of 10 sitting(s), 2026-06-23 to 2026-07-15.
-- **Commission de la défense nationale et des forces armées**: attended 0 of 7 sitting(s), 2025-07-02 to 2026-04-15.
+- **Commission de la défense nationale et des forces armées**: attended 1 of 8 sitting(s), 2025-07-02 to 2026-12-16.
 - **Commission des affaires économiques**: attended 3 of 5 sitting(s), 2026-11-10 to 2026-11-30.
 - **Commission des affaires étrangères**: attended 0 of 4 sitting(s), 2025-02-12 to 2026-10-21.
 - **Commission des affaires culturelles et de l'éducation**: attended 1 of 3 sitting(s), 2025-04-02 to 2026-05-26.

@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EcoS (
 
 ## Party history
 
-- Recorded at votes in the store: ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOS (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (203)
 
 Recorded positions (203): “contre” 123, “pour” 75, “abstention” 5.
 By area (every vote): assisted dying: “contre” 113, “pour” 33, “abstention” 5; sex-based rights: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “pour” 11, “contre” 3; marriage and family: “pour” 25, “contre” 5; surrogacy and embryology: “pour” 1; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 192, against it 5.
-With us or against us, on the 149 recorded vote(s) with a verdict: with us 29, against us 120 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 147 recorded vote(s) with a verdict: with us 27, against us 120 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,12 +61,11 @@ The latest 20:
 
 183 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (11)
+## Committees and groups (10)
 
 - **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 - **Cross-party groups:** **Racisme et discriminations raciales ou religieuses (Membre, since 16 January 2025)** (on our ground: the study group on racial and religious discrimination); Déserts médicaux et accès aux soins (Membre, since 16 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 16 January 2025); Ruralité (Membre, since 16 January 2025); Vie associative, éducation populaire et bénévolat (Membre, since 16 January 2025); Villes et banlieues (Membre, since 16 January 2025).
 - **Delegations:** Délégation aux collectivités territoriales et à la décentralisation (Membre, since 20 September 2024); Délégation aux collectivités territoriales et à la décentralisation (Vice-Président, since 3 October 2024).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 27 May 2026).
 - **Other bodies:** Commission régionale du fonds pour le développement de la vie associative (Membre titulaire, since 6 December 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -86,7 +85,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 128 of 216 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 131 of 222 sitting(s), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs**: attended 1 of 47 sitting(s), 2026-01-22 to 2026-06-09.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 2 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 0 of 42 sitting(s), 2026-06-17 to 2026-11-18.

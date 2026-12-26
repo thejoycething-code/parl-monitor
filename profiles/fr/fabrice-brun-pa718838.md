@@ -18,21 +18,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LR (2
 ## 5CA placement
 
 - abortion (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
-- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; neutral (spoke, no stance)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 4 rest on speech readings.
+- gender medicine and children (Assemblée nationale): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; neutral (spoke, no stance)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-12; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 9 December 2026).
+- Recorded at votes in the store: LR (first 4 July 2017, last 22 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 15 December 2026).
 
 ## Votes on our ground (57)
 
 Recorded positions (57): “pour” 32, “abstention” 15, “contre” 10.
 By area (every vote): abortion: “pour” 3, “abstention” 1, “contre” 1; assisted dying: “pour” 23, “abstention” 12, “contre” 5; conversion practices: “pour” 1; sex-based rights: “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “contre” 2, “abstention” 1, “pour” 1; religious freedom: “contre” 1, “pour” 1; surrogacy and embryology: “pour” 2, “contre” 1; prostitution and trafficking: “abstention” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 42 vote(s): with their party's majority 40, against it 2.
-With us or against us, on the 31 recorded vote(s) with a verdict: with us 26, against us 5 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 31, against us 6 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,7 +98,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des affaires culturelles et de l'éducation**: attended 36 of 112 sitting(s), 2024-07-20 to 2026-04-28.
-- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 81 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 27 of 83 sitting(s) (6 excused or with a reason given), 2024-10-02 to 2026-12-16.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-03-12 to 2026-11-18.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 7 sitting(s), 2024-10-28 to 2025-11-12.
 - **Commission des affaires étrangères**: attended 1 of 4 sitting(s), 2025-04-02 to 2026-04-28.

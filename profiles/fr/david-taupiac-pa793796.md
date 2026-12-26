@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 15 September 2022); 
 
 ## Party history
 
-- Recorded at votes in the store: NI (first 18 July 2022, last 4 August 2022); LIOT (first 3 October 2022, last 6 June 2024); NI (first 8 October 2024, last 8 October 2024); LIOT (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: NI (first 18 July 2022, last 4 August 2022); LIOT (first 3 October 2022, last 6 June 2024); NI (first 8 October 2024, last 8 October 2024); LIOT (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (57)
 
 Recorded positions (57): “contre” 34, “pour” 19, “abstention” 4.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 30, “pour” 8, “abstention” 3; sex-based rights: “pour” 2; parental rights and education: “contre” 1; free speech and civil liberties: “pour” 2, “abstention” 1; prostitution and trafficking: “pour” 3, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 51 vote(s): with their party's majority 50, against it 1.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 6, against us 26 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 43 recorded vote(s) with a verdict: with us 12, against us 31 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,12 +62,11 @@ The latest 20:
 
 37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (28)
+## Committees and groups (26)
 
 - **Committees:** **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Membre, since 24 July 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales (Rapporteur thématique, since 7 September 2026)** (on our ground: a special committee on sexual violence or child protection); **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants (Membre, since 19 June 2026)** (on our ground: a special committee on sexual violence or child protection); Commission des affaires économiques (Membre, since 4 November 2026).
 - **Cross-party groups:** Aéronautique et espace (Membre, since 8 January 2025); Aéronautique et espace (Secrétaire, since 11 February 2025); Attractivité économique et export (Membre, since 8 January 2025); Chasse et pêche (Membre, since 8 January 2025); Chasse et pêche (Vice-Président, since 3 March 2025); Déserts médicaux et accès aux soins (Membre, since 8 January 2025); Déserts médicaux et accès aux soins (Vice-Président, since 10 June 2025); Gastronomie, métiers de bouche et arts de la table (Membre, since 8 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 8 January 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Vice-Président, since 12 February 2025); Ruralité (Co-Président, since 28 January 2025); Ruralité (Membre, since 8 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Membre, since 8 January 2025); Sapeurs-pompiers, sécurité civile et gestion des crises (Secrétaire, since 4 March 2025); Thermalisme (Membre, since 8 January 2025); Thermalisme (Vice-Président, since 11 March 2025); Vie associative, éducation populaire et bénévolat (Membre, since 8 January 2025); Vie associative, éducation populaire et bénévolat (Vice-Président, since 10 February 2025); Vigne, vin et œnologie (Membre, since 8 January 2025); Vigne, vin et œnologie (Secrétaire, since 19 February 2025).
 - **Delegations:** Délégation chargée des groupes d’amitié et des groupes d’études à vocation internationale (Membre, since 20 January 2026).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026); Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Secrétaire, since 17 June 2026).
 - **Other bodies:** mission d’information sur l’avenir, la gestion et la gouvernance du foncier agricole (Membre, since 22 September 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -123,7 +122,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 98 of 188 sitting(s) (19 excused or with a reason given), 2024-10-22 to 2026-12-08.
+- **Commission des affaires économiques**: attended 100 of 191 sitting(s) (20 excused or with a reason given), 2024-10-22 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 37 of 60 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2025-10-27.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 5 of 42 sitting(s) (4 excused or with a reason given), 2026-06-17 to 2026-11-18.
 - **Commission spéciale chargée d'examiner la proposition de loi apportant une réponse intégrale au phénomène des violences sexuelles et sexistes contre les femmes et les enfants et la proposition de loi organique visant à adapter l'autorité judiciaire à la lutte contre les violences sexuelles et intrafamiliales**: attended 17 of 20 sitting(s) (3 excused or with a reason given), 2026-09-07 to 2026-10-01.

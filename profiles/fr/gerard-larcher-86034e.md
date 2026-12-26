@@ -17,18 +17,20 @@ Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: Les Républicains (first 1 October 2007, last 10 December 2026).
+- Recorded at votes in the store: Les Républicains (first 1 October 2007, last 17 December 2026).
 
-## Votes on our ground (267)
+## Votes on our ground (279)
 
-Recorded positions (267): “nonVotant” 223, “pour” 36, “contre” 8.
-By area (every vote): abortion: “nonVotant” 35; assisted dying: “nonVotant” 49; gender medicine and children: “nonVotant” 5; conversion practices: “nonVotant” 3; sex-based rights: “nonVotant” 14, “contre” 1; parental rights and education: “nonVotant” 5; free speech and civil liberties: “nonVotant” 5; religious freedom: “nonVotant” 25; marriage and family: “pour” 35, “nonVotant” 9, “contre” 6; surrogacy and embryology: “nonVotant” 65, “contre” 1, “pour” 1; prostitution and trafficking: “nonVotant” 10; organ donation: “nonVotant” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 44 vote(s): with their party's majority 44, against it 0.
+Recorded positions (279): “nonVotant” 233, “pour” 37, “contre” 9.
+By area (every vote): abortion: “nonVotant” 38, “pour” 1; assisted dying: “nonVotant” 49; gender medicine and children: “nonVotant” 5; conversion practices: “nonVotant” 3; sex-based rights: “nonVotant” 14, “contre” 1; parental rights and education: “nonVotant” 6; free speech and civil liberties: “nonVotant” 7, “contre” 1; religious freedom: “nonVotant” 27; marriage and family: “pour” 35, “nonVotant” 9, “contre” 6; surrogacy and embryology: “nonVotant” 65, “contre” 1, “pour” 1; prostitution and trafficking: “nonVotant” 11; organ donation: “nonVotant” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 46 vote(s): with their party's majority 46, against it 0.
+With us or against us, on the 30 recorded vote(s) with a verdict: with us 28, against us 2 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | nonVotant | Les Républicains (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | nonVotant | Les Républicains (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) | assisted dying, tier 1 |
 | 16 Jun 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) | organ donation, tier 1 |
@@ -48,9 +50,8 @@ The latest 20:
 | 11 May 2026 | nonVotant | Les Républicains (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | nonVotant | Les Républicains (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** | assisted dying, tier 2 |
-| 5 May 2026 | nonVotant | Les Républicains (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) | religious freedom, tier 1 |
 
-247 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+259 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (5)
 

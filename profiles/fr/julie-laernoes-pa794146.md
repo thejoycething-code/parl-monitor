@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); Ecolo
 
 ## Party history
 
-- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: ECOLO (first 12 July 2022, last 6 June 2024); ECOS (first 8 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (588)
 
 Recorded positions (588): “contre” 441, “pour” 144, “abstention” 3.
 By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 431, “pour” 93, “abstention” 3; sex-based rights: “pour” 1; free speech and civil liberties: “pour” 2; marriage and family: “pour” 37, “contre” 3; surrogacy and embryology: “contre” 6, “pour” 6; organ donation: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 581 vote(s): with their party's majority 580, against it 1.
-With us or against us, on the 457 recorded vote(s) with a verdict: with us 19, against us 438 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 483 recorded vote(s) with a verdict: with us 24, against us 459 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -103,7 +103,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 50 of 234 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-11-30.
+- **Commission des affaires économiques**: attended 50 of 237 sitting(s) (37 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 15 sitting(s) (1 excused or with a reason given), 2024-09-25 to 2026-12-10.
 - **Commission des affaires sociales**: attended 11 of 14 sitting(s) (1 excused or with a reason given), 2025-04-09 to 2026-11-03.
 - **Commission de la défense nationale et des forces armées**: attended 0 of 11 sitting(s) (3 excused or with a reason given), 2025-02-19 to 2025-05-14.

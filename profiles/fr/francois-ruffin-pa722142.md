@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); FI (2
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: FI (first 4 July 2017, last 22 February 2022); LFI-NUPES (first 12 July 2022, last 3 June 2024); ECOS (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “pour” 36, “contre” 32, “abstention” 5.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 25, “pour” 21, “abstention” 3; sex-based rights: “pour” 5, “abstention” 1; free speech and civil liberties: “contre” 3, “abstention” 1; religious freedom: “contre” 1, “pour” 1; marriage and family: “pour” 4, “contre” 1; surrogacy and embryology: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 63 vote(s): with their party's majority 63, against it 0.
-With us or against us, on the 32 recorded vote(s) with a verdict: with us 7, against us 25 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 9, against us 24 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 25 Feb 2026 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture).;…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5728) · **watched** · **with us** (AUTOMATIC verdict from our settled positions, rules, not signed off) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 Jun 2025 | pour | ECOS (at the vote) | [l'ensemble de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lecture).; on…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2272) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 19 de M. Vermorel-Marques après l'article 1er bis de la proposition de loi visant à accorder le versement des allocations f…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2271) | marriage and family, tier 2 |
-| 5 Jun 2025 | pour | ECOS (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) | marriage and family, tier 2 |
+| 5 Jun 2025 | pour | ECOS (at the vote) | [l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès le premier enfant (première lectur…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2270) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 5 Jun 2025 | contre | ECOS (at the vote) | [l'amendement n° 46 de M. Michoux à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2269) | marriage and family, tier 2 |
 | 5 Jun 2025 | pour | ECOS (at the vote) | [l'amendement n° 27 de M. Boyard à l'article 1er bis de la proposition de loi visant à accorder le versement des allocations familiales dès…](https://www.assemblee-nationale.fr/dyn/17/scrutins/2268) | marriage and family, tier 2 |
 | 27 May 2025 | pour | ECOS (at the vote) | [l’ensemble de la proposition de loi relative au droit à l’aide à mourir (première lecture).; on: Fin de vie](https://www.assemblee-nationale.fr/dyn/17/scrutins/2107) · **watched** · **against us** (confirmed reading) · their vote meant: to pass DLR5L17N51670 (Droit a l'aide a mourir (dossier 'Fin de vie')) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 1 |
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 36 of 209 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-12-08.
+- **Commission des affaires économiques**: attended 36 of 212 sitting(s) (30 excused or with a reason given), 2024-10-24 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 12 of 43 sitting(s), 2024-07-20 to 2026-10-21.
 - **Commission des affaires sociales**: attended 9 of 10 sitting(s), 2024-10-16 to 2026-10-21.
 - **Commission des affaires étrangères**: attended 2 of 9 sitting(s), 2024-11-27 to 2026-11-25.

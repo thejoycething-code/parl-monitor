@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RE (2
 
 ## Party history
 
-- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (220)
 
 Recorded positions (220): “contre” 171, “pour” 45, “abstention” 4.
 By area (every vote): abortion: “pour” 4, “contre” 1; assisted dying: “contre” 82, “pour” 19, “abstention” 4; sex-based rights: “contre” 3, “pour” 3; free speech and civil liberties: “contre” 34, “pour” 7; religious freedom: “contre” 10, “pour” 1; marriage and family: “contre” 30, “pour” 3; surrogacy and embryology: “contre” 10, “pour” 5; prostitution and trafficking: “pour” 3, “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 215 vote(s): with their party's majority 209, against it 6.
-With us or against us, on the 119 recorded vote(s) with a verdict: with us 21, against us 98 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 127 recorded vote(s) with a verdict: with us 23, against us 104 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 171 sitting(s), 2024-10-18 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 52 of 173 sitting(s), 2024-10-18 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 30 of 58 sitting(s), 2024-07-20 to 2025-10-15.
 - **Commission d’enquête relative à l’imposition des plus hauts patrimoines et des revenus les plus élevés et à leur contribution au financement des services publics**: attended 0 of 38 sitting(s), 2026-02-25 to 2026-06-17.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 15 of 20 sitting(s), 2025-02-19 to 2026-07-16.

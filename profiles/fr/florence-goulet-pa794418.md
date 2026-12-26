@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 9 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 5 June 2024); RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 7 April 2025).
 
 ## Votes on our ground (396)
 
 Recorded positions (396): “pour” 262, “contre” 115, “abstention” 19.
 By area (every vote): abortion: “pour” 5, “contre” 2, “abstention” 1; assisted dying: “pour” 245, “contre” 67, “abstention” 16; sex-based rights: “pour” 6, “abstention” 2; religious freedom: “contre” 13, “pour” 2; marriage and family: “contre” 33, “pour” 3; prostitution and trafficking: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 377 vote(s): with their party's majority 376, against it 1.
-With us or against us, on the 246 recorded vote(s) with a verdict: with us 224, against us 22 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 259 recorded vote(s) with a verdict: with us 239, against us 20 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission de la défense nationale et des forces armées**: attended 87 of 156 sitting(s) (14 excused or with a reason given), 2024-07-20 to 2026-05-13.
-- **Commission des affaires économiques**: attended 32 of 85 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-12-08.
+- **Commission des affaires économiques**: attended 32 of 88 sitting(s) (10 excused or with a reason given), 2024-10-23 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 21 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Délégation aux outre-mer**: attended 2 of 24 sitting(s) (17 excused or with a reason given), 2024-10-02 to 2026-11-19.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 3 of 3 sitting(s), 2024-10-22 to 2024-11-05.

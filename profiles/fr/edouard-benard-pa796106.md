@@ -27,14 +27,14 @@ Group spells, as the source dates them: GDR - NUPES (11 January 2024 to 9 June 2
 
 ## Party history
 
-- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: GDR-NUPES (first 23 January 2024, last 6 June 2024); GDR (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (175)
 
 Recorded positions (175): “contre” 93, “pour” 70, “abstention” 12.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 88, “pour” 43, “abstention” 11; sex-based rights: “pour” 2; free speech and civil liberties: “pour” 3, “abstention” 1; religious freedom: “pour” 13, “contre” 2; marriage and family: “pour” 7, “contre” 3; surrogacy and embryology: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 112 vote(s): with their party's majority 111, against it 1.
-With us or against us, on the 113 recorded vote(s) with a verdict: with us 30, against us 83 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 116 recorded vote(s) with a verdict: with us 28, against us 88 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,8 +100,8 @@ The register's own words; nothing here is a judgement of the interest.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 0 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 2 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission d’enquête sur les manquements des politiques publiques de protection de l’enfance**: attended 7 of 27 sitting(s) (1 excused or with a reason given), 2024-10-31 to 2025-04-01.
+- **Commission des affaires sociales**: attended 13 of 23 sitting(s), 2025-05-14 to 2026-12-16.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 4 of 23 sitting(s), 2025-04-08 to 2026-10-14.
-- **Commission des affaires sociales**: attended 13 of 21 sitting(s), 2025-05-14 to 2026-12-09.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 8 of 11 sitting(s), 2024-10-02 to 2026-07-02.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 4 of 6 sitting(s), 2025-06-18 to 2026-02-04.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 3 sitting(s), 2026-01-21 to 2026-10-07.

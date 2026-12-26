@@ -21,21 +21,22 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); MODEM
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; conflicting (2 items point the other way)).
 - religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-01-22; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; consistent (3 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 7 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: MODEM (first 4 July 2017, last 29 July 2020); DEM (first 6 October 2020, last 24 February 2022); DEM (first 11 July 2022, last 7 June 2024); DEM (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (497)
 
 Recorded positions (497): “contre” 267, “pour” 204, “abstention” 26.
 By area (every vote): abortion: “contre” 4, “abstention” 3; assisted dying: “contre” 209, “pour” 161, “abstention” 13; gender medicine and children: “contre” 1, “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 23, “pour” 10; religious freedom: “pour” 21, “contre” 13, “abstention” 5; marriage and family: “contre” 2; surrogacy and embryology: “contre” 18, “pour” 8, “abstention” 5; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 451 vote(s): with their party's majority 352, against it 99.
-With us or against us, on the 258 recorded vote(s) with a verdict: with us 140, against us 118 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 328 recorded vote(s) with a verdict: with us 181, against us 147 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -91,7 +92,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires sociales**: attended 104 of 232 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des affaires sociales**: attended 105 of 234 sitting(s), 2024-07-20 to 2026-12-16.
 - **PO847238**: attended 14 of 33 sitting(s) (1 excused or with a reason given), 2024-10-09 to 2026-07-08.
 - **Commission d’enquête relative à l’organisation du système de santé et aux difficultés d’accès aux soins**: attended 3 of 29 sitting(s) (1 excused or with a reason given), 2025-03-05 to 2025-07-02.
 - **Commission des affaires économiques**: attended 2 of 7 sitting(s), 2026-04-08 to 2026-04-29.

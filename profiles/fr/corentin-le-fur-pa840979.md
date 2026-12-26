@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); DR (19
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 9 October 2024, last 10 December 2026).
+- Recorded at votes in the store: DR (first 9 October 2024, last 16 December 2026).
 
 ## Votes on our ground (261)
 
 Recorded positions (261): “pour” 185, “contre” 71, “abstention” 5.
 By area (every vote): assisted dying: “pour” 180, “contre” 54, “abstention” 5; sex-based rights: “pour” 1; free speech and civil liberties: “contre” 1, “pour” 1; religious freedom: “contre” 16, “pour” 1; prostitution and trafficking: “pour” 2; organ donation: “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 252, against it 3.
-With us or against us, on the 186 recorded vote(s) with a verdict: with us 162, against us 24 (27 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 179 recorded vote(s) with a verdict: with us 160, against us 19 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 98 of 331 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-11.
+- **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 98 of 333 sitting(s) (30 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête sur les défaillances des politiques publiques de prise en charge de la santé mentale et du handicap et les coûts de ces défaillances pour la société**: attended 0 of 43 sitting(s), 2025-09-03 to 2025-12-10.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 18 sitting(s) (3 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.

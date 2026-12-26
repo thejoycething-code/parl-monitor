@@ -16,22 +16,37 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); UMP (
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-06-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 9 October 2012, last 17 March 2015); LES-REP (first 26 January 2016, last 5 April 2016).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); LES-REP (first 2 June 2015, last 22 November 2016).
 
-## Votes on our ground (1)
+## Votes on our ground (12)
 
-Recorded positions (1): “abstention” 1.
-By area (every vote): assisted dying: “abstention” 1.
+Recorded positions (12): “pour” 7, “contre” 4, “abstention” 1.
+By area (every vote): assisted dying: “abstention” 1; parental rights and education: “pour” 6; marriage and family: “contre” 2, “pour” 1; surrogacy and embryology: “pour” 3, “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 21 Jun 2016 | pour | LES-REP (at the vote) | [l'ensemble de la proposition de loi visant à lutter contre le recours à une mère porteuse (première lecture).; on: Société : lutte contre l…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1291) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: pour meant approving, as a whole at first reading, the bill to combat resort to surrogate mothers (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 16 Jun 2016 | contre | LES-REP (at the vote) | [la motion de rejet préalable, déposée par M. Bruno Le Roux, de la proposition de loi visant à lutter contre le recours à une mère porteuse…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1289) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No opposed that preliminary motion, so the bill against surrogacy went on to be debated (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 17 Mar 2015 | abstention | UMP (at the vote) | [l'ensemble de la proposition de loi créant de nouveaux droits en faveur des malades et des personnes en fin de vie (première lecture).; on:…](https://www.assemblee-nationale.fr/dyn/14/scrutins/1070) | assisted dying, tier 2 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°186 et les amendements identiques n° 315, 330 et 495 sur l'article 12 de la proposition de loi relative à l'autorité parenta…](https://www.assemblee-nationale.fr/dyn/14/scrutins/832) | parental rights and education, tier 2 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°55 et les amendements identiques n° 73, 168, 311, 328, 357, 493, 572 et 705 sur l'article 12 de la proposition de loi relati…](https://www.assemblee-nationale.fr/dyn/14/scrutins/831) | parental rights and education, tier 2 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°40 et les amendements identiques n° 185, 305, 327, 571 et 611 sur l'article 12 de la proposition de loi relative à l'autorit…](https://www.assemblee-nationale.fr/dyn/14/scrutins/830) | parental rights and education, tier 2 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°184 et les amendements identiques n° 298 et 325 sur l'article 12 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/829) | parental rights and education, tier 2 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°133 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/828) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 133 to the text “Famille : autorité parentale et intérêt de l'enfant” (by rule, from the vote's wording and the bill) | parental rights and education, marriage and family, surrogacy and embryology, tier 1 |
+| 16 Jun 2014 | pour | UMP (at the vote) | [l'amendement n°132 après l'article 11 de la proposition de loi relative à l'autorité parentale et à l'intérêt de l'enfant.; on: Famille : a…](https://www.assemblee-nationale.fr/dyn/14/scrutins/827) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 132 to the text “Famille : autorité parentale et intérêt de l'enfant” (by rule, from the vote's wording and the bill) | parental rights and education, surrogacy and embryology, tier 1 |
+| 16 Jul 2013 | contre | UMP (at the vote) | [l'ensemble de la proposition de loi tendant à modifier la loi n° 2011-814 du 7 juillet 2011 relative à la bioéthique en autorisant sous cer…](https://www.assemblee-nationale.fr/dyn/14/scrutins/569) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: contre voted against passing the bill amending the 2011 bioethics law to allow research on embryos and embryonic stem cells under certain conditions (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 23 Apr 2013 | contre | UMP (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe (2e lecture).; on: Société : ouverture du mariage aux…](https://www.assemblee-nationale.fr/dyn/14/scrutins/511) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 12 Feb 2013 | contre | UMP (at the vote) | [l'ensemble du projet de loi ouvrant le mariage aux couples de personnes de même sexe.; on: Société : ouverture du mariage aux couples de mê…](https://www.assemblee-nationale.fr/dyn/14/scrutins/259) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

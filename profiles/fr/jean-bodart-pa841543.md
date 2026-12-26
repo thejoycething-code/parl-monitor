@@ -22,7 +22,7 @@ Group spells, as the source dates them: LIOT (20 April 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: LIOT (first 5 May 2026, last 9 December 2026).
+- Recorded at votes in the store: LIOT (first 5 May 2026, last 16 December 2026).
 
 ## Votes on our ground (3)
 
@@ -60,7 +60,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires culturelles et de l'éducation**: attended 31 of 50 sitting(s), 2026-04-28 to 2026-12-09.
+- **Commission des affaires culturelles et de l'éducation**: attended 34 of 53 sitting(s), 2026-04-28 to 2026-12-16.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 4 of 4 sitting(s), 2026-04-27 to 2026-04-27.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 2 of 2 sitting(s), 2026-10-01 to 2026-10-01.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 1 of 1 sitting(s), 2026-10-21 to 2026-10-21.

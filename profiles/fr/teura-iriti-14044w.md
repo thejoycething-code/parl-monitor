@@ -1,0 +1,37 @@
+# Teura Iriti
+
+France, senat. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [France members](index.md).
+
+- **Party:** UCI; latest seen in the member list
+- **Constituency or region:** Polynésie française
+- **Status:** not on the source's current list
+- **Source id:** `14044W`
+
+## Length of service
+
+- Not in the service source read (fr-amo30, 12 December 2026: every Assemblée nationale mandate from the 12th legislature (from 19 June 2002; AMO30)): nothing is said about this member's service.
+
+## 5CA placement
+
+Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+
+## Party history
+
+- Recorded at votes in the store: UCI (first 14 October 2014, last 5 February 2015).
+
+## Votes on our ground (1)
+
+Recorded positions (1): “contre” 1.
+By area (every vote): parental rights and education: “contre” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1 vote(s): with their party's majority 1, against it 0.
+
+Every vote:
+
+| Date | Position | Party at the vote | Vote | Areas |
+|---|---|---|---|---|
+| 28 Jan 2015 | contre | UCI (at the vote) | [sur l'amendement n°33 rectifié ter, présenté par M. Alain Milon et plusieurs de ses collègues, tendant à rétablir l'article 12 de la propos…](https://www.senat.fr/scrutin-public/2014/scr2014-87.html) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
+
+## Notes
+
+- Party: The political group the scrutin names at each vote.
+- How these profiles are built, and what they never say: [the index's notes](index.md#notes).

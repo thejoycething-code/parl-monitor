@@ -28,14 +28,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 3 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (180)
 
 Recorded positions (180): “contre” 134, “pour” 43, “abstention” 3.
 By area (every vote): abortion: “pour” 4, “contre” 3; assisted dying: “contre” 119, “pour” 26, “abstention” 3; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 1; marriage and family: “pour” 1; surrogacy and embryology: “pour” 10, “contre” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 177 vote(s): with their party's majority 177, against it 0.
-With us or against us, on the 143 recorded vote(s) with a verdict: with us 12, against us 131 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 146 recorded vote(s) with a verdict: with us 12, against us 134 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,9 +70,9 @@ The latest 20:
 |---|---|---|---|---|
 | 19 Dec 2025 | [Agir pour garantir l’accès à l’autoconservation d’ovocytes](https://www.assemblee-nationale.fr/dyn/17/dossiers/agir_garantir_acces_autoconservation_ovocytes) | DLR5L17N53379 | first author (initiator of the dossier) | surrogacy and embryology |
 
-## Committees and groups (8)
+## Committees and groups (7)
 
-- **Committees:** Commission des affaires étrangères (Membre, since 7 May 2026); Commission des affaires européennes (Membre, since 3 December 2026); Commission des affaires européennes (Vice-Président, since 3 December 2026).
+- **Committees:** Commission des affaires étrangères (Membre, since 7 May 2026); Commission des affaires européennes (Membre, since 17 December 2026).
 - **Cross-party groups:** Eau et biodiversité (Membre, since 3 February 2025); Impact des changements climatiques (Membre, since 3 February 2025); Pauvreté, précarité, non-recours aux droits et sans-abri (Membre, since 3 February 2025).
 - **Other bodies:** Commission départementale prévue à l'article L. 2334-37 du code général des collectivités territoriales (Membre titulaire, since 6 December 2024); Commission régionale du fonds pour le développement de la vie associative (Membre suppléant, since 6 December 2024).
 
@@ -93,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 44 of 182 sitting(s) (81 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 44 of 184 sitting(s) (83 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission des affaires européennes**: attended 14 of 70 sitting(s) (8 excused or with a reason given), 2024-10-02 to 2026-12-09.
 - **Commission spéciale chargée d’examiner le projet de loi de simplification de la vie économique**: attended 2 of 11 sitting(s), 2024-11-07 to 2025-04-08.
 - **Commission des affaires économiques**: attended 0 of 5 sitting(s), 2025-01-27 to 2025-01-29.

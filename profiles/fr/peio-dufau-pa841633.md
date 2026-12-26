@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (347)
 
 Recorded positions (347): “contre” 255, “pour” 82, “abstention” 10.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 253, “pour” 77, “abstention” 9; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 1, “pour” 1; religious freedom: “contre” 1, “pour” 1; prostitution and trafficking: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 337 vote(s): with their party's majority 334, against it 3.
-With us or against us, on the 305 recorded vote(s) with a verdict: with us 26, against us 279 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 303 recorded vote(s) with a verdict: with us 26, against us 277 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 91 of 146 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 93 of 148 sitting(s) (3 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Délégation aux outre-mer**: attended 6 of 24 sitting(s), 2024-10-02 to 2026-11-19.
 - **Commission des affaires économiques**: attended 11 of 20 sitting(s), 2025-02-13 to 2026-11-03.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 16 of 18 sitting(s), 2024-10-16 to 2026-10-09.

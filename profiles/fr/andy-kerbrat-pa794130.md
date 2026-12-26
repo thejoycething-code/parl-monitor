@@ -32,14 +32,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 5 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (231)
 
 Recorded positions (231): “contre” 126, “pour” 101, “abstention” 4.
 By area (every vote): abortion: “pour” 9, “contre” 3; assisted dying: “contre” 96, “pour” 37, “abstention” 3; sex-based rights: “contre” 2; free speech and civil liberties: “pour” 30, “contre” 15, “abstention” 1; religious freedom: “pour” 14, “contre” 2; surrogacy and embryology: “contre” 8, “pour” 8; prostitution and trafficking: “pour” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 227 vote(s): with their party's majority 226, against it 1.
-With us or against us, on the 164 recorded vote(s) with a verdict: with us 34, against us 130 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 170 recorded vote(s) with a verdict: with us 39, against us 131 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,7 +89,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 60 of 158 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 61 of 164 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d’enquête relative aux violences commises dans les secteurs du cinéma, de l’audiovisuel, du spectacle vivant, de la mode et de la publicité**: attended 0 of 49 sitting(s), 2024-10-22 to 2025-04-02.
 - **Commission des affaires européennes**: attended 1 of 14 sitting(s) (2 excused or with a reason given), 2024-10-16 to 2025-02-12.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 7 of 14 sitting(s), 2025-03-05 to 2026-10-28.

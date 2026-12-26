@@ -16,16 +16,21 @@ Group spells, as the source dates them: SRC (26 June 2012 to 3 July 2014).
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-07-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 4 June 2014, last 2 July 2014).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 2 July 2014).
 
-## Votes on our ground (21)
+## Votes on our ground (25)
 
-Recorded positions (21): “nonVotant” 21.
-By area (every vote): parental rights and education: “nonVotant” 21; marriage and family: “nonVotant” 1; surrogacy and embryology: “nonVotant” 3.
+Recorded positions (25): “nonVotant” 21, “pour” 4.
+By area (every vote): parental rights and education: “nonVotant” 21; marriage and family: “pour” 2, “nonVotant” 1; surrogacy and embryology: “nonVotant” 3, “pour” 1; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 1, against us 3 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +57,7 @@ The latest 20:
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 16 de M. Gosselin et les amendements identiques à l'article 10 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/817) | parental rights and education, tier 2 |
 | 16 Jun 2014 | nonVotant | SRC (at the vote) | [l'amendement n° 19 de M. Gosselin et les amendements identiques à l'article 10 de la proposition de loi relative à l'autorité parentale et…](https://www.assemblee-nationale.fr/dyn/14/scrutins/816) | parental rights and education, tier 2 |
 
-1 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

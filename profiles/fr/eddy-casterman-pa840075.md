@@ -23,14 +23,14 @@ Group spells, as the source dates them: NI (1 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 2 December 2026); PO0 (first 7 April 2025, last 16 April 2026).
+- Recorded at votes in the store: RN (first 9 October 2024, last 16 December 2026); PO0 (first 7 April 2025, last 16 April 2026).
 
 ## Votes on our ground (340)
 
 Recorded positions (340): “pour” 239, “contre” 97, “abstention” 4.
 By area (every vote): assisted dying: “pour” 229, “contre” 48, “abstention” 4; religious freedom: “contre” 14, “pour” 2; marriage and family: “contre” 34, “pour” 7; prostitution and trafficking: “contre” 1, “pour” 1; organ donation: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 336, against it 0.
-With us or against us, on the 272 recorded vote(s) with a verdict: with us 253, against us 19 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 267 recorded vote(s) with a verdict: with us 253, against us 14 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 97 of 251 sitting(s), 2024-07-20 to 2026-11-04.
-- **Commission des affaires économiques**: attended 28 of 63 sitting(s), 2026-04-08 to 2026-12-08.
+- **Commission des affaires économiques**: attended 29 of 66 sitting(s), 2026-04-08 to 2026-12-16.
 - **Commission des affaires sociales**: attended 23 of 28 sitting(s), 2025-01-28 to 2026-06-10.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 1 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Commission d'enquête sur les liens existants entre les représentants de mouvements politiques et des organisations et réseaux soutenant l’action terroriste ou propageant l’idéologie islamiste**: attended 4 of 20 sitting(s), 2025-07-02 to 2025-12-10.

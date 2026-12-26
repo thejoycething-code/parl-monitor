@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); RN (19
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 9 October 2024, last 24 November 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 9 October 2024, last 15 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (99)
 
@@ -59,11 +59,10 @@ The latest 20:
 
 79 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (9)
+## Committees and groups (8)
 
 - **Committees:** Commission du développement durable et de l'aménagement du territoire (Membre, since 20 July 2024).
 - **Cross-party groups:** **Groupe d'études à vocation internationale sur les relations avec le Saint Siège (Membre, since 23 January 2025)** (on our ground: a study group on Christians in the East or the Holy See); Chasse et pêche (Membre, since 20 January 2025); Filière brassicole (Membre, since 20 January 2025); Insertion professionnelle des jeunes (Membre, since 20 January 2025); Insertion professionnelle des jeunes (Président, since 28 January 2025); Prisons et conditions carcérales (Membre, since 20 January 2025).
-- **Inquiries:** Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face (Membre, since 26 May 2026).
 - **Other bodies:** Conseil d'administration de l'Agence de financement des infrastructures de transport de France (Membre titulaire, since 6 November 2024).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
@@ -83,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 153 sitting(s) (6 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 63 of 155 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les causes et les conséquences de l'augmentation de la pauvreté, notamment pour les travailleurs séniors et les personnes âgées, et les manquements des politiques publiques pour y faire face**: attended 3 of 42 sitting(s), 2026-06-17 to 2026-11-18.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 1 of 38 sitting(s), 2025-06-24 to 2025-12-01.
 - **Groupe d'études à vocation internationale sur les relations avec le Saint Siège**: attended 0 of 3 sitting(s), 2025-03-18 to 2026-07-07.

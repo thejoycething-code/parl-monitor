@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 12 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (335)
 
 Recorded positions (335): “contre” 200, “pour” 130, “abstention” 5.
 By area (every vote): abortion: “pour” 6, “contre” 1; assisted dying: “contre” 187, “pour” 68, “abstention” 5; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 35, “contre” 3; surrogacy and embryology: “pour” 1; prostitution and trafficking: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 330, against it 0.
-With us or against us, on the 239 recorded vote(s) with a verdict: with us 35, against us 204 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 239 recorded vote(s) with a verdict: with us 30, against us 209 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,7 +88,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires étrangères**: attended 85 of 194 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 85 of 196 sitting(s) (22 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d'enquête sur les dépendances structurelles et les vulnérabilités systémiques dans le secteur du numérique et les risques pour l’indépendance de la France**: attended 3 of 47 sitting(s), 2026-02-18 to 2026-07-08.
 - **Commission des affaires européennes**: attended 6 of 7 sitting(s), 2025-05-21 to 2026-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 2 of 2 sitting(s), 2024-11-13 to 2026-09-30.

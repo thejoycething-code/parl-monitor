@@ -13,24 +13,26 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-- abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-10-19; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
 - gender medicine and children (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- parental rights and education (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-18; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
-- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- religious freedom (Sénat): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: NI (first 18 December 2017, last 20 July 2018); UCI (first 25 July 2018, last 21 July 2026).
 
-## Votes on our ground (177)
+## Votes on our ground (182)
 
-Recorded positions (177): “contre” 72, “pour” 55, “nonVotant” 34, “abstention” 16.
-By area (every vote): abortion: “contre” 17, “pour” 9, “abstention” 3, “nonVotant” 2; assisted dying: “pour” 14, “contre” 13, “nonVotant” 13, “abstention” 2; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “contre” 5, “pour” 4; parental rights and education: “contre” 3, “nonVotant” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 10, “contre” 9, “nonVotant” 3, “abstention” 2; marriage and family: “pour” 4, “contre” 2, “nonVotant” 2, “abstention” 1; surrogacy and embryology: “contre” 15, “nonVotant” 15, “abstention” 9, “pour” 6; prostitution and trafficking: “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 126 vote(s): with their party's majority 109, against it 17.
-With us or against us, on the 29 recorded vote(s) with a verdict: with us 15, against us 14 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (182): “contre” 74, “pour” 56, “nonVotant” 35, “abstention” 17.
+By area (every vote): abortion: “contre” 19, “pour” 9, “abstention” 3, “nonVotant” 2; assisted dying: “pour” 14, “contre” 13, “nonVotant” 13, “abstention” 2; gender medicine and children: “contre” 4, “pour” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “contre” 5, “pour” 4; parental rights and education: “contre” 3, “nonVotant” 1, “pour” 1; free speech and civil liberties: “contre” 3, “pour” 2; religious freedom: “pour” 10, “contre” 9, “nonVotant” 4, “abstention” 3; marriage and family: “pour” 4, “contre” 2, “nonVotant” 2, “abstention” 1; surrogacy and embryology: “contre” 15, “nonVotant” 15, “abstention” 9, “pour” 6; prostitution and trafficking: “pour” 2; organ donation: “pour” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 129 vote(s): with their party's majority 111, against it 18.
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 33, against us 27 (38 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +59,7 @@ The latest 20:
 | 11 May 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **with us** (confirmed reading) · their vote meant: to pass DLR5L17N51672 (Soins palliatifs et d'accompagnement, the companion bill to the aide a mourir law; promulgated 26 May 2026) as a whole (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
 | 5 May 2026 | pour | UCI (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **with us** (confirmed reading) · their vote meant: to pass the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-157 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+162 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

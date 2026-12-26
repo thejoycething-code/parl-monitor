@@ -17,19 +17,22 @@ Group spells, as the source dates them: NI (20 June 2007 to 26 June 2007); S.R.C
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-08; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-03-17; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; consistent (2 items)).
-- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 2 rest on speech readings.
+- From the sheets (data/5ca/fr-5ca-*.csv): 1 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 23 October 2012, last 21 October 2014); NG (first 4 July 2017, last 31 July 2018); SOC (first 25 September 2018, last 27 January 2022).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 14 June 2016, last 22 November 2016); NG (first 4 July 2017, last 31 July 2018); SOC (first 25 September 2018, last 27 January 2022).
 
-## Votes on our ground (24)
+## Votes on our ground (29)
 
-Recorded positions (24): “pour” 10, “contre” 9, “abstention” 5.
-By area (every vote): abortion: “contre” 1, “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 2; religious freedom: “contre” 2, “abstention” 1; surrogacy and embryology: “contre” 7, “pour” 7, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 9 vote(s): with their party's majority 9, against it 0.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (29): “pour” 14, “contre” 10, “abstention” 5.
+By area (every vote): abortion: “contre” 1, “pour” 1; assisted dying: “pour” 1; sex-based rights: “pour” 1; free speech and civil liberties: “abstention” 2; religious freedom: “contre” 2, “abstention” 1; marriage and family: “pour” 2; surrogacy and embryology: “contre” 8, “pour” 8, “abstention” 1; prostitution and trafficking: “abstention” 1; organ donation: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 3, against us 10 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,15 +51,15 @@ The latest 20:
 | 4 Oct 2019 | abstention | SOC (at the vote) | [l'amendement n° 1080 de Mme Brunet après l'article 19 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2127) | surrogacy and embryology, tier 1 |
 | 4 Oct 2019 | pour | SOC (at the vote) | [l'article 16 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2126) · their vote meant: yes voted to approve article 16 of the bioethics bill at first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Oct 2019 | pour | SOC (at the vote) | [l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2125) · their vote meant: yes voted to approve article 14 of the bioethics bill at first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2124) · their vote meant: no opposed M. Breton's amendment 256 and the identical amendments that follow, to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2123) · their vote meant: no opposed M. Bazin's amendment 2347 to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2122) · their vote meant: no opposed M. Breton's amendment 257 and the identical amendments that follow, to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 4 Oct 2019 | pour | SOC (at the vote) | [l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2121) · their vote meant: yes approved M. Chiche's amendment 2332 to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 256 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2124) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no opposed M. Breton's amendment 256 and the identical amendments that follow, to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 2347 de M. Bazin à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2123) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no opposed M. Bazin's amendment 2347 to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 257 de M. Breton et les amendements identiques suivants à l'article 14 du projet de loi relatif à la bioéthique (première l…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2122) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no opposed M. Breton's amendment 257 and the identical amendments that follow, to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 4 Oct 2019 | pour | SOC (at the vote) | [l'amendement n° 2332 de M. Chiche à l'article 14 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2121) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes approved M. Chiche's amendment 2332 to article 14 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Oct 2019 | pour | SOC (at the vote) | [l'article 11 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2120) · their vote meant: yes voted to approve article 11 of the bioethics bill at first reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Oct 2019 | contre | SOC (at the vote) | [l'amendement n° 1844 de M. Bazin après l'article 10 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2119) · their vote meant: no opposed M. Bazin's amendment 1844 to insert a provision after article 10 of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 4 Oct 2019 | pour | SOC (at the vote) | [l'amendement n° 2537 de Mme de Vaucouleurs après l'article 10 du projet de loi relatif à la bioéthique (première lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2118) · their vote meant: yes backed Mme de Vaucouleurs's amendment 2537, inserting a provision after article 10 of the bioethics bill; it was not adopted (read by the free session judge) | surrogacy and embryology, tier 1 |
 
-4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

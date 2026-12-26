@@ -17,21 +17,26 @@ Group spells, as the source dates them: SRC (26 June 2012 to 24 May 2016); SER (
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-23; weak (automatic verdict, not signed off)).
+- assisted dying (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-03-17; weak (automatic verdict, not signed off)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-05-13; weak (automatic verdict, not signed off)).
+- marriage and family (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
 - parental rights and education (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-02-22; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-12-04; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-07-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: SRC (first 3 February 2013, last 2 December 2014); SER (first 21 June 2016, last 21 June 2016); LAREM (first 4 July 2017, last 23 February 2022).
+- Recorded at votes in the store: SRC (first 3 July 2012, last 24 May 2016); SER (first 8 June 2016, last 22 November 2016); LAREM (first 4 July 2017, last 23 February 2022).
 
-## Votes on our ground (38)
+## Votes on our ground (44)
 
-Recorded positions (38): “pour” 19, “contre” 14, “abstention” 5.
-By area (every vote): abortion: “pour” 3, “contre” 2; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 1; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 4, “abstention” 1, “pour” 1; marriage and family: “abstention” 1, “pour” 1; surrogacy and embryology: “pour” 11, “contre” 6, “abstention” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 21, against it 12.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (44): “pour” 25, “contre” 14, “abstention” 5.
+By area (every vote): abortion: “pour” 3, “contre” 2; assisted dying: “pour” 1; conversion practices: “pour” 1; sex-based rights: “contre” 1, “pour” 1; parental rights and education: “pour” 2; free speech and civil liberties: “pour” 2, “contre” 1; religious freedom: “contre” 4, “abstention” 1, “pour” 1; marriage and family: “pour” 3, “abstention” 1; surrogacy and embryology: “pour” 12, “contre” 6, “abstention” 4; prostitution and trafficking: “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 39 vote(s): with their party's majority 27, against it 12.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 8, against us 15 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,15 +55,15 @@ The latest 20:
 | 9 Jun 2021 | pour | LAREM (at the vote) | [l'amendement n° 1 de Mme Fiat à l'article 7 ter du projet de loi relatif à la bioéthique (seconde délibération) (nouvelle lecture).; on: Bi…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3807) · their vote meant: voting Pour adopted amendment 1 by Ms Fiat to article 7 ter of the bioethics bill, taken at a second deliberation (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 16 Feb 2021 | abstention | LAREM (at the vote) | [l'ensemble du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Répub…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3421) · bill's areas | religious freedom |
 | 8 Feb 2021 | pour | LAREM (at the vote) | [l'article 15 du projet de loi confortant le respect des principes de la République (première lecture).; on: Respect des principes de la Rép…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3376) · bill's areas | religious freedom |
-| 4 Nov 2020 | contre | LAREM (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
+| 4 Nov 2020 | contre | LAREM (at the vote) | [l'amendement n°130 de M. Gosselin à l'article premier du projet de loi autorisant la prorogation de l'état d'urgence sanitaire et portant d…](https://www.assemblee-nationale.fr/dyn/15/scrutins/3106) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | religious freedom, tier 1 |
 | 8 Oct 2020 | pour | LAREM (at the vote) | [l'amendement de suppression n° 1 de Mme Ménard et les amendements identiques suivants à l'article 1er de la proposition de loi visant à ren…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2947) · **against their party's majority** (derived from the roll call) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Pour meant backing Mme Ménard's amendment to delete article 1 of the bill strengthening the right to abortion, and the identical amendments that follow (read by the free session judge) | abortion, surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | contre | LAREM (at the vote) | [l'ensemble du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2856) · **against their party's majority** (derived from the roll call) · their vote meant: a No voted to reject the bioethics bill as a whole at second reading (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 31 Jul 2020 | contre | LAREM (at the vote) | [l'amendement n° 942 de M. Lachaud à l'article 21 bis du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2855) · their vote meant: a No voted to reject amendment 942, keeping article 21 bis of the bioethics bill unchanged (read by the free session judge) | surrogacy and embryology, tier 1 |
-| 31 Jul 2020 | pour | LAREM (at the vote) | [l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques suivants à l'article 19 bis du projet de loi relatif à la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2852) · their vote meant: a Yes voted to adopt the Government's amendment 2169 and its identical companions, deleting a provision of article 19 bis of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
+| 31 Jul 2020 | pour | LAREM (at the vote) | [l'amendement de suppression n° 2169 du Gouvernement et les amendements identiques suivants à l'article 19 bis du projet de loi relatif à la…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2852) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes voted to adopt the Government's amendment 2169 and its identical companions, deleting a provision of article 19 bis of the bioethics bill (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 29 Jul 2020 | abstention | LAREM (at the vote) | [l'article premier du projet de loi relatif à la bioéthique (deuxième lecture).; on: Bioéthique](https://www.assemblee-nationale.fr/dyn/15/scrutins/2830) | surrogacy and embryology, tier 1 |
 | 29 Jul 2020 | abstention | LAREM (at the vote) | [l'amendement n° 846 de M. Bazin et l'amendement identique suivant à l'article premier du projet de loi relatif à la bioéthique (deuxième le…](https://www.assemblee-nationale.fr/dyn/15/scrutins/2829) | surrogacy and embryology, tier 1 |
 
-18 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

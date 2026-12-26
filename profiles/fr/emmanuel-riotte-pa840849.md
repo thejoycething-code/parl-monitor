@@ -21,7 +21,7 @@ Group spells, as the source dates them: HOR (8 October 2026 to now).
 
 ## Party history
 
-- Recorded at votes in the store: HOR (first 13 October 2026, last 7 December 2026).
+- Recorded at votes in the store: HOR (first 13 October 2026, last 16 December 2026).
 
 ## Votes on our ground (4)
 
@@ -41,13 +41,14 @@ Every vote:
 
 ## Committees and groups (1)
 
-- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 3 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
+- **Committees:** **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République (Membre, since 17 December 2026)** (on our ground: the law committee (constitution, civil law, freedoms)).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 16 of 31 sitting(s), 2026-10-19 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 19 of 36 sitting(s), 2026-10-19 to 2026-12-17.
+- **Commission des affaires économiques**: attended 0 of 2 sitting(s), 2026-12-16 to 2026-12-16.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-12-02 to 2026-12-02.
 
 Basis: sittings: the parliament's roll for each sitting (present, absent, excused). A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

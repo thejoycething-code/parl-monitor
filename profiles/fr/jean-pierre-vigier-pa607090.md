@@ -21,19 +21,21 @@ Group spells, as the source dates them: UMP (26 June 2012 to 27 November 2012); 
 - assisted dying (Assemblée nationale): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2013-04-23; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-06-29; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: UMP (first 23 January 2013, last 25 February 2014); LES-REP (first 15 July 2015, last 5 April 2016); LR (first 4 July 2017, last 8 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: UMP (first 3 July 2012, last 26 May 2015); R-UMP (first 11 December 2012, last 11 December 2012); LES-REP (first 2 June 2015, last 22 November 2016); LR (first 4 July 2017, last 8 February 2022); LR (first 11 July 2022, last 4 June 2024); DR (first 15 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
-## Votes on our ground (132)
+## Votes on our ground (137)
 
-Recorded positions (132): “pour” 82, “contre” 43, “abstention” 7.
-By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 58, “contre” 11, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 4, “contre” 2, “abstention” 1; religious freedom: “pour” 7, “contre” 6, “abstention” 2; marriage and family: “contre” 17, “pour” 2; surrogacy and embryology: “contre” 6, “pour” 4; prostitution and trafficking: “abstention” 1, “pour” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 110 vote(s): with their party's majority 109, against it 1.
-With us or against us, on the 75 recorded vote(s) with a verdict: with us 68, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (137): “pour” 84, “contre” 46, “abstention” 7.
+By area (every vote): abortion: “pour” 3, “abstention” 2, “contre” 1; assisted dying: “pour” 59, “contre” 11, “abstention” 1; conversion practices: “pour” 1; sex-based rights: “pour” 3; free speech and civil liberties: “pour” 4, “contre” 2, “abstention” 1; religious freedom: “pour” 7, “contre” 6, “abstention” 2; marriage and family: “contre” 19, “pour” 2; surrogacy and embryology: “contre” 7, “pour” 5; prostitution and trafficking: “abstention” 1, “pour” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 115 vote(s): with their party's majority 114, against it 1.
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 79, against us 8 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -60,7 +62,7 @@ The latest 20:
 | 22 Jan 2026 | contre | DR (at the vote) | [l'amendement n° 7 de M. Le Gall à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères musu…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5104) | religious freedom, tier 2 |
 | 22 Jan 2026 | pour | DR (at the vote) | [l'amendement n° 12 de M. Guibert à l'article unique de la proposition de résolution européenne visant à inscrire la mouvance des frères mus…](https://www.assemblee-nationale.fr/dyn/17/scrutins/5095) | religious freedom, tier 2 |
 
-112 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+117 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (10)
 
@@ -91,7 +93,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 104 of 225 sitting(s), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 105 of 228 sitting(s), 2024-07-20 to 2026-12-16.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 25 of 77 sitting(s) (2 excused or with a reason given), 2024-10-30 to 2026-11-25.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 15 of 18 sitting(s), 2024-10-09 to 2026-12-09.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 4 sitting(s), 2026-09-30 to 2026-12-02.

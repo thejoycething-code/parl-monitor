@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 16 December 2026).
 
 ## Votes on our ground (493)
 
 Recorded positions (493): “contre” 386, “pour” 98, “abstention” 9.
 By area (every vote): abortion: “pour” 1; assisted dying: “contre” 375, “pour” 90, “abstention” 9; free speech and civil liberties: “contre” 2, “pour” 1; surrogacy and embryology: “contre” 10, “pour” 4; prostitution and trafficking: “pour” 1; organ donation: “contre” 1, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 484 vote(s): with their party's majority 483, against it 1.
-With us or against us, on the 449 recorded vote(s) with a verdict: with us 46, against us 403 (46 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 445 recorded vote(s) with a verdict: with us 44, against us 401 (42 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission du développement durable et de l'aménagement du territoire**: attended 103 of 147 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-10.
+- **Commission du développement durable et de l'aménagement du territoire**: attended 103 of 149 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 2 of 18 sitting(s) (2 excused or with a reason given), 2024-10-03 to 2026-11-10.
 - **Commission des affaires économiques**: attended 4 of 7 sitting(s), 2025-05-13 to 2025-11-18.
 - **Commission de la défense nationale et des forces armées**: attended 1 of 1 sitting(s), 2026-06-24 to 2026-06-24.

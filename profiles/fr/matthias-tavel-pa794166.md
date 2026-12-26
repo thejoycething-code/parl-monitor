@@ -27,14 +27,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (418)
 
 Recorded positions (418): “contre” 301, “pour” 111, “abstention” 6.
 By area (every vote): abortion: “pour” 5, “contre” 3; assisted dying: “contre” 295, “pour” 98, “abstention” 6; free speech and civil liberties: “contre” 3; marriage and family: “pour” 2; surrogacy and embryology: “pour” 4; prostitution and trafficking: “pour” 2; organ donation: “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 412 vote(s): with their party's majority 410, against it 2.
-With us or against us, on the 320 recorded vote(s) with a verdict: with us 37, against us 283 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 328 recorded vote(s) with a verdict: with us 37, against us 291 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,7 +90,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 78 of 270 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 78 of 273 sitting(s) (46 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Commission d’enquête visant à établir les freins à la réindustrialisation de la France**: attended 1 of 56 sitting(s), 2025-03-05 to 2025-07-10.
 - **Commission des affaires sociales**: attended 6 of 15 sitting(s), 2024-11-06 to 2026-11-03.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 2 of 9 sitting(s) (5 excused or with a reason given), 2024-10-02 to 2026-04-01.

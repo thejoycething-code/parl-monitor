@@ -17,9 +17,11 @@ Group spells, as the source dates them: LaREM (6 October 2021 to 21 June 2022); 
 ## 5CA placement
 
 - abortion (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-01-30; weak (automatic verdict, not signed off)).
-- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
+- free speech and civil liberties (Assemblée nationale): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; conflicting (4 items point the other way)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/fr-5ca-*.csv).
+- prostitution and trafficking (Assemblée nationale): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
+- From the sheets (data/5ca/fr-5ca-*.csv): 2 of these 5 rest on speech readings.
 
 ## Party history
 
@@ -30,7 +32,7 @@ Group spells, as the source dates them: LaREM (6 October 2021 to 21 June 2022); 
 Recorded positions (65): “contre” 52, “pour” 13.
 By area (every vote): abortion: “pour” 5, “contre” 1; assisted dying: “contre” 44, “pour” 2; sex-based rights: “pour” 2; free speech and civil liberties: “contre” 5, “pour” 2; marriage and family: “pour” 1; prostitution and trafficking: “contre” 2, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 65 vote(s): with their party's majority 65, against it 0.
-With us or against us, on the 51 recorded vote(s) with a verdict: with us 9, against us 42 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 11, against us 45 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

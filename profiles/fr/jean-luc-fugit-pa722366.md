@@ -21,22 +21,24 @@ Group spells, as the source dates them: NI (21 June 2017 to 26 June 2017); LaREM
 - assisted dying (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-01-25; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assemblée nationale): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
+- gender medicine and children (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - marriage and family (Assemblée nationale): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-12; weak (automatic verdict, not signed off)).
-- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-29; weak (automatic verdict, not signed off)).
+- parental rights and education (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-15; weak (automatic verdict, not signed off)).
+- religious freedom (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-11; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Assemblée nationale): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-02; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 10 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LAREM (first 4 July 2017, last 24 February 2022); RE (first 11 July 2022, last 5 June 2024); EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (530)
 
 Recorded positions (530): “contre” 413, “pour” 116, “abstention” 1.
 By area (every vote): abortion: “pour” 7, “contre” 6; assisted dying: “contre” 341, “pour” 49, “abstention” 1; gender medicine and children: “pour” 1; conversion practices: “pour” 1; sex-based rights: “pour” 4, “contre” 3; parental rights and education: “pour” 5, “contre” 4; free speech and civil liberties: “contre” 32, “pour” 8; religious freedom: “pour” 25, “contre” 14; marriage and family: “pour” 2, “contre” 1; surrogacy and embryology: “contre” 16, “pour” 15; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 529 vote(s): with their party's majority 521, against it 8.
-With us or against us, on the 403 recorded vote(s) with a verdict: with us 46, against us 357 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 424 recorded vote(s) with a verdict: with us 53, against us 371 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -74,23 +76,24 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (5)
+## Declared interests (6)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
+| Mandat électif | Conseiller de la Métropole de Lyon |  | rémunéré | 2026-03 to now |
 | Mandat électif | Député du Rhône |  | rémunéré | 2022-06 to 2024-06 |
 | Participation à un organe dirigeant | Centre Scientifique et Technique du Batiment | Membre du Conseil d'administration au titre de l'Assemblée nationale | non rémunéré | 2019-06 to 2022-06 |
 | Participation à un organe dirigeant | Conseil National de l'Air | Président | non rémunéré | 2019-01 to 2022-06 |
 | Participation à un organe dirigeant | Conseil Supérieur De L'Energie | Président | non rémunéré | 2022-11 to 2024-06 |
 | Participation financière | Credit Mutuel Enseignant Loire Haute-Loire | 9206 part(s) |  |  |
 
-From the declaration lodged with the HATVP on 23 August 2024; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/fugit-jean-luc).
+From the declaration lodged with the HATVP on 10 July 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/fugit-jean-luc).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 165 of 298 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 166 of 301 sitting(s) (12 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 12 of 39 sitting(s) (4 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 15 of 15 sitting(s), 2024-10-28 to 2026-10-22.
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 1 of 2 sitting(s), 2025-03-12 to 2025-03-25.

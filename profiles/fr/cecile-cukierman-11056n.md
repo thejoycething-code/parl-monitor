@@ -15,26 +15,29 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 - abortion (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-20; weak (automatic verdict, not signed off)).
 - assisted dying (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-07-07; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-12-14; weak (automatic verdict, not signed off)).
+- conversion practices (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-07; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Sénat): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-18; weak (automatic verdict, not signed off)).
 - religious freedom (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-05; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-02-03; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: CRCE-K (first 18 October 2011, last 10 December 2026).
+- Recorded at votes in the store: CRCE-K (first 18 October 2011, last 17 December 2026).
 
-## Votes on our ground (239)
+## Votes on our ground (250)
 
-Recorded positions (239): “contre” 112, “pour” 90, “abstention” 32, “nonVotant” 5.
-By area (every vote): abortion: “pour” 17, “contre” 13, “abstention” 5; assisted dying: “contre” 20, “abstention” 15, “pour” 14; gender medicine and children: “abstention” 2, “nonVotant” 2, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 9; parental rights and education: “pour” 3, “abstention” 1, “contre” 1; free speech and civil liberties: “abstention” 2, “contre” 2, “pour” 1; religious freedom: “contre” 12, “pour” 10, “abstention” 1, “nonVotant” 1; marriage and family: “contre” 36, “pour” 13; surrogacy and embryology: “contre” 21, “pour” 21, “abstention” 3, “nonVotant” 2; prostitution and trafficking: “contre” 6, “abstention” 3, “pour” 1; organ donation: “pour” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 202 vote(s): with their party's majority 192, against it 10.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 9, against us 19 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (250): “contre” 113, “pour” 97, “abstention” 35, “nonVotant” 5.
+By area (every vote): abortion: “pour” 20, “contre” 14, “abstention” 5; assisted dying: “contre” 20, “abstention” 15, “pour” 14; gender medicine and children: “abstention” 2, “nonVotant” 2, “contre” 1; conversion practices: “contre” 2, “pour” 1; sex-based rights: “pour” 9; parental rights and education: “pour” 3, “abstention” 2, “contre” 1; free speech and civil liberties: “abstention” 3, “contre” 2, “pour” 2; religious freedom: “contre” 12, “pour” 11, “abstention” 2, “nonVotant” 1; marriage and family: “contre” 36, “pour” 13; surrogacy and embryology: “contre” 21, “pour” 21, “abstention” 3, “nonVotant” 2; prostitution and trafficking: “contre” 6, “abstention” 3, “pour” 2; organ donation: “pour” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 210 vote(s): with their party's majority 200, against it 10.
+With us or against us, on the 115 recorded vote(s) with a verdict: with us 26, against us 89 (94 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 15 Dec 2026 | abstention | CRCE-K (at the vote) | [sur l'amendement n° 65, présenté par M. Gabriel Amard, à l'intitulé du projet de loi de cohésion républicaine par la lutte contre le racism…](https://www.senat.fr/scrutin-public/2026/scr2026-272.html) · bill's areas | free speech and civil liberties, tier 1 |
 | 21 Jul 2026 | abstention | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à protéger les mineurs des risques auxquels les expose l'utilisation des réseaux sociaux; on…](https://www.senat.fr/scrutin-public/2025/scr2025-337.html) · **watched** | free speech and civil liberties, tier 1 |
 | 7 Jul 2026 | contre | CRCE-K (at the vote) | [sur la motion n° 2, présentée par Mme Christine Bonfanti-Dossat au nom de la commission des affaires sociales, tendant à opposer la questio…](https://www.senat.fr/scrutin-public/2025/scr2025-328.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to refuse that motion, so the Senate goes on to debate and vote on the assisted dying bill at its new reading (read by the free session judge) | assisted dying, tier 1 |
 | 16 Jun 2026 | pour | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à réparer les préjudices causés par la transplantation de mineurs de La Réunion en France he…](https://www.senat.fr/scrutin-public/2025/scr2025-313.html) · their vote meant: to pass as a whole the bill providing redress for the harm caused by moving minors from La Réunion to mainland France between 1962 and 1984 (read by the free session judge) | organ donation, tier 1 |
@@ -54,9 +57,8 @@ The latest 20:
 | 11 May 2026 | abstention | CRCE-K (at the vote) | [sur l'amendement n° 201 rectifié, présenté par Mme Jocelyne Antoine et plusieurs de ses collègues, à l'article 2 de la proposition de loi r…](https://www.senat.fr/scrutin-public/2025/scr2025-253.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | abstention | CRCE-K (at the vote) | [sur les amendements identiques n° 79 rectifié quater, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, n° 118 rectifié…](https://www.senat.fr/scrutin-public/2025/scr2025-252.html) · **watched** | assisted dying, tier 1 |
 | 11 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à garantir l'égal accès de tous à l'accompagnement et aux soins palliatifs (deuxième lecture…](https://www.senat.fr/scrutin-public/2025/scr2025-251.html) · **watched** · **against us** (confirmed reading) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | assisted dying, tier 2 |
-| 5 May 2026 | contre | CRCE-K (at the vote) | [sur l'ensemble de la proposition de loi visant à lutter contre l'entrisme islamiste en France; on: Proposition de loi visant à lutter contr…](https://www.senat.fr/scrutin-public/2025/scr2025-238.html) · **against us** (confirmed reading) · their vote meant: to reject the bill against Islamist entryism in France as a whole (read by the free session judge) | religious freedom, tier 1 |
 
-219 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Declared interests (7)
 

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); RN (2
 
 ## Party history
 
-- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 22 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
+- Recorded at votes in the store: RN (first 11 July 2022, last 3 June 2024); RN (first 22 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 7 April 2025).
 
 ## Votes on our ground (121)
 
 Recorded positions (121): “pour” 81, “contre” 28, “abstention” 12.
 By area (every vote): abortion: “abstention” 3, “contre” 1; assisted dying: “pour” 80, “contre” 26, “abstention” 9; free speech and civil liberties: “pour” 1; marriage and family: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 108, against it 1.
-With us or against us, on the 74 recorded vote(s) with a verdict: with us 64, against us 10 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 76 recorded vote(s) with a verdict: with us 67, against us 9 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,7 +94,7 @@ The register's own words; nothing here is a judgement of the interest.
 ## Attendance
 
 - **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 52 of 154 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-05-11.
-- **Commission des affaires étrangères**: attended 14 of 44 sitting(s), 2025-06-17 to 2026-12-09.
+- **Commission des affaires étrangères**: attended 14 of 46 sitting(s), 2025-06-17 to 2026-12-16.
 - **Groupe d'études à vocation internationale Taïwan**: attended 0 of 7 sitting(s), 2025-02-19 to 2026-10-21.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 3 sitting(s), 2024-10-31 to 2026-09-29.
 - **Commission des affaires européennes**: attended 1 of 1 sitting(s), 2026-11-25 to 2026-11-25.

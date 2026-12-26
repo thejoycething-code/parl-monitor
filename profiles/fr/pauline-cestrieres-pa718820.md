@@ -23,7 +23,7 @@ Group spells, as the source dates them: NI (27 April 2026 to 27 April 2026); EPR
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 28 April 2026, last 9 December 2026).
+- Recorded at votes in the store: EPR (first 28 April 2026, last 16 December 2026).
 
 ## Votes on our ground (117)
 
@@ -70,7 +70,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 35 of 48 sitting(s), 2026-05-04 to 2026-12-08.
+- **Commission des affaires économiques**: attended 36 of 51 sitting(s), 2026-05-04 to 2026-12-16.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 15 of 24 sitting(s), 2026-04-28 to 2026-09-30.
 - **Commission spéciale chargée d’examiner le projet de loi relatif à la protection des enfants**: attended 9 of 10 sitting(s), 2026-06-23 to 2026-07-15.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 3 of 4 sitting(s), 2026-06-17 to 2026-09-16.

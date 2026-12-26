@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); SOC (
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 19 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 11 December 2026).
+- Recorded at votes in the store: SOC (first 19 July 2022, last 14 March 2024); SOC-A (first 20 October 2023, last 4 June 2024); SOC (first 8 October 2024, last 18 December 2026).
 
 ## Votes on our ground (67)
 
 Recorded positions (67): “contre” 37, “pour” 29, “abstention” 1.
 By area (every vote): abortion: “pour” 2; assisted dying: “contre” 34, “pour” 20; free speech and civil liberties: “abstention” 1, “contre” 1; religious freedom: “pour” 7, “contre” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 66 vote(s): with their party's majority 66, against it 0.
-With us or against us, on the 57 recorded vote(s) with a verdict: with us 6, against us 51 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 55 recorded vote(s) with a verdict: with us 3, against us 52 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -100,7 +100,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 114 of 210 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 118 of 216 sitting(s) (8 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 0 of 23 sitting(s), 2025-04-08 to 2026-10-14.
 - **Comité d'évaluation et de contrôle des politiques publiques**: attended 0 of 17 sitting(s) (2 excused or with a reason given), 2024-11-14 to 2026-11-10.
 - **Commission des affaires culturelles et de l'éducation**: attended 2 of 7 sitting(s), 2025-04-02 to 2025-12-10.

@@ -24,14 +24,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); EPR (1
 
 ## Party history
 
-- Recorded at votes in the store: EPR (first 9 October 2024, last 9 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: EPR (first 9 October 2024, last 16 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (484)
 
 Recorded positions (484): “contre” 421, “pour” 62, “abstention” 1.
 By area (every vote): assisted dying: “contre” 352, “pour” 49; sex-based rights: “pour” 2, “contre” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 28, “pour” 6; marriage and family: “contre” 38, “pour” 3, “abstention” 1; surrogacy and embryology: “contre” 2; prostitution and trafficking: “pour” 1; organ donation: “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 482 vote(s): with their party's majority 479, against it 3.
-With us or against us, on the 399 recorded vote(s) with a verdict: with us 34, against us 365 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 402 recorded vote(s) with a verdict: with us 36, against us 366 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,13 +80,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Activité professionnelle (cinq dernières années) | Présidence de la République | Chef de cabinet adjoint | rémunéré | 2022-06 to 2024-02 |
 | Fonction bénévole | Association des collaborateurs progressistes et républicains | Responsabilité exercée : président bénévole de l'association. Activité : mise en relation et promotion des métiers des collaborateurs d'élus et de responsables publics (promotion des métiers de collaborateurs organisation d'événements festifs promotion de la formation encouragement aux mobilités professionnelles et à l'égalité entre les femmes et les hommes). |  |  |
 
-From the declaration lodged with the HATVP on 19 May 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/caure-vincent-14398).
+From the declaration lodged with the HATVP on 29 September 2026; [the HATVP's page for this member](https://www.hatvp.fr/pages_nominatives/caure-vincent-14398).
 
 The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 164 of 194 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 170 of 200 sitting(s) (4 excused or with a reason given), 2024-07-20 to 2026-12-17.
 - **Commission d'enquête relative aux conséquences des accords du Touquet sur l'action publique et le respect des libertés et droits fondamentaux des personnes migrantes**: attended 3 of 55 sitting(s) (1 excused or with a reason given), 2026-01-27 to 2026-07-01.
 - **Commission d'enquête concernant l’organisation des élections en France**: attended 10 of 43 sitting(s), 2024-12-19 to 2025-05-28.
 - **Commission des affaires sociales**: attended 4 of 10 sitting(s) (1 excused or with a reason given), 2025-04-11 to 2026-04-29.

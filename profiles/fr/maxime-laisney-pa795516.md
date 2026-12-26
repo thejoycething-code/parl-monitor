@@ -29,14 +29,14 @@ Group spells, as the source dates them: NI (22 June 2022 to 28 June 2022); LFI -
 
 ## Party history
 
-- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: LFI-NUPES (first 11 July 2022, last 7 June 2024); LFI-NFP (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (825)
 
 Recorded positions (825): “contre” 570, “pour” 244, “abstention” 11.
 By area (every vote): abortion: “pour” 4, “contre” 2; assisted dying: “contre” 539, “pour” 142, “abstention” 8; parental rights and education: “pour” 2, “contre” 1; free speech and civil liberties: “pour” 28, “contre” 14, “abstention” 3; religious freedom: “pour” 15, “contre” 2; marriage and family: “pour” 41, “contre” 4; surrogacy and embryology: “pour” 10, “contre” 8; prostitution and trafficking: “pour” 2; organ donation: “contre” 3, “pour” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 814 vote(s): with their party's majority 810, against it 4.
-With us or against us, on the 625 recorded vote(s) with a verdict: with us 59, against us 566 (70 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 646 recorded vote(s) with a verdict: with us 63, against us 583 (91 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -87,7 +87,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des affaires économiques**: attended 121 of 272 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-08.
+- **Commission des affaires économiques**: attended 121 of 275 sitting(s) (15 excused or with a reason given), 2024-07-20 to 2026-12-16.
 - **Office parlementaire d'évaluation des choix scientifiques et technologiques**: attended 20 of 39 sitting(s) (9 excused or with a reason given), 2024-10-03 to 2026-12-10.
 - **Commission d’enquête relative à la politique française d’expérimentation nucléaire, à l’ensemble des conséquences de l’installation et des opérations du Centre d’expérimentation du Pacifique en Polynésie française, à la reconnaissance, à la prise en charge et à l’indemnisation des victimes des essais nucléaires français, ainsi qu’à la reconnaissance des dommages environnementaux et à leur réparation**: attended 19 of 33 sitting(s), 2025-01-14 to 2025-06-10.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 27 of 29 sitting(s), 2024-10-30 to 2026-11-04.

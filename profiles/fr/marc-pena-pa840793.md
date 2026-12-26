@@ -25,14 +25,14 @@ Group spells, as the source dates them: NI (8 July 2024 to 18 July 2024); SOC (1
 
 ## Party history
 
-- Recorded at votes in the store: SOC (first 8 October 2024, last 11 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
+- Recorded at votes in the store: SOC (first 8 October 2024, last 18 December 2026); PO0 (first 2 December 2024, last 2 December 2024).
 
 ## Votes on our ground (51)
 
 Recorded positions (51): “pour” 31, “contre” 17, “abstention” 3.
 By area (every vote): abortion: “pour” 1; assisted dying: “pour” 16, “contre” 5; free speech and civil liberties: “abstention” 1; religious freedom: “pour” 8, “contre” 3, “abstention” 1; surrogacy and embryology: “contre” 9, “pour” 4, “abstention” 1; prostitution and trafficking: “pour” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 29, against it 19.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 25, against us 12 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 22, against us 12 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 69 of 178 sitting(s), 2024-07-20 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 71 of 184 sitting(s), 2024-07-20 to 2026-12-17.
 - **Commission du développement durable et de l'aménagement du territoire**: attended 0 of 9 sitting(s), 2025-05-27 to 2025-12-17.
 - **Commission des finances, de l'économie générale et du contrôle budgétaire**: attended 6 of 7 sitting(s), 2024-10-30 to 2026-10-29.
 - **Commission des affaires sociales**: attended 0 of 5 sitting(s), 2025-02-19 to 2025-03-12.

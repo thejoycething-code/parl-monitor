@@ -26,14 +26,14 @@ Group spells, as the source dates them: NI (10 February 2025 to 10 February 2025
 
 ## Party history
 
-- Recorded at votes in the store: DR (first 12 February 2025, last 9 December 2026).
+- Recorded at votes in the store: DR (first 12 February 2025, last 16 December 2026).
 
 ## Votes on our ground (600)
 
 Recorded positions (600): “pour” 441, “contre” 151, “abstention” 8.
 By area (every vote): assisted dying: “pour” 413, “contre” 97, “abstention” 6; parental rights and education: “contre” 1; free speech and civil liberties: “contre” 31, “pour” 11; religious freedom: “contre” 15, “pour” 1; marriage and family: “pour” 5, “contre” 3, “abstention” 1; surrogacy and embryology: “pour” 9, “contre” 4, “abstention” 1; prostitution and trafficking: “pour” 2, “contre” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 581 vote(s): with their party's majority 565, against it 16.
-With us or against us, on the 484 recorded vote(s) with a verdict: with us 447, against us 37 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 480 recorded vote(s) with a verdict: with us 447, against us 33 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,7 +71,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 53 of 125 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-09.
+- **Commission des lois constitutionnelles, de la législation et de l'administration générale de la République**: attended 54 of 131 sitting(s) (1 excused or with a reason given), 2025-10-02 to 2026-12-17.
 - **Commission des affaires étrangères**: attended 24 of 52 sitting(s), 2025-02-12 to 2025-09-30.
 - **Mission d’information sur les causes et conséquences de la baisse de la natalité en France**: attended 10 of 52 sitting(s), 2025-06-24 to 2026-02-11.
 - **Commission spéciale chargée d'examiner le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité**: attended 3 of 23 sitting(s), 2025-04-08 to 2026-10-14.

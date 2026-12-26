@@ -13,17 +13,19 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Les Républicains (first 14 October 2008, last 24 July 2014); UCI (first 14 October 2014, last 23 July 2020).
 
-## Votes on our ground (129)
+## Votes on our ground (139)
 
-Recorded positions (129): “pour” 61, “contre” 46, “nonVotant” 15, “abstention” 7.
-By area (every vote): abortion: “pour” 4, “nonVotant” 2, “abstention” 1; assisted dying: “contre” 4, “pour” 2, “nonVotant” 1; sex-based rights: “contre” 9, “pour” 1; parental rights and education: “nonVotant” 1; religious freedom: “nonVotant” 5, “pour” 3; marriage and family: “pour” 36, “contre” 6, “nonVotant” 2; surrogacy and embryology: “contre” 23, “pour” 11, “abstention” 6, “nonVotant” 6; prostitution and trafficking: “pour” 5, “contre” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 105, against it 2.
+Recorded positions (139): “pour” 64, “contre” 52, “nonVotant” 16, “abstention” 7.
+By area (every vote): abortion: “pour” 5, “nonVotant” 3, “contre” 2, “abstention” 1; assisted dying: “contre” 4, “pour” 2, “nonVotant” 1; sex-based rights: “contre” 9, “pour” 1; parental rights and education: “contre” 1, “nonVotant” 1; free speech and civil liberties: “contre” 1; religious freedom: “nonVotant” 5, “pour” 5; marriage and family: “pour” 36, “contre” 6, “nonVotant” 2; surrogacy and embryology: “contre” 23, “pour” 11, “abstention” 6, “nonVotant” 6; prostitution and trafficking: “contre” 5, “pour” 5; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 116 vote(s): with their party's majority 114, against it 2.
+With us or against us, on the 62 recorded vote(s) with a verdict: with us 45, against us 17 (62 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -33,12 +35,12 @@ The latest 20:
 | 9 Jun 2020 | contre | UCI (at the vote) | [sur l'amendement n° 78, présenté par Mme Laurence Cohen et les membres du groupe communiste républicain citoyen et écologiste, tendant à in…](https://www.senat.fr/scrutin-public/2019/scr2019-119.html) | sex-based rights, tier 2 |
 | 9 Jun 2020 | contre | UCI (at the vote) | [sur l'amendement n° 35 rectifié, présenté par Mme Marie-Pierre de la Gontrie et les membres du groupe socialiste et républicain, tendant à…](https://www.senat.fr/scrutin-public/2019/scr2019-118.html) | sex-based rights, tier 2 |
 | 9 Jun 2020 | contre | UCI (at the vote) | [sur l'amendement n° 70 rectifié, présenté par Mme Laurence Rossignol et les membres du groupe socialiste et républicain, tendant à insérer…](https://www.senat.fr/scrutin-public/2019/scr2019-117.html) | sex-based rights, tier 2 |
-| 28 May 2020 | pour | UCI (at the vote) | [sur l'amendement n° 210 rectifié, présenté par Mme Laurence Cohen et les membres du groupe communiste républicain citoyen et écologiste, te…](https://www.senat.fr/scrutin-public/2019/scr2019-109.html) · bill's areas · their vote meant: to adopt amendment 210 to the text “sur l'amendement n° 210 rectifié, présenté par Mme Laurence Cohen et les membres du…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
-| 28 May 2020 | pour | UCI (at the vote) | [sur l'amendement n° 58 rectifié bis, présenté par Mme Laurence Rossignol et les membres du groupe socialiste et républicain, tendant à insé…](https://www.senat.fr/scrutin-public/2019/scr2019-108.html) · bill's areas · their vote meant: to adopt amendment 58 to the text “sur l'amendement n° 58 rectifié bis, présenté par Mme Laurence Rossignol et les membres…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 May 2020 | pour | UCI (at the vote) | [sur l'amendement n° 210 rectifié, présenté par Mme Laurence Cohen et les membres du groupe communiste républicain citoyen et écologiste, te…](https://www.senat.fr/scrutin-public/2019/scr2019-109.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 210 to the text “sur l'amendement n° 210 rectifié, présenté par Mme Laurence Cohen et les membres du…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
+| 28 May 2020 | pour | UCI (at the vote) | [sur l'amendement n° 58 rectifié bis, présenté par Mme Laurence Rossignol et les membres du groupe socialiste et républicain, tendant à insé…](https://www.senat.fr/scrutin-public/2019/scr2019-108.html) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 58 to the text “sur l'amendement n° 58 rectifié bis, présenté par Mme Laurence Rossignol et les membres…” (by rule, from the vote's wording and the bill) | abortion, tier 1 |
 | 4 Feb 2020 | contre | UCI (at the vote) | [sur l'ensemble du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-89.html) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 29 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 92 rectifié ter, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, à l'article 21 du projet de loi,…](https://www.senat.fr/scrutin-public/2019/scr2019-88.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 29 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 91 rectifié ter, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, à l'article 20 du projet de loi,…](https://www.senat.fr/scrutin-public/2019/scr2019-87.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 28 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et plusieurs de ses collègues, n° 100 rectifié ter, présen…](https://www.senat.fr/scrutin-public/2019/scr2019-86.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jan 2020 | contre | UCI (at the vote) | [sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et plusieurs de ses collègues, n° 100 rectifié ter, présen…](https://www.senat.fr/scrutin-public/2019/scr2019-86.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | contre | UCI (at the vote) | [sur l'amendement n° 296, présenté par le Gouvernement, à l'article 15 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioé…](https://www.senat.fr/scrutin-public/2019/scr2019-85.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | abstention | UCI (at the vote) | [sur l'article 14 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-84.html) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | abstention | UCI (at the vote) | [sur les amendements identiques n° 101 rectifié ter, présenté par Mme Chantal Deseyne et plusieurs de ses collègues, n° 177, présenté par M.…](https://www.senat.fr/scrutin-public/2019/scr2019-83.html) | surrogacy and embryology, tier 1 |
@@ -50,7 +52,7 @@ The latest 20:
 | 23 Jan 2020 | abstention | UCI (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | nonVotant | UCI (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) | marriage and family, surrogacy and embryology, tier 1 |
 
-109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

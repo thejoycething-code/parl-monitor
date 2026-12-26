@@ -13,17 +13,21 @@ France, senat. From the parliamentary monitor's store; positions are as the reco
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/fr-5ca-*.csv).
+- abortion (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-07; weak (automatic verdict, not signed off)).
+- religious freedom (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-10-29; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Sénat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-28; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/fr-5ca-*.csv).
 
 ## Party history
 
 - Recorded at votes in the store: Les Républicains (first 14 October 2008, last 23 July 2020).
 
-## Votes on our ground (129)
+## Votes on our ground (139)
 
-Recorded positions (129): “pour” 62, “contre” 47, “nonVotant” 18, “abstention” 2.
-By area (every vote): abortion: “nonVotant” 4, “contre” 2, “pour” 1; assisted dying: “contre” 4, “pour” 2, “abstention” 1; sex-based rights: “contre” 5, “nonVotant” 4, “pour” 1; parental rights and education: “pour” 1; religious freedom: “pour” 5, “contre” 3; marriage and family: “pour” 35, “contre” 8, “nonVotant” 1; surrogacy and embryology: “contre” 23, “pour” 12, “nonVotant” 10, “abstention” 1; prostitution and trafficking: “pour” 5, “contre” 4.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 109 vote(s): with their party's majority 106, against it 3.
+Recorded positions (139): “pour” 64, “contre” 55, “nonVotant” 18, “abstention” 2.
+By area (every vote): abortion: “contre” 5, “nonVotant” 4, “pour” 2; assisted dying: “contre” 4, “pour” 2, “abstention” 1; sex-based rights: “contre” 5, “nonVotant” 4, “pour” 1; parental rights and education: “contre” 1, “pour” 1; free speech and civil liberties: “contre” 1; religious freedom: “pour” 6, “contre” 4; marriage and family: “pour” 35, “contre” 8, “nonVotant” 1; surrogacy and embryology: “contre” 23, “pour” 12, “nonVotant” 10, “abstention” 1; prostitution and trafficking: “contre” 5, “pour” 5; organ donation: “contre” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 116, against it 3.
+With us or against us, on the 71 recorded vote(s) with a verdict: with us 56, against us 15 (71 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,7 +42,7 @@ The latest 20:
 | 4 Feb 2020 | abstention | Les Républicains (at the vote) | [sur l'ensemble du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-89.html) | surrogacy and embryology, tier 1 |
 | 29 Jan 2020 | nonVotant | Les Républicains (at the vote) | [sur l'amendement n° 92 rectifié ter, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, à l'article 21 du projet de loi,…](https://www.senat.fr/scrutin-public/2019/scr2019-88.html) | surrogacy and embryology, tier 1 |
 | 29 Jan 2020 | nonVotant | Les Républicains (at the vote) | [sur l'amendement n° 91 rectifié ter, présenté par M. Guillaume Chevrollier et plusieurs de ses collègues, à l'article 20 du projet de loi,…](https://www.senat.fr/scrutin-public/2019/scr2019-87.html) | surrogacy and embryology, tier 1 |
-| 28 Jan 2020 | pour | Les Républicains (at the vote) | [sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et plusieurs de ses collègues, n° 100 rectifié ter, présen…](https://www.senat.fr/scrutin-public/2019/scr2019-86.html) · their vote meant: to adopt amendment 68 to the text “sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 28 Jan 2020 | pour | Les Républicains (at the vote) | [sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et plusieurs de ses collègues, n° 100 rectifié ter, présen…](https://www.senat.fr/scrutin-public/2019/scr2019-86.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt amendment 68 to the text “sur les amendements identiques n° 68 rectifié, présenté par M. Jean-Marie Mizzon et…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | contre | Les Républicains (at the vote) | [sur l'amendement n° 296, présenté par le Gouvernement, à l'article 15 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioé…](https://www.senat.fr/scrutin-public/2019/scr2019-85.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | nonVotant | Les Républicains (at the vote) | [sur l'article 14 du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-84.html) | surrogacy and embryology, tier 1 |
 | 28 Jan 2020 | nonVotant | Les Républicains (at the vote) | [sur les amendements identiques n° 101 rectifié ter, présenté par Mme Chantal Deseyne et plusieurs de ses collègues, n° 177, présenté par M.…](https://www.senat.fr/scrutin-public/2019/scr2019-83.html) | surrogacy and embryology, tier 1 |
@@ -47,10 +51,10 @@ The latest 20:
 | 28 Jan 2020 | pour | Les Républicains (at the vote) | [sur les amendements identiques n° 204 rectifié bis, présenté par Mme Eliane Assassi et plusieurs de ses collègues, et n° 288, présenté par…](https://www.senat.fr/scrutin-public/2019/scr2019-80.html) · their vote meant: to adopt amendment 204 to the text “sur les amendements identiques n° 204 rectifié bis, présenté par Mme Eliane Assassi et…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | pour | Les Républicains (at the vote) | [sur l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la bioéthique](https://www.senat.fr/scrutin-public/2019/scr2019-79.html) · their vote meant: to adopt article 4 of the text “sur l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
 | 23 Jan 2020 | pour | Les Républicains (at the vote) | [sur l'amendement n° 333, présenté par Mme Muriel Jourda au nom de la commission spéciale sur la bioéthique, à l'article 4 bis du projet de…](https://www.senat.fr/scrutin-public/2019/scr2019-78.html) · their vote meant: to adopt amendment 333 to the text “sur l'amendement n° 333, présenté par Mme Muriel Jourda au nom de la commission spéciale…” (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 23 Jan 2020 | contre | Les Républicains (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
-| 23 Jan 2020 | contre | Les Républicains (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
+| 23 Jan 2020 | contre | Les Républicains (at the vote) | [sur les amendements identiques n° 117 rectifié, présenté par Mme Véronique Guillotin et plusieurs de ses collègues, et n° 160 rectifié ter,…](https://www.senat.fr/scrutin-public/2019/scr2019-77.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |
+| 23 Jan 2020 | contre | Les Républicains (at the vote) | [sur l'amendement n° 301, présenté par le Gouvernement, à l'article 4 bis du projet de loi, adopté par l'Assemblée nationale, relatif à la b…](https://www.senat.fr/scrutin-public/2019/scr2019-76.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | marriage and family, surrogacy and embryology, tier 1 |
 
-109 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+119 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
