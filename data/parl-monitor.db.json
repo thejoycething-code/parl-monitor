@@ -1,15 +1,15 @@
 {
   "asset": "thejoycething-code/parl-monitor release db-state",
   "asset_name": "parl-monitor.manifest.json",
-  "bytes": 10543779840,
+  "bytes": 10543882240,
   "form": "shards",
   "gz_bytes": 187225985,
-  "gz_total_bytes": 2044994426,
-  "manifest_sha256": "37e375ea697e96c1d946ed451de1cb44d7988bf75876e1d46974b5033d5c3c61",
+  "gz_total_bytes": 2044994453,
+  "manifest_sha256": "b30452ffd629c5e53354a4016398046cd559c472bca18937d6d8ec45152f0719",
   "note": "Derived state, published as shards on the release; see tools/db_state.py and tools/store_shards.py.",
   "published_at": "local",
-  "published_utc": "2026-12-26T08:46:22Z",
-  "sha256": "0e37d7a03eaa133b375e93cff22616b96f60414444bbac2a0116f315d62f9096",
+  "published_utc": "2026-12-26T08:49:14Z",
+  "sha256": "418fa50c213df52ccf3e80d699e90e87ada6bf01ffb30ddf46dea13e3f8c2e14",
   "shards": {
     "ar": {
       "asset": "store-ar-91aa2c2d83eaee3b.db.gz",
@@ -181,26 +181,26 @@
       "base_sha256": "6b6a5b3b7dabe195cb2f877e21a822d4c8986f265790d7c36262a573f3cdfb25",
       "bytes": 408997888,
       "delta": {
-        "asset": "store-core-delta-069595d6b548ff26.db.gz",
-        "gz_bytes": 663995,
-        "gz_sha256": "069595d6b548ff2678f24c4734a91a460d553ee2beb755d9fd2e716ab1be1c63"
+        "asset": "store-core-delta-551db1b2a9c14e35.db.gz",
+        "gz_bytes": 664092,
+        "gz_sha256": "551db1b2a9c14e35de99792dcf4372f7b5ca0556a33d3211da287a3614a5dac9"
       },
       "gz_bytes": 73182042,
       "gz_sha256": "e42dbeaeb4db85e06d1ba69cf7dc78c5db2df691920ba3c33d94e4d6b640da51",
-      "sha256": "74c51f6b3258a42ab5d6ffa5db78abaebce4488a0d85474ef77d87200a6a924c"
+      "sha256": "7aa1ea67072e0f80dbe9fcc7353cf08762b375193c2bf575dee3cacb7f901527"
     },
     "de": {
       "asset": "store-de-3fba610021cdff0a.db.gz",
       "base_sha256": "4c93db2f0cc1a89546581a5f5311190ce750215df75ccfe83f6ced5df002f578",
-      "bytes": 139235328,
+      "bytes": 139337728,
       "delta": {
-        "asset": "store-de-delta-bae305f9042caa43.db.gz",
-        "gz_bytes": 3061451,
-        "gz_sha256": "bae305f9042caa43cb669a242f544d22fb4377a54a672d917b4c9abb50cc1a24"
+        "asset": "store-de-delta-3b465307f1d286e5.db.gz",
+        "gz_bytes": 3081051,
+        "gz_sha256": "3b465307f1d286e55a4610ff39092629a59e96978872e0b9f06fde298e98d44e"
       },
       "gz_bytes": 39053032,
       "gz_sha256": "3fba610021cdff0afaba6e136733c126b1e75f75b76bb6eeeb1119e387e5ed47",
-      "sha256": "960ae706e2d9aa87a861200f774cdbc30376a8790c60a6df582e6ac4962f2a96"
+      "sha256": "7ae9ddc39e049221d404831e462436969e8ee741048362129ac54a68fabb651f"
     },
     "do": {
       "asset": "store-do-30194e2f8a0ac42d.db.gz",
@@ -350,13 +350,13 @@
       "base_sha256": "9b69dbb71af5c866fd4a52311a145626f3b17d52cd3df9df70a5ef228614c36a",
       "bytes": 793665536,
       "delta": {
-        "asset": "store-it-delta-1b2478533f55e7bc.db.gz",
-        "gz_bytes": 28730238,
-        "gz_sha256": "1b2478533f55e7bcb3c27cf30e58d8026784008825a2df02885b5e975ab20a26"
+        "asset": "store-it-delta-3fa42566fc0af6e2.db.gz",
+        "gz_bytes": 28730256,
+        "gz_sha256": "3fa42566fc0af6e29469896e2ce5dd469fb6f656dad647965d4e605111cdbd6d"
       },
       "gz_bytes": 153724773,
       "gz_sha256": "22851c1a9392bc44b05c208d3f7c2caf7d2e2419f89dbf20258982a0b5a98fa3",
-      "sha256": "482d6a9fb2cc592853f4eae1065786e9ef7c6056b8015c6f8c854fb59ab2c242"
+      "sha256": "b9a61f03418ea08dd2f9378780a6338af7dfefde62c296f238f8af1b79d23614"
     },
     "mx": {
       "asset": "store-mx-0fb0a721f32cc576.db.gz",
@@ -471,11 +471,11 @@
       "sha256": "f581ab609ddc114f9a88a9a5229e7187e623eddc24ba6d83ba01ebc621182b7a"
     },
     "runs": {
-      "asset": "store-runs-23e15f090d2c789e.db.gz",
+      "asset": "store-runs-452a52676ea7d991.db.gz",
       "bytes": 344064,
-      "gz_bytes": 107472,
-      "gz_sha256": "23e15f090d2c789e44307160ff7cbb3e5bf97e4a819dfd285df7893b863a7d70",
-      "sha256": "dcd0c0f35b876504f563a4a3bed1069c94e319ddb73b380a756ef49ecc3042d3"
+      "gz_bytes": 107499,
+      "gz_sha256": "452a52676ea7d99142974ea62a845828479ed03df9f2407f331cf8fc34d94a27",
+      "sha256": "ae468f856f01e71a64c7a1ed6bea250308e99c8689684f96f7310a3e194158db"
     },
     "sk": {
       "asset": "store-sk-9c20ba65f89caf97.db.gz",
@@ -576,9 +576,9 @@
       "sha256": "922c436cf879972463ffa557185111ca7db9c0969329b514d4ec50a36312f513"
     }
   },
-  "store_sha": "00410f334f644fc58c704139d52770ba85a625aeb48350f96544806fa8ee68b9",
+  "store_sha": "f23e0b16d9780fef35401ec4020f7521e61330bd49ce91fee2a05411ff89ecf0",
   "tables": {
-    "_delta_applied": 2476,
+    "_delta_applied": 2477,
     "ad_spend": 1972,
     "amendment_text": 220906,
     "amendment_text_tries": 22172,
@@ -826,7 +826,7 @@
     "de_petition_snapshots": 1363,
     "de_petitions": 218,
     "de_protocols": 1057,
-    "de_rulings": 456,
+    "de_rulings": 536,
     "de_seat_areas": 5791,
     "de_seat_events": 21,
     "de_seat_list": 335,
@@ -922,7 +922,7 @@
     "fr_votes": 4474308,
     "fr_votes_n": 4474308,
     "fundraising_series": 15,
-    "gaps": 85302,
+    "gaps": 85305,
     "gov_departments": 27,
     "gov_doc_runs": 1025,
     "gov_doc_text_reads": 5901,
