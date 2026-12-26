@@ -8574,6 +8574,18 @@
       "published_utc": "2026-12-25T22:14:08Z",
       "sha256": "6b60a0ad76d45710e7b9a5ba32698a21db4f621af8210959f2f8e8f3260e7dc7"
     },
+    "2026-12-26": {
+      "bytes": 48442162,
+      "feeds": [
+        "hu-felicitas",
+        "it-rollcalls",
+        "sv-rollcalls"
+      ],
+      "files": 259,
+      "published_by": "local",
+      "published_utc": "2026-12-26T01:10:43Z",
+      "sha256": "43fe5c26c511647a11f68d5e6efcfd01682880a04efbcfe72896a9e444870e74"
+    },
     "captions": {
       "bytes": 2236753,
       "feeds": [
