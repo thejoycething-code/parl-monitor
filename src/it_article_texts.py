@@ -104,6 +104,51 @@ def parse_articles(raw):
 
 PRINTS = ("ddlcomm", "ddlmess", "ddlpres")
 
+# A bill converting a decree-law has two articles of its own ("Il
+# decreto-legge 14 agosto 2013, n. 93, ... è convertito in legge"); the
+# amendments and votes name the DECREE's articles ("em. 4.1"), whose text the
+# presented print carries in its annex as plain paragraphs ("Articolo 4.
+# (Tutela per gli stranieri vittime di violenza domestica) 1. ..."). Stored
+# as print kind "decree" (26 December 2026).
+_CONVERTS = re.compile(r"decreto-legge\s+\d{1,2}\s+\w+\s+\d{4},\s*n\.\s*\d+.{0,600}?convertito\s+in\s+legge", re.I | re.S)
+# a decree article's heading: "Articolo 4. (Tutela per ...)" -- capital A, a
+# full stop and its title, so "articolo 572 del codice penale" in the text is not one
+_DECREE_ART = re.compile(r"\bArticolo\s+(\d{1,3}(?:-\s?(?:bis|ter|quater|quinquies|sexies|septies|octies|novies|decies))?)\.\s*"
+                         r"\(([^)]{3,200})\)\s*")
+
+
+def converts_decree(text):
+    """True when a bill's article text converts a decree-law."""
+    return bool(_CONVERTS.search(" ".join(str(text or "").split())))
+
+
+def parse_decree(raw):
+    """[(article, heading, text)] of the decree-law in a conversion bill's
+    annex, or []. The annex may print the decree twice (a report, then the
+    text): for each article the longest block is kept."""
+    t = raw.decode("utf-8", "replace") if isinstance(raw, (bytes, bytearray)) else str(raw or "")
+    i = t.find("<an:attachments")
+    if i < 0:
+        return []
+    plain = " ".join(re.sub(r"<[^>]+>", " ", t[i:]).split())
+    heads = list(_DECREE_ART.finditer(plain))
+    best = {}
+    for n, m in enumerate(heads):
+        end = heads[n + 1].start() if n + 1 < len(heads) else len(plain)
+        body = plain[m.end():end].strip()
+        # a heading printed twice: "Articolo 1. (Norme ...) (Norme ...) 1. ..."
+        if m.group(2):
+            body = re.sub(r"^\(\s*" + re.escape(m.group(2).strip()) + r"\s*\)\s*", "", body)
+        num = norm_article(m.group(1))
+        if len(body) > len(best.get(num, (None, ""))[1]):
+            best[num] = ((m.group(2) or "").strip() or None, body)
+    order = []
+    for m in heads:
+        num = norm_article(m.group(1))
+        if num not in order:
+            order.append(num)
+    return [(num, best[num][0], best[num][1][:TEXT_CHARS]) for num in order if len(best[num][1]) >= 40]
+
 _JOINT = re.compile(r"/Ddl/[\d-]+/(\d+)\s*,")
 
 
@@ -164,6 +209,8 @@ LABELS = {
     ("senato", "ddlpres"): "the bill as presented to the Senate ({act})",
     ("camera", "ddlpres"): "the text as the Camera approved it (the Senate's print, {act})",
     ("camera", "ddlmess"): "the text the Senate sent to the Camera ({act})",
+    ("senato", "decree"): "the decree-law as issued, from the annex of the conversion bill ({act})",
+    ("camera", "decree"): "the decree-law as issued, from the annex of the conversion bill ({act})",
 }
 
 

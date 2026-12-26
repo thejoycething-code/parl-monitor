@@ -189,13 +189,30 @@ class Prints:
         for kind in iat.PRINTS:
             if kind not in tree:
                 continue
-            if self.stored(stage["act"], kind):
+            have = self.stored(stage["act"], kind)
+            want_decree = (kind == "ddlpres" and have and not self.stored(stage["act"], "decree")
+                           and iat.converts_decree((have.get("1") or (None, ""))[1]))
+            if have and not want_decree:
                 out[kind] = True
+                if kind == "ddlpres" and self.stored(stage["act"], "decree"):
+                    out["decree"] = True
                 continue
             path = tree[kind][-1]
             raw = self.client.get_bytes(ia.RAW_URL.format(path=path), FEED, "print", archive=False)
             self.fetched += 1
             arts = iat.parse_articles(raw)
+            if kind == "ddlpres" and arts and iat.converts_decree(arts[0][2]):
+                dec = iat.parse_decree(raw)
+                for num, heading, text in dec:
+                    self.conn.execute(
+                        "INSERT INTO it_bill_articles (act, print_kind, file_path, article, heading, text, url, "
+                        "first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(act, print_kind, article) "
+                        "DO UPDATE SET file_path=excluded.file_path, heading=excluded.heading, text=excluded.text, "
+                        "url=excluded.url, last_seen=excluded.last_seen",
+                        (stage["act"], "decree", path, num, heading, text, ia.BLOB_URL.format(path=path),
+                         self.today, self.today))
+                if dec:
+                    out["decree"] = True
             if kind == "ddlcomm" and not arts:
                 self.lead[stage["act"]] = iat.lead_act(raw, stage["act"].split("/", 1)[0])
             for num, heading, text in arts:
@@ -300,8 +317,12 @@ def main(argv=None, client=None, today=None, clock=time.monotonic):
                     avail2 = None
                 if avail2 and avail2.get("ddlmess"):
                     joint_of, stage, kind = stage["act"], lead_stage, "ddlmess"
-        if kind and conn.execute("SELECT 1 FROM it_bill_articles WHERE act=? AND print_kind=? AND article=?",
-                                 (stage["act"], kind, article)).fetchone():
+        has = lambda k: k and conn.execute(                              # noqa: E731
+            "SELECT 1 FROM it_bill_articles WHERE act=? AND print_kind=? AND article=?",
+            (stage["act"], k, article)).fetchone()
+        if not has(kind) and has("decree"):
+            kind = "decree"          # a conversion bill: the vote names the decree's article
+        if kind and has(kind):
             link(conn, v, "linked", today, stage, kind, v["named"][1], joint_of)
             counts["linked"] += 1
         else:

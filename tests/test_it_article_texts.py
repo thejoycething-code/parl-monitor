@@ -192,3 +192,32 @@ class RoomForTheArticleTests(unittest.TestCase):
         with mock.patch.object(c5, "amendment_text", return_value="emendamento breve"), \
                 mock.patch.object(iat, "texts_for", return_value="Article 4: testo."):
             self.assertEqual(vv.amendment_texts(sqlite3.connect(":memory:"), "it", {"key": "k"}), "emendamento breve | Article 4: testo.")
+
+
+class DecreeTests(unittest.TestCase):
+    """26 December 2026: a conversion bill's votes name the decree's articles, read from its annex."""
+
+    RAW = (b'<an:akomaNtoso xmlns:an="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03"><an:bill><an:body>'
+           b'<an:article><an:num>Art. 1.</an:num><an:paragraph><an:content><an:p>1. Il decreto-legge 14 agosto 2013, '
+           b'n. 93, recante disposizioni urgenti in materia di sicurezza, \xc3\xa8 convertito in legge.</an:p>'
+           b'</an:content></an:paragraph></an:article></an:body><an:attachments><an:doc name="Allegato"><an:mainBody>'
+           b'<an:p>Articolo 4.</an:p><an:p>(Tutela per gli stranieri vittime di violenza domestica)</an:p>'
+           b'<an:p>1. Dopo l\'articolo 18 del testo unico sull\'immigrazione \xc3\xa8 inserito il seguente articolo.</an:p>'
+           b'<an:p>Articolo 4-bis.</an:p><an:p>(Centri antiviolenza)</an:p><an:p>1. Al fine di dare attuazione '
+           b'all\'articolo 5 del presente decreto e all\'articolo 572 del codice penale si provvede.</an:p>'
+           b'</an:mainBody></an:doc></an:attachments></an:bill></an:akomaNtoso>')
+
+    def test_converts(self):
+        arts = iat.parse_articles(self.RAW)
+        self.assertTrue(iat.converts_decree(arts[0][2]))
+        self.assertFalse(iat.converts_decree("1. All'articolo 5 della legge 24 febbraio 1992 sono apportate modifiche."))
+
+    def test_decree_articles(self):
+        got = iat.parse_decree(self.RAW)
+        self.assertEqual([g[0] for g in got], ["4", "4-bis"])
+        self.assertEqual(got[0][1], "Tutela per gli stranieri vittime di violenza domestica")
+        self.assertIn("testo unico", got[0][2])
+        self.assertNotIn("572", [g[0] for g in got])     # a code article named in the text is not a heading
+
+    def test_no_annex(self):
+        self.assertEqual(iat.parse_decree(b"<an:akomaNtoso/>"), [])
