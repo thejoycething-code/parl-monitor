@@ -1,5 +1,5 @@
 {
- "fetched_on": "2026-12-25",
+ "fetched_on": "2026-12-26",
  "reply": {
   "message": null,
   "resultcount": 4,
@@ -8,11 +8,11 @@
     "columns": {
      "appno": "27137/23",
      "conclusion": "Violation of Article 8 - Right to respect for private and family life (Article 8-1 - Respect for family life;Respect for private life);Non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Just satisfaction)",
-     "docname": "Bevan and Others v. the Czech Republic",
-     "doctype": "CLIN",
-     "itemid": "002-14765",
+     "docname": "CASE OF BEVAN AND OTHERS v. THE CZECH REPUBLIC",
+     "doctype": "HEJUD",
+     "itemid": "001-254053",
      "kpdate": "2026-12-17T00:00:00",
-     "rank": "11.070395",
+     "rank": "11.412889",
      "respondent": "CZE"
     }
    },
@@ -20,11 +20,11 @@
     "columns": {
      "appno": "27137/23",
      "conclusion": "Violation of Article 8 - Right to respect for private and family life (Article 8-1 - Respect for family life;Respect for private life);Non-pecuniary damage - award (Article 41 - Non-pecuniary damage;Just satisfaction)",
-     "docname": "CASE OF BEVAN AND OTHERS v. THE CZECH REPUBLIC",
-     "doctype": "HEJUD",
-     "itemid": "001-254053",
+     "docname": "Bevan and Others v. the Czech Republic",
+     "doctype": "CLIN",
+     "itemid": "002-14765",
      "kpdate": "2026-12-17T00:00:00",
-     "rank": "11.292541",
+     "rank": "11.180574",
      "respondent": "CZE"
     }
    },
@@ -36,7 +36,7 @@
      "doctype": "ADVPRO16OPENG",
      "itemid": "003-8667592-12360928",
      "kpdate": "2026-10-20T00:00:00",
-     "rank": "5.464441",
+     "rank": "5.5219197",
      "respondent": "LUX"
     }
    },
@@ -48,12 +48,12 @@
      "doctype": "ADVPRO16OPENG",
      "itemid": "003-8648077-12325389",
      "kpdate": "2026-09-29T00:00:00",
-     "rank": "5.745375",
+     "rank": "5.8062463",
      "respondent": "UKR"
     }
    }
   ]
  },
- "start": "2026-09-26",
+ "start": "2026-09-27",
  "term": "surrogacy"
 }
