@@ -29,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (88): “Não” 46, “Sim” 42.
 By area (every vote): abortion: “Não” 10, “Sim” 10; sex-based rights: “Não” 2; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 14, “Não” 9; marriage and family: “Não” 7, “Sim” 6; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 8, “Sim” 7.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 56 vote(s): followed 55, free vote 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,10 +81,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 70 sitting(s), 2026-02-04 to 2026-12-10.
-- **Comissão de Saúde**: attended 7 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 0 of 9 sitting(s) as a substitute (Suplente), 2026-11-04 to 2026-12-09.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 71 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Saúde**: attended 7 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 0 of 10 sitting(s) as a substitute (Suplente), 2026-11-04 to 2026-12-16.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-11-11 to 2026-11-11.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

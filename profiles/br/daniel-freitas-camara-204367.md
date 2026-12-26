@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 9 March 2022); PL (first 10 March 2022, last 16 December 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 9 March 2022); PL (first 10 March 2022, last 21 December 2026).
 
 ## Votes on our ground (133)
 
 Recorded positions (133): “Não” 68, “Sim” 65.
 By area (every vote): abortion: “Não” 17, “Sim” 13; sex-based rights: “Não” 4, “Sim” 2; parental rights and education: “Não” 12, “Sim” 9; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 22, “Não” 11; marriage and family: “Não” 14, “Sim” 10; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 8, “Sim” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 126 vote(s): followed 114, differed 7, free vote 5.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 20, against us 0 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 22, against us 1 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,10 +83,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 11 of 61 sitting(s) as a substitute (Suplente), 2026-02-02 to 2026-11-26.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 35 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
-- **Comissão do Esporte**: attended 6 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 38 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
+- **Comissão do Esporte**: attended 7 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 10 of 23 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-03-10 to 2026-03-10.
 

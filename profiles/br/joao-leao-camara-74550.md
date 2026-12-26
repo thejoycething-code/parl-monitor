@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 27 April 2010, last 16 December 2026).
+- Recorded at votes in the store: PP (first 27 April 2010, last 21 December 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “Sim” 18, “Não” 14.
 By area (every vote): abortion: “Sim” 7, “Não” 2; parental rights and education: “Sim” 4, “Não” 2; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 8, “Sim” 2; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 5 vote(s): followed 1, differed 3, free vote 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +40,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 28 May 2025 | Não | PP (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 42 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 47 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 sitting(s) (not a member), 2026-02-04 to 2026-04-08.
 - **Conselho de Ética e Decoro Parlamentar**: attended 3 sitting(s) (not a member), 2026-02-03 to 2026-03-17.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-03-18 to 2026-04-08.

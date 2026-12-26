@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 15 February 2011, last 22 February 2022); UNIÃO (first 11 December 2019, last 16 December 2026).
+- Recorded at votes in the store: DEM (first 15 February 2011, last 22 February 2022); UNIÃO (first 11 December 2019, last 21 December 2026).
 
 ## Votes on our ground (101)
 
 Recorded positions (101): “Não” 51, “Sim” 49, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 15, “Não” 10, “Obstrução” 1; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 5, “Sim” 5; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Não” 15, “Sim” 15; marriage and family: “Não” 7, “Sim” 6, “Obstrução” 1; surrogacy and embryology: “Não” 2, “Sim” 1; gambling and betting: “Não” 7, “Sim” 5; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 76 vote(s): followed 69, differed 5, free vote 2.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 11, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,9 +81,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 78 sitting(s), 2026-03-17 to 2026-12-11.
-- **Comissão do Esporte**: attended 17 of 32 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 11 of 29 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-12-09.
+- **Plenary**: present at 80 of 83 sitting(s), 2026-03-17 to 2026-12-21.
+- **Comissão do Esporte**: attended 17 of 34 sitting(s), 2026-03-18 to 2026-12-17.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 11 of 31 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-12-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

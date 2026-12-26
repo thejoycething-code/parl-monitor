@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 3 August 2011, last 28 August 2013); PR (first 1 October 2013, last 21 May 2019); PL (first 22 May 2019, last 16 December 2026); PATRIOTA (first 27 September 2023, last 21 December 2023); PRD (first 20 February 2024, last 4 March 2026).
+- Recorded at votes in the store: PTB (first 3 August 2011, last 28 August 2013); PR (first 1 October 2013, last 21 May 2019); PL (first 22 May 2019, last 21 December 2026); PATRIOTA (first 27 September 2023, last 21 December 2023); PRD (first 20 February 2024, last 4 March 2026).
 
 ## Votes on our ground (121)
 
 Recorded positions (121): “Sim” 66, “Não” 55.
 By area (every vote): abortion: “Sim” 17, “Não” 12; sex-based rights: “Sim” 3, “Não” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 15, “Não” 9; marriage and family: “Não” 13, “Sim” 9; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 5; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 97 vote(s): followed 84, differed 3, free vote 10.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 18, against us 0 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 19, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -116,9 +116,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 1 of 31 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-07.
-- **Comissão de Turismo**: attended 1 of 31 sitting(s), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 89 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 1 of 38 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-18.
+- **Comissão de Turismo**: attended 1 of 34 sitting(s), 2026-04-29 to 2026-12-17.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

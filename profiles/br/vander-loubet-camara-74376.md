@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 23 February 2010, last 16 December 2026).
+- Recorded at votes in the store: PT (first 23 February 2010, last 21 December 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “Sim” 71, “Não” 44, “Obstrução” 4, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 15, “Não” 10; sex-based rights: “Sim” 4; parental rights and education: “Sim” 11, “Não” 9, “Obstrução” 2, “Abstenção” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 20, “Não” 11, “Obstrução” 2; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 13, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 115 vote(s): followed 106, differed 5, free vote 4.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 2, against us 14 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 2, against us 16 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Minas e Energia**: attended 4 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Desenvolvimento Econômico**: attended 13 of 42 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Desenvolvimento Econômico**: attended 14 of 46 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 4 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 sitting(s) (not a member), 2026-07-09 to 2026-07-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

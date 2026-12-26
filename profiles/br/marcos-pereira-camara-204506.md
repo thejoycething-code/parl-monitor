@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 3 September 2019, last 16 December 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 3 September 2019, last 21 December 2026).
 
 ## Votes on our ground (88)
 
 Recorded positions (88): “Sim” 48, “Não” 39, “Artigo 17” 1.
 By area (every vote): abortion: “Sim” 9, “Não” 6, “Artigo 17” 1; sex-based rights: “Não” 4, “Sim” 1; parental rights and education: “Não” 10, “Sim” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 16, “Não” 9; marriage and family: “Não” 4, “Sim” 4, “Artigo 17” 1; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 11, “Não” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 13 vote(s): followed 12, differed 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 16, against us 3 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 26 Nov 2024 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
@@ -70,7 +70,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
-| Depósito bancário em conta corrente no país | BANCO SAFRA |  | R$ 71.982,95 |  |
+| Depósito bancário em conta corrente no país | BANCO SAFRA |  | R$ 10.000,00 |  |
 | Fundos: ações, mútuos de privatização, invest. empresas emergentes, invest.participação e invest. índice mercado | FUNDO DE INVESTIMENTO DE COTAS RENDA FIXAPLUS BRADESCO S/A |  | R$ 81.824,35 |  |
 | Outros bens e direitos | AQUISIÇÃO DO NOME DE DOMINIO (MARCOSPEREIRA.COM) CONTRATO DE CESSÃO DE DOMÍNIO |  | R$ 40.000,00 |  |
 | Outros bens e direitos | BANCO BRADESCO DIREITO DE CREDITO CONTRA PESSOA JURIDICA |  | R$ 5.465,42 |  |
@@ -83,8 +83,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,8 +21,8 @@
  },
  "https://alerjln1.alerj.rj.gov.br": {
   "first": "2026-12-12",
-  "last": "2026-12-24",
-  "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+  "last": "2026-12-26",
+  "reason": "<urlopen error [Errno 61] Connection refused>"
  },
  "https://alison.legislature.state.al.us": {
   "first": "2026-12-20",
@@ -56,8 +56,8 @@
  },
  "https://brasilparticipativo.presidencia.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-12-19",
-  "reason": "<urlopen error TLS/SSL connection has been closed (EOF) (_ssl.c:1082)>"
+  "last": "2026-12-26",
+  "reason": "<urlopen error timed out>"
  },
  "https://capitol.tn.gov": {
   "first": "2026-12-20",
@@ -81,7 +81,7 @@
  },
  "https://documents.parliament.qld.gov.au": {
   "first": "2026-12-18",
-  "last": "2026-12-26",
+  "last": "2026-12-25",
   "reason": "504"
  },
  "https://edziennik.gdansk.uw.gov.pl": {
@@ -136,7 +136,7 @@
  },
  "https://sapl.al.ma.leg.br": {
   "first": "2026-11-21",
-  "last": "2026-12-19",
+  "last": "2026-12-26",
   "reason": "<urlopen error timed out>"
  },
  "https://search-prod.lis.state.oh.us": {
@@ -176,7 +176,7 @@
  },
  "https://www.almg.gov.br": {
   "first": "2026-11-21",
-  "last": "2026-12-19",
+  "last": "2026-12-26",
   "reason": "<urlopen error timed out>"
  },
  "https://www.annaturley.org": {
@@ -221,7 +221,7 @@
  },
  "https://www.juventudeinfancia.gob.es": {
   "first": "2026-11-21",
-  "last": "2026-12-26",
+  "last": "2026-12-24",
   "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate signature failure (_ssl.c:1082)>"
  },
  "https://www.legis.state.wv.us": {
@@ -231,7 +231,7 @@
  },
  "https://www.legislation.act.gov.au": {
   "first": "2026-12-17",
-  "last": "2026-12-26",
+  "last": "2026-12-23",
   "reason": "999"
  },
  "https://www.legislature.ohio.gov": {

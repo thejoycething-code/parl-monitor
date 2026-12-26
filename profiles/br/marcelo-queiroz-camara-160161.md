@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 16 July 2025); PSDB (first 12 August 2025, last 16 December 2026).
+- Recorded at votes in the store: PP (first 14 March 2023, last 16 July 2025); PSDB (first 12 August 2025, last 21 December 2026).
 
 ## Votes on our ground (33)
 
@@ -79,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 91 sitting(s), 2026-02-09 to 2026-12-11.
-- **Comissão de Finanças e Tributação**: attended 13 of 30 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-10.
-- **Comissão de Legislação Participativa**: attended 18 of 26 sitting(s), 2026-03-11 to 2026-12-09.
-- **Comissão de Indústria, Comércio e Serviços**: attended 18 of 18 sitting(s), 2026-04-14 to 2026-12-08.
+- **Plenary**: present at 90 of 96 sitting(s), 2026-02-09 to 2026-12-21.
+- **Comissão de Finanças e Tributação**: attended 15 of 33 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Legislação Participativa**: attended 20 of 28 sitting(s), 2026-03-11 to 2026-12-16.
+- **Comissão de Indústria, Comércio e Serviços**: attended 19 of 19 sitting(s), 2026-04-14 to 2026-12-15.
 - **Comissão Mista de Orçamento**: attended 7 of 17 sitting(s) as a substitute (Suplente), 2026-06-23 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Comunicação**: attended 6 sitting(s) (not a member), 2026-02-11 to 2026-04-15.

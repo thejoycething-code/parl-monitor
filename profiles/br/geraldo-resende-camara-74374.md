@@ -24,7 +24,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 23 February 2010, last 22 March 2016); PSDB (first 28 March 2016, last 28 April 2026); UNIÃO (first 29 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 23 February 2010, last 22 March 2016); PSDB (first 28 March 2016, last 28 April 2026); UNIÃO (first 29 April 2026, last 21 December 2026).
 
 ## Votes on our ground (54)
 
@@ -53,7 +53,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PSDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -69,15 +69,16 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 19 of 61 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Saúde**: attended 39 of 40 sitting(s), 2026-04-28 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 29 of 30 sitting(s), 2026-02-04 to 2026-12-08.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 23 of 26 sitting(s), 2026-02-10 to 2026-12-09.
+- **Comissão de Saúde**: attended 41 of 42 sitting(s), 2026-04-28 to 2026-12-16.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 29 of 31 sitting(s), 2026-02-04 to 2026-12-21.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 25 of 28 sitting(s), 2026-02-10 to 2026-12-21.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 7 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 15 of 15 sitting(s), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 4 of 5 sitting(s), 2026-02-24 to 2026-05-26.
+- **Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose**: attended 2 of 2 sitting(s), 2026-12-16 to 2026-12-21.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 - **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-11-16 to 2026-11-16.
 

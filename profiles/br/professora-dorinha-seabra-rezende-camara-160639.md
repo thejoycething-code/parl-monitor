@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (69): “Sim” 42, “Não” 26, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 11, “Não” 6, “Obstrução” 1; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Sim” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 17, “Não” 5; marriage and family: “Não” 7, “Sim” 4, “Obstrução” 1; surrogacy and embryology: “Sim” 1; gambling and betting: “Sim” 4, “Não” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 64 vote(s): followed 45, differed 18, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary**: present at 0 of 90 sitting(s), 2026-02-10 to 2026-12-11.
+- **Plenary**: present at 0 of 95 sitting(s), 2026-02-10 to 2026-12-21.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

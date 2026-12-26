@@ -22,13 +22,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PODE (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PODE (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (39)
 
 Recorded positions (39): “Sim” 29, “Não” 10.
 By area (every vote): abortion: “Sim” 9, “Não” 1; sex-based rights: “Sim” 1; parental rights and education: “Sim” 5; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 2; drug decriminalisation: “Não” 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,7 +49,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PODE (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PODE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PODE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PODE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PODE (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -78,16 +78,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 76 of 76 sitting(s), 2026-03-19 to 2026-12-11.
+- **Plenary**: present at 81 of 81 sitting(s), 2026-03-19 to 2026-12-21.
 - **Comissão de Educação**: attended 24 of 66 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 17 of 32 sitting(s), 2026-04-29 to 2026-12-07.
-- **Comissão do Esporte**: attended 17 of 29 sitting(s), 2026-03-25 to 2026-12-09.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 16 of 28 sitting(s), 2026-03-25 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 12 of 21 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 21 of 39 sitting(s), 2026-04-29 to 2026-12-18.
+- **Comissão do Esporte**: attended 19 of 31 sitting(s), 2026-03-25 to 2026-12-17.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 18 of 30 sitting(s), 2026-03-25 to 2026-12-18.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 12 of 23 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-21.
 - **Conselho de Ética e Decoro Parlamentar**: attended 4 of 8 sitting(s), 2026-04-28 to 2026-08-11.
+- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 3 of 5 sitting(s), 2026-04-29 to 2026-12-15.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 5 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
 - **Subcomissão Especial para debater e acompanhar a tramitação do Projeto de Lei nº 657, de 2025, que altera que altera a Lei nº 9.394, de 20 de dezembro de 1996, de diretrizes e bases da educação nacional (LDB), para dispensar a existência de diagnóstico clínico ou apresentação de laudo médico para educação especial**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-11-24.
-- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 2 of 4 sitting(s), 2026-04-29 to 2026-05-26.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

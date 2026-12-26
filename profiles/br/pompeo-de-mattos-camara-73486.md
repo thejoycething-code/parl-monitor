@@ -27,14 +27,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 23 February 2010, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 23 February 2010, last 21 December 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “Sim” 80, “Não” 38, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 17, “Não” 9; sex-based rights: “Sim” 3; parental rights and education: “Sim” 13, “Não” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 6, “Não” 5; religious freedom: “Sim” 26, “Não” 5, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 68, differed 10, free vote 3.
-With us or against us, on the 21 recorded vote(s) with a verdict: with us 10, against us 11 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 9, against us 14 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 17 Dec 2025 | Sim | PDT (at the vote) | [Aprovada a matéria destacada. Fica mantido o texto do Relator. Resultado: 44 votos "Sim", 14 votos "Não". Quórum de votação: 58 votos.; on:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302214) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 17 Dec 2025 | Sim | PDT (at the vote) | [Aprovado o Parecer, ressalvado o Destaque com o seguinte resultado: 41 votos "Sim", 15 votos "Não". Quórum de votação: 56 votos.; on: PL 18…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302214) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 12 Nov 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PDT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 20 Aug 2025 | Não | PDT (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
@@ -91,19 +91,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 1 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Turismo**: attended 10 of 38 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 2 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Turismo**: attended 11 of 41 sitting(s), 2026-02-04 to 2026-12-17.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 9 of 21 sitting(s), 2026-04-08 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 8 of 13 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 10 of 16 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-16.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 7 of 7 sitting(s), 2026-06-01 to 2026-12-09.
+- **Comissão de Cultura**: attended 7 sitting(s) (not a member), 2026-06-16 to 2026-12-16.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s), 2026-03-03 to 2026-07-02.
-- **Comissão de Cultura**: attended 6 sitting(s) (not a member), 2026-06-16 to 2026-12-02.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 5 sitting(s) (not a member), 2026-06-09 to 2026-12-15.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 4 sitting(s) (not a member), 2026-05-05 to 2026-05-27.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-12-02.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 3 sitting(s) (not a member), 2026-07-01 to 2026-12-16.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 sitting(s) (not a member), 2026-04-28 to 2026-05-13.
-- **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-11-03.
-- 10 more body(ies) in the store.
+- 11 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 16 December 2026).
+- Recorded at votes in the store: PR (first 12 February 2019, last 21 May 2019); PL (first 22 May 2019, last 21 December 2026).
 
 ## Votes on our ground (131)
 
 Recorded positions (131): “Não” 65, “Sim” 65, “Artigo 17” 1.
 By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 14, “Sim” 8; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 24, “Não” 13; marriage and family: “Não” 11, “Sim” 8, “Artigo 17” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Não” 3, “Sim” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 121 vote(s): followed 103, differed 6, free vote 11, other 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 16, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 18, against us 1 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -90,11 +90,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 8 of 67 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão de Saúde**: attended 13 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Saúde**: attended 13 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
 - **Comissão de Trabalho**: attended 22 of 41 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 24 of 37 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 27 of 40 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 10 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Mista de Orçamento**: attended 3 sitting(s) (not a member), 2026-06-16 to 2026-12-09.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-12-02 to 2026-12-02.

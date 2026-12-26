@@ -24,14 +24,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 15 February 2011, last 16 December 2026).
+- Recorded at votes in the store: PT (first 15 February 2011, last 21 December 2026).
 
 ## Votes on our ground (126)
 
 Recorded positions (126): “Sim” 75, “Não” 46, “Obstrução” 5.
 By area (every vote): abortion: “Sim” 20, “Não” 10; sex-based rights: “Sim” 4; parental rights and education: “Sim” 10, “Não” 8, “Obstrução” 2; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 21, “Não” 11, “Obstrução” 3; marriage and family: “Sim” 8, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 120 vote(s): followed 115, differed 1, free vote 4.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 3, against us 15 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 4, against us 17 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PT (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PT (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 
@@ -84,14 +84,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 29 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Saúde**: attended 27 of 59 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 23 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 18 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 29 of 64 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Saúde**: attended 28 of 61 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 24 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 18 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
 - **Comissão de Fiscalização Financeira e Controle**: attended 16 of 29 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-02.
-- **Comissão de Finanças e Tributação**: attended 3 of 11 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-10.
+- **Comissão de Finanças e Tributação**: attended 5 of 14 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-16.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 of 8 sitting(s) as a substitute (Suplente), 2026-11-10 to 2026-12-08.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 2 of 5 sitting(s), 2026-04-09 to 2026-11-24.
 - **Comissão de Legislação Participativa**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.

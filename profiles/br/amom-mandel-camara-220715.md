@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: CIDADANIA (first 15 March 2023, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 16 December 2026).
+- Recorded at votes in the store: CIDADANIA (first 15 March 2023, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 21 December 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “Sim” 21, “Não” 11.
 By area (every vote): abortion: “Sim” 6; sex-based rights: “Sim” 2; parental rights and education: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 26 May 2026 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
 | 16 Mar 2026 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 12 Nov 2025 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Não | CIDADANIA (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | CIDADANIA (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | CIDADANIA (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 26 Nov 2024 | Sim | CIDADANIA (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas | free speech and civil liberties, prostitution and trafficking, tier 2 |
@@ -90,11 +90,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 10 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 10 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 10 of 26 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 22 of 25 sitting(s), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 10 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 10 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-21.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 10 of 27 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 22 of 26 sitting(s), 2026-04-29 to 2026-12-17.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 6 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 6 of 15 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 21 December 2026).
 
 ## Votes on our ground (119)
 
 Recorded positions (119): “Sim” 69, “Não” 50.
 By area (every vote): abortion: “Sim” 14, “Não” 11; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 24, “Não” 7; marriage and family: “Não” 10, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 9; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 63, differed 3.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Minas e Energia**: attended 16 of 30 sitting(s), 2026-04-28 to 2026-12-09.
-- **Comissão do Esporte**: attended 7 of 26 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Minas e Energia**: attended 17 of 31 sitting(s), 2026-04-28 to 2026-12-16.
+- **Comissão do Esporte**: attended 8 of 28 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-17.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 0 of 25 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.

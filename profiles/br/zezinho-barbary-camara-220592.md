@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 70 sitting(s), 2026-02-04 to 2026-12-10.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 17 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 15 of 33 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 19 of 71 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 17 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-15.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 15 of 34 sitting(s), 2026-02-04 to 2026-12-17.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 2 sitting(s) (not a member), 2026-05-12 to 2026-05-19.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

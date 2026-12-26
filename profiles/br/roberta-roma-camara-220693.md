@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PL (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “Sim” 20, “Não” 12.
 By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Sim” 2; parental rights and education: “Não” 5, “Sim” 1; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 2, “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 26 vote(s): followed 21, differed 1, free vote 4.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | PL (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -82,10 +82,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 70 sitting(s), 2026-02-04 to 2026-12-10.
-- **Comissão de Turismo**: attended 25 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão do Esporte**: attended 21 of 36 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 76 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 71 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Turismo**: attended 26 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão do Esporte**: attended 21 of 38 sitting(s), 2026-02-04 to 2026-12-17.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 sitting(s) (not a member), 2026-03-11 to 2026-03-11.

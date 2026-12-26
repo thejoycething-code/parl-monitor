@@ -19,13 +19,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 7 April 2026); PSB (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 7 April 2026); PSB (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “Sim” 23, “Não” 9.
 By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 1; parental rights and education: “Não” 3, “Sim” 2; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 7, “Não” 1; marriage and family: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Sim” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 16 Mar 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 12 Aug 2025 | Sim | MDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Não | MDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -85,9 +85,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 74 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 13 of 24 sitting(s), 2026-04-29 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 12 of 20 sitting(s), 2026-04-28 to 2026-12-08.
+- **Plenary**: present at 79 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 14 of 26 sitting(s), 2026-04-29 to 2026-12-18.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 12 of 21 sitting(s), 2026-04-28 to 2026-12-21.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

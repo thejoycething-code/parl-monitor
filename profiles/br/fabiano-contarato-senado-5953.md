@@ -22,7 +22,7 @@ Party spells, as the source dates them: REDE (1 January 2019 to 13 December 2021
 - marriage and family (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (6 items)).
 - prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; neutral (spoke, no stance)).
 - religious freedom (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- sex-based rights (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 18 months ago; consistent (10 items)).
+- sex-based rights (Senado): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 19 months ago; consistent (10 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 7 of these 7 rest on speech readings.
 
 ## Party history
@@ -33,13 +33,14 @@ Party spells, as the source dates them: REDE (1 January 2019 to 13 December 2021
 
 Recorded positions (14): “Não” 7, “Sim” 7.
 By area (every vote): abortion: “Não” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 3, “Não” 1; marriage and family: “Não” 2; gambling and betting: “Não” 4.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Dec 2026 | Não | PT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
-| 24 Mar 2026 | Sim | PT (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Mar 2026 | Sim | PT (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Não | PT (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | PT (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | Não | PT (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |

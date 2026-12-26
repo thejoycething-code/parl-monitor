@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 3 February 2015, last 7 April 2026); PSB (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PP (first 3 February 2015, last 7 April 2026); PSB (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (116)
 
 Recorded positions (116): “Sim” 60, “Não” 56.
 By area (every vote): abortion: “Não” 13, “Sim” 13; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 4; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 67, free vote 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 14, against us 3 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +66,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Minas e Energia**: attended 11 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 11 of 36 sitting(s), 2026-03-19 to 2026-12-10.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Minas e Energia**: attended 12 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 13 of 39 sitting(s), 2026-03-19 to 2026-12-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

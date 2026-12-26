@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 16 December 2026).
+- Recorded at votes in the store: PRB (first 12 February 2019, last 14 August 2019); REPUBLICANOS (first 20 August 2019, last 21 December 2026).
 
 ## Votes on our ground (100)
 
 Recorded positions (100): “Sim” 55, “Não” 45.
 By area (every vote): abortion: “Sim” 15, “Não” 6; sex-based rights: “Não” 3, “Sim” 1; parental rights and education: “Não” 11, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 17, “Não” 10; marriage and family: “Não” 9, “Sim” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 18 vote(s): followed 18.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 15, against us 3 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -54,7 +54,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
 80 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -83,12 +83,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 38 of 67 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Saúde**: attended 26 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 20 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
-- **Comissão de Comunicação**: attended 26 of 26 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 25 sitting(s) as a substitute (Suplente), 2026-03-17 to 2026-12-08.
+- **Comissão de Saúde**: attended 27 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 22 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
+- **Comissão de Comunicação**: attended 26 of 27 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 26 sitting(s) as a substitute (Suplente), 2026-03-17 to 2026-12-21.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 15 of 15 sitting(s), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão de Desenvolvimento Econômico**: attended 5 sitting(s) (not a member), 2026-10-28 to 2026-12-02.

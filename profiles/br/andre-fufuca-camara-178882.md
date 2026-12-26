@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PEN (first 3 February 2015, last 10 March 2016); PP (first 17 March 2016, last 16 December 2026).
+- Recorded at votes in the store: PEN (first 3 February 2015, last 10 March 2016); PP (first 17 March 2016, last 21 December 2026).
 
 ## Votes on our ground (58)
 
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 62 of 72 sitting(s), 2026-04-07 to 2026-12-11.
-- **Comissão do Esporte**: attended 4 of 26 sitting(s), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 66 of 77 sitting(s), 2026-04-07 to 2026-12-21.
+- **Comissão do Esporte**: attended 5 of 28 sitting(s), 2026-04-28 to 2026-12-17.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

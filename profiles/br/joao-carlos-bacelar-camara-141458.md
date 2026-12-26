@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 23 February 2010, last 21 May 2019); PL (first 22 May 2019, last 16 December 2026).
+- Recorded at votes in the store: PR (first 23 February 2010, last 21 May 2019); PL (first 22 May 2019, last 21 December 2026).
 
 ## Votes on our ground (73)
 
 Recorded positions (73): “Sim” 47, “Não” 26.
 By area (every vote): abortion: “Sim” 11, “Não” 8; parental rights and education: “Sim” 5, “Não” 3; free speech and civil liberties: “Sim” 2, “Não” 1; religious freedom: “Sim” 15, “Não” 2; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Sim” 3; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 49, differed 15, free vote 8.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 81 of 92 sitting(s), 2026-02-03 to 2026-12-11.
-- **Comissão de Minas e Energia**: attended 11 of 43 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 86 of 97 sitting(s), 2026-02-03 to 2026-12-21.
+- **Comissão de Minas e Energia**: attended 12 of 44 sitting(s), 2026-02-03 to 2026-12-16.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 29 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-02.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 4 sitting(s), 2026-02-25 to 2026-12-02.
 - **Comissão Mista de Orçamento**: attended 3 sitting(s) (not a member), 2026-08-11 to 2026-11-25.

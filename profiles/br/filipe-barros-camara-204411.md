@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 13 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); PL (first 5 April 2022, last 16 December 2026).
+- Recorded at votes in the store: PSL (first 13 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 31 March 2022); PL (first 5 April 2022, last 21 December 2026).
 
 ## Votes on our ground (112)
 
 Recorded positions (112): “Sim” 56, “Não” 50, “Abstenção” 6.
 By area (every vote): abortion: “Não” 14, “Sim” 14; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 5, “Não” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 21, “Não” 13; marriage and family: “Não” 12, “Sim” 8; gambling and betting: “Abstenção” 6, “Sim” 6, “Não” 5; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 108 vote(s): followed 91, differed 14, free vote 3.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -81,7 +81,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 81 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 85 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 15 of 35 sitting(s), 2026-02-03 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

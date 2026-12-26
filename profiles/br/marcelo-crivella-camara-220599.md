@@ -18,14 +18,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (48)
 
 Recorded positions (48): “Sim” 33, “Não” 14, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 10, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4, “Abstenção” 1, “Não” 1; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 9, “Não” 3; marriage and family: “Sim” 2; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 9, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -73,10 +73,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 3 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 28 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 6 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 3 of 64 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 30 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 7 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 16 of 35 sitting(s), 2026-02-03 to 2026-12-09.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 sitting(s) (not a member), 2026-02-25 to 2026-11-04.
 - **Comissão de Trabalho**: attended 2 sitting(s) (not a member), 2026-11-18 to 2026-11-18.

@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 2 March 2010, last 21 May 2019); PL (first 28 May 2019, last 8 November 2023); PP (first 21 November 2023, last 16 December 2026).
+- Recorded at votes in the store: PR (first 2 March 2010, last 21 May 2019); PL (first 28 May 2019, last 8 November 2023); PP (first 21 November 2023, last 21 December 2026).
 
 ## Votes on our ground (110)
 
 Recorded positions (110): “Sim” 65, “Não” 45.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 12, “Não” 8; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 23, “Não” 10; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 11, “Sim” 10; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 61, differed 6, free vote 12.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 17, against us 0 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +45,7 @@ The latest 20:
 | 28 May 2026 | Sim | PP (at the vote) | [Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1; Total: 472.; on: PEC 5/2023: Acrescenta § 4º-A ao art. 150 da Constituição Federal,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351506) · **watched** · bill's areas · their vote meant: to agree the procedural motion (“Aprovada a preferência. Sim: 467; Não: 4; Abstenção: 1…”) on PEC 5/2023 (Extends tax immunity for religious organisations (art. 150 of the Constitution)): the handling, not the substance (by rule, from the vote's wording and the bill) | religious freedom, tier 2 |
 | 16 Mar 2026 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 12 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PP (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -94,10 +94,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 19 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 27 of 33 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Administração e Serviço Público**: attended 20 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-23.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 20 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Administração e Serviço Público**: attended 21 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-15.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 28 of 34 sitting(s), 2026-02-04 to 2026-12-17.
 - **Comissão Mista de Orçamento**: attended 14 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-10-28 to 2026-10-28.
 - **Comissão de Finanças e Tributação**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

@@ -29,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (84): “Sim” 46, “Não” 38.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 6; free speech and civil liberties: “Não” 1; religious freedom: “Sim” 15, “Não” 6; marriage and family: “Não” 10, “Sim” 8; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 66, differed 6, free vote 9.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 17, against us 0 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 19, against us 0 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 3 Mar 2026 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas · party line: Sim | drug decriminalisation, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 16 Oct 2024 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
 | 27 Feb 2024 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 237; não: 171; abstenção: 3; total: 411.; on: PL 5996/2023: Altera a Lei no 9.394, de 20 de dezembro de 1996…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412941) · bill's areas · party line: Não | parental rights and education, tier 2 |
@@ -80,15 +80,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 13 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 8 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 12 of 31 sitting(s), 2026-03-04 to 2026-12-09.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 13 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 8 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 12 of 32 sitting(s), 2026-03-04 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 8 of 18 sitting(s), 2026-06-16 to 2026-12-09.
-- **Comissão de Viação e Transportes**: attended 2 of 11 sitting(s), 2026-11-04 to 2026-12-09.
+- **Comissão de Viação e Transportes**: attended 2 of 12 sitting(s), 2026-11-04 to 2026-12-16.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 of 6 sitting(s), 2026-03-03 to 2026-07-02.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 0 of 5 sitting(s), 2026-04-09 to 2026-11-24.
-- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 of 4 sitting(s), 2026-04-29 to 2026-05-26.
+- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 of 5 sitting(s), 2026-04-29 to 2026-12-15.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-04-08 to 2026-06-10.
 - **Comissão de Desenvolvimento Econômico**: attended 2 sitting(s) (not a member), 2026-04-08 to 2026-04-29.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

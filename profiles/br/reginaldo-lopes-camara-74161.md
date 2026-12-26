@@ -17,7 +17,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; neutral (spoke, no stance)).
-- parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
+- parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (2 items)).
 - religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - sex-based rights (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; neutral (spoke, no stance)).
@@ -32,7 +32,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (93): “Sim” 54, “Não” 37, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 19, “Não” 10; sex-based rights: “Sim” 1; parental rights and education: “Não” 5, “Sim” 4, “Obstrução” 2; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 15, “Não” 9; marriage and family: “Sim” 5, “Não” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 93 vote(s): followed 89, differed 1, free vote 3.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 1, against us 10 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 2, against us 11 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PT (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PT (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | abortion, tier 2 |
 | 8 Oct 2025 | Não | PT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line (Fdr PT-PCdoB-PV): Não | gambling and betting, tier 2 |
 | 26 Nov 2024 | Sim | PT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 357; Não: 56; Abstenção: 1; Total: 414.; on: PL 3821/2024: Altera o Decreto-Le…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461213) · bill's areas · party line (Fdr PT-PCdoB-PV): Sim | free speech and civil liberties, prostitution and trafficking, tier 2 |
@@ -84,15 +84,15 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 12 of 67 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 21 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 23 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 of 39 sitting(s), 2026-02-03 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 of 6 sitting(s), 2026-03-03 to 2026-07-02.
-- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 2 of 5 sitting(s), 2026-03-04 to 2026-05-26.
+- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 3 of 6 sitting(s), 2026-03-04 to 2026-12-15.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-15.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-06-17.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 0 of 1 sitting(s), 2026-06-17 to 2026-06-17.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-05-13 to 2026-05-13.

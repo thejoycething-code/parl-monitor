@@ -15,8 +15,8 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; conflicting (1 item point the other way)).
-- drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 months ago; consistent (5 items)).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 months ago; conflicting (1 item point the other way)).
+- drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 months ago; consistent (5 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (8 items)).
 - gambling and betting (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 months ago; consistent (10 items)).
 - marriage and family (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
@@ -28,14 +28,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 12 April 2022); PL (first 18 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 16 December 2026).
+- Recorded at votes in the store: SOLIDARIEDADE (first 12 February 2019, last 12 April 2022); PL (first 18 April 2022, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 21 December 2026).
 
 ## Votes on our ground (94)
 
 Recorded positions (94): “Sim” 55, “Não” 39.
 By area (every vote): abortion: “Sim” 14, “Não” 9; sex-based rights: “Não” 4; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Não” 3, “Sim” 2; religious freedom: “Sim” 21, “Não” 10; marriage and family: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 5; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 39 vote(s): followed 36, differed 1, free vote 2.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 17, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Não | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
@@ -91,9 +91,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 50 sitting(s), 2026-05-06 to 2026-12-10.
-- **Comissão de Desenvolvimento Urbano**: attended 7 of 23 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 4 of 51 sitting(s), 2026-05-06 to 2026-12-16.
+- **Comissão de Desenvolvimento Urbano**: attended 7 of 24 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-16.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 13 sitting(s) (not a member), 2026-02-24 to 2026-09-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 of 11 sitting(s), 2026-08-12 to 2026-12-08.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 5 sitting(s) (not a member), 2026-03-11 to 2026-12-02.

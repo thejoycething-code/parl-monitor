@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (64): “Não” 34, “Sim” 30.
 By area (every vote): abortion: “Não” 10, “Sim” 8; sex-based rights: “Não” 2; parental rights and education: “Sim” 4, “Não” 1; religious freedom: “Sim” 11, “Não” 10; marriage and family: “Não” 7, “Sim” 4; gambling and betting: “Não” 5, “Sim” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 14 vote(s): followed 14.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +34,7 @@ The latest 20:
 |---|---|---|---|---|
 | 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 238; não:100; total: 338.; on: MPV 1116/2022: Institui o Programa Emprega + Mulheres e Jovens e altera a Lei nº 11.77…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
 | 30 Aug 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Medida Provisória nº 1.116 de 2022, na forma do Projeto de Lei de Conversão, ressalvados os destaques. Sim: 395; não: 7; total:…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2321689) · bill's areas | abortion, marriage and family, tier 2 |
-| 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
+| 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas | parental rights and education, tier 2 |
 | 11 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 334; não: 17; abstenção: 1; total: 352.; on: PL 4188/2020: Dispõe sobre as Gar…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259975) · bill's areas | religious freedom, tier 2 |
 | 4 May 2022 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; não: 32; abstenção: 1; total: 391.; on: PL 4606/2019: Veda qualquer alter…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216376) · bill's areas | religious freedom, tier 2 |

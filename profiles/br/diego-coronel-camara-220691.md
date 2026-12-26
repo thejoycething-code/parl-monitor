@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 March 2023, last 24 March 2026); REPUBLICANOS (first 25 March 2026, last 16 December 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 24 March 2026); REPUBLICANOS (first 25 March 2026, last 21 December 2026).
 
 ## Votes on our ground (46)
 
 Recorded positions (46): “Sim” 33, “Não” 13.
 By area (every vote): abortion: “Sim” 9, “Não” 2; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 4; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 10, “Não” 1; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 1 vote(s): followed 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,11 +80,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Minas e Energia**: attended 9 of 43 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 7 of 37 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 12 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Finanças e Tributação**: attended 2 of 30 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-10.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Minas e Energia**: attended 10 of 44 sitting(s), 2026-02-03 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 8 of 40 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 2 of 33 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 12 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-21.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

@@ -97,7 +97,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 12 of 91 sitting(s), 2026-02-09 to 2026-12-11.
+- **Plenary**: present at 12 of 96 sitting(s), 2026-02-09 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

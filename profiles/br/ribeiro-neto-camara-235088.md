@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 49 of 91 sitting(s), 2026-02-09 to 2026-12-11.
+- **Plenary**: present at 49 of 96 sitting(s), 2026-02-09 to 2026-12-21.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 31 sitting(s) (not a member), 2026-02-10 to 2026-05-27.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 11 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 3 sitting(s) (not a member), 2026-03-10 to 2026-06-02.

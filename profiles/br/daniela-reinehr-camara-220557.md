@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PL (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (35)
 
@@ -77,18 +77,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 16 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Turismo**: attended 38 of 38 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 89 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 16 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Turismo**: attended 40 of 41 sitting(s), 2026-02-04 to 2026-12-17.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 22 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 27 of 30 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 22 of 26 sitting(s), 2026-03-03 to 2026-12-08.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 27 of 31 sitting(s), 2026-03-18 to 2026-12-17.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 22 of 27 sitting(s), 2026-03-03 to 2026-12-21.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 15 of 15 sitting(s), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 4 sitting(s) (not a member), 2026-11-10 to 2026-12-08.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 3 of 3 sitting(s), 2026-03-04 to 2026-12-15.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 of 3 sitting(s) as a substitute (Suplente), 2026-07-01 to 2026-07-08.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 2 sitting(s), 2026-03-04 to 2026-07-14.
 - 6 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

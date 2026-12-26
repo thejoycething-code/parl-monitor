@@ -26,13 +26,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 Recorded positions (2): “Sim” 2.
 By area (every vote): free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Dec 2026 | Sim | REPUBLICANOS (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
-| 24 Mar 2026 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Mar 2026 | Sim | REPUBLICANOS (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 2 |
 
 ## Notes
 

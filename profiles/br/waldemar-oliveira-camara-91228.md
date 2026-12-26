@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: AVANTE (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (51)
 
 Recorded positions (51): “Sim” 30, “Não” 21.
 By area (every vote): abortion: “Sim” 8, “Não” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 5, “Não” 1; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 7, “Não” 4; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 2; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 5, against us 6 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 6, against us 6 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -92,10 +92,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 52 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Administração e Serviço Público**: attended 21 sitting(s) (not a member), 2026-02-04 to 2026-11-23.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 55 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão de Administração e Serviço Público**: attended 22 sitting(s) (not a member), 2026-02-04 to 2026-12-15.
 - **Comissão Mista de Orçamento**: attended 0 of 1 sitting(s), 2026-12-09 to 2026-12-09.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-12-15 to 2026-12-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 16 December 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 8 April 2026); REPUBLICANOS (first 15 April 2026, last 21 December 2026).
 
 ## Votes on our ground (31)
 
 Recorded positions (31): “Sim” 21, “Não” 10.
 By area (every vote): abortion: “Sim” 5, “Não” 1; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 5, “Não” 1; marriage and family: “Sim” 1; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 6, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,7 +46,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 28 May 2025 | Não | MDB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
 | 28 May 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 264; Não: 110; Abstenção: 1; Total: 375.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -92,10 +92,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 17 of 61 sitting(s), 2026-04-25 to 2026-12-10.
-- **Comissão de Saúde**: attended 17 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 12 of 30 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-10.
+- **Plenary**: present at 92 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 62 sitting(s), 2026-04-25 to 2026-12-16.
+- **Comissão de Saúde**: attended 18 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 14 of 33 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 6 of 17 sitting(s) as a substitute (Suplente), 2026-06-23 to 2026-12-09.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 4 sitting(s) (not a member), 2026-11-11 to 2026-12-07.
 - **Comissão de Fiscalização Financeira e Controle**: attended 4 sitting(s) (not a member), 2026-08-12 to 2026-11-18.

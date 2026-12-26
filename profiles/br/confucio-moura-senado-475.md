@@ -17,8 +17,8 @@ Party spells, as the source dates them: MDB (1 February 1999 to now).
 
 ## 5CA placement
 
-- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
-- prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; neutral (spoke, no stance)).
+- parental rights and education (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; neutral (spoke, no stance)).
+- prostitution and trafficking (Senado): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; neutral (spoke, no stance)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 2 rest on speech readings.
 
 ## Party history
@@ -29,13 +29,14 @@ Party spells, as the source dates them: MDB (1 February 1999 to now).
 
 Recorded positions (13): “Não” 6, “Sim” 5, “NCom” 1, “P-NRV” 1.
 By area (every vote): abortion: “Não” 2; sex-based rights: “Sim” 1; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 2, “NCom” 1; marriage and family: “Não” 2; gambling and betting: “Não” 3, “P-NRV” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 16 Dec 2026 | NCom | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 45, de 2026, nos termos dos pareceres.; on: PLP 45/2026: Altera o art. 51 da Lei Compleme…](https://www25.senado.leg.br/web/atividade/materias/-/materia/172921) · bill's areas | religious freedom, tier 2 |
-| 24 Mar 2026 | Sim | MDB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas | free speech and civil liberties, religious freedom, tier 2 |
+| 24 Mar 2026 | Sim | MDB (at the vote) | [Votação nominal da Emenda nº 8 (Substitutivo) ao Projeto de Lei nº 896, de 2023, nos termos do parecer, ressalvado o destaque.; on: PL 896/…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612930) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, religious freedom, tier 2 |
 | 17 Dec 2025 | Não | MDB (at the vote) | [Votação nominal do Requerimento nº 857, de 2024, que solicita urgência para o Projeto de Lei nº 2.234, de 2022.; on: PL 2234/2022: Revoga o…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
 | 22 May 2024 | Sim | MDB (at the vote) | [Votação nominal do Projeto de Lei Complementar nº 150, de 2021, nos termos dos pareceres.; on: PLP 150/2021: Altera a Lei Complementar nº 7…](https://www25.senado.leg.br/web/atividade/materias/-/materia/150077) · bill's areas | sex-based rights, tier 2 |
 | 12 Dec 2023 | P-NRV | MDB (at the vote) | [Votação nominal da Emenda nº 157 ao Projeto de Lei nº 3.626, de 2023, destacada.; on: PL 3626/2023: Altera a Medida Provisória nº 2.158-35,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374400) · bill's areas | gambling and betting, tier 2 |

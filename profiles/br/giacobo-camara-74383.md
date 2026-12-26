@@ -4,12 +4,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PSD; latest seen in the member list
 - **Constituency or region:** PR
-- **Status:** not on the source's current list
+- **Status:** sitting, on the source's current list
 - **Source id:** `camara-74383`
 
 ## Length of service
 
-- **Periods:** 16 November 2026 to ? (Câmara dos Deputados; legislature 57; PSD); 1 February 2003 to 5 May 2026 (Câmara dos Deputados; legislature 52, 53, 54, 55, 56, 57; PPS / PR / PL)
+- **Serving since:** 24 December 2026 (Câmara dos Deputados; legislature 57; PSD; the current unbroken run of periods, as the source dates them)
+- **Earlier periods:** 16 November 2026 to 23 November 2026 (legislature 57; PSD); 1 February 2003 to 5 May 2026 (legislature 52, 53, 54, 55, 56, 57; PPS / PR / PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -28,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (82): “Sim” 41, “Não” 39, “Artigo 17” 1, “Obstrução” 1.
 By area (every vote): abortion: “Não” 11, “Sim” 8, “Artigo 17” 1; sex-based rights: “Não” 2; parental rights and education: “Não” 4, “Sim” 4; free speech and civil liberties: “Não” 1, “Obstrução” 1; religious freedom: “Sim” 12, “Não” 7; marriage and family: “Não” 8, “Sim” 7; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 10, “Não” 6.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 78 vote(s): followed 65, differed 2, free vote 10, other 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +38,7 @@ The latest 20:
 | 17 Mar 2026 | Obstrução | PL (at the vote) | [Rejeitado o Requerimento. Sim: 97; Não: 258; Abstenção: 3; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repressão ao “golpe do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PL (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 26 Nov 2024 | Sim | PL (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas · party line: Sim | parental rights and education, tier 2 |
@@ -53,7 +54,7 @@ The latest 20:
 | 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 5. Sim: 99; não: 229; total: 328.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 5 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PL (at the vote) | [Rejeitada a Emenda de Plenário n° 12. Sim: 96; não: 197; total: 293.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 12 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Sim | PL (at the vote) | [Mantido o texto. Sim: 206; não: 89; total: 295.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to keep the challenged part of PL 1338/2022 (Home education (educação domiciliar)) as drafted (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 18 May 2022 | Sim | PL (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
+| 18 May 2022 | Sim | PL (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
 
 62 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -63,9 +64,26 @@ The latest 20:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
+## Declared interests (8)
+
+| Category | Interest | Function | Paid | Period |
+|---|---|---|---|---|
+| Ações (inclusive as provenientes de linha telefônica) | 4.999 AÇÕES DA EMPRESA BIKANER EMPREENDIMENTOS E PARTICIPAÇÕES S/A |  | R$ 499,90 |  |
+| Apartamento | APTO RESIDENCIAL 201, EDIFICO GEMINNI, CASCAVEL |  | R$ 92.000,00 |  |
+| Depósito bancário em conta corrente no país | DISPONIBILIDADE EM CAIXA |  | R$ 730.606,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAIS DA EMPRESA TARTARI GIACOBO LTDA |  | R$ 139.604,70 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA EMPREENDIMENTOS AUTOMOTIVOS GIACOBO LTDA |  | R$ 20.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA GIACOBO CIA LTDA |  | R$ 1.485.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL DA EMPRESA GII - LOCADORA DE VEICULOS LTDA |  | R$ 120.000,00 |  |
+| Quotas ou quinhões de capital | QUOTAS DE CAPITAL EMPRESA F.L. GIACOBO COMERCIO DE VEICULOS EIRELI |  | R$ 94.000,00 |  |
+
+Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
+
+The register's own words; nothing here is a judgement of the interest.
+
 ## Attendance
 
-- **Plenary**: present at 25 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 25 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

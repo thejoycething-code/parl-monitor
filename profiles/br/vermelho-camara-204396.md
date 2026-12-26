@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 12 February 2019, last 31 March 2022); PL (first 5 April 2022, last 16 December 2026); PP (first 28 April 2025, last 15 April 2026).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 31 March 2022); PL (first 5 April 2022, last 21 December 2026); PP (first 28 April 2025, last 15 April 2026).
 
 ## Votes on our ground (88)
 
 Recorded positions (88): “Sim” 49, “Não” 39.
 By area (every vote): abortion: “Sim” 11, “Não” 8; sex-based rights: “Não” 3, “Sim” 1; parental rights and education: “Sim” 9, “Não” 6; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 13, “Não” 8; marriage and family: “Não” 9, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 4; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 81 vote(s): followed 71, differed 3, free vote 7.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,14 +86,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 11 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 18 of 36 sitting(s), 2026-03-19 to 2026-12-10.
-- **Comissão de Turismo**: attended 5 of 31 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 88 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 11 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 18 of 39 sitting(s), 2026-03-19 to 2026-12-16.
+- **Comissão de Turismo**: attended 7 of 34 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-17.
 - **Comissão Mista de Orçamento**: attended 6 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 4 sitting(s) (not a member), 2026-04-29 to 2026-12-15.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-12-02.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-04-29 to 2026-12-02.
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-11-18 to 2026-11-18.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.
 - **Comissão de Minas e Energia**: attended 1 sitting(s) (not a member), 2026-02-03 to 2026-02-03.

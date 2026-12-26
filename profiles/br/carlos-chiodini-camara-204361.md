@@ -29,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (89): “Sim” 47, “Não” 42.
 By area (every vote): abortion: “Não” 11, “Sim” 10; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 6, “Sim” 4; free speech and civil liberties: “Sim” 3, “Não” 1; religious freedom: “Sim” 19, “Não” 8; marriage and family: “Não” 8, “Sim” 4; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 57 vote(s): followed 52, free vote 5.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 12, against us 1 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +84,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 82 of 92 sitting(s), 2026-02-03 to 2026-12-11.
+- **Plenary**: present at 87 of 97 sitting(s), 2026-02-03 to 2026-12-21.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 3 of 22 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

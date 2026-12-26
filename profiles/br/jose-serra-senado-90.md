@@ -9,7 +9,7 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -25,6 +25,7 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 Recorded positions (9): “Sim” 3, “Não” 2, “P-NRV” 2, “Abstenção” 1, “LS” 1.
 By area (every vote): abortion: “Não” 1; free speech and civil liberties: “Abstenção” 1, “Não” 1, “P-NRV” 1; religious freedom: “P-NRV” 1, “Sim” 1; marriage and family: “Sim” 2, “Não” 1; prostitution and trafficking: “LS” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -37,8 +38,8 @@ Every vote:
 | 4 Dec 2019 | Sim | PSDB (at the vote) | [Permite a prorrogação, por até 15 anos, das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais vinculados ao ICMS e de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193564) · their vote meant: voting Sim meant approving the bill letting tax exemptions for religious temples and charities be extended by up to 15 years (read by the free session judge) | religious freedom, tier 1 |
 | 19 Apr 2017 | LS | PSDB (at the vote) | [Votação que torna inelegível agente público denunciado por envolvimento com prostituição infantil.; on: SF PLS 209/2008: Altera a Lei nº 64…](https://www25.senado.leg.br/web/atividade/materias/-/materia/85326) | prostitution and trafficking, tier 1 |
 | 22 Mar 2016 | P-NRV | PSDB (at the vote) | [Votação nominal da PEC 133/2015, em segundo turno - Altera a Constituição Federal para estabelecer que o IPTU não incide sobre templos de q…](https://www25.senado.leg.br/web/atividade/materias/-/materia/123551) | religious freedom, tier 1 |
-| 9 Dec 2015 | Sim | PSDB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
-| 9 Dec 2015 | Sim | PSDB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PSDB (at the vote) | [Votação Nominal da PEC 99/2015 (2º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 9 Dec 2015 | Sim | PSDB (at the vote) | [Votação Nominal da PEC 99/2015 (1º turno) que altera o inciso XVIII do art. 7º da Constituição Federal, para dispor sobre a licença-materni…](https://www25.senado.leg.br/web/atividade/materias/-/materia/122324) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 ## Notes
 

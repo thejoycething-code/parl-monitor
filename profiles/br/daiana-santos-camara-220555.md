@@ -14,7 +14,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; thin (only 1 evidence item on record)).
+- abortion (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (2 items)).
 - marriage and family (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 21 months ago; consistent (2 items)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; consistent (3 items)).
@@ -24,7 +24,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PCdoB (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (47)
 
@@ -81,16 +81,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 33 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 33 of 64 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 45 of 57 sitting(s), 2026-02-10 to 2026-12-16.
 - **Comissão de Trabalho**: attended 22 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 19 of 23 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 10 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 2 of 8 sitting(s), 2026-02-10 to 2026-06-25.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 1 of 7 sitting(s), 2026-06-01 to 2026-12-09.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 0 of 2 sitting(s), 2026-03-04 to 2026-07-14.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-06.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 3 sitting(s), 2026-03-04 to 2026-12-15.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 3 sitting(s) (not a member), 2026-05-06 to 2026-12-15.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 1 sitting(s) (not a member), 2026-12-09 to 2026-12-09.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 1 sitting(s) (not a member), 2026-06-03 to 2026-06-03.
 - 2 more body(ies) in the store.

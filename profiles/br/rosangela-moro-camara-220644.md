@@ -24,7 +24,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 25 March 2026); PL (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 25 March 2026); PL (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (39)
 
@@ -99,8 +99,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 13 of 46 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-09.
+- **Plenary**: present at 92 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 13 of 48 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-16.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 9 sitting(s) (not a member), 2026-04-08 to 2026-08-12.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

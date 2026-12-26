@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 3 February 2015, last 16 December 2026).
+- Recorded at votes in the store: PSB (first 3 February 2015, last 21 December 2026).
 
 ## Votes on our ground (104)
 
 Recorded positions (104): “Sim” 56, “Não” 46, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Sim” 1; parental rights and education: “Não” 4, “Obstrução” 1, “Sim” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 21, “Não” 10, “Obstrução” 1; marriage and family: “Sim” 11, “Não” 9; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 5; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 71 vote(s): followed 44, differed 22, free vote 5.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 8, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 8, against us 3 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,12 +68,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Turismo**: attended 19 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Desenvolvimento Econômico**: attended 19 of 33 sitting(s), 2026-04-08 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 20 of 22 sitting(s), 2026-06-10 to 2026-12-09.
-- **Comissão de Cultura**: attended 10 of 15 sitting(s), 2026-11-04 to 2026-12-09.
-- **Comissão de Defesa do Consumidor**: attended 9 of 15 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Turismo**: attended 21 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Desenvolvimento Econômico**: attended 20 of 37 sitting(s), 2026-04-08 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 23 of 25 sitting(s), 2026-06-10 to 2026-12-16.
+- **Comissão de Cultura**: attended 10 of 16 sitting(s), 2026-11-04 to 2026-12-16.
+- **Comissão de Defesa do Consumidor**: attended 10 of 16 sitting(s) as a substitute (Suplente), 2026-06-10 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

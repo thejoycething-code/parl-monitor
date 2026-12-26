@@ -4,13 +4,12 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - **Party:** PL; latest seen in the member list
 - **Constituency or region:** PR
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `camara-225846`
 
 ## Length of service
 
-- **Serving since:** 23 November 2026 (Câmara dos Deputados; legislature 57; PL; the current unbroken run of periods, as the source dates them)
-- **Earlier periods:** 5 May 2026 to 16 November 2026 (legislature 57; PL)
+- **Periods:** 23 November 2026 to ? (Câmara dos Deputados; legislature 57; PL); 5 May 2026 to 16 November 2026 (Câmara dos Deputados; legislature 57; PL)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
@@ -20,7 +19,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 13 May 2026, last 16 December 2026).
+- Recorded at votes in the store: PL (first 13 May 2026, last 21 December 2026).
 
 ## Votes on our ground (9)
 
@@ -49,21 +48,9 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (3)
-
-| Category | Interest | Function | Paid | Period |
-|---|---|---|---|---|
-| Casa | CASA EM ALVENARIA EM PONTAL DO ´PARANÁ-PR |  | R$ 224.000,00 |  |
-| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | AUTOMOVEL CHEVROLET COBAL 1.4 LTZ BRANCA ANO 2015 |  | R$ 17.077,58 |  |
-| Veículo automotor terrestre: caminhão, automóvel, moto, etc. | VEÍCULO MARCA TOYOTA MODELO HILUX SW4 |  | R$ 59.000,00 |  |
-
-Assets the member declared to the Tribunal Superior Eleitoral as a candidate in the 2022 general election (Lei 9.504/97), the TSE's open data; an asset described as held with a spouse is never stored; [the source's page](https://cdn.tse.jus.br/estatistica/sead/odsele/bem_candidato/bem_candidato_2022.zip).
-
-The register's own words; nothing here is a judgement of the interest.
-
 ## Attendance
 
-- **Plenary**: present at 57 of 60 sitting(s), 2026-05-05 to 2026-12-11.
+- **Plenary**: present at 62 of 65 sitting(s), 2026-05-05 to 2026-12-21.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 7 sitting(s) (not a member), 2026-06-17 to 2026-12-09.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 4 sitting(s) (not a member), 2026-08-12 to 2026-12-08.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-09-01.

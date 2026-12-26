@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 12 February 2019, last 18 March 2026); PL (first 11 December 2019, last 16 December 2026).
+- Recorded at votes in the store: PSD (first 12 February 2019, last 18 March 2026); PL (first 11 December 2019, last 21 December 2026).
 
 ## Votes on our ground (112)
 
 Recorded positions (112): “Sim” 59, “Não” 53.
 By area (every vote): abortion: “Sim” 15, “Não” 13; sex-based rights: “Não” 3; parental rights and education: “Não” 10, “Sim” 9; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 20, “Não” 12; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 85 vote(s): followed 74, differed 7, free vote 4.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 18, against us 1 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 20, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSD (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PSD (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 92 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -83,9 +83,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Viação e Transportes**: attended 28 of 56 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Comunicação**: attended 25 of 26 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 91 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Viação e Transportes**: attended 29 of 57 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Comunicação**: attended 27 of 27 sitting(s), 2026-02-04 to 2026-12-16.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 12 sitting(s) (not a member), 2026-02-10 to 2026-04-15.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-03-24 to 2026-03-24.
 - **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.

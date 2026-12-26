@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -42,7 +42,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 42 of 74 sitting(s), 2026-03-25 to 2026-12-11.
+- **Plenary**: present at 42 of 79 sitting(s), 2026-03-25 to 2026-12-21.
 - **Comissão de Minas e Energia**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-07-08.
 - **Comissão de Viação e Transportes**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 

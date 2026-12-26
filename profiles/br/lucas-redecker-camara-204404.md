@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 7 April 2026); PSD (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 7 April 2026); PSD (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (120)
 
 Recorded positions (120): “Sim” 66, “Não” 54.
 By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Não” 3, “Sim” 3; parental rights and education: “Sim” 7, “Não” 6; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 22, “Não” 8; marriage and family: “Não” 14, “Sim” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 66 vote(s): followed 62, differed 4.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 13, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PSDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PSDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | PSDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 100 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -93,14 +93,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 34 of 37 sitting(s), 2026-04-22 to 2026-12-09.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 37 of 40 sitting(s), 2026-04-22 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 31 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 8 sitting(s) (not a member), 2026-03-18 to 2026-06-10.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 1 of 7 sitting(s), 2026-06-01 to 2026-12-09.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s) as a substitute (Suplente), 2026-03-03 to 2026-07-02.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s), 2026-03-04 to 2026-07-14.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 3 of 3 sitting(s), 2026-03-04 to 2026-12-15.
 - **Comissão de Viação e Transportes**: attended 1 sitting(s) (not a member), 2026-04-07 to 2026-04-07.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

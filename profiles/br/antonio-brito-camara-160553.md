@@ -29,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (78): “Sim” 50, “Não” 28.
 By area (every vote): abortion: “Sim” 10, “Não” 5; sex-based rights: “Não” 1; parental rights and education: “Não” 5, “Sim” 4; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 23, “Não” 5; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 49 vote(s): followed 48, differed 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -95,7 +95,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose**: attended 2 of 2 sitting(s), 2026-12-16 to 2026-12-21.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

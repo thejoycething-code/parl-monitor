@@ -27,14 +27,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 3 February 2015, last 21 March 2016); DEM (first 22 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 16 December 2026).
+- Recorded at votes in the store: PSD (first 3 February 2015, last 21 March 2016); DEM (first 22 March 2016, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 March 2022); PL (first 22 March 2022, last 21 December 2026).
 
 ## Votes on our ground (99)
 
 Recorded positions (99): “Sim” 55, “Não” 44.
 By area (every vote): abortion: “Sim” 14, “Não” 6; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Sim” 15, “Não” 8; marriage and family: “Não” 7, “Sim” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 8, “Não” 6; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 92 vote(s): followed 73, differed 13, free vote 6.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 19, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 20, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 81 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 2 sitting(s) (not a member), 2026-07-01 to 2026-08-12.
 - **Conselho de Ética e Decoro Parlamentar**: attended 2 sitting(s) (not a member), 2026-02-03 to 2026-05-05.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

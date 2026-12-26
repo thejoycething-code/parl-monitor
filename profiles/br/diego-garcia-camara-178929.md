@@ -24,14 +24,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PHS (first 3 February 2015, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PHS (first 3 February 2015, last 28 February 2018); S.PART. (first 13 March 2018, last 21 March 2018); PODE (first 27 March 2018, last 24 February 2022); REPUBLICANOS (first 7 July 2021, last 28 April 2026); UNIÃO (first 29 April 2026, last 21 December 2026).
 
 ## Votes on our ground (140)
 
 Recorded positions (140): “Sim” 75, “Não” 65.
 By area (every vote): abortion: “Sim” 17, “Não” 16; sex-based rights: “Não” 3, “Sim” 3; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 19, “Não” 12; marriage and family: “Sim” 11, “Não” 10; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 7; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 24 vote(s): followed 20, differed 4.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 22, against us 0 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 24, against us 0 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +55,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | REPUBLICANOS (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | REPUBLICANOS (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | REPUBLICANOS (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
 120 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -80,19 +80,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 30 of 67 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Cultura**: attended 26 of 46 sitting(s), 2026-03-04 to 2026-12-09.
-- **Comissão de Saúde**: attended 21 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 32 of 37 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-09.
-- **Comissão do Esporte**: attended 15 of 24 sitting(s) as a substitute (Suplente), 2026-04-30 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 21 sitting(s) (not a member), 2026-03-11 to 2026-12-02.
+- **Comissão de Cultura**: attended 26 of 47 sitting(s), 2026-03-04 to 2026-12-16.
+- **Comissão de Saúde**: attended 21 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 34 of 40 sitting(s) as a substitute (Suplente), 2026-04-22 to 2026-12-16.
+- **Comissão do Esporte**: attended 15 of 26 sitting(s) as a substitute (Suplente), 2026-04-30 to 2026-12-17.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 23 sitting(s) (not a member), 2026-03-11 to 2026-12-18.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 10 of 15 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 9 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
+- **Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose**: attended 1 of 2 sitting(s), 2026-12-16 to 2026-12-21.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 2 sitting(s) (not a member), 2026-05-05 to 2026-05-20.
-- **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 1 sitting(s) (not a member), 2026-04-02 to 2026-04-02.
-- 1 more body(ies) in the store.
+- 2 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

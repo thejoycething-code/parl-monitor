@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -26,7 +26,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (8): “Sim” 7, “Não” 1.
 By area (every vote): abortion: “Não” 1, “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 1; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 8 vote(s): followed 7, free vote 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -34,7 +34,7 @@ Every vote:
 |---|---|---|---|---|
 | 27 Apr 2016 | Não | PR (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Liberado · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting No sought to strike that wording out, so the committee would not be created by this provision (read by the free session judge) | abortion, tier 1 |
 | 21 Oct 2015 | Sim | PR (at the vote) | [Aprovado o Parecer, com Complementação de Voto, mantidos os textos destacados pelas Bancadas do PT (1 de 2), do PSOL, do PSDB, do PT (2 de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565882) · bill's areas · party line: Sim | abortion, tier 2 |
-| 20 Oct 2015 | Sim | PR (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PR (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | PR (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | PR (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
 | 25 Mar 2015 | Sim | PR (at the vote) | [Aprovado o Requerimento. Sim: 202; Não: 173; abstenção: 3; total: 377.; on: PL 34/2015: Altera e acresce dispositivos à Lei nº 11.105, de 2…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Sim | surrogacy and embryology, tier 2 |
@@ -43,7 +43,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 25 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 25 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 1 sitting(s) (not a member), 2026-03-11 to 2026-03-11.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

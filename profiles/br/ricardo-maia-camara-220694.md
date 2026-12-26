@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 11 December 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (35)
 
 Recorded positions (35): “Sim” 22, “Não” 13.
 By area (every vote): abortion: “Sim” 6, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 3, “Não” 2; free speech and civil liberties: “Não” 1, “Sim” 1; religious freedom: “Sim” 4, “Não” 3; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1; gambling and betting: “Não” 4, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
-With us or against us, on the 6 recorded vote(s) with a verdict: with us 3, against us 3 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 4, against us 3 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +47,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approving an urgency request to fast-track the bill suspending CONANDA Resolution 258/2024 on abortion care for girls who are rape victims (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | MDB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -78,16 +78,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 12 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 31 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 12 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 31 of 39 sitting(s), 2026-02-03 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 7 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
 - **Conselho de Ética e Decoro Parlamentar**: attended 14 of 14 sitting(s), 2026-02-03 to 2026-08-11.
 - **Comissão de Fiscalização Financeira e Controle**: attended 9 sitting(s) (not a member), 2026-02-11 to 2026-06-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 6 sitting(s) (not a member), 2026-05-05 to 2026-05-27.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 0 of 4 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 3 sitting(s), 2026-03-04 to 2026-12-15.
 - **Comissão de Finanças e Tributação**: attended 3 sitting(s) (not a member), 2026-05-05 to 2026-12-08.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 1 of 2 sitting(s), 2026-03-04 to 2026-07-14.
 - **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Subcomissão Especial da Segurança Privada e Bombeiros Civis (CSPCCO/SUBSPBC)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 - 2 more body(ies) in the store.

@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 12 February 2019, last 16 December 2026).
+- Recorded at votes in the store: PT (first 12 February 2019, last 21 December 2026).
 
 ## Votes on our ground (105)
 
 Recorded positions (105): “Sim” 65, “Não” 37, “Obstrução” 3.
 By area (every vote): abortion: “Sim” 19, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 10, “Não” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 1; religious freedom: “Sim” 17, “Não” 10, “Obstrução” 2; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 100 vote(s): followed 94, differed 2, free vote 4.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 1, against us 15 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 1, against us 17 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +83,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

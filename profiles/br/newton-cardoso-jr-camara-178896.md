@@ -24,14 +24,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 28 May 2018, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 28 May 2018, last 21 December 2026).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “Sim” 48, “Não” 34.
 By area (every vote): abortion: “Sim” 15, “Não” 7; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 6, “Não” 4; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 11, “Não” 9; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 7.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 40, differed 7, free vote 6.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Finanças e Tributação**: attended 3 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
-- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 0 of 4 sitting(s), 2026-04-29 to 2026-05-26.
+- **Plenary**: present at 92 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Finanças e Tributação**: attended 3 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
+- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 0 of 5 sitting(s), 2026-04-29 to 2026-12-15.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **Comissão de Minas e Energia**: attended 1 sitting(s) (not a member), 2026-04-29 to 2026-04-29.
 

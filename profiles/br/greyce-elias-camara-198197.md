@@ -25,14 +25,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: AVANTE (first 12 February 2019, last 22 April 2026); PL (first 6 May 2026, last 16 December 2026).
+- Recorded at votes in the store: AVANTE (first 12 February 2019, last 22 April 2026); PL (first 6 May 2026, last 21 December 2026).
 
 ## Votes on our ground (115)
 
 Recorded positions (115): “Sim” 58, “Não” 57.
 By area (every vote): abortion: “Sim” 13, “Não” 10; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 11, “Sim” 10; free speech and civil liberties: “Não” 3, “Sim” 3; religious freedom: “Sim” 20, “Não” 13; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 7, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 72 vote(s): followed 68, differed 1, free vote 3.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 18, against us 0 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 21, against us 0 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | AVANTE (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | AVANTE (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | AVANTE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | AVANTE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2025 | Sim | AVANTE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
 95 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -99,10 +99,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 11 of 52 sitting(s) as a substitute (Suplente), 2026-05-27 to 2026-12-09.
-- **Comissão de Viação e Transportes**: attended 24 of 45 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 26 of 43 sitting(s), 2026-02-03 to 2026-12-09.
+- **Comissão de Viação e Transportes**: attended 24 of 46 sitting(s) as a substitute (Suplente), 2026-03-24 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 27 of 44 sitting(s), 2026-02-03 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 6 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 5 sitting(s) (not a member), 2026-03-11 to 2026-05-20.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 3 sitting(s) (not a member), 2026-05-07 to 2026-06-17.

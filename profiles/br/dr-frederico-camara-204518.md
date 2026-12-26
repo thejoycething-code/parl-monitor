@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 16 December 2026).
+- Recorded at votes in the store: PATRI (first 12 February 2019, last 29 May 2019); PATRIOTA (first 5 June 2019, last 21 December 2023); PRD (first 20 February 2024, last 13 May 2026); PL (first 19 May 2026, last 21 December 2026).
 
 ## Votes on our ground (104)
 
 Recorded positions (104): “Sim” 55, “Não” 49.
 By area (every vote): abortion: “Sim” 10, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 14, “Sim” 7; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 9, “Não” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 55 vote(s): followed 49, differed 4, free vote 2.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 16, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 17, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -93,12 +93,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 27 of 59 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Legislação Participativa**: attended 19 of 27 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 7 of 14 sitting(s), 2026-05-12 to 2026-12-10.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 28 of 61 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Legislação Participativa**: attended 19 of 29 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 8 of 15 sitting(s), 2026-05-12 to 2026-12-15.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 2 of 5 sitting(s), 2026-02-24 to 2026-05-26.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-12-15 to 2026-12-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 4 March 2026); MDB (first 10 March 2026, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 4 March 2026); MDB (first 10 March 2026, last 21 December 2026).
 
 ## Votes on our ground (28)
 
@@ -84,11 +84,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 78 of 83 sitting(s), 2026-03-04 to 2026-12-11.
-- **Comissão de Turismo**: attended 18 of 35 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Desenvolvimento Urbano**: attended 9 of 25 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 83 of 88 sitting(s), 2026-03-04 to 2026-12-21.
+- **Comissão de Turismo**: attended 21 of 38 sitting(s), 2026-03-18 to 2026-12-17.
+- **Comissão de Desenvolvimento Urbano**: attended 9 of 26 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 5 of 9 sitting(s) as a substitute (Suplente), 2026-11-11 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 8 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-12-15 to 2026-12-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

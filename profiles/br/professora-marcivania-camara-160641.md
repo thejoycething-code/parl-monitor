@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 15 February 2011, last 17 March 2016); PCdoB (first 22 March 2016, last 16 December 2026).
+- Recorded at votes in the store: PT (first 15 February 2011, last 17 March 2016); PCdoB (first 22 March 2016, last 21 December 2026).
 
 ## Votes on our ground (98)
 
 Recorded positions (98): “Sim” 64, “Não” 32, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 17, “Não” 11; sex-based rights: “Sim” 3; parental rights and education: “Não” 8, “Sim” 7, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 23, “Não” 3, “Obstrução” 1; marriage and family: “Não” 6, “Sim” 6; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 6, “Não” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 89 vote(s): followed 81, differed 8.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 8, against us 10 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 7, against us 12 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 1 of 67 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
 - **Comissão de Trabalho**: attended 36 of 40 sitting(s), 2026-02-11 to 2026-12-09.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

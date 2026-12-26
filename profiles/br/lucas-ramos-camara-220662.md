@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PSB (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (40)
 
@@ -76,14 +76,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Trabalho**: attended 21 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Comunicação**: attended 24 of 26 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Comunicação**: attended 25 of 27 sitting(s), 2026-02-04 to 2026-12-16.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 7 of 25 sitting(s), 2026-03-04 to 2026-12-09.
 - **Comissão Mista de Orçamento**: attended 8 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 2 of 12 sitting(s), 2026-04-29 to 2026-07-08.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 5 of 6 sitting(s), 2026-11-17 to 2026-12-09.
-- **Comissão de Indústria, Comércio e Serviços**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-11-17 to 2026-12-08.
+- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 4 sitting(s) as a substitute (Suplente), 2026-11-17 to 2026-12-15.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 0 of 1 sitting(s), 2026-02-24 to 2026-02-24.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

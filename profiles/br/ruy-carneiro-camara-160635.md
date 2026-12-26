@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 15 February 2011, last 19 April 2022); PSC (first 26 April 2022, last 9 August 2023); PODE (first 22 August 2023, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 15 February 2011, last 19 April 2022); PSC (first 26 April 2022, last 9 August 2023); PODE (first 22 August 2023, last 21 December 2026).
 
 ## Votes on our ground (84)
 
 Recorded positions (84): “Sim” 47, “Não” 36, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 7, “Não” 6, “Obstrução” 1; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Não” 9, “Sim” 7; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 18, “Não” 5; marriage and family: “Não” 5, “Sim” 3, “Obstrução” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 8, “Sim” 8; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 41 vote(s): followed 35, differed 6.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 11, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -79,7 +79,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 92 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Saúde**: attended 7 sitting(s) (not a member), 2026-03-04 to 2026-07-01.
 - **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 

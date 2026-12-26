@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PT (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (30)
 
@@ -80,11 +80,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 79 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 84 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 8 of 67 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Cultura**: attended 34 of 48 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 12 of 38 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-07.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 37 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
+- **Comissão de Cultura**: attended 35 of 49 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 12 of 45 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-18.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
 - **Comissão de Trabalho**: attended 1 sitting(s) (not a member), 2026-05-26 to 2026-05-26.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

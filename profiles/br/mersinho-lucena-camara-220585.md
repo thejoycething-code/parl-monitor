@@ -24,14 +24,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PP (first 14 March 2023, last 7 April 2026); PSD (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PP (first 14 March 2023, last 7 April 2026); PSD (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (27)
 
 Recorded positions (27): “Sim” 20, “Não” 7.
 By area (every vote): abortion: “Sim” 4, “Não” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 1; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Sim” 2; gambling and betting: “Não” 5, “Sim” 2; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 8, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 17 Dec 2025 | Sim | PP (at the vote) | [Aprovado o Parecer, ressalvado o Destaque com o seguinte resultado: 41 votos "Sim", 15 votos "Não". Quórum de votação: 56 votos.; on: PL 18…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302214) · bill's areas · party line: Sim | religious freedom, tier 2 |
 | 5 Nov 2025 | Sim | PP (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PP (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PP (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 20 Aug 2025 | Sim | PP (at the vote) | [Aprovado o Parecer, ressalvado(s) o(s) Destaque(s) com o seguinte resultado: 28 votos "Sim", 17 votos "Não". Quórum de votação: 45 votos, a…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428122) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 26 Nov 2024 | Sim | PP (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 355; Não: 35; Total: 390.; on: PL 3224/2024: Institui a Campanha Nacional de U…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -83,12 +83,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Cultura**: attended 9 of 48 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Turismo**: attended 7 of 38 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 37 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 18 of 33 sitting(s), 2026-05-05 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-12-09 to 2026-12-10.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Cultura**: attended 9 of 49 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Turismo**: attended 7 of 41 sitting(s), 2026-02-04 to 2026-12-17.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 of 39 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 21 of 36 sitting(s), 2026-05-05 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-12-09 to 2026-12-16.
 - **Grupo de Trabalho sobre Comercialização de Suplementos Alimentares**: attended 1 sitting(s) (not a member), 2026-03-24 to 2026-03-24.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

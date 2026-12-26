@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 15 March 2023, last 7 April 2026); UNIÃO (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 15 March 2023, last 7 April 2026); UNIÃO (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (42)
 
@@ -65,9 +65,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 61 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-12-10.
-- **Comissão de Minas e Energia**: attended 1 of 30 sitting(s), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 0 of 62 sitting(s) as a substitute (Suplente), 2026-04-25 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 1 of 31 sitting(s), 2026-04-28 to 2026-12-16.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-09-01 to 2026-09-01.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

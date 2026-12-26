@@ -17,24 +17,24 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-05; weak (automatic verdict, not signed off)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
-- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; conflicting (2 items point the other way)).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; conflicting (2 items point the other way)).
 - gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; neutral (spoke, no stance)).
 - marriage and family (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; neutral (spoke, no stance)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
-- prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
+- prostitution and trafficking (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **-** (against us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 5 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 21 December 2026).
 
 ## Votes on our ground (101)
 
 Recorded positions (101): “Sim” 55, “Não” 46.
 By area (every vote): abortion: “Sim” 14, “Não” 13; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 5, “Não” 2; religious freedom: “Sim” 17, “Não” 12; marriage and family: “Sim” 4; surrogacy and embryology: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 63 vote(s): followed 56, differed 2, free vote 5.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 14, against us 5 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 16, against us 5 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | MDB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 
@@ -65,9 +65,8 @@ The latest 20:
 
 ## Committees and groups (20)
 
-- **Committees:** Comissão de Comunicação (Suplente, since 25 November 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026).
+- **Committees:** Comissão de Comunicação (Suplente, since 25 November 2026); Comissão de Constituição e Justiça e de Cidadania (Suplente, since 1 September 2026); Comissão de Desenvolvimento Urbano (Suplente, since 1 September 2026); Comissão de Finanças e Tributação (Titular, since 1 September 2026); Comissão de Fiscalização Financeira e Controle (Suplente, since 1 September 2026); Comissão de Viação e Transportes (Suplente, since 22 October 2026); Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14) (Suplente, since 2 September 2026); Comissão Especial sobre Inteligência Artificial (PL 2338/23) (Titular, since 15 December 2026).
 - **Cross-party groups:** **Frente Parlamentar em defesa do Estado Laico e da Liberdade Religiosa (Membro)** (on our ground: religious freedom or state secularism); Frente Parlamentar Brasil - Israel (Membro); Frente Parlamentar de Acolhimento e Desenvolvimento Integrado (Membro); Frente Parlamentar em Defesa das Bacias Hidrográficas Brasileiras (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar Mista do Jogo Responsável (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista pelo Fortalecimento das Entidades Fechadas de Previdência Complementar (EFPC) (Membro); Frente Parlamentar pela Duplicação da BR-290 (Membro).
-- **Other bodies:** Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais (Titular, since 11 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -89,17 +88,17 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 13 of 13 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-09.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 16 of 16 sitting(s) as a substitute (Suplente), 2026-09-01 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 12 of 15 sitting(s), 2026-09-01 to 2026-12-16.
+- **Comissão de Viação e Transportes**: attended 11 of 13 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 12 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
-- **Comissão de Finanças e Tributação**: attended 10 of 12 sitting(s), 2026-09-01 to 2026-12-10.
-- **Comissão de Viação e Transportes**: attended 10 of 12 sitting(s) as a substitute (Suplente), 2026-10-28 to 2026-12-09.
-- **Comissão de Desenvolvimento Urbano**: attended 10 of 10 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-12-09.
+- **Comissão de Desenvolvimento Urbano**: attended 11 of 11 sitting(s) as a substitute (Suplente), 2026-10-14 to 2026-12-16.
 - **Comissão de Fiscalização Financeira e Controle**: attended 6 of 7 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-02.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 4 of 5 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-09.
+- **Comissão de Comunicação**: attended 3 of 4 sitting(s) as a substitute (Suplente), 2026-11-25 to 2026-12-16.
 - **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 4 sitting(s) (not a member), 2026-05-27 to 2026-07-01.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 3 sitting(s) (not a member), 2026-11-10 to 2026-12-08.
-- **Comissão de Comunicação**: attended 2 of 3 sitting(s) as a substitute (Suplente), 2026-11-25 to 2026-12-09.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 2 sitting(s) (not a member), 2026-03-17 to 2026-06-10.
 - 5 more body(ies) in the store.
 

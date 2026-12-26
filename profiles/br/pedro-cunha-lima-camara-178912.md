@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -27,7 +27,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (56): “Sim” 33, “Não” 23.
 By area (every vote): abortion: “Sim” 8, “Não” 6; sex-based rights: “Sim” 2; parental rights and education: “Sim” 2; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 11, “Sim” 8; surrogacy and embryology: “Sim” 2; gambling and betting: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 53 vote(s): followed 50, differed 2, free vote 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

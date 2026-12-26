@@ -2,7 +2,7 @@
 
 Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Brazil members](index.md).
 
-- **Party:** PDT; latest seen in the member list
+- **Party:** PODE; latest seen in the member list
 - **Constituency or region:** RJ
 - **Status:** sitting, on the source's current list
 - **Source id:** `camara-220604`
@@ -19,14 +19,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 14 March 2023, last 16 December 2026); PODE (first 21 December 2026, last 21 December 2026).
 
 ## Votes on our ground (32)
 
 Recorded positions (32): “Sim” 23, “Não” 9.
 By area (every vote): abortion: “Sim” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 2, “Não” 1; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Não” 1; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 3.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 3 vote(s): followed 3.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +43,7 @@ The latest 20:
 | 26 May 2026 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
 | 16 Mar 2026 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 12 Nov 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PDT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PDT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -77,14 +77,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 11 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Viação e Transportes**: attended 16 of 56 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 14 of 43 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 12 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
-- **Comissão do Esporte**: attended 6 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Comunicação**: attended 15 of 26 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 15 of 26 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 82 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 11 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Viação e Transportes**: attended 17 of 57 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 14 of 44 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 12 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
+- **Comissão do Esporte**: attended 6 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 16 of 28 sitting(s), 2026-02-10 to 2026-12-21.
+- **Comissão de Comunicação**: attended 15 of 27 sitting(s), 2026-02-04 to 2026-12-16.
 - **Comissão de Trabalho**: attended 15 of 23 sitting(s), 2026-05-13 to 2026-12-09.
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 of 14 sitting(s) as a substitute (Suplente), 2026-05-13 to 2026-12-02.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.

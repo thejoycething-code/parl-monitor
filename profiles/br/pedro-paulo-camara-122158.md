@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 16 February 2011, last 10 April 2018); DEM (first 11 April 2018, last 17 November 2021); PSD (first 5 April 2022, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 16 February 2011, last 10 April 2018); DEM (first 11 April 2018, last 17 November 2021); PSD (first 5 April 2022, last 21 December 2026).
 
 ## Votes on our ground (55)
 
 Recorded positions (55): “Sim” 38, “Não” 17.
 By area (every vote): abortion: “Sim” 8; sex-based rights: “Não” 1, “Sim” 1; parental rights and education: “Sim” 10, “Não” 2; free speech and civil liberties: “Sim” 2; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 8, “Sim” 8; gambling and betting: “Não” 2, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 31 vote(s): followed 24, differed 6, free vote 1.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 5, against us 5 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 6, against us 6 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 37 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 6 of 36 sitting(s), 2026-03-19 to 2026-12-10.
+- **Plenary**: present at 89 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Finanças e Tributação**: attended 6 of 39 sitting(s), 2026-03-19 to 2026-12-16.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 39 sitting(s), 2026-02-03 to 2026-12-16.
 - **Grupo de Trabalho sobre Comercialização de Suplementos Alimentares**: attended 1 sitting(s) (not a member), 2026-03-24 to 2026-03-24.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

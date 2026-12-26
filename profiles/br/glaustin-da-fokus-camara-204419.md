@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 12 February 2019, last 16 August 2023); PODE (first 22 August 2023, last 16 December 2026).
+- Recorded at votes in the store: PSC (first 12 February 2019, last 16 August 2023); PODE (first 22 August 2023, last 21 December 2026).
 
 ## Votes on our ground (100)
 
 Recorded positions (100): “Sim” 51, “Não” 49.
 By area (every vote): abortion: “Não” 10, “Sim” 9; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Não” 2, “Sim” 1; religious freedom: “Sim” 18, “Não” 10; marriage and family: “Não” 12, “Sim” 10; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 5, “Sim” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 44, differed 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 15, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -89,8 +89,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 17 of 62 sitting(s), 2026-02-25 to 2026-12-10.
+- **Plenary**: present at 90 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 17 of 63 sitting(s), 2026-02-25 to 2026-12-17.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 3 sitting(s) (not a member), 2026-05-06 to 2026-05-27.
 - **Comissão Mista de Orçamento**: attended 1 sitting(s) (not a member), 2026-06-16 to 2026-06-16.
 

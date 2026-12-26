@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; consistent (8 items)).
+- sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 months ago; consistent (8 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 8 of these 9 rest on speech readings.
 
 ## Party history
@@ -34,7 +34,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (96): “Sim” 48, “Não” 46, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 16, “Não” 11; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 6, “Sim” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Não” 18, “Sim” 9, “Obstrução” 1; marriage and family: “Sim” 7, “Não” 5; gambling and betting: “Sim” 7, “Não” 3; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 87 vote(s): followed 85, differed 1, free vote 1.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 0, against us 13 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 1, against us 14 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -88,16 +88,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 35 of 67 sitting(s), 2026-03-18 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 31 of 38 sitting(s), 2026-03-11 to 2026-12-07.
-- **Comissão de Administração e Serviço Público**: attended 16 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-23.
-- **Comissão de Legislação Participativa**: attended 18 of 26 sitting(s), 2026-03-11 to 2026-12-09.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 34 of 45 sitting(s), 2026-03-11 to 2026-12-18.
+- **Comissão de Administração e Serviço Público**: attended 17 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-15.
+- **Comissão de Legislação Participativa**: attended 19 of 28 sitting(s), 2026-03-11 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 10 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Externa sobre os Feminicídios ocorridos no Estado do Rio Grande do Sul**: attended 8 of 8 sitting(s), 2026-02-10 to 2026-06-25.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 0 of 7 sitting(s), 2026-06-01 to 2026-12-09.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 3 of 3 sitting(s), 2026-03-04 to 2026-12-15.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 sitting(s) (not a member), 2026-03-18 to 2026-11-04.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 2 of 2 sitting(s), 2026-03-04 to 2026-07-14.
 - **Comissão Especial sobre Regulamentação dos Trabalhadores por App (PLP 152/25)**: attended 1 of 1 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-02-24.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 1 sitting(s) (not a member), 2026-07-01 to 2026-07-01.
 - 3 more body(ies) in the store.

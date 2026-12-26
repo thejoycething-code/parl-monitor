@@ -21,14 +21,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 22 February 2011, last 17 November 2015); PMB (first 24 November 2015, last 9 August 2017); PROS (first 16 August 2017, last 22 March 2023); SOLIDARIEDADE (first 30 March 2023, last 13 May 2026); PSD (first 20 May 2026, last 16 December 2026).
+- Recorded at votes in the store: PT (first 22 February 2011, last 17 November 2015); PMB (first 24 November 2015, last 9 August 2017); PROS (first 16 August 2017, last 22 March 2023); SOLIDARIEDADE (first 30 March 2023, last 13 May 2026); PSD (first 20 May 2026, last 21 December 2026).
 
 ## Votes on our ground (128)
 
 Recorded positions (128): “Sim” 74, “Não” 51, “Abstenção” 2, “Obstrução” 1.
 By area (every vote): abortion: “Sim” 14, “Não” 9, “Obstrução” 1; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Não” 10, “Sim” 9, “Abstenção” 1; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 22, “Não” 9; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8, “Abstenção” 1; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 49, differed 18, free vote 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 14, against us 2 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,7 +41,7 @@ The latest 20:
 | 26 May 2026 | Sim | PSD (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 358; Não: 68; Total: 426.; on: PL 68/2025: Altera a Lei nº 14.192, de 2021, qu…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482275) · bill's areas | sex-based rights, tier 2 |
 | 3 Mar 2026 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Não | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | SOLIDARIEDADE (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | SOLIDARIEDADE (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -81,18 +81,18 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 31 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 21 of 30 sitting(s), 2026-02-04 to 2026-12-08.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 24 of 26 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Defesa do Consumidor**: attended 14 sitting(s) (not a member), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 32 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 22 of 31 sitting(s), 2026-02-04 to 2026-12-21.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 26 of 28 sitting(s), 2026-02-10 to 2026-12-21.
+- **Comissão de Defesa do Consumidor**: attended 15 sitting(s) (not a member), 2026-02-04 to 2026-12-16.
 - **Comissão de Trabalho**: attended 11 sitting(s) (not a member), 2026-02-03 to 2026-07-02.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 10 sitting(s) (not a member), 2026-02-24 to 2026-12-08.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 7 sitting(s) (not a member), 2026-05-05 to 2026-05-27.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 5 sitting(s) (not a member), 2026-11-10 to 2026-12-08.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 5 of 5 sitting(s), 2026-02-24 to 2026-05-26.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 5 sitting(s) (not a member), 2026-06-09 to 2026-12-15.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 4 sitting(s) (not a member), 2026-03-18 to 2026-09-02.
-- **Comissão Mista de Orçamento**: attended 4 sitting(s) (not a member), 2026-11-11 to 2026-11-25.
 - 12 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

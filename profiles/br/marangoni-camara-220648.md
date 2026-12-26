@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 22 April 2026); PODE (first 6 May 2026, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 22 April 2026); PODE (first 6 May 2026, last 21 December 2026).
 
 ## Votes on our ground (34)
 
@@ -91,13 +91,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 92 sitting(s), 2026-02-03 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 19 of 32 sitting(s), 2026-05-06 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 15 of 27 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-10.
+- **Plenary**: present at 91 of 97 sitting(s), 2026-02-03 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 22 of 35 sitting(s), 2026-05-06 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 17 of 30 sitting(s) as a substitute (Suplente), 2026-05-06 to 2026-12-16.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 7 of 10 sitting(s), 2026-04-07 to 2026-12-08.
 - **Comissão de Viação e Transportes**: attended 7 sitting(s) (not a member), 2026-03-03 to 2026-09-02.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 3 of 6 sitting(s), 2026-03-03 to 2026-07-02.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 3 sitting(s) (not a member), 2026-06-09 to 2026-12-02.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 4 sitting(s) (not a member), 2026-06-09 to 2026-12-15.
 - **Comissão Especial sobre a 1ª Infância Direitos Garantias Constitucionais (PEC 034/24)**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

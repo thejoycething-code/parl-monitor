@@ -68,9 +68,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Viação e Transportes**: attended 12 of 38 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 31 of 37 sitting(s), 2026-04-22 to 2026-12-09.
+- **Plenary**: present at 90 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 40 of 40 sitting(s), 2026-04-22 to 2026-12-16.
+- **Comissão de Viação e Transportes**: attended 12 of 39 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
 - **Comissão de Comunicação**: attended 5 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão de Defesa do Consumidor**: attended 2 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 

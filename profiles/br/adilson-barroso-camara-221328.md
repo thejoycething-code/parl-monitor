@@ -85,8 +85,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 70 sitting(s), 2026-02-04 to 2026-12-10.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 71 sitting(s), 2026-02-04 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 5 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 13 sitting(s) (not a member), 2026-02-24 to 2026-06-10.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

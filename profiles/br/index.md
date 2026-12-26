@@ -1,6 +1,6 @@
 # Brazil: member profiles
 
-Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 1853 with a record on our ground (a profile each); 219 vote(s) on our ground in the store.
+Store read 26 December 2026. 1854 member(s) listed (sitting, or with a record), 1853 with a record on our ground (a profile each); 219 vote(s) on our ground in the store.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -339,7 +339,7 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [Cida Diogo](cida-diogo-camara-141501.md) | PT | Câmara dos Deputados | RJ |  | 3 |  |  |  |
 | [Cidinho Santos](cidinho-santos-senado-5108.md) | PL | Senado Federal | MT |  | 2 |  |  | 1 area(s) (1 auto) |
 | [Ciro Nogueira](ciro-nogueira-camara-74313.md) | PP | Câmara dos Deputados | PI |  | 3 |  |  |  |
-| [Ciro Nogueira](ciro-nogueira-senado-739.md) | PP | Senado Federal | PI |  | 16 |  |  |  |
+| [Ciro Nogueira](ciro-nogueira-senado-739.md) | PP | Senado Federal | PI | serving since 21 December 2026; 2 earlier period(s) from 1 February 2011 | 16 |  |  |  |
 | [Ciro Pedrosa](ciro-pedrosa-camara-141407.md) | PV | Câmara dos Deputados | MG |  | 2 |  |  |  |
 | [Clarissa Garotinho](clarissa-garotinho-camara-178939.md) | UNIÃO | Câmara dos Deputados | RJ |  | 78 |  |  | 3 area(s) (3 auto) |
 | [Clarissa Tércio](clarissa-tercio-camara-220665.md) | PP | Câmara dos Deputados | PE | serving since 1 November 2024; 1 earlier period(s) from 1 February 2023 | 45 |  |  | 8 area(s) (7 speech) |
@@ -705,14 +705,14 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [Gerson Peres](gerson-peres-camara-74076.md) | PP | Câmara dos Deputados | PA |  | 3 |  |  |  |
 | [Gervásio Maia](gervasio-maia-camara-204394.md) | PCdoB | Câmara dos Deputados | PB | serving since 1 February 2019 | 118 |  |  | 4 area(s) (1 speech, 2 auto) |
 | [Gervásio Silva](gervasio-silva-camara-73472.md) | PSDB | Câmara dos Deputados | SC |  | 2 |  |  |  |
-| [Giacobo](giacobo-camara-74383.md) | PSD | Câmara dos Deputados | PR |  | 82 |  |  | 3 area(s) (3 auto) |
+| [Giacobo](giacobo-camara-74383.md) | PSD | Câmara dos Deputados | PR | serving since 24 December 2026; 2 earlier period(s) from 1 February 2003 | 82 |  |  | 3 area(s) (3 auto) |
 | [Gil Cutrim](gil-cutrim-camara-204575.md) | REPUBLICANOS | Câmara dos Deputados | MA |  | 73 |  |  | 2 area(s) (2 auto) |
-| [Gil Paraibano](gil-paraibano-senado-5900.md) | PP | Senado Federal | PI | serving since 15 December 2026 | 1 |  |  |  |
+| [Gil Paraibano](gil-paraibano-senado-5900.md) | PP | Senado Federal | PI |  | 1 |  |  |  |
 | [Gilberto Abramo](gilberto-abramo-camara-204491.md) | REPUBLICANOS | Câmara dos Deputados | MG | serving since 1 February 2019 | 99 |  |  | 2 area(s) (1 auto) |
 | [Gilberto Nascimento](gilberto-nascimento-camara-74270.md) | PODE | Câmara dos Deputados | SP | serving since 1 February 2015; 1 earlier period(s) from 1 February 2003 | 67 |  |  | 7 area(s) (7 speech) |
 | [Gilmar Machado](gilmar-machado-camara-74581.md) | PT | Câmara dos Deputados | MG | serving since 15 September 2026; 1 earlier period(s) from 1 February 2003 | 4 |  |  | 4 area(s) (4 speech) |
 | [Gilson Daniel](gilson-daniel-camara-220529.md) | PODE | Câmara dos Deputados | ES | serving since 1 February 2023 | 45 |  |  | 5 area(s) (3 speech) |
-| [Gilson Marques](gilson-marques-camara-204365.md) | NOVO | Câmara dos Deputados | SC | serving since 1 February 2019 | 142 |  |  | 7 area(s) (4 speech, 2 auto) |
+| [Gilson Marques](gilson-marques-camara-204365.md) | NOVO | Câmara dos Deputados | SC | serving since 1 February 2019 | 142 |  |  | 7 area(s) (5 speech, 1 auto) |
 | [Gilvam Borges](gilvam-borges-senado-30.md) | MDB | Senado Federal | AP |  | 3 |  |  |  |
 | [Gilvan da Federal](gilvan-da-federal-camara-220526.md) | PL | Câmara dos Deputados | ES | serving since 4 August 2025; 1 earlier period(s) from 1 February 2023 | 40 |  |  | 5 area(s) (4 speech) |
 | [Gilvan Maximo](gilvan-maximo-camara-220531.md) | REPUBLICANOS | Câmara dos Deputados | DF |  | 20 |  |  | 1 area(s) (1 auto) |
@@ -810,7 +810,7 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [Isaias Silvestre](isaias-silvestre-camara-74152.md) | PSB | Câmara dos Deputados | MG |  | 1 |  |  |  |
 | [Ismael](ismael-camara-98615.md) | PL | Câmara dos Deputados | SC | serving since 1 February 2023 | 39 |  |  | 7 area(s) (6 speech) |
 | [Isnaldo Bulhões Jr.](isnaldo-bulhoes-jr-camara-204436.md) | MDB | Câmara dos Deputados | AL | serving since 1 February 2019 | 67 |  |  | 4 area(s) (1 speech, 2 auto) |
-| [Itamar Paim](itamar-paim-camara-225846.md) | PL | Câmara dos Deputados | PR | serving since 23 November 2026; 1 earlier period(s) from 5 May 2026 | 9 |  |  | 1 area(s) |
+| [Itamar Paim](itamar-paim-camara-225846.md) | PL | Câmara dos Deputados | PR |  | 9 |  |  | 1 area(s) |
 | [Ivan Valente](ivan-valente-camara-73531.md) | PSOL | Câmara dos Deputados | SP |  | 116 |  |  | 7 area(s) (7 speech) |
 | [Ivete da Silveira](ivete-da-silveira-senado-6010.md) | MDB | Senado Federal | SC | serving since 30 November 2024; 2 earlier period(s) from 24 August 2022 | 9 |  |  |  |
 | [Ivo Cassol](ivo-cassol-senado-5004.md) | PP | Senado Federal | RO |  | 5 |  |  | 2 area(s) (2 speech) |
@@ -954,7 +954,7 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [José Serra](jose-serra-senado-90.md) | PSDB | Senado Federal | SP |  | 9 |  |  | 2 area(s) (2 speech) |
 | [Jose Stédile](jose-stedile-camara-160607.md) | PSB | Câmara dos Deputados | RS |  | 12 |  |  | 2 area(s) (2 auto) |
 | [Joseildo Ramos](joseildo-ramos-camara-209189.md) | PT | Câmara dos Deputados | BA | serving since 30 October 2019; 1 earlier period(s) from 13 March 2019 | 101 |  |  | 6 area(s) (4 speech, 1 auto) |
-| [Josenildo](josenildo-camara-220578.md) | PDT | Câmara dos Deputados | AP | serving since 1 February 2023 | 39 |  |  | 3 area(s) (2 auto) |
+| [Josenildo](josenildo-camara-220578.md) | REPUBLICANOS | Câmara dos Deputados | AP | serving since 1 February 2023 | 39 |  |  | 3 area(s) (2 auto) |
 | [Joseph Bandeira](joseph-bandeira-camara-4929.md) | PT | Câmara dos Deputados | BA |  | 1 |  |  |  |
 | [Josi Nunes](josi-nunes-camara-114941.md) | PROS | Câmara dos Deputados | TO |  | 9 |  |  | 2 area(s) (2 auto) |
 | [Josias Gomes](josias-gomes-camara-74141.md) | PT | Câmara dos Deputados | BA |  | 46 |  |  | 3 area(s) (3 auto) |
@@ -1202,7 +1202,7 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [Marcos Rogério](marcos-rogerio-senado-5422.md) | PL | Senado Federal | RO | serving since 12 June 2023; 1 earlier period(s) from 1 February 2019 | 14 |  |  |  |
 | [Marcos Rotta](marcos-rotta-camara-178850.md) | PMDB | Câmara dos Deputados | AM |  | 8 |  |  | 2 area(s) (2 auto) |
 | [Marcos Soares](marcos-soares-camara-178943.md) | PSDB | Câmara dos Deputados | RJ | serving since 1 January 2023; 4 earlier period(s) from 1 February 2015 | 64 |  |  | 3 area(s) (1 speech, 1 auto) |
-| [Marcos Tavares](marcos-tavares-camara-220604.md) | PDT | Câmara dos Deputados | RJ | serving since 1 February 2023 | 32 |  |  | 1 area(s) |
+| [Marcos Tavares](marcos-tavares-camara-220604.md) | PODE | Câmara dos Deputados | RJ | serving since 1 February 2023 | 32 |  |  | 1 area(s) |
 | [Marcus Pestana](marcus-pestana-camara-159238.md) | PSDB | Câmara dos Deputados | MG |  | 13 |  |  | 2 area(s) (2 auto) |
 | [Marcus Vicente](marcus-vicente-camara-74235.md) | PP | Câmara dos Deputados | ES |  | 4 |  |  | 1 area(s) (1 auto) |
 | [Margarete Coelho](margarete-coelho-camara-204430.md) | PP | Câmara dos Deputados | PI |  | 63 |  |  | 1 area(s) (1 auto) |
@@ -1371,7 +1371,7 @@ Store read 19 December 2026. 1854 member(s) listed (sitting, or with a record), 
 | [Pastor Henrique Vieira](pastor-henrique-vieira-camara-220615.md) | PSOL | Câmara dos Deputados | RJ | serving since 1 February 2023 | 50 |  |  | 6 area(s) (5 speech) |
 | [Pastor Luciano Braga](pastor-luciano-braga-camara-193982.md) | PRB | Câmara dos Deputados | BA |  | 1 |  |  | 1 area(s) (1 auto) |
 | [Pastor Manoel Ferreira](pastor-manoel-ferreira-camara-141491.md) | PR | Câmara dos Deputados | RJ |  | 1 |  |  |  |
-| [Pastor Sargento Isidório](pastor-sargento-isidorio-camara-204553.md) | AVANTE | Câmara dos Deputados | BA | serving since 1 February 2019 | 135 |  |  | 8 area(s) (7 speech) |
+| [Pastor Sargento Isidório](pastor-sargento-isidorio-camara-204553.md) | PODE | Câmara dos Deputados | BA | serving since 1 February 2019 | 135 |  |  | 8 area(s) (7 speech) |
 | [Patrícia Saboya](patricia-saboya-senado-3397.md) | PDT | Senado Federal | CE |  | 3 |  |  |  |
 | [Patrick Dorneles](patrick-dorneles-camara-218741.md) | PSD | Câmara dos Deputados | PB |  | 8 |  |  |  |
 | [Patrus Ananias](patrus-ananias-camara-74160.md) | PT | Câmara dos Deputados | MG | serving since 12 May 2016; 3 earlier period(s) from 1 February 2003 | 108 |  |  | 5 area(s) (2 speech, 1 auto) |
@@ -1886,7 +1886,7 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - Verdicts: a recorded Yes or No is marked with us or against us only where the vote has a verdict: a signed reading (5CA), or an AUTOMATIC verdict from our settled positions (src/vote_verdicts.py), which every line marks as automatic and not signed off. A DERIVED (X5) position is never marked.
 - 'Their vote meant' (watched and tier-1 votes) says what the member's Yes or No did, in English, by rule from the vote's wording and the bill, by the free session judge, or as a person wrote it in config/vote-meanings-br.yaml (which wins); it is what the vote did, never whose side it was on.
 - 5CA placement: the country's 5CA sheets (data/5ca/br-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
-- Length of service: the parliament's own record of each member's periods (src/member_service.py; br-historico read 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; br-frentes read 2026-12-12 (57340 row(s)); br-orgaos read 2026-12-12 (3054 row(s)); br-tse-bens read 2026-12-12 (4866 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
-- Attendance: sittings from the parliament's own open data (src/attendance.py; br-presenca read 2026-12-12 (years 2026)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 1 member(s) in the attendance record matched no listed member and are not shown.
+- Length of service: the parliament's own record of each member's periods (src/member_service.py; br-historico read 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; br-frentes read 2026-12-26 (57340 row(s)); br-orgaos read 2026-12-26 (2973 row(s)); br-tse-bens read 2026-12-26 (4871 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Attendance: sittings from the parliament's own open data (src/attendance.py; br-presenca read 2026-12-26 (years 2026)). Statuses are the record's own; excused absences are counted apart; nothing is inferred where a record lists no absences. 1 member(s) in the attendance record matched no listed member and are not shown.
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

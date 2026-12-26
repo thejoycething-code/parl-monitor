@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PV (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 7 April 2026); PV (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (94)
 
 Recorded positions (94): “Sim” 61, “Não” 29, “Artigo 17” 2, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 18, “Não” 5; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 4, “Não” 3; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 20, “Não” 9, “Artigo 17” 2, “Obstrução” 2; marriage and family: “Sim” 7, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 68, differed 8, free vote 1, other 2.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 3, against us 5 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 3, against us 6 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,11 +85,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 72 sitting(s), 2026-04-07 to 2026-12-11.
-- **Comissão de Turismo**: attended 14 of 31 sitting(s), 2026-04-29 to 2026-12-09.
-- **Comissão de Viação e Transportes**: attended 7 of 24 sitting(s) as a substitute (Suplente), 2026-06-11 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 17 of 20 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
-- **Comissão de Indústria, Comércio e Serviços**: attended 7 of 16 sitting(s), 2026-05-05 to 2026-12-08.
+- **Plenary**: present at 76 of 77 sitting(s), 2026-04-07 to 2026-12-21.
+- **Comissão de Turismo**: attended 14 of 34 sitting(s), 2026-04-29 to 2026-12-17.
+- **Comissão de Viação e Transportes**: attended 8 of 25 sitting(s) as a substitute (Suplente), 2026-06-11 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 20 of 23 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-16.
+- **Comissão de Indústria, Comércio e Serviços**: attended 8 of 17 sitting(s), 2026-05-05 to 2026-12-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

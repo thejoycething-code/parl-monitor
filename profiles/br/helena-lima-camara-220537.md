@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 21 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 16 December 2026).
+- Recorded at votes in the store: MDB (first 21 March 2023, last 25 March 2026); PSD (first 8 April 2026, last 21 December 2026).
 
 ## Votes on our ground (34)
 
@@ -65,10 +65,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Viação e Transportes**: attended 16 of 38 sitting(s), 2026-04-28 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 13 of 30 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão do Esporte**: attended 9 of 26 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Viação e Transportes**: attended 17 of 39 sitting(s), 2026-04-28 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 14 of 31 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão do Esporte**: attended 9 of 28 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-17.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 8 sitting(s) (not a member), 2026-02-25 to 2026-05-13.
 - **Comissão de Trabalho**: attended 2 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.

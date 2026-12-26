@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 15 February 2011, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 29 April 2014, last 16 March 2016); PPS (first 17 March 2016, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 15 February 2011, last 1 October 2013); SDD (first 8 October 2013, last 23 April 2014); SD (first 29 April 2014, last 16 March 2016); PPS (first 17 March 2016, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2026).
 
 ## Votes on our ground (76)
 
 Recorded positions (76): “Sim” 48, “Não” 28.
 By area (every vote): abortion: “Sim” 10, “Não” 4; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 5, “Não” 3; free speech and civil liberties: “Sim” 4, “Não” 2; religious freedom: “Sim” 16, “Não” 5; marriage and family: “Sim” 7, “Não” 6; gambling and betting: “Não” 8, “Sim” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 41, differed 3, free vote 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,11 +66,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 50 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 53 of 57 sitting(s), 2026-02-10 to 2026-12-16.
 - **Comissão de Trabalho**: attended 0 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 32 of 35 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão Mista de Orçamento**: attended 2 of 18 sitting(s), 2026-06-16 to 2026-12-09.
+- **Comissão Mista de Orçamento**: attended 8 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: MDB (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (36)
 
@@ -77,9 +77,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 0 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
-- **Comissão de Indústria, Comércio e Serviços**: attended 0 of 18 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-12-08.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 2 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
+- **Comissão de Indústria, Comércio e Serviços**: attended 0 of 19 sitting(s) as a substitute (Suplente), 2026-04-14 to 2026-12-15.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

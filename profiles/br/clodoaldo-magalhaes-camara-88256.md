@@ -20,14 +20,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PV (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (35)
 
 Recorded positions (35): “Sim” 19, “Não” 16.
 By area (every vote): abortion: “Não” 4, “Sim” 4; sex-based rights: “Sim” 2; parental rights and education: “Sim” 4, “Não” 1; free speech and civil liberties: “Sim” 3, “Não” 2; religious freedom: “Não” 7, “Sim” 4; marriage and family: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 1, “Sim” 1; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 30 vote(s): followed 29, free vote 1.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 1, against us 7 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,9 +82,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 34 of 59 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa do Consumidor**: attended 22 of 30 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 36 of 61 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Defesa do Consumidor**: attended 23 of 31 sitting(s), 2026-02-04 to 2026-12-16.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 6 sitting(s) (not a member), 2026-05-13 to 2026-06-16.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 3 of 4 sitting(s), 2026-02-25 to 2026-12-02.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.

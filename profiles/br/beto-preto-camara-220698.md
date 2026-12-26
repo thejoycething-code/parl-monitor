@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSD (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PSD (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (6)
 
@@ -70,9 +70,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 72 of 72 sitting(s), 2026-04-07 to 2026-12-11.
-- **Comissão de Saúde**: attended 38 of 40 sitting(s), 2026-04-28 to 2026-12-09.
-- **Comissão de Viação e Transportes**: attended 21 of 38 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 77 of 77 sitting(s), 2026-04-07 to 2026-12-21.
+- **Comissão de Saúde**: attended 40 of 42 sitting(s), 2026-04-28 to 2026-12-16.
+- **Comissão de Viação e Transportes**: attended 22 of 39 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 8 of 16 sitting(s) as a substitute (Suplente), 2026-04-30 to 2026-12-09.
 - **Comissão Mista de Orçamento**: attended 3 of 10 sitting(s) as a substitute (Suplente), 2026-11-09 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.

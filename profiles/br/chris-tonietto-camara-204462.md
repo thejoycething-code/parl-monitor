@@ -15,7 +15,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
-- assisted dying (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 years ago; consistent (4 items)).
+- assisted dying (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 years ago; consistent (2 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; consistent (13 items)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
@@ -26,14 +26,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); PL (first 7 July 2021, last 16 December 2026); UNIÃO (first 23 February 2022, last 16 March 2022).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); PL (first 7 July 2021, last 21 December 2026); UNIÃO (first 23 February 2022, last 16 March 2022).
 
 ## Votes on our ground (131)
 
 Recorded positions (131): “Não” 63, “Sim” 63, “Abstenção” 4, “Obstrução” 1.
 By area (every vote): abortion: “Não” 16, “Sim” 13; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 12, “Sim” 10; free speech and civil liberties: “Não” 4, “Obstrução” 1; religious freedom: “Sim” 21, “Não” 11; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Sim” 7, “Não” 5, “Abstenção” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 122 vote(s): followed 103, differed 16, free vote 3.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 19, against us 1 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 22, against us 1 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -58,7 +58,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PL (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Sim · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PL (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · party line: Não · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PL (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 
 111 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
@@ -86,13 +86,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 13 of 67 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 20 of 63 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 20 of 64 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 40 of 61 sitting(s), 2026-02-02 to 2026-11-26.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 48 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 29 of 38 sitting(s), 2026-03-11 to 2026-12-07.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 33 of 33 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 51 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 33 of 45 sitting(s), 2026-03-11 to 2026-12-18.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 35 of 35 sitting(s), 2026-02-04 to 2026-12-18.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 14 of 25 sitting(s), 2026-03-04 to 2026-12-09.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-06-16.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.

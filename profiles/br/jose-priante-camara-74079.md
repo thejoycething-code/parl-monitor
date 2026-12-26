@@ -29,7 +29,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 Recorded positions (56): “Sim” 32, “Não” 24.
 By area (every vote): abortion: “Sim” 6, “Não” 2; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Não” 9, “Sim” 3; free speech and civil liberties: “Sim” 6; religious freedom: “Sim” 12, “Não” 4; marriage and family: “Não” 3, “Sim” 3; surrogacy and embryology: “Não” 1; gambling and betting: “Sim” 4, “Não” 3; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 25 vote(s): followed 20, differed 1, free vote 4.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 7, against us 6 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 6, against us 8 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,7 +66,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 80 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 85 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 - **Comissão de Saúde**: attended 1 sitting(s) (not a member), 2026-05-27 to 2026-05-27.
 

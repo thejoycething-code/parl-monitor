@@ -14,21 +14,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; conflicting (1 item point the other way)).
+- free speech and civil liberties (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; conflicting (1 item point the other way)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 2 of these 3 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PCdoB (first 3 February 2015, last 29 September 2015); REDE (first 30 September 2015, last 28 February 2018); PSB (first 13 March 2018, last 5 April 2022); PV (first 6 April 2022, last 16 December 2026).
+- Recorded at votes in the store: PCdoB (first 3 February 2015, last 29 September 2015); REDE (first 30 September 2015, last 28 February 2018); PSB (first 13 March 2018, last 5 April 2022); PV (first 6 April 2022, last 21 December 2026).
 
 ## Votes on our ground (79)
 
 Recorded positions (79): “Sim” 54, “Não” 21, “Obstrução” 4.
 By area (every vote): abortion: “Sim” 18, “Não” 4, “Obstrução” 1; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 6, “Não” 1; religious freedom: “Sim” 16, “Não” 4, “Obstrução” 2; marriage and family: “Sim” 3, “Não” 2; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 5.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 69 vote(s): followed 59, differed 7, free vote 3.
-With us or against us, on the 11 recorded vote(s) with a verdict: with us 6, against us 5 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 5, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,11 +57,10 @@ The latest 20:
 
 59 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
-## Committees and groups (49)
+## Committees and groups (48)
 
 - **Committees:** Comissão de Indústria, Comércio e Serviços (Titular, since 14 April 2026); Comissão Especial sobre Direito Digital (Titular, since 7 February 2024).
 - **Cross-party groups:** Frente Parlamentar da Engenharia, Infraestrutura e Desenvolvimento Nacional (Membro); Frente Parlamentar da Neurodiversidade (Membro); Frente Parlamentar das Defensorias Públicas (Membro); Frente Parlamentar de Apoio ao Empreendedorismo do Jovem Aprendiz (Membro); Frente Parlamentar de Prevenção de Desastres e Apoio Humanitário (Membro); Frente Parlamentar de Representação dos Importadores e Comércio Internacional (Membro); Frente Parlamentar do Sistema Único de Saúde - FRENTE SUS (Membro); Frente Parlamentar em Defesa da Enfermagem (Membro); Frente Parlamentar em Defesa da Regularização Fundiária Rural no Brasil (Membro); Frente Parlamentar em Defesa da Saúde Mental e Emocional (Membro); Frente Parlamentar em Defesa da Vacina - FPDV (Membro); Frente Parlamentar em Defesa das Guardas Municipais (Membro); Frente Parlamentar em Defesa das Universidades Públicas (Membro); Frente Parlamentar em Defesa do Livro, da Leitura e da Escrita (Membro); Frente Parlamentar em Defesa do Mutualismo (Membro); Frente Parlamentar em Defesa do Nordeste (Membro); Frente Parlamentar em Defesa dos Animais (Membro); Frente Parlamentar em Defesa dos Profissionais do Sistema Socioeducativo (Membro); Frente Parlamentar ESG na prática do Congresso Nacional (FPESG) (Membro); Frente Parlamentar Mista da Economia e Cidadania Digitais (Frente Digital) (Membro); Frente Parlamentar Mista da Indústria de Máquinas e Equipamentos - FPMaq (Membro); Frente Parlamentar Mista da Primeira Infância (Membro); Frente Parlamentar Mista das Micro e Pequenas Empresas (Membro); Frente Parlamentar Mista do Empreendedorismo - FPE (Membro); Frente Parlamentar Mista do Setor de Serviços - FPS (Membro); Frente Parlamentar Mista do Transporte Público (Membro); Frente Parlamentar Mista dos Correspondentes Bancários (Membro); Frente Parlamentar Mista em Apoio às Rádios Comunitárias (Membro); Frente Parlamentar Mista em Defesa da Cannabis Medicinal e do Cânhamo Industrial (Membro); Frente Parlamentar Mista em Defesa da Criança, do Adolescentes e dos Conselhos Tutelares (Membro); Frente Parlamentar Mista em Defesa da Doação de Órgãos e Tecidos (Membro); Frente Parlamentar Mista em Defesa da Polícia Rodoviária Federal (Membro); Frente Parlamentar Mista em Defesa das Organizações da Sociedade Civil (Membro); Frente Parlamentar Mista em Defesa das Universidades Públicas Estaduais e Municipais (Membro); Frente Parlamentar Mista em Defesa do Consumidor (Membro); Frente Parlamentar Mista em Defesa do Serviço Público (Membro); Frente Parlamentar Mista em Defesa do Turismo - Frentur (Membro); Frente Parlamentar Mista em Defesa dos Direitos dos Povos Indígenas (Membro); Frente Parlamentar Mista em Defesa dos Vereadores e das Câmaras Municipais (Membro); Frente Parlamentar Mista em Prol da Saúde 4.0 e do Acesso e Uso Racional de Equipamentos e Dispositivos Médicos - FPMedTEC (Membro); Frente Parlamentar Mista Municipalista (Membro); Frente Parlamentar Mista pela Defesa do Sistema de Proteção Social e valorização dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, ACS e ACE (Membro); Frente Parlamentar Mista pela Inovação na Bioeconomia - FPBioeconomia (Coordenador); Frente Parlamentar Mista pelo Fortalecimento das Relações Comerciais Brasil-Texas (Membro); Frente Parlamentar para o Fortalecimento da Indústria Ferroviária Brasilieira (Membro); Frente Parlamentar pelos Pequenos e Médios Municípios (Membro).
-- **Other bodies:** Grupo de Trabalho destinado a discutir a regulamentação da Propaganda Eleitoral em Plataformas Digitais (Titular, since 11 November 2026).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
@@ -79,8 +78,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 77 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 18 sitting(s), 2026-04-14 to 2026-12-08.
+- **Plenary**: present at 81 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Indústria, Comércio e Serviços**: attended 3 of 19 sitting(s), 2026-04-14 to 2026-12-15.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-10-14 to 2026-10-14.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

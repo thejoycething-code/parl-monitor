@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 3 February 2015, last 18 March 2026); PSD (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PSB (first 3 February 2015, last 18 March 2026); PSD (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (97)
 
 Recorded positions (97): “Sim” 61, “Não” 32, “Obstrução” 3, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 14, “Não” 7, “Abstenção” 1; sex-based rights: “Sim” 4; parental rights and education: “Não” 10, “Sim” 9, “Obstrução” 1; free speech and civil liberties: “Sim” 6, “Não” 1; religious freedom: “Sim” 22, “Não” 4, “Obstrução” 2; marriage and family: “Não” 4, “Sim” 3; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 5; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 60 vote(s): followed 47, differed 6, free vote 7.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 11, against us 8 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 21 recorded vote(s) with a verdict: with us 11, against us 10 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 313; Não: 119; Abstenção: 1; Total: 433.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: rejecting the urgency request, so the bill suspending CONANDA Resolution 258/2024 keeps its ordinary route (read by the free session judge) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PSB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 8 Oct 2025 | Não | PSB (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PSB (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
 | 28 May 2025 | Sim | PSB (at the vote) | [Suprimido o texto. Sim: 152; Não: 220; Abstenção: 1; Total: 373.; on: PL 3224/2024: Institui a Campanha Nacional de Utilização Consciente d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453934) · bill's areas | parental rights and education, tier 2 |
@@ -87,14 +87,14 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 24 of 61 sitting(s), 2026-04-25 to 2026-12-10.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 24 of 62 sitting(s), 2026-04-25 to 2026-12-16.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 18 of 21 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão de Indústria, Comércio e Serviços**: attended 15 of 17 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-08.
+- **Comissão de Indústria, Comércio e Serviços**: attended 15 of 18 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-15.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 3 of 12 sitting(s), 2026-04-29 to 2026-07-08.
-- **Representação Brasileira no Parlamento do Mercosul**: attended 8 sitting(s) (not a member), 2026-02-10 to 2026-12-02.
+- **Representação Brasileira no Parlamento do Mercosul**: attended 9 sitting(s) (not a member), 2026-02-10 to 2026-12-15.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 1 of 7 sitting(s), 2026-06-01 to 2026-12-09.
-- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 0 of 2 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-07-14.
+- **Comissão Especial sobre Prevenção e Auxílio a Desastres e Calamidades Naturais**: attended 0 of 3 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-15.
 - **Comissão de Trabalho**: attended 2 sitting(s) (not a member), 2026-03-04 to 2026-06-09.
 - **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 1 sitting(s) (not a member), 2026-05-05 to 2026-05-05.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-11-17 to 2026-11-17.

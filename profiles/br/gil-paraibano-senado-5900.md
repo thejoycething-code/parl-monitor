@@ -4,12 +4,12 @@ Brazil, Senado Federal. From the parliamentary monitor's store; positions are as
 
 - **Party:** PP; latest seen in the member list
 - **Constituency or region:** PI
-- **Status:** sitting, on the source's current list
+- **Status:** not on the source's current list
 - **Source id:** `senado-5900`
 
 ## Length of service
 
-- **Serving since:** 15 December 2026 (Senado Federal; 56-57; the current unbroken run of periods, as the source dates them)
+- **Periods:** 15 December 2026 to ? (Senado Federal; 56-57)
 - **What the source covers:** the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked). Service outside it is not in it, and nothing here says whether this is a first term.
 
 Party spells, as the source dates them: PP (15 December 2026 to now).

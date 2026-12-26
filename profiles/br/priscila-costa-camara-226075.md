@@ -21,13 +21,13 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - gender medicine and children (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
 - marriage and family (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
+- prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
 - sex-based rights (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
 - From the sheets (data/5ca/br-5ca-*.csv): 7 of these 8 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 5 July 2023, last 16 December 2026).
+- Recorded at votes in the store: PL (first 5 July 2023, last 21 December 2026).
 
 ## Votes on our ground (5)
 
@@ -56,13 +56,13 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 30 of 31 sitting(s), 2026-08-11 to 2026-12-11.
+- **Plenary**: present at 35 of 36 sitting(s), 2026-08-11 to 2026-12-21.
 - **Comissão de Educação**: attended 4 of 26 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-09.
-- **Comissão de Saúde**: attended 17 of 19 sitting(s), 2026-08-12 to 2026-12-09.
-- **Comissão de Cultura**: attended 11 of 15 sitting(s), 2026-11-04 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 12 of 13 sitting(s), 2026-08-12 to 2026-12-07.
-- **Comissão de Finanças e Tributação**: attended 1 of 13 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-10.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 1 of 10 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-09.
+- **Comissão de Saúde**: attended 19 of 21 sitting(s), 2026-08-12 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 17 of 20 sitting(s), 2026-08-12 to 2026-12-18.
+- **Comissão de Cultura**: attended 11 of 16 sitting(s), 2026-11-04 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 1 of 16 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-16.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 2 of 12 sitting(s) as a substitute (Suplente), 2026-09-02 to 2026-12-18.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

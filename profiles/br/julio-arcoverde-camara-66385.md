@@ -93,10 +93,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 83 of 91 sitting(s), 2026-02-09 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 53 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Turismo**: attended 20 of 37 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-09.
-- **Comissão de Desenvolvimento Urbano**: attended 1 of 27 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-09.
+- **Plenary**: present at 88 of 96 sitting(s), 2026-02-09 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 56 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão de Turismo**: attended 21 of 40 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-17.
+- **Comissão de Desenvolvimento Urbano**: attended 1 of 28 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-16.
 - **Comissão de Fiscalização Financeira e Controle**: attended 0 of 23 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-02.
 - **Conselho de Ética e Decoro Parlamentar**: attended 12 of 12 sitting(s), 2026-02-10 to 2026-08-11.
 

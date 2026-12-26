@@ -18,7 +18,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 - abortion (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; neutral (spoke, no stance)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; conflicting (8 items point the other way)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
 - marriage and family (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; consistent (2 items)).
 - prostitution and trafficking (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 12 years ago; conflicting (1 item point the other way)).
@@ -28,7 +28,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 23 February 2010, last 16 December 2026).
+- Recorded at votes in the store: PT (first 23 February 2010, last 21 December 2026).
 
 ## Votes on our ground (71)
 
@@ -91,10 +91,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 35 of 63 sitting(s), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 46 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 22 of 26 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 35 of 64 sitting(s), 2026-02-04 to 2026-12-17.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 49 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 23 of 28 sitting(s), 2026-02-10 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

@@ -24,7 +24,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PV (first 3 February 2015, last 10 March 2022); PSD (first 7 July 2021, last 16 December 2026).
+- Recorded at votes in the store: PV (first 3 February 2015, last 10 March 2022); PSD (first 7 July 2021, last 21 December 2026).
 
 ## Votes on our ground (75)
 
@@ -53,7 +53,7 @@ The latest 20:
 | 19 May 2022 | Sim | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 6. Sim: 111; não: 252: total: 363.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim voted for adopting Plenary Amendment 6 to the home education bill, which the House then rejected (read by the free session judge) | parental rights and education, tier 2 |
 | 19 May 2022 | Não | PSD (at the vote) | [Rejeitada a Emenda de Plenário n° 4. Sim: 54; não: 271; total: 325.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: não voted against Plenary Amendment 4 to the home education bill, so the amendment was rejected (read by the free session judge) | parental rights and education, tier 1 |
 | 19 May 2022 | Não | PSD (at the vote) | [Mantido o texto. Sim: 227; não: 105; total: 332.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394, de 1996, de diretrizes…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to strike the challenged part out (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
-| 18 May 2022 | Sim | PSD (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
+| 18 May 2022 | Sim | PSD (at the vote) | [Aprovada a Subemenda Substitutiva Global ao Projeto de Lei nº 3.179, de 2012, adotada pela Relatora da Comissão Especial, ressalvados os de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: sim approved the rapporteur's global substitute to Bill 3179/2012 on home-based basic education, except points set aside for separate votes (read by the free session judge) | parental rights and education, tier 2 |
 | 18 May 2022 | Sim | PSD (at the vote) | [Rejeitado o Requerimento. Sim: 47; não: 275; abstenção: 2; total: 324.; on: PL 1338/2022: Acrescenta parágrafo ao art. 23 da Lei nº 9.394,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=534328) · **watched** · bill's areas · party line: Não · their vote meant: to approve a procedural request (requerimento) on PL 1338/2022 (Home education (educação domiciliar)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 2 |
 | 18 May 2022 | Não | PSD (at the vote) | [Aprovado o Requerimento. Sim: 290; não: 144; abstenção: 1; total: 435.; on: PL 2401/2019: Dispõe sobre o exercício do direito à educação do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198615) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 24 Feb 2022 | Sim | PV (at the vote) | [Mantido o texto. Sim: 327; não: 48; abstenção: 6; total: 377.; on: PL 2234/2022: Revoga os dispositivos legais que menciona , referentes à…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=15460) · bill's areas | gambling and betting, tier 2 |
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 68 of 71 sitting(s), 2026-04-08 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 61 sitting(s), 2026-04-25 to 2026-12-10.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 12 of 27 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 13 of 19 sitting(s), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 73 of 76 sitting(s), 2026-04-08 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 62 sitting(s), 2026-04-25 to 2026-12-16.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 12 of 29 sitting(s) as a substitute (Suplente), 2026-04-07 to 2026-12-18.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 14 of 21 sitting(s), 2026-04-29 to 2026-12-21.
 - **Comissão de Educação**: attended 1 sitting(s) (not a member), 2026-07-08 to 2026-07-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

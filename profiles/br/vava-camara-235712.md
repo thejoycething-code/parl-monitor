@@ -9,7 +9,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Length of service
 
-- Not in the service source read (br-historico, 19 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
+- Not in the service source read (br-historico, 26 December 2026: the Câmara's status history of each sitting deputy and the Senado's mandates of each sitting senator (each chamber separately: a deputy's Senate years, or a senator's Câmara years, are not linked)): nothing is said about this member's service.
 
 ## 5CA placement
 
@@ -44,7 +44,7 @@ Every vote:
 
 ## Attendance
 
-- **Plenary**: present at 41 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Plenary**: present at 41 of 77 sitting(s), 2026-04-07 to 2026-12-21.
 - **Comissão de Saúde**: attended 11 sitting(s) (not a member), 2026-04-08 to 2026-07-08.
 - **Comissão de Administração e Serviço Público**: attended 2 sitting(s) (not a member), 2026-05-19 to 2026-05-19.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-05-26 to 2026-05-26.

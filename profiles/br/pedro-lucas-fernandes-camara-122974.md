@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PTB (first 12 February 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 16 December 2026).
+- Recorded at votes in the store: PTB (first 12 February 2019, last 5 April 2022); UNIÃO (first 6 April 2022, last 21 December 2026).
 
 ## Votes on our ground (103)
 
 Recorded positions (103): “Sim” 53, “Não” 50.
 By area (every vote): abortion: “Não” 14, “Sim” 14; sex-based rights: “Não” 2, “Sim” 1; parental rights and education: “Sim” 10, “Não” 9; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 13, “Não” 12; marriage and family: “Sim” 4, “Não” 3; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 50 vote(s): followed 47, differed 3.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 9, against us 3 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 10, against us 4 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,9 +80,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 90 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 2 sitting(s), 2026-12-08 to 2026-12-09.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 0 of 4 sitting(s), 2026-12-08 to 2026-12-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

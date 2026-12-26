@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 16 February 2011, last 18 December 2012); SDD (first 8 April 2014, last 23 April 2014); SD (first 29 April 2014, last 12 December 2018); SOLIDARIEDADE (first 12 February 2019, last 25 March 2026); UNIÃO (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 16 February 2011, last 18 December 2012); SDD (first 8 April 2014, last 23 April 2014); SD (first 29 April 2014, last 12 December 2018); SOLIDARIEDADE (first 12 February 2019, last 25 March 2026); UNIÃO (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (117)
 
 Recorded positions (117): “Sim” 70, “Não” 47.
 By area (every vote): abortion: “Sim” 17, “Não” 10; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Sim” 12, “Não” 10; free speech and civil liberties: “Sim” 6, “Não” 2; religious freedom: “Sim” 22, “Não” 9; marriage and family: “Não” 9, “Sim” 6; surrogacy and embryology: “Não” 2, “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 12 vote(s): followed 11, differed 1.
-With us or against us, on the 19 recorded vote(s) with a verdict: with us 18, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 18, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -79,13 +79,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 8 of 26 sitting(s), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 91 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 9 of 27 sitting(s), 2026-04-28 to 2026-12-16.
+- **Comissão de Comunicação**: attended 5 of 19 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 7 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
-- **Comissão de Comunicação**: attended 5 of 18 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 of 7 sitting(s), 2026-12-02 to 2026-12-10.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 8 sitting(s), 2026-12-02 to 2026-12-16.
+- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 of 6 sitting(s), 2026-03-04 to 2026-12-15.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 of 5 sitting(s), 2026-04-09 to 2026-11-24.
-- **Comissão Externa sobre os impactos das chuvas intensas ocorridas na Zona da Mata - MG**: attended 1 of 5 sitting(s), 2026-03-04 to 2026-05-26.
 - **Comissão de Trabalho**: attended 0 of 5 sitting(s) as a substitute (Suplente), 2026-11-18 to 2026-12-09.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 sitting(s) (not a member), 2026-11-03 to 2026-11-03.
 - **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.

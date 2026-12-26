@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (47)
 
@@ -88,9 +88,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 13 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 49 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 14 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 52 of 57 sitting(s), 2026-02-10 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 8 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 7 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 1 sitting(s) (not a member), 2026-11-11 to 2026-11-11.

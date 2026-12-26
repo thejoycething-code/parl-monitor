@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 21 March 2023, last 25 March 2026); PL (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 21 March 2023, last 25 March 2026); PL (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (37)
 
@@ -79,10 +79,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 86 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 1 of 40 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
-- **Comissão de Finanças e Tributação**: attended 7 of 33 sitting(s), 2026-04-13 to 2026-12-10.
-- **Comissão de Comunicação**: attended 18 of 18 sitting(s), 2026-04-29 to 2026-12-09.
+- **Plenary**: present at 91 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 1 of 42 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 7 of 36 sitting(s), 2026-04-13 to 2026-12-16.
+- **Comissão de Comunicação**: attended 18 of 19 sitting(s), 2026-04-29 to 2026-12-16.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 5 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Externa destinada a acompanhar e documentar os fatos relativos à tributação e aos impactos ambientais das operações de infraestrutura digital, compreendendo Data Centers e colocation, e dos serviços de computação em nuvem, reunindo subsídios para a adequação das Leis Complementares n.º 116/2003 e n.º 214/2025**: attended 1 of 1 sitting(s), 2026-12-10 to 2026-12-10.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 1 sitting(s) (not a member), 2026-06-17 to 2026-06-17.

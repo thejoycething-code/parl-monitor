@@ -25,14 +25,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: DEM (first 12 February 2019, last 9 November 2021); PODE (first 11 December 2019, last 16 December 2026); UNIÃO (first 15 March 2022, last 7 April 2026).
+- Recorded at votes in the store: DEM (first 12 February 2019, last 9 November 2021); PODE (first 11 December 2019, last 21 December 2026); UNIÃO (first 15 March 2022, last 7 April 2026).
 
 ## Votes on our ground (82)
 
 Recorded positions (82): “Sim” 46, “Não” 35, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 10, “Não” 6; conversion practices: “Não” 1; sex-based rights: “Não” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Sim” 2, “Abstenção” 1; religious freedom: “Sim” 13, “Não” 4, “Abstenção” 1; marriage and family: “Sim” 10, “Não” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 5, “Não” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 45 vote(s): followed 36, differed 9.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 14, against us 0 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 15, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -102,9 +102,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 88 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Comunicação**: attended 12 of 21 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-16.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 20 sitting(s), 2026-04-08 to 2026-12-09.
-- **Comissão de Comunicação**: attended 12 of 20 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-12-09.
 - **Comissão de Defesa do Consumidor**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-03-18.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 1 sitting(s) (not a member), 2026-04-14 to 2026-04-14.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.

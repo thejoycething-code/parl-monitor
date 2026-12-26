@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 16 May 2018); MDB (first 22 May 2018, last 21 December 2026).
 
 ## Votes on our ground (98)
 
 Recorded positions (98): “Sim” 55, “Não” 43.
 By area (every vote): abortion: “Sim” 15, “Não” 9; sex-based rights: “Sim” 4, “Não” 2; parental rights and education: “Não” 9, “Sim” 9; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 11, “Não” 6; marriage and family: “Não” 10, “Sim” 6; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 58 vote(s): followed 53, differed 2, free vote 3.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 11, against us 3 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 11, against us 5 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,7 +82,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão Externa sobre Danos Causados pelas Enchentes no Rio Grande do Sul**: attended 1 of 7 sitting(s), 2026-06-01 to 2026-12-09.
 - **Comissão Especial sobre o FPM e os Fundos Constitucionais Sul/Sudeste (PEC 231/19)**: attended 1 sitting(s) (not a member), 2026-07-02 to 2026-07-02.
 

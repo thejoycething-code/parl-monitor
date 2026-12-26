@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 15 February 2011, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 15 February 2011, last 21 December 2026).
 
 ## Votes on our ground (114)
 
 Recorded positions (114): “Sim” 72, “Não” 40, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 18, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Não” 13, “Sim” 4, “Obstrução” 1; free speech and civil liberties: “Sim” 7, “Não” 2; religious freedom: “Sim” 29, “Não” 4, “Obstrução” 1; marriage and family: “Sim” 5, “Não” 4; surrogacy and embryology: “Sim” 2, “Não” 1; gambling and betting: “Não” 10, “Sim” 7; drug decriminalisation: “Não” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 58, differed 6, free vote 4.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 14, against us 8 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 13, against us 11 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,7 +53,7 @@ The latest 20:
 | 5 Nov 2025 | Não | PDT (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | PDT (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | PDT (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 
 94 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
@@ -68,14 +68,14 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 42 of 54 sitting(s), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 45 of 57 sitting(s), 2026-02-10 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 10 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
+- **Comissão de Finanças e Tributação**: attended 3 sitting(s) (not a member), 2026-05-12 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 sitting(s) (not a member), 2026-03-25 to 2026-11-24.
 - **Comissão Especial da Política Nacional para Pessoas com Autismo (PL 3080/20)**: attended 2 sitting(s) (not a member), 2026-03-10 to 2026-05-05.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 2 sitting(s) (not a member), 2026-03-25 to 2026-03-25.
-- **Comissão de Finanças e Tributação**: attended 2 sitting(s) (not a member), 2026-05-12 to 2026-11-24.
 - **CENTRO DE ESTUDOS E DEBATES ESTRATÉGICOS**: attended 1 sitting(s) (not a member), 2026-03-26 to 2026-03-26.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.

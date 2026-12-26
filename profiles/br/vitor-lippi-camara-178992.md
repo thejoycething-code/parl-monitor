@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 3 February 2015, last 11 March 2026); PSD (first 16 March 2026, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 3 February 2015, last 11 March 2026); PSD (first 16 March 2026, last 21 December 2026).
 
 ## Votes on our ground (123)
 
 Recorded positions (123): “Sim” 77, “Não” 46.
 By area (every vote): abortion: “Sim” 15, “Não” 12; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 13, “Não” 8; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 26, “Não” 6; marriage and family: “Não” 10, “Sim” 9; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 7, “Não” 6; drug decriminalisation: “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 77 vote(s): followed 71, differed 5, free vote 1.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 10, against us 7 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 12, against us 6 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,13 +85,13 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **COMISSÃO ESPECIAL - TESTE COMISSÃO**: attended 15 of 61 sitting(s) as a substitute (Suplente), 2026-02-02 to 2026-11-26.
-- **Comissão de Desenvolvimento Econômico**: attended 13 of 29 sitting(s), 2026-05-06 to 2026-12-09.
+- **Comissão de Desenvolvimento Econômico**: attended 14 of 32 sitting(s), 2026-05-06 to 2026-12-16.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 17 of 23 sitting(s), 2026-02-03 to 2026-12-09.
-- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 4 of 20 sitting(s), 2026-03-10 to 2026-12-08.
+- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 5 of 21 sitting(s), 2026-03-10 to 2026-12-15.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 2 sitting(s) (not a member), 2026-06-09 to 2026-12-15.
 - **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 1 sitting(s) (not a member), 2026-06-16 to 2026-06-16.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 1 sitting(s) (not a member), 2026-06-09 to 2026-06-09.
 - **Comissão de Turismo**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

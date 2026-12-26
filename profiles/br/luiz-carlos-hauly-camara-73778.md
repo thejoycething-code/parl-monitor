@@ -17,20 +17,20 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 years ago; consistent (2 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
 - religious freedom (Câmara): **++** (with us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 4 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 23 February 2010, last 12 December 2018); PODE (first 14 June 2023, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 23 February 2010, last 12 December 2018); PODE (first 14 June 2023, last 21 December 2026).
 
 ## Votes on our ground (48)
 
 Recorded positions (48): “Sim” 37, “Não” 10, “Abstenção” 1.
 By area (every vote): abortion: “Sim” 8; sex-based rights: “Sim” 2; parental rights and education: “Sim” 6, “Não” 1; free speech and civil liberties: “Sim” 4, “Não” 3; religious freedom: “Sim” 9; marriage and family: “Sim” 2; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 6, “Não” 4, “Abstenção” 1; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 11 vote(s): followed 10, free vote 1.
-With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -68,10 +68,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Finanças e Tributação**: attended 22 of 36 sitting(s), 2026-03-19 to 2026-12-10.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Finanças e Tributação**: attended 24 of 39 sitting(s), 2026-03-19 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 19 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 3 of 20 sitting(s), 2026-03-10 to 2026-12-08.
+- **Comissão Externa sobre os atos de pirataria e a agenda do "Brasil Legal"**: attended 4 of 21 sitting(s), 2026-03-10 to 2026-12-15.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 2 of 12 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-07-08.
 - **Comissão de Fiscalização Financeira e Controle**: attended 2 sitting(s) (not a member), 2026-11-18 to 2026-11-18.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 1 sitting(s) (not a member), 2026-02-10 to 2026-02-10.

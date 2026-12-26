@@ -24,14 +24,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PRB (first 3 February 2015, last 14 August 2019); REPUBLICANOS (first 3 September 2019, last 16 December 2026).
+- Recorded at votes in the store: PRB (first 3 February 2015, last 14 August 2019); REPUBLICANOS (first 3 September 2019, last 21 December 2026).
 
 ## Votes on our ground (105)
 
 Recorded positions (105): “Sim” 54, “Não” 51.
 By area (every vote): abortion: “Sim” 13, “Não” 12; sex-based rights: “Não” 2; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 19, “Não” 10; marriage and family: “Não” 9, “Sim” 7; surrogacy and embryology: “Sim” 3; gambling and betting: “Não” 5, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 19 vote(s): followed 19.
-With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 16, against us 3 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,10 +84,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 80 of 91 sitting(s), 2026-02-09 to 2026-12-11.
-- **Comissão de Viação e Transportes**: attended 0 of 55 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-09.
-- **Comissão de Desenvolvimento Urbano**: attended 0 of 33 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-09.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 10 of 31 sitting(s), 2026-03-04 to 2026-12-09.
+- **Plenary**: present at 85 of 96 sitting(s), 2026-02-09 to 2026-12-21.
+- **Comissão de Viação e Transportes**: attended 0 of 56 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-16.
+- **Comissão de Desenvolvimento Urbano**: attended 0 of 34 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-16.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 11 of 32 sitting(s), 2026-03-04 to 2026-12-16.
 - **Comissão Mista de Orçamento**: attended 4 of 18 sitting(s), 2026-06-16 to 2026-12-09.
 - **Representação Brasileira no Parlamento do Mercosul**: attended 4 sitting(s) (not a member), 2026-04-29 to 2026-08-11.
 

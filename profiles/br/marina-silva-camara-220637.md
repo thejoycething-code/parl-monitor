@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: REDE (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: REDE (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (9)
 
@@ -66,9 +66,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 68 of 72 sitting(s), 2026-04-07 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 34 of 37 sitting(s), 2026-04-22 to 2026-12-09.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 22 of 29 sitting(s), 2026-04-08 to 2026-12-09.
+- **Plenary**: present at 72 of 77 sitting(s), 2026-04-07 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 37 of 40 sitting(s), 2026-04-22 to 2026-12-16.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 23 of 30 sitting(s), 2026-04-08 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 17 of 23 sitting(s), 2026-04-28 to 2026-12-09.
 - **Comissão de Defesa dos Direitos da Mulher**: attended 2 sitting(s) (not a member), 2026-05-06 to 2026-05-06.
 - **Comissão Externa sobre fiscalização dos rompimentos de barragens e repactuação**: attended 1 sitting(s) (not a member), 2026-04-16 to 2026-04-16.

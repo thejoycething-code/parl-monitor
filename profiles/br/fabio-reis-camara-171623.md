@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 26 February 2013, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022); PSD (first 5 April 2022, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 26 February 2013, last 16 May 2018); MDB (first 22 May 2018, last 31 March 2022); PSD (first 5 April 2022, last 21 December 2026).
 
 ## Votes on our ground (109)
 
@@ -84,9 +84,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Turismo**: attended 23 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão do Esporte**: attended 18 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Turismo**: attended 25 of 41 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão do Esporte**: attended 20 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 16 of 23 sitting(s), 2026-02-03 to 2026-12-09.
 - **Comissão de Desenvolvimento Urbano**: attended 1 sitting(s) (not a member), 2026-03-18 to 2026-03-18.
 

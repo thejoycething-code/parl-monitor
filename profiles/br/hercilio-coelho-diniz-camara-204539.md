@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: MDB (first 13 February 2019, last 16 December 2026).
+- Recorded at votes in the store: MDB (first 13 February 2019, last 21 December 2026).
 
 ## Votes on our ground (89)
 
@@ -102,8 +102,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 27 of 59 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 89 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 28 of 61 sitting(s), 2026-02-04 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 13 sitting(s) (not a member), 2026-03-25 to 2026-12-09.
 - **Comissão de Viação e Transportes**: attended 4 sitting(s) (not a member), 2026-09-02 to 2026-11-11.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 sitting(s) (not a member), 2026-09-02 to 2026-12-09.

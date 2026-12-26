@@ -20,7 +20,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSDB (first 12 February 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PSDB (first 12 February 2019, last 2 September 2021); S.PART. (first 9 September 2021, last 21 September 2021); PSL (first 22 September 2021, last 22 February 2022); UNIÃO (first 23 February 2022, last 15 April 2026); PDT (first 22 April 2026, last 21 December 2026).
 
 ## Votes on our ground (58)
 
@@ -80,7 +80,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Depósito bancário em conta corrente no país | ITAU |  | R$ 31,64 |  |
 | Outras aplicações e investimentos | CAPITALIZAÇÃO BANCO DO BRASIL |  | R$ 9.900,90 |  |
 | Outras aplicações e investimentos | CDB DI BANCO DO BRASIL |  | R$ 131.000,00 |  |
-| Outras aplicações e investimentos | XP INVESTIMENTOS |  | R$ 40.342,55 |  |
+| Outras aplicações e investimentos | XP INVESTIMENTOS |  | R$ 14,67 |  |
 | Outras aplicações e investimentos | XP INVESTIMENTOS CCTVM S/A |  | R$ 48.265,67 |  |
 | Outros bens imóveis | BENEVIDES |  | R$ 1.000.000,00 |  |
 | Outros bens imóveis | SALA COMERCIAL CREMAÇÃO |  | R$ 167.000,00 |  |
@@ -99,7 +99,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 96 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

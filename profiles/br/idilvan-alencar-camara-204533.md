@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 12 February 2019, last 8 April 2026); PSB (first 15 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 12 February 2019, last 8 April 2026); PSB (first 15 April 2026, last 21 December 2026).
 
 ## Votes on our ground (105)
 
 Recorded positions (105): “Sim” 68, “Não” 34, “Obstrução” 3.
 By area (every vote): abortion: “Sim” 17, “Não” 6; sex-based rights: “Sim” 4; parental rights and education: “Sim” 9, “Não” 8, “Obstrução” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 21, “Não” 9, “Obstrução” 2; marriage and family: “Sim” 8, “Não” 5; surrogacy and embryology: “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 8, “Não” 7; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 67 vote(s): followed 60, differed 6, free vote 1.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 4, against us 11 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 4, against us 13 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -67,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 72 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Plenary**: present at 77 of 77 sitting(s), 2026-04-07 to 2026-12-21.
 - **Comissão de Educação**: attended 16 of 62 sitting(s), 2026-04-29 to 2026-12-09.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 5 of 17 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-09.
 

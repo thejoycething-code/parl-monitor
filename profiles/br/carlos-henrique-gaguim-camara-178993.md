@@ -23,14 +23,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); PTN (first 9 March 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 16 December 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
+- Recorded at votes in the store: PMDB (first 3 February 2015, last 17 November 2015); PMB (first 24 November 2015, last 2 March 2016); PTN (first 9 March 2016, last 17 May 2017); PODE (first 23 May 2017, last 27 March 2018); DEM (first 10 April 2018, last 22 February 2022); UNIÃO (first 23 February 2022, last 21 December 2026); REPUBLICANOS (first 8 March 2022, last 31 March 2022).
 
 ## Votes on our ground (124)
 
 Recorded positions (124): “Sim” 67, “Não” 57.
 By area (every vote): abortion: “Sim” 18, “Não” 11; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 10, “Sim” 8; free speech and civil liberties: “Sim” 7; religious freedom: “Sim” 19, “Não” 12; marriage and family: “Não” 12, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 9, “Sim” 4; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 79 vote(s): followed 78, differed 1.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 16, against us 2 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to pass PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) as a whole (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PDL 3/2025 (Suspends CONANDA Resolution 258/2024 on abortion care for girls who are victims of rape) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | UNIÃO (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | UNIÃO (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | UNIÃO (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -69,18 +69,18 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 25 of 59 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 11 of 33 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 15 of 31 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
-- **Comissão de Turismo**: attended 6 of 31 sitting(s), 2026-04-29 to 2026-12-09.
-- **Comissão de Defesa do Consumidor**: attended 9 of 29 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 26 of 61 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 11 of 34 sitting(s), 2026-02-04 to 2026-12-17.
+- **Comissão de Turismo**: attended 6 of 34 sitting(s), 2026-04-29 to 2026-12-17.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 15 of 32 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-16.
+- **Comissão de Defesa do Consumidor**: attended 9 of 30 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-16.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 12 of 21 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 20 sitting(s) (not a member), 2026-03-17 to 2026-12-09.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 21 sitting(s) (not a member), 2026-03-17 to 2026-12-16.
 - **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 19 sitting(s) (not a member), 2026-02-04 to 2026-12-10.
 - **Comissão de Educação**: attended 17 sitting(s) (not a member), 2026-04-08 to 2026-12-09.
+- **Comissão de Minas e Energia**: attended 17 sitting(s) (not a member), 2026-03-04 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 17 sitting(s) (not a member), 2026-02-10 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 16 sitting(s) (not a member), 2026-03-04 to 2026-12-09.
 - 37 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

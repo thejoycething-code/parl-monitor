@@ -19,14 +19,14 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PSB (first 3 February 2015, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 27 November 2018); UNIÃO (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PSB (first 3 February 2015, last 7 November 2017); S.PART. (first 21 November 2017, last 19 December 2017); DEM (first 19 February 2018, last 27 November 2018); UNIÃO (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (19)
 
 Recorded positions (19): “Sim” 15, “Não” 4.
 By area (every vote): abortion: “Sim” 3, “Não” 1; parental rights and education: “Sim” 1; free speech and civil liberties: “Sim” 3; religious freedom: “Sim” 8, “Não” 1; marriage and family: “Não” 1; surrogacy and embryology: “Não” 1, “Sim” 1; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 9 vote(s): followed 6, differed 1, free vote 2.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -46,7 +46,7 @@ Every vote:
 | 15 Feb 2017 | Sim | PSB (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 274; não: 15; abstenção: 1; total: 290.; on: PL 5850/2016: Altera a Lei nº 8.0…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2092189) · bill's areas · party line: Sim | parental rights and education, tier 2 |
 | 27 Apr 2016 | Sim | PSB (at the vote) | [Mantido o texto. Sim: 259; não: 122; abstenção: 5; total: 386.; on: PRC 8/2007: Cria, no âmbito da Câmara dos Deputados, a Comissão da Mulh…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340812) · bill's areas · party line: Liberado · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: voting Yes kept the challenged wording creating a Women, Elderly, Children, Adolescents, Youth and Minorities Committee in the Chamber of Deputies (read by the free session judge) | abortion, tier 1 |
 | 20 Oct 2015 | Sim | PSB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 206; não: 219; abstenção: 1; total: 426 (votação nominal, de ofício); on: PL 3232/1992: Dispõe so…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
-| 20 Oct 2015 | Sim | PSB (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
+| 20 Oct 2015 | Sim | PSB (at the vote) | [Aprovado o Projeto de Lei nº 6.446 de 2013, apensado, ressalvados os destaques. Sim: 318; não: 79; abstenção: 1; total: 398.; on: PL 3232/1…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=19319) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
 | 12 Aug 2015 | Sim | PSB (at the vote) | [Aprovada a Emenda Aglutinativa nº 4. Sim: 362; não: 85; abstenção: 3; total: 450.; on: PL 2016/2015: Altera a Lei nº 12.850, de 2 de agosto…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1514014) · bill's areas · party line: Liberado | religious freedom, tier 2 |
 | 28 Apr 2015 | Sim | PSB (at the vote) | [Aprovada a Subemenda Substitutiva Global oferecida pelo Relator da Comissão de Desenvolvimento Econômico, Indústria e Comércio ao Projeto d…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=412728) · bill's areas · party line: Não | surrogacy and embryology, tier 2 |
 | 16 Apr 2015 | Sim | PSB (at the vote) | [Aprovado o Projeto de Lei Complementar nº 13 de 2015. Sim: 377; não: 10; total: 387.; on: PLP 13/2015: Altera a redação do art. 3.º da Lei…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946620) · bill's areas · party line: Sim | abortion, tier 2 |
@@ -81,8 +81,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 71 of 72 sitting(s), 2026-04-07 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 32 of 37 sitting(s), 2026-04-22 to 2026-12-09.
+- **Plenary**: present at 75 of 77 sitting(s), 2026-04-07 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 35 of 40 sitting(s), 2026-04-22 to 2026-12-16.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 11 of 11 sitting(s), 2026-08-12 to 2026-12-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

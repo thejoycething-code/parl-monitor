@@ -25,7 +25,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 Recorded positions (110): “Sim” 61, “Não” 49.
 By area (every vote): abortion: “Sim” 17, “Não” 7; sex-based rights: “Não” 2, “Sim” 2; parental rights and education: “Não” 10, “Sim” 6; free speech and civil liberties: “Sim” 5, “Não” 3; religious freedom: “Sim” 15, “Não” 7; marriage and family: “Não” 11, “Sim” 7; surrogacy and embryology: “Não” 2, “Sim” 1; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 10, “Não” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 62 vote(s): followed 59, free vote 3.
-With us or against us, on the 14 recorded vote(s) with a verdict: with us 13, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -80,7 +80,7 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 90 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 94 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão Especial sobre o Novo Enquadramento do Microempreendedor Individual (PLP 108/21)**: attended 0 of 6 sitting(s) as a substitute (Suplente), 2026-06-23 to 2026-07-08.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.

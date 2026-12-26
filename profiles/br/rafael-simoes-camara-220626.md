@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (39)
 
@@ -86,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 84 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 41 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Saúde**: attended 48 of 59 sitting(s), 2026-02-04 to 2026-12-09.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 36 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Plenary**: present at 89 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 42 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Saúde**: attended 51 of 61 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 39 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 1 of 5 sitting(s) as a substitute (Suplente), 2026-02-24 to 2026-05-26.
 - **Comissão de Desenvolvimento Econômico**: attended 1 sitting(s) (not a member), 2026-03-04 to 2026-03-04.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 0 of 1 sitting(s) as a substitute (Suplente), 2026-04-08 to 2026-04-08.

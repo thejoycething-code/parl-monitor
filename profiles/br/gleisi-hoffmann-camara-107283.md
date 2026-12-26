@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/br-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 12 March 2019, last 16 December 2026).
+- Recorded at votes in the store: PT (first 12 March 2019, last 21 December 2026).
 
 ## Votes on our ground (68)
 
@@ -64,7 +64,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 69 of 72 sitting(s), 2026-04-07 to 2026-12-11.
+- **Plenary**: present at 74 of 77 sitting(s), 2026-04-07 to 2026-12-21.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

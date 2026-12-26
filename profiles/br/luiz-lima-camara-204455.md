@@ -16,8 +16,8 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 months ago; consistent (11 items)).
 - drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (4 items)).
-- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; consistent (25 items)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; consistent (25 items)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
 - marriage and family (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-05-19; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
@@ -27,14 +27,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 24 February 2022); S.PART. (first 8 March 2022, last 9 March 2022); PL (first 10 March 2022, last 23 April 2025); NOVO (first 28 April 2025, last 16 December 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 24 February 2022); S.PART. (first 8 March 2022, last 9 March 2022); PL (first 10 March 2022, last 23 April 2025); NOVO (first 28 April 2025, last 21 December 2026).
 
 ## Votes on our ground (131)
 
 Recorded positions (131): “Não” 72, “Sim” 59.
 By area (every vote): abortion: “Não” 15, “Sim” 15; sex-based rights: “Não” 4; parental rights and education: “Não” 14, “Sim” 7; free speech and civil liberties: “Não” 4, “Sim” 2; religious freedom: “Sim” 20, “Não” 13; marriage and family: “Não” 12, “Sim” 9; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 8; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 121 vote(s): followed 110, differed 7, free vote 4.
-With us or against us, on the 17 recorded vote(s) with a verdict: with us 16, against us 1 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 19 recorded vote(s) with a verdict: with us 17, against us 2 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -94,12 +94,12 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 92 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 97 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 30 of 67 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
-- **Comissão do Esporte**: attended 32 of 36 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão do Esporte**: attended 34 of 38 sitting(s), 2026-02-04 to 2026-12-17.
 - **Comissão Mista de Orçamento**: attended 4 of 18 sitting(s) as a substitute (Suplente), 2026-06-16 to 2026-12-09.
+- **Comissão de Saúde**: attended 5 sitting(s) (not a member), 2026-06-17 to 2026-12-16.
 - **Conselho de Ética e Decoro Parlamentar**: attended 5 sitting(s) (not a member), 2026-02-10 to 2026-08-11.
-- **Comissão de Saúde**: attended 4 sitting(s) (not a member), 2026-06-17 to 2026-11-18.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 3 sitting(s) (not a member), 2026-07-15 to 2026-08-12.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 1 sitting(s) (not a member), 2026-12-08 to 2026-12-08.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 1 sitting(s) (not a member), 2026-03-10 to 2026-03-10.

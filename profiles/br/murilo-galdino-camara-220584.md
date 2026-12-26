@@ -16,7 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - free speech and civil liberties (Câmara): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-04-25; weak (automatic verdict, not signed off)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; neutral (spoke, no stance)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 1 of these 3 rest on speech readings.
 
@@ -81,11 +81,11 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 72 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 16 sitting(s) as a substitute (Suplente), 2026-11-04 to 2026-12-10.
+- **Plenary**: present at 77 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 2 of 17 sitting(s) as a substitute (Suplente), 2026-11-04 to 2026-12-16.
+- **Comissão de Finanças e Tributação**: attended 9 of 13 sitting(s), 2026-10-14 to 2026-12-16.
 - **Comissão de Saúde**: attended 11 sitting(s) (not a member), 2026-02-04 to 2026-05-27.
-- **Comissão de Finanças e Tributação**: attended 3 of 10 sitting(s), 2026-10-14 to 2026-12-10.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 5 of 5 sitting(s), 2026-11-03 to 2026-12-08.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 5 of 6 sitting(s), 2026-11-03 to 2026-12-21.
 - **Conselho de Ética e Decoro Parlamentar**: attended 2 sitting(s) (not a member), 2026-05-05 to 2026-05-19.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-03-25 to 2026-03-25.
 - **Subcomissão Especial Direito de Propriedade (CAPADR/SUBPROP)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.

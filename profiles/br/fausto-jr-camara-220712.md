@@ -22,7 +22,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: UNIÃO (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (32)
 
@@ -68,11 +68,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 80 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Finanças e Tributação**: attended 5 of 36 sitting(s), 2026-03-19 to 2026-12-10.
+- **Plenary**: present at 83 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Finanças e Tributação**: attended 5 of 39 sitting(s), 2026-03-19 to 2026-12-16.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 4 of 35 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 6 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa do Consumidor**: attended 9 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Comissão de Integração Nacional e Desenvolvimento Regional**: attended 6 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Defesa do Consumidor**: attended 9 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
 - **Conselho de Ética e Decoro Parlamentar**: attended 9 of 14 sitting(s), 2026-02-03 to 2026-08-11.
 - **Comissão de Fiscalização Financeira e Controle**: attended 1 sitting(s) (not a member), 2026-04-15 to 2026-04-15.
 

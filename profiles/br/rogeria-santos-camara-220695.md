@@ -24,7 +24,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: REPUBLICANOS (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (43)
 
@@ -70,11 +70,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 19 of 58 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-09.
+- **Plenary**: present at 90 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 20 of 60 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 25 of 45 sitting(s), 2026-03-11 to 2026-12-18.
 - **Comissão de Trabalho**: attended 17 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 25 of 38 sitting(s), 2026-03-11 to 2026-12-07.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 25 of 33 sitting(s), 2026-02-04 to 2026-12-09.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 26 of 35 sitting(s), 2026-02-04 to 2026-12-18.
 - **SECRETARIA DA MULHER**: attended 1 sitting(s) (not a member), 2026-02-25 to 2026-02-25.
 - **Subcomissão Permanente do Fundo de Garantia do Tempo de Serviço (CTRAB/SUBFGTS)**: attended 1 sitting(s) (not a member), 2026-04-08 to 2026-04-08.
 

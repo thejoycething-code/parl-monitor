@@ -21,7 +21,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PL (first 14 March 2023, last 16 December 2026).
+- Recorded at votes in the store: PL (first 14 March 2023, last 21 December 2026).
 
 ## Votes on our ground (41)
 
@@ -66,11 +66,11 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 85 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 17 of 70 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-10.
-- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 35 of 37 sitting(s), 2026-02-03 to 2026-12-09.
+- **Plenary**: present at 90 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural**: attended 18 of 71 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Segurança Pública e Combate ao Crime Organizado**: attended 37 of 39 sitting(s), 2026-02-03 to 2026-12-16.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 21 of 25 sitting(s), 2026-03-04 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 8 of 24 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-12-09.
+- **Comissão de Minas e Energia**: attended 9 of 25 sitting(s) as a substitute (Suplente), 2026-05-20 to 2026-12-16.
 - **Comissão de Ciência, Tecnologia e Inovação**: attended 14 of 21 sitting(s) as a substitute (Suplente), 2026-03-18 to 2026-12-09.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 9 of 11 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-08.
 - **Comissão de Relações Exteriores e de Defesa Nacional**: attended 2 sitting(s) (not a member), 2026-05-27 to 2026-08-12.

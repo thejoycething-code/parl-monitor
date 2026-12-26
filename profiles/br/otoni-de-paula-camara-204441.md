@@ -14,7 +14,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## 5CA placement
 
-- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (35 items)).
+- abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (35 items)).
 - drug decriminalisation (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 14 months ago; consistent (2 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 months ago; conflicting (1 item point the other way)).
 - gambling and betting (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
@@ -29,14 +29,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSC (first 12 February 2019, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PSD (first 7 April 2026, last 16 December 2026).
+- Recorded at votes in the store: PSC (first 12 February 2019, last 31 March 2022); MDB (first 5 April 2022, last 25 March 2026); PSD (first 7 April 2026, last 21 December 2026).
 
 ## Votes on our ground (95)
 
 Recorded positions (95): “Sim” 48, “Não” 47.
 By area (every vote): abortion: “Sim” 13, “Não” 8; sex-based rights: “Não” 3; parental rights and education: “Não” 7, “Sim” 6; free speech and civil liberties: “Não” 2, “Sim” 2; religious freedom: “Sim” 15, “Não” 12; marriage and family: “Sim” 9, “Não” 8; prostitution and trafficking: “Sim” 1; gambling and betting: “Não” 6, “Sim” 4; drug decriminalisation: “Não” 3, “Sim” 2.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 47 vote(s): followed 43, differed 2, free vote 2.
-With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,10 +86,10 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 89 of 93 sitting(s), 2026-02-02 to 2026-12-11.
+- **Plenary**: present at 93 of 98 sitting(s), 2026-02-02 to 2026-12-21.
 - **Comissão de Educação**: attended 24 of 62 sitting(s), 2026-04-29 to 2026-12-09.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 15 of 47 sitting(s) as a substitute (Suplente), 2026-04-23 to 2026-12-10.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 11 of 32 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-07.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 15 of 48 sitting(s) as a substitute (Suplente), 2026-04-23 to 2026-12-17.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 11 of 39 sitting(s) as a substitute (Suplente), 2026-04-29 to 2026-12-18.
 - **Comissão Especial sobre o Fim da Escala 6x1 Vida Digna ao Trabalhador (PEC 221/19)**: attended 8 sitting(s) (not a member), 2026-04-29 to 2026-05-27.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 2 sitting(s) (not a member), 2026-11-17 to 2026-12-02.
 - **Comissão de Constituição e Justiça e de Cidadania**: attended 2 sitting(s) (not a member), 2026-06-10 to 2026-06-10.

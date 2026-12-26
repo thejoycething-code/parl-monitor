@@ -16,21 +16,21 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
 - free speech and civil liberties (Câmara): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2015-10-20; weak (automatic verdict, not signed off)).
-- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 weeks ago; thin (only 1 evidence item on record)).
+- parental rights and education (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; consistent (2 items)).
 - religious freedom (Câmara): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/br-5ca-*.csv): 3 of these 5 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PDT (first 15 February 2011, last 28 April 2026); MDB (first 6 May 2026, last 16 December 2026).
+- Recorded at votes in the store: PDT (first 15 February 2011, last 28 April 2026); MDB (first 6 May 2026, last 21 December 2026).
 
 ## Votes on our ground (107)
 
 Recorded positions (107): “Sim” 74, “Não” 31, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 15, “Não” 7; sex-based rights: “Sim” 2, “Não” 1; parental rights and education: “Sim” 7, “Não” 4; free speech and civil liberties: “Sim” 5, “Não” 1; religious freedom: “Sim” 27, “Não” 5, “Obstrução” 2; marriage and family: “Sim” 10, “Não” 5; surrogacy and embryology: “Sim” 3; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 9, “Não” 8; drug decriminalisation: “Não” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 75 vote(s): followed 61, differed 10, free vote 4.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 7, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 7, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +48,7 @@ The latest 20:
 | 16 Mar 2026 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD).; on: PL 759/2026: Altera a redação do § 9º do artigo 26 da Lei n° 9.394 de 20 de de…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604749) · bill's areas | free speech and civil liberties, tier 2 |
 | 3 Mar 2026 | Não | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 317; Não: 117; Total: 434.; on: PL 4183/2024: Garante o internamento voluntári…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466097) · bill's areas · party line: Não | drug decriminalisation, tier 2 |
 | 12 Nov 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 303; Não: 55; Total: 358.; on: PL 4709/2025: Dispõe sobre a prevenção e repres…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330) · bill's areas · party line: Sim | free speech and civil liberties, tier 2 |
-| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Não | PDT (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Oct 2025 | Sim | PDT (at the vote) | [Aprovado o Requerimento de Urgência (Art. 155 do RICD). Sim: 318; Não: 104; Abstenção: 2; Total: 424.; on: PL 1249/2022: Acrescenta inciso…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323106) · bill's areas | abortion, tier 2 |
 | 8 Oct 2025 | Não | PDT (at the vote) | [Aprovado o Requerimento. Sim: 251; Não: 193; Total: 444.; on: MPV 1303/2025: Dispõe sobre a tributação de aplicações financeiras e ativos v…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180) · bill's areas · party line: Não | gambling and betting, tier 2 |
 | 12 Aug 2025 | Sim | PDT (at the vote) | [Aprovado o Substitutivo da Comissão de Trabalho, de Administração e Serviço Público ao Projeto de Lei nº 2.664 de 2003. Sim: 397; Não: 9; A…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=146708) · bill's areas | religious freedom, tier 2 |
@@ -84,19 +84,19 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 87 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Saúde**: attended 29 of 59 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 91 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Saúde**: attended 31 of 61 sitting(s), 2026-02-04 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 26 of 45 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-18.
 - **Comissão de Trabalho**: attended 24 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 22 of 38 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-07.
-- **Comissão do Esporte**: attended 18 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 22 of 33 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 21 of 26 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
+- **Comissão do Esporte**: attended 18 of 38 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-17.
+- **Comissão de Previdência, Assistência Social, Infância, Adolescência e Família**: attended 24 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-18.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-21.
+- **Comissão de Defesa dos Direitos da Pessoa Idosa**: attended 22 of 28 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-21.
 - **Comissão Especial sobre Prevenção e Combate ao Câncer, AVC e Doenças do Coração**: attended 3 of 5 sitting(s), 2026-02-24 to 2026-05-26.
 - **Comissão Especial sobre Transição Energética e Produção de Hidrogênio Verde**: attended 1 of 4 sitting(s) as a substitute (Suplente), 2026-02-25 to 2026-12-02.
 - **Grupo de Trabalho sobre Crimes Praticados em Razão de Misoginia**: attended 4 sitting(s) (not a member), 2026-05-05 to 2026-06-16.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 2 sitting(s) (not a member), 2026-05-20 to 2026-05-20.
-- 4 more body(ies) in the store.
+- **Comissão Externa sobre Propostas para Análise do Enfrentamento da Tuberculose**: attended 2 of 2 sitting(s), 2026-12-16 to 2026-12-21.
+- 5 more body(ies) in the store.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 

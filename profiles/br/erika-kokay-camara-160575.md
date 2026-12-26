@@ -16,26 +16,26 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 - abortion (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - conversion practices (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (6 items)).
-- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 months ago; conflicting (10 items point the other way)).
-- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 4 weeks ago; neutral (spoke, no stance)).
+- free speech and civil liberties (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 6 months ago; conflicting (10 items point the other way)).
+- gambling and betting (Câmara): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 weeks ago; neutral (spoke, no stance)).
 - gender medicine and children (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; consistent (2 items)).
 - marriage and family (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; conflicting (1 item point the other way)).
 - parental rights and education (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 16 months ago; conflicting (1 item point the other way)).
 - prostitution and trafficking (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 months ago; conflicting (8 items point the other way)).
 - religious freedom (Câmara): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
-- sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; conflicting (3 items point the other way)).
+- sex-based rights (Câmara): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; conflicting (3 items point the other way)).
 - From the sheets (data/5ca/br-5ca-*.csv): 8 of these 10 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PT (first 15 February 2011, last 16 December 2026).
+- Recorded at votes in the store: PT (first 15 February 2011, last 21 December 2026).
 
 ## Votes on our ground (147)
 
 Recorded positions (147): “Sim” 80, “Não” 65, “Obstrução” 2.
 By area (every vote): abortion: “Sim” 23, “Não” 13; conversion practices: “Sim” 1; sex-based rights: “Sim” 5; parental rights and education: “Não” 11, “Sim” 10, “Obstrução” 2; free speech and civil liberties: “Sim” 6, “Não” 5; religious freedom: “Não” 18, “Sim” 17; marriage and family: “Não” 9, “Sim” 8; surrogacy and embryology: “Sim” 2, “Não” 1; prostitution and trafficking: “Não” 1, “Sim” 1; gambling and betting: “Sim” 11, “Não” 7; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 141 vote(s): followed 129, differed 9, free vote 3.
-With us or against us, on the 27 recorded vote(s) with a verdict: with us 3, against us 24 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 3, against us 26 (23 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -85,16 +85,16 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 58 of 63 sitting(s), 2026-02-04 to 2026-12-10.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 37 of 54 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-09.
-- **Comissão de Cultura**: attended 35 of 48 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 59 of 64 sitting(s), 2026-02-04 to 2026-12-17.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 40 of 57 sitting(s) as a substitute (Suplente), 2026-02-10 to 2026-12-16.
+- **Comissão de Cultura**: attended 36 of 49 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-16.
+- **Comissão de Defesa dos Direitos da Mulher**: attended 38 of 45 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-18.
 - **Comissão de Trabalho**: attended 20 of 41 sitting(s) as a substitute (Suplente), 2026-02-03 to 2026-12-09.
-- **Comissão de Defesa dos Direitos da Mulher**: attended 32 of 38 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-07.
-- **Comissão de Finanças e Tributação**: attended 9 of 36 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-10.
-- **Comissão de Administração e Serviço Público**: attended 16 of 32 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-11-23.
-- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 16 of 30 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Legislação Participativa**: attended 20 of 26 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-09.
+- **Comissão de Finanças e Tributação**: attended 11 of 39 sitting(s) as a substitute (Suplente), 2026-03-19 to 2026-12-16.
+- **Comissão de Administração e Serviço Público**: attended 18 of 34 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-15.
+- **Comissão de Defesa dos Direitos das Pessoas com Deficiência**: attended 17 of 31 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-21.
+- **Comissão de Legislação Participativa**: attended 22 of 28 sitting(s) as a substitute (Suplente), 2026-03-11 to 2026-12-16.
 - **Comissão Especial sobre Alteração no Código de Trânsito Brasileiro (PL 8085/14)**: attended 9 of 25 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
 - **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 3 sitting(s) (not a member), 2026-02-04 to 2026-02-24.
 - 6 more body(ies) in the store.

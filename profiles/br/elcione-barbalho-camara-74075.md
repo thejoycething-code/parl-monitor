@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PMDB (first 23 February 2010, last 9 May 2018); MDB (first 28 May 2018, last 16 December 2026).
+- Recorded at votes in the store: PMDB (first 23 February 2010, last 9 May 2018); MDB (first 28 May 2018, last 21 December 2026).
 
 ## Votes on our ground (103)
 
 Recorded positions (103): “Sim” 62, “Não” 41.
 By area (every vote): abortion: “Sim” 18, “Não” 10; sex-based rights: “Sim” 2; parental rights and education: “Sim” 9, “Não” 7; free speech and civil liberties: “Sim” 4; religious freedom: “Sim” 12, “Não” 5; marriage and family: “Não” 13, “Sim” 11; surrogacy and embryology: “Não” 1, “Sim” 1; gambling and betting: “Sim” 9, “Não” 6; drug decriminalisation: “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 68 vote(s): followed 48, differed 17, free vote 3.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 6, against us 7 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 7, against us 8 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,7 +44,7 @@ The latest 20:
 | 5 Nov 2025 | Não | MDB (at the vote) | [Aprovado o Projeto de Decreto Legislativo nº 3, de 2025. Sim: 317; Não: 111; Abstenção: 1; Total: 429.; on: PDL 3/2025: Susta os efeitos da…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against passing it (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | MDB (at the vote) | [Aprovado o Requerimento. Sim: 310; Não: 120; Abstenção: 1; Total: 431.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de deze…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 5 Nov 2025 | Não | MDB (at the vote) | [Rejeitado o Requerimento. Sim: 124; Não: 297; Total: 421.; on: PDL 3/2025: Susta os efeitos da Resolução nº 258, de 23 de dezembro de 2024,…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482078) · **watched** · bill's areas · their vote meant: against the request (by rule, from the vote's wording and the bill) | abortion, tier 2 |
-| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas | marriage and family, tier 2 |
+| 4 Nov 2025 | Sim | MDB (at the vote) | [Mantido o texto. Sim: 377; Não: 50; Abstenção: 2; Total: 429.; on: PL 3935/2008: Acrescenta arts. 473-A a 473-C à Consolidação das Leis do…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=408349) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Nov 2024 | Não | MDB (at the vote) | [Aprovado o Parecer com o seguinte resultado: 35 votos "Sim", 15 votos "Não". Quórum de votação: 50 votos, apresentou voto em separado o Dep…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to reject that committee opinion on the constitutional amendment, so the committee would not adopt the opinion as its position (read by the free session judge) | abortion, tier 2 |
 | 13 Nov 2024 | Sim | MDB (at the vote) | [Rejeitado o Requerimento de Retirada de Pauta. Resultado: 13 votos "Sim", 34 votos "Não". Quórum de votação: 47 votos e 1 obstrução.; on: P…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=543252) · **watched** · bill's areas · their vote meant: to approve a procedural request (requerimento) on PEC 164/2012 (inviolability of the right to life from conception, in the head of art. 5) (by rule, from the vote's wording and the bill) | abortion, tier 2 |
 | 16 Oct 2024 | Sim | MDB (at the vote) | [Rejeitada a Emenda de Plenário nº 1. Sim: 149; Não: 204; Total: 353.; on: PL 5010/2013: Dispõe sobre o controle de material genético animal…](https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=565397) · bill's areas | surrogacy and embryology, tier 2 |
@@ -68,10 +68,10 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary**: present at 82 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 15 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 6 of 35 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-08.
-- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 10 of 31 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-09.
+- **Plenary**: present at 87 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 15 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão da Amazônia e dos Povos Originários e Tradicionais**: attended 6 of 36 sitting(s) as a substitute (Suplente), 2026-02-04 to 2026-12-15.
+- **Comissão de Meio Ambiente e Desenvolvimento Sustentável**: attended 10 of 32 sitting(s) as a substitute (Suplente), 2026-03-04 to 2026-12-16.
 - **Comissão de Cultura**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 - **Comissão de Direitos Humanos, Minorias e Igualdade Racial**: attended 1 sitting(s) (not a member), 2026-02-04 to 2026-02-04.
 - **Subcomissão Especial Exploração Minerais Críticos (CPOVOS/SUBTRAMZ)**: attended 1 sitting(s) (not a member), 2026-05-19 to 2026-05-19.

@@ -16,7 +16,7 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 ## 5CA placement
 
 - abortion (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 months ago; consistent (9 items)).
-- assisted dying (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 months ago; thin (only 1 evidence item on record)).
+- assisted dying (Câmara): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 10 months ago; thin (only 1 evidence item on record)).
 - drug decriminalisation (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - free speech and civil liberties (Câmara): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 15 months ago; consistent (23 items)).
 - gender medicine and children (Câmara): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 years ago; thin (only 1 evidence item on record)).
@@ -28,14 +28,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 16 December 2026).
+- Recorded at votes in the store: PSL (first 12 February 2019, last 22 February 2022); UNIÃO (first 23 February 2022, last 10 March 2022); PL (first 15 March 2022, last 21 December 2026).
 
 ## Votes on our ground (142)
 
 Recorded positions (142): “Não” 72, “Sim” 70.
 By area (every vote): abortion: “Não” 15, “Sim” 14; sex-based rights: “Não” 4, “Sim” 2; parental rights and education: “Não” 13, “Sim” 10; free speech and civil liberties: “Não” 4, “Sim” 4; religious freedom: “Sim” 22, “Não” 14; marriage and family: “Não” 13, “Sim” 10; surrogacy and embryology: “Não” 1; prostitution and trafficking: “Não” 1; gambling and betting: “Não” 10, “Sim” 9; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 133 vote(s): followed 118, differed 10, free vote 5.
-With us or against us, on the 20 recorded vote(s) with a verdict: with us 20, against us 0 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 22, against us 1 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -86,9 +86,9 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 91 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Constituição e Justiça e de Cidadania**: attended 54 of 54 sitting(s), 2026-02-10 to 2026-12-09.
-- **Comissão de Minas e Energia**: attended 5 of 30 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-09.
+- **Plenary**: present at 95 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Constituição e Justiça e de Cidadania**: attended 57 of 57 sitting(s), 2026-02-10 to 2026-12-16.
+- **Comissão de Minas e Energia**: attended 5 of 31 sitting(s) as a substitute (Suplente), 2026-04-28 to 2026-12-16.
 - **Comissão de Fiscalização Financeira e Controle**: attended 3 of 29 sitting(s) as a substitute (Suplente), 2026-02-11 to 2026-12-02.
 - **Comissão Especial sobre Maioridade Penal (PEC 032/15)**: attended 8 of 11 sitting(s) as a substitute (Suplente), 2026-08-12 to 2026-12-08.
 - **Comissão Externa sobre Prevenção e Enfrentamento da Violência Sexual Infantojuvenil**: attended 1 sitting(s) (not a member), 2026-11-04 to 2026-11-04.

@@ -22,14 +22,14 @@ Brazil, Câmara dos Deputados. From the parliamentary monitor's store; positions
 
 ## Party history
 
-- Recorded at votes in the store: PR (first 15 February 2011, last 8 May 2019); PL (first 28 May 2019, last 12 November 2025); PSD (first 18 November 2025, last 16 December 2026).
+- Recorded at votes in the store: PR (first 15 February 2011, last 8 May 2019); PL (first 28 May 2019, last 12 November 2025); PSD (first 18 November 2025, last 21 December 2026).
 
 ## Votes on our ground (122)
 
 Recorded positions (122): “Sim” 71, “Não” 51.
 By area (every vote): abortion: “Não” 12, “Sim” 11; sex-based rights: “Sim” 3, “Não” 1; parental rights and education: “Sim” 10, “Não” 8; free speech and civil liberties: “Sim” 6, “Não” 3; religious freedom: “Sim” 23, “Não” 11; marriage and family: “Não” 12, “Sim” 6; surrogacy and embryology: “Sim” 2; prostitution and trafficking: “Sim” 1; gambling and betting: “Sim” 13, “Não” 5; drug decriminalisation: “Não” 1, “Sim” 1.
 Party line (the orientation the Câmara publishes for the member's party or federation) on 100 vote(s): followed 65, differed 21, free vote 14.
-With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 13, against us 2 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -82,8 +82,8 @@ The register's own words; nothing here is a judgement of the interest.
 
 ## Attendance
 
-- **Plenary**: present at 93 of 93 sitting(s), 2026-02-02 to 2026-12-11.
-- **Comissão de Cultura**: attended 20 of 48 sitting(s), 2026-02-04 to 2026-12-09.
+- **Plenary**: present at 98 of 98 sitting(s), 2026-02-02 to 2026-12-21.
+- **Comissão de Cultura**: attended 20 of 49 sitting(s), 2026-02-04 to 2026-12-16.
 
 Basis: sittings: the parliament's register of who was present; a sitting counts from the day the member joined the body. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
