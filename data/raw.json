@@ -8575,7 +8575,7 @@
       "sha256": "c9c6a7054728bf2fcc162cde9fb96371165352deff44e7febd6e17270910b73d"
     },
     "2026-12-26": {
-      "bytes": 184866710,
+      "bytes": 185222123,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8589,6 +8589,11 @@
         "at-ris",
         "at-rollcalls",
         "au-agenda",
+        "au-regional-agenda",
+        "au-rollcalls",
+        "au-schedule",
+        "au-secleg",
+        "au-states",
         "be-agenda",
         "be-chamber",
         "be-govdocs-health",
@@ -8686,11 +8691,11 @@
         "us-senate-record",
         "uy-rollcalls"
       ],
-      "files": 8384,
-      "parts": 11,
+      "files": 8419,
+      "parts": 12,
       "published_by": "local",
-      "published_utc": "2026-12-26T09:43:06Z",
-      "sha256": "eb9ebd9b1fe949667e67b22eecba29e3638f579c1acace5c56b0d77e7e5852ba"
+      "published_utc": "2026-12-26T10:03:38Z",
+      "sha256": "db16233a8c274450cad1a2769fc8d2e92bab5d789a44abd305cb2970b4cb8b8f"
     },
     "captions": {
       "bytes": 2236753,
