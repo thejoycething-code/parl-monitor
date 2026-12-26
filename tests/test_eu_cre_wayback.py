@@ -171,3 +171,7 @@ def test_fold_ignores_accents_and_case():
 def test_the_day_index_asks_for_whole_day_files_only():
     url = w.DAYS.format(8, 2018)
     assert "filter=original:.*CRE-8-2018-[0-9][0-9]-[0-9][0-9]_EN%5C.html$" in url
+
+
+def test_from_report_takes_the_term_of_its_range():
+    assert (w.term_of("2012-03-12"), w.term_of("2018-01-15"), w.term_of("2020-01-15")) == ("7", "8", "9")

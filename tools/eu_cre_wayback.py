@@ -39,6 +39,7 @@ Parltrack route already stored is updated, never duplicated. A speaker who
 is not an MEP (the chair, a Commissioner, a minister) is skipped.
 
     python3 tools/eu_cre_wayback.py --from-report --since 2018-01-01 --until 2019-01-01
+    python3 tools/eu_cre_wayback.py --from-report --since 2012-01-01 --until 2013-01-01   # 7th term
 """
 
 from __future__ import annotations
@@ -175,9 +176,17 @@ def report_turns(page):
     return out
 
 
-def run_from_report(conn, client, today, since="2018-01-01", until="2019-01-01", term="8",
+def term_of(date):
+    """The Parliament's term on a sitting day: the 8th from July 2014, the 9th from July 2019."""
+    return "9" if date >= "2019-07-01" else "8" if date >= "2014-07-01" else "7"
+
+
+def run_from_report(conn, client, today, since="2018-01-01", until="2019-01-01", term=None,
                     dry_run=False, tax=None, wl=None, log=print):
-    """Turns on our ground read from the reports themselves (see --from-report)."""
+    """Turns on our ground read from the reports themselves (see --from-report).
+    The term is the one the range starts in (26 December 2026: 2011-12 are
+    the 7th term's, on doceo as CRE-7-<date>_EN.html for the days archived)."""
+    term = term or term_of(since)
     tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
     wl = wl if wl is not None else filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
     meps = mep_index(conn)
