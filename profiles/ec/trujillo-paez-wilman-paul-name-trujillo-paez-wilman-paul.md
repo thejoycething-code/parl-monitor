@@ -9,6 +9,7 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (3): “SI” 2, “NO” 1.
 By area (every vote): free speech and civil liberties: “NO” 1, “SI” 1; prostitution and trafficking: “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -16,7 +17,7 @@ Every vote:
 |---|---|---|---|---|
 | 23 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Reconsideración de la Moci… | free speech and civil liberties, tier 1 |
 | 23 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Moción presentada por la A… | free speech and civil liberties, tier 1 |
-| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 ## Notes
 

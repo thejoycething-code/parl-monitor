@@ -9,14 +9,14 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (34): “SI” 22, “NO” 10, “ABSTENCION” 2.
 By area (every vote): abortion: “SI” 2, “NO” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 11, “NO” 5, “ABSTENCION” 1; parental rights and education: “ABSTENCION” 1, “SI” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “NO” 1, “SI” 1; marriage and family: “SI” 3, “NO” 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 12 May 2025 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Código Orgánico de Protección Integral a Niñas, Niños y Adolesc… · **watched** | parental rights and education, tier 2 |
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 23 Apr 2025 | NO | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Reconside… | religious freedom, tier 1 |
 | 23 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica de Libertad e Igualdad Religiosa (Informe con recomendación de archivo) / Archivo d… · **watched** | religious freedom, tier 1 |
 | 25 Mar 2025 | ABSTENCION | not known (as listed, not at the vote) | Proyecto de Resolución para solicitar al Presidente de la República, al Ministro del Interior y a la Ministra de la Mujer que transparenten… | sex-based rights, tier 2 |
@@ -26,9 +26,9 @@ The latest 20:
 | 5 Dec 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
 | 5 Dec 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
 | 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
 | 10 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Oficio No. CPCCS-SG-2024-0538-OF, y su anexo suscrito por la magíster María Gabriela Granizo Haro, Secretar… | sex-based rights, tier 2 |

@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (18): “SI” 10, “ABSTENCION” 6, “NO” 2.
 By area (every vote): sex-based rights: “SI” 3; free speech and civil liberties: “SI” 6, “ABSTENCION” 5, “NO” 2; prostitution and trafficking: “ABSTENCION” 1, “SI” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -21,7 +22,7 @@ Every vote:
 | 14 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 12 Jan 2023 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposicio… | prostitution and trafficking, tier 1 |
-| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Nov 2022 | ABSTENCION | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 30 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… | free speech and civil liberties, tier 1 |

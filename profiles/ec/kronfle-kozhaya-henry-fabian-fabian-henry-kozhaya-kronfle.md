@@ -9,7 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (60): “SI” 39, “ABSTENCION” 11, “NO” 10.
 By area (every vote): abortion: “NO” 3, “ABSTENCION” 2, “SI” 2; sex-based rights: “SI” 21, “ABSTENCION” 4, “NO” 4; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 16, “ABSTENCION” 6, “NO” 3; marriage and family: “SI” 1; prostitution and trafficking: “SI” 11, “ABSTENCION” 4, “NO” 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,7 +34,7 @@ The latest 20:
 | 14 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 12 Jan 2023 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposicio… | prostitution and trafficking, tier 1 |
-| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 
 40 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

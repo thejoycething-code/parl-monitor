@@ -9,6 +9,7 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (7): “SI” 4, “NO” 3.
 By area (every vote): sex-based rights: “SI” 1; free speech and civil liberties: “NO” 3, “SI” 3.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -20,7 +21,7 @@ Every vote:
 | 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
-| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 
 ## Notes
 

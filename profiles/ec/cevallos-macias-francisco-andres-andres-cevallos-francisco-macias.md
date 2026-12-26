@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (29): “SI” 14, “NO” 8, “ABSTENCION” 7.
 By area (every vote): assisted dying: “SI” 3, “NO” 1; sex-based rights: “ABSTENCION” 6, “SI” 5, “NO” 3; parental rights and education: “SI” 1; marriage and family: “NO” 3, “SI” 3; prostitution and trafficking: “ABSTENCION” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -24,9 +25,9 @@ The latest 20:
 | 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
 | 27 Feb 2025 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto de la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Incoveniencia al Proyecto de Ley Orgánic… | assisted dying, tier 2 |
 | 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Nov 2024 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 15 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe de Codificación de la Ley Orgánica de Educación Intercultural / Aprobación del Informe de Codificac… | parental rights and education, tier 2 |
 | 28 May 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
 | 2 May 2024 | SI | not known (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |

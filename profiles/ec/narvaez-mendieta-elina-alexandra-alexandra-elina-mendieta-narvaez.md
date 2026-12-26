@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (20): “SI” 11, “ABSTENCION” 6, “NO” 3.
 By area (every vote): abortion: “NO” 2, “SI” 1; sex-based rights: “SI” 3; parental rights and education: “SI” 1; free speech and civil liberties: “ABSTENCION” 6, “SI” 5, “NO” 1; prostitution and trafficking: “NO” 2, “SI” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -18,7 +19,7 @@ Every vote:
 | 7 Mar 2023 | SI | not known (as listed, not at the vote) | Informe de Evaluación a la Ley Orgánica Integral para Prevenir y Erradicar la Violencia contra las Mujeres / Aprobación del Informe de Eval… | sex-based rights, tier 2 |
 | 23 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Reconsideración de la Moci… | free speech and civil liberties, tier 1 |
 | 23 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Moción presentada por la A… | free speech and civil liberties, tier 1 |
-| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 30 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… | free speech and civil liberties, tier 1 |
 | 30 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… | free speech and civil liberties, tier 1 |
 | 20 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |

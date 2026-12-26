@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (35): “SI” 24, “NO” 9, “ABSTENCION” 2.
 By area (every vote): abortion: “SI” 3, “NO” 2, “ABSTENCION” 1; sex-based rights: “SI” 7, “NO” 2; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 13, “NO” 7; marriage and family: “SI” 1; prostitution and trafficking: “SI” 8, “NO” 4, “ABSTENCION” 2.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -21,7 +22,7 @@ The latest 20:
 | 14 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 12 Jan 2023 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposicio… | prostitution and trafficking, tier 1 |
-| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Nov 2022 | NO | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 30 Oct 2022 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |
@@ -32,7 +33,7 @@ The latest 20:
 | 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
-| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 14 Apr 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
 
 15 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

@@ -6,16 +6,18 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Pichincha
 - **Source id:** `ALARCON BUENO INES MARGARITA`
 
-## Votes on our ground (42)
+## Votes on our ground (44)
 
-Recorded positions (42): “SI” 25, “NO” 12, “ABSTENCION” 5.
-By area (every vote): abortion: “NO” 1, “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 11, “NO” 6, “ABSTENCION” 3; parental rights and education: “SI” 2, “ABSTENCION” 1; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “SI” 1; marriage and family: “SI” 3, “NO” 2; prostitution and trafficking: “ABSTENCION” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (44): “SI” 26, “NO” 12, “ABSTENCION” 6.
+By area (every vote): abortion: “NO” 1, “SI” 1; assisted dying: “SI” 4, “NO” 1; sex-based rights: “SI” 11, “NO” 6, “ABSTENCION” 3; parental rights and education: “SI” 3, “ABSTENCION” 2; free speech and civil liberties: “NO” 1, “SI” 1; religious freedom: “SI” 1; marriage and family: “SI” 3, “NO” 2; prostitution and trafficking: “ABSTENCION” 1, “SI” 1; organ donation: “NO” 1, “SI” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
+| 22 Dec 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
 | 17 Dec 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 9 Dec 2025 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
@@ -32,12 +34,10 @@ The latest 20:
 | 5 Dec 2024 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
 | 5 Dec 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver sobre la Objeción Total al Proyecto de Código Orgánico de Salud, remitida mediante Oficio Nro. T.270-SGJ-20-0283 de 25 d… | abortion, tier 2 |
 | 13 Nov 2024 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
+| 13 Nov 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 13 Nov 2024 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 13 Nov 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Fomento, Apoyo y Protección a la Lactancia Mate… | marriage and family, tier 2 |
-| 17 Oct 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 
-22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+24 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

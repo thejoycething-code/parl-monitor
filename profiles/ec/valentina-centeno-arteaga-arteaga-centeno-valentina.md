@@ -6,15 +6,17 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Manabí
 - **Source id:** `ARTEAGA CENTENO VALENTINA`
 
-## Votes on our ground (25)
+## Votes on our ground (27)
 
-Recorded positions (25): “SI” 15, “NO” 8, “ABSTENCION” 2.
-By area (every vote): abortion: “NO” 1, “SI” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 7, “NO” 4, “ABSTENCION” 1; parental rights and education: “ABSTENCION” 1, “SI” 1; free speech and civil liberties: “NO” 1, “SI” 1; marriage and family: “NO” 1, “SI” 1; prostitution and trafficking: “SI” 1.
+Recorded positions (27): “SI” 16, “NO” 8, “ABSTENCION” 3.
+By area (every vote): abortion: “NO” 1, “SI” 1; assisted dying: “SI” 3, “NO” 1; sex-based rights: “SI” 7, “NO” 4, “ABSTENCION” 1; parental rights and education: “ABSTENCION” 2, “SI” 2; free speech and civil liberties: “NO” 1, “SI” 1; marriage and family: “NO” 1, “SI” 1; prostitution and trafficking: “SI” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | ABSTENCION | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
+| 22 Dec 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
 | 17 Dec 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
@@ -33,10 +35,8 @@ The latest 20:
 | 28 May 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Contención, Acompañamiento y Reparación Transfo… | sex-based rights, tier 2 |
 | 2 May 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Exhortar al señor Daniel Noboa Azín, Presidente Constitucional de la República del Ecuador, para que DECLARE LA EMERGENCIA del servicio de… | marriage and family, tier 2 |
 | 19 Mar 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Proyecto de Resolución para exhortar al Ejecutivo declare en emergencia el Sistema Nacional Integral para Prevenir y Erradicar la Violencia… | sex-based rights, tier 2 |
-| 23 Jan 2024 | SI | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe No Vinculante Objeción Parcial al Proyecto de Ley Orgánica Reformatoria de Gestión de Identidad y D… | sex-based rights, tier 2 |
-| 23 Jan 2024 | NO | Acción Democrática Nacional (ADN) (as listed, not at the vote) | Conocer y resolver respecto del Informe No Vinculante Objeción Parcial al Proyecto de Ley Orgánica Reformatoria de Gestión de Identidad y D… | sex-based rights, tier 2 |
 
-5 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+7 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 

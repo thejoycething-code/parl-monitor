@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (38): “SI” 23, “NO” 11, “ABSTENCION” 4.
 By area (every vote): abortion: “NO” 4, “SI” 2; sex-based rights: “SI” 6, “ABSTENCION” 2, “NO” 1; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 14, “NO” 7, “ABSTENCION” 3; marriage and family: “ABSTENCION” 1; prostitution and trafficking: “SI” 6, “NO” 5, “ABSTENCION” 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 3, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -20,7 +21,7 @@ The latest 20:
 | 23 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra del General Inspector (SP) Hernán Patricio Carrillo Rosero, Ex Ministro del Interior / Moción presentada por la A… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
-| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 15 Dec 2022 | SI | not known (as listed, not at the vote) | Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de Personas y el Tráfico Ilícito de Migrantes / Aprobación… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to adopt the resolution or decision “Resolución que Declara el mes de julio de cada año, como el mes Contra la Trata de…” (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Nov 2022 | NO | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 30 Oct 2022 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de Los Servicios Financieros Tecnológicos (Ley Fintech… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica Para el Desarrollo, Regulación y Control de…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | free speech and civil liberties, tier 1 |

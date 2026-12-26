@@ -9,13 +9,13 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (10): “SI” 9, “NO” 1.
 By area (every vote): abortion: “SI” 1; assisted dying: “SI” 1; sex-based rights: “SI” 6, “NO” 1; organ donation: “SI” 1.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
+| 28 Apr 2025 | SI | not known (as listed, not at the vote) | Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a Varios Cuerpos Legales, para el registro de defunción de concebidos… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 7 Jan 2025 | SI | not known (as listed, not at the vote) | Informe de Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasplante de Órganos, Tejidos y Células… | organ donation, tier 1 |
 | 17 Oct 2024 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica de Cuidados Paliativos / Aprobación del Proyecto d… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 2 |
 | 25 Jan 2024 | NO | not known (as listed, not at the vote) | Himno Nacional de la República del Ecuador / Reconsideración de las mociones 1, 2 y 4 respecto de la Objeción Parcial al Proyecto de Ley Or… | sex-based rights, tier 2 |

@@ -6,15 +6,17 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Loja
 - **Source id:** `ALVEAR ANDRES GONZALEZ JUAN`
 
-## Votes on our ground (5)
+## Votes on our ground (7)
 
-Recorded positions (5): “SI” 3, “NO” 2.
-By area (every vote): sex-based rights: “SI” 1; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (7): “SI” 5, “NO” 2.
+By area (every vote): sex-based rights: “SI” 1; parental rights and education: “SI” 2; marriage and family: “SI” 1; prostitution and trafficking: “NO” 1; organ donation: “NO” 1, “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
+| 22 Dec 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
 | 17 Dec 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 7 May 2026 | SI | Revolución Ciudadana (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
 | 9 Dec 2025 | NO | Revolución Ciudadana (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |

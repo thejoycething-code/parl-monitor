@@ -6,15 +6,16 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Constituency or region:** Morona Santiago
 - **Source id:** `CHUMPI FERNANDO JOSE NANTIPIA`
 
-## Votes on our ground (4)
+## Votes on our ground (5)
 
-Recorded positions (4): “NO” 2, “ABSTENCION” 1, “SI” 1.
-By area (every vote): sex-based rights: “NO” 1; prostitution and trafficking: “ABSTENCION” 1; organ donation: “NO” 1, “SI” 1.
+Recorded positions (5): “NO” 2, “SI” 2, “ABSTENCION” 1.
+By area (every vote): sex-based rights: “NO” 1; parental rights and education: “SI” 1; prostitution and trafficking: “ABSTENCION” 1; organ donation: “NO” 1, “SI” 1.
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | SI | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
 | 17 Dec 2026 | NO | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 9 Dec 2025 | ABSTENCION | Pachakutik (as listed, not at the vote) | Conocer el Informe para Primer Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de personas y el tráfico… | prostitution and trafficking, tier 1 |
 | 10 Sep 2025 | NO | Pachakutik (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica de Donación y Trasp… · their vote meant: against reconsidering, so the archiving of the organ donation reform bill stands (read by the free session judge) | organ donation, tier 1 |

@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (31): “SI” 14, “ABSTENCION” 9, “NO” 8.
 By area (every vote): abortion: “SI” 2, “ABSTENCION” 1, “NO” 1; sex-based rights: “SI” 5, “ABSTENCION” 3; parental rights and education: “SI” 2, “NO” 1; free speech and civil liberties: “SI” 8, “ABSTENCION” 7, “NO” 6; marriage and family: “ABSTENCION” 1; prostitution and trafficking: “SI” 5, “ABSTENCION” 4, “NO” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -30,7 +31,7 @@ The latest 20:
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
-| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 14 Apr 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
 | 5 Apr 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |
 | 5 Apr 2022 | NO | not known (as listed, not at the vote) | Informe No Vinculante a la Objeción Parcial del Presidente de la República al Proyecto de Ley Orgánica que Garantiza la Interrupción del Em… · **watched** | abortion, prostitution and trafficking, tier 1 |

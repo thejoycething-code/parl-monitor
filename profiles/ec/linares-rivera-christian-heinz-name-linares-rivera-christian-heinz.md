@@ -9,13 +9,14 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (3): “ABSTENCION” 1, “NO” 1, “SI” 1.
 By area (every vote): abortion: “ABSTENCION” 1, “NO” 1, “SI” 1; prostitution and trafficking: “ABSTENCION” 1, “NO” 1, “SI” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Feb 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · their vote meant: to approve ec-1002667 (reconsideration of the approval, defeated 41-78-11) at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
-| 17 Feb 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
+| 17 Feb 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve ec-1002667 (reconsideration of the approval, defeated 41-78-11) at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
+| 17 Feb 2022 | NO | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against approving it (by rule, from the vote's wording and the bill) | abortion, prostitution and trafficking, tier 1 |
 | 17 Feb 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica que Garantiza la Interrupción Voluntaria del Embarazo para Niñas, Adolescentes y M… · **watched** | abortion, prostitution and trafficking, tier 1 |
 
 ## Notes

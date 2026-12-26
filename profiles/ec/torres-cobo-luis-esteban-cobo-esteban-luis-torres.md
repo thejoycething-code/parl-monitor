@@ -5,15 +5,18 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 - **Party:** not given by the source
 - **Source id:** `COBO ESTEBAN LUIS TORRES`
 
-## Votes on our ground (52)
+## Votes on our ground (54)
 
-Recorded positions (52): “SI” 29, “NO” 13, “ABSTENCION” 10.
-By area (every vote): abortion: “NO” 7, “SI” 2; sex-based rights: “SI” 5, “ABSTENCION” 3, “NO” 1; parental rights and education: “SI” 5; free speech and civil liberties: “SI” 15, “ABSTENCION” 8, “NO” 3; marriage and family: “NO” 1; prostitution and trafficking: “ABSTENCION” 5, “SI” 5, “NO” 4; organ donation: “NO” 1, “SI” 1.
+Recorded positions (54): “SI” 30, “NO” 13, “ABSTENCION” 11.
+By area (every vote): abortion: “NO” 7, “SI” 2; sex-based rights: “SI” 5, “ABSTENCION” 3, “NO” 1; parental rights and education: “SI” 6, “ABSTENCION” 1; free speech and civil liberties: “SI” 15, “ABSTENCION” 8, “NO” 3; marriage and family: “NO” 1; prostitution and trafficking: “ABSTENCION” 5, “SI” 5, “NO” 4; organ donation: “NO” 1, “SI” 1.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 22 Dec 2026 | ABSTENCION | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
+| 22 Dec 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código de la Niñez y Adolescencia:… | parental rights and education, tier 2 |
 | 17 Dec 2026 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria al Código Orgánico Integral Penal par… | sex-based rights, tier 2 |
 | 20 Oct 2026 | SI | not known (as listed, not at the vote) | Conocer y resolver respecto del Informe para Segundo Debate del Proyecto de Ley Orgánica Reformatoria a la Ley Orgánica contra la trata de… · their vote meant: yes voted to approve the full text of the bill reforming the organic law against human trafficking and migrant smuggling (read by the free session judge) | prostitution and trafficking, tier 1 |
 | 7 May 2026 | NO | not known (as listed, not at the vote) | Conocer y resolver respecto a la Objeción Total al Proyecto de Ley Orgánica de fomento, apoyo y protección a la lactancia materna / Ratific… | marriage and family, tier 2 |
@@ -27,15 +30,13 @@ The latest 20:
 | 14 Feb 2023 | NO | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 14 Feb 2023 | SI | not known (as listed, not at the vote) | Juicio Político en contra de la ex Ministra de Salud Pública, Dra. Ximena Garzón Villalba, de conformidad con la Resolución Nro. RL-2021-20… | free speech and civil liberties, tier 1 |
 | 12 Jan 2023 | ABSTENCION | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación de las las Disposicio… | prostitution and trafficking, tier 1 |
-| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
+| 12 Jan 2023 | SI | not known (as listed, not at the vote) | Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico Ilícito de Migrante / Aprobación del texto final del P… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: to approve the text “Segundo Debate del Proyecto de Ley Orgánica contra la Trata de Personas y el Tráfico…” at its second debate (the Assembly's final vote) (by rule, from the vote's wording and the bill) | prostitution and trafficking, tier 1 |
 | 18 Nov 2022 | NO | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 18 Nov 2022 | SI | not known (as listed, not at the vote) | Juicio Político en contra de los Consejeros y Consejeras del Consejo de Participación Ciudadana y Control Social: Economista Graciela Ibeth… | free speech and civil liberties, tier 1 |
 | 20 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
 | 20 Oct 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
-| 20 Oct 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
-| 20 Oct 2022 | SI | not known (as listed, not at the vote) | Informe No Vinculante sobre la Objeción Parcial por Inconstitucionalidad y Objeción Parcial por Inconveniencia al Proyecto de Ley Orgánica… | free speech and civil liberties, tier 1 |
 
-32 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+34 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 

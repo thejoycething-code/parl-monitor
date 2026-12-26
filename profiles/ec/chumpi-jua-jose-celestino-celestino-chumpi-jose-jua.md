@@ -9,6 +9,7 @@ Ecuador, Asamblea Nacional. From the parliamentary monitor's store; positions ar
 
 Recorded positions (35): “SI” 22, “NO” 8, “ABSTENCION” 5.
 By area (every vote): abortion: “NO” 4, “ABSTENCION” 1, “SI” 1; sex-based rights: “SI” 8, “ABSTENCION” 1; parental rights and education: “SI” 3; free speech and civil liberties: “SI” 14, “ABSTENCION” 4, “NO” 4; marriage and family: “SI” 1; prostitution and trafficking: “SI” 6, “NO” 4, “ABSTENCION” 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

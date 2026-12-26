@@ -9,6 +9,7 @@ Ecuador. From the parliamentary monitor's store; positions are as the record giv
 
 Recorded positions (7): “SI” 4, “ABSTENCION” 2, “NO” 1.
 By area (every vote): parental rights and education: “SI” 1; free speech and civil liberties: “SI” 3, “ABSTENCION” 2, “NO” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -19,7 +20,7 @@ Every vote:
 | 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
 | 21 Jul 2022 | ABSTENCION | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
-| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… | free speech and civil liberties, tier 2 |
+| 21 Jul 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate del Proyecto de Ley Orgánica para la Garantía, Promoción y Protección de la Libertad de Prensa, de Opinión, de… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 2 |
 | 13 Mar 2022 | SI | not known (as listed, not at the vote) | Informe para Segundo Debate de textos para ratificar o sustituir disposiciones normativas de la Ley Orgánica de Educación Intercultural / A… | parental rights and education, tier 2 |
 
 ## Notes
