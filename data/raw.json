@@ -8396,7 +8396,7 @@
       "sha256": "b38b46f73f6336fa925b2c511cd2b419d86570c30a6da251c57a03065f9706a2"
     },
     "2026-12-25": {
-      "bytes": 707471759,
+      "bytes": 707973391,
       "feeds": [
         "ar-agenda",
         "ar-amendment-text",
@@ -8568,11 +8568,11 @@
         "uy-secleg",
         "whatson"
       ],
-      "files": 12258,
-      "parts": 22,
+      "files": 12340,
+      "parts": 23,
       "published_by": "local",
-      "published_utc": "2026-12-25T22:14:08Z",
-      "sha256": "6b60a0ad76d45710e7b9a5ba32698a21db4f621af8210959f2f8e8f3260e7dc7"
+      "published_utc": "2026-12-26T01:50:31Z",
+      "sha256": "c9c6a7054728bf2fcc162cde9fb96371165352deff44e7febd6e17270910b73d"
     },
     "2026-12-26": {
       "bytes": 133307442,

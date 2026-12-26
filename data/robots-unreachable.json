@@ -151,7 +151,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-25",
+  "last": "2026-12-24",
   "reason": "500"
  },
  "https://webserver.rilegislature.gov": {
@@ -181,7 +181,7 @@
  },
  "https://www.assemblea.emr.it": {
   "first": "2026-12-15",
-  "last": "2026-12-26",
+  "last": "2026-12-15",
   "reason": "Remote end closed connection without response"
  },
  "https://www.capitol.tn.gov": {
@@ -237,11 +237,6 @@
  "https://www.njleg.state.nj.us": {
   "first": "2026-12-20",
   "last": "2026-12-20",
-  "reason": "<urlopen error timed out>"
- },
- "https://www.rechtsprechung-im-internet.de": {
-  "first": "2026-12-25",
-  "last": "2026-12-25",
   "reason": "<urlopen error timed out>"
  }
 }
