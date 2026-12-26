@@ -175,3 +175,20 @@ def test_the_day_index_asks_for_whole_day_files_only():
 
 def test_from_report_takes_the_term_of_its_range():
     assert (w.term_of("2012-03-12"), w.term_of("2018-01-15"), w.term_of("2020-01-15")) == ("7", "8", "9")
+
+
+def test_the_day_index_is_asked_again_after_a_bad_gateway(monkeypatch):
+    from src.http import FetchError
+    monkeypatch.setattr(w, "INDEX_RETRY_WAIT", 0)
+    calls = []
+
+    class Flaky:
+        def get_bytes(self, url, feed, slug, timeout=None, archive=True):
+            calls.append(url)
+            if len(calls) < 3:
+                raise FetchError(url, feed, slug, 1, "HTTP 502")
+            return json.dumps([["original"], ["https://www.europarl.europa.eu/doceo/document/"
+                                              "CRE-8-2018-07-02_EN.html"]]).encode()
+
+    assert w.sitting_days(Flaky(), "8", 2018, log=lambda *a: None) == ["2018-07-02"]
+    assert len(calls) == 3
