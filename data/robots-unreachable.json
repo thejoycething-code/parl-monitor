@@ -34,6 +34,11 @@
   "last": "2026-12-21",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
+ "https://api.congresonacional.hn": {
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "reason": "<urlopen error timed out>"
+ },
  "https://app.parlamento.pt:443": {
   "first": "2026-12-20",
   "last": "2026-12-20",
@@ -151,7 +156,7 @@
  },
  "https://sistemas.asamblea.gob.pa": {
   "first": "2026-10-12",
-  "last": "2026-12-24",
+  "last": "2026-12-26",
   "reason": "500"
  },
  "https://webserver.rilegislature.gov": {
