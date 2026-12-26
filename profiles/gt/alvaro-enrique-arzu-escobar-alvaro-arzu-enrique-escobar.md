@@ -6,11 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Lista Nacional
 - **Source id:** `alvaro arzu enrique escobar`
 
-## Votes on our ground (40)
+## Votes on our ground (146)
 
-Recorded positions (40): “LICENCIA” 21, “A FAVOR” 8, “AUSENTE” 7, “CONTRA” 4.
-By area (every vote): religious freedom: “A FAVOR” 5, “CONTRA” 1; marriage and family: “AUSENTE” 7, “A FAVOR” 3, “CONTRA” 3; prostitution and trafficking: “LICENCIA” 1; organ donation: “LICENCIA” 20.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (146): “AUSENTE” 68, “LICENCIA” 42, “A FAVOR” 29, “CONTRA” 7.
+By area (every vote): abortion: “AUSENTE” 15, “A FAVOR” 9, “CONTRA” 2; sex-based rights: “AUSENTE” 15, “A FAVOR” 1, “LICENCIA” 1; parental rights and education: “AUSENTE” 15, “A FAVOR” 1; free speech and civil liberties: “AUSENTE” 43; religious freedom: “A FAVOR” 15, “AUSENTE” 3, “CONTRA” 2; marriage and family: “AUSENTE” 22, “LICENCIA” 20, “A FAVOR” 4, “CONTRA” 3; prostitution and trafficking: “LICENCIA” 1; organ donation: “LICENCIA” 20, “A FAVOR” 2.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | A FAVOR | PU (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a favor voted to approve the motion skipping committee review and giving urgent passage to bill 6607 on the Day of the Bible (read by the free session judge) | religious freedom, tier 2 |
 | 1 Jul 2025 | LICENCIA | PU (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

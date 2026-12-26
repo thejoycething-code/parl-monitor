@@ -6,10 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** San Marcos
 - **Source id:** `mario perez velasquez`
 
-## Votes on our ground (40)
+## Votes on our ground (42)
 
-Recorded positions (40): “AUSENTE” 39, “A FAVOR” 1.
-By area (every vote): religious freedom: “AUSENTE” 6; marriage and family: “AUSENTE” 12, “A FAVOR” 1; prostitution and trafficking: “AUSENTE” 1; organ donation: “AUSENTE” 20.
+Recorded positions (42): “AUSENTE” 39, “A FAVOR” 2, “CONTRA” 1.
+By area (every vote): abortion: “A FAVOR” 1; sex-based rights: “A FAVOR” 1; parental rights and education: “A FAVOR” 1; religious freedom: “AUSENTE” 6; marriage and family: “AUSENTE” 12, “A FAVOR” 2; prostitution and trafficking: “AUSENTE” 1; organ donation: “AUSENTE” 20, “CONTRA” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | AUSENTE | CABAL (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | AUSENTE | CABAL (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+22 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

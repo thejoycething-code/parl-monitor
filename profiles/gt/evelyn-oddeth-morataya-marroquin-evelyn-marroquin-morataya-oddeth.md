@@ -6,10 +6,10 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Lista Nacional
 - **Source id:** `evelyn marroquin morataya oddeth`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 35, “AUSENTE” 3, “CONTRA” 1, “LICENCIA” 1.
-By area (every vote): religious freedom: “A FAVOR” 5, “AUSENTE” 1; marriage and family: “A FAVOR” 10, “AUSENTE” 2, “CONTRA” 1; prostitution and trafficking: “LICENCIA” 1; organ donation: “A FAVOR” 20.
+Recorded positions (144): “AUSENTE” 90, “A FAVOR” 51, “CONTRA” 2, “LICENCIA” 1.
+By area (every vote): abortion: “AUSENTE” 25; sex-based rights: “AUSENTE” 15, “A FAVOR” 1; parental rights and education: “AUSENTE” 15; free speech and civil liberties: “AUSENTE” 43; religious freedom: “A FAVOR” 18, “AUSENTE” 1, “CONTRA” 1; marriage and family: “AUSENTE” 36, “A FAVOR” 11, “CONTRA” 1; prostitution and trafficking: “LICENCIA” 1; organ donation: “A FAVOR” 21.
 With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a favor voted to approve the motion skipping committee review and giving urgent passage to bill 6607 on the Day of the Bible (read by the free session judge) | religious freedom, tier 2 |
 | 1 Jul 2025 | LICENCIA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

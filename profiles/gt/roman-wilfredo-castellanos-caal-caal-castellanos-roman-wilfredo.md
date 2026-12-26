@@ -6,10 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Distrito Central
 - **Source id:** `caal castellanos roman wilfredo`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 22, “AUSENTE” 11, “CONTRA” 6, “LICENCIA” 1.
-By area (every vote): religious freedom: “CONTRA” 6; marriage and family: “AUSENTE” 10, “A FAVOR” 2, “LICENCIA” 1; prostitution and trafficking: “AUSENTE” 1; organ donation: “A FAVOR” 20.
+Recorded positions (144): “AUSENTE” 54, “A FAVOR” 47, “CONTRA” 42, “LICENCIA” 1.
+By area (every vote): abortion: “CONTRA” 20, “A FAVOR” 3, “AUSENTE” 2; sex-based rights: “CONTRA” 13, “AUSENTE” 2, “A FAVOR” 1; parental rights and education: “CONTRA” 13, “AUSENTE” 2; free speech and civil liberties: “AUSENTE” 35, “A FAVOR” 4, “CONTRA” 4; religious freedom: “CONTRA” 13, “AUSENTE” 6, “A FAVOR” 1; marriage and family: “CONTRA” 18, “A FAVOR” 17, “AUSENTE” 12, “LICENCIA” 1; prostitution and trafficking: “AUSENTE” 1; organ donation: “A FAVOR” 21.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | AUSENTE | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

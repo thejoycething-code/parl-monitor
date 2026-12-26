@@ -6,10 +6,10 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Lista Nacional
 - **Source id:** `gutierrez marina raguay sonia`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 32, “AUSENTE” 6, “CONTRA” 2.
-By area (every vote): religious freedom: “AUSENTE” 3, “A FAVOR” 2, “CONTRA” 1; marriage and family: “A FAVOR” 9, “AUSENTE” 3, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
+Recorded positions (144): “AUSENTE” 68, “A FAVOR” 42, “CONTRA” 19, “LICENCIA” 15.
+By area (every vote): abortion: “LICENCIA” 15, “CONTRA” 9, “A FAVOR” 1; sex-based rights: “LICENCIA” 15, “A FAVOR” 1; parental rights and education: “LICENCIA” 15; free speech and civil liberties: “AUSENTE” 42, “CONTRA” 1; religious freedom: “A FAVOR” 9, “CONTRA” 8, “AUSENTE” 3; marriage and family: “AUSENTE” 23, “LICENCIA” 15, “A FAVOR” 9, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 21.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | AUSENTE | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | WINAQ-URNG- MAIZ (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

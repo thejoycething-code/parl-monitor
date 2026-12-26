@@ -6,11 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Guatemala
 - **Source id:** `alexandra karina paz rosales`
 
-## Votes on our ground (40)
+## Votes on our ground (145)
 
-Recorded positions (40): “A FAVOR” 32, “CONTRA” 7, “AUSENTE” 1.
-By area (every vote): religious freedom: “CONTRA” 5, “A FAVOR” 1; marriage and family: “A FAVOR” 10, “CONTRA” 2, “AUSENTE” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (145): “A FAVOR” 44, “CONTRA” 44, “AUSENTE” 36, “LICENCIA” 21.
+By area (every vote): abortion: “AUSENTE” 15, “CONTRA” 10, “A FAVOR” 1; sex-based rights: “AUSENTE” 15, “A FAVOR” 2; parental rights and education: “AUSENTE” 15, “A FAVOR” 1; free speech and civil liberties: “CONTRA” 21, “AUSENTE” 19, “A FAVOR” 3; religious freedom: “CONTRA” 11, “A FAVOR” 8, “AUSENTE” 1; marriage and family: “LICENCIA” 20, “AUSENTE” 16, “A FAVOR” 11, “CONTRA” 2; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20, “LICENCIA” 1.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | CONTRA | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -6,10 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Lista Nacional
 - **Source id:** `ana de godoy lucrecia marroquin palomo`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 20, “AUSENTE” 18, “CONTRA” 1, “LICENCIA” 1.
-By area (every vote): religious freedom: “AUSENTE” 6; marriage and family: “AUSENTE” 12, “A FAVOR” 1; prostitution and trafficking: “LICENCIA” 1; organ donation: “A FAVOR” 19, “CONTRA” 1.
+Recorded positions (144): “AUSENTE” 95, “A FAVOR” 43, “CONTRA” 3, “LICENCIA” 3.
+By area (every vote): abortion: “AUSENTE” 15, “A FAVOR” 9, “CONTRA” 1; sex-based rights: “AUSENTE” 15, “CONTRA” 1; parental rights and education: “AUSENTE” 15; free speech and civil liberties: “AUSENTE” 42, “LICENCIA” 1; religious freedom: “A FAVOR” 14, “AUSENTE” 6; marriage and family: “AUSENTE” 47, “A FAVOR” 1; prostitution and trafficking: “LICENCIA” 1; organ donation: “A FAVOR” 19, “CONTRA” 1, “LICENCIA” 1.
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | AUSENTE | PU (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | LICENCIA | PU (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

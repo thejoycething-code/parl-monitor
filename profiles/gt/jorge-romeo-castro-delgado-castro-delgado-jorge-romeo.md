@@ -6,10 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Lista Nacional
 - **Source id:** `castro delgado jorge romeo`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 33, “AUSENTE” 6, “CONTRA” 1.
-By area (every vote): religious freedom: “AUSENTE” 6; marriage and family: “A FAVOR” 12, “CONTRA” 1; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
+Recorded positions (144): “A FAVOR” 88, “LICENCIA” 42, “AUSENTE” 9, “CONTRA” 5.
+By area (every vote): abortion: “A FAVOR” 22, “CONTRA” 3; sex-based rights: “A FAVOR” 14, “CONTRA” 2; parental rights and education: “A FAVOR” 13, “CONTRA” 2; free speech and civil liberties: “LICENCIA” 42, “A FAVOR” 1; religious freedom: “A FAVOR” 14, “AUSENTE” 6; marriage and family: “A FAVOR” 41, “CONTRA” 4, “AUSENTE” 3; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 21.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -36,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | AUSENTE | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -6,11 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Alta Verapaz
 - **Source id:** `alberto darwin lucas paz`
 
-## Votes on our ground (40)
+## Votes on our ground (144)
 
-Recorded positions (40): “A FAVOR” 29, “AUSENTE” 7, “CONTRA” 4.
-By area (every vote): religious freedom: “A FAVOR” 6; marriage and family: “AUSENTE” 7, “CONTRA” 4, “A FAVOR” 2; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 20.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (144): “A FAVOR” 107, “CONTRA” 23, “AUSENTE” 14.
+By area (every vote): abortion: “A FAVOR” 20, “AUSENTE” 3, “CONTRA” 2; sex-based rights: “A FAVOR” 12, “AUSENTE” 3, “CONTRA” 1; parental rights and education: “A FAVOR” 11, “AUSENTE” 3, “CONTRA” 1; free speech and civil liberties: “A FAVOR” 27, “CONTRA” 12, “AUSENTE” 4; religious freedom: “A FAVOR” 18, “CONTRA” 2; marriage and family: “A FAVOR” 30, “AUSENTE” 10, “CONTRA” 8; prostitution and trafficking: “A FAVOR” 1; organ donation: “A FAVOR” 21.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a favor voted to approve the motion skipping committee review and giving urgent passage to bill 6607 on the Day of the Bible (read by the free session judge) | religious freedom, tier 2 |
 | 1 Jul 2025 | A FAVOR | INDEPENDIENTE (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+124 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

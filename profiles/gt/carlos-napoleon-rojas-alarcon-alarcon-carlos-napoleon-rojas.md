@@ -6,11 +6,11 @@ Guatemala, Congreso de la República. From the parliamentary monitor's store; po
 - **Constituency or region:** Santa Rosa
 - **Source id:** `alarcon carlos napoleon rojas`
 
-## Votes on our ground (40)
+## Votes on our ground (146)
 
-Recorded positions (40): “A FAVOR” 32, “AUSENTE” 8.
-By area (every vote): religious freedom: “A FAVOR” 6; marriage and family: “AUSENTE” 7, “A FAVOR” 6; prostitution and trafficking: “AUSENTE” 1; organ donation: “A FAVOR” 20.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (146): “A FAVOR” 97, “CONTRA” 24, “AUSENTE” 15, “LICENCIA” 10.
+By area (every vote): abortion: “A FAVOR” 15, “LICENCIA” 10, “CONTRA” 1; sex-based rights: “A FAVOR” 15, “AUSENTE” 1, “CONTRA” 1; parental rights and education: “A FAVOR” 15, “CONTRA” 1; free speech and civil liberties: “A FAVOR” 23, “CONTRA” 20; religious freedom: “A FAVOR” 14, “AUSENTE” 6; marriage and family: “A FAVOR” 38, “AUSENTE” 7, “CONTRA” 4; prostitution and trafficking: “AUSENTE” 1; organ donation: “A FAVOR” 22.
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 9, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 12 Aug 2025 | A FAVOR | VAMOS (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA DISPENSA DE DICTÁMEN Y URGENCIA NACIONAL 6607 · **watched** · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a favor voted to approve the motion skipping committee review and giving urgent passage to bill 6607 on the Day of the Bible (read by the free session judge) | religious freedom, tier 2 |
 | 1 Jul 2025 | AUSENTE | VAMOS (as listed, not at the vote) | APROBACIÓN DE MOCIÓN PRIVILEGIADA PARA RETORNO A COMISIÓN (INICIATIVA DE LEY 6430-6355) | prostitution and trafficking |
 
-20 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+126 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

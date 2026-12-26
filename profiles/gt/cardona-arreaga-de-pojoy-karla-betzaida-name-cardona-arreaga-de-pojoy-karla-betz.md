@@ -5,12 +5,13 @@ Guatemala. From the parliamentary monitor's store; positions are as the record g
 - **Party:** not given by the source
 - **Note:** named in a record but not matched to one member of the list; shown as the record prints the name
 
-## Votes on our ground (20)
+## Votes on our ground (124)
 
-Recorded positions (20): “A FAVOR” 20.
-By area (every vote): organ donation: “A FAVOR” 20.
+Recorded positions (124): “A FAVOR” 98, “CONTRA” 17, “LICENCIA” 7, “AUSENTE” 2.
+By area (every vote): abortion: “A FAVOR” 24, “CONTRA” 1; sex-based rights: “A FAVOR” 15, “AUSENTE” 1; parental rights and education: “A FAVOR” 15; free speech and civil liberties: “A FAVOR” 28, “CONTRA” 15; religious freedom: “LICENCIA” 7, “A FAVOR” 6, “AUSENTE” 1; marriage and family: “A FAVOR” 34, “CONTRA” 1; organ donation: “A FAVOR” 21.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 11, against us 0 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
-Every vote:
+The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
@@ -34,6 +35,8 @@ Every vote:
 | 27 Feb 2024 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 7 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 4712 | organ donation |
 | 27 Feb 2024 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 6 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 4712 | organ donation |
 | 27 Feb 2024 | A FAVOR | not known (as listed, not at the vote) | APROBACIÓN DE ENMIENDA POR SUSTITUCIÓN TOTAL DEL ARTÍCULO 5 DEL PROYECTO DE DECRETO QUE DISPONE APROBAR LA INICIATIVA DE LEY 4712 | organ donation |
+
+104 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 
