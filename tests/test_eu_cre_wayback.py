@@ -192,3 +192,46 @@ def test_the_day_index_is_asked_again_after_a_bad_gateway(monkeypatch):
 
     assert w.sitting_days(Flaky(), "8", 2018, log=lambda *a: None) == ["2018-07-02"]
     assert len(calls) == 3
+
+
+# The gate (26 December 2026): generic titles need two terms; a weak term alone needs its title.
+def _tax():
+    from src import filter as filt
+    return (filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml")),
+            filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml")))
+
+
+def test_gate_asks_more_of_a_generic_title():
+    tax, wl = _tax()
+    assert not w.on_our_ground(tax, wl, "Explanations of vote", ["migration"])
+    assert w.on_our_ground(tax, wl, "Explanations of vote", ["asylum", "refugee*"])
+    assert not w.on_our_ground(tax, wl, "One-minute speeches (Rule 150)", ["abortion"])
+    assert w.on_our_ground(tax, wl, "Abortion in Europe (debate)", ["abortion"])
+    # a weak term alone, under a title that does not match: out
+    assert not w.on_our_ground(tax, wl, "Situation in Belarus (debate)", ["freedom of expression"])
+    assert not w.on_our_ground(tax, wl, "Explanations of vote", [])
+
+
+def test_regate_clears_areas_and_keeps_every_row():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    rows = [("CRE-7-2011-03-24-4-278-500", "Explanations of vote", '["migration"]'),
+            ("CRE-7-2011-02-15-2-455-000", "Asylum seekers in the EU (debate)", '["asylum"]'),
+            ("CRE-7-2011-01-20-4-224-000", "Explanations of vote", '["religious freedom", "freedom of religion"]')]
+    for sid, debate, terms in rows:
+        conn.execute("INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, areas, "
+                     "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?)",
+                     (sid, "1", sid[6:16], debate, "words", "[3]", terms, 2, "2026-12-26", "2026-12-26"))
+    counts = w.regate(conn, "2026-12-26", years=("2011",), log=lambda *a: None)
+    assert counts == {"2011": (3, 2)}
+    got = dict(conn.execute("SELECT speech_id, areas || '/' || tier || '/' || matched_terms FROM eu_speeches"))
+    assert len(got) == 3                                   # nothing deleted
+    assert got["CRE-7-2011-03-24-4-278-500"] == '[]/0/["migration"]'
+    assert got["CRE-7-2011-02-15-2-455-000"].startswith("[3]/2")
+    assert w.regate(conn, "2026-12-26", years=("2011",), log=lambda *a: None) == {"2011": (2, 2)}
+
+
+def test_a_written_explanations_minus_sign_is_stripped_with_its_author():
+    page = ('<a name="4-278-500"></a><p class="contents"><span class="bold">Vilija '
+            'Blinkevi\u010di\u016bt\u0117 (S&amp;D), </span><span class="italic">in writing</span>. '
+            '\u2212 (LT) I voted in favour.</p>')
+    assert w.contributions(page)["4-278-500"] == "(LT) I voted in favour."
