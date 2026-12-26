@@ -166,3 +166,8 @@ def test_from_report_stores_meps_on_our_ground_under_the_same_key():
 
 def test_fold_ignores_accents_and_case():
     assert w.fold("Gunnar H\u00d6KMARK") == w.fold("Gunnar H\u00f6kmark") == "gunnar hokmark"
+
+
+def test_the_day_index_asks_for_whole_day_files_only():
+    url = w.DAYS.format(8, 2018)
+    assert "filter=original:.*CRE-8-2018-[0-9][0-9]-[0-9][0-9]_EN%5C.html$" in url
