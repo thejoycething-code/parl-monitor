@@ -110,3 +110,59 @@ def test_short_anchors_of_2010_and_early_eighth_term_are_read():
     assert stored == 2, (turns, stored, gaps)
     assert {r[0] for r in conn.execute("SELECT speech_id FROM eu_speeches")} == {
         "CRE-7-2010-12-14-2-097", "CRE-8-2015-05-27-1-234-000"}
+
+
+# --from-report (26 December 2026): turns listed from the report itself.
+REPORT = ('<td class="doc_title"><img src="/x.gif" /> 1. Opening of the sitting</td>'
+          '<a name="2-004-0000"></a><p class="contents"><span class="italic">(The sitting opened)</span></p>'
+          '<td align="left" class="doc_title"><img src="/x.gif" /> 2. Abortion in Europe (debate)</td>'
+          '<a name="2-005-0000"></a><p class="contents"><span class="doc_subtitle_level1_bis">'
+          '<span class="bold">President. \u2013</span></span> The next item is the debate.</p>'
+          '<a name="2-006-0000"></a><p class="contents"><span class="doc_subtitle_level1_bis">'
+          '<span class="bold">Gunnar H\u00f6kmark, </span></span>  <span class="italic">on behalf of '
+          'the PPE Group</span><span class="bold">.</span> \u2013 Mr President, abortion is not a '
+          'human right.</p>'
+          '<a name="2-007-0000"></a><p class="contents"><span class="bold">Anna Smith (ECR).</span>'
+          ' \u2013 Abortion again.</p>'
+          '<td class="doc_title"><img src="/x.gif" /> 3. Fisheries (debate)</td>'
+          '<a name="2-008-0000"></a><p class="contents"><span class="bold">Gunnar H\u00f6kmark '
+          '(PPE).</span> \u2013 Fish quotas matter.</p></body></html>')
+
+
+def test_report_turns_carry_their_item_title_and_speaker():
+    rows = w.report_turns(REPORT)
+    by = {a: (t, s) for a, t, s, _w in rows}
+    assert by["2-006-0000"] == ("Abortion in Europe (debate)", "Gunnar H\u00f6kmark")
+    assert by["2-007-0000"] == ("Abortion in Europe (debate)", "Anna Smith")
+    assert by["2-008-0000"] == ("Fisheries (debate)", "Gunnar H\u00f6kmark")
+
+
+def test_from_report_stores_meps_on_our_ground_under_the_same_key():
+    conn = db.init_db(sqlite3.connect(":memory:"))
+    conn.execute("INSERT INTO eu_meps (person_id, name, first_seen, last_seen) VALUES "
+                 "('28124', 'Gunnar H\u00d6KMARK', 'x', 'x')")
+    conn.execute("INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, areas, "
+                 "matched_terms, tier, first_seen, last_seen) VALUES ('CRE-8-2018-01-16-2-006-0000',"
+                 "'28124','2018-01-16','Abortion in Europe','old','[1]','[]',1,'2026-12-18','2026-12-18')")
+
+    class Days(FakeClient):
+        def get_bytes(self, url, feed, slug, timeout=None, archive=True):
+            if "/cdx/" in url and "-ITM" not in url:
+                return json.dumps([["original"], ["https://www.europarl.europa.eu/doceo/document/"
+                                                  "CRE-8-2018-01-16_EN.html"],
+                                   ["https://www.europarl.europa.eu/doceo/document/"
+                                    "CRE-8-2018-01-16-ITM-002_EN.html"]]).encode()
+            return super().get_bytes(url, feed, slug, timeout, archive)
+
+    turns, stored, gaps = w.run_from_report(conn, Days({"CRE-8-2018-01-16": REPORT}), "2026-12-26",
+                                            log=lambda *a: None)
+    assert gaps == [] and turns == 2 and stored == 1      # Fisheries is off our ground
+    rows = conn.execute("SELECT speech_id, person_id, debate, excerpt FROM eu_speeches").fetchall()
+    assert len(rows) == 1                                  # updated, not duplicated
+    # the stored row keeps its debate title; its words are refreshed
+    assert rows[0][:3] == ("CRE-8-2018-01-16-2-006-0000", "28124", "Abortion in Europe")
+    assert rows[0][3].startswith("Mr President, abortion")
+
+
+def test_fold_ignores_accents_and_case():
+    assert w.fold("Gunnar H\u00d6KMARK") == w.fold("Gunnar H\u00f6kmark") == "gunnar hokmark"
