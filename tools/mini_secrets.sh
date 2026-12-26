@@ -49,6 +49,7 @@ OUT_GSA="$WRITERS/config/google-service-account.json"
 TPL_YAML="$TPL_DIR/secrets.yaml.tpl"
 TPL_ENV="$TPL_DIR/runner-env.tpl"
 TPL_GSA="$TPL_DIR/google-service-account.json.tpl"
+TPL_OPT="${MINI_SECRETS_OPTIONAL_TPL:-$TPL_DIR/runner-env-optional.tpl}"
 SETTINGS="$RUNNER/settings"
 PASSLOCK="$RUNNER/locks/pass"
 TMP=
@@ -151,6 +152,27 @@ fi
   echo "# --- config/runner-env.tpl (Proton Pass)"
   grep -vE '^[[:space:]]*(#.*)?$' "$TMP/env.secrets"
 } > "$TMP/env"
+
+# 2b. Optional lines (config/runner-env-optional.tpl): each line is injected on
+# its own, and one that does not resolve is left out with a warning (its name
+# only), never failing the rebuild, so a new key can be tried without putting
+# every job at risk (26 December 2026, the Hugging Face read token).
+if [ -f "$TPL_OPT" ]; then
+  echo "# --- config/runner-env-optional.tpl (Proton Pass, optional)" >> "$TMP/env"
+  i=0
+  while IFS= read -r line || [ -n "$line" ]; do
+    case "$line" in ''|'#'*) continue;; esac
+    i=$((i+1)); name=${line%%=*}
+    printf '%s\n' "$line" > "$TMP/opt$i.tpl"
+    if pass-cli inject --in-file "$TMP/opt$i.tpl" > "$TMP/opt$i.out" 2>/dev/null \
+       && grep -qE "^[A-Z][A-Z0-9_]*='[^'{}]+'$" "$TMP/opt$i.out"; then
+      cat "$TMP/opt$i.out" >> "$TMP/env"
+    else
+      say "optional $name did not resolve; left out"
+    fi
+    rm -f "$TMP/opt$i.tpl" "$TMP/opt$i.out"
+  done < "$TPL_OPT"
+fi
 bash -n "$TMP/env" 2>/dev/null || die "~/runner/env: the result is not valid shell"
 
 # 3. The Google service account key, when its template is in place.
