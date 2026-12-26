@@ -8575,7 +8575,7 @@
       "sha256": "c9c6a7054728bf2fcc162cde9fb96371165352deff44e7febd6e17270910b73d"
     },
     "2026-12-26": {
-      "bytes": 138901757,
+      "bytes": 139146657,
       "feeds": [
         "at-agenda",
         "at-chamber",
@@ -8619,13 +8619,16 @@
         "member-intel",
         "member-service",
         "mx-senate",
-        "sv-rollcalls"
+        "sv-rollcalls",
+        "us-division-brief",
+        "us-record",
+        "us-senate-record"
       ],
-      "files": 1631,
-      "parts": 6,
+      "files": 1640,
+      "parts": 7,
       "published_by": "local",
-      "published_utc": "2026-12-26T03:09:01Z",
-      "sha256": "1233d15e4d7dc86cabb2d2faac8d575db9741c210d36764849a178a6bcb1576c"
+      "published_utc": "2026-12-26T06:15:35Z",
+      "sha256": "33b06a8650cd320efa9220a0fb000e6b739ca9043ed4a9d410bdbfd89517a9df"
     },
     "captions": {
       "bytes": 2236753,
