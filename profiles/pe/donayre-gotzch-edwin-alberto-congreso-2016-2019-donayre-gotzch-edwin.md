@@ -12,7 +12,8 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- marriage and family (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (59): “SI (sí)” 33, “AUS (ausente)” 13, “LE (licencia por enfermedad)” 11, “LO (licencia oficial)” 1, “NO (no)” 1.
 By area (every vote): abortion: “SI (sí)” 2; sex-based rights: “SI (sí)” 16, “AUS (ausente)” 8, “LE (licencia por enfermedad)” 5; parental rights and education: “AUS (ausente)” 2, “SI (sí)” 2, “LE (licencia por enfermedad)” 1; free speech and civil liberties: “SI (sí)” 2, “AUS (ausente)” 1, “LE (licencia por enfermedad)” 1, “NO (no)” 1; religious freedom: “AUS (ausente)” 2; marriage and family: “SI (sí)” 9, “LE (licencia por enfermedad)” 2; prostitution and trafficking: “SI (sí)” 13, “LE (licencia por enfermedad)” 5, “AUS (ausente)” 1, “LO (licencia oficial)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -43,7 +45,7 @@ The latest 20:
 | 22 Nov 2018 | SI (sí) | APP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 258, 793, 2072, 2338, 2420, 2451, 2596 Y 2796: (TEXTO SUSTITUTORIO) LEY QUE PROPONE LA LEY…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/E8515F02209A595C05258351005CD429/$FILE/Asist-y-vot-OFICIAL-22-11-2018.pdf) | sex-based rights, prostitution and trafficking |
 | 22 Nov 2018 | SI (sí) | APP (at the vote) | [PROYS. 258, 793, 2072, 2338, 2420, 2451, 2596 Y 2796; (TEXTO SUSTITUTORIO) LEY QUE PROPONE LA LEY QUE IMPLEMENTA UN SUBREGISTRO DE CONDENAS…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/E8515F02209A595C05258351005CD429/$FILE/Asist-y-vot-OFICIAL-22-11-2018.pdf) | sex-based rights, prostitution and trafficking |
 | 21 Nov 2018 | SI (sí) | APP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 488 Y 2004; LEY QUE ESTABLECE LA EQUIVALENCIA A LA UNIÓN DE HECHO CON EL MATRIMONIO PARA A…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7D00C57A4E65A5F705258351005CB8F8/$FILE/Asis-y-votac-OFICIAL-21-11-2018.pdf) | marriage and family, tier 2 |
-| 21 Nov 2018 | SI (sí) | APP (at the vote) | [PROYS. 488 Y 2004; LEY QUE ESTABLECE LA EQUIVALENCIA A LA UNIÓN DE HECHO CON EL MATRIMONIO PARA ACCEDER A LA PENSION DE SOBREVIVENCIA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7D00C57A4E65A5F705258351005CB8F8/$FILE/Asis-y-votac-OFICIAL-21-11-2018.pdf) | marriage and family, tier 2 |
+| 21 Nov 2018 | SI (sí) | APP (at the vote) | [PROYS. 488 Y 2004; LEY QUE ESTABLECE LA EQUIVALENCIA A LA UNIÓN DE HECHO CON EL MATRIMONIO PARA ACCEDER A LA PENSION DE SOBREVIVENCIA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7D00C57A4E65A5F705258351005CB8F8/$FILE/Asis-y-votac-OFICIAL-21-11-2018.pdf) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 4 Oct 2018 | AUS (ausente) | APP (at the vote) | [PROYS. 899, 1325, 1678, 1740, 2447, 2631, 2856, 2878, 2880, 3185, 3259, 3385, 3390, 3392, 3411, 3421, 3423, 3434 Y 3461; LEY QUE MODIFICA D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/1E574C094C9E292C0525831D0062700C/$FILE/Asis-y-vot-OFICIAL-03-10-18.pdf) | sex-based rights |
 | 26 Sep 2018 | AUS (ausente) | APP (at the vote) | [ACLARACIÓN; PARA LA RECTIFICACIÓN DE ERRORES MATERIALES CONTENIDOS EN LOS PROYS. 62, 348, 471, 473, 788, 1405, 1728 Y Des (PROPUESTO POR LA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/2A43F6203105D31A05258316006CA0BB/$FILE/ASIS-VOT-OFICIAL-26-09-18.pdf) | sex-based rights, tier 2 |
 | 13 Jun 2018 | LE (licencia por enfermedad) | APP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS.1412, 1440 Y 1982; LEY QUE MODIFICA LA LEY 29409, LEY QUE CONCEDE EL DERECHO A LA LICENCIA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/41D2E3DF9011048D052582F700574131/$FILE/Asis-vot-OFICIALES-13-06-2018.pdf) | marriage and family, tier 2 |

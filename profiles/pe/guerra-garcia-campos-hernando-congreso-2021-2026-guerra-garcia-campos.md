@@ -12,7 +12,10 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- abortion (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-03-23; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-17; weak (automatic verdict, not signed off)).
+- religious freedom (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (81): “SI (sí)” 50, “NO (no)” 23, “PRES (presidencia)” 3, “AUS (ausente)” 2, “SR (sin respuesta)” 2, “LE (licencia por enfermedad)” 1.
 By area (every vote): abortion: “SI (sí)” 9, “NO (no)” 4, “AUS (ausente)” 1; assisted dying: “SI (sí)” 1, “SR (sin respuesta)” 1; sex-based rights: “SI (sí)” 13, “NO (no)” 3, “LE (licencia por enfermedad)” 1, “SR (sin respuesta)” 1; parental rights and education: “SI (sí)” 3, “PRES (presidencia)” 2, “NO (no)” 1; free speech and civil liberties: “SI (sí)” 15, “NO (no)” 14, “PRES (presidencia)” 1; religious freedom: “SI (sí)” 1; marriage and family: “SI (sí)” 4, “NO (no)” 2; prostitution and trafficking: “SI (sí)” 7, “NO (no)” 2; organ donation: “SI (sí)” 3, “AUS (ausente)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 73 vote(s): with their party's majority 72, against it 1.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +44,7 @@ The latest 20:
 | 22 Jun 2023 | SI (sí) | FP (at the vote) | [TEXTO SUSTITUTORIO CONSENSUADO DE LAS COMISIONES DE TRANSPORTES, DE JUSTICIA Y DE DEFENSA DEL CONSUMIDOR DE LOS PROYECTOS DE LEY 2151, 3340…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BA4D4A986C36895A052589E200830A29/$FILE/Asis_vot_OFICIAL_22-06-2023.pdf) | free speech and civil liberties |
 | 21 Jun 2023 | SI (sí) | FP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2257, 2325, 2351, 2384, 2523 Y 3414,QUE PROPONEN MODIFICA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BBDC5F93C1719B9C052589E2000410BC/$FILE/Asis_vot_OFICIAL_21-06-23.pdf) | prostitution and trafficking |
 | 21 Jun 2023 | SI (sí) | FP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 2257, 2325, 2351, 2384, 2523 Y 3414, QUE PROPONEN MODIFICAR EL CÓDIGO PENAL, DECRETO LEGISLATIVO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BBDC5F93C1719B9C052589E2000410BC/$FILE/Asis_vot_OFICIAL_21-06-23.pdf) | prostitution and trafficking |
-| 15 Jun 2023 | SI (sí) | FP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635, LEY DE LIBERTAD RELIGIOSA, CON EL FIN DE GARANTIZAR LA LIB…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7AC1D34A7321467E052589D4004E7B31/$FILE/Asis_vot_OFICIAL_15-06-23.pdf) | religious freedom, tier 1 |
+| 15 Jun 2023 | SI (sí) | FP (at the vote) | [TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 2541, QUE PROPONE MODIFICAR LA LEY 29635, LEY DE LIBERTAD RELIGIOSA, CON EL FIN DE GARANTIZAR LA LIB…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/7AC1D34A7321467E052589D4004E7B31/$FILE/Asis_vot_OFICIAL_15-06-23.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 1 |
 | 3 May 2023 | SI (sí) | FP (at the vote) | [ACLARACIÓN DEL TEXTO SUSTITUTORIO APROBADO RECAÍDO EN LOS PROYECTOS DE LEY 2356, 2584, 3191, 3450 Y 3721, QUE PROMUEVE LA DONACIÓN DE ÓRGAN…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C4F2F265E8DE2722052589AA005ED3EC/$FILE/Asis_vot_OFICIAL_03-05-23.pdf) | organ donation, tier 1 |
 | 27 Apr 2023 | SI (sí) | FP (at the vote) | [INSISTENCIA EN LA AUTÓGRAFA OBSERVADA POR EL SEÑOR PRESIDENTE DE LA REPÚBLICA, RECAÍDA EN LOS PROYECTOS DE LEY 38, 291, 410 Y 2568, QUE PRO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/CFE5CD65B32BD9D4052589AA005EBF4F/$FILE/Asis_vot_OFICIAL_27-04-2023.pdf) | parental rights and education |
 | 13 Apr 2023 | AUS (ausente) | FP (at the vote) | [SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DEL PROYECTO DE LEY 785, QUE PROPONE RECONOCER DERECHOS AL CONCEBIDO](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BC4178D0A2AA9C4E0525899700524FBA/$FILE/Asis_vot_OFICIAL_13-04-2023.pdf) | abortion, tier 1 |

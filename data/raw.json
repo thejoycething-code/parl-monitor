@@ -8575,7 +8575,7 @@
       "sha256": "c9c6a7054728bf2fcc162cde9fb96371165352deff44e7febd6e17270910b73d"
     },
     "2026-12-26": {
-      "bytes": 271757807,
+      "bytes": 276200159,
       "feeds": [
         "ar-agenda",
         "at-agenda",
@@ -8702,7 +8702,17 @@
         "nl-rollcalls",
         "nl-sweep",
         "pa-rollcalls",
+        "pe-agenda",
+        "pe-chamber",
+        "pe-courts",
+        "pe-govdocs",
+        "pe-petitions",
+        "pe-pq-answers",
+        "pe-questions",
+        "pe-regional-agenda",
+        "pe-regions",
         "pe-rollcalls",
+        "pe-tc-rulings",
         "pl-chamber",
         "pl-pq-answers",
         "pl-regional-agenda",
@@ -8730,11 +8740,11 @@
         "uy-rollcalls",
         "uy-secleg"
       ],
-      "files": 11391,
-      "parts": 23,
+      "files": 11984,
+      "parts": 24,
       "published_by": "local",
-      "published_utc": "2026-12-26T15:31:46Z",
-      "sha256": "c43de6b1fb8cc1d35d0a2302a15e51fb8358a94d0a38dab1b0c4e3e98dd28569"
+      "published_utc": "2026-12-26T16:24:13Z",
+      "sha256": "f3fbaef5c0af5e6a468a8a31d70170fbe85dcfe966ea5c6417d021d6778a3a41"
     },
     "captions": {
       "bytes": 2256186,

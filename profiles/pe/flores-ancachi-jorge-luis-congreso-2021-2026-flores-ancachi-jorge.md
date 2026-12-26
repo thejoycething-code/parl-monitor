@@ -13,6 +13,8 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 ## 5CA placement
 
 - assisted dying (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-17; weak (automatic verdict, not signed off)).
+- religious freedom (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-15; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
@@ -24,7 +26,7 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (197): “SI (sí)” 111, “NO (no)” 33, “ABST (abstención)” 18, “AUS (ausente)” 14, “SUS (suspendido)” 10, “SR (sin respuesta)” 7, “LE (licencia por enfermedad)” 2, “L25A” 1, “LO (licencia oficial)” 1.
 By area (every vote): abortion: “SI (sí)” 20, “ABST (abstención)” 6, “AUS (ausente)” 3, “NO (no)” 2, “SR (sin respuesta)” 1, “SUS (suspendido)” 1; assisted dying: “SI (sí)” 8, “AUS (ausente)” 1; sex-based rights: “SI (sí)” 28, “SUS (suspendido)” 8, “NO (no)” 7, “LE (licencia por enfermedad)” 2, “SR (sin respuesta)” 2, “ABST (abstención)” 1, “LO (licencia oficial)” 1; parental rights and education: “SI (sí)” 8, “ABST (abstención)” 1, “NO (no)” 1, “SUS (suspendido)” 1; free speech and civil liberties: “SI (sí)” 23, “NO (no)” 20, “ABST (abstención)” 9, “AUS (ausente)” 7, “SR (sin respuesta)” 3, “L25A” 1; religious freedom: “SI (sí)” 10, “NO (no)” 1; marriage and family: “SI (sí)” 8, “NO (no)” 2, “SR (sin respuesta)” 1; prostitution and trafficking: “SI (sí)” 17, “SUS (suspendido)” 5, “NO (no)” 4, “ABST (abstención)” 2, “LE (licencia por enfermedad)” 2; organ donation: “AUS (ausente)” 3, “SI (sí)” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 133, against it 10.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +86,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 353 of 435 recorded vote(s) (39 absent, 27 excused or on leave, 16 present, not voting), 2026-02-17 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

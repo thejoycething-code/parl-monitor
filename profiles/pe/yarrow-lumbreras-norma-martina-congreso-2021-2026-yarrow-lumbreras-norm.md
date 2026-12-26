@@ -23,7 +23,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (188): “SI (sí)” 115, “NO (no)” 42, “AUS (ausente)” 14, “LO (licencia oficial)” 10, “ABST (abstención)” 4, “SR (sin respuesta)” 2, “LP (licencia personal)” 1.
 By area (every vote): abortion: “SI (sí)” 18, “NO (no)” 7, “AUS (ausente)” 4, “LO (licencia oficial)” 1, “LP (licencia personal)” 1; assisted dying: “SI (sí)” 4, “AUS (ausente)” 3, “NO (no)” 2; sex-based rights: “SI (sí)” 32, “NO (no)” 12, “AUS (ausente)” 2, “LO (licencia oficial)” 2; parental rights and education: “SI (sí)” 9, “AUS (ausente)” 1, “NO (no)” 1; free speech and civil liberties: “SI (sí)” 27, “NO (no)” 20, “LO (licencia oficial)” 6, “AUS (ausente)” 2, “ABST (abstención)” 1, “SR (sin respuesta)” 1; religious freedom: “SI (sí)” 6, “ABST (abstención)” 2, “AUS (ausente)” 2, “LP (licencia personal)” 1; marriage and family: “SI (sí)” 8, “NO (no)” 2, “LO (licencia oficial)” 1; prostitution and trafficking: “SI (sí)” 20, “NO (no)” 6, “LO (licencia oficial)” 3, “ABST (abstención)” 1; organ donation: “SI (sí)” 4, “NO (no)” 1, “SR (sin respuesta)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 154 vote(s): with their party's majority 152, against it 2.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 8, against us 1 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -56,7 +56,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 292 of 424 recorded vote(s) (71 absent, 39 excused or on leave, 22 present, not voting), 2026-02-17 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

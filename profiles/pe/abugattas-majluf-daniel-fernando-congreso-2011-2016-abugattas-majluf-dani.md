@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (56): “AUS (ausente)” 11, “SR (sin respuesta)” 9, “SI (sí)” 8, “LE (licencia por enfermedad)” 6, “LO (licencia oficial)” 6, “PRES (presidencia)” 6, “REP” 5, “NO (no)” 3, “ABST (abstención)” 2.
 By area (every vote): abortion: “REP” 1; sex-based rights: “AUS (ausente)” 4, “PRES (presidencia)” 4, “LE (licencia por enfermedad)” 3, “SR (sin respuesta)” 2, “SI (sí)” 1; parental rights and education: “AUS (ausente)” 2, “SR (sin respuesta)” 2, “ABST (abstención)” 1, “SI (sí)” 1; free speech and civil liberties: “SR (sin respuesta)” 3, “LE (licencia por enfermedad)” 2, “LO (licencia oficial)” 2, “NO (no)” 2, “AUS (ausente)” 1, “PRES (presidencia)” 1; religious freedom: “NO (no)” 1, “SI (sí)” 1; marriage and family: “AUS (ausente)” 3, “LO (licencia oficial)” 3, “SI (sí)” 3, “REP” 2, “ABST (abstención)” 1, “PRES (presidencia)” 1, “SR (sin respuesta)” 1; prostitution and trafficking: “SR (sin respuesta)” 5, “AUS (ausente)” 2, “REP” 2, “LE (licencia por enfermedad)” 1, “LO (licencia oficial)” 1; organ donation: “SI (sí)” 2, “AUS (ausente)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 9, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -19,7 +19,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PBG (first 5 August 2026, last 10 September 2026); PBG (first 6 October 2026, last 29 October 2026); PBG (first 10 November 2026, last 11 December 2026).
+- Recorded at votes in the store: PBG (first 5 August 2026, last 10 September 2026); PBG (first 6 October 2026, last 29 October 2026); PBG (first 10 November 2026, last 21 December 2026).
 
 ## Votes on our ground (1)
 
@@ -36,7 +36,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 0 of 5 recorded vote(s) (5 absent), 2026-08-18 to 2026-12-03.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

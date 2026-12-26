@@ -26,6 +26,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (8): “NO (no)” 5, “AUS (ausente)” 1, “LP (licencia personal)” 1, “SI (sí)” 1.
 By area (every vote): abortion: “NO (no)” 2; free speech and civil liberties: “NO (no)” 3, “AUS (ausente)” 1, “LP (licencia personal)” 1, “SI (sí)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 4, against it 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -35,7 +36,7 @@ Every vote:
 | 11 Oct 2023 | SI (sí) | NA (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 8334, QUE PROPONE CENSURAR A LA TERCERA VICEPRESIDENTA DE LA MESA DIRECTIVA DEL CONGRESO DE LA REPUBLICA, SE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6AACE8526CF81BDD05258A4C006EA3D4/$FILE/Asis_vot_OFICIAL_11-10-23.pdf) | free speech and civil liberties, tier 1 |
 | 6 Oct 2022 | NO (no) | PL (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA ADMISIÓN A DEBATE DE LA MOCIÓN 4171, QUE PROPONE CENSURAR A LA SEGUNDA VICEPRESIDENTA, CONGRESISTA DIG…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/DDF44B09D743B9A0052588DA005AAF1A/$FILE/Asis_vot_OFICIAL_06-10-22.pdf) | free speech and civil liberties, tier 1 |
 | 16 Mar 2022 | NO (no) | PL (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER",…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
-| 16 Mar 2022 | NO (no) | PL (at the vote) | [MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER", ENTENDIÉNDOSE POR "NIÑO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) · **against their party's majority** (derived from the roll call) | abortion, tier 1 |
+| 16 Mar 2022 | NO (no) | PL (at the vote) | [MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER", ENTENDIÉNDOSE POR "NIÑO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 2 Feb 2022 | AUS (ausente) | PL (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE RESOLUCIÓN LEGISLATIVA 164 Y 486, QUE OPTIMIZA EL PROCEDIMIENTO DE LA PRESENTACIÓN DE MOCIONES DE CE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/04E0B1A815D8B9F5052587DD00668A3A/$FILE/Asis_vot_OFICIAL_2-02-22.pdf) | free speech and civil liberties, tier 1 |
 | 16 Sep 2021 | NO (no) | PL (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 191, 195 Y 203, QUE PROPONE LA LEY QUE INCORPORA EL ARTÍC…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/8A39974FBEA89E8105258760005E7F6E/$FILE/Asis_vot_OFICIAL_16-09-21.pdf) | free speech and civil liberties, tier 2 |
 | 16 Sep 2021 | NO (no) | PL (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 191, 195 Y 203, QUE PROPONE LA LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/8A39974FBEA89E8105258760005E7F6E/$FILE/Asis_vot_OFICIAL_16-09-21.pdf) | free speech and civil liberties, tier 2 |
@@ -44,7 +45,7 @@ Every vote:
 
 - **Plenary votes** (derived): cast a vote in 35 of 68 recorded vote(s) (1 absent, 32 excused or on leave), 2026-06-11 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -7,7 +7,7 @@ Peru. From the parliamentary monitor's store; positions are as the record gives 
 
 ## Length of service
 
-- Not in the service source read (pe-roster, 19 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
+- Not in the service source read (pe-roster, 26 December 2026: the current period on the member roster only; earlier periods are not read): nothing is said about this member's service.
 
 ## 5CA placement
 

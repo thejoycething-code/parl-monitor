@@ -12,7 +12,10 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- abortion (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-13; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-12-17; weak (automatic verdict, not signed off)).
+- religious freedom (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-06-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,7 +26,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (197): “SI (sí)” 111, “NO (no)” 50, “LP (licencia personal)” 22, “ABST (abstención)” 5, “SR (sin respuesta)” 5, “AUS (ausente)” 3, “LO (licencia oficial)” 1.
 By area (every vote): abortion: “SI (sí)” 16, “NO (no)” 13, “LP (licencia personal)” 3, “ABST (abstención)” 1; assisted dying: “LP (licencia personal)” 4, “SI (sí)” 4, “AUS (ausente)” 1; sex-based rights: “SI (sí)” 29, “NO (no)” 16, “SR (sin respuesta)” 4; parental rights and education: “SI (sí)” 6, “NO (no)” 5; free speech and civil liberties: “SI (sí)” 35, “NO (no)” 16, “LP (licencia personal)” 8, “ABST (abstención)” 1, “AUS (ausente)” 1, “LO (licencia oficial)” 1, “SR (sin respuesta)” 1; religious freedom: “SI (sí)” 8, “LP (licencia personal)” 2, “NO (no)” 1; marriage and family: “SI (sí)” 6, “ABST (abstención)” 3, “NO (no)” 2; prostitution and trafficking: “SI (sí)” 18, “LP (licencia personal)” 5, “NO (no)” 5, “SR (sin respuesta)” 2; organ donation: “SI (sí)” 4, “AUS (ausente)” 1, “NO (no)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 142, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 2, against us 6 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -83,7 +86,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 238 of 435 recorded vote(s) (96 absent, 80 excused or on leave, 21 present, not voting), 2026-02-17 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -19,13 +19,14 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: RP (first 16 September 2021, last 29 October 2026); RP (first 10 November 2026, last 11 December 2026).
+- Recorded at votes in the store: RP (first 16 September 2021, last 29 October 2026); RP (first 10 November 2026, last 21 December 2026).
 
 ## Votes on our ground (10)
 
 Recorded positions (10): “SI (sí)” 7, “ABST (abstención)” 1, “LO (licencia oficial)” 1, “NO (no)” 1.
 By area (every vote): abortion: “SI (sí)” 2; sex-based rights: “LO (licencia oficial)” 1; free speech and civil liberties: “SI (sí)” 4, “ABST (abstención)” 1, “NO (no)” 1; prostitution and trafficking: “SI (sí)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -37,16 +38,16 @@ Every vote:
 | 3 Aug 2023 | LO (licencia oficial) | RP (at the vote) | [PROYECTO DE RESOLUCIÓN LEGISLATIVA 5649, QUE AUTORIZA A LA SEÑORA PRESIDENTA DE LA REPÚBLICA PARA SALIR DEL TERRITORIO NACIONAL DEL 7 AL 9…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C6D0E8FA5C7E16BC05258A01006FFE0D/$FILE/Asis_vot_OFICIAL_03-08-23.pdf) | sex-based rights, tier 2 |
 | 6 Oct 2022 | SI (sí) | RP (at the vote) | [RECONSIDERACIÓN DE LA VOTACIÓN DE LA ADMISIÓN A DEBATE DE LA MOCIÓN 4171, QUE PROPONE CENSURAR A LA SEGUNDA VICEPRESIDENTA, CONGRESISTA DIG…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/DDF44B09D743B9A0052588DA005AAF1A/$FILE/Asis_vot_OFICIAL_06-10-22.pdf) | free speech and civil liberties, tier 1 |
 | 16 Mar 2022 | SI (sí) | RP (at the vote) | [ADMISIÓN A DEBATE DE LA MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER",…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) | abortion, tier 1 |
-| 16 Mar 2022 | SI (sí) | RP (at the vote) | [MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER", ENTENDIÉNDOSE POR "NIÑO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) | abortion, tier 1 |
+| 16 Mar 2022 | SI (sí) | RP (at the vote) | [MOCIÓN 1992, QUE PROPONE DECLARAR DE IMPORTANCIA E INTERÉS NACIONAL LA CONMEMORACIÓN DEL "DÍA DEL NIÑO POR NACER", ENTENDIÉNDOSE POR "NIÑO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/F2F7A5E692A6C48E05258808001ABFD1/$FILE/asistencia-y-votaciones-OFICIALES-del-16-03-2022.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, tier 1 |
 | 2 Feb 2022 | SI (sí) | RP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE RESOLUCIÓN LEGISLATIVA 164 Y 486, QUE OPTIMIZA EL PROCEDIMIENTO DE LA PRESENTACIÓN DE MOCIONES DE CE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/04E0B1A815D8B9F5052587DD00668A3A/$FILE/Asis_vot_OFICIAL_2-02-22.pdf) | free speech and civil liberties, tier 1 |
 | 16 Sep 2021 | SI (sí) | RP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 191, 195 Y 203, QUE PROPONE LA LEY QUE INCORPORA EL ARTÍC…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/8A39974FBEA89E8105258760005E7F6E/$FILE/Asis_vot_OFICIAL_16-09-21.pdf) | free speech and civil liberties, tier 2 |
 | 16 Sep 2021 | SI (sí) | RP (at the vote) | [TEXTO SUSTITUTORIO DE LOS PROYECTOS DE LEY 191, 195 Y 203, QUE PROPONE LA LEY QUE INCORPORA EL ARTÍCULO 112-A A LA LEY 26842, LEY GENERAL D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/8A39974FBEA89E8105258760005E7F6E/$FILE/Asis_vot_OFICIAL_16-09-21.pdf) | free speech and civil liberties, tier 2 |
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 66 of 85 recorded vote(s) (10 absent, 8 excused or on leave, 1 present, not voting), 2026-06-11 to 2026-12-11.
+- **Plenary votes** (derived): cast a vote in 67 of 86 recorded vote(s) (10 absent, 8 excused or on leave, 1 present, not voting), 2026-06-11 to 2026-12-21.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

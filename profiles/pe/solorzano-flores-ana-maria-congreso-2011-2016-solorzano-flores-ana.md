@@ -24,6 +24,7 @@ Recorded positions (42): “SI (sí)” 27, “NO (no)” 6, “LO (licencia ofi
 DERIVED positions (8, from the group's vote, X5; not recorded per member): “PRES (presidencia)” 8.
 By area (every vote): abortion: “PRES (presidencia)” 1; sex-based rights: “SI (sí)” 7, “LO (licencia oficial)” 4, “PRES (presidencia)” 2, “NO (no)” 1; parental rights and education: “PRES (presidencia)” 2, “SI (sí)” 2; free speech and civil liberties: “NO (no)” 5, “SI (sí)” 4, “PRES (presidencia)” 1; marriage and family: “SI (sí)” 12, “AUS (ausente)” 1; prostitution and trafficking: “PRES (presidencia)” 8, “SI (sí)” 3; organ donation: “SI (sí)” 2, “LE (licencia por enfermedad)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 33 vote(s): with their party's majority 32, against it 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

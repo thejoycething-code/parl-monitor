@@ -12,6 +12,7 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
+- abortion (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-13; weak (automatic verdict, not signed off)).
 - assisted dying (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-12-04; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pe-5ca-*.csv).
 
@@ -24,7 +25,7 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 Recorded positions (197): “SI (sí)” 127, “NO (no)” 29, “AUS (ausente)” 20, “LE (licencia por enfermedad)” 9, “ABST (abstención)” 6, “SR (sin respuesta)” 6.
 By area (every vote): abortion: “SI (sí)” 24, “SR (sin respuesta)” 3, “LE (licencia por enfermedad)” 2, “NO (no)” 2, “ABST (abstención)” 1, “AUS (ausente)” 1; assisted dying: “SI (sí)” 7, “AUS (ausente)” 2; sex-based rights: “SI (sí)” 38, “NO (no)” 7, “AUS (ausente)” 3, “LE (licencia por enfermedad)” 1; parental rights and education: “SI (sí)” 8, “AUS (ausente)” 2, “NO (no)” 1; free speech and civil liberties: “SI (sí)” 27, “NO (no)” 19, “AUS (ausente)” 11, “ABST (abstención)” 3, “LE (licencia por enfermedad)” 2, “SR (sin respuesta)” 1; religious freedom: “SI (sí)” 8, “AUS (ausente)” 1, “LE (licencia por enfermedad)” 1, “SR (sin respuesta)” 1; marriage and family: “SI (sí)” 10, “SR (sin respuesta)” 1; prostitution and trafficking: “SI (sí)” 19, “NO (no)” 5, “LE (licencia por enfermedad)” 3, “ABST (abstención)” 2, “SR (sin respuesta)” 1; organ donation: “SI (sí)” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 153 vote(s): with their party's majority 138, against it 15.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 5, against us 2 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -84,7 +85,7 @@ The latest 20:
 
 - **Plenary votes** (derived): cast a vote in 328 of 435 recorded vote(s) (99 absent, 8 present, not voting), 2026-02-17 to 2026-06-24.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-11. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Congress's records list AUS (absent), the licences (LE, LO, LP, LV, L25A), COM (away on committee business) and SR (no answer)); the 365 days to 2026-12-21. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

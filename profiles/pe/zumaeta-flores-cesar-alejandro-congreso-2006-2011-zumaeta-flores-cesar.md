@@ -38,15 +38,6 @@ Every vote:
 | 2 Dec 2010 | PRES (presidencia) | PAP (at the vote) | [PROYS 1008 Y 2560, LEY DE LIBERTAD RELIGIOSA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) | religious freedom, tier 1 |
 | 2 Dec 2010 | PRES (presidencia) | PAP (at the vote) | [CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY DE LIBERTAD RELIGIOSA, PROYS 1008 Y 2560](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) | religious freedom, tier 1 |
 
-## Bills and items on our ground they authored or introduced (4)
-
-| Date | Title | Key | Role | Areas |
-|---|---|---|---|---|
-| 15 Apr 2010 | CÓDIGO PENAL 107°- A, 109°/INCORPORA DELITO DE FEMINICIDIO | 03971/2006-2011 | author | sex-based rights |
-| 27 May 2009 | CÓDIGO:PENAL 407°-A/DELITOS CONTRA LIBERTAD SEXUAL, PROXENITISMO | 03290/2006-2011 | author | sex-based rights, prostitution and trafficking |
-| 24 Nov 2008 | CÓDIGO:PENAL 119º,120º/ABORTO TERAPÉUTICO Y SENTIMENTAL | 02878/2006-2011 | author | abortion |
-| 27 Feb 2007 | IGUALDAD RELIGIOSA:LEY DE LIBERTAD E... | 01008/2006-2011 | author | religious freedom |
-
 ## Notes
 
 - Party: The bancada the vote PDF names at each vote.

@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (10): “AUS (ausente)” 3, “SI (sí)” 3, “SR (sin respuesta)” 3, “NO (no)” 1.
 By area (every vote): abortion: “AUS (ausente)” 2; parental rights and education: “SI (sí)” 2; free speech and civil liberties: “SR (sin respuesta)” 2; religious freedom: “NO (no)” 1, “SI (sí)” 1, “SR (sin respuesta)” 1; marriage and family: “AUS (ausente)” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 3, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -36,7 +37,7 @@ Every vote:
 | 15 Dec 2010 | AUS (ausente) | AP (at the vote) | [EXONERACION DE LA 2DA VOTACION DEL PROY 4543, LEY QUE DECLARA AL INSTITUTO MATERNO PERINATAL, EX MATERNIDAD DE LIMA, COMO ALMA MATER DE LAS…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6D14DE4705F7CF2A052584B0005D8B58/$FILE/Asis-vot-15-12-2010-CF.pdf) | abortion, tier 2 |
 | 15 Dec 2010 | AUS (ausente) | AP (at the vote) | [PROY 4543, LEY QUE DECLARA AL INSTITUTO MATERNO PERINATAL, EX MATERNIDAD DE LIMA, COMO ALMA MATER DE LAS OBSTETRICES Y OBSTETRAS DEL PERÚ](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/6D14DE4705F7CF2A052584B0005D8B58/$FILE/Asis-vot-15-12-2010-CF.pdf) | abortion, tier 2 |
 | 2 Dec 2010 | SR (sin respuesta) | AP (at the vote) | [EXONERACION DE LA 2DA VOTACION DE LOS PROYS 1008 Y 2560, LEY DE LIBERTAD RELIGIOSA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) | religious freedom, tier 1 |
-| 2 Dec 2010 | SI (sí) | AP (at the vote) | [PROYS 1008 Y 2560, LEY DE LIBERTAD RELIGIOSA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) | religious freedom, tier 1 |
+| 2 Dec 2010 | SI (sí) | AP (at the vote) | [PROYS 1008 Y 2560, LEY DE LIBERTAD RELIGIOSA](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 1 |
 | 2 Dec 2010 | NO (no) | AR (at the vote) | [CUESTION PREVIA PARA VOTAR POR SEPARADO LA SEGUNDA DISPOSICION FINAL DE LA LEY DE LIBERTAD RELIGIOSA, PROYS 1008 Y 2560](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/3DB06D5D9F45914F052584B0005D7341/$FILE/Asis-vot-02-12-2010-CF.pdf) | religious freedom, tier 1 |
 
 ## Notes

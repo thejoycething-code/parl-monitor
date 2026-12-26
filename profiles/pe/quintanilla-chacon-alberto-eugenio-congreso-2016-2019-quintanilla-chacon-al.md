@@ -12,7 +12,8 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- marriage and family (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-21; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (65): “SI (sí)” 32, “LO (licencia oficial)” 14, “AUS (ausente)” 11, “NO (no)” 3, “ABST (abstención)” 2, “LE (licencia por enfermedad)” 2, “SR (sin respuesta)” 1.
 By area (every vote): abortion: “SI (sí)” 2; sex-based rights: “LO (licencia oficial)” 11, “SI (sí)” 11, “AUS (ausente)” 4, “LE (licencia por enfermedad)” 2, “NO (no)” 1; parental rights and education: “NO (no)” 2, “SI (sí)” 2, “LO (licencia oficial)” 1; free speech and civil liberties: “SI (sí)” 4, “ABST (abstención)” 1, “SR (sin respuesta)” 1; religious freedom: “SI (sí)” 2; marriage and family: “SI (sí)” 10, “ABST (abstención)” 1; prostitution and trafficking: “LO (licencia oficial)” 9, “AUS (ausente)” 7, “SI (sí)” 7; organ donation: “AUS (ausente)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 35 vote(s): with their party's majority 33, against it 2.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

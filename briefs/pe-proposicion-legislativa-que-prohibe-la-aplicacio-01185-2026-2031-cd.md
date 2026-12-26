@@ -35,13 +35,13 @@ Freedom
 
 What: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES. Who: [CAMPAIGNER: who brought it]. The decision lies with the Congreso de la República. Where it stands: EN COMISIÓN (last recorded event: 2026-12-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Path to victory: 123 with us, 35 against, 876 undecided or with no record (Congreso de la República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PROPOSICIÓN LEGISLATIVA QUE PROHÍBE LA APLICACIÓN DE LA SHARÍA Y DE OTROS SISTEMAS NORMATIVOS DE BASE RELIGIOSA QUE PRETENDAN EJERCER FUNCIONES JURISDICCIONALES O SANCIONADORAS PARALELAS AL ESTADO, Y PROTEGE LOS DERECHOS FUNDAMENTALES DE LAS MUJERES, NIÑAS, NIÑOS Y ADOLESCENTES. (01185-2026-2031-CD)
 - Who: [CAMPAIGNER: who brought it]; Congreso de la República
 - Stage: EN COMISIÓN (2026-12-17)
 - Next date: none published
-- 5CA summary: the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet. seats in the Congreso de la República: ? 780. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+- 5CA summary: 123 with us, 35 against, 876 undecided or with no record (Congreso de la República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,6 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Congreso de la República (congresistas).
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 1034; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -90,7 +91,7 @@ All members of the Congreso de la República (congresistas).
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** seats in the Congreso de la República: ? 780. seats in the Congreso de la República: fuerza-popular 41, juntos-por-el-peru 32, partido-del-buen-gobierno 18, renovacion-popular 15, partido-civico-obras 14, ahora-nacion 10. seats in the Congreso de la República: fuerza-popular 22, juntos-por-el-peru 14, renovacion-popular 8, partido-del-buen-gobierno 6, partido-civico-obras 5, ahora-nacion 4, grupo-mixto 1.
+1. **Vote arithmetic:** 123 with us, 35 against, 876 undecided or with no record (Congreso de la República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -150,7 +151,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-No recorded vote on this bill yet. the vote count awaits the sign-off of CitizenGO's readings; nobody is placed yet.
+Five Column Analysis (Congreso de la República): ++ x0  + x123  0 x876  - x35  -- x0. Targets (Y): 1034. The sheet is beside this file: pe-proposicion-legislativa-que-prohibe-la-aplicacio-01185-2026-2031-cd-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -160,10 +161,12 @@ Left blank at build time (rulebook cell 35).
 
 - Tier: B (open parliamentary data, the PE store). Drafted by tools/country_briefs.py (rules and the record; no AI model).
 - Subject: tier 1 `01185-2026-2031-CD`, no link, areas 8 (religious freedom).
+- Session judge: This new bill, now in committee, bars religious systems from exercising parallel judicial functions; track its wording for any limits on religious freedom and community autonomy.
 - Key dates: introduced 2026-12-17; last recorded event 2026-12-17; next none in the store (no Urgent proposed: news-only dates never trigger it).
 - Launch window: earliest 2026-12-23; delivery 2027-01-13 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `01185-2026-2031-CD`. Add a `bill_directions` line (direction with/against, why) to config/pe_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pe --confirm-direction 01185-2026-2031-CD --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
+- 5CA: congreso religious freedom, from CONFIRMED readings only. NO SIGNED READINGS for area 8: 6 unsigned. Members are placed only by AUTOMATIC verdicts from our settled positions on 2 vote(s), at + or - only, not signed off. Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Spanish (Latin American, Peru).
 - Not available to the builder: Bluebook (comparables, TIM, RF#1), the Asana campaigns calendar (launch clash check), postcode member counts, the framing glossary (0 entries), the allies and opponents registers (0 / 0), the hostile-outlet deny-list.
 - Possible Survival: a free-speech or religious-freedom measure can reach CitizenGO itself; check before typing it Opportunity.
@@ -173,3 +176,4 @@ Changelog:
 
 - 2026-12-18 tools/country_briefs.py drafted every cell
 - 2026-12-19 tools/country_briefs.py refreshed by the builder
+- 2026-12-26 tools/country_briefs.py refreshed by the builder

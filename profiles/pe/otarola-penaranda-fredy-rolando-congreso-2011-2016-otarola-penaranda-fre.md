@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (57): “AUS (ausente)” 18, “LO (licencia oficial)” 15, “SI (sí)” 11, “PRES (presidencia)” 8, “NO (no)” 3, “LE (licencia por enfermedad)” 1, “REP” 1.
 By area (every vote): abortion: “LO (licencia oficial)” 1; sex-based rights: “SI (sí)” 6, “AUS (ausente)” 4, “LO (licencia oficial)” 1, “NO (no)” 1, “PRES (presidencia)” 1, “REP” 1; parental rights and education: “AUS (ausente)” 4, “SI (sí)” 2; free speech and civil liberties: “PRES (presidencia)” 4, “AUS (ausente)” 2, “LO (licencia oficial)” 2, “NO (no)” 2, “SI (sí)” 1; religious freedom: “AUS (ausente)” 3; marriage and family: “AUS (ausente)” 7, “PRES (presidencia)” 3, “SI (sí)” 3, “LO (licencia oficial)” 1; prostitution and trafficking: “LO (licencia oficial)” 8, “LE (licencia por enfermedad)” 1, “PRES (presidencia)” 1, “SI (sí)” 1; organ donation: “LO (licencia oficial)” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 14 vote(s): with their party's majority 14, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

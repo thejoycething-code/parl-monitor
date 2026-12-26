@@ -12,7 +12,9 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- marriage and family (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-21; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-07; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (65): “SI (sí)” 36, “AUS (ausente)” 17, “ABST (abstención)” 4, “NO (no)” 4, “LE (licencia por enfermedad)” 2, “SR (sin respuesta)” 2.
 By area (every vote): abortion: “SI (sí)” 2; sex-based rights: “SI (sí)” 17, “AUS (ausente)” 8, “NO (no)” 3, “ABST (abstención)” 1; parental rights and education: “SI (sí)” 5; free speech and civil liberties: “ABST (abstención)” 3, “NO (no)” 1, “SI (sí)” 1, “SR (sin respuesta)” 1; religious freedom: “AUS (ausente)” 2; marriage and family: “SI (sí)” 9, “AUS (ausente)” 2; prostitution and trafficking: “SI (sí)” 11, “AUS (ausente)” 9, “ABST (abstención)” 1, “NO (no)” 1, “SR (sin respuesta)” 1; organ donation: “LE (licencia por enfermedad)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 40 vote(s): with their party's majority 40, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,7 +43,7 @@ The latest 20:
 | 7 Mar 2019 | SI (sí) | PPK (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DE LOS PROYS. 2888 Y 3606; LEY QUE FORTALECE LA INTEROPERABILIDAD EN EL SISTEMA NACIONAL ESPECIALIZADO D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | sex-based rights, tier 2 |
 | 7 Mar 2019 | SI (sí) | PPK (at the vote) | [PROYS. 2888 Y 3606; LEY QUE FORTALECE LA INTEROPERABILIDAD EN EL SISTEMA NACIONAL ESPECIALIZADO DE JUSTICIA PARA LA PROTECCION Y SANCIÓN DE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | sex-based rights, tier 2 |
 | 7 Mar 2019 | SR (sin respuesta) | PPK (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS D…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
-| 7 Mar 2019 | SI (sí) | PPK (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITOS CONEXOS,…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
+| 7 Mar 2019 | SI (sí) | PPK (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL PARA SANCIONAR EL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITOS CONEXOS,…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
 | 7 Mar 2019 | SI (sí) | PPK (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1931; LEY QUE FORTALECE LA IMPLEMENTACIÓN DE ESPACIOS DE ACOGIDA TEMPORAL PARA VÍCTIMAS DE TRA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/BB601F56E6AE5551052583BB006BDEF8/$FILE/Asis-vot-OFICIAL-07.03.19.pdf) | prostitution and trafficking, tier 1 |
 | 1 Feb 2019 | SI (sí) | PPK (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 2861; LEY QUE DECLARA DE INTERÉS PÚBLICO Y PRIORIDAD NACIONAL LA IMPLEMENTACIÓN PROGRESIVA DE…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EA5FCADAE47935D7052583A00070E537/$FILE/Asis-Vot-OFICIAL-01.02.19-Con-firma.pdf) | sex-based rights, prostitution and trafficking |
 | 1 Feb 2019 | SI (sí) | PPK (at the vote) | [/ PROY. 2861; LEY QUE DECLARA DE INTERES PÚBLICO Y PRIORIDAD NACIONAL LA IMPLEMENTACIÓN PROGRESIVA DE CÁMARAS GESSELL EN TODAS LAS FISCALÍA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/EA5FCADAE47935D7052583A00070E537/$FILE/Asis-Vot-OFICIAL-01.02.19-Con-firma.pdf) | sex-based rights, prostitution and trafficking |

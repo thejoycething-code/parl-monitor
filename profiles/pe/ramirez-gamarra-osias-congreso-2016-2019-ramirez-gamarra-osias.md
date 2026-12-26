@@ -12,7 +12,9 @@ Peru, congreso. From the parliamentary monitor's store; positions are as the rec
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
+- marriage and family (congreso): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-11-21; weak (automatic verdict, not signed off)).
+- prostitution and trafficking (congreso): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-16; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/pe-5ca-*.csv).
 
 ## Party history
 
@@ -23,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/pe-5ca-*.csv).
 Recorded positions (65): “SI (sí)” 32, “LE (licencia por enfermedad)” 11, “AUS (ausente)” 10, “LO (licencia oficial)” 10, “NO (no)” 2.
 By area (every vote): abortion: “LO (licencia oficial)” 2; sex-based rights: “SI (sí)” 11, “LE (licencia por enfermedad)” 9, “LO (licencia oficial)” 5, “AUS (ausente)” 4; parental rights and education: “AUS (ausente)” 2, “LO (licencia oficial)” 2, “SI (sí)” 1; free speech and civil liberties: “SI (sí)” 3, “NO (no)” 2, “AUS (ausente)” 1; religious freedom: “AUS (ausente)” 2; marriage and family: “SI (sí)” 10, “AUS (ausente)” 1; prostitution and trafficking: “LE (licencia por enfermedad)” 9, “SI (sí)” 8, “LO (licencia oficial)” 4, “AUS (ausente)” 2; organ donation: “SI (sí)” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 34 vote(s): with their party's majority 34, against it 0.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 5, against us 1 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -32,7 +35,7 @@ The latest 20:
 | 14 Jun 2019 | SI (sí) | GPFP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 3462; LEY QUE PROMUEVE LA DONACIÓN VOLUNTARIA DE SANGRE EN LA EDUCACIÓN BÁSICA REGULAR /](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/D0E763B120EE72D90525841E0061F708/$FILE/Asis-vot-OFICIAL-14-06-2019.pdf) | organ donation |
 | 14 Jun 2019 | SI (sí) | GPFP (at the vote) | [PROY. 3462; LEY QUE PROMUEVE LA DONACIÓN VOLUNTARIA DE SANGRE EN LA EDUCACIÓN BÁSICA REGULAR](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/D0E763B120EE72D90525841E0061F708/$FILE/Asis-vot-OFICIAL-14-06-2019.pdf) | organ donation |
 | 16 May 2019 | SI (sí) | GPFP (at the vote) | [EXONERACIÓN DE LA SEGUNDA VOTACIÓN DEL PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL RESPECTO A LAS SANCIONES DEL DELITO DE EXPLOTACIÓN SEXU…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
-| 16 May 2019 | SI (sí) | GPFP (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL RESPECTO A LAS SANCIONES DEL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
+| 16 May 2019 | SI (sí) | GPFP (at the vote) | [PROY. 1536; LEY QUE MODIFICA EL CÓDIGO PENAL RESPECTO A LAS SANCIONES DEL DELITO DE EXPLOTACIÓN SEXUAL EN SUS DIVERSAS MODALIDADES Y DELITO…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, tier 1 |
 | 16 May 2019 | SI (sí) | GPFP (at the vote) | [RECONSIDERACIÓN DE LOS CONGRESISTAS OLIVA CORRALES Y PARIONA TARQUI, RESPECTO DE LA VOTACIÓN REALIZADA EN LA SESION DEL PLENO DEL 7 DE MARZ…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/21B43CE0C8825B16052584020050183B/$FILE/Asis-vot-OFICIAL-16-05-2019.pdf) | prostitution and trafficking, tier 1 |
 | 2 May 2019 | AUS (ausente) | GPFP (at the vote) | [ADMISIÓN DE LA MOCIÓN 8806, MEDIANTE LA CUAL PROPONEN QUE EL CONGRESO DE LA REPÚBLICA INTERPELE A LA SEÑORA MINISTRA DE EDUCACIÓN, FLOR AID…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C427398071E4DD1A052583F40050384F/$FILE/Asis-vot-OFICIAL-02-05-19.pdf) | parental rights and education, tier 2 |
 | 16 Apr 2019 | AUS (ausente) | GPFP (at the vote) | [MOCIÓN 8751 Y 8789; OTORGAR FACULTADES DE COMISIÓN INVESTIGADORA A LA COMISIÓN DE EDUCACIÓN, JUVENTUD Y DEPORTE POR EL PLAZO DE 120 DIAS HA…](https://www2.congreso.gob.pe/Sicr/RelatAgenda/PlenoComiPerm20112016.nsf/Apleno/C485F25B700A10A4052583DF00808A18/$FILE/Asis-vot-OFICIAL-16.04.19.pdf) | parental rights and education, tier 2 |

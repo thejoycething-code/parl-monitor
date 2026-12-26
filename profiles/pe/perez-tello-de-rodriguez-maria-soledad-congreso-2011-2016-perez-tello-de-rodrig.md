@@ -24,6 +24,7 @@ Recorded positions (49): “SI (sí)” 19, “AUS (ausente)” 11, “LO (licen
 DERIVED positions (1, from the group's vote, X5; not recorded per member): “SR (sin respuesta)” 1.
 By area (every vote): abortion: “AUS (ausente)” 1; sex-based rights: “LO (licencia oficial)” 6, “SI (sí)” 4, “REP” 2, “ABST (abstención)” 1, “AUS (ausente)” 1; parental rights and education: “LO (licencia oficial)” 2, “SI (sí)” 2; free speech and civil liberties: “SI (sí)” 3, “LO (licencia oficial)” 2, “NO (no)” 2, “ABST (abstención)” 1, “AUS (ausente)” 1, “SR (sin respuesta)” 1; marriage and family: “SI (sí)” 6, “AUS (ausente)” 4, “SR (sin respuesta)” 3; prostitution and trafficking: “AUS (ausente)” 5, “SI (sí)” 4, “LO (licencia oficial)” 1, “NO (no)” 1; organ donation: “SI (sí)” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
