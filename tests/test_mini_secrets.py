@@ -173,6 +173,28 @@ class MiniSecretsTests(unittest.TestCase):
         self.assertIn("inject failed for runner-env.tpl",
                       self.read(self.runner, "secrets-state", "last-error"))
 
+    def test_optional_lines_resolve_or_are_left_out_without_failing(self):
+        self.live_session()
+        opt = os.path.join(self.tmp, "optional.tpl")
+        with open(opt, "w") as h:
+            h.write("# optional\nGOOD_TOKEN='{{ pass://CitizenGO/Optional good/secret }}'\n"
+                    "MISSING_TOKEN='{{ pass://CitizenGO/Not in the vault/secret }}'\n")
+        self.vault["Optional good"] = "OPTVALUE123"
+        self.save_vault()
+        rc, out = self.run_it("--force", MINI_SECRETS_OPTIONAL_TPL=opt)
+        self.assertEqual(rc, 0, out)
+        env = self.read(self.runner, "env")
+        self.assertIn("GOOD_TOKEN='OPTVALUE123'", env)
+        self.assertNotIn("MISSING_TOKEN", env)
+        self.assertIn("optional MISSING_TOKEN did not resolve", out)
+        self.assertNotIn("OPTVALUE123", out)
+
+    def test_the_real_optional_template_never_fails_the_rebuild(self):
+        self.live_session()
+        rc, out = self.run_it("--force")
+        self.assertEqual(rc, 0, out)
+        self.assert_no_values(out)
+
     def test_a_value_with_a_quote_is_refused(self):
         self.live_session()
         self.vault["Vercel token – Parl Monitor"] = "abc'def"
