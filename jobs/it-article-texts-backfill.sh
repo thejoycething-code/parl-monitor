@@ -22,6 +22,8 @@ r=0
 python3 tools/it_article_texts.py ${IT_ARTICLES_UNCLEAR_ONLY:+--unclear-only} || r=$?
 # Exit 3: votes left without a print are gaps, said in the log; not a failure.
 if [ "$r" -ne 0 ] && [ "$r" -ne 3 ]; then rc=1; fi
+# 26 December 2026: Camera 16th-legislature votes read from the Camera's own committee print
+python3 tools/it_camera_texts.py || rc=1
 # The archive before the store; both merge, never clobber.
 python3 tools/raw_state.py --push || rc=1
 python3 tools/db_state.py --push || rc=1

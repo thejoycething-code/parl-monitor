@@ -53,3 +53,15 @@ class CameraTextTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CodiceTests(unittest.TestCase):
+    PAGE = ('<a href="http://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=testo_pdl&amp;idlegislatura=16&amp;codice=16PDL0022700" title="vai al testo in formato HTML dell\'atto C. 2350" class="x">'
+            '<a href="http://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=testo_pdl&amp;idlegislatura=16&amp;codice=16PDL0045980" title="vai al testo in formato HTML dell\'atto C. 2350-625-784-A" class="x">'
+            '<a href="http://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&amp;tipoDoc=testo_pdl&amp;idlegislatura=16&amp;codice=16PDL0046100" title="vai al testo in formato HTML dell\'atto C. 2350-625-784-A-bis" class="x">')
+
+    def test_committee_print(self):
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+        import it_camera_texts as tool
+        self.assertEqual(tool.committee_codice(self.PAGE, "2350"), "16PDL0045980")
+        self.assertIsNone(tool.committee_codice(self.PAGE, "999"))
