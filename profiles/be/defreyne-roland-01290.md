@@ -21,13 +21,13 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (13): “yes” 13.
 By area (every vote): sex-based rights: “yes” 3; marriage and family: “yes” 8; prostitution and trafficking: “yes” 1; organ donation: “yes” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
+| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen en de wet van 19 december 2008…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | organ donation |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek teneinde de procedure bij landelijke of interlandelijke adoptie vanaf een tweede kind…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp betreffende het tijdelijk huisverbod ingeval van huiselijk geweld (nieuw opschrift) (1994/7)](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |

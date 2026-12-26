@@ -13,7 +13,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-04; weak (automatic verdict, not signed off)).
+- abortion (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-12; weak (automatic verdict, not signed off)).
 - assisted dying (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 9 years ago; thin (only 1 evidence item on record)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
@@ -26,8 +26,8 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (117)
 
 Recorded positions (117): “yes” 66, “no” 39, “abstain” 12.
-By area (every vote): abortion: “no” 16, “yes” 9; assisted dying: “no” 9, “yes” 9, “abstain” 1; gender medicine and children: “no” 4, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 13, “no” 8, “abstain” 4; parental rights and education: “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 1; religious freedom: “no” 9, “yes” 3; marriage and family: “yes” 20, “no” 4; surrogacy and embryology: “yes” 4, “abstain” 3; prostitution and trafficking: “yes” 4, “abstain” 1; organ donation: “yes” 6, “abstain” 3.
-With us or against us, on the 22 recorded vote(s) with a verdict: with us 13, against us 9 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “no” 17, “yes” 9; assisted dying: “no” 9, “yes” 9, “abstain” 1; gender medicine and children: “no” 4, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 13, “no” 8, “abstain” 4; parental rights and education: “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 1; religious freedom: “no” 9, “yes” 3; marriage and family: “yes” 20, “no” 4; surrogacy and embryology: “yes” 4, “abstain” 3; prostitution and trafficking: “yes” 4, “abstain” 1; organ donation: “yes” 6, “abstain” 3.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 34, against us 10 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -37,7 +37,7 @@ The latest 20:
 | 16 Nov 2023 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 9 Nov 2023 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Nov 2023 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 26 Oct 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen (3565/1); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip268x.html) | organ donation |
 | 21 Sep 2023 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
 | 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices |

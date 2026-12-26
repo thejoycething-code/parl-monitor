@@ -13,7 +13,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, this week; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, 10 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/be-5ca-*.csv).
@@ -22,13 +22,13 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (13): “yes” 10, “no” 2, “abstain” 1.
 By area (every vote): abortion: “yes” 2; assisted dying: “yes” 2; sex-based rights: “yes” 3, “abstain” 1, “no” 1; religious freedom: “no” 1, “yes” 1; marriage and family: “yes” 1; prostitution and trafficking: “yes” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2026 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
+| 17 Dec 2026 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 8 Oct 2026 | yes | VB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
 | 8 Oct 2026 | yes | VB (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie e…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · their vote meant: to adopt the amendment and article held over from the earlier vote to 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) (by rule, from the vote's wording and the bill) | assisted dying |
 | 25 Jun 2026 | yes | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |

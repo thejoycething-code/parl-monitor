@@ -13,7 +13,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-04; weak (automatic verdict, not signed off)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, this week; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-07-20; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-14; weak (automatic verdict, not signed off)).
@@ -22,17 +22,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (145)
+## Votes on our ground (147)
 
-Recorded positions (145): “yes” 79, “no” 48, “abstain” 18.
-By area (every vote): abortion: “no” 16, “yes” 11; assisted dying: “yes” 11, “no” 10, “abstain” 1; gender medicine and children: “no” 4, “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 11, “abstain” 6; parental rights and education: “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 2; religious freedom: “no” 10, “yes” 5; marriage and family: “yes” 24, “no” 6, “abstain” 3; surrogacy and embryology: “abstain” 5, “yes” 4; prostitution and trafficking: “yes” 4, “abstain” 2, “no” 2; organ donation: “yes” 6, “abstain” 3.
-With us or against us, on the 28 recorded vote(s) with a verdict: with us 15, against us 13 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (147): “yes” 80, “no” 49, “abstain” 18.
+By area (every vote): abortion: “no” 17, “yes” 11; assisted dying: “yes” 11, “no” 10, “abstain” 1; gender medicine and children: “no” 4, “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 15, “no” 12, “abstain” 7; parental rights and education: “no” 1, “yes” 1; free speech and civil liberties: “abstain” 3, “yes” 2; religious freedom: “no” 10, “yes” 5; marriage and family: “yes” 24, “no” 6, “abstain” 3; surrogacy and embryology: “abstain” 5, “yes” 4; prostitution and trafficking: “yes” 5, “abstain” 2, “no” 2; organ donation: “yes” 6, “abstain” 3.
+With us or against us, on the 52 recorded vote(s) with a verdict: with us 37, against us 15 (48 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2026 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
+| 17 Dec 2026 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | yes | N-VA (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | N-VA (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | N-VA (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |
@@ -53,7 +53,7 @@ The latest 20:
 | 4 Dec 2025 | yes | N-VA (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 2 May 2024 | abstain | N-VA (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
 
-125 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+127 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (7)
 

@@ -13,27 +13,27 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-10-04; weak (automatic verdict, not signed off)).
+- abortion (Kamer): **+** (with us): from votes or bills a named person signed off (a vote, this week; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-07-20; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
-- free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2017-02-09; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-16; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 6 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 8 rest on speech readings.
 
-## Votes on our ground (186)
+## Votes on our ground (188)
 
-Recorded positions (186): “yes” 118, “no” 61, “abstain” 7.
-By area (every vote): abortion: “no” 14, “yes” 13; assisted dying: “yes” 19, “no” 15, “abstain” 4; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 19, “no” 17; parental rights and education: “yes” 4, “no” 2; free speech and civil liberties: “yes” 3, “no” 2, “abstain” 1; religious freedom: “no” 9, “yes” 6; marriage and family: “yes” 34, “no” 5, “abstain” 2; surrogacy and embryology: “yes” 6, “no” 3, “abstain” 1; prostitution and trafficking: “yes” 12, “no” 2; organ donation: “yes” 8, “no” 3.
-With us or against us, on the 39 recorded vote(s) with a verdict: with us 25, against us 14 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (188): “yes” 118, “no” 63, “abstain” 7.
+By area (every vote): abortion: “no” 15, “yes” 13; assisted dying: “yes” 19, “no” 15, “abstain” 4; gender medicine and children: “no” 4, “yes” 2; conversion practices: “yes” 1; sex-based rights: “yes” 20, “no” 18; parental rights and education: “yes” 4, “no” 2; free speech and civil liberties: “yes” 3, “no” 2, “abstain” 1; religious freedom: “no” 9, “yes” 6; marriage and family: “yes” 34, “no” 5, “abstain” 2; surrogacy and embryology: “yes” 6, “no” 3, “abstain” 1; prostitution and trafficking: “yes” 12, “no” 3; organ donation: “yes” 8, “no” 3.
+With us or against us, on the 78 recorded vote(s) with a verdict: with us 58, against us 20 (75 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2026 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
+| 17 Dec 2026 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/42 (Private member's bill 'updating' the abortion law) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 25 Jun 2026 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van de regelgeving met betrekking tot de vrijwil…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) · **watched** · **with us** (confirmed reading) · their vote meant: to reject 56/40 (Bill amending the abortion rules) outright at this stage (a motion to reject) (by rule, from the vote's wording and the bill) | abortion |
 | 25 Jun 2026 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp houdende de eerste aanpassing van de Algemene uitgavenbegroting voor het begrotings…](https://www.lachambre.be/doc/PCRI/html/56/ip131x.html) | prostitution and trafficking |
@@ -50,11 +50,11 @@ The latest 20:
 | 4 Dec 2025 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | yes | cd&v (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 2 May 2024 | yes | cd&v (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
+| 2 May 2024 | no | cd&v (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
 | 18 Apr 2024 | yes | cd&v (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | cd&v (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
-| 21 Mar 2024 | yes | cd&v (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 
-166 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+168 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (57)
 

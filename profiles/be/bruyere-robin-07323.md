@@ -20,7 +20,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (5): “yes” 5.
 By area (every vote): assisted dying: “yes” 2; sex-based rights: “yes” 2; religious freedom: “yes” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -29,7 +29,7 @@ Every vote:
 | 18 Apr 2024 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | yes | not known (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 1 Feb 2024 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie waarbij wordt opgeroepen de herinnering aan het lot van de lgbtqia+'ers in België tijdens de Tweede Wereldoorlog bet…](https://www.lachambre.be/doc/PCRI/html/55/ip288x.html) | sex-based rights |
-| 9 Nov 2023 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Nov 2023 | yes | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 21 Sep 2023 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
 
 ## Notes

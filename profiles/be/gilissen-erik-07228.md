@@ -13,15 +13,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-12; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Kamer): **++** (with us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (3 items)).
 - religious freedom (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 5 years ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-03-21; weak (automatic verdict, not signed off)).
-- From the sheets (data/5ca/be-5ca-*.csv): 1 of these 2 rest on speech readings.
+- From the sheets (data/5ca/be-5ca-*.csv): 2 of these 4 rest on speech readings.
 
 ## Votes on our ground (55)
 
 Recorded positions (55): “yes” 34, “abstain” 13, “no” 8.
-By area (every vote): abortion: “no” 4, “yes” 4, “abstain” 2; assisted dying: “yes” 6, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; sex-based rights: “yes” 9, “abstain” 4, “no” 2; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “yes” 2, “no” 1; marriage and family: “yes” 7, “abstain” 2; surrogacy and embryology: “yes” 6, “abstain” 2; prostitution and trafficking: “abstain” 1, “yes” 1; organ donation: “yes” 4, “abstain” 1.
-With us or against us, on the 5 recorded vote(s) with a verdict: with us 2, against us 3 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “no” 4, “yes” 4, “abstain” 2; assisted dying: “yes” 6, “abstain” 1, “no” 1; gender medicine and children: “abstain” 1; sex-based rights: “yes” 9, “abstain” 5, “no” 2; free speech and civil liberties: “abstain” 2, “yes” 1; religious freedom: “yes” 2, “no” 1; marriage and family: “yes” 7, “abstain” 2; surrogacy and embryology: “yes” 6, “abstain” 2; prostitution and trafficking: “abstain” 1, “yes” 1; organ donation: “yes” 4, “abstain” 1.
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 7, against us 4 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -34,9 +36,9 @@ The latest 20:
 | 14 Dec 2023 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 14 Dec 2023 | abstain | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
 | 16 Nov 2023 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie van het eHealth-platform en div…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 16 Nov 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
+| 16 Nov 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 16 Nov 2023 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot wijziging van de wet van 21 augustus 2008 houdende oprichting en organisatie va…](https://www.lachambre.be/doc/PCRI/html/55/ip271x.html) | free speech and civil liberties |
-| 9 Nov 2023 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Nov 2023 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Binnenlandse Zaken, Veiligheid, Migratie en Bestuurszaken van het wetsvoorstel betreffende d…](https://www.lachambre.be/doc/PCRI/html/55/ip269x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 21 Sep 2023 | no | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende het veroordelen en het aanklagen van de door Hongarije genomen vrijheidsvernietigende en discriminerende…](https://www.lachambre.be/doc/PCRI/html/55/ip259x.html) | sex-based rights |
 | 15 Jun 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 13 augustus 1990 houdende oprichting van een commissie voor de evaluatie van de wet van 3 april 1…](https://www.lachambre.be/doc/PCRI/html/55/ip248x.html) | abortion |
 | 15 Jun 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, wat de samenstelling van de Federale Controle- en Evaluati…](https://www.lachambre.be/doc/PCRI/html/55/ip248x.html) | assisted dying |
@@ -44,9 +46,9 @@ The latest 20:
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende de toestand in Libanon (2350/1-5) Stemming over amendement nr. 1 van Malik…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | abortion |
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het oud Burgerlijk Wetboek met het oog op de afschaffing van de beëindiging van de wettelijke samenwoning do…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | marriage and family |
 | 12 Jan 2023 | abstain | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands beleid en de inter…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 12 Jan 2023 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 
 35 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

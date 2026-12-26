@@ -13,27 +13,28 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-12; weak (automatic verdict, not signed off)).
 - assisted dying (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-06-23; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
-- marriage and family (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-28; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/be-5ca-*.csv): 1 of these 4 rest on speech readings.
 
-## Votes on our ground (101)
+## Votes on our ground (102)
 
-Recorded positions (101): “yes” 52, “abstain” 30, “no” 19.
-By area (every vote): abortion: “no” 6, “yes” 4, “abstain” 1; assisted dying: “abstain” 10, “yes” 7, “no” 6; gender medicine and children: “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “abstain” 7, “no” 1; parental rights and education: “yes” 2, “abstain” 1, “no” 1; free speech and civil liberties: “no” 1, “yes” 1; religious freedom: “yes” 2; marriage and family: “yes” 16, “abstain” 6, “no” 3; surrogacy and embryology: “abstain” 5, “yes” 2, “no” 1; prostitution and trafficking: “yes” 7, “abstain” 2; organ donation: “abstain” 3, “yes” 3.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 9, against us 7 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (102): “yes” 53, “abstain” 30, “no” 19.
+By area (every vote): abortion: “no” 6, “yes” 4, “abstain” 1; assisted dying: “abstain” 10, “yes” 7, “no” 6; gender medicine and children: “abstain” 1, “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “abstain” 8, “no” 1; parental rights and education: “yes” 2, “abstain” 1, “no” 1; free speech and civil liberties: “no” 1, “yes” 1; religious freedom: “yes” 2; marriage and family: “yes” 16, “abstain” 6, “no” 3; surrogacy and embryology: “abstain” 5, “yes” 2, “no” 1; prostitution and trafficking: “yes” 8, “abstain” 2; organ donation: “abstain” 3, “yes” 3.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 19, against us 10 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 2 May 2024 | abstain | not known (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
+| 2 May 2024 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
 | 18 Apr 2024 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | not known (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 14 Dec 2023 | abstain | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de verlenging van het geboorte­verlof voor vaders en co-ouders bij de zieken­huis­…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
-| 14 Dec 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) | marriage and family |
+| 14 Dec 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de verlenging van het geboorteverlof voor vaders en co-ouders bij d…](https://www.lachambre.be/doc/PCRI/html/55/ip276x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 26 Oct 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen (3565/1); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip268x.html) | organ donation |
 | 20 Jul 2023 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Strafwetboek met het oog op het strafbaar stellen van conversie­praktijken (3429/3); on: Wetsontwerp tot…](https://www.lachambre.be/doc/PCRI/html/55/ip257x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | conversion practices |
 | 29 Jun 2023 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsontwerp inzake de preventie en de bestrijding van feminicides, gendergerelateerde dodingen en het geweld dat daar aan vo…](https://www.lachambre.be/doc/PCRI/html/55/ip252x.html) | sex-based rights |
@@ -47,10 +48,9 @@ The latest 20:
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende de toestand in Libanon (2350/1-5) Stemming over amendement nr. 1 van Malik…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | abortion |
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het oud Burgerlijk Wetboek met het oog op de afschaffing van de beëindiging van de wettelijke samenwoning do…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | marriage and family |
 | 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands beleid en de inter…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 
-81 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+82 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

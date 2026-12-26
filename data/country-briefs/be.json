@@ -80,6 +80,17 @@
   "sha": "574831445db52178294635405afc5bd9f374292cb82f93b8bbf4470d18d05640",
   "title": "Voorstel van resolutie betreffende de bestrijding van de wereldwijde christenvervolging en christenhaat."
  },
+ "be-vraag-van-achraf-el-yakhloufi-vooruit-over-de-nb-22337657-9": {
+  "changelog": [
+   "2026-12-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "492559813c9804bb846d8fd74440a6d9ca354f9daa54a1d59aa4a7807ffb771c",
+  "generated": "2026-12-26",
+  "key": "22337657-9",
+  "ready": false,
+  "sha": "217a46c49d948eb0e18642c8d8ee23e59ed1c5ef33ba783f601140032eb70da5",
+  "title": "Vraag van Achraf El Yakhloufi (Vooruit) over \"De NBMV-plaatsen en de beveiligde opvang voor minderjarige slachtoffers van mensenhandel\" (56021702C)"
+ },
  "be-vraag-van-achraf-el-yakhloufi-vooruit-over-de-nb-5386183-20": {
   "changelog": [
    "2026-12-15 tools/country_briefs.py drafted every cell"
@@ -90,6 +101,17 @@
   "ready": false,
   "sha": "c53809b48f339f93843f89e2da5e1ad515a2fa9e151ad47d4a3469e1b8d2e201",
   "title": "Vraag van Achraf El Yakhloufi (Vooruit) over \"De NBMV-plaatsen en de beveiligde opvang voor minderjarige slachtoffers van mensenhandel\" (56021702C)"
+ },
+ "be-vraag-van-alexander-van-hoecke-vb-over-chat-cont-22337657-5": {
+  "changelog": [
+   "2026-12-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "fd5394a5b800b188bd461a60f0dacb6bf93f9f16c61b5eb11c0db4642ee83f63",
+  "generated": "2026-12-26",
+  "key": "22337657-5",
+  "ready": false,
+  "sha": "b1d30e924fc8ae6c3e9d8e648dcc04f43eaf61728503e1d5ed0db1424448f136",
+  "title": "Vraag van Alexander Van Hoecke (VB) over \"Chat Control\" (56021566C)"
  },
  "be-vraag-van-alexander-van-hoecke-vb-over-chat-cont-5386183-11": {
   "changelog": [

@@ -13,28 +13,28 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
-- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- abortion (Kamer): **--** (against us, strongly): from votes or bills a named person signed off (a vote, this week; strong (recorded vote, signed reading)).
 - assisted dying (Kamer): **-** (against us): from votes or bills a named person signed off (a vote, 2 months ago; strong (recorded vote, signed reading)).
 - conversion practices (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
-- marriage and family (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- marriage and family (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
 - parental rights and education (Kamer): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; thin (only 1 evidence item on record)).
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-04-25; weak (automatic verdict, not signed off)).
 - religious freedom (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-05-21; weak (automatic verdict, not signed off)).
 - sex-based rights (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 years ago; consistent (2 items)).
-- surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; consistent (2 items)).
+- surrogacy and embryology (Kamer): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; consistent (2 items)).
 - From the sheets (data/5ca/be-5ca-*.csv): 5 of these 9 rest on speech readings.
 
 ## Votes on our ground (77)
 
 Recorded positions (77): “yes” 51, “no” 23, “abstain” 3.
-By area (every vote): abortion: “yes” 5, “no” 2; assisted dying: “yes” 15, “no” 4, “abstain” 1; conversion practices: “yes” 1; sex-based rights: “yes” 10, “no” 9; parental rights and education: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 2, “yes” 2; religious freedom: “yes” 11, “no” 2, “abstain” 1; marriage and family: “yes” 11, “no” 2; surrogacy and embryology: “yes” 4; prostitution and trafficking: “no” 2, “yes” 2; organ donation: “yes” 2, “abstain” 1.
-With us or against us, on the 13 recorded vote(s) with a verdict: with us 5, against us 8 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “yes” 6, “no” 2; assisted dying: “yes” 15, “no” 4, “abstain” 1; conversion practices: “yes” 1; sex-based rights: “yes” 11, “no” 9; parental rights and education: “abstain” 1, “yes” 1; free speech and civil liberties: “no” 2, “yes” 2; religious freedom: “yes” 11, “no” 2, “abstain” 1; marriage and family: “yes” 11, “no” 2; surrogacy and embryology: “yes” 4; prostitution and trafficking: “no” 2, “yes” 2; organ donation: “yes” 2, “abstain” 1.
+With us or against us, on the 23 recorded vote(s) with a verdict: with us 5, against us 18 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 17 Dec 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
+| 17 Dec 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Justitie van het wetsvoorstel tot wijziging van diverse wetsbepalingen, teneinde de wetgevin…](https://www.lachambre.be/doc/PCRI/html/56/ip159x.html) · **watched** · **against us** (confirmed reading) · their vote meant: against rejecting it, so it goes on (by rule, from the vote's wording and the bill) | abortion |
 | 19 Nov 2026 | no | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van diverse bepalingen met het oog op het opheffen van de machtigingen van schenkingen aan VZW's, IVZW's, sticht…](https://www.lachambre.be/doc/PCRI/html/56/ip151x.html) | religious freedom |
 | 15 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 19 juli 1991 betreffende de bevolkingsregisters, de identiteitskaarten, de vreemdelingenkaarten e…](https://www.lachambre.be/doc/PCRI/html/56/ip145x.html) | free speech and civil liberties |
 | 8 Oct 2026 | yes | Ecolo-Groen (as listed, not at the vote) | [Geheel van het wetsvoorstel tot flexibilisering van de periode van rouwverlof in geval van geplande euthanasie en van de periode van pallia…](https://www.lachambre.be/doc/PCRI/html/56/ip143x.html) · **watched** · **against us** (confirmed reading) · their vote meant: to pass 56/1338 (Bereavement leave around 'planned euthanasia' (and palliative leave)) as a whole (by rule, from the vote's wording and the bill) | assisted dying |

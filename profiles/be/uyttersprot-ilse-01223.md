@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 
 Recorded positions (17): “yes” 12, “no” 5.
 By area (every vote): parental rights and education: “yes” 1; marriage and family: “yes” 9; organ donation: “no” 5, “yes” 2.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -38,7 +39,7 @@ Every vote:
 | 4 Dec 2008 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog…](https://www.lachambre.be/doc/PCRI/html/52/ip064x.html) | organ donation |
 | 4 Dec 2008 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog…](https://www.lachambre.be/doc/PCRI/html/52/ip064x.html) | organ donation |
 | 4 Dec 2008 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp inzake het verkrijgen en het gebruik van menselijk lichaamsmateriaal met het oog…](https://www.lachambre.be/doc/PCRI/html/52/ip064x.html) | organ donation |
-| 16 Oct 2008 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de artikelen 1231-31, 1231-41 en 1231-42 van het Gerechtelijk Wetboek en van artikel 24bis van de wet van 24…](https://www.lachambre.be/doc/PCRI/html/52/ip057x.html) | marriage and family |
+| 16 Oct 2008 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de artikelen 1231-31, 1231-41 en 1231-42 van het Gerechtelijk Wetboek en van artikel 24bis van de wet van 24…](https://www.lachambre.be/doc/PCRI/html/52/ip057x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 10 Jul 2008 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van artikel 1294bis, § 2, van het Gerechtelijk Wetboek teneinde de wet van 27 april 2007 betreffende de hervormi…](https://www.lachambre.be/doc/PCRI/html/52/ip051x.html) | marriage and family |
 | 26 Jun 2008 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wetgeving wat betreft de wijziging van het huwelijksvermogensstelsel zonder tussenkomst van de rechtbank e…](https://www.lachambre.be/doc/PCRI/html/52/ip046x.html) | marriage and family |
 

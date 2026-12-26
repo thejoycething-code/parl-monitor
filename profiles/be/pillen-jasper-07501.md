@@ -13,6 +13,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-12; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
@@ -20,7 +21,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (31): “yes” 19, “no” 12.
 By area (every vote): abortion: “no” 4, “yes” 3; assisted dying: “yes” 1; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 6, “no” 5; religious freedom: “yes” 1; marriage and family: “yes” 3; surrogacy and embryology: “no” 3, “yes” 2; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 4, against us 1 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -40,9 +41,9 @@ The latest 20:
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende de toestand in Libanon (2350/1-5) Stemming over amendement nr. 1 van Malik…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | abortion |
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het oud Burgerlijk Wetboek met het oog op de afschaffing van de beëindiging van de wettelijke samenwoning do…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | marriage and family |
 | 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands beleid en de inter…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 12 Jan 2023 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
 | 17 Nov 2022 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de bestrijding van seksuele intimidatie en agressie in de trein (2508/4); on: Resolutie betreffende de b…](https://www.lachambre.be/doc/PCRI/html/55/ip215x.html) | prostitution and trafficking |
 | 14 Jul 2022 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende tenuitvoerlegging van Verordening (EU) 2019/1111 van de Raad van 25 juni 2019 betreffende de bevoegdheid, de erkenning…](https://www.lachambre.be/doc/PCRI/html/55/ip195x.html) | marriage and family |

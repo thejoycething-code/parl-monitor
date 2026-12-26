@@ -20,7 +20,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (22)
 
 Recorded positions (22): “yes” 15, “no” 7.
-By area (every vote): abortion: “yes” 3; assisted dying: “no” 2, “yes” 2; sex-based rights: “no” 5, “yes” 3; religious freedom: “yes” 1; marriage and family: “yes” 7; surrogacy and embryology: “yes” 3.
+By area (every vote): abortion: “yes” 3; assisted dying: “no” 2, “yes” 2; sex-based rights: “no” 5, “yes” 4; religious freedom: “yes” 1; marriage and family: “yes” 7; surrogacy and embryology: “yes” 3.
 With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
@@ -29,7 +29,7 @@ The latest 20:
 |---|---|---|---|---|
 | 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkomi…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
 | 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
-| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 2 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/5); on: Resolutie betreffe…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
 | 2 Jul 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/1-6) Stem…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
 | 4 Jun 2020 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
@@ -43,10 +43,10 @@ The latest 20:
 | 20 Feb 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de situatie van LGBTI+-personen in Oeganda (nieuw opschrift) (847/1-8) S…](https://www.lachambre.be/doc/PCRI/html/55/ip025x.html) | sex-based rights |
 | 20 Feb 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de situatie van LGBTI+-personen in Oeganda (nieuw opschrift) (847/1-8) S…](https://www.lachambre.be/doc/PCRI/html/55/ip025x.html) | sex-based rights |
 | 30 Jan 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouwen en mannen wat het discriminatieverbo…](https://www.lachambre.be/doc/PCRI/html/55/ip022x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, surrogacy and embryology |
-| 23 Jan 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsvoorstel tot wijziging van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen…](https://www.lachambre.be/doc/PCRI/html/55/ip021x.html) | marriage and family, surrogacy and embryology |
+| 23 Jan 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsvoorstel tot wijziging van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen…](https://www.lachambre.be/doc/PCRI/html/55/ip021x.html) | sex-based rights, marriage and family, surrogacy and embryology |
 | 23 Jan 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsvoorstel tot wijziging van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen…](https://www.lachambre.be/doc/PCRI/html/55/ip021x.html) | marriage and family, surrogacy and embryology |
 | 28 Nov 2019 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Samenwerkingsakkoord van 28 december 2018 tussen de Federale Staat, de Vlaamse Gemeenschap, het Waa…](https://www.lachambre.be/doc/PCRI/html/55/ip015x.html) | marriage and family |
-| 11 Dec 2014 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het Burgerlijk Wetboek, het Wetboek van internationaal privaatrecht, het Consulair Wetboek, d…](https://www.lachambre.be/doc/PCRI/html/54/ip020x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 11 Dec 2014 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het Burgerlijk Wetboek, het Wetboek van internationaal privaatrecht, het Consulair Wetboek, d…](https://www.lachambre.be/doc/PCRI/html/54/ip020x.html) | marriage and family |
 
 2 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

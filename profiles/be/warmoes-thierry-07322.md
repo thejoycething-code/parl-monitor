@@ -13,6 +13,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 ## 5CA placement
 
+- abortion (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-01-12; weak (automatic verdict, not signed off)).
 - conversion practices (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Kamer): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-01-30; weak (automatic verdict, not signed off)).
@@ -21,8 +22,8 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 ## Votes on our ground (51)
 
 Recorded positions (51): “yes” 38, “no” 13.
-By area (every vote): abortion: “yes” 10; assisted dying: “no” 3, “yes” 3; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 11, “no” 7; religious freedom: “yes” 2; marriage and family: “yes” 7; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 2.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “yes” 10; assisted dying: “no” 3, “yes” 3; gender medicine and children: “yes” 1; conversion practices: “yes” 1; sex-based rights: “yes” 12, “no” 7; religious freedom: “yes” 2; marriage and family: “yes” 7; surrogacy and embryology: “yes” 5, “no” 3; prostitution and trafficking: “yes” 2; organ donation: “no” 3, “yes” 2.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 2, against us 7 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -41,9 +42,9 @@ The latest 20:
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende de toestand in Libanon (2350/1-5) Stemming over amendement nr. 1 van Malik…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | abortion |
 | 2 Feb 2023 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het oud Burgerlijk Wetboek met het oog op de afschaffing van de beëindiging van de wettelijke samenwoning do…](https://www.lachambre.be/doc/PCRI/html/55/ip230x.html) | marriage and family |
 | 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands beleid en de inter…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
-| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
+| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
+| 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 12 Jan 2023 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie inzake seksuele en reproductieve gezondheid en rechten in het Belgisch buitenlands b…](https://www.lachambre.be/doc/PCRI/html/55/ip227x.html) | abortion |
 | 17 Nov 2022 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de bestrijding van seksuele intimidatie en agressie in de trein (2508/4); on: Resolutie betreffende de b…](https://www.lachambre.be/doc/PCRI/html/55/ip215x.html) | prostitution and trafficking |
 | 14 Jul 2022 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende tenuitvoerlegging van Verordening (EU) 2019/1111 van de Raad van 25 juni 2019 betreffende de bevoegdheid, de erkenning…](https://www.lachambre.be/doc/PCRI/html/55/ip195x.html) | marriage and family |

@@ -21,17 +21,17 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2011-03-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv): 2 of these 6 rest on speech readings.
 
-## Votes on our ground (116)
+## Votes on our ground (117)
 
-Recorded positions (116): “yes” 64, “no” 42, “abstain” 10.
-By area (every vote): abortion: “yes” 3, “no” 1; assisted dying: “no” 21, “yes” 6, “abstain” 2; gender medicine and children: “no” 4, “abstain” 1, “yes” 1; sex-based rights: “yes” 5, “no” 4, “abstain” 3; parental rights and education: “yes” 4, “no” 2, “abstain” 1; free speech and civil liberties: “yes” 2, “no” 1; religious freedom: “no” 7, “abstain” 1, “yes” 1; marriage and family: “yes” 31, “no” 7, “abstain” 3; surrogacy and embryology: “no” 1; prostitution and trafficking: “yes” 9; organ donation: “yes” 6, “no” 5, “abstain” 1.
-With us or against us, on the 30 recorded vote(s) with a verdict: with us 20, against us 10 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (117): “yes” 64, “no” 43, “abstain” 10.
+By area (every vote): abortion: “yes” 3, “no” 2; assisted dying: “no” 21, “yes” 6, “abstain” 2; gender medicine and children: “no” 4, “abstain” 1, “yes” 1; sex-based rights: “no” 5, “yes” 5, “abstain” 3; parental rights and education: “yes” 4, “no” 2, “abstain” 1; free speech and civil liberties: “yes” 2, “no” 1; religious freedom: “no” 7, “abstain” 1, “yes” 1; marriage and family: “yes” 31, “no” 7, “abstain” 3; surrogacy and embryology: “no” 1; prostitution and trafficking: “yes” 9; organ donation: “yes” 6, “no” 5, “abstain” 1.
+With us or against us, on the 53 recorded vote(s) with a verdict: with us 36, against us 17 (53 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
+| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, religious freedom |
 | 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel betreffende de handel in menselijke organen en betreffende het niet-bestraffingbeginsel voor slachtoffers van mensenhandel (ni…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking, organ donation |
@@ -39,9 +39,9 @@ The latest 20:
 | 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
 | 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) | assisted dying, religious freedom |
-| 28 Mar 2019 | no | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/54/ip278x.html) | abortion |
+| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, assisted dying, religious freedom |
+| 25 Apr 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel houdende diverse bepalingen in strafzaken en inzake erediensten, en tot wijzigin…](https://www.lachambre.be/doc/PCRI/html/54/ip284x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, religious freedom |
+| 28 Mar 2019 | no | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/54/ip278x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 14 Mar 2019 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 29 juni 1983 betreffende de leerplicht, teneinde die in te stellen vanaf de leefti…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 | 14 Mar 2019 | no | not known (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 29 juni 1983 betreffende de leerplicht, teneinde die in…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | parental rights and education |
 | 14 Mar 2019 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde te bepalen dat op zon- en/of feestdagen huwelijken mogen worden voltrokken…](https://www.lachambre.be/doc/PCRI/html/54/ip275x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
@@ -52,7 +52,7 @@ The latest 20:
 | 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek en diverse andere bepalingen wat het huwelijksvermogensrecht betreft en tot wijziging…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) | marriage and family |
 | 19 Jul 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de regelgeving met het oog op de versterking van het adoptieverlof en tot invoering van het pleegouderverlof…](https://www.lachambre.be/doc/PCRI/html/54/ip243x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
-96 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+97 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

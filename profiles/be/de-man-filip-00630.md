@@ -25,7 +25,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (57): “yes” 26, “abstain” 16, “no” 15.
 By area (every vote): abortion: “no” 1; assisted dying: “abstain” 10, “no” 4, “yes” 2; gender medicine and children: “no” 1; sex-based rights: “yes” 3, “no” 2, “abstain” 1; parental rights and education: “no” 2, “yes” 2, “abstain” 1; free speech and civil liberties: “abstain” 1, “yes” 1; marriage and family: “yes” 11, “no” 5, “abstain” 3; surrogacy and embryology: “no” 1; prostitution and trafficking: “yes” 5; organ donation: “yes” 3.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 9, against us 3 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 14, against us 4 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -39,7 +39,7 @@ The latest 20:
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euthanasie voor minderjarigen mogel…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
-| 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
+| 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
@@ -49,8 +49,8 @@ The latest 20:
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
 | 13 Feb 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
-| 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) | assisted dying |
-| 9 Jan 2014 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende bepalingen inzake de sociale identiteitskaart en de ISI+-kaart (3137/3); on: Wetsontwerp houdende bepalingen inzake de…](https://www.lachambre.be/doc/PCRI/html/53/ip179x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
+| 13 Feb 2014 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 28 mei 2002 betreffende de euthanasie, teneinde euth…](https://www.lachambre.be/doc/PCRI/html/53/ip186x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 9 Jan 2014 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende bepalingen inzake de sociale identiteitskaart en de ISI+-kaart (3137/3); on: Wetsontwerp houdende bepalingen inzake de…](https://www.lachambre.be/doc/PCRI/html/53/ip179x.html) | free speech and civil liberties |
 
 37 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -20,25 +20,26 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - prostitution and trafficking (Kamer): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2016-11-24; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/be-5ca-*.csv).
 
-## Votes on our ground (29)
+## Votes on our ground (30)
 
-Recorded positions (29): “yes” 26, “no” 2, “abstain” 1.
-By area (every vote): abortion: “yes” 2, “no” 1; assisted dying: “yes” 3, “no” 1; gender medicine and children: “yes” 5; sex-based rights: “yes” 7; free speech and civil liberties: “yes” 1; marriage and family: “yes” 12, “abstain” 1; prostitution and trafficking: “yes” 1.
-With us or against us, on the 8 recorded vote(s) with a verdict: with us 4, against us 4 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (30): “yes” 27, “no” 2, “abstain” 1.
+By area (every vote): abortion: “yes” 2, “no” 1; assisted dying: “yes” 3, “no” 1; gender medicine and children: “yes” 5; sex-based rights: “yes” 8; free speech and civil liberties: “yes” 1; marriage and family: “yes” 12, “abstain” 1; prostitution and trafficking: “yes” 1.
+With us or against us, on the 12 recorded vote(s) with a verdict: with us 6, against us 6 (12 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 1 Mar 2018 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Wetboek van de inkomstenbelastingen 1992 teneinde een belastingvermindering voor adoptiekosten in te voe…](https://www.lachambre.be/doc/PCRI/html/54/ip216x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 9 Nov 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/54/ip195x.html) | sex-based rights |
 | 20 Jul 2017 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende de implementatie, de monitoring en de opvolging van duurzame ontwikkelingsdoelen met betrekking tot de r…](https://www.lachambre.be/doc/PCRI/html/54/ip182x.html) | abortion |
 | 13 Jul 2017 | abstain | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Gerechtelijk Wetboek, de wet van 15 december 1980 betreffende de t…](https://www.lachambre.be/doc/PCRI/html/54/ip180x.html) | marriage and family |
 | 13 Jul 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Gerechtelijk Wetboek, de wet van 15…](https://www.lachambre.be/doc/PCRI/html/54/ip180x.html) | marriage and family |
-| 8 Jun 2017 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Volksgezondheid, het Leefmilieu en de Maatschappelijke Hernieuwing van het wetsvoorstel t…](https://www.lachambre.be/doc/PCRI/html/54/ip172x.html) | abortion |
+| 8 Jun 2017 | no | not known (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor de Volksgezondheid, het Leefmilieu en de Maatschappelijke Hernieuwing van het wetsvoorstel t…](https://www.lachambre.be/doc/PCRI/html/54/ip172x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 24 May 2017 | yes | not known (as listed, not at the vote) | [Geheel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpassing van de registratie van he…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
-| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
-| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
-| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
+| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, sex-based rights |
+| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, sex-based rights |
+| 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | gender medicine and children, sex-based rights |
 | 24 May 2017 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikel van het wetsontwerp tot hervorming van regelingen inzake transgenders wat de vermelding van een aanpass…](https://www.lachambre.be/doc/PCRI/html/54/ip170x.html) | gender medicine and children, sex-based rights |
 | 27 Apr 2017 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie over mogelijk geweld jegens de LGBTQI's in Tsjetsjenië (2421/4); on: Voorstel van resolutie over mogelijk geweld jeg…](https://www.lachambre.be/doc/PCRI/html/54/ip165x.html) | sex-based rights |
 | 9 Feb 2017 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie tot modernisering van de elektronische identiteitskaart voor kinderen jonger dan 12 jaar (1682/7); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/54/ip157x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
@@ -49,9 +50,8 @@ The latest 20:
 | 23 Jun 2016 | no | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie met betrekking tot de wettelijkheid van de opslag en het transport van geneesmiddelen voor palliatief…](https://www.lachambre.be/doc/PCRI/html/54/ip116x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2016 | yes | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie met betrekking tot de wettelijkheid van de opslag en het transport van geneesmiddelen…](https://www.lachambre.be/doc/PCRI/html/54/ip116x.html) | assisted dying |
 | 23 Jun 2016 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 14 juni 2002 betreffende de palliatieve zorg, tot verruiming van de definitie van palliatieve zor…](https://www.lachambre.be/doc/PCRI/html/54/ip116x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
-| 2 Jun 2016 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de wet van 13 augustus 1990 houdende oprichting van een commissie voor de evaluatie van de wet van 3 april 1…](https://www.lachambre.be/doc/PCRI/html/54/ip113x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 
-9 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+10 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

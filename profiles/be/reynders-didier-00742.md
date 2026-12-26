@@ -20,7 +20,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (3): “yes” 2, “no” 1.
 By area (every vote): assisted dying: “no” 1, “yes” 1; prostitution and trafficking: “yes” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -28,7 +28,7 @@ Every vote:
 |---|---|---|---|---|
 | 23 Jun 2011 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2011 | no | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemme…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
-| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
+| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 
 ## Notes
 

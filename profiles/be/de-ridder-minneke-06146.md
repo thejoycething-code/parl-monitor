@@ -22,14 +22,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (12): “yes” 10, “abstain” 2.
 By area (every vote): assisted dying: “abstain” 1, “yes” 1; sex-based rights: “yes” 2, “abstain” 1; marriage and family: “yes” 4; prostitution and trafficking: “yes” 2; organ donation: “yes” 1.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Nov 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Strafwetboek en het Gerechtelijk Wetboek met betrekking tot de onwaardigheid om t…](https://www.lachambre.be/doc/PCRI/html/53/ip117x.html) | marriage and family |
-| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
+| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen en de wet van 19 december 2008…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | organ donation |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek teneinde de procedure bij landelijke of interlandelijke adoptie vanaf een tweede kind…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp betreffende het tijdelijk huisverbod ingeval van huiselijk geweld (nieuw opschrift) (1994/7)](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |
@@ -39,7 +39,7 @@ Every vote:
 | 12 Jan 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met het Verdrag van de Raad van Europa inzake de bescherming van kinderen tegen seksuele uitbuiting en seks…](https://www.lachambre.be/doc/PCRI/html/53/ip063x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 | 23 Jun 2011 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2011 | abstain | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemme…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
-| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
+| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
 
 ## Notes
 

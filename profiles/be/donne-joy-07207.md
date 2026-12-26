@@ -18,8 +18,8 @@ Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 ## Votes on our ground (24)
 
 Recorded positions (24): “yes” 15, “abstain” 6, “no” 3.
-By area (every vote): abortion: “yes” 2, “no” 1; assisted dying: “yes” 4, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “yes” 5, “no” 2; religious freedom: “yes” 1; marriage and family: “abstain” 2, “yes” 2; surrogacy and embryology: “abstain” 5, “yes” 1; organ donation: “abstain” 3, “yes” 2.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+By area (every vote): abortion: “yes” 2, “no” 1; assisted dying: “yes” 4, “abstain” 1; gender medicine and children: “yes” 1; sex-based rights: “yes” 5, “no” 2, “abstain” 1; religious freedom: “yes” 1; marriage and family: “abstain” 2, “yes” 2; surrogacy and embryology: “abstain” 5, “yes” 1; organ donation: “abstain” 3, “yes” 2.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -38,12 +38,12 @@ The latest 20:
 | 14 Jan 2021 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie om in de Raad van Europa op te komen voor de rechten van de lesbiennes, gays, biseksuelen, transgenders, queers en i…](https://www.lachambre.be/doc/PCRI/html/55/ip083x.html) | gender medicine and children, sex-based rights |
 | 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkomi…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
 | 16 Jul 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
-| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) | abortion |
+| 16 Jul 2020 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het koninklijk besluit van 16 september 2013 ter vaststelling van een specifieke tegemoetkoming in de kostpr…](https://www.lachambre.be/doc/PCRI/html/55/ip054x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion |
 | 2 Jul 2020 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/5); on: Resolutie betreffe…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
 | 2 Jul 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/1-6) Stem…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
 | 4 Jun 2020 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
 | 5 Mar 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/14); on: Wetsontwerp tot wijzig…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
-| 5 Mar 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | yes | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 5 Mar 2020 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
 
 4 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

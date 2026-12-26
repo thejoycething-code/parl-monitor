@@ -23,11 +23,11 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 - surrogacy and embryology (Kamer): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 8 years ago; thin (only 1 evidence item on record)).
 - From the sheets (data/5ca/be-5ca-*.csv): 5 of these 8 rest on speech readings.
 
-## Votes on our ground (192)
+## Votes on our ground (194)
 
-Recorded positions (192): “yes” 106, “abstain” 46, “no” 40.
-By area (every vote): abortion: “yes” 11, “no” 8, “abstain” 2; assisted dying: “abstain” 15, “yes” 12, “no” 10; gender medicine and children: “no” 5, “abstain” 2; conversion practices: “abstain” 1; sex-based rights: “yes” 19, “no” 10, “abstain” 7; parental rights and education: “yes” 3, “no” 2, “abstain” 1; free speech and civil liberties: “yes” 4, “abstain” 3; religious freedom: “no” 7, “abstain” 4, “yes” 3; marriage and family: “yes” 30, “abstain” 12, “no” 6; surrogacy and embryology: “yes” 7, “abstain” 2, “no” 1; prostitution and trafficking: “yes” 12, “abstain” 1, “no” 1; organ donation: “yes” 13, “abstain” 4.
-With us or against us, on the 37 recorded vote(s) with a verdict: with us 25, against us 12 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (194): “yes” 107, “abstain” 46, “no” 41.
+By area (every vote): abortion: “yes” 11, “no” 9, “abstain” 2; assisted dying: “abstain” 15, “yes” 12, “no” 10; gender medicine and children: “no” 5, “abstain” 2; conversion practices: “abstain” 1; sex-based rights: “yes” 19, “no” 11, “abstain” 8; parental rights and education: “yes” 3, “no” 2, “abstain” 1; free speech and civil liberties: “yes” 4, “abstain” 3; religious freedom: “no” 7, “abstain” 4, “yes” 3; marriage and family: “yes” 30, “abstain” 12, “no” 6; surrogacy and embryology: “yes” 7, “abstain” 2, “no” 1; prostitution and trafficking: “yes” 13, “abstain” 1, “no” 1; organ donation: “yes” 13, “abstain” 4.
+With us or against us, on the 61 recorded vote(s) with a verdict: with us 47, against us 14 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,11 +50,11 @@ The latest 20:
 | 4 Dec 2025 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek, teneinde bij een echtscheiding de mogelijkheden tot toewijzing van de gezinswoning t…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) | marriage and family |
 | 4 Dec 2025 | no | VB (as listed, not at the vote) | [Voorstel tot verwerping door de commissie voor Sociale Zaken, Werk en Pensioenen van het voorstel van resolutie betreffende de overdraagbaa…](https://www.lachambre.be/doc/PCRI/html/56/ip080x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 2 May 2024 | yes | VB (as listed, not at the vote) | [Wetsontwerp houdende bepalingen betreffende sekswerk onder arbeidsovereenkomst (3926/3); on: Wetsontwerp houdende bepalingen betreffende se…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
+| 2 May 2024 | yes | VB (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsontwerp tot wijziging van de wet van 15 december 1980 betreffende de toegang tot het gron…](https://www.lachambre.be/doc/PCRI/html/55/ip304x.html) | prostitution and trafficking |
 | 18 Apr 2024 | yes | VB (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsluitingsgronden in de niet-v…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
 | 18 Apr 2024 | no | VB (as listed, not at the vote) | [Aangehouden amendement en artikel van het wetsvoorstel tot wijziging van de wet van 4 april 2014 betreffende de verzekeringen, wat de uitsl…](https://www.lachambre.be/doc/PCRI/html/55/ip300x.html) | assisted dying |
-| 21 Mar 2024 | yes | VB (as listed, not at the vote) | [Wetsvoorstel tot wijziging van de arbeidswet van 16 maart 1971 en van de wet van 10 mei 2007 ter bestrijding van discriminatie tussen vrouw…](https://www.lachambre.be/doc/PCRI/html/55/ip295x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
 
-172 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+174 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (17)
 

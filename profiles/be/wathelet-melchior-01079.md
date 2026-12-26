@@ -22,7 +22,7 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (11): “yes” 6, “abstain” 4, “no” 1.
 By area (every vote): assisted dying: “no” 1, “yes” 1; marriage and family: “abstain” 4, “yes” 3; surrogacy and embryology: “yes” 1; prostitution and trafficking: “yes” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -35,10 +35,10 @@ Every vote:
 | 11 Dec 2014 | abstain | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van het Burgerlijk Wetboek, het Wetboek van internationaal privaat…](https://www.lachambre.be/doc/PCRI/html/54/ip020x.html) | marriage and family |
 | 23 Jun 2011 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemmen op de behoeft…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 23 Jun 2011 | no | not known (as listed, not at the vote) | [Aangehouden amendement op het voorstel van resolutie betreffende een verbetering van het palliatief zorgaanbod, door het beter af te stemme…](https://www.lachambre.be/doc/PCRI/html/53/ip041x.html) | assisted dying |
-| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) | prostitution and trafficking |
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 16 Jun 2011 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot invoeging van een artikel 134quinquies in de Nieuwe Gemeentewet, met betrekking tot de politionele bevoegdheid van de burge…](https://www.lachambre.be/doc/PCRI/html/53/ip040x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | prostitution and trafficking |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Voorstel van resolutie betreffende een betere bescherming van vrouwen die een beroep doen op in-vitrofertilisatie (221/4); on: Voorstel van…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | surrogacy and embryology |
 | 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot afschaffing van de beperkingen op de leeftijd van het gehandicapte kind inzake ouderschapsverlof (355/4); on: Wetsontwerp…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
-| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging, wat betreft de meeouders, van de wetgeving inzake het geboorteverlof (573/3); on: Wetsontwerp tot wijziging, wa…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) | marriage and family |
+| 17 Mar 2011 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging, wat betreft de meeouders, van de wetgeving inzake het geboorteverlof (573/3); on: Wetsontwerp tot wijziging, wa…](https://www.lachambre.be/doc/PCRI/html/53/ip023x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Notes
 

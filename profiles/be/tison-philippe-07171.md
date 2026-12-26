@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 
 Recorded positions (12): “no” 7, “yes” 5.
 By area (every vote): assisted dying: “no” 2, “yes” 2; sex-based rights: “no” 5, “yes” 3; religious freedom: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -28,7 +29,7 @@ Every vote:
 | 2 Jul 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de zogenaamde LGBT-vrije zones in Polen (nieuw opschrift) (972/1-6) Stem…](https://www.lachambre.be/doc/PCRI/html/55/ip049x.html) | sex-based rights |
 | 4 Jun 2020 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot aanpassing van verscheidene belastingwetboeken aan de wet van 5 mei 2019 houdende diverse bepalingen in strafzaken en inzak…](https://www.lachambre.be/doc/PCRI/html/55/ip043x.html) | assisted dying, religious freedom |
 | 5 Mar 2020 | yes | not known (as listed, not at the vote) | [Geheel van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/14); on: Wetsontwerp tot wijzig…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
-| 5 Mar 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
+| 5 Mar 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 5 Mar 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen en artikelen van het wetsvoorstel tot wijziging van de wetgeving betreffende de euthanasie (nieuw opschrift) (523/…](https://www.lachambre.be/doc/PCRI/html/55/ip026x.html) | assisted dying |
 | 20 Feb 2020 | yes | not known (as listed, not at the vote) | [Geheel van het voorstel van resolutie betreffende de situatie van LGBTI+-personen in Oeganda, zoals geamendeerd (nieuw opschrift) (847/7+8)…](https://www.lachambre.be/doc/PCRI/html/55/ip025x.html) | sex-based rights |
 | 20 Feb 2020 | no | not known (as listed, not at the vote) | [Aangehouden amendementen op het voorstel van resolutie betreffende de situatie van LGBTI+-personen in Oeganda (nieuw opschrift) (847/1-8) S…](https://www.lachambre.be/doc/PCRI/html/55/ip025x.html) | sex-based rights |

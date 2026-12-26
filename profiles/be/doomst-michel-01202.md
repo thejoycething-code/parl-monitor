@@ -21,14 +21,14 @@ Belgium, Chambre / Kamer. From the parliamentary monitor's store; positions are 
 
 Recorded positions (27): “yes” 22, “no” 5.
 By area (every vote): sex-based rights: “yes” 3; parental rights and education: “yes” 1; marriage and family: “yes” 14; prostitution and trafficking: “yes” 1; organ donation: “no” 5, “yes” 3.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 29 Nov 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek, het Strafwetboek en het Gerechtelijk Wetboek met betrekking tot de onwaardigheid om t…](https://www.lachambre.be/doc/PCRI/html/53/ip117x.html) | marriage and family |
-| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) | marriage and family |
+| 5 Jul 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp houdende instemming met de (Herziene) Europese Overeenkomst inzake de adoptie van kinderen, gedaan te Straatsburg op 27 novembe…](https://www.lachambre.be/doc/PCRI/html/53/ip096x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de wet van 13 juni 1986 betreffende het wegnemen en transplanteren van organen en de wet van 19 december 2008…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) | organ donation |
 | 31 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek teneinde de procedure bij landelijke of interlandelijke adoptie vanaf een tweede kind…](https://www.lachambre.be/doc/PCRI/html/53/ip089x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 3 May 2012 | yes | not known (as listed, not at the vote) | [Wetsontwerp betreffende het tijdelijk huisverbod ingeval van huiselijk geweld (nieuw opschrift) (1994/7)](https://www.lachambre.be/doc/PCRI/html/53/ip084x.html) | sex-based rights |

@@ -19,6 +19,7 @@ Not placed on any 5CA sheet (data/5ca/be-5ca-*.csv).
 
 Recorded positions (8): “yes” 8.
 By area (every vote): marriage and family: “yes” 7; organ donation: “yes” 1.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
@@ -30,7 +31,7 @@ Every vote:
 | 2 Jul 2009 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van het Burgerlijk Wetboek wat de plaats van het huwelijk betreft (1239/7); on: Wetsontwerp tot wijziging van het…](https://www.lachambre.be/doc/PCRI/html/52/ip106x.html) | marriage and family |
 | 11 Jun 2009 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot uitstel van de datum van inwerkingtreding van de wet van 19 december 2008 inzake het verkrijgen en het gebruik van menselij…](https://www.lachambre.be/doc/PCRI/html/52/ip102x.html) | organ donation |
 | 26 Mar 2009 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van het Burgerlijk Wetboek wat de plaats van het huwelijk betreft (1239/5); on: Wetsontwerp tot wijziging van he…](https://www.lachambre.be/doc/PCRI/html/52/ip091x.html) | marriage and family |
-| 16 Oct 2008 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de artikelen 1231-31, 1231-41 en 1231-42 van het Gerechtelijk Wetboek en van artikel 24bis van de wet van 24…](https://www.lachambre.be/doc/PCRI/html/52/ip057x.html) | marriage and family |
+| 16 Oct 2008 | yes | not known (as listed, not at the vote) | [Wetsontwerp tot wijziging van de artikelen 1231-31, 1231-41 en 1231-42 van het Gerechtelijk Wetboek en van artikel 24bis van de wet van 24…](https://www.lachambre.be/doc/PCRI/html/52/ip057x.html) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 | 10 Jul 2008 | yes | not known (as listed, not at the vote) | [Wetsvoorstel tot wijziging van artikel 1294bis, § 2, van het Gerechtelijk Wetboek teneinde de wet van 27 april 2007 betreffende de hervormi…](https://www.lachambre.be/doc/PCRI/html/52/ip051x.html) | marriage and family |
 
 ## Notes
