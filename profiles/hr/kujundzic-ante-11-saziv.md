@@ -19,19 +19,19 @@ Not placed on any 5CA sheet (data/5ca/hr-5ca-*.csv).
 
 ## Party history
 
-- MOST: 16 May 2024 to 8 December 2026 (the Sabor's transcripts, seen in debate 137 time(s))
+- MOST: 16 May 2024 to 9 December 2026 (the Sabor's transcripts, seen in debate 138 time(s))
 
 ## Votes on our ground (5)
 
 Recorded positions (5): “for” 3, “abstained” 1, “against” 1.
 By area (every vote): parental rights and education: “abstained” 1, “against” 1, “for” 1; marriage and family: “for” 2.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 15 Dec 2026 | for | Most (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 15 Dec 2026 | for | Most (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | MOST (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 21 Nov 2025 | for | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O PREDŠKOLSKOM ODGOJU I OBRAZOVANJU, prvo čitanje, P.Z. br. 211 - predlagateljica: Vlada Repub…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-predskolskom-odgoju-i-obrazovanju?t=156973&tid=213943) | parental rights and education, tier 2 |
 | 21 Nov 2025 | against | MOST (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 10 - predlagateljica: zastupnic…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-25?t=157061&tid=213987) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |

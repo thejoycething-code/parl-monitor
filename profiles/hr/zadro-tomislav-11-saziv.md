@@ -16,7 +16,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 ## 5CA placement
 
 - free speech and civil liberties (Sabor): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
-- marriage and family (Sabor): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- marriage and family (Sabor): **+** (with us): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Sabor): **+** (with us): from votes or bills a named person signed off (a vote, 9 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/hr-5ca-*.csv).
 
@@ -28,14 +28,14 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 Recorded positions (15): “for” 13, “against” 2.
 By area (every vote): abortion: “against” 1; sex-based rights: “against” 1, “for” 1; parental rights and education: “for” 7; free speech and civil liberties: “for” 3; marriage and family: “for” 3.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2026 | against | NZ (as listed, not at the vote) | [INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru](https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&tid=214841) | abortion, tier 2 |
-| 15 Dec 2026 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 15 Dec 2026 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) | marriage and family, tier 2 |
 | 25 Sep 2026 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI ZAKONA O ODGOJU I OBRAZOVANJU U OSNOVNOJ I SREDNJOJ ŠKOLI, prvo čitanje, P.Z. br. 236 - predlagatelj: Klub zastup…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-zakona-o-odgoju-i-obrazovanju-u-osnovnoj-i-srednjoj-37?t=161379&tid=214631) · question put: a conclusion not to accept the bill, so 'for' was to reject it | parental rights and education, tier 2 |
 | 30 Apr 2026 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **with us** (confirmed reading) · their vote meant: to reject 11/244 (Amendment to the Family Act (Obiteljski zakon), SDP club) (the record says a Yes here rejects it) (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 27 Mar 2026 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
@@ -50,9 +50,9 @@ Every vote:
 | 15 Jul 2025 | for | Nezavisni (seen in debate, transcripts) | [KONAČNI PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, drugo čit…](https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim?t=155236&tid=213693) | parental rights and education, tier 2 |
 | 6 Jun 2025 | for | Nezavisni (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNAMA ZAKONA O UDŽBENICIMA I DRUGIM OBRAZOVNIM MATERIJALIMA ZA OSNOVNU I SREDNJU ŠKOLU, prvo čitanje, P.Z…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-udzbenicima-i-drugim-obrazovnim?t=154602&tid=213614) | parental rights and education, tier 2 |
 
-## Committees and groups (2)
+## Committees and groups (1)
 
-- **Committees:** Odbor za Hrvate izvan Republike Hrvatske (Članovi); Odbor za ratne veterane (Članovi).
+- **Committees:** Odbor za Hrvate izvan Republike Hrvatske (Članovi).
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 

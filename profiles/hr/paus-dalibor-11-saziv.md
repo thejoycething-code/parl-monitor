@@ -9,32 +9,34 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Length of service
 
-- **Serving since:** at least 16 May 2024 (Sabor; saziv 11; IDS; the current unbroken run of periods, as the source dates them)
-- **Terms in the source:** saziv 11, IDS (the source says which terms the member sat in, not when they took or left the seat)
+- **Last period ended:** 30 November 2026
+- **Periods:** at least from 16 May 2024 to 30 November 2026 (Sabor; saziv 11; NZ)
+- **Terms in the source:** saziv 11, NZ (the source says which terms the member sat in, not when they took or left the seat)
 - **What the source covers:** the 6th and 11th sazivi only (the member lists the Sabor's site filters by); no seat dates; each current member's own page on sabor.hr: the day the mandate began and each dated change (in abeyance, resumed, ended) in the 11th saziv; earlier sazivi are not dated. Service outside it is not in it, and nothing here says whether this is a first term.
 
 ## 5CA placement
 
-- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 7 weeks ago; neutral (spoke, no stance)).
-- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 1 rest on speech readings.
+- free speech and civil liberties (Sabor): **0** (not placed): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 months ago; neutral (spoke, no stance)).
+- marriage and family (Sabor): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-15; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/hr-5ca-*.csv): 1 of these 2 rest on speech readings.
 
 ## Party history
 
 - IDS: 16 May 2024 to 26 November 2026 (the Sabor's transcripts, seen in debate 159 time(s))
-- Nezavisni: 1 December 2026 to 8 December 2026 (the Sabor's transcripts, seen in debate 3 time(s))
+- Nezavisni: 1 December 2026 to 10 December 2026 (the Sabor's transcripts, seen in debate 5 time(s))
 
 ## Votes on our ground (9)
 
 Recorded positions (9): “for” 7, “against” 2.
 By area (every vote): abortion: “for” 1; sex-based rights: “for” 2, “against” 1; parental rights and education: “for” 2; marriage and family: “for” 2, “against” 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 15 Dec 2026 | for | NZ (as listed, not at the vote) | [INTERPELACIJA O RADU VLADE REPUBLIKE HRVATSKE NA PODRUČJU REPRODUKTIVNIH PRAVA ŽENA - podnositelji: 16 zastupnika u Hrvatskome saboru](https://www.sabor.hr/hr/sjednice-sabora/interpelacija-o-radu-vlade-republike-hrvatske-na-podrucju-reproduktivnih-prava-zena?t=162725&tid=214841) | abortion, tier 2 |
-| 15 Dec 2026 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
+| 15 Dec 2026 | for | NZ (as listed, not at the vote) | [PRIJEDLOG ZAKONA O IZMJENAMA I DOPUNI ZAKONA O RODILJNIM I RODITELJSKIM POTPORAMA, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i dr…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007) | marriage and family, tier 2 |
 | 30 Apr 2026 | against | IDS (seen in debate, transcripts) | [PRIJEDLOG ZAKONA O DOPUNI OBITELJSKOG ZAKONA, prvo čitanje, P.Z. br. 244 - predlagatelj: Klub zastupnika SDP-a](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-dopuni-obiteljskog-zakona-prvo-citanje-pz-br-244-predlagatelj?t=159616&tid=214348) · **watched** · question put: a conclusion not to accept the bill, so 'for' was to reject it · **against us** (confirmed reading) · their vote meant: against rejecting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
 | 27 Mar 2026 | for | IDS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O PROGLAŠENJU „NACIONALNOG DANA POSVOJITELJA“ - predlagateljica: Vlada Republike Hrvatske](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-proglasenju-nacionalnog-dana-posvojitelja-predlagateljica-vlada?t=159521&tid=214322) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 2 |
 | 27 Mar 2026 | for | IDS (seen in debate, transcripts) | [PRIJEDLOG ODLUKE O OSNIVANJU ISTRAŽNOG POVJERENSTVA ZA UTVRĐIVANJE INSTITUCIONALNIH PROPUSTA U SUSTAVU ZAŠTITE OD NASILJA NAD ŽENAMA KOJI R…](https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-osnivanju-istraznog-povjerenstva-za-utvrdivanje-institucionalnih?t=158760&tid=214240) · **watched** · their vote meant: to adopt the resolution or decision item 214240 (Proposal to set up an inquiry into institutional failures in protecting women from violence, 'resulting in a…) (by rule, from the vote's wording and the bill) | sex-based rights, tier 1 |

@@ -35,13 +35,13 @@ Life
 
 What: PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 597 - predlagatelj: Klub zastupnika SDP-a. Who: [CAMPAIGNER: who brought it]. The decision lies with the Sabor. Where it stands: not yet debated (last recorded event: 2026-11-17). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 68 with us, 37 against, 802 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 68 with us, 40 against, 799 undecided or with no record (Sabor). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: PRIJEDLOG ZAKONA O MEDICINSKOM POSTUPKU PREKIDA TRUDNOĆE, S KONAČNIM PRIJEDLOGOM ZAKONA, hitni postupak, prvo i drugo čitanje, P.Z. br. 597 - predlagatelj: Klub zastupnika SDP-a (9/597)
 - Who: [CAMPAIGNER: who brought it]; Sabor
 - Stage: not yet debated (2026-11-17)
 - Next date: none published
-- 5CA summary: 68 with us, 37 against, 802 undecided or with no record (Sabor).
+- 5CA summary: 68 with us, 40 against, 799 undecided or with no record (Sabor).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Sabor (zastupnici).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 907; allies (++): 0; firm opponents (--): 0, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 904; allies (++): 0; firm opponents (--): 3, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 907; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 68 with us, 37 against, 802 undecided or with no record (Sabor).
+1. **Vote arithmetic:** 68 with us, 40 against, 799 undecided or with no record (Sabor).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Sabor): ++ x0  + x68  0 x802  - x37  -- x0. Targets (Y): 907. The sheet is beside this file: hr-prijedlog-zakona-o-medicinskom-postupku-prekida-9-597-5ca.csv.
+Five Column Analysis (Sabor): ++ x0  + x68  0 x799  - x37  -- x3. Targets (Y): 904. The sheet is beside this file: hr-prijedlog-zakona-o-medicinskom-postupku-prekida-9-597-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -175,3 +175,4 @@ Left blank at build time (rulebook cell 35).
 Changelog:
 
 - 2026-12-05 tools/country_briefs.py drafted every cell
+- 2026-12-26 tools/country_briefs.py refreshed by the builder

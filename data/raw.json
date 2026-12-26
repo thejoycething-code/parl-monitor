@@ -8575,18 +8575,27 @@
       "sha256": "6b60a0ad76d45710e7b9a5ba32698a21db4f621af8210959f2f8e8f3260e7dc7"
     },
     "2026-12-26": {
-      "bytes": 48965289,
+      "bytes": 125457381,
       "feeds": [
+        "hr-agenda",
+        "hr-govdocs",
+        "hr-ministers",
+        "hr-pq-answers",
+        "hr-questions",
+        "hr-rollcalls",
+        "hr-transcripts",
         "hu-felicitas",
         "it-rollcalls",
+        "member-intel",
+        "member-service",
         "mx-senate",
         "sv-rollcalls"
       ],
-      "files": 277,
-      "parts": 2,
+      "files": 808,
+      "parts": 3,
       "published_by": "local",
-      "published_utc": "2026-12-26T01:22:48Z",
-      "sha256": "2b4500d5f6fcbb18c8b5a3f35877f45179f345189053499e8886d5bc0d142337"
+      "published_utc": "2026-12-26T01:44:06Z",
+      "sha256": "3c72fb587ee76eddf79b4d3638a9b78f7fda2be2c4b68fe9ae034f9ba3a159ba"
     },
     "captions": {
       "bytes": 2236753,

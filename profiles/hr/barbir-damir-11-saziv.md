@@ -21,7 +21,7 @@ Croatia, Hrvatski sabor. From the parliamentary monitor's store; positions are a
 
 ## Party history
 
-- Centar: 24 October 2025 to 8 December 2026 (the Sabor's transcripts, seen in debate 101 time(s))
+- Centar: 24 October 2025 to 9 December 2026 (the Sabor's transcripts, seen in debate 102 time(s))
 
 ## Votes on our ground (9)
 
