@@ -209,6 +209,7 @@ LABELS = {
     ("senato", "ddlpres"): "the bill as presented to the Senate ({act})",
     ("camera", "ddlpres"): "the text as the Camera approved it (the Senate's print, {act})",
     ("camera", "ddlmess"): "the text the Senate sent to the Camera ({act})",
+    ("camera", "camera_comm"): "the committee's text the Camera debated ({act}, the Camera's print)",
     ("senato", "decree"): "the decree-law as issued, from the annex of the conversion bill ({act})",
     ("camera", "decree"): "the decree-law as issued, from the annex of the conversion bill ({act})",
 }
