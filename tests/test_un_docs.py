@@ -231,3 +231,13 @@ class MandateEventTests(unittest.TestCase):
                       "Human rights situation in Belarus"):
             with self.subTest(title):
                 self.assertIsNone(self.event_for(title))
+
+
+class BlankPageTests(unittest.TestCase):
+    def test_a_page_with_no_content_stream_is_blank(self):
+        from src.ingest import un_docs
+
+        class Page(dict):
+            def extract_text(self, **kw):
+                raise KeyError("/Contents")
+        self.assertEqual(un_docs._page_text(Page(), layout=True), "")

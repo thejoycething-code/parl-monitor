@@ -138,3 +138,35 @@ class RevisionJoinTests(unittest.TestCase):
     def test_none_is_survivable(self):
         """A vote block with no preceding symbol has draft=None."""
         self.assertEqual(un_votes.base_symbol(None), "")
+
+
+class GaRecordTests(unittest.TestCase):
+    """26 December 2026: sessions 60-63 read from the General Assembly's
+    record, whose resolution heads carry their title on the same line."""
+
+    TEXT = ("\n61/2. Advancing human rights in South Sudan\nThe Human Rights Council,\n"
+            "1. Decides ...\n51st meeting\n[Adopted by a recorded vote of 2 to 1, with 1 abstention. "
+            "The voting was as follows:\nIn favour:\nAngola, Benin\nAgainst:\nChina\n"
+            "Abstaining:\nCuba]\n62/6. Another text\n[Adopted by a recorded vote of 1 to 0. "
+            "The voting was as follows:\nIn favour:\nKenya]\n")
+
+    def test_inline_heads_key_each_vote_on_its_resolution(self):
+        from src.ingest import un_votes as uv
+        votes = uv.parse_votes(self.TEXT, inline_heads=True)
+        self.assertEqual([(v.draft, v.tally) for v in votes],
+                         [("A/HRC/RES/61/2", (2, 1, 1)), ("A/HRC/RES/62/6", (1, 0, 0))])
+        self.assertEqual([v.draft for v in uv.of_session(votes, 62)], ["A/HRC/RES/62/6"])
+
+    def test_a_missing_session_report_falls_back_to_the_ga_record(self):
+        from src.ingest import un_votes as uv
+        asked = []
+
+        class Docs:
+            @staticmethod
+            def document_text(client, symbol, layout=False):
+                asked.append(symbol)
+                return self.TEXT if symbol == "A/81/53" else ""
+        votes, report = uv.fetch_session_votes(None, 61, Docs)
+        self.assertEqual(report, "A/81/53")
+        self.assertEqual(asked, ["A/HRC/61/2", "A/81/53"])
+        self.assertEqual([v.draft for v in votes], ["A/HRC/RES/61/2"])

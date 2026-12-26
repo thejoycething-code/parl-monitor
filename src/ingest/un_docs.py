@@ -240,8 +240,19 @@ def document_text(client, symbol, lang="en", pages=None, layout=False):
         # 17 December 2026: the plain extraction splits words inside older
         # HRC session reports ("Russ ian Federation", "State o f"), which cut
         # state names short; the layout mode keeps them whole.
-        return "\n".join((p.extract_text(extraction_mode="layout") or "") for p in wanted)
-    return "\n".join((p.extract_text() or "") for p in wanted)
+        return "\n".join(_page_text(p, layout=True) for p in wanted)
+    return "\n".join(_page_text(p) for p in wanted)
+
+
+def _page_text(page, layout=False):
+    """One page's text; a page with no content stream is blank (26 December
+    2026: a blank page in A/81/53 has no /Contents, and the layout mode
+    raised KeyError on it, losing the whole report)."""
+    if "/Contents" not in page:
+        return ""
+    if layout:
+        return page.extract_text(extraction_mode="layout") or ""
+    return page.extract_text() or ""
 
 
 # A mandate resolution creates, renews or ends a Special Rapporteur, Independent

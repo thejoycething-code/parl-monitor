@@ -41,6 +41,13 @@ EARLY_REPORTS = {13: "A/HRC/13/56", 14: "A/HRC/14/37", 15: "A/HRC/15/60",
                  # 22nd session, so its votes are kept by their session number.
                  23: "A/68/53"}
 SHARED_REPORTS = {23}
+# 26 December 2026: the session reports A/HRC/60/2 to 63/2 are not out yet
+# (docs.un.org answers an HTML page), but the General Assembly's record of
+# the Council (A/80/53/Add.1 for the 60th, A/81/53 for the 61st and 62nd,
+# A/81/53/Add.1 for the 63rd) prints every resolution with its recorded vote.
+# Read from there while the session's own report is missing; its votes are
+# keyed on the resolution (A/HRC/RES/61/7), as the early reports' are.
+GA_RECORDS = {60: "A/80/53/Add.1", 61: "A/81/53", 62: "A/81/53", 63: "A/81/53/Add.1"}
 
 
 def of_session(votes, session):
@@ -62,6 +69,9 @@ _BLOCK = re.compile(
 # ("[Adopted by a recorded vote of 25 to 13 ... Malaysia]") and no L. symbol
 # near it. Such a vote is keyed on the resolution: A/HRC/RES/22/2.
 _RES_HEAD = re.compile(r"\n[ \t]*(\d{1,2})/(\d{1,3})\.?[ \t]*\n")
+# The General Assembly's records head each resolution with its number and
+# title on one line ("61/7. Sixtieth anniversary of the adoption of ...").
+_RES_HEAD_INLINE = re.compile(r"\n[ \t]*(\d{1,2})/(\d{1,3})\.[ \t]+(?=[A-Z\u201c\"])")
 # Symbols look like A/HRC/58/L.30/Rev.1 or A/HRC/58/L.6; a trailing full stop
 # is sentence punctuation, not part of the symbol.
 _SYMBOL = re.compile(r"A/HRC/\d+/L\.\d+(?:/Rev\.\d+)?")
@@ -146,13 +156,16 @@ def base_symbol(symbol):
     return re.sub(r"/Rev\.\d+$", "", symbol or "")
 
 
-def parse_votes(text, symbol_pattern=_SYMBOL):
-    """Every recorded vote in a session report, anchored to its draft."""
+def parse_votes(text, symbol_pattern=_SYMBOL, inline_heads=False):
+    """Every recorded vote in a session report, anchored to its draft.
+    `inline_heads`: a General Assembly record, whose resolution heads carry
+    their title on the same line."""
     votes = []
+    head_re = _RES_HEAD_INLINE if inline_heads else _RES_HEAD
     for m in _BLOCK.finditer(text or ""):
         before = text[:m.start()]
         symbols = list(symbol_pattern.finditer(before))
-        heads = list(_RES_HEAD.finditer(before))
+        heads = list(head_re.finditer(before))
         draft = symbols[-1].group(0) if symbols else None
         if heads and (not symbols or heads[-1].start() > symbols[-1].start()):
             draft = "A/HRC/RES/{0}/{1}".format(*heads[-1].groups())
@@ -169,6 +182,10 @@ def fetch_session_votes(client, session, un_docs):
     circular import and to keep the fetch/parse split testable."""
     symbol = EARLY_REPORTS.get(int(session)) or REPORT_SYMBOL.format(session=session)
     text = un_docs.document_text(client, symbol, layout=True)
+    if not text and int(session) in GA_RECORDS:
+        symbol = GA_RECORDS[int(session)]
+        text = un_docs.document_text(client, symbol, layout=True)
+        return of_session(parse_votes(text, inline_heads=True), session), symbol
     votes = parse_votes(text)
     if int(session) in SHARED_REPORTS:
         votes = of_session(votes, session)
