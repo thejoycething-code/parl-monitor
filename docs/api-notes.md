@@ -2690,3 +2690,26 @@ titled `N/A`. `metadata.response` is Supported, Noted or Accepted in Part.
 Spellings differ from the reports ("Korea, Republic of", "Türkiye").
 tools/upr_info_answers.py fills only recommendations our addendum reader left
 'examined', and only on an unambiguous match.
+
+## Camera, 16th legislature: bill texts as HTML (26 December 2026)
+
+For the end-of-life (DAT) votes with no Senate print (164 Camera votes on
+C.2350, 78 Senate votes on 16/S.24), the Camera's texts are open through the
+guarded client:
+
+- The bill's page `https://leg16.camera.it/126?tab=2&leg=16&idDocumento=2350`
+  needs `Accept: text/html`; the client's default Accept gets "format json not
+  implemented yet" (31 bytes). Tab 2 lists every print with its codice.
+- A print's text: `https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=16&codice=<codice>`
+  (`tipoDoc=testo_pdl_pdf` for the PDF). C.2350 as the Senate passed it is
+  16PDL0022700 (9 articles, "Art. N. (heading)" then "1. ..."). The committee
+  text C.2350-...-A is 16PDL0045980: two columns, the Senate's text then the
+  committee's, so each "Art. N. (heading)" appears twice and the second is the
+  committee's. 2350-A-bis (a minority text) is 16PDL0046100.
+- The codice is not derivable from the number (16PDL0048880 is C.4359): read
+  it from tab 2.
+- `_dati/leg16/lavori/stampati/pdf/<codice>.pdf` also answers.
+
+Reader not yet built: next step is tools/it_camera_texts.py storing these as
+it_bill_articles print kinds "camera_pres"/"camera_comm" and linking the
+not-in-print votes on C.2350 and the Senate's S.24 (the joint Senate text).
