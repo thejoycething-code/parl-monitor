@@ -66,6 +66,14 @@ The latest 20:
 | 30 Jun 2021 | ["Prüfung von Maßnahmen zur Erhöhung der Frauenquote in börsennotierten Unternehmen"](https://www.parlament.gv.at/gegenstand/XXVII/I/984) | XXVII/I/984 | named on the item (Ausschussbericht) | sex-based rights |
 | 20 May 2021 | [Prüfung von Maßnahmen zur Erhöhung der Frauenquote in börsennotierten Unternehmen (GRÜNE, ÖVP)](https://www.parlament.gv.at/gegenstand/XXVII/A/1666) | XXVII/A/1666 | named on the item (Selbständiger Entschließungsantrag) | sex-based rights |
 
+## Questions on our ground (3)
+
+| Date | Title | Key | Role | Areas |
+|---|---|---|---|---|
+| 23 Dec 2026 | [Kinderbetreuung - Wo bleibt die Gleichberechtigung von Männern? - Frist für die Beantwortung 23.02.2027 (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7813) | XXVIII/J/7813 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 23 Dec 2026 | [Kinderbetreuung - Wo bleibt die Gleichberechtigung von Männern? - Frist für die Beantwortung 23.02.2027 (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7812) | XXVIII/J/7812 | named on the item (Schriftliche Anfrage) | marriage and family |
+| 23 Dec 2026 | [Kinderbetreuung - Wo bleibt die Gleichberechtigung von Männern? - Frist für die Beantwortung 23.02.2027 (GRÜNE)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7811) | XXVIII/J/7811 | named on the item (Schriftliche Anfrage) | marriage and family |
+
 ## Committees and groups (21)
 
 - **Committees:** Ausschuss für Petitionen und Bürgerinitiativen (Ersatzmitglied, since 5 March 2026); Ausschuss für Petitionen und Bürgerinitiativen (Mitglied, since 26 February 2025); Ausschuss für Verkehr und Mobilität (Mitglied, since 25 September 2025); Ausschuss für Verkehr und Mobilität (Obmannstellvertreterin, since 2 July 2026); Ausschuss für Wirtschaft, Industrie und Energie (Mitglied, since 26 February 2025); Ausschuss für Wirtschaft, Industrie und Energie (Obmannstellvertreterin, since 26 February 2025); Ausschuss für Wissenschaft, Forschung und Digitalisierung (Ersatzmitglied, since 26 February 2025); Bildungsausschuss (Ersatzmitglied, since 26 February 2025); Budgetausschuss (Ersatzmitglied, since 24 October 2024); Finanzausschuss (Ersatzmitglied, since 26 February 2025); Kulturausschuss (Ersatzmitglied, since 26 February 2025); Ständiger gemeinsamer Ausschuss im Sinne des § 9 des Finanz-Verfassungsgesetzes 1948 (Ersatzmitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Mitglied, since 24 October 2024); Ständiger Unterausschuss des Budgetausschusses (Schriftführerin, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Mitglied, since 24 October 2024); Ständiger Unterausschuss in ESM-Angelegenheiten (Schriftführerin, since 24 October 2024); Tourismusausschuss (Mitglied, since 26 February 2025); Unterausschuss des Ausschusses für Wissenschaft, Forschung und Digitalisierung: Weltraum- und Raumfahrtforschung (Mitglied, since 3 June 2026).

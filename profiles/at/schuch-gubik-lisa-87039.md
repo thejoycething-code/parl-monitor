@@ -17,13 +17,13 @@ Group spells, as the source dates them: FPÖ (24 October 2024 to now).
 
 - abortion (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-26; derived (group vote, confirmed reading; not the member's own record)).
 - assisted dying (Nationalrat): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- free speech and civil liberties (Nationalrat): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-26; weak (automatic verdict, not signed off)).
+- free speech and civil liberties (Nationalrat): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), last week; thin (only 1 evidence item on record)).
 - gender medicine and children (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - marriage and family (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-10; derived (group vote, confirmed reading; not the member's own record)).
 - parental rights and education (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
 - religious freedom (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-12-11; derived (group vote, confirmed reading; not the member's own record)).
 - sex-based rights (Nationalrat): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-07-07; derived (group vote, confirmed reading; not the member's own record)).
-- From the sheets (data/5ca/at-5ca-*.csv).
+- From the sheets (data/5ca/at-5ca-*.csv): 1 of these 8 rest on speech readings.
 
 ## Votes on our ground (57)
 

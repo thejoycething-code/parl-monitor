@@ -79,7 +79,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2024 |  | 3 (von 4.001 bis 8.000 Euro) | 2024-01-01 to now |
 | Einkommenskategorie - § 6 Abs. 4 und 5 | Einkommenskategorie 3 (von 4.001 bis 8.000 Euro) für 2025 |  | 3 (von 4.001 bis 8.000 Euro) | 2025-01-01 to now |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖAAB-Wien | Stv. Landesobmann | keine Vermögensvorteile |  |
-| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖCV Bezirkszirkel Wien Süd-West | Schriftführer | keine Vermögensvorteile |  |
+| Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖCV Bezirkszirkel Wien Süd-West | Schriftführer (bis 01.01.2026) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Österreichische Blindenwohlfahrt | Direktoriumsmitglied | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP-Landespartei Wien | Mitglied des Präsidiums (bis 27.09.2025) | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | ÖVP-Penzing | Bezirksparteiobmann (bis 29.09.2025) | keine Vermögensvorteile |  |
@@ -87,7 +87,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende Stellungen in Aktiengesellschaft, Gesellschaft mit beschränkter Haftung, Stiftung oder Sparkasse - § 6 Abs. 2 Z 1 | Stiftung Forum Verfassung | Mitglied im Kuratorium | keine Vermögensvorteile |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Bundesministerium für Inneres | Jurist | Vermögensvorteile (lit. a) |  |
 
-From the declaration lodged with the the register on 5 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
+From the declaration lodged with the the register on 22 December 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-NR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 

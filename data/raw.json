@@ -8575,8 +8575,18 @@
       "sha256": "c9c6a7054728bf2fcc162cde9fb96371165352deff44e7febd6e17270910b73d"
     },
     "2026-12-26": {
-      "bytes": 133307442,
+      "bytes": 137429867,
       "feeds": [
+        "at-agenda",
+        "at-chamber",
+        "at-courts",
+        "at-govdocs",
+        "at-landtage",
+        "at-ministers",
+        "at-petitions",
+        "at-regional-agenda",
+        "at-ris",
+        "at-rollcalls",
         "hr-agenda",
         "hr-govdocs",
         "hr-ministers",
@@ -8599,11 +8609,11 @@
         "mx-senate",
         "sv-rollcalls"
       ],
-      "files": 1204,
-      "parts": 4,
+      "files": 1398,
+      "parts": 5,
       "published_by": "local",
-      "published_utc": "2026-12-26T01:47:48Z",
-      "sha256": "9b5d595af74b2a3d70b974bbb616cff087c6500301ffee88ed70ebbd6773d250"
+      "published_utc": "2026-12-26T03:06:06Z",
+      "sha256": "6a33b7953cabf8ab00111a4b28a81be10b94a82e5dabd1dcf6ba3ffd90831470"
     },
     "captions": {
       "bytes": 2236753,

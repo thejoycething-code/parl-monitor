@@ -1,7 +1,7 @@
 # Austria: member profiles
 
-Store read 19 December 2026. 244 member(s) listed (sitting, or with a record), 243 with a record on our ground (a profile each); 486 vote(s) on our ground in the store.
-4228 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
+Store read 26 December 2026. 244 member(s) listed (sitting, or with a record), 243 with a record on our ground (a profile each); 486 vote(s) on our ground in the store.
+4232 author or questioner line(s) on our ground name no listed member (the government, a committee, the other chamber, or a name not matched to exactly one member); they are not attributed.
 
 | Member | Party | Chamber | Constituency or region | Service | Votes | Authored | Questions | 5CA |
 |---|---|---|---|---|---|---|---|---|
@@ -59,11 +59,11 @@ Store read 19 December 2026. 244 member(s) listed (sitting, or with a record), 2
 | [Gerstl Wolfgang, Mag.](gerstl-wolfgang-mag-67199.md) | ÖVP | Nationalrat | 9E Wien Süd-West (W) | serving since 9 September 2011 | 351 | 2 |  | 9 area(s) (8 auto) |
 | [Gewessler Leonore, BA](gewessler-leonore-ba-5653.md) | GRÜNE | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024; 1 earlier period(s) from 23 October 2019 | 57 | 1 | 22 | 7 area(s) (1 auto) |
 | [Gfrerer Silvester](gfrerer-silvester-3725.md) | ÖVP | Bundesrat | 5 Salzburg (Salzburg) | serving since 13 June 2018 | 31 |  |  | 5 area(s) (5 auto) |
-| [Giuliani-Sterrer Marie-Christine, Mag., BA](giuliani-sterrer-marie-christine-mag-ba-30648.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 auto) |
+| [Giuliani-Sterrer Marie-Christine, Mag., BA](giuliani-sterrer-marie-christine-mag-ba-30648.md) | FPÖ | Nationalrat | B Bundeswahlvorschlag (BWV) | serving since 24 October 2024 | 57 |  | 1 | 8 area(s) (1 speech) |
 | [Gmeinbauer Daniela](gmeinbauer-daniela-30719.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 24 October 2024 | 57 | 2 |  | 7 area(s) (2 auto) |
 | [Gmeindl Michael](gmeindl-michael-32330.md) | FPÖ | Nationalrat | 1 Burgenland (B) | serving since 6 February 2025 | 57 |  |  | 8 area(s) (1 auto) |
 | [Gödl Ernst, Mag.](godl-ernst-mag-83409.md) | ÖVP | Nationalrat | 6A Graz und Umgebung (St) | serving since 9 November 2017; 1 earlier period(s) from 21 January 2014 | 242 | 1 | 3 | 10 area(s) (7 auto) |
-| [Götze Elisabeth, Dr.](gotze-elisabeth-dr-5654.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 2 |  | 10 area(s) (8 auto) |
+| [Götze Elisabeth, Dr.](gotze-elisabeth-dr-5654.md) | GRÜNE | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 | 2 | 3 | 10 area(s) (8 auto) |
 | [Gradwohl Werner](gradwohl-werner-31964.md) | FPÖ | Bundesrat | 6 Steiermark (Steiermark) | serving since 18 December 2024 | 17 |  |  | 1 area(s) (1 auto) |
 | [Graf Martin, Mag. Dr.](graf-martin-mag-dr-2834.md) | FPÖ | Nationalrat | 9G Wien Nord (W) | serving since 9 November 2017; 2 earlier period(s) from 7 November 1994 | 332 | 1 | 1 | 11 area(s) (5 auto) |
 | [Graf Tanja](graf-tanja-1977.md) | ÖVP | Nationalrat | 5 Salzburg (S) | serving since 9 November 2017 | 242 | 1 |  | 10 area(s) (7 auto) |
@@ -193,7 +193,7 @@ Store read 19 December 2026. 244 member(s) listed (sitting, or with a record), 2
 | [Schnabel Joachim, Mst.](schnabel-joachim-mst-5630.md) | ÖVP | Nationalrat | 6C Weststeiermark (St) | serving since 23 October 2019 | 186 | 1 | 1 | 9 area(s) (7 auto) |
 | [Schnedlitz Michael](schnedlitz-michael-64022.md) | FPÖ | Nationalrat | 3 Niederösterreich (N) | serving since 23 October 2019 | 186 |  | 20 | 11 area(s) (5 auto) |
 | [Schroll Alois](schroll-alois-5644.md) | SPÖ | Nationalrat | 3C Mostviertel (N) | serving since 23 October 2019 | 186 |  |  | 11 area(s) (7 auto) |
-| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 57 |  | 29 | 8 area(s) (1 auto) |
+| [Schuch-Gubik Lisa](schuch-gubik-lisa-87039.md) | FPÖ | Nationalrat | 3F Thermenregion (N) | serving since 24 October 2024 | 57 |  | 29 | 8 area(s) (1 speech) |
 | [Schuh Harald, Mag.](schuh-harald-mag-30664.md) | FPÖ | Nationalrat | 4 Oberösterreich (O) | serving since 24 October 2024 | 57 | 1 | 7 | 8 area(s) (1 auto) |
 | [Schwaighofer Sebastian](schwaighofer-sebastian-30969.md) | FPÖ | Nationalrat | 5C Lungau/Pinzgau/Pongau (S) | serving since 24 October 2024 | 57 |  | 6 | 8 area(s) (1 auto) |
 | [Schwarz Jakob, Mag. Dr., BA](schwarz-jakob-mag-dr-ba-5677.md) | GRÜNE | Nationalrat | 6 Steiermark (St) | serving since 23 October 2019 | 186 |  |  | 10 area(s) (8 auto) |
@@ -287,5 +287,5 @@ Committees, cross-party groups and declared interests whose NAME the config read
 - 5CA placement: the country's 5CA sheets (data/5ca/at-5ca-*.csv, src/country5ca.py), from votes a named person signed off; where none places the member, from SPEECH READINGS, the free session judge's reading of their own speeches and questions (src/stance_pass.py), and then from AUTOMATIC verdicts, neither signed off.
 - Length of service: the parliament's own record of each member's periods (src/member_service.py; at-biografien read 12 December 2026: every Nationalrat and Bundesrat mandate the Parliament's biographies list). 'Serving since' is the start of the current unbroken run of periods in the chamber, as the source dates them (a dissolution, a ministerial post or a resignation breaks it); 'at least' where it starts on the first day the source covers. A source that names terms only gives no 'since'. Nothing here says whether a term is a member's first.
 - DERIVED positions follow the record of who sat: where the parliament dates a member's seats and group, a member is given a group's vote only for a day they sat, and by the group they were in that day ('group's vote on the day'); 38250 position(s) the store's derivation by today's group would have given were left out on that ground. A member without dated rows is derived by their latest group, as labelled.
-- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-12-19 (2868 row(s)); at-bilaterale-gruppen read 2026-12-19 (500 row(s)); at-unvtrans read 2026-12-19 (2212 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
+- Committees, groups and declared interests: the parliament's own open data (src/member_intel.py; at-ausschuesse read 2026-12-26 (2868 row(s)); at-bilaterale-gruppen read 2026-12-26 (500 row(s)); at-unvtrans read 2026-12-26 (2215 row(s))). A membership is shown as recorded; a group is flagged on our ground by its name only (config/member-intel-groups.yaml).
 - Generated by tools/member_profiles.py from the store each week; do not edit by hand.

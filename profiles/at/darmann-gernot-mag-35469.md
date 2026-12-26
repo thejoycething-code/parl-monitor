@@ -72,7 +72,7 @@ The latest 20:
 
 | Date | Title | Key | Role | Areas |
 |---|---|---|---|---|
-| 27 Oct 2026 | [Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - Frist für die Beantwortung 27.12.2026 (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431) | XXVIII/J/7431 | named on the item (Schriftliche Anfrage) | religious freedom |
+| 27 Oct 2026 | [Vollzug des Anti-Gesichtsverhüllungsgesetzes in Wien - beantwortet durch 6813/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/7431) | XXVIII/J/7431 | named on the item (Schriftliche Anfrage) | religious freedom |
 | 15 Oct 2026 | [Verbotsgesetz für den politischen Islam (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/M/93) | XXVIII/M/93 | named on the item (Mündliche Anfrage) | religious freedom |
 | 26 May 2026 | [Altersfeststellung, Obsorge, Kosten sowie Leistungen für unbegleitete minderjährige Fremde - beantwortet durch 5564/AB (FPÖ)](https://www.parlament.gv.at/gegenstand/XXVIII/J/6150) | XXVIII/J/6150 | named on the item (Schriftliche Anfrage) | marriage and family |
 | 21 May 2026 | [Mögliche Scheinunternehmensstrukturen, ungeklärte Finanzflüsse sowie sicherheitspolitische Risiken im Umfeld des Imam-Ali-Zentrums in Wien…](https://www.parlament.gv.at/gegenstand/XXVIII/J/6124) | XXVIII/J/6124 | named on the item (Schriftliche Anfrage) | religious freedom |

@@ -219,13 +219,14 @@
  "at-wiederaufnahme-der-kindergrundsicherung-in-die-r-xxviii-uea-241": {
   "changelog": [
    "2026-12-12 tools/country_briefs.py drafted every cell",
-   "2026-12-19 tools/country_briefs.py refreshed by the builder"
+   "2026-12-19 tools/country_briefs.py refreshed by the builder",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "d963ab7cc7b1efd27ebad276f3f2b62a76842a5aa3ddbb6cbef8806753c7266e",
+  "content": "0ce9add9b3f98cee792092b39e46992db697406ef2ef5a0baf680222cc2571d4",
   "generated": "2026-12-12",
   "key": "XXVIII/UEA/241",
   "ready": false,
-  "sha": "231057ec72c9928ed762b9ec23c3dd39bbbab4cfa0210f2e083771372f6ff25e",
+  "sha": "7f5c67d02dcb30219437b7497aceda5b74260d1ef5232905d82360093f670a41",
   "title": "Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE)"
  }
 }

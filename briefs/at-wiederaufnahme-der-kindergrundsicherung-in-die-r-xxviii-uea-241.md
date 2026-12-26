@@ -35,13 +35,13 @@ Family & Education
 
 What: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE). Who: [CAMPAIGNER: who brought it]. The decision lies with the Nationalrat. Where it stands: [CAMPAIGNER: the current stage] (last recorded event: 2026-12-10). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 84 with us, 96 against, 4 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 119 with us, 63 against, 2 undecided or with no record (Nationalrat). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Wiederaufnahme der Kindergrundsicherung in die Regierungsarbeit und rasche Umsetzung (GRÜNE) (XXVIII/UEA/241)
 - Who: [CAMPAIGNER: who brought it]; Nationalrat
 - Stage: ? (2026-12-10)
 - Next date: none published
-- 5CA summary: 84 with us, 96 against, 4 undecided or with no record (Nationalrat).
+- 5CA summary: 119 with us, 63 against, 2 undecided or with no record (Nationalrat).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Nationalrat (Abgeordneten).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 182; allies (++): 0; firm opponents (--): 2, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 184; allies (++): 0; firm opponents (--): 0, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 182; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 84 with us, 96 against, 4 undecided or with no record (Nationalrat).
+1. **Vote arithmetic:** 119 with us, 63 against, 2 undecided or with no record (Nationalrat).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Nationalrat): ++ x0  + x84  0 x4  - x94  -- x2. Targets (Y): 182. The sheet is beside this file: at-wiederaufnahme-der-kindergrundsicherung-in-die-r-xxviii-uea-241-5ca.csv.
+Five Column Analysis (Nationalrat): ++ x0  + x119  0 x2  - x63  -- x0. Targets (Y): 184. The sheet is beside this file: at-wiederaufnahme-der-kindergrundsicherung-in-die-r-xxviii-uea-241-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -170,7 +170,7 @@ Left blank at build time (rulebook cell 35).
 - Readings of this bill's watched or tier-1 votes: 1 on file, 0 confirmed, 1 waiting.
   - `XXVIII/UEA/241@NR/2026-12-10#1` 2026-12-10 Unselbständiger Entschließungsantrag: needs reading
 - Confirm in docs/5ca-at-readings.md (tick, then `python3 tools/country_5ca.py --cc at --sign-from-doc --by NAME`).
-- 5CA: NR marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 106 unsigned; 105 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: NR marriage and family, from CONFIRMED readings only. Readings for area 9: 1 signed, 148 unsigned; 148 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-12-10 NR 'Unselbständiger Entschließungsantrag'  abgelehnt
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in German (Austrian).
@@ -181,3 +181,4 @@ Changelog:
 
 - 2026-12-12 tools/country_briefs.py drafted every cell
 - 2026-12-19 tools/country_briefs.py refreshed by the builder
+- 2026-12-26 tools/country_briefs.py refreshed by the builder

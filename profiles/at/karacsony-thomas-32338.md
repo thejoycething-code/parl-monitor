@@ -51,7 +51,7 @@ Every vote:
 
 As the parliament records them; a group is flagged on our ground by its name only, never by how its members vote.
 
-## Declared interests (8)
+## Declared interests (9)
 
 | Category | Interest | Function | Paid | Period |
 |---|---|---|---|---|
@@ -60,11 +60,12 @@ As the parliament records them; a group is flagged on our ground by its name onl
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Landtagsklub | Rechnungsprüfer | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | FPÖ Rechnitz | Ortsparteiobmann | keine Vermögensvorteile |  |
 | Leitende ehrenamtliche Tätigkeiten (keine Vermögensvorteile) - § 6 Abs. 2 Z 3 | Freiheitliche Bauernschaft Burgenland | Obmann | keine Vermögensvorteile |  |
+| Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | FPÖ Burgenland | Landesgeschäftsführer (ab 10.12.2026) | Vermögensvorteile (lit. a) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe und Handelsagent (ab 19.02.2026) | Handelsgewerbe mit Ausnahme der reglementierten Handelsgewerbe und Handelsagent (ab 19.02.2026) | Vermögensvorteile (lit. b) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Holzschlägerung, -bringung und -zerkleinerung (ab 19.02.2026) | Holzschlägerung, -bringung und -zerkleinerung (ab 19.02.2026) | Vermögensvorteile (lit. b) |  |
 | Sonstige Tätigkeiten, aus denen Vermögensvorteile erzielt werden - § 6 Abs. 2 Z 2 | Landwirt | Landwirt | Vermögensvorteile (lit. b) |  |
 
-From the declaration lodged with the the register on 1 June 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
+From the declaration lodged with the the register on 22 December 2026; [the the register's page for this member](https://www.parlament.gv.at/person/unvtrans/BezBegrBVGPar9-BR.html).
 
 The register's own words; nothing here is a judgement of the interest.
 
