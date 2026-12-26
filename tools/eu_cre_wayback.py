@@ -119,6 +119,7 @@ DAYS = ("https://web.archive.org/cdx/search/cdx?url=europarl.europa.eu/doceo/doc
         # every language filled the 2,000 rows by mid-January (1 day of 54 listed).
         "&filter=original:.*CRE-{0}-{1}-[0-9][0-9]-[0-9][0-9]_EN%5C.html$"
         "&collapse=urlkey&limit=2000")
+INDEX_RETRY_WAIT = 60
 DAY_FILE = re.compile(r"CRE-\d-(\d{4}-\d{2}-\d{2})_EN\.html$")
 TITLE = re.compile(r'class="doc_title">(?:\s*<img[^>]*>)?\s*(.*?)</td>', re.S)
 SPEAKER = re.compile(r'<span class="bold">\s*([^<]{2,120}?)\s*(?:,\s*)?</span>')
@@ -126,14 +127,25 @@ GROUP_TAIL = re.compile(r"\s*(\([^)]*\))?\s*[.,]?\s*$")
 
 
 def sitting_days(client, term, year, log=print):
-    """Sitting days of one term and year whose whole report the Archive lists."""
-    try:
-        rows = json.loads(client.get_bytes(DAYS.format(term, year), FEED,
-                                           "cre-days-{0}-{1}".format(term, year), timeout=180,
-                                           archive=False) or b"[]")
-    except (FetchError, ValueError) as exc:
-        log("  [gap] sitting days of {0}: {1}".format(year, str(getattr(exc, "cause", exc))[:80]))
-        return []
+    """Sitting days of one term and year whose whole report the Archive lists.
+    The index answers 502 or 503 now and then (26 December 2026: twice in an
+    hour, each time ending a run with nothing read), so it is asked up to
+    four times, a minute apart, before the year counts as a gap."""
+    import time
+    for attempt in range(4):
+        try:
+            rows = json.loads(client.get_bytes(DAYS.format(term, year), FEED,
+                                               "cre-days-{0}-{1}".format(term, year), timeout=180,
+                                               archive=False) or b"[]")
+            break
+        except (FetchError, ValueError) as exc:
+            if attempt == 3:
+                log("  [gap] sitting days of {0}: {1}".format(
+                    year, str(getattr(exc, "cause", exc))[:80]))
+                return []
+            log("  sitting days of {0}: {1}; asking again in a minute".format(
+                year, str(getattr(exc, "cause", exc))[:60]))
+            time.sleep(INDEX_RETRY_WAIT)
     return sorted({m.group(1) for r in rows[1:] for m in [DAY_FILE.search(r[0])] if m})
 
 
