@@ -114,6 +114,9 @@ def contributions(page):
 # --from-report (26 December 2026)
 DAYS = ("https://web.archive.org/cdx/search/cdx?url=europarl.europa.eu/doceo/document/"
         "CRE-{0}-{1}-*&output=json&fl=original&filter=statuscode:200"
+        # 26 December 2026: the day files only. Unfiltered, the year's items in
+        # every language filled the 2,000 rows by mid-January (1 day of 54 listed).
+        "&filter=original:.*CRE-{0}-{1}-[0-9][0-9]-[0-9][0-9]_EN%5C.html$"
         "&collapse=urlkey&limit=2000")
 DAY_FILE = re.compile(r"CRE-\d-(\d{4}-\d{2}-\d{2})_EN\.html$")
 TITLE = re.compile(r'class="doc_title">(?:\s*<img[^>]*>)?\s*(.*?)</td>', re.S)
