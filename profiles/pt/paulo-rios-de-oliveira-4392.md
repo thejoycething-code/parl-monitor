@@ -35,7 +35,7 @@ Recorded positions (28): “Contra” 27, “A Favor” 1.
 DERIVED positions (610, from the group's vote, X5; not recorded per member): “A Favor” 346, “Contra” 183, “Abstenção” 81.
 By area (every vote): abortion: “Contra” 31, “A Favor” 30, “Abstenção” 6; assisted dying: “A Favor” 46, “Contra” 35, “Abstenção” 6; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 52, “Contra” 35, “Abstenção” 15; parental rights and education: “A Favor” 41, “Contra” 40, “Abstenção” 17; free speech and civil liberties: “A Favor” 15, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 10, “Abstenção” 2, “Contra” 1; marriage and family: “A Favor” 90, “Contra” 20, “Abstenção” 18; surrogacy and embryology: “A Favor” 52, “Contra” 35, “Abstenção” 6; prostitution and trafficking: “A Favor” 33, “Contra” 13, “Abstenção” 8; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 28 vote(s): with their party's majority 28, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 18 recorded vote(s) with a verdict: with us 18, against us 0 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

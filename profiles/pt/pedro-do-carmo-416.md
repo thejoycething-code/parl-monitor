@@ -18,6 +18,7 @@ Group spells, as the source dates them: PS (25 October 1999 to 4 April 2002); PS
 ## 5CA placement
 
 - abortion (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-07-11; derived (group vote, confirmed reading; not the member's own record)).
+- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-13; weak (automatic verdict, not signed off)).
 - conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-30; weak (automatic verdict, not signed off)).
 - gender medicine and children (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2026-03-20; derived (group vote, confirmed reading; not the member's own record)).
@@ -27,18 +28,19 @@ Group spells, as the source dates them: PS (25 October 1999 to 4 April 2002); PS
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-12-10; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (605)
+## Votes on our ground (606)
 
 Recorded positions (9): “Abstenção” 6, “A Favor” 2, “Contra” 1.
-DERIVED positions (596, from the group's vote, X5; not recorded per member): “A Favor” 338, “Contra” 139, “Abstenção” 119.
-By area (every vote): abortion: “A Favor” 27, “Contra” 4, “Abstenção” 2; assisted dying: “A Favor” 39, “Abstenção” 33, “Contra” 19; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 79, “Contra” 14, “Abstenção” 6; parental rights and education: “A Favor” 43, “Contra” 25, “Abstenção” 4; free speech and civil liberties: “A Favor” 16, “Contra” 12, “Abstenção” 6; religious freedom: “A Favor” 10, “Contra” 4, “Abstenção” 2; marriage and family: “A Favor” 68, “Abstenção” 62, “Contra” 44; surrogacy and embryology: “A Favor” 66, “Abstenção” 9, “Contra” 6; prostitution and trafficking: “Contra” 18, “A Favor” 17, “Abstenção” 1; organ donation: “A Favor” 3.
+DERIVED positions (597, from the group's vote, X5; not recorded per member): “A Favor” 339, “Contra” 139, “Abstenção” 119.
+By area (every vote): abortion: “A Favor” 27, “Contra” 4, “Abstenção” 2; assisted dying: “A Favor” 39, “Abstenção” 33, “Contra” 19; gender medicine and children: “Contra” 1; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 79, “Contra” 14, “Abstenção” 6; parental rights and education: “A Favor” 43, “Contra” 25, “Abstenção” 4; free speech and civil liberties: “A Favor” 16, “Contra” 12, “Abstenção” 6; religious freedom: “A Favor” 10, “Contra” 4, “Abstenção” 2; marriage and family: “A Favor” 68, “Abstenção” 62, “Contra” 44; surrogacy and embryology: “A Favor” 66, “Abstenção” 9, “Contra” 6; prostitution and trafficking: “A Favor” 18, “Contra” 18, “Abstenção” 1; organ donation: “A Favor” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 3 vote(s): with their party's majority 2, against it 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | A Favor (DERIVED) | PS (group's vote, X5) | [Votação final global: Texto final, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, relativo ao Pro…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) · bill's areas | prostitution and trafficking |
 | 10 Dec 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
 | 10 Dec 2026 | A Favor (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377451) · bill's areas | marriage and family |
 | 10 Dec 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na generalidade; on: Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436) · bill's areas | marriage and family |
@@ -58,9 +60,8 @@ The latest 20:
 | 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
-| 16 Oct 2026 | Abstenção (DERIVED) | PS (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 
-585 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+586 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 

@@ -17,10 +17,11 @@ Group spells, as the source dates them: PSD (25 October 2019 to 28 March 2022).
 
 ## 5CA placement
 
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-05; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-15; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
-- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
+- surrogacy and embryology (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (118)
@@ -29,6 +30,7 @@ Recorded positions (6): “Contra” 6.
 DERIVED positions (112, from the group's vote, X5; not recorded per member): “A Favor” 64, “Contra” 33, “Abstenção” 15.
 By area (every vote): abortion: “Contra” 2; assisted dying: “A Favor” 12, “Contra” 6; sex-based rights: “Abstenção” 10, “A Favor” 5, “Contra” 4; parental rights and education: “A Favor” 18, “Contra” 8, “Abstenção” 3; free speech and civil liberties: “A Favor” 6, “Contra” 1; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 14, “Contra” 4, “Abstenção” 1; surrogacy and embryology: “Contra” 13, “A Favor” 9; prostitution and trafficking: “A Favor” 4, “Contra” 2, “Abstenção” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 6 vote(s): with their party's majority 6, against it 0.
+With us or against us, on the 5 recorded vote(s) with a verdict: with us 5, against us 0 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +52,7 @@ The latest 20:
 | 19 Nov 2021 | A Favor (DERIVED) | PSD (group's vote on the day, X5) | [Votação global; on: Aprova o Acordo entre a República Portuguesa e o Centro Internacional para o Diálogo Inter-religioso e Intercultural Re…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=121255) · bill's areas | religious freedom |
 | 5 Nov 2021 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação Deliberação; on: Recomenda ao Governo que exerça a sua ação diplomática junto da União Europeia, promovendo a proteção das pessoas…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=120928) · bill's areas | sex-based rights |
 | 5 Nov 2021 | Contra | PSD (at the vote) | [Votação na especialidade: Proposta de alteração do PS, BE, PAN, PEV, IL e NiCR - aditamento de um novo artigo 1.º-A; - emenda do n.º 1 do a…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
-| 5 Nov 2021 | Contra | PSD (at the vote) | [Votação novo decreto; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva ou…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
+| 5 Nov 2021 | Contra | PSD (at the vote) | [Votação novo decreto; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva ou…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação novo decreto: Votação do novo Decreto com as alterações introduzidas; on: Determina as circunstâncias em que é permitida a insemina…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · bill's areas | surrogacy and embryology |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=45419) · their vote meant: voting No opposed that joint amendment, so those parts of the bill were not changed by it (read by the free session judge) | surrogacy and embryology, tier 1 |
 | 22 Oct 2021 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Votação da proposta de alteração do PS, BE, PCP, PEV e PAN: Emenda ao n.º 5 do artigo 23.º da Lei n.º 32/2006, de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44538) · their vote meant: against adopting it, leaving the text as it stood (by rule, from the vote's wording and the bill) | surrogacy and embryology, tier 1 |

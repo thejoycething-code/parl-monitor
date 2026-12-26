@@ -35,13 +35,13 @@ Life
 
 What: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez. Who: [CAMPAIGNER: who brought it]. The decision lies with the Assembleia da República. Where it stands: Votação na generalidade (last recorded event: 2026-12-10). What's next: [CAMPAIGNER: the next key date (the record publishes none yet)] Why it matters: [CAMPAIGNER: why it matters: what changes in law or practice]
 
-Path to victory: 180 with us, 301 against, 230 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
+Path to victory: 252 with us, 336 against, 123 undecided or with no record (Assembleia da República). [CAMPAIGNER: the realistic routes to victory, in order]
 
 - What: Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez (XVII/J/830)
 - Who: [CAMPAIGNER: who brought it]; Assembleia da República
 - Stage: Votação na generalidade (2026-12-10)
 - Next date: none published
-- 5CA summary: 180 with us, 301 against, 230 undecided or with no record (Assembleia da República).
+- 5CA summary: 252 with us, 336 against, 123 undecided or with no record (Assembleia da República).
 - Our history: [CAMPAIGNER: earlier CitizenGO campaigns on this issue, with signatures and links]
 
 ### ✏️ Estimated Launch date
@@ -81,7 +81,7 @@ Christopher Joyce
 ### ✏️ Who is the petition addressed to?
 
 All members of the Assembleia da República (deputados).
-Option: split into separate petitions by 5CA segment: undecided (0/+/-): 529; allies (++): 0; firm opponents (--): 182, no petition.
+Option: split into separate petitions by 5CA segment: undecided (0/+/-): 555; allies (++): 0; firm opponents (--): 156, no petition.
 [CAMPAIGNER: if this is a government bill: the responsible minister, named and checked against an official source]
 
 ### ✏️ What are we asking for in the petition?
@@ -91,7 +91,7 @@ Option: split into separate petitions by 5CA segment: undecided (0/+/-): 529; al
 ### ✏️ Why would they listen to us?
 
 [CAMPAIGNER: the lead sentence: if we <action>, <target> will <behaviour>, because <pressure point>]
-1. **Vote arithmetic:** 180 with us, 301 against, 230 undecided or with no record (Assembleia da República).
+1. **Vote arithmetic:** 252 with us, 336 against, 123 undecided or with no record (Assembleia da República).
 2. **Whip:** [CAMPAIGNER: free vote or whipped, and by whom]
 3. **Our members in their seats:** [CAMPAIGNER: our members in each constituency, from the postcode data]
 
@@ -152,7 +152,7 @@ Overlay: [CAMPAIGNER: overlay text for Canva, at most six words]
 
 ## Five Column Analysis
 
-Five Column Analysis (Assembleia da República): ++ x0  + x180  0 x230  - x119  -- x182. Targets (Y): 529. The sheet is beside this file: pt-alarga-a-protecao-dos-advogados-em-materia-de-as-xvii-j-830-5ca.csv.
+Five Column Analysis (Assembleia da República): ++ x0  + x252  0 x123  - x180  -- x156. Targets (Y): 555. The sheet is beside this file: pt-alarga-a-protecao-dos-advogados-em-materia-de-as-xvii-j-830-5ca.csv.
 
 ## Evaluate (after the campaign) ⛔
 
@@ -168,7 +168,7 @@ Left blank at build time (rulebook cell 35).
 - Launch window: earliest 2026-12-02; delivery 2026-12-23 (estimate). Working days skip weekends only; the country's public holidays are not checked.
 - SIGN-OFF: no bill direction on file for `XVII/J/830`. Add a `bill_directions` line (direction with/against, why) to config/pt_stance.yaml, then confirm it: `python3 tools/country_5ca.py --cc pt --confirm-direction XVII/J/830 --by NAME`.
 - No watched or tier-1 vote on this bill in the store yet.
-- 5CA: ar abortion, from CONFIRMED readings only. Readings for area 1: 10 signed, 4 unsigned; 4 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
+- 5CA: ar abortion, from CONFIRMED readings only. Readings for area 1: 10 signed, 17 unsigned; 17 unsigned vote(s) carry an AUTOMATIC verdict. Signed readings place at any column; Rows marked [AUTOMATIC] are placed by automatic verdicts from our settled positions (config/settled_positions.yaml, src/vote_verdicts.py), not signed off: at + or - only.
 - Recorded votes on the bill (1), newest last:
   - 2026-12-10 ar 'Votação na generalidade:'  Rejeitado
 - Language: campaigner text in English (rulebook rule 6); the petition itself is in Portuguese (Portugal).
@@ -180,3 +180,4 @@ Changelog:
 - 2026-11-28 tools/country_briefs.py drafted every cell
 - 2026-12-05 tools/country_briefs.py refreshed by the builder
 - 2026-12-12 tools/country_briefs.py refreshed by the builder
+- 2026-12-26 tools/country_briefs.py refreshed by the builder

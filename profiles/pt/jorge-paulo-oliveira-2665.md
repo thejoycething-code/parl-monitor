@@ -21,7 +21,7 @@ Group spells, as the source dates them: PSD (15 October 2009 to 2 June 2025).
 - assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-10-18; weak (automatic verdict, not signed off)).
 - conversion practices (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2024-07-04; weak (automatic verdict, not signed off)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-02-20; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-03-06; weak (automatic verdict, not signed off)).
 - parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2025-02-14; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-06-21; weak (automatic verdict, not signed off)).
@@ -35,7 +35,7 @@ Recorded positions (31): “Contra” 31.
 DERIVED positions (680, from the group's vote, X5; not recorded per member): “A Favor” 362, “Contra” 223, “Abstenção” 95.
 By area (every vote): abortion: “Contra” 46, “A Favor” 32, “Abstenção” 6; assisted dying: “A Favor” 48, “Contra” 43, “Abstenção” 12; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “A Favor” 53, “Contra” 35, “Abstenção” 16; parental rights and education: “A Favor” 45, “Contra” 44, “Abstenção” 17; free speech and civil liberties: “A Favor” 15, “Contra” 7, “Abstenção” 5; religious freedom: “A Favor” 10, “Contra” 5, “Abstenção” 2; marriage and family: “A Favor” 93, “Contra” 32, “Abstenção” 19; surrogacy and embryology: “A Favor” 56, “Contra” 38, “Abstenção” 10; prostitution and trafficking: “A Favor” 34, “Contra” 16, “Abstenção” 10; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 31 vote(s): with their party's majority 31, against it 0.
-With us or against us, on the 16 recorded vote(s) with a verdict: with us 16, against us 0 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 22, against us 0 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

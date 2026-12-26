@@ -29,15 +29,16 @@ Group spells, as the source dates them: L (26 March 2024 to 11 December 2026).
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (166)
+## Votes on our ground (167)
 
-DERIVED positions (166, from the group's vote, X5; not recorded per member): “A Favor” 113, “Abstenção” 30, “Contra” 23.
-By area (every vote): abortion: “A Favor” 10, “Contra” 4, “Abstenção” 1; assisted dying: “A Favor” 16, “Abstenção” 3, “Contra” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 7, “Abstenção” 4, “Contra” 3; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 1; religious freedom: “A Favor” 9, “Contra” 3; marriage and family: “A Favor” 54, “Abstenção” 14, “Contra” 9; surrogacy and embryology: “A Favor” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 9, “Abstenção” 1.
+DERIVED positions (167, from the group's vote, X5; not recorded per member): “A Favor” 114, “Abstenção” 30, “Contra” 23.
+By area (every vote): abortion: “A Favor” 10, “Contra” 4, “Abstenção” 1; assisted dying: “A Favor” 16, “Abstenção” 3, “Contra” 1; gender medicine and children: “Contra” 1; sex-based rights: “A Favor” 3, “Contra” 2; parental rights and education: “A Favor” 7, “Abstenção” 4, “Contra” 3; free speech and civil liberties: “A Favor” 5, “Abstenção” 4, “Contra” 1; religious freedom: “A Favor” 9, “Contra” 3; marriage and family: “A Favor” 54, “Abstenção” 14, “Contra” 9; surrogacy and embryology: “A Favor” 5, “Abstenção” 3; prostitution and trafficking: “A Favor” 10, “Abstenção” 1.
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | A Favor (DERIVED) | L (group's vote, X5) | [Votação final global: Texto final, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, relativo ao Pro…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) · bill's areas | prostitution and trafficking |
 | 10 Dec 2026 | Abstenção (DERIVED) | L (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
 | 10 Dec 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377451) · bill's areas | marriage and family |
 | 10 Dec 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na generalidade; on: Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436) · bill's areas | marriage and family |
@@ -57,9 +58,8 @@ The latest 20:
 | 16 Oct 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
-| 16 Oct 2026 | A Favor (DERIVED) | L (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 
-146 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+147 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (14)
 

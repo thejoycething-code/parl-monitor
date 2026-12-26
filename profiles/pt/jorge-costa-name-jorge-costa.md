@@ -18,15 +18,16 @@ Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 Recorded positions (4): “A Favor” 4.
 By area (every vote): assisted dying: “A Favor” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas | assisted dying |
-| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44066) · bill's areas | assisted dying |
-| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Procede à 50.ª alteração ao Código Penal, regulando as condições especiais para a prática de eutanásia não pun…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44151) · bill's areas | assisted dying |
-| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44311) · bill's areas | assisted dying |
+| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define e regula as condições em que a antecipação da morte, por decisão da própria pessoa com lesão definitiva…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=43947) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Regula o acesso à morte medicamente assistida](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44066) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Procede à 50.ª alteração ao Código Penal, regulando as condições especiais para a prática de eutanásia não pun…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44151) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
+| 20 Feb 2020 | A Favor | BE (at the vote) | [Votação na generalidade; on: Define o regime e as condições em que a morte medicamente assistida não é punível](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=44311) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 
 ## Notes
 

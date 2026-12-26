@@ -17,6 +17,7 @@ Group spells, as the source dates them: IL (25 October 2019 to 25 March 2024).
 
 ## 5CA placement
 
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-20; weak (automatic verdict, not signed off)).
 - conversion practices (Assembleia da República): **--** (against us, strongly): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-19; weak (automatic verdict, not signed off)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-04; weak (automatic verdict, not signed off)).
@@ -32,6 +33,7 @@ Group spells, as the source dates them: IL (25 October 2019 to 25 March 2024).
 Recorded positions (4): “Contra” 4.
 DERIVED positions (232, from the group's vote, X5; not recorded per member): “A Favor” 167, “Abstenção” 37, “Contra” 28.
 By area (every vote): abortion: “A Favor” 6; assisted dying: “A Favor” 41, “Contra” 17; conversion practices: “A Favor” 4; sex-based rights: “A Favor” 28, “Abstenção” 13, “Contra” 6; parental rights and education: “A Favor” 26, “Abstenção” 14, “Contra” 1; free speech and civil liberties: “A Favor” 12, “Contra” 6, “Abstenção” 5; religious freedom: “A Favor” 1; marriage and family: “A Favor” 22, “Abstenção” 6, “Contra” 1; surrogacy and embryology: “A Favor” 22, “Abstenção” 1; prostitution and trafficking: “A Favor” 17, “Abstenção” 4, “Contra” 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

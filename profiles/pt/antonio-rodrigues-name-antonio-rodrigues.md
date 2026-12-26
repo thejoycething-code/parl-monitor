@@ -18,13 +18,14 @@ Not placed on any 5CA sheet (data/5ca/pt-5ca-*.csv).
 Recorded positions (2): “A Favor” 2.
 By area (every vote): marriage and family: “A Favor” 1; surrogacy and embryology: “A Favor” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 Every vote:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a adoção, a Procriação Medicamente Assistida e o apadrinhamen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39804) · bill's areas | surrogacy and embryology |
-| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Eliminação da impossibilidade legal de adoção por casais do mesmo sexo. Primeira alteração à Lei n.º 9/2010, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39757) · bill's areas | marriage and family |
+| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a adoção, a Procriação Medicamente Assistida e o apadrinhamen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39804) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | surrogacy and embryology |
+| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Eliminação da impossibilidade legal de adoção por casais do mesmo sexo. Primeira alteração à Lei n.º 9/2010, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39757) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 ## Notes
 

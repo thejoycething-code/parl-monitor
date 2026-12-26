@@ -3,13 +3,14 @@
   "changelog": [
    "2026-11-28 tools/country_briefs.py drafted every cell",
    "2026-12-05 tools/country_briefs.py refreshed by the builder",
-   "2026-12-12 tools/country_briefs.py refreshed by the builder"
+   "2026-12-12 tools/country_briefs.py refreshed by the builder",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "a2e8e2f6cf4fa25cfc9c78cb409f1bf0466fa0f79a97eb26bf5e0eedb1a40dcb",
+  "content": "2e2030c88daf8e0f8da267e2a6151c0ac119cc1ce642d4dbf60284f1a0e79648",
   "generated": "2026-11-28",
   "key": "XVII/J/830",
   "ready": false,
-  "sha": "fe6f395da6591d9ab28872b31f0b7be60adb49207da6ecde0d8b9a9ca592d68c",
+  "sha": "9b621089d0755861ee8d3d876b21165c3f955fa846afa5d48093b60314fd5656",
   "title": "Alarga a proteção dos advogados em matéria de assistência a filho, luto e interrupção da gravidez"
  },
  "pt-apresentacao-discussao-e-votacao-do-projeto-de-v-48445-14": {
@@ -102,6 +103,17 @@
   "ready": false,
   "sha": "c591985006e7bb8c3a293069c4098dad320eecefca076d3b49bb57745dea6caa",
   "title": "Discussão e votação, na especialidade, do Projeto de Resolução 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida»."
+ },
+ "pt-fixacao-da-redacao-final-do-projeto-de-resolucao-49063-6": {
+  "changelog": [
+   "2026-12-26 tools/country_briefs.py drafted every cell"
+  ],
+  "content": "693b17e5330c2a6f9cbd271b4f82c504af1a8158028dabc4ffe9ca962873c413",
+  "generated": "2026-12-26",
+  "key": "49063-6",
+  "ready": false,
+  "sha": "b4a5df91e57efdda3d61a9469c55e18c149642d6bada3403e9bb82989905975c",
+  "title": "Fixação da redação final do Projeto de Resolução n.º 727/XVII/1.ª (CH) - «Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de Gâmetas e a consolidação do estatuto e instrumentos de regulação do Conselho Nacional de Procriação Medicamente Assistida»."
  },
  "pt-pela-garantia-do-acesso-efetivo-e-atempado-a-int-xvii-r-1202": {
   "changelog": [

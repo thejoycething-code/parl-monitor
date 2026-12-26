@@ -17,6 +17,7 @@ Group spells, as the source dates them: PAN (25 October 2019 to 28 March 2022).
 
 ## 5CA placement
 
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
@@ -29,6 +30,7 @@ Recorded positions (4): “A Favor” 4.
 DERIVED positions (115, from the group's vote, X5; not recorded per member): “A Favor” 90, “Abstenção” 13, “Contra” 12.
 By area (every vote): abortion: “A Favor” 2; assisted dying: “A Favor” 19; sex-based rights: “A Favor” 18, “Abstenção” 1; parental rights and education: “A Favor” 18, “Contra” 7, “Abstenção” 4; free speech and civil liberties: “A Favor” 5, “Contra” 2; religious freedom: “A Favor” 1, “Abstenção” 1; marriage and family: “A Favor” 13, “Abstenção” 4, “Contra” 2; surrogacy and embryology: “A Favor” 18, “Abstenção” 4; prostitution and trafficking: “A Favor” 6, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 4 vote(s): with their party's majority 4, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

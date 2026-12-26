@@ -17,6 +17,7 @@ Group spells, as the source dates them: PEV (25 October 2019 to 28 March 2022); 
 
 ## 5CA placement
 
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
 - marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-11-26; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
@@ -28,6 +29,7 @@ Group spells, as the source dates them: PEV (25 October 2019 to 28 March 2022); 
 Recorded positions (4): “A Favor” 4.
 DERIVED positions (115, from the group's vote, X5; not recorded per member): “A Favor” 75, “Contra” 22, “Abstenção” 18.
 By area (every vote): abortion: “A Favor” 1, “Contra” 1; assisted dying: “A Favor” 17, “Abstenção” 2; sex-based rights: “A Favor” 16, “Contra” 2, “Abstenção” 1; parental rights and education: “Abstenção” 13, “A Favor” 8, “Contra” 8; free speech and civil liberties: “A Favor” 7; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 11, “Contra” 5, “Abstenção” 3; surrogacy and embryology: “A Favor” 20, “Contra” 2; prostitution and trafficking: “Contra” 4, “A Favor” 3.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 0, against us 4 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

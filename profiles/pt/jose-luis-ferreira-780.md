@@ -18,9 +18,9 @@ Group spells, as the source dates them: PEV (27 October 1995 to 28 March 2022); 
 ## 5CA placement
 
 - abortion (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-03-08; weak (automatic verdict, not signed off)).
-- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-02-01; weak (automatic verdict, not signed off)).
+- assisted dying (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-08; weak (automatic verdict, not signed off)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-07-20; weak (automatic verdict, not signed off)).
-- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-05-03; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-10-15; weak (automatic verdict, not signed off)).
 - parental rights and education (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2019-07-05; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-03-02; weak (automatic verdict, not signed off)).
 - sex-based rights (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2018-04-13; weak (automatic verdict, not signed off)).
@@ -32,7 +32,7 @@ Group spells, as the source dates them: PEV (27 October 1995 to 28 March 2022); 
 Recorded positions (7): “A Favor” 7.
 DERIVED positions (559, from the group's vote, X5; not recorded per member): “A Favor” 426, “Contra” 88, “Abstenção” 45.
 By area (every vote): abortion: “A Favor” 49, “Contra” 15, “Abstenção” 2; assisted dying: “A Favor” 45, “Abstenção” 11, “Contra” 2; sex-based rights: “A Favor” 69, “Contra” 8, “Abstenção” 1; parental rights and education: “A Favor” 62, “Abstenção” 22, “Contra” 15; free speech and civil liberties: “A Favor” 8, “Abstenção” 1, “Contra” 1; religious freedom: “A Favor” 10, “Contra” 3; marriage and family: “A Favor” 94, “Contra” 29, “Abstenção” 8; surrogacy and embryology: “A Favor” 88, “Contra” 7; prostitution and trafficking: “A Favor” 27, “Contra” 9, “Abstenção” 1; organ donation: “A Favor” 4.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 0, against us 3 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 7 recorded vote(s) with a verdict: with us 0, against us 7 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

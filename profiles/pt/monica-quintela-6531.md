@@ -17,14 +17,14 @@ Group spells, as the source dates them: PSD (25 October 2019 to 25 March 2024).
 
 ## 5CA placement
 
-- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-05-12; weak (automatic verdict, not signed off)).
+- assisted dying (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-13; weak (automatic verdict, not signed off)).
 - conversion practices (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
 - free speech and civil liberties (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-19; weak (automatic verdict, not signed off)).
+- marriage and family (Assembleia da República): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-07-04; weak (automatic verdict, not signed off)).
 - parental rights and education (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-15; derived (group vote, confirmed reading; not the member's own record)).
 - prostitution and trafficking (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-11-30; weak (automatic verdict, not signed off)).
 - religious freedom (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-10-16; weak (automatic verdict, not signed off)).
 - sex-based rights (Assembleia da República): **+** (with us): from votes or bills a named person signed off (DERIVED from the group vote (X5), 2023-12-21; derived (group vote, confirmed reading; not the member's own record)).
-- surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-02-17; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
 ## Votes on our ground (232)
@@ -33,7 +33,7 @@ Recorded positions (31): “A Favor” 22, “Abstenção” 8, “Contra” 1.
 DERIVED positions (201, from the group's vote, X5; not recorded per member): “A Favor” 99, “Contra” 62, “Abstenção” 40.
 By area (every vote): abortion: “Contra” 3, “Abstenção” 2, “A Favor” 1; assisted dying: “A Favor” 42, “Contra” 6, “Abstenção” 5; conversion practices: “A Favor” 2, “Contra” 2; sex-based rights: “Abstenção” 21, “Contra” 15, “A Favor” 11; parental rights and education: “A Favor” 22, “Contra” 12, “Abstenção” 7; free speech and civil liberties: “A Favor” 15, “Abstenção” 4, “Contra” 4; religious freedom: “A Favor” 1, “Contra” 1; marriage and family: “A Favor” 17, “Contra” 8, “Abstenção” 4; surrogacy and embryology: “Contra” 13, “A Favor” 10; prostitution and trafficking: “A Favor” 10, “Contra” 8, “Abstenção” 6.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 5, against it 18.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 1, against us 11 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 14 recorded vote(s) with a verdict: with us 1, against us 13 (11 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

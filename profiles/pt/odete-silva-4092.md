@@ -32,7 +32,7 @@ Recorded positions (9): “Abstenção” 7, “A Favor” 2.
 DERIVED positions (187, from the group's vote, X5; not recorded per member): “A Favor” 100, “Contra” 77, “Abstenção” 10.
 By area (every vote): abortion: “Contra” 27, “A Favor” 18, “Abstenção” 1; assisted dying: “A Favor” 11, “Contra” 2, “Abstenção” 1; sex-based rights: “A Favor” 6, “Abstenção” 1, “Contra” 1; parental rights and education: “Contra” 25, “A Favor” 13; free speech and civil liberties: “Contra” 2; religious freedom: “A Favor” 6, “Abstenção” 2; marriage and family: “A Favor” 16, “Contra” 9, “Abstenção” 4; surrogacy and embryology: “A Favor” 13, “Abstenção” 6, “Contra” 5; prostitution and trafficking: “A Favor” 19, “Contra” 5, “Abstenção” 2; organ donation: “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 2 vote(s): with their party's majority 2, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 0, against us 2 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,7 +57,7 @@ The latest 20:
 | 20 Nov 2015 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Revoga a Lei nº 134/2015, de 7 de setembro, e a Lei nº 136/2015, de 7 de setembro, de modo a combater o aborto…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39774) · bill's areas | abortion |
 | 20 Nov 2015 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Altera o Código do Registo Civil, tendo em conta a adoção, a Procriação Medicamente Assistida e o apadrinhamen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39804) · bill's areas | surrogacy and embryology |
 | 20 Nov 2015 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Elimina mecanismos de coação e condicionamento sobre as mulheres no acesso à interrupção voluntária da gravide…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39766) · bill's areas | abortion |
-| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Eliminação da impossibilidade legal de adoção por casais do mesmo sexo. Primeira alteração à Lei n.º 9/2010, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39757) · bill's areas | marriage and family |
+| 20 Nov 2015 | A Favor | PSD (at the vote) | [Votação na generalidade; on: Eliminação da impossibilidade legal de adoção por casais do mesmo sexo. Primeira alteração à Lei n.º 9/2010, d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=39757) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 176 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

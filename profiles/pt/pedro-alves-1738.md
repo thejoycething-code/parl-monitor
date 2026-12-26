@@ -28,18 +28,19 @@ Group spells, as the source dates them: PSD (25 October 1999 to 28 March 2022); 
 - surrogacy and embryology (Assembleia da República): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-01-31; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/pt-5ca-*.csv).
 
-## Votes on our ground (728)
+## Votes on our ground (729)
 
 Recorded positions (12): “Contra” 11, “A Favor” 1.
-DERIVED positions (716, from the group's vote, X5; not recorded per member): “A Favor” 340, “Contra” 282, “Abstenção” 94.
-By area (every vote): abortion: “Contra” 48, “A Favor” 31, “Abstenção” 4; assisted dying: “A Favor” 41, “Contra” 20, “Abstenção” 17; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 41, “Contra” 27, “Abstenção” 13; parental rights and education: “Contra” 44, “A Favor” 41, “Abstenção” 19; free speech and civil liberties: “A Favor” 10, “Contra” 10, “Abstenção” 1; religious freedom: “A Favor” 14, “Contra” 8, “Abstenção” 3; marriage and family: “A Favor” 95, “Contra” 93, “Abstenção” 19; surrogacy and embryology: “A Favor” 57, “Contra” 39, “Abstenção” 11; prostitution and trafficking: “A Favor” 31, “Contra” 12, “Abstenção” 8; organ donation: “A Favor” 3, “Contra” 1.
+DERIVED positions (717, from the group's vote, X5; not recorded per member): “A Favor” 340, “Contra” 282, “Abstenção” 95.
+By area (every vote): abortion: “Contra” 48, “A Favor” 31, “Abstenção” 4; assisted dying: “A Favor” 41, “Contra” 20, “Abstenção” 17; gender medicine and children: “A Favor” 1; sex-based rights: “A Favor” 41, “Contra” 27, “Abstenção” 13; parental rights and education: “Contra” 44, “A Favor” 41, “Abstenção” 19; free speech and civil liberties: “A Favor” 10, “Contra” 10, “Abstenção” 1; religious freedom: “A Favor” 14, “Contra” 8, “Abstenção” 3; marriage and family: “A Favor” 95, “Contra” 93, “Abstenção” 19; surrogacy and embryology: “A Favor” 57, “Contra” 39, “Abstenção” 11; prostitution and trafficking: “A Favor” 31, “Contra” 12, “Abstenção” 9; organ donation: “A Favor” 3, “Contra” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
-With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 10 recorded vote(s) with a verdict: with us 10, against us 0 (10 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 18 Dec 2026 | Abstenção (DERIVED) | PSD (group's vote, X5) | [Votação final global: Texto final, apresentado pela Comissão de Assuntos Constitucionais, Direitos, Liberdades e Garantias, relativo ao Pro…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377412) · bill's areas | prostitution and trafficking |
 | 10 Dec 2026 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação final global; on: Recomenda ao Governo o reforço do acesso à Procriação Medicamente Assistida no SNS, o reforço do Banco Público de…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=356395) · bill's areas | surrogacy and embryology |
 | 10 Dec 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Aproxima os direitos de advogadas e advogados aos direitos reconhecidos a todos os trabalhadores em situação d…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377451) · bill's areas | marriage and family |
 | 10 Dec 2026 | Abstenção (DERIVED) | PSD (group's vote on the day, X5) | [Votação na generalidade; on: Garante a advogados e solicitadores o direito a suspender prazos e a adiar atos processuais na parentalidade,…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=377436) · bill's areas | marriage and family |
@@ -59,9 +60,8 @@ The latest 20:
 | 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 | 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
-| 16 Oct 2026 | Contra (DERIVED) | PSD (group's vote on the day, X5) | [Votação na especialidade: Artigo 5.º do texto final, apresentado pela Comissão de Trabalho, Segurança Social e Inclusão - Proposta, apresen…](https://www.parlamento.pt/ActividadeParlamentar/Paginas/DetalheIniciativa.aspx?BID=315518) · bill's areas | marriage and family |
 
-708 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+709 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Bills and items on our ground they authored or introduced (2)
 
