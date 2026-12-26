@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (1267)
 
 Recorded positions (1267): “aye” 366, “absent” 344, “no” 283, “mission” 198, “secret” 42, “abstain” 34.
-By area (every vote): abortion: “aye” 3, “no” 3, “abstain” 1; assisted dying: “aye” 161, “mission” 133, “absent” 116, “no” 80, “secret” 39, “abstain” 11; sex-based rights: “absent” 137, “no” 135, “aye” 77, “mission” 4, “abstain” 3, “secret” 1; parental rights and education: “aye” 20, “no” 3; free speech and civil liberties: “absent” 12, “abstain” 8, “aye” 7, “no” 4; religious freedom: “absent” 67, “mission” 33, “no” 1; marriage and family: “aye” 35, “mission” 28, “no” 16, “abstain” 8, “absent” 3; surrogacy and embryology: “aye” 11, “absent” 7, “no” 5, “abstain” 1; prostitution and trafficking: “no” 36, “aye” 29, “secret” 2, “abstain” 1; organ donation: “aye” 23, “absent” 2, “abstain” 1.
+By area (every vote): abortion: “aye” 3, “no” 3, “mission” 2, “abstain” 1; assisted dying: “aye” 161, “mission” 133, “absent” 116, “no” 80, “secret” 39, “abstain” 11; sex-based rights: “absent” 137, “no” 135, “aye” 77, “mission” 5, “abstain” 3, “secret” 1; parental rights and education: “aye” 20, “no” 3; free speech and civil liberties: “absent” 12, “abstain” 8, “aye” 7, “no” 6, “mission” 1; religious freedom: “absent” 67, “mission” 33, “no” 2; marriage and family: “aye” 36, “mission” 28, “no” 18, “abstain” 8, “absent” 6; surrogacy and embryology: “aye” 11, “absent” 7, “mission” 7, “no” 5, “abstain” 1; prostitution and trafficking: “no” 36, “aye” 29, “secret” 2, “abstain” 1, “mission” 1; organ donation: “aye” 23, “absent” 3, “abstain” 1.
+With us or against us, on the 113 recorded vote(s) with a verdict: with us 85, against us 28 (113 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

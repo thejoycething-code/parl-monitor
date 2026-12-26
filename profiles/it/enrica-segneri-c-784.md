@@ -11,17 +11,19 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “absent” 268, “no” 165, “aye” 75, “secret” 16.
-By area (every vote): assisted dying: “absent” 91, “no” 21, “secret” 11, “aye” 3; sex-based rights: “absent” 172, “no” 103, “aye” 47, “secret” 5; religious freedom: “aye” 8; marriage and family: “no” 41, “aye” 16, “absent” 1; prostitution and trafficking: “absent” 4, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 193 vote(s): with their party's majority 193, against it 0.
+Recorded positions (589): “absent” 271, “no” 213, “aye” 89, “secret” 16.
+By area (every vote): abortion: “no” 1; assisted dying: “absent” 91, “no” 23, “secret” 11, “aye” 5; sex-based rights: “absent” 172, “no” 103, “aye” 47, “secret” 5; parental rights and education: “no” 5; free speech and civil liberties: “no” 8, “aye” 3; religious freedom: “aye” 9, “no” 6; marriage and family: “no” 67, “aye” 21, “absent” 3; surrogacy and embryology: “no” 2; prostitution and trafficking: “absent” 6, “no” 6, “aye” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 255 vote(s): with their party's majority 255, against it 0.
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 13, against us 26 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +50,7 @@ The latest 20:
 | 10 Mar 2022 | absent | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

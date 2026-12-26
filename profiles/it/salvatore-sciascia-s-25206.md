@@ -15,10 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- PdL: 19 March 2013 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 24 March 2009, last 14 December 2017); FI-BP-PPE (first 20 November 2018, last 13 September 2022); FI-BP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (1373)
@@ -26,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1373): “aye” 735, “mission” 309, “no” 198, “present” 74, “abstain” 52, “secret” 5.
 By area (every vote): abortion: “mission” 234; assisted dying: “aye” 548, “mission” 234, “present” 42, “no” 27, “secret” 4, “abstain” 1; sex-based rights: “aye” 126, “no” 90, “mission” 52, “abstain” 47, “present” 17, “secret” 1; parental rights and education: “no” 4, “aye” 2; free speech and civil liberties: “no” 25, “aye” 17, “abstain” 4; religious freedom: “aye” 74, “abstain” 44, “mission” 12; marriage and family: “aye” 109, “abstain” 44, “present” 15, “no” 5; surrogacy and embryology: “aye” 8, “no” 1; prostitution and trafficking: “no” 51, “aye” 1; organ donation: “mission” 11, “aye” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 932 vote(s): with their party's majority 914, against it 18.
+With us or against us, on the 69 recorded vote(s) with a verdict: with us 35, against us 34 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

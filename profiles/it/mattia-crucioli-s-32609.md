@@ -17,10 +17,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - M5S: 27 March 2018 to 18 February 2021 (the Senate's group spells)
 - Misto: 19 February 2021 to 26 January 2022 (the Senate's group spells)
-- C.A.L.-Idv: 27 January 2022 to 27 January 2022 (the Senate's group spells)
 - Misto: 28 January 2022 to 26 April 2022 (the Senate's group spells)
-- CAL-Pc-Idv: 27 April 2022 to 8 May 2022 (the Senate's group spells)
-- CAL-A-PC-IdV: 9 May 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 27 January 2021); Misto (first 24 February 2021, last 26 April 2022).
 
 ## Votes on our ground (153)
@@ -28,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (153): “no” 99, “aye” 46, “mission” 5, “present” 2, “abstain” 1.
 By area (every vote): sex-based rights: “no” 99, “aye” 35, “present” 2, “abstain” 1; parental rights and education: “mission” 5; religious freedom: “no” 96, “aye” 22, “present” 1; marriage and family: “no” 96, “aye” 22, “present” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 143 vote(s): with their party's majority 143, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

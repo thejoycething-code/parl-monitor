@@ -18,10 +18,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 27 March 2018 to 18 February 2021 (the Senate's group spells)
 - Misto: 19 February 2021 to 26 January 2022 (the Senate's group spells)
-- C.A.L.-Idv: 27 January 2022 to 27 January 2022 (the Senate's group spells)
 - Misto: 28 January 2022 to 26 April 2022 (the Senate's group spells)
-- CAL-Pc-Idv: 27 April 2022 to 8 May 2022 (the Senate's group spells)
-- CAL-A-PC-IdV: 9 May 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 27 January 2021); Misto (first 24 February 2021, last 26 April 2022).
 
 ## Votes on our ground (162)
@@ -29,7 +26,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 Recorded positions (162): “no” 105, “aye” 49, “present” 7, “abstain” 1.
 By area (every vote): sex-based rights: “no” 102, “aye” 34, “abstain” 1, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “no” 97, “aye” 24, “present” 6; marriage and family: “no” 97, “aye” 22; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 152 vote(s): with their party's majority 152, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 3, against us 1 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

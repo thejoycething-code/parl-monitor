@@ -15,6 +15,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 9 J
 ## 5CA placement
 
 - abortion (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-21; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
@@ -26,14 +27,14 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 9 J
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 14 May 2019); MISTO (first 21 July 2020, last 4 November 2020); FDI (first 14 April 2021, last 2 December 2026).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 9 January 2020); MISTO (first 19 February 2020, last 12 January 2021); FDI (first 30 March 2021, last 2 December 2026).
 
-## Votes on our ground (967)
+## Votes on our ground (1032)
 
-Recorded positions (967): “no” 397, “aye” 321, “absent” 125, “abstain” 77, “mission” 28, “secret” 19.
-By area (every vote): abortion: “no” 9, “mission” 4, “aye” 3; assisted dying: “abstain” 66, “no” 32, “absent” 26, “secret” 11, “aye” 10, “mission” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 233, “no” 135, “absent” 56, “mission” 20, “abstain” 10, “secret” 6; parental rights and education: “no” 82, “absent” 10, “aye” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 26, “aye” 6, “absent” 3; religious freedom: “aye” 33, “no” 2; marriage and family: “no” 83, “absent” 42, “aye” 19, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 5, “mission” 1; prostitution and trafficking: “no” 12, “aye” 11, “mission” 3, “absent” 1, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 546 vote(s): with their party's majority 546, against it 0.
-With us or against us, on the 145 recorded vote(s) with a verdict: with us 120, against us 25 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1032): “no” 422, “aye” 345, “absent” 141, “abstain” 77, “mission” 28, “secret” 19.
+By area (every vote): abortion: “no” 9, “mission” 4, “aye” 3, “absent” 1; assisted dying: “abstain” 66, “no” 32, “absent” 27, “aye” 13, “secret” 11, “mission” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 233, “no” 135, “absent” 56, “mission” 20, “abstain” 10, “secret” 6; parental rights and education: “no” 83, “absent” 10, “aye” 9, “secret” 2, “abstain” 1; free speech and civil liberties: “no” 33, “aye” 9, “absent” 4; religious freedom: “aye” 34, “no” 6, “absent” 2; marriage and family: “no” 93, “absent” 51, “aye” 33, “abstain” 1; surrogacy and embryology: “no” 39, “aye” 7, “mission” 1; prostitution and trafficking: “no” 17, “aye” 15, “absent” 4, “mission” 3, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 586 vote(s): with their party's majority 586, against it 0.
+With us or against us, on the 178 recorded vote(s) with a verdict: with us 134, against us 44 (69 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +52,7 @@ The latest 20:
 | 17 Nov 2026 | no | FDI (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | no | FDI (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: a No opposed amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Nov 2026 | no | FDI (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | no | FDI (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | no | FDI (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a No opposed non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | no | FDI (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no voted against order of the day 9/2700-A/34, so the non-binding motion was not adopted (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | no | FDI (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: no voted against adopting amendment 3.52, so article 3 of the bill stayed as it stood (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | no | FDI (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: no voted against adopting amendment 3.16, so article 3 of the bill stayed as it stood (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -60,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | no | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a No vote kept the bill on recognising and protecting people who care for their relatives as it stood, without amendment 2.11 (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | no | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting No opposed adopting that non-binding motion on the decree requiring certain packaging to be compostable (read by the free session judge) | assisted dying, tier 1 |
 
-947 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1012 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -71,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4483 of 5176 recorded vote(s) (693 absent), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 4413 of 5105 recorded vote(s) (692 absent), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

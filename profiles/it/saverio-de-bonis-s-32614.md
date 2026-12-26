@@ -17,17 +17,15 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 - M5S: 27 March 2018 to 3 January 2019 (the Senate's group spells)
 - Misto: 4 January 2019 to 25 January 2021 (the Senate's group spells)
-- Eu-MAIE-CD: 26 January 2021 to 24 February 2021 (the Senate's group spells)
-- Europeisti-MAIE-CD: 25 February 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 18 January 2022 (the Senate's group spells)
 - FI-BP-PPE: 19 January 2022 to 12 October 2022 (the Senate's group spells)
-- FIBP-UDC: 19 January 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 22 December 2018); Misto (first 23 January 2019, last 12 January 2022); FI-BP-PPE (first 19 January 2022, last 13 September 2022).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “aye” 94, “abstain” 24, “no” 12, “present” 3, “secret” 1.
 By area (every vote): sex-based rights: “aye” 82, “abstain” 24, “no” 9, “present” 2, “secret” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 74, “abstain” 23, “no” 8, “present” 1; marriage and family: “aye” 74, “abstain” 23, “no” 8, “present” 1; organ donation: “aye” 10, “present” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

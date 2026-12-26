@@ -15,12 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- M5S: 19 March 2013 to 13 April 2014 (the Senate's group spells)
-- M5S: 14 April 2014 to 13 July 2014 (the Senate's group spells)
-- M5S: 14 July 2014 to 22 March 2018 (the Senate's group spells)
 - Misto: 27 March 2018 to 25 January 2021 (the Senate's group spells)
-- Eu-MAIE-CD: 26 January 2021 to 24 February 2021 (the Senate's group spells)
-- Europeisti-MAIE-CD: 25 February 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 19 June 2013, last 21 December 2017); Misto (first 20 November 2018, last 13 September 2022).
 
@@ -29,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (941): “no” 569, “aye” 178, “present” 162, “abstain” 18, “mission” 12, “secret” 2.
 By area (every vote): assisted dying: “no” 405, “present” 158, “aye” 7, “abstain” 1, “secret” 1; sex-based rights: “no” 127, “aye” 117, “abstain” 7, “mission” 4, “present” 1, “secret” 1; parental rights and education: “aye” 7, “no” 6; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “no” 93, “aye” 24, “mission” 8, “abstain” 2; marriage and family: “no” 116, “aye” 48, “abstain” 11, “present” 3; prostitution and trafficking: “aye” 2, “abstain” 1, “no” 1; organ donation: “aye” 18.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 597 vote(s): with their party's majority 595, against it 2.
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 19, against us 41 (60 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

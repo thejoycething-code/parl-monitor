@@ -16,8 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- IV-PSI: 18 September 2019 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 August 2019); PD (first 17 July 2019, last 17 July 2019); IV-PSI (first 21 July 2020, last 27 October 2021).
 
 ## Votes on our ground (137)

@@ -24,7 +24,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 Recorded positions (211): “mission” 100, “aye” 80, “no” 27, “abstain” 2, “present” 2.
 By area (every vote): sex-based rights: “mission” 92, “aye” 45, “no” 23, “abstain” 2, “present” 2; parental rights and education: “no” 3, “aye” 2; religious freedom: “mission” 100, “no” 18, “aye” 8, “present” 1; marriage and family: “mission” 92, “no” 18, “aye” 8, “present” 1; surrogacy and embryology: “aye” 22, “no” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 107 vote(s): with their party's majority 107, against it 0.
-With us or against us, on the 23 recorded vote(s) with a verdict: with us 0, against us 23.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 1, against us 23 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

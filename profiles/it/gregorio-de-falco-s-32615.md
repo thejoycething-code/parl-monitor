@@ -18,8 +18,6 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 - M5S: 27 March 2018 to 3 January 2019 (the Senate's group spells)
 - Misto: 4 January 2019 to 25 January 2021 (the Senate's group spells)
-- Eu-MAIE-CD: 26 January 2021 to 24 February 2021 (the Senate's group spells)
-- Europeisti-MAIE-CD: 25 February 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 20 November 2018, last 22 December 2018); Misto (first 9 January 2019, last 13 September 2022).
 
@@ -27,7 +25,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 Recorded positions (23): “aye” 18, “no” 3, “present” 2.
 By area (every vote): sex-based rights: “aye” 9, “present” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 7, “present” 1.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,9 +46,9 @@ The latest 20:
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | present | Misto (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | Misto (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 21 Jul 2020 | aye | Misto (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
 | 21 Jul 2020 | no | Misto (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 267, Pittoni e altri | parental rights and education, tier 2 |
 

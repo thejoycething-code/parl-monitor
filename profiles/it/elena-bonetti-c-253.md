@@ -17,7 +17,7 @@ Group spells, as the source dates them: AZIONE - ITALIA VIVA - RENEW EUROPE (18 
 - abortion (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
@@ -33,7 +33,7 @@ Group spells, as the source dates them: AZIONE - ITALIA VIVA - RENEW EUROPE (18 
 Recorded positions (443): “aye” 209, “mission” 74, “absent” 66, “abstain” 62, “no” 32.
 By area (every vote): abortion: “aye” 10, “absent” 2, “mission” 2, “no” 2; assisted dying: “aye” 12, “absent” 3, “no” 3, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 58, “mission” 56, “abstain” 11, “no” 5, “absent” 3; parental rights and education: “aye” 47, “absent” 31, “mission” 11, “abstain” 7, “no” 4; free speech and civil liberties: “absent” 15, “aye” 13, “no” 4, “abstain” 2, “mission” 1; religious freedom: “aye” 17, “mission” 9, “absent” 1; marriage and family: “aye” 45, “abstain” 25, “absent” 8, “no” 5, “mission” 4; surrogacy and embryology: “abstain” 19, “aye” 11, “no” 11, “absent” 4; prostitution and trafficking: “aye” 14, “abstain” 3, “no” 3, “mission” 2, “absent” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 240 vote(s): with their party's majority 240, against it 0.
-With us or against us, on the 77 recorded vote(s) with a verdict: with us 25, against us 52 (18 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 35, against us 52 (28 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2366 of 5176 recorded vote(s) (1516 absent, 1294 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2322 of 5105 recorded vote(s) (1489 absent, 1294 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

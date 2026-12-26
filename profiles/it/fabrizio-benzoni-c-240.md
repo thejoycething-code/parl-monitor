@@ -16,7 +16,7 @@ Group spells, as the source dates them: AZIONE - ITALIA VIVA - RENEW EUROPE (18 
 
 - abortion (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
-- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 5 weeks ago; consistent (2 items)).
+- marriage and family (Camera): **+** (with us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a question reading (stance pass, automatic, not signed off), 6 weeks ago; consistent (2 items)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 8 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -33,7 +33,7 @@ Group spells, as the source dates them: AZIONE - ITALIA VIVA - RENEW EUROPE (18 
 Recorded positions (443): “aye” 284, “absent” 99, “abstain” 41, “no” 19.
 By area (every vote): abortion: “aye” 13, “no” 2, “absent” 1; assisted dying: “aye” 14, “absent” 2, “abstain” 2, “no” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 98, “absent” 25, “abstain” 9, “no” 1; parental rights and education: “aye” 47, “absent” 43, “abstain” 5, “no” 5; free speech and civil liberties: “aye” 19, “absent” 6, “abstain” 5, “no” 5; religious freedom: “aye” 25, “absent” 2; marriage and family: “aye” 48, “abstain” 19, “absent” 16, “no” 4; surrogacy and embryology: “aye” 37, “absent” 5, “no” 2, “abstain” 1; prostitution and trafficking: “aye” 12, “absent” 7, “abstain” 3, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 300 vote(s): with their party's majority 287, against it 13.
-With us or against us, on the 106 recorded vote(s) with a verdict: with us 28, against us 78 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 107 recorded vote(s) with a verdict: with us 31, against us 76 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +51,7 @@ The latest 20:
 | 17 Nov 2026 | abstain | APERRE (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | abstain | APERRE (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | sex-based rights, tier 1 |
 | 17 Nov 2026 | no | APERRE (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | aye | APERRE (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | aye | APERRE (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted in favour of order of the day 9/2700-A/34, a non-binding motion asking the government to act on the health professions bill (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | APERRE (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted to adopt amendment 3.52, a change to article 3 of the bill delegating health profession reforms to the government (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | abstain | APERRE (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
@@ -72,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3768 of 5176 recorded vote(s) (1383 absent, 25 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 3718 of 5105 recorded vote(s) (1362 absent, 25 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

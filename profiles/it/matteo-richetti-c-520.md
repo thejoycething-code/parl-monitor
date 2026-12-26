@@ -20,9 +20,9 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (1220)
 
 Recorded positions (1220): “no” 490, “aye” 331, “mission” 201, “absent” 132, “abstain” 63, “secret” 3.
-By area (every vote): abortion: “mission” 10, “aye” 4, “absent” 1, “no” 1; assisted dying: “no” 117, “absent” 44, “aye” 37, “mission” 11, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “no” 221, “mission” 118, “aye” 74, “absent” 7, “abstain” 2, “secret” 2; parental rights and education: “aye” 69, “mission” 23, “absent” 15, “no” 7, “abstain” 6; free speech and civil liberties: “no” 21, “aye” 15, “absent” 12, “mission” 10, “abstain” 2; religious freedom: “absent” 43, “aye” 35, “mission” 20, “no” 12, “abstain” 7, “secret” 1; marriage and family: “aye” 66, “no” 64, “abstain” 22, “mission” 18, “absent” 7; surrogacy and embryology: “abstain” 28, “aye” 24, “no” 15, “absent” 1, “mission” 1; prostitution and trafficking: “no” 22, “mission” 11, “aye” 10, “absent” 2, “abstain” 1; organ donation: “no” 14, “aye” 9.
+By area (every vote): abortion: “mission” 10, “aye” 4, “no” 3, “absent” 1; assisted dying: “no” 117, “absent” 44, “aye” 37, “mission” 11, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “no” 222, “mission” 118, “aye” 74, “absent” 7, “abstain” 2, “secret” 2; parental rights and education: “aye” 69, “mission” 23, “absent” 15, “no” 7, “abstain” 6; free speech and civil liberties: “no” 24, “aye” 15, “absent” 12, “mission” 10, “abstain” 2; religious freedom: “absent” 43, “aye” 35, “mission” 20, “no” 13, “abstain” 7, “secret” 1; marriage and family: “aye” 67, “no” 67, “abstain” 22, “mission” 18, “absent” 9; surrogacy and embryology: “abstain” 28, “aye” 24, “no” 21, “absent” 2, “mission” 1; prostitution and trafficking: “no” 23, “mission” 11, “aye” 10, “absent” 2, “abstain” 1; organ donation: “no” 14, “aye” 9.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 161 vote(s): with their party's majority 160, against it 1.
-With us or against us, on the 69 recorded vote(s) with a verdict: with us 11, against us 58 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 208 recorded vote(s) with a verdict: with us 67, against us 141 (152 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3605 of 5176 recorded vote(s) (1033 absent, 538 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 3560 of 5105 recorded vote(s) (1007 absent, 538 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

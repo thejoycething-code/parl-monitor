@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - FI-BP-PPE: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 13 September 2022); FI-BP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (156)
@@ -24,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (156): “aye” 84, “abstain” 48, “mission” 21, “present” 2, “no” 1.
 By area (every vote): sex-based rights: “aye” 73, “abstain” 48, “mission” 8, “present” 2, “no” 1; parental rights and education: “mission” 5; religious freedom: “aye” 72, “abstain” 45, “mission” 8, “no” 1, “present” 1; marriage and family: “aye” 72, “abstain” 45, “no” 1, “present” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 85 vote(s): with their party's majority 85, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

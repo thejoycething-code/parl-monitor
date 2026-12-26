@@ -15,13 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: FI (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “aye” 301, “mission” 130, “no” 43, “present” 35, “abstain” 7, “secret” 7, “absent” 1.
-By area (every vote): assisted dying: “mission” 91, “present” 35; sex-based rights: “aye” 238, “no” 43, “mission” 31, “abstain” 7, “secret” 7, “absent” 1; religious freedom: “mission” 8; marriage and family: “aye” 58; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 344 vote(s): with their party's majority 343, against it 1.
+Recorded positions (589): “aye” 333, “mission” 143, “no” 53, “present” 36, “abstain” 15, “secret” 7, “absent” 2.
+By area (every vote): abortion: “aye” 1; assisted dying: “mission” 93, “present” 35, “aye” 2; sex-based rights: “aye” 238, “no” 43, “mission” 31, “abstain” 7, “secret” 7, “absent” 1; parental rights and education: “aye” 4, “no” 1; free speech and civil liberties: “aye” 4, “no” 4, “abstain” 3; religious freedom: “mission” 8, “aye” 5, “abstain” 2; marriage and family: “aye” 71, “mission” 11, “abstain” 5, “no” 3, “present” 1; surrogacy and embryology: “aye” 2; prostitution and trafficking: “aye” 13, “no” 2, “absent” 1, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 386 vote(s): with their party's majority 385, against it 1.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 25, against us 4 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | mission | FI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | mission | FI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

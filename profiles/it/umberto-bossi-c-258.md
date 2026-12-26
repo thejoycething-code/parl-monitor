@@ -20,7 +20,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (1502)
 
 Recorded positions (1502): “absent” 814, “mission” 304, “aye” 219, “no” 131, “abstain” 32, “secret” 2.
-By area (every vote): abortion: “absent” 16, “mission” 7; assisted dying: “mission” 224, “aye” 91, “absent” 77, “no” 33, “abstain” 7; gender medicine and children: “absent” 1; sex-based rights: “absent” 349, “aye” 46, “no” 43, “abstain” 9, “mission” 9, “secret” 1; parental rights and education: “absent” 94, “no” 16, “mission” 3; free speech and civil liberties: “absent” 32, “abstain” 10, “mission” 6, “aye” 5, “no” 2; religious freedom: “absent” 79, “aye” 13, “mission” 10, “no” 9, “abstain” 2, “secret” 1; marriage and family: “absent” 113, “aye” 30, “no” 20, “abstain” 1; surrogacy and embryology: “absent” 45, “aye” 14, “no” 8, “abstain” 2; prostitution and trafficking: “absent” 45, “mission” 45; organ donation: “aye” 20, “absent” 5, “abstain” 1.
+By area (every vote): abortion: “absent” 16, “mission” 7, “aye” 1, “no” 1; assisted dying: “mission” 224, “aye” 91, “absent” 77, “no” 33, “abstain” 7; gender medicine and children: “absent” 1; sex-based rights: “absent” 349, “aye” 47, “no” 43, “abstain” 9, “mission” 9, “secret” 1; parental rights and education: “absent” 94, “no” 16, “mission” 3; free speech and civil liberties: “absent” 34, “abstain” 10, “aye” 6, “mission” 6, “no” 2; religious freedom: “absent” 80, “aye” 13, “mission” 10, “no” 9, “abstain” 2, “secret” 1; marriage and family: “absent” 116, “aye” 30, “no” 23, “abstain” 1; surrogacy and embryology: “absent” 46, “aye” 19, “no” 9, “abstain” 2; prostitution and trafficking: “absent” 45, “mission” 45, “aye” 1; organ donation: “aye” 20, “absent” 5, “abstain” 1, “mission” 1.
+With us or against us, on the 103 recorded vote(s) with a verdict: with us 86, against us 17 (103 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,9 +52,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 0 of 1191 recorded vote(s) (1191 absent), 2025-12-17 to 2026-03-11.
+- **Plenary votes** (derived): cast a vote in 0 of 1120 recorded vote(s) (1120 absent), 2025-12-29 to 2026-03-11.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

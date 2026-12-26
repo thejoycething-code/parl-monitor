@@ -15,12 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PD: 19 March 2013 to 10 December 2014 (the Senate's group spells)
-- Misto: 11 December 2014 to 20 January 2016 (the Senate's group spells)
-- AP (NCD-UDC): 21 January 2016 to 29 February 2016 (the Senate's group spells)
-- PD: 1 March 2016 to 22 March 2018 (the Senate's group spells)
 - PD-IDP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PD (first 19 June 2013, last 27 October 2021); Misto (first 11 February 2015, last 8 September 2015); AP (NCD-UDC) (first 10 February 2016, last 10 February 2016); PD-IDP (first 20 November 2018, last 13 September 2022).
 
 ## Votes on our ground (1049)
@@ -28,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1049): “no” 636, “present” 183, “aye” 178, “abstain” 24, “mission” 23, “secret” 5.
 By area (every vote): assisted dying: “no” 498, “present” 177, “aye” 11, “secret” 4; sex-based rights: “aye” 126, “no” 83, “abstain” 24, “mission” 15, “present” 3, “secret” 1; parental rights and education: “aye” 5, “no” 2, “present” 1; free speech and civil liberties: “no” 9, “aye” 1; religious freedom: “aye” 85, “abstain” 24, “mission” 8, “no” 8, “present” 3; marriage and family: “aye” 96, “no” 52, “abstain” 24, “present” 3; organ donation: “aye” 18.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 731 vote(s): with their party's majority 730, against it 1.
+With us or against us, on the 50 recorded vote(s) with a verdict: with us 14, against us 36 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -18,17 +18,18 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 Recorded positions (81): “mission” 52, “absent” 22, “abstain” 3, “aye” 2, “no” 1, “secret” 1.
 By area (every vote): abortion: “mission” 7; assisted dying: “absent” 13, “mission” 3; sex-based rights: “absent” 4; parental rights and education: “mission” 3; free speech and civil liberties: “abstain” 3, “aye” 2, “no” 1; prostitution and trafficking: “mission” 39, “absent” 5, “secret” 1.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 2, against us 1 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 10 Jun 2010 | aye | not known (as listed, not at the vote) | Moz. Vietti ed altri 1-383: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai dete… | free speech and civil liberties, tier 1 |
+| 10 Jun 2010 | aye | not known (as listed, not at the vote) | Moz. Vietti ed altri 1-383: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai dete… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 10 Jun 2010 | abstain | not known (as listed, not at the vote) | Moz. Tempestini ed altri 1-381: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai… | free speech and civil liberties, tier 1 |
 | 10 Jun 2010 | abstain | not known (as listed, not at the vote) | Moz. Misiti ed altri 1-379: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai dete… | free speech and civil liberties, tier 1 |
 | 10 Jun 2010 | abstain | not known (as listed, not at the vote) | Moz. Evangelisti ed altri 1-376: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai… | free speech and civil liberties, tier 1 |
-| 10 Jun 2010 | no | not known (as listed, not at the vote) | Moz. Mecacci ed altri 1-344 n.f.: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e a… | free speech and civil liberties, tier 1 |
-| 10 Jun 2010 | aye | not known (as listed, not at the vote) | Moz. Boniver ed altri 1-338: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai det… | free speech and civil liberties, tier 1 |
+| 10 Jun 2010 | no | not known (as listed, not at the vote) | Moz. Mecacci ed altri 1-344 n.f.: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e a… · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
+| 10 Jun 2010 | aye | not known (as listed, not at the vote) | Moz. Boniver ed altri 1-338: Iniziative per la tutela dei diritti umani a Cuba, con particolare riferimento ai dissidenti politici e ai det… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties, tier 1 |
 | 3 Jun 2010 | absent | not known (as listed, not at the vote) | [Ddl 3402 ed abb. - voto finale; on: Ratifica ed esecuzione della Convenzione del Consiglio d'Europa sulla lotta contro la tratta di esseri…](https://www.camera.it/leg16/126?leg=16&idDocumento=3402) · bill's areas | prostitution and trafficking |
 | 3 Jun 2010 | absent | not known (as listed, not at the vote) | [Ddl 3402 ed abb. - articolo 4; on: Ratifica ed esecuzione della Convenzione del Consiglio d'Europa sulla lotta contro la tratta di esseri u…](https://www.camera.it/leg16/126?leg=16&idDocumento=3402) · bill's areas | prostitution and trafficking |
 | 3 Jun 2010 | absent | not known (as listed, not at the vote) | [Ddl 3402 ed abb. - articolo 3; on: Ratifica ed esecuzione della Convenzione del Consiglio d'Europa sulla lotta contro la tratta di esseri u…](https://www.camera.it/leg16/126?leg=16&idDocumento=3402) · bill's areas | prostitution and trafficking |

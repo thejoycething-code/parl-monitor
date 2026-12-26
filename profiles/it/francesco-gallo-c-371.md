@@ -17,7 +17,7 @@ Group spells, as the source dates them: MISTO (18 October 2022 to now).
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-13; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-02-12; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
@@ -32,7 +32,7 @@ Group spells, as the source dates them: MISTO (18 October 2022 to now).
 Recorded positions (443): “abstain” 159, “aye” 154, “absent” 92, “no” 36, “secret” 2.
 By area (every vote): abortion: “aye” 8, “abstain” 5, “absent” 3; assisted dying: “absent” 8, “abstain” 8, “no” 3, “aye” 1; gender medicine and children: “abstain” 1; sex-based rights: “aye” 64, “abstain” 38, “no” 16, “absent” 15; parental rights and education: “abstain” 44, “aye” 28, “absent” 20, “no” 6, “secret” 2; free speech and civil liberties: “absent” 13, “abstain” 11, “aye” 6, “no” 5; religious freedom: “aye” 14, “absent” 12, “abstain” 1; marriage and family: “abstain” 44, “aye” 20, “absent” 14, “no” 9; surrogacy and embryology: “abstain” 19, “aye” 19, “absent” 6, “no” 1; prostitution and trafficking: “absent” 11, “aye” 7, “no” 3, “abstain” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 13 vote(s): with their party's majority 13, against it 0.
-With us or against us, on the 56 recorded vote(s) with a verdict: with us 15, against us 41 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 60 recorded vote(s) with a verdict: with us 19, against us 41 (21 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +50,7 @@ The latest 20:
 | 17 Nov 2026 | no | M-SCN (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | no | M-SCN (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: a No opposed amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Nov 2026 | no | M-SCN (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | no | M-SCN (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | no | M-SCN (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a No opposed non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | absent | M-SCN (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | M-SCN (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | M-SCN (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2876 of 5176 recorded vote(s) (2254 absent, 46 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2829 of 5105 recorded vote(s) (2230 absent, 46 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

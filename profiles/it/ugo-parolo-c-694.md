@@ -15,13 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “mission” 310, “aye” 103, “no” 75, “absent” 34, “secret” 2.
-By area (every vote): assisted dying: “mission” 113, “absent” 9, “aye” 3, “no” 1; sex-based rights: “mission” 197, “aye” 66, “no” 50, “absent” 12, “secret” 2; religious freedom: “absent” 8; marriage and family: “aye” 29, “no” 24, “absent” 5; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 159 vote(s): with their party's majority 159, against it 0.
+Recorded positions (589): “mission” 334, “aye” 112, “no” 91, “absent” 50, “secret” 2.
+By area (every vote): abortion: “no” 1; assisted dying: “mission” 114, “absent” 10, “aye” 5, “no” 1; sex-based rights: “mission” 197, “aye” 66, “no” 50, “absent” 12, “secret” 2; parental rights and education: “absent” 2, “mission” 2, “aye” 1; free speech and civil liberties: “mission” 5, “no” 3, “aye” 2, “absent” 1; religious freedom: “absent” 9, “mission” 3, “no” 3; marriage and family: “aye” 35, “no” 31, “absent” 17, “mission” 8; surrogacy and embryology: “aye” 2; prostitution and trafficking: “mission” 7, “aye” 6, “absent” 2, “no” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 184 vote(s): with their party's majority 184, against it 0.
+With us or against us, on the 22 recorded vote(s) with a verdict: with us 8, against us 14 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | mission | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | mission | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

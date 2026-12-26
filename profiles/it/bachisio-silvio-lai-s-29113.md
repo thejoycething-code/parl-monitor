@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (845): “no” 650, “present” 140, “aye” 50, “secret” 3, “abstain” 2.
 By area (every vote): assisted dying: “no” 576, “present” 105, “aye” 9, “secret” 3, “abstain” 2; sex-based rights: “present” 34, “no” 25, “aye” 13; parental rights and education: “aye” 6, “no” 2; marriage and family: “no” 44, “aye” 14, “present” 1; prostitution and trafficking: “no” 3, “aye” 1; organ donation: “aye” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 700 vote(s): with their party's majority 696, against it 4.
+With us or against us, on the 59 recorded vote(s) with a verdict: with us 14, against us 45 (59 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -33,7 +34,7 @@ The latest 20:
 | 21 Dec 2017 | present | PD (at the vote) | [Em. 1.1 (testo 2)(1a parte), Palma; on: Modifiche al codice civile, al codice di procedura penale e altre disposizioni in favore degli orfa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/43159.htm) · bill's areas | sex-based rights |
 | 21 Dec 2017 | present | PD (at the vote) | [Em. 1.5, Giovanardi; on: Modifiche al codice civile, al codice di procedura penale e altre disposizioni in favore degli orfani di un genito…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/43159.htm) · bill's areas | sex-based rights |
 | 21 Dec 2017 | present | PD (at the vote) | [ODG G1.200 (testo 2), Caliendo e altri; on: Modifiche al codice civile, al codice di procedura penale e altre disposizioni in favore degli…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/43159.htm) · bill's areas | sex-based rights |
-| 14 Dec 2017 | no | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **against their party's majority** (derived from the roll call) | assisted dying |
+| 14 Dec 2017 | no | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **against their party's majority** (derived from the roll call) · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1364, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1363, Romano e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sani…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1362, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

@@ -32,7 +32,7 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (18 October 2022 to no
 Recorded positions (443): “no” 225, “absent” 154, “aye” 63, “abstain” 1.
 By area (every vote): abortion: “absent” 9, “no” 4, “aye” 3; assisted dying: “no” 11, “absent” 9; gender medicine and children: “no” 1; sex-based rights: “no” 65, “absent” 35, “aye” 33; parental rights and education: “no” 79, “absent” 15, “aye” 5, “abstain” 1; free speech and civil liberties: “no” 19, “absent” 13, “aye” 3; religious freedom: “absent” 17, “aye” 8, “no” 2; marriage and family: “no” 62, “absent” 16, “aye” 8, “abstain” 1; surrogacy and embryology: “absent” 42, “no” 2, “aye” 1; prostitution and trafficking: “no” 11, “absent” 7, “aye” 4, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 288, against it 0.
-With us or against us, on the 90 recorded vote(s) with a verdict: with us 71, against us 19 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 95 recorded vote(s) with a verdict: with us 71, against us 24 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -70,9 +70,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3376 of 5176 recorded vote(s) (1800 absent), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 3309 of 5105 recorded vote(s) (1796 absent), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

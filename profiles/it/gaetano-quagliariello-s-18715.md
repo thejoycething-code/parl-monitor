@@ -15,13 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- PdL: 19 March 2013 to 14 November 2013 (the Senate's group spells)
-- NCD: 15 November 2013 to 20 December 2015 (the Senate's group spells)
-- GAL (GS, PpI, FV, M, MBI, Id): 21 December 2015 to 24 May 2017 (the Senate's group spells)
-- FL (Id-PL, PLI): 25 May 2017 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 27 March 2018 to 21 July 2020 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 21 July 2020 (the Senate's group spells)
 - Misto: 22 July 2020 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 24 March 2009, last 11 October 2013); NCD (first 19 March 2014, last 22 July 2015); GAL (GS, PpI, FV, M, MBI, Id) (first 10 February 2016, last 13 October 2016); FL (Id-PL, PLI) (first 12 December 2017, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 21 July 2020); FI-BP (first 17 July 2019, last 21 July 2020); Misto (first 22 July 2020, last 3 August 2022).
 
@@ -30,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1487): “aye” 587, “no” 412, “present” 319, “mission” 124, “abstain” 35, “secret” 10.
 By area (every vote): abortion: “no” 202, “aye” 22, “secret” 8, “present” 2; assisted dying: “aye” 471, “present” 241, “no” 230, “secret” 9, “abstain” 1; sex-based rights: “no” 116, “aye” 89, “present” 64, “mission” 41, “abstain” 33, “secret” 1; parental rights and education: “mission” 8, “aye” 6, “no” 5; free speech and civil liberties: “no” 16, “aye” 9, “present” 2; religious freedom: “aye” 55, “no” 35, “abstain” 30, “mission” 8, “present” 3; marriage and family: “aye” 60, “mission” 56, “no” 39, “abstain” 31, “present” 5; surrogacy and embryology: “aye” 6, “abstain” 1; prostitution and trafficking: “no” 45, “present” 10, “mission” 4, “aye” 1; organ donation: “mission” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 970 vote(s): with their party's majority 924, against it 46.
+With us or against us, on the 109 recorded vote(s) with a verdict: with us 67, against us 42 (109 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

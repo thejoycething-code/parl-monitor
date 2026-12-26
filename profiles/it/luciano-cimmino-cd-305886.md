@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (250)
 
 Recorded positions (250): “no” 128, “absent” 73, “aye” 43, “abstain” 5, “secret” 1.
-By area (every vote): sex-based rights: “no” 121, “absent” 29, “aye” 23, “abstain” 1, “secret” 1; parental rights and education: “aye” 17, “absent” 2, “no” 1; religious freedom: “absent” 8, “aye” 2; marriage and family: “absent” 34, “no” 3, “aye” 1; surrogacy and embryology: “abstain” 4, “no” 3.
+By area (every vote): sex-based rights: “no” 121, “absent” 29, “aye” 23, “abstain” 1, “secret” 1; parental rights and education: “aye” 17, “absent” 2, “no” 1; free speech and civil liberties: “no” 2; religious freedom: “absent” 8, “aye” 2, “no” 1; marriage and family: “absent” 34, “no” 4, “aye” 1; surrogacy and embryology: “abstain” 4, “no” 3.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (568): “no” 355, “mission” 134, “aye” 61, “present” 14, “abstain” 2, “secret” 2.
 By area (every vote): abortion: “no” 199, “aye” 19, “present” 12, “abstain” 2, “secret” 2; assisted dying: “no” 219, “aye” 21, “present” 12, “abstain” 2, “secret” 2, “mission” 1; sex-based rights: “mission” 82, “no” 60, “aye” 18, “present” 2; parental rights and education: “mission” 15, “no” 4, “aye” 2; free speech and civil liberties: “no” 16, “aye” 11, “mission” 9; marriage and family: “aye” 10, “no” 5; surrogacy and embryology: “mission” 24, “aye” 8, “no” 1; prostitution and trafficking: “no” 55, “mission” 2, “aye” 1; organ donation: “mission” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 416 vote(s): with their party's majority 412, against it 4.
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 52, against us 35 (87 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,9 +54,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 133 of 760 recorded vote(s) (582 excused or on leave, 45 present, not voting), 2025-12-17 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 127 of 754 recorded vote(s) (582 excused or on leave, 45 present, not voting), 2025-12-23 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

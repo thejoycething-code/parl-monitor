@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- PD: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 September 2022); PD (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (43)
@@ -24,7 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (43): “aye” 22, “mission” 11, “no” 8, “abstain” 1, “secret” 1.
 By area (every vote): sex-based rights: “aye” 12, “no” 5, “abstain” 1, “secret” 1; parental rights and education: “no” 3, “aye” 2; religious freedom: “aye” 8; organ donation: “mission” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 30 vote(s): with their party's majority 30, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 4, against us 0 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -46,9 +45,9 @@ The latest 20:
 | 9 Sep 2020 | aye | PD (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | PD (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | PD (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | PD (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 6 Aug 2020 | aye | PD (at the vote) | [Votazione finale; on: Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parità di ge…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/49113.htm) · bill's areas | sex-based rights |
 
 23 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

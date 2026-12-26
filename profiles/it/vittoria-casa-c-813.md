@@ -11,17 +11,20 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “no” 298, “aye” 109, “mission” 95, “secret” 18, “absent” 4.
-By area (every vote): assisted dying: “mission” 95, “no” 16, “secret” 11, “aye” 4; sex-based rights: “no” 240, “aye” 77, “secret” 7, “absent” 3; religious freedom: “aye” 8; marriage and family: “no” 42, “aye” 16; prostitution and trafficking: “aye” 4, “absent” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 356 vote(s): with their party's majority 356, against it 0.
+Recorded positions (589): “no” 347, “aye” 122, “mission” 96, “secret” 18, “absent” 6.
+By area (every vote): abortion: “no” 1; assisted dying: “mission” 95, “no” 18, “secret” 11, “aye” 6; sex-based rights: “no” 240, “aye” 77, “secret” 7, “absent” 3; parental rights and education: “no” 4, “absent” 1; free speech and civil liberties: “no” 8, “aye” 3; religious freedom: “aye” 9, “no” 6; marriage and family: “no” 68, “aye” 22, “mission” 1; surrogacy and embryology: “no” 2; prostitution and trafficking: “no” 8, “aye” 7, “absent” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 418 vote(s): with their party's majority 418, against it 0.
+With us or against us, on the 37 recorded vote(s) with a verdict: with us 12, against us 25 (37 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +51,7 @@ The latest 20:
 | 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

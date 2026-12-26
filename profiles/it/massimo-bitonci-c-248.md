@@ -15,14 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 18 December 2025).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 18 December 2025).
 
-## Votes on our ground (1233)
+## Votes on our ground (1298)
 
-Recorded positions (1233): “mission” 444, “aye” 328, “secret” 176, “absent” 144, “no” 125, “abstain” 16.
-By area (every vote): abortion: “mission” 13, “no” 4, “aye” 3, “absent” 2; assisted dying: “secret” 169, “aye” 79, “no” 70, “absent” 35, “mission” 13, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 232, “aye” 187, “absent” 46, “no” 19, “secret” 6, “abstain” 2; parental rights and education: “mission” 68, “absent” 12, “no” 6, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 10, “mission” 10, “abstain” 5, “aye” 2; religious freedom: “aye” 15, “mission” 7, “no” 3; marriage and family: “mission” 67, “absent” 33, “aye” 28, “abstain” 1, “no” 1; surrogacy and embryology: “mission” 43, “no” 1; prostitution and trafficking: “no” 23, “mission” 20, “aye” 14, “abstain” 8, “absent” 4, “secret” 1; organ donation: “absent” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 212 vote(s): with their party's majority 212, against it 0.
-With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0.
+Recorded positions (1298): “mission” 467, “aye” 347, “secret” 176, “absent” 146, “no” 144, “abstain” 18.
+By area (every vote): abortion: “mission” 14, “no” 4, “aye” 3, “absent” 2; assisted dying: “secret” 169, “aye” 82, “no” 71, “absent” 35, “mission” 13, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “mission” 232, “aye” 187, “absent” 46, “no” 19, “secret” 6, “abstain” 2; parental rights and education: “mission” 69, “absent” 12, “no” 6, “aye” 5, “abstain” 1; free speech and civil liberties: “mission” 14, “absent” 12, “abstain” 5, “aye” 4, “no” 3; religious freedom: “aye” 17, “mission” 11, “no” 3, “abstain” 1; marriage and family: “mission” 78, “aye” 35, “absent” 33, “no” 14, “abstain” 3; surrogacy and embryology: “mission” 43, “aye” 2, “no” 1; prostitution and trafficking: “mission” 25, “no” 25, “aye” 19, “abstain” 8, “absent” 4, “secret” 1; organ donation: “absent” 3, “secret” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 250 vote(s): with their party's majority 250, against it 0.
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 36, against us 15 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -49,13 +49,7 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/12 - Votazione Ordine del giorno 9/2423-A E ABB/12; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/11 - Votazione Ordine del giorno 9/2423-A E ABB/11; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education |
 
-1213 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
-
-## Attendance
-
-- **Plenary votes** (derived): cast a vote in 0 of 71 recorded vote(s) (71 absent), 2025-12-17 to 2025-12-18.
-
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+1278 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

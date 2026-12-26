@@ -22,12 +22,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 Recorded positions (862): “no” 743, “aye” 98, “present” 11, “abstain” 5, “secret” 5.
 By area (every vote): assisted dying: “no” 672, “present” 10, “aye” 9, “secret” 5; sex-based rights: “aye” 54, “no” 15, “abstain” 5, “present” 1; parental rights and education: “aye” 6, “no” 2; free speech and civil liberties: “no” 9, “aye” 1; religious freedom: “aye” 4; marriage and family: “no” 43, “aye” 16; prostitution and trafficking: “no” 2, “aye” 1; organ donation: “aye” 7.
+With us or against us, on the 65 recorded vote(s) with a verdict: with us 15, against us 50 (65 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2017 | aye | Misto (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
+| 14 Dec 2017 | aye | Misto (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | no | Misto (at the vote) | [Em. 1.1364, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | Misto (at the vote) | [Em. 1.1363, Romano e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sani…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | Misto (at the vote) | [Em. 1.1362, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

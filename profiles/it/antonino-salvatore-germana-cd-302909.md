@@ -12,12 +12,14 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Votes on our ground (490)
 
 Recorded positions (490): “secret” 161, “aye” 124, “no” 106, “absent” 97, “abstain” 2.
-By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 160, “aye” 87, “no” 77, “absent” 24, “abstain” 2; sex-based rights: “absent” 32, “no” 18, “aye” 16; parental rights and education: “no” 2, “aye” 1; free speech and civil liberties: “absent” 6; religious freedom: “aye” 7, “no” 3; prostitution and trafficking: “absent” 35, “aye” 7, “no” 2, “secret” 1; organ donation: “aye” 3.
+By area (every vote): abortion: “no” 4, “aye” 3; assisted dying: “secret” 160, “aye” 87, “no” 77, “absent” 24, “abstain” 2; sex-based rights: “absent” 32, “no” 18, “aye” 16; parental rights and education: “no” 2, “aye” 1; free speech and civil liberties: “absent” 6; religious freedom: “aye” 7, “no” 3; prostitution and trafficking: “absent” 35, “aye” 7, “no” 2, “secret” 1; organ donation: “aye” 3, “secret” 1.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 20, against us 9 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

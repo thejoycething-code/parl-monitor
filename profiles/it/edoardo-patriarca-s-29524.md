@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 31 July 2019 (the Senate's group spells)
-- PD: 27 March 2018 to 31 July 2019 (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 20 November 2018, last 31 July 2019); PD (first 29 April 2019, last 17 July 2019).
 
 ## Votes on our ground (130)
@@ -24,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (130): “aye” 55, “present” 53, “abstain” 16, “no” 6.
 By area (every vote): sex-based rights: “present” 53, “aye” 44, “abstain” 16, “no” 6; religious freedom: “present” 53, “aye” 44, “abstain” 16, “no” 6; marriage and family: “present” 53, “aye” 44, “abstain” 16, “no” 6; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 61 vote(s): with their party's majority 61, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

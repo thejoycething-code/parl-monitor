@@ -15,40 +15,41 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: PD (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (367)
+## Votes on our ground (432)
 
-Recorded positions (367): “no” 210, “aye” 120, “abstain” 26, “secret” 7, “absent” 4.
-By area (every vote): sex-based rights: “no” 169, “aye” 91, “abstain” 26, “secret” 7, “absent” 3; religious freedom: “aye” 8; marriage and family: “no” 41, “aye” 16, “absent” 1; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 330 vote(s): with their party's majority 330, against it 0.
+Recorded positions (432): “no” 244, “aye” 139, “abstain” 33, “absent” 9, “secret” 7.
+By area (every vote): abortion: “no” 1; assisted dying: “aye” 2, “no” 2; sex-based rights: “no” 169, “aye” 91, “abstain” 26, “secret” 7, “absent” 3; parental rights and education: “no” 4, “aye” 1; free speech and civil liberties: “aye” 4, “absent” 3, “abstain” 2, “no” 2; religious freedom: “aye” 12, “no” 2, “absent” 1; marriage and family: “no” 62, “aye” 22, “abstain” 4, “absent” 3; surrogacy and embryology: “no” 2; prostitution and trafficking: “aye” 7, “no” 6, “abstain” 3, “absent” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 383 vote(s): with their party's majority 383, against it 0.
+With us or against us, on the 34 recorded vote(s) with a verdict: with us 15, against us 19 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Apr 2021 | aye | PD (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) | religious freedom, tier 2 |
+| 5 May 2021 | aye | PD (at the vote) | Mozione n. 1-00397 (Ulteriore nuova formulazione) TRIZZINO GIORGIO (MISTO), BOLDI ROSSANA (LEGA), CARNEVALI ELENA (PD), SPORTIELLO GILDA (M… · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 1 |
+| 14 Apr 2021 | aye | PD (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 2 |
 | 14 Apr 2021 | aye | PD (at the vote) | [Articolo 7 - Votazione Articolo 7 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | aye | PD (at the vote) | [Articolo 6 - Votazione Articolo 6 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | aye | PD (at the vote) | [Articolo 5 - Votazione Articolo 5 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | aye | PD (at the vote) | [Articolo 4 - Votazione Articolo 4 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 4 Nov 2020 | secret | PD (at the vote) | [Misure di prevenzione e contrasto della discriminazione e della violenza per motivi legati al sesso, al genere, all&amp;#39;orientamento se…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) | sex-based rights, tier 2 |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/37 FRASSINETTI PAOLA (FDI) - Votazione Ordine del giorno 9/T.U. 107/37 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/36 DI MURO FLAVIO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/36 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/35 TOCCALINI LUCA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/35 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/34 GIACOMETTI ANTONIETTA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/34 PDL n. 0107; on: Misure di prev…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/33 CAVANDOLI LAURA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/33 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/32 FONTANA LORENZO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/32 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | absent | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/31 BELOTTI DANIELE (LEGA) - Votazione Ordine del giorno 9/T.U. 107/31 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/30 PAGANO ALESSANDRO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/30 PDL n. 0107; on: Misure di prevenzi…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/29 FURGIUELE DOMENICO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/29 PDL n. 0107; on: Misure di prevenz…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | no | PD (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
+| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 14 Apr 2021 | aye | PD (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 14 Apr 2021 | aye | PD (at the vote) | Mozione n. 1-00392 (Ulteriore nuova formulazione) UNGARO MASSIMO (IV), VISCOMI ANTONIO (PD), INVIDIA NICCOLO&amp;#39; (M5S), ZANGRILLO PAOL… · bill's areas | marriage and family, tier 1 |
+| 13 Apr 2021 | aye | PD (at the vote) | Mozione n. 1-00460, come riformulata, LOLLOBRIGIDA FRANCESCO (FDI) ed altri - Votazione Mozione 1\_00460 · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 8 Apr 2021 | no | PD (at the vote) | [Ordine del giorno n. 9/2915/39 SILVESTRI RACHELE (FDI) - Votazione Ordine del giorno 9/2915/39 DDL n. 2915; on: Conversione in legge, con m…](https://www.camera.it/leg18/126?leg=18&idDocumento=2915) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: against adopting it (by rule, from the vote's wording and the bill) | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 6" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 5" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 4" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 3" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 2" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 3" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 2" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | PD (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 1" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
 
-347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+412 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -15,18 +15,20 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 14 May 2019).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 19 June 2019).
 
-## Votes on our ground (140)
+## Votes on our ground (164)
 
-Recorded positions (140): “absent” 125, “aye” 6, “no” 5, “abstain” 3, “secret” 1.
-By area (every vote): sex-based rights: “absent” 93, “aye” 6, “no” 5, “secret” 1; marriage and family: “absent” 30; prostitution and trafficking: “abstain” 3, “absent” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 11 vote(s): with their party's majority 11, against it 0.
+Recorded positions (164): “absent” 135, “aye” 12, “no” 9, “abstain” 7, “secret” 1.
+By area (every vote): abortion: “absent” 1; sex-based rights: “absent” 93, “aye” 6, “no” 5, “secret” 1; parental rights and education: “absent” 1; free speech and civil liberties: “no” 4, “abstain” 2, “absent” 1, “aye” 1; religious freedom: “aye” 1; marriage and family: “absent” 38, “aye” 3; prostitution and trafficking: “abstain” 5, “aye” 3, “absent” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 21 vote(s): with their party's majority 21, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 19 Jun 2019 | absent | FDI (at the vote) | Risoluzione n. 6-00078 DE LUCA PIERO (PD) ed altri - Votazione Risoluzione 6-00078 · bill's areas | free speech and civil liberties, tier 1 |
 | 14 May 2019 | absent | FDI (at the vote) | [Modifiche all&amp;#39;articolo 5 della legge 1&amp;deg; dicembre 1970, n. 898, in materia di assegno spettante a seguito di scioglimento de…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) | marriage and family, tier 1 |
 | 14 May 2019 | absent | FDI (at the vote) | [Articolo 2 - Votazione Articolo PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n. 898, in materia di assegno spettante a seguito di…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
 | 14 May 2019 | absent | FDI (at the vote) | [Articolo 1 - Votazione Articolo PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n. 898, in materia di assegno spettante a seguito di…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
@@ -46,9 +48,8 @@ The latest 20:
 | 14 May 2019 | absent | FDI (at the vote) | [Emendamento 1.22 ZANETTIN PIERANTONIO (FI) - Votazione Emendamento PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n. 898, in materi…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
 | 14 May 2019 | absent | FDI (at the vote) | [Emendamento 1.56 BARTOLOZZI GIUSI (FI) - Votazione Emendamento PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n. 898, in materia di…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
 | 14 May 2019 | absent | FDI (at the vote) | [Emendamento 1.54, come riformulato, BARTOLOZZI GIUSI (FI) - Votazione Emendamento PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n.…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
-| 14 May 2019 | absent | FDI (at the vote) | [Emendamento 1.66 ZANETTIN PIERANTONIO (FI) - Votazione Emendamento PDL n.0506; on: Modifiche alla legge 1° dicembre 1970, n. 898, in materi…](https://www.camera.it/leg18/126?leg=18&idDocumento=506) · bill's areas | marriage and family |
 
-120 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+144 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

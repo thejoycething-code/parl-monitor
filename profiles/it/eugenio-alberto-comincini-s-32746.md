@@ -16,10 +16,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- PD: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- IV-PSI: 18 September 2019 to 21 March 2021 (the Senate's group spells)
 - PD-IDP: 22 March 2021 to 12 October 2022 (the Senate's group spells)
-- PD: 22 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 20 November 2018, last 13 September 2022); PD (first 29 April 2019, last 27 October 2021); IV-PSI (first 13 May 2020, last 25 November 2020).
 
 ## Votes on our ground (162)
@@ -27,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (162): “aye” 102, “abstain” 25, “present” 19, “no” 15, “secret” 1.
 By area (every vote): sex-based rights: “aye” 89, “abstain” 25, “no” 13, “present” 10, “secret” 1; parental rights and education: “aye” 2, “no” 2, “present” 1; religious freedom: “aye” 77, “abstain” 24, “present” 18, “no” 8; marriage and family: “aye” 77, “abstain” 24, “present” 10, “no” 8; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 117 vote(s): with their party's majority 117, against it 0.
+With us or against us, on the 3 recorded vote(s) with a verdict: with us 3, against us 0 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

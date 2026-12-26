@@ -15,20 +15,22 @@ Group spells, as the source dates them: ALLEANZA NAZIONALE (3 May 2006 to 28 Apr
 
 ## 5CA placement
 
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-10; weak (automatic verdict, not signed off)).
 - parental rights and education (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 2 December 2026).
 
-## Votes on our ground (1300)
+## Votes on our ground (1365)
 
-Recorded positions (1300): “aye” 482, “mission” 297, “no” 238, “secret” 181, “absent” 79, “abstain” 23.
-By area (every vote): abortion: “mission” 10, “absent” 6, “no” 4, “aye” 3; assisted dying: “secret” 171, “aye” 100, “no” 79, “absent” 13, “mission” 6, “abstain” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 280, “mission” 129, “no” 64, “abstain” 9, “secret” 7, “absent” 6; parental rights and education: “no” 61, “mission” 21, “absent” 12, “aye” 6, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 22, “mission” 11, “abstain” 3, “aye” 3, “no” 2; religious freedom: “mission” 21, “aye” 15, “absent” 6, “no” 3; marriage and family: “mission” 75, “aye” 50, “absent” 10, “abstain” 7, “no” 3; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “aye” 23, “no” 21, “mission” 14, “absent” 10, “abstain” 4, “secret” 1; organ donation: “aye” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 720 vote(s): with their party's majority 719, against it 1.
-With us or against us, on the 47 recorded vote(s) with a verdict: with us 45, against us 2 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1365): “aye” 524, “mission” 302, “no” 246, “secret” 181, “absent” 80, “abstain” 32.
+By area (every vote): abortion: “mission” 11, “absent” 6, “no” 4, “aye” 3; assisted dying: “secret” 171, “aye” 104, “no” 79, “absent” 13, “mission” 6, “abstain” 1; gender medicine and children: “no” 1; sex-based rights: “aye” 280, “mission” 129, “no” 64, “abstain” 9, “secret” 7, “absent” 6; parental rights and education: “no” 62, “mission” 21, “absent” 12, “aye” 10, “secret” 2, “abstain” 1; free speech and civil liberties: “absent” 22, “mission” 12, “no” 7, “aye” 6, “abstain” 5; religious freedom: “aye” 22, “mission” 21, “absent” 6, “no” 3; marriage and family: “mission” 78, “aye” 74, “absent” 11, “abstain” 10, “no” 5; surrogacy and embryology: “mission” 43, “aye” 2, “absent” 1, “no” 1; prostitution and trafficking: “aye” 31, “no” 21, “mission” 14, “absent” 10, “abstain” 8, “secret” 1; organ donation: “aye” 3, “secret” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 770 vote(s): with their party's majority 769, against it 1.
+With us or against us, on the 108 recorded vote(s) with a verdict: with us 92, against us 16 (66 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -55,7 +57,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-1280 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1345 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (1)
 
@@ -65,9 +67,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 326 of 5176 recorded vote(s) (2683 absent, 2167 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 281 of 5105 recorded vote(s) (2657 absent, 2167 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

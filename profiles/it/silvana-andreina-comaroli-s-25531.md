@@ -29,6 +29,7 @@ Group spells, as the source dates them: LEGA NORD PADANIA (5 May 2008 to 14 Marc
 Recorded positions (908): “aye” 745, “present” 86, “mission” 45, “no” 23, “abstain” 9.
 By area (every vote): assisted dying: “aye” 689, “present” 7; sex-based rights: “mission” 45, “present” 43, “aye” 19, “no” 12, “abstain” 1; parental rights and education: “no” 5, “aye” 2, “abstain” 1; free speech and civil liberties: “aye” 7, “no” 3; religious freedom: “aye” 4; marriage and family: “present” 36, “aye” 15, “abstain” 5, “no” 3; prostitution and trafficking: “abstain” 2, “aye” 2; organ donation: “aye” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 766 vote(s): with their party's majority 757, against it 9.
+With us or against us, on the 39 recorded vote(s) with a verdict: with us 30, against us 9 (39 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

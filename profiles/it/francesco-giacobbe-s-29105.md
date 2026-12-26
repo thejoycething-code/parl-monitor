@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1018): “no” 734, “mission” 155, “aye” 100, “present” 20, “secret” 6, “abstain” 3.
 By area (every vote): assisted dying: “no” 656, “present” 18, “aye” 12, “secret” 5, “mission” 1; sex-based rights: “aye” 77, “mission” 52, “no” 41, “abstain” 2, “present” 1, “secret” 1; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 10; religious freedom: “mission” 8, “aye” 3, “present” 1; marriage and family: “no” 34, “mission” 19, “aye” 6; surrogacy and embryology: “mission” 24; prostitution and trafficking: “no” 3, “aye” 2, “abstain” 1; organ donation: “mission” 18.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 834 vote(s): with their party's majority 833, against it 1.
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 10, against us 44 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,9 +60,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 536 of 782 recorded vote(s) (191 excused or on leave, 55 present, not voting), 2025-12-17 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 530 of 776 recorded vote(s) (191 excused or on leave, 55 present, not voting), 2025-12-23 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

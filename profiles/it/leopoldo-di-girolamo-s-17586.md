@@ -24,12 +24,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (234): “aye” 149, “no” 41, “abstain” 35, “secret” 5, “present” 4.
 By area (every vote): abortion: “aye” 149, “no” 41, “abstain” 35, “secret” 5, “present” 4; assisted dying: “aye” 149, “no” 41, “abstain” 35, “secret” 5, “present” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 186, against it 4.
+With us or against us, on the 51 recorded vote(s) with a verdict: with us 16, against us 35 (51 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 26 Mar 2009 | no | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27154.htm) · bill's areas | abortion, assisted dying |
+| 26 Mar 2009 | no | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27154.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | abortion, assisted dying |
 | 26 Mar 2009 | aye | PD (at the vote) | [Emm. 4.34 e 4.35, Massidda; Perduca e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27154.htm) · bill's areas | abortion, assisted dying |
 | 26 Mar 2009 | no | PD (at the vote) | [Emm. 4.17 (testo 2), Fosson e Cintola; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei tratt…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27154.htm) · bill's areas | abortion, assisted dying |
 | 26 Mar 2009 | aye | PD (at the vote) | [Emm. 4.23 e 4.24, Casson e altri; Poretti e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipa…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27154.htm) · bill's areas | abortion, assisted dying |

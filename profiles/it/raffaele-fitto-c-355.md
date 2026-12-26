@@ -24,7 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (716)
 
 Recorded positions (716): “mission” 409, “absent” 198, “secret” 53, “no” 49, “aye” 7.
-By area (every vote): abortion: “mission” 20; assisted dying: “mission” 147, “secret” 52, “absent” 24, “no” 13, “aye” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 163, “mission” 89, “no” 36, “aye” 6; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 16; religious freedom: “mission” 11, “absent” 8; marriage and family: “mission” 26; surrogacy and embryology: “mission” 43; prostitution and trafficking: “mission” 56, “secret” 1; organ donation: “absent” 3.
+By area (every vote): abortion: “mission” 20; assisted dying: “mission” 147, “secret” 52, “absent” 24, “no” 13, “aye” 1; gender medicine and children: “mission” 1; sex-based rights: “absent” 163, “mission” 89, “no” 36, “aye” 6; parental rights and education: “mission” 23; free speech and civil liberties: “mission” 16, “absent” 2; religious freedom: “mission” 11, “absent” 9; marriage and family: “mission” 26, “absent” 1; surrogacy and embryology: “mission” 43; prostitution and trafficking: “mission” 56, “secret” 1; organ donation: “absent” 3, “mission” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 56 vote(s): with their party's majority 55, against it 1.
 
 The latest 20:

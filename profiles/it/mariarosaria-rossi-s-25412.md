@@ -15,11 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 19 March 2013 to 14 July 2016 (the Senate's group spells)
-- FI-PdL XVII: 15 July 2016 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 27 March 2018 to 25 January 2021 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 25 January 2021 (the Senate's group spells)
-- Eu-MAIE-CD: 26 January 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 19 March 2014, last 28 June 2016); FI-PdL XVII (first 21 December 2017, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 20 January 2021); FI-BP (first 29 April 2019, last 9 September 2020); Misto (first 30 March 2021, last 13 September 2022).
 
@@ -28,7 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (236): “present” 94, “aye” 88, “abstain” 43, “no” 10, “secret” 1.
 By area (every vote): sex-based rights: “present” 94, “aye” 60, “abstain” 43, “no” 9, “secret” 1; parental rights and education: “aye” 4, “no” 1; religious freedom: “aye” 62, “abstain” 41, “present” 27, “no” 1; marriage and family: “aye” 51, “abstain” 41, “present” 27, “no” 1; organ donation: “aye” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 96 vote(s): with their party's majority 96, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,9 +38,9 @@ The latest 20:
 | 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 6; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 5; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
 | 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 4; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
-| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 3; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 2; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
+| 9 Sep 2020 | aye | FI-BP (at the vote) | [Articolo 1; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull'assistenza spirituale alle…](https://www.senato.it/leg/18/BGT/Schede/Ddliter/48794.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom |
 | 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 275 (testo 2), Sbrollini e altri | parental rights and education, tier 2 |
 | 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 267, Pittoni e altri | parental rights and education, tier 2 |
 | 21 Jul 2020 | aye | FI-BP (at the vote) | Mozioni sulle scuole paritarie. Mozione n. 259, Iannone e altri | parental rights and education, tier 2 |

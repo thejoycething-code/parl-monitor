@@ -26,12 +26,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (865): “mission” 489, “aye” 214, “present” 103, “no” 59.
 By area (every vote): assisted dying: “mission” 437, “aye” 183, “present” 71, “no” 5; sex-based rights: “mission” 36, “no” 27, “aye” 14; parental rights and education: “aye” 3, “present” 3, “no” 2; free speech and civil liberties: “mission” 10; religious freedom: “mission” 4; marriage and family: “present” 28, “no” 22, “aye” 7, “mission” 2; prostitution and trafficking: “no” 3, “aye” 1; organ donation: “aye” 6, “present” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 273 vote(s): with their party's majority 270, against it 3.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 14, against us 11 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2017 | no | NCD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
+| 14 Dec 2017 | no | NCD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | mission | NCD (at the vote) | [Em. 1.1364, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | mission | NCD (at the vote) | [Em. 1.1363, Romano e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sani…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | mission | NCD (at the vote) | [Em. 1.1362, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

@@ -27,14 +27,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (5 May 2008 to 14 Ma
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: PD (first 27 June 2018, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (2077)
+## Votes on our ground (2142)
 
-Recorded positions (2077): “no” 648, “aye” 643, “absent” 395, “secret” 162, “mission” 148, “abstain” 81.
-By area (every vote): abortion: “aye” 13, “absent” 3, “abstain” 3, “mission” 3, “no” 1; assisted dying: “no” 180, “secret” 151, “aye” 118, “absent” 91, “abstain” 18, “mission” 2; gender medicine and children: “absent” 1; sex-based rights: “no” 354, “aye” 276, “absent” 93, “abstain” 32, “mission” 24, “secret” 7; parental rights and education: “aye” 52, “mission” 48, “absent” 15, “abstain” 3, “no” 3, “secret” 2; free speech and civil liberties: “absent” 31, “aye” 22, “no” 8, “abstain” 3, “mission” 2; religious freedom: “absent” 49, “aye” 42, “mission” 37, “abstain” 6, “no” 2; marriage and family: “absent” 85, “no” 83, “aye” 58, “abstain” 7, “mission” 2; surrogacy and embryology: “aye” 43, “absent” 12, “no” 8, “abstain” 4, “mission” 2; prostitution and trafficking: “aye” 49, “absent” 22, “no” 10, “abstain” 7, “mission” 6, “secret” 2; organ donation: “mission” 23, “aye” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1291 vote(s): with their party's majority 1289, against it 2.
-With us or against us, on the 82 recorded vote(s) with a verdict: with us 18, against us 64 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (2142): “no” 675, “aye” 655, “absent” 407, “secret” 162, “mission” 155, “abstain” 88.
+By area (every vote): abortion: “aye” 13, “no” 4, “absent” 3, “abstain” 3, “mission” 3; assisted dying: “no” 181, “secret” 151, “aye” 119, “absent” 93, “abstain” 18, “mission” 2; gender medicine and children: “absent” 1; sex-based rights: “no” 355, “aye” 276, “absent” 93, “abstain” 32, “mission” 24, “secret” 7; parental rights and education: “aye” 52, “mission” 48, “absent” 16, “no” 7, “abstain” 3, “secret” 2; free speech and civil liberties: “absent” 35, “aye” 25, “no” 12, “abstain” 6, “mission” 2; religious freedom: “absent” 51, “aye” 45, “mission” 38, “abstain” 6, “no” 4; marriage and family: “no” 103, “absent” 91, “aye” 63, “abstain” 11, “mission” 6; surrogacy and embryology: “aye” 43, “no” 17, “absent” 12, “abstain” 4, “mission” 2; prostitution and trafficking: “aye” 50, “absent” 25, “no” 14, “abstain” 9, “mission” 9, “secret” 2; organ donation: “mission” 23, “aye” 3, “secret” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1330 vote(s): with their party's majority 1328, against it 2.
+With us or against us, on the 235 recorded vote(s) with a verdict: with us 88, against us 147 (170 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | sex-based rights, tier 1 |
 | 17 Nov 2026 | absent | PD-IDP (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | absent | PD-IDP (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | PD-IDP (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | absent | PD-IDP (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas | free speech and civil liberties, tier 1 |
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-2057 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+2122 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -73,9 +73,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2059 of 5176 recorded vote(s) (2355 absent, 762 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2024 of 5105 recorded vote(s) (2319 absent, 762 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -124,13 +124,14 @@
  },
  "it-disposizioni-per-l-introduzione-del-congedo-pari-19-s-2121": {
   "changelog": [
-   "2026-12-19 tools/country_briefs.py drafted every cell"
+   "2026-12-19 tools/country_briefs.py drafted every cell",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "c28fe206c62b4d2b5fb866f3f2e0fcb0e0c0f44e46dd5059f2d6dfc623297386",
+  "content": "50451d5c8e3e8071d170d372914e1c7c1c2e7b6207ebf6adf42a2cf0608dc332",
   "generated": "2026-12-19",
   "key": "19/S.2121",
   "ready": false,
-  "sha": "9061dc4a555d785d97c5a6d53718e667f9d777501c1c811b51daa3f680a1eac4",
+  "sha": "7f4ab3e1c8f1700ba2ba0de4b95680a61474843f7a5b223a87f6322aaa751522",
   "title": "Disposizioni per l'introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell'infanzia"
  },
  "it-disposizioni-per-la-promozione-dell-accesso-alle-19-c-3084": {
@@ -294,13 +295,14 @@
    "2026-11-28 tools/country_briefs.py drafted every cell",
    "2026-12-05 tools/country_briefs.py refreshed by the builder",
    "2026-12-15 tools/country_briefs.py refreshed by the builder",
-   "2026-12-19 tools/country_briefs.py refreshed by the builder"
+   "2026-12-19 tools/country_briefs.py refreshed by the builder",
+   "2026-12-26 tools/country_briefs.py refreshed by the builder"
   ],
-  "content": "9880e7b2f1b583d3a553d8fdb9bcf376afcce1c5a28b6f829136aea95aeca566",
+  "content": "8e938c7a63b14c847fea04e0f2b87589ab8cab2971582be8e4d54ecf38d44a7e",
   "generated": "2026-11-28",
   "key": "19/S.2101",
   "ready": false,
-  "sha": "ae3574b27764da380011c0aa921ead18f0d2785045aeba9af0afea126413007e",
+  "sha": "b7147ac255c56962c295f077face47dc91ae4fc17c531cb44d8543e065e6bc49",
   "title": "Modifiche alla legge 19 febbraio 2004, n. 40, in materia di accesso alle tecniche di procreazione medicalmente assistita"
  },
  "it-modifiche-alla-legge-4-maggio-1983-n-184-in-mate-19-c-3003": {

@@ -34,7 +34,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 Recorded positions (443): “aye” 268, “absent” 102, “mission” 42, “abstain” 16, “no” 13, “secret” 2.
 By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “aye” 16, “absent” 2, “abstain” 1, “mission” 1; gender medicine and children: “absent” 1; sex-based rights: “aye” 66, “absent” 65, “abstain” 1, “no” 1; parental rights and education: “mission” 41, “aye” 40, “absent” 16, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 25, “absent” 7, “no” 3; religious freedom: “aye” 26, “absent” 1; marriage and family: “aye” 60, “abstain” 14, “absent” 7, “no” 6; surrogacy and embryology: “aye” 35, “absent” 7, “no” 3; prostitution and trafficking: “aye” 15, “absent” 6, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 281 vote(s): with their party's majority 281, against it 0.
-With us or against us, on the 107 recorded vote(s) with a verdict: with us 34, against us 73 (30 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 112 recorded vote(s) with a verdict: with us 39, against us 73 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4281 of 5176 recorded vote(s) (767 absent, 128 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 4212 of 5105 recorded vote(s) (765 absent, 128 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

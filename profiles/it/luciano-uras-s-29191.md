@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 Recorded positions (877): “no” 675, “aye” 98, “present” 63, “mission” 36, “secret” 3, “abstain” 2.
 By area (every vote): assisted dying: “no” 602, “present” 51, “aye” 9, “secret” 3, “abstain” 1; sex-based rights: “aye” 59, “mission” 36, “no” 22, “abstain” 1, “present” 1; parental rights and education: “aye” 6, “no” 2; free speech and civil liberties: “present” 6, “no” 3, “aye” 1; religious freedom: “present” 4; marriage and family: “no” 43, “aye” 15, “present” 1; prostitution and trafficking: “no” 3, “aye” 1; organ donation: “aye” 7.
+With us or against us, on the 58 recorded vote(s) with a verdict: with us 15, against us 43 (58 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

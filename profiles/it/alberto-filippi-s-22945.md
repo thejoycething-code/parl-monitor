@@ -27,14 +27,15 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (489): “mission” 316, “no” 68, “aye” 61, “abstain” 30, “present” 14.
 By area (every vote): abortion: “mission” 234; assisted dying: “mission” 234, “no” 20, “aye” 2; sex-based rights: “aye” 46, “no” 32, “abstain” 29, “mission” 15, “present” 5; parental rights and education: “no” 4, “aye” 2; free speech and civil liberties: “mission” 15, “aye” 9, “no” 8, “present” 4; marriage and family: “present” 5, “aye” 4, “no” 4, “abstain” 1; surrogacy and embryology: “present” 5, “aye” 2, “abstain” 1; prostitution and trafficking: “mission” 52, “no” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 32 vote(s): with their party's majority 32, against it 0.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 6, against us 18 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2012 | aye | CN-Io Sud-FS (at the vote) | [Em. 1.309, Casson e Vita; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
+| 22 Nov 2012 | aye | CN-Io Sud-FS (at the vote) | [Em. 1.309, Casson e Vita; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 22 Nov 2012 | aye | CN-Io Sud-FS (at the vote) | [Em. 1.800, il Relatore; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
-| 22 Nov 2012 | aye | CN-Io Sud-FS (at the vote) | [Em. 1.800/3, Bruno e Rutelli; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
+| 22 Nov 2012 | aye | CN-Io Sud-FS (at the vote) | [Em. 1.800/3, Bruno e Rutelli; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 13 Nov 2012 | mission | CN-Io Sud-FS (at the vote) | [Em. 1.306, Mura e Mazzatorta; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
 | 13 Nov 2012 | mission | CN-Io Sud-FS (at the vote) | [Em. 1.305, Li Gotti e altri; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
 | 13 Nov 2012 | mission | CN-Io Sud-FS (at the vote) | [Em. 1.1, Li Gotti e altri; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |

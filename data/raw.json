@@ -8575,7 +8575,7 @@
       "sha256": "6b60a0ad76d45710e7b9a5ba32698a21db4f621af8210959f2f8e8f3260e7dc7"
     },
     "2026-12-26": {
-      "bytes": 125457381,
+      "bytes": 133307442,
       "feeds": [
         "hr-agenda",
         "hr-govdocs",
@@ -8585,17 +8585,25 @@
         "hr-rollcalls",
         "hr-transcripts",
         "hu-felicitas",
+        "it-agenda",
+        "it-chamber",
+        "it-courts",
+        "it-govdocs",
+        "it-petitions",
+        "it-regional-agenda",
+        "it-regions",
         "it-rollcalls",
+        "it-secleg",
         "member-intel",
         "member-service",
         "mx-senate",
         "sv-rollcalls"
       ],
-      "files": 808,
-      "parts": 3,
+      "files": 1204,
+      "parts": 4,
       "published_by": "local",
-      "published_utc": "2026-12-26T01:44:06Z",
-      "sha256": "3c72fb587ee76eddf79b4d3638a9b78f7fda2be2c4b68fe9ae034f9ba3a159ba"
+      "published_utc": "2026-12-26T01:47:48Z",
+      "sha256": "9b5d595af74b2a3d70b974bbb616cff087c6500301ffee88ed70ebbd6773d250"
     },
     "captions": {
       "bytes": 2236753,

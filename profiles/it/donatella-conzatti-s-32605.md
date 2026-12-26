@@ -16,8 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - FI-BP-PPE: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- IV-PSI: 18 September 2019 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 13 August 2019); FI-BP (first 29 April 2019, last 17 July 2019); IV-PSI (first 13 May 2020, last 27 October 2021).
 
 ## Votes on our ground (152)
@@ -25,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (152): “aye” 91, “abstain” 41, “mission” 11, “no” 8, “secret” 1.
 By area (every vote): sex-based rights: “aye” 89, “abstain” 41, “no” 6, “secret” 1; parental rights and education: “aye” 2, “no” 2; religious freedom: “aye” 77, “abstain” 40, “no” 1; marriage and family: “aye” 77, “abstain” 40, “no” 1; organ donation: “mission” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 98 vote(s): with their party's majority 96, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

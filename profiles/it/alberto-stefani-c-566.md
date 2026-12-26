@@ -19,22 +19,23 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-11-10; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 19 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 4 December 2025).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 4 December 2025).
 
-## Votes on our ground (895)
+## Votes on our ground (960)
 
-Recorded positions (895): “aye” 259, “absent” 246, “no” 225, “mission” 155, “secret” 6, “abstain” 4.
-By area (every vote): abortion: “absent” 5, “no” 4, “aye” 3, “mission” 2; assisted dying: “aye” 70, “no” 39, “absent” 24, “mission” 8, “abstain” 1, “secret” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 175, “aye” 125, “no” 104, “mission” 46, “secret” 5, “abstain” 2; parental rights and education: “mission” 58, “no” 18, “absent” 7, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 7, “absent” 5, “aye” 4, “mission” 1; religious freedom: “aye” 11, “absent” 3, “mission” 1; marriage and family: “mission” 46, “aye” 38, “no” 34, “absent” 11, “abstain” 1; surrogacy and embryology: “no” 24, “absent” 18, “aye” 2; prostitution and trafficking: “absent” 7, “mission” 7, “aye” 6, “no” 4, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 484 vote(s): with their party's majority 483, against it 1.
-With us or against us, on the 45 recorded vote(s) with a verdict: with us 39, against us 6 (3 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (960): “aye” 281, “no” 262, “absent” 250, “mission” 155, “abstain” 6, “secret” 6.
+By area (every vote): abortion: “absent” 5, “no” 5, “aye” 3, “mission” 2; assisted dying: “aye” 72, “no” 40, “absent” 25, “mission” 8, “abstain” 1, “secret” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 175, “aye” 125, “no” 104, “mission” 46, “secret” 5, “abstain” 2; parental rights and education: “mission” 58, “no” 18, “absent” 8, “aye” 5, “abstain” 1; free speech and civil liberties: “no” 14, “aye” 7, “absent” 6, “mission” 1; religious freedom: “aye” 13, “no” 4, “absent” 3, “abstain” 1, “mission” 1; marriage and family: “no” 55, “aye” 46, “mission” 46, “absent” 13, “abstain” 3; surrogacy and embryology: “no” 24, “absent” 18, “aye” 4; prostitution and trafficking: “aye” 14, “no” 8, “absent” 7, “mission” 7, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 543 vote(s): with their party's majority 542, against it 1.
+With us or against us, on the 87 recorded vote(s) with a verdict: with us 61, against us 26 (45 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/6 - Votazione Ordine del giorno 9/2423-A E ABB/6; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 | 2 Dec 2025 | mission | LEGA (at the vote) | [ODG 9/2423-A E ABB/5 - Votazione Ordine del giorno 9/2423-A E ABB/5; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas | parental rights and education, tier 1 |
 
-875 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+940 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

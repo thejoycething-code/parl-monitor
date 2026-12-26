@@ -2,7 +2,7 @@
 
 Italy, Camera dei deputati. From the parliamentary monitor's store; positions are as the record gives them, marked with us or against us only where a vote has a verdict. Index: [Italy members](index.md).
 
-- **Party:** MISTO; latest seen in the member list
+- **Party:** M5S; latest seen in the member list
 - **Source id:** `C:1265`
 
 ## Length of service
@@ -15,40 +15,41 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 4 November 2020); MISTO (first 14 April 2021, last 20 May 2021).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 9 December 2020); MISTO (first 12 January 2021, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “no” 257, “mission” 134, “aye” 95, “absent” 32, “secret” 6.
-By area (every vote): assisted dying: “mission” 126; sex-based rights: “no” 218, “aye” 76, “absent” 27, “secret” 6; religious freedom: “mission” 8; marriage and family: “no” 39, “aye” 14, “absent” 5; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 321 vote(s): with their party's majority 321, against it 0.
+Recorded positions (589): “no” 302, “mission” 136, “aye” 108, “absent” 37, “secret” 6.
+By area (every vote): abortion: “no” 1; assisted dying: “mission” 126, “aye” 2, “absent” 1, “no” 1; sex-based rights: “no” 218, “aye” 76, “absent” 27, “secret” 6; parental rights and education: “no” 5; free speech and civil liberties: “no” 8, “aye” 3; religious freedom: “mission” 8, “no” 5, “absent” 1, “aye” 1; marriage and family: “no” 64, “aye” 19, “absent” 6, “mission” 2; surrogacy and embryology: “no” 2; prostitution and trafficking: “aye” 9, “no” 6, “absent” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 367 vote(s): with their party's majority 367, against it 0.
+With us or against us, on the 32 recorded vote(s) with a verdict: with us 9, against us 23 (32 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [pdl 2805 - voto finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 27 Apr 2022 | aye | MISTO (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.122, 9.126, 9.141; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.104; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.22; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.120; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.109; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.18; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
-| 10 Mar 2022 | mission | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [pdl 2805 - voto finale; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 7; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 6; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 5; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 4; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 27 Apr 2022 | aye | M5S (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.122, 9.126, 9.141; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.104; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.22; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.120; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.109; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.18; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | mission | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

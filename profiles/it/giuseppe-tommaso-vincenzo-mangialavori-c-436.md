@@ -22,7 +22,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (443): “mission” 322, “absent” 66, “no” 40, “aye” 15.
 By area (every vote): abortion: “mission” 13, “absent” 3; assisted dying: “absent” 11, “mission” 7, “no” 2; gender medicine and children: “mission” 1; sex-based rights: “mission” 85, “no” 29, “aye” 14, “absent” 5; parental rights and education: “mission” 70, “absent” 20, “no” 10; free speech and civil liberties: “absent” 22, “mission” 12, “no” 1; religious freedom: “mission” 27; marriage and family: “mission” 74, “absent” 7, “no” 5, “aye” 1; surrogacy and embryology: “mission” 43, “absent” 1, “no” 1; prostitution and trafficking: “mission” 16, “absent” 5, “no” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 55 vote(s): with their party's majority 55, against it 0.
-With us or against us, on the 7 recorded vote(s) with a verdict: with us 7, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,9 +53,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 690 of 5176 recorded vote(s) (2592 absent, 1894 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 690 of 5105 recorded vote(s) (2521 absent, 1894 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

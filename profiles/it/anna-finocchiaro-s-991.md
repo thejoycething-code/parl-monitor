@@ -25,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1365): “no” 578, “mission” 410, “aye” 231, “present” 88, “abstain” 48, “secret” 10.
 By area (every vote): abortion: “aye” 90, “present” 62, “abstain” 41, “no” 33, “secret” 8; assisted dying: “mission” 367, “no” 359, “aye” 110, “present” 63, “abstain” 43, “secret” 10; sex-based rights: “no” 149, “mission” 43, “aye” 23, “present” 12; parental rights and education: “aye” 6, “abstain” 2, “present” 2, “no” 1; free speech and civil liberties: “no” 26, “aye” 14, “present” 5; religious freedom: “present” 4; marriage and family: “no” 39, “aye” 25, “present” 3, “abstain” 2; surrogacy and embryology: “aye” 8, “present” 1; prostitution and trafficking: “aye” 48, “no” 4, “abstain” 3, “present” 1; organ donation: “aye” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 809 vote(s): with their party's majority 805, against it 4.
+With us or against us, on the 125 recorded vote(s) with a verdict: with us 42, against us 83 (125 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -15,10 +15,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- M5S: 19 March 2013 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 21 June 2022 (the Senate's group spells)
 - Misto: 22 June 2022 to 28 June 2022 (the Senate's group spells)
-- Ipf-CD: 29 June 2022 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 19 June 2013, last 21 June 2022); Misto (first 22 June 2022, last 22 June 2022).
 
 ## Votes on our ground (922)
@@ -26,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (922): “no” 725, “aye” 104, “present” 52, “mission” 30, “abstain” 6, “secret” 5.
 By area (every vote): assisted dying: “no” 591, “present” 23, “aye” 8, “secret” 4, “abstain” 1; sex-based rights: “no” 119, “aye” 62, “mission” 8, “abstain” 4, “present” 1, “secret” 1; parental rights and education: “aye” 7, “no” 5, “present” 1; free speech and civil liberties: “mission” 10; religious freedom: “no” 97, “aye” 21, “mission” 12, “present” 1; marriage and family: “no” 107, “aye” 30, “present” 28, “abstain” 1; organ donation: “aye” 18.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 829 vote(s): with their party's majority 829, against it 0.
+With us or against us, on the 41 recorded vote(s) with a verdict: with us 15, against us 26 (41 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

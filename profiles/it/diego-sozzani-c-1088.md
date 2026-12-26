@@ -11,17 +11,20 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FI (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: FI (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “absent” 321, “aye” 161, “no” 26, “secret” 11, “abstain” 5.
-By area (every vote): assisted dying: “absent” 94, “aye” 17, “secret” 11, “no” 4; sex-based rights: “absent” 221, “aye” 80, “no” 22, “abstain” 4; religious freedom: “aye” 8; marriage and family: “aye” 51, “absent” 6, “abstain” 1; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 148 vote(s): with their party's majority 145, against it 3.
+Recorded positions (589): “absent” 334, “aye” 189, “no” 44, “abstain” 11, “secret” 11.
+By area (every vote): abortion: “absent” 1; assisted dying: “absent” 94, “aye” 20, “secret” 11, “no” 5; sex-based rights: “absent” 221, “aye” 80, “no” 22, “abstain” 4; parental rights and education: “absent” 2, “aye” 2, “no” 1; free speech and civil liberties: “absent” 4, “no” 3, “abstain” 2, “aye” 2; religious freedom: “aye” 13, “abstain” 2; marriage and family: “aye” 60, “absent” 15, “no” 11, “abstain” 5; surrogacy and embryology: “absent” 2; prostitution and trafficking: “aye” 14, “no” 2, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 194 vote(s): with their party's majority 191, against it 3.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 21, against us 5 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +51,7 @@ The latest 20:
 | 10 Mar 2022 | absent | FI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | FI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

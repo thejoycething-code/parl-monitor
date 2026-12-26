@@ -16,10 +16,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - PD-IDP: 27 March 2018 to 25 February 2020 (the Senate's group spells)
-- PD: 27 March 2018 to 25 February 2020 (the Senate's group spells)
 - Misto: 26 February 2020 to 18 January 2021 (the Senate's group spells)
 - PD-IDP: 19 January 2021 to 12 October 2022 (the Senate's group spells)
-- PD: 19 January 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PD-IDP (first 26 March 2019, last 13 September 2022); PD (first 29 April 2019, last 27 October 2021); Misto (first 7 July 2020, last 13 January 2021).
 
 ## Votes on our ground (37)

@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - LSP-PSd'Az: 19 June 2019 to 12 October 2022 (the Senate's group spells)
-- L-SP-PSd'Az: 19 June 2019 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 26 June 2019, last 13 September 2022); L-SP-PSd'Az (first 17 July 2019, last 27 October 2021).
 
 ## Votes on our ground (143)
@@ -24,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (143): “no” 98, “aye” 37, “mission” 6, “abstain” 1, “present” 1.
 By area (every vote): sex-based rights: “no” 97, “aye” 33, “mission” 6, “abstain” 1, “present” 1; parental rights and education: “aye” 4, “no” 1; religious freedom: “no” 97, “aye” 22; marriage and family: “no” 97, “aye” 22.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 131 vote(s): with their party's majority 131, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (404)
 
 Recorded positions (404): “absent” 202, “no” 99, “aye” 71, “abstain” 32.
-By area (every vote): assisted dying: “absent” 126, “aye” 29, “no” 27, “abstain” 8; sex-based rights: “no” 67, “aye” 37, “absent” 12; free speech and civil liberties: “absent” 25; religious freedom: “aye” 5, “no” 1; marriage and family: “abstain” 24, “absent” 22, “no” 4; surrogacy and embryology: “absent” 17.
+By area (every vote): abortion: “aye” 1, “no” 1; assisted dying: “absent” 126, “aye” 29, “no” 27, “abstain” 8; sex-based rights: “no” 67, “aye” 37, “absent” 12, “abstain” 1; free speech and civil liberties: “absent” 25, “abstain” 1; religious freedom: “aye” 5, “no” 1; marriage and family: “absent” 27, “abstain” 24, “no” 4; surrogacy and embryology: “absent” 17, “abstain” 6, “no” 1; prostitution and trafficking: “abstain” 1.
+With us or against us, on the 33 recorded vote(s) with a verdict: with us 21, against us 12 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -29,7 +30,7 @@ The latest 20:
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - art. agg. 5.01; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - mantenimento art. 5; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - articolo 4; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
-| 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 4.44; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
+| 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 4.44; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying, marriage and family, tier 1 |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 4.61; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 4.60 rif.; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 4.34; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
@@ -42,7 +43,7 @@ The latest 20:
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - art. agg. 3.05; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - art. agg. 3.03; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
 | 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - articolo 3; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
-| 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 3.172, 3.182; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying |
+| 20 Apr 2017 | absent | not known (as listed, not at the vote) | [T.U. Pdl 1142-A - em. 3.172, 3.182; on: Norme in materia di consenso informato e di disposizioni anticipate di trattamento](https://www.camera.it/leg17/126?leg=17&idDocumento=1142) · bill's areas | assisted dying, marriage and family, tier 1 |
 
 384 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (183)
 
 Recorded positions (183): “no” 120, “absent” 44, “aye” 19.
-By area (every vote): sex-based rights: “no” 120, “absent” 36, “aye” 19; religious freedom: “absent” 8.
+By area (every vote): sex-based rights: “no” 120, “absent” 36, “aye” 19; free speech and civil liberties: “absent” 2; religious freedom: “absent” 9; marriage and family: “absent” 1.
 
 The latest 20:
 

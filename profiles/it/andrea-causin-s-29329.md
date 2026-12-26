@@ -16,8 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - FI-BP-PPE: 27 March 2018 to 25 January 2021 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 25 January 2021 (the Senate's group spells)
-- Eu-MAIE-CD: 26 January 2021 to 29 March 2021 (the Senate's group spells)
 - Misto: 30 March 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: FI-BP-PPE (first 20 November 2018, last 20 January 2021); FI-BP (first 29 April 2019, last 25 November 2020); Misto (first 30 March 2021, last 3 August 2022).
 

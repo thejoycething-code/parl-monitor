@@ -11,17 +11,19 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “aye” 234, “mission” 167, “absent” 55, “no” 49, “secret” 17, “abstain” 2.
-By area (every vote): assisted dying: “aye” 61, “no” 30, “absent” 23, “secret” 11, “abstain” 1; sex-based rights: “aye” 173, “mission” 104, “absent” 24, “no” 19, “secret” 6, “abstain” 1; religious freedom: “absent” 8; marriage and family: “mission” 58; prostitution and trafficking: “mission” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 170 vote(s): with their party's majority 169, against it 1.
+Recorded positions (589): “aye” 241, “mission” 199, “no” 69, “absent” 59, “secret” 17, “abstain” 4.
+By area (every vote): abortion: “mission” 1; assisted dying: “aye” 63, “no” 31, “absent” 23, “secret” 11, “abstain” 1, “mission” 1; sex-based rights: “aye” 173, “mission” 104, “absent” 24, “no” 19, “secret” 6, “abstain” 1; parental rights and education: “mission” 3, “aye” 2; free speech and civil liberties: “mission” 5, “no” 4, “absent” 1, “aye” 1; religious freedom: “absent” 10, “mission” 4, “abstain” 1; marriage and family: “mission” 71, “no” 14, “aye” 3, “abstain” 2, “absent” 1; surrogacy and embryology: “aye” 2; prostitution and trafficking: “mission” 14, “aye” 2, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 197 vote(s): with their party's majority 196, against it 1.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 11, against us 4 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +50,7 @@ The latest 20:
 | 10 Mar 2022 | no | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | aye | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -27,9 +27,9 @@ Group spells, as the source dates them: MARGHERITA, DL-L'ULIVO (4 June 2001 to 1
 ## Votes on our ground (940)
 
 Recorded positions (940): “absent” 373, “mission” 289, “no” 106, “aye” 97, “secret” 67, “abstain” 8.
-By area (every vote): abortion: “absent” 14, “mission” 6; assisted dying: “absent” 162, “no” 72, “secret” 66, “aye” 50, “mission” 11, “abstain” 2; gender medicine and children: “absent” 1; sex-based rights: “mission” 211, “absent” 92, “no” 13, “aye” 8, “abstain” 1; parental rights and education: “absent” 32, “mission” 8, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 10, “mission” 5, “aye” 1; religious freedom: “mission” 9, “aye” 8, “absent” 2, “abstain” 1, “no” 1; marriage and family: “absent” 18, “no” 18, “aye” 14, “mission” 11, “abstain” 3; surrogacy and embryology: “mission” 41, “absent” 9; prostitution and trafficking: “absent” 32, “aye” 16, “mission” 4, “abstain” 2, “no” 2, “secret” 1; organ donation: “absent” 3.
+By area (every vote): abortion: “absent” 14, “mission” 6; assisted dying: “absent” 162, “no” 72, “secret” 66, “aye” 50, “mission” 11, “abstain” 2; gender medicine and children: “absent” 1; sex-based rights: “mission” 211, “absent” 92, “no” 13, “aye” 8, “abstain” 1; parental rights and education: “absent” 32, “mission” 8, “aye” 2, “abstain” 1; free speech and civil liberties: “absent” 10, “mission” 7, “aye” 1; religious freedom: “mission” 10, “aye” 8, “absent” 2, “abstain” 1, “no” 1; marriage and family: “absent” 18, “no” 18, “aye” 14, “mission” 12, “abstain” 3; surrogacy and embryology: “mission” 41, “absent” 9; prostitution and trafficking: “absent” 32, “aye” 16, “mission” 4, “abstain” 2, “no” 2, “secret” 1; organ donation: “absent” 4.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 202 vote(s): with their party's majority 201, against it 1.
-With us or against us, on the 3 recorded vote(s) with a verdict: with us 1, against us 2 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 8, against us 9 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

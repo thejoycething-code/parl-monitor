@@ -21,20 +21,21 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 201
 - marriage and family (Camera): **--** (against us, strongly): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 13 years ago; thin (only 1 evidence item on record)).
 - parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- From the sheets (data/5ca/it-5ca-*.csv): 2 of these 8 rest on speech readings.
+- From the sheets (data/5ca/it-5ca-*.csv): 2 of these 9 rest on speech readings.
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 3 July 2024).
+- Recorded at votes in the store: PD (first 27 June 2018, last 20 May 2021); PD-IDP (first 10 November 2022, last 3 July 2024).
 
-## Votes on our ground (1471)
+## Votes on our ground (1536)
 
-Recorded positions (1471): “no” 674, “aye” 464, “absent” 266, “abstain” 47, “secret” 20.
-By area (every vote): abortion: “aye” 8, “absent” 2; assisted dying: “no” 204, “aye” 58, “absent” 47, “secret” 12; sex-based rights: “no” 279, “aye” 238, “absent” 138, “abstain” 37, “secret” 8; parental rights and education: “aye” 31, “absent” 2, “abstain” 1, “no” 1; free speech and civil liberties: “no” 18, “aye” 9, “absent” 3; religious freedom: “aye” 38, “absent” 34, “no” 26, “abstain” 2; marriage and family: “no” 94, “aye” 43, “absent” 26, “abstain” 7; surrogacy and embryology: “aye” 45, “no” 18, “absent” 3, “abstain” 1; prostitution and trafficking: “no” 22, “absent” 8, “aye” 6, “abstain” 1; organ donation: “no” 12, “aye” 6, “absent” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1100 vote(s): with their party's majority 1096, against it 4.
-With us or against us, on the 54 recorded vote(s) with a verdict: with us 2, against us 52 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1536): “no” 701, “aye” 479, “absent” 281, “abstain” 55, “secret” 20.
+By area (every vote): abortion: “aye” 8, “no” 3, “absent” 2; assisted dying: “no” 206, “aye” 59, “absent” 48, “secret” 12; sex-based rights: “no” 280, “aye” 238, “absent” 138, “abstain” 37, “secret” 8; parental rights and education: “aye” 31, “no” 5, “absent” 3, “abstain” 1; free speech and civil liberties: “no” 23, “aye” 14, “absent” 4, “abstain” 3; religious freedom: “aye” 43, “absent” 35, “no” 28, “abstain” 2; marriage and family: “no” 114, “aye” 49, “absent” 35, “abstain” 11; surrogacy and embryology: “aye” 45, “no” 27, “absent” 3, “abstain” 1; prostitution and trafficking: “no” 27, “absent” 13, “aye” 6, “abstain” 4; organ donation: “no” 12, “aye” 6, “absent” 5.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1142 vote(s): with their party's majority 1135, against it 7.
+With us or against us, on the 228 recorded vote(s) with a verdict: with us 64, against us 164 (178 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +62,7 @@ The latest 20:
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1294 E ABB/17 ROGGIANI SILVIA (PD-IDP) - Votazione Ordine del giorno 9/1294 E ABB/17 DDL n. 1294; on: Disposizioni p…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 | 26 Oct 2023 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/129 E ABB/15, nel testo riformulato, GHIRRA FRANCESCA (AVS) - Votazione Ordine del giorno 9/129 E ABB/15, DDL n. 129…](https://www.camera.it/leg19/126?leg=19&idDocumento=1294) · bill's areas | sex-based rights |
 
-1451 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1516 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

@@ -18,7 +18,7 @@ Group spells, as the source dates them: MISTO (18 October 2022 to 27 October 202
 - assisted dying (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 18 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-10-21; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-04-29; weak (automatic verdict, not signed off)).
 - sex-based rights (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2025-11-25; weak (automatic verdict, not signed off)).
@@ -34,7 +34,7 @@ Group spells, as the source dates them: MISTO (18 October 2022 to 27 October 202
 Recorded positions (443): “no” 194, “absent” 110, “aye” 73, “mission” 65, “abstain” 1.
 By area (every vote): abortion: “absent” 7, “no” 6, “aye” 3; assisted dying: “no” 17, “absent” 2, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “absent” 72, “no” 35, “aye” 25, “mission” 1; parental rights and education: “mission” 47, “no” 39, “absent” 12, “abstain” 1, “aye” 1; free speech and civil liberties: “absent” 15, “no” 13, “aye” 4, “mission” 3; religious freedom: “aye” 21, “mission” 4, “no” 2; marriage and family: “no” 54, “aye” 12, “absent” 10, “mission” 10, “abstain” 1; surrogacy and embryology: “no” 38, “aye” 6, “absent” 1; prostitution and trafficking: “no” 9, “aye” 5, “absent” 4, “mission” 4, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 262 vote(s): with their party's majority 262, against it 0.
-With us or against us, on the 97 recorded vote(s) with a verdict: with us 85, against us 12 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 99 recorded vote(s) with a verdict: with us 80, against us 19 (22 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2122 of 5176 recorded vote(s) (1858 absent, 1196 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2080 of 5105 recorded vote(s) (1829 absent, 1196 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -27,14 +27,14 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 28 April 2008); P
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 20 December 2024).
+- Recorded at votes in the store: PD (first 27 June 2018, last 20 May 2021); PD-IDP (first 10 November 2022, last 20 December 2024).
 
-## Votes on our ground (1837)
+## Votes on our ground (1902)
 
-Recorded positions (1837): “mission” 958, “absent” 441, “aye” 222, “secret” 117, “no” 59, “abstain” 40.
-By area (every vote): abortion: “absent” 11, “aye” 6, “mission” 3; assisted dying: “mission” 316, “secret” 111, “aye” 62, “absent” 48, “abstain” 13, “no” 3; gender medicine and children: “absent” 1; sex-based rights: “mission” 333, “absent” 277, “aye” 60, “no” 45, “abstain” 18, “secret” 4; parental rights and education: “mission” 23, “absent” 13, “aye” 6, “abstain” 3; free speech and civil liberties: “mission” 25, “aye” 8, “absent” 4, “no” 3, “abstain” 1; religious freedom: “mission” 99, “aye” 10, “no” 1; marriage and family: “mission” 90, “absent” 68, “aye” 10, “abstain” 4, “no” 2; surrogacy and embryology: “aye” 36, “mission” 24, “absent” 5, “no” 3; prostitution and trafficking: “absent” 28, “aye” 26, “mission” 23, “abstain” 3, “no” 3, “secret” 2; organ donation: “mission” 23, “aye” 2, “absent” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 279 vote(s): with their party's majority 279, against it 0.
-With us or against us, on the 48 recorded vote(s) with a verdict: with us 6, against us 42 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1902): “mission” 982, “absent” 459, “aye” 231, “secret” 117, “no” 70, “abstain” 43.
+By area (every vote): abortion: “absent” 11, “aye” 6, “mission” 6; assisted dying: “mission” 318, “secret” 111, “aye” 62, “absent” 49, “abstain” 13, “no” 4; gender medicine and children: “absent” 1; sex-based rights: “mission” 334, “absent” 277, “aye” 60, “no” 45, “abstain” 18, “secret” 4; parental rights and education: “mission” 25, “absent” 13, “aye” 7, “abstain” 3, “no” 2; free speech and civil liberties: “mission” 29, “aye” 12, “absent” 6, “no” 5, “abstain” 3; religious freedom: “mission” 100, “aye” 10, “absent” 5, “no” 3; marriage and family: “mission” 114, “absent” 73, “aye” 13, “no” 8, “abstain” 5; surrogacy and embryology: “aye” 36, “mission” 31, “absent” 5, “no” 5; prostitution and trafficking: “absent” 34, “aye” 27, “mission” 24, “no” 6, “abstain” 5, “secret” 2; organ donation: “mission” 23, “aye” 2, “absent” 1, “secret” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 298 vote(s): with their party's majority 298, against it 0.
+With us or against us, on the 81 recorded vote(s) with a verdict: with us 29, against us 52 (34 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 30 Jul 2024 | aye | PD-IDP (at the vote) | [Ordine del giorno n. 9/1930/13 FONTANA ILARIA (M5S) - Votazione Ordine del giorno 9/1930/13 DDL n. 1930; on: Conversione in legge, con modi…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas · their vote meant: yes voted to adopt non-binding motion 9/1930/13 on the decree-law on critical raw materials of strategic interest (read by the free session judge) | assisted dying, tier 1 |
 | 30 Jul 2024 | aye | PD-IDP (at the vote) | [Articolo aggiuntivo 13.03, inammissibile limitatamente alla lettera a), PAVANELLI EMMA (M5S) - Votazione Emendamento 13.03, DDL n. 1930; on…](https://www.camera.it/leg19/126?leg=19&idDocumento=1930) · bill's areas · their vote meant: yes voted to adopt additional article 13.03 to the decree-law on critical raw materials, excluding letter a), which had been ruled inadmissible (read by the free session judge) | assisted dying, tier 1 |
 
-1817 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1882 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

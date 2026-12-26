@@ -11,16 +11,18 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: MISTO (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “no” 172, “absent” 171, “aye” 94, “mission” 58, “secret” 18, “abstain” 11.
-By area (every vote): assisted dying: “absent” 110, “secret” 11, “no” 5; sex-based rights: “no” 167, “aye” 86, “absent” 56, “abstain” 11, “secret” 7; religious freedom: “aye” 8; marriage and family: “mission” 58; prostitution and trafficking: “absent” 5.
+Recorded positions (589): “no” 207, “absent” 174, “aye” 112, “mission” 61, “secret” 18, “abstain” 17.
+By area (every vote): abortion: “no” 1; assisted dying: “absent” 110, “secret” 11, “no” 7, “aye” 2; sex-based rights: “no” 167, “aye” 86, “absent” 56, “abstain” 11, “secret” 7; parental rights and education: “no” 4, “aye” 1; free speech and civil liberties: “aye” 4, “no” 4, “abstain” 2, “mission” 1; religious freedom: “aye” 11, “no” 2, “absent” 1, “abstain” 1; marriage and family: “mission” 59, “no” 21, “aye” 6, “abstain” 3, “absent” 2; surrogacy and embryology: “no” 2; prostitution and trafficking: “absent” 6, “no” 6, “aye” 2, “mission” 2, “abstain” 1.
+With us or against us, on the 29 recorded vote(s) with a verdict: with us 13, against us 16 (29 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | absent | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

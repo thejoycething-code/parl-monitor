@@ -11,8 +11,8 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -27,7 +27,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 Recorded positions (76): “aye” 36, “mission” 27, “no” 12, “abstain” 1.
 By area (every vote): assisted dying: “aye” 1; sex-based rights: “aye” 33, “abstain” 1; parental rights and education: “no” 12, “aye” 2, “mission” 1; surrogacy and embryology: “mission” 24; prostitution and trafficking: “mission” 2.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 48 vote(s): with their party's majority 48, against it 0.
-With us or against us, on the 12 recorded vote(s) with a verdict: with us 12, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 11 recorded vote(s) with a verdict: with us 10, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -42,9 +42,9 @@ The latest 20:
 | 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 1.23 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: rejected that amendment, leaving article 1 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | aye | FI-BP-PPE (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: passed the school informed-consent bill, requiring parental consent for school sex education activities, as a whole at its final Senate vote (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 3.0.1, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (confirmed reading) · their vote meant: rejected that amendment, leaving the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | aye | FI-BP-PPE (at the vote) | [Articolo 3; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: approved article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 3.3, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
-| 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Emm. 3.1 e 3.2; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: rejected those two amendments, leaving article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | aye | FI-BP-PPE (at the vote) | [Articolo 3; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: approved article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 3.3, D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: rejected that amendment, leaving article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
+| 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Emm. 3.1 e 3.2; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected those two amendments, leaving article 3 of the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 2.0.104, Maiorino e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | no | FI-BP-PPE (at the vote) | [Em. 2.0.2 (1a parte) , D'Elia e altri; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas · their vote meant: rejected that amendment, leaving the school informed-consent bill as drafted (read by the free session judge) | parental rights and education |
 | 4 Jun 2026 | mission | FI-BP-PPE (at the vote) | [Votazione questione pregiudiziale; on: Disposizioni in materia di consenso informato in ambito scolastico](https://www.senato.it/leg/19/BGT/Schede/Ddliter/54566.htm) · **watched** · bill's areas | parental rights and education |
@@ -64,9 +64,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 372 of 606 recorded vote(s) (172 excused or on leave, 62 present, not voting), 2025-12-17 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 366 of 600 recorded vote(s) (172 excused or on leave, 62 present, not voting), 2025-12-23 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

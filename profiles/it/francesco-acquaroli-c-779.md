@@ -15,19 +15,26 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 4 August 2020).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 14 October 2020).
 
-## Votes on our ground (169)
+## Votes on our ground (215)
 
-Recorded positions (169): “aye” 91, “absent” 45, “no” 28, “abstain” 5.
-By area (every vote): sex-based rights: “aye” 65, “no” 27, “absent” 14; marriage and family: “absent” 31, “aye” 26, “no” 1; prostitution and trafficking: “abstain” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 118, against it 1.
+Recorded positions (215): “aye” 113, “absent” 57, “no” 32, “abstain” 13.
+By area (every vote): abortion: “aye” 1; sex-based rights: “aye” 65, “no” 27, “absent” 14; parental rights and education: “aye” 2, “absent” 1; free speech and civil liberties: “no” 4, “absent” 2, “abstain” 2, “aye” 2; religious freedom: “aye” 4, “absent” 2; marriage and family: “absent” 38, “aye” 38, “abstain” 2, “no” 1; prostitution and trafficking: “abstain” 9, “aye” 5, “absent” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 145 vote(s): with their party's majority 144, against it 1.
+With us or against us, on the 16 recorded vote(s) with a verdict: with us 15, against us 1 (16 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 14 Oct 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00146, riferita alla Nota di aggiornamento del DEF 2020 (Versione corretta) CRIPPA ANDREA (LEGA), DELRIO GRAZIANO (PD), BO… · bill's areas | marriage and family, tier 1 |
+| 13 Oct 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00136 MOLINARI RICCARDO (LEGA), GELMINI MARIASTELLA (FI), LOLLOBRIGIDA FRANCESCO (FDI) e LUPI MAURIZIO (MISTO) (Doc. XVI,… · bill's areas | marriage and family, tier 1 |
+| 7 Oct 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00134 LOLLOBRIGIDA FRANCESCO (FDI) ed altri (Doc. LXXXVI, n. 3) - Votazione Risoluzione 6\_00134 · bill's areas | religious freedom, marriage and family, tier 1 |
+| 7 Oct 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00132 GIGLIO VIGNA ALESSANDRO (LEGA) ed altri (Doc. LXXXVI, n. 3) - Votazione Risoluzione 6\_00132 · bill's areas | marriage and family, tier 1 |
+| 7 Oct 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00131 (Nuova formulazione) SCERRA FILIPPO (M5S), DE LUCA PIERO (PD) COLANINNO MATTEO (IV), FORNARO FEDERICO (LEU) e ROSSIN… · bill's areas | marriage and family, tier 1 |
 | 4 Aug 2020 | absent | FDI (at the vote) | [Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parit&amp;agrave; di genere nelle…](https://www.camera.it/leg18/126?leg=18&idDocumento=2619) · bill's areas | sex-based rights |
+| 29 Jul 2020 | absent | FDI (at the vote) | Risoluzione n. 6-00120, limitatamente al capoverso secondo della parte dispositiva, MOLINARI RICCARDO (LEGA), GELMINI MARIASTELLA (FI), LOL… · bill's areas | religious freedom, tier 1 |
 | 21 Jul 2020 | no | FDI (at the vote) | [Istituzione di una Commissione parlamentare di inchiesta sulle attivit&amp;agrave; connesse alle comunit&amp;agrave; di tipo familiare che…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas · **against their party's majority** (derived from the roll call) | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Articolo 9 - Votazione Articolo 9 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiesta sulle attività connesse alle co…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Articolo 8 - Votazione Articolo 8 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiesta sulle attività connesse alle co…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
@@ -41,14 +48,8 @@ The latest 20:
 | 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.11 VARCHI MARIA CAROLINA (FDI) - Votazione Emendamento 3.11 PDL n. 2070; on: Istituzione di una Commissione parlamentare di i…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.25 GIANNONE VERONICA (MISTO) - Votazione Emendamento 3.25 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Identici emendamenti 3.24 GIANNONE VERONICA (MISTO) e 3.100 CUNIAL SARA (MISTO) - Votazione Emendamento 3.24 PDL n. 2070; on: Istituzione d…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.23 GIANNONE VERONICA (MISTO) - Votazione Emendamento 3.23 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.10 BELLUCCI MARIA TERESA (FDI) - Votazione Emendamento 3.10 PDL n. 2070; on: Istituzione di una Commissione parlamentare di i…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.9 BELLUCCI MARIA TERESA (FDI) - Votazione Emendamento 3.9 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.8 BIGNAMI GALEAZZO (FDI) - Votazione Emendamento 3.8 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiest…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.22 GIANNONE VERONICA (MISTO) - Votazione Emendamento 3.22 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.6 VARCHI MARIA CAROLINA (FDI) - Votazione Emendamento 3.6 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+195 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

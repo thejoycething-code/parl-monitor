@@ -19,7 +19,7 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 16 May 2007); SIN
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-17; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
-- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 21 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
@@ -33,9 +33,9 @@ Group spells, as the source dates them: L'ULIVO (3 May 2006 to 16 May 2007); SIN
 ## Votes on our ground (1220)
 
 Recorded positions (1220): “aye” 494, “absent” 431, “no” 176, “mission” 69, “abstain” 49, “secret” 1.
-By area (every vote): abortion: “aye” 12, “absent” 4; assisted dying: “absent” 174, “aye” 21, “no” 14, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 181, “absent” 131, “no” 65, “mission” 31, “abstain” 16; parental rights and education: “aye” 59, “absent” 55, “no” 4, “abstain” 2; free speech and civil liberties: “aye” 34, “mission” 11, “absent” 6, “no” 5, “abstain” 4; religious freedom: “aye” 44, “absent” 42, “no” 23, “mission” 6, “abstain” 2, “secret” 1; marriage and family: “aye” 97, “no” 30, “abstain” 22, “absent” 16, “mission” 12; surrogacy and embryology: “aye” 39, “no” 19, “absent” 10, “abstain” 1; prostitution and trafficking: “aye” 25, “mission” 9, “absent” 6, “abstain” 3, “no” 3; organ donation: “no” 14, “aye” 9.
+By area (every vote): abortion: “aye” 13, “absent” 4, “no” 1; assisted dying: “absent” 174, “aye” 21, “no” 14, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 181, “absent” 131, “no” 66, “mission” 31, “abstain” 16; parental rights and education: “aye” 59, “absent” 55, “no” 4, “abstain” 2; free speech and civil liberties: “aye” 34, “mission” 11, “no” 8, “absent” 6, “abstain” 4; religious freedom: “aye” 44, “absent” 42, “no” 24, “mission” 6, “abstain” 2, “secret” 1; marriage and family: “aye” 97, “no” 31, “abstain” 22, “absent” 21, “mission” 12; surrogacy and embryology: “aye” 40, “no” 25, “absent” 10, “abstain” 1; prostitution and trafficking: “aye” 25, “mission” 9, “absent” 6, “no” 4, “abstain” 3; organ donation: “no” 14, “aye” 9.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 526 vote(s): with their party's majority 526, against it 0.
-With us or against us, on the 110 recorded vote(s) with a verdict: with us 23, against us 87 (19 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 206 recorded vote(s) with a verdict: with us 62, against us 144 (115 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -74,9 +74,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3430 of 5176 recorded vote(s) (1746 absent), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 3359 of 5105 recorded vote(s) (1746 absent), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

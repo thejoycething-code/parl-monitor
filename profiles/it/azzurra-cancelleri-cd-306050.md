@@ -12,12 +12,14 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Votes on our ground (934)
 
 Recorded positions (934): “absent” 308, “aye” 252, “no” 167, “mission” 122, “abstain” 73, “secret” 12.
-By area (every vote): assisted dying: “no” 100, “mission” 80, “absent” 74, “aye” 49, “secret” 11, “abstain” 2; sex-based rights: “aye” 143, “absent” 60, “no” 46, “abstain” 42, “mission” 31; parental rights and education: “absent” 17, “abstain” 2, “aye” 1; free speech and civil liberties: “mission” 11, “abstain” 8, “aye” 5, “no” 1; religious freedom: “absent” 52, “aye” 17, “abstain” 11, “no” 10, “secret” 1; marriage and family: “aye” 37, “absent” 35, “no” 10, “abstain” 8; surrogacy and embryology: “absent” 24; prostitution and trafficking: “absent” 23; organ donation: “absent” 23.
+By area (every vote): abortion: “absent” 2; assisted dying: “no” 100, “mission” 80, “absent” 74, “aye” 49, “secret” 11, “abstain” 2; sex-based rights: “aye” 143, “absent” 61, “no” 46, “abstain” 42, “mission” 31; parental rights and education: “absent” 17, “abstain” 2, “aye” 1; free speech and civil liberties: “mission” 11, “abstain” 8, “aye” 5, “no” 3, “absent” 1; religious freedom: “absent” 52, “aye” 17, “abstain” 11, “no” 11, “secret” 1; marriage and family: “aye” 41, “absent” 36, “no” 11, “abstain” 8; surrogacy and embryology: “absent” 31; prostitution and trafficking: “absent” 24; organ donation: “absent” 23.
+With us or against us, on the 57 recorded vote(s) with a verdict: with us 20, against us 37 (57 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

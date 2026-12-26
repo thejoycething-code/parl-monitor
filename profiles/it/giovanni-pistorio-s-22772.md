@@ -22,6 +22,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 Recorded positions (184): “no” 67, “present” 64, “aye” 27, “abstain” 20, “secret” 6.
 By area (every vote): abortion: “present” 53, “no” 37, “secret” 6, “aye” 5, “abstain” 4; assisted dying: “present” 53, “no” 40, “abstain” 10, “aye” 6, “secret” 6; sex-based rights: “no” 27, “aye” 19, “abstain” 10, “present” 7; parental rights and education: “present” 4, “aye” 2; marriage and family: “present” 4, “aye” 2.
+With us or against us, on the 20 recorded vote(s) with a verdict: with us 13, against us 7 (20 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -45,7 +46,7 @@ The latest 20:
 | 10 Oct 2012 | no | Misto (at the vote) | [Em. 2.23, Benedetti Valentini e De Lillo; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di in…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas | sex-based rights |
 | 10 Oct 2012 | no | Misto (at the vote) | [Em. 2.118, Pastore; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di informazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas | sex-based rights |
 | 10 Oct 2012 | aye | Misto (at the vote) | [Em. 2.116, Malan; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di informazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas | sex-based rights |
-| 10 Oct 2012 | aye | Misto (at the vote) | [Em. 2.115, Malan; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di informazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas | sex-based rights |
+| 10 Oct 2012 | aye | Misto (at the vote) | [Em. 2.115, Malan; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di informazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | sex-based rights |
 | 10 Oct 2012 | aye | Misto (at the vote) | [Em. 2.20, Benedetti Valentini e De Lillo; on: Disposizioni per la parità di genere nell'accesso alla comunicazione politica nei mezzi di in…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/29579.htm) · bill's areas | sex-based rights |
 
 164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.

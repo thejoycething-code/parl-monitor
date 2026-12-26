@@ -29,12 +29,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (457): “aye” 235, “present” 163, “no” 45, “mission” 10, “abstain” 4.
 By area (every vote): assisted dying: “aye” 199, “present” 155, “no” 3, “abstain” 1; sex-based rights: “no” 23, “aye” 9, “present” 2; free speech and civil liberties: “mission” 10; religious freedom: “aye” 4; marriage and family: “no” 19, “aye” 16, “abstain” 3, “present” 2; prostitution and trafficking: “present” 4; organ donation: “aye” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 69 vote(s): with their party's majority 56, against it 13.
+With us or against us, on the 36 recorded vote(s) with a verdict: with us 19, against us 17 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2017 | no | Misto (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
+| 14 Dec 2017 | no | Misto (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | aye | Misto (at the vote) | [Em. Tit.100 (1a parte), Centinaio; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamen…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | Misto (at the vote) | [Articolo 8; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fine di…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | aye | Misto (at the vote) | [Emm. 8.1 e 8.2, Sacconi e altri; Centinaio; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

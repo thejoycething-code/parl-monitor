@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - LSP-PSd'Az: 27 March 2018 to 12 October 2020 (the Senate's group spells)
-- L-SP: 27 March 2018 to 12 October 2020 (the Senate's group spells)
 - Misto: 13 October 2020 to 8 December 2020 (the Senate's group spells)
 - FdI: 9 December 2020 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 6 October 2020); L-SP (first 29 April 2019, last 6 August 2020); Misto (first 2 November 2020, last 25 November 2020); FdI (first 9 December 2020, last 13 September 2022).
@@ -26,6 +25,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (148): “no” 94, “aye” 32, “mission” 11, “present” 9, “abstain” 2.
 By area (every vote): sex-based rights: “no” 94, “aye” 32, “present” 9, “abstain” 2; religious freedom: “no” 92, “aye” 20, “present” 7; marriage and family: “no” 92, “aye” 20, “present” 7; organ donation: “mission” 11.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 119 vote(s): with their party's majority 117, against it 2.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

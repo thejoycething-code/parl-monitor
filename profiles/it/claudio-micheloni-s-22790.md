@@ -26,12 +26,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1075): “no” 610, “aye” 328, “present” 101, “mission” 13, “abstain” 12, “secret” 11.
 By area (every vote): abortion: “aye” 178, “no” 26, “present” 14, “abstain” 5, “mission” 5, “secret” 5; assisted dying: “no” 394, “aye” 202, “present” 79, “secret” 11, “abstain” 7, “mission” 5; sex-based rights: “no” 139, “aye” 24, “present” 14; parental rights and education: “aye” 10, “abstain” 2, “no” 1, “present” 1; free speech and civil liberties: “no” 28, “aye” 14, “mission” 3, “present” 1; religious freedom: “aye” 4; marriage and family: “no” 44, “aye” 22, “mission” 5, “abstain” 2, “present” 1; surrogacy and embryology: “aye” 6, “mission” 3; prostitution and trafficking: “aye” 48, “present” 5, “no” 4, “abstain” 3; organ donation: “aye” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 938 vote(s): with their party's majority 915, against it 23.
+With us or against us, on the 134 recorded vote(s) with a verdict: with us 44, against us 90 (134 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 14 Dec 2017 | aye | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
+| 14 Dec 2017 | aye | PD (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1364, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1363, Romano e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sani…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | no | PD (at the vote) | [Em. 1.1362, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

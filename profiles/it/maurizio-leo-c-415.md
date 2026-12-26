@@ -24,8 +24,9 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (776)
 
 Recorded positions (776): “mission” 480, “secret” 129, “absent” 76, “no” 63, “aye” 28.
-By area (every vote): abortion: “mission” 19, “absent” 3, “no” 1; assisted dying: “secret” 128, “mission” 59, “no” 33, “absent” 18, “aye” 6; gender medicine and children: “mission” 1; sex-based rights: “mission” 135, “no” 17, “aye” 9, “absent” 7; parental rights and education: “mission” 83, “absent” 19, “no” 1; free speech and civil liberties: “absent” 21, “mission” 20; religious freedom: “mission” 27, “aye” 6, “no” 3, “absent” 1; marriage and family: “mission” 72, “absent” 8, “no” 5, “aye” 2; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 57, “absent” 5, “no” 3, “aye” 2, “secret” 1; organ donation: “aye” 3.
+By area (every vote): abortion: “mission” 19, “absent” 3, “no” 1; assisted dying: “secret” 128, “mission” 59, “no” 33, “absent” 18, “aye” 6; gender medicine and children: “mission” 1; sex-based rights: “mission” 135, “no” 17, “aye” 9, “absent” 7; parental rights and education: “mission” 83, “absent” 19, “no” 1; free speech and civil liberties: “absent” 21, “mission” 20; religious freedom: “mission” 27, “aye” 6, “no” 3, “absent” 1; marriage and family: “mission” 72, “absent” 8, “no” 5, “aye” 2; surrogacy and embryology: “mission” 44, “absent” 1; prostitution and trafficking: “mission” 57, “absent” 5, “no” 3, “aye” 2, “secret” 1; organ donation: “aye” 3, “secret” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 91 vote(s): with their party's majority 91, against it 0.
+With us or against us, on the 1 recorded vote(s) with a verdict: with us 0, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,9 +63,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 180 of 5176 recorded vote(s) (2642 absent, 2354 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 179 of 5105 recorded vote(s) (2572 absent, 2354 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

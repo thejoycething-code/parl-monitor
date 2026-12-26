@@ -15,14 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- PdL: 6 May 2008 to 14 March 2013 (the Senate's group spells)
-- PdL: 19 March 2013 to 17 November 2013 (the Senate's group spells)
-- NCD: 18 November 2013 to 10 February 2015 (the Senate's group spells)
-- AP (NCD-UDC): 11 February 2015 to 19 July 2016 (the Senate's group spells)
-- AP (NCD-UDC): 20 July 2016 to 4 August 2016 (the Senate's group spells)
-- FI-PdL XVII: 5 August 2016 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- FI-BP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: PdL (first 19 June 2013, last 19 June 2013); NCD (first 19 March 2014, last 20 March 2014); AP (NCD-UDC) (first 11 February 2015, last 10 February 2016); FI-PdL XVII (first 13 December 2017, last 21 December 2017); FI-BP-PPE (first 20 November 2018, last 13 September 2022); FI-BP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (875)
@@ -30,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (875): “present” 579, “aye” 262, “no” 26, “secret” 4, “abstain” 3, “mission” 1.
 By area (every vote): assisted dying: “present” 362, “aye” 195, “secret” 4, “no” 1; sex-based rights: “present” 170, “aye” 33, “abstain” 3, “mission” 1, “no” 1; parental rights and education: “aye” 5, “present” 5, “no” 2; free speech and civil liberties: “present” 9, “aye” 1; religious freedom: “present” 105, “aye” 17, “abstain” 3; marriage and family: “present” 121, “aye” 28, “no” 22, “abstain” 3; organ donation: “aye” 17, “present” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 288 vote(s): with their party's majority 288, against it 0.
+With us or against us, on the 26 recorded vote(s) with a verdict: with us 13, against us 13 (26 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -21,7 +21,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 - parental rights and education (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-25; weak (automatic verdict, not signed off)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
-- sex-based rights (Camera): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 2 weeks ago; thin (only 1 evidence item on record)).
+- sex-based rights (Camera): **-** (against us): SPEECH READING, placed by the stance pass's reading of their own words, signed off automatically (a speech reading (stance pass, automatic, not signed off), 3 weeks ago; thin (only 1 evidence item on record)).
 - surrogacy and embryology (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv): 1 of these 9 rest on speech readings.
 
@@ -34,7 +34,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO - ITALIA DEMOCRATICA
 Recorded positions (443): “aye” 317, “absent” 88, “no” 19, “abstain” 16, “secret” 2, “mission” 1.
 By area (every vote): abortion: “aye” 13, “absent” 3; assisted dying: “aye” 16, “abstain” 2, “absent” 1, “mission” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 71, “absent” 60, “abstain” 1, “no” 1; parental rights and education: “aye” 81, “absent” 11, “no” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 30, “no” 4, “absent” 1; religious freedom: “aye” 27; marriage and family: “aye” 56, “abstain” 13, “absent” 11, “no” 7; surrogacy and embryology: “aye” 33, “absent” 10, “no” 2; prostitution and trafficking: “aye” 16, “absent” 5, “abstain” 1, “no” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 336 vote(s): with their party's majority 336, against it 0.
-With us or against us, on the 142 recorded vote(s) with a verdict: with us 39, against us 103 (33 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 145 recorded vote(s) with a verdict: with us 43, against us 102 (36 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -72,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 4483 of 5176 recorded vote(s) (685 absent, 8 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 4483 of 5105 recorded vote(s) (614 absent, 8 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

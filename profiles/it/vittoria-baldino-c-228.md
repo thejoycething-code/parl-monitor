@@ -15,6 +15,7 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 ## 5CA placement
 
 - abortion (Camera): **--** (against us, strongly): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
+- assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 4 years ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-10-28; weak (automatic verdict, not signed off)).
 - marriage and family (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 5 months ago; strong (recorded vote, signed reading)).
 - parental rights and education (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2026-11-11; weak (automatic verdict, not signed off)).
@@ -25,14 +26,14 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (27 March 2018 to 12 
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 2 December 2026).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 2 December 2026).
 
-## Votes on our ground (967)
+## Votes on our ground (1032)
 
-Recorded positions (967): “no” 357, “aye” 293, “absent” 149, “mission” 141, “secret” 20, “abstain” 7.
-By area (every vote): abortion: “aye” 12, “absent” 3, “mission” 1; assisted dying: “no” 86, “aye” 37, “secret” 12, “absent” 6, “mission” 4, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “no” 239, “aye” 132, “mission” 70, “absent” 13, “secret” 6; parental rights and education: “aye” 64, “absent” 21, “mission” 9, “abstain” 2, “no” 2, “secret” 2; free speech and civil liberties: “aye” 16, “absent” 10, “mission” 6, “no” 2, “abstain” 1; religious freedom: “mission” 17, “absent” 9, “aye” 9; marriage and family: “absent” 43, “mission” 43, “aye” 29, “no” 28, “abstain” 2; surrogacy and embryology: “absent” 43, “aye” 2; prostitution and trafficking: “aye” 13, “absent” 10, “mission” 4, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 650 vote(s): with their party's majority 650, against it 0.
-With us or against us, on the 80 recorded vote(s) with a verdict: with us 19, against us 61 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1032): “no” 403, “aye” 306, “absent” 152, “mission” 144, “secret” 20, “abstain” 7.
+By area (every vote): abortion: “aye” 12, “absent” 3, “mission” 1, “no” 1; assisted dying: “no” 87, “aye” 40, “secret” 12, “absent” 6, “mission” 4, “abstain” 1; gender medicine and children: “mission” 1; sex-based rights: “no” 239, “aye” 132, “mission” 70, “absent” 13, “secret” 6; parental rights and education: “aye” 64, “absent” 21, “mission” 9, “no” 7, “abstain” 2, “secret” 2; free speech and civil liberties: “aye” 19, “absent” 10, “no” 10, “mission” 6, “abstain” 1; religious freedom: “mission” 17, “absent” 12, “aye” 10, “no” 3; marriage and family: “no” 54, “mission” 46, “absent” 43, “aye” 33, “abstain” 2; surrogacy and embryology: “absent” 43, “aye” 2, “no” 2; prostitution and trafficking: “aye” 17, “absent” 10, “no” 8, “mission” 4, “abstain” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 709 vote(s): with their party's majority 708, against it 1.
+With us or against us, on the 117 recorded vote(s) with a verdict: with us 31, against us 86 (50 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -50,7 +51,7 @@ The latest 20:
 | 17 Nov 2026 | absent | M5S (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | aye | M5S (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: a Yes supported amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Nov 2026 | no | M5S (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | aye | M5S (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | aye | M5S (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted in favour of order of the day 9/2700-A/34, a non-binding motion asking the government to act on the health professions bill (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | M5S (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted to adopt amendment 3.52, a change to article 3 of the bill delegating health profession reforms to the government (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | M5S (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: yes voted to adopt amendment 3.16, a change to article 3 of the bill delegating health profession reforms to the government (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -59,7 +60,7 @@ The latest 20:
 | 13 Oct 2026 | absent | M5S (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | M5S (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-947 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1012 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -70,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2880 of 5176 recorded vote(s) (2078 absent, 218 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2831 of 5105 recorded vote(s) (2056 absent, 218 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

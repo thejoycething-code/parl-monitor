@@ -11,17 +11,19 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 21 July 2020, last 20 May 2021).
+- Recorded at votes in the store: PD (first 4 June 2020, last 20 May 2021).
 
-## Votes on our ground (250)
+## Votes on our ground (278)
 
-Recorded positions (250): “mission” 219, “absent” 23, “aye” 8.
-By area (every vote): sex-based rights: “mission” 191, “absent” 23; religious freedom: “aye” 8; marriage and family: “mission” 28.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 8 vote(s): with their party's majority 8, against it 0.
+Recorded positions (278): “mission” 231, “absent” 24, “no” 12, “aye” 11.
+By area (every vote): assisted dying: “no” 2, “absent” 1, “mission” 1; sex-based rights: “mission” 191, “absent” 23; parental rights and education: “mission” 4; free speech and civil liberties: “mission” 1; religious freedom: “aye” 8, “mission” 3; marriage and family: “mission” 32, “no” 10, “aye” 3; surrogacy and embryology: “mission” 2; prostitution and trafficking: “mission” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 23 vote(s): with their party's majority 23, against it 0.
+With us or against us, on the 8 recorded vote(s) with a verdict: with us 6, against us 2 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +50,7 @@ The latest 20:
 | 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - em. 3.100; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in ma…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
 | 13 Oct 2021 | absent | PD (as listed, not at the vote) | [T.U. pdl 522 e abb.-A - articolo 2; on: Modifiche al codice di cui al decreto legislativo 11 aprile 2006, n. 198, e altre disposizioni in m…](https://www.camera.it/leg18/126?leg=18&idDocumento=522) · bill's areas | sex-based rights |
 
-230 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+258 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

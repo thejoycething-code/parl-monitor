@@ -11,7 +11,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 
 ## 5CA placement
 
-- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 6 months ago; strong (recorded vote, signed reading)).
+- assisted dying (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 7 months ago; strong (recorded vote, signed reading)).
 - religious freedom (Senato): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2020-09-09; weak (automatic verdict, not signed off)).
 - surrogacy and embryology (Senato): **+** (with us): from votes or bills a named person signed off (a vote, 2 years ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
@@ -26,7 +26,7 @@ Italy, Senato della Repubblica. From the parliamentary monitor's store; position
 Recorded positions (717): “no” 398, “aye” 252, “abstain” 37, “mission” 15, “secret” 9, “present” 6.
 By area (every vote): abortion: “no” 203, “aye” 21, “secret” 9, “present” 1; assisted dying: “no” 223, “aye” 24, “secret” 9, “present” 1; sex-based rights: “aye” 187, “no” 73, “abstain” 37, “present” 1; parental rights and education: “mission” 15, “aye” 6, “no” 5; free speech and civil liberties: “no” 19, “aye” 13, “present” 4; religious freedom: “aye” 95, “abstain” 30, “no” 2; marriage and family: “aye” 97, “abstain” 30, “no” 7; surrogacy and embryology: “no” 23, “aye” 10; prostitution and trafficking: “no” 55, “aye” 3; organ donation: “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 650 vote(s): with their party's majority 621, against it 29.
-With us or against us, on the 26 recorded vote(s) with a verdict: with us 26, against us 0 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 123 recorded vote(s) with a verdict: with us 84, against us 39 (98 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -57,9 +57,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 358 of 722 recorded vote(s) (360 excused or on leave, 4 present, not voting), 2025-12-17 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 352 of 716 recorded vote(s) (360 excused or on leave, 4 present, not voting), 2025-12-23 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

@@ -15,9 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- LN-Aut: 19 March 2013 to 22 March 2018 (the Senate's group spells)
 - LSP-PSd'Az: 27 March 2018 to 12 October 2022 (the Senate's group spells)
-- L-SP: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: LN-Aut (first 19 June 2013, last 21 December 2017); LSP-PSd'Az (first 20 November 2018, last 13 September 2022); L-SP (first 29 April 2019, last 27 October 2021).
 
 ## Votes on our ground (1069)
@@ -25,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1069): “aye” 834, “mission” 131, “abstain” 45, “no” 43, “present” 16.
 By area (every vote): assisted dying: “aye” 675, “no” 10, “present” 10; sex-based rights: “mission” 119, “aye” 86, “abstain” 31, “no” 19, “present” 3; parental rights and education: “aye” 6, “no” 6, “abstain” 1; free speech and civil liberties: “aye” 7, “no” 3; religious freedom: “mission” 127, “aye” 3, “present” 1; marriage and family: “mission” 119, “aye” 40, “abstain” 13, “no” 5, “present” 1; prostitution and trafficking: “mission” 4; organ donation: “aye” 17, “present” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 875 vote(s): with their party's majority 872, against it 3.
+With us or against us, on the 56 recorded vote(s) with a verdict: with us 40, against us 16 (56 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

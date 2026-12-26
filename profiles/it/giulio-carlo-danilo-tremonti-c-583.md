@@ -15,7 +15,7 @@ Group spells, as the source dates them: MISTO (21 April 1994 to 8 May 1996); FOR
 
 ## 5CA placement
 
-- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 13 months ago; strong (recorded vote, signed reading)).
 - From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
@@ -25,9 +25,9 @@ Group spells, as the source dates them: MISTO (21 April 1994 to 8 May 1996); FOR
 ## Votes on our ground (776)
 
 Recorded positions (776): “mission” 591, “absent” 167, “no” 12, “aye” 6.
-By area (every vote): abortion: “mission” 15, “absent” 5, “aye” 3; assisted dying: “mission” 230, “absent” 9, “no” 4, “aye” 1; gender medicine and children: “absent” 1; sex-based rights: “mission” 126, “absent” 39, “no” 3; parental rights and education: “absent” 53, “mission” 46, “no” 4; free speech and civil liberties: “absent” 22, “mission” 19; religious freedom: “mission” 31, “absent” 6; marriage and family: “mission” 76, “absent” 6, “no” 3, “aye” 2; surrogacy and embryology: “absent” 25, “mission” 20; prostitution and trafficking: “mission” 63, “absent” 5; organ donation: “absent” 3.
+By area (every vote): abortion: “mission” 15, “absent” 5, “aye” 3; assisted dying: “mission” 230, “absent” 9, “no” 4, “aye” 1; gender medicine and children: “absent” 1; sex-based rights: “mission” 126, “absent” 39, “no” 3; parental rights and education: “absent” 53, “mission” 46, “no” 4; free speech and civil liberties: “absent” 22, “mission” 19; religious freedom: “mission” 31, “absent” 6; marriage and family: “mission” 76, “absent” 6, “no” 3, “aye” 2; surrogacy and embryology: “absent” 25, “mission” 20; prostitution and trafficking: “mission” 63, “absent” 5; organ donation: “absent” 3, “mission” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 18 vote(s): with their party's majority 18, against it 0.
-With us or against us, on the 1 recorded vote(s) with a verdict: with us 1, against us 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 1, against us 1 (1 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -66,9 +66,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 286 of 5176 recorded vote(s) (2626 absent, 2264 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 280 of 5105 recorded vote(s) (2561 absent, 2264 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

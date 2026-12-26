@@ -27,14 +27,14 @@ Group spells, as the source dates them: SINISTRA ECOLOGIA LIBERTA' (19 March 201
 
 ## Party history
 
-- Recorded at votes in the store: LEU-ART 1-SI (first 27 February 2019, last 14 May 2019); PD (first 21 July 2020, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEU-ART 1-SI (first 27 June 2018, last 31 July 2019); PD (first 16 October 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (967)
+## Votes on our ground (1032)
 
-Recorded positions (967): “aye” 473, “no” 318, “absent” 115, “abstain” 40, “secret” 21.
-By area (every vote): abortion: “aye” 15, “absent” 1; assisted dying: “no” 89, “aye” 39, “secret” 12, “absent” 4, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 176, “no” 171, “absent” 84, “abstain” 22, “secret” 7; parental rights and education: “aye” 81, “absent” 11, “no” 5, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 28, “no” 4, “absent” 3; religious freedom: “aye” 26, “absent” 9; marriage and family: “aye” 71, “no” 47, “abstain” 16, “absent” 11; surrogacy and embryology: “aye” 41, “absent” 2, “no” 2; prostitution and trafficking: “aye” 24, “absent” 3, “abstain” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 791 vote(s): with their party's majority 791, against it 0.
-With us or against us, on the 151 recorded vote(s) with a verdict: with us 37, against us 114 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1032): “aye” 481, “no” 343, “absent” 133, “abstain” 50, “secret” 21, “mission” 4.
+By area (every vote): abortion: “aye” 15, “absent” 1, “no” 1; assisted dying: “no” 90, “aye” 40, “secret” 12, “absent” 6, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “aye” 176, “no” 171, “absent” 84, “abstain” 22, “secret” 7; parental rights and education: “aye” 81, “absent” 12, “no” 9, “secret” 2, “abstain” 1; free speech and civil liberties: “aye” 30, “no” 8, “abstain” 4, “absent” 3, “mission” 1; religious freedom: “aye” 29, “absent” 9, “no” 3, “abstain” 1; marriage and family: “aye” 73, “no” 59, “absent” 25, “abstain” 20, “mission” 1; surrogacy and embryology: “aye” 41, “no” 4, “absent” 2; prostitution and trafficking: “aye” 24, “no” 5, “absent” 4, “abstain” 4, “mission” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 823 vote(s): with their party's majority 823, against it 0.
+With us or against us, on the 183 recorded vote(s) with a verdict: with us 47, against us 136 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -52,7 +52,7 @@ The latest 20:
 | 17 Nov 2026 | aye | PD-IDP (at the vote) | [EM 1.1001 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported amendment 1.1001 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 17 Nov 2026 | aye | PD-IDP (at the vote) | [EM 1.2 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di antisemitismo](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · their vote meant: a Yes supported amendment 1.2 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | sex-based rights, tier 1 |
 | 17 Nov 2026 | no | PD-IDP (at the vote) | [PDL 2830 E ABB - EM 1.1002 - Votazione; on: Disposizioni per il contrasto all'antisemitismo e per l'adozione della definizione operativa di…](https://www.camera.it/leg19/126?leg=19&idDocumento=2830) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a No opposed amendment 1.1002 to the bill on combating antisemitism and adopting an operational definition of antisemitism (read by the free session judge) | free speech and civil liberties, tier 1 |
-| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
+| 11 Nov 2026 | aye | PD-IDP (at the vote) | [ODG 9/3121-A/31 - Votazione Ordine del giorno 9/3121-A/31; on: Conversione in legge del decreto-legge 29 settembre 2026, n. 168, recante mi…](https://www.camera.it/leg19/126?leg=19&idDocumento=3121) · bill's areas · their vote meant: a Yes supported non-binding order of the day 9/3121-A/31 on the decree on urgent justice measures and Interior Ministry functions (read by the free session judge) | parental rights and education, tier 1 |
 | 28 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/2700-A/34 - Votazione Ordine del giorno 9/2700-A/34; on: Delega al Governo in materia di professioni sanitarie e disposizioni relativ…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted in favour of order of the day 9/2700-A/34, a non-binding motion asking the government to act on the health professions bill (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | PD-IDP (at the vote) | [EM 3.52 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) · their vote meant: yes voted to adopt amendment 3.52, a change to article 3 of the bill delegating health profession reforms to the government (read by the free session judge) | free speech and civil liberties, tier 1 |
 | 27 Oct 2026 | aye | PD-IDP (at the vote) | [EM 3.16 - Votazione; on: Delega al Governo in materia di professioni sanitarie e disposizioni relative alla responsabilità professionale de…](https://www.camera.it/leg19/126?leg=19&idDocumento=2700) · bill's areas · their vote meant: yes voted to adopt amendment 3.16, a change to article 3 of the bill delegating health profession reforms to the government (read by the free session judge) | free speech and civil liberties, tier 1 |
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | absent | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-947 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1012 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (4)
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 3898 of 5176 recorded vote(s) (1043 absent, 235 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 3832 of 5105 recorded vote(s) (1038 absent, 235 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

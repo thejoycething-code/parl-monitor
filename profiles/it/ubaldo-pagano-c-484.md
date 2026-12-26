@@ -19,7 +19,7 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 - assisted dying (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 23 months ago; strong (recorded vote, signed reading)).
 - free speech and civil liberties (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - marriage and family (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
-- parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 11 months ago; strong (recorded vote, signed reading)).
+- parental rights and education (Camera): **-** (against us): from votes or bills a named person signed off (a vote, 12 months ago; strong (recorded vote, signed reading)).
 - prostitution and trafficking (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - religious freedom (Camera): **+** (with us): from votes or bills a named person signed off (a vote, 3 years ago; strong (recorded vote, signed reading)).
 - sex-based rights (Camera): **-** (against us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2023-10-26; weak (automatic verdict, not signed off)).
@@ -28,14 +28,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (27 March 2018 to 12
 
 ## Party history
 
-- Recorded at votes in the store: PD (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 29 January 2026).
+- Recorded at votes in the store: PD (first 27 June 2018, last 20 May 2021); PD-IDP (first 10 November 2022, last 29 January 2026).
 
-## Votes on our ground (904)
+## Votes on our ground (969)
 
-Recorded positions (904): “aye” 394, “no” 306, “absent” 152, “abstain” 32, “secret” 19, “mission” 1.
-By area (every vote): abortion: “aye” 12, “absent” 3; assisted dying: “no” 89, “aye” 39, “secret” 12, “absent” 3, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 167, “no” 164, “absent” 92, “abstain” 27, “secret” 7; parental rights and education: “aye” 65, “absent” 17, “no” 4, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 19, “absent” 1, “no” 1; religious freedom: “aye” 15; marriage and family: “no” 45, “absent” 42, “aye” 40, “abstain” 4; surrogacy and embryology: “aye” 40, “no” 3, “absent” 1; prostitution and trafficking: “aye” 16, “absent” 7, “abstain” 1, “no” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 700 vote(s): with their party's majority 699, against it 1.
-With us or against us, on the 108 recorded vote(s) with a verdict: with us 16, against us 92 (8 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (969): “aye” 413, “no” 337, “absent” 157, “abstain” 39, “secret” 19, “mission” 4.
+By area (every vote): abortion: “aye” 12, “absent” 3, “no” 1; assisted dying: “no” 91, “aye” 41, “secret” 12, “absent” 3, “abstain” 1; gender medicine and children: “aye” 1; sex-based rights: “aye” 167, “no” 164, “absent” 92, “abstain” 27, “secret” 7; parental rights and education: “aye” 66, “absent” 17, “no” 8, “abstain” 1, “mission” 1; free speech and civil liberties: “aye” 24, “no” 4, “absent” 2, “abstain” 2; religious freedom: “aye” 19, “absent” 1, “mission” 1, “no” 1; marriage and family: “no” 63, “absent” 45, “aye” 45, “abstain” 8, “mission” 3; surrogacy and embryology: “aye” 40, “no” 5, “absent” 1; prostitution and trafficking: “aye” 18, “absent” 8, “no” 7, “abstain” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 750 vote(s): with their party's majority 749, against it 1.
+With us or against us, on the 149 recorded vote(s) with a verdict: with us 33, against us 116 (49 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -62,13 +62,13 @@ The latest 20:
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/18 - Votazione Ordine del giorno 9/2423-A E ABB/18; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 | 2 Dec 2025 | aye | PD-IDP (at the vote) | [ODG 9/2423-A E ABB/17 - Votazione Ordine del giorno 9/2423-A E ABB/17; on: Disposizioni in materia di consenso informato in ambito scolasti…](https://www.camera.it/leg19/126?leg=19&idDocumento=2423) · **watched** · bill's areas · **against us** (confirmed reading) · their vote meant: to adopt the order of the day 9 (a non-binding motion) on 19/C.2423 (parents' prior consent to sex and relationships education in schools, the government bill (Valditara)) (by rule, from the vote's wording and the bill) | parental rights and education, tier 1 |
 
-884 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+949 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 662 of 686 recorded vote(s) (24 absent), 2025-12-17 to 2026-01-29.
+- **Plenary votes** (derived): cast a vote in 597 of 615 recorded vote(s) (18 absent), 2025-12-29 to 2026-01-29.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

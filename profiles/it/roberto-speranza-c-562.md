@@ -27,14 +27,14 @@ Group spells, as the source dates them: PARTITO DEMOCRATICO (19 March 2013 to 28
 
 ## Party history
 
-- Recorded at votes in the store: LEU-ART 1-SI (first 27 February 2019, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
+- Recorded at votes in the store: LEU-ART 1-SI (first 27 June 2018, last 20 May 2021); PD-IDP (first 10 November 2022, last 2 December 2026).
 
-## Votes on our ground (1744)
+## Votes on our ground (1809)
 
-Recorded positions (1744): “mission” 829, “aye” 358, “absent” 300, “no” 221, “abstain” 31, “secret” 5.
-By area (every vote): abortion: “aye” 11, “absent” 5; assisted dying: “mission” 192, “absent” 70, “no” 39, “aye” 33, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “mission” 361, “aye” 160, “absent” 117, “no” 93, “abstain” 17, “secret” 3; parental rights and education: “mission” 63, “aye” 37, “absent” 16, “secret” 2, “abstain” 1, “no” 1; free speech and civil liberties: “aye” 26, “mission” 14, “no” 11, “absent” 9; religious freedom: “mission” 82, “aye” 19, “absent” 18, “abstain” 7; marriage and family: “mission” 71, “no” 61, “absent” 53, “aye” 45, “abstain” 5; surrogacy and embryology: “aye” 40, “mission” 24, “no” 3, “absent” 2; prostitution and trafficking: “mission” 22, “aye” 21, “absent” 4, “no” 3, “abstain” 1; organ donation: “no” 11, “absent” 9, “aye” 3.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 534 vote(s): with their party's majority 533, against it 1.
-With us or against us, on the 93 recorded vote(s) with a verdict: with us 17, against us 76 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1809): “mission” 858, “aye” 365, “absent” 308, “no” 234, “abstain” 39, “secret” 5.
+By area (every vote): abortion: “aye” 11, “absent” 5, “mission” 2, “no” 1; assisted dying: “mission” 195, “absent” 70, “no” 40, “aye” 33, “abstain” 2; gender medicine and children: “aye” 1; sex-based rights: “mission” 361, “aye” 160, “absent” 117, “no” 94, “abstain” 17, “secret” 3; parental rights and education: “mission” 67, “aye” 38, “absent” 16, “secret” 2, “abstain” 1, “no” 1; free speech and civil liberties: “aye” 27, “mission” 17, “no” 16, “absent” 11, “abstain” 3; religious freedom: “mission” 82, “aye” 22, “absent” 19, “abstain” 8, “no” 3; marriage and family: “mission” 89, “no” 68, “absent” 61, “aye” 47, “abstain” 9; surrogacy and embryology: “aye” 40, “mission” 28, “no” 6, “absent” 4; prostitution and trafficking: “mission” 28, “aye” 22, “no” 6, “absent” 5, “abstain” 3; organ donation: “no” 11, “absent” 9, “aye” 3.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 554 vote(s): with their party's majority 553, against it 1.
+With us or against us, on the 166 recorded vote(s) with a verdict: with us 40, against us 126 (88 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -61,7 +61,7 @@ The latest 20:
 | 13 Oct 2026 | aye | PD-IDP (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas · their vote meant: a Yes vote was a vote to adopt amendment 2.11 to the bill on recognising and protecting people who care for their relatives (read by the free session judge) | marriage and family, tier 1 |
 | 1 Oct 2026 | aye | PD-IDP (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas · their vote meant: voting Yes backed a non-binding motion on the decree requiring certain packaging to be compostable; the motion was not adopted (read by the free session judge) | assisted dying, tier 1 |
 
-1724 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1789 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (2)
 
@@ -72,9 +72,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 2710 of 5176 recorded vote(s) (1934 absent, 532 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 2671 of 5105 recorded vote(s) (1902 absent, 532 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

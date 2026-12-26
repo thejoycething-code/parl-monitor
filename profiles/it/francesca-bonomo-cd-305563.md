@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (934)
 
 Recorded positions (934): “no” 523, “aye” 210, “absent” 177, “secret” 13, “abstain” 11.
-By area (every vote): assisted dying: “no” 180, “absent” 67, “aye” 57, “secret” 12; sex-based rights: “no” 210, “aye” 83, “absent” 28, “secret” 1; parental rights and education: “aye” 19, “no” 1; free speech and civil liberties: “no” 18, “aye” 7; religious freedom: “absent” 77, “abstain” 7, “aye” 6, “no” 1; marriage and family: “no” 64, “aye” 25, “absent” 1; surrogacy and embryology: “no” 15, “aye” 5, “abstain” 4; prostitution and trafficking: “no” 22, “aye” 1; organ donation: “no” 12, “aye” 7, “absent” 4.
+By area (every vote): abortion: “no” 2; assisted dying: “no” 180, “absent” 67, “aye” 57, “secret” 12; sex-based rights: “no” 211, “aye” 83, “absent” 28, “secret” 1; parental rights and education: “aye” 19, “no” 1; free speech and civil liberties: “no” 21, “aye” 7; religious freedom: “absent” 77, “abstain” 7, “aye” 6, “no” 2; marriage and family: “no” 69, “aye” 25, “absent” 2; surrogacy and embryology: “no” 22, “aye” 5, “abstain” 4; prostitution and trafficking: “no” 23, “aye” 1; organ donation: “no” 12, “aye” 7, “absent” 4.
+With us or against us, on the 138 recorded vote(s) with a verdict: with us 52, against us 86 (138 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -31,7 +32,7 @@ The latest 20:
 | 27 Apr 2022 | aye | not known (as listed, not at the vote) | [Pdl 2805 - articolo 3; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
 | 27 Apr 2022 | absent | not known (as listed, not at the vote) | [Pdl 2805 - articolo 2; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
 | 27 Apr 2022 | absent | not known (as listed, not at the vote) | [Pdl 2805 - articolo 1; on: Disposizioni in materia di statistiche in tema di violenza di genere](https://www.camera.it/leg18/126?leg=18&idDocumento=2805) · bill's areas | sex-based rights |
-| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
+| 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - voto finale; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 10 Mar 2022 | aye | not known (as listed, not at the vote) | [odg 9/2 e ab-A/3 n.f. rif.; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - art. agg. 9.0500; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | aye | not known (as listed, not at the vote) | [T.U. pdl 2 e ab-A - articolo 9; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |

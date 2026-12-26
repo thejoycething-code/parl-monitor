@@ -24,14 +24,15 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (353): “no” 238, “present” 61, “aye” 45, “secret” 8, “mission” 1.
 By area (every vote): abortion: “no” 115, “present” 47, “aye” 14, “secret” 8; assisted dying: “no” 132, “present” 49, “aye” 16, “secret” 8; sex-based rights: “no” 48, “aye” 17, “present” 11; parental rights and education: “no” 4, “aye” 2; free speech and civil liberties: “aye” 2, “no” 1; marriage and family: “aye” 8, “no” 5, “present” 1; surrogacy and embryology: “aye” 6, “no” 1, “present” 1; prostitution and trafficking: “no” 52, “aye” 2; organ donation: “mission” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 283 vote(s): with their party's majority 280, against it 3.
+With us or against us, on the 44 recorded vote(s) with a verdict: with us 27, against us 17 (44 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
-| 22 Nov 2012 | aye | PdL (at the vote) | [Em. 1.309, Casson e Vita; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
+| 22 Nov 2012 | aye | PdL (at the vote) | [Em. 1.309, Casson e Vita; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 22 Nov 2012 | aye | PdL (at the vote) | [Em. 1.800, il Relatore; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
-| 22 Nov 2012 | no | PdL (at the vote) | [Em. 1.800/3, Bruno e Rutelli; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas | free speech and civil liberties |
+| 22 Nov 2012 | no | PdL (at the vote) | [Em. 1.800/3, Bruno e Rutelli; on: Modifiche alla legge 8 febbraio 1948, n. 47, e al codice penale in materia di diffamazione](https://www.senato.it/leg/16/BGT/Schede/Ddliter/35832.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | free speech and civil liberties |
 | 13 Sep 2012 | mission | PdL (at the vote) | [Votazione finale; on: Norme per consentire il trapianto parziale di polmone tra persone viventi](https://www.senato.it/leg/16/BGT/Schede/Ddliter/33559.htm) · bill's areas | organ donation |
 | 25 Jul 2012 | aye | PdL (at the vote) | [Votazione finale; on: Modifiche agli articoli 55 e 57 e abrogazione dell'articolo 58 della Costituzione in materia di composizione del Sena…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27149.htm) · bill's areas | sex-based rights |
 | 24 Jul 2012 | no | PdL (at the vote) | [Em. 12.0.209, Saltamartini; on: Modifiche agli articoli 55 e 57 e abrogazione dell'articolo 58 della Costituzione in materia di composizion…](https://www.senato.it/leg/16/BGT/Schede/Ddliter/27149.htm) · bill's areas | sex-based rights |

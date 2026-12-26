@@ -15,18 +15,20 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (367)
+## Votes on our ground (432)
 
-Recorded positions (367): “aye” 208, “no” 88, “absent” 62, “secret” 6, “abstain” 3.
-By area (every vote): sex-based rights: “aye” 180, “no” 65, “absent” 42, “secret” 6, “abstain” 3; religious freedom: “absent” 8; marriage and family: “aye” 28, “no” 23, “absent” 7; prostitution and trafficking: “absent” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 296 vote(s): with their party's majority 296, against it 0.
+Recorded positions (432): “aye” 229, “no” 117, “absent” 68, “mission” 8, “secret” 6, “abstain” 4.
+By area (every vote): abortion: “mission” 1; assisted dying: “aye” 2, “absent” 1, “no” 1; sex-based rights: “aye” 180, “no” 65, “absent” 42, “secret” 6, “abstain” 3; parental rights and education: “aye” 3, “absent” 2; free speech and civil liberties: “no” 7, “aye” 4; religious freedom: “absent” 8, “no” 4, “aye” 2, “abstain” 1; marriage and family: “no” 37, “aye” 35, “absent” 11, “mission” 7, “abstain” 1; surrogacy and embryology: “aye” 2; prostitution and trafficking: “aye” 8, “absent” 5, “no” 4.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 346 vote(s): with their party's majority 346, against it 0.
+With us or against us, on the 24 recorded vote(s) with a verdict: with us 11, against us 13 (24 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
+| 5 May 2021 | aye | LEGA (at the vote) | Mozione n. 1-00397 (Ulteriore nuova formulazione) TRIZZINO GIORGIO (MISTO), BOLDI ROSSANA (LEGA), CARNEVALI ELENA (PD), SPORTIELLO GILDA (M… · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying, tier 1 |
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Sede sull&amp;#39;assistenza spirituale alle Forze ar…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) | religious freedom, tier 2 |
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 7 - Votazione Articolo 7 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 6 - Votazione Articolo 6 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
@@ -35,20 +37,19 @@ The latest 20:
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 3 - Votazione Articolo 3 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 2 - Votazione Articolo 2 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
 | 14 Apr 2021 | absent | LEGA (at the vote) | [Articolo 1 - Votazione Articolo 1 DDL n. 2657; on: Ratifica ed esecuzione dello Scambio di Lettere tra la Repubblica italiana e la Santa Se…](https://www.camera.it/leg18/126?leg=18&idDocumento=2657) · bill's areas | religious freedom |
-| 4 Nov 2020 | secret | LEGA (at the vote) | [Misure di prevenzione e contrasto della discriminazione e della violenza per motivi legati al sesso, al genere, all&amp;#39;orientamento se…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) | sex-based rights, tier 2 |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/37 FRASSINETTI PAOLA (FDI) - Votazione Ordine del giorno 9/T.U. 107/37 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/36 DI MURO FLAVIO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/36 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/35 TOCCALINI LUCA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/35 PDL n. 0107; on: Misure di prevenzione…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/34 GIACOMETTI ANTONIETTA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/34 PDL n. 0107; on: Misure di prev…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/33 CAVANDOLI LAURA (LEGA) - Votazione Ordine del giorno 9/T.U. 107/33 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/32 FONTANA LORENZO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/32 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/31 BELOTTI DANIELE (LEGA) - Votazione Ordine del giorno 9/T.U. 107/31 PDL n. 0107; on: Misure di prevenzion…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/30 PAGANO ALESSANDRO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/30 PDL n. 0107; on: Misure di prevenzi…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/29 FURGIUELE DOMENICO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/29 PDL n. 0107; on: Misure di prevenz…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/28 PAOLINI LUCA RODOLFO (LEGA) - Votazione Ordine del giorno 9/T.U. 107/28 PDL n. 0107; on: Misure di preve…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
-| 4 Nov 2020 | aye | LEGA (at the vote) | [Ordine del giorno n. 9/T.U. 107/27 POTENTI MANFREDI (LEGA) - Votazione Ordine del giorno 9/T.U. 107/27 PDL n. 0107; on: Misure di prevenzio…](https://www.camera.it/leg18/126?leg=18&idDocumento=107) · bill's areas | sex-based rights |
+| 14 Apr 2021 | aye | LEGA (at the vote) | Mozione n. 1-00392 (Ulteriore nuova formulazione) UNGARO MASSIMO (IV), VISCOMI ANTONIO (PD), INVIDIA NICCOLO&amp;#39; (M5S), ZANGRILLO PAOL… · bill's areas | marriage and family, tier 1 |
+| 13 Apr 2021 | aye | LEGA (at the vote) | Mozione n. 1-00460, come riformulata, LOLLOBRIGIDA FRANCESCO (FDI) ed altri - Votazione Mozione 1\_00460 · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family, tier 1 |
+| 8 Apr 2021 | absent | LEGA (at the vote) | [Ordine del giorno n. 9/2915/39 SILVESTRI RACHELE (FDI) - Votazione Ordine del giorno 9/2915/39 DDL n. 2915; on: Conversione in legge, con m…](https://www.camera.it/leg18/126?leg=18&idDocumento=2915) · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 6" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 5" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | absent | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 4" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 3" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | absent | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 2" della parte dispositiva - Votazione R… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 3" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 2" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
+| 31 Mar 2021 | no | LEGA (at the vote) | Risoluzione n. 6-00182 LOLLOBRIGIDA FRANCESCO (FDI) ed altri, limitatamente al capoverso "Missione 1, componente 1" della parte dispositiva… · bill's areas | marriage and family, tier 1 |
 
-347 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+412 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

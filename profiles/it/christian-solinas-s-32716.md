@@ -16,11 +16,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - LSP-PSd'Az: 27 March 2018 to 19 June 2018 (the Senate's group spells)
-- L-SP: 27 March 2018 to 19 June 2018 (the Senate's group spells)
 - LSP-PSd'Az: 20 June 2018 to 10 July 2018 (the Senate's group spells)
-- L-SP: 20 June 2018 to 10 July 2018 (the Senate's group spells)
 - LSP-PSd'Az: 11 July 2018 to 19 June 2019 (the Senate's group spells)
-- L-SP: 11 July 2018 to 19 June 2019 (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 20 November 2018, last 19 June 2019); L-SP (first 29 April 2019, last 29 April 2019).
 
 ## Votes on our ground (11)

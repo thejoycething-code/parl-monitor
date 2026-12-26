@@ -23,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1086): “aye” 779, “mission” 176, “present” 54, “no” 42, “abstain” 35.
 By area (every vote): assisted dying: “aye” 677, “present” 10, “no” 9; sex-based rights: “mission” 164, “aye” 70, “abstain” 25, “no” 23, “present” 6; parental rights and education: “aye” 6, “no” 5, “abstain” 1, “present” 1; free speech and civil liberties: “aye” 7, “no” 3; religious freedom: “mission” 119, “aye” 4; marriage and family: “mission” 119, “present” 37, “aye” 12, “abstain” 7, “no” 2; surrogacy and embryology: “mission” 1; prostitution and trafficking: “abstain” 2, “aye” 2; organ donation: “mission” 11, “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 819 vote(s): with their party's majority 817, against it 2.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 25, against us 10 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -53,9 +54,9 @@ The latest 20:
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 70 of 119 recorded vote(s) (31 excused or on leave, 18 present, not voting), 2025-12-22 to 2026-11-26.
+- **Plenary votes** (derived): cast a vote in 69 of 114 recorded vote(s) (31 excused or on leave, 14 present, not voting), 2025-12-23 to 2026-11-26.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

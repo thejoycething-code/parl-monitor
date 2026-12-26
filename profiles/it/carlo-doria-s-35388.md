@@ -16,7 +16,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Party history
 
 - LSP-PSd'Az: 5 October 2020 to 12 October 2022 (the Senate's group spells)
-- L-SP-PSd'Az: 5 October 2020 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: LSP-PSd'Az (first 6 October 2020, last 13 September 2022); L-SP-PSd'Az (first 25 November 2020, last 27 October 2021).
 
 ## Votes on our ground (10)

@@ -15,19 +15,21 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 4 August 2020).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 4 August 2020).
 
-## Votes on our ground (169)
+## Votes on our ground (210)
 
-Recorded positions (169): “aye” 100, “no” 33, “absent” 30, “abstain” 5, “secret” 1.
-By area (every vote): sex-based rights: “aye” 71, “no” 33, “abstain” 1, “secret” 1; marriage and family: “absent” 30, “aye” 28; prostitution and trafficking: “abstain” 4, “aye” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 132 vote(s): with their party's majority 131, against it 1.
+Recorded positions (210): “aye” 124, “no” 40, “absent” 32, “abstain” 13, “secret” 1.
+By area (every vote): abortion: “aye” 1; sex-based rights: “aye” 71, “no” 33, “abstain” 1, “secret” 1; parental rights and education: “absent” 1, “aye” 1, “no” 1; free speech and civil liberties: “no” 6, “abstain” 2, “absent” 1, “aye” 1; religious freedom: “aye” 5; marriage and family: “aye” 42, “absent” 30, “abstain” 2; prostitution and trafficking: “abstain” 8, “aye” 6, “absent” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 162, against it 1.
+With us or against us, on the 17 recorded vote(s) with a verdict: with us 16, against us 1 (17 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 4 Aug 2020 | abstain | FDI (at the vote) | [Conversione in legge del decreto-legge 31 luglio 2020, n. 86, recante disposizioni urgenti in materia di parit&amp;agrave; di genere nelle…](https://www.camera.it/leg18/126?leg=18&idDocumento=2619) · bill's areas | sex-based rights |
+| 29 Jul 2020 | aye | FDI (at the vote) | Risoluzione n. 6-00120, limitatamente al capoverso secondo della parte dispositiva, MOLINARI RICCARDO (LEGA), GELMINI MARIASTELLA (FI), LOL… · bill's areas | religious freedom, tier 1 |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Istituzione di una Commissione parlamentare di inchiesta sulle attivit&amp;agrave; connesse alle comunit&amp;agrave; di tipo familiare che…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Articolo 9 - Votazione Articolo 9 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiesta sulle attività connesse alle co…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Articolo 8 - Votazione Articolo 8 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiesta sulle attività connesse alle co…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
@@ -46,9 +48,8 @@ The latest 20:
 | 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.9 BELLUCCI MARIA TERESA (FDI) - Votazione Emendamento 3.9 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.8 BIGNAMI GALEAZZO (FDI) - Votazione Emendamento 3.8 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inchiest…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 | 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.22 GIANNONE VERONICA (MISTO) - Votazione Emendamento 3.22 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
-| 21 Jul 2020 | aye | FDI (at the vote) | [Emendamento 3.6 VARCHI MARIA CAROLINA (FDI) - Votazione Emendamento 3.6 PDL n. 2070; on: Istituzione di una Commissione parlamentare di inc…](https://www.camera.it/leg18/126?leg=18&idDocumento=2070) · bill's areas | marriage and family |
 
-149 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+190 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

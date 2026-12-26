@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (333)
 
 Recorded positions (333): “absent” 230, “mission” 70, “no” 17, “aye” 15, “abstain” 1.
-By area (every vote): abortion: “mission” 7; assisted dying: “absent” 206, “mission” 16, “aye” 2; sex-based rights: “no” 17, “absent” 9, “aye” 8, “abstain” 1; parental rights and education: “mission” 3; free speech and civil liberties: “absent” 6; religious freedom: “absent” 8, “aye” 2; prostitution and trafficking: “mission” 44, “absent” 1; organ donation: “aye” 3.
+By area (every vote): abortion: “mission” 7; assisted dying: “absent” 206, “mission” 16, “aye” 2; sex-based rights: “no” 17, “absent” 9, “aye” 8, “abstain” 1; parental rights and education: “mission” 3; free speech and civil liberties: “absent” 6; religious freedom: “absent” 8, “aye” 2; prostitution and trafficking: “mission” 44, “absent” 1; organ donation: “aye” 3, “absent” 1.
 
 The latest 20:
 

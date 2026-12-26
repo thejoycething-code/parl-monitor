@@ -33,7 +33,7 @@ Group spells, as the source dates them: FRATELLI D'ITALIA (18 October 2022 to 3 
 Recorded positions (369): “absent” 175, “no” 146, “aye” 44, “abstain” 2, “secret” 2.
 By area (every vote): abortion: “no” 7, “aye” 6; assisted dying: “no” 14, “absent” 1, “abstain” 1, “aye” 1; gender medicine and children: “no” 1; sex-based rights: “absent” 115, “aye” 10, “no” 5; parental rights and education: “absent” 54, “no” 27, “secret” 2, “abstain” 1, “aye” 1; free speech and civil liberties: “no” 11, “aye” 4, “absent” 2; religious freedom: “aye” 6, “no” 1; marriage and family: “no” 46, “absent” 12, “aye” 12, “abstain” 1; surrogacy and embryology: “no” 35, “aye” 5, “absent” 4; prostitution and trafficking: “absent” 10, “no” 7, “aye” 2, “abstain” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 190 vote(s): with their party's majority 190, against it 0.
-With us or against us, on the 73 recorded vote(s) with a verdict: with us 61, against us 12 (5 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+With us or against us, on the 82 recorded vote(s) with a verdict: with us 62, against us 20 (14 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

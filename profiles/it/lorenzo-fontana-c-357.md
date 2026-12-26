@@ -14,17 +14,20 @@ Group spells, as the source dates them: LEGA - SALVINI PREMIER (27 March 2018 to
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-10; weak (automatic verdict, not signed off)).
+- religious freedom (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2021-04-14; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 27 February 2019, last 2 December 2026).
+- Recorded at votes in the store: LEGA (first 27 June 2018, last 2 December 2026).
 
-## Votes on our ground (913)
+## Votes on our ground (978)
 
-Recorded positions (913): “absent” 549, “aye” 163, “mission” 140, “no” 40, “secret” 15, “abstain” 3, “present” 3.
-By area (every vote): abortion: “absent” 13; assisted dying: “aye” 72, “no” 34, “absent” 24, “secret” 11, “abstain” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 285, “mission” 105, “aye” 55, “no” 6, “secret” 4, “abstain” 2; parental rights and education: “absent” 81, “present” 1; free speech and civil liberties: “absent” 13, “present” 1; religious freedom: “absent” 27, “aye” 8; marriage and family: “absent” 79, “mission” 30, “aye” 28, “present” 2; surrogacy and embryology: “absent” 44; prostitution and trafficking: “absent” 16, “mission” 5, “present” 2.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 203 vote(s): with their party's majority 202, against it 1.
+Recorded positions (978): “absent” 552, “aye” 182, “mission” 168, “no” 53, “secret” 15, “abstain” 5, “present” 3.
+By area (every vote): abortion: “absent” 13, “mission” 1; assisted dying: “aye” 75, “no” 34, “absent” 25, “secret” 11, “abstain” 1; gender medicine and children: “absent” 1; sex-based rights: “absent” 285, “mission” 105, “aye” 55, “no” 6, “secret” 4, “abstain” 2; parental rights and education: “absent” 81, “aye” 4, “mission” 1, “present” 1; free speech and civil liberties: “absent” 13, “mission” 7, “aye” 3, “no” 1, “present” 1; religious freedom: “absent” 27, “aye” 10, “mission” 4, “abstain” 1; marriage and family: “absent” 80, “mission” 42, “aye” 35, “no” 11, “abstain” 2, “present” 2; surrogacy and embryology: “absent” 44, “aye” 2; prostitution and trafficking: “absent” 17, “mission” 11, “aye” 4, “present” 2, “no” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 235 vote(s): with their party's majority 234, against it 1.
+With us or against us, on the 25 recorded vote(s) with a verdict: with us 21, against us 4 (25 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -51,7 +54,7 @@ The latest 20:
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 7 - Votazione Articolo 7; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 | 29 Apr 2026 | absent | LEGA (at the vote) | [ARTICOLO 6 - Votazione Articolo 6; on: Modifica dell'intesa tra il Governo della Repubblica italiana e l'Unione italiana delle Chiese crist…](https://www.camera.it/leg19/126?leg=19&idDocumento=2775) · bill's areas | religious freedom |
 
-893 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+958 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -64,7 +67,7 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 - **Plenary votes** (derived): cast a vote in 0 of 2518 recorded vote(s) (2493 absent, 25 present, not voting), 2026-02-12 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

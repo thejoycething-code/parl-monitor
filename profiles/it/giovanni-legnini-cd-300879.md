@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (207)
 
 Recorded positions (207): “mission” 197, “absent” 8, “aye” 1, “secret” 1.
-By area (every vote): sex-based rights: “mission” 173, “aye” 1, “secret” 1; parental rights and education: “mission” 18; religious freedom: “absent” 8, “mission” 2; marriage and family: “mission” 4.
+By area (every vote): sex-based rights: “mission” 173, “aye” 1, “secret” 1; parental rights and education: “mission” 18; free speech and civil liberties: “mission” 2; religious freedom: “absent” 8, “mission” 3; marriage and family: “mission” 5.
 
 The latest 20:
 

@@ -15,13 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “aye” 395, “no” 75, “secret” 19, “abstain” 15, “absent” 12, “mission” 8.
-By area (every vote): assisted dying: “aye” 76, “no” 30, “secret” 12, “absent” 7, “abstain” 1; sex-based rights: “aye” 254, “no” 45, “abstain” 8, “mission” 8, “secret” 7, “absent” 5; religious freedom: “aye” 8; marriage and family: “aye” 57, “abstain” 1; prostitution and trafficking: “abstain” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 348 vote(s): with their party's majority 348, against it 0.
+Recorded positions (589): “aye” 441, “no” 84, “abstain” 24, “secret” 19, “absent” 13, “mission” 8.
+By area (every vote): abortion: “aye” 1; assisted dying: “aye” 79, “no” 30, “secret” 12, “absent” 8, “abstain” 1; sex-based rights: “aye” 254, “no” 45, “abstain” 8, “mission” 8, “secret” 7, “absent” 5; parental rights and education: “aye” 4, “no” 1; free speech and civil liberties: “no” 6, “aye” 3, “abstain” 2; religious freedom: “aye” 15; marriage and family: “aye” 85, “abstain” 4, “no” 2; surrogacy and embryology: “aye” 2; prostitution and trafficking: “abstain” 9, “aye” 8.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 403 vote(s): with their party's majority 403, against it 0.
+With us or against us, on the 40 recorded vote(s) with a verdict: with us 37, against us 3 (40 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | no | FDI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | aye | FDI (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

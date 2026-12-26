@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (934)
 
 Recorded positions (934): “absent” 676, “aye” 169, “no” 74, “abstain” 15.
-By area (every vote): assisted dying: “absent” 253, “aye” 59, “abstain” 2, “no” 2; sex-based rights: “absent” 225, “aye” 53, “no” 44; parental rights and education: “aye” 18, “absent” 2; free speech and civil liberties: “absent” 15, “no” 8, “abstain” 2; religious freedom: “absent” 80, “aye” 8, “abstain” 2, “no” 1; marriage and family: “absent” 38, “aye” 31, “no” 12, “abstain” 9; surrogacy and embryology: “absent” 17, “no” 7; prostitution and trafficking: “absent” 23; organ donation: “absent” 23.
+By area (every vote): abortion: “aye” 1, “no” 1; assisted dying: “absent” 253, “aye” 59, “abstain” 2, “no” 2; sex-based rights: “absent” 225, “aye” 54, “no” 44; parental rights and education: “aye” 18, “absent” 2; free speech and civil liberties: “absent” 17, “no” 8, “abstain” 2, “aye” 1; religious freedom: “absent” 81, “aye” 8, “abstain” 2, “no” 1; marriage and family: “absent” 44, “aye” 31, “no” 12, “abstain” 9; surrogacy and embryology: “absent” 17, “no” 9, “aye” 4, “abstain” 1; prostitution and trafficking: “absent” 23, “abstain” 1; organ donation: “absent” 23.
+With us or against us, on the 67 recorded vote(s) with a verdict: with us 58, against us 9 (67 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

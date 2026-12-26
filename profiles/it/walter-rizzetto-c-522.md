@@ -25,14 +25,14 @@ Group spells, as the source dates them: MOVIMENTO 5 STELLE (19 March 2013 to 27 
 
 ## Party history
 
-- Recorded at votes in the store: FDI (first 27 February 2019, last 2 December 2026).
+- Recorded at votes in the store: FDI (first 27 June 2018, last 2 December 2026).
 
-## Votes on our ground (1744)
+## Votes on our ground (1809)
 
-Recorded positions (1744): “aye” 679, “absent” 332, “no” 284, “mission” 276, “abstain” 155, “secret” 18.
-By area (every vote): abortion: “no” 6, “mission” 4, “absent” 3, “aye” 3; assisted dying: “absent” 123, “abstain” 84, “aye” 69, “no” 46, “secret” 11, “mission” 3; gender medicine and children: “mission” 1; sex-based rights: “aye” 338, “mission” 217, “absent” 82, “no” 74, “abstain” 34, “secret” 6; parental rights and education: “no” 52, “absent” 24, “aye” 21, “mission” 20, “abstain” 3; free speech and civil liberties: “absent” 16, “aye” 14, “abstain” 13, “no” 12, “mission” 5; religious freedom: “aye” 46, “absent” 41, “mission” 17, “no” 15, “abstain” 6, “secret” 1; marriage and family: “aye” 130, “no” 43, “absent” 30, “mission” 26, “abstain” 6; surrogacy and embryology: “no” 38, “aye” 21, “absent” 10; prostitution and trafficking: “aye” 18, “abstain” 11, “absent” 8, “mission” 7, “no” 7; organ donation: “aye” 22, “absent” 1.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 465 vote(s): with their party's majority 465, against it 0.
-With us or against us, on the 92 recorded vote(s) with a verdict: with us 78, against us 14 (7 of them on AUTOMATIC verdicts from our settled positions, not signed off).
+Recorded positions (1809): “aye” 722, “absent” 341, “no” 291, “mission” 276, “abstain” 161, “secret” 18.
+By area (every vote): abortion: “no” 7, “absent” 4, “aye” 4, “mission” 4; assisted dying: “absent” 123, “abstain” 84, “aye” 73, “no” 46, “secret” 11, “mission” 3; gender medicine and children: “mission” 1; sex-based rights: “aye” 339, “mission” 217, “absent” 82, “no” 74, “abstain” 34, “secret” 6; parental rights and education: “no” 53, “aye” 25, “absent” 24, “mission” 20, “abstain” 3; free speech and civil liberties: “no” 19, “absent” 18, “aye” 18, “abstain” 14, “mission” 5; religious freedom: “aye” 52, “absent” 42, “mission” 17, “no” 16, “abstain” 6, “secret” 1; marriage and family: “aye” 155, “no” 45, “absent” 37, “mission” 26, “abstain” 11; surrogacy and embryology: “no” 38, “aye” 25, “absent” 15; prostitution and trafficking: “aye” 26, “abstain” 14, “absent” 10, “mission” 7, “no” 7; organ donation: “aye” 22, “absent” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 515 vote(s): with their party's majority 515, against it 0.
+With us or against us, on the 226 recorded vote(s) with a verdict: with us 181, against us 45 (141 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -59,7 +59,7 @@ The latest 20:
 | 13 Oct 2026 | absent | FDI (at the vote) | [Emendamento 2.11 SPORTIELLO GILDA (M5S) - Votazione Emendamento 2.11 DDL n. 2789; on: Riconoscimento e tutela delle persone che assistono e…](https://www.camera.it/leg19/126?leg=19&idDocumento=2789) · bill's areas | marriage and family, tier 1 |
 | 1 Oct 2026 | mission | FDI (at the vote) | [ODG 9/3118/10 - Votazione Ordine del giorno 9/3118/10; on: Conversione in legge, con modificazioni, del decreto-legge 7 agosto 2026, n. 143…](https://www.camera.it/leg19/126?leg=19&idDocumento=3118) · bill's areas | assisted dying, tier 1 |
 
-1724 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+1789 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Committees and groups (3)
 
@@ -71,9 +71,9 @@ As the parliament records them; a group is flagged on our ground by its name onl
 
 ## Attendance
 
-- **Plenary votes** (derived): cast a vote in 1426 of 5176 recorded vote(s) (2106 absent, 1644 excused or on leave), 2025-12-17 to 2026-12-02.
+- **Plenary votes** (derived): cast a vote in 1360 of 5105 recorded vote(s) (2101 absent, 1644 excused or on leave), 2025-12-29 to 2026-12-02.
 
-Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-17. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
+Basis: plenary votes: from the stored vote records, which list the members who did not vote (the Camera's and the Senate's records list 'assente', 'in missione' and 'presente non votante'); the 365 days to 2026-12-23. A count of what the parliament recorded, never a judgement: an absence may be leave, a mission or a pair.
 
 ## Notes
 

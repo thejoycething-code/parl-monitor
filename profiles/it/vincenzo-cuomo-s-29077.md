@@ -24,6 +24,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (150): “no” 102, “aye” 42, “abstain” 6.
 By area (every vote): sex-based rights: “no” 57, “aye” 17, “abstain” 3; parental rights and education: “aye” 5, “no” 2; free speech and civil liberties: “no” 8, “abstain” 1, “aye” 1; religious freedom: “aye” 4; marriage and family: “no” 32, “aye” 7, “abstain” 2; prostitution and trafficking: “no” 3, “aye” 1; organ donation: “aye” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 144 vote(s): with their party's majority 141, against it 3.
+With us or against us, on the 35 recorded vote(s) with a verdict: with us 9, against us 26 (35 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -44,11 +45,11 @@ The latest 20:
 | 22 Jul 2015 | no | PD (at the vote) | [Em. 1.3, Minzolini e Alicata; on: Conversione in legge del decreto-legge 8 luglio 2015, n. 99, recante disposizioni urgenti per la partecip…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/42285.htm) · bill's areas | prostitution and trafficking |
 | 22 Jul 2015 | no | PD (at the vote) | [Em. 1.2, Paolo Romani e altri; on: Conversione in legge del decreto-legge 8 luglio 2015, n. 99, recante disposizioni urgenti per la parteci…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/42285.htm) · bill's areas | prostitution and trafficking |
 | 22 Jul 2015 | no | PD (at the vote) | [Em. 1.1, Marton e altri; on: Conversione in legge del decreto-legge 8 luglio 2015, n. 99, recante disposizioni urgenti per la partecipazion…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/42285.htm) · bill's areas | prostitution and trafficking |
-| 18 Mar 2015 | aye | PD (at the vote) | [Votazione finale; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas | marriage and family |
-| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.105, Mario Mauro; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas | marriage and family |
-| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.104, Gasparri; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas | marriage and family |
-| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.7, Gasparri; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas | marriage and family |
-| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.101, Malan; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas | marriage and family |
+| 18 Mar 2015 | aye | PD (at the vote) | [Votazione finale; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.105, Mario Mauro; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.104, Gasparri; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.7, Gasparri; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
+| 17 Mar 2015 | no | PD (at the vote) | [Em. 1.101, Malan; on: Disposizioni concernenti lo scioglimento del matrimonio e della comunione tra i coniugi](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36302.htm) · bill's areas · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | marriage and family |
 
 130 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 

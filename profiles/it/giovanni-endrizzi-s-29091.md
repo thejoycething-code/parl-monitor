@@ -15,9 +15,6 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- M5S: 19 March 2013 to 4 October 2017 (the Senate's group spells)
-- M5S: 5 October 2017 to 20 December 2017 (the Senate's group spells)
-- M5S: 21 December 2017 to 22 March 2018 (the Senate's group spells)
 - M5S: 27 March 2018 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: M5S (first 11 October 2013, last 13 September 2022).
 
@@ -26,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (954): “no” 602, “mission” 138, “present” 109, “aye” 87, “abstain” 13, “secret” 5.
 By area (every vote): assisted dying: “no” 541, “present” 53, “aye” 10, “secret” 4, “abstain” 1; sex-based rights: “mission” 119, “aye” 53, “present” 45, “no” 29, “abstain” 5, “secret” 1; parental rights and education: “aye” 6, “no” 5, “present” 2; free speech and civil liberties: “no” 7, “aye” 3; religious freedom: “mission” 119; marriage and family: “mission” 138, “no” 19, “aye” 10, “abstain” 6, “present” 4; prostitution and trafficking: “aye” 2, “abstain” 1, “no” 1; organ donation: “present” 5, “aye” 3.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 689 vote(s): with their party's majority 686, against it 3.
+With us or against us, on the 54 recorded vote(s) with a verdict: with us 12, against us 42 (54 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

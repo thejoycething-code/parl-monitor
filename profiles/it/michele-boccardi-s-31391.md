@@ -15,9 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- FI-PdL XVII: 8 September 2015 to 22 March 2018 (the Senate's group spells)
 - FI-BP-PPE: 2 December 2021 to 12 October 2022 (the Senate's group spells)
-- FIBP-UDC: 2 December 2021 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: FI-PdL XVII (first 8 September 2015, last 21 December 2017); FI-BP-PPE (first 2 December 2021, last 13 September 2022).
 
 ## Votes on our ground (648)
@@ -25,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (648): “aye” 332, “present” 306, “no” 8, “secret” 2.
 By area (every vote): assisted dying: “present” 304, “aye” 286, “no” 8, “secret” 2; sex-based rights: “aye” 45, “present” 2; marriage and family: “aye” 1.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 340 vote(s): with their party's majority 339, against it 1.
+With us or against us, on the 9 recorded vote(s) with a verdict: with us 6, against us 3 (9 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

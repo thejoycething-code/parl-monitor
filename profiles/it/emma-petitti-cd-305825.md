@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (207)
 
 Recorded positions (207): “no” 155, “aye” 43, “abstain” 7, “secret” 2.
-By area (every vote): sex-based rights: “no” 151, “aye” 22, “secret” 2; parental rights and education: “aye” 17, “no” 1; religious freedom: “abstain” 7, “aye” 3; marriage and family: “no” 3, “aye” 1.
+By area (every vote): sex-based rights: “no” 151, “aye” 22, “secret” 2; parental rights and education: “aye” 17, “no” 1; free speech and civil liberties: “no” 2; religious freedom: “abstain” 7, “aye” 3, “no” 1; marriage and family: “no” 4, “aye” 1.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 2, against us 4 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,8 +28,8 @@ The latest 20:
 | 15 Jul 2014 | no | not known (as listed, not at the vote) | Moz. Rondini e a n. 1-548 p.I: Adozioni internazionali | marriage and family, tier 2 |
 | 15 Jul 2014 | no | not known (as listed, not at the vote) | Moz. Rampelli e a n. 1-543 n.f.: Adozioni internazionali | marriage and family, tier 2 |
 | 15 Jul 2014 | aye | not known (as listed, not at the vote) | Moz.Quartapelle P. e a n.1-326 unf: Adozioni internazionali | marriage and family, tier 2 |
-| 2 Jul 2014 | aye | not known (as listed, not at the vote) | Moz. Fratoianni e a 1-518 rif.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minor… | religious freedom, tier 1 |
-| 2 Jul 2014 | aye | not known (as listed, not at the vote) | Moz. Binetti e a 1-423 u.n.f.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minora… | religious freedom, tier 1 |
+| 2 Jul 2014 | aye | not known (as listed, not at the vote) | Moz. Fratoianni e a 1-518 rif.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minor… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 1 |
+| 2 Jul 2014 | aye | not known (as listed, not at the vote) | Moz. Binetti e a 1-423 u.n.f.: Iniziative volte alla tutela della libertà religiosa, con particolare riferimento ai cristiani e alle minora… · **with us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | religious freedom, tier 1 |
 | 25 Jun 2014 | aye | not known (as listed, not at the vote) | [Ddl 1589-A - voto finale; on: Ratifica ed esecuzione della Convenzione sulla competenza, la legge applicabile, il riconoscimento, l'esecuzi…](https://www.camera.it/leg17/126?leg=17&idDocumento=1589) · bill's areas | parental rights and education |
 | 25 Jun 2014 | aye | not known (as listed, not at the vote) | [Ddl 1589-A - articolo 15; on: Ratifica ed esecuzione della Convenzione sulla competenza, la legge applicabile, il riconoscimento, l'esecuzi…](https://www.camera.it/leg17/126?leg=17&idDocumento=1589) · bill's areas | parental rights and education |
 | 25 Jun 2014 | aye | not known (as listed, not at the vote) | [Ddl 1589-A - articolo 14; on: Ratifica ed esecuzione della Convenzione sulla competenza, la legge applicabile, il riconoscimento, l'esecuzi…](https://www.camera.it/leg17/126?leg=17&idDocumento=1589) · bill's areas | parental rights and education |

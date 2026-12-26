@@ -15,12 +15,13 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: MISTO (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: MISTO (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “absent” 359, “aye” 135, “mission” 12, “no” 9, “secret” 5, “abstain” 4.
-By area (every vote): assisted dying: “absent” 126; sex-based rights: “absent” 188, “aye” 109, “mission” 12, “no” 9, “secret” 5, “abstain” 4; religious freedom: “absent” 8; marriage and family: “absent” 32, “aye” 26; prostitution and trafficking: “absent” 5.
+Recorded positions (589): “absent” 394, “aye” 153, “mission” 15, “no” 15, “abstain” 7, “secret” 5.
+By area (every vote): abortion: “aye” 1; assisted dying: “absent” 130; sex-based rights: “absent” 188, “aye” 109, “mission” 12, “no” 9, “secret” 5, “abstain” 4; parental rights and education: “absent” 3, “aye” 2; free speech and civil liberties: “absent” 4, “aye” 3, “no” 3, “abstain” 1; religious freedom: “absent” 12, “abstain” 1, “aye” 1, “mission” 1; marriage and family: “absent” 48, “aye” 37, “abstain” 2, “mission” 2, “no” 2; surrogacy and embryology: “aye” 2; prostitution and trafficking: “absent” 10, “aye” 4, “abstain” 1, “mission” 1, “no” 1.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 14, against us 1 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +48,7 @@ The latest 20:
 | 10 Mar 2022 | absent | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | MISTO (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

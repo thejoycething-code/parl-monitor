@@ -30,13 +30,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (1354): “aye” 737, “no” 509, “present” 96, “secret” 10, “abstain” 2.
 By area (every vote): abortion: “no” 190, “aye” 23, “present” 11, “secret” 8, “abstain” 1; assisted dying: “aye” 633, “no” 219, “present” 87, “secret” 10, “abstain” 2; sex-based rights: “no” 163, “aye” 41, “present” 1; parental rights and education: “aye” 8, “no” 4; free speech and civil liberties: “no” 26, “aye” 19, “present” 1; religious freedom: “aye” 4; marriage and family: “no” 45, “aye” 25, “present” 2; surrogacy and embryology: “aye” 7, “present” 2; prostitution and trafficking: “no” 54, “present” 5, “aye” 1; organ donation: “aye” 8.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 1238 vote(s): with their party's majority 1187, against it 51.
+With us or against us, on the 150 recorded vote(s) with a verdict: with us 81, against us 69 (150 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
 | Date | Position | Party at the vote | Vote | Areas |
 |---|---|---|---|---|
 | 21 Dec 2017 | aye | AP (NCD-UDC) (at the vote) | [Votazione finale; on: Modifiche al codice civile, al codice di procedura penale e altre disposizioni in favore degli orfani di un genitore…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/43159.htm) · bill's areas | sex-based rights |
-| 14 Dec 2017 | no | AP (NCD-UDC) (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
+| 14 Dec 2017 | no | AP (NCD-UDC) (at the vote) | [Votazione finale; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sanitari al fi…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas · **against us** (AUTOMATIC verdict from our settled positions, judge, not signed off) | assisted dying |
 | 13 Dec 2017 | aye | AP (NCD-UDC) (at the vote) | [Em. 1.1364, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | aye | AP (NCD-UDC) (at the vote) | [Em. 1.1363, Romano e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sani…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |
 | 13 Dec 2017 | aye | AP (NCD-UDC) (at the vote) | [Em. 1.1362, Bianconi e altri; on: Disposizioni in materia di consenso informato e di dichiarazioni di volontà anticipate nei trattamenti sa…](https://www.senato.it/leg/17/BGT/Schede/Ddliter/36222.htm) · bill's areas | assisted dying |

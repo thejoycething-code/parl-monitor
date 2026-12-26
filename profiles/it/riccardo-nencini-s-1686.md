@@ -15,12 +15,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Aut (SVP, UV, PATT, UPT) - PSI: 19 March 2013 to 25 March 2014 (the Senate's group spells)
-- Aut (SVP, UV, PATT, UPT)-PSI-MAIE: 26 March 2014 to 22 March 2018 (the Senate's group spells)
 - Misto: 27 March 2018 to 17 September 2019 (the Senate's group spells)
-- IV-PSI: 18 September 2019 to 25 September 2019 (the Senate's group spells)
-- IV-PSI: 25 September 2019 to 8 November 2020 (the Senate's group spells)
-- IV-PSI: 9 November 2020 to 12 October 2022 (the Senate's group spells)
 - Recorded at votes in the store: Aut (SVP, UV, PATT, UPT) - PSI (first 19 June 2013, last 20 March 2014); Aut (SVP, UV, PATT, UPT)-PSI-MAIE (first 11 February 2015, last 21 December 2017); Misto (first 20 November 2018, last 13 August 2019); IV-PSI (first 13 May 2020, last 27 October 2021).
 
 ## Votes on our ground (984)
@@ -28,6 +23,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 Recorded positions (984): “mission” 866, “aye” 82, “abstain” 20, “no” 15, “secret” 1.
 By area (every vote): assisted dying: “mission” 696; sex-based rights: “aye” 82, “mission” 79, “abstain” 20, “no” 14, “secret” 1; parental rights and education: “mission” 8; free speech and civil liberties: “mission” 10; religious freedom: “aye” 68, “abstain” 19, “no” 5, “mission” 4; marriage and family: “aye” 68, “mission” 58, “abstain” 19, “no” 6; prostitution and trafficking: “mission” 4; organ donation: “mission” 7.
 Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 24 vote(s): with their party's majority 24, against it 0.
+With us or against us, on the 2 recorded vote(s) with a verdict: with us 2, against us 0 (2 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

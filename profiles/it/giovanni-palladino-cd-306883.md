@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (527)
 
 Recorded positions (527): “absent” 214, “no” 205, “aye” 80, “mission” 23, “abstain” 4, “secret” 1.
-By area (every vote): assisted dying: “no” 118, “absent” 39, “aye” 29, “abstain” 4; sex-based rights: “absent” 116; free speech and civil liberties: “no” 17, “aye” 6, “absent” 2; religious freedom: “aye” 37, “no” 24, “absent” 19, “secret” 1; marriage and family: “no” 37, “aye” 8, “absent” 7; surrogacy and embryology: “absent” 17; prostitution and trafficking: “absent” 14, “no” 9; organ donation: “mission” 23.
+By area (every vote): abortion: “no” 2; assisted dying: “no” 118, “absent” 39, “aye” 29, “abstain” 4; sex-based rights: “absent” 117; free speech and civil liberties: “no” 17, “aye” 6, “absent” 3; religious freedom: “aye” 37, “no” 24, “absent” 19, “secret” 1; marriage and family: “no” 38, “absent” 9, “aye” 9, “abstain” 1; surrogacy and embryology: “absent” 19, “no” 5; prostitution and trafficking: “absent” 14, “no” 10; organ donation: “mission” 23.
+With us or against us, on the 84 recorded vote(s) with a verdict: with us 30, against us 54 (84 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -27,12 +28,12 @@ The latest 20:
 | 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - voto finale; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/24; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/23; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/21; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
+| 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/21; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom, tier 1 |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/19; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/18 n.f.; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/17; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/13; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
-| 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/12; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
+| 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/12; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom, tier 1 |
 | 18 Jul 2017 | absent | not known (as listed, not at the vote) | [odg 9/3558-A/6; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - art. agg. 11.0100; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |
 | 18 Jul 2017 | aye | not known (as listed, not at the vote) | [Pdl 3558-A - articolo 11; on: Misure per la prevenzione della radicalizzazione e dell'estremismo jihadista](https://www.camera.it/leg17/126?leg=17&idDocumento=3558) · bill's areas | religious freedom |

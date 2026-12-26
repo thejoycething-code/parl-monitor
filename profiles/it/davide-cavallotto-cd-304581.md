@@ -17,7 +17,8 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (263)
 
 Recorded positions (263): “secret” 159, “no” 63, “aye” 30, “abstain” 9, “absent” 2.
-By area (every vote): assisted dying: “secret” 159, “no” 41, “aye” 7, “absent” 1; sex-based rights: “no” 18, “aye” 7, “abstain” 5, “absent” 1; free speech and civil liberties: “abstain” 4, “aye” 1, “no” 1; religious freedom: “aye” 7, “no” 3; prostitution and trafficking: “aye” 5; organ donation: “aye” 3.
+By area (every vote): assisted dying: “secret” 159, “no” 41, “aye” 7, “absent” 1; sex-based rights: “no” 18, “aye” 7, “abstain” 5, “absent” 1; free speech and civil liberties: “abstain” 4, “aye” 1, “no” 1; religious freedom: “aye” 7, “no” 3; prostitution and trafficking: “aye” 5; organ donation: “aye” 3, “secret” 1.
+With us or against us, on the 13 recorded vote(s) with a verdict: with us 6, against us 7 (13 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

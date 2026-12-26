@@ -15,13 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: M5S (first 27 February 2019, last 20 May 2021).
+- Recorded at votes in the store: M5S (first 27 June 2018, last 20 May 2021).
 
-## Votes on our ground (524)
+## Votes on our ground (589)
 
-Recorded positions (524): “absent” 338, “no” 99, “aye” 58, “mission” 28, “secret” 1.
-By area (every vote): assisted dying: “absent” 126; sex-based rights: “absent” 203, “no” 76, “aye” 47, “secret” 1; religious freedom: “absent” 8; marriage and family: “mission” 28, “no” 23, “aye” 6, “absent” 1; prostitution and trafficking: “aye” 5.
-Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 134 vote(s): with their party's majority 134, against it 0.
+Recorded positions (589): “absent” 370, “no” 123, “aye” 63, “mission” 32, “secret” 1.
+By area (every vote): abortion: “no” 1; assisted dying: “absent” 129, “no” 1; sex-based rights: “absent” 203, “no” 76, “aye” 47, “secret” 1; parental rights and education: “absent” 2, “mission” 2, “no” 1; free speech and civil liberties: “no” 6, “absent” 3, “aye” 2; religious freedom: “absent” 12, “no” 2, “mission” 1; marriage and family: “no” 32, “mission” 28, “absent” 23, “aye” 8; surrogacy and embryology: “absent” 2; prostitution and trafficking: “aye” 8, “no” 5, “absent” 3, “mission” 1.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 163 vote(s): with their party's majority 163, against it 0.
+With us or against us, on the 15 recorded vote(s) with a verdict: with us 4, against us 11 (15 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -48,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | absent | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | M5S (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-504 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+569 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

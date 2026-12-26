@@ -15,12 +15,14 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 
 ## Party history
 
-- Recorded at votes in the store: LEGA (first 14 April 2021, last 20 May 2021).
+- Recorded at votes in the store: LEGA (first 2 December 2020, last 20 May 2021).
 
-## Votes on our ground (165)
+## Votes on our ground (184)
 
-Recorded positions (165): “absent” 135, “aye” 26, “no” 4.
-By area (every vote): assisted dying: “absent” 126; sex-based rights: “aye” 26, “no” 4, “absent” 1; religious freedom: “absent” 8.
+Recorded positions (184): “absent” 142, “aye” 29, “no” 13.
+By area (every vote): assisted dying: “absent” 128, “aye” 1, “no” 1; sex-based rights: “aye” 26, “no” 4, “absent” 1; religious freedom: “absent” 9; marriage and family: “no” 8, “absent” 2, “aye” 2; prostitution and trafficking: “absent” 2.
+Party line, DERIVED from the roll call (no whip is published: the side most of their party's members who voted Yes or No took) on 12 vote(s): with their party's majority 12, against it 0.
+With us or against us, on the 4 recorded vote(s) with a verdict: with us 2, against us 2 (4 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 
@@ -47,7 +49,7 @@ The latest 20:
 | 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.102; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 | 10 Mar 2022 | absent | LEGA (as listed, not at the vote) | [T.U. pdl 2 e ab-A - em. 9.125, 9.140; on: Disposizioni in materia di morte volontaria medicalmente assistita](https://www.camera.it/leg18/126?leg=18&idDocumento=2) · bill's areas | assisted dying |
 
-145 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
+164 earlier vote(s) on our ground are counted above; each is in the store and in the week's edition.
 
 ## Notes
 

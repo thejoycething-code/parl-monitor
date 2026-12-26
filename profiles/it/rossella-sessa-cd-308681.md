@@ -12,12 +12,14 @@ Italy, Camera dei deputati. From the parliamentary monitor's store; positions ar
 
 ## 5CA placement
 
-Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
+- assisted dying (Camera): **+** (with us): AUTOMATIC, placed by automatic verdicts from our settled positions only, not signed off (AUTOMATIC verdict from our settled positions, 2022-03-09; weak (automatic verdict, not signed off)).
+- From the sheets (data/5ca/it-5ca-*.csv).
 
 ## Votes on our ground (134)
 
 Recorded positions (134): “aye” 84, “no” 33, “secret” 11, “absent” 5, “abstain” 1.
 By area (every vote): assisted dying: “aye” 76, “no” 33, “secret” 11, “absent” 5, “abstain” 1; sex-based rights: “aye” 8.
+With us or against us, on the 6 recorded vote(s) with a verdict: with us 6, against us 0 (6 of them on AUTOMATIC verdicts from our settled positions, not signed off).
 
 The latest 20:
 

@@ -17,7 +17,7 @@ Not placed on any 5CA sheet (data/5ca/it-5ca-*.csv).
 ## Votes on our ground (252)
 
 Recorded positions (252): “absent” 252.
-By area (every vote): assisted dying: “absent” 208; sex-based rights: “absent” 31; religious freedom: “absent” 10; organ donation: “absent” 3.
+By area (every vote): assisted dying: “absent” 208; sex-based rights: “absent” 31; religious freedom: “absent” 10; organ donation: “absent” 4.
 
 The latest 20:
 
