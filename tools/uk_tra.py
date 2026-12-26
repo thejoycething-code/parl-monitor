@@ -46,6 +46,22 @@ COURT = "Teaching Regulation Agency panel"
 # visits to a brothel, or a teacher who hit a pupil, are misconduct cases, not
 # the law on prostitution or on smacking.
 DROP = ("brothel*", "reasonable chastisement")
+# A teacher charged over their views (26 December 2026, Chris: the teacher panel
+# fix). The gate asks for two passages, but a panel states the charge once and
+# the rest is procedure, so it missed five of seven such cases in three years.
+# When it finds nothing, one of these words in the charges alone marks the row
+# with CHARGED_LABEL. The areas stay '[]': the courts page and --regate ignore
+# the row, and James Bot's court watch, which reads the terms, picks it up.
+CHARGED_LABEL = "teacher charged over views"
+# Most panels write "It was alleged that"; about one in thirty only "The panel considered the allegation(s) ...".
+_CHARGES = re.compile(r"(?:It was alleged|The panel considered the (?:following )?allegations?).*?"
+                      r"(?=Summary of evidence|Preliminary applications|$)", re.S)
+CHARGES_MAX = 8000
+_VIEWS = re.compile(
+    r"\btransgender\w*|\btrans (?:kids|people|pupils?|flags?)\b|\bgender[- ]question\w*|\bgender identity\b"
+    r"|\bgender ideology\b|\bmisgender\w*|\bpronouns\b|\bgay marriage\b|\bsame-sex marriage\b|\bhomosexual\w*"
+    r"|\bsodomit\w*|\babortion\w*|\bpro-life\b|\bcatholicism\b|\b(?:hamas|palestin\w*)\b|\banti-?semit\w*"
+    r"|\brelated to immigration\b|\bstonewall\b|\bpreach(?:ed|ing)\b|\bsilent prayer\b|\bbible\b", re.I)
 _PREFIX = re.compile(r"^\s*Teacher misconduct(?: panel)? outcome:\s*", re.I)
 
 
@@ -85,6 +101,14 @@ def title_of(title, outcome):
     return "{0}: teacher misconduct panel{1}".format(name, " ({0})".format(outcome) if outcome else "")
 
 
+def charged_over_views(text):
+    """The part of the charges that names the teacher's views, or None."""
+    m = _CHARGES.search(text or "")
+    charges = m.group(0)[:CHARGES_MAX] if m else ""
+    hit = _VIEWS.search(charges)
+    return charges[max(0, hit.start() - 150):hit.end() + 200].strip() if hit else None
+
+
 def held(conn):
     return {r[0] for r in conn.execute("SELECT key FROM uk_court_rulings WHERE key LIKE 'tra:%'")}
 
@@ -96,7 +120,8 @@ def store(conn, link, title, published, text, now):
         res, terms, excerpt = hit
         areas, tier = res.issue_areas, res.tier
     else:
-        areas, terms, excerpt, tier = [], [], None, None
+        excerpt = charged_over_views(text)
+        areas, terms, tier = [], [CHARGED_LABEL] if excerpt else [], None
     conn.execute(
         "INSERT INTO uk_court_rulings (key, jurisdiction, court, title, ncn, judges, decided, url, pdf_url, "
         "areas, matched_terms, tier, excerpt, read, first_seen, last_seen) "

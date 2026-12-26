@@ -70,6 +70,27 @@ class TraTests(unittest.TestCase):
         self.assertFalse(tra.store(conn, "/government/publications/z", "Mr Z: teacher misconduct panel",
                                    "2024-01-06", text, "2026-12-22T08:00:00"))
 
+    def test_a_teacher_charged_over_views_is_marked_but_stays_off_the_courts_page(self):
+        conn = db.init_db(sqlite3.connect(":memory:"))
+        charge = "Allegations. It was alleged that Ms V posted comments about 'trans kids' online. Summary of evidence. "
+        self.assertFalse(tra.store(conn, "/government/publications/v", "Ms V: teacher misconduct panel",
+                                   "2026-01-06", charge + FILLER, "2026-12-26T12:00:00"))
+        self.assertIn("Hamas", tra.charged_over_views(
+            "Allegations The panel considered the allegation set out in the notice of hearing. You posted in praise of Hamas. Summary of evidence"))
+        # the same words outside the charges mark nothing
+        tra.store(conn, "/government/publications/w", "Mr W: teacher misconduct panel", "2026-01-06",
+                  "It was alleged that Mr W took money. Summary of evidence. A witness spoke of trans kids. " + FILLER,
+                  "2026-12-26T12:00:00")
+        from src import court_gate
+        court_gate.regate_held(conn, "tra:", *tra._lists(), tra.DROP)
+        rows = dict((k, (a, json.loads(t), e)) for k, a, t, e in conn.execute(
+            "SELECT key, areas, matched_terms, excerpt FROM uk_court_rulings"))
+        areas, terms, excerpt = rows["tra:/government/publications/v"]
+        self.assertEqual((areas, terms), ("[]", [tra.CHARGED_LABEL]))
+        self.assertIn("trans kids", excerpt)
+        self.assertEqual(rows["tra:/government/publications/w"][:2], ("[]", []))
+        self.assertEqual(courts_page.stored_rulings(conn), [])
+
     def test_religious_education_alone_is_not_our_ground(self):
         conn = db.init_db(sqlite3.connect(":memory:"))
         text = ("Mr Y was a teacher of religious education. " + FILLER +
