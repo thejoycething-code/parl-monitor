@@ -107,7 +107,9 @@ def contributions(page):
         if not paras:
             continue
         # 'Nikolina Brnjac, President-in-Office of the Council. – Mr President, ...'
-        paras[0] = re.sub(r"^.{0,200}?\s[\u2013-]\s", "", paras[0], count=1)
+        # the dash after the speaker: an en dash, a hyphen, or (written explanations,
+        # 'X (S&D), in writing. \u2212 (LT) ...') the minus sign U+2212
+        paras[0] = re.sub(r"^.{0,200}?\s[\u2013\u2212-]\s", "", paras[0], count=1)
         out[m.group(1)] = " ".join(paras)
     return out
 
@@ -193,6 +195,55 @@ def term_of(date):
     return "9" if date >= "2019-07-01" else "8" if date >= "2014-07-01" else "7"
 
 
+# 26 December 2026 (spot check of 2011-12): a written explanation of vote or a
+# one-minute speech sits under a title that says nothing, so one word in it
+# carried the turn (61-78% of the rows matched on one term only).
+WEAK_TERMS = {"citizenship", "freedom of expression", "freedom of speech"}
+
+
+def on_our_ground(tax, wl, title, terms):
+    """The --from-report gate: a turn whose title the filter does not match on
+    its own ('Explanations of vote', 'One-minute speeches', ...) needs two or
+    more distinct matched terms; a turn whose only term is a weak one needs its
+    title to match."""
+    terms = {t for t in (terms or []) if t}
+    if not terms:
+        return False
+    title_on = bool(title) and bool(filt.filter_item(tax, wl, title).issue_areas)
+    if title_on:
+        return True
+    if terms <= WEAK_TERMS and len(terms) == 1:
+        return False
+    return len(terms) >= 2
+
+
+def regate(conn, today, first_seen="2026-12-26", years=("2011", "2012", "2018"),
+           dry_run=False, tax=None, wl=None, log=print):
+    """Apply on_our_ground to the rows --from-report stored: a row that fails
+    keeps its words and matched terms, with areas '[]' and tier 0 (eu_speeches
+    has no notes column; its areas come back from the terms). Never deletes."""
+    tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    wl = wl if wl is not None else filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    counts = {}
+    for year in years:
+        rows = conn.execute(
+            "SELECT speech_id, debate, matched_terms FROM eu_speeches WHERE speech_id LIKE 'CRE-%' "
+            "AND first_seen = ? AND date LIKE ? AND areas NOT IN ('[]', '')",
+            (first_seen, year + "-%")).fetchall()
+        failed = [sid for sid, debate, terms in rows
+                  if not on_our_ground(tax, wl, debate, json.loads(terms or "[]"))]
+        for sid in failed:
+            conn.execute("UPDATE eu_speeches SET areas = '[]', tier = 0, last_seen = ? "
+                         "WHERE speech_id = ?", (today, sid))
+        counts[year] = (len(rows), len(rows) - len(failed))
+        log("  regate {0}: {1} on our ground before, {2} after".format(year, *counts[year]))
+    if dry_run:
+        conn.rollback()
+    else:
+        conn.commit()
+    return counts
+
+
 def run_from_report(conn, client, today, since="2018-01-01", until="2019-01-01", term=None,
                     dry_run=False, tax=None, wl=None, log=print):
     """Turns on our ground read from the reports themselves (see --from-report).
@@ -248,7 +299,7 @@ def run_from_report(conn, client, today, since="2018-01-01", until="2019-01-01",
             turns += 1
             res = filt.filter_item(tax, wl, title, text)
             areas = res.issue_areas or []
-            if not areas:
+            if not areas or not on_our_ground(tax, wl, title, res.matched_terms):
                 continue
             conn.execute(
                 "INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, areas, "
@@ -391,6 +442,10 @@ def main(argv=None):
     ap.add_argument("--since", default=SINCE)
     ap.add_argument("--until", default=UNTIL)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--regate", action="store_true",
+                    help="apply the --from-report gate to the rows it stored on --first-seen")
+    ap.add_argument("--first-seen", default="2026-12-26")
+    ap.add_argument("--years", default="2011,2012,2018")
     ap.add_argument("--from-report", action="store_true",
                     help="list the turns from the reports themselves, not Parltrack (8th term)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
@@ -398,6 +453,14 @@ def main(argv=None):
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=3.0, max_retries=2)
     today = datetime.date.today().isoformat()
+    if args.regate:
+        counts = regate(conn, today, args.first_seen, tuple(args.years.split(",")),
+                        dry_run=args.dry_run)
+        for y, (before, after) in counts.items():
+            print("eu-cre-wayback regate {0}: {1} on our ground before, {2} after{3}".format(
+                y, before, after, " (dry run)" if args.dry_run else ""))
+        conn.close()
+        return 0
     if args.from_report:
         turns, stored, gaps = run_from_report(conn, client, today, args.since, args.until,
                                               dry_run=args.dry_run)
