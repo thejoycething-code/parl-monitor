@@ -25,6 +25,20 @@ WHAT IS STORED. One eu_speeches row a contribution in eu_debate_turns of the
 on the debate title and the words. The chair's procedural lines are skipped.
 A day with no archived copy, or an anchor missing from it, is a gap.
 Re-running is safe (upserts). ONE WRITER AT A TIME.
+
+--from-report (26 December 2026): Parltrack's contributions are thin for
+2018 (64 turns stored, against hundreds in the years either side), so the
+turns come from the verbatim report itself instead: the sitting days of the
+term and year the Archive's index lists (CRE-8-2018-MM-DD_EN.html), each
+debate item's title (its doc_title heading), and each contribution's speaker
+(the bold name before the comma or the group), matched to eu_meps by name
+(accents and case ignored; one MEP to a name, else skipped). The title and
+words go through the same taxonomy; only turns on our ground are stored,
+under the same speech_id ('CRE-<term>-<date>-<anchor>'), so a turn the
+Parltrack route already stored is updated, never duplicated. A speaker who
+is not an MEP (the chair, a Commissioner, a minister) is skipped.
+
+    python3 tools/eu_cre_wayback.py --from-report --since 2018-01-01 --until 2019-01-01
 """
 
 from __future__ import annotations
@@ -95,6 +109,149 @@ def contributions(page):
         paras[0] = re.sub(r"^.{0,200}?\s[\u2013-]\s", "", paras[0], count=1)
         out[m.group(1)] = " ".join(paras)
     return out
+
+
+# --from-report (26 December 2026)
+DAYS = ("https://web.archive.org/cdx/search/cdx?url=europarl.europa.eu/doceo/document/"
+        "CRE-{0}-{1}-*&output=json&fl=original&filter=statuscode:200"
+        "&collapse=urlkey&limit=2000")
+DAY_FILE = re.compile(r"CRE-\d-(\d{4}-\d{2}-\d{2})_EN\.html$")
+TITLE = re.compile(r'class="doc_title">(?:\s*<img[^>]*>)?\s*(.*?)</td>', re.S)
+SPEAKER = re.compile(r'<span class="bold">\s*([^<]{2,120}?)\s*(?:,\s*)?</span>')
+GROUP_TAIL = re.compile(r"\s*(\([^)]*\))?\s*[.,]?\s*$")
+
+
+def sitting_days(client, term, year, log=print):
+    """Sitting days of one term and year whose whole report the Archive lists."""
+    try:
+        rows = json.loads(client.get_bytes(DAYS.format(term, year), FEED,
+                                           "cre-days-{0}-{1}".format(term, year), timeout=180,
+                                           archive=False) or b"[]")
+    except (FetchError, ValueError) as exc:
+        log("  [gap] sitting days of {0}: {1}".format(year, str(getattr(exc, "cause", exc))[:80]))
+        return []
+    return sorted({m.group(1) for r in rows[1:] for m in [DAY_FILE.search(r[0])] if m})
+
+
+def fold(name):
+    """'Gunnar HÖKMARK' and 'Gunnar Hökmark' fold alike."""
+    import unicodedata
+    n = unicodedata.normalize("NFKD", name or "")
+    n = "".join(ch for ch in n if not unicodedata.combining(ch))
+    return " ".join(re.sub(r"[^\w\s'-]", " ", n.casefold()).split())
+
+
+def mep_index(conn):
+    """{folded name: person_id}, names two MEPs share left out."""
+    seen = collections.defaultdict(set)
+    for pid, name in conn.execute("SELECT person_id, name FROM eu_meps"):
+        if name:
+            seen[fold(name)].add(pid)
+    return {k: next(iter(v)) for k, v in seen.items() if len(v) == 1}
+
+
+def report_turns(page):
+    """[(anchor, debate title, speaker name, words)] from one verbatim report,
+    in order: each contribution under the item heading above it."""
+    heads = [(m.start(), _clean(m.group(1))) for m in TITLE.finditer(page)]
+    marks = list(ANCHOR.finditer(page))
+    words = contributions(page)
+    out, h = [], 0
+    for i, m in enumerate(marks):
+        while h + 1 < len(heads) and heads[h + 1][0] < m.start():
+            h += 1
+        title = heads[h][1] if heads and heads[h][0] < m.start() else ""
+        title = re.sub(r"^\d+(\.\d+)*\.\s*", "", title)
+        end = marks[i + 1].start() if i + 1 < len(marks) else len(page)
+        first = PARA.search(page[m.end():end])
+        sm = SPEAKER.search(first.group(1)) if first else None
+        speaker = GROUP_TAIL.sub("", html.unescape(sm.group(1))).strip(" ,.") if sm else ""
+        text = words.get(m.group(1))
+        if text:
+            out.append((m.group(1), title, speaker, text))
+    return out
+
+
+def run_from_report(conn, client, today, since="2018-01-01", until="2019-01-01", term="8",
+                    dry_run=False, tax=None, wl=None, log=print):
+    """Turns on our ground read from the reports themselves (see --from-report)."""
+    tax = tax if tax is not None else filt.load_taxonomy(os.path.join(ROOT, "config", "taxonomy.yaml"))
+    wl = wl if wl is not None else filt.load_watchlist(os.path.join(ROOT, "config", "watchlist.yaml"))
+    meps = mep_index(conn)
+    last = (datetime.date.fromisoformat(until) - datetime.timedelta(days=1)).year
+    days = sorted({d for year in range(int(since[:4]), last + 1)
+                   for d in sitting_days(client, term, year, log=log) if since <= d < until})
+    gaps, turns, stored, unmatched = [], 0, 0, collections.Counter()
+    for date in days:
+        try:
+            page = client.get_bytes(DAY.format(term, date), FEED, "cre-{0}-{1}".format(term, date),
+                                    timeout=120).decode("utf-8", "replace")
+        except FetchError as exc:
+            gaps.append("verbatim report of {0}: no archived copy ({1})".format(
+                date, str(getattr(exc, "cause", exc))[:80]))
+            continue
+        rows = report_turns(page)
+        if "</html>" not in page[-2000:]:
+            # cut short by the Archive: its items carry the rest, each with its heading
+            have = {a for a, _t, _s, _w in rows}
+            try:
+                items = json.loads(client.get_bytes(ITEMS.format(term, date), FEED,
+                                                    "cre-items-{0}-{1}".format(term, date),
+                                                    timeout=120, archive=False) or b"[]")
+            except (FetchError, ValueError):
+                items = []
+            for row in items[1:]:
+                if "?" in row[0]:
+                    continue
+                try:
+                    ip = client.get_bytes(ARCHIVED.format(row[0]), FEED, "cre-item-" +
+                                          row[0].rsplit("/", 1)[-1], timeout=120).decode("utf-8", "replace")
+                except FetchError:
+                    continue
+                rows += [r for r in report_turns(ip) if r[0] not in have]
+                have |= {r[0] for r in rows}
+        if not rows:
+            gaps.append("verbatim report of {0}: archived copy holds no speeches".format(date))
+            continue
+        day_stored = 0
+        for anchor, title, speaker, text in rows:
+            if PROCEDURAL.match(text):
+                continue
+            pid = meps.get(fold(speaker))
+            if not pid:
+                unmatched[speaker] += 1
+                continue
+            turns += 1
+            res = filt.filter_item(tax, wl, title, text)
+            areas = res.issue_areas or []
+            if not areas:
+                continue
+            conn.execute(
+                "INSERT INTO eu_speeches (speech_id, person_id, date, debate, excerpt, areas, "
+                "matched_terms, tier, first_seen, last_seen) VALUES (?,?,?,?,?,?,?,?,?,?) "
+                "ON CONFLICT(speech_id) DO UPDATE SET excerpt=excluded.excerpt, "
+                "areas=excluded.areas, matched_terms=excluded.matched_terms, "
+                "tier=excluded.tier, last_seen=excluded.last_seen",
+                ("CRE-{0}-{1}-{2}".format(term, date, anchor), pid, date, title, text[:EXCERPT],
+                 json.dumps(areas), json.dumps(res.matched_terms or []), res.tier, today, today))
+            stored += 1
+            day_stored += 1
+        log("  {0}: {1} of {2} MEP contribution(s) on our ground".format(
+            date, day_stored, sum(1 for r in rows if meps.get(fold(r[2])))))
+        if not dry_run:
+            conn.commit()
+    if not days:
+        gaps.append("no sitting days of {0} to {1} in the Archive's index".format(since, until))
+    if unmatched:
+        log("  speakers not matched to an MEP (chair, Commission, Council, or a name "
+            "two MEPs share): {0} distinct, {1} turns".format(len(unmatched), sum(unmatched.values())))
+    if dry_run:
+        conn.rollback()
+    else:
+        for g in gaps:
+            db.record_gap(conn, FEED, g, today)
+        conn.commit()
+    return turns, stored, gaps
 
 
 def item_words(client, term, date, wanted, log=print):
@@ -210,12 +367,18 @@ def main(argv=None):
     ap.add_argument("--since", default=SINCE)
     ap.add_argument("--until", default=UNTIL)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--from-report", action="store_true",
+                    help="list the turns from the reports themselves, not Parltrack (8th term)")
     ap.add_argument("--db", default=os.path.join(ROOT, "data", "parl-monitor.db"))
     args = ap.parse_args(argv)
     conn = db.init_db(db.connect(args.db))
     client = HttpClient(raw_dir=os.path.join(ROOT, "data", "raw"), throttle=3.0, max_retries=2)
     today = datetime.date.today().isoformat()
-    turns, stored, gaps = run(conn, client, today, args.since, args.until, dry_run=args.dry_run)
+    if args.from_report:
+        turns, stored, gaps = run_from_report(conn, client, today, args.since, args.until,
+                                              dry_run=args.dry_run)
+    else:
+        turns, stored, gaps = run(conn, client, today, args.since, args.until, dry_run=args.dry_run)
     print("eu-cre-wayback: {0} contribution(s) on our ground {1} to {2}, {3} with words {4}; "
           "{5} gap(s).".format(turns, args.since, args.until, stored,
                                "found (dry run)" if args.dry_run else "stored", len(gaps)))
