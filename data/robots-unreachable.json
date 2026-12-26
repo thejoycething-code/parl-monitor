@@ -89,6 +89,11 @@
   "last": "2026-12-13",
   "reason": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
  },
+ "https://emeeting.europarl.europa.eu": {
+  "first": "2026-12-26",
+  "last": "2026-12-26",
+  "reason": "503"
+ },
  "https://ilga.gov": {
   "first": "2026-12-20",
   "last": "2026-12-21",
